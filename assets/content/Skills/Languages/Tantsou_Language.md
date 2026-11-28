@@ -3931,6 +3931,16 @@ data:
       built: [kin, ra]
       concept: lock-verb
       field: Doing and describing
+    - form: zhau kin
+      class: n
+      gloss: seal; the clan seal, literally clan lock, pressed into red clay to make a document real
+      built: [zhau, kin]
+      field: Heaven, law and the order of things
+    - form: zhau kin ra
+      class: v
+      gloss: to seal; to put the clan seal on a document, making it real
+      built: [zhau, kin, ra]
+      field: Doing and describing
     - form: kin ka
       class: v
       gloss: to unlock; to open or release a lock
