@@ -56,6 +56,9 @@ Nobody holds the marsh, and everyone who borders it pays for that. The Varokh vi
 [[place-grimhreth|Grimhreth]]
 : a cause-walk into the marsh
 
+[[place-skathak|Skathak]] and [[place-dunkelwern|Dunkelwern]]
+: nests of its western marsh
+
 [[place-zvekbregad|Zvek Bregad]]
 : a landing on the rivers that leave it
 

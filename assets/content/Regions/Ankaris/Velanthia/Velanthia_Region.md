@@ -221,6 +221,9 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 [[place-trvgrfrt|Torvogor Fort]] and [[place-sdrvdfrt|Sedrovod Fort]]
 : the paid river-prince forts that watch the Grukar country
 
+[[place-lervobor|Lervobor]] and [[place-volkobor|Volkobor]]
+: the Grukar nests upstream of the landing, and a silent nest among hollow oaks
+
 [[affiliation-kngdmmrdd|Kingdom of Amradad]]
 : eastern-shore trading partner
 

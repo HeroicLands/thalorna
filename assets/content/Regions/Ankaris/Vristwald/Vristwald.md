@@ -369,6 +369,9 @@ The Common Council
 [[place-grkrhlmrgn|Grukarholm Region]]
 : hostile Grukar concentration in the neighboring forests
 
+[[place-dorgenstein|Dorgenstein]]
+: a granite tor in the eastern forest, held by a Grukar nest
+
 [[place-velanthrgn|Velanthia Region]]
 : eastern neighbor and most permeable frontier
 
