@@ -27,11 +27,11 @@ Teng Chou runs in vertical columns, from top to bottom, with the columns read fr
 
 ## Verse
 
-A poem pairs its English with the roman Tantsou text, the second carrying the encoding:
+A poem pairs its translation with the roman Tantsou text, the second carrying the encoding:
 
 ```markdown
 ::: {.verse form=recitation lang=en work=K}
-English text of the poem
+translated text of the poem
 :::
 
 ::: {.verse form=recitation lang=tant enc=tanttengchouenc work=K}

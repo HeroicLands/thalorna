@@ -28,11 +28,11 @@ Teng Chou runs in vertical columns, from top to bottom, with the columns read fr
 
 ## Verse
 
-A poem pairs its English with the roman Jurthati text, the second carrying the encoding:
+A poem pairs its translation with the roman Jurthati text, the second carrying the encoding:
 
 ```markdown
 ::: {.verse form=counted-verse lang=en work=K}
-English text of the poem
+translated text of the poem
 :::
 
 ::: {.verse form=counted-verse lang=jurt enc=jurttengchouenc work=K}

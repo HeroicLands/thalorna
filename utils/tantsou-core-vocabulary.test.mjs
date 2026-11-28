@@ -37,6 +37,70 @@ const glossary = new Set(
     WORD_CLASS_BASES.filter(({ glossary }) => glossary).map(({ token }) => token),
 );
 const words = language.fm.data.words;
+const initials = language.fm.data.sounds.edges.find((e) => e.edge === "openConsonant").sounds;
+const finals = language.fm.data.sounds.finals.map((f) => f.final);
+/** Whether a Tantsou form is a root: one syllable, an opening consonant and a final. */
+const isTantsouRoot = (form) => initials.some((i) => finals.some((f) => i + f === form));
+/**
+ * The findings for a lexicon's `native` writings under its Teng Chou encoding,
+ * one `form: problem` line each. A writing is a single `{text, enc}` entry whose
+ * `enc` is the encoding note for the lexicon's own language and whose text is
+ * not empty; the font-membership guard checks its characters. An entry states
+ * its parts in `built` or a writing of its own, never both. `isRoot`, when
+ * given, picks out the roots, and a root is written in one character that no
+ * other root shares; a compound's own writing may run to several characters.
+ */
+function nativeFindings(entries, { encoding, language: tag, isRoot }) {
+    const enc = note(notePath(`doc-${encoding}`)).fm;
+    const findings = [];
+    if (enc.data.language !== tag) findings.push(`${encoding}: writes ${enc.data.language}`);
+    const seen = new Map();
+    for (const entry of entries) {
+        if (entry.native === undefined) continue;
+        const at = (problem) => findings.push(`${entry.form}: ${problem}`);
+        if (!Array.isArray(entry.native) || entry.native.length !== 1) {
+            at("native is not one entry");
+            continue;
+        }
+        const [{ text, enc: named, ...rest }] = entry.native;
+        if (Object.keys(rest).length) at(`native carries ${Object.keys(rest).join(", ")}`);
+        if (named !== encoding) at(`native names ${named}, not ${encoding}`);
+        if (typeof text !== "string" || !text.trim()) {
+            at("native has no text");
+            continue;
+        }
+        if (entry.built) at("states both built and native");
+        if (!isRoot?.(entry.form)) continue;
+        if ([...text].length !== 1) at("root native is not one character");
+        if (seen.has(text)) at(`root native repeats the character of ${seen.get(text)}`);
+        else seen.set(text, entry.form);
+    }
+    return findings;
+}
+test("a Tantsou compound may state a writing of several characters, and a root may not", () => {
+    const options = { encoding: "tanttengchouenc", language: "tant", isRoot: isTantsouRoot };
+    const native = (...codes) => [{ text: String.fromCodePoint(...codes), enc: "tanttengchouenc" }];
+    assert(isTantsouRoot("teng") && isTantsouRoot("wo") && !isTantsouRoot("tengwo"));
+    assert.deepEqual(
+        nativeFindings([{ form: "tengwo", native: native(0xf1013, 0xf1032) }], options),
+        [],
+    );
+    assert.deepEqual(
+        nativeFindings([{ form: "teng", native: native(0xf1013, 0xf1032) }], options),
+        ["teng: root native is not one character"],
+    );
+    assert.deepEqual(
+        nativeFindings(
+            [
+                { form: "teng", native: native(0xf1013) },
+                { form: "wo", native: native(0xf1013) },
+                { form: "tengwo", built: ["teng", "wo"], native: native(0xf1013, 0xf1032) },
+            ],
+            options,
+        ),
+        ["wo: root native repeats the character of teng", "tengwo: states both built and native"],
+    );
+});
 test("Tantsou expresses every inventory concept through ordinary dictionary words", () => {
     const actual = new Set(
         words
@@ -79,15 +143,9 @@ test("Tantsou dictionary preserves every actual form, class and meaning", () => 
     }
 });
 test("Tantsou preserves its fixed syllables and unchanged compound constituents", () => {
-    const initials = language.fm.data.sounds.edges.find((e) => e.edge === "openConsonant").sounds;
-    const finals = language.fm.data.sounds.finals.map((f) => f.final);
     assert.equal(initials.length, 20);
     assert.equal(finals.length, 19);
-    const roots = new Map(
-        words
-            .filter((w) => initials.some((i) => finals.some((f) => i + f === w.form)))
-            .map((w) => [w.form, w]),
-    );
+    const roots = new Map(words.filter((w) => isTantsouRoot(w.form)).map((w) => [w.form, w]));
     for (const w of words) {
         if (roots.has(w.form)) continue;
         const form = w.form.replaceAll(" ", "").toLowerCase();
@@ -119,7 +177,18 @@ test("Tantsou words, names and frontmatter satisfy consumer contracts", () => {
     assert.deepEqual(checkLanguageWords(language, { index: { notes: [language, inventory] } }), []);
     assert.deepEqual(namesFindings(language, BEING_LOOK_VOCABULARY), []);
     assert.equal(language.fm.data.writtenIn, undefined);
-    assert(words.every((w) => w.native === undefined));
+    assert.deepEqual(
+        nativeFindings(words, {
+            encoding: "tanttengchouenc",
+            language: "tant",
+            isRoot: isTantsouRoot,
+        }),
+        [],
+    );
+    assert(
+        words.some((w) => w.native !== undefined),
+        "the lexicon carries its writings",
+    );
 });
 test("Tantsou published dictionary includes essential lexical usage", async () => {
     const { lexicalSectionsFor, insertLexicalSections } =
@@ -217,10 +286,23 @@ const registeredName = (word) =>
             JSON.stringify(built) === JSON.stringify(word.built),
     );
 /**
+ * Whether a current row keeps an established row's vocabulary. Its writing
+ * under the encoding is not vocabulary: a row may add `native`, and a compound
+ * that states a writing of its own drops its `built` parts, as the encoding
+ * note directs. Every other field is unchanged.
+ */
+const keepsEstablishedRow = (word, established) => {
+    const { native, ...vocabulary } = word;
+    if (digest(vocabulary) === digest(established)) return true;
+    if (native === undefined || established.built === undefined) return false;
+    const { built: _built, ...unbuilt } = established;
+    return digest(vocabulary) === digest(unbuilt);
+};
+/**
  * The established Jurthati rows: the first 339 of the baseline revision. Each
- * survives unchanged and in order in the current note; the only rows set among
- * them are coined names that the register builds from the same pieces as their
- * words.
+ * survives in order in the current note with its vocabulary unchanged; the only
+ * rows set among them are coined names that the register builds from the same
+ * pieces as their words.
  */
 const establishedJurthatiRows = () => {
     const established = beforeEncodingMigration(daughter.file, "7dbfd920d").fm.data.words.slice(
@@ -230,7 +312,7 @@ const establishedJurthatiRows = () => {
     let next = 0;
     for (const word of currentWords) {
         if (next === established.length) break;
-        if (digest(word) === digest(established[next])) next++;
+        if (keepsEstablishedRow(word, established[next])) next++;
         else assert(registeredName(word), `${word.form}: changes or displaces an established row`);
     }
     assert.equal(
@@ -295,8 +377,18 @@ test("Jurthati satisfies its word, name and actual-source contracts", () => {
     assert.deepEqual(checkLanguageWords(daughter, { index }), []);
     assert.deepEqual(namesFindings(daughter, BEING_LOOK_VOCABULARY), []);
     assert.equal(daughter.fm.data.writtenIn, undefined);
+    assert.deepEqual(
+        nativeFindings([...daughter.fm.data.words, ...(daughter.fm.data.affixes ?? [])], {
+            encoding: "jurttengchouenc",
+            language: "jurt",
+        }),
+        [],
+    );
+    assert(
+        daughter.fm.data.words.some((w) => w.native !== undefined),
+        "the lexicon carries its writings",
+    );
     for (const word of daughter.fm.data.words) {
-        assert.equal(word.native, undefined);
         if (word.source?.form) {
             assert.equal(word.source.language, "skill-tantsoulng");
             assert(
@@ -443,9 +535,11 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     // `exonym:<tag>` name that the language the tag declares registers with the
     // same pieces, which records another tongue's name for a Jurthati thing. A
     // given name is accepted when it is the citation of a name word, inserted or
-    // replacing a given name that cites none.
+    // replacing a given name that cites none. An affix's `native` writing is
+    // not vocabulary, and the contract test checks it.
     const withoutWords = (fm) => {
         const { words: _words, roman: _roman, ...data } = fm.data;
+        if (data.affixes) data.affixes = data.affixes.map(({ native: _native, ...affix }) => affix);
         return { ...fm, data };
     };
     const baseline = withoutWords(beforeEncodingMigration(daughter.file, "acf0fbf7d").fm);
