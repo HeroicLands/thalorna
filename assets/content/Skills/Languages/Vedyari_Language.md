@@ -377,6 +377,31 @@ data:
       field: "Water, rain and the monsoon"
       gloss: "a ship"
       built: [mahva, nau]
+    - form: gentuta
+      class: "n"
+      field: "Water, rain and the monsoon"
+      gloss: "the tied one; the coasting trading hull"
+      built: ["gent-", "-uta"]
+    - form: utroka
+      class: "n"
+      field: "Water, rain and the monsoon"
+      gloss: "the riser; the great merchantman"
+      built: ["utr-", "-oka"]
+    - form: bhornoka
+      class: "n"
+      field: "Water, rain and the monsoon"
+      gloss: "the carrier; the river barge"
+      built: ["bhorn-", "-oka"]
+    - form: bhaundoka
+      class: "n"
+      field: "Water, rain and the monsoon"
+      gloss: "the fighter; the war galley"
+      built: ["bhaund-", "-oka"]
+    - form: samedrin
+      class: "n"
+      field: "Water, rain and the monsoon"
+      gloss: "the sea-keeper; the great ship of the long passage"
+      built: [samedra, "-in"]
     - form: bharava
       class: name
       field: "Water, rain and the monsoon"
@@ -1404,6 +1429,9 @@ data:
     - {form: "pom-", class: v, field: "Doing, going and being", gloss: "give"}
     - {form: "ghum-", class: v, field: "Doing, going and being", gloss: "eat"}
     - {form: "orm-", class: v, field: "Doing, going and being", gloss: "live"}
+    - {form: "gent-", class: v, field: "Doing, going and being", gloss: "tie"}
+    - {form: "utr-", class: v, field: "Doing, going and being", gloss: "rise"}
+    - {form: "bhorn-", class: v, field: "Doing, going and being", gloss: "carry"}
     - {form: aisu, class: num, field: Numbers and grammar words, gloss: one, concept: one}
     - {form: birsa, class: num, field: Numbers and grammar words, gloss: two, concept: two}
     - {form: sotra, class: num, field: Numbers and grammar words, gloss: four, concept: four}
@@ -8365,6 +8393,11 @@ data:
     - {name: sharakirti, tongue: vedyari}
     - {name: sharu, tongue: vedyari}
     - {name: taranpal, tongue: vedyari}
+    - {name: gentuta, tongue: vedyari, built: ["gent-", "-uta"]}
+    - {name: utroka, tongue: vedyari, built: ["utr-", "-oka"]}
+    - {name: bhornoka, tongue: vedyari, built: ["bhorn-", "-oka"]}
+    - {name: bhaundoka, tongue: vedyari, built: ["bhaund-", "-oka"]}
+    - {name: samedrin, tongue: vedyari, built: [samedra, "-in"]}
   retired:
     - {form: Danaja, instead: Danhija, why: the station name is the stem danha with -ija}
     - {form: Senaja, instead: Sentija, why: the station name is the stem senta with -ija}
@@ -9083,6 +9116,8 @@ A person from a place takes _-i_: a [[place-rajepur|Rajepur]] man is a Rajepuri,
 **A god** of the [[affiliation-vrnkpnthn|Varnuka]] is named by a compound that says what the god keeps or does: [[lore-kalavratadty|Kalavrata]] is the vow of death, [[lore-meghonatadty|Meghonata]] the lord of the clouds, [[lore-vyalendradty|Vyalendra]] the chief of beasts. A god's adjective takes _-an_, and a god's day takes _vura_.
 
 **A work** of literature or law is named in the reader's tongue by what it does, as The [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]] is.
+
+**A vessel** is named for what it does or what is done to it: the coasting trader is _gentuta_, the tied one, for its sewn planks; the great merchantman is _utroka_, the riser; the river barge _bhornoka_, the carrier; the war galley _bhaundoka_, the fighter; and the great ship of the long passage _samedrin_, the sea-keeper.
 
 ### Calling names
 

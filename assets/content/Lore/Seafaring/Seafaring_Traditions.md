@@ -15,13 +15,13 @@ The navy of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] is large and 
 
 Trade moves on the river. The barge is broad and draws little water; the prevailing wind fills its one sail going upstream, the current brings it back, and a big barge is towed or poled in a calm. The [[lore-khelathiclt|Khelathi]] leave the long sea routes to foreign hulls.
 
-Khelathi shipwrights work in a river tradition even for seagoing hulls: broad square sails, a pair of steering oars aft and, on older hulls, a rope truss along the keel line that keeps a long hull from sagging. Hulls for the channels of [[affiliation-deltaselatu|The Delta Selatu]] are wide, shallow and cheap, and common in the channels of the Delta Selatu, though they weather storms worse than Vilérian ships.
+Khelathi shipwrights work in a river tradition even for seagoing hulls, raising the shell first and locking each plank to the next with tenons. Their hulls carry broad square sails, a pair of steering oars aft and, on older hulls, a rope truss along the keel line that keeps a long hull from sagging. Hulls for the channels of [[affiliation-deltaselatu|The Delta Selatu]] are wide, shallow and cheap, and common in the channels of the Delta Selatu, though they weather storms worse than Vilérian ships.
 
 ## Aureldia
 
-Ocean swell runs onto the coasts of [[place-aureldirgn|Aureldia Region]], in [[place-provenzrgn|Provénzia Region]], [[place-tarvenirgn|Tarvénia Region]] and [[place-elavendre|Élavendre Region]], and swamps a low hull, so galleys there are scarce, keep inshore and put out only in the fair months. They row one bank, set triangular sails and stand higher out of the water than southern galleys; a few together raid an enemy coast or guard a convoy. [[affiliation-crownships|The Crown's Ships]], Provénzia's navy, number only a handful of galleys, and in a hard year [[place-valarencity|Válaren City]]'s merchant captains sail their own ships in the Admiral's service. Aureldian strength at sea lies in sailing hulls.
+Ocean swell runs onto the coasts of [[place-aureldirgn|Aureldia Region]], in [[place-provenzrgn|Provénzia Region]], [[place-tarvenirgn|Tarvénia Region]] and [[place-elavendre|Élavendre Region]], and swamps a low hull, so galleys there are scarce, keep inshore and put out only in the fair months. They row one bank, set triangular sails and stand higher out of the water than southern galleys; a few together raid an enemy coast or guard a convoy. The Tarvenan galley is the **Palthrena** (Oar-Ship). [[affiliation-crownships|The Crown's Ships]], Provénzia's navy, number only a handful of galleys, and in a hard year [[place-valarencity|Válaren City]]'s merchant captains sail their own ships in the Admiral's service. Aureldian strength at sea lies in sailing hulls.
 
-Two kinds carry the trade: the tall merchantman, and a nimble two-master that points high into the wind.
+Three hulls carry the trade. The **Kemthrena** (Wall-Ship) is the tall merchantman of [[place-tarvenirgn|Tarvénia]], the largest cargo carrier of the coasts. The **Satralena** (Wind-Boat) is the nimble hull of [[place-provenzrgn|Provénzia]], with two masts or three, that points high into the wind. The **Lirthelkon** (Shore-Load) is the coaster of [[place-elavendre|Élavendre]], which works the small ports and tidal rivers under one square sail and oars.
 
 Aureldian yards build carvel, raising the frame first and fixing the planks flush against it, seam to seam. They hang a rudder on the sternpost and mix square and triangular sails on one ship.
 
@@ -45,7 +45,7 @@ Every [[lore-tantsouclt|Tantsou]] hull is divided by bulkheads into sealed compa
 
 [[affiliation-chendrapur|Chendrapur]] keeps the only standing war-fleet in [[place-vedyarargn|Vedyara Region]]. Its galleys are slim and single-banked under a triangular sail, are built in that city alone and carry no cargo, and [[affiliation-vyalendra2|Vyalendra City-State]] hires them season by season.
 
-The coasting ship is the working hull of Vedyari trade. It runs from river mouth to river mouth within sight of land in the open season, under triangular sail, and leaves the long eastern passage to foreign hulls. Flat-bottomed river-boats work the rivers and never cross the bar.
+The coasting ship is the working hull of Vedyari trade. It runs from river mouth to river mouth within sight of land in the open season, under triangular sail. [[place-chandrmukha|Chendramukhva]]'s deep-water yards build the great merchant hulls for the long eastern and western passages. Flat-bottomed river-boats work the rivers and never cross the bar.
 
 Vedyari shipwrights tie their planks together with cord or fasten them with nails ([[doc-vesselbuild|Shipbuilding Time and Cost]]).
 

@@ -6728,6 +6728,12 @@ data:
       field: The harbor and the sea
       gloss: boat
       source: {kind: coined}
+    - form: satralena
+      class: n f
+      field: The harbor and the sea
+      gloss: "a wind-boat; the fast trading hull"
+      source: {kind: coined}
+      built: [sater, ralena]
     - form: ornsater
       class: n m
       field: The harbor and the sea
@@ -7634,6 +7640,7 @@ data:
     - {name: The Hidraven Pass, tongue: translation}
     - {name: Ronalza, tongue: provenzal, built: [ronal, ralzena], gloss: the ridge pass}
     - {name: The Ridge Pass, tongue: translation}
+    - {name: satralena, tongue: provenzal, built: [sater, ralena], gloss: the wind-boat}
   retired:
     - form: Provenzia
       instead: Provénzia
@@ -8164,7 +8171,7 @@ The country around each city is vineyard and orchard and the river that carries 
 
 ### The harbor and the sea
 
-Half the cities of Provénzia stand on river mouths and harbors, and the sea words came down from the empire's fleet. The harbor is _volchema_ and a sail _lentize_; the steady northerly wind of late summer that closes the sailing year is _aistroi_.
+Half the cities of Provénzia stand on river mouths and harbors, and the sea words came down from the empire's fleet. The harbor is _volchema_ and a sail _lentize_; the steady northerly wind of late summer that closes the sailing year is _aistroi_. The fast trading hull of the coast is the _satralena_, the wind-boat, and a warship is a _kordutreema_.
 
 ### Arms and the field
 

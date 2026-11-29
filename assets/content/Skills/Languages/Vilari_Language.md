@@ -2197,6 +2197,42 @@ data:
       gloss: "a warship"
       source: {kind: inherited}
       built: [kordu, threnema]
+    - form: amrandar
+      class: n f
+      field: The sea and the sailing year
+      gloss: "the bringer; the imperial grain ship"
+      source: {kind: coined}
+      built: ["amr-", "-andar"]
+    - form: delandar
+      class: n f
+      field: The sea and the sailing year
+      gloss: "the trader; the general merchantman"
+      source: {kind: coined}
+      built: ["del-", "-andar"]
+    - form: felza
+      class: n f
+      field: The sea and the sailing year
+      gloss: "she who is sent; the merchant galley"
+      source: {kind: coined}
+      built: ["felz-", "-a"]
+    - form: silkara
+      class: n f
+      field: The sea and the sailing year
+      gloss: "the watcher; the light war galley"
+      source: {kind: coined}
+      built: ["silkar-", "-a"]
+    - form: kermandar
+      class: n f
+      field: The sea and the sailing year
+      gloss: "the breaker; the war galley with a ram"
+      source: {kind: coined}
+      built: ["kerm-", "-andar"]
+    - form: holthorgila
+      class: n f
+      field: The sea and the sailing year
+      gloss: "the high tower; the towered war galley"
+      source: {kind: coined}
+      built: ["hol-", thorgila]
     - form: threnemos
       class: n m
       field: The sea and the sailing year
@@ -10022,6 +10058,12 @@ data:
       built: [thaurathen, -andon]
       gloss: "keeping, guarding; a statue named for its office"
     - {name: The Threshold Statue, tongue: translation}
+    - {name: Amrandar, tongue: vylari, built: [amr-, -andar]}
+    - {name: Delandar, tongue: vylari, built: [del-, -andar]}
+    - {name: Felza, tongue: vylari, built: [felz-, -a]}
+    - {name: Silkara, tongue: vylari, built: [silkar-, -a]}
+    - {name: Kermandar, tongue: vylari, built: [kerm-, -andar]}
+    - {name: Holthorgila, tongue: vylari, built: [hol-, thorgila]}
   retired:
     - {form: Campus Vylaris, instead: Vilarpolthamis, why: an Earth phrase for the city commons}
     - {form: Viridarium, instead: Velmiros, why: an Earth word for the city green}
@@ -11208,6 +11250,8 @@ The great river is _[Vilaras]{.name data-type="place/feature"}_, and it is hallo
 ### The sea and the sailing year
 
 The [[place-vylarianse|Vilérian Sea]] has its year, and the year turns on the _aistroi_, the steady northerlies of late summer that carry the grain fleets home. The word is plural and never takes a singular; a sailor says the winds have come, never that one has. A ship is _threnema_, the fleet _threnemalon_, and a warship is a battle-ship, _korduthrenema_, built from the word for a battle.
+
+The hulls of the imperial yards are named for what they do, with the participle ending _-andar_ or its feminine _-a_: the grain ship is _amrandar_, the bringer, the merchantman _delandar_, the trader, and the ram galley _kermandar_, the breaker. The merchant galley is _felza_, she who is sent, and the light war galley _silkara_, the watcher. The towered galley is _holthorgila_, the high tower.
 
 ### The body, life and death
 

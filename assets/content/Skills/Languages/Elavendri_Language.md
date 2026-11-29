@@ -6171,6 +6171,12 @@ data:
       field: Craft, coin and the market
       gloss: a load; baggage carried on a journey
       source: {kind: coined}
+    - form: lirthelkon
+      class: n
+      field: Craft, coin and the market
+      gloss: a shore-load; the coasting hull
+      source: {kind: coined}
+      built: [lirve, thelkon]
     - form: lirnis
       class: n
       field: Color and the look of things
@@ -7216,6 +7222,7 @@ data:
     - {name: The Lip-Stone, tongue: translation}
     - {name: Salvegeiland, tongue: elavendri, built: [salve, geiland], gloss: the tree-keeper}
     - {name: The Grove-Warden, tongue: translation}
+    - {name: lirthelkon, tongue: elavendri, built: [lirve, thelkon], gloss: the shore-load}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}
@@ -7866,7 +7873,7 @@ The kingdom fights seldom, and its war words are the highland [[affiliation-alnd
 
 ### Craft, coin and the market
 
-The craft words are inherited, and the coin words came from the empire with its coins.
+The craft words are inherited, and the coin words came from the empire with its coins. The coasting hull that carries salt, wine and timber between small ports is the _lirthelkon_, the shore-load.
 
 ### The crown, the law and the University
 

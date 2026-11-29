@@ -35,10 +35,10 @@ Hulls are built by one of five methods. The method is one of the things the comp
 
 **Clinker.** Each plank overlaps the one below it and is fastened to it. The shell rises from the keel first, and slender ribs go in once it is up. Shipwrights of the northern seas work this way.
 
-**Carvel.** The ribs are set up first and the planks are fastened to them side by side with no overlap, leaving a smooth skin. It is the practice on the shores of the [[place-vylarianse|Vilérian Sea]] and on the ocean coasts of [[place-aureldirgn|Aureldia Region]].
+**Carvel.** The ribs are set up first and the planks are fastened to them side by side with no overlap, leaving a smooth skin. It is the practice on the shores of the [[place-vylarianse|Vilérian Sea]] and on the ocean coasts of [[place-aureldirgn|Aureldia Region]], and the nailed hulls of [[place-vedyarargn|Vedyara Region]], the great merchantman, the river barge and the war galley, are built the same way.
 
-**Mortise-and-tenon.** The planks are joined to each other with hardwood tenons set into cut slots, so the shell is built before the frame. The result is exceptionally strong and costs a great deal of labor. The [[affiliation-vylarinmpr|Vilérian Empire]] builds this way.
+**Mortise-and-tenon.** The planks are joined to each other with hardwood tenons set into cut slots, so the shell is built before the frame. The result is exceptionally strong and costs a great deal of labor. The [[affiliation-vylarinmpr|Vilérian Empire]] builds this way, and so do the yards of [[affiliation-empireakhlth|Au'Khelathu]], where the shell of a keel-less river hull is raised first and held straight by a rope truss.
 
-**Sewn-plank.** Cord made of coconut fiber ties the planks together in place of nails, so the hull gives under strain and springs back. The long-distance traders of [[place-vedyarargn|Vedyara Region]] are built this way.
+**Sewn-plank.** Cord made of coconut fiber ties the planks together in place of nails, so the hull gives under strain and springs back. The coasting traders and the great ships of the monsoon passage of [[place-vedyarargn|Vedyara Region]] are built this way.
 
 **Bulkheaded.** Walls across the hull split it into sealed compartments, so a breach floods only one of them and the ship stays afloat. It is the building practice of [[lore-tantsouclt|Tantsou]].

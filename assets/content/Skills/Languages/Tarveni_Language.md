@@ -1241,6 +1241,18 @@ data:
       field: The coast and the sea
       gloss: "a ship"
       source: {kind: worn}
+    - form: kemthrena
+      class: n f
+      field: The coast and the sea
+      gloss: "a wall-ship; the great merchant hull"
+      source: {kind: coined}
+      built: [kemtho, threna]
+    - form: palthrena
+      class: n f
+      field: The coast and the sea
+      gloss: "an oar-ship; the galley"
+      source: {kind: coined}
+      built: [palgo, threna]
     - form: volkema
       class: n f
       field: The coast and the sea
@@ -5275,6 +5287,8 @@ data:
     - {name: The Ford-Warden, tongue: translation}
     - {name: Urtsazork, tongue: tarveni, built: [urtsa, zork], gloss: the hearth-stone householder}
     - {name: The Hearth-Keeper, tongue: translation}
+    - {name: kemthrena, tongue: tarveni, built: [kemtho, threna], gloss: the wall-ship}
+    - {name: palthrena, tongue: tarveni, built: [palgo, threna], gloss: the oar-ship}
   retired:
     - form: Consejarath
       instead: Konsezarath
@@ -5687,7 +5701,7 @@ A Tarvenan holding is _kombrelalo_, the land and the house together, run by whoe
 
 ### The coast and the sea
 
-The [Galvari coast]{.name data-type="place/feature"} and the free port of [[place-valthari|Valthari]] look outward, and the sea words came down from the empire's fleet unchanged in sense.
+The [Galvari coast]{.name data-type="place/feature"} and the free port of [[place-valthari|Valthari]] look outward, and the sea words came down from the empire's fleet unchanged in sense. The great merchant hull is the _kemthrena_, the wall-ship, and the galley is the _palthrena_, the oar-ship.
 
 ### Time and the year
 

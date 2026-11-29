@@ -6944,6 +6944,30 @@ data:
       field: Everyday speech
       gloss: river barge (separate individual word, no productive collective interpretation for this sense)
       source: {kind: coined}
+    - form: shalqazet
+      class: n
+      field: Counting-house and water-works
+      gloss: a rope-spine; the delta sea trader
+      source: {kind: coined}
+      built: [shalmur, qazret]
+    - form: khanigel
+      class: n
+      field: Counting-house and water-works
+      gloss: a river-hound; the light patrol galley
+      source: {kind: coined}
+      built: [khanur, igelu]
+    - form: makhalar
+      class: n
+      field: Counting-house and water-works
+      gloss: a fighter; the battle galley
+      source: {kind: coined}
+      built: [makhal, -ar]
+    - form: thazmakhalar
+      class: n
+      field: Counting-house and water-works
+      gloss: a great fighter; the twin-hulled galley
+      source: {kind: coined}
+      built: [thaz, makhalar]
     - form: selqet
       class: n
       field: Counting-house and water-works
@@ -8128,6 +8152,10 @@ data:
       why: sounds the death god's name in an invocation of the sun
   tongues: [{tag: khelathi, meaning: a Khelathi name, language: skill-khelathlng}]
   register:
+    - {name: shalqazet, tongue: khelathi, built: [shalmur, qazret], gloss: the rope-spine}
+    - {name: khanigel, tongue: khelathi, built: [khanur, igelu], gloss: the river-hound}
+    - {name: makhalar, tongue: khelathi, built: [makhal, -ar], gloss: the fighter}
+    - {name: thazmakhalar, tongue: khelathi, built: [thaz, makhalar], gloss: the great fighter}
     - {name: meqes, tongue: khelathi}
     - {name: uqa'a, tongue: khelathi}
     - {name: amqel'uzner, tongue: khelathi}
@@ -8759,6 +8787,8 @@ Weights and measures: `gezan`, `qelu` and its formal form `qezelet`, and `mazgar
 
 The words of the realm's working life, and the ones its neighbors borrowed with
 the methods they name.
+
+The river barge is the _qaltaru_. The delta sea trader is the _shalqazet_, the rope-spine, for the truss along its hull. The navy's light patrol galley is the _khanigel_, the river-hound, its battle galley the _makhalar_, the fighter, and its twin-hulled galley the _thazmakhalar_, the great fighter.
 
 ### The realm, its people and its hands
 
