@@ -58,6 +58,10 @@ The schools produce the administrators the imperial state runs on. Their course 
 
 Take the schoolmaster's question seriously. A child admitted on ability has a path no inheritance can buy, and a child who cannot learn has no path the school can open.
 
+## The Order Now {#present}
+
+Priests of the [[affiliation-rethsaar|Faith of Reth'Sa'ar]] teach in the schools, and pupils come from across [[place-aukhelathrgq|Au'Khelathu]], admitted on ability rather than birth. Through the year a pupil studies sacred texts, ritual, history, mathematics and medicine. The course ends in ordination or in a place that a Halzi'a or a merchant house pays for, and a graduate enters the imperial administration whatever his family's standing. A poor family that places one child beggars itself to keep him there, and a noble house that cannot place a son sees families that can pull ahead of it.
+
 ## See Also {#see-also}
 
 [[lore-rethsaardty|Reth'Sa'ar]]

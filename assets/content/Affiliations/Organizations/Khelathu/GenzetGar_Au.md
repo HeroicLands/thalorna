@@ -70,6 +70,10 @@ The court deals in appointment and favor rather than goods. Its coin is access: 
 
 If you come to the palace with a petition, find out which faction is in favor this season before you find out what the law says. The law is a scribe's business. The faction is yours.
 
+## The Order Now {#present}
+
+The court sits in the palace complex, and its household and council keep the Gar-Au's side: courtiers present when it sits, the Iru'palu of the royal family and the exalted houses just below the throne, and the Judicial and Religious Advisor, who lives in the palace and is consulted on law and the gods there. A Zabu holds each of the two court offices, the Zemelu, companion of the Gar-Au, and the Zabet, a woman of rank. In a season the court appoints to office and distributes favor, and every faction with an interest in [[affiliation-empireakhlth|Au'Khelathu]] keeps someone in the room. A decision made elsewhere in the empire reaches policy only by passing through it, so a Halzi'a, a minister or a temple that wants something done keeps a person near it.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

@@ -58,6 +58,10 @@ The household's business rests on trust rather than written procedure, and the m
 
 If the ring is lost, tell the master before you tell anyone else, and tell him the truth. The household can survive a lost ring. It cannot survive a servant who hides it.
 
+## The Order Now {#present}
+
+The household is a noble house of [[place-aukhelathrgq|Au'Khelathu]] whose master has kept the same servants for decades. Its members know one another, and the master knows what each can be trusted with, so its business runs on that trust and not on written procedure. A new servant joins a circle that has been shut for years and learns its habits by watching. The master's seal-ring is the object guarded first; a document under the seal is the master's word. A servant who loses it reports it to the master at once, since the household can survive a lost ring but not a servant who hides one.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]
