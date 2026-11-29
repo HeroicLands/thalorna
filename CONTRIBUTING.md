@@ -329,6 +329,15 @@ composites and are the way to repeat a failing phase alone.
 | `npm run serve:site`          | [`package-build site serve`](https://github.com/HeroicLands/package-build/blob/main/docs/commands.md#package-build-site-serve): builds the site, serves it at `http://127.0.0.1:1313/thalorna/` and rebuilds as files change.                                                                                                     | To read the rendered pages in a browser.                                             |
 | `npm run build:book`          | [`package-build pdf`](https://github.com/HeroicLands/package-build/blob/main/docs/commands.md#package-build-pdf): builds the books the configuration declares; it needs Typst.                                                                                                                                                    | When the owner asks for a book.                                                      |
 
+### SQL timing report
+
+The `Content pack compile` job keeps the per-query SQL timing report as the run
+artifact `sql-timings`, a single file, `build/sql-timings.txt`. The artifact is
+kept even when the compile fails, so a slow or failing run can be read after the
+fact. The report lists the slowest queries, the query texts and notes that cost
+the most, the time spent by kind of query, loads against executions, and the
+stub checks.
+
 ### End-to-end tests
 
 These stand up a disposable Foundry world in a container against the stage named

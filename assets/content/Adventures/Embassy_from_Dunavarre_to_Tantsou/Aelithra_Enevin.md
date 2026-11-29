@@ -1,8 +1,6 @@
 ---
 shortcode: aelithraenewyn
-name:
-  full: Áelithra Énevin
-  en: [Royal Loremaster, Mistress Áelithra]
+name: {full: Áelithra Énevin, en: [Royal Loremaster, Mistress Áelithra]}
 type: being
 subType: npc
 description: "The Royal Loremaster of Élavendre, a Mistress of the Order and a wealthy commoner of Péravel, who holds a scroll that places the Heart of Dirikri in Úkua-Araelwen and wants a party to bring it out."

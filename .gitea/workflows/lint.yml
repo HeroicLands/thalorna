@@ -362,7 +362,15 @@ jobs:
                   # `sql.memoryLimit`, which is native memory outside the heap.
                   # Heap and DuckDB limit stay under the build slice's high-water mark.
                   NODE_OPTIONS: --max-old-space-size=4096
-              run: npm run build:db
+              run: npm run build:db -- --sql-timings-file build/sql-timings.txt
+
+            - name: Retain the SQL timings
+              if: always()
+              uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+              with:
+                  name: sql-timings
+                  path: build/sql-timings.txt
+                  if-no-files-found: ignore
 
             # The marker survives failures after publication. Missing publication
             # fails this guard without reading a partial or stale index.
