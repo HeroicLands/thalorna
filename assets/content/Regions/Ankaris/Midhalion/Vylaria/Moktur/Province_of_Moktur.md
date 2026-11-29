@@ -90,7 +90,6 @@ data:
       type: village
       fortification: palisade
       stronghold: tower
-      holder: affiliation-provncmktr
       population: {actual: 240}
       market: local
       notes: "Tower Village. A watchtower-village of the march, whose soldiers keep its tower over a valley road."
@@ -135,12 +134,11 @@ data:
       market: local
       notes: "A fortified herding stead on the Vristwald side of the march, below the frontier fortress of Dolvar."
     - settlement: Vargmoot
-      polity: affiliation-provncmktr
+      polity: "Its Shaman, War Chief and Other Chief"
       location: place-moktur
       type: village
       fortification: palisade
       stronghold: null
-      holder: "Its three village elders"
       population: {actual: 420}
       market: local
       notes: "A Varokh village inside Moktur's nominal borders: the province claims it, but it is governed by its own Shaman, War Chief and Other Chief, and no Vilérian magistrate sits there."
@@ -150,7 +148,6 @@ data:
       type: village
       fortification: palisade
       stronghold: tower
-      holder: affiliation-provncmktr
       population: {actual: 150}
       market: local
       notes: "A watchtower-village on the heights above the pass road to Korras, whose watch counts the smoke of the Vristwald."
@@ -180,7 +177,6 @@ data:
       type: village
       fortification: palisade
       stronghold: tower
-      holder: affiliation-provncmktr
       population: {actual: 130}
       market: local
       notes: "A watchtower-village of the northern march near Dolvar, looking out over the Vristwald."
@@ -190,7 +186,6 @@ data:
       type: village
       fortification: minimal
       stronghold: null
-      holder: affiliation-provncmktr
       population: {actual: 300}
       market: local
       notes: "A stone-cutting camp in the heights near the mining-and-smelting town of Stennvold."

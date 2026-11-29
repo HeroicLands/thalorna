@@ -70,7 +70,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provinclys
       population: {actual: 5400}
       market: regional
       notes: "Bridge Town. A market town of the heartland where a paved road crosses a river on arches of cut stone."
@@ -80,7 +79,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provinclys
       population: {actual: 4400}
       market: local
       notes: "Laurel Town. A market town of the terraced hills, where the oil and wine of the villa-estates are sold."
@@ -90,7 +88,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provinclys
       population: {actual: 3800}
       market: local
       notes: "Spring Town. A market town of the farm-and-villa country, built round a spring a day's carting from the next town."
@@ -100,7 +97,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provinclys
       population: {actual: 2900}
       market: local
       notes: "Hill Town. A market town on a hill above the grain valleys, where the villages round it sell their produce."

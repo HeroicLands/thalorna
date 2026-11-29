@@ -69,7 +69,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-hlykngdmnrtm
       population: {actual: 900}
       market: local
       notes: "Market Village. A market village where two forest roads cross, whose loads are weighed at a temple scale."

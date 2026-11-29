@@ -70,7 +70,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provnchyln
       population: {actual: 4200}
       market: local
       notes: "Grain-Measure Town. A market town of the estate country, where the tenant villages' grain is measured and sold on to the great grain markets."
@@ -80,7 +79,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provnchyln
       population: {actual: 3300}
       market: local
       notes: "Vine Town. A market town of the terraced wine country, below the vineyard estates."
@@ -90,7 +88,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provnchyln
       population: {actual: 3100}
       market: local
       notes: "Olive Town. A market town of the olive country, where the estates' oil is sold to the merchants."
@@ -100,7 +97,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provnchyln
       population: {actual: 2600}
       market: local
       notes: "Road Town. A market town on the imperial road through the estate country, where carts bound for the capital stop for the night."

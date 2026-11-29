@@ -70,7 +70,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provincvld
       population: {actual: 4800}
       market: local
       notes: "River Town. A landing on the River Vilaris, where the inland estates load their grain onto barges for Orzara."
@@ -80,7 +79,6 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: affiliation-provincvld
       population: {actual: 3400}
       market: local
       notes: "Wool Town. A market town of the inland estate-country, where the estates sell their wool and leather to the ports."
