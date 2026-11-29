@@ -22,7 +22,7 @@ data:
   appearance:
     eye_color: blue
     hair_color: blonde
-    skin_color: light
+    skin_color: fair
     complexion: [clear]
     hair_texture: wavy
     hair_style: long

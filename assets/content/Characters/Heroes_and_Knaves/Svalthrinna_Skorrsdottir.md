@@ -24,7 +24,7 @@ data:
   appearance:
     eye_color: blue
     hair_color: blonde
-    skin_color: fair
+    skin_color: pale
     complexion: [scarred]
     extra_features: [lean and wiry, scar on her right hand]
   packFolder: ankarisnordlands

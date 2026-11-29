@@ -20,7 +20,7 @@ data:
   frame: medium
   appearance:
     eye_color: amber
-    hair_color: dark_brown
+    hair_color: auburn
     skin_color: fair
     complexion: [smooth]
     hair_style: braided

@@ -20,9 +20,9 @@ data:
   weight: 209 lbs
   frame: heavy
   appearance:
-    eye_color: grey
-    hair_color: silver
-    skin_color: light
+    eye_color: green
+    hair_color: dark_blonde
+    skin_color: pale
     complexion: [freckled]
     face_shape: long
     mouth: thin

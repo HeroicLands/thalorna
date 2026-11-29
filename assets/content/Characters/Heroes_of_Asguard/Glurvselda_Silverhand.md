@@ -20,9 +20,9 @@ data:
   weight: 123 lbs
   frame: light
   appearance:
-    eye_color: green
+    eye_color: hazel
     hair_color: silver
-    skin_color: medium
+    skin_color: light
     complexion: [clear]
     hair_style: knotted
     face_shape: oval

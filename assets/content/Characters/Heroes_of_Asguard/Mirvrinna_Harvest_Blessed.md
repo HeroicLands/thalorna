@@ -20,9 +20,9 @@ data:
   weight: 141 lbs
   frame: medium
   appearance:
-    eye_color: grey
-    hair_color: brown
-    skin_color: medium
+    eye_color: brown
+    hair_color: dark_blonde
+    skin_color: fair
     complexion: [smooth]
     hair_style: braided
     face_shape: round

@@ -20,7 +20,7 @@ data:
   weight: 192 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: green
     hair_color: brown
     skin_color: fair
     complexion: [ruddy]

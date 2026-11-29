@@ -21,7 +21,7 @@ data:
   frame: heavy
   appearance:
     eye_color: grey
-    hair_color: dark_blonde
+    hair_color: brown
     skin_color: pale
     complexion: [scarred]
     hair_style: locked

@@ -20,7 +20,7 @@ data:
   weight: 115 lbs
   frame: light
   appearance:
-    eye_color: brown
+    eye_color: grey
     hair_color: black
     skin_color: pale
     complexion: [weathered]

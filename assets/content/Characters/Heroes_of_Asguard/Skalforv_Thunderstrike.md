@@ -21,8 +21,8 @@ data:
   frame: medium
   appearance:
     eye_color: blue
-    hair_color: brown
-    skin_color: medium
+    hair_color: dark_blonde
+    skin_color: fair
     complexion: [weathered]
     hair_style: shoulder_length
     nose: broad

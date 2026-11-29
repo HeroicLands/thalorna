@@ -20,7 +20,7 @@ data:
   weight: 123 lbs
   frame: medium
   appearance:
-    eye_color: hazel
+    eye_color: blue
     hair_color: dark_blonde
     skin_color: fair
     complexion: [clear]

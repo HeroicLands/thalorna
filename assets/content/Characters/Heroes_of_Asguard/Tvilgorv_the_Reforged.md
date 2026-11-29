@@ -20,8 +20,8 @@ data:
   frame: medium
   appearance:
     eye_color: amber
-    hair_color: auburn
-    skin_color: fair
+    hair_color: dark_brown
+    skin_color: medium
     complexion: [scarred]
     face_shape: broad
     brow: heavy

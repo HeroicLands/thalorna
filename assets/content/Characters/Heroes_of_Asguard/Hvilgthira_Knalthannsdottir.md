@@ -21,8 +21,8 @@ data:
   frame: massive
   appearance:
     eye_color: blue
-    hair_color: brown
-    skin_color: pale
+    hair_color: dark_blonde
+    skin_color: fair
     complexion: [weathered]
     hair_style: braided
     nose: straight

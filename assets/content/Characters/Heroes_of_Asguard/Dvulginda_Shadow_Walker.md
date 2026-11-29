@@ -21,8 +21,8 @@ data:
   frame: light
   appearance:
     eye_color: grey
-    hair_color: blonde
-    skin_color: light
+    hair_color: dark_brown
+    skin_color: pale
     complexion: [ruddy]
     hair_style: cropped
     face_shape: long

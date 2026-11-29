@@ -20,9 +20,9 @@ data:
   weight: 214 lbs
   frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: blonde
-    skin_color: pale
+    eye_color: hazel
+    hair_color: brown
+    skin_color: light
     complexion: []
     hair_style: short
     face_shape: broad

@@ -20,9 +20,9 @@ data:
   weight: 179 lbs
   frame: medium
   appearance:
-    eye_color: blue
-    hair_color: white
-    skin_color: pale
+    eye_color: green
+    hair_color: brown
+    skin_color: fair
     complexion: [sun_kissed]
     extra_features: []
   packFolder: ankarisnordlands

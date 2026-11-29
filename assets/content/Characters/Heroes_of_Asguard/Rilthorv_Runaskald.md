@@ -20,9 +20,9 @@ data:
   weight: 231 lbs
   frame: massive
   appearance:
-    eye_color: brown
-    hair_color: brown
-    skin_color: pale
+    eye_color: hazel
+    hair_color: auburn
+    skin_color: fair
     complexion: [ruddy]
     hair_style: shoulder_length
     nose: upturned

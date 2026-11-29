@@ -19,7 +19,7 @@ data:
   weight: 240 lbs
   frame: massive
   appearance:
-    eye_color: blue
+    eye_color: green
     hair_color: brown
     skin_color: pale
     complexion: [weathered]

@@ -20,8 +20,8 @@ data:
   weight: 187 lbs
   frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: red
+    eye_color: grey
+    hair_color: greying_brown
     skin_color: fair
     complexion: [weathered]
     mouth: thin

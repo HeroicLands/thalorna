@@ -21,8 +21,8 @@ data:
   frame: light
   appearance:
     eye_color: blue
-    hair_color: red
-    skin_color: light
+    hair_color: brown
+    skin_color: fair
     complexion: [scarred]
     extra_features: []
   packFolder: ankarisnordlands

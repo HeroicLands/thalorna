@@ -20,7 +20,7 @@ data:
   weight: 150 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: green
     hair_color: red
     skin_color: light
     complexion: []

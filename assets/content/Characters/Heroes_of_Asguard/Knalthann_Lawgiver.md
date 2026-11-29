@@ -20,8 +20,8 @@ data:
   weight: 201 lbs
   frame: heavy
   appearance:
-    eye_color: green
-    hair_color: auburn
+    eye_color: blue
+    hair_color: grey
     skin_color: light
     complexion: [smooth]
     face_shape: long
