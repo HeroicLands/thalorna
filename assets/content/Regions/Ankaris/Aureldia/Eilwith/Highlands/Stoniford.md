@@ -10,7 +10,7 @@ data:
   lore: []
   parents: [ondareth]
   routes: [{to: thornbury, bearing: W, mode: land, days: 3, terrain: [plain, hills]}]
-  population: {actual: 2800}
+  population: {actual: 2000}
   market: local
   type: town
   packFolder: eilwith
@@ -21,7 +21,7 @@ data:
 
 ## Overview {#overview}
 
-**Stoniford** is the market town of [[place-ondareth|Ondareth]]'s eastern upland, at the edge of [[place-cntrlhghlnds|the Central Highlands]], three days' ride up from [[place-thornbury|Thornburi]] and a day short of [[place-eilissa|Lake Eilìssa]]. About two thousand eight hundred people live in it. It stands where the road from the coast crosses a fast highland river at a ford paved with fitted stone, and it is where [[place-eilwith|Eilwìth]] buys its riding horses.
+**Stoniford** is the market town of [[place-ondareth|Ondareth]]'s eastern upland, at the edge of [[place-cntrlhghlnds|the Central Highlands]], three days' ride up from [[place-thornbury|Thornburi]] and a day short of [[place-eilissa|Lake Eilìssa]]. About two thousand people live in it. It stands where the road from the coast crosses a fast highland river at a ford paved with fitted stone, and it is where [[place-eilwith|Eilwìth]] buys its riding horses.
 
 ## Arriving {#arriving}
 

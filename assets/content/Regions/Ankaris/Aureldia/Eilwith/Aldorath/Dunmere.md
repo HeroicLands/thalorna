@@ -12,7 +12,7 @@ data:
   routes:
     - {to: crownroad, bearing: S, mode: land, days: 1, terrain: [road, forest]}
     - {to: wenlornestage, bearing: S, mode: land, days: 1, terrain: [road, forest]}
-  population: {actual: 20000}
+  population: {actual: 10000}
   market: regional
   type: city
   fortification: walled
@@ -25,7 +25,7 @@ data:
 
 ## Overview {#overview}
 
-**Dunmere** is the seat of the [[affiliation-kngdmldrth|Kingdom of Aldorath]] and, at some twenty
+**Dunmere** is the seat of the [[affiliation-kngdmldrth|Kingdom of Aldorath]] and, at some ten
 thousand people, the only place in the realm that is a city rather than a market town. It stands inland
 on the eastern side of [[place-eilwith|Eilwìth]], at the south-eastern tip of [[place-eilissa|Lake Eilìssa]], where the river leaves the lake and Aldorath's shore meets [[place-dunavarre|Dúnavarre]], under a castle that has been extended by every king who could afford to. Its name is the dark lake.
 

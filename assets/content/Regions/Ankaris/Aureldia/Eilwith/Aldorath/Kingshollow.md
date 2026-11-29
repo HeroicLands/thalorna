@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [wyndmarch]
-  population: {actual: 1400}
+  population: {actual: 1000}
   type: town
   market: local
   packFolder: eilwith
@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-**Kingshollow** is a small town of perhaps fourteen hundred in a sheltered fold of the [[place-aldorathrgn|Aldorath Region]]'s eastern
+**Kingshollow** is a small town of perhaps a thousand in a sheltered fold of the [[place-aldorathrgn|Aldorath Region]]'s eastern
 country, and it would be of no consequence at all except for what stands in it. It is the crown's second seat: the crowning chapel, the old hall of the first kings and the royal graves are here, and the [[affiliation-kngdmldrth|Kingdom of Aldorath]] crowns, buries and keeps midwinter with its kings at Kingshollow while it governs from [[place-dunmere|Dunmere]].
 
 ## The Old Seat

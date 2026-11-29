@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [aldorvale]
-  population: {actual: 3200}
+  population: {actual: 2200}
   market: local
   type: town
   packFolder: eilwith
@@ -35,7 +35,7 @@ Ashford's court and have generated a body of local custom of quite disproportion
 
 ## Character
 
-Three thousand two hundred people, more in fair-time, and a merchant class that is prosperous, entirely
+Two thousand two hundred people, more in fair-time, and a merchant class that is prosperous, entirely
 unlanded and therefore of no account whatever in a kingdom where standing is land. Ashford's leading
 families have money and no voice, which they mind, and which occasionally makes them interesting to
 outsiders looking for a foothold.

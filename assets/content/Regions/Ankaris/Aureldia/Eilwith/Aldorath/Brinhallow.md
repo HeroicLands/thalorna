@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [brynwold]
-  population: {actual: 1800}
+  population: {actual: 1200}
   market: local
   type: town
   packFolder: eilwith
@@ -21,7 +21,7 @@ data:
 ## Overview {#overview}
 
 **Brinhallow** sits high in the [[place-aldorathrgn|Aldorath Region]]'s upland country, where the manorial arable gives out and the land
-is good for sheep, stone and very little else. Eighteen hundred people, and a reputation in the lowlands
+is good for sheep, stone and very little else. Twelve hundred people, and a reputation in the lowlands
 for being difficult.
 
 ## The Uplands

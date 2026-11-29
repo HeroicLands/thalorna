@@ -71,6 +71,85 @@ data:
   seat: thornbury
   population: {actual: 150000}
   territorial_population: {actual: 150000}
+  settlements:
+    - settlement: Greimouth
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A shipping house of Thornburi"
+      population: {actual: 520}
+      market: local
+      notes: "Gray Mouth. A harbor village at the mouth of one of the short coast rivers, whose coasters carry fish and hides along the island's shores."
+    - settlement: Koldhaugh
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its citizen farmers"
+      population: {actual: 450}
+      market: local
+      notes: "Cold River-Meadow. A village of the low coastal farmland, whose oats and barley grow on fields that are wet the year round under the fog."
+    - settlement: Kaerhaugh
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its citizen farmers"
+      population: {actual: 380}
+      market: local
+      notes: "Fort River-Meadow. A village of ditched fields on the coast road south of Kaermouth, which sells its bread and beer to the legion's camp."
+    - settlement: Greiford
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its citizen farmers"
+      population: {actual: 300}
+      market: local
+      notes: "Gray Ford. A village where the coast road crosses a river flat, whose people guide travelers over the ford when the fog comes down."
+    - settlement: Thornslade
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A family of the gulmenoi"
+      population: {actual: 410}
+      market: local
+      notes: "Thorn Valley-Floor. A cattle estate on the green slopes between the coast and the upland, held by a family of the propertied order."
+    - settlement: Ravenwold
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A senatorial house of Thornburi"
+      population: {actual: 340}
+      market: local
+      notes: "Raven Upland. A great estate of the sunny upland above the fog, whose senator rides up from Thornburi to his summer house there."
+    - settlement: Sunnerfold
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 260}
+      market: local
+      notes: "Sun-Warmed Pen. A horse-breeding village of the upland, which brings its young stock to the Stoniford fairs and has lost its young men to the levy."
+    - settlement: Stormfold
+      polity: affiliation-repblcndrth
+      location: place-ondareth
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 180}
+      market: local
+      notes: "Storm Pen. A horse run on the republic's eastern upland grazing, from which the Durrask drove off brood mares in the summer."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []

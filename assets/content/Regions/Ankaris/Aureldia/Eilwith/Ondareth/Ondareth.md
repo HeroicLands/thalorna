@@ -40,7 +40,7 @@ The republic holds the whole land directly, and no lord stands between its farms
 ## Places {#places}
 
 [[place-thornbury|Thornburi]]
-: the seat, a city of fourteen thousand, the chief harbor and the Senate's house.
+: the seat, a city of ten thousand, the chief harbor and the Senate's house.
 
 [[place-kaermouth|Kaermouth]]
 : the legion's town at the river mouth of the northern frontier, facing the Peshtar forest.

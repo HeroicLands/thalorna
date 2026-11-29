@@ -4603,6 +4603,35 @@ data:
     - {name: Kollek, kind: byname, why: A Vardain family name; no Eilwìthi element builds it.}
     - {name: Senek, kind: byname, why: A Vardain family name; no Eilwìthi element builds it.}
     - {name: Tessem, kind: byname, why: A Vardain family name; no Eilwìthi element builds it.}
+    - {name: Aldorhaugh, kind: place, built: [aldor, haugh]}
+    - {name: Ashslade, kind: place, built: [ash, slade]}
+    - {name: Sunnerdale, kind: place, built: [sunner, dale]}
+    - {name: Ravenhaugh, kind: place, built: [raven, haugh]}
+    - {name: Brinfold, kind: place, built: [brin, fold]}
+    - {name: Hallowdale, kind: place, built: [hallow, dale]}
+    - {name: Nordhaugh, kind: place, built: [nord, haugh]}
+    - {name: Ironhollow, kind: place, built: [iron, hollow]}
+    - {name: Stonislade, kind: place, built: [stoni, slade]}
+    - {name: Greihaugh, kind: place, built: [grei, haugh]}
+    - {name: Hushbek, kind: place, built: [hush, bek]}
+    - {name: Dunwater, kind: place, built: [dun, water]}
+    - {name: Kaerbek, kind: place, built: [kaer, bek]}
+    - {name: Sunderford, kind: place, built: [sunder, ford]}
+    - {name: Dunwood, kind: place, built: [dun, wood]}
+    - {name: Wreidale, kind: place, built: [wrei, dale]}
+    - {name: Brindale, kind: place, built: [brin, dale]}
+    - {name: Hushmouth, kind: place, built: [hush, mouth]}
+    - {name: Threnbek, kind: place, built: [thren, bek]}
+    - {name: Thornhollow, kind: place, built: [thorn, hollow]}
+    - {name: Kaerford, kind: place, built: [kaer, ford]}
+    - {name: Greimouth, kind: place, built: [grei, mouth]}
+    - {name: Koldhaugh, kind: place, built: [kold, haugh]}
+    - {name: Kaerhaugh, kind: place, built: [kaer, haugh]}
+    - {name: Greiford, kind: place, built: [grei, ford]}
+    - {name: Thornslade, kind: place, built: [thorn, slade]}
+    - {name: Ravenwold, kind: place, built: [raven, wold]}
+    - {name: Sunnerfold, kind: place, built: [sunner, fold]}
+    - {name: Stormfold, kind: place, built: [storm, fold]}
   retired:
     - {form: Thornbury, instead: Thornburi, why: y is never a vowel}
     - {form: Blakkiln Priory, instead: Blakkiln Priori, why: y is never a vowel}

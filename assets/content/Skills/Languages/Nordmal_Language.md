@@ -6235,6 +6235,15 @@ data:
     - {name: strandarv, tongue: nordmal, built: [strandva, arvi], gloss: the shore-oar}
     - {name: vredgnum, tongue: nordmal, built: [vredi, gnum], gloss: the wide pot}
     - {name: ormthresk, tongue: nordmal, built: [ormla, thresk], gloss: the serpent keel}
+    - {name: hlarthgard, tongue: nordmal, built: [hlarth-, -gard], gloss: the hall-slope yard}
+    - {name: vuldgard, tongue: nordmal, built: [vuld-, -gard], gloss: the grain yard}
+    - {name: hrundheim, tongue: nordmal, built: [hrund-, -heim], gloss: the fast-set home}
+    - {name: thulmstead, tongue: nordmal, built: [thulm-, -stead], gloss: the snow-lee farmstead}
+    - {name: althmark, tongue: nordmal, built: [alth-, -mark], gloss: the claim's-edge march}
+    - {name: snalthfell, tongue: nordmal, built: [snalth-, -fell], gloss: the frost-line fell}
+    - {name: hvilgvík, tongue: nordmal, built: [hvilg-, -vík], gloss: the sheltering-bay inlet}
+    - {name: flarndal, tongue: nordmal, built: [flarn-, -dal], gloss: the frost-flake dale}
+    - {name: anthmark, tongue: nordmal, built: [anth-, -mark], gloss: the far-side march}
   retired:
     - {form: domsey, instead: domsei, why: closing y is not a spelling}
     - {form: nulthey, instead: nulthei, why: closing y is not a spelling}

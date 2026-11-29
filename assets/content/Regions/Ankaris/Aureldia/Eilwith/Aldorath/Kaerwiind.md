@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [wyndmarch]
-  population: {actual: 2400}
+  population: {actual: 1600}
   market: local
   type: town
   fortification: fortress
@@ -48,7 +48,7 @@ controls.
 
 ## The Town
 
-Two thousand four hundred people, most of them provisioning, arming, shoeing or feeding the garrison.
+Sixteen hundred people, most of them provisioning, arming, shoeing or feeding the garrison.
 Its market deals in the goods of the forest margin: timber, charcoal, furs, and the trade with such
 forest communities as are on speaking terms this decade. That trade is illegal in strict law and
 universal in practice.
