@@ -21,6 +21,7 @@ data:
   routes:
     - {to: southrnmrch, bearing: N, mode: land, days: 10, terrain: [hills, road]}
     - {to: eastrnmrch, bearing: N, mode: land, days: 20, terrain: [hills, road]}
+    - {to: dunhardsrtrgn, bearing: SE, mode: land, days: 20, terrain: [desert, road]}
   population: {actual: 2000000}
   packFolder: amradad
   government: kngdmmrdd

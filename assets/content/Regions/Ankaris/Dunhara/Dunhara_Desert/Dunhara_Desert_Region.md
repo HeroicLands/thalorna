@@ -11,6 +11,7 @@ data:
   parents: [dunharargn]
   borders: [{to: amradadrgn, bearing: NW}]
   routes:
+    - {to: amradadrgn, bearing: NW, mode: land, days: 20, terrain: [desert, road]}
     - {to: khuqetmiglet, bearing: SW, mode: land, days: 20, terrain: [desert, road]}
     - {to: marchroad, bearing: SE, mode: land, days: 30, terrain: [desert, road]}
   population: {actual: 1000000}
@@ -79,7 +80,7 @@ Then it turns south, to the circuit beyond the long wells, the most dangerous co
 
 ## Roads and Trade {#roads-and-trade}
 
-The desert lives on its herds and its roads. Camels, sheep and goats give milk, meat, wool and hides, the oases give dates, and grain comes in on the caravans, bought with herds sold north into Amradad and with the fees of the road. Three roads leave the desert by its edges. The Amradi road runs north-west into the Kingdom's country. The road to [[place-khuqetmiglet|Khuqet-Miglet]] runs south-west, about twenty days, to the desert-march of [[affiliation-empireakhlth|Au'Khelathu]]. [[place-marchroad|The March Road]] runs south-east, about thirty days, round the western end of the Grazian wall into Vedyara, and it carries grain, salt, horses, hides and dates in bulk for eight months of the year. Escort passes from tribe to tribe as a caravan crosses each territory, and each tribe takes its fee at the handover. The Lightning-Marked take a toll in salt at the Pale Floor, and the salt goes north with everything else.
+The desert lives on its herds and its roads. Camels, sheep and goats give milk, meat, wool and hides, the oases give dates, and grain comes in on the caravans, bought with herds sold north into Amradad and with the fees of the road. Three roads leave the desert by its edges. The Amradi road runs north-west, about twenty days, into the Kingdom's country. The road to [[place-khuqetmiglet|Khuqet-Miglet]] runs south-west, about twenty days, to the desert-march of [[affiliation-empireakhlth|Au'Khelathu]]. [[place-marchroad|The March Road]] runs south-east, about thirty days, round the western end of the Grazian wall into Vedyara, and it carries grain, salt, horses, hides and dates in bulk for eight months of the year. Escort passes from tribe to tribe as a caravan crosses each territory, and each tribe takes its fee at the handover. The Lightning-Marked take a toll in salt at the Pale Floor, and the salt goes north with everything else.
 
 ## Dangers {#dangers}
 
