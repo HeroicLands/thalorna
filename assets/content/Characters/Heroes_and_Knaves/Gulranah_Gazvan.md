@@ -3,6 +3,7 @@ shortcode: gulrnhgzvn
 name: {full: Gulranah Gazvan, given: Gulranah, clan: Gazvan}
 type: being
 subType: character
+description: "A solitary charcoaler of Amradad whose kilns supply smiths, fire-temples and the herbalists who burn charcoal in the fertility rites of Zúrathra."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
   icon: icon-person
@@ -448,7 +449,7 @@ sohl:
 
 ![[gulrnhgzvn|Gulranah Gazvan]]{float=top-left}
 
-Gulranah stands 6'1" tall with a light build. She has light olive skin, dark brown hair, and warm brown eyes. Her features include a long face, a hawkish nose, an angular jawline, full lips, dark brows, angular cheeks. A distinguishing mark is a scar on the right wrist.
+Gulranah is a tall, slender woman of 6'1" with light olive skin, dark brown hair and warm brown eyes. A scar runs across her right wrist, and her forearms are marked with small old burns from the kiln.
 
 # Dossier {#dossier}
 
@@ -456,7 +457,7 @@ Gulranah stands 6'1" tall with a light build. She has light olive skin, dark bro
 
 ### Early Years
 
-Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah showed an unusual affinity for fire and ash from her earliest years. While other children played at merchant games, she watched the charcoalers work, mesmerized by the transformation of wood into black treasure. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, recognized the girl's calling and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Ashenthorn]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**—a rare honor for a child of noble guild-standing.
+Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah showed an unusual affinity for fire and ash from her earliest years. While other children played at merchant games, she watched the charcoalers work, mesmerized by the transformation of wood into black treasure. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, recognized the girl's calling and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**—a rare honor for a child of noble guild-standing.
 
 ### Training and Mastery
 
@@ -476,7 +477,7 @@ Beneath the distance lies an integrity. Gulranah's word is law; she will not com
 
 ### Motivation
 
-Gulranah seeks only to produce the finest charcoal the Kingdom has ever known—a legacy that will outlast her body and be remembered long after her name fades. She takes no pride in wealth, though her independence demands it, and no pride in reputation, though it naturally follows excellence. What drives her is the pursuit of perfection in her art, the knowledge that her kiln's smoke carries the essence of her discipline skyward. In her most secret heart, she wonders if perfecting her craft might somehow earn her a place in the cycles of [[lore-zurathradty|Zúrathra]]'s eternal fertility—a way to make her work feed the world's growth beyond the material plane.
+Gulranah seeks only to produce the finest charcoal the Kingdom has ever known—a legacy that will outlast her body and be remembered long after her name fades. She takes no pride in wealth, though her independence demands it, and no pride in reputation, though it naturally follows excellence. What drives her is the pursuit of perfection in her art, the knowledge that her kiln's smoke carries the essence of her discipline skyward.
 
 ### Strengths
 
@@ -516,30 +517,30 @@ Vulnerability to Obsession
 
 ### Patrons
 
-Master Zalmor Ashenthorn
+Master Zalmor Kharvan
 : Her retired mentor, now a wealthy merchant. Though he no longer practices the craft himself, he champions her work and occasionally contracts for specialty batches
 
 The Herbalists of Amradad
 : Ritual herbalists of the town who have made her the exclusive supplier of ceremonial charcoal for fertility rites of [[affiliation-zurathra|Zúrathra]]
 
-[House Ferringhold]{.name data-type="affiliation/lineage"}
-: A minor noble house of merchants who commission her finest work exclusively and pay handsomely to keep competitors deprived of her product
+A merchant house of the Kingdom
+: Commissions her finest work and pays handsomely to keep competitors deprived of her product
 
 ### Enemies
 
 [Rozhvan Durmand]{.name data-type="being/npc"} and the Ash-Brothers
 : A circle of male charcoalers who publicly declaim that women have no place in the trade and actively undermine her reputation with potential customers
 
-[The Durvesh Syndicate]{.name data-type="affiliation/criminal"}
-: Smugglers and gray-market traders who resent her refusal to supply them with specialized charcoal for alchemical purposes they consider unsavory
+A ring of gray-market traders
+: Smugglers who resent her refusal to supply them with specialized charcoal for alchemical purposes she considers unsavory.
 
-[Tormund Blacksmoke]{.name data-type="being/npc"}
+[Tormun Esharad]{.name data-type="being/npc"}
 : A rival charcoaler whose inferior product's lower price undercuts hers; he spreads rumors that her seclusion masks madness or curse
 
 ### Affiliations
 
-The Kiln-Keepers of Amradad
-: An informal circle of the town's charcoal masters devoted to maintaining quality standards in the charcoal trade (though she remains mostly inactive in their politics)
+None formal
+: Gulranah belongs to no guild. The charcoal masters of the town respect her work, and she takes little part in their politics.
 
 ## Plot Hooks
 
@@ -547,13 +548,17 @@ Sour Smoke
 : A load of Gulranah's charcoal burns with a sour smoke in the herbalists' ritual fires, and the disciples of Zúrathra's rites send it back. She asks a party to learn whether the load was changed between her yard and the herbalists' door.
 
 Zalmor's Share
-: Zalmor Ashenthorn offers Gulranah a share in a larger Northern Kiln, with her name over the door. She asks a party to learn what Zalmor owes the lenders who would pay for the expansion before she decides.
+: Zalmor Kharvan offers Gulranah a share in a larger Northern Kiln, with her name over the door. She asks a party to learn what Zalmor owes the lenders who would pay for the expansion before she decides.
 
 The Temple's Braziers
 : The [[place-grtfiretmpl|Great Fire-Temple]] buys charcoal for its braziers, hauled on donkeys from the scrub hills, and its steward wants a smokeless grade for the observatory. Gulranah asks a party to guard the first load on the road and to bring back what the Delkoshekh of Astronomy thinks of it.
 
-The Durvesh Order
-: The Durvesh Syndicate again asks Gulranah for a specialized charcoal she will not make, and a kiln of hers burned in the night. She asks a party to learn who is behind the fire before she decides whether to refuse.
+The Alchemical Order
+: The gray-market traders again ask Gulranah for a specialized charcoal she will not make, and a kiln of hers burned in the night. She asks a party to learn who is behind the fire before she decides whether to refuse.
 
 Rozhvan's Rumor
 : Rozhvan Durmand tells the caravan quarter that her kilns are cursed. She asks a party to follow the rumor to its source and bring the source to her yard.
+
+:::secret {title="What the Game Master knows"}
+Gulranah wonders whether perfecting her craft might earn her a place in the cycles of [[lore-zurathradty|Zúrathra]]'s eternal fertility, so that her work feeds the world's growth beyond the material plane. She has told no one, and it is why she refuses any commission that would burn her charcoal to an end she judges profane.
+:::

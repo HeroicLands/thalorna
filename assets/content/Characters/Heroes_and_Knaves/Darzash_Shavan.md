@@ -3,6 +3,7 @@ shortcode: darzshshvn
 name: {full: Darzash Shavan, given: Darzash, clan: Shavan}
 type: being
 subType: character
+description: "A woodcrafter of Venzelakhend whose carved vessels and staffs are made for temples and collectors, and who refuses a place among the town's carpentry masters."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -441,11 +442,11 @@ sohl:
 
 ![[darzshshvn|Darzash Shavan]]{float=top-left}
 
-Darzash stands 5'10" tall with a light build. She has tawny skin, very dark brown hair, and green eyes. Her features include a narrow face, an aquiline nose, a pointed chin, very dark brows.
+Darzash is a tall, slender woman of 5'10" with tawny skin, very dark brown hair and green eyes. She stands very still when she looks at a timber, running a thumb along the grain before she says anything about it.
 
 # Dossier {#dossier}
 
-Born in the craft-quarters of the [[place-amradadrgn|Amradad Region]]'s inner city, Darzash inherited not merely the woodcrafter's trade but a philosophy of reverence for wood itself. Her father, **[[being-shuvarshavan|Shuvar Shavan]]**, taught her that every timber piece harbors an inner form waiting to be revealed—that the craftsperson's duty is discovery, not imposition. She mastered the fundamentals with stubborn dedication, apprenticing informally with her father until his death when she was eighteen. Rather than accept commissions from wealthy merchants, she devoted five years to secret study, learning from traveling artisans and aging masters whose work appeared in temple sanctuaries and forgotten estates.
+Born in the craft-quarters of the [[place-amradadrgn|Amradad Region]]'s inner city, Darzash inherited not merely the woodcrafter's trade but a philosophy of reverence for wood itself. Her father, **[[being-shuvarshavan|Shuvar Shavan]]**, taught her that every timber piece harbors an inner form waiting to be revealed—that the craftsperson's duty is discovery, not imposition. She mastered the fundamentals with stubborn dedication, apprenticing informally with her father until his death when she was eighteen. Rather than accept commissions from wealthy merchants, she devoted five years to study, learning from traveling artisans and aging masters whose work appeared in temple sanctuaries and forgotten estates.
 
 At twenty-four, Darzash established her modest workshop in a riverside district, deliberately far from the masters' quarters. Here she creates work that borders on the sacred—ceremonial vessels adorned with script-like carvings, boxes inlaid with patterns that seem to shift when viewed from different angles, and meditation staffs carved to resonate with the whispered prayers of devotees. Word of her extraordinary work has slowly spread through networks of nobles, spiritual seekers, and wandering collectors.
 
@@ -504,10 +505,10 @@ Physical Fragility
 Lady [[being-shirangolsha|Shiran Golshani]]
 : A widow and collector of sacred objects who has commissioned three major pieces and is Darzash's primary advocate in noble circles.
 
-Father [[being-artavinkavir|Artavin]] of the [Míthara Temple]{.name data-type="place/structure"}
+Father [[being-artavinkavir|Artavin Kaviran]] of the [Míthara Temple]{.name data-type="place/structure"}
 : The elderly priest who recognized spiritual dimension in her work and provides both commissions and spiritual counsel.
 
-Merchant-Prince [[being-ahrashtamira|Ahrash]]
+Merchant-Prince [[being-ahrashtamira|Ahrash Tamiran]]
 : A wealthy spice trader who values her work above all others and has promised patronage if she were ever to accept formal support.
 
 ### Enemies
@@ -520,8 +521,8 @@ The Carpentry Masters
 
 ### Affiliations
 
-[Míthara's Circle of Creation]{.name data-type="affiliation"}
-: An informal network of spiritual seekers and artists devoted to sacred craftsmanship (unaffiliated with institutional structures).
+[[affiliation-mizhara|Faith of Míthara]]
+: She carves for its temples and keeps its observances, though she is not a member of any circle of artisans.
 
 ## Plot Hooks
 

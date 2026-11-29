@@ -3,6 +3,7 @@ shortcode: shadznkmrz
 name: {full: Shadezan Kamruz, given: Shadezan, clan: Kamruz}
 type: being
 subType: character
+description: "The towering Kamruz chieftain of Ghavulavad, whom the storm cults recognize as a vessel of Bazhrámish and whose riders hold the largest share of the escort trade."
 tags: [heroes-and-knaves, administration]
 data:
   icon: icon-person
@@ -452,7 +453,7 @@ sohl:
 
 ![[shadznkmrz|Shadezan Kamruz]]{float=top-left}
 
-Shadezan stands 6'5" tall with a heavy build. He has tanned ruddy skin, dark brown hair, and brown eyes. His features include a diamond-shaped face, a hawkish nose, a narrow chin, well-defined lips, dark brows, and angular cheeks.
+Shadezan is a giant of 6'5" with a heavy frame, ruddy tanned skin, dark brown hair and brown eyes. He carries a warhammer as another man carries a staff, and he expects to be obeyed before he has finished speaking.
 
 # Dossier {#dossier}
 
@@ -460,13 +461,13 @@ Shadezan stands 6'5" tall with a heavy build. He has tanned ruddy skin, dark bro
 
 ### Rise to Power
 
-Shadezan was born forty-eight years ago into the [Kamruz Clan]{.name data-type="affiliation/polity"}, one of the mid-tier tribes in the [[affiliation-dunhartrbs|Dunhara Tribes]] confederation. His father, a capable warrior named [Krezech Kamruz]{.name data-type="being/npc"}, was respected but not feared, and the clan held only modest territory and influence. Young Shadezan grew up hearing stories of the great chieftains of old and resolved early to become greater than his father, to expand the Kamruz holdings and establish his bloodline as one of supreme authority. His mother, a shaman named [[being-tavurakamruz|Tavura]], blessed him with rituals dedicated to [[lore-bazhramisdty|Bazhrámish]], the god of storms, asking the deity to bless her son with strength and fury.
+Shadezan was born forty-eight years ago into the [Kamruz Clan]{.name data-type="affiliation/polity"}, one of the mid-tier tribes in the [[affiliation-dunhartrbs|Dunhara Tribes]] confederation. His father, a capable warrior named [Krezech Kamruz]{.name data-type="being/npc"}, was respected but not feared, and the clan held only modest territory and influence. Young Shadezan grew up hearing stories of the great chieftains of old and resolved early to become greater than his father, to expand the Kamruz holdings and establish his bloodline as one of supreme authority. His mother, a shaman named [[being-tavurakamruz|Tavura Kamruz]], blessed him with rituals dedicated to [[lore-bazhramisdty|Bazhrámish]], the god of storms, asking the deity to bless her son with strength and fury.
 
-At sixteen, Shadezan participated in his first raid against a neighboring tribe. He fought with such ferocity and skill that his name was sung in celebration fires. Within five years, he had participated in countless skirmishes and won every duel he fought. He ascended to leadership of the Kamruz clan at twenty-seven when his father fell in battle against the rival [Soltrev Clan]{.name data-type="affiliation/polity"}, and immediately began an aggressive policy of expansion. Over the next two decades, Shadezan conquered or subjugated five neighboring tribes, binding them to the Kamruz banner through superior martial prowess and the legitimacy of strength.
+At sixteen, Shadezan participated in his first raid against a neighboring tribe. He fought with such ferocity and skill that his name was sung in celebration fires. Within five years, he had participated in countless skirmishes and won every duel he fought. He ascended to leadership of the Kamruz clan at twenty-seven when his father fell in battle against the rival [Soltrev Clan]{.name data-type="affiliation/polity"}, and immediately began an aggressive policy of expansion. Over the next two decades, Shadezan subjugated several neighboring clans, binding their households to the Kamruz banner through superior martial prowess and the legitimacy of strength.
 
 ### Consolidation and Current Rule
 
-Now at forty-eight, Shadezan rules a confederation of tribes that controls a vast territory of the [[place-dunharargn|Dunhara region]]. His rule has brought stability of a sort—the constant raiding and feuding that characterized the tribes before his rise have diminished, replaced by organized military campaigns and clear hierarchies. However, his method of governance has increasingly relied on fear and direct domination rather than consensus or negotiation. His younger sons vie for position, and his rivals grow bolder, sensing that the aging chieftain may not maintain his grip forever. His recent decisions have become more aggressive and less calculated, leading some to whisper that perhaps age is finally catching up with the great Shadezan Kamruz.
+Now at forty-eight, Shadezan holds the Kamruz clan and the households of the clans he subdued, and his riders hold more of the escort trade at [[place-ghavulavad|Ghavulavad]] than any other tribe's. His rule has brought stability of a sort—the raiding and feuding among the clans he holds have diminished, replaced by organized military campaigns and clear hierarchies. However, his method of governance has increasingly relied on fear and direct domination rather than consensus or negotiation. His younger sons vie for position, and his rivals grow bolder, sensing that the aging chieftain may not maintain his grip forever. His recent decisions have become more aggressive and less calculated, leading some to whisper that perhaps age is finally catching up with the great Shadezan Kamruz.
 
 ## Psyche
 
@@ -474,13 +475,13 @@ Now at forty-eight, Shadezan rules a confederation of tribes that controls a vas
 
 Shadezan is direct, forceful, and wholly convinced of his own superiority. He cannot argue his positions with subtlety or persuasion; instead, he communicates through action and simple, powerful statements. When he speaks, he expects absolute obedience, and he interprets hesitation or question as weakness. His limited reasoning keeps him from complex political or long-range thinking; he prefers clear problems with direct solutions—an enemy to be defeated, territory to be conquered, a rival to be crushed.
 
-Cold toward others and little troubled by conscience, Shadezan feels no remorse for harm he causes others. He views violence not as a regrettable necessity but as the fundamental truth of existence—strong tribes thrive, weak tribes perish, and the universe operates according to these simple truths. He respects only strength and honor (defined as keeping one's word and fighting fairly within the tribal codes), and he has nothing but contempt for those who rely on cunning, magic, or subterfuge. From his perspective, such tactics are the resort of the weak.
+Cold toward others, Shadezan shows no remorse for harm he causes. He views violence not as a regrettable necessity but as the fundamental truth of existence—strong tribes thrive, weak tribes perish, and the universe operates according to these simple truths. He respects only strength and honor (defined as keeping one's word and fighting fairly within the tribal codes), and he has nothing but contempt for those who rely on cunning, magic, or subterfuge. From his perspective, such tactics are the resort of the weak.
 
 Yet Shadezan is not mindless or savage. He maintains strict codes of honor, keeps his word to those bound by oath, and possesses a warrior's discipline. His followers respect him not out of fear alone (though fear is certainly part of it) but out of admiration for his strength and unshakable conviction. There is a purity to his dedication to strength and martial prowess that many find inspirational, even if his philosophy is fundamentally brutal.
 
 ### Motivation
 
-Shadezan's core motivation is the perpetuation and expansion of his bloodline's power and the proof of his own superiority through conquest and dominance. He believes that the strong have both the right and the duty to rule the weak, and that the universe is fundamentally ordered around this principle. He seeks to expand Kamruz territory until his clan controls all the Dunhara lands, and to establish a dynasty that will be remembered for generations as the greatest the tribes have ever known. He also craves validation—he wants his name to be sung in celebration fires, his deeds to become legend, and his strength to be universally acknowledged as supreme.
+Shadezan's core motivation is the perpetuation and expansion of his bloodline's power and the proof of his own superiority through conquest and dominance. He believes that the strong have both the right and the duty to rule the weak, and that the universe is fundamentally ordered around this principle. He seeks to expand Kamruz territory until his clan controls all the Dunhara lands, and to establish a dynasty that will be remembered for generations as the greatest the tribes have ever known. He also wants his name sung at the celebration fires, his deeds made legend, and his strength acknowledged as supreme.
 
 ### Strengths
 
@@ -514,42 +515,36 @@ Limited Magical or Spiritual Understanding
 : While Shadezan respects the shamans of his people and will perform proper rituals, he has little real understanding of magic or spiritual power. Enemies using magical warfare can exploit his lack of comprehension.
 
 Age and Mortality
-: At forty-eight, Shadezan is entering the final decades of a warrior's life. His strength and endurance remain great, but he is no longer in his prime. Younger, hungry rivals perceive vulnerability, and Shadezan's aggression in recent years may be partially driven by awareness of his own mortality.
+: At forty-eight, Shadezan is entering the final decades of a warrior's life. His strength and endurance remain great, but he is no longer in his prime. Younger, hungry rivals perceive vulnerability, and some say his aggression in recent years comes from awareness of his own mortality.
 
 ## Social
 
 ### Patrons
 
 [[affiliation-wrrscrcldnhrtrbs|The Warrior's Circle of the Dunhara Tribes]]
-: An ancient organization of senior warriors and chieftains that recognizes Shadezan as one of its most honored members. The circle occasionally calls upon him for major military ventures that benefit all the tribes.
+: An ancient organization of senior warriors and chieftains that counts Shadezan among its most honored members and calls on him for major military ventures that benefit all the tribes.
 
-His Own Kamruz Clan Warriors
-: The primary patrons who depend on Shadezan for leadership, protection, and the opportunity to gain glory through expansion. They view him as the model of tribal virtue.
+His own Kamruz clan warriors
+: The riders who depend on Shadezan for leadership, protection and the chance of glory through expansion. They see him as the model of tribal virtue.
 
-[Shamanic Council]{.name data-type="affiliation"}
-: The spiritual leaders of the tribes consult with Shadezan on matters affecting all [[lore-dunhariclt|Dunhara]] people, and they perform rituals in his name to invoke Bazhrámish's blessing on his campaigns.
+[[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]]
+: The cults recognize Shadezan as a vessel of the storm god, and the shamans of his camp perform rituals in his name to invoke Bazhrámish's blessing on his campaigns.
 
 ### Enemies
 
-Chieftain [[being-mahvaradparv|Mahvarad]] of the Soltrev Clan
-: Leader of one of the clans that Shadezan defeated, Mahvarad harbors deep resentment and plots constant rebellion. He seeks alliances with other displaced chieftains to overthrow Shadezan's rule.
+Chieftain [[being-mahvaradparv|Mahvarad Parvaran]] of the Soltrev Clan
+: Leader of one of the clans that Shadezan beat, Mahvarad nurses a deep grievance and seeks alliances with other displaced chieftains to overthrow Shadezan's rule.
 
-[The Merchant Coalition of the Northern Trade Routes]{.name data-type="affiliation"}
-: The merchant republics beyond the Dunhara territories view Shadezan's expansion as a threat to their trade and have begun funding his rivals and providing weapons to rebel tribes.
-
-Warlord [[being-khavarivarak|Khavari]] the Sorcerer
-: A rival warrior who rules lands adjacent to Shadezan's territory. Khavari uses magical power rather than pure physical strength, which Shadezan views as cowardly. Their conflicting approaches to warfare have led to several bitter confrontations.
+Warlord [[being-khavarivarak|Khavari Varakan]] the Sorcerer
+: A rival warrior who rules lands adjacent to Shadezan's territory. Khavari uses magical power rather than pure physical strength, which Shadezan calls cowardly. Their conflicting approaches to warfare have led to several bitter confrontations.
 
 ### Affiliations
 
-Kamruz Clan
-: Shadezan's primary affiliation and the source of his authority and power. The clan loyalty is absolute and reciprocal.
+The Kamruz clan
+: Shadezan's primary affiliation and the source of his authority and power. The clan's loyalty is reciprocal.
 
 The Warrior's Circle
-: An ancient organization of elite warriors across the Dunhara tribes, meeting quarterly to discuss matters of mutual concern and occasionally coordinating large campaigns.
-
-[[affiliation-strmcltsbzhrms|The Storm Cults]]
-: Followers of Bazhrámish recognize Shadezan as a chosen vessel of the storm god, and various religious groups seek his patronage and blessing.
+: The ancient organization of senior warriors across the Dunhara tribes, which meets at each season-turn to discuss matters of mutual concern.
 
 ## Plot Hooks
 
@@ -567,3 +562,7 @@ The Soltrev Rider
 
 The Sons' Quarrel
 : Shadezan's younger sons quarrel over his favor, and one has begun to take gifts from a sheikh he has not met. Shadezan asks a party to learn which son and which sheikh.
+
+:::secret {title="What the Game Master knows"}
+Shadezan gave no order for the killing of the two Soltrev men at the well. His second son led the riders to show that he could hold the clan's people as well as his elder brother. Shadezan learned of it afterward and took the deed as his own, because a chieftain answers for his riders. Neither son has admitted to the other what was done.
+:::

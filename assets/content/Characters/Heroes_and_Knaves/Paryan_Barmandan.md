@@ -3,6 +3,7 @@ shortcode: prynbrmndn
 name: {full: Paryan Barmandan, given: Paryan, clan: Barmandan}
 type: being
 subType: character
+description: "A master jeweler of Qarvelakhend whose mixed-metal pieces earn commissions from the Shebarader's court and the disapproval of the traditionalist masters."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -453,7 +454,7 @@ sohl:
 
 ![[prynbrmndn|Paryan Barmandan]]{float=top-left}
 
-Paryan stands 5'8" tall with a light build. She has light olive skin, black hair, and green eyes. Her features include an oval face, a hawkish nose, an angular jawline, well-defined lips, and prominent brows.
+Paryan is a slim woman of 5'8" with light olive skin, black hair tied back from her face and green eyes. Her fingertips carry the nicks and stains of the bench, and she looks over every piece of jewelry she meets before she looks at its wearer.
 
 # Dossier {#dossier}
 
@@ -469,7 +470,7 @@ Paryan progressed with great speed through her apprenticeship, achieving journey
 
 **Current Situation**
 
-Paryan now stands at the threshold of greater opportunity and risk. Her reputation has grown to the point where she receives commissions from nobility and even royal family members, pieces that would be displayed in the most elite circles. This success brings both fulfillment and pressure. The master jewelers of [[place-qarvelakhend|Qarvelakhend]] have begun to mention her name when discussing potential leadership roles, a responsibility she is uncertain about. She has also attracted the attention of wealthy collectors and patrons from distant lands who offer her substantial contracts that would require her to relocate or to radically expand her workshop. Most intriguingly, she has been approached by a mysterious scholar interested in commissioning jewelry with specific symbolic and possibly magical properties—a proposal that is both thrilling and unsettling. She struggles with the balance between creative integrity and commercial pragmatism, between loyalty to her community and pursuit of greater opportunity.
+Paryan now stands at the threshold of greater opportunity and risk. Her reputation has grown to the point where she receives commissions from the great houses and from members of the Shebarader's household, pieces that would be displayed in the most elite circles. This success brings both fulfillment and pressure. The master jewelers of [[place-qarvelakhend|Qarvelakhend]] have begun to mention her name when discussing who should speak for the trade. She has also attracted the attention of wealthy collectors and patrons from distant lands who offer her substantial contracts that would require her to relocate or to radically expand her workshop. Most intriguingly, she has been approached by a mysterious scholar interested in commissioning jewelry with specific symbolic and possibly magical properties—a proposal she has neither accepted nor refused. She weighs creative integrity against commercial pragmatism, and loyalty to her community against greater opportunity.
 
 ## Psyche
 
@@ -525,30 +526,24 @@ Distraction from Detail Work
 
 ### Patrons
 
-The Royal Family of Amradad
-: Several members of the royal family have commissioned pieces from Paryan, and her work is displayed in the royal treasury. Their patronage has significantly elevated her status.
+The Shebarader's court
+: Several members of the household have commissioned pieces from Paryan, and her work is displayed in the royal treasury. Their patronage has raised her standing in Qarvelakhend.
 
 Master Beshrin
-: Her former teacher, now semi-retired, continues to be her most trusted advisor and occasional patron. Beshrin commissions personal pieces from her and advocates for her work among the elite collectors she knows.
+: Her former teacher, now semi-retired, remains her most trusted adviser. Beshrin commissions personal pieces from her and advocates for her work among the collectors she knows.
 
-The Master Jewelers of Qarvelakhend
-: While Paryan maintains an independent workshop, the masters occasionally commission her to create pieces for official purposes or to contribute work to their exhibitions and demonstrations.
-
-Wealthy Collectors and Merchants
-: A growing circle of affluent patrons commission her work for personal collection or as gifts. These clients appreciate her originality and are willing to pay premium prices for her distinctive designs.
+Wealthy collectors and merchants
+: A growing circle of affluent patrons commission her work for their own collections or as gifts, and pay premium prices for her distinctive designs.
 
 ### Enemies
 
-Master [[being-harumazbarav|Harumaz]], of the traditionalist masters
-: A senior master jeweler who leads the traditionalist faction, Harumaz views Paryan's experimental approaches as disrespectful to established conventions. He has subtly opposed her rise among the masters and spreads criticism that her work, while beautiful, lacks "true classical foundation." The two have never had direct conflict, but there is clear tension between them.
+Master [[being-harumazbarav|Harumaz Baravi]], of the traditionalist masters
+: A senior master jeweler who leads the traditionalist faction, Harumaz holds that Paryan's experimental approach disrespects established convention. He has quietly opposed her rise among the masters and says in company that her work, though beautiful, lacks a true classical foundation. The two have never quarreled openly.
 
 ### Affiliations
 
-The Master Jewelers of Qarvelakhend
-: Paryan is a recognized master among them, though her unorthodox approaches sometimes create tension with the more conservative masters.
-
-[The Artisans' Collective]{.name data-type="affiliation"}
-: Paryan maintains informal connections with other master craftspeople across multiple disciplines—sculptors, textile workers, potters—through a loose association of like-minded artisans who support and inspire each other's work.
+The jewelers and goldsmiths of Qarvelakhend
+: Paryan is a recognized master among them, though her unorthodox approach strains her standing with the more conservative masters.
 
 ## Plot Hooks
 
@@ -559,10 +554,16 @@ The Pendant on the Wrong Neck
 : Her finest pendant, sold to a patron of the town, hangs on the wife of a desert chieftain, and the patron swears it never left his house. Paryan asks a party to learn how it crossed the desert road.
 
 Beshrin's Last Commission
-: Beshrin, her old master, is too ill to hold his tools and asks Paryan to finish his last commission unsigned, so that the patron in [[place-shebarakhend|Shebarakhend]] receives it as his own work. Paryan asks a party to carry the piece and to say nothing of whose hand made it.
+: A patron in [[place-shebarakhend|Shebarakhend]] is waiting on a commission from her old master Beshrin. Paryan asks a party to carry the finished piece to the patron discreetly and to speak of it to no one.
 
-The Grave-Gold
-: A dealer from the desert side brings Paryan a tray of worn gold and asks her to remake it into something that will pass the masters' inspection. The fire-temple of Qarvelakhend preaches against the grave-goods trade, and she asks a party to learn where the gold came from.
+The Worn Gold
+: A dealer from the desert side brings Paryan a tray of worn gold and asks her to remake it into something that will pass the masters' inspection, and he will not say where it was found. She asks a party to learn where the gold came from.
 
 The Apprentice from Harumaz's Bench
 : A skilled apprentice of Master Harumaz has come to her bench, saying he was dismissed. Paryan asks a party to learn whether Harumaz dismissed him or sent him.
+
+:::secret {title="What the Game Master knows"}
+Beshrin is too ill to hold her tools. She has asked Paryan to finish the commission and send it out unsigned, to be received as Beshrin's own work. A patron who learns that the old master can no longer work will withdraw her other commissions, and Paryan has promised to keep the secret.
+
+The worn gold comes out of desert graves. The dealer knows it, and the fire-temple of Qarvelakhend preaches against the trade he deals in. If Paryan remakes the gold, every piece she makes from it carries the stain, and the masters who inspect it are the first to ask where it came from.
+:::

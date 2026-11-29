@@ -3,6 +3,7 @@ shortcode: venradzrdn
 name: {full: Venrad Azardan, given: Venrad, clan: Azardan}
 type: being
 subType: character
+description: "A young and famous pilot of Valmakhend who takes the passages other captains refuse, from the Tamzir Shoals to the reefs of the corsair coast."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -461,7 +462,7 @@ sohl:
 
 ![[venradzrdn|Venrad Azardan]]{float=top-left}
 
-Venrad stands 5'7" tall with a light build. He has warm olive skin, dark black hair, and green eyes. His features include an oval face, a hawkish nose, a well-defined jawline, full lips, prominent brows, and hollow cheeks. He has a scar on his lower abdomen.
+Venrad is a lean man of 5'7" with warm olive skin, black hair and green eyes. A long scar crosses his lower abdomen and shows when he works stripped to the waist. He moves through rigging quickly and lightly, and he is always the first aboard to notice a change in the wind.
 
 # Dossier {#dossier}
 
@@ -483,11 +484,11 @@ Now Venrad has achieved the status of a famous pilot while remaining dangerously
 
 ### Personality
 
-Venrad is a creature of controlled intensity with a predisposition toward action rather than contemplation. He is quick-witted and capable of great charm when he chooses to employ it, though his charm often emerges as teasing or provocative rather than warm. He speaks with the directness of someone accustomed to barking orders aboard vessels where miscommunication means death, and he struggles with the niceties of formal conversation or diplomatic form. He is intensely competitive, capable of holding grudges with the intensity that others reserve for affection, and he measures his value by his accomplishments and the difficulty of the challenges he has overcome. His confidence covers a streak of fear—fear that the waters will eventually prove more powerful than his instinct and skill, fear that age will diminish the reflexes and sensitivity that define him. He addresses this fear by taking ever more dangerous contracts, as if proving again and again that he remains worthy of the reputation that precedes him.
+Venrad is a creature of controlled intensity with a predisposition toward action rather than contemplation. He is quick-witted and capable of great charm when he chooses to employ it, though his charm often emerges as teasing or provocative rather than warm. He speaks with the directness of someone accustomed to barking orders aboard vessels where miscommunication means death, and he struggles with the niceties of formal conversation or diplomatic form. He is intensely competitive, capable of holding grudges with the intensity that others reserve for affection, and he measures his value by his accomplishments and the difficulty of the challenges he has overcome. He takes ever more dangerous contracts, and after each easy passage he is seen to seek out a harder one.
 
 ### Motivation
 
-Venrad is driven by a need to prove that the combination of instinct, skill, and courage can overcome any obstacle the natural world can present. He seeks to be remembered as the greatest pilot to have ever lived, a figure so famous that his name becomes synonymous with impossible navigation and the triumph of human excellence over circumstance. He is also motivated by a desire for novelty and challenge—routine work bores him almost physically, and he will abandon profitable contracts if something more interesting emerges. There is also a darker motivation lurking beneath: a desperate belief that if he stops moving, stops challenging himself, he will confront truths about his isolation and the emptiness of a life devoted solely to accomplishment without connection.
+Venrad is driven by a need to prove that the combination of instinct, skill, and courage can overcome any obstacle the natural world can present. He seeks to be remembered as the greatest pilot to have ever lived, a figure so famous that his name becomes synonymous with impossible navigation and the triumph of human excellence over circumstance. He is also motivated by a desire for novelty and challenge—routine work bores him almost physically, and he will abandon profitable contracts if something more interesting emerges.
 
 ### Strengths
 
@@ -527,8 +528,8 @@ Inability to Surrender
 
 ### Patrons
 
-[Merchant Consortium of the Eastern Trade]{.name data-type="affiliation/venture"}
-: A powerful merchant collective that has contracted Venrad's services repeatedly for particularly difficult voyages between kingdom ports and distant trading partners.
+The merchant houses of Valmakhend
+: Several houses have contracted Venrad repeatedly for particularly difficult voyages between the Kingdom's ports and the merchant towns of Taruzel.
 
 Captain [[being-tahruzgirani|Tahruz Girani]], the Venerable
 : An aging merchant captain and Venrad's closest friend, who continues to offer him navigation contracts and is one of the few people Venrad trusts.
@@ -536,21 +537,15 @@ Captain [[being-tahruzgirani|Tahruz Girani]], the Venerable
 ### Enemies
 
 [Bezdun Vahdrak]{.name data-type="being/npc"} (The Cruel Tide)
-: A rival pilot of similar age whose jealousy of Venrad's greater success has festered into open enmity. Bezdun has begun spreading rumors regarding the safety of Venrad's methods and competing for contracts to deliberately undermine his reputation.
+: A rival pilot of similar age whose jealousy of Venrad's greater success has become open enmity. Bezdun has been spreading rumors about the safety of Venrad's methods and competing for contracts to undermine his reputation.
 
-[The Corsairs of the Burning Coast]{.name data-type="affiliation/criminal"}
-: A pirate collective that Venrad humiliated several years ago by piloting a merchant vessel directly through their territory without allowing them a chance at plunder. The corsairs have placed a substantial bounty on Venrad's head.
+The corsairs of the Burning Coast
+: Venrad humiliated them several years ago by piloting a merchant vessel directly through their territory without giving them a chance at plunder. They have put a substantial bounty on his head.
 
 ### Affiliations
 
-The Pilots of the Port
-: An informal body of the town's senior pilots. Venrad keeps his place among them, though he is frequently at odds with their safety rules and conservative approach to navigation.
-
-[The Kingdom's Merchant Fleet]{.name data-type="affiliation"}
-: Occasional contractor for government trade missions and sensitive vessel movements.
-
-[The Adventurers' Collective]{.name data-type="affiliation"}
-: (informal): An emerging association of explorers and risk-takers seeking to chart new waters and discover undocumented lands.
+The pilots of the port
+: An informal body of the town's senior pilots. Venrad keeps his place among them, though he is frequently at odds with their safety rules and their conservative approach to navigation.
 
 ## Plot Hooks
 
@@ -558,13 +553,17 @@ Bezdun's Race
 : Bezdun Vahdrak challenges Venrad to a navigation trial through the strait, the loser to give up piloting, and the quay lays wagers. Venrad suspects the marks of the course have been moved and asks a party to sound it before the day.
 
 The Corsairs' Passage
-: Word comes from Bezdun's captains that the price on Venrad's head is lifted if he pilots one of their hulls through the reefs of their own coast, once. Venrad asks a party to learn whether they mean to keep the word, since a pilot who knows those reefs is one they need never release.
+: Word reaches the Valmakhend quay that the corsairs will lift the price on Venrad's head if he pilots one of their hulls through the reefs of their own coast, once. Venrad asks a party to learn whether they mean to keep the word, since a pilot who knows those reefs is one they need never release.
 
 The Gap in the Shoals
-: A consortium wants a vessel taken through a gap in the [[place-tamzirshoals|Tamzir Shoals]] that the old charts mark as closed, and the fee is large. Venrad wants a party to find out why the consortium needs the gap and whether the hull it names carries what its manifest says.
+: A merchant house wants a vessel taken through a gap in the [[place-tamzirshoals|Tamzir Shoals]] that the old charts mark as closed, and the fee is large. Venrad wants a party to find out why the house needs the gap and whether the hull it names carries what its manifest says.
 
 The Winter Crossing
 : Tahruz Girani has a cargo of lamp oil that must cross the strait before the winter wind shuts the passage. Venrad takes the pilot's place, and Tahruz hires a party to keep him from taking the short way.
 
 The Bounty on the Quay
 : The corsairs of the Burning Coast have put a price on Venrad's head, and a stranger has begun to drink on the quay at Valmakhend. Venrad asks a party to learn who the stranger is before he decides whether to leave the port.
+
+:::secret {title="What the Game Master knows"}
+Venrad fears that the waters will one day prove stronger than his instinct, and that age will take the reflexes that define him. He takes ever more dangerous contracts to prove again that he remains worthy of his reputation. He also believes that if he stops moving he will have to face how alone he is, and he keeps no friend but Tahruz Girani.
+:::

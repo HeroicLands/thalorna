@@ -3,6 +3,7 @@ shortcode: trvshshrdr
 name: {full: Torvash Shiradar, given: Torvash, clan: Shiradar}
 type: being
 subType: character
+description: "Chieftain of the Tribe of Tevrazavad, a scarred and wary warrior who ended his brothers' war by giving the tribe a council."
 tags: [heroes-and-knaves, administration]
 data:
   icon: icon-person
@@ -430,7 +431,7 @@ sohl:
 
 ![[trvshshrdr|Torvash Shiradar]]{float=top-left}
 
-Torvash stands 6'2" tall with a heavy build. He has tanned weathered skin, gray hair, and dark brown eyes. His features include a diamond-shaped face, a prominent nose, a strong jawline, slightly pursed lips, and dark brows. He has a scar from forehead to cheek across his left eye.
+Torvash is a heavy, broad-shouldered man of 6'2" with weathered tanned skin, gray hair and dark brown eyes. A scar runs from his forehead down across the left eye to the cheek. He wears a tribal insignia pendant and carries a bone-and-copper war horn, and he watches every stranger who enters his camp before he greets them.
 
 # Dossier {#dossier}
 
@@ -461,7 +462,7 @@ Leadership
 : He commands loyalty not through cruelty but through demonstrated competence and a real commitment to his tribe's welfare. His decisions have consistently preserved and strengthened the Dunhara.
 
 Political Acumen
-: Despite his tribal origins, Torvash understands the political realities of the settled kingdoms. He negotiates with empire ambassadors with the skill of a born diplomat.
+: Despite his tribal origins, Torvash understands the political realities of the settled kingdoms. He negotiates with the envoys of the settled kingdoms with the skill of a born diplomat.
 
 Unassailable Authority
 : His position as chieftain is secure not through force but through the consensus of his people. Even rivals acknowledge his right to lead.
@@ -490,33 +491,33 @@ Threat to Stability
 
 ### Patrons
 
-[The Council of Dunhara Tribal Elders]{.name data-type="affiliation/governmental"}
-: The council that shares leadership responsibility with Torvash and provides legitimacy for his rule.
+[The council of the Tribe of Tevrazavad]{.name data-type="affiliation/governmental"}
+: Shares the leadership with Torvash and gives his rule its legitimacy.
 
-[The Spirit Keepers]{.name data-type="affiliation"}
-: The shamans and ritual specialists of the tribe who maintain Torvash's spiritual authority and advise on matters of religious significance.
+[[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]]
+: The wind-reader of his camp gives a reading before the herds move, and Torvash weighs it with the rest of his counsel.
 
 ### Enemies
 
 [Kethrak the Challenger]{.name data-type="being/npc"}
-: A rival chieftain from the neighboring [Valdun tribes]{.name data-type="affiliation/polity"} who has been systematically consolidating power and openly positioning himself as a future threat to Torvash's dominion. The two have never directly fought, but each respects the other's capabilities and recognizes that conflict is eventually inevitable.
+: A rival chieftain among the [Valdun]{.name data-type="affiliation/lineage"}, who water at the same western wells. He has been consolidating his hold on his own clans and is openly positioned as a future threat to Torvash's pastures. The two have never fought, and each respects the other's skill.
 
-[The Imperial Garrison]{.name data-type="affiliation"} at [[place-khuqetmiglet|Khuqet-Miglet]]
-: The military outpost maintains nominal peace with the Dunhara, but recent commanders have proven hostile to tribal interests, leading to multiple border skirmishes and failed negotiations.
+The garrison of the empire of Au'Khelathu at [[place-khuqetmiglet|Khuqet-Miglet]]
+: The fort keeps a nominal peace with the Tevrazavad, but its recent commanders have been hostile to tribal interests, and border skirmishes and failed negotiations have followed.
 
 [Vazhdun]{.name data-type="being/npc"}, the Returning Son
-: Torvash's youngest son, once considered his heir, abandoned tribal life twenty years ago to live among the settled kingdoms. He has recently returned with outsider ideas about governance and change, threatening Torvash's traditionalist authority.
+: Torvash's youngest son, once counted his heir, left tribal life twenty years ago for the settled kingdoms. His return with new ideas about governance is welcomed by some sheikhs and resented by others.
 
 ### Affiliations
 
-The Dunhara Tribes
-: His primary affiliation and the source of his identity and authority.
+[[affiliation-dunhartrbs|The Dunhara Tribes]]
+: His primary affiliation and the source of his standing among the sheikhs.
 
-[The Council of Tribal Leaders]{.name data-type="affiliation/governmental"}
-: A confederation of the Dunhara chieftains and war leaders who collectively advise on tribal matters.
+The council of the Tribe of Tevrazavad
+: The body through which the tribe governs itself and hears the quarrels other sheikhs send to its spring.
 
-[The Temple of Zúrathra]{.name data-type="affiliation"}
-: A devotional order dedicated to the god of fertility, prosperity, and abundance.
+[[affiliation-zurathra|Faith of Zúrathra]]
+: He keeps its observances for the sake of his tribe's herds and harvests.
 
 ## Plot Hooks
 

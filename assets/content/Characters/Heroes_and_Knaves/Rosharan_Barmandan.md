@@ -3,6 +3,7 @@ shortcode: rshrnbrmndn
 name: {full: Rosharan Barmandan, given: Rosharan, clan: Barmandan}
 type: being
 subType: character
+description: "A shipwright of Valmakhend whose experimental hulls draw the Shebarader's coast-charting commissions and the suspicion of the older yards."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -479,7 +480,7 @@ sohl:
 
 ![[rshrnbrmndn|Rosharan Barmandan]]{float=top-left}
 
-Rosharan stands 5'11" tall with a medium build. She has light olive skin, dark black hair, and dark brown eyes. Her features include a long face, a prominent nose, an angular jawline, full lips, and dark brows. She has a tattoo of a bear on her left arm.
+Rosharan is a tall woman of 5'11" with a medium build, light olive skin, black hair and dark brown eyes. A tattoo of a bear covers her left arm. She wears a shipwright's leather apron, and she is more often seen on a keel with a measuring cord than in her office.
 
 # Dossier {#dossier}
 
@@ -495,7 +496,7 @@ Rosharan stands 5'11" tall with a medium build. She has light olive skin, dark b
 
 Rosharan is a blend of the practical and the dreamer—her feet planted firmly in measurable reality while her imagination soars toward what might be. She speaks with the directness of someone accustomed to giving orders and having them followed, yet her tone carries no arrogance, merely confidence earned through decades of designs that worked. She becomes animated when discussing design, suddenly expansive in ways she is not in casual conversation, speaking rapidly about the flow of water past a keel, the loads a frame will bear, and the poetry of a well-balanced hull.
 
-Despite her success and confidence, Rosharan carries a quiet vulnerability—a fear that her designs, while admired, are being stolen and replicated by less creative minds, that she will be remembered not as a visionary but as merely the first person to stumble upon ideas that others develop more effectively. This fear drives her relentless pursuit of new challenges and her inability to remain satisfied with past successes. In social settings, she is somewhat reserved, though capable of dry humor and warm hospitality toward those who take a real interest in her craft.
+She guards her drawings closely and keeps her mold loft locked. She is restless for new challenges and is never satisfied with a past success. In social settings, she is somewhat reserved, though capable of dry humor and warm hospitality toward those who take a real interest in her craft.
 
 ### Motivation
 
@@ -546,43 +547,37 @@ Overconfidence in Design
 ### Patrons
 
 Master Kheldun Hammerhand
-: Her former mentor and the preeminent authority on shipcraft in the Kingdom, Kheldun remains Rosharan's primary confidant and advisor. Though officially retired, he reviews her most ambitious designs and gives sage counsel on the politics of the yards.
+: Her former mentor and the preeminent authority on shipcraft in the Kingdom. Though officially retired, he reviews her most ambitious designs and gives counsel on the politics of the yards.
 
 [[being-yeserapariva|Lady Yesera Parivan]], of the Shebarader's court
-: The officer who charts the Kingdom's coast for the Shebarader has become a consistent client and enthusiastic advocate, funding Rosharan's most experimental work in exchange for first access to new designs.
+: The officer who charts the Kingdom's coast for the Shebarader is a consistent client and enthusiastic advocate, funding Rosharan's most experimental work in exchange for first access to new designs.
 
-[[affiliation-linzwrtkhlth|Lin'Zuwaret elu Au'Khelathu]] of Valmakhend
-: The primary shipping authority in the port has contracted with Rosharan for multiple vessels and provides steady income, though conservative members sometimes clash with her approach.
+[[affiliation-linzwrtkhlth|Lin'Zuwaret elu Au'Khelathu]]
+: The traders' house has its factors at Valmakhend and has contracted with Rosharan for several vessels, which gives her yard steady income.
 
 ### Enemies
 
 Master Shipwright [Pashvur Turvand]{.name data-type="being/npc"}
-: A rival craftsman from a competing shipyard who views Rosharan's popularity as an affront to "proper" tradition. He has launched a quiet campaign to convince traditional merchants that her designs are unreliable, spreading rumors about ships that foundered using her designs (most false or exaggerated).
+: A rival craftsman from a competing shipyard who regards Rosharan's popularity as an affront to proper tradition. He has been telling traditional merchants that her designs are unreliable, and spreads rumors about ships that foundered, most of them false or exaggerated.
 
-[The Iron Guilds Coalition]{.name data-type="affiliation"}
-: A conservative alliance of traditional craftspeople across multiple disciplines who see her methods as threats to the apprenticeship and established practice. They press the master shipwrights to disown her membership or restrict her practices.
-
-[The Reaver Fleet]{.name data-type="affiliation/criminal"}
-: A privateer organization that seized one of her ships during its maiden voyage and has used it successfully for raiding. Rosharan takes this as a personal insult and has sworn to recover or destroy the vessel.
+The corsairs who took her ship
+: Corsairs seized one of her ships on its maiden voyage and have raided with it since. Rosharan takes it as a personal insult and has sworn to recover or destroy the vessel.
 
 ### Affiliations
 
 The master shipwrights of the coast
 : She is one of the yard masters of the Kingdom's coast, though her unconventional methods strain her standing among them.
 
-[The Innovators' Collective]{.name data-type="affiliation"}
-: An informal network of craftspeople, engineers, and architects who believe in pushing the boundaries of their crafts; Rosharan is a founding member and occasional convenor.
-
 ## Plot Hooks
 
 The Short Keel Timbers
 : Lady [[being-yeserapariva|Yesera Parivan]] asks for a deep-water hull that can ride a strait gale, and the keel timbers arrive short by a fifth. Rosharan asks a party to learn whether the timber factor or her own yard foreman sells the rest elsewhere.
 
-The Reaver's Improvement
-: A go-between of the Reaver Fleet leaves at the yard gate a drawing of one of her hulls with changes that would make it faster, and a price for building them. Rosharan cannot tell whether the changes are sound, and she asks a party to learn who drew them and whether the Fleet knew her lines from her own loft.
+The Corsairs' Improvement
+: A go-between of the corsairs who hold her ship leaves at the yard gate a drawing of one of her hulls with changes that would make it faster, and a price for building them. Rosharan cannot tell whether the changes are sound, and she asks a party to learn who drew them and whether the corsairs knew her lines from her own loft.
 
-The Experimental Warship
-: Yesera Parivan commissions Rosharan to design a deep-water warship of new design incorporating her latest ideas—but midway through construction, agents from a rival nation begin sabotaging the project. Rosharan suspects an inside agent but cannot identify them. She hires a party ostensibly as security but actually to investigate the saboteurs. The saboteur is someone she trusts, and the party must convince her to accept a painful betrayal.
+The Spoiled Hull
+: Midway through building the deep-water hull Yesera commissioned, the yard has a run of failures: a cracked rib, spoiled pitch, a mark moved on the slip. Rosharan hires a party as yard guards and asks them to learn who is spoiling the work.
 
 The Coaster for No One
 : A yard on the Amradi shore is building a coaster to a Taruzelian line sold to no one there, and the lines look like hers. Rosharan asks a party to learn who ordered it and who sold them the lines.
@@ -590,5 +585,6 @@ The Coaster for No One
 The Foundered Hull
 : Pashvur Turvand tells the quay that a ship of her design foundered on the [[place-tamzirshoals|Tamzir Shoals]]. Rosharan asks a party to find the wreck, or the lie, before the master shipwrights of the coast meet to judge her standing.
 
-The Survey Cutter
-: Lady Yesera Parivan wants a cutter that can sound the shoals in a gale, and the yard has built one that has not yet touched water. Rosharan needs a party to crew its first trial and to bring back what the hull does under sail.
+:::secret {title="What the Game Master knows"}
+Rosharan fears that her designs are being copied by less creative minds and that she will be remembered as the first to stumble on ideas that others develop better. The saboteur of the Spoiled Hull is her senior apprentice, whom she trusts, and who is paid by Pashvur Turvand and believes she takes credit for his drawings. A party that exposes him must persuade her to accept the betrayal.
+:::

@@ -3,6 +3,7 @@ shortcode: svnshvrdzn
 name: {full: Sivanash Vardozan}
 type: being
 subType: npc
+description: "A Dunhari factor at Sandyapur who holds the Collective's only letter of credit issued to a man of the sand and brokers between the tribes and the Maharava's court."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -23,7 +24,7 @@ data:
     eye_color: hazel
     hair_color: greying_black
     skin_color: olive
-    complexion: [sun_kissed]
+    complexion: [weathered]
     extra_features: [A narrow tribal tattoo of three dots beneath the left eye]
   packFolder: ankarisvedyara
   items:
@@ -438,7 +439,7 @@ The [[affiliation-dunhartrbs|Dunhara Tribes]] signed nothing and hold that the r
 
 Sivanash has bought every bale he can carry, and he has bought it on the letter. If the road closes, the Collective will call it, and a Dunhari who cannot honor a Collective letter will never be issued another. If the road stays open, he will have carried the tribes through a bad year and made the crown's policy work, and the sheikhs will owe him for it.
 
-He has no standing to bind a sheikh and no wish to. He wants the road open through the lean season whatever the sheikhs decide, and he is prepared to pay, to bargain and to lie in both languages to keep it open.
+He has no standing to bind a sheikh and no wish to. He wants the road open through the lean season whatever the sheikhs decide, and he is prepared to pay and to bargain to keep it open.
 
 ## Psyche
 
@@ -513,3 +514,7 @@ The Called Letter
 
 Bought Goods
 : A tribe that sold its surplus to Sivanash in the spring raids a caravan in the autumn and offers him the goods it took. He will not buy them, and he will not report the tribe to the court either. He hires the party to return the goods to their owners without saying where they came from.
+
+:::secret {title="What the Game Master knows"}
+Sivanash has told the Collective's factor that the sheikhs will keep the peace, and he has told the sheikhs that the Collective's credit will carry the tribes through the winter. He is sure of neither, and he has said both in the same week. If either side compares what it was told, the letter that hangs on the factor's trust is the first thing lost.
+:::

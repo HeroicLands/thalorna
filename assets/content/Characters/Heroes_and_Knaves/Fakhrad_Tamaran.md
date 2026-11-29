@@ -3,6 +3,7 @@ shortcode: fakhrdtmrn
 name: {full: Fakhrad Tamaran, given: Fakhrad, clan: Tamaran}
 type: being
 subType: character
+description: "An astrologer of Shebarakhend who reads the sky for farmers and villagers and keeps the sowing calendar of the elders of Sorvadakhend."
 tags: [heroes-and-knaves, guilded, mages]
 data:
   icon: icon-person
@@ -466,23 +467,23 @@ sohl:
 
 ![[fakhrdtmrn|Fakhrad Tamaran]]{float=top-left}
 
-Fakhrad stands 5'11" tall with a medium build. He has tanned ruddy skin, jet black hair, and green eyes. His features include a long face, a long nose, an angular jawline, a firm-set mouth, prominent brows, sculpted cheeks. A distinguishing mark is a scar on the right hand.
+Fakhrad is a sturdy man of 5'11" with ruddy tanned skin, black hair and green eyes. A scar crosses the back of his right hand. He is quick to laugh, and he talks with his hands when he explains the movements of the stars.
 
 # Dossier {#dossier}
 
 Fakhrad was born in a remote village of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], the son of a minor grain merchant and a woman reputed to possess the old gift—an intuitive understanding of cycles and seasons that went beyond mere agricultural knowledge. His mother taught him to read the stars before she taught him to read books, and his earliest memories are of lying on rooftops, tracing constellations and learning their names and stories. When he was sixteen, a formal astrologer passing through the region recognized his natural gift and offered to take him as apprentice. Fakhrad spent seven years in the city learning mathematical astronomy, the construction of instruments, and the formal practices of the craft.
 
-However, he eventually rejected the rigid formalism of court astrology and returned to the rural regions, where he has spent the past twenty-three years serving as adviser and interpreter of the heavens to farmers, herders, and villagers. His practical approach—using the stars to predict weather, to advise on planting and harvest, to comfort the fearful—has won him a devoted following among the common people, though it has earned him considerable scorn from the formal astrological establishment. He has published no treatises, made no grand discoveries, and built no reputation in the halls of academia. Yet his predictions are reliable, and his counsel is sought by those who know where to find him.
+However, he eventually rejected the rigid formalism of court astrology and settled at [[place-shebarakhend|Shebarakhend]], from where he has spent the past twenty-three years serving as adviser and interpreter of the heavens to the farmers, herders, and villagers within reach of the city. His practical approach—using the stars to predict weather, to advise on planting and harvest, to comfort the fearful—has won him a devoted following among the common people, though it has earned him considerable scorn from the formal astrological establishment. He has published no treatises, made no grand discoveries, and built no reputation in the halls of academia. Yet his predictions are reliable, and his counsel is sought by those who know where to find him.
 
 ## Psyche
 
 ### Personality
 
-Fakhrad is a man of warmth and curiosity about the world and its people. He is patient with those who come to him, never dismissive of their concerns, and he possesses a gift for explaining complex astronomical phenomena in terms simple folk can understand and appreciate. Yet he harbors a complex pride regarding his unconventional path—a defensive certainty that his practical approach is superior to the theoretical musings of court astrologers, even when evidence might suggest otherwise. He drinks deeply, laughs easily, and possesses a robust appetite for life's pleasures. He is somewhat irreverent regarding formal religion, though he maintains spiritual commitment to the mysteries the stars represent. His humor tends toward bawdy and practical jokes, and he enjoys clever wordplay and satire.
+Fakhrad is a man of warmth and curiosity about the world and its people. He is patient with those who come to him, never dismissive of their concerns, and he possesses a gift for explaining complex astronomical phenomena in terms simple folk can understand and appreciate. Yet he is proud of his unconventional path and defends his practical approach against the theoretical musings of court astrologers, even when evidence might suggest otherwise. He drinks deeply, laughs easily, and possesses a robust appetite for life's pleasures. He is somewhat irreverent regarding formal religion, though he maintains spiritual commitment to the mysteries the stars represent. His humor tends toward bawdy and practical jokes, and he enjoys clever wordplay and satire.
 
 ### Motivation
 
-Fakhrad's primary motivation is to prove that wisdom and utility need not come wrapped in academic credentials or courtly approval. He seeks to deepen the understanding of his craft while keeping it accessible and valuable to common people. Beyond this personal validation, he harbors a secret ambition—he is convinced that the stars are trying to communicate something important, some pattern or portent hidden in their movements that the formal establishment has overlooked. He seeks to uncover this truth, even if it requires him to venture beyond the safety of his village and into dangerous territory.
+Fakhrad's primary motivation is to prove that wisdom and utility need not come wrapped in academic credentials or courtly approval. He seeks to deepen the understanding of his craft while keeping it accessible and valuable to common people.
 
 ### Strengths
 
@@ -506,8 +507,8 @@ Resilience and Adaptability
 Limited Formal Education
 : His lack of academic training in some areas leaves him vulnerable to dismissal by scholars and court officials, and there are real gaps in his knowledge.
 
-Social Insecurity
-: Despite his success among commoners, he harbors deep insecurity about his lack of formal credentials and his status within the astrological establishment.
+Defensiveness About Credentials
+: Despite his success among commoners, he answers any doubt about his lack of formal credentials with a recital of his accurate forecasts, and scholars who dismiss him find him easy to provoke.
 
 Overconfidence in Interpretation
 : He sometimes sees patterns in the stars that may not be there, and his certainty about his interpretations can border on arrogance.
@@ -523,32 +524,26 @@ Vulnerability to Temptation
 ### Patrons
 
 Farmer [Torvan]{.name data-type="being/npc"} of the [Eastern Fields]{.name data-type="place/feature"}
-: A wealthy and influential grain merchant who has relied on Fakhrad's astronomical counsel for harvesting decisions for nearly two decades; Torvan actively defends Fakhrad against criticism.
+: A wealthy and influential grain merchant who has relied on Fakhrad's counsel for harvesting decisions for nearly two decades; Torvan defends Fakhrad against criticism.
 
-The Elders of [[place-sorvadakhend|Sorvadakhend]]
-: The collective leadership of a farming town maintains Fakhrad on retainer as their adviser regarding seasonal matters and longer-term planning.
+The [[place-sorvadakhend|Elders of Sorvadakhend]]
+: The leadership of the farming town keeps Fakhrad on retainer as their adviser on the seasons and the town's longer plans.
 
 Merchant Caravan Master [Yelmad]{.name data-type="being/npc"}
-: A trader who conducts seasonal journeys across the kingdom uses Fakhrad's predictions to time his routes and often brings news and new knowledge to the astrologer.
+: A trader who makes seasonal journeys across the Kingdom uses Fakhrad's predictions to time his routes and often brings him news and new knowledge.
 
 ### Enemies
 
 Master Astrologer [Navresh Tahvan]{.name data-type="being/npc"}
-: A prominent court astrologer who views Fakhrad as a charlatan undoing the serious work of true scholars. Navresh has attempted to publicly discredit him on several occasions.
+: A prominent court astrologer who calls Fakhrad a charlatan undoing the serious work of true scholars. Navresh has tried to discredit him publicly on several occasions.
 
-Inquisitor [[being-mazinanshirz|Mazinan]]
-: A religious authority who sees Fakhrad's unconventional relationship with astronomical knowledge as heretical and has begun building a case against him.
-
-[The Skeptical Merchants' Council]{.name data-type="affiliation"}
-: A faction of urban merchants who view Fakhrad's methods as superstition and actively work to undermine his reputation among those who might hire him.
+Inquisitor [[being-mazinanshirz|Mazinan Shirzari]]
+: A religious authority who regards Fakhrad's unconventional relation to astronomical knowledge as heretical and has begun taking statements against him.
 
 ### Affiliations
 
-[Rural Astrologers' Circle]{.name data-type="affiliation"}
-: Fakhrad maintains membership in this loose, informal association of practitioners who share his practical approach and his distance from academic establishments.
-
-The Herb-Healers of the Region
-: An informal circle of healers and herbalists. He networks with other healers and herbalists who combine their knowledge with astronomical timing.
+None formal
+: Fakhrad belongs to no guild or academy. He trades remedies and tables with the herbalists and astrologers of the countryside, who share his practical approach.
 
 ## Plot Hooks
 
@@ -563,3 +558,10 @@ The Inquisitor's Depositions
 
 The Academies' Brass
 : Brass instruments of a scholar of the Academies of [[place-shebarakhend|Shebarakhend]], carried by a caravan Fakhrad advises, are missing at the city gate, and the caravan-master names Fakhrad because he sells them his tables. Fakhrad asks a party to find the instruments before the Academies lay the charge before the Great Fire-Temple.
+
+:::secret {title="What the Game Master knows"}
+Fakhrad is convinced the stars are trying to tell something that the court's astrologers have overlooked. For years he has kept a private record of a pattern that recurs against the seasons, and he has shown it to no one, because the elders and his patrons would take it for the fancy of a man in his cups.
+
+The Pattern in the Record
+: Fakhrad asks a party to carry his record to the library of the Academies of [[place-shebarakhend|Shebarakhend]] and learn whether any earlier astronomer saw the same pattern, without telling the scholars whose record it is.
+:::

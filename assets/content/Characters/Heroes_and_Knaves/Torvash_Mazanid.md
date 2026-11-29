@@ -3,6 +3,7 @@ shortcode: torvshmznd
 name: {full: Torvash Mazanid, given: Torvash, clan: Mazanid}
 type: being
 subType: character
+description: "A taciturn herder of the Amradad steppes whose large flocks, fine wool and unbroken word are known to every farmer who buys from him."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
@@ -432,7 +433,7 @@ sohl:
 
 ![[torvshmznd|Torvash Mazanid]]{float=top-left}
 
-Torvash stands 6'1" tall with a medium build. He has tanned weathered skin, dark brown hair, and brown eyes. His features include a narrow face, a hawkish nose, a sharp jawline, dark brows, a small scar on one cheek.
+Torvash is a tall, weathered herder of 6'1" with tanned skin, dark brown hair and brown eyes. His build is medium and his stride unhurried, and he handles his flocks with voice and movement so quiet that his animals rarely start at him.
 
 # Dossier {#dossier}
 
@@ -492,27 +493,24 @@ Isolation
 
 ### Patrons
 
-The Farming Communities of Amradad
-: Various farmers and landholders purchase his wool and cheese regularly and value his reliability and quality.
+The farming communities of Amradad
+: Farmers and landholders buy his wool and cheese every year and value his reliability and quality.
 
-[The Temple of Zúrathra]{.name data-type="affiliation/order"}
-: He donates a portion of his yield to the temple's fertility rituals and receives their blessing in return.
+[[affiliation-zurathra|Faith of Zúrathra]]
+: He donates a portion of his yield to the faith's fertility rites and receives its blessing in return.
 
 ### Enemies
 
 [Bashiman the Merchant]{.name data-type="being/npc"}
-: A merchant trader who attempted to pressure Torvash into exclusive supply agreements. When Torvash refused, Bashiman began spreading rumors about the quality of his products and has attempted to undercut his prices.
+: A merchant trader who tried to pressure Torvash into exclusive supply agreements. When Torvash refused, Bashiman began spreading rumors about the quality of his products and has tried to undercut his prices.
 
-[The Zanavi Herding Clan]{.name data-type="affiliation/lineage"}
-: A rival herding family whose grazing lands border Torvash's territory. Several disputes over water rights and grazing boundaries have created lasting tension.
+[The Zanavi herding clan]{.name data-type="affiliation/lineage"}
+: A rival herding family whose grazing lands border Torvash's. Several disputes over water rights and grazing boundaries have left lasting tension.
 
 ### Affiliations
 
-[The Independent Herders of the Amradad Steppes]{.name data-type="affiliation"}
-: An informal association of herders who share knowledge about weather, grazing, and market prices.
-
-The Temple of Zúrathra
-: A devotional order dedicated to the god of fertility and abundance.
+[[affiliation-zurathra|Faith of Zúrathra]]
+: He keeps its observances through the daily care of his flocks.
 
 ## Plot Hooks
 

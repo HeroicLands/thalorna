@@ -3,6 +3,7 @@ shortcode: firavdprsk
 name: {full: Firavad Paresak, given: Firavad, clan: Paresak}
 type: being
 subType: character
+description: "The aged storm-shaman of Ghavulavad, whose rituals, herbs and divinations the Paresak tribe and its chieftain rely on."
 tags: [heroes-and-knaves, clergy]
 data:
   icon: icon-person
@@ -465,13 +466,13 @@ sohl:
 
 ![[firavdprsk|Firavad Paresak]]{float=top-left}
 
-Firavad stands 5'6" tall with a medium build. He has tanned weathered skin, white hair, and dark brown eyes. His features include a diamond-shaped face, a hawkish nose, a strong jawline, full lips, dark brows, angular cheeks.
+Firavad is a small, spare man of 5'6" with weathered tanned skin, white hair and dark brown eyes. He speaks softly and pauses often, as if listening, and the children of the camp watch him for the first sign of weather.
 
 # Dossier {#dossier}
 
 **Early Life and Calling**
 
-Born beneath a thunderstorm—a sign the [[place-dunharargn|Dunhara elders]] recognized as the touch of [[lore-bazhramisdty|Bazhrámish]] himself—Firavad was designated at birth as a shaman-child. His youth passed in service to the elder shamans, learning the secret languages of herbs and storms, the names of spirits older than mountains. At thirty-two summers, during a vision-trance lasting three days and nights, he received the full mantle of shamanic power, his spirit bonded forever to the tempests that sweep across the tribal lands.
+Born beneath a thunderstorm—a sign the [[place-dunharargn|Dunhara elders]] took as the touch of [[lore-bazhramisdty|Bazhrámish]] himself—Firavad was designated at birth as a shaman-child. His youth passed in service to the elder shamans, learning the secret languages of herbs and storms, the names of spirits older than mountains. At thirty-two summers, during a vision-trance lasting three days and nights, he received the full mantle of shamanic power, his spirit bonded forever to the tempests that sweep across the tribal lands.
 
 **Training and Mastery**
 
@@ -491,7 +492,7 @@ Despite his spiritual authority, he harbors humility about the limits of shamani
 
 ### Motivation
 
-Firavad yearns to see a smooth succession of power to the next generation of shamans before death claims him. He fears that his knowledge—accumulated through forty years of communion with spirits and study of ancient practices—will die with him if he cannot adequately prepare **Yuzhvad** for the full scope of his role. Additionally, he senses a gathering darkness in the spirit realm, an ominous imbalance in the natural order that troubles his sleep. He drives himself to complete certain protective rituals and to guide the tribe toward greater spiritual awareness before an impending crisis manifests in the waking world.
+Firavad is working to see a smooth succession to the next generation of shamans before he dies. He spends his strength preparing **Yuzhvad** for the full scope of his role, and he drives himself to complete certain protective rituals and to guide the tribe toward a deeper reverence for the storm.
 
 ### Strengths
 
@@ -516,7 +517,7 @@ Physical Frailty
 : Age has diminished his strength dramatically. He tires easily from physical labor, cannot endure harsh conditions, and would fall to any warrior in direct combat.
 
 Mystical Overconfidence
-: His long communion with spirits has occasionally led him astray; he has misinterpreted omens or prescribed rituals that failed to produce expected results, though he rarely admits these failures publicly.
+: His long communion with spirits has occasionally led him astray; he has misinterpreted omens or prescribed rituals that failed to produce expected results, though he seldom speaks of those failures in public.
 
 Inflexibility
 : He adheres to traditional ways with sometimes rigid conviction, dismissing new ideas or techniques from younger shamans as contaminated by foreign influence.
@@ -529,26 +530,23 @@ Limited Practical Skills
 ### Patrons
 
 Chieftain Vethak Stormborn
-: The tribe's war leader seeks Firavad's counsel on matters both spiritual and practical, often deferring major decisions until consulting with the aged shaman. Their relationship spans twenty-three winters.
+: The tribe's war leader seeks Firavad's counsel on matters both spiritual and practical, often deferring major decisions until he has consulted the aged shaman. Their relationship spans twenty-three winters.
 
 [Kulveth the Healer's Daughter]{.name data-type="being/npc"}
-: An herbalist who studied under Firavad and now seeks his approval for new medicinal techniques she wishes to integrate into tribal healing practices.
+: An herbalist who studied under Firavad and now seeks his approval for new medicinal techniques she wishes to bring into the tribe's healing.
 
 ### Enemies
 
 Shaman [Throkum]{.name data-type="being/npc"} of the [Eastern Grounds]{.name data-type="place"}
-: A rival practitioner who questions Firavad's methods and has gathered a following among younger tribal members. Throkum practices a more aggressive, combat-focused shamanism that Firavad considers spiritually dangerous.
+: A rival practitioner who questions Firavad's methods and has gathered a following among younger members of the tribe. Throkum practices a more aggressive, combat-focused shamanism that Firavad calls spiritually dangerous.
 
-The Silent Conspiracy
-: Several younger warriors whisper that Firavad's growing infirmity makes him unreliable, that the tribe should seek counsel from shamans with the physical strength to accompany war parties. Firavad remains unaware of the depth of this sentiment.
+The younger warriors who whisper
+: Several younger warriors are heard to say that Firavad's growing infirmity makes him unreliable and that the tribe should take counsel from shamans able to ride with war parties.
 
 ### Affiliations
 
-[Tribal Spiritual Council]{.name data-type="affiliation/governmental"}
-: Firavad is High Shaman and holds a permanent seat on the [Council of Elders]{.name data-type="affiliation/governmental"}.
-
-[The Order of Storm-Speakers]{.name data-type="affiliation/order"}
-: An ancient, informal order of shamans devoted to [[affiliation-bazhramis|Bazhrámish]], scattered across the northern lands. Firavad maintains correspondence with a handful of distant brothers and sisters through mystical communion.
+[[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]]
+: Firavad sits among the elders of the cults who gather at the [[place-stoneofranaz|Stone of Ranaz]] at each season-turn, and he keeps up a correspondence with a handful of shamans in distant camps.
 
 ## Plot Hooks
 
@@ -565,4 +563,8 @@ The Turned Stones
 : At dawn two of the stone tokens at the Sacred Stones are found turned to face the Stone of Ranaz. Firavad cannot say whether a rival lineage, a northern chieftain's shaman or the spirits moved them, and he asks a party to watch the circle for three nights.
 
 [Shupa]{.name data-type="being/npc"}'s Husband
-: The spirit of [Shupa]{.name data-type="being/npc"}'s husband will not leave her lodge, and Firavad's binding has failed twice. Before a third attempt he asks a party to learn how the man died, since the failure may mean the death was not what the family says.
+: The spirit of [Shupa]{.name data-type="being/npc"}'s husband will not leave her lodge, and Firavad's binding has failed twice. Before a third attempt he asks a party to learn how the man died, since a binding that fails twice can mean the dead man has something to say about how he died.
+
+:::secret {title="What the Game Master knows"}
+Firavad fears that his knowledge will die with him if he cannot finish preparing Yuzhvad. Since the spring he has felt a pull toward the [[place-palefloor|Pale Floor]], a gathering imbalance in the spirit realm that breaks his divinations and turns his fire violet. He has told no one, because the younger shamans would take it as proof of his decline, and he drives himself to finish the protective rituals before the crisis he expects reaches the waking world.
+:::

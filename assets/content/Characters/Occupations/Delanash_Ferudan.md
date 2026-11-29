@@ -3,6 +3,7 @@ shortcode: delnshfrdn
 name: {full: Delanash Ferudan}
 type: being
 subType: npc
+description: "A freckled officer of the barred fort at Gharzadez, born to the Dunhari tribes, who rose from volunteer to the commander's second by merit."
 tags: [draft, soldiery]
 data:
   icon: icon-person
@@ -371,7 +372,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Delanash is an imposing woman—6'3" with a massive, powerfully built frame that carries 262 pounds with the settled weight of a veteran who has spent decades in harness. Her chestnut hair is thick and unruly, usually bound beneath a linen headwrap against the desert sun, and her honey-brown eyes are sharp and knowing beneath heavy brows. Her medium-toned skin is freckled across the nose and cheeks—unusual for a [[lore-dunhariclt|Dunhari]] woman and a source of mild self-consciousness. Her face is square-jawed and strong-featured, and her hands are broad and scarred from years of weapons drill. She wears a desert garrison's kit: a long padded coat over linen, leather bracers and greaves, and a curved scimitar on her hip that she maintains with the close care of a woman who trusts her blade above all other weapons.
+Delanash is an imposing woman—6'3" with a massive, powerfully built frame that carries 262 pounds with the settled weight of a veteran who has spent decades in harness. Her chestnut hair is thick and unruly, usually bound beneath a linen headwrap against the desert sun, and her honey-brown eyes are sharp and knowing beneath heavy brows. Her medium-toned skin is freckled across the nose and cheeks—unusual for a [[lore-dunhariclt|Dunhari]] woman. Her face is square-jawed and strong-featured, and her hands are broad and scarred from years of weapons drill. She wears a desert garrison's kit: a long padded coat over linen, leather bracers and greaves, and a curved scimitar on her hip that she maintains with the close care of a woman who trusts her blade above all other weapons.
 
 # Dossier {#dossier}
 
@@ -379,7 +380,7 @@ Delanash comes from Dunhari desert tribes, though her freckled complexion is unu
 
 At nineteen, she presented herself to the garrison of the barred fort at [[place-gharzadez|Gharzadez]] as a volunteer. The garrison commander saw a six-foot-two woman of great strength and no tribal allegiances, and he understood immediately that she was perfect for a military institution that did not care about bloodline. For twenty-one years, Delanash has served in the fortress, working her way from basic garrison service to senior officer rank. She has mentored generations of desert warriors and has become indispensable to fortress operations.
 
-Delanash's unusual coloring has become her identifying feature. Young soldiers call her "The Freckled Guard" with respect rather than derision. She has become a symbol of the garrison's ideal of advancement by merit—advancement through competence rather than heritage. This makes her politically significant in ways she neither sought nor particularly wants.
+Delanash's unusual coloring has become her identifying feature. Young soldiers call her "The Freckled Guard" with respect rather than derision. She has become a symbol of the garrison's ideal of advancement by merit—advancement through competence rather than heritage. This makes her politically significant in ways she did not seek.
 
 ## Psyche
 
@@ -403,7 +404,7 @@ Delanash occupies a unique social position: respected by the garrison, treated w
 
 ### Patrons
 
-**Fortress Commander [[being-bashvarddarv|Bashvard Darvani]]**—The garrison's senior officer. Bashvard respects Delanash completely and has made her his effective second-in-command. He is aging and increasingly aware that his time is ending.
+**Fortress Commander [[being-bashvarddarv|Bashvard Darvani]]**—The garrison's senior officer. Bashvard respects Delanash completely and has made her his effective second-in-command. He is aging and expects to hand the fort over soon.
 
 ### Enemies
 

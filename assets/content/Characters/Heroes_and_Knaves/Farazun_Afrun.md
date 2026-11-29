@@ -3,6 +3,7 @@ shortcode: farazunfrn
 name: {full: Farazun Afrun, given: Farazun, clan: Afrun}
 type: being
 subType: character
+description: "A heavy-handed teamster of Amradad who drives caravans between Tahrodan and the coast and turns away cargo he distrusts."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
   icon: icon-person
@@ -458,7 +459,7 @@ sohl:
 
 ![[farazunfrn|Farazun Afrun]]{float=top-left}
 
-Farazun stands 5'10" tall with a heavy build. He has tanned weathered skin, dark brown hair, and brown eyes. His features include an oval face, a hawkish nose, a narrow chin, a firm-set mouth, dark brows.
+Farazun is a heavy man of 5'10" with weathered tanned skin, dark brown hair and brown eyes. His hands are thick and cracked from the reins, and the teams that know him stand quiet when he walks the line.
 
 # Dossier {#dossier}
 
@@ -474,7 +475,7 @@ Farazun is a man of few words and considerable emotional depth, though he expres
 
 ### Motivation
 
-Farazun's primary motivation is to maintain his reputation as a reliable transport contractor and to build sufficient wealth and security to eventually settle on land of his own—perhaps establishing a waystation or trading post where he can continue to serve the caravan routes without constant travel. Beyond this material goal, he seeks respect within his guild and community, and he feels particular responsibility toward other teamsters and toward the routes themselves. He also harbors a quieter, more complex motivation: he seeks redemption and respect because he is aware that the work he does—transporting goods across dangerous roads—sometimes involves moving things he would prefer not to move. He has learned to live with this moral compromise, but it troubles him.
+Farazun's primary motivation is to maintain his reputation as a reliable transport contractor and to build sufficient wealth and security to eventually settle on land of his own—perhaps establishing a waystation or trading post where he can continue to serve the caravan routes without constant travel. Beyond this material goal, he seeks respect within his guild and community, and he feels particular responsibility toward other teamsters and toward the routes themselves.
 
 ### Strengths
 
@@ -514,33 +515,27 @@ Weariness
 
 ### Patrons
 
-Merchant Lord [[being-valhamingora|Valhamin]]
-: One of the most prominent trading masters in the Kingdom has employed Farazun repeatedly and trusts him with valuable cargo; Valhamin actively recommends him to other merchants.
-
-[The Merchants' Consortium of the Eastern Roads]{.name data-type="affiliation/venture"}
-: A formal organization of wealthy traders maintains Farazun on contract for important shipments and considers him one of their most valued contractors.
+Merchant Lord [[being-valhamingora|Valhamin Goravan]]
+: One of the most prominent trading masters in the Kingdom has employed Farazun repeatedly and trusts him with valuable cargo; Valhamin recommends him to other merchants.
 
 Stablemaster [Khorvan]{.name data-type="being/npc"}
-: The master of the central waystation relies on Farazun to bring in animals and goods, and the two have developed a friendship despite their different temperaments.
+: The master of the central waystation relies on Farazun to bring in animals and goods, and the two have become friends despite their different temperaments.
 
 ### Enemies
 
-[The Crimson Crag Bandits]{.name data-type="affiliation/criminal"}
-: A well-organized band of brigands that operates along the eastern routes has repeatedly targeted Farazun's wagons; their leader, a scarred woman called [Kela the Knife]{.name data-type="being/npc"}, has marked him as a particular enemy for foiling her ambushes.
+[Kela the Knife]{.name data-type="being/npc"}
+: A scarred woman who leads a band of brigands on the eastern road. Her ambushes have been foiled by Farazun more than once, and she has marked him as a particular enemy.
 
 Rival Teamster [Gazren]{.name data-type="being/npc"}
-: A unscrupulous competitor who undercuts prices through unsafe practices and harbors deep resentment toward Farazun's success and reputation. Gazren occasionally sabotages Farazun's wagons or spreads lies about his reliability.
+: An unscrupulous competitor who undercuts prices through unsafe practices and resents Farazun's success. Gazren sometimes sabotages Farazun's wagons or spreads lies about his reliability.
 
 Merchant Overlord [Shassik]{.name data-type="being/npc"}
-: A wealthy trader whom Farazun once refused to transport goods for (due to suspicions about their nature) has harbored a grudge and occasionally works to interfere with Farazun's contracts.
+: A wealthy trader whose goods Farazun once refused to carry, on suspicion of their nature. Shassik has held the grudge and sometimes works to interfere with Farazun's contracts.
 
 ### Affiliations
 
-The Teamsters of Amradad
+The teamsters of Amradad
 : An informal body of the town's wagon-masters. Farazun holds a respected place among them for his adherence to their customs and standards.
-
-[The Waystation Keepers' Brotherhood]{.name data-type="affiliation"}
-: An informal network of those who maintain rest stops and supply depots along the major routes; Farazun networks with this group and assists them when possible.
 
 ## Plot Hooks
 
@@ -558,3 +553,7 @@ The Escort's Price
 
 Khorvan's Silence
 : Khorvan, the stablemaster of the waystation Farazun uses on the northern road, has sent no word for a month, and the teams there are fed by someone else. Farazun asks a party to ride out and learn whether Khorvan is ill, bought or gone.
+
+:::secret {title="What the Game Master knows"}
+Farazun has carried loads under a temple's seal for the priests of Tahrodan for years, and he knows the seals often cover untaxed silk that the priests lend their seal to for a share. He has taken the work because the priests pay twice the toll-house rate, and it troubles him. The bales on his present wagon are heavier than silk, and he does not know what they hold.
+:::

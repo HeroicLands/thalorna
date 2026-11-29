@@ -3,6 +3,7 @@ shortcode: rudavahfrd
 name: {full: Rudavah Farrud, given: Rudavah, clan: Farrud}
 type: being
 subType: character
+description: "A blunt, burn-scarred ostler outside Tahrodan who trains the cavalry's remounts and refuses clients who mistreat their animals."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
   icon: icon-person
@@ -461,7 +462,7 @@ sohl:
 
 ![[rudavahfrd|Rudavah Farrud]]{float=top-left}
 
-Rudavah stands 5'9" tall with a medium build. She has olive-tanned skin, jet black hair, and dark amber eyes. Her features include an oval face, a prominent nose, a narrow chin, well-defined lips, heavy brows, and high cheeks. She has a burn mark on her left hand.
+Rudavah is a tall woman of 5'9" with olive skin, black hair and amber eyes. A burn mark scars her left hand and wrist, and she lets a nervous horse smell that hand before she touches it with the other.
 
 # Dossier {#dossier}
 
@@ -481,7 +482,7 @@ Her stubbornness is well known; once she has decided on a course of action or an
 
 ### Motivation
 
-Rudavah is driven by a singular, almost obsessive goal: to reduce the suffering of animals in her domain. Every decision she makes is filtered through this lens—she chooses her clients carefully, designs her stable facilities to minimize stress, and constantly seeks new techniques for treating injuries and illnesses. Beyond this primary motivation, she harbors a secondary goal: to train her replacement, to pass her knowledge to someone who will maintain her standards after she can no longer work. Finally, she is motivated by a desire to prove that animals deserve better treatment than they traditionally receive—that they are feeling beings worthy of respect and care rather than mere property or tools.
+Rudavah is driven by a singular, almost obsessive goal: to reduce the suffering of animals in her domain. Every decision she makes is filtered through this lens—she chooses her clients carefully, designs her stable facilities to minimize stress, and constantly seeks new techniques for treating injuries and illnesses. Beyond this primary motivation, she wants to train her replacement and pass her knowledge to someone who will maintain her standards after she can no longer work. Finally, she is motivated by a desire to prove that animals deserve better treatment than they traditionally receive—that they are feeling beings worthy of respect and care rather than mere property or tools.
 
 ### Strengths
 
@@ -543,9 +544,6 @@ Merchant [Ruvesh Narshad]{.name data-type="being/npc"}
 
 The Abusive Stablehands
 : Several individuals employed by other facilities have felt her judgment and intervention when she discovers them mistreating animals, and they harbor resentment for her interference and moral lectures.
-
-Her own pain, an inner enemy
-: The chronic pain from her burn mark occasionally resurfaces, both physically and emotionally, reminding her of vulnerability and occasionally bringing on dark spells where she doubts her ability to prevent suffering.
 
 ### Affiliations
 
