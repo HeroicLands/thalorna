@@ -28,7 +28,7 @@ The region begins where the country of the [[affiliation-tenlaya|Grass People]] 
 
 Under the forest is old rock. Across most of the region the ground is bare pink and gray stone scraped smooth, with soil only in its hollows, and every hollow holds a lake, a bog or a river looking for a way out. Black spruce stands in the bogs, white spruce and birch on the higher ground, jack pine on the sand ridges, and tamarack turns yellow in the muskeg each autumn. Muskeg is bog of moss and water, knee-deep and slow. In summer nobody crosses it who can go around. In winter it freezes hard and becomes the easiest ground in the forest.
 
-The rivers of the northern grass run north and east out of the parkland and gather in [Okiskosipa]{.name data-type="place/feature"}, the Fish Lake, a lake so long that a canoe needs ten days to travel it. One great river leaves it and runs north-east through rapids and falls to the Bitter Water. Most travel in the region follows that river or the lakes and portages beside it.
+The rivers of the northern grass run north and east out of the parkland and gather in [[place-okiskosipa|Okiskosipa]], the Fish Lake, a lake so long that a canoe needs ten days to travel it. One great river leaves it and runs north-east through rapids and falls to the Bitter Water. Most travel in the region follows that river or the lakes and portages beside it.
 
 ## Seasons
 
@@ -70,6 +70,10 @@ None of the Spruce People's bands belongs to the [[affiliation-redstncmpct|Red S
 
 Furs and copper go south. Beaver, marten, otter and lynx pelts, the Barren-Ground copper and birch-bark canoes go to the Grass People at the Fish Lake and to the Pine People at their northern villages. From the Grass People come bison fat, dried meat pounded with berries, robes and tobacco, and from the Pine People come maple sugar, corn, flint and the Maple People's own lake copper. The forest bands trade at the edges and nowhere else. Few traders of the compact nations come further in than the Fish Lake, and those who do come with a Spruce guide.
 
+## The Bands and Their Lakes
+
+Each winter band of the Spruce People holds its own ground, and each comes down to a summer lake when the ice goes out. In the far north the [[affiliation-apowak|Apowak]], the Loon band, winter around the [[place-apowosipa|Apowosipa]], the Loon Lake, where eight bands meet below the treeline and a starving family of Barren-Ground People has stayed since last winter. South of it and down the rivers, the [[affiliation-kopiskak|Kopiskak]], the Beaver band, summer at the [[place-kopiskosipa|Kopiskosipa]], the Beaver Lake, and their beaver have not come back since they shared their ground with strangers. In the north-west the [[affiliation-tapiskak|Tapiskak]], the Copper band, summer at the [[place-tapiskosipa|Tapiskosipa]], the Copper Lake, and go up from it to the treeline each late summer to trade for the Barren-Ground copper. In the south the [[affiliation-okiskak|Okiskak]], the Fish band, winter above the Fish Lake, keep its sturgeon falls, and meet the Grass People there each summer.
+
 ## See Also {#see-also}
 
 [[lore-kawiskakclt|Kawiskak]]
@@ -89,6 +93,30 @@ Furs and copper go south. Beaver, marten, otter and lynx pelts, the Barren-Groun
 
 [[place-stonerooms|The Stone Rooms]]
 : the cut rooms above a caribou crossing in the hills of the Copper River
+
+[[place-apowosipa|Apowosipa]]
+: the Loon Lake, the northernmost summer lake
+
+[[place-kopiskosipa|Kopiskosipa]]
+: the Beaver Lake, where the Beaver band summers
+
+[[place-okiskosipa|Okiskosipa]]
+: the Fish Lake, where the forest bands meet the Grass People
+
+[[place-tapiskosipa|Tapiskosipa]]
+: the Copper Lake, from which the Copper band goes up to the treeline
+
+[[affiliation-apowak|Apowak]]
+: the Loon band
+
+[[affiliation-kopiskak|Kopiskak]]
+: the Beaver band
+
+[[affiliation-okiskak|Okiskak]]
+: the Fish band
+
+[[affiliation-tapiskak|Tapiskak]]
+: the Copper band
 
 [[lore-ostinak|Givers]]
 : the faith: the animals that give themselves, the shaking lodge and the ice in the heart
