@@ -86,10 +86,10 @@ Every figure here is **derived from the region and polity notes themselves**, ro
 
 #### Other
 
-| Region                                               | Population |
-| ---------------------------------------------------- | ---------- |
-| [[place-klhrcntnnt\|Kalihara]]                       | ~3,000,000 |
-| Far north & scattered isles (Iseron, Aurionis, etc.) | ~3,000,000 |
+| Region                         | Population |
+| ------------------------------ | ---------- |
+| [[place-klhrcntnnt\|Kalihara]] | ~3,000,000 |
+| Far north & scattered isles    | ~3,000,000 |
 
 ### World Total
 

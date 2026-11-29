@@ -286,7 +286,7 @@ A frostmaw is solitary and territorial, and it claims huge stretches of glacier.
 
 ## What Expeditions Do
 
-The handful of expeditions that have come back from Iseron agree on three pieces of advice, and the expedition masters who still go south repeat them to every crew: never camp at the foot of a glacier; never light a fire larger than the camp needs, because a large fire is seen from very far away by things that are not men; and carry more fuel than the voyage could ever use, because fire is the one thing that drives a frostmaw back, and an expedition that runs out of fuel has run out of time. The reclusive coastal communities rumored to live in Iseron's warm places have never been met by anyone who could ask them what they do about it. Expedition masters believe that the frostmaw is the reason some of those warm places have been abandoned.
+The handful of expeditions that have come back from Iseron agree on three pieces of advice, and the expedition masters who still go south repeat them to every crew: never camp at the foot of a glacier; never light a fire larger than the camp needs, because a large fire is seen from very far away by things that are not men; and carry more fuel than the voyage could ever use, because fire is the one thing that drives a frostmaw back, and an expedition that runs out of fuel has run out of time. Hunters cross to Iseron only in the summer months, and expedition masters believe that the frostmaw is one reason no one stays through the winter.
 
 ## Signs
 

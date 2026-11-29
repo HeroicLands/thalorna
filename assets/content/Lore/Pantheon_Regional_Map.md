@@ -141,13 +141,6 @@ The [[affiliation-vrnkpnthn|Varnuka Pantheon]] is a complex spiritual system cen
 [[place-elavendre|Élavendre]]
 : preserved in noble houses that claim Áelendan ancestry and in the older fae/nature traditions that inflect local Aureldian practice
 
-## Animistic / Local Traditions
-
-Several regions maintain animistic practices without a formal named pantheon:
-
-[[place-arnscntnnt|Aurionis]]
-: deep spiritual connection to land and creatures, otherwise unknown
-
 ## Xera
 
 [[place-xerathia|Zerathia]] south of [[place-okharisrgn|Okharis Region]]

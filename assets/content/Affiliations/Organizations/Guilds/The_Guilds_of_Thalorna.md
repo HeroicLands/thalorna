@@ -107,7 +107,7 @@ The [[affiliation-khzrncnfdrtn|Tellumi Confederation]] has, in its urbanized tra
 
 ### Southern Zerathia and the Far Continents
 
-The Southern Savannahs (including Nyáluba) operate on tribal and lineage lines similar to Dunhara. Kì'ìch'chik, Iseron, Aurionis, and Kalihara each maintain their own indigenous trade-organization forms, varying enormously in formality and scope and described in their respective regional notes. None has any formal relation with the Tevran Maldor.
+The Southern Savannahs (including Nyáluba) operate on tribal and lineage lines similar to Dunhara. Kì'ìch'chik and Kalihara each maintain their own indigenous trade-organization forms, varying enormously in formality and scope and described in their respective regional notes. Iseron has no settled population to organize a trade, and little is known of Aurionis. None has any formal relation with the Tevran Maldor.
 
 ## Inter-System Relations
 
