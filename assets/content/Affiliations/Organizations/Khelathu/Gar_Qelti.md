@@ -58,6 +58,10 @@ The house is wealthy from trade across the empire and from the capital it extend
 
 Have a scribe read the entry back to you before you sign, line by line, and ask which line is Qelti's. The house expects the question, and an honest partner asks it.
 
+## The Order Now {#present}
+
+House Qelti trades across [[place-aukhelathrgq|Au'Khelathu]] and serves as patron to timber-merchants and craftspeople who need capital the guilds cannot supply. Its master decides which ventures carry the house's name. In a season of trade the house extends capital to the ventures it backs, writes its own profit into the terms, and expects partners to read them before they sign.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

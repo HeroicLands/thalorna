@@ -58,6 +58,10 @@ The charter governed the pearl trade of the empire, and the dissolution took tha
 
 A prudent master renews a charter well before its term runs out, and has the renewal entered where a scribe can read it back.
 
+## The Order Now {#present}
+
+The house holds no trade now. The [[lore-garauu|Gar-Au]]'s word dissolved it when its charter lapsed, and the pearl trade of [[place-aukhelathrgq|Au'Khelathu]] left its hands. What remains is the account of its end, which guild masters and clerks pass on: a charter is granted by one person and ends the same way. In every season of renewals the account is the reason a prudent master renews well before the term runs out.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

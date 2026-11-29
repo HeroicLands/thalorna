@@ -56,6 +56,10 @@ The house funds physicians and the preparation of remedies. A healer's standing 
 
 If you are a healer looking for backing, bring a record of cases the house can read. The house funds work it can see.
 
+## The Order Now {#present}
+
+House Theqeru patronizes physicians and the makers of remedies in [[place-aukhelathrgq|Au'Khelathu]], in work a less generous house would leave to the temples alone. Its master grants or withdraws that patronage, and the women of the house carry its standing in their own right. In a season of sickness the house funds the healers it has chosen to back, and a healer's standing lasts as long as the master's patronage. It funds the work it can see.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

@@ -62,6 +62,10 @@ Holding the wells matters as much as holding any fort, because between one well 
 
 If your party crosses the march, ask at the first fort which wells are open this month and whose they are. The answer costs less than a lost day, and the wrong answer costs the camels.
 
+## The Order Now {#present}
+
+Soldiers are posted to the forts and wells of the northern desert road, and officers command each fort or well. The commander answers for the road and the wells along it. The garrison holds [[place-khuqetmiglet|Khuqet-Miglet]], which lies outside every selat, and keeps a nominal peace with the [[lore-dunhariclt|Dunhari]] that its officers keep or break as it suits them. Caravans stop at the first fort to learn which wells are open and whose they are, and the garrison keeps that water available to them.
+
 ## See Also {#see-also}
 
 [[place-khuqetmiglet|Khuqet-Miglet]]
