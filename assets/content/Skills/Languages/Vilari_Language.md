@@ -10064,6 +10064,23 @@ data:
     - {name: Silkara, tongue: vylari, built: [silkar-, -a]}
     - {name: Kermandar, tongue: vylari, built: [kerm-, -andar]}
     - {name: Holthorgila, tongue: vylari, built: [hol-, thorgila]}
+    - {name: Bruthekara, tongue: vylari, built: ["bruthek-", "-ara"], gloss: bridge town}
+    - {name: Venthelara, tongue: vylari, built: ["venthel-", "-ara"], gloss: laurel town}
+    - {name: Linthimara, tongue: vylari, built: ["linthim-", "-ara"], gloss: spring town}
+    - {name: Malkothara, tongue: vylari, built: ["malkoth-", "-ara"], gloss: hill town}
+    - {name: Thradimara, tongue: vylari, built: ["thradim-", "-ara"], gloss: grain-measure town}
+    - {name: Gurimara, tongue: vylari, built: ["gurim-", "-ara"], gloss: vine town}
+    - {name: Pirkelara, tongue: vylari, built: ["pirkel-", "-ara"], gloss: olive town}
+    - {name: Pozerara, tongue: vylari, built: ["pozer-", "-ara"], gloss: road town}
+    - {name: Sirethara, tongue: vylari, built: ["sireth-", "-ara"], gloss: river town}
+    - {name: Kedrelara, tongue: vylari, built: ["kedrel-", "-ara"], gloss: wool town}
+    - {name: Komrelenna, tongue: vylari, built: ["komrel-", "-enna"], gloss: villa estate}
+    - {name: Nebralenna, tongue: vylari, built: ["nebral-", "-enna"], gloss: valley village}
+    - {name: Gulmenna, tongue: vylari, built: ["gulm-", "-enna"], gloss: horse village}
+    - {name: Thorgilenna, tongue: vylari, built: ["thorgil-", "-enna"], gloss: tower village}
+    - {name: Delalenna, tongue: vylari, built: ["delal-", "-enna"], gloss: market village}
+    - {name: Nekaimenna, tongue: vylari, built: ["nekaim-", "-enna"], gloss: shrine village}
+    - {name: Karlenna, tongue: vylari, built: ["karl-", "-enna"], gloss: charcoal village}
   retired:
     - {form: Campus Vylaris, instead: Vilarpolthamis, why: an Earth phrase for the city commons}
     - {form: Viridarium, instead: Velmiros, why: an Earth word for the city green}

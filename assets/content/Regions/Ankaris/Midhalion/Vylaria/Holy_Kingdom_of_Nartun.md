@@ -62,6 +62,37 @@ data:
   seat: nartum
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}
+  settlements:
+    - settlement: Delalenna
+      polity: affiliation-hlykngdmnrtm
+      location: place-nartumkngdm
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hlykngdmnrtm
+      population: {actual: 900}
+      market: local
+      notes: "Market Village. A market village where two forest roads cross, whose loads are weighed at a temple scale."
+    - settlement: Nekaimenna
+      polity: affiliation-hlykngdmnrtm
+      location: place-nartumkngdm
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A temple of the holy city"
+      population: {actual: 450}
+      market: local
+      notes: "Shrine Village. A temple village of the uplands, governed for its temple by a prior, whose school teaches the children to read the prayers posted at its shrine."
+    - settlement: Karlenna
+      polity: affiliation-hlykngdmnrtm
+      location: place-nartumkngdm
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A temple of the holy city"
+      population: {actual: 260}
+      market: local
+      notes: "Charcoal Village. A lumber settlement at the forest's edge, whose charcoal clamps smoke day and night and which moves when the cutting moves."
   economy: [lore-vylrncrncy]
   lore: [humanflk]
   parents: []

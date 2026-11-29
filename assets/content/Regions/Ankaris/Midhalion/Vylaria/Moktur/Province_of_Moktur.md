@@ -63,6 +63,137 @@ data:
   seat: tyrellan
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}
+  settlements:
+    - settlement: Nebralenna
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 520}
+      market: local
+      notes: "Valley Village. A farming village of the valley round Tirellan, among the villages that are the province's granary."
+    - settlement: Gulmenna
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 380}
+      market: local
+      notes: "Horse Village. A palisaded village of the Tirellan valley that raises horses and sells them to the Horse Yards at Tirellan."
+    - settlement: Thorgilenna
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-provncmktr
+      population: {actual: 240}
+      market: local
+      notes: "Tower Village. A watchtower-village of the march, keeping its tower over a valley road."
+    - settlement: Nelamenna
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The Nelamen"
+      population: {actual: 400}
+      market: local
+      notes: "The estate under the snows that names the Nelamen, the provincial family of the province's governor."
+    - settlement: Greythorn
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 340}
+      market: local
+      notes: "A fortified herding stead of the mountain valleys between the towns."
+    - settlement: Ironcamp
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 260}
+      market: local
+      notes: "A mining camp between the towns, digging the province's ore."
+    - settlement: Skarrholt
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 180}
+      market: local
+      notes: "A fortified herding stead of the mountain valleys between the towns."
+    - settlement: Vargmoot
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 420}
+      market: local
+      notes: "A Varokh community within Moktur's borders, more Varokh than Vilérian in tongue and custom, that answers to no Vilérian magistrate."
+    - settlement: Highfell
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-provncmktr
+      population: {actual: 150}
+      market: local
+      notes: "A watchtower-village on the heights of the march."
+    - settlement: Drekkar's Steading
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 120}
+      market: local
+      notes: "A fortified herding stead of the border country."
+    - settlement: Wolfstead
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 210}
+      market: local
+      notes: "A fortified herding stead of the upper valleys."
+    - settlement: Coldreach
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-provncmktr
+      population: {actual: 130}
+      market: local
+      notes: "A watchtower-village of the northern march."
+    - settlement: Stennvik
+      polity: affiliation-provncmktr
+      location: place-moktur
+      type: village
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provncmktr
+      population: {actual: 300}
+      market: local
+      notes: "A stone-cutting camp between the towns."
   economy:
     - affiliation-tarmex
     - affiliation-danvar

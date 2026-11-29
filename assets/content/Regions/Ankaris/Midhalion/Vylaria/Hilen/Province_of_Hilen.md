@@ -63,6 +63,217 @@ data:
   seat: aravantia
   population: {actual: 7000000}
   territorial_population: {actual: 7000000}
+  settlements:
+    - settlement: Thradimara
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 4200}
+      market: local
+      notes: "Grain-Measure Town. A market town of the estate country, where the tenant villages' grain is measured and sold on to the great grain markets."
+    - settlement: Gurimara
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 3300}
+      market: local
+      notes: "Vine Town. A market town of the terraced wine country, below the vineyard estates."
+    - settlement: Pirkelara
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 3100}
+      market: local
+      notes: "Olive Town. A market town of the olive country, where the estates' oil is sold to the merchants."
+    - settlement: Pozerara
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 2600}
+      market: local
+      notes: "Road Town. A market town on the imperial road through the estate country, where carts bound for the capital stop for the night."
+    - settlement: Kaldóvia
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 900}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Sennfeld
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 640}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Aurvale
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 780}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Olkassa
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 950}
+      market: local
+      notes: "A great estate of the province, holding the blood-field of Olkassa, whose grain is the best in Hilen and goes to the state granaries."
+    - settlement: Brennfeld
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 520}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Granholt
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 430}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Vellora
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 700}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Kalvenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 360}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Marenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 580}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Tallenza
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 820}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Oksenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 290}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Harvenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 470}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Winnara
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 680}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Stonemere
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provnchyln
+      population: {actual: 390}
+      market: local
+      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+    - settlement: Yormalenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Revothas Yormalen"
+      population: {actual: 550}
+      market: local
+      notes: "The estate of the Yormalen in the southern district, the provincial house named for it in the old way."
+    - settlement: Ronalenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The Ronalen"
+      population: {actual: 600}
+      market: local
+      notes: "The vineyard estate of the Ronalen, holding the ridge above Vindara."
+    - settlement: Klivenna
+      polity: affiliation-provnchyln
+      location: place-hylen
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The Kliven"
+      population: {actual: 480}
+      market: local
+      notes: "The vineyard estate of the Kliven, holding the slope below Vindara."
   economy:
     - affiliation-tarmex
     - affiliation-danvar

@@ -63,6 +63,227 @@ data:
   seat: alyssar
   population: {actual: 7000000}
   territorial_population: {actual: 7000000}
+  settlements:
+    - settlement: Bruthekara
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 5400}
+      market: regional
+      notes: "Bridge Town. A market town of the heartland where a paved road crosses a river on arches of cut stone."
+    - settlement: Venthelara
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 4400}
+      market: local
+      notes: "Laurel Town. A market town of the terraced hills, where the oil and wine of the villa-estates are sold."
+    - settlement: Linthimara
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 3800}
+      market: local
+      notes: "Spring Town. A market town of the farm-and-villa country, built round a spring a day's carting from the next town."
+    - settlement: Malkothara
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 2900}
+      market: local
+      notes: "Hill Town. A market town on a hill above the grain valleys, where the villages round it sell their produce."
+    - settlement: Aventis
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 980}
+      market: local
+      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+    - settlement: Kaldera
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 650}
+      market: local
+      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+    - settlement: Tibrenna
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 900}
+      market: local
+      notes: "A village and villa-estate of the inner farm-and-villa country."
+    - settlement: Sorrenza
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 480}
+      market: local
+      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+    - settlement: Marvale
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 720}
+      market: local
+      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+    - settlement: Korennis
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 940}
+      market: local
+      notes: "A village and villa-estate of the inner farm-and-villa country."
+    - settlement: Vellano
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 560}
+      market: local
+      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+    - settlement: Pradio
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 380}
+      market: local
+      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+    - settlement: Sennara
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 840}
+      market: local
+      notes: "A village and villa-estate of the inner farm-and-villa country."
+    - settlement: Olivetta
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 610}
+      market: local
+      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+    - settlement: Tarsenna
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 870}
+      market: local
+      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+    - settlement: Quirnis
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 430}
+      market: local
+      notes: "A village and villa-estate of the inner farm-and-villa country."
+    - settlement: Belluno
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 790}
+      market: local
+      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+    - settlement: Kastellis
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 960}
+      market: local
+      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+    - settlement: Florenza
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 760}
+      market: local
+      notes: "A village and villa-estate of the inner farm-and-villa country."
+    - settlement: Nervia
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 520}
+      market: local
+      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+    - settlement: Ostrella
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 340}
+      market: local
+      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+    - settlement: Aravenna
+      polity: affiliation-provinclys
+      location: place-alyssa
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provinclys
+      population: {actual: 690}
+      market: local
+      notes: "A village and villa-estate of the inner farm-and-villa country."
   economy:
     - affiliation-tarmex
     - affiliation-danvar

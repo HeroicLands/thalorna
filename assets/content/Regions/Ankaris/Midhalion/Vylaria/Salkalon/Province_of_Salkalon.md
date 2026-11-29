@@ -63,6 +63,167 @@ data:
   seat: mercavia
   population: {actual: 5000000}
   territorial_population: {actual: 5000000}
+  settlements:
+    - settlement: Sirethara
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 4800}
+      market: local
+      notes: "River Town. A landing on the River Vilaris, where the inland estates load their grain onto barges for Orzara."
+    - settlement: Kedrelara
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 3400}
+      market: local
+      notes: "Wool Town. A market town of the inland estate-country, where the estates sell their wool and leather to the ports."
+    - settlement: Komrelenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 650}
+      market: local
+      notes: "Villa Estate. An estate village of the inland country, whose tenants work the grain fields round the master's villa."
+    - settlement: Kalmethenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Teremos Kalmethen"
+      population: {actual: 950}
+      market: local
+      notes: "The estate of the Kalmethen near Therkara, the largest in the district."
+    - settlement: Nizelenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 820}
+      market: local
+      notes: "A fishing village of the coast between the great towns, living by its boats and nets."
+    - settlement: Satherenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 640}
+      market: local
+      notes: "A fishing village of the coast, whose catch goes to the curing-houses of Thremuzara and Volkemara."
+    - settlement: Zambelenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 950}
+      market: local
+      notes: "A fishing village of the coast between the great towns, living by its boats and nets."
+    - settlement: Thersolenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 530}
+      market: local
+      notes: "A fishing village of the coast, whose catch goes to the curing-houses of Thremuzara and Volkemara."
+    - settlement: Tholmarenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 710}
+      market: local
+      notes: "A fishing village of the coast between the great towns, living by its boats and nets."
+    - settlement: Talothenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 580}
+      market: local
+      notes: "A fishing village of the coast, whose catch goes to the curing-houses of Thremuzara and Volkemara."
+    - settlement: Ornethenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 880}
+      market: local
+      notes: "A fishing village of the coast between the great towns, living by its boats and nets."
+    - settlement: Palgezenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 600}
+      market: local
+      notes: "A fishing village of the coast, whose catch goes to the curing-houses of Thremuzara and Volkemara."
+    - settlement: Huradenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 760}
+      market: local
+      notes: "A fishing village of the coast between the great towns, living by its boats and nets."
+    - settlement: Kedrilenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 520}
+      market: local
+      notes: "A fishing village of the coast, whose catch goes to the curing-houses of Thremuzara and Volkemara."
+    - settlement: Lenthizenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 690}
+      market: local
+      notes: "A fishing village of the coast between the great towns, living by its boats and nets."
+    - settlement: Iltherenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-provincvld
+      population: {actual: 900}
+      market: local
+      notes: "A fishing village of the coast, whose catch goes to the curing-houses of Thremuzara and Volkemara."
   economy:
     - affiliation-tarmex
     - affiliation-danvar
