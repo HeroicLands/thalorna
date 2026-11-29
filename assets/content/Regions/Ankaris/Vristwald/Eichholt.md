@@ -27,6 +27,10 @@ data:
 
 The Shaman holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-deerttm|deer]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The Shaman's mark on the oldest oaks holds, and the village cuts only fallen timber there. The young warband that lost its hulls to a raid keeps taking live oak for boats, and the War Chief will not disarm men whose boats keep rival raiders away. Villagers argue trunk by trunk over which count as fallen once an axe has touched them.
+
 ## See Also {#see-also}
 
 [[place-edriwald|Edriwald]]

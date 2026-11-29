@@ -27,6 +27,10 @@ data:
 
 The War Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-foxttm|fox]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The gate is broad enough for the neighboring prince's wagons, and armed escorts wait for them. The women who bargain at the gate say the escorts have begun to decide prices as well as safety. The Other Chief, who holds the customary right to speak for the village in trade, refuses to witness bargains struck under arms.
+
 ## See Also {#see-also}
 
 [[place-thornwald|Thornwald]]

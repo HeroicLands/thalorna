@@ -27,6 +27,10 @@ data:
 
 The Shaman holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-owlttm|owl]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The Shaman reads the owls' night calls before anyone crosses the ford and forbids the crossing on nights when the owls are silent. Boat traders say silence is ordinary in winter, and the Other Chief must choose between missed markets and a rite the village credits with keeping its people alive.
+
 ## See Also {#see-also}
 
 [[place-thornwald|Thornwald]]

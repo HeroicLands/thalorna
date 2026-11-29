@@ -23,6 +23,10 @@ Thornwald is where eastern [[place-vrystwald|Vristwald]] meets [[place-velanthrg
 
 [[place-thornhaven|Thornhaven]] shows the mixture plainly: its people share work and kin with the river folk beyond the line, while its own three elders must decide which bargains serve the village. River traffic carries goods in both directions. The further a traveler follows the water, the less useful a simple division between forest village and grain country becomes.
 
+## The Present {#present}
+
+Traders and families cross the frontier at the landings and villages, and a Varokh trader can know a Velanthian market well and still owe its prince nothing. [[place-thornhaven|Thornhaven]]'s three elders decide which bargains serve the village. At [[place-thornryth|Thornreth]] the gate is broad and guarded for Velanthian wagons, at [[place-frithhaven|Frithhaven]] the lake inlet shelters boats of both peoples under a truce, and at [[place-vethholt|Vethholt]] the Shaman reads the owls before anyone crosses the ford.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

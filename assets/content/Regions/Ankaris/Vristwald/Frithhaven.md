@@ -27,6 +27,10 @@ data:
 
 The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-goosettm|goose]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The truce at the water holds while the question of the child stays open. The Other Chief keeps children of both sides in her household as surety, the War Chief has demanded one of them in payment for a captive a Velanthian captain did not return, and the Shaman keeps the lake shore barred to both men until the child is returned. Sundwira at the landing stable hears both sides' grooms as they wait.
+
 ## See Also {#see-also}
 
 [[place-thornwald|Thornwald]]

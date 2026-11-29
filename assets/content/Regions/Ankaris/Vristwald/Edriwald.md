@@ -24,6 +24,10 @@ Edriwald follows the bay-facing edge of [[place-vrystwald|Vristwald]]. [[place-c
 
 The conflict here concerns sacred ground. [[affiliation-alndnwrdns|Áelendan Wardens]] seek to keep [[lore-varokhiclt|Varokh]] parties out of places they guard; a crossing that looks like passage to one side can look like trespass to the other. The Wardens have no separate record yet, and no village council in Edriwald can bind the rest of Vristwald to its answer. A party planning to follow the bay must ask at each landing whose claim a path crosses.
 
+## The Present {#present}
+
+A party following the bay learns at each landing whose claim its path crosses. The [[affiliation-alndnwrdns|Áelendan Wardens]] keep [[lore-varokhiclt|Varokh]] parties out of the places they guard, and no village council in Edriwald binds the rest of Vristwald to an answer. At [[place-edrihaven|Edrihaven]], [[place-eichholt|Eichholt]] and [[place-thalgrund|Thalgrund]] the village elders argue their own quarrels, and the Morthal Watch keeps counting what crosses at its causeway on the bay road.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

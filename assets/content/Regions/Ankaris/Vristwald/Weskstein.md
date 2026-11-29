@@ -23,6 +23,10 @@ data:
 
 [[lore-grimakburning|The Burning at Grimak]] tells how the survivors of the three villages scattered.
 
+## The Present {#present}
+
+The scattered families of the lost village still visit the standing stone where it kept its totem. The Shaman holds the leading seat under the bear.
+
 ## See Also {#see-also}
 
 [[place-skathwald|Skathwald]]

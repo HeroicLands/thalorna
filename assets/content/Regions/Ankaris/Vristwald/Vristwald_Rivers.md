@@ -23,6 +23,10 @@ Furs come down from sparse northern trap grounds. Goods from [[place-velanthrgn|
 
 Its western waters run to the bay; others pass through neighboring lands, among them [[place-velanthrgn|Velanthia]] and [[place-grkrhlmrgn|Grukarholm]], and reach no sea within Vristwald's bounds.
 
+## The Present {#present}
+
+Each landing answers to its own elders while boats and traders connect them. In summer a river party outpaces walkers, spring thaw stops both, and winter ice turns the channels into sled and war-band roads. Furs go down from the northern trap grounds, and Velanthian goods come back up toward [[place-grimholt|Grimholt]] and [[place-waldburg|Waldburg]].
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

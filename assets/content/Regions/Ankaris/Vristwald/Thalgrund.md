@@ -27,6 +27,10 @@ data:
 
 The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-badgerttm|badger]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The Other Chief allocates the raised fields among households and claims a share of each harvest for winter stores, and the War Chief calls that share a tax. The War Chief has promised the younger families new clearings beyond the ford. There is room for a daughter village, but the two elders disagree about who owns the stores that would keep it alive.
+
 ## See Also {#see-also}
 
 [[place-edriwald|Edriwald]]

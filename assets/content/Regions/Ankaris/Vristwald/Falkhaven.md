@@ -23,6 +23,10 @@ Falkhaven is [[place-vrystwald|Vristwald]]'s western arm, the long reach of fore
 
 [[place-falkensten|Falkenstein]] stands at the western forest's edge and guards an easier crossing into the [[place-nrdlndsrgn|Nordlands]]. Its contested hill explains the other face of this contact: a market season can follow a raid, and neither erases the memory of the other. Inland, the taiga grows thinly inhabited and difficult to cross. Along the shore and the rivers, people and news move more readily than they do through the trees.
 
+## The Present {#present}
+
+Boats come and go at the forest landings, and each arrival is settled by the women who keep the stores and accounts. [[place-arnholt|Arnholt]]'s cliff watch looks for hulls out of [[place-stormveld|Stormveld]], and each thaw the villages' musters assemble at [[place-harholt|Harholt]]. The market season and the raid share the same shore, and people on it remember both.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

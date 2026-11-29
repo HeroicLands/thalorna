@@ -21,6 +21,10 @@ data:
 
 What remains is a burned clearing on the lake, which the Sons have begun to fortify with the village's own timber. Varokh scavengers go in by night for what the fire left, and the Sons' patrols wait for them. The eagle stone still stands, blackened. No Shaman has called Arnwern's dead home, because Arnwern's Shaman was the one who would have done it. [[lore-westernshore|The Sons on the Western Shore]] tells the campaign.
 
+## The Present {#present}
+
+The village is a burned clearing on the lake. The Sons of Eldheim are fortifying it with the village's own timber, and their patrols wait for the Varokh scavengers who go in by night for what the fire left. The blackened eagle stone stands at the lake's edge, and Arnwern's dead remain uncalled home. Along the shore the cliff watch at [[place-arnholt|Arnholt]] looks for the same hulls.
+
 ## See Also {#see-also}
 
 [[place-falkhaven|Falkhaven]]

@@ -27,6 +27,10 @@ data:
 
 The War Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-wolfttm|wolf]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The War Chief drills the defensive muster and wants every family to keep a watchman on the outer wall, and the Other Chief answers that too few hands are left to repair houses and bring in stores. The village is nearing the size at which a daughter clearing is customary, and nobody agrees who could safely leave. Wulfrád keeps the double ring in repair.
+
 ## See Also
 
 [[place-skathwald|Skathwald]]

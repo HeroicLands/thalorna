@@ -23,6 +23,10 @@ data:
 
 The alarm sounds the moment anyone is missing near [[place-grimak|Grimak]]. The whole village goes out with torches before dark, because a person who has answered the voice from the thicket walks toward the hollow and does not stop. The custom dates from [[lore-grimakburning|the Burning at Grimak]].
 
+## The Present {#present}
+
+The grove council keeps the decision to sound the alarm, and it sounds the moment anyone is missing near [[place-grimak|Grimak]]. The whole village goes out with torches before dark. The Shaman holds the leading seat under the crow.
+
 ## See Also {#see-also}
 
 [[place-skathwald|Skathwald]]

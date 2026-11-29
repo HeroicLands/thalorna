@@ -22,6 +22,10 @@ Vandstein is the stony southern edge of [[place-vrystwald|Vristwald]], toward [[
 
 Overgrown Vilérian posts survive in the southern woods, traces of the road the [[affiliation-vylarinmpr|Empire]] cut north out of [[place-moktur|Moktur]] about 120 AF and gave up about 340 ([[lore-legionsroad|The Legions' Road]]). A ruin can offer shelter or buried goods to a party that finds it, and can also draw an imperial claimant into ground a nearby village considers its own. Conflict here is intermittent, carried by travelers and claims through difficult passes rather than by a continuous line of forts.
 
+## The Present {#present}
+
+Parties cross by the few passes, and the overgrown posts of the Legions' Road shelter them or draw claimants. A traveler has brought a Vilérian claim to the post near [[place-thrastein|Thrastein]], and the ruined tower at [[place-rikstein|Rikstein]] tempts outsiders to claim the ground around it. At [[place-vandgrund|Vandgrund]] the pass guides trade with the village under the Other Chief's count of grain.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

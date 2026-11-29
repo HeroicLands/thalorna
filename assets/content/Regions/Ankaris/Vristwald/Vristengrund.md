@@ -19,6 +19,10 @@ data:
 
 **Vristengrund** is a Deepwood village of [[place-vethwald|Vethwald]]. Its elders were offered a chief over them and walked out instead, and the tellings give it the custom of splitting a village when it reaches five hundred people ([[lore-wintertally|The Tally of Winters]]).
 
+## The Present {#present}
+
+The elders sit without a chief over them, and the village is the one the tellings credit with the custom of splitting a village at five hundred people.
+
 ## See Also {#see-also}
 
 [[place-vethwald|Vethwald]]

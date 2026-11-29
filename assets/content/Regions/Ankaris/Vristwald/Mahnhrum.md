@@ -17,6 +17,10 @@ data:
 
 A Shaman can call home only the dead whose names are known and whose bodies were given a rite, and the taken had neither, which is why the mound stays empty. A Grukar raid that takes another of the village's people opens the old argument at once: whether to open the mound for the new name, or raise another.
 
+## The Present {#present}
+
+Mahnreth raises its lament at the mound at the seasonal turning, and every Skathwald child is taken to it once. The mound stays empty. A Grukar raid that takes another of the village's people reopens the argument at once: whether to open the mound for the new name or raise another.
+
 ## See Also {#see-also}
 
 [[place-mahnryth|Mahnreth]]

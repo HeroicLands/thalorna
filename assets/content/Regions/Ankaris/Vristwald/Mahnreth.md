@@ -23,6 +23,10 @@ data:
 
 The village sings its lament at the turning of the seasons beside [[place-mahnhrom|Mahnhrum]], the empty mound it raised for the people the [[lore-grukarfolk|Grukar]] took, and it does not sing at [[place-grimak|Grimak]], the thicket a day's walk east. Its old people can still say which of the three lost villages their kindred came from.
 
+## The Present {#present}
+
+The village sings its lament beside [[place-mahnhrom|Mahnhrum]] at the turning of each season. The old people still say which of the three lost villages their kindred came from, and the Other Chief holds the leading seat under the rabbit totem. A Grukar raid that takes another of its people reopens the question at the mound.
+
 ## See Also {#see-also}
 
 [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]]

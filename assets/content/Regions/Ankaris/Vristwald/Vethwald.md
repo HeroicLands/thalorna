@@ -18,6 +18,10 @@ Vethwald is the Deepwood: an old stand within [[place-vrystwald|Vristwald]]'s ce
 
 [[place-dunkelwald|Dunkelwald]] lives under that canopy. Its old rites have lasted in part because a journey out through the trees takes time and neighboring villages cannot readily oversee what is kept here. People beyond the Deepwood speak of ancient powers within it; the people who live there know the practical cost of moving, hunting and finding a path without direct sun.
 
+## The Present {#present}
+
+The canopy admits little light, and people who live under it know the practical cost of moving, hunting and finding a path without direct sun. [[place-dunkelwald|Dunkelwald]] keeps its old rites because neighboring villages cannot readily oversee what is kept there, and [[place-vrystengrund|Vristengrund]] sits among the Deepwood villages without a chief over its elders.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

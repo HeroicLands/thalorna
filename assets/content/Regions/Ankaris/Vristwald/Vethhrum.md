@@ -17,6 +17,10 @@ data:
 
 Both tellings claim it. A flood once opened its side and showed grave goods of two kinds lying together, and the Shaman who saw it had the side closed again before anyone could say which kind lay deeper. [[lore-takingwood|The Taking of the Wood]] gives the two tellings.
 
+## The Present {#present}
+
+Reciters teach the children at Weskskald that both of the forest's peoples are buried in the mound. Both tellings still claim it, and its side stays closed.
+
 ## See Also {#see-also}
 
 [[place-vethwald|Vethwald]]

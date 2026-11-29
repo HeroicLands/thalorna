@@ -25,6 +25,10 @@ data:
 
 The War Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-hawkttm|hawk]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The War Chief's sentries treat every incoming sail as a possible Nordmal raider and charge village traders for passage through their own gate. The Other Chief presses to end the levy before the women who own the boats move their landing elsewhere. Othwin pays the levy on his marsh furs with the worst grace in the village.
+
 ## See Also {#see-also}
 
 [[place-falkhaven|Falkhaven]]

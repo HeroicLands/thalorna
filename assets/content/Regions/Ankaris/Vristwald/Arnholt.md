@@ -23,6 +23,10 @@ data:
 
 Eagle villages set a watch on the cliff where the birds nest and read the pair's flights as omens, and killing one in an eagle village's woods is a blood matter.
 
+## The Present {#present}
+
+The cliff watch keeps its eyes on the water for hulls out of [[place-stormveld|Stormveld]], and the War Chief, who holds the leading seat, answers for what the village does when one appears. The eagle pair on the cliff are still read as omens, and no one in the village will kill one.
+
 ## See Also {#see-also}
 
 [[place-falkhaven|Falkhaven]]

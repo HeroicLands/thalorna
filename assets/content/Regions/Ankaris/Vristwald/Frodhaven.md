@@ -25,6 +25,10 @@ data:
 
 [[being-vndrcgrwld|Vandarik ira Garwald wur Fródhaven]] of [[affiliation-blckpnwlvs|the Blackpine Wolves]] bears the village's name.
 
+## The Present {#present}
+
+The bend in the ruts of [[lore-legionsroad|the Legions' Road]] is still there, and the village tells it as the one time the legions were made to ask. The tellings still disagree about what the village was paid. The Shaman knows where the owl pair roosts, and Vandarik bears the village's name among the Blackpine Wolves.
+
 ## See Also {#see-also}
 
 [[place-vandstein|Vandstein]]

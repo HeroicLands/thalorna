@@ -27,6 +27,10 @@ data:
 
 The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-goatttm|goat]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+## The Present {#present}
+
+The Other Chief counts every sack that travels uphill and sets aside grain for the winter closure of the road. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning, and the War Chief fears a harsh judgment will drive the guides away.
+
 ## See Also {#see-also}
 
 [[place-vandstein|Vandstein]]

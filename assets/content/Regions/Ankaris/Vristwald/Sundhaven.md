@@ -23,6 +23,10 @@ data:
 
 Varokh villages name each winter for what happened in it, and Sundhaven's is the winter the whale came ashore ([[lore-wintertally|The Tally of Winters]]). [[lore-hungerraids|The Hunger Raids]] tell the same winter from the other side, as the lean years that sent war-bands over the passes.
 
+## The Present {#present}
+
+The whale's ribs stand over the village gate, and the Shaman, who holds the leading seat, keeps the story of the winter the whale came ashore. Sundhaven's winter is named for it ([[lore-wintertally|The Tally of Winters]]).
+
 ## See Also {#see-also}
 
 [[place-falkhaven|Falkhaven]]
