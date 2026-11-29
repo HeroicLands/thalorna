@@ -3,7 +3,7 @@ shortcode: graytide
 name: {full: The Gray Tide}
 type: affiliation
 subType: criminal
-description: "Maritime smuggling confederation of northern captains moving contraband, human cargo, and stolen goods through unpatrolled coastal waters and hidden coves."
+description: "Maritime smuggling syndicate under one Boss, whose captains move contraband, human cargo, and stolen goods through unpatrolled coastal waters and hidden coves."
 tags: []
 data:
   culture: aelwythanclt
@@ -75,9 +75,9 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview
 
-A maritime crime network operating where the [[place-vylarianse|Vilérian Sea]] meets the cold northern waters. The Gray Tide is a loose alliance of [[place-nordheim|Nordheim]] smugglers, [[place-eilwith|Eilwìth]] fences, and [[place-vrystwald|Vristwald]] coastal raiders who find that cooperation pays better than competition—at least some of the time. Handshake deals in waterfront taverns hold it together as an organization, and the simple economics of geography keep it in business: the northern Vilérian Sea is vast, poorly patrolled, dotted with islands and hidden coves, and absolutely critical to legitimate trade. Every merchant ship passing through pays tariffs to someone. The Gray Tide makes sure some of those tariffs are paid to them.
+A maritime crime network operating where the [[place-vylarianse|Vilérian Sea]] meets the cold northern waters. The Gray Tide gathers [[place-nordheim|Nordheim]] smugglers, [[place-eilwith|Eilwìth]] fences, and [[place-vrystwald|Vristwald]] coastal raiders under one Boss, whose word is its only law and whose captains answer for the coasts they hold. The simple economics of geography keep it in business: the northern Vilérian Sea is vast, poorly patrolled, dotted with islands and hidden coves, and absolutely critical to legitimate trade. Every merchant ship passing through pays tariffs to someone. The Gray Tide makes sure some of those tariffs are paid to them.
 
-The Tide is rougher, more violent, and more decentralized than the other syndicates. It has no equivalent of [[affiliation-crimsnldgr|the Crimson Ledger]]'s financial sophistication or [[affiliation-velvethand|the Velvet Hand]]'s aristocratic pretensions. Its leaders are ship captains, harbor masters, and brothel madams—practical people who solve problems with pragmatism and, when pragmatism fails, with hatchets.
+The Tide is rougher and more violent than the other syndicates, and its authority runs through ship captains rather than counting houses. It has no equivalent of [[affiliation-crimsnldgr|the Crimson Ledger]]'s financial sophistication or [[affiliation-velvethand|the Velvet Hand]]'s aristocratic pretensions. Its captains, harbor masters, and brothel madams are practical people who solve problems with pragmatism and, when pragmatism fails, with hatchets.
 
 ## Territory
 
@@ -99,9 +99,11 @@ The Tide is rougher, more violent, and more decentralized than the other syndica
 
 ## Organization
 
-The Gray Tide is a loose confederation rather than a hierarchy. Regional captains control operations in their territory—a captain in an Eilwìth port runs the Eilwìth waterfront, another in Nordheim's [Stormhaven]{.name data-type="place/settlement"} runs the northern routes, a third manages the Vristwald coves. These captains meet periodically (usually on a neutral island) to coordinate, divide territory, and settle disputes. Disputes that can't be settled by negotiation are settled by combat—not ritual duels but ugly, practical fights that occasionally result in one captain's crew absorbing the other's.
+The Gray Tide is an autocracy. The Boss is its head, and the Boss’s word is its only law for exactly as long as the Boss is feared. The Second runs the organization day to day and stands between the Boss and everyone else.
 
-Below the captains, local gang bosses run day-to-day operations in individual port towns. These bosses handle petty crime (pickpocketing, protection rackets, prostitution) and feed information and tribute up to the Tide in exchange for access to the smuggling network and protection from rivals. A local boss who tries to operate independently—keeping too large a share, or dealing with a rival syndicate behind the Tide's back—is typically given one warning. The second offense ends with the boss's body washing up on the beach.
+Regional captains hold the crews and territory beneath them and answer to the Boss for what each brings in—a captain in an Eilwìth port runs the Eilwìth waterfront, another in Nordheim's [Stormhaven]{.name data-type="place/settlement"} runs the northern routes, a third manages the Vristwald coves. Disputes between captains over territory go to the Boss, and the Boss's word settles them. A captain who will not accept the ruling is dealt with by force, in ugly, practical fights that occasionally end with one captain's crew absorbing the other's.
+
+Below the captains, local gang bosses run day-to-day operations in individual port towns. These bosses handle petty crime (pickpocketing, protection rackets, prostitution) and feed information and tribute up to their captain in exchange for access to the smuggling network and protection from rivals. A local boss who tries to operate independently—keeping too large a share, or dealing with a rival syndicate behind the Tide's back—is typically given one warning. The second offense ends with the boss's body washing up on the beach.
 
 Legitimate fronts include fishing fleets, coastal taverns, brothels, chandlers' shops, and ship repair yards. The line between "legitimate business" and "Tide operation" is deliberately blurred—a tavern keeper might be a loyal Tide operative, or might simply be a businessman who pays tribute for the privilege of not having his establishment burned down.
 
@@ -111,7 +113,7 @@ The Gray Tide's relationship with the Crimson Ledger is one of mutual dependency
 
 The Ash Road is the Tide's most important partner for human trafficking. The Tide handles the sea routes; the Road handles the desert. This cooperation works because their territories don't overlap. Where they do border—particularly in [[place-qudumel2|Kudumel]]—relations are tense. The profit-sharing the Crimson Ledger brokered after a decade-long war over Kudumel's eastern docks holds, and both sides scheme to undermine it.
 
-The Velvet Hand is regarded with a mixture of suspicion and grudging respect. The Tide buys harbor intelligence from the Hand and occasionally contracts it for targeted killings of problematic officials. But the Tide's captains know that the Hand sells information about the Tide just as readily, and any Velvet Hand agent caught operating in Tide territory without prior arrangement faces summary execution—a policy enforced inconsistently, since the agents usually have something valuable to offer first.
+The Velvet Hand is regarded with a mixture of suspicion and grudging respect. The Tide buys harbor intelligence from the Hand and occasionally contracts it for targeted killings of problematic officials. But the Tide's captains and the Boss know that the Hand sells information about the Tide just as readily, and any Velvet Hand agent caught operating in Tide territory without prior arrangement faces summary execution—a policy enforced inconsistently, since the agents usually have something valuable to offer first.
 
 ## The Present {#present}
 
