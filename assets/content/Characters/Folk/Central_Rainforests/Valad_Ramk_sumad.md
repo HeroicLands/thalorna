@@ -18,7 +18,7 @@ data:
   socialTies: {being-likimlkmmln: friend, being-tubaruntbrslth: acquaintance}
   gender: female
   species: flkkhazar
-  born: "652.088"
+  born: "320.088"
   died: null
   height: 4' 6"
   weight: 140 lbs
@@ -382,7 +382,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of 4'6" and heavy build, with medium, weathered skin, gray hair braided close to the head, a long gray beard tied off with a ring of plain iron, and brown eyes. Her left forearm is ringed with the pale scars of old burns. At the gate she wears a coat of undyed goat's wool over a leather jerkin, dark with the damp of the gorge, and she carries a staff of black iron.
+Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of about four hundred years, 4'6" and of heavy build, with medium, weathered skin, gray hair braided close to the head, a long gray beard tied off with a ring of plain iron, and brown eyes. Her left forearm is ringed with the pale scars of old burns. At the gate she wears a coat of undyed goat's wool over a leather jerkin, dark with the damp of the gorge, and she carries a staff of black iron.
 
 # Dossier {#dossier}
 
@@ -392,7 +392,7 @@ Valad is an elder of the house of [Ramk-sumád]{.name data-type="affiliation/lin
 
 ## Background
 
-Valad learned the forge before she learned the course, and the burns on her arm are from the years she spent at a quenching trough before her house called her back to its own craft. She raised stairs and channel walls in the gorge for thirty years, and she knows every course of stone between the gate and the river. She came to the gate when the Speaker before her went out to another hold with his work in order.
+Valad is at the far end of a Khazár life, in her four hundredth year. She learned the forge before she learned the course, and the burns on her arm are from the years she spent at a quenching trough before her house called her back to its own craft. She raised stairs and channel walls in the gorge for thirty years, and she knows every course of stone between the gate and the river. She came to the gate when the Speaker before her went out to another hold with his work in order.
 
 Her house keeps the hold's account of the year its water failed, when the timber it had brought up for its own line was given to the gate. She holds that the gift was the house's best entry in the record, and that the gate's gardens are as much the hold's work as any hall in the rock.
 

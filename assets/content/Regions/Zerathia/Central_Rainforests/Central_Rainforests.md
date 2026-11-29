@@ -65,6 +65,8 @@ The forest holds many tribes of a few hundred people each, every one a polity of
 - **Gorge-folk:** the [[affiliation-morolatribe|Morola Tribe]] of the portage, at [[place-morolalanding|Morola Landing]], in the gorge where the [[lore-gorgfolkclt|Gorge-folk]] hold the landings.
 - **The Court:** the [[affiliation-kpalulatribe|Kpalula Tribe]], whose leader is [[being-lpdkngldr|the Leopard King]].
 
+The forest peoples and the traders also name places that no tribe keeps. Deep between the rivers, [[place-benttrails|the Bent Trails]] is a tract every Yesoma trail bends around. In the eastern forest, [[place-foglake|the Fog Lake]] is a valley under fog that never lifts, beside the path the bands walk to the shore for salt. West of the Dark River, [[place-greenhuts|the Green Huts]] is a ring of living domes that the Yesoma keep away from as a camp left to the dead. In the spurs above the northern edge, [[place-brokenstair|the Broken Stair]] climbs a white cliff to a door that nobody has reached.
+
 ## The Present {#present}
 
 Salvage crews from the northern river-ports are coming up the Dark River in greater numbers than in other years, each with a story of a roof of green stone, and the river-tribes are divided on whether to bar them or to sell them guides. At the Leopard King's Court, gift-bearers report that no delegation has met the King in two seasons, and the iron that comes through the south is late this season.
@@ -95,6 +97,10 @@ To the **east and west** the forests fade gradually into coastal terrain that ha
 
 :::secret {title="The Zerathian hold"}
 [[place-magarthubad|Magar-thubád]] stands in a high massif above the northern edge of the forests.
+:::
+
+:::secret {title="The Senali of the forest"}
+The rumored enclaves are two. [[place-benttrails|The Bent Trails]] is Solmeristo, about a hundred and eighty Senali, and [[place-foglake|the Fog Lake]] is Talvesto, about a hundred. [[place-greenhuts|The Green Huts]] is a dry-season camp of the Senali, long abandoned, and [[place-brokenstair|the Broken Stair]] is a closed hunting lodge of Magar-thubád.
 :::
 
 ## See Also {#see-also}
@@ -131,3 +137,9 @@ To the **east and west** the forests fade gradually into coastal terrain that ha
 [[place-lpdkngcrt|The Leopard King's Court]]
 
 [[place-slntclrng|The Silent Clearing]]
+
+[[place-benttrails|The Bent Trails]] · [[place-foglake|The Fog Lake]]
+: the tract the trails bend around and the valley under fog
+
+[[place-greenhuts|The Green Huts]] · [[place-brokenstair|The Broken Stair]]
+: the ring of living domes and the cliff stair in the spurs

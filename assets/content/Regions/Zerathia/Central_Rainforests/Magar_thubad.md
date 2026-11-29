@@ -39,7 +39,7 @@ A Pewaye trader of the gate went downriver last season with the community's surp
 
 ## History {#history}
 
-The hold's archive counts its years from the finding of its cave, and its record is the only one that dates it. In the year of the finding 309 a quake brought down the roof of the passage that carries the spring to the cistern, and [Dulkun of Khalv-gunáv]{.name data-type="being/npc"} cut a new water-line along the bedding seam in a hundred and fifty-eight days, with no prop in it. The hold's keeper of the archive, [Lukum of Lakam-mulán]{.name data-type="being/npc"}, wrote the account of it, and the water-line is the first work the hold's record enters as a long tunnel that needs no prop. Dulkun went to another hold when his work there was in order, and the masters of Magar-thubád have gone out to other holds since, as masters do.
+The hold's archive counts its years from the finding of its cave, and its record is the only one that dates it. In the year of the finding 309 a quake brought down the roof of the passage that carries the spring to the cistern, and [Dulkun of Khalv-gunáv]{.name data-type="being/npc"} cut a new water-line along the bedding seam in a hundred and fifty-eight days, with no prop in it. The hold's keeper of the archive, [Lukum of Lakam-mulán]{.name data-type="being/npc"}, wrote the account of it, and the water-line is the first work the hold's record enters as a long tunnel that needs no prop. The same quake brought down the stair of the hold's hunting lodge in a massif to the west, and the record enters the lodge, [[place-brokenstair|the Broken Stair]], as closed from that year. Dulkun went to another hold when his work there was in order, and the masters of Magar-thubád have gone out to other holds since, as masters do.
 
 ## See Also {#see-also}
 
@@ -48,6 +48,9 @@ The hold's archive counts its years from the finding of its cave, and its record
 
 [[lore-longtunnel|The Long Tunnel]]
 : the account of the water-line
+
+[[place-brokenstair|The Broken Stair]]
+: the hold's closed hunting lodge
 
 [[lore-pewayeclt|The Pewaye]]
 : the margin people of the Zerathian forest

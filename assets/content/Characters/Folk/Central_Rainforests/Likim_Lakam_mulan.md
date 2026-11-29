@@ -18,7 +18,7 @@ data:
   socialTies: {being-valadrmksmd: friend, being-tubaruntbrslth: friend}
   gender: female
   species: flkkhazar
-  born: "666.214"
+  born: "370.214"
   died: null
   height: 4' 5"
   weight: 135 lbs
@@ -381,7 +381,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Likim Lakam-mulán (_LEE-keem lah-kahm-moo-LAHN_) is a Khazár woman of 4'5" and medium build, with light, smooth skin that rarely sees the sun, black hair knotted at the nape, a full black beard and dark brown eyes. Her fingers are stained black to the second joint with the archive's ink. She wears a long coat of dark felt, and a small lamp of bronze hangs from her belt.
+Likim Lakam-mulán (_LEE-keem lah-kahm-moo-LAHN_) is a Khazár woman of about three hundred and fifty years, 4'5" and of medium build, with light, smooth skin that rarely sees the sun, black hair knotted at the nape, a full black beard and dark brown eyes. Her fingers are stained black to the second joint with the archive's ink. She wears a long coat of dark felt, and a small lamp of bronze hangs from her belt.
 
 # Dossier {#dossier}
 
@@ -391,7 +391,7 @@ Likim is an elder of the house of [Lakam-mulán]{.name data-type="affiliation/li
 
 ## Background
 
-Likim came to the archive as a child, carrying lamps for the keeper before her, and learned to read the oldest hands of the record before she learned the hammer. She has copied the account of the water-line for the masters who carry it out to other holds, and she has read it whole to every apprentice of the hold who asked for the hammer.
+Likim is in her fourth century, with most of a Khazár life behind her. She came to the archive as a child, carrying lamps for the keeper before her, and learned to read the oldest hands of the record before she learned the hammer. She has copied the account of the water-line for the masters who carry it out to other holds, and she has read it whole to every apprentice of the hold who asked for the hammer.
 
 She holds the council to its custom: where a record and an elder's memory disagree, the record stands, and she reads the record aloud even when it shames a house that sits at the table.
 

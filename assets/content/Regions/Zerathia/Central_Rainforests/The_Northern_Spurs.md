@@ -30,3 +30,6 @@ data:
 
 [[place-magarthubad|Magar-thubád]]
 : the Khazari hold in the range
+
+[[place-brokenstair|The Broken Stair]]
+: the hold's closed hunting lodge, in a massif to the west

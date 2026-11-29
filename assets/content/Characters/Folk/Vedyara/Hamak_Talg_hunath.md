@@ -18,7 +18,7 @@ data:
   socialTies: {being-kavalannlpfrd: friend, being-darakhtnvgrz: rival}
   gender: female
   species: flkkhazar
-  born: "662.140"
+  born: "380.140"
   died: null
   height: 4' 7"
   weight: 145 lbs
@@ -381,7 +381,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of 4'7" and heavy build, with medium, rough skin, dark brown hair knotted at the nape, a full dark brown beard and dark brown eyes. Her right thumb is flattened broad by years on the sounding hammer, which she wears on a cord around her neck, and she wears a coat of felted wool stiff with the lime of the channels.
+Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of about three hundred and forty years, 4'7" and of heavy build, with medium, rough skin, dark brown hair knotted at the nape, a full dark brown beard and dark brown eyes. Her right thumb is flattened broad by years on the sounding hammer, which she wears on a cord around her neck, and she wears a coat of felted wool stiff with the lime of the channels.
 
 # Dossier {#dossier}
 
@@ -391,7 +391,7 @@ Hamak is an elder of the house of [Talg-hunáth]{.name data-type="affiliation/li
 
 ## Background
 
-Hamak learned the hammer late, after six years of listening, because her teachers would not let her strike while she still mistook a dull note for a seam. She spent her first working years on the spans of her house across the gullies of the col and came down to the valley's channels when the Master of Works before her lost his hands. In the autumn she sent the engineers down to raise the walls of the highest terraces after the late thaw split them, and walked the work herself.
+Hamak is in her fourth century, with most of a Khazár life behind her. She learned the hammer late, after six years of listening, because her teachers would not let her strike while she still mistook a dull note for a seam. She spent her first working years on the spans of her house across the gullies of the col and came down to the valley's channels when the Master of Works before her lost his hands. In the autumn she sent the engineers down to raise the walls of the highest terraces after the late thaw split them, and walked the work herself.
 
 On the council she stands with [[being-kavalannlpfrd|Kavalan Nalp-furád]] against bringing down the slope above the terraces. A fall brought down on sound rock is a forced cut, and she will not have the hold entered in the record for it.
 

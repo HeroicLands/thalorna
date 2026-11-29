@@ -17,7 +17,7 @@ data:
   socialTies: {being-valdantnvgrz: acquaintance, being-rimiktbrslth: acquaintance}
   gender: female
   species: flkkhazar
-  born: null
+  born: "368.041"
   died: null
   height: 4' 10"
   weight: 165 lbs
@@ -35,7 +35,7 @@ data:
 
 # Appearance {#appearance}
 
-The Elder of Vorgald is a Khazár woman of 4'10" and heavy build, with pale, weathered and lined skin, grey hair braided close to the head, a long grey beard bound at the end, and dark brown eyes. Her fingers are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her under a reading lamp, and she does not look up until a question is finished.
+The Elder of Vorgald is a Khazár woman of about three hundred and fifty years, 4'10" and of heavy build, with pale, weathered and lined skin, grey hair braided close to the head, a long grey beard bound at the end, and dark brown eyes. Her fingers are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her under a reading lamp, and she does not look up until a question is finished.
 
 # Dossier {#dossier}
 
@@ -43,7 +43,7 @@ The Elder of Vorgald is a Khazár woman of 4'10" and heavy build, with pale, wea
 
 ## Background
 
-The Elder sits for one of the houses of [[affiliation-vrgldhld|Vorgald Hold]] at the council of its elders, which governs the hold together with no elder first among them. The council judges the hold's quarrels from its archive, apportions its stores and sends its people to their work, and she reads the archive before every judgment and the stores before every apportioning.
+The Elder sits for one of the houses of [[affiliation-vrgldhld|Vorgald Hold]] at the council of its elders, which governs the hold together with no elder first among them. She is in her fourth century, with most of a Khazár life behind her. The council judges the hold's quarrels from its archive, apportions its stores and sends its people to their work, and she reads the archive before every judgment and the stores before every apportioning.
 
 She holds no other office. [[being-valdantnvgrz|Valdan Tanv-guráz]] carries the council's answers to the Gate as Speaker, and [[being-rimiktbrslth|Rimik Tabar-suláth]] keeps the valleys' works as Master of Works, and both answer to the council she sits on. This winter the council weighs the number the Reeve of the Valleys gave the Speaker at the autumn tally, and she has asked to see the tallies of [[place-barakth|Hudakal]] before the council answers.
 

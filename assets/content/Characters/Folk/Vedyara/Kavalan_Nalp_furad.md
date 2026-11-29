@@ -18,7 +18,7 @@ data:
   socialTies: {being-hamaktlghnth: friend, being-darakhtnvgrz: rival}
   gender: male
   species: flkkhazar
-  born: "641.212"
+  born: "330.212"
   died: null
   height: 5' 2"
   weight: 185 lbs
@@ -382,7 +382,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of 5'2" and heavy build, with light, weathered skin, long gray hair, a long gray beard worn in two plaits tied off with plain iron rings, and brown eyes. A pale old scar crosses the bridge of his nose. At the gate he wears a coat of undyed yak wool over a leather jerkin, and he carries a staff of black iron as tall as he is.
+Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of about three hundred and ninety years, 5'2" and of heavy build, with light, weathered skin, long gray hair, a long gray beard worn in two plaits tied off with plain iron rings, and brown eyes. A pale old scar crosses the bridge of his nose. At the gate he wears a coat of undyed yak wool over a leather jerkin, and he carries a staff of black iron as tall as he is.
 
 # Dossier {#dossier}
 
@@ -392,7 +392,7 @@ Kavalan is an elder of the house of [Nalp-furád]{.name data-type="affiliation/l
 
 ## Background
 
-Kavalan was named in a good year and apprenticed to the archive, where he learned the hold's records before he learned its gate. He came to the gate in middle life, when the Speaker before him died in the deep, and he has stood there since. He knows the Lunvharn hearth-heads by name, their fathers' names and the yields of their terraces for forty years, and the eldest of them, [Ourn]{.name data-type="being/npc"}, brings the valley's word to him at every tally.
+Kavalan is near the end of a Khazár life, in his three hundred and ninetieth year. He was named in a good year and apprenticed to the archive, where he learned the hold's records before he learned its gate. He came to the gate in middle life, when the Speaker before him died in the deep, and he has stood there since. He knows the Lunvharn hearth-heads by name, their fathers' names and the yields of their terraces for a hundred years, and the eldest of them, [Ourn]{.name data-type="being/npc"}, brings the valley's word to him at every tally.
 
 In the autumn Ourn brought up the word of a lowland prospector walked back down from the upper fields, and Kavalan carried it to the council. He holds that the valley's way with strangers has kept the hold for longer than the record of any house, and that the hold has no business improving on it.
 

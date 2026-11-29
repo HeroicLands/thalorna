@@ -7906,6 +7906,12 @@ data:
     - {name: The Place of the Living Wood, tongue: translation}
     - {name: The Keeper of the Living Wood, tongue: translation}
     - {name: The Place of Pale Wood, tongue: translation}
+    - {name: solmeristo, tongue: senali, built: [solmeri, -sto]}
+    - {name: talvesto, tongue: senali, built: [talve, -sto]}
+    - {name: lauppisto, tongue: senali, built: [lauppi, -sto]}
+    - {name: The Place of the Smell of Rain, tongue: translation}
+    - {name: The Place of the Low Fog, tongue: translation}
+    - {name: The Place of Leaves, tongue: translation}
   negation: {particle: ahi, mutation: wearing}
   naming: {shapes: [{of: given, syllables: {min: 2, max: 4}}]}
   retired:

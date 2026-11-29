@@ -18,7 +18,7 @@ data:
   socialTies: {being-likimlkmmln: friend, being-valadrmksmd: acquaintance}
   gender: male
   species: flkkhazar
-  born: "681.302"
+  born: "440.302"
   died: null
   height: 5' 0"
   weight: 175 lbs
@@ -381,7 +381,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tubarun Tabar-suláth (_too-BAH-roon tah-bahr-soo-LAHTH_) is a Khazár man of 5'0" and heavy build, with medium, rough skin, dark brown hair in a single braid, a full dark brown beard and gray eyes. His hands are stained gray to the wrist by the lime of the cistern. He wears a leather apron over a working coat, always damp, and carries a sounding hammer and a knotted measuring cord at his belt.
+Tubarun Tabar-suláth (_too-BAH-roon tah-bahr-soo-LAHTH_) is a Khazár man of about two hundred and eighty years, 5'0" and of heavy build, with medium, rough skin, dark brown hair in a single braid, a full dark brown beard and gray eyes. His hands are stained gray to the wrist by the lime of the cistern. He wears a leather apron over a working coat, always damp, and carries a sounding hammer and a knotted measuring cord at his belt.
 
 # Dossier {#dossier}
 
@@ -393,7 +393,7 @@ Tubarun is an elder of the house of [Tabar-suláth]{.name data-type="affiliation
 
 Tubarun was born in a hungry year, when the hold opened its caches to the gate. He was raised on his house's water-record, the daily count of the cistern that his house has kept since the finding of the cave, and he made his first entry in it before he was ten. He walked the water-line behind his teacher every season of his apprenticeship, sounding the seam by the measure as the account of [[lore-longtunnel|The Long Tunnel]] tells of its cutting.
 
-He is the youngest elder at the council, and he came to the office when his teacher's hearing failed. The council gave him the raising of the channel banks at the gate after the late rains, and he has sent the engineers down.
+He is in his third century, the youngest elder at the council, and he came to the office when his teacher's hearing failed. The council gave him the raising of the channel banks at the gate after the late rains, and he has sent the engineers down.
 
 ## Psyche
 

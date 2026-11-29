@@ -18,7 +18,7 @@ data:
   socialTies: {being-kavalannlpfrd: rival, being-hamaktlghnth: rival}
   gender: female
   species: flkkhazar
-  born: "684.301"
+  born: "520.301"
   died: null
   height: 4' 10"
   weight: 170 lbs
@@ -385,7 +385,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Darakh Tanv-guráz (_DAH-rahkh tahnv-goo-RAHZ_) is a Khazár woman of 4'10" and massive build, with pale skin scarred by wind and ice, black hair braided tight to the head, a short black beard and gray eyes. Frost has taken the tips of two fingers on her left hand. On the cols she wears a white felt cloak over mail and carries a short heavy spear and a coil of rope.
+Darakh Tanv-guráz (_DAH-rahkh tahnv-goo-RAHZ_) is a Khazár woman of about two hundred years, 4'10" and of massive build, with pale skin scarred by wind and ice, black hair braided tight to the head, a short black beard and gray eyes. Frost has taken the tips of two fingers on her left hand. On the cols she wears a white felt cloak over mail and carries a short heavy spear and a coil of rope.
 
 # Dossier {#dossier}
 
@@ -395,7 +395,7 @@ Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/li
 
 ## Background
 
-Darakh is the youngest elder the council of the hold has seated, raised to it when her mother died on the col in a storm she had gone out into after a lost yak-train. She has spent more of her life above the snow line than in the rock, and the watchers of the cols are hers by choice as well as by office.
+Darakh is near the end of her second century, the youngest elder the council of the hold has seated, raised to it when her mother died on the col in a storm she had gone out into after a lost yak-train. She has spent more of her life above the snow line than in the rock, and the watchers of the cols are hers by choice as well as by office.
 
 It was her watchers who saw the silver prospector on the valley track last summer before the Lunvharn did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
 

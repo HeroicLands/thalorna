@@ -20,7 +20,7 @@ data:
     being-doskinvrrl: acquaintance
   gender: female
   species: flkkhazar
-  born: null
+  born: "509.233"
   died: null
   height: 4' 8"
   weight: 150 lbs
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Rimik Tabar-suláth (_REE-meek tah-bahr-soo-LAHTH_) is a Khazár woman of 4'8" and heavy build, with medium, weathered skin, black hair braided close to the head, a short black beard and dark brown eyes. Her hands are stained grey to the wrist by the lime of the channels. She wears a leather apron over a working coat and carries a sounding hammer at her belt.
+Rimik Tabar-suláth (_REE-meek tah-bahr-soo-LAHTH_) is a Khazár woman of about two hundred and ten years, 4'8" and of heavy build, with medium, weathered skin, black hair braided close to the head, a short black beard and dark brown eyes. Her hands are stained grey to the wrist by the lime of the channels. She wears a leather apron over a working coat and carries a sounding hammer at her belt.
 
 # Dossier {#dossier}
 
 **Master of Works of Vorgald Hold. Wants every conduit in the valleys running, and every flaw in them mended before it shows.**
 
-Rimik is an elder of the house of Tabar-suláth, the pouring of the deep water, and sits for it at the council of [[affiliation-vrgldhld|Vorgald Hold]]. Her given name lays on her the work of a forebear taken up again, and her house has kept the valleys' water since the hold was cut. As Master of Works she keeps the reservoirs, conduits, terraces, flues and granaries of [[place-vardainvalleys|the Vardain Valleys]], and she sends the engineers down when the [[place-barakth|Hudakal]] tallies report a fault.
+Rimik is an elder of the house of Tabar-suláth, the pouring of the deep water, and sits for it at the council of [[affiliation-vrgldhld|Vorgald Hold]]. She is in her third century, about the middle of a Khazár life. Her given name lays on her the work of a forebear taken up again, and her house has kept the valleys' water since the hold was cut. As Master of Works she keeps the reservoirs, conduits, terraces, flues and granaries of [[place-vardainvalleys|the Vardain Valleys]], and she sends the engineers down when the [[place-barakth|Hudakal]] tallies report a fault.
 
 In the autumn a conduit above [[place-kalm|Kalm]] failed in the frost, and her engineers mended it within the week. They then recut a stretch of the old channel above it, which no Vardain alive has seen them touch, and Rimik went down to oversee the work herself.
 
