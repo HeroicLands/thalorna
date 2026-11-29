@@ -24,7 +24,7 @@ data:
   frame: light
   appearance:
     eye_color: brown
-    hair_color: black
+    hair_color: grey
     skin_color: tawny
     complexion: [weathered]
     hair_texture: straight
