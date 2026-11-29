@@ -25,7 +25,7 @@ A Khazari hold grows nothing and will not be supplied from outside, so it has al
 
 Sixty years ago the Nordmen took the plain. The lowland Vardain were not driven out but enslaved, and about a hundred and twenty thousand of them are thralls today in the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], working ground their families held as free tenants within living memory. The conquerors renamed the country: the plain is [[place-stormplain|the Stormplain]] and the whole land is [[place-stormveld|Stormveld]].
 
-What is left free of Vardanreach is [[place-vardainvalleys|the Vardain Valleys]] under Vorgald, where some eight thousand five hundred Vardain live under the protection of the Khazari. They belong to no realm, and the valley of [[place-threndale|Threndale]], where the dead of the whole district are buried, is still adding graves to the ground the Vardain call the new ground.
+What is left free of Vardanreach is [[place-vardainvalleys|the Vardain Valleys]] under Vorgald, where some nine thousand Vardain live under the protection of the Khazari. They belong to no realm, and the valley of [[place-threndale|Threndale]], where the dead of the whole district are buried, is still adding graves to the ground the Vardain call the new ground.
 
 ## Current Situation {#present}
 

@@ -38,6 +38,47 @@ data:
   seat: thornwold
   population: {actual: 9000}
   territorial_population: {actual: 9000}
+  settlements:
+    - settlement: Grakrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 60}
+      market: subsistence
+      notes: "Stone stead. A stead inside an old earth rampart on the Thornwold's highest ridge, near the ring of banks where the spears meet at the autumn fire."
+    - settlement: Garrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 50}
+      market: subsistence
+      notes: "Cattle stead. A stead on the north-eastern ridges, a night's ride from the manors and mills of Aldorath's lower shore."
+    - settlement: Skarrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 45}
+      market: subsistence
+      notes: "Horse stead. A stead on the western ridges, from which the raiders ride to the horse-grazing of the Central Highlands."
+    - settlement: Barrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 40}
+      market: subsistence
+      notes: "Pig stead. A stead near the old rampart of Gorsering, whose stead-head is burning the copses round the Grukar nest that takes its pigs."
   economy: []
   lore: [humanflk]
   parents: []

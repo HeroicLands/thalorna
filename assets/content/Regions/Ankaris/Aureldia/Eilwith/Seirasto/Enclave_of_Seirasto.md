@@ -39,6 +39,77 @@ data:
   seat: hallowwood
   population: {actual: 4000}
   territorial_population: {actual: 4000}
+  settlements:
+    - settlement: Esselinto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 400}
+      market: local
+      notes: "The still surface. The hearth of the Keeper of the Wood, Oltessala Esselinto."
+    - settlement: Tellakinto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 350}
+      market: local
+      notes: "The small bell. The hearth in which the Issaltenno, Kelkasivo Tellakinto, who meets the wood's guests, was born."
+    - settlement: Kilpente
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 300}
+      market: local
+      notes: "The far call. The hearth of the seer Unturovo Kilpente, who keeps the rite of the God of Dreams for the wood."
+    - settlement: Eilavanto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 450}
+      market: local
+      notes: "The wide sky. The hearth of the praise-sung lord Hallesitti Eilavanto, who teaches the wardens the bow."
+    - settlement: Nuuvanto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 300}
+      market: local
+      notes: "Starlight. The hearth of the tree-shaper Solmerivo Nuuvanto, who grows the wood's dwellings into living oak and beech."
+    - settlement: Ilevanto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 380}
+      market: local
+      notes: "The clear place. The hearth that lost Porkila Ilevanto at Haulonna, and the hearth of the warden Selkitte Ilevanto, who keeps the northern watch."
+    - settlement: Hìssente
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 200}
+      market: local
+      notes: "The held breath. The hearth of the singer Lovatta Hìssente, who goes north alone to Haulonna and brings word back down to the wood."
   economy: []
   lore: [flksenali]
   parents: []

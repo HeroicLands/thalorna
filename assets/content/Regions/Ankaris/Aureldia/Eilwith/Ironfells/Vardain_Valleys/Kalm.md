@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
-  population: {actual: 900}
+  population: {actual: 990}
   market: local
   type: village
   government: vrgldhld
@@ -19,7 +19,7 @@ data:
 ---
 
 **Kalm** holds the broadest and lowest of the valley floors, which makes it [[lore-vardain|the Vardain]]'s grain country:
-oats and barley, and rye where the drainage is poor. Nine hundred people.
+oats and barley, and rye where the drainage is poor. Nine hundred and ninety people.
 
 It is also the village that changed most in living memory. When the Nordmen took the plain sixty years
 ago and the survivors came up the passes, Kalm had the room and the food, and a good third of its

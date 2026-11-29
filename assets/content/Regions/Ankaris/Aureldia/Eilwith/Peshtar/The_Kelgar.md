@@ -38,6 +38,37 @@ data:
   seat: stormwood
   population: {actual: 22000}
   territorial_population: {actual: 22000}
+  settlements:
+    - settlement: Gronkel
+      polity: affiliation-kelgar
+      location: place-stormwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 500}
+      market: local
+      notes: "Herd wood. A winter valley in the deeper forest, to which a clan of the emptied glens nearest the plain has driven its herds."
+    - settlement: Senlob
+      polity: affiliation-kelgar
+      location: place-stormwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 420}
+      market: local
+      notes: "Old glen. A clan's winter valley below the largest of the Stormwood glens, through whose ring of standing stones the herds pass on the drive up each summer."
+    - settlement: Rodgel
+      polity: affiliation-kelgar
+      location: place-stormwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 70}
+      market: subsistence
+      notes: "Blood pasture. A summer herding camp on the high pastures toward the Bradhar country, where Kelgar herds graze ground the Bradhar call theirs."
   economy: []
   lore: [humanflk]
   parents: []

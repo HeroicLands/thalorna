@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
-  population: {actual: 620}
+  population: {actual: 990}
   market: local
   type: village
   government: vrgldhld
@@ -18,7 +18,7 @@ data:
   notes: "The quarry village, whose masons cut the terrace walls that make the high valleys farmable and whose work is mistaken for Khazari by every visitor."
 ---
 
-**Stonihaugh** is the quarry, and the masons. Six hundred and twenty people cutting the gray stone that
+**Stonihaugh** is the quarry, and the masons. Nine hundred and ninety people cutting the gray stone that
 the whole district is built and walled with.
 
 The **terrace walls** are Stonihaugh's real monument—mile upon mile of dry-stone terracing up valley

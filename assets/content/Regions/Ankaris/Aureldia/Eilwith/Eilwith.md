@@ -292,7 +292,7 @@ They fall into several groups, and the Vardain are not a tribe and should not be
 | The four settled realms                     | ~575,000 |
 | The tribal peoples                          | ~74,000  |
 | The free steadings of the Central Highlands | ~9,000   |
-| The [[lore-vardain\|Vardain]]               | ~8,500   |
+| The [[lore-vardain\|Vardain]]               | ~9,000   |
 | The [[lore-flksenali\|Senali]] of Seirasto  | ~4,000   |
 | The [[lore-flkkhazar\|Khazari]] of Vorgald  | ~2,000   |
 | The free city of Veldareth                  | ~1,500   |
@@ -308,8 +308,8 @@ their forest is the Synod's.
 The **Vardain** are something else entirely, and lumping them with the tribes is the commonest error
 outsiders make about Eilwìth. They are the free remnant of [[place-vardanreach|Vardanreach]], the nation that held the
 whole north until the Nordmen took it sixty years ago—a settled, literate, farming people whose
-kin make up the hundred and twenty thousand thralls of Stormveld. Eight
-thousand five hundred of them live in [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) of the
+kin make up the hundred and twenty thousand thralls of Stormveld. Nine
+thousand of them live in [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) of the
 Ironfells under the protection of the Khazari, which is why they
 belong to no realm and why they are not barbarians in any sense whatever.
 

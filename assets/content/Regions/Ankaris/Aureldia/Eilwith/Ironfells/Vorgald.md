@@ -93,7 +93,7 @@ of its kind in the world.
 
 The Nordmen conquest sixty years ago destroyed it. Most of the Vardain are thralls now. The Khazari did
 not intervene, for reasons they have not given, and their dealings with humanity have since contracted
-to the **eight and a half thousand free Vardain of [[place-vardainvalleys|the valleys]]** immediately
+to the **nine thousand free Vardain of [[place-vardainvalleys|the valleys]]** immediately
 below the hold—whom they admitted as refugees, protect, feed from, and use as their factors with
 everybody else.
 

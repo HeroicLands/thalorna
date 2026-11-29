@@ -38,6 +38,47 @@ data:
   seat: nordmoor
   population: {actual: 17000}
   territorial_population: {actual: 17000}
+  settlements:
+    - settlement: Laidhoban
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 600}
+      market: local
+      notes: "Fog glen. The fold of the largest inlet, below the headland where the shamans keep the midwinter gathering inside the ring of stones."
+    - settlement: Olban
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Sennog's clan"
+      population: {actual: 400}
+      market: local
+      notes: "Sun glen. The fold of the easternmost inlet, nearest the Nordfells, where the jarls' ships burned the clan's skin boats on its strand."
+    - settlement: Sorlek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 450}
+      market: local
+      notes: "Salt fish. A fold on one of the western inlets the jarls' ships have not reached, whose clan still trades with the coasters that come round the western cape."
+    - settlement: Rosgel
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 60}
+      market: subsistence
+      notes: "Sheep pasture. The turf shelters on the moor above a fold, where the clan's young keep the sheep and black cattle through the summer."
   economy: []
   lore: [humanflk]
   parents: []

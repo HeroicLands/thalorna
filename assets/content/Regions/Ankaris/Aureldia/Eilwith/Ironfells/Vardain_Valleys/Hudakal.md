@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
-  population: {actual: 780}
+  population: {actual: 980}
   market: local
   type: village
   government: vrgldhld
@@ -22,7 +22,7 @@ data:
 [[place-vorgald|Vorgald]], and it is the oldest Vardain settlement—old enough that it bears a
 Khazari name, Hudakal, "the tally-house".
 
-Seven hundred and eighty people, and the **tallies**. Every delivery owed up the mountain and every
+Nine hundred and eighty people, and the **tallies**. Every delivery owed up the mountain and every
 consignment coming down is reckoned here before it reaches [[place-vargate|Vargate]], on tally-sticks
 and in ledgers kept by four families who have kept them for longer than [[affiliation-kngdmldrth|Aldorath]] has had kings. The
 system is exact to a degree outsiders find unnerving, and the [[lore-flkkhazar|Khazari]] have never once queried a figure.

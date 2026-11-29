@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
-  population: {actual: 500}
+  population: {actual: 980}
   market: local
   type: village
   government: vrgldhld
@@ -18,7 +18,7 @@ data:
   notes: "The mill village on the fast water, grinding the valleys' grain and fulling their cloth."
 ---
 
-**Koldbek** stands on the fastest water in the valleys and uses all of it. Five hundred
+**Koldbek** stands on the fastest water in the valleys and uses all of it. Nine hundred and eighty
 people, four mills—two grinding, one fulling, one driving a set of trip-hammers that
 [[place-vellick|Vellik]] built and Koldbek maintains.
 

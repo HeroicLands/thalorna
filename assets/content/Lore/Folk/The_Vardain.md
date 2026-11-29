@@ -22,7 +22,7 @@ lasted thousands of years, and the Khazari fixed its bounds at [[lore-endgreatwa
 [[affiliation-jrldmstrmvld|Stormveld]] today, working ground their families held as free tenants within
 living memory. The conquerors renamed the country.
 
-The **only free Vardain left** are the eight thousand five hundred in [[place-vardainvalleys|the mountain valleys]] beneath Vorgald, where the Khazari are. What got up the
+The **only free Vardain left** are the nine thousand in [[place-vardainvalleys|the mountain valleys]] beneath Vorgald, where the Khazari are. What got up the
 passes was a remnant of a remnant, and they are free because of where they reached and not because of
 anything they did.
 

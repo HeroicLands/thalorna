@@ -47,7 +47,7 @@ data:
       Keeper of the Dead: >-
         Keeps the burial valley of Threndale and the graves of the free Vardain, and buries the valleys' dead.
   seat: vorgald
-  population: {actual: 10500}
+  population: {actual: 11000}
   territorial_population: {actual: 11000}
   economy: []
   lore: [flkkhazar, vardain]
@@ -59,7 +59,7 @@ sohl: {system: {commonSkills: [khazarlng, aelwthlng]}}
 
 ## Overview {#overview}
 
-**Vorgald Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-vorgald|Vorgald]], in the eastern heights of [[place-ironfells|the Ironfells]], and the [[place-vardainvalleys|Vardain Valleys]] beneath it. The Khazari call it _Varíg_ (_vah-REEG_), "farthest". About two thousand Khazari live in the rock and about eight thousand five hundred [[lore-vardain|Vardain]] in the valleys below. It holds no relationship with any realm on [[place-eilwith|Eilwìth]].
+**Vorgald Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-vorgald|Vorgald]], in the eastern heights of [[place-ironfells|the Ironfells]], and the [[place-vardainvalleys|Vardain Valleys]] beneath it. The Khazari call it _Varíg_ (_vah-REEG_), "farthest". About two thousand Khazari live in the rock and about nine thousand [[lore-vardain|Vardain]] in the valleys below. It holds no relationship with any realm on [[place-eilwith|Eilwìth]].
 
 The hold holds the valleys: the Vardain there are admitted as refugees, protected and fed from the granaries the hold keeps, and they farm for it and serve as its factors with everyone else. Neither people could live in this country without the other.
 

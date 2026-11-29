@@ -7912,6 +7912,7 @@ data:
     - {name: The Place of the Smell of Rain, tongue: translation}
     - {name: The Place of the Low Fog, tongue: translation}
     - {name: The Place of Leaves, tongue: translation}
+    - {name: ilevanto, tongue: senali, built: [ileva, -nto]}
   negation: {particle: ahi, mutation: wearing}
   naming: {shapes: [{of: given, syllables: {min: 2, max: 4}}]}
   retired:

@@ -116,7 +116,7 @@ Seen from the Nordlands, Stormveld is arithmetic: a people whose land could not 
 Stormveld's ships run north, carrying produce out and bringing iron, ships, men and quarrels back, and some jarls hold land on both sides of the water. A party can come to it as Nordheim kin taking service, or from the southern kingdoms it raids.
 
 :::secret
-**For the GM:** About 8,500 free Vardain live in the high valleys of [[place-ironfells|the Ironfells]] under [[lore-flkkhazar|Khazari]] protection, days away over [[place-sunderfells|the Sunderfells]]. The thralls of the plain know [[place-vardainvalleys|the valleys]] exist, and a few try to reach them every summer. The passes close with the first snow, and a thrall who leaves too late is found at the thaw. A party can be hired to guide the crossing, to hunt the runaways, or caught between the two.
+**For the GM:** About 9,000 free Vardain live in the high valleys of [[place-ironfells|the Ironfells]] under [[lore-flkkhazar|Khazari]] protection, days away over [[place-sunderfells|the Sunderfells]]. The thralls of the plain know [[place-vardainvalleys|the valleys]] exist, and a few try to reach them every summer. The passes close with the first snow, and a thrall who leaves too late is found at the thaw. A party can be hired to guide the crossing, to hunt the runaways, or caught between the two.
 :::
 
 ## People to Meet

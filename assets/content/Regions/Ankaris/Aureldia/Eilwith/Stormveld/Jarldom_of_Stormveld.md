@@ -95,7 +95,7 @@ Seen from the [[place-nrdlndsrgn|Nordlands]], Stormveld is arithmetic: a people 
 
 The conquest was quick and thorough. The existing population was not driven out; it was enslaved, and the arrangement has hardened into the ordinary structure of the country. Around 30,000 of the Jarldom's people are Nordmen: the jarl, his housed men, their families and holdings. Around 120,000 are native Eilwìthan thralls, worked on the land and holding nothing. Four in five people in Stormveld are the property of the remaining fifth. The jarls do not describe it that way and see no reason to describe it any other.
 
-The thralls have risen twice, and neither rising reached its second year. About eight thousand five hundred free Vardain live in the high valleys of [[place-ironfells|the Ironfells]], under [[lore-flkkhazar|Khazari]] protection, and the thralls of the plain know they exist.
+The thralls have risen twice, and neither rising reached its second year. About nine thousand free Vardain live in the high valleys of [[place-ironfells|the Ironfells]], under [[lore-flkkhazar|Khazari]] protection, and the thralls of the plain know they exist.
 
 ## How Stormveld Is Ruled {#how-it-is-ruled}
 

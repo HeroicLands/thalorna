@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
-  population: {actual: 700}
+  population: {actual: 990}
   market: local
   type: village
   government: vrgldhld
@@ -19,7 +19,7 @@ data:
 ---
 
 **Vellik** sits where the beck drops enough to drive hammers, and it is where
-[[lore-vardain|the Vardain]] work metal. Seven hundred people, most of them in the trade or
+[[lore-vardain|the Vardain]] work metal. Nine hundred and ninety people, most of them in the trade or
 married into it.
 
 Vellik's smiths are the best human smiths in [[place-eilwith|Eilwìth]] by a distance nobody bothers to dispute, and the

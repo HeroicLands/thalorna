@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
-  population: {actual: 390}
+  population: {actual: 810}
   market: local
   type: village
   government: vrgldhld
@@ -18,8 +18,8 @@ data:
   notes: "The summer pasture village above the tree line, and the source of the cheese that goes up to the Gate."
 ---
 
-**Highfold** is the highest grazing, a scatter of stone steadings around a village of three hundred and
-ninety, on the tops where nothing but grass will grow.
+**Highfold** is the highest grazing, a scatter of stone steadings around a village of eight hundred and
+ten, on the tops where nothing but grass will grow.
 
 The flocks and the hardy black cattle summer here and come down in autumn, and while they are up the
 women and older children make the **cheese**—hard, dark, keeping for years, and the single item the

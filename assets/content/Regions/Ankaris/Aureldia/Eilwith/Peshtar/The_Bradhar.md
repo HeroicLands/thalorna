@@ -38,6 +38,47 @@ data:
   seat: highwood
   population: {actual: 24000}
   territorial_population: {actual: 24000}
+  settlements:
+    - settlement: Sedloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 600}
+      market: local
+      notes: "River glen. The winter glen of a river clan nearest Kaermouth, whose people trade their cattle for salt and iron with the merchant houses' factors at the forest edge."
+    - settlement: Garloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 450}
+      market: local
+      notes: "Cattle glen. A river clan's glen where the cattle winter, whose lower end the legion's patrols burned in the summer of 719."
+    - settlement: Skelros
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 90}
+      market: local
+      notes: "Snow moor. A hill clan's steading at the edge of the high moor, whose flocks the Grukar of the Mossglen nest raid."
+    - settlement: Lourgel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Mare pasture. The summer camp of a hill clan on the open heights above the pines, where its mares and foals run in bands."
   economy: []
   lore: [humanflk]
   parents: []

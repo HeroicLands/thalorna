@@ -3,19 +3,19 @@ shortcode: vardainvalleys
 name: {full: The Vardain Valleys}
 type: place
 subType: region
-description: "The high valleys beneath Vorgald—a town, eight villages and some eight and a half thousand people, held by the Khazari and belonging to no Eilwìthan realm."
+description: "The high valleys beneath Vorgald—a town, eight villages and some nine thousand people, held by the Khazari and belonging to no Eilwìthan realm."
 tags: [region, mountain, valley]
 data:
   demonym: null
   lore: [vardain]
   parents: [ironfells]
-  population: {actual: 8500}
+  population: {actual: 9000}
   government: vrgldhld
   packFolder: eilwith
 ---
 
 The Vardain Valleys are a system of high valleys running down toward the sea cliffs beneath [[place-vorgald|Vorgald]], in the eastern heights of [[place-ironfells|the Ironfells]].
-They hold about **eight thousand five hundred [[lore-vardain|Vardain]]**—one town and eight villages—and they are not part of any Eilwìthan
+They hold about **nine thousand [[lore-vardain|Vardain]]**—one town and eight villages—and they are not part of any Eilwìthan
 kingdom.
 
 No map made at [[place-dunmere|Dunmere]] or [[place-ravenmoor|Ravenmoor]] shows a border here, because
@@ -28,14 +28,14 @@ nation held the whole of what is now [[place-stormveld|Stormveld]], something li
 enslaved the people; a hundred and twenty thousand Vardain are thralls down there now, and what reached
 the high valleys was a remnant of a remnant.
 
-Eight thousand five hundred people is what is left free of a nation that held an eighth of the island. The valleys
+Nine thousand people is what is left free of a nation that held an eighth of the island. The valleys
 survived because the Khazari are in them, and the valley folk are entirely clear that this is the only
 reason.
 
 ## The Country
 
-Not a gorge—a **small upland basin with a broad floor**, which is the whole reason eight thousand five
-hundred people can live here at all.
+Not a gorge—a **small upland basin with a broad floor**, which is the whole reason nine thousand
+people can live here at all.
 
 The proportion matters and the Vardain never forget it. This is **one basin**: perhaps twenty miles from
 end to end and a few across at its widest, with two or three side valleys hanging off it. Below and

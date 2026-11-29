@@ -232,6 +232,21 @@ data:
     - {name: hossud, tongue: peshtari}
     - {name: dumrosk, tongue: peshtari}
     - {name: selvan, tongue: peshtari}
+    - {name: sedloban, tongue: peshtari, built: [sedal, loban], gloss: the river glen}
+    - {name: garloban, tongue: peshtari, built: [garbod, loban], gloss: the cattle glen}
+    - {name: skelros, tongue: peshtari, built: [skelan, roskal], gloss: the snow moor}
+    - {name: lourgel, tongue: peshtari, built: [loura, gelad], gloss: the mare pasture}
+    - {name: gronkel, tongue: peshtari, built: [gronel, keldor], gloss: the herd wood}
+    - {name: senlob, tongue: peshtari, built: [senak, loban], gloss: the old glen}
+    - {name: rodgel, tongue: peshtari, built: [rodak, gelad], gloss: the blood pasture}
+    - {name: laidhoban, tongue: peshtari, built: [laidhor, loban], gloss: the fog glen}
+    - {name: olban, tongue: peshtari, built: [olag, loban], gloss: the sun glen}
+    - {name: sorlek, tongue: peshtari, built: [sorok, oslek], gloss: the salt fish}
+    - {name: rosgel, tongue: peshtari, built: [roskal, gelad], gloss: the moor pasture}
+    - {name: grakrad, tongue: peshtari, built: [grak, humrad], gloss: the stone stead}
+    - {name: garrad, tongue: peshtari, built: [garbod, humrad], gloss: the cattle stead}
+    - {name: skarrad, tongue: peshtari, built: [skarod, humrad], gloss: the horse stead}
+    - {name: barrad, tongue: peshtari, built: [barod, humrad], gloss: the pig stead}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"
