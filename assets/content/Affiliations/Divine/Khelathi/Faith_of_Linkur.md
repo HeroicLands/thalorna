@@ -43,6 +43,7 @@ data:
       Witness of the Elevation: >-
         Conducts the guild's senior elevation in tandem with the temple of Linhur; neither rite counts without the other.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: []
   lore: [linkurdty]
@@ -59,6 +60,10 @@ The **Scrutineer of the Kill** holds that scrutiny. A beast is to die with the s
 The pairing gives the two cults their shape. In their teaching, one god watches the man and the other the act, and a hunter answerable to both cannot satisfy either by intention alone. Gar'Nul's senior elevations are conducted at both temples in tandem, and the **Witness of the Elevation** conducts the Linkur half of the rite. The elevation does not count until the Linhur half has been done too.
 
 The cult keeps the same temple ladder as every other selat god's.
+
+## Politics {#present}
+
+The faith watches the kill, and along the [[place-zumeleshrvr|Zumelesh]] the kill has become a matter of negotiation. [[affiliation-zeghetnelgu|Zeghet'Nelgu]] hunters who pass the end of their charter's water hunt on as plain Meglai nobles leave each border incident to be settled between the parties instead of the courts, and the guild's cullers answer to the god for how quickly a crocodile was taken from a village's water whoever hired them. The Scrutineer of the Kill has no court to appeal to for that measure. His standing rests on the cullers of [[affiliation-garnul|Gar'Nul]] coming to him, and the pairing with [[affiliation-linhur|Linhur]] means the guild cannot raise a hunter without both temples.
 
 ## See Also {#see-also}
 

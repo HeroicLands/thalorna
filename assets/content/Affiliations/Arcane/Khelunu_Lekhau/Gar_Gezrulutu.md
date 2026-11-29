@@ -42,7 +42,7 @@ data:
         Sets and maintains the workings on the desert roads, water-stations and quarry-camps.
       Keeper of the Sealed Forms: >-
         Holds the House's plague and drought formulae, which are kept under the same restriction as Gar-Zelgút's treatises though they are not themselves Chaos.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -61,6 +61,10 @@ sohl: {system: {commonSkills: []}}
 The Warden of the Tracks sets and maintains the workings on the desert roads, water-stations and quarry-camps. The **Keeper of the Sealed Forms** holds the House's plague and drought formulae, which are kept under the same restriction as [[affiliation-garzelgut|Gar-Zelgút]]'s treatises though they are not themselves chaos.
 
 The House is the Red half of a pair. [[affiliation-garnlghkhlth|Gar-Anlagh'Khelathu]] holds the **Black Land** of the flood, and the valley is not the good half and the waste the bad one.
+
+## The Present {#present}
+
+The House holds the country's other half, and the short river turns more of the valley into it. Fields at the desert margin are the first to go back to dust, and the water-stations and quarry-camps that the Warden of the Tracks keeps are the thing the roads and the empire's gold depend on. The Keeper of the Sealed Forms holds the plague and drought formulae under the same restriction as [[affiliation-garzelgut|Gar-Zelgút]]'s treatises, and the restriction holds in a dry year as in any other. The House's work is the one its name has always carried: it keeps the people who go into the Red Land alive, and it has a worse name than its practice deserves.
 
 ## See Also {#see-also}
 

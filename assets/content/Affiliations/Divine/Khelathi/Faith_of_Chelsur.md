@@ -42,7 +42,7 @@ data:
         Keeps the cult in the eastern marsh, where the crocodile is venerated and the river-beast hunters live off it in the same breath.
       Sanctioner of the Cull: >-
         The rite that permits the killing of a beast sacred to the god. Gar'Nul's cullers answer when crocodiles threaten the villages along the Zumelesh, and the guild's own doctrine holds that wantonness in the killing offends the gods as well as the imperial order—so the cull is a religious act before it is a commercial one.
-  seat: null
+  seat: lutchelsur
   population: {actual: null}
   economy: []
   lore: [chelsurdty]
@@ -67,6 +67,10 @@ A cull therefore takes two parties: the cullers of [[affiliation-garnul|Gar'Nul]
 Two other selatu take Chelsur as their patron, and neither is marsh. [[affiliation-selatiaqetlq|The Selat of Iaqet-Leqa]] is a dry, sun-burned garrison selat of desert wells and quarry-roads. [[affiliation-selatyathlmt|The Selat of Yath-Lemet]] is the narrow gorge-stretch where the valley pinches almost to nothing. The god belongs to dangerous water and dangerous ground alike.
 
 The cult keeps the shared temple ladder; a selat god's Thaz'Lekhau carries real weight inside the selat and very little outside it.
+
+## Politics {#present}
+
+The Sanctioner of the Cull has more petitions than the temple at [[place-lutchelsur|Lut-Chelsur]] can answer in a season. Crocodiles have multiplied along the upper river beside the hippopotamus herds, and the villages ask the temple whether the beast that took a child may be killed. The cullers of [[affiliation-garnul|Gar'Nul]] work under the Sanctioner's rite, and the great hunt of the [[affiliation-zeghetnelgu|Zeghet'Nelgu]] through the southern marshes culls under the same dispensation. Villages that suspect the gods are punishing them press the temple from both sides: a cull it refuses reads as a verdict on the village, and a cull it grants without ceremony reads as impiety against the god.
 
 ## See Also {#see-also}
 

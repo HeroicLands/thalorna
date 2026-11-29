@@ -41,6 +41,7 @@ data:
       Teacher of Scribes: >-
         Trains the scribes who staff the administration in the temple's schools.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [rethsaardty]
@@ -81,6 +82,10 @@ The temple keeps a polite distance from the festivals of the [[affiliation-thuba
 The temple's holdings are its records, and what it sells is the work of keeping them. A clerk from a ministry in the [[place-garmedjatozo|Gar-Medjatozo]] quarter arrives with a scroll to be placed in the archive; a Lem'Nelgir catalogs it, assigns it a place, and the scroll is, from that day, a thing the empire knows it has. The observatory's reckonings of the stars are the calendar the administration runs on, and the temple supplies both the regnal and temple counts. The schools supply scribes to the state.
 
 The temple is paid in the god's own coin. Visitors leave fine papyrus, inks made from rare minerals, and copies of important texts; a scholar of means commissions a copy and gives it to the shelves. Say a visiting scholar is turned away from the deeper texts: he leaves a commissioned copy of a treatise, as courtesy and as hope, and the Keeper of the Archives enters it. The collective that holds the deeper texts is not moved by the gift.
+
+## Politics {#present}
+
+The temple supplies the regnal and temple counts that the administration runs on, and the ministries send it their scrolls to be cataloged. A court that consults its astrologer on what the stars allow reads the observatory's reckonings against those counts, and this year the court wants both. The archivist's rule is the one it gives every scholar: if the temple has not cataloged it, it is lost. The temple's concern in a year of disputed reckonings is that what it catalogs is what is so, and the scribes it trains for the state are the ones whose figures the throne distrusts.
 
 ## See Also {#see-also}
 

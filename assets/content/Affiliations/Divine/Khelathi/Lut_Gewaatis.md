@@ -37,6 +37,7 @@ data:
       Keyholder of the Vaults: >-
         One of the very few who hold the keys to the sacred vaults, which open on the temple's schedule and not the road's.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [gewaatisdty]
@@ -68,6 +69,10 @@ The other relations are informal. Merchants, caravan masters and the commanders 
 Say a caravan master arrives in the capital with a bundle of sealed contracts she has promised to carry upriver within the week. She has left them in the vault, as the contracts instruct, and now she wants them back. The clerk takes her name and tells her the keyholders open on the temple's schedule. She spends the wait the way other travelers do, buying a portion of her best goods to leave as an offering at the roadside shrine and sitting in the courtyard with the maps and the route descriptions the priests hold.
 
 Valuables and documents go into the vault; nothing here is sold from it. A traveler seeking what is stored there waits on the temple's schedule, and the temple's patience is the price of its security.
+
+## Politics {#present}
+
+The temple's vaults hold the offerings and documents that travelers and temples cannot trust to a strongroom, and very few hold the keys. A year of late renders and doubtful silver makes a vault that opens only on the temple's own schedule more valuable to those who have deposited in it and more irritating to those who need the contents on a traveler's schedule. The Keyholder's clerk gives the same answer to a caravan-master and to a Halzi'a's steward, that the vault opens at noon if it opens at all. The resident priesthood keeps its three ranks and its dawn prayer for the pilgrims who pass through before a journey.
 
 ## See Also {#see-also}
 

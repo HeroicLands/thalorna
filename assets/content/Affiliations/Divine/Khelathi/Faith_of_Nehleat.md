@@ -43,6 +43,7 @@ data:
       Shrine-Keeper: >-
         Maintains the shrines and prepares the incense and offerings.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: []
   lore: [nehleatdty]
@@ -93,3 +94,7 @@ The faith works with the [[affiliation-rethsaar|Faith of Reth'Sa'ar]], which ven
 His theological bond with [[lore-wethurdty|Weth'ur]], Lord of Silent Passage, is subtler and matters just as much. Both preside over transitions: Weth'ur over the passage from life to death, Nehle'at over the nightly passage from waking to sleep. Khelathi theology calls sleep "the lesser death," and dreams are understood as rehearsals for the greater journey after death, so those who learn to move through their dreams with awareness and acceptance under Nehle'at's protection are better prepared for the final passage under Weth'ur. Some advanced priests teach that the two may guide the same soul at different thresholds.
 
 In temple teaching, he also stands in protective relation to [[lore-uzneradty|Uzn'era]], goddess of healing and renewal. Uzn'era restores the body by direct intervention and healing touch; Nehle'at lets the body restore itself through undisturbed, protected sleep. Pilgrims who come to a temple of Uzn'era for healing often spend their nights in sanctuaries of Nehle'at, believing that physical healing and protected sleep together restore wholeness.
+
+## Politics {#present}
+
+Dreams of the river and of the succession come to the temples in numbers, and the Lem'Nelgir sort the true visions from the meaningless ones as the faith teaches. Their verdicts have no court behind them and no seat at the council of the high priests. They say whether a vision was a message or only a supper, and they are careful to say nothing of what it forecasts, in a year when the [[lore-garauu|Gar-Au]] asks her astrologers and augurs about her heir. The Festival of Deep Sleep fills the long halls with pilgrims who lie on the mats with the question the whole empire is asking, and the priests send them away with the answer they give every pilgrim: lie still and let it finish.

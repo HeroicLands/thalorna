@@ -44,7 +44,7 @@ data:
         Holds the recorded true names. The shelf is not cataloged, on the reasoning that a catalog of true names is itself a true name.
       Corrector: >-
         Called by another House when a form fails, to determine whether the fault lies in the name or in the execution.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -63,6 +63,10 @@ sohl: {system: {commonSkills: []}}
 The **Finder of Names** establishes the true name of a thing. The work is slow and uncertain, and it is the most valuable service the House performs. The Keeper of the Closed Shelf holds the recorded true names on a shelf that is not cataloged. The Corrector is called by another House when a form fails, to determine whether the fault lies in the name or in the execution.
 
 [[lore-rethzethu|Reth'zethu]] is named for the soul-component the funerary rites inscribe on every available surface, and with [[lore-qeltnu|Qelt'nu]] it makes the pair on which the whole tradition turns.
+
+## The Present {#present}
+
+Nothing in a tradition built on correct address is more sought than a name, and in a year when rumors of a celestial power travel the road to [[place-chenosolis|Chenosolis]], the House's closed shelf is the shelf the rumor reaches for. The House is seated at [[place-khelunu|Khelunu]] beside the archive, and it is the House the other seven come to when a form will not work. The Keeper of the Closed Shelf gives every petitioner the answer given to the novice on the first day: there is no catalog, because a catalog of true names is itself a true name.
 
 ## See Also {#see-also}
 

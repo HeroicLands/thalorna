@@ -45,6 +45,7 @@ data:
       Keeper of the Festival Calendar: >-
         The Lem'Nelgir who sets and keeps the cycle of feasts on which the cult's standing rests.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: [affiliation-garhalzi]
   lore: [thubaidty]
@@ -93,3 +94,7 @@ His theological tie to [[lore-rethsaardty|Reth'Sa'ar]], god of knowledge and res
 His relation with [[lore-psaqarudty|Saq'aru]], god of creation and craftsmanship, is generally depicted as warm. Craftspeople, devoted first to Saq'aru, often make offerings to Thuba'i in the hope that their work will be appreciated and well rewarded. They hold him to be the god who ensures that human effort receives its due and that the reward of labor is enough to justify the work.
 
 In temple teaching, he keeps an uneasy distance from [[lore-azuathisdty|Azu'athis]], god of chaos and destruction. Thuba'i stands for the ordered abundance that flows from cosmic stability and Azu'athis for the chaos that would destroy all prosperity. His priests do not speak openly of Azu'athis and consider him inauspicious, but they know that prosperity is fragile, that abundance can be destroyed in an instant and that the pleasures of life exist under constant threat of catastrophe. The awareness gives his worship a quiet poignancy: joys must be seized and celebrated precisely because they are not guaranteed.
+
+## Politics {#present}
+
+The feast is the faith's central act, and this year it is held on a river that has come low twice. The temples open their vaults at the height of the inundation as they always do, and the Lem'Nelgir who press the cup into a guest's hand say the other half of the teaching aloud: tomorrow someone will ask what you owe. The faith holds that abundance carries the seeds of excess and that the god's anger falls on the man who hoards as readily as on the man who squanders. That is a hard teaching in a year when the court asks the temple granaries to release more grain and the priesthood is loath to drain a reserve that two short years have drawn down.

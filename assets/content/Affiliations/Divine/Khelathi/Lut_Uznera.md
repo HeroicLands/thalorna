@@ -35,6 +35,7 @@ data:
           "Great of Sacred Power"—the High Priestess of Uzn'era, a standing the temple rarely gives to a man.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [uzneradty]
@@ -66,6 +67,10 @@ The temple's other relations follow its goddess's teachings as the priesthood un
 The temple's chief currency is trust. A noble house with a serious illness sends to the nearest temple of Uzn'era for a priestess, ahead of any other healer, and the house sends the gift that a grateful family sends: grain, linen, flowers. A woman who has come to a temple chamber to give birth leaves her offering at the goddess's shrine, and the priestesses enter her child's naming in the temple's own record.
 
 Genzet'Uzn'era governs the holdings and the calendar the temple's rites run on, and the petitions of marriage, birth and inheritance that other temples refer here arrive through it. Say a widow comes with a question about what her late husband's brothers may claim. She is heard in the temple, and the entry the priestesses make is the one the household carries into the courts.
+
+## Politics {#present}
+
+The temple decides matters of marriage, birth and inheritance that the empire's other temples leave to it alone, and in a year when the court asks who inherits the throne the petitioners at its gate are households asking the same of their own estates. It takes no part in the court's question. A mother comes to give birth in a temple chamber and is told what the priestess tells every young woman at the gate, that the goddess is patient, and the gardens of lotus pools, fruit trees and healing herbs are tended on the same stores as every temple's, which the short river has reduced.
 
 ## See Also {#see-also}
 

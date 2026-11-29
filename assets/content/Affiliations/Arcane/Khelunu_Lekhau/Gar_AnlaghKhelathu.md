@@ -42,7 +42,7 @@ data:
         Works the formulae that hold a bank, clear a channel or read the water, and is the House's most ordinary and most frequently summoned practitioner.
       Mender: >-
         Holds the healing forms, which the House shares—carefully, and in reduced versions—with the temples of Uzn'era.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -61,6 +61,10 @@ sohl: {system: {commonSkills: []}}
 The Canal-Reader works the formulae that hold a bank, clear a channel or read the water, and is the House's most ordinary and most frequently summoned practitioner. The Mender holds the healing forms, which the House shares, carefully and in reduced versions, with the temples of [[affiliation-uznera|Uzn'era]].
 
 The **Black Land** has a partner in the tradition: [[affiliation-gargezrulutu|Gar-Gezru'lutu]] holds the Red, and the flood that makes the one is measured against the other every year.
+
+## The Present {#present}
+
+This is the year the House is thought of, which is the thing it hopes to avoid. The canal-heads run dry earlier each season, and the Canal-Readers who hold a bank, clear a channel and read the water are summoned to the canal-heads that run dry. The domain it holds is the flood, and a court that asks what the lekhau of the Black Land can do about a failing river is asking a question the House's quiet usefulness has never had to answer in public. The Menders go on sharing reduced healing forms with the temples of [[affiliation-uznera|Uzn'era]].
 
 ## See Also {#see-also}
 

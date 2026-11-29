@@ -66,6 +66,10 @@ The Priest of the Frontier Garrisons serves the forward forts beyond the first c
 
 The cult keeps the shared temple ladder of Wazu, Lem'Nelgir and Thaz'Lekhau. A selat god's Thaz'Lekhau carries real weight inside the selat and very little outside it.
 
+## Politics {#present}
+
+The war-god's cult is strongest where the empire's writ is thinnest, and this year the thin places are thinner. The grain-trains that feed the forts cross the eastern selatu with less, the line of forts on the wells at [[place-khuqetmiglet|Khuqet-Miglet]] draws its stores down, and the sheikhs of the western Dunhari count the short rations as clearly as the Overseer's scribes. The Priest of the Frontier Garrisons stays with the garrisons that keep the border selatu, and the Keeper of the War-Temple at [[place-balehen|Balehen]] holds the house the southern march measures itself by, in a year when the court at the capital asks what the march costs.
+
 ## See Also {#see-also}
 
 [[lore-qeztudty|Qeztu]]

@@ -32,6 +32,7 @@ data:
       Keeper of the Flood-Records: >-
         Holds the records that set the planting season, against which the granary stores and the tax assessments are set.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [thubaidty]
@@ -65,6 +66,10 @@ The granaries and the tax assessments are set against the order's flood-records.
 A grain-factor in the river towns reads the Keeper of the Flood-Records' tablet before he reads anything else. Say the records put the rise below the line of a good year. He buys early, because every other factor in the valley has read the same tablet, and the granary masters are already adjusting what they will hold back. The assessor sets the village's tax against the same figure. By the time the flood arrives, the order's forecast has already moved the price of grain.
 
 The order takes no fee for its readings. It asks for the year's prosperity through its rites, and the rites are paid for out of the temple's feasts and offerings. A poor reading unsettles granary stores and tax assessments alike, and the order's priests accept that the price of being trusted is being blamed.
+
+## What It Wants Now {#present}
+
+The order keeps the flood-records, and two low years make its records the figures everyone quotes. The Halzi'a argue that the render should follow the shortfall, the central bureaus guard the gap between what the flood should have rendered and what arrives, and each side cites what the order wrote down at the Inundation. A poor reading from the order unsettles granary stores and tax assessments together, so its priests are asked for the numbers in a way they were not asked in a good year. The prosperity rites go on in the form the order has always used.
 
 ## See Also {#see-also}
 

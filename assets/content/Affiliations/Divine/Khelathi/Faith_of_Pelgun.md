@@ -42,7 +42,7 @@ data:
         Runs the festival calendar the selat's year turns on.
       Blesser of the Caravans: >-
         Sends out and receives the caravans on the eastern desert roads, the selat being their head.
-  seat: null
+  seat: iqu
   population: {actual: null}
   economy: []
   lore: [pelgundty]
@@ -61,6 +61,10 @@ The Faith of Pelgun honors the god of the [[place-selatpelgunnome|Selat-Pelgun]]
 The cult has two working offices, and the selat's year turns between them. The **Keeper of the Harvest-Festivals** runs the festival calendar. The Blesser of the Caravans sends the caravans out onto the desert roads and receives them home again, the selat being their head.
 
 The ladder below them is the shared one: lay faithful who keep the observances and bring offerings, Wazu in the long temple education, Lem'Nelgir who run the temple, and a Thaz'Lekhau whose weight is real inside the selat and slight outside it.
+
+## Politics {#present}
+
+The faith asks one blessing for the fields and the road, and this year both are short. The Keeper of the Harvest-Festivals keeps the calendar on a flood that has come low twice, so the festivals fall on stores the granaries are drawing down, and the virility rites the cult is known for are held on a short harvest. The Blesser of the Caravans sends strings of donkeys out of [[place-iqu|Iku]], the head of the eastern desert roads, and receives them home, so the selat's year turns between a harvest that is short and a road that must still be blessed.
 
 ## See Also {#see-also}
 

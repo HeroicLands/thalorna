@@ -45,6 +45,7 @@ data:
       Channel-Warden: >-
         The Wazu charged with the lightning-conducting channels on the high roofs—the cult's most dangerous ordinary duty.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: []
   lore: [chaqurdty]
@@ -97,3 +98,7 @@ The priesthood stands directly against the [[affiliation-azuathis|Faith of Azu'a
 With the [[affiliation-uqaa|Faith of Uqa'a]], the relation is constant negotiation. In their theology, [[lore-uqaadty|Uqa'a]], the solar god, brings heat and light and Chaq'ur brings wind and storm, and together they make weather. Many Khelathi hold that the greatest storms arrive when Uqa'a's heat builds to unbearable intensity and divine power overflows the boundaries of order, and they read Chaq'ur's tempests then as a necessary release of cosmic pressure, a balancing mechanism. Some theologians argue that the two are not enemies but complementary expressions of cosmic power, order and chaos, heat and wind.
 
 The priesthood also keeps a complex relation with the [[affiliation-qearet|Faith of Qe'aret]]. Both faiths teach that universal law and harmony need opposing forces to take part. Qe'aret's domain is order and justice and Chaq'ur's is change and transformation. Without him her order would turn tyrannical and stagnant, and without her his power would dissolve into meaningless entropy. The highest teaching in Khelathi temples is that the two are locked in an eternal cosmic dance, neither wholly winning nor wholly losing, and that the tension between them holds the universe in balance.
+
+## Politics {#present}
+
+The Thaz'Lekhau of Chaq'ur sits at the [[lore-garauu|Gar-Au]]'s court as the specialist on war, frontier campaigns and crisis, and this year the empire has all three in small. The garrisons of [[place-khuqetmiglet|Khuqet-Miglet]] are fed from a valley that has less to send, and the gifts that renew the peace with the western Dunhari are smaller. His priesthood argues that the strain must be allowed to change something. The priests of [[affiliation-qearet|Qe'aret]] argue for cautious courses that preserve stability, and a throne with an open succession gives that argument its weight. The quarrel between the two temples is an old one, and the short river gives it an object.

@@ -42,7 +42,7 @@ data:
         Holds the House's authoritative copies of the binding formulae, against which any inscription in dispute is checked.
       Warden of Seals: >-
         Sets and certifies the seals on tombs, treasuries and archives, and is answerable if one is found to have been bluff.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -61,6 +61,10 @@ sohl: {system: {commonSkills: []}}
 The **Keeper of the Standing Forms** holds the House's authoritative copies of the binding formulae, and any inscription in dispute is checked against them. The Warden of Seals sets and certifies the seals on tombs, treasuries and archives. A certified seal carries the House's word, and a seal found to be bluff falls on the warden who answered for it.
 
 The House keeps the ladder all seven entered Houses share: a Wazu of the House who learns the forms and may not set them down, a Lekhau who may speak and inscribe them, and above them the lector and the chief lector.
+
+## The Present {#present}
+
+The House certifies slowly, and this year the care is justified. Debased silver bearing the seal of the chapter of the [[affiliation-garhalzi|Gar-Hálzi]] at Khelzuret is being traced, and every Warden of Seals who has certified a treasury knows that a seal found to be bluff falls on the warden who answered for it. The oath, the ward and the seal that is not opened are the House's whole trade, and a court whose Halzi'a send coin where grain was due is a court asking what its oaths are worth. The Keeper of the Standing Forms keeps the authoritative copies of the binding formulae against which any inscription in dispute is checked.
 
 ## See Also {#see-also}
 

@@ -55,6 +55,7 @@ data:
       Butcher of the Offering: Divider of what is taken between the temples, the selatu and the company.
       Scout of the Marshes: Reader of the herds and the channels, sent ahead of the hunt and often alone.
   seat: null
+  range: [zumeleshrvr]
   population: {actual: null}
   economy: []
   lore: [humanflk]
@@ -158,6 +159,10 @@ The company serves a game master in several ways:
 - A possible ally, if the party's own politics allow one.
 - A way into Khelathi religion, caste and temple politics through one concrete job.
 - A route to a dungeon crawl in the drowned ruins of the southern marshes.
+
+## What It Wants Now {#present}
+
+The company wants its charter kept. The Khetai have held the Steersman's charter over this stretch of the [[place-zumeleshrvr|Zumelesh]] for seven generations, and the Halzi'a of the upper river has told them to solve the hippopotamus and crocodile surge or forfeit it. Steersman [[being-azunmtkhlfr|Azunmat Khelafiru]] has called the full company for a systematic cull of the southern marshes over a lunar month, to thin the herds and show that the Khetai can still do what they were born to do. The priesthood led by [[being-zebenrazuzkn|Zebenra Zu'Zekenu]], a political rival of the Khetai, reads the surge as divine punishment and the company as corrupt, and if the hunt fails the Khetai could lose their charter, their lands and their standing among the Meglai.
 
 ## See Also {#see-also}
 

@@ -47,6 +47,7 @@ data:
       Master of the Line: >-
         Khelathi geometry was developed in service of architecture and land surveying, the annual flood erasing property boundaries and requiring constant re-measurement. Art and building alike are held to be magical acts: a properly executed tomb painting does not merely depict the afterlife, it is the afterlife, made real through correct form—which is why perfection of the established form is valued over innovation.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: [affiliation-garhalzi]
   lore: [psaqarudty]
@@ -93,3 +94,7 @@ In temple theology, Saq'aru and [[lore-rethsaardty|Reth'Sa'ar]], god of knowledg
 His tie to [[lore-thubaidty|Thuba'i]], god of prosperity, is understood as practical interdependence. Thuba'i is held to see that craftspeople are well rewarded, that building projects get adequate resources and funding and that successful artisans enjoy what they earn. Saq'aru's craftspeople in turn make the luxury goods, fine furnishings and beautiful objects that let Thuba'i's devotees celebrate life in style. A wealthy merchant who commissions a sculptor to make a masterwork honors both gods: Saq'aru through the making of something beautiful, Thuba'i through the spending of wealth on pleasure and beauty.
 
 Within the wider [[affiliation-khelathpnthn|Pantheon]] Saq'aru holds a respected place and is understood as serving [[lore-uqaadty|Uqa'a]], the supreme sun god, by providing the temples and monuments through which Uqa'a's will becomes visible to mortals. One strand of theology holds that Saq'aru actually made Uqa'a: the universe came into being through Saq'aru's creative will, and Uqa'a is the animating principle moving through his creation. The position has never caused conflict, since the priesthoods treat the aspects of creation as complementary, each divine in its own way and each necessary to the whole.
+
+## Politics {#present}
+
+The faith has no quarrel of its own this year and a good deal of work. The ditches and qanats that carry the flood to the valley's edge run dry earlier in the season, and the canal-heads that fail are works of the kind the faith's masons build and keep. A Halzi'a who asks for a canal-head to be cut again pays in a year when the granaries are being drawn down, and the Lem'Nelgir tell the masons what the god's rule always says: if the corner does not sit true, the error is in the builder and not in the engineering.

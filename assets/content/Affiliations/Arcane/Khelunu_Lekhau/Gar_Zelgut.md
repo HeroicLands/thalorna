@@ -45,6 +45,7 @@ data:
       Second of the Watch: >-
         A practitioner seconded from another House for a term, who returns to it afterward and is thereafter watched for life.
   seat: null
+  range: [khelunu, yathtelgu]
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -65,6 +66,10 @@ The House exists because you cannot ward what you cannot describe. Every seal, t
 The Warden of the Treatises holds the sealed accounts of Azu'athis—his nature, his manifestations, his methods of attack—and decides who may read them. The **Reader of Broken Work** is called to a working that has failed or been tampered with, to determine which of its forms is live, which is bluff and which has been turned. The **Second of the Watch** is a practitioner seconded from another House for a term, who returns to it afterward and is thereafter watched for life.
 
 A seconded practitioner is also counted stained. The Purifier of [[affiliation-garathenuqa|Gar-Thelqen'Uqa]] conducts the cleansing.
+
+## The Present {#present}
+
+A failing river is laid at the chaos god's door, and more people ask to read what the college holds on him. The Warden of the Treatises gives every newly seconded lekhau the same instruction: read everything, work none of it, since to study the chaos god is lawful and closely watched and to work Zelgút is capital. The college sits inside the temples of [[affiliation-uqaa|Uqa'a]] and [[affiliation-rethsaar|Reth'Sa'ar]], where the treatises that counsel the Gar-Au against catastrophe are also kept, so a request to read them is a request to two temples as well.
 
 ## See Also {#see-also}
 

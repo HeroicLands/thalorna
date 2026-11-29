@@ -41,6 +41,7 @@ data:
       Warden of the Sacred Stones: >-
         Keeps the boundary shrines and sacred stones that mark the god's reach. Unauthorized hunting or fishing within them is punishable by death.
   seat: null
+  range: [zumeleshrvr]
   population: {actual: null}
   economy: []
   lore: [igelnarudty]
@@ -61,6 +62,10 @@ Every expedition waits on one office. The **Reader of the Water** reads the god'
 The rest of the faith follows from the kill. The god's due comes off the animal before any other share. The **Butcher of the Offering** then divides the rest: prime cuts to the temples and the Halzi'a, secondary cuts to the farming villages, bones and hides to the craftspeople. The animal's spirit is honored and commended to Igelnaru for judgment.
 
 The villages along the banks, the lay faithful, keep the river's observances and pay for the hunt with a share of what it takes. Those sworn to the water may strike at the quarry. Anyone refused the river-rites is refused the river: no boat launches with them aboard, and no hunt goes out in their company.
+
+## Politics {#present}
+
+The god has no temple and no Thaz'Lekhau, so his faith speaks through the hunt, and this season the hunt is in trouble. The [[affiliation-zeghetnelgu|Zeghet'Nelgu]] are called out for the most ambitious cull in a generation, a month through the southern marshes, and every boat of it waits on the Reader of the Water. An unfavorable reading stops the hunt, and the Halzi'a of the upper river has told the company to thin the herds or forfeit its charter, so the Reader's word is worth more than the company's skill. Whatever the Reader finds is weighed against the preaching of [[being-zebenrazuzkn|Zebenra Zu'Zekenu]], a Lem'Nelgir and a rival of the Khetai, who holds the surge to be the gods' punishment.
 
 ## See Also {#see-also}
 

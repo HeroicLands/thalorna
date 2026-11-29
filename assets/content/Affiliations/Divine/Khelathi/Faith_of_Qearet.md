@@ -48,7 +48,7 @@ data:
         Keeps the central eschatological doctrine: the postmortem weighing of both accounts, the temple's and the one the goddess keeps herself. It exerts moral influence on daily life—even the powerful fear a negative judgment, and the knowledge that wealth cannot buy a favorable verdict is a real, if imperfect, check on the worst abuses of power.
       Legal Arbiter: >-
         Legal arbitration is one of the recognized Lem'Nelgir specializations, and this cult supplies it. Women plead in the Genzet as well as men.
-  seat: null
+  seat: galezkara
   population: {actual: null}
   economy: [affiliation-garhalzi]
   lore: [qearetdty]
@@ -103,3 +103,7 @@ With the [[affiliation-uznera|Faith of Uzn'era]] the tie is theological partners
 The relation with the [[affiliation-wethur|Faith of Weth'ur]] is complex. In their theology, both gods care about order and proper process: [[lore-wethurdty|Weth'ur]] ensures the spiritual passage of the dead and Qe'aret their judgment. When a soul reaches Weth'ur's realm it has already been weighed by Qe'aret, and Weth'ur reveres her authority while keeping his own role in the underworld.
 
 Her priesthood stands against every force of chaos and deception. Her followers actively suppress the worship of [[lore-azuathisdty|Azu'athis]], the chaos serpent. Liars, oath-breakers and anyone working to undermine the social order count as her enemies, and those who abuse power to commit injustice meet the priesthood's righteous wrath.
+
+## Politics {#present}
+
+The faith's priests are the ones whose judgments the imperial courts defer to, and this year the throne asks for them. [[being-thaluraiqelr|Thalura Iqe'Leru]], Thaz'Lekhau of the faith in the capital, presides over the great judicial rites at court and conducts the auguries that guide state policy. [[being-garaumeqesxv|Gar-Au Meqes XVI]] leans on the auguries of [[being-anlaghafu|Anlaghafu]], high priest at [[place-khelunu|Khelunu]], against the faction leaders who press her to act, and she has answered no Halzi'a in writing. The doctrine of the faith is law and not mercy, and the Weighing leaves no entry open: a Halzi'a who sends coin where grain was due has not been charged, and the temple that would charge him is waiting to see whether the throne will.

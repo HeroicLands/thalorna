@@ -46,7 +46,7 @@ data:
         Sets the workings in the deepest chambers—the zaglu-warriors, dumatu that wake at a broken seal, and the revenant-wardens, terebu set to walk the dark with their wits about them.
       Reader of the Sealed Work: >-
         Alone permitted to open a sealed chamber to correct a failed binding, and required to reseal it the same night.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -67,6 +67,10 @@ The **Keeper of the Twelve Hours** holds the litany by which a soul is guided th
 The **Reader of the Sealed Work** is the only office permitted to open a sealed chamber to correct a failed binding, and must reseal it the same night.
 
 The House is the second half of the circuit [[affiliation-garathenuqa|Gar-Thelqen'Uqa]] begins. [[lore-ithnetau|Ithnetáu]] is the dead, passage, gates, resurrection and the night, and the tradition holds the two as a single road.
+
+## The Present {#present}
+
+Two short years put pressure on the endowments that keep the cults of the dead, and where a cult dwindles the tomb-robbers work. The House's workings are what stands in a sealed chamber when the cult has lapsed: the zaglu-warriors, the dumatu that wake at a broken seal and the revenant-wardens. A working set in a sealed chamber cannot be inspected without breaking the seal that is the point of it, so nobody can say from outside whether a chamber still holds. The Binders of the Chamber go on setting the deepest ones, and the Keeper of the Twelve Hours answers for the litany at every hour.
 
 ## See Also {#see-also}
 

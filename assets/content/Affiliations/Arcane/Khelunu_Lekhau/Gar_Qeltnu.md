@@ -44,7 +44,7 @@ data:
         Holds the forms that arrest decay, and works alongside the embalmers of Hezmu'iri without being one of them.
       Raiser: >-
         Sets the workings that animate a made body—the standing servant, and the zaglu Gar-Ithnetáu binds.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -63,6 +63,10 @@ sohl: {system: {commonSkills: []}}
 The Master of the Set Form certifies that a wrought form is exact enough to carry a working, and refuses the ones that are not. The Preserver holds the forms that arrest decay, and works alongside the embalmers of [[affiliation-hezmuiri|Hezmu'iri]] without being one of them. The Raiser sets the workings that animate a made body: the standing servant, and the zaglu that [[affiliation-garithnetau|Gar-Ithnetáu]] binds.
 
 [[lore-qeltnu|Qelt'nu]] is named for the soul-component the embalmers preserve, the one wrapped in linen. [[affiliation-garrethzethu|Gar-Reth'zethu]] holds its pair, the component the scribes inscribe.
+
+## The Present {#present}
+
+When the temples fear necromancers at [[place-zelhalzi|Zel-Halzi]] and name a circle at [[place-akhozamenlaa|Akhoza-Menlaa]], they speak of workings the Raiser also holds. The House that animates a made body has the most to explain, and its closeness to the craftsmen who cut the tombs, which is its standing security problem, makes the explanation harder. The Master of the Set Form refuses forms that are not exact enough to carry a working, the Preserver goes on working alongside the embalmers of [[affiliation-hezmuiri|Hezmu'iri]] without being one of them, and the House holds that a thing cut wrong still does something: it simply does not do what was meant.
 
 ## See Also {#see-also}
 

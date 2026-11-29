@@ -38,7 +38,7 @@ data:
         A Lem'Nelgir seated to hear a case, whose ruling carries into the imperial courts.
       Overseer of the Provincial Temples: >-
         The nominal supervisory authority the Thaz'Lekhau of the great temple holds over the provincial temples of Qe'aret.
-  seat: null
+  seat: galezkara
   population: {actual: 0}
   economy: []
   lore: [qearetdty]
@@ -77,6 +77,10 @@ The provincial temples of Qe'aret
 Nothing here has a price, and that fact is the whole of the temple's commerce. Say a Galezkara grain-trader and a buyer from upriver come to swear a contract before the altar. Each speaks the vow aloud, in full voice, before three witnesses; a Lem'Nelgir enters it in the temple archives, and from that moment both men are bound by mortal and divine law. The temple records the undertaking and stands behind it. It does not take a share of the grain, and it does not sell a better verdict to the man who pays more.
 
 A ruling from the temple is not for sale: a priest found open to purchase loses the office and the authority with it. A litigant who tries it learns the cost in a hurry, and so does the priest who accepts.
+
+## Politics {#present}
+
+The temple's judgments carry directly into the imperial courts, and the court this year looks to them to weigh whether a Halzi'a who sends coin where grain was due, or lets a barge sit at his own toll, has broken the account the gods keep. [[being-thaluraiqelr|Thalura Iqe'Leru]], its Thaz'Lekhau in the capital, holds her appointment by renewal, and the temple's conservatives are free to organize against it when the renewal comes. The priests are expected to be beyond purchase, and the gate where the Wazu tells every petitioner to leave a purse is the one where a Halzi'a's gift would be offered. A priest found open to one loses the office the same day.
 
 ## See Also {#see-also}
 

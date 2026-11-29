@@ -68,7 +68,7 @@ data:
         Holder of the hearth-ash and sacred oils, and of the rite by which they are set on the forehead at passage, mourning and consecration.
       Keeper of the Three Flames: >-
         The Overlord's own religious title, borne by the temporal ruler rather than any priesthood, and the office in which the unity of the three aspects is embodied.
-  seat: null
+  seat: zarhanis
   population: {actual: null}
   economy: []
   lore: [nkaruthardty, zohira]
@@ -268,3 +268,7 @@ Nkaru'thar is a distinctly Okharik tradition with no direct counterpart in any o
 The [[affiliation-khelathpnthn|Khelathi Pantheon]] faith of neighboring Au'Khelathu has had some contact with Okharik beliefs through trade and border interaction, but the two traditions remain distinct. Khelathi scholars tend to view Nkaru'thar as a primitive fire cult, while Okharik priests consider the elaborate Khelathi pantheon an unnecessary fragmentation of what is fundamentally one divine force.
 
 The animistic spirit traditions of the Zerathian interior share significant common ground with the zohira veneration of the Okharik faith, suggesting deep ancestral roots that predate the formalized temple worship of the city-states.
+
+## Politics {#present}
+
+The faith is waiting. The King, [[being-takorozanethar|Tákoro Zanethar]], put a question to the Oracle at [[place-zarhanis|Zarhanis]], whether he calls the Host, and [[being-ewuratebara|Éwura Tébara]], who speaks the god's answer, has given none this year. The priests of Zarhanis hold that the Flame asks the realm to wait. The council of Kaljekor holds that no one has forbidden the realm to trade, and the Warden of the Flame at Vuthraka holds that the frontier must be armed against whatever the Oracle will not say. The First Ember burns in its chamber as it always has, the High Pyremant stands beside the King, and the three aspects that the faith teaches as complements are, for this year, three readings of one silence.

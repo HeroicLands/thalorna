@@ -32,6 +32,7 @@ data:
       Keeper of the Disciplines: >-
         Sets the disciplines of the written hand that every scribal text is measured against.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [rethsaardty]
@@ -65,6 +66,10 @@ The scribal guild halls feed the order. A scribe passes out of a hall and into t
 The order deals in recognition, and a single refusal from it can cost more than any fee. Say a landholder in the capital has a lease drawn up by an ambitious clerk who has mixed the hands, setting a temple formula into a counting-house text. The landholder carries it to the court, and the court sends it to the order. The Keeper of the Disciplines reads it, finds the mixture, and declines to recognize it. From that hour the lease carries no standing before any court or temple, and the landholder pays the clerk a second time to start again.
 
 The order takes no coin for a ruling. It accepts the god's offerings, the fine papyrus, the rare inks made from precious minerals, and the carefully copied texts that scholars of means commission and give to the temple. A text it accepts can be presented anywhere in the empire; a text it refuses cannot.
+
+## What It Wants Now {#present}
+
+The order wants the standing of the sacred hand unquestioned while the succession is asked. The temple chronicle and the master copies of the king-lists that count the Gar-Auu in unbroken sequence were compiled by the priesthood of [[affiliation-rethsaar|Reth'Sa'ar]], and a claim to the throne is argued from them. A document the order refuses to recognize carries no standing anywhere a court or a temple will accept it, so the order's judgment of what is a true copy is worth more this year than any single reading of the river. Its Keeper of the Disciplines sets the standard that every scribal text is measured against, and the order keeps the sacred hand while the counting-house hand, Qalezu, stays with the bureaus that hold the reckonings reaching the capital late and lower than the flood explains.
 
 ## See Also {#see-also}
 

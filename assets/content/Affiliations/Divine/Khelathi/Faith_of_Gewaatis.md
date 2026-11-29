@@ -43,6 +43,7 @@ data:
       Route-Counsellor: >-
         The Lem'Nelgir advising a military commander planning a campaign or a merchant guild planning a caravan.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: [affiliation-garhalzi]
   lore: [gewaatisdty]
@@ -99,3 +100,7 @@ Travelers hold that he works with [[lore-uqaadty|Uqa'a]] on navigation: the sun 
 His theological relation with [[lore-chaqurdty|Chaq'ur]] is more complicated and sometimes tense. Both are seen as forces of change, but Chaq'ur brings the storms that endanger travelers and Gewa'atis protects against them. Priests of both teach that Gewa'atis matters most exactly when Chaq'ur's storms bring danger, because that is when a traveler's faith in him is tested and guidance is most precious. In theological terms the two are aspects of the journey itself: one the hoped-for safe passage, the other the perils that must be survived.
 
 With the Faith of Reth'Sa'ar the bond is one of exploration and record. The two faiths teach that Gewa'atis gives the ability to navigate and discover new lands, and [[lore-rethsaardty|Reth'Sa'ar]] ensures that what exploration learns is preserved and written down. Many merchants and explorers make offerings to both, since surviving a journey is worth little if what it taught is lost to those who follow.
+
+## Politics {#present}
+
+Caravan-masters and pilgrims leave their offerings and ask the questions the god is held to answer through his priests: which ford is running high and which well has gone brackish. The answers matter more this year. The wells that the garrison of [[place-khuqetmiglet|Khuqet-Miglet]] closes to clan herds stay closed a season longer, the tolls on Dunhari caravans stay high, and the river, which the faith holds he watches boat by boat, carries less than it did. The Lem'Nelgir keep the road-reports that the caravans bring them, and a merchant who has no sight of his own is told to go and get some.

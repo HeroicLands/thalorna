@@ -47,6 +47,7 @@ data:
       Doctrine of the Balanced Partnership: >-
         This cult supplies the theological basis for Khelathi women's unusual legal standing—that creation requires the balanced partnership of masculine and feminine divine principles. Khelathi women own property, initiate divorce, plead in the Genzet, practice medicine and magic, conduct business independently, and serve as priestesses including in high offices; several of the ablest rulers in Khelathi history governed as Gar-Au in their own right.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: [affiliation-garhalzi]
   lore: [uzneradty]
@@ -99,3 +100,7 @@ The faith stands in harmony with the Faith of Uqa'a. In their teaching, the sun'
 Her priesthood keeps complicated relations with the other faiths. It works closely with the priests of [[affiliation-wethur|Weth'ur]] in managing the passage from life to death, so that women who die in childbirth are honored and their souls properly guided. It keeps its distance from the chaos cults, seeing disease and corruption as perversions of the natural order that her healing exists to restore, and not as signs of [[lore-azuathisdty|Azu'athis]]'s power. Some tension exists between it and the more ascetic faiths that treat bodily pleasure and sensuality as corrupting. The priestesses answer that the body is sacred, that sexuality is holy when properly honored and that denying the body's legitimate needs denies Uzn'era's gift.
 
 Her faith is thus a counterweight to the austerity of some Khelathi religious traditions. Where other priesthoods demand sacrifice and renunciation, Uzn'era teaches that life in all its sensual, fertile and pleasure-filled reality is sacred. Her followers do not advocate chaos or excess; they insist that life's generative and healing forces are as divine and as worthy of celebration as its abstract principles of order and truth.
+
+## Politics {#present}
+
+A short river puts hunger into the villages before it puts shortage into the capital, and the faith's healing-halls and birth-shrines, which draw worshippers from across the delta, are where villages bring the cost. The temples keep their lotus pools and herb beds at the cost of grain the granaries are drawing down. The Menders of the House of the Black Land share healing forms with the faith in reduced versions. The faith takes no part in the court's question of the succession. Its concern in the year is who is fed, and its priestesses answer anyone who comes to the gate with the question they ask first: what does she eat, what does she drink and when does the fever come.

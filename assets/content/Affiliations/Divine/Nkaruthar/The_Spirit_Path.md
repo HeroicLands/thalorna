@@ -57,6 +57,7 @@ data:
       Bone-Reader: >-
         Attends the dead and reads what the Oracle of Bones is understood to have written in them.
   seat: null
+  range: [okharisrgn]
   population: {actual: null}
   economy: []
   lore: [zohira]
@@ -136,6 +137,10 @@ The two make plainly incompatible claims about the dead, the harvest and the bla
 The **[[affiliation-shokumatrb|Shókuma Tribe]]** is the tribe most associated with the Hunt and with spirit communion; the
 **[[affiliation-magaratrb|Magara]]** with the Spirit Blades, weapons in which a zohira of the blade is seated. Both practice
 the same tradition, and both regard the other's emphasis as slightly eccentric.
+
+## The Present {#present}
+
+The silence at [[place-zarhanis|Zarhanis]] binds the Spirit Path nowhere. The tradition has no temple, no ordination and no Oracle, and the kwendari zohiring hold no rank in any temple, so none of them waits for an answer that the High Pyremant's ladder cannot give. The chieftains who carry the tribute up to the moots are of the Path as every Okharik is, and they take the gifts the Khelathi houses offer and commit to none of them. The shaman's work goes on at its cairns, at the ford, the birthing-house and the hunting ground, where each zohira's requirements are its own.
 
 ## See Also {#see-also}
 

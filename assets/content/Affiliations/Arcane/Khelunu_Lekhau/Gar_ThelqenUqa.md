@@ -42,7 +42,7 @@ data:
         Fixes the exact moment a formula must be spoken, the House's workings being bound to the sun's position rather than to the practitioner's readiness.
       Purifier: >-
         Conducts the cleansing of those spiritually stained—warriors who have killed, and any practitioner who has been seconded to Gar-Zelgút.
-  seat: null
+  seat: khelunu
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
@@ -61,6 +61,10 @@ sohl: {system: {commonSkills: []}}
 The Reader of the Hours fixes the exact moment a formula must be spoken, since the House's workings are bound to the sun's position and not to the practitioner's readiness. The Purifier conducts the cleansing of those spiritually stained: warriors who have killed, and any practitioner who has been seconded to [[affiliation-garzelgut|Gar-Zelgút]].
 
 The House is half a circuit. [[lore-ithnetau|Ithnetáu]], the night, completes it, and a lekhau who holds the day without the night can work only until sundown. [[affiliation-garithnetau|Gar-Ithnetáu]] holds the other half.
+
+## The Present {#present}
+
+The House's domain covers kingship as well as the sun, and a throne whose succession is asked is a question in its domain. [[being-garaumeqesxv|Gar-Au Meqes XVI]] is in her twelfth year and her nephew [[being-anlaghur|Anlaghur]] stands near the succession, while the river that the Khelathi hold answers to her has failed twice. The House keeps to its fixed hours in the courtyard before the disk clears the wall. The Purifier cleanses warriors who have killed and any practitioner seconded to [[affiliation-garzelgut|Gar-Zelgút]], and neither kind of work waits on the river.
 
 ## See Also {#see-also}
 

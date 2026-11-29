@@ -28,6 +28,7 @@ data:
       Steward of the Temple Estates: >-
         Runs a temple's landholdings from an estate-town, gathering the grain, labor and livestock of its tenant-villages into the temple's stores.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [humanflk]
@@ -59,6 +60,10 @@ Inside the confederation the relations are quieter and more tense. Each temple's
 After the harvest, the steward's wagons cross the estate-town in a line. Say a tenant-village sends forty loads of grain and a dozen head of livestock to the temple's stores, and the steward's clerk enters each against the village's account. Nothing changes hands in coin. The grain goes to the granary, the cattle to the temple's herds, and the village's labor in the season of the flood, when the fields lie underwater and the work goes to the temples and the public works, is entered the same way.
 
 The estates also run workshops, and the stewards run them alongside the granaries. The stores they fill are the temples' working capital: what a temple pays its priests, feeds its dependents and gives to the poor all comes out of the same rooms the steward fills.
+
+## Politics {#present}
+
+The great temple-estates are the granaries the court wants more of. Two short years have drawn down the stores, and the Gar-Au's court asks the temple-treasuries to release grain to hold market prices, while the Council of the High Priests sits in emergency session over whether to refuse. Each temple's council answers for its own share of the wealth, and the Stewards of the Temple Estates keep the tallies in the mudbrick granaries at the edge of the villages that any release would be drawn from. The Temple Tenant works the land that fills them.
 
 ## See Also {#see-also}
 

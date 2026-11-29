@@ -43,6 +43,7 @@ data:
       Witness of the Elevation: >-
         Conducts the guild's senior elevation in tandem with the temple of Linkur; neither rite counts without the other.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: []
   lore: [linhurdty]
@@ -61,6 +62,10 @@ The Faith of Linhur honors one of the two hunt-patrons of [[affiliation-empireak
 Gar'Nul, the Gar-Au's chartered guild of hunters, keeps this cult and [[affiliation-linkur|Linkur's]] as its religious foundation. Its senior elevations are rites at both temples, performed in tandem, and neither counts without the other. The **Witness of the Elevation** conducts the Linhur half; the Linkur half has a witness of its own. A hunter who has been raised at one temple and not the other has not been raised.
 
 Like every selat god's cult, this one keeps the shared temple ladder of Wazu, Lem'Nelgir and Thaz'Lekhau. A selat god's Thaz'Lekhau carries real weight inside the selat and very little outside it.
+
+## Politics {#present}
+
+The question the faith asks of a hunter, who he was while he hunted, is at issue in the guild it serves. A Meglai noble runs hunts at commercial scale under his hereditary exemption and sells the game below guild prices, and the Council of the Long Spear of [[affiliation-garnul|Gar'Nul]] has to answer him without wrecking the courtesy dues by which the Meglai families keep the guild's peace. The Hunter's Respect holds that wantonness in the killing offends the gods as well as the empire, and no elevation counts at one temple without the other, so the guild's quarrel with the noble is also a quarrel about whose hunting the two cults will stand behind.
 
 ## See Also {#see-also}
 

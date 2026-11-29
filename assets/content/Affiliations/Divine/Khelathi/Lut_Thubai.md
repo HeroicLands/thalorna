@@ -39,6 +39,7 @@ data:
       Keeper of the Granaries: >-
         Holds the temple's grain, the reserve the state draws on when the harvest falls short.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [thubaidty]
@@ -79,6 +80,10 @@ The state
 The Keeper of the Granaries holds the temple's grain, and the grain is the reserve the state draws on when the harvest falls short. Say a selat's harvest comes in thin. The Halzi'a's steward goes to the temple, and the temple opens its stores against the year's account. The High Priest's reading of the flood is the figure that the granaries and the tax rolls are set against; a bad reading is felt downstream in the price of grain as much as in the rites performed to avert worse.
 
 The other flow is in the opposite direction, and it runs through the feasts. A merchant planning a large deal makes an offering to Thuba'i before he signs. Brewers keep small shrines in their breweries and send the finest of their beer; vintners time their harvests by the god's festivals. The temple turns what it receives into food, wine and music for the city, and its priesthood is judged by how well the money moves.
+
+## Politics {#present}
+
+The temple's granaries stand behind the year's account, and two low floods have drawn them down. The state draws on that reserve when the ordinary harvest falls short, and the court asks for more of it this year while the Council of the High Priests debates whether to refuse. A bad reading from the temple is felt everywhere downstream in the price of grain, and the temple's readings of the rise have been low twice. It still holds its feasts several times a month. The Lem'Nelgir who keeps the festival calendar says eat first and talk afterward, and the poor still bring beer, bread and honey to a table that is shorter than the one the temple keeps in a good year.
 
 ## See Also {#see-also}
 

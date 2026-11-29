@@ -39,6 +39,7 @@ data:
       The Sect of the Waking: >-
         The cult the priesthood of Uqa'a fears in its bones: the sect that seeks the cursed road across the water and would wake the False Uqa'a—the sorcerer-king embalmed alive, his death-magic sealed into the tomb with him, who loosed would rise a terebu with his wits and his sorcery entire, and is held to mean famine and worse across the empire. That any such cult exists at all is a secret the temple keeps close, and the reason the kill-on-sight order on the cursed road has never once been relaxed.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: null}
   economy: []
   lore: [azuathisdty]
@@ -79,3 +80,9 @@ Outside those temples stand two groups. The first is the frontier shamans and wi
 In temple mythology, Azu'athis and Uqa'a are in eternal enmity, and Uqa'a is supreme in part because he is the serpent's opponent. The other gods serve him in that war with magic and with weapons forged specifically to wound and bind Azu'athis. [[lore-psaqarudty|Saq'aru]]'s creation stands against entropy, and [[lore-rethsaardty|Reth'Sa'ar]]'s knowledge exposes the serpent's methods so defenses can be raised. Even [[lore-thubaidty|Thuba'i]]'s prosperity counts as evidence: while his blessings flow the land is fertile and peaceful and the serpent is held at bay, and the moment his abundance dries up and famine strikes, the victory shows cracks and the serpent's influence is recognized.
 
 The temples portray Azu'athis as adversarial toward mortals. Where the other gods are held to work through devotees, he is held to work through corruption and destruction, turning people into vessels for his will or tools of calamity. In that teaching, he is also the god whose catastrophes teach mortals the value of what they hold and the fragility of civilization, and every hardship endured in the service of order brings a person closer to understanding why the struggle is eternal.
+
+## Politics {#present}
+
+Two low floods in a row make this the faith's busy season. The Khelathi lay a failing river at the Devouring Shadow's door, households renew the charms hidden in their walls, and the priesthood of [[affiliation-uqaa|Uqa'a]] runs the night rites that turn his gaze from a region. The faith has no temple, no priesthood and no leader, so nobody answers for what is said in his name. The secret treatises on his methods sit in the higher echelons of the Uqa'a and Reth'Sa'ar temples, where the priesthood counsels the [[lore-garauu|Gar-Au]] against catastrophe.
+
+The reading has a political use. A river the serpent has withered is neither the throne's failure nor a Halzi'a's withheld render, and the temples can teach it without accusing either.
