@@ -96,7 +96,7 @@ Then Gongwelo stood up and spoke to her. And this is it. This is what he said, a
 
 : Gongwelo's words at the Two Figs {#words}
 
-::: {.verse form=naming lang=en}
+::: {.verse form=naming lang=en work=words}
 Nyandaya./
 Daughter of Mbeshoya./
 Granddaughter of the Old One of the Left Fig,/
@@ -123,6 +123,37 @@ You do not take again from mine at this water./
 This is between our two houses./
 It is a family matter./
 Let it be settled.
+:::
+
+A foreigner's transcription of Gongwelo's words in Qalezu Hand. The griots carry the words by mouth and do not write them; foreign scholars and traders set Nyáluban down in their own scripts, and this reading is a copy of that kind. It does not replace the griot's spoken account.
+
+::: {.verse form=naming lang=nyal enc=nyalqalezuenc work=words}
+nyandaya./
+nyoli mbeshoya./
+nyelobya pande nkulu ndolembe ndebwelu,/
+weyi labweya lewi mashelu ndayembi enyi./
+enyi labweya ndabelwa mashelela ndewena ndolembe ndebwelu./
+minyendemi nyelondelo liwe enyi.
+
+milome gongwelo, nyebali pando fodemi,/
+nyebali pando nyoli kobesa nu kolembozi./
+mindeya ndebwabu mashelu ndebeyu enyi. nedalo ndeya ndebwabu ndebeyu mbeshoya./
+enyi nyendemi nyelondelo liwe mewi.
+
+nkulu mbeye mashelo, nyelabo pando nyelabi pande./
+lowa lome ndelemo. lowa lome ndebyo nyendemoshi. lowa lome ndeyobyele./
+ndayemo enyi mbeye lolewa, nenyoli./
+weyi ndeya ndebwabu mashelu ndebyo shemeli. weyi shewe nzambeli koleya./
+weyi shewe nyenda nyendelyo. weyi shewe labweyemi mashengo ndebyo mashelu./
+lowa lome ndebyo labe, ngwi minyenda lowa.
+
+weyi lome nenyoli. weyi shewe lome liwe enyi./
+enyi mbeye weyi. weyi ndayelyi shewe lome liwe enyi./
+shewe milabweyelo pabweya liye nyelondelo liwe enyi./
+enyi shewe mbeye ndayelya ndeyoma nyelondelo liwe mewi ndebyo lewi mashelu./
+lowa lome ndebeye kaboma ndawi liwe mewo./
+lowa lome bwelo nyelomi./
+lowa lomela ndelemo‼
 :::
 
 And the Guardian said what the crocodile said, which I can't tell you, because only he heard it, and he never said it to anyone but the griot, and the griot doesn't say it either. All the record holds is that the Guardian said it was accepted.

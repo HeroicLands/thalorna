@@ -29,7 +29,7 @@ It is a recital and not a praise-song: each holder gets her name, the line she c
 
 Transcription of an oral recitation.
 
-::: {.verse form=recital lang=en}
+::: {.verse form=recital lang=en work=recital}
 Five who walk together, hear me./
 ._We hear you, keeper._/
 A woman of the lion is taking the place by the stone/
@@ -294,6 +294,275 @@ The others will speak, and you will speak last./
 What you say last, I will carry./
 And what is not in the braid yet/
 ._is for our daughters._
+:::
+
+A foreigner's transcription of the recital in Qalezu Hand. The griots carry the recital by mouth and do not write it; foreign scholars and traders set Nyáluban down in their own scripts, and this reading is a copy of that kind. It does not replace the griot's spoken recital.
+
+::: {.verse form=recital lang=nyal enc=nyalqalezuenc work=recital scan=tetrameter}
+nyeshemi mewi, ndaweya ndeshi‼/
+.mewo nyeshi enyi, nyemoya./
+ndalo pande nu ruwozi lembabiya/
+ndebeya ngabelo, ngwi nyende ndayelwu./
+ndayembi lembabiya, minyenda mbelaya./
+.nyenda mbelaya, nyenda mbelaya‼/
+minyenda lowa, ndahola nyandale./
+.shewe ndahala, shewe ndahele./
+labweyemi labwe ndebwashi mbelu‼/
+.labwe lome ndebwashi lowa.
+
+mbelaya lomeli ndabelwa ndaweye./
+.ndabelwa ndaweye, ndabelwa ndaweye./
+ndaweya lome ndazeli, nyabendele./
+ndawa ndayelyo shewe ndazeli./
+.ndawa ndayelyo shewe ndazeli.
+
+ndayema minyenda ndabelwa ndeyale./
+.ndabelwa ndeyale, ndabelwa ndeyale./
+nyewaba labweyela nyendelyo ndeyale?/
+.nyoli ruwozi, nyoli ruwozi./
+nyendelyo ndeyemo lome nyewabe?/
+.nyendemoshi labweya ndewola, ndewola./
+nyendemoshi labweya ngoleyo nyendelyu./
+dala ndeya mbeyi nyendelyo./
+.ngoleyo nyendelyu, ngoleyo nyendelyu.
+
+nyendelyo, nyendemoshi labweya nyewabe?/
+.lowa nyemanda, lowa nyemanda./
+ndebeyu lobwe liwe ruwo,/
+ndebeyele ngalebya, nyolawa ndaweyu,/
+weyi pobenda ngoyemeli ruwo./
+.weyi pobenda ngoyemeli ruwo./
+ngwi weyi nyenda nyewabe, nyewabe?/
+.nyenda lowa ndazeli, ndazeli‼/
+«mewo shewe nyambela mbaloya./
+nde nyendewi, shewe nyambesho ndeyemo./
+nyoliwemwo nyendebyu nyemeleyo ndawosheli.»/
+.nyemeleyo lome liye nyoliwemwo.
+
+ngwi nyewabe ndayelwu, lubemo ndayelwu?/
+.lowa ndeyemba, lowa ndeyemba./
+nyendemoshi labweya ndewola ndaherwe./
+nyenda ndayelya, nyendo ndeyemba,/
+ngwi weyi lembabiya, ngwi ndaweya ndeyomo./
+.weyi nyenda ndayelya, ngwi lembabiya./
+ndabelwa ndeyale. lowa nyabendele./
+.lowa nyabendele, lowa nyabendele.
+
+ndayema minyenda ndabelwa ndeyalya./
+.ndabelwa ndeyalya, ndabelwa ndeyalya./
+nyewaba labweyela nyendelyo ndeyalya?/
+.kenzowa ruwozi, kenzowa ruwozi./
+ndebyo nyelondelo ndafo, nyewabi?/
+.nyoli nyoli nyoli ruwozi./
+mbeye nyendelyo ndayemba nyendelo,/
+mbelaya lome nzabo ndayeme,/
+ngwi lome nzabe ndebyo ndayebye./
+.nzabo, ngwi ndayeme nzabe, nzabe.
+
+nyendelyo, nyendemoshi labweya nyewabe?/
+.lowa ndeyosho, lowa ndeyosho./
+ndalewa kolembozi lome mbeleshe/
+ngwi shewe ndawule pobelawe ndebwale./
+ndaweya ndeyomo mbeyi mbele./
+.mbeyi mbele, mbeyi mbele./
+ndalo ndeyele nyenda «nyemoya‼»./
+ndalo ndeyele «nyelabeyo pando‼»./
+kenzowa «labye, mbeyi mbele./
+mewo ndeyoshi, ndeyoshi weyi.»./
+.ndeyoshi weyi, ndeyoshi weyi.
+
+ngoyi kolembozi labweyela ndalewa,/
+ndayabu ndawila ngwi ndawa, ndebwale,/
+lubemo ndeyoshi ndebeya ngabelo,/
+ndewola ndeyebela bwelo mbowa,/
+ndewola ndeyebela bwelo ngabolo,/
+nyeshokambu ndayabye «ndebyo nyewabu?»,/
+ndayabyo nyendola «weyi ndeye.»./
+.ndebyo nyewabu? weyi ndeye./
+ndayemba ndayabu ndawila ngwi ndawa,/
+weyi nyende ngoyemeli ndeyembo,/
+ndaweya nyenda nyewema ngwi nyemanda./
+.nyemanda ndayelya, nyemanda ndayelya.
+
+ngwi nyewabe ndayelwu, lubemo ndayelwu?/
+.«ndeyoshi, ndeyoshi ndalo ndeye‼»/
+weyi nyenda lowa, ngwi lembabiya./
+ndabelwa ndeyalya. lowa nyabendele./
+.lowa nyabendele, lowa nyabendele.
+
+ndayema minyenda ndabelwa ndeyalyo./
+.ndabelwa ndeyalyo, ndabelwa ndeyalyo./
+nyewaba labweyela nyendelyo ndeyalyo?/
+.sawemi ruwozi, sawemi ruwozi./
+ndebyo nyelondelo ndafo, nyewabi?/
+.nyoli nyelabo pando kenzowa./
+lomeli nyendelyo, nyolawa ndeyalwu,/
+ndayalwi lobwe shendala nyendeleya./
+.ndayalwi lobwe shendala nyendeleya.
+
+nyendelyo, nyendemoshi labweya nyewabe?/
+.mbowa, mbowa liye shendala./
+nyeshokambu nyenda «lobwezi pobelawe.»./
+mbowa liye kaboma ndeyelo,/
+ruwozi ndalemela, liye ndeyala./
+ndalo ndeyele nyenda «mbeya‼»./
+sawemi nyenda «mbeyalwela‼ mbeyalo,/
+ndawole nyendola nyeme kabolye./
+mbeyalwi, nyendola ndayembo ndolabwe.»./
+.mbeyalwela‼ nyendola ndayembo ndolabwe‼/
+ndayalwi masheye, weyu nyendola,/
+mbowa ndaza, ngwi nyebali mbowa,/
+ngwi nyendemoshi labweya lowa ndeyobyele./
+.lowa ndeyobyele, lowa ndeyobyele.
+
+labwe ndebwashi ndabelwa ndeyalyo‼/
+ngwi labwe ndeya ndebwalo, ngwi ndeyebya‼/
+.mewo ndeyebya, mewo ndeyebya./
+ndebya, ndebya nyabenumbe lome./
+.nyabenumbe lome, nyabenumbe lome./
+sawemi, nyebali pando ndawo./
+nyendemoshi labweya ngoleyo ndawi./
+.labweya ndawi, labweya ndawi./
+nyebali ndeyalyo, mbeyi pabweya,/
+ndeyomo mbeyi nyalwe ruwo./
+nyendelyo, shewe minyenda lowa./
+mbeye lowa ndeyoma nyemoya,/
+ndewola labweyemi lowa ndayelya./
+.lowa shewe ndebyo labe./
+labeyi nyabenumbe, labeyi nyabenumbe‼/
+.mewo labeyi, mewo labeyi./
+mewi shewe nyabendeli lowa./
+.enyi shewe nyabendeli lowa.
+
+sawemi nyenda nyewabe, nyewabe?/
+.nyendemoshi labweya bwelo ndawa./
+«nenyebali, shewe liwe ruwo./
+nyambe nyemela‼» ngwi lowa ndeyebyo,/
+ngwi shewe nyenda nyendelyo ndayelya./
+.ndebweya nyemoya ngo ndebweyi nyemoya.
+
+ngwi nyewabe ndayelwu, lubemo ndayelwu?/
+.«mbeyalwela lowa‼ shewe mbeya‼»/
+weyi nyenda lowa, ngwi lembabiya./
+lowa nyabendele, lomeli nyabenumbe./
+.lowa nyabendele mbeyi nyabenumbe.
+
+ndayema minyenda ndabelwa ndeyalwu./
+.ndabelwa ndeyalwu, ndabelwa ndeyalwu./
+nyewaba labweyela nyendelyo ndeyalwu?/
+.hayeba ruwozi, hayeba ruwozi./
+ndebyo nyelondelo ndafo, nyewabi?/
+.nyoli nyoli sawemi ruwozi./
+lomeli nyendelyo, nyolawa ndawo,/
+ndayalwi masheye, nyeme lusheyemi,/
+mbowa nyambeshe ngalebya nzabe./
+.ngalebya nzabe, ngalebya nzabe.
+
+nyendelyo, nyendemoshi labweya nyewabe?/
+.nzambelya masheye, nzambelya masheye./
+ndalo kembi kabolemi ngalebo,/
+mbeyi nyebali, nyeme mbowa,/
+mbeye ndeyoma ngalebi sengala./
+.sengala nyendelu, sengala nyendelu./
+pabweya liye ndawa, ndaweya./
+.liye ndawa, liye ndaweya./
+hayeba nyendelu nyabeyawe nyabelomi,/
+ndeya, ngwi ndaweya shewe nzambelashe./
+.shewe nzambelashe, shewe nzambelashe.
+
+ndebyo lubemo, nzambelya ndeyale,/
+nzambelya ndeyale, ndayaba ndaza./
+hayeba nyenda «nyabeyawe ndeyomo./
+mbeyela ngalebya, mashelela, lusheyemi./
+lowa labye ndawo nyenda.»./
+.lowa labye ndawo nyenda./
+ndewola nyendeli «ndebeyi nyewaba?»./
+lowa shewe ndebyo nyendemoshi./
+.shewe nyendeli, shewe nyendeli./
+minyenda lowa, shewe minyendelya./
+nyemoya nyendelya, shewe leya./
+.weyi nyendela lowa nyewoshe.
+
+ngwi nyewabe ndayelwu, lubemo ndayelwu?/
+.«lowa, lowa labye nyenda.»/
+nyenda, lembabiya, nyesheli ndeshe,/
+nyendemoshi ngolya labweya lowa./
+.nyeme nyeshe, ngolya lowa./
+ndabelwa ndeyalwu. lowa nyabendele./
+.lowa nyabendele, lowa nyabendele.
+
+ndayema minyenda ndabelwa ndaweya./
+.ndabelwa ndaweya, ndabelwa ndaweya./
+nyewaba labweyela ndabelwa ndaweya?/
+.temoyi ruwozi, temoyi ruwozi./
+ndebyo nyelondelo ndafo, nyewabi?/
+.nyoli nyoli hayeba ruwozi./
+ndalo ndebya lashe weyi./
+.mewo lashe, mewo lashe./
+nyeshemi mewi, nyesheya lowa‼/
+.mewo nyesheya, mewo nyesheya.
+
+nyendelyo, nyendemoshi labweya nyewabe?/
+.ndalo ndawoshelwe ndeyomo, ndeyomo./
+nyabenda ndeye ndeyoma nyabolawe/
+liye ndeyola, ngwi mbeye ndalo,/
+sengala tabeshela weyu ndayabya/
+ngwi ndalemela ndalo liye kaboma./
+.ndalemela weyu liye kaboma./
+sengala labweyemi ndalo ndaza,/
+temoyi nyendeli ndalo ndeyelo/
+ngoyemeli nyebeshi, «nyendelyo nyewabe?/
+dalo nyewaba? lembe nyewabu?»./
+.nyendelyo, ngwi dalo, ngwi ndeyalo lembo./
+ndalo ndeyelo nyenda lowa,/
+temoyi nyenda ndayelya, ngwi ndaweya,/
+ngoye ndalo ndebwashi nyabenda/
+namelasha nyendelyo ndebyo labe./
+.ndebyo labe ndeyemo, ndeyemo.
+
+ngwi nyewabe ndayelwu, lubemo ndayelwu?/
+.«nyenda ndayelya liye weyu‼»/
+weyi nyenda lowa, ngwi lembabiya./
+ndabelwa ndaweya. lowa nyabendele./
+.lowa nyabendele, lowa nyabendele.
+
+ndayema minyenda ndabelwa ndaweye./
+.ndabelwa ndaweye, ndabelwa ndaweye./
+nyewaba labweyela nyendelyo ndayema?/
+.nzobu ruwozi, nzobu ruwozi./
+ndebyo nyelondelo ndafo, nyewabi?/
+.nyoli temoyi, temoyi ruwozi./
+nzabo ndeyebelo, nzabeyo ndeyobyelo./
+lembabiya ndebyi, lubemo ndawo./
+lewi lubemo lome ndeyalwu./
+.lowa ndeyalwu, lowa ndeyalwu.
+
+nyendelyo, nyendemoshi labweya nyewabe?/
+.ngoleyo bwelo ndebyo nyendemoshi./
+ndalo nyebele, ngoleyo nyendemoshi,/
+nyemeleyo shewe ndebyo labe./
+.ndayelyo shewe ndebyo labe./
+ngwi weyi nyenda nyewabe ndayelwu?/
+.mewo shewe nyendemi lowa./
+ndewola nyendemi. nyende ndayelwu./
+.lowa nyewabye, lowa nyewabye./
+ndabelwa ndaweye, shewe nyabendele./
+.shewe nyabendele, shewe nyabendele.
+
+ndabelwa ndaweye. ndeyabe weyu‼/
+.nyemanda, ndeyosho, mbowa, nyabenumbe./
+.nzambelya, ndalo ndeyomo, nyemeleyo./
+lowa mbelaya, ndahola nyandale./
+.shewe ndahala, shewe ndahele./
+nyewaba ndayelye nyesheya lowa?/
+.mewo nyesheya, ngolya nyendemi.
+
+ndayeme lembabiya, nyoli ruwozi,/
+ndebyo ndeyalo nyendelu lubemo‼/
+weyu nyende, enyi ndayelwu./
+nyendo ndayelwu, milabweyela lowa./
+ngwi nyemeleyo shewe ndebyo mbelaya/
+.nyemeleyo lome liye nyoliwemwo.
 :::
 
 ## See Also

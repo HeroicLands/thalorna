@@ -6195,6 +6195,120 @@ data:
       field: Everyday speech
       gloss: "fourth; occupying position four in an ordered sequence, and with ndeyelo every fourth in a recurring count"
       source: {kind: coined}
+    - form: ndolembe
+      class: n
+      field: Everyday speech
+      gloss: "a fig tree; the river fig that leans over the water"
+      source: {kind: coined}
+    - form: ndelemo
+      class: adj
+      field: The Pact and the council
+      gloss: "settled; of a claim between two parties, brought to an agreed close before witnesses"
+      source: {kind: coined}
+    - form: ndeyobyele
+      class: adj
+      field: The Pact and the council
+      gloss: "closed; of an account or a settled matter, finished so that nobody reopens it"
+      source: {kind: coined}
+    - form: nenyoli
+      class: n
+      field: Everyday speech
+      gloss: "my daughter; the speaker's daughter, ne- joined to nyoli, using the prefixed inalienable-possession construction"
+      built: ["ne-", nyoli]
+      source: {kind: coined}
+    - form: nyeshokambu
+      class: n
+      field: Everyday speech
+      gloss: "a drum; the talking drum that carries speech from hill to hill, built from nyesho, a voice, and kambu, a pot"
+      built: [nyesho, kambu]
+      source: {kind: coined}
+    - form: mbashenyalwe
+      class: n
+      field: Everyday speech
+      gloss: "a scar; the healed mark of a wound on the skin, including the scar cut at initiation, built from mbashe, to hurt, and nyalwe, the skin"
+      built: [mbashe, nyalwe]
+      source: {kind: coined}
+    - form: nyabeyawe nyabelomi
+      class: n
+      field: Everyday speech
+      gloss: "an age-set; the cohort initiated together and bound for life, which the clan calls out as a regiment; a group and the initiation it stands for"
+      source: {kind: coined}
+    - form: ngonela shemeli
+      class: n
+      field: Everyday speech
+      gloss: "the nightjar; the dusk bird that sits unseen on bare ground by day and rises at dusk; a bird and the dusk it stands for"
+      source: {kind: coined}
+    - form: ngashe
+      class: n
+      field: Everyday speech
+      gloss: "thorn; thorny brush, and the thorn cut for a hedge or a pen"
+      source: {kind: coined}
+    - form: labendela
+      class: v
+      field: Everyday speech
+      gloss: "to cut; to sever or cut down the named thing with a blade"
+      source: {kind: coined}
+    - form: nyabendela
+      class: v
+      field: Everyday speech
+      gloss: "to tie; to bind the named thing with rope or cord, or to tie off the end of a braid"
+      source: {kind: coined}
+    - form: nyabendeli
+      class: v
+      field: Everyday speech
+      gloss: "to untie; to undo the rope, cord or knot that binds the named thing"
+      source: {kind: coined}
+    - form: nyabendele
+      class: adj
+      field: Everyday speech
+      gloss: "tied; bound with rope or cord, and of a braid's plait, tied off and finished"
+      source: {kind: coined}
+    - form: nyabenumbe
+      class: n
+      field: Everyday speech
+      gloss: "a knot; a fastening tied in cord, rope or a braid of hair"
+      source: {kind: coined}
+    - form: nenyebali
+      class: n
+      field: Everyday speech
+      gloss: "my child; the speaker's child, ne- joined to nyebali, using the prefixed inalienable-possession construction"
+      built: ["ne-", nyebali]
+      source: {kind: coined}
+    - form: mbeyalwela
+      class: v
+      field: Everyday speech
+      gloss: "to lend; to give the named thing so that its return is owed, distinct from a gift"
+      source: {kind: coined}
+    - form: nzambelashe
+      class: v
+      field: Everyday speech
+      gloss: "to lose a fight or a war; to be beaten by the opponent"
+      source: {kind: coined}
+    - form: ndeyosho
+      class: n
+      field: Everyday speech
+      gloss: "a wait; the time spent waiting for the one or the thing expected"
+      source: {kind: coined}
+    - form: nduwela
+      class: v
+      field: Everyday speech
+      gloss: "to plant; to set a seed or a young tree in the ground to grow, as a village plants the tree it lives under"
+      source: {kind: coined}
+    - form: ndulube
+      class: n
+      field: Everyday speech
+      gloss: "a bee; the insect that makes honey and nests in a hollow tree"
+      source: {kind: coined}
+    - form: kembeya
+      class: v
+      field: Everyday speech
+      gloss: "to feed; to give food to the named person, animal, tree or guide"
+      source: {kind: coined}
+    - form: ndolabwe
+      class: n
+      field: Everyday speech
+      gloss: "the lender's want; a shortage that falls on the one who lent, and the time when it calls a loan home"
+      source: {kind: coined}
   icon: icon-speaking
   templatePriority: null
   packFolder: language
