@@ -43,6 +43,17 @@ data:
   seat: nalpnugar
   population: {actual: 1200}
   territorial_population: {actual: 5200}
+  settlements:
+    - settlement: The Valley Villages of Nalp-nugár
+      polity: affiliation-nalpnugarhld
+      location: place-nalpnugar
+      type: village
+      fortification: null
+      stronghold: null
+      holder: affiliation-nalpnugarhld
+      population: {actual: 4000}
+      market: local
+      notes: "The Nouwen villages in the valleys below the hold, counted together; each keeps its own head, who brings the village's word up to the gate."
   economy: []
   lore: [flkkhazar]
   parents: []

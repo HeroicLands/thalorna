@@ -51,6 +51,16 @@ data:
   seat: doulwen
   population: {actual: 22000000}
   territorial_population: {actual: 22000000}
+  settlements:
+    - settlement: The Western Pass Gate
+      polity: affiliation-doulwenprv
+      location: place-doulwenbsns
+      type: village
+      fortification: walled
+      stronghold: null
+      population: {actual: null}
+      market: local
+      notes: "The gate of the Palewall on the western pass, where the Celestial Road enters the empire: a hot, dusty desert village of garrison and customs-house behind walls of Khazari stone."
   economy: []
   lore: [humanflk]
   parents: [tantsouempr]

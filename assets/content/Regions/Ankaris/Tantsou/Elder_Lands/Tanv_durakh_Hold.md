@@ -43,6 +43,17 @@ data:
   seat: tanvdurakh
   population: {actual: 900}
   territorial_population: {actual: 3900}
+  settlements:
+    - settlement: The Terrace Villages of Tanv-durákh
+      polity: affiliation-tanvdurakhhld
+      location: place-tanvdurakh
+      type: village
+      fortification: null
+      stronghold: null
+      holder: affiliation-tanvdurakhhld
+      population: {actual: 3000}
+      market: local
+      notes: "The Nouwen terrace villages in the valleys below the stronghold, counted together; each keeps its own head, and the Master of Works keeps their water-works."
   economy: []
   lore: [flkkhazar]
   parents: []

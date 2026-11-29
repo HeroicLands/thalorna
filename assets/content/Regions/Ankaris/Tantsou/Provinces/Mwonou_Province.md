@@ -49,6 +49,25 @@ data:
   seat: mwonou
   population: {actual: 26000000}
   territorial_population: {actual: 26000000}
+  settlements:
+    - settlement: The Upper Villages of Jenshou
+      polity: affiliation-mwonouprv
+      location: place-mwonouplnd
+      type: village
+      fortification: null
+      stronghold: null
+      population: {actual: null}
+      market: local
+      notes: "The three terrace villages behind the Tablet Bank above Jenshou, whose boundary-stones run along its crest; their terraces stand farthest from the water, and their famine petitions go down to the magistrate's court."
+    - settlement: The River Village of Weichai
+      polity: affiliation-mwonouprv
+      location: place-mwonouplnd
+      type: village
+      fortification: null
+      stronghold: null
+      population: {actual: null}
+      market: local
+      notes: "The village on the river below Weichai, which feeds the town with the terrace villages on the hill above it."
   economy: []
   lore: [humanflk]
   parents: [tantsouempr]

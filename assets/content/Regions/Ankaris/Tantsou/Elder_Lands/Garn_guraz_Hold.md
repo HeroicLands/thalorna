@@ -43,6 +43,17 @@ data:
   seat: garnguraz
   population: {actual: 1500}
   territorial_population: {actual: 6500}
+  settlements:
+    - settlement: The Terrace Villages of Garn-guráz
+      polity: affiliation-garngurazhld
+      location: place-garnguraz
+      type: village
+      fortification: null
+      stronghold: null
+      holder: affiliation-garngurazhld
+      population: {actual: 5000}
+      market: local
+      notes: "The Nouwen terrace villages in the valleys below the stronghold, counted together; each keeps its own head, the Master of Works keeps their water-works, and they are the only larder within reach of the stronghold."
   economy: []
   lore: [flkkhazar]
   parents: []
