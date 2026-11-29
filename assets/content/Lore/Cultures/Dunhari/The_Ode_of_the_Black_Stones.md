@@ -21,7 +21,7 @@ Siaran is long dead, and the ode is carried by the Bergoz transmitters, who hold
 
 : The Ode of the Black Stones {#ode}
 
-::: {.verse form=sharvend lang=en}
+::: {.verse form=sharvend lang=en work=ode}
 Stop, both of you. Couch the camels here in the lee of the mesa, where the stone is red/
 and the wadi bends, and the gravel gives out, and the wind has laid its long ribs in the sand./
 This was the camp of the Beluri. Do not tell me it was not. I know the ground/
@@ -173,6 +173,160 @@ of my own fire, and the grey she-camel, and the spear, and the tent, and me. It 
 to have all of it, and I do not argue with what is allowed. But it is not allowed to have this. This is not in the sand./
 The transmitters of the Bergoz have it, and they will give it to their sons, and one day a man will stop at the three black stones in the lee of the mesa where the stone is red,/
 and get down from his camel, and say it, and his companions will hear it, and they will know the ground.
+:::
+
+::: {.verse form=sharvend lang=dunh enc=dunhqalezuenc work=ode}
+tesh sedvez‼ hevoz qodar hazrav vorem, lamhev rovzhar hev pavred, ve gholvar re qodvar,/
+ev ghavrend mervem, ev qodar naverim tarvaz, ev zever ve qodim zarvem darom tamvar./
+evam gharvesh re beluri vorem. tesh ed vev noz vez sevaz‼ vev dovar velmar/
+le narav dovar re gharven re qev velmar, ar pavem ev vez ar navred, ve qazvar./
+hev gharven vorem, marvev ghavrend, ev shalvar qazram shev mavor re darovar,/
+ev yazun shavram zavim ed darver re darovar shavrez, ev darver hev vorem, ev shavram ravrez, le merav re yazun, ed dovar./
+hev yazun davrosh gharven dorzem, ve sarvend, ed davrun re belgar,/
+ev qodim vem shavrem tarvaz, ev tesh vem novav zarem dovner, davresh nev temvar,/
+le davresh naverim, vem shavrin re qev zervem. hev narvad ed ghavar novirem revem. ghavar ravrez ed novar./
+hev qovad re rovzhar nevarav voren, ev mevard le qodar./
+
+ev hev qodar qazram mevon vorem. tesh yazun zarav‼ narav nevan yazun dorvem vosh dazvar./
+yesh yazun, qodar mevon, dovlem ed davrun re dolmar,/
+ev varash davmar yazun ve nemovar zavim re nemrash zavem tovav varum, ev varmor gholvaz ev sevrem or qodar./
+zever vem vosh qodar qavram vez dovner, ev ve nemrand re belgar, vosh yazun ravrez belgar./
+yazun qazram vorem, ev yazun seder hevoz yesh dolmar ve yazun dovlem, ev hevoz yesh pavred, ev varzam re varash evor vorem or dovar./
+vev varghar re gharvesh qavem zarem. vev ve yazun vez sedvez. vev sedvez ve evam varghar./
+vev ed nerav re vev shev pavdar sevaz, vev marvev vem rovzhem, ev vev marvev vem vez rovzhem. tesh vosh rovzhar novirem ravrez ev seder ve qodar‼/
+
+shandara re beluri ve qodar evamun pavred, ve nemrash re belgar lavar,/
+ev narvad ar mavam narvam, ev gholmer gholvaz vosh pavdar,/
+ev naravun ve ghavend, ravevar re nemram mevon, varash re naravun re yesh shevaz. vev yesh ve novren zavem dovraz varmor zarem ve varghar,/
+ar shalvam re yesh vosh merend shavrez, ev merav re yesh shev dolmar, ev varzham vosh varash pavrem, ev yesh vem reva ve varash dovlem ar daromar./
+zav evor vev zarem. vev sevrazam vez sevaz. vev ed tesh vez sevaz, vev zarem temvar ravar./
+vev ed tesh vez sevaz, yesh vev zarav. yesh dolmar zarav. beluri ve nemrav mevmer gharven re qev qavram, ev rovzhem ed sovem ev nemvar,/
+shev pavrosh re darvadar re yazun, ev vev ed nover shev pavrosh re vev ravrez, ev vev vez shevaz vosh nevar,/
+yesh merun varum oz vez varum, oz yesh novrav vorem, oz beluri qavram pavdar levar,/
+ev pavdar ed ghavar evam vez revram. zever zarvad re pavem re yazun qavram. vem yazun qavram or qazvar./
+vem zavram navev shev qodrim re qodim tamvar, hevoz rovzhar re yazun dovrash ravrez, ev narav nevan ravren re yazun vosh zavram velmar./
+
+veva tesh ravzem, daz tesh zarvesh‼ vev vez zarvesh. narav pavar mavend re bergoz vez zarvesh ve varghar sarvaz, nev nemzar./
+yaz ve vem seder nevrad sevar re rovzhar, ev novaz yaz pavrand shev rovzhar./
+naravun ruzhen evor ed vev sevrav, ev vev vem le evor tamvem, ev vev hev seder nevrad nemar/
+vosh meravish re vev ed meravash re vev dorvem. novam ed gharvesh evam tamvem, le ed gharvesh levar,/
+veva vem ed yazun revem levem, ev vem ed gharvesh zevand revem levem. vem revem ed gharvesh re darvadar,/
+ev yazun darvem varum, ev gharven re yazun davrav vorem, ev ghavend re yazun norvad vorem, ev narvad re yazun le pevram re qodmar/
+vorem vosh tarvash re pevar ed tarvash levar, ev zever yazun qavram vosh dovar,/
+ev narvad novrav vorem, ev ghavend qodim vorem. evor temvar zevand re yazun vorem, ev veva varnam re yazun ve dazvar zemun veram, daz yazun ve dazvar nevan veram, vosh zevand nev lavor re sharvogar./
+vev vem velmar. vev navun vez vorem. vev qodar qazram zarem. novav vev sedvan vosh qodar./
+rovzhar sevnem, nevrad yesh sevnem vez ravzem, ev pavdar darom vorem, ev nemovar ve novam ravev novav. tesh shavram re yesh varev‼ tesh varev navred re rovzhar‼/
+
+novav tesh temvar re rovzhar shevaz‼ gharam vazun rovzhem. yesh qazrim vorem, le qodmar,/
+ev yesh re temvash vorem, bergoz vem shev pavrosh re nover vardez vosh novam novan sharvogar zavmer shevrend tamvar,/
+ravom darom ev darvar davriv, ev navrad, le zever mervem darovar,/
+ev pavash re yesh davrav ev mevard vorem, ev yazun shev qodim gholvam ev gholmaz shev qodar,/
+ev ar pavdar yesh pavish vez voren. mavun yesh marzhev ve nemrand re belgar lavar,/
+ev yesh marzar re mavun mevon ghavam, gharam mavun re yesh sarvev voren, ev narav yesh ve novren nevan qavrem, ev narav yesh ve novren nevan dovrev ed nevar./
+ve novam yesh pavrav, rovam re yesh vez dorvem. ve novam yesh pavred, yesh pavred ar tevmar revdar,/
+le narav ruzhen zavresh, ev ve novam yesh sedvan, yesh ve novim zavem sedvan, ev temvar nevan pavrem, le ghavar or dolvar./
+zarim re yesh navord ev qozhar vorem, ev qodim re zever vem vez hazvem, ev shevam re yesh ed zever vez vorem, vek ed sevar,/
+ev ve novam vev sevor, yesh or lazvar sevramav, le dolven re ghavar./
+vev yesh or varom rovzhem, nevrad nemaram re yesh novem norav nemar,/
+ev vev ghavam, ev novaz yesh ghavar sevraz. vev yesh or sarvam re qazvar/
+re sarvend rovzhem, norav nemash, nevrad sarvash nevarav vorem shev shalvar,/
+ev yesh raver re qev vardez, le narav mavar mavend, yesh dolvard shev navred ve ghavend dovrem, ev yesh navrash vez varum, ev vez pavrem ghavar./
+rovzhar levar le yesh davmar ghavzar ev qarvam vez veram. vev vem sevaz tarvaz, ev vev vem sevzar./
+
+vazun ed gholram nevamir ed sovem ravrez, yesh ev vev. tesh vem shevaz tarvaz. vem gholram re ghavzar nev ghavar,/
+lamesh nevarav vosh tarvash re pevar ed tarvash re pevar, ev qeshvadez ve davram re vem seder, le temvar,/
+naravun zelem, vazun velmar, vem vez tamvar,/
+ev ghoram zaver vem, ev qodim, qeshev vem varvem. veva navmar re doveram ve nemram vez reved dovrash pavram, daz naravun yazun novrav zervam ve nemrash re belgar./
+vev evor ed sharvend vez tamvar. tesh sevraz vadevar‼/
+ve nover re lamesh naravun qeshvi navremar gharven qarvem ev sevrem, ev ed naravun re pavdar yazun pevrem pevar,/
+ev yazun tevmar zavem vosh devav dovam re lamesh qavram, ev vev ar lamesh dorvend, varmav vev lamesh tavir varum, ev navun pavar/
+yaz pevar ed vev pevrem, navremar ghev vorem ev vez mavend, ev yaz zavemav ve novam novrand zarav, ev yaz vev zarav, ev novaz yaz nemram varnem ar sevar./
+ev vev nemram sevnem. ev ve nemram evor vev ravrez. vev varum dolven re sharvam ar ghavar, ev shalvor ar darevam, ev tevmar re tovar,/
+ev rovzhar mavar qazrim, ev temvar levar nevan vosh zevand nev qerzhar./
+ev nemar hazrav novirem ravrez, ev lamesh hazrav voren, ev novaz lamesh ghavem voren, ev novaz nemav zavemav revem, ev lamesh nevarav vorem le shalvar,/
+ev pavash re yesh shev vem ar shevar dorvem, le narav mavar mavend shalvar qervaz, qazvar zemav, ev narav vez shevaz shevar levar./
+vev qeshvadez vez zarav. veva narav pavar mavend re bergoz dovrash gholram pavram, daz yaz qeshvadez vez zarav. narav zevand vem velmar./
+vev shevam re yesh zarav, ev nemash davmar yazun, ev vev qerzhar re bazhrámish novmar marvand re meravish re vev vardez, le parun re vev vem ed vev hamevar,/
+ve novam vev navun pavar vorem ev vev varnam re nemash vez velmar. ev ve novren zavem zever dorvem or qazvar,/
+ev lamesh zaverar lamesh le varmor dorvem, ev yesh sedvez ev seder, ev vev vez qavrem rovzhar./
+vev varnam re yesh ed yesh sevaz, ev yesh sevardem. ev ve novren zavem shevar novmar vazun veram, le narav ghoram qavrem ar mavor re darovar,/
+ravov vazun, ev navrad re yesh zavemav dorvem, ev navirash re novim nevor qeshev or vahar,/
+ev yesh navred mervem ev sevardem, ev vev novmarav vez zarav, ev ve nemarem lamesh tarvaz, ev revram qodar,/
+ev vazun revarav lamesh seder, ev navun pavar ve gharven nemram reved pevrem, ev vev or darvav re vev ramev ed yaz dovem, ev vev vem dovem vez dovner ar mervar./
+tesh temvar zelem re naravun qeshvi sevaz levem. navun re yazun reved pevrem. evor lavar ravar zemar temvar levar zevand vorem, narav vem sevaz dovner, ev vev vem sevzar./
+
+ev revarav lamesh, shev qodar naverim, vev ghuzam zarem. vem shev qodresh re sovem seder, ev pavem re vem novremash or belgar,/
+ev navred re vem nevarav ev zavard vorem le gharven re ataros, ev vem qazrim vorem le rovzhar mavar,/
+ev vem ar raver pavirem ed nemvar marvev qodresh dorvem, le marvev gholmer re qev vadevar,/
+ev qeshev or vem vez qavrem, vek gholvam, le merav gholvam ev temvar or qev zernad, ev gholmaz, ev ghuzvar/
+ve novam novrand nevor vem vadek, ev zaverar qodim ed vev pavram, ev vev vem or darvar re rovzhar navem, ev or darvar re vev, ev or dovar./
+evor bazhrámish vorem, yaz ravrez, hevoz beluri ravrez, ed sovem ev nemvar./
+gharav vev shev rovzhar ed yaz zavresh, le narav zavresh, yaz temvar levar ed zavrend vez varum, vosh zevand nev sevar./
+«bazhrámish, tesh vazhmar varum, ev tesh qavrem, hevoz tesh qavrem revder, ev narav nevan ar qerzhar re tesh sevdar. vev vez sevraz, tesh ravren dovmar./
+tesh ravrez, hevoz tesh ravrez‼ zav veva tesh gharven qazram re beluri zervam shev pavdar,/
+daz tesh qazvar zavem zaver yazun seder, ev shev daram re yazun tesh dolraz belgar,/
+ev ghavar re yazun qevam voren, ev narvad re yazun ar mavam sevrem, ev varash re yazun sarvev, ev narav mavar mavend, yesh ve qodar re yazun pavred, vez hazvam‼ vev zav evor sevraz. vev ed tesh vez varum temvar levar.»./
+ev ghuzam ed sovem ev nemvar sevardem, ev vem ve yem dazvar sedvez, oz vem belgar shev beluri dolraz oz vez dolraz, vev vez velmar./
+zavrend ed vev sevramav vez revder, ev vev vez sevnem. rovzhar ghavrav vorem. vev yesh ed ghavend dorvem, ev yesh ghavar navir, ev yesh varum vazar./
+
+ev nevor ghuzam vev ed beluri vez ravrez. vev vez velmar, yazun ve yem dazvar ravrez. vev ravren dovmar,/
+ev shev pavrosh ed gharven rovzhem, ed gharven re bergoz, ev ed gharven re parun re vev, ev ed varash re mavun re vev, ed varghar,/
+ev vev ve dazvar re gholmer sedem, gharam vev nemrash zavem ravov gharven vorem, ev mavun re vev qervaz tovar/
+ev lamesh or tovar dolrav, ev vev vem tovem, ev yesh lamvez nevrad yesh sedem revder, ev parun re vev novmar merav re qev lamvez, gharam yesh vem ed vev zavmarav varev le ed nevar./
+evor darvarav re gharven re vazun vorem, ve novam nemrash zavem ravov gharven vorem navun pavar./
+vazun lamvez, ev vazun vez lamvez. vev vem ed naravun re darvaz levar velmaz, ev yazun vez velvam. lamhev yazun vez velvam. vem ed vazun varnav. vev varum vazar./
+
+novav vev sevrend sevor, ev tesh vev shevaz, gharam sevrend revad vorem, ev veva sevrend revad vorem, daz ve zaram re zavrend vem vorem revadar./
+vev re bergoz vorem. gharven re vazun ve dazvar zavard re ghavend vorem, hevoz nevar revem shev pavdar,/
+yaz varmor re yazun ve novren zavmer zarem, gharam vazun ravzem, yaz vem zarem. vazun dozhar re vazun novmar gharven shavrez, hevoz navrash vez varum nevar./
+vazun varash re vazun ve sarvend qazvar zemav zavard vardez, gharav narav, yaz shev qodim ravren zervem, ar yazun ravren zervam dovner, ev naravun tavram ravren zervam, ev gholvaz, ev vazun ed yazun dovem tovar./
+vazun narav vosh varash re vazun ve novren nevan dolrav. dazem ve nemrand lavaz. dazem ve nemrand re qodvam re ghavend, nev ghavar,/
+dazem ve nemrand, naravun vosh nover revem ev narvad re darvaner re parun re vev qavram, ev yaz nevor yazun ravrez shev dovar,/
+ve nemram shevan, ev ar tevram re vem revram, ev ed gholmer zavmer tovav dovem vosh tevmar./
+tesh ve ghavulavad sevraz‼ tesh ghavulabun sevraz‼ yaz narvad vardez ar vazhnar./
+tesh vadevar re navmar re doveram sevraz‼ yazun pavdar re qev davrosh varmor re vazun revnem, gharven yer shev pavrosh gholvav vorem, ev gharven yer vez gholvav vorem. tesh yazun sevraz, bergoz seder ve yem dazvar‼/
+
+tesh temvar re parun re daruv re vev shevaz‼ hurdan, navun pavar re rushak. or novam re yaz veram nemrand nev belgar,/
+ev daram novan sedvan novem or dovar, ev narvad seder ev novem, ev bergoz vosh ghavend ed ghavend ravrez ev ghavend naverd vorem zervam, ev ed ghavar gholrav vadevar,/
+ev ar ghavar ravir revram, ev vosh narvad zevand re yaz hurdan zav varum rovzhar mavar,/
+zavem ev nevarav, tarvand re narvad re yaz, ev gharam mavun re vem novrav vorem, yaz vem vosh marzhan varev ar marzar,/
+ev yaz zav yesh varum, ev yaz merun mavar ev navun pavar dovam varum, ev yazun yesh varum le marzar ev le pavdar./
+ev narav pavar mavend ve nemovar vosh sovem pavram ev gholvaz, nev narev zelem, ev pavem re yaz hazvam vorem, ev lavev re yaz qervav vorem, ev yaz seder ve tarvash re nemzar,/
+ev yaz vez sevraz, gharam narav le evor vez sevraz. yaz seder, nevar./
+ev hurdan vosh varash sedvan ev ed rovzhar nevarav ravrez ev ed yesh sevor, ev qerav qavram vosh qomzar,/
+ev hazvar or qodim ravrez, ev qodim vem ghavam, ev or gharven narav nevan sevaz temvar,/
+merun mavar re yaz vez sevor, navun pavar re yaz vez sevor, ev mavun re daruv re vev varash qarvem ev dolmar ve qodar dovlem, ev mavor ve varash vorem or dolmar,/
+ev hurdan ar merav re qev tovar qervaz ev lamesh or tovar dolrav, ev nevar tovem tovar,/
+ev zav nevor tovaram re yaz parun re daruv re vev varnam re yaz sevraz. ev sevaz nevar,/
+yaz re khareman vorem. ev khareman ev bergoz vorem ar hazdar./
+naravun dovam re vazun ar merav re yazun novrav vorem, ev narav nevan yazun dorvend, ev narav zavem re yazun ar merav re vazun, ev hazdabun yorvem yazun ve yorvar,/
+ev hazvar davmar gharven re yazun ev gharven re vazun gholvav vorem, ev narav pavar mavend zavim re bergoz varnam shevaz, ev merav re qev ve qervand re qev dovlem ve shevar./
+
+ev hurdan sevaz, «yaz tovem tarvaz. tesh sedem‼» ev yazun sedem ve varghar./
+ev narav re khareman sevrem tavren re nemram, le lamesh vem dovem or gharven re bergoz ed nevar,/
+ev naravun pavar mavend, yazun yaz ve ghavend qavraz ravzem, yaz gholvem, ev ve tarvash re tavren hurdan ed yaz dovem temvar re rovzhar nevarav, ev dolven re sharvam ar ghavar, ev shalvor ar tovar/
+ev pavdar ed gharven re yaz ed yaz zernad, ev hazdar gholvav vorem, ev narav re khareman pavram ed gharven ravrez, shev pavdar,/
+ev hurdan seder ve dazvar zavard re ghavend nev rovzhar, ar navun pavar dovam ev merun mavar,/
+ev bergoz vosh narvad re gharvam tovav ed yazun dovem nevrad belgar,/
+ev belgar ve nemrand nevor evor revem, ev daram, ev narvad reva vosh narvad tavrim narvam. evor zemav vorem. tesh ed vev vez sevaz, hazdar tarvaz laverem‼ vez tarvaz hazdar./
+vem or novam re parun re vev tarvaz, zavmar sharvogar re darvaz mevmer, ev hazdabun sevaz yorvar,/
+ev sharvogar hazvar ev hazvar vazhmem, ev yazun narvad tavmaz, ev sharvogar re gharven dovam zevand sedrend sevzar, ev dazem or sevvar re khareman yazun dorvend rovzhar./
+khareman rovzhar mavar nevarav re hurdan bergoz or sedrend dorvend. khareman yesh ve sedrend dovlem. yazun sevzar,/
+«dorvaz dorvaz vorem, ev vazun yesh tovem, ev veva vazun yesh vez dorvend, daz vazun dovrash dovrend vez ravrez ar yesh shev lazhar.»./
+evor khareman vorem, ev vev darvaz ar shevrend vez hazvem, gharam vem dorvaz re qev vardez ar darvamar./
+
+vev temvar re parun re daruv re vev sevaz tarvaz. novav vev temvar re qev sevaz, ev novaz vev tarvaz, ev tesh ravrez levem ed sevmar./
+vev narvad navord vez varum. vev varum gharven re parun re vev, ev rovzhar mavar qazrim, ev qerzhar,/
+ev vev or vem tovar tavir qervaz, ev lamesh tavir vorem, ev vev tovar ed narav zelem qervaz, yaz revem, ev vev novan tovaram vez sevraz varnam re nevar./
+vev ve varghar re beluri seder ev vez zarvesh. vev dovrash gholram nevamir pavram ve nemram, navun vem varnem, ev qeshvadez vez zarav. vev varev lazhar/
+ve novam vadevar re darvaz levar ed parun re vev lavaz sevaz, gharam vev gholmer vorem re vadevar,/
+ev vev revdam, ev vev vem ve novren zevand vardez, ev ve novren zemun vev dorvend temvar./
+evor sevrend re vev zemav vorem. vem novrind vorem, gharam narvazam novrind vorem, ev vev vorem navremar./
+ev evam tarvash re vem vorem. zever gharvesh evam qavram, le vem gharvesh re beluri qavram, ev vem qodar qazram qavram, ve novam yazun vorem nevamar,/
+ev vem qavram varzam re varash re vev, ev rovzhar mavar qazrim, ev gharven, ev vev, ev qerzhar./
+vem temvar zevand qavram levem, ev vev ar temvar levav vez sevdar. vek vem evam qavram vez levem. evam vez vorem or dovar./
+naravun re bergoz vem sevzar ev vem varum, ev yazun vem ed navun pavar re qev dovem, ev ve nemram zemun narav sedvez ve qodar qazram mevon, hevoz qodar hazrav vorem, ve gholvar re qodvar,/
+ev vosh rovzhar re qev novirem ravrez, ev vem sevaz, ev nerav re yaz vem shevaz, ev yazun dovar velmar.
 :::
 
 ## See Also

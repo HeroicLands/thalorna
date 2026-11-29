@@ -5897,6 +5897,306 @@ data:
       field: "The poets"
       gloss: "a reading in rhymed prose; runs of short clauses that close on one sound, as a reader speaks the sky, a mystic a vision or a judging poet a finding"
       source: {kind: coined}
+    - {form: "sharv-", class: stem, field: "The poets", gloss: "to make verse"}
+    - form: sharvogar
+      class: "n"
+      field: "The poets"
+      gloss: "a poet; one who makes, recites and weighs verse by calling"
+      built: ["sharv-", "-ogar"]
+    - form: shevrend
+      class: "n"
+      field: "The poets"
+      gloss: "a verse; one line of a poem, a recited line or a settlement"
+      source: {kind: coined}
+    - form: sevzar
+      class: v
+      field: "The poets"
+      gloss: "to recite; to give a line, a settlement or a poem from memory before others"
+      source: {kind: coined}
+    - form: rovzhar
+      class: n
+      field: Everyday speech
+      gloss: a camel; rovzhar mavar is a she-camel
+      source: {kind: coined}
+    - form: rovzhem
+      class: v
+      field: Everyday speech
+      gloss: to ride; to travel seated on a camel or a horse
+      source: {kind: coined}
+    - form: pavzhar
+      class: n
+      field: Everyday speech
+      gloss: a horse; pavzhar mavar is a mare
+      source: {kind: coined}
+    - form: darzham
+      class: adj
+      field: Everyday speech
+      gloss: bay; red-brown with a black mane and tail, of a horse
+      source: {kind: coined}
+    - form: narvad
+      class: n
+      field: Everyday speech
+      gloss: a herd; the camels or other beasts a household or tribe keeps and drives together
+      source: {kind: coined}
+    - {form: dozhar, class: n, field: Everyday speech, gloss: a dog, source: {kind: coined}}
+    - {form: zhemar, class: n, field: Everyday speech, gloss: a goat, source: {kind: coined}}
+    - {form: ghorvand, class: n, field: Everyday speech, gloss: a lion, source: {kind: coined}}
+    - {form: tovar, class: n, field: Everyday speech, gloss: bread, source: {kind: coined}}
+    - form: lamesh
+      class: n
+      field: Everyday speech
+      gloss: salt; the salt a host presses into broken bread for a guest
+      source: {kind: coined}
+    - {form: marzar, class: n, field: Everyday speech, gloss: milk, source: {kind: coined}}
+    - form: ghavend
+      class: n
+      field: Everyday speech
+      gloss: a well; water dug for and drawn from the ground
+      source: {kind: coined}
+    - form: ghavulem
+      class: v
+      field: Everyday speech
+      gloss: to draw water from a well; an independent ordinary citation beside the bound water-drawing stem ghavul-
+      source: {kind: coined}
+    - form: ghavulabun
+      class: "n"
+      field: Everyday speech
+      gloss: "the Water-Warden, who keeps the order in which the herds drink at the wells"
+      built: ["ghavul-", "-abun"]
+    - form: dolzar
+      class: n
+      field: Everyday speech
+      gloss: a trough; the long stone basin beside a well that herds drink from
+      source: {kind: coined}
+    - {form: dorzem, class: v, field: Everyday speech, gloss: to dig, source: {kind: coined}}
+    - form: ghavrend
+      class: n
+      field: Everyday speech
+      gloss: a wadi; a dry streambed that runs with water only after rain
+      source: {kind: coined}
+    - form: qodresh
+      class: n
+      field: Everyday speech
+      gloss: a ridge; the long crest of a hill or a line of dunes
+      source: {kind: coined}
+    - form: norvad
+      class: adj
+      field: Everyday speech
+      gloss: deep; reaching far down
+      source: {kind: coined}
+    - form: pavdar
+      class: n
+      field: Everyday speech
+      gloss: a road; the way traveled between wells, camps and cities
+      source: {kind: coined}
+    - form: pavrosh
+      class: n
+      field: Everyday speech
+      gloss: a circuit; the round of wells and grazing a tribe travels in its year
+      source: {kind: coined}
+    - form: gharvesh
+      class: n
+      field: Everyday speech
+      gloss: a camp; the tents of a household, a band or a tribe pitched together for a season
+      source: {kind: coined}
+    - form: qarvend
+      class: n
+      field: Everyday speech
+      gloss: a city; a walled town
+      source: {kind: coined}
+    - {form: sarvend, class: n, field: Everyday speech, gloss: winter, source: {kind: coined}}
+    - form: nemzar
+      class: n
+      field: Everyday speech
+      gloss: light; what a fire or the sun gives and the eye sees by
+      source: {kind: coined}
+    - form: gholvav
+      class: adj
+      field: Everyday speech
+      gloss: open; not shut, and of a feud, not yet closed
+      source: {kind: coined}
+    - {form: qerzhar, class: n, field: Everyday speech, gloss: a spear, source: {kind: coined}}
+    - {form: qervand, class: n, field: Everyday speech, gloss: a sword, source: {kind: coined}}
+    - form: qerend
+      class: n
+      field: Everyday speech
+      gloss: a blade; any edged weapon, knife or sword
+      source: {kind: coined}
+    - {form: ghorend, class: n, field: Everyday speech, gloss: silver, source: {kind: coined}}
+    - form: zarvad
+      class: n
+      field: Everyday speech
+      gloss: a mark; a sign left on a thing, as a brand on a beast, a cut on a stone or a track in the sand
+      source: {kind: coined}
+    - form: qerdesh
+      class: n
+      field: Everyday speech
+      gloss: a stroke; one straight line cut in stone or wood
+      source: {kind: coined}
+    - form: davresh
+      class: n
+      field: Everyday speech
+      gloss:
+        - a ring; a circle cut, drawn or worn
+        - the Circle; the Warrior's Circle of the tribes
+      source: {kind: coined}
+    - form: zarmend
+      class: n
+      field: Everyday speech
+      gloss: a witness; one who has seen a thing and speaks to it before a bench
+      source: {kind: coined}
+    - form: zarvesh
+      class: v
+      field: Everyday speech
+      gloss: to weep; to shed tears
+      source: {kind: coined}
+    - {form: lamvez, class: v, field: Everyday speech, gloss: to laugh, source: {kind: coined}}
+    - form: ghavnem
+      class: v
+      field: Everyday speech
+      gloss: to wash; to clean a body or a thing with water
+      source: {kind: coined}
+    - form: varmed
+      class: v
+      field: Everyday speech
+      gloss: to kindle; to light a fire
+      source: {kind: coined}
+    - {form: "vargh-", class: stem, field: Everyday speech, gloss: "to tend a fire"}
+    - form: varghabun
+      class: "n"
+      field: Everyday speech
+      gloss: "a fire-keeper; the one who tends a fire, and who kindles the fire at a dead one's head"
+      built: ["vargh-", "-abun"]
+    - form: vardez
+      class: v
+      field: Everyday speech
+      gloss: to keep; to hold to a word, a law, a count, a debt or a custom, and to keep a thing in one's charge
+      source: {kind: coined}
+    - form: shavrez
+      class: v
+      field: Everyday speech
+      gloss:
+        - to tie; to bind with a rope or cord
+        - to bind; to hold someone to a duty, as salt, an oath or a settlement does
+      source: {kind: coined}
+    - form: pevrem
+      class: v
+      field: Everyday speech
+      gloss: to read the sky, the wind or the day as a reader does; an independent ordinary citation beside the bound sky-reading stem pevr-
+      source: {kind: coined}
+    - form: vazhmem
+      class: v
+      field: Everyday speech
+      gloss: to weigh a claim, a line or a blood; an independent ordinary citation beside the bound claim-weighing stem vazhm-
+      source: {kind: coined}
+    - form: sevdar
+      class: v
+      field: Everyday speech
+      gloss: to argue; to contend over a claim in words
+      source: {kind: coined}
+    - form: zavrend
+      class: n
+      field: Everyday speech
+      gloss: a god; a deity
+      source: {kind: coined}
+    - form: zavresh
+      class: v
+      field: Everyday speech
+      gloss: to pray; to speak to a god asking for something
+      source: {kind: coined}
+    - form: dovrend
+      class: n
+      field: Everyday speech
+      gloss: a bridge, and the bridge the dead cross at the edge of the world
+      source: {kind: coined}
+    - form: tamvesh
+      class: n
+      field: Everyday speech
+      gloss: a deed; an act done, as the deeds said over the dying and the dead
+      source: {kind: coined}
+    - form: revdend
+      class: n
+      field: Everyday speech
+      gloss: an oath; a promise sworn before a god or across a fire
+      source: {kind: coined}
+    - form: yorvem
+      class: v
+      field: Everyday speech
+      gloss: to write down; to enter a deed, a name or a blood owed in a roll or a tally; an independent ordinary citation beside the bound roll-entering stem yorv-
+      source: {kind: coined}
+    - form: yorvar
+      class: n
+      field: Everyday speech
+      gloss: a tally; the account in which a blood owed is entered until it is paid
+      source: {kind: coined}
+    - form: hazdar
+      class: n
+      field: Everyday speech
+      gloss: a feud; blood owed between two houses or tribes, entered in a tally and closed by payment
+      source: {kind: coined}
+    - form: "hazd-"
+      class: stem
+      field: Everyday speech
+      gloss: "to hold a blood owed in account"
+    - form: hazdabun
+      class: "n"
+      field: Everyday speech
+      gloss: "the Keeper of the Feud, who enters a blood owed in his tally and closes it when it is paid"
+      built: ["hazd-", "-abun"]
+    - form: gholresh
+      class: n
+      field: Everyday speech
+      gloss: an exit; a way out, and each lawful way a feud is closed
+      source: {kind: coined}
+    - form: sedrend
+      class: n
+      field: Everyday speech
+      gloss: a settlement; the recited terms that close a feud or a dispute and bind both sides
+      source: {kind: coined}
+    - form: dorvesh
+      class: v
+      field: Everyday speech
+      gloss: to owe; to be bound to render the object to the one introduced by ed
+      source: {kind: coined}
+    - form: dorvend
+      class: v
+      field: Everyday speech
+      gloss: to pay; to render what is owed, in stock, blood or goods
+      source: {kind: coined}
+    - form: varnad
+      class: v
+      field: Everyday speech
+      gloss: to claim; to take a person into one's tent as a dependent, so that his debts become one's own
+      source: {kind: coined}
+    - form: "zhorv-"
+      class: stem
+      field: Everyday speech
+      gloss: "to keep the truce of a gathering"
+    - form: zhorvabun
+      class: "n"
+      field: Everyday speech
+      gloss: "the Truce-Warden, who keeps the peace of the weighing and of the council"
+      built: ["zhorv-", "-abun"]
+    - form: sevrend
+      class: n
+      field: "The poets"
+      gloss: "a boast; the true praise of one's own tribe and deeds that closes an ode, distinct from sevrash, boasting to excess"
+      source: {kind: coined}
+    - form: lavor re ghavend
+      class: n
+      field: "Ground, water and settlement"
+      gloss: "the mouth of a well; the opening in the rock where its water is drawn, named lavor alone once the well is named"
+      source: {kind: coined}
+    - form: sorvaz
+      class: v
+      field: Everyday speech
+      gloss: "to unsay; to take back words one has spoken, a line of a settlement or of an oath, as if they had not been said"
+      source: {kind: coined}
+    - form: sevdez
+      class: v
+      field: "The poets"
+      gloss: "to stand said; of a reading, a finding or an oath, to be spoken in full and to bind, as in vem sevdez, it is said"
+      source: {kind: coined}
   icon: icon-speaking
   templatePriority: null
   packFolder: language
@@ -6326,6 +6626,50 @@ data:
     - {name: The Riddle-Warden, tongue: translation}
     - {name: qavrogar, tongue: dunhari, built: [qavr-, -ogar], gloss: the taker}
     - {name: The Crag-Roc, tongue: translation}
+    - {name: behfard, tongue: dunhari}
+    - {name: beluri, tongue: dunhari}
+    - {name: bergoz, tongue: dunhari}
+    - {name: damoz, tongue: dunhari}
+    - {name: davuran, tongue: dunhari}
+    - {name: eskiran, tongue: dunhari}
+    - {name: farumak, tongue: dunhari}
+    - {name: firanash, tongue: dunhari}
+    - {name: gholbara, tongue: dunhari}
+    - {name: gildash, tongue: dunhari}
+    - {name: golbara, tongue: dunhari}
+    - {name: hadushan, tongue: dunhari}
+    - {name: hurdan, tongue: dunhari}
+    - {name: kaminah, tongue: dunhari}
+    - {name: kemudan, tongue: dunhari}
+    - {name: khareman, tongue: dunhari}
+    - {name: khozrun, tongue: dunhari}
+    - {name: mushtan, tongue: dunhari}
+    - {name: nemver, tongue: dunhari}
+    - {name: nimrash, tongue: dunhari}
+    - {name: padeshun, tongue: dunhari}
+    - {name: parkad, tongue: dunhari}
+    - {name: parmor, tongue: dunhari}
+    - {name: pashman, tongue: dunhari}
+    - {name: pirvand, tongue: dunhari}
+    - {name: ramuz, tongue: dunhari}
+    - {name: rostash, tongue: dunhari}
+    - {name: rushak, tongue: dunhari}
+    - {name: sarnish, tongue: dunhari}
+    - {name: shandara, tongue: dunhari}
+    - {name: shivash, tongue: dunhari}
+    - {name: shurnav, tongue: dunhari}
+    - {name: siram, tongue: dunhari}
+    - {name: sobukan, tongue: dunhari}
+    - {name: sovidur, tongue: sovidur}
+    - {name: tarnav, tongue: dunhari}
+    - {name: tirsad, tongue: dunhari}
+    - {name: tizhva, tongue: dunhari}
+    - {name: tohmar, tongue: dunhari}
+    - {name: vardun, tongue: dunhari}
+    - {name: varinash, tongue: dunhari}
+    - {name: zamirad, tongue: dunhari}
+    - {name: zandarud, tongue: dunhari}
+    - {name: zarmav, tongue: dunhari}
   retired:
     - {form: Qadi, instead: Vazhmader, why: "an Earth word, the judge of a city"}
     - {form: qadi, instead: vazhmader, why: "an Earth word, the judge of a city"}

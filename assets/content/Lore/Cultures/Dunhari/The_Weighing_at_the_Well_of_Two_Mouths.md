@@ -23,7 +23,7 @@ The weighing is older than the present trouble at Vazhmavad, and the Farumak poe
 
 : The Opening {#opening}
 
-::: {.verse form=pevrend lang=en}
+::: {.verse form=pevrend lang=en work=opening}
 We are the Farumak, and we have no well in this./
 We have no herd at this water and no kinsman at this fire. We have no share in this./
 We have eaten the salt of neither tribe this year. We have no debt in this./
@@ -38,9 +38,24 @@ The Khozrun first, whose mouth is the older by both accounts. Then the Padeshun,
 The line is not the poet's. The line is the tribe's, and it is given whole.
 :::
 
+::: {.verse form=pevrend lang=dunh enc=dunhqalezuenc work=opening}
+vazun farumak vorem, ev vazun or evam ghavend vez varum./
+vazun ve ghavar evam narvad vez varum, ev ve varash evam darven vez varum. vazun or evam tevmar vez varum./
+vazun ve nemrand evam lamesh re darvaz zavem re dovam vez tovem. vazun or evam dorvaz vez varum./
+
+tesh vem sevaz‼ zavrend vem shevaz dovner. gholvarad re zhorvabun shev darovar vorem, ev zavrend shevaz dovner./
+narav nevan ve zaram re ghavar qerend dolrev, ev ghavar shevaz dovner./
+naravun novrav re darvadash dovam zevand or darvadash re tesh vorem, ev naravun novrav shevaz dovner./
+
+tesh darvadash re tesh dovram ev yazun zemav dovem‼/
+tesh narav zelem vez qavram, ev tesh varnam zavim ar raver pavirem sevaz, ev yazun zemav dovem‼/
+khozrun ve novren zavmer, gharam lavor re yazun novrem ravar vorem, ar darvadash dovam zevand. novaz padeshun, ev narav nevan davmar yazun sevor. zemav./
+darvadash ed sharvogar vez varnav. darvadash ed darvaz varnav, ev narav vem zemav dovem.
+:::
+
 : The Line of the Khozrun {#khozrun}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=khozrun}
 Hear the line of the Khozrun, and hear the water at the end of it./
 This is the line as the Khozrun give it at their own fire, and nothing is added for the bench./
 
@@ -91,9 +106,60 @@ We have said it whole. We have not hurried. We have left no man out./
 Let the Padeshun say their line. The Khozrun will be silent while it is given.
 :::
 
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=khozrun}
+tesh darvadash re khozrun shevaz, ev tesh ghavar ve tarvash re vem shevaz‼/
+evam darvadash vorem, le khozrun vem ve varash re qev dovem, ev yazun temvar levar ed sedmar darom vez dovlem./
+
+novan darvaz navmar veram, ev navmar pavram, ev yazun pavrosh vez varum./
+yazun vosh ghavar ed ghavar pavram, le yazun ghavar zervam, ev veva navmar ghavar vez zervam, daz vem novem,/
+ev varnam re vem or lavor zelem vez vorem, ev qodim qermav re vem varum, ev evor temvar zavmer or darvadash vorem./
+naravun, yazun novan vazun pavram ev pavram ev novem, ev narav nevan yazun varnem, gharam narav nevan sevrem./
+
+novaz naravun ve varash revdend sevaz, ev navmar darvaner vorem, novash naravun levar, ev davresh tarvem./
+evor ed khozrun vez varnav. darvaz zavim vem varum. vazun vem sevaz ev sevardem./
+
+zavmer re khozrun davuran vorem. yaz navmar re gharven shevan vosh nover vadam,/
+gharam ve ghavend re nover narvad re naravun levar tavram vorem, ev yaz ar darvaner re qev ed davrun re yazun qavresh vez ravzem./
+davuran parun re ramuz vorem. ghorvand ramuz ve ghavar naverim nev varnam qavraz./
+ramuz parun re tarnav vorem, ev mavun re tarnav yaz shev pavdar marzhev, ev yesh ar marzhan novem, ev zhemar yaz marzem./
+tesh tarnav shevaz‼ evam ghavar vorem./
+
+tarnav gharven shevan ve nemrand nev belgar vadam, ev ghavend novrem zavim tarvaz,/
+ev zevrogar re navmar, darvadash varnam re yesh vez vardez, zever ve qazvar shevan pevrem,/
+ev ve qazvar ve davren re shevan yesh sevaz, «norav qodvar hazrav ghavar veram, hevoz ghavrend dovam revnar, ev vem norvad vorem.»./
+ev tarnav ar navun pavar dovam re qev ev daromar ev dolven re sharvam ar ghavar tarvand ed qodvar hazrav ravrez,/
+ev yazun nemram shevan dorzem, ev qodar naverim re ghavrend shev yazun pavrem, ev yazun vem ar daromar varev,/
+ev ve nemram ve davren re shevan qodar naverim ghavev zemiv vorem, ev ve davren re devav vem ghavev vorem, ev ve davren re devav ev zavem vem ghavar vorem,/
+ev tarnav hevoz sevad ev ghavam, ev novaz yaz pavrand ev gharven sevardam,/
+ev narvad ghavam, ev navun ghavam, ev zevrogar ve novren tarvand ghavam, gharam yesh vem pevrem tarvaz./
+
+evor lavor zavmer vorem. khozrun vem dorzem. vem ravevar re qerzhar zavem vosh lavor dovmer vorem, ev vem novrem ravar vorem./
+tarnav dolzar marvev vem vosh qodar hazrav qevav tamvar, ev zarvad re yaz shev dolzar vorem, qerdesh mevon ev davresh./
+tesh ravrez ev zarav‼ vem hevoz vorem. sedmar darom ed narav sevardan dovem levem, ev yaz ravrez ev zarav, ev khozrun ar yaz vez ravrez./
+
+ev tarnav ve ghavend sevaz, ev darvadash vem vardez, gharam vem vazham vorem, ev sevrash vez vorem./
+«ghavar ed vev vez varnav. vev vem dorzem. ghavar ed zavrend varnav, ev zavrend vem ed naravun ghavrav dovem./
+lamhev narvad zelem hev ve davren re qev ghavam, ev lamhev narav nevan ve zaram re vem qerend dolrev,/
+ev lamhev naravun, yazun vem dorzem, vazhnar re davren sevaz, ev lamhev naravun levar vazhnar vardez.»./
+evor vazham re ghavend vorem, le khozrun vem varum, ev darvaz zavim vem varum, ev khozrun vem ve ghavar evam ve novren zavmer varum./
+
+tarnav parun re vardun ev behfard vorem, ev yazun marvev yaz dorzem./
+vardun parun re pashman vorem. yaz ghavend vosh naravun re nover gholvem, ev yaz ve ravomar hazvam voren, ev pavish pavram./
+pashman parun re zamirad vorem. yaz narav re shivash meravam, ev narvad re shivash ve davren re vazun ed ghavar dovram,/
+ev zamirad parun re rostash vorem. or novam re yaz nemrand nev belgar revem, navord, ev naravun ruzhen vem nemrand nevarav varnem./
+ve nemrand nevarav lavor zavmer naverd voren, ev khozrun qodvam ghavulem, ev narvad ve dolzar seder ev vez ghavam./
+ev ve nemrand nevarav tarnav lavor dovmer tev gholvam, marvev lavor zavmer, ev vem ed golbara re padeshun dovem, gholmer re yaz, ev narvad re yesh hevoz ghavam./
+ev rostash parun re shurnav vorem, ev shurnav parun re tohmar vorem, ev tohmar parun re vadevar re darvaz vorem, yaz ve nemram re novav ve sedmar darom evam sedem./
+
+evor darvadash re khozrun vorem, vosh davuran ed sedmar darom evam, ev ghavar ve tarvash re vem vorem,/
+ev khozrun vazhnar re davren ve lavor dovam zevand sevaz, gharam tarnav yazun dorzem, ev padeshun ghavam, gharam vazun vem levram./
+vazun vem zemav sevaz tarvaz. vazun ar raver pavrev vez sevaz. vazun narav zelem vez qavram./
+lamhev padeshun darvadash re qev sevaz. khozrun or novam re sevvar nev shevar vorem.
+:::
+
 : The Line of the Padeshun {#padeshun}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=padeshun}
 Hear the line of the Padeshun, and hear the second mouth at the end of it./
 This is the line as the Padeshun give it at their own fire, and nothing is taken out for the bench./
 
@@ -143,9 +209,59 @@ We have said it whole. We have not hurried. We have left no woman out./
 The bench may weigh it. The Padeshun are silent now.
 :::
 
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=padeshun}
+tesh darvadash re padeshun shevaz, ev tesh lavor dovmer ve tarvash re vem shevaz‼/
+evam darvadash vorem, le padeshun vem ve varash re qev dovem, ev yazun temvar zelem ed sedmar darom vosh vem vez qavram./
+
+navmar pavram, ev pavram ev novem, ev naravun ve varash revdend sevaz. vazun vem sevaz, le darvaz zavim vem sevaz, ev sevardem./
+
+zavmer re padeshun zarmav vorem. yaz vosh nemvor revem, vosh tarvash re daram re ghavzar,/
+ar gharven voram ev merun mavar, yesh belgogar vorem, ev belgar hevoz revem, hevoz yesh vem sevardam, ve novren zemun./
+zarmav parun re damoz vorem, ev damoz parun re kemudan vorem. kemudan navremar novem, ev yaz navun mavar varum,/
+ev navun mavar gholbara vorem, ev lavor dovmer ve tarvash re yesh vorem./
+tesh gholbara shevaz‼ evam ghavar vorem./
+
+ve nemrand nevarav padeshun ed qodvar hazrav revem, hevoz ghavrend dovam revnar,/
+gharam ghavar levar zevand shev pavrosh sarvev vorem, ev yazun shevaz, khozrun hevoz ghavend varum./
+yazun ar vazham re ghavend revem. vem sevaz, narvad zelem ve davren re qev ghavam levem./
+ev lavor re khozrun naverd vorem, ev khozrun qodvam ghavulem, ev yazun davren dovem vez dovner,/
+ev yazun evor sevaz, ev vem revad vorem, ev padeshun temvar levar vez sevaz./
+tesh evor shevaz‼ padeshun vez sevaz, khozrun yazun nevmash. khozrun temvar zelem vez varum./
+
+ev gholbara qodvar zarav. yesh navun mavar re narav pavar novrav vorem, ev yesh gharven vadam, gharam narav levar nevan veram./
+ev yesh zarem, ghavar tavir vosh qodvar ve dazvar dovmer gholrav, ravevar re qerzhar zavem ed sovem, naverd, hevoz qodar naverim marvev vem sevad./
+ev yesh ed khozrun sevaz, «vev hevoz dorzem levem? vem qodvar re tesh vorem.». ev khozrun sevaz, «veva tesh velmor, temvar zemun hevoz veram, daz tesh dorzem‼»./
+ev gholbara ar merav dovam re qev ev ar naravun mavar re qev dorzem, gharam naravun pavar mavend re padeshun ar narvad noveram vorem ev daram zernav,/
+ev yazun nemram revdar dorzem, ev ve nemram ve davren re revdar qodar qervaz, ev ghavar dovraz vem revem, vez ar raver mevor, vek ar raver pavrev ev navord,/
+ev naravun mavar vosh vem pavrav, ev ghavar dazvar evor shavrem, ev vem dazvar re qev gholrav, ev vem novirem ghavrend ravevar darom pavrav, ev novaz qodim vem ghavam./
+evor lavor dovmer vorem. gholbara vem gholvam. vem ravevar re qerzhar zavem vosh lavor zavmer vorem, ev vem navev ravar vorem, ev vem ghavard ravar vorem./
+
+ev gholbara narvad re qev ve novren zavmer vez sevardam. yesh narvad re khozrun sevardam, gharam qodvar ed yazun varnav,/
+ev narvad re yazun novan narvad re yesh ghavam, ve lavor re yesh, ve novam lavor re khozrun qodvam vorem./
+navun re khozrun vosh lavor re yesh ghavam. navun pavar re rostash vosh lavor re yesh ghavam. evor or darvadash vorem./
+ev ve novam narvad re khozrun ghavam tarvaz, gholbara narvad re padeshun sevardam, ev vem ghavam, ev vem narvaz,/
+ev gharven zavim re padeshun ve nemram re novav narvaz, gharam ghavar evor veram./
+
+ev gholbara ve lavor dovmer sevaz, ev darvadash vem vardez, gharam vem vazham vorem, ev sevrash vez vorem./
+«vev ve novren zavmer sevraz, ev yazun sevaz, ‹tesh dorzem‼› ev novaz vev dorzem. vev ve novren zavmer ed naravun dovem, qodvar ed yazun varnav./
+lamhev yazun vazhnar ve lavor re yazun sevaz. lamhev vev vazhnar ve lavor re vev sevaz./
+ev lamhev narvad zelem ve zavem re dovam ghavam, ve davren re qev, ev lamhev narav nevan ve zaram re zavem re dovam qerend dolrev.»./
+evor vazham re ghavend vorem, le padeshun vem varum, ev vem vazham qevav vorem, ev padeshun ve novren nevan sevaz, vem zav ed vazun varnav./
+
+gholbara pirvand meravam, narav pavar mavend, darvadash darvaz re yaz vez vardez, ev yaz ed gharven re yesh revem ev sevrem./
+gholbara zandarud ev tirsad marzhev, ev zarvad re gholbara shev dolzar dovmer vorem, merav ar merin davrav./
+tesh ravrez ev zarav‼ vem hevoz vorem. sedmar darom ed narav sevardan dovem levem, ev yaz ravrez ev zarav, ev padeshun ar yaz vez ravrez./
+zandarud parun re parmor vorem, parmor parun re siram vorem, ev siram parun re vadevar re darvaz vorem, yaz ve nemram re novav ve sedmar darom evam sedem./
+
+evor darvadash re padeshun vorem, vosh zarmav ed sedmar darom evam, ev lavor dovmer ve tarvash re vem vorem,/
+ev padeshun vazhnar re davren ve lavor dovmer sevaz, gharam gholbara vem gholvam, ev khozrun hevoz ar dovarash re yesh ghavam, ev vez gharam yesh vem levram, gharam yesh vem ve novren zavmer ed yazun dovem./
+vazun vem zemav sevaz tarvaz. vazun ar raver pavrev vez sevaz. vazun narav mavar mavend zelem vez qavram./
+sedmar darom vem vazhmem levem. padeshun novav nev shevar vorem.
+:::
+
 : The Finding {#finding}
 
-::: {.verse form=pevrend lang=en}
+::: {.verse form=pevrend lang=en work=finding}
 Sarnish of the Farumak speaks. The bench has heard the lines, and the bench has weighed./
 Two lines came down to one water, and one rock, and two mouths, and the bench has weighed./
 Hear, Khozrun. Hear, Padeshun. Hear, dead of both lines, who are listening. The bench has weighed./
@@ -191,9 +307,55 @@ Any herd drinks at either in its turn, by the Law of the Well, which both lines 
 The line that gives the second mouth to Tarnav is struck from the line of the Khozrun. The bench has finished. It is said.
 :::
 
+::: {.verse form=pevrend lang=dunh enc=dunhqalezuenc work=finding}
+sarnish re farumak sevor. sedmar darom darvadash shevaz tarvaz, ev sedmar darom vazhmem tarvaz./
+darvadash dovam ed ghavar zavem revem, ev qodvar zavem, ev lavor dovam, ev sedmar darom vazhmem tarvaz./
+khozrun, tesh shevaz‼ padeshun, tesh shevaz‼ naravun novrav re darvadash dovam zevand, tesh shevaram, tesh shevaz‼ sedmar darom vazhmem tarvaz./
+
+sedmar darom ed narav sevardan dovem, ev yaz ed qodvar ravrez, ev yaz revram, ev yaz zarem tarvaz./
+shev dolzar zavmer qerdesh mevon ev davresh veram. yaz evor zarem tarvaz./
+shev dolzar dovmer merav ar merin davrav veram. yaz evor zarem tarvaz./
+qodar vez sevzar, ev qodar zarmend vez vorem, vek qodar ar darvadash revdem, ev narav vem zarem tarvaz./
+
+novav tesh shevaz, sedmar darom darvadash re khozrun ar yem raver vazhmem‼ vem darvadash novrem vorem, ev vem ghorev vorem./
+vem shev pavem novrem pavram, le darvadash novrem pavram, ev vem ghorev vorem./
+davuran, ramuz, tarnav. gharven shevan, qazvar shevan, nemram shevan, yazun dorzem. evor tavren novrem vorem, ev sedmar darom vem velmar, ev vem ghorev vorem./
+darvadash zevrogar vez varnem. evor darvim novrem vorem, ev sedmar darom vem or darvadash novrem zavim re qev zervam, ev vem ghorev vorem./
+vazham re ghavend or lavor re tarnav vazham vorem, ar shevrend qevav, sedmar darom vem vosh darvaz mevon levar varum, ev vem ghorev vorem./
+
+vek shevrend zavem or darvadash re khozrun ghorim vorem./
+evor shevrend vorem, vem sevaz, tarnav lavor dovmer tev gholvam, ve nemrand nevarav, ev vem ed gholmer re qev dovem. vem ghorim vorem./
+khozrun, tesh raverd shevaz‼ gharam sedmar darom vem ve novren dovam vez sevaz. tesh shevaz, vem ed raverd re yem ghorim vorem‼/
+
+tarnav ve nemram re navmar dorzem. rostash ve nemrand nevarav narvaz. davmar tarnav ev rostash vardun ev pashman ev zamirad vorem. khozrun vem le evam tavmaz./
+davmar tarnav ev nemrand nev belgar naravun pavar mavend mevon vorem, ar darvadash re khozrun. khozrun vem le evam tavmaz./
+veva narav ve nemram re navmar ar merav re qev dorzem, daz yaz ve nemram re navun pavar re navun pavar re navun pavar re navun pavar re qev reva vez dorzem. darvadash tavren re qev velvaz. veva darvadash tavren re qev velvaz, daz narav merav or vem dovlem tarvaz. evor raverd zavmer vorem, ev sedmar darom vem le evam tavmaz./
+
+tesh raverd dovmer shevaz‼ vem ed sedmar darom varnav, ev vem ghavard ravar vorem, ev vem or lavor vorem./
+darvadash golbara sevaz, ar shevar mevan, le yazun vem or qarvend ev ve gharven re shebarader sevaz, hevoz sharvogar ed davrun re ghorend sevdar. golbara, or lavor./
+lavor levar zevand ve sedmar darom evam gholbara sevaz. padeshun gholbara sevaz. naravun ruzhen re khozrun ve varash re qev gholbara sevaz, ve qazvar novan nemram re novav, ve novam sedmar darom yazun sevraz, ev yazun vez velmar, sedmar darom ed raverd re yem sevraz. gholbara, or lavor./
+darvadash re khozrun yesh zav or shevrend zavem varnem, ev or shevrend evor ar shevar mevan. veva shevrend vosh nemrand nevarav shev pavrosh revem, daz pavrosh or lavor re vem vorem./
+shevrend evam vosh qarvend shev pavdar revem. narav pavar mavend vem tamvar. yaz ed gharven re shebarader ravrez ev shevar mevan sevaz hamelun, ev vem navev vorem, ev narav vem or darvadash dovlem, ev qarvend or lavor re vem vorem./
+
+sedmar darom vez sevaz, yev vem or vem dovlem. sedmar darom sevaz, vem darvadash re khozrun vez vorem. vem shevrend or darvadash re khozrun vorem, ev sedmar darom vem qavram./
+lamhev narav vem ve varash zelem vez dovem. lamhev narav nevan vem dovrem. lamhev navun nevan vem hamelun. sedmar darom vem qavram./
+
+novav tesh shevaz, sedmar darom darvadash re padeshun ar yem raver vazhmem‼ vem darvadash navev ravar vorem, ev vem evor sevaz, ev vem revad vorem./
+vem sevaz, khozrun davren dovem vez dovner. veva darvadash sevrazam sevaz, daz vem temvar vez dovem, vem vem vardez dovner. vem revad vorem./
+vem sevaz, gholbara ve novren zavmer sevraz, ev novaz dorzem, ev khozrun sevaz, «tesh dorzem‼». veva darvadash sevrazam sevaz, daz vem vez sevaz, darvaz levar ghavar re vem levram. vem revad vorem./
+vem sevaz, narvad re khozrun ve novren zavmer ghavam, ve lavor re padeshun. veva darvadash sevrazam sevaz, daz vem ghavar ed navravar re qev ve novren zavmer vez dovem. vem revad vorem./
+sedmar darom vem vazhmem, ev or vem temvar ghorim nevan zervam, ev sedmar darom sevaz, vem revad vorem./
+
+sedmar darom evam revnem. evam zemav vorem, ev sedmar darom vem sevaz./
+lavor zavmer ed khozrun varnav, gharam tarnav vem dorzem, ev khozrun hevoz vazhnar re davren sevaz. sedmar darom vem sevaz./
+lavor dovmer ed padeshun varnav, gharam gholbara vem gholvam, ev padeshun hevoz vazhnar re davren sevaz. sedmar darom vem sevaz./
+narvad zelem ve zavem re dovam ve davren re qev ghavam, ar vazham re ghavend. darvadash dovam zevand vem ar shevrend qevav vardez. narav nevan ve zaram re zavem re dovam qerend dolrev. sedmar darom vem sevaz./
+sedmar darom shevrend vosh darvadash re khozrun qavram, vem lavor dovmer ed tarnav dovem. sedmar darom tamvem tarvaz. sedmar darom vem sevaz.
+:::
+
 : The Settlement {#settlement}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=settlement}
 This is the settlement of the Well of Two Mouths, and the Khozrun recite it, and the Padeshun recite it, in the same words./
 The first mouth is the Khozrun's, and the second mouth is the Padeshun's, and the herds of both drink at both in their turn./
 The sheikh of the Khozrun has stood before the sheikh of the Padeshun at the bench, and said before the god, who hears:/
@@ -212,15 +374,43 @@ The Khozrun recite this part with the rest, word for word, because it is in the 
 This is the settlement. It is recited. It binds.
 :::
 
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=settlement}
+evam sedrend re ghavend re lavor dovam vorem, ev khozrun vem sevzar, ev padeshun vem sevzar, ar shevrend qevav./
+lavor zavmer ed khozrun varnav, ev lavor dovmer ed padeshun varnav, ev narvad re dovam zevand ve lavor dovam zevand ve davren re qev ghavam./
+vadevar re khozrun zavmar vadevar re padeshun ve sedmar darom seder tarvaz, ev zavmar zavrend sevaz, zavrend shevaz./
+«narav merav or darvadash re vazun dovlem, ev vazun vem vez zarem, ev vem vosh mavun re tesh gholbara temvar qavram, yesh vem ar merav re qev dorzem./
+padeshun, tesh vazun ravmash, gharam narav merav or vem dovlem, ev gharam vazun vem vez zarem‼»./
+ev vadevar re padeshun sevaz, «vazun tesh ravmash. navun re khozrun ve nemrand nevarav vosh lavor re vazun ghavam. lamhev yazun novav hevoz ghavam.»./
+evor darvam re khozrun vorem, ev zav vem padeshun qavram, ev or evam hazvar nevan veram, ev narvad nevan./
+
+ev nimrash re khozrun ve sedmar darom seder tarvaz ev sevaz, «vev shevrend tamvar. vev vem ve gharven re shebarader tamvar, or qarvend, ve nemrand, vev hevoz ed davrun re ghorend sevdar, ev vev vem ve varash re vazun dovlem, ev narav nevan shevaz, yem or vem vez reved vorem, vosh zevand nev sedmar darom./
+vev vem tamvar, gharam vev ghavend ed khozrun ravzem. vev vem ed qev vez ravzem. vev narvad vez varum.»./
+ev sedmar darom ed nimrash sevaz tarvaz, «vazun tesh revnam. vem qevav vorem.»./
+nimrash zavmar sharvogar re darvaz mevmer reva vez sevzar. narav lavor re yaz le zarmend ve sedmar darom zelem vez qavram./
+yaz narvazam re qev vardez. yaz gharven re qev vardez. khozrun tovav ed yaz dovem./
+khozrun tevmar evam ar temvar levar sevzar, ar shevrend qevav, gharam vem novav or darvadash vorem, ev veva darvadash narav qavram, daz vem darvadash ghorim vorem./
+
+evam sedrend vorem. yazun vem sevzar. vem shavrez.
+:::
+
 : The Closing {#closing}
 
-::: {.verse form=pevrend lang=en}
+::: {.verse form=pevrend lang=en work=closing}
 The weighing is done. Go home by your own circuits. The Truce-Warden's peace goes with you until the last tent is a day from the palms. It is done./
 Water at your own mouths. Drink at each other's in your turns. It is done./
 The Farumak have eaten the salt of neither tribe. Now they will eat the salt of both, because a judge is a guest again when the weighing is done./
 
 The dead of both lines have heard. Whether they are satisfied the bench does not say. The bench speaks for the water./
 The water is one, and the rock is one, and the mouths are two. The bench speaks for the water.
+:::
+
+::: {.verse form=pevrend lang=dunh enc=dunhqalezuenc work=closing}
+sedmar darom vazhmem tarvaz. tesh shev pavrosh re tesh ed gharven ravrez‼ gholvarad re zhorvabun ar tesh ravrez. veva ravevar re nemram zavem davmar gharven tarvand ev darovar veram, daz vem tarvaz. sedmar darom tamvem tarvaz./
+tesh ve lavor re tesh ghavam‼ tesh ve lavor levar, ve davren re tesh, ghavam‼ sedmar darom tamvem tarvaz./
+farumak lamesh re darvaz zavem re dovam vez tovem. novav yazun lamesh re dovam zevand tovem, gharam narav reva gholmer vorem, ve novam yaz vazhmem tarvaz./
+
+naravun novrav re darvadash dovam zevand shevaz tarvaz. sedmar darom vez sevaz, yazun ravend vorem oz yazun vez ravend vorem. sedmar darom ve davren re ghavar sevor./
+ghavar zavem vorem, ev qodvar zavem vorem, ev lavor dovam vorem. sedmar darom ve davren re ghavar sevor.
 :::
 
 ## See Also

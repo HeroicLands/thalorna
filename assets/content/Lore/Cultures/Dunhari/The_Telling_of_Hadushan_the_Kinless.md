@@ -85,7 +85,7 @@ And when the herd was in, and the raiders were gone, and the sun came up, the ol
 
 : Hadushan's boast at the herd {#boast}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=boast}
 Count the herd. I will wait. Count them by their marks and tell me the number./
 I did not count them when I turned them. I could not see their marks in the dark./
 Count the herd, and if one is missing it is mine to answer for, and I have nothing to answer with./
@@ -104,6 +104,27 @@ I had a name once. I struck it out myself, with a mallet, at a marriage./
 I do not ask for it back. Nobody can give it. The Gildash cannot give it; they put it outside./
 But count the herd, and if the number is right, say this much at your fire, when I am gone:/
 that a man of nobody ate the salt of Tizhva of the Mushtan, and the salt held./
+:::
+
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=boast}
+tesh narvad tavmaz‼ vev sevnem. tesh yazun ar zarvad re yazun tavmaz ev tavren ed vev sevrav‼/
+vev yazun vez tavmaz, ve novam vev ravren re yazun dovmar. vev ve qazvar zarvad re yazun zarem vez dovner./
+tesh narvad tavmaz‼ ev veva tesh rovzhar zavem vez zervam, daz vev vem dorvesh, ev vev vem dorvend vez dovner./
+
+vev hadushan vorem, ev vev re narav nevan vorem, ev narav nevan ghavar ed vev dorvesh./
+vev ed davrun re mushtan vez rovzhem. vev re mushtan vez vorem. yazun evam ed vev vez dorvesh./
+vev ed davrun re lamesh rovzhem. lamesh or lavor re vev vorem, ev vem ed yesh varnav, ev yesh vem zavmarav varev./
+narav ar lamesh re yesh or lavor re qev marvev gholver sedem, ev naravun narvad re yesh ed nover dorvem?/
+veva narav vem tamvem, lamhev yaz nev darven voren. vev novav nev darven vorem. vev vem vez tamvem./
+
+tesh pavzhar mavar zarav‼ yesh dovrash darvar hazvam vorem, ev yesh vez pavrem. hazvar shev yesh hazvar re yesh vorem, ev hazvar re vev vez vorem./
+yesh ed raverd re yem vez sevraz. ve novam vev ravren re yesh dovmar, yesh ravren dovmar. ve novam vev seder, yesh seder./
+veva tesh temvar re vev sevaz ravzem, daz tesh vem ed pavzhar mavar sevaz‼ yesh temvar zevand shevaz./
+
+vev ve novren zavem varnam varum. zav vev vem ar qervam re gharven qavrem, ve meravan./
+vev vem reva vez sevraz. narav nevan vem dovem dovner. gildash vem dovem vez dovner. yazun vem noveram gharven dovlem./
+vek tesh narvad tavmaz‼ ev veva tavren reved vorem, daz ve varash re tesh, ve novam vev ravem, tesh evam sevaz‼/
+«narav re narav nevan lamesh re tizhva re mushtan tovem, ev lamesh varev.»/
 :::
 
 And the old men counted the herd, and the number was right, and one more besides, a steppe horse that had come in with the camels and not known how to get out. And they did not speak to him, because he was Kinless. But they carried him into the tent, which they had not done in three days, and laid him by Tizhva's fire, and one of them went out and saw to the mare.
@@ -134,7 +155,7 @@ Eskiran said that. He said it plainly. And the old men of the household said it 
 
 : Tizhva's claim {#claim}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=claim}
 Brother of my husband, hear me, because I am in your tent and I speak in it by your leave./
 I held out the salt. Nobody told me to. I saw him on the sand and I held it out./
 Nobody would have spoken against me if I had let him ride by. I did not let him ride by./
@@ -160,6 +181,32 @@ A feud is a thing with exits, and you are a man who can find one, and I have see
 A Kinless man has no exit. Give him one. Give him us.
 :::
 
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=claim}
+darvaner re merun pavar re vev, tesh vev shevaz‼ gharam vev or gharven re tesh vorem, ev vev or vem sevor, gharam tesh vem levram./
+vev lamesh zavmarav varev. narav nevan ed vev sevardan dovem. vev yaz shev qodim zarem, ev vev vem zavmarav varev./
+veva yaz marvev gharven rovzhem, daz narav nevan ed vev lavaz sevaz. vek vev yaz vez levram./
+
+vev mernov mavar vorem, ev vev temvar nevan varum. marzar, vev vem ed navun re vev dovem, vosh narvad re tesh vorem./
+narvad, yaz ravren re vem dovmar, narvad re tesh vorem. narvad, yaz ed davrun re vem hazver, narvad re tesh vorem. vev dorvend vez dovner./
+vev vez sevraz, tesh ed davrun re yaz dorvend. vev ed tesh sevrav, yaz yem dorvend tarvaz./
+
+yaz gholrav vez revder. yaz hev qazvar mevon sevrem. yaz ve nemarem ravrez./
+gholmer ed davrun re narvad vez rovzhem. narvad ed yaz vez varnav. naravun pavar mavend ed yaz vez varnav. navun ed yaz vez varnav./
+yaz gholrav, gharam lamesh or lavor re yaz vorem, ev vem ed vev varnav, ev yaz vez ravzem, naravun sevaz,/
+narav marvev gholver re vev sedem, ar lamesh re vev or qev, ve novam narvad re darvaner re merun pavar re vev ed nover ravrez./
+
+veva tesh yaz levram, ev yaz ravem, daz tavren varev, ev tesh vem vardez, ev vev velmar, tesh vem vardez./
+ev nemav navev voren, ev gildash yaz shev qodim qavraz, ravevar re nemram zavem vosh hev,/
+ev vem ed yazun levav vorem, ev narav vazham vardez, ev mushtan nev dorvaz vorem./
+ev navun zavim re gharven evam narvam, ev marzar vosh narvad ghavam, narav novrav ravren re vem dovmar./
+
+vev vez sevraz, yaz re hazvar re vazun vorem. yaz vez vorem. vev sevraz, yaz re gharven re vazun vorem./
+vev sevraz, vazun yaz varnad. vev velmar, yem ar vem revem. vev velmar, hazvar re varinash ar vem revem./
+lamhev vem revem. lamhev hazdabun re gildash yorvar re qev gholvam. narav yorvar gholmaz dovner./
+hazdar temvar ar gholresh vorem, ev tesh gholresh zervam dovner, ev vev zarem, tesh yazun zervam./
+narav nev darven gholresh vez varum. tesh gholresh ed yaz dovem‼ tesh vazun ed yaz dovem‼
+:::
+
 And Eskiran sat a long time. The tellers make it long. Some say he went out and walked round the herd three times. Some say he looked at the steppe horse that had come in with the camels. The Mushtan say he looked at the children, and that is all they say. And then he said: I will go out to the Gildash on the sand. And he went.
 
 Now hear the exit. This is the part a child of the Mushtan is told to listen to, because it is the part that is law.
@@ -176,7 +223,7 @@ And she asked him what the Mushtan had. And he told her: a good herd, the one Ha
 
 : Kaminah's answer {#answer}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=answer}
 My son was a poet, and he made a verse at a marriage that was not his to make./
 He called a man slow in front of a guest who had been given that man's word that morning, and had it kept./
 I knew it when he said it. I saw the guest's face. I did not stop him. I was laughing./
@@ -200,6 +247,30 @@ I will not have it said that a woman of the Gildash took a herd for her son from
 when the man who owed it was alive and could ride. Let him ride. That is my price.
 :::
 
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=answer}
+navun pavar re vev sharvogar vorem, ev yaz ve meravan shevrend tamvar, ev vem tamvar ed yaz vez levav vorem./
+yaz zavmar gholmer ed narav sevaz, «tesh pavirem vorem.». narav evor ve nemarem evor ed gholmer revdam, ev vem vardez./
+vev vem velmar, ve novam yaz vem sevaz. vev zavram re gholmer zarem. vev yaz vez nevrem. vev lamvez./
+
+narav pavirem yaz ar qervam re gharven qavraz, ev navun pavar re vev or mavor pavrem./
+vev yaz ghavnem. vev yaz ar shazvar or shalvar shavrez. narav nevan davrosh yaz sedem ev tamvesh re yaz sevaz. yaz ed davrun re vem vez sevrem./
+vev ar yaz ed qodim norvad rovzhem, ev narav varash hevoz varmed, hevoz vazun yaz dovlem, ev vev revram./
+
+gildash narav levar noveram gharven dovlem, ev narav nevan ed vev dorvend, ev vev vem nemrand dovam dovrem./
+vev ed navun pavar re vev sevardan dovem, ev yazun ed qodim re mushtan ravrez ev nemav sevnem. vev evor reva tamvem./
+ev novav tesh or gharven re vev gholvaz ev narvad ed vev zavmarav varev, yaz ed davrun re vem hazver. tesh shevaz, vev yem sevaz‼/
+
+vev narvad qavram. vev vem vosh tesh vez qavram. vev vem vosh yaz qavram./
+rovzhar, yaz ravren re yazun ve qazvar dovmar, ve novam yaz hazvam vorem, lamhev yazun ed vev revem./
+lamhev zav yaz yazun hev dorvem, shev pavzhar mavar darzham ar pavem nevarav, ev lamhev vev zarem, yaz vem tamvem./
+lamhev navun pavar re vev yazun ve gholver re vev zavmar hazdabun tavmaz, ev lamhev hazdabun yorvar gholmaz,/
+narav vem ve novren nevan gholvam, ev lamhev yazun vem sevzar, ev lamhev vem shavrez, ev lamhev yaz ed tesh revram./
+
+vev yaz vez ravmash. ravmesh or sedrend vez vorem, ev narav vem vosh vev vez sevraz./
+vev vez ravzem, naravun sevaz, narav mavar mavend re gildash narvad ve davren re navun pavar re qev vosh nevar qavram,/
+ve novam narav, yaz vem dorvesh, narvem vorem ev rovzhem dovner. lamhev yaz rovzhem. evor vev qavram.
+:::
+
 And Eskiran came home, and told it at Tizhva's fire, word for word. And Hadushan was standing by then, though not well. And he heard it, and he said nothing for a while, and then he said: that is a fair price. It is fairer than mine was.
 
 And the household of Eskiran claimed him that night, by the fire, in the old words, which the Mushtan do not put in the telling, because they are said only when they are meant. And Hadushan was of the Mushtan's tent, a dependent, sheltered and not of the blood, and the moon of the count was not yet new, and it did not matter any more.
@@ -210,12 +281,20 @@ And at Kaminah's door the herd was couched, and her sons counted it in front of 
 
 : The settlement {#settlement}
 
-::: {.verse form=sevvar lang=en}
+::: {.verse form=sevvar lang=en work=settlement}
 The blood of Varinash of the Gildash is owed by the tent of Eskiran of the Mushtan, which has claimed the man who shed it./
 It is paid with the herd the man turned from the north, every camel by its mark, and a steppe horse besides./
 The man drove it to the door himself. The sons of Kaminah counted it in front of the Keeper./
 The tally is opened and closed. Nothing is owed between the Gildash and the Mushtan for this./
 This is recited. It binds.
+:::
+
+::: {.verse form=sevvar lang=dunh enc=dunhqalezuenc work=settlement}
+gharven re eskiran re mushtan hazvar re varinash re gildash dorvesh. vem narav varnad tarvaz, yaz varinash qavraz./
+yazun vem ar narvad dorvend, narav ravren re vem vosh nover dovmar, rovzhar zavim ar zarvad re qev, ev pavzhar zavem re sovidur tev./
+zav narav vem ed gholver dorvem. navun pavar re kaminah vem zavmar hazdabun tavmaz./
+hazdabun yorvar gholvam ev gholmaz. gildash ed mushtan ed raverd re evam temvar nevan dorvesh, ev mushtan ed gildash temvar nevan dorvesh./
+yazun evam sevzar. vem shavrez.
 :::
 
 And Hadushan rode home to the Mushtan with Eskiran, with nothing, on the bay mare with the white off fore, and the household of Eskiran was poorer by a whole herd, and the Mushtan fed it out of the common herd that year as tribes do, and Eskiran was a long time getting back what he gave.
