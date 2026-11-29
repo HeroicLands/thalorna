@@ -25,7 +25,7 @@ The desert covers a city. The [[place-ruinsarkor|Ruins of Arkor]], which the tri
 
 ## Raids and Relics
 
-The [Servants of Vezhnurikos]{.name data-type="affiliation/order"}, a feared military order of [[affiliation-blackflame|Black Flame knights]], take their name from the centurion of the cohort settled in the passes ([[lore-heladvezhnur|The Vezhnur Settlement]]), and have led punitive raids down out of the passes into the Hek'ar to spread terror and assert the Black Flame's dominance, and [[being-drzhvzhnr|Drazha Vezhnur]] made his name as a Blazewarden leading them. The order now has another reason to cross: the Ruins of Arkor, where the [[miscgear-velokeye|Eye of Velok]] is believed to lie hidden. Rival Black Flame factions, among them the order called [Nakarys the Scourge]{.name data-type="affiliation/order"}, are in the desert too, and they and the Servants fight each other there as readily as anyone else. An expedition into the Hek'ar meets the desert, the knights, and their quarrels together.
+The [Servants of Vezhnurikos]{.name data-type="affiliation/order"}, a feared military order of [[affiliation-blackflame|Black Flame knights]], take their name from the centurion of the cohort settled in the passes ([[lore-heladvezhnur|The Vezhnur Settlement]]), and have led punitive raids down out of the passes into the Hek'ar to spread terror and assert the Black Flame's dominance, and [[being-drzhvzhnr|Drazha Vezhnur]] made his name as a Blazewarden leading them. The order now has another reason to cross: the Ruins of Arkor, where the [[miscgear-velokeye|Eye of Velok]] is believed to lie hidden. Rival Black Flame factions, among them the order called [Nakaris the Scourge]{.name data-type="affiliation/order"}, are in the desert too, and they and the Servants fight each other there as readily as anyone else. An expedition into the Hek'ar meets the desert, the knights, and their quarrels together.
 
 ## Danger
 
@@ -33,7 +33,7 @@ The desert itself is the commoner killer. Water is the first danger, then the he
 
 ## The Knights' Quarrel {#present}
 
-The Servants of Vezhnurikos are in the Hek'ar for the Eye, and so are their rivals, Nakarys the Scourge among them. The factions raid each other's camps and the caravans that have not paid, and the tribes of the Volketor sell water to all of them. One Black Flame faction has run short of coin and offers caravan masters double rates to carry a sealed chest east. At the foot of the March a Bizarian caravan master with two hundred camels is waiting for an escort across, and the road that serves him runs through the middle of the quarrel.
+The Servants of Vezhnurikos are in the Hek'ar for the Eye, and so are their rivals, Nakaris the Scourge among them. The factions raid each other's camps and the caravans that have not paid, and the tribes of the Volketor sell water to all of them. One Black Flame faction has run short of coin and offers caravan masters double rates to carry a sealed chest east. At the foot of the March a Bizarian caravan master with two hundred camels is waiting for an escort across, and the road that serves him runs through the middle of the quarrel.
 
 ## Hooks {#hooks}
 

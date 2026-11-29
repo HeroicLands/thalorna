@@ -1,6 +1,6 @@
 ---
 shortcode: rwhp
-name: {full: "Whip, Reksyni"}
+name: {full: "Whip, Reksini"}
 type: weapongear
 description: "Sinew-and-leather tribal lash; barbed, heavy, breaking mounted formations."
 tags: []
@@ -89,4 +89,4 @@ sohl:
         defense: {block: {modifier: -20}, counterstrike: {modifier: -20}}
 ---
 
-The Reksyni whip is a tribal variant favored by the Reksyni peoples of the high grasslands, woven from sinew and leather strips to achieve greater weight and cutting edge than the standard lash. Twisted with barbed cord along its length, it tears flesh and carries more momentum for shock tactics. Nomadic raiders prize it for breaking loose formations and entangling mounted foes.
+The Reksini whip is a tribal variant favored by the Reksini peoples of the high grasslands, woven from sinew and leather strips to achieve greater weight and cutting edge than the standard lash. Twisted with barbed cord along its length, it tears flesh and carries more momentum for shock tactics. Nomadic raiders prize it for breaking loose formations and entangling mounted foes.

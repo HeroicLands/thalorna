@@ -19,7 +19,7 @@ The Eye of Velok is the relic of [[lore-ustarondty|Ústaron]] that [[affiliation
 
 ## Who Holds It {#who-holds-it}
 
-Nobody is known to. The [Blazing Oath]{.name data-type="affiliation/order"}, a faction within the Black Flame's [Servants of Vezhnurikos]{.name data-type="affiliation/order"}, digs for it from a camp beside Arkor's tower under [[being-drzhvzhnr|Drazha Vezhnur]], and kills anything that approaches the camp without the order's badge. Rival factions of the faith, among them the order called [Nakarys the Scourge]{.name data-type="affiliation/order"}, dig in the same sand. The knights have gone down into the buried streets more than once and lost men in the dark each time, and none of them has brought the Eye out.
+Nobody is known to. The [Blazing Oath]{.name data-type="affiliation/order"}, a faction within the Black Flame's [Servants of Vezhnurikos]{.name data-type="affiliation/order"}, digs for it from a camp beside Arkor's tower under [[being-drzhvzhnr|Drazha Vezhnur]], and kills anything that approaches the camp without the order's badge. Rival factions of the faith, among them the order called [Nakaris the Scourge]{.name data-type="affiliation/order"}, dig in the same sand. The knights have gone down into the buried streets more than once and lost men in the dark each time, and none of them has brought the Eye out.
 
 ## Its Story {#its-story}
 
@@ -35,13 +35,13 @@ The Black Flame holds that the bearer of the Eye can command fire on a great sca
 
 - **Drazha Vezhnur** wants it out of the buried city before a rival faction reaches it, as the proof of his faith and of his command.
 - **High Blazewarden [Hadrik]{.name data-type="being/npc"}**, who leads the Servants of Vezhnurikos, hopes the search either raises Drazha or ends him, and is content with either.
-- **[[being-zekaztrosusk|Sir Zekáz Trosuskar]]**, once of the Blazing Oath and now of Nakarys the Scourge, wants the Eye kept from his old order at least as much as he wants it for his new one.
+- **[[being-zekaztrosusk|Sir Zekáz Trosuskar]]**, once of the Blazing Oath and now of Nakaris the Scourge, wants the Eye kept from his old order at least as much as he wants it for his new one.
 - **The tribes of the Volketor** want nothing from it. They sell passage, water and riders to every faction at once.
 
 ## Hooks {#hooks}
 
 - Drazha Vezhnur hires foreign swords for a descent into the buried streets under the tower, and the knights who went down last time speak of ancient traps, some of them webs ([[place-ruinsarkor|Ruins of Arkor]]).
-- A knight of Nakarys the Scourge pays a party to reach the Eye first, or failing that to see that the Blazing Oath never carries it out of the Hek'ar.
+- A knight of Nakaris the Scourge pays a party to reach the Eye first, or failing that to see that the Blazing Oath never carries it out of the Hek'ar.
 - A factor at [[place-qisomrktcmp|Qiiso]] buys a lens of tower-glass from Arkor's lamp-chamber, and a knight of the Oath arrives the same week to ask where it came from.
 
 :::secret {title="What the Eye is"}

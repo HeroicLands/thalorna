@@ -200,6 +200,70 @@
             "uses": 0,
             "tongue": "Ashaian",
             "kind": "deity"
+        },
+        {
+            "from": "Cotiere",
+            "to": "Kotiere",
+            "reading": "koh-tee-EH-reh",
+            "uses": 0,
+            "tongue": "Provenzal",
+            "kind": "speech"
+        },
+        {
+            "from": "Nakarys",
+            "to": "Nakaris",
+            "reading": "nah-KAH-rees",
+            "uses": 0,
+            "tongue": "various",
+            "kind": "order"
+        },
+        {
+            "from": "Alveryn",
+            "to": "Alverin",
+            "reading": "ahl-VEH-reen",
+            "uses": 0,
+            "tongue": "Élavendri",
+            "kind": "lineage"
+        },
+        {
+            "from": "Ythrides",
+            "to": "Ithrides",
+            "reading": "eeth-REE-dehs",
+            "uses": 0,
+            "tongue": "various",
+            "kind": "tournament"
+        },
+        {
+            "from": "Celivren",
+            "to": "Selivren",
+            "reading": "seh-LEEV-rehn",
+            "uses": 0,
+            "tongue": "Eilwìthi",
+            "kind": "lineage"
+        },
+        {
+            "from": "Karnavic",
+            "to": "Karnavik",
+            "reading": "kahr-NAH-veek",
+            "uses": 0,
+            "tongue": "Aureldian",
+            "kind": "faith"
+        },
+        {
+            "from": "Mórvanic",
+            "to": "Mórvanik",
+            "reading": "MOHR-vah-neek",
+            "uses": 0,
+            "tongue": "Aureldian",
+            "kind": "faith"
+        },
+        {
+            "from": "Reksyni",
+            "to": "Reksini",
+            "reading": "rehk-SEE-nee",
+            "uses": 0,
+            "tongue": "various",
+            "kind": "people"
         }
     ],
     "forOwner": [
@@ -214,20 +278,6 @@
             "tongue": "Shuqash, Ki'i'chek, Eilwìthi, Khelathi",
             "question": "A y after a vowel and before a consonant or the end of a word is the guide's consonant y in a place the spelling guard refuses, but not a vowel y; the same shape runs through the Shuqash, Sovidur, Tellumi and Ki'i'chek lexicons.",
             "recommendation": "Settle it once for every tongue in its own issue; if it goes, the guide's own pairs take its place (Kulaiwil, K'aipukal, K'aipuk, Wraimouth)."
-        },
-        {
-            "names": [
-                "Cotiere",
-                "Nakarys",
-                "Alveryn",
-                "Ythrides",
-                "Celivren",
-                "Karnavic",
-                "Mórvanic"
-            ],
-            "tongue": "various",
-            "question": "These are a speech, an order, two lineages, a tournament and two faiths, outside the place, land, water, people and polity scope.",
-            "recommendation": "Respell by the same rules in a follow-up that covers every in-world proper name: Kotiere, Nakaris, Alverin, Ithrides, Selivren, Karnavik, Mórvanik."
         }
     ],
     "owner": []

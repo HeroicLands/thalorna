@@ -481,7 +481,7 @@ The Eye is believed to be hidden within the [[place-ruinsarkor|Ruins of Arkor]],
 
 ### End Goal
 
-Drazha’s primary goal is to retrieve the **Eye of Velok** and unleash its destructive power in Ústaron’s name. However, as he journeys deeper into the Desert of Hek'ar and faces opposition from enemies both external and within the Ústaran order [Nakarys the Scourge]{.name data-type="affiliation/order"}, Drazha begins to realize that the path to true power may not be as straightforward as he believed. Whether he succeeds or falls may well determine the future of the Vezhnur holds and the broader Black Flame movement.
+Drazha’s primary goal is to retrieve the **Eye of Velok** and unleash its destructive power in Ústaron’s name. However, as he journeys deeper into the Desert of Hek'ar and faces opposition from enemies both external and within the Ústaran order [Nakaris the Scourge]{.name data-type="affiliation/order"}, Drazha begins to realize that the path to true power may not be as straightforward as he believed. Whether he succeeds or falls may well determine the future of the Vezhnur holds and the broader Black Flame movement.
 
 ### Skills and Abilities
 
@@ -555,8 +555,8 @@ High Blazewarden [Hadrik]{.name data-type="being/npc"}
 Sir [[being-nebraloozkur|Nebralo Ozkuregi]]
 : A knight of the [[affiliation-ardavon|Faith of Árdavon]] in [[affiliation-twinbldrdr|the Twinblade Order]], sworn to keep Árdavon's thresholds, Nebralo has crossed paths with Drazha on several occasions. Their enmity began when Drazha’s forces massacred an Árdavonian outpost, and Nebralo has since sworn to bring him to justice. The two are destined to clash again, as Nebralo sees in Drazha everything he stands against.
 
-Sir [[being-zekaztrosusk|Zekáz Trosuskar]] of Nakarys the Scourge
-: Once a fellow knight of the Blazing Oath, Sir Zekáz turned traitor and now leads a faction within the **Nakarys the Scourge**, a rival Black Flame fighting order. Drazha sees Zekáz’s defection as the ultimate betrayal and has vowed to hunt him down. However, Zekáz has proven elusive, and members of his order continue to disrupt Servants of Vezhnurikos operations throughout the Desert of Hek'ar.
+Sir [[being-zekaztrosusk|Zekáz Trosuskar]] of Nakaris the Scourge
+: Once a fellow knight of the Blazing Oath, Sir Zekáz turned traitor and now leads a faction within the **Nakaris the Scourge**, a rival Black Flame fighting order. Drazha sees Zekáz’s defection as the ultimate betrayal and has vowed to hunt him down. However, Zekáz has proven elusive, and members of his order continue to disrupt Servants of Vezhnurikos operations throughout the Desert of Hek'ar.
 
 ## Plot Hooks
 
@@ -564,7 +564,7 @@ The Quest for the Eye of Velok
 : Drazha’s search for the Eye of Velok could involve players joining him on a dangerous expedition into the **Ruins of Arkor**, where they must navigate ancient traps, rival factions, and the harsh conditions of the Desert of Hek'ar.
 
 Black Flame Politics
-: As Drazha’s power grows, so too does the opposition within the Black Flame, particularly the order of **Nakarys the Scourge**. Players could be hired to protect or sabotage Drazha’s mission, depending on their allegiance.
+: As Drazha’s power grows, so too does the opposition within the Black Flame, particularly the order of **Nakaris the Scourge**. Players could be hired to protect or sabotage Drazha’s mission, depending on their allegiance.
 
 Clash with Sir Nebralo
 : Drazha’s ongoing conflict with the Árdavonian knight Sir Nebralo could lead to a dramatic showdown, with players taking sides in the battle between two ideologically opposed orders.

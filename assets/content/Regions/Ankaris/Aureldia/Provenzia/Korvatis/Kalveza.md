@@ -3,7 +3,7 @@ shortcode: kalveza
 name: {full: Kalveza}
 type: place
 subType: settlement
-description: "The second of Provénzia's great southern ports and one of the two homes of the Cotiere speech—a working harbor where Jalnasdal is a court, and the place the kingdom's bulk trade actually passes through."
+description: "The second of Provénzia's great southern ports and one of the two homes of the Kotiere speech—a working harbor where Jalnasdal is a court, and the place the kingdom's bulk trade actually passes through."
 tags: [town, port, coastal]
 data:
   demonym: null
@@ -17,11 +17,11 @@ data:
   market: international
   government: kngdmprvnz
   packFolder: provenzia
-  notes: "The second of Provénzia's great southern ports and one of the two homes of the Cotiere speech—a working harbor where Jalnasdal is a court, and the place the kingdom's bulk trade actually passes through."
+  notes: "The second of Provénzia's great southern ports and one of the two homes of the Kotiere speech—a working harbor where Jalnasdal is a court, and the place the kingdom's bulk trade actually passes through."
 ---
 
 **Kalveza** stands on the warm southern shore and is, with [[place-jalnazdal|Jalnasdal]], one of the
-two cities whose speech is [Cotiere]{.name data-type="skill/language"}—the prestige dialect of [[skill-provnzlng|Provenzal]], the form used in literature
+two cities whose speech is [Kotiere]{.name data-type="skill/language"}—the prestige dialect of [[skill-provnzlng|Provenzal]], the form used in literature
 and formal commerce, and the one carrying the deepest Vilérian influence.
 
 Where Jalnasdal is a capital that happens to have a harbor, Kalveza is a harbor and nothing else,

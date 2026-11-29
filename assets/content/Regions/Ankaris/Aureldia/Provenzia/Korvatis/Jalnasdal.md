@@ -3,7 +3,7 @@ shortcode: jalnazdal
 name: {full: Jalnasdal}
 type: place
 subType: settlement
-description: "The capital of Provénzia on the warm southern shore—the Crown's seat, the home of the Cotiere speech, and the city where the long argument between the crown and the Council of Peers is conducted."
+description: "The capital of Provénzia on the warm southern shore—the Crown's seat, the home of the Kotiere speech, and the city where the long argument between the crown and the Council of Peers is conducted."
 tags: [city, port, coastal]
 data:
   demonym: null
@@ -17,7 +17,7 @@ data:
   type: city
   packFolder: provenzia
   government: kngdmprvnz
-  notes: "The capital of Provénzia on the warm southern shore—the Crown's seat, the home of the Cotiere speech, and the city where the long argument between the crown and the Council of Peers is conducted."
+  notes: "The capital of Provénzia on the warm southern shore—the Crown's seat, the home of the Kotiere speech, and the city where the long argument between the crown and the Council of Peers is conducted."
 ---
 
 **Jalnasdal** is the capital of the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] and, with some
@@ -25,9 +25,9 @@ seventy thousand people, its largest city. It stands on the warm southern coast,
 [[place-vylarianse|Vilérian Sea]]—a working port as well as a court, which is unusual among the
 capitals of [[place-ankrscntnnt|Ankaris]] and explains a good deal about how Provénzia is governed.
 
-Its speech, [Cotiere]{.name data-type="skill/language"}, is the prestige dialect of the kingdom: the most standardized form of
+Its speech, [Kotiere]{.name data-type="skill/language"}, is the prestige dialect of the kingdom: the most standardized form of
 [[skill-provnzlng|Provenzal]], the one used in literature and formal commerce, and the one that shows
-the deepest Vilérian influence. To speak Cotiere is to be understood everywhere in Provénzia and to be
+the deepest Vilérian influence. To speak Kotiere is to be understood everywhere in Provénzia and to be
 placed instantly.
 
 ## Crown and Council

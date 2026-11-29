@@ -7651,6 +7651,9 @@ data:
     - form: Provenzians
       instead: Provénzians
       why: "respelled with the stress acute, so the stress falls on ven as Pronouncing Thalorna reads it"
+    - form: Cotiere
+      instead: Kotiere
+      why: 'holds "c", which Pronouncing Thalorna writes only in "ch"'
     - form: Zylavren
       instead: Zilavren
       why: "respelled so that y stands only before a vowel or closes a glide, as Pronouncing Thalorna reads it"
@@ -7967,7 +7970,7 @@ Unlike Vilari's imperial standardization, Provenzal evolved through artistic and
 
 ## Regional Dialects
 
-**Cotiere (Urban Coast):** The prestige dialect of major trading cities like [[place-jalnazdal|Jalnasdal]] and [[place-kalveza|Kalveza]]. The most standardized form, used in literature and formal commerce. Shows greatest Vilari influence.
+**Kotiere (Urban Coast):** The prestige dialect of major trading cities like [[place-jalnazdal|Jalnasdal]] and [[place-kalveza|Kalveza]]. The most standardized form, used in literature and formal commerce. Shows greatest Vilari influence.
 
 **Montanhe (Mountain Interior):** Spoken in inland regions such as [[place-palvothe|Palvote]] and smaller highland towns. Preserves archaic vowel patterns and shows greater Élavendri influence. More nasal vowels and different stress patterns than coastal speech.
 

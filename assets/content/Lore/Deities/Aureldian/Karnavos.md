@@ -30,4 +30,4 @@ The most respected rank is the Hermit of Chaos, an oracle and teacher recognized
 
 ## Present
 
-The [[affiliation-ardavon|Faith of Árdavon]] and the authorities it influences suppress the worship of Karnavos in many kingdoms as a threat to civilized order, while Árdavan theology admits that the god cannot be denied, only restrained. [[affiliation-blackflame|The Black Flame]] courts his priests as kindred spirits of transgression, and the mainstream Karnavic priesthood refuses it, holding that Karnavos is transformative chaos and the Black Flame is destruction for its own sake.
+The [[affiliation-ardavon|Faith of Árdavon]] and the authorities it influences suppress the worship of Karnavos in many kingdoms as a threat to civilized order, while Árdavan theology admits that the god cannot be denied, only restrained. [[affiliation-blackflame|The Black Flame]] courts his priests as kindred spirits of transgression, and the mainstream Karnavik priesthood refuses it, holding that Karnavos is transformative chaos and the Black Flame is destruction for its own sake.
