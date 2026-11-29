@@ -13,7 +13,6 @@ data:
     - affiliation-tharivaan
     - place-mirthaan
     - lore-sarisul
-    - lore-itharidprt
     - place-koathevoi
     - place-kuomethei
     - lore-kaliharanclt

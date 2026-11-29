@@ -9,13 +9,7 @@ data:
   culture: senaliclt
   packFolder: settinglore
   form: ommenda
-  subjects:
-    - lore-goddreams
-    - doc-godsrelign
-    - lore-flksenali
-    - lore-senaliarrv
-    - place-ethalosse
-    - place-haulonna
+  subjects: [lore-goddreams, lore-flksenali, lore-senaliarrv, place-ethalosse, place-haulonna]
   lang: sina
 
 # terran_analog: "The Kalevala and Kanteletar line that is restated by the line after it, for the sung speeches; the Icelandic Althing and the Buddhist councils as recorded by partisans, for a deliberative body whose record keeps the disagreement; the rabbinic habit of keeping a dissent beside the majority; Canu Heledd for a survivor speaking over an emptied hall."

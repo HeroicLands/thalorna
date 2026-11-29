@@ -14,7 +14,7 @@ data:
   culture: senaliclt
   homes: [hersellonku]
   affiliations: {nclvhrsllnk: {rank: 2}}
-  socialTies: {being-sorvelittakrsn: friend, being-kolpavohltnt: friend}
+  socialTies: {being-kolpavohltnt: friend}
   gender: male
   species: flksenali
   born: "-460.20"
