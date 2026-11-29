@@ -49,7 +49,7 @@ Tellakila Hummarinto is the Solmerinno, the Keeper of the Smell of Rain, of the 
 
 ## Background
 
-Tellakila was born in the tract and has lived nowhere else. In her first thousand years she kept the springs at the heart of the tract beside [[being-lonkulalprnt|Lonkula Lapurinto]], who keeps them still. The hearths raised her a lord for the care she gave the springs in a run of dry years, and raised her Solmerinno when the keeper before her asked to set the office down.
+Tellakila was born in the tract and has lived nowhere else. For a thousand years in the middle of her life she kept the springs at the heart of the tract beside [[being-lonkulalprnt|Lonkula Lapurinto]], who keeps them still. The hearths raised her a lord for the care she gave the springs in a run of dry years, and raised her Solmerinno when the keeper before her asked to set the office down.
 
 She holds that a Solmerinno who speaks her own mind at the hearths has stopped being the Solmerinno. In the month that a hungry tribe of the [[lore-yesomaclt|Canopy Foragers]], the Yesoma, has sung at the eastern edge, she has spoken at the hearths only to repeat what each of them has said.
 
@@ -84,7 +84,7 @@ None. The hearths raised her.
 
 ### Enemies
 
-None she would name. [[being-ilevattislmrnt|Ilevatti Solmerinto]] presses her to call the hearths to a voice.
+- [[being-ilevattislmrnt|Ilevatti Solmerinto]]: the lord who presses her to call the hearths to a voice.
 
 ### Affiliations
 

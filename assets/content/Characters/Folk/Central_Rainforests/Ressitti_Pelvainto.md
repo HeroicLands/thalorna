@@ -79,7 +79,7 @@ None. The hearths raised him.
 
 ### Enemies
 
-None. [[being-olmarnalatlvnt|Olmarnala Talvento]], the Talvenno, has said aloud that the girl is turned like every stray.
+- [[being-olmarnalatlvnt|Olmarnala Talvento]]: the Talvenno, who has said aloud that the girl is turned like every stray.
 
 ### Affiliations
 

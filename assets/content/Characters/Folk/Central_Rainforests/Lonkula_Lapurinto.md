@@ -79,7 +79,7 @@ None.
 
 ### Enemies
 
-None. [[being-ilevattislmrnt|Ilevatti Solmerinto]] opposes her on the feeding of the tribe, and has said harder words to her than to anyone.
+- [[being-ilevattislmrnt|Ilevatti Solmerinto]]: a rival, the lord who opposes her on the feeding of the tribe and has said harder words to her than to anyone.
 
 ### Affiliations
 

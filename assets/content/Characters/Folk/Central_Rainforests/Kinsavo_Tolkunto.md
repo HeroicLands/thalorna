@@ -75,7 +75,7 @@ He has listened to the tribe for so long that he has stopped hearing the other h
 
 ### Patrons
 
-[[being-tellakilahmmrnt|Tellakila Hummarinto]], the Solmerinno, under whose keeping the edge lies.
+- [[being-tellakilahmmrnt|Tellakila Hummarinto]]: the Solmerinno, under whose keeping the edge lies.
 
 ### Enemies
 

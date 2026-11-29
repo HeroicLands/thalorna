@@ -10,7 +10,6 @@ data:
   lore: []
   parents: [cntrlrnfrsts]
   population: {actual: 100, apparent: null}
-  government: nclvtalvst
   packFolder: centralrainforests
 ---
 

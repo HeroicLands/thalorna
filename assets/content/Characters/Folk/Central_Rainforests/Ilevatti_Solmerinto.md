@@ -82,7 +82,7 @@ None. The hearths raised him.
 
 ### Enemies
 
-None. [[being-lonkulalprnt|Lonkula Lapurinto]] opposes him on the feeding of the tribe, and he has said harder words to her than to anyone.
+- [[being-lonkulalprnt|Lonkula Lapurinto]]: a rival, the keeper of the springs, who opposes him on the feeding of the tribe and to whom he has said harder words than to anyone.
 
 ### Affiliations
 

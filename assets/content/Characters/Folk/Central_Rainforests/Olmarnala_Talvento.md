@@ -83,7 +83,7 @@ None. The hearths raised her.
 
 ### Enemies
 
-None she would name. [[being-ressittiplvnt|Ressitti Pelvainto]] disputes how the girl is turned.
+- [[being-ressittiplvnt|Ressitti Pelvainto]]: the lord who disputes at the hearths how the girl is turned.
 
 ### Affiliations
 
