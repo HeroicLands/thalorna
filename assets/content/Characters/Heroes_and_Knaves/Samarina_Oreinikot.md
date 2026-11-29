@@ -3,6 +3,7 @@ shortcode: smrnorenkt
 name: {full: Samarina Oreinikot, given: Samarina, clan: Oreinikot}
 type: being
 subType: character
+description: "A quiet, cautious herder of the Southern March who raises fine wool and breeding stock, sells in Bizaris, and holds to her family's ethic of care."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
@@ -484,11 +485,11 @@ Samarina stands 5'10" tall with a light build. She has light olive skin, very da
 
 # Dossier {#dossier}
 
-**Pastoral Heritage:** Samarina was born the youngest daughter of a respected herding family in the [[place-byzariargn|Bizarian highlands]], where sheep and goat herding is the mainstay of livelihood and custom. From childhood, she was immersed in the rhythms of pastoral life—learning to read weather patterns, to identify individual animals from subtle distinctions, and to understand the social order within flocks. Her family taught her that herding is a sacred trust, a covenant with the animals under one's care.
+**Pastoral Heritage:** Samarina was born the youngest daughter of a respected herding family in the highlands of the [[place-southrnmrch|Southern March]], where sheep and goat herding is the mainstay of livelihood and custom. From childhood, she was immersed in the rhythms of pastoral life—learning to read weather patterns, to identify individual animals from subtle distinctions, and to understand the social order within flocks. Her family taught her that herding is a sacred trust, a covenant with the animals under one's care.
 
 **Early Challenges and Growth:** At sixteen, Samarina attempted to establish her own herd independently, a common practice among young herders. However, an unusual drought year combined with predator losses and a fall in prices threatened the survival of both her animals and her livelihood. Rather than give up, she spent three years rebuilding through careful selective breeding, new grazing methods, and the development of fine wool that commanded higher prices. This early hardship taught her resilience while also revealing her caution—she learned to make conservative decisions, to put security before growth.
 
-**Current Standing:** Now at thirty-two, Samarina has established a modest but respected herding operation in the [[affiliation-byzarianlg|Bizarian League]]'s southern territories. She produces wool of rare quality, raises lambs for both meat and breeding stock, and has earned a reputation for ethical animal husbandry and fair dealing. However, as her neighbors have grown increasingly wealthy through more aggressive expansion and exploitation of marginal lands, Samarina's caution has begun to feel like a liability. Younger herders question her conservative approach, and she finds herself increasingly isolated as the herding culture shifts toward more competitive, less communal practices.
+**Current Standing:** Now at thirty-two, Samarina has established a modest but respected herding operation in the [[affiliation-byzarianlg|Bizarian League]]'s Southern March. She sends her hides and wool of rare quality to the workshops of [[place-byzaris|Bizaris]], raises lambs for both meat and breeding stock, and has earned a reputation for ethical animal husbandry and fair dealing. However, as her neighbors have grown increasingly wealthy through more aggressive expansion and exploitation of marginal lands, Samarina's caution has begun to feel like a liability. Younger herders question her conservative approach, and she finds herself increasingly isolated as the herding culture shifts toward more competitive, less communal practices.
 
 ## Psyche
 
@@ -560,7 +561,7 @@ The Veterinary Herbalist [Zenonikash]{.name data-type="being/npc"}
 Landowner [Ghazos Vaspas]{.name data-type="being/npc"}
 : A wealthy landowner whose territories border Samarina's grazing lands, Ghazos has repeatedly attempted to purchase her land or pressure her into heavier grazing that ruins the land. Her refusal has earned his enmity.
 
-[The Competitive Herders Collective]{.name data-type="affiliation"}
+Younger herders
 : Younger herders in the region, frustrated with what they see as outdated practices and conservative thinking, have begun ostracizing Samarina and spreading rumors about the inferior quality of her animals, despite evidence to the contrary.
 
 Her own doubts, an inner enemy
@@ -573,17 +574,18 @@ None formal
 
 ## Plot Hooks
 
-The Sanctuary Under Threat
-: Samarina discovers that Landowner Ghazos Vaspas has begun systematically purchasing lands that will encircle her grazing territories, effectively trapping her and forcing her to either abandon her herd or sell her land at depressed prices. She recruits adventurers to help her through the courts, discover evidence of Vaspas's unethical practices, and potentially locate alternative grazing lands. This forces her to learn political skill while testing whether she will compromise her values to survive.
+The Closing Ring
+: Samarina learns that the landowner [Ghazos Vaspas]{.name data-type="being/npc"} is buying every parcel around her grazing grounds. If it goes on she will be shut in and forced to abandon her herd or sell at a depressed price. She asks the party to help her through the arbitrators, to find what proof there is of how he deals, and to find other grazing land.
 
-The Plague in the Flocks
-: A mysterious disease begins spreading through herds across the Bizarian League, devastating animals and threatening the pastoral economy. Samarina's keen observation suggests the disease is not natural but deliberately introduced. She must work with adventurers to investigate the source (whether environmental, magical, or deliberate), find a cure or treatment, and prevent her herd from being destroyed. This makes her an unexpected authority and possible savior.
+The Sickness in the Flocks
+: A mysterious disease is spreading among the herds of the plateau, killing animals and threatening the herders' living. Samarina's close watching convinces her it is not natural. She and the party must trace its source, find a treatment and save her herd, which makes her an unexpected authority and possible savior.
 
-The Ancient Shepherd's Secret
-: While researching ancient herding techniques to improve her practice, Samarina discovers references to an ancient shepherd who allegedly lived five hundred years ago and whose herding techniques were said to be so advanced that his animals never sickened and his flock doubled in size every generation. Legend suggests his knowledge was hidden in a distant sanctuary. Intrigued by the possibility of learning truly new techniques, she recruits adventurers to help her locate and understand these ancient practices, potentially uncovering magic or lost knowledge.
+The Old Shepherd's Method
+: In her search for better practice Samarina finds references to a shepherd who lived five hundred years ago, whose flocks never sickened and doubled each generation. Legend says his knowledge was hidden in a distant sanctuary. She asks the party to help her find it.
 
-The Outsider's Arrival
-: A stranger arrives in Samarina's territory driving a herd of extraordinary animals—creatures that seem almost unnatural, moving with perfect synchronization and showing no signs of the diseases or weaknesses normal animals exhibit. The stranger offers to trade advanced breeding techniques and superior animals in exchange for Samarina's assistance with something dangerous and morally complicated. As Samarina grapples with the temptation to transform her herding through these superior animals, she realizes the stranger and their animals may not be entirely natural, and she can accept the aid, which may be cursed, or refuse it.
+:::secret {title="What the Game Master knows"}
+The sickness was brought on a herd that came into the plateau a season ago, and the man who drove it works for Ghazos. Ruined herds sell cheaply, and Ghazos means to buy the whole high pasture.
 
-The Land Spirits' Awakening
-: Ancient earth spirits, long dormant in the pastoral lands of the Bizarian League, begin manifesting in response to the damage done by heavy grazing. Rather than punish Samarina (whose conservative practices are less damaging), the spirits contact her with a proposition: help convince other herders to change their practices, or the spirits will forcibly reclaim the land, devastating the herding life of the whole region. Samarina must become an unlikely ambassador between human culture and natural forces, recruiting adventurers to help her convince both the spirits to show patience and the herders to accept change.
+The Stranger's Herd
+: A stranger arrives in Samarina's pasture driving animals of extraordinary health, moving in perfect step and showing none of the plateau's ills. He offers to trade superior breeding stock and technique for her help with a dangerous, morally troubling task. As she weighs the temptation she learns that his herd is the carrier, and that he cannot say the sickness is his own doing without exposing Ghazos.
+:::

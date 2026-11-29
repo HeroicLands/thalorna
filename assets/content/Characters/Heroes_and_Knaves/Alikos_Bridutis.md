@@ -3,6 +3,7 @@ shortcode: alykosmpsn
 name: {full: Alikos Bridutis, given: Alikos, clan: Bridutis}
 type: being
 subType: character
+description: "A Selímara physician of the plateau roads who treats merchants and pilgrims and presses for tested remedies over inherited ones."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -458,9 +459,9 @@ Alikos stands 5'7" tall with a medium build. He has light tanned skin, gray hair
 
 # Dossier {#dossier}
 
-Alikos was born into a merchant family of the [[affiliation-byzarianlg|Bizarian League]], the younger son of a silk trader who expected him to eventually manage family commerce. Yet from childhood, Alikos demonstrated an obsessive fascination with the mechanisms of the body and the nature of disease. At sixteen, against his father's strong objections, he apprenticed himself to **Physician [Theordos]{.name data-type="being/npc"}**, a respected healer whose small practice operated from a converted storehouse near the harbor district.
+Alikos was born into a merchant family of the [[affiliation-byzarianlg|Bizarian League]], the younger son of a silk trader who expected him to eventually manage family commerce. Yet from childhood, Alikos demonstrated an obsessive fascination with the mechanisms of the body and the nature of disease. At sixteen, against his father's strong objections, he apprenticed himself to **Physician [Theordos]{.name data-type="being/npc"}**, a respected healer whose small practice operated from a converted storehouse near the market square.
 
-Theordos recognized immediately that Alikos possessed, beyond intelligence, a rare combination of precise observation, logical reasoning, and compassion for the suffering. For twelve years, Alikos worked as apprentice, then journeyman, absorbing medical knowledge both from formal study of inherited texts and from the relentless practice of treating diverse patients. At twenty-eight, he completed his training and established his own practice, which quickly became known throughout the League's merchant and noble circles.
+Theordos recognized immediately that Alikos possessed, beyond intelligence, a rare combination of precise observation, logical reasoning, and compassion for the suffering. For twelve years, Alikos worked as apprentice, then journeyman, absorbing medical knowledge both from formal study of inherited texts and from the relentless practice of treating diverse patients. At twenty-eight, he completed his training and established his own practice, which quickly became known throughout the League's merchant circles.
 
 For the past fourteen years, Alikos has maintained a thriving medical practice, training young physicians, consulting on difficult cases for other healers, and slowly building a comprehensive personal library of medical texts, herbal references, and anatomical illustrations. His reputation for accuracy in diagnosis and new methods of treatment has made him wealthy and respected, yet increasingly isolated by the dedication that created his success.
 
@@ -477,8 +478,6 @@ His composure covers a man struggling under accumulated grief. Each patient he c
 ### Motivation
 
 Alikos is driven by a consuming desire to advance medical knowledge itself, and not only to apply what is already understood. He believes that many of the diseases that plague humanity can be overcome if the fundamental mechanisms of illness are properly understood. He envisions a future in which physicians operate from a foundation of tested knowledge rather than inherited tradition and educated guesswork.
-
-Privately, Alikos is also motivated by a need for mastery and control—not of people, but of disease. His inability to save every patient, despite his growing skill, haunts him. He pursues difficult cases with almost obsessive intensity, driven by the conviction that the right knowledge, the right approach, the right insight will unlock the secrets of recovery. This motivation has become increasingly unhealthy; he drives himself toward exhaustion and sacrifices personal relationships in pursuit of medical breakthroughs.
 
 ### Strengths
 
@@ -527,41 +526,44 @@ Social Isolation
 [House Tredis]{.name data-type="affiliation/lineage"}
 : A noble merchant family that has engaged Alikos for decades as their personal physician, providing stable income and access to their extensive private library for research purposes.
 
-[The Physicians' Guild of the Bizarian League]{.name data-type="affiliation/guild"}
-: Both as member and occasional consultant, the Guild provides Alikos with referrals, research materials, and standing among his peers. However, his sometimes heterodox approaches occasionally create friction with more traditionalist guild members.
+The healers of the plateau roads
+: Alikos consults for the physicians of the inland towns, who send him referrals and borrow his texts. His heterodox approaches create friction with the more traditionalist among them.
 
-[The Temple of Pozeras]{.name data-type="affiliation"}
-: The religious institution has engaged Alikos to advise on public health matters and the treatment of pilgrims afflicted with various ailments, providing both financial support and access to the temple's historical medical archives.
+The infirmary of an eastern-rite monastery
+: The monks have engaged Alikos to advise on public health matters and the treatment of pilgrims afflicted with various ailments, providing both financial support and access to the monastery's old medical manuscripts.
 
 ### Enemies
 
-[The Traditionalist Faction of the Physicians' Guild]{.name data-type="affiliation"}
-: Conservative healers who view Alikos's experimental approaches and willingness to question inherited medical doctrine as dangerous and disrespectful. Led by the elderly physician [Gekisash]{.name data-type="being/npc"}, they regularly oppose his positions within the Guild and spread rumors that his new methods have resulted in patient deaths—a charge with just enough truth to be damaging.
+Traditionalist physicians
+: Conservative healers who view Alikos's experimental approaches and willingness to question inherited medical doctrine as dangerous and disrespectful. Led by the elderly physician [Gekisash]{.name data-type="being/npc"}, they regularly oppose his positions among the physicians and spread rumors that his new methods have resulted in patient deaths—a charge with just enough truth to be damaging.
 
 Charlatan Healers
 : Various fraudulent practitioners throughout the League whom Alikos has publicly exposed or reported to authorities, resulting in lost income for them. Some have threatened retaliation.
 
 ### Affiliations
 
-The Physicians' Guild of the Bizarian League
-: A formal organization maintaining standards for medical practice and licensing. Alikos holds high standing despite occasional controversy.
-
-[The Circle of Medical Scholars]{.name data-type="affiliation"}
-: An informal association of physicians and natural philosophers who share research and meet periodically to discuss advances in medical knowledge.
+Correspondents in Krusteikhos and Nesthiros
+: Physicians and natural philosophers who exchange case notes with Alikos by letter and compare their findings on new diseases.
 
 ## Plot Hooks
 
-The Plague
-: A mysterious illness begins spreading through the League's port towns and cities, bearing symptoms Alikos has never encountered before. The disease progresses rapidly and proves resistant to standard treatments. As the affliction spreads, panic grows, and desperate patients flock to Alikos seeking a cure. He becomes locked in an intellectual race against the disease itself, attempting to understand its nature before it claims thousands. The investigation reveals that the plague may not be natural—someone or something may have deliberately unleashed it.
+The Fever on the Road
+: A fever with symptoms Alikos has never seen is moving along the plateau roads and into the coastal ports. It runs fast and the usual treatments fail. Patients crowd his door, the market town closes ranks, and he races to learn what the illness is before it spreads further. Travelers say the first cases came off a single caravan, and some say it was sent on purpose.
 
-The Unethical Experiment
-: Alikos discovers evidence that another physician, [Yenaze]{.name data-type="being/npc"}, has been conducting unauthorized medical experiments on prison inmates and the desperately poor, seemingly attempting to replicate or understand the mechanisms of a rare disease. When Alikos threatens to expose her, she counters that her work has advanced medical knowledge more than a century of conventional practice—and that some discoveries require sacrifices. She offers Alikos the choice to join her research or watch as she uses her considerable influence to destroy his reputation.
+The Apprentice's Mistake
+: Alikos's best student, [Kylis]{.name data-type="being/npc"}, comes to him in distress. A patient in his care has been poisoned, and Kylis fears his own preparation was at fault. The patient is the child of a merchant-prince of the League, and a death in the family will be answered with a prosecution. Alikos can shield his student, or search for the truth.
 
 The Impossible Patient
-: A patient is brought to Alikos bearing a condition so bizarre, so contradictory to all medical knowledge, that he cannot begin to understand what he is observing. The patient is simultaneously fevered and hypothermic, displays symptoms of diseases that should not occur together, and seems to exist in a state of bodily contradiction. As Alikos struggles to understand the case, he begins to suspect that conventional medicine will not provide answers—that something beyond the natural world may be involved.
+: Carters bring Alikos a man with a condition that fits no known illness. He burns with fever and shivers with cold in the same hour, and shows signs of diseases that never appear together. Alikos has no name for it and no treatment, and the man cannot say where he has been.
 
-The Apprentice's Tragedy
-: Alikos's most promising student, **Young [Kylis]{.name data-type="being/npc"}**, comes to him desperate for help after making a terrible mistake—a patient under the apprentice's care has been poisoned, and Kylis suspects his own preparation of medicine was at fault. The situation is complicated by the fact that the patient is the child of a powerful noble, and if the truth is discovered, Kylis will be executed. Alikos can protect his student or investigate the truth, and may discover that the poisoning was deliberate—perhaps even intended to frame Kylis.
+:::secret {title="What the Game Master knows"}
+Alikos is motivated by a need for mastery and control—not of people, but of disease. His inability to save every patient, despite his growing skill, haunts him. He pursues difficult cases with almost obsessive intensity, driven by the conviction that the right knowledge, the right approach, the right insight will unlock the secrets of recovery. This motivation has become increasingly unhealthy; he drives himself toward exhaustion and sacrifices personal relationships in pursuit of medical breakthroughs.
 
-The Healer's Dilemma
-: A wealthy merchant seeks Alikos's care for a condition that, while treatable, will require months of expensive treatment and significant lifestyle changes. The merchant, however, is willing to pay triple Alikos's normal fees for a "quicker solution"—poison disguised as medicine that will appear to be a natural death, allowing the merchant's heir to claim inheritance. The merchant reveals that he is terminally ill regardless, simply tired of lingering in pain, and offers the money not for himself but as compensation for Alikos's trouble.
+The fever was loosed by [Yenaze]{.name data-type="being/npc"}, a physician of the coast who has been testing illnesses on prisoners and the destitute and who lost control of one of her subjects on the plateau road. The impossible patient is another of her subjects, escaped from her cells. The traditionalist physicians under [Gekisash]{.name data-type="being/npc"} did not poison the child, but they know who did and have said nothing, because the poisoning ruins Alikos.
+
+Yenaze's Offer
+: Alikos finds the evidence against Yenaze. When he threatens to expose her she answers that her work has taught more than a century of ordinary practice, and offers him a place in it or the ruin of his name. She holds copies of every complaint ever made against his methods.
+
+The Merchant's Request
+: A wealthy merchant asks Alikos for a quick cure, and offers three times his fee if the drug is a poison that passes for a natural death. The man is dying regardless, tired of waiting, and wants the money to go to the physician as compensation for the trouble. His heir is already waiting in the next room.
+:::

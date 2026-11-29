@@ -3,13 +3,13 @@ shortcode: ginehrankriz
 name: {full: Ginehran Krizusidek, en: [Duchess Ginehran Krizusidek]}
 type: being
 subType: npc
-description: An aging noblewoman of considerable power who is Fodios Timiakit's most steadfast patron.
+description: An aging woman of the merchant-princes' circle with considerable power who is Fodios Timiakit's most steadfast patron.
 tags: [generated, draft]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]
-  occupation: Duchess
+  occupation: Merchant-princess
   lore: []
   culture: byzarianclt
   homes: []
@@ -42,4 +42,4 @@ Ginehran Krizusidek is a 70-year-old woman who stands 5'11" tall with a heavy bu
 
 # Dossier {#dossier}
 
-Ginehran Krizusidek is an aging noblewoman of considerable power. She is the most steadfast patron of [[being-angldsthymkt|Fodios Timiakit]].
+Ginehran Krizusidek is an aging woman of the merchant-princes' circle with considerable power. She is the most steadfast patron of [[being-angldsthymkt|Fodios Timiakit]].

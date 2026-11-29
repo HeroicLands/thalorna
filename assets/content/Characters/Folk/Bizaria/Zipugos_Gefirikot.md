@@ -3,13 +3,13 @@ shortcode: zipugosgefyr
 name: {full: Zipugos Gefirikot, en: [Lord Zipugos]}
 type: being
 subType: npc
-description: An aging administrator who conducts much of his actual governance from a corner table, named in Stemios Hodikot.
+description: An aging administrator who conducts much of his business from a corner table, named in Stemios Hodikot.
 tags: [generated, draft]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]
-  occupation: City Magistrate
+  occupation: Quartermaster of the Silver Citadel
   lore: []
   culture: byzarianclt
   homes: []
@@ -42,4 +42,4 @@ Zipugos Gefirikot is a 68-year-old man who stands 5'10" tall with a heavy build.
 
 # Dossier {#dossier}
 
-Zipugos Gefirikot is the city magistrate, an aging administrator who conducts much of his actual governance from a corner table. The note on [[being-ftnshdkt|Stemios Hodikot]] names him.
+Zipugos Gefirikot is the quartermaster of the Silver Citadel, an aging administrator who conducts much of his actual governance from a corner table. The note on [[being-ftnshdkt|Stemios Hodikot]] names him.

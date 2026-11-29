@@ -3,6 +3,7 @@ shortcode: ftnshdkt
 name: {full: Stemios Hodikot, given: Stemios, clan: Hodikot}
 type: being
 subType: character
+description: "The aging proprietor of the Starlight Crown, an inn of the Argirteikhos pass where caravan masters, garrison officers and eastern-rite monks share the common room."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -446,9 +447,9 @@ Stemios stands 5'8" tall with a heavy build. He has light weathered skin, gray h
 
 # Dossier {#dossier}
 
-Stemios was born the second son of [Stratégios]{.name data-type="being/npc"}, a merchant of modest success in the coastal trading city of [[place-nykhtion|Nikhtion]]. His elder brother inherited the family's trading operations while Stemios, spirited and imaginative from youth, apprenticed with his mother's brother [[being-bugonvodidek|Bugon]], proprietor of the celebrated inn called the [Starlight Crown]{.name data-type="place/structure"}. Those early years instilled in him a deep philosophy: a good inn is a sanctuary, a stage where the great and small dramas of human life unfold.
+Stemios was born the second son of [Stratégios]{.name data-type="being/npc"}, a merchant of modest success in the port city of [[place-nesthiros2|Nesthiros]]. His elder brother inherited the family's trading operations while Stemios, spirited and imaginative from youth, apprenticed with his mother's brother [[being-bugonvodidek|Bugon]], proprietor of the celebrated inn called the [Starlight Crown]{.name data-type="place/structure"}. Those early years instilled in him a deep philosophy: a good inn is a sanctuary, a stage where the great and small dramas of human life unfold.
 
-At thirty-two, following Bugon's death, Stemios inherited and expanded the Starlight Crown, transforming it from a simple waystation into one of the most famous inns in the [[affiliation-byzarianlg|Bizarian League]]. Over the following decades, he earned his name through the rare art of hospitality—the subtle skill of making every guest feel simultaneously welcomed and known.
+At thirty-two, following Bugon's death, Stemios inherited and expanded the Starlight Crown, transforming it from a simple waystation into one of the most famous inns in the [[affiliation-byzarianlg|Bizarian League]], at the foot of the Silver Citadel's pass. Over the following decades, he earned his name through the rare art of hospitality—the subtle skill of making every guest feel simultaneously welcomed and known.
 
 His greatest achievement and deepest sorrow occurred simultaneously when his daughter [Lyssandra]{.name data-type="being/npc"}, a promising healer's apprentice, died of a fever at age nineteen, an event that haunted him for twenty years until he found meaning in expanding his inn's reputation as a place of refuge and healing knowledge. Now, in his twilight years, Stemios operates less as a merchant and more as a keeper of traditions, a living bridge between the old ways and a present that increasingly threatens to leave him behind.
 
@@ -504,14 +505,14 @@ Difficulty with Combat
 
 ### Patrons
 
-The City Magistrate, Lord [[being-zipugosgefyr|Zipugos]]
-: An aging administrator who conducts much of his actual governance from a corner table in the Starlight Crown's common room. Stemios provides him with information, advice, and the illusion of privacy while subtly influencing policy through carefully timed conversations.
+The Citadel's Quartermaster, [[being-zipugosgefyr|Zipugos Gefirikot]]
+: An aging administrator who conducts much of his business from a corner table in the Starlight Crown's common room. Stemios provides him with information, advice, and the illusion of privacy while subtly influencing the garrison's purchasing through carefully timed conversations.
 
-Captain [[being-krusidadepla|Krusidade Plavidek]] of the [Harbor Guard]{.name data-type="affiliation"}
-: A gruff military officer who has relied on Stemios for word of smuggling and crime in the port. Stemios freely trades information in exchange for protection and official favor.
+Captain [[being-krusidadepla|Krusidade Plavidek]] of the Citadel garrison
+: A gruff military officer who has relied on Stemios for word of smuggling on the pass road. Stemios freely trades information in exchange for protection and official favor.
 
-[The Merchant House of Brugon]{.name data-type="affiliation/lineage"}
-: A wealthy trading family that considers the Starlight Crown their second home and pays high rates for exclusive use of the private dining hall. Stemios is their informal advisor in matters of society.
+A wealthy caravan-master family
+: A trading family that considers the Starlight Crown their second home and pays high rates for exclusive use of the private dining hall. Stemios is their informal advisor in matters of society.
 
 Traveling Scholars and Healers
 : An informal network of educated wanderers who view the inn as both sanctuary and information exchange. Stemios subsidizes rooms for impoverished scholars in exchange for access to their knowledge.
@@ -519,38 +520,38 @@ Traveling Scholars and Healers
 ### Enemies
 
 [Kharon the Fist]{.name data-type="being/npc"}
-: A new criminal lord from the southern territories who has been attempting to establish an extortion racket in the district. Stemios refused to pay protection money and has become the target of increasingly hostile "suggestions." Kharon views the innkeeper as an obstacle to establishing his power.
+: A racketeer from the caravan roads who has been trying to establish an extortion racket among the inns of the pass. Stemios refused to pay protection money and has become the target of increasingly hostile "suggestions." Kharon views the innkeeper as an obstacle to establishing his power.
 
 [Votia Sulfura]{.name data-type="being/npc"}
 : A merchant woman of rival house who has accused Stemios of spreading false rumors about her trading practices, damaging her reputation and business. The two families maintain cold antagonism, though the rift may not be irreparable.
 
-[The Orthodox Temple of Árdavon]{.name data-type="affiliation"}
-: Certain temple authorities believe Stemios's inn has become "too permissive" regarding who is served and what discussions are tolerated. They have sermonized against the inn and encouraged the faithful to boycott it, viewing him as spiritually corrupted by worldliness.
+The monks of a mountain monastery
+: Certain brothers of the eastern rite believe Stemios's inn has become "too permissive" regarding who is served and what discussions are tolerated. They have preached against the inn and encouraged the faithful to boycott it, viewing him as spiritually corrupted by worldliness.
 
 ### Affiliations
-
-[The Innkeepers' Association of the Bizarian League]{.name data-type="affiliation"}
-: Stemios holds high standing, though he is often at philosophical odds with younger members regarding the running of an inn and the new fashions.
-
-[The Order of Hospitality]{.name data-type="affiliation"}
-: An ancient, somewhat informal organization dedicated to preserving the traditions of sacred hospitality. Stemios is a sworn keeper of its traditions.
 
 The Starlight Crown
 : His life's work and legacy, the inn functions as much as a symbol as a business.
 
 ## Plot Hooks
 
-The Mysterious Lodger
-: A cloaked figure arrives at the Starlight Crown requesting the most private accommodations available, paying in gold and demanding absolute discretion. Over several nights, Stemios observes this guest receiving late-night visitors—some clearly frightened, others angry. On the fourth night, the guest is found dead in their chamber under circumstances that appear accidental but smell of murder. Local authorities blame Stemios's negligence, and his inn's reputation hangs in the balance. Investigation reveals the guest was a political dissident from a neighboring realm, and his death sets off a cascade of complications between realms that Stemios has to handle carefully to clear his name while protecting the identities of those who visited.
+The Guest Behind the Door
+: A cloaked guest takes the most private rooms at the Starlight Crown, pays in gold and asks that no one ask his name. Over several nights late visitors come to the door, some frightened and some angry. On the fourth morning he is found dead in a locked chamber. The garrison blames the innkeeper's carelessness, and the inn's name hangs on how the matter ends.
 
-The Heir's Dilemma
-: A promising young tavern worker from humble background shows real aptitude for the innkeeper's craft and the philosophical understanding that attracted Stemios to the craft decades ago. Stemios begins grooming this young person to eventually take over the Starlight Crown, but discovers they have become involved with a dangerous organization whose goals contradict everything the inn stands for. Stemios can confront them, reveal their involvement to the authorities, or attempt to save them by bringing them deeper into his confidence and converting them away from dangerous associations.
+The Old Debt
+: A creditor Stemios believed settled long ago presents papers showing that a loan from thirty years past was only deferred, never paid. With the interest the sum would ruin the inn. The creditor makes no secret that he wants the Starlight Crown, not the coin.
 
-The Debt Collector's Wrath
-: A creditor Stemios believed settled long ago presents documents showing that a significant debt from thirty years past was never actually paid—only deferred through now-invalid agreements. The sum, with accumulated interest, is ruinous. The creditor is not interested in money but in using this legal claim to gain control of the inn itself. Stemios must investigate the fraud—someone has falsified records—and trace a conspiracy that reaches back into his family's past, possibly implicating his now-deceased uncle Bugon or brother Stratégios.
+The Sealed Cellar
+: Workmen deepening the cellar find a walled-up chamber holding strange apparatus, preserved substances and manuscripts no one in the house can read. Stemios wants it quiet. Word that the inn sits over such a room would empty the common room within a season.
 
-The Alchemist's Laboratory
-: During routine renovations of the inn's cellars, workers discover a hidden chamber containing elaborate alchemical equipment, strange manuscripts, and preserved substances. The space is clearly ancient and had been sealed long before Stemios's tenure. Investigation suggests one of the inn's previous owners was conducting dangerous experiments—possibly attempting to create forbidden substances or prolonging life through unnatural means. Stemios must decide what to do with these dangerous secrets. If word gets out, his inn will be labeled as a place of dark magic. If he destroys evidence, he might be destroying proof of a historical crime.
+The Soup
+: At a supper for a party of caravan masters and garrison officers, three diners fall gravely ill within the hour. Everyone ate the same soup, and every kitchen hand swears to its safety. Stemios must find who poisoned it before the guests who survive decide whom to blame.
 
-The Poisoned Feast
-: During a gathering of regional nobility at the inn, Stemios's own soup is served to the guests, and three of them fall deathly ill within hours, nearly dying. Investigation suggests the poison was deliberately introduced into the kitchen—by one of Stemios's staff. Yet all his trusted workers would swear on their lives that no poisoning occurred. Someone is either framing Stemios, testing his defenses, or sending a message. As authorities investigate and the inn's reputation crumbles, Stemios must identify the perpetrator while uncovering the true motive—is this an attack on the nobility, an attack on the inn, or something more tangled involving Stemios's own past?
+:::secret {title="What the Game Master knows"}
+The dead guest was a dissident from beyond the passes, and the visitors who came to his door were people he had once led and people sent to silence him. The man who killed him walked out of the inn among the garrison's own watchmen. Stemios saw the guest's face on the first night and recognized it, and he has told no one that he knew him.
+
+The deed behind the old debt was forged, in the hand of a clerk who once worked for Stemios's elder brother. The creditor is acting for the same buyer who wants the Starlight Crown for its cellars, because the sealed chamber is known to him from an old plan of the building. The poisoning is the buyer's next step if the claim fails.
+
+The Heir's Choice
+: A young tavern hand shows the instinct for hospitality that Stemios has waited decades to find, and he has begun to train her as his heir. She is also carrying messages for the buyer, who pays her family's debts. Stemios can denounce her, send her away or draw her into his confidence, and the party learns the truth only if they watch her at the same time as the inn.
+:::

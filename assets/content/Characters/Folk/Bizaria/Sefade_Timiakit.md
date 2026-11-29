@@ -9,7 +9,7 @@ data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]
-  occupation: Noblewoman
+  occupation: Merchant-princess
   lore: []
   culture: byzarianclt
   homes: []

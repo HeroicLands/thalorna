@@ -23,15 +23,16 @@ The company's instructions were the standard ones for such work: enter the villa
 
 ## What It Left {#present}
 
-Trianthion is the wound the Iron Wolves have never closed. It produced the company's most famous deserter, [[being-ghymrhrptrks|Ghimaráhr Rores]], whom the company still looks for; it produced the company's veterans, such as **First-Sergeant [[being-parzheliontr|Parzhelion Trividek]]**, who was a lieutenant there and has never forgiven the desertion; and it produced the reputation the company trades on, which makes the Iron Wolves synonymous, in the politics of the [[affiliation-byzarianlg|Bizarian League]], with the work the League prefers not to admit buying. If a survivor ever came forward to testify in public, the League would have to act on what happened there.
+Trianthion is the wound the Iron Wolves have never closed. It produced a barracks story of a swordsman who walked out the next night, whom the company is said to look for; it produced the company's veterans, such as **First-Sergeant [[being-parzheliontr|Parzhelion Trividek]]**, who was a lieutenant there; and it produced the reputation the company trades on, which makes the Iron Wolves synonymous, in the politics of the [[affiliation-byzarianlg|Bizarian League]], with the work the League prefers not to admit buying. If a survivor ever came forward to testify in public, the League would have to act on what happened there.
+
+:::secret {title="The man who walked out"}
+The man is [[being-ghymrhrptrks|Ghimaráhr Rores]], who served in the company's ranks and never returned to the company's camp after Trianthion. The company's standing position is that he is a deserter and a security risk whose silence cannot be assumed. A quiet bounty stands on him, and [[being-parzheliontr|Parzhelion Trividek]] is the reason it has never been retired. No one in the company knows where he is.
+:::
 
 ## See Also {#see-also}
 
 [[affiliation-irnwlvscmpny|The Iron Wolves Company]]
 : the company that did it
-
-[[being-ghymrhrptrks|Ghimaráhr Rores]]
-: the man who deserted after it
 
 [[place-veridon|Veridon]]
 : the town where the company keeps its base

@@ -3,6 +3,7 @@ shortcode: agapevrzns
 name: {full: Agápeia Varzanes, given: Agápeia, clan: Varzanes}
 type: being
 subType: character
+description: "A tall, quiet independent prospector of Kostaros who works the mining country of the Bizarian League and keeps her faith in Lizelas."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
@@ -466,7 +467,7 @@ At twenty-two, Agápeia claimed her independence and began working as a self-emp
 
 ### Present Circumstances
 
-Agápeia currently operates between the larger mining settlements of the Bizarian League, often taking on difficult prospecting jobs that others consider too dangerous or speculative. She maintains good relationships with local mining companies and jewelers who prize her ability to source high-quality stones reliably. However, she has grown increasingly troubled by developments in her trade: the great mining houses are pushing out independent miners, the newer mining magnates show no reverence for the earth and instead pursue reckless extraction that causes collapses and environmental devastation, and she has begun to suspect that some of the major mining operations are engaged in dangerous practices to extract rare magical materials. Her moral convictions, rooted in the teachings of [[affiliation-lizelas|Lizelas]], put her at odds with the present direction of Bizarian mining, and she is quietly considering what action—if any—she should take in response.
+Agápeia keeps her base in the harbor town of [[place-kostaros|Kostaros]], where her stones ship to jewelers by sea, and she works between the larger mining settlements of the Bizarian League, often taking on difficult prospecting jobs that others consider too dangerous or speculative. She maintains good relationships with local mining companies and jewelers who prize her ability to source high-quality stones reliably. However, she has grown increasingly troubled by developments in her trade: the great mining houses are pushing out independent miners, the newer mining magnates show no reverence for the earth and instead pursue reckless extraction that causes collapses and environmental devastation, and she has begun to suspect that some of the major mining operations are engaged in dangerous practices to extract rare magical materials. Her moral convictions, rooted in the teachings of [[affiliation-lizelas|Lizelas]], put her at odds with the present direction of Bizarian mining, and she is quietly considering what action—if any—she should take in response.
 
 ## Psyche
 
@@ -518,7 +519,7 @@ Vulnerability to Manipulation
 
 ### Patrons
 
-Master Jeweler [Savali]{.name data-type="being/npc"}
+Jeweler [Savali]{.name data-type="being/npc"}
 : One of the Bizarian League's finest gem workers, who regularly commissions Agápeia to locate and extract specific gem varieties. Their relationship is built on mutual respect and years of reliable dealings.
 
 Overseer Karvashena
@@ -532,30 +533,31 @@ The Clergy of Lizelas
 Mining Baron [[being-lopebazhalik|Lopebáz Halikot]]
 : The ruthless owner of several of the largest mining operations in the Bizarian League, who views independent miners like Agápeia as obstacles to consolidation and profit. He has made subtle efforts to make her operations more difficult, buying up mineral rights to areas she frequents and offering inflated prices to her regular clients to undercut her sales.
 
-[The Órashion Consortium]{.name data-type="affiliation/venture"}
-: A loose association of the larger mining interests that have begun using dangerous alchemical and magical extraction methods. Agápeia suspects they are drawing her former colleagues into increasingly perilous work, and she has begun to publicly question their practices, making her a target for their displeasure.
+The guild masters of [[affiliation-orashion|Órashion]]
+: The masters of the larger mining interests, said to have begun using dangerous alchemical and magical extraction methods. Agápeia suspects they are drawing her former colleagues into increasingly perilous work, and she has begun to publicly question their practices, making her a target for their displeasure.
 
 ### Affiliations
 
-[The Bizarian Miners' Free Union]{.name data-type="affiliation"}
-: Agápeia maintains membership in the independent miners' collective, which provides mutual support and advocacy for prospectors working outside the major operations. She contributes to their fund and occasionally participates in union activities, though she is not a leader within the organization.
+Independent prospectors
+: Agápeia keeps company with the other prospectors who work outside the major operations, trading news of deposits and warnings of bad ground, though she leads none of them.
 
 The [Temple of Lizelas]{.name data-type="affiliation"}
 : She maintains active spiritual affiliation and participates in seasonal celebrations and rituals, and occasionally guides temple-sanctioned expeditions into the sacred mineral sites.
 
 ## Plot Hooks
 
-The Lost Deposit
-: An elderly miner named [Garrin Stonestep]{.name data-type="being/npc"}, whom Agápeia knows by reputation, approaches her with a dying request. He has discovered what he believes to be an enormous deposit of rare crystalline material in the deep caves beneath the Bizarian heartland, but he lacks the strength to extract it himself, and he fears that if he reports it through official channels, the Órashion Consortium will seize it and destroy it with their reckless methods. He asks Agápeia to find the deposit, assess it, and determine the right thing to do with the knowledge. The catch: the location is in territory controlled by the mining operations of Baron Lopebáz Halikot, and Garrin's maps are incomplete and possibly inaccurate. Agápeia would need to assemble a team, tread dangerous political ground, and potentially uncover something far more significant than a simple mineral deposit—possibly evidence of magical excavation or something hidden beneath the earth that both the Consortium and Baron Lopebáz desperately want to remain hidden.
+The Prospector's Map
+: An old miner named [Garazhin]{.name data-type="being/npc"}, whom Agápeia knows by reputation, presses a hand-drawn map on her with a dying request. He swears he found a great deposit of crystalline stone deep in the hills, on ground that the mines of [[being-lopebazhalik|Lopebáz Halikot]] have been creeping toward. He is too weak to dig it and will not report it through the guilds of [[affiliation-orashion|Órashion]], who he says would strip it in a season. His map is incomplete and wrong in places, and the work needs a crew.
 
-The Escaped Crew
-: One of Agápeia's former crews—miners she trained and sent out to work for one of the larger operations—sends word that they are fleeing their current employment. They have discovered that their operation is engaged in the extraction of something dangerous and unnatural, something that they believe is literally damaging the earth in ways that cause tremors and subsidence. They need Agápeia's help to escape with evidence of what is happening and to find refuge away from the Consortium's reach. Helping them would mean taking direct action against powerful interests.
+The Crew That Ran
+: Miners Agápeia trained and placed with a larger mine send word from the road. They say they are leaving their employer in the night, carrying proof of what the deep galleries are being dug for, and that the ground there has begun to shake. They need someone to meet them, hide them and carry the proof out of the mining country.
 
-The Cavern Below
-: Agápeia is hired by the Temple of Lizelas to conduct a survey of the deepest sacred caverns, areas that have not been thoroughly explored in generations. The temple fears that secular mining operations may have broken through into these spaces, and they want an assessment of the damage and current conditions. What Agápeia discovers is that the deepest caverns are not empty—they contain evidence of previous habitation, possibly by an ancient civilization, and they contain unusual geological formations that seem to defy natural explanation. Some of these formations pulse with residual magical energy. She can report her discoveries to the temple or to secular authorities, or keep the information to herself.
+The Deep Survey
+: The clergy of [[affiliation-lizelas|Lizelas]] hire Agápeia to survey the deepest sacred caverns, which no one has explored in generations. Miners have reported strange sounds and tremors from below, some crews refuse to descend past certain levels, and the temple fears the working galleries have broken into holy ground. What she finds there is hers to report to the temple, to the guilds or to no one.
 
-The Merchant's Gamble
-: A wealthy merchant named [Korvum Silvertongue]{.name data-type="being/npc"} approaches Agápeia with a proposition. He wants to finance a major expedition into unexplored territory to the north, where ancient geological surveys suggest enormous deposits of emerald and other precious gems might exist. He needs her skill in prospecting and her reputation for reliable and safe operations. The pay is substantial—enough to fund her own independent operation for years. However, Korvum is vague about his financing sources, and Agápeia's instincts suggest that at least some of his backing comes from interests aligned with the Órashion Consortium. The expedition would take her away from the Bizarian League for months, potentially making her unavailable to her existing clients and allies. It also risks her reputation if the expedition is associated with the Consortium's activities.
+:::secret {title="What the Game Master knows"}
+The deepest cavern holds old workings, shaped by hands before the League, and the crystalline stone Garazhin found grows through them. The sounds from below come from the Órashion guilds' deep galleries, where the masters are cutting the same stone for purposes they hide even from their own crews. The crew that ran carries a ledger copied in a clerk's hand that shows the buyers.
 
-The Whispers from Below
-: Over recent months, miners across the Bizarian League have reported strange sounds and vibrations emanating from deeper levels—sounds that don't match any known natural phenomenon or previously encountered creature. Some miners refuse to descend to certain depths. Agápeia is asked by the Miners' Union to investigate the source of these disturbances, both out of concern for miner safety and because there is fear that something is disrupting the geological stability of the entire mining region. Her investigation takes her deeper than she has previously ventured, into areas where the stone itself seems strange and where she begins to discover evidence that something vast and old dwells below.
+The Backer
+: A wealthy merchant named [Korvazhon]{.name data-type="being/npc"} offers to finance a long expedition north for emeralds, with pay enough to fund her own works for years. He is vague about where the money comes from, and it comes from the same Órashion masters who want her away from the deposit and out of the League for a season. If she goes, the Prospector's Map is dug by others; if she refuses, he offers more.
+:::

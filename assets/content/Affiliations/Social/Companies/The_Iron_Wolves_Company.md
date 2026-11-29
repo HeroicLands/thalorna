@@ -101,7 +101,11 @@ The defining incident in the company's history occurred twenty-six years ago, in
 
 What occurred at Trianthion was substantially more than the standard. By the end of the day every adult in the village had been killed. The bandit chief was among them but indistinguishable, by the time the bodies were counted, from any other victim. The company collected its standard rate and departed. The lord paid without comment.
 
-Trianthion is the central wound in the company's modern history. It produced one famous defection ([[being-ghymrhrptrks|Ghimaráhr Rores]], whose subsequent decades of attempted obscurity in a peripheral village have not protected him from the company's standing interest in his whereabouts). It produced the lasting reputation that has since made the company synonymous, in League political discourse, with the kinds of work that the League prefers not to acknowledge purchasing. And it produced the internal culture—a self-perception of professional ruthlessness—that has shaped the company's recruitment, training, and contract selection ever since.
+:::secret {title="The man who walked out"}
+The man is [[being-ghymrhrptrks|Ghimaráhr Rores]], who served in the company's ranks and never returned to the company's camp after Trianthion. The company's standing position is that he is a deserter and a security risk whose silence cannot be assumed. A quiet bounty stands on him, and [[being-parzheliontr|Parzhelion Trividek]] is the reason it has never been retired. No one in the company knows where he is.
+:::
+
+Trianthion is the central wound in the company's modern history. It produced a story the barracks tell, that one of the company's swordsmen walked out the next night and was never seen again. It produced the lasting reputation that has since made the company synonymous, in League political discourse, with the kinds of work that the League prefers not to acknowledge purchasing. And it produced the internal culture—a self-perception of professional ruthlessness—that has shaped the company's recruitment, training, and contract selection ever since.
 
 ## Organization
 
@@ -128,7 +132,7 @@ Captain Filazur Zighidek
 : professional, methodical, cold-blooded by selection rather than by temperament. He has no record of personal cruelty and is regarded by his men as fair, even generous. His decisions about which contracts to accept are the moral question that he, alone among the company, refuses to ask.
 
 First-Sergeant [[being-parzheliontr|Parzhelion Trividek]]
-: Filazur's senior field deputy and a Trianthion veteran. Parzhelion was a lieutenant at Trianthion under the previous captain and has never forgiven [[being-ghymrhrptrks|Ghimaráhr Rores]] for his subsequent desertion. Parzhelion keeps an informal standing inquiry running for any rumor of Ghimaráhr's whereabouts and is widely understood to be the principal reason the company has not formally retired the bounty.
+: Filazur's senior field deputy and a Trianthion veteran. Parzhelion was a lieutenant at Trianthion under the previous captain. He is said to keep a standing inquiry running for any rumor of the man who walked out after it, and the company's older hands say he is the reason a quiet bounty has never been retired.
 
 First-Sergeant [Ghorigios Aikastos]{.name data-type="being/npc"}
 : the administrative deputy; a former Vilérian quartermaster recruited for his logistics. Universally respected, occasionally feared.
@@ -155,7 +159,7 @@ Training is rigorous and selective. The company recruits primarily from cashiere
 
 ## Internal Dynamics
 
-- _The Parzhelion Question._ First-Sergeant Parzhelion's obsession with hunting down Ghimaráhr Rores consumes administrative bandwidth and produces standing tensions with Filazur, who considers it a personal grievance being conducted on the company's time. Filazur tolerates it because Parzhelion is otherwise indispensable.
+- _The Parzhelion Question._ First-Sergeant Parzhelion's search for the man who walked out after Trianthion consumes administrative bandwidth and produces standing tensions with Filazur, who considers it a personal grievance being conducted on the company's time. Filazur tolerates it because Parzhelion is otherwise indispensable.
 - _The Reform Whisper._ Lieutenant Áneveze Pédhikot has, quietly, begun arguing in officers' council for the company to refuse the worst class of contracts—strike-breaking and civilian suppression—on the grounds that such work is increasingly attracting League investigation. Filazur has not ruled but is privately persuadable.
 - _The Generational Split._ The younger officers, recruited under Filazur's tenure, have less personal investment in the company's hard reputation than the older sergeants do. A succession crisis on Filazur's eventual retirement (he is fifty-three) is likely to be defined by which faction holds the senior cadre's vote.
 
@@ -170,16 +174,13 @@ The [[affiliation-malldbndlg|Málalidabandalag]]
 The [[affiliation-crmsyndctsthlrn|Crime Syndicates of Thalorna]]
 : interested counterparty. Both [[affiliation-velvethand|the Velvet Hand]] and [[affiliation-theashroad|the Ash Road]] have, at various points, attempted to retain the company; the company has declined direct syndicate retainers while accepting contracts that it understood to be syndicate-funded through intermediaries.
 
-[[being-ghymrhrptrks|Ghimaráhr Rores]]
-: the great unfinished business. The company's standing position is that Ghimaráhr is a deserter and a security risk whose silence cannot be assumed indefinitely. There is a quiet bounty on him; no one has yet claimed it because no one has yet located him.
-
 ## Identifying Marks
 
 The company's heraldry is a wolf's head, in profile, in dull gray on a black field; the wolf's eye is marked in red. Effectives wear the badge as a small enamel pin on the cloak; officers wear it as a brass medallion at the throat. The captain's medallion is silver. Veterans of long standing wear additionally a tattoo of the company mark on the inside of the right forearm; the tattoo is given on completion of the first full year of service.
 
 ## Plot Hooks
 
-- _The Located Deserter._ A rumor reaches First-Sergeant Parzhelion that Ghimaráhr Rores has been seen, still alive, in a particular village. The company is contracted in the field; Parzhelion requests detachment of a small unit to pursue the rumor. Filazur's response—grant the request, refuse it, or grant it under modified terms—will shape the company's next several months.
+- _The Located Deserter._ A rumor reaches First-Sergeant Parzhelion that the man who walked out after Trianthion has been seen, still alive, in a particular village. The company is contracted in the field; Parzhelion requests detachment of a small unit to pursue the rumor. Filazur's response—grant the request, refuse it, or grant it under modified terms—will shape the company's next several months.
 - _The Refused Contract._ A wealthy patron offers the company a very large fee to suppress a developing peasant rebellion in the Aureldian countryside. The contract is, by Iron Wolves standards, well within scope; Áneveze Pédhikot is the first officer in years to argue formally against accepting. The officers' council vote will be the company's first real test of the reformist faction's strength.
 - _The Compromised Officer._ Ghorigios Aikastos, the administrative First-Sergeant, has been quietly accepting payments from a [[affiliation-velvethand|Velvet Hand]] handler in exchange for the company's contract and movement records. The discovery, when it comes, will be a major internal crisis—Ghorigios is universally respected, and his information is operationally devastating.
 - _The Trianthion Survivor._ An elderly woman has begun, openly and publicly, claiming to be a survivor of the Trianthion massacre and demanding the League's intervention against the company. The woman's claim is plausible. Her testimony, if credited, would force the League to act. The company must decide between waiting out the political storm and acting to silence her—and acting carries risks neither captain Filazur nor the League's quiet patrons are quite ready to authorize.

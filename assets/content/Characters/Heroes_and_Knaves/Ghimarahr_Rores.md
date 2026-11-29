@@ -3,6 +3,7 @@ shortcode: ghymrhrptrks
 name: {full: Ghimaráhr Rores, given: Ghimaráhr, clan: Rores}
 type: being
 subType: character
+description: "A gray, silent swordmaster of Kostaros who keeps a small smithy at the edge of the harbor town and teaches its young people the sword, saying little of his years as a hired soldier."
 tags: [heroes-and-knaves, soldiery]
 data:
   icon: icon-person
@@ -452,33 +453,21 @@ Ghimaráhr stands 6'0" tall with a heavy build. He has tanned weathered skin, gr
 
 # Dossier {#dossier}
 
-## Background
+Ghimaráhr came to [[place-kostaros|Kostaros]] some years ago, a gray, scarred man of about fifty with a soldier's carriage and a blacksmith's hands. The town knows that he soldiered for hire in his younger years, and he has never said for whom. He took a cottage at the edge of the lower quays and worked as a day laborer, then at the smithy, in silence.
 
-### Early Life and the Mercenary Years
-
-Ghimaráhr was born in a small village on the margins of the [[affiliation-byzarianlg|Bizarian League]] to a blacksmith and a healer. His childhood was marked by poverty and the constant presence of war—his village changed hands between different powers repeatedly, and he learned early that survival meant adaptation and ruthlessness. When he was fourteen, mercenary recruiters came through looking for able-bodied youths, and desperate to escape the grinding hopelessness of village life, Ghimaráhr signed on. For thirty-five years, he served in mercenary companies across the known world, becoming eventually one of the deadliest warriors his employers had ever seen. He was not evil by nature—he was simply a hired soldier, following orders, collecting his pay, and trying to survive each contract with as few scars and as few nightmares as he could manage.
-
-The specific campaigns and battles of those years have faded into a blur of blood and fire. He fought in wars whose cause he never understood. He led charges into fortified positions. He held bridges against overwhelming odds. He killed hundreds of men, many of them levied men no more guilty than himself. He participated in atrocities that he has never fully forgiven himself for. He was wounded dozens of times. He watched comrades die. He had lovers and lost them. He betrayed people who trusted him. He was betrayed by those he trusted. The line between survival and monstrosity became increasingly blurred, until Ghimaráhr was no longer certain which side of that line he occupied.
-
-### Turning Point and Redemption
-
-At forty-five, while serving with **[[affiliation-irnwlvscmpny|the Iron Wolves Company]]**, Ghimaráhr was hired, along with his company, to massacre the inhabitants of a village that had refused to submit to a local lord's authority. Something in him broke that day. He survived the massacre and was paid his standard rate, but he did not return to the company's camp. Instead, he made his way to the Bizarian League's heartland, seeking obscurity and the possibility of redemption that he suspected he no longer deserved. He settled in a small village on the periphery—deliberately choosing the kind of forgotten place he had once despised—and spent years in silence and isolation, working as a day laborer and attempting to become someone other than what he had been.
-
-### Current Situation
-
-Over the past five years, the village has begun to recognize Ghimaráhr's rare martial skill and his implicit commitment to their defense. When bandits or wolves threatened, he stood against them. When young people wished to learn combat, he began teaching reluctantly, convinced he had nothing worth passing on. Yet slowly, almost despite himself, he became the village's protector and teacher—not the famed warrior he had been in his mercenary days, but a man trying to use his terrible skills to defend the innocent rather than to oppress them. He lives in a small cottage on the village's edge, maintains a small smithy, and passes his days teaching sword forms to villagers and young adventurers who occasionally come seeking instruction from the famed retired warrior whose true identity they rarely fully comprehend.
+Over the past five years the town has come to rely on his martial skill. When bandits or wolves threatened the coast road he stood against them. When the young people of the town asked him to teach them, he refused at first and then began, reluctantly, to show them sword forms. He keeps a small smithy beside his cottage, makes weapons with the harbor smith for the town's defense and not for hire, and teaches the boys of the port and the young adventurers who come looking for the retired warrior of Kostaros, whose past they rarely understand.
 
 ## Psyche
 
 ### Personality
 
-Ghimaráhr is a man of deep silence and restraint. He speaks sparingly, choosing words with the care of someone who knows that words, carelessly deployed, can wound as deeply as blades. He is gruff with most people, not out of hostility but out of a conviction that he does not deserve their friendship or warmth. Yet he is committed to those under his protection. He will stand against overwhelming odds for people he barely knows, driven by a compulsion to atone that he will never fully accomplish. He is capable of dark humor—a habit from his mercenary years—but it surfaces rarely.
+Ghimaráhr is a man of deep silence and restraint. He speaks sparingly, choosing words with the care of someone who knows that words, carelessly deployed, can wound as deeply as blades. He is gruff with most people, not out of hostility but out of a conviction that he does not deserve their friendship or warmth. Yet he is committed to those under his protection. He will stand against overwhelming odds for people he barely knows. He is capable of dark humor—a habit from his mercenary years—but it surfaces rarely.
 
-His faith in **[[lore-olveniadty|Ólvenia]]**, goddess of prosperity and abundance, was rekindled late in life through an unexpected source. He came to understand that Ólvenia stands for the abundance of a life lived with purpose and integrity as well as for material wealth, and that his journey from violence to attempted redemption was itself a form of prayer to that goddess. He does not attend temple regularly, but he makes small offerings and performs his duties as a teacher and protector with the reverence of spiritual practice.
+His faith in **[[lore-olveniadty|Ólvenia]]**, goddess of prosperity and abundance, came late in life. He understands her to stand for the abundance of a life lived with purpose and integrity as well as for material wealth. He does not attend temple regularly, but he makes small offerings and performs his duties as a teacher and protector with the reverence of spiritual practice.
 
 ### Motivation
 
-Ghimaráhr is driven by a need to atone that he consciously recognizes can never be fully satisfied. He cannot unmake the deaths he caused or undo the harm he inflicted. But he can dedicate whatever years remain to him to protecting the innocent, teaching virtue to young warriors, and standing as a living warning against the seductions of mercenary life. He also seeks redemption through building something positive—he has recently begun collaborating with the village blacksmith to craft excellent weapons, not for hire but as a contribution to the village's defense. On a deeper level, he struggles with a desire for peace—the peace of conscience that he will likely never achieve—and with the related desire to find meaning in his remaining years beyond mere survival.
+Ghimaráhr devotes his remaining years to protecting the town, teaching virtue to young warriors, and warning them against the lure of mercenary life. He has recently begun collaborating with the harbor smith to craft excellent weapons, not for hire but as a contribution to the town's defense. He wants a quiet place and meaning in his remaining years beyond mere survival.
 
 ### Strengths
 
@@ -505,11 +494,11 @@ Wisdom of Age
 
 ### Weaknesses
 
-Haunted by Guilt
-: His inner wounds run deep, and he is vulnerable to depression, dark thoughts, and moments of despair. He sometimes seems barely held together by will alone, and a fresh shock could shatter what remains of his mind.
+Dark Moods
+: He is vulnerable to depression and spells of withdrawal. He sometimes seems barely held together by will alone, and a fresh shock could unseat him.
 
 Limited Modern Influence
-: His thirty-five years away from conventional society have left him somewhat isolated from current politics and power structures. He doesn't understand or fit well into court intrigue or formal hierarchies.
+: His years in hired companies and on the road have left him somewhat isolated from current politics and power structures. He doesn't understand or fit well into court intrigue or formal hierarchies.
 
 Age and Wear
 : At fifty, his reflexes are no longer what they once were. While still dangerous, he cannot match young warriors in pure speed. His dexterity and agility are adequate but far below his skill with a blade, so he relies more on experience than speed.
@@ -527,47 +516,39 @@ No Magical Training or Resistance
 
 ### Patrons
 
-Village Elder [Maria]{.name data-type="being/npc"}
-: The leader of the village that has become Ghimaráhr's home. She values his protection and guidance and acts as his primary connection to the village community, mediating between him and those who fear his past.
+[Marzhela]{.name data-type="being/npc"}, a member of the town council
+: She values his protection and guidance and acts as his primary connection to the town, mediating between him and those who fear what he was.
 
 Young Warriors and Adventurers
 : Dozens of youths and adventurers seeking training have benefited from Ghimaráhr's instruction, and many maintain loyalty to him as their teacher.
 
-The Village Blacksmith
-: A collaborative partnership with Master [Thorne]{.name data-type="being/npc"}, the village blacksmith, who has become something like a friend to Ghimaráhr. They work together to create quality weapons.
+The Harbor Smith
+: A collaborative partnership with [Tholkeros]{.name data-type="being/npc"}, the smith of the quays, who has become something like a friend to Ghimaráhr. They work together to create quality weapons.
 
 ### Enemies
 
-[[being-parzheliontr|Parzhelion Trividek]]
-: A former lieutenant from the Iron Wolves Company who was present at the massacre that broke Ghimaráhr. Parzhelion has never forgiven Ghimaráhr for abandoning the company and suspects he's living in the very village they were hired to destroy. If Parzhelion discovered Ghimaráhr's location, he would likely attempt to capture or kill him for his perceived betrayal.
-
-[[affiliation-irnwlvscmpny|The Iron Wolves Company]]
-: The mercenary company views Ghimaráhr as a deserter who could reveal their operations and methods. There is likely a standing bounty on him, though few realize the old village instructor is worth finding.
-
-Lord [[being-desuvinghara|Desuvin Gharazur]]
-: The regional noble who hired the Iron Wolves to massacre the village still rules the region. Ghimaráhr fears that if his identity were known, Desuvin might move against him or the village he's come to protect.
-
-His own conscience, an inner enemy
-: More than any external enemy, Ghimaráhr battles himself—his guilt, his memories, his conviction that he deserves punishment for what he has done.
+Coast-road bandits
+: The bands he has driven off from the road and the quays remember him, and a few would be glad to see him dead.
 
 ### Affiliations
 
-The Village
-: Though he would never formally affiliate with any group, the village has become his implicit family and the focus of his protective commitment.
+The Town
+: Though he would never formally affiliate with any group, the town has become his implicit family and the focus of his protective commitment.
 
 ## Plot Hooks
 
-The Ghost from His Past
-: One of Ghimaráhr's former comrades from the Iron Wolves Company, a warrior named [Anbarikos]{.name data-type="being/npc"}, tracks him down with seemingly friendly intentions—a reunion of old soldiers. Yet Anbarikos carries orders from above to either recruit Ghimaráhr back into service or eliminate him as a liability. Ghimaráhr must get through the dangerous reunion without compromising the village and without becoming the killer he's spent five years trying to stop being.
-
-The Mercenary Company's Return
-: The Iron Wolves Company, facing a decline in their fortunes, discovers that the massacre they conducted was illegal and the lord who hired them has disowned them to avoid scandal. Several company members recognize Ghimaráhr and believe he could be forced to testify against the lord, vindicating the company. They attempt to capture him to force his cooperation—or eliminate him if he refuses. The village becomes caught in crossfire between mercenary forces and local authorities investigating the ancient crime.
-
-The Young Knight's Burden
-: A young noble arrives in the village seeking training from the famed warrior Ghimaráhr, desperate to learn how to survive warfare. Yet Ghimaráhr recognizes in this youth a future version of himself—destined to become a mercenary unless something intervenes. He becomes invested in changing the youth's path, potentially putting himself in conflict with the youth's family, who view military service as the only honorable path.
-
-Redemption Through Skill
-: An official from the Bizarian League's capital arrives with evidence that one of the major battles Ghimaráhr fought in, which he believed was a pointless atrocity, was actually essential to preventing a greater catastrophe. The official attempts to absolve Ghimaráhr of guilt for that campaign. Ghimaráhr has to face the possibility that some of his moral reckoning was wrong—that perhaps he's not as much a monster as he believes, which makes him question everything he's built his redemption around.
+The Young Heir's Burden
+: A young heir of a merchant-prince house arrives in Kostaros seeking training from the famed warrior. He wants to learn to survive war. Ghimaráhr sees in the boy a future version of himself, bound for the mercenary life unless something changes his road. He takes up the boy's cause, which sets him against a family that holds military service to be the only honorable path.
 
 The Final Challenge
-: A young, skilled warrior arrives seeking to challenge Ghimaráhr, hoping to defeat the famed retired mercenary and establish her own reputation. Ghimaráhr doesn't want to fight—he's trying to move beyond violence. Yet the young woman is relentless, and when he refuses repeatedly, she challenges him publicly, questioning his courage. The duel becomes inevitable, and Ghimaráhr must find whether he can still fight when he must, and whether he can do so without becoming the killer he was in his mercenary days.
+: A young, skilled warrior arrives to challenge him, hoping to defeat the retired swordmaster and make her name. Ghimaráhr will not fight. She is relentless, and when he refuses repeatedly she challenges him publicly and questions his courage. The duel looks unavoidable.
+
+:::secret {title="What the Game Master knows"}
+Ghimaráhr took hired service at fourteen and served ten years in companies across the known world, the last of them the [[affiliation-irnwlvscmpny|Iron Wolves Company]]. At twenty-four he and his company were hired by [[being-desuvinghara|Desuvin Gharazur]], who holds the hills inland of the coast, to take the village of [[place-trianthion|Trianthion]], where every adult was killed. He was paid, and he did not return to camp. [[being-parzheliontr|Parzhelion Trividek]], who was a lieutenant that day, has searched for him ever since, and the company's bounty stands. He drifted for twenty-one years before he settled in Kostaros, and has lived there five. He lives with guilt he will never settle, and the town does not know the reason he teaches.
+
+The Old Comrade
+: An old comrade from the Iron Wolves, [Anbarikos]{.name data-type="being/npc"}, finds him, friendly on the surface, carrying orders either to bring him back or to remove him. Ghimaráhr must survive the visit without bringing the company down on the town and without becoming the killer he has spent five years trying to stop being. If the Iron Wolves learn where he is, the town is caught between them and the officials who are looking into the old massacre.
+
+The Official's Evidence
+: A League official from [[place-khryshteikhos2|Krusteikhos]] arrives with evidence that one of the battles Ghimaráhr fought, which he believes was a pointless atrocity, in fact prevented a greater disaster. He means it as an absolution. Ghimaráhr faces the possibility that some of his reckoning was wrong, and that the redemption he has built his life on rests on a mistake.
+:::

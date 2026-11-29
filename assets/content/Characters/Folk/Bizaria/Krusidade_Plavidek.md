@@ -3,13 +3,13 @@ shortcode: krusidadepla
 name: {full: Krusidade Plavidek, en: [Captain Krusidade Plavidek]}
 type: being
 subType: npc
-description: Captain of the Harbor Guard, a gruff military officer who has relied on Stemios Hodikot for word of smuggling.
+description: Captain of the Citadel garrison, a gruff military officer who has relied on Stemios Hodikot for word of smuggling.
 tags: [generated, draft]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]
-  occupation: Captain of the Harbor Guard
+  occupation: Captain of the Citadel garrison
   lore: []
   culture: byzarianclt
   homes: []
@@ -42,4 +42,4 @@ Krusidade Plavidek is a 49-year-old woman who stands 5'9" tall with a medium bui
 
 # Dossier {#dossier}
 
-Krusidade Plavidek is the captain of the [Harbor Guard]{.name data-type="affiliation"}, a gruff military officer. She has relied on [[being-ftnshdkt|Stemios Hodikot]] for word of smuggling.
+Krusidade Plavidek is a captain of the Citadel garrison, a gruff military officer. She has relied on [[being-ftnshdkt|Stemios Hodikot]] for word of smuggling.

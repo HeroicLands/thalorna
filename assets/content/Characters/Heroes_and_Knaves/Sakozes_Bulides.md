@@ -3,6 +3,7 @@ shortcode: flndrsbldds
 name: {full: Sakozes Bulides, given: Sakozes, clan: Bulides}
 type: being
 subType: character
+description: "A dignified, ceremonious herald of Bizaris who has spoken for the town's government for thirty-three years and holds fiercely to the old forms."
 tags: [heroes-and-knaves, guilded, administration]
 data:
   icon: icon-person
@@ -463,9 +464,9 @@ Sakozes stands 5'9" tall with a medium build. He has sun-tanned skin, graying br
 
 **A Born Voice**
 
-Sakozes was born in the inland town of [[place-byzaris|Bizaris]], a leading craft town of the [[affiliation-byzarianlg|Bizarian League]], to a family of considerable standing. His father, [Dafos Bulides]{.name data-type="being/npc"}, held the position of Herald to the city governor, while his mother, [Yorodkara]{.name data-type="being/npc"}, was a priestess of the [[affiliation-lizelas|Faith of Lizelas]], devoted to [[lore-lizelasdty|Lizelas]], goddess of fertility and abundance. From infancy, Sakozes was trained in the formal arts of ceremony and public address. Where other children learned to speak, Sakozes learned to project, to modulate, to command through the sheer power of his voice. His mother's priesthood taught him the sacred significance of ritual and symbol, while his father's work demonstrated how these elements could be wielded as instruments of governance and public order.
+Sakozes was born in the inland town of [[place-byzaris|Bizaris]], a leading craft town of the [[affiliation-byzarianlg|Bizarian League]], to a family of considerable standing. His father, [Dafos Bulides]{.name data-type="being/npc"}, held the position of Herald to the town's council, while his mother, [Yorodkara]{.name data-type="being/npc"}, was a priestess of the [[affiliation-lizelas|Faith of Lizelas]], devoted to [[lore-lizelasdty|Lizelas]], goddess of fertility and abundance. From infancy, Sakozes was trained in the formal arts of ceremony and public address. Where other children learned to speak, Sakozes learned to project, to modulate, to command through the sheer power of his voice. His mother's priesthood taught him the sacred significance of ritual and symbol, while his father's work demonstrated how these elements could be wielded as instruments of governance and public order.
 
-He became a Herald's apprentice at age twelve, a formal status that meant he was recognized as heir to one of the most prestigious positions in the city hierarchy. For thirty-three years, he has served in this role, first under his father and later as an independent Herald serving the city's current governance. In that time, he has presided over hundreds of ceremonies, announcements, and official functions. He has pronounced the succession of three different city governors, announced the outcomes of wars, declared peace treaties, and given voice to the wisdom and authority of the state.
+He became a Herald's apprentice at age twelve, a formal status that meant he was recognized as heir to one of the most prestigious positions in the town. For thirty-three years, he has served in this role, first under his father and later as an independent Herald serving the [[affiliation-cncltwlvbzrs|Council of Twelve]]. In that time, he has presided over hundreds of ceremonies, announcements, and official functions. He has announced the outcomes of wars, declared peace treaties, and given voice to the wisdom and authority of the state.
 
 **The Tattoo's History**
 
@@ -473,7 +474,7 @@ The lion tattoo on his thigh dates to Sakozes's youth, when he served briefly as
 
 **Commitment to Tradition**
 
-As he has aged, Sakozes has become ever more committed to the preservation of traditional ceremony and the maintenance of proper form. He views himself as a guardian of civilization's structure, the man who sees that society's most important moments are treated with appropriate solemnity and significance. This commitment has made him indispensable to the governing classes and somewhat resistant to novelty or change. When the city government proposed simplifying certain ceremonial elements a decade ago, Sakozes opposed the changes so strenuously that the proposal was quietly abandoned. He has come to stand for continuity and order in a world that he perceives as increasingly chaotic.
+As he has aged, Sakozes has become ever more committed to the preservation of traditional ceremony and the maintenance of proper form. He views himself as a guardian of civilization's structure, the man who sees that society's most important moments are treated with appropriate solemnity and significance. This commitment has made him indispensable to the governing classes and somewhat resistant to novelty or change. When the council proposed simplifying certain ceremonial elements a decade ago, Sakozes opposed the changes so strenuously that the proposal was quietly abandoned. He has come to stand for continuity and order in a world that he perceives as increasingly chaotic.
 
 ## Psyche
 
@@ -516,7 +517,7 @@ Judgment of Others
 : His tendency to view those who embrace change or informality as somehow lesser has made him enemies among the reform-minded. His dismissal can be cutting and has wounded people who might otherwise respect his knowledge.
 
 Vulnerability to Time
-: At forty-five, he is becoming aware that his power and relevance depend on continued employment in a ceremonial role. He has begun to worry about what will happen if the city government decides to move away from formal ceremonies or if his age begins to affect his performance.
+: At forty-five, he is becoming aware that his power and relevance depend on continued employment in a ceremonial role. He has begun to worry about what will happen if the council decides to move away from formal ceremonies or if his age begins to affect his performance.
 
 Emotional Restraint
 : His training in perfect control sometimes creates a barrier between himself and real human connection. Those closest to him have noted that he can seem distant or emotionally unavailable despite his intellectual warmth.
@@ -525,11 +526,11 @@ Emotional Restraint
 
 ### Patrons
 
-Governor [[being-belzurelachr|Belzurela Krisakit]]
-: The current governor of Bizaris, who values Sakozes's knowledge of ceremonial matters and relies heavily on his judgment regarding questions of proper form and precedent in official functions.
+[[being-belzurelachr|Belzurela Krisakit]]
+: The chair of the Council of Twelve, who values Sakozes's knowledge of ceremonial matters and relies heavily on his judgment regarding questions of proper form and precedent in official functions.
 
-[The Grand Council of the Bizarian League]{.name data-type="affiliation/governmental"}
-: The highest governing body, which has come to rely on Sakozes as an advisor regarding proper ceremonial acknowledgment of important events, treaties, and transitions.
+The League council at Krusteikhos
+: The council has come to rely on Sakozes as an advisor regarding proper ceremonial acknowledgment of important events, treaties, and transitions.
 
 High Priestess [[being-dragorahreer|Dragorahre Eriakit]] of Lizelas
 : A priestess of the same order as his mother, who occasionally consults Sakozes regarding the intersection of religious ceremony and civic ritual.
@@ -539,33 +540,37 @@ High Priestess [[being-dragorahreer|Dragorahre Eriakit]] of Lizelas
 Herald [[being-zhevranikosn|Zhevranikos Nesharzát]]
 : A younger, reform-minded herald who has begun to introduce informal elements into ceremonial contexts and who publicly advocates changing heraldic traditions. Sakozes views him as a threat to the entire order of society.
 
-[The Progressive Council Faction]{.name data-type="affiliation"}
-: A growing group of younger city councilors who advocate for less formality and more accessible government. They see Sakozes as an obstacle to their vision of a plainer, more open society.
+Younger guild masters
+: A growing group of younger masters of the Council of Twelve who advocate for less formality and more accessible government. They see Sakozes as an obstacle to their vision of a plainer, more open society.
 
-[The Modernist Movement]{.name data-type="affiliation"}
-: A loose coalition of intellectuals, artists, and reformers who view traditional ceremony as archaic and oppressive. They have begun to mock Sakozes publicly for his "outdated practices."
+Reformers of the town
+: Intellectuals, artists and craftsmen who view traditional ceremony as archaic and oppressive. They have begun to mock Sakozes publicly for his "outdated practices."
 
 ### Affiliations
 
-[The City Heralds' Guild of Bizaris]{.name data-type="affiliation/guild"}
-: The official organization of heralds, of which Sakozes is a senior member and de facto leader despite having no official title.
+The heralds of Bizaris
+: The town's heralds, of whom Sakozes is a senior member and the de facto leader despite having no official title.
 
-[The Order of Ceremony Preservationists]{.name data-type="affiliation"}
-: An informal but growing network of people committed to maintaining traditional forms in civic and religious contexts. Sakozes is becoming increasingly involved in this organization's activities.
+Keepers of the old forms
+: An informal and growing circle of people committed to maintaining traditional forms in civic and religious contexts. Sakozes is becoming increasingly involved in its gatherings.
 
 ## Plot Hooks
 
-The New Herald's Challenge
-: A young herald named [Varakion]{.name data-type="being/npc"} arrives in Bizaris from the outer territories, bearing letters that mark him as a Herald of considerable skill and training, but also as someone raised in a tradition quite different from Bizaris's formal ceremonial system. Varakion begins to be assigned to important state functions, and his approach to these events is notable for its flexibility and novelty. Where Sakozes would follow strict precedent, Varakion adapts ceremony to the specific needs and personalities of those involved. Initially, Sakozes views this as disrespectful novelty, but as he watches, he begins to notice that Varakion's ceremonies, while different, are actually deeply effective—perhaps more effective than his own more rigid performances. The question this puts to him is whether preserving tradition matters more than serving its purpose.
+The Rival Herald
+: A young herald named [Varakion]{.name data-type="being/npc"} arrives in Bizaris from the outer territories with letters marking him as a herald of skill, trained in a very different tradition. He is assigned to important functions, and where Sakozes follows strict precedent Varakion adapts the ceremony to the people in front of him. Sakozes at first sees disrespectful novelty, and watching him he begins to notice that the ceremonies work. The question is whether tradition matters more than the purpose it serves.
 
-The Lost Ceremonial Texts
-: Scholars discover that several volumes of the oldest heraldic texts—records dating back over two centuries detailing the development of ceremonial forms and their meanings—have been lost or destroyed. Sakozes becomes obsessed with locating these texts, believing they may contain crucial information about the original purposes and meanings of ceremonies that have been practiced for generations without understanding their deeper significance. His search takes him to forgotten libraries, isolated temples, and even to negotiations with scholars and priests who may have fragments of these texts. As he pieces together the lost knowledge, he begins to discover that some of the ceremonies he has practiced his entire life may be based on corrupted or misunderstood versions of the original forms, and that his entire life may have been built on a partial truth.
+The Missing Volumes
+: Scholars find that several volumes of the oldest heraldic texts, records over two centuries old of how the forms and their meanings developed, have been lost or destroyed. Sakozes becomes obsessed with finding them and goes to forgotten libraries, remote temples and the fragments held by scholars and priests.
 
-The Ceremony That Changed Everything
-: Sakozes is asked to preside over a ceremony of unprecedented importance: the formal resolution of a territorial dispute between the Bizarian League and a neighboring kingdom, to be sealed through ceremonial oath and ritual. However, he begins to suspect that some of the parties involved intend to use the ceremony itself as a means to bind one of the other parties into an agreement that violates the actual terms they negotiated. The problem is that if he exposes this plan openly, it will humiliate all involved and potentially shatter the fragile peace. Yet if he allows the ceremony to proceed, he will be complicit in a betrayal of the values that ceremony is meant to uphold. He must find a way to preserve both the form and the truth of the occasion.
+The Oath at Bizaris
+: Sakozes is asked to preside over the sealing by ceremonial oath of a territorial dispute between the Bizarian League and a neighboring power. He begins to suspect that some party means to use the ceremony to bind another into terms that differ from those actually negotiated. Exposing it would shame everyone present and could shatter a fragile peace, and presiding in silence makes him a party to the betrayal.
 
-The Prophecy Spoken in Ceremony
-: During an important state ceremony, as Sakozes speaks the traditional words of blessing and acknowledgment, his voice inexplicably changes and he begins to speak words he does not consciously compose—ancient words in a language he does not know, prophecies of events yet to come. The experience is deeply disturbing to him, and he is uncertain whether it was a divine intervention, a momentary mental disturbance, or something else entirely. When portions of the prophecy begin to manifest, people begin to seek him out, believing him to be a conduit for divine will. Sakozes has to bear the sudden elevation in status while trying to understand what occurred and what his new role might be.
+:::secret {title="What the Game Master knows"}
+The deep archives of the heralds' order, which Sakozes can open as one of its senior members, hold records that heralds of earlier ages bent great events through their management of ceremony and precedent, and that some concealed murders and betrayals by controlling the official record. The oldest volumes that went missing were taken to hide this. Varakion was trained by the people who took them.
 
-The Guild's Dark Secret
-: As senior member of the Heralds' Guild, Sakozes gains access to the deepest archives of the organization. There, he discovers historical records suggesting that heralds in previous eras have occasionally used their position to influence major political events through subtle manipulation of ceremony and the careful interpretation of precedent. More disturbing, he discovers evidence that some of his predecessors may have been complicit in hidden crimes—murders, betrayals, and political manipulations that were concealed through careful control of the official record and the ceremonial processes that documented historical events. He can expose these crimes and alter for good how his beloved institution is seen, or protect the guild's reputation by keeping the silence that has covered these secrets for centuries.
+The Archive
+: Sakozes opens the deep archives and finds that predecessors he reveres were complicit in hidden crimes. He can expose them and change for good how his beloved order is seen, or protect its name by keeping a silence that has lasted centuries.
+
+The Voice
+: During an important state ceremony, as Sakozes speaks the traditional words, his voice changes and he speaks words he did not compose, in an ancient language he does not know, of events yet to come. Whether it was divine, a lapse of his mind or something else, he cannot tell. When parts of it begin to come true, people seek him out as a conduit of divine will.
+:::

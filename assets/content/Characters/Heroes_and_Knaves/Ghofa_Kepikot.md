@@ -3,6 +3,7 @@ shortcode: zenskpkt
 name: {full: Ghofa Kepikot, given: Ghofa, clan: Kepikot}
 type: being
 subType: character
+description: "A young, perceptive animal trainer of Argirteikhos, the finest handler of birds in the League, gentle with falcons and anxious around horses and hounds."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -464,13 +465,13 @@ Rather than follow her family into mercantilism, Ghofa apprenticed with **Master
 
 ### The Rise of the Trainer
 
-By her early twenties, Ghofa had established herself as perhaps the finest animal trainer in the Bizarian League, particularly known for her work with birds. Nobles competed for her services, offering exorbitant sums to have her train exotic falcons and eagles for hunting expeditions. She worked with creatures from across the known world—birds brought by merchants from distant lands, animals recovered from the markets and restored to health and dignity. Her reputation grew such that major trading houses began seeking her counsel on the care and training of animals used in their operations.
+By her early twenties, Ghofa had established herself as perhaps the finest animal trainer in the Bizarian League, particularly known for her work with birds. Merchant-princes and garrison officers competed for her services, offering exorbitant sums to have her train falcons and eagles for hunting and for carrying messages along the pass. She worked with creatures from across the known world—birds brought by merchants from distant lands, animals recovered from the markets and restored to health and dignity. Her reputation grew such that major trading houses began seeking her counsel on the care and training of animals used in their operations.
 
 Her family wealth meant she never needed to rely on commissions for survival, which freed her to be selective in her work—she refused contracts where animals would be mistreated and developed a quiet reputation for being incorruptible in her standards. This independence, rare for women in her society, earned her both admiration and resentment.
 
 ### The Present Uncertainty
 
-Now twenty-eight, Ghofa finds herself at a strange crossroads. Her success in her trade is complete, her reputation without rival, yet an undefined restlessness has begun to stir in her spirit. She has realized that her gift for understanding animals exceeds her understanding of humans, that she communicates more clearly with birds than with her own family. A voice within her whispers that there might be greater purposes to which her talents could be devoted—that the connection she shares with creatures might hold keys to mysteries far larger than the training of noble pets.
+Now twenty-eight, Ghofa finds herself at a strange crossroads. Her success in her trade is complete, her reputation without rival, yet an undefined restlessness has begun to stir in her spirit. She has realized that her gift for understanding animals exceeds her understanding of humans, that she communicates more clearly with birds than with her own family. A voice within her whispers that there might be greater purposes to which her talents could be devoted—that the connection she shares with creatures might hold keys to mysteries far larger than the training of pampered pets.
 
 ## Psyche
 
@@ -509,41 +510,41 @@ Ghofa is driven by a sense that her understanding of animals might represent som
 ### Patrons
 
 [House Ambarzát]{.name data-type="affiliation/lineage"}
-: A prominent noble family of the Bizarian League who employ her regularly to train and maintain their falconry birds; **Lady [[being-kiladehranam|Kiladehran Ambarzát]]** has become something of a mentor figure
+: A prominent merchant-prince family of the Bizarian League who employ her regularly to train and maintain their falconry birds; **Lady [[being-kiladehranam|Kiladehran Ambarzát]]** has become something of a mentor figure
 
 Master Badvárion
 : Her former teacher, now elderly and semi-retired, who continues to advise her and vouches for her methods and integrity
 
-[The Bizarian Merchants' Consortium]{.name data-type="affiliation/venture"}
-: A powerful trading organization that occasionally contracts her services for managing animals used in commercial expeditions
+Caravan masters
+: The trains that cross the pass occasionally contract her services for managing animals used in commercial expeditions
 
 ### Enemies
 
 [Kezvunikos the Cruel]{.name data-type="being/npc"}
 : A brutal animal trader who views Ghofa's ethical standards as threats to his profit margins; he has spread rumors that her methods are ineffective and that she is unreliable for serious work
 
-[The Feathered Syndicate]{.name data-type="affiliation/criminal"}
-: A mysterious criminal organization involved in smuggling rare and exotic birds for black market operations; they view Ghofa's knowledge as either an asset to control or a liability to eliminate
-
 [Gohárikos the Beast Master]{.name data-type="being/npc"}
 : A rival trainer whose brutal methods stand in direct opposition to Ghofa's philosophy; he views her success as evidence that his approach is inferior and has challenged her reputation publicly
 
 ### Affiliations
 
-[Urban Animal Trainers' Guild]{.name data-type="affiliation/guild"}
-: - Her guild, where she sits on the committee that sets standards of care for trained animals
-
 [The Sanctuary of Ólvenia]{.name data-type="affiliation"}
-: - A spiritual fellowship devoted to the goddess of prosperity and natural harmony, which sponsors rehabilitation work with injured and mistreated animals
+: A spiritual fellowship devoted to the goddess of prosperity and natural harmony, which sponsors rehabilitation work with injured and mistreated animals
 
 ## Plot Hooks
 
-1. **The Bird That Speaks Truth** - Ghofa acquires an unusual bird—perhaps a parrot, raven, or falcon with extraordinary cognitive abilities—that seems to possess knowledge beyond what any animal should possess. The bird begins vocalizing patterns that the most learned scholars cannot decipher, yet Ghofa feels certain it is attempting to communicate something of great importance. Deciphering this message could unlock secrets about the world itself, or it could attract dangerous attention from those who believe such knowledge should remain hidden.
+The Bird Nobody Can Read
+: A caravan master leaves Ghofa a bird no one can name, a falcon-sized creature that arrived with a train from beyond the passes. It sings patterns that no scholar can write down, and Ghofa feels certain it is telling her something. Word of the bird has reached the governor's table, the merchant-princes and the monasteries, and each has begun to ask her to hand it over.
 
-2. **The Trafficking Ring** - Ghofa discovers that some of her prestigious clients are secretly part of an underground network smuggling endangered species for magical rituals or black market breeding operations. When she refuses to participate and threatens to expose them, she becomes a target. The Feathered Syndicate offers her a choice: silence and wealth, or continued independence and constant danger. Her investigation into this network becomes increasingly personal and dangerous.
+The Smuggled Falcons
+: Ghofa learns that birds of rare breeds have been passing through the pass hawk-houses unregistered, and that a few of her best-paying patrons own them. When she refuses to train them and threatens to say so, her silence is offered a price, and then her safety is questioned.
 
-3. **The Healer's Gift** - A mysterious patron approaches Ghofa with a peculiar commission: train a creature—perhaps a phoenix, griffon, or other magical animal—to aid in healing work with the sick and wounded. The patron claims that certain creatures possess inherent healing properties when properly attuned to human intention. This work could revolutionize medicine and restore her faith in her gift's purpose, but it requires venturing into realms of magic and mysticism she barely understands.
+The Healing Commission
+: A patron who will not give a name asks Ghofa to train a creature to calm the sick and the wounded. The patron says certain creatures soothe fever when attuned to a human voice. If true, it could restore her faith in her gift's purpose, and it would take her into places of mysticism she barely understands.
 
-4. **The Bridge Between Worlds** - Ghofa experiences a spiritual awakening in which she begins to hear not just birds but all animals—the voices of the natural world manifesting through creatures in her presence. An ancient order of druids or shamans discovers her gift and approaches her with an urgent plea: the balance between human civilization and the natural world is failing, and her unique abilities make her key to preventing the collapse of the wild. Devoting herself to this cause, with all its unknowns and dangers, is a choice she must make.
+:::secret {title="What the Game Master knows"}
+The bird is what the smuggling ring has been seeking for years, and the falcons she was asked to train were test birds for it; the patron who offered the healing commission is the ring's go-between and wants her gift close. Ghofa already hears more than birds. In the weeks since the bird arrived she has understood the speech of hawks on the walls and the pass mules, and she has told no one.
 
-5. **The Lost Feather** - A fabled bird—perhaps sacred to ancient traditions or truly magical—arrives in the Bizarian League, and multiple powerful factions seek to control it. Ghofa is contracted to train it, but soon discovers that the bird's presence attracts danger from nobility, merchants, religious orders, and worse. She can fulfill her contract, help the bird escape, or use it as leverage against those who would exploit it, all while discovering what the bird's arrival truly portends.
+The Voices of the Pass
+: A hermit of a mountain monastery, who has watched her work for years, comes to her with an urgent plea. The balance between the people of the pass and the wild country behind it is failing, he says, and her gift can hold it. She must decide whether to devote herself to the cause, with all its unknowns and dangers.
+:::

@@ -42,4 +42,4 @@ Sturash Tulvazát is a 38-year-old man who stands 5'10" tall with a light build.
 
 # Dossier {#dossier}
 
-Sturash Tulvazát is a younger, more charismatic advocate who is slowly taking the clients and position of [[being-nmshrprklvs|Nomasáhr Paraklavos]]. He orchestrated the scandal that forced Nomasáhr's reduction.
+Sturash Tulvazát is a younger, more charismatic advocate who is slowly taking the clients and position of [[being-nmshrprklvs|Nomasáhr Paraklavos]]. Nomasáhr blames him for the scandal that forced his reduction.

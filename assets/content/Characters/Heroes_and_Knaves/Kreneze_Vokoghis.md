@@ -3,6 +3,7 @@ shortcode: krnzmrksns
 name: {full: Kreneze Vokoghis, given: Kreneze, clan: Vokoghis}
 type: being
 subType: character
+description: "A reserved master hideworker of Bizaris who makes leather as fine art, mentors young women in the craft and has set up her own workshop outside the Collective."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -460,7 +461,7 @@ Kreneze stands 5'8" tall with a light build. She has golden-toned skin, dark bro
 
 **Daughter of Artisans**
 
-Kreneze was born in the inland town of [[place-byzaris|Bizaris]] to parents who were themselves hideworkers of considerable skill. Her mother, [Theodariza Vokoghis]{.name data-type="being/npc"}, specialized in the creation of fine leather clothing for nobility, while her father, [Yorodkar]{.name data-type="being/npc"}, was known for his decorative leather work and tooling. From her earliest years, Kreneze was surrounded by the smell of tanning vats, the textures of supple leather, and the complex vocabulary of her parents' craft. Unlike many children who inherit their parents' trade out of obligation, Kreneze fell in love with the work almost immediately.
+Kreneze was born in the inland town of [[place-byzaris|Bizaris]] to parents who were themselves hideworkers of considerable skill. Her mother, [Theodariza Vokoghis]{.name data-type="being/npc"}, specialized in the creation of fine leather clothing for the merchant-princes, while her father, [Yorodkar]{.name data-type="being/npc"}, was known for his decorative leather work and tooling. From her earliest years, Kreneze was surrounded by the smell of tanning vats, the textures of supple leather, and the complex vocabulary of her parents' craft. Unlike many children who inherit their parents' trade out of obligation, Kreneze fell in love with the work almost immediately.
 
 Her childhood was spent in the workshop, initially at menial tasks—cleaning tools, preparing dyes, running errands—but gradually being inducted into the secrets of the craft. Her mother taught her the fundamental skills: how to assess the quality of raw hides, how to work with vegetable tanning processes, how to achieve the precise textures and finishes that distinguished their work from common production. Her father, however, taught her something rarer: the art of design and decoration. He showed her how leather could be carved, stained, and ornamented to create clothing that was also wearable art.
 
@@ -468,7 +469,7 @@ Her childhood was spent in the workshop, initially at menial tasks—cleaning to
 
 At fifteen years of age, Kreneze created her first independent design: a pair of soft leather gloves for a merchant's daughter, adorned with subtle embroidery and dyed in a complex pattern of interlocking vines and birds. The gloves were so beautiful and functionally perfect that word of them spread quickly through the merchant quarters of Bizaris. Orders began to arrive. By her twentieth year, Kreneze was in high demand, particularly among the growing class of wealthy women who sought unique, artistic leather pieces rather than the standardized work produced by less skilled hideworkers.
 
-Her success brought both opportunity and challenge. The opportunity was patronage and the ability to command high prices for her work. The challenge came from her male competitors in the hideworking trade, who resented the attention and business flowing to a young woman and who refused to acknowledge her skills as legitimate. More than once, she found her work attributed to her father or other male relatives in the accounts of those who had commissioned it. Rather than fight these battles directly, she chose to distinguish herself through the singular quality of her creations and by focusing on a clientele—primarily wealthy and influential women—who recognized and valued her talent regardless of the prejudices of a guild run by men.
+Her success brought both opportunity and challenge. The opportunity was patronage and the ability to command high prices for her work. The challenge came from her male competitors in the hideworking trade, who resented the attention and business flowing to a young woman and who refused to acknowledge her skills as legitimate. More than once, she found her work attributed to her father or other male relatives in the accounts of those who had commissioned it. Rather than fight these battles directly, she chose to distinguish herself through the singular quality of her creations and by focusing on a clientele—primarily wealthy and influential women—who recognized and valued her talent regardless of the prejudices of a trade run by men.
 
 **Independence and Ambition**
 
@@ -531,16 +532,16 @@ Vulnerability to Prejudice
 Lady [[being-ghodiaelaiak|Ghodia Elaiakit]]
 : A wealthy widow and patron of the arts who has become Kreneze's most consistent and generous patron. Ghodia commissions regular pieces from Kreneze and has begun to introduce her work to other members of the city's artistic and intellectual circles.
 
-[The Merchant Queens' Collective]{.name data-type="affiliation"}
-: An informal network of successful female merchants and business owners who have collectively commissioned several pieces from Kreneze and who actively promote her work within their circles.
+Merchant women of the town
+: A circle of successful female merchants and business owners who have collectively commissioned several pieces from Kreneze and who actively promote her work.
 
-High Priestess [Irene]{.name data-type="being/npc"} of [[affiliation-olvenia|Ólvenia]]
-: A priestess of the goddess of prosperity who has commissioned ceremonial leather garments and artifacts from Kreneze for use in ritual contexts.
+The priesthood of [[affiliation-olvenia|Ólvenia]]
+: The temple of the goddess of prosperity has commissioned ceremonial leather garments and artifacts from Kreneze for use in ritual contexts.
 
 ### Enemies
 
-Master [Raghumon]{.name data-type="being/npc"} of the [Hideworkers' Guild]{.name data-type="affiliation/guild"}
-: The formal master of the guild who views Kreneze's independence and her rejection of traditional apprenticeship structures as a threat to the guild's authority and coherence. He has attempted to pressure her into formally joining the guild and submitting to its regulations.
+Master [[being-raghumonkreg|Raghumon Kregokhash]] of the [[affiliation-hideworkerscltv|Hideworkers' Collective]]
+: A senior master of the Collective's chapter at Bizaris who views Kreneze's independence and her rejection of traditional apprenticeship structures as a threat to the Collective's authority and coherence. He has attempted to pressure her into formally joining and submitting to its regulations.
 
 Competing Male Hideworkers
 : Several male artisans whose businesses have suffered as wealthy patrons have begun to seek out Kreneze's work instead. They have attempted to undermine her reputation through gossip and by suggesting that she must be receiving illicit assistance from men, that she couldn't possibly have achieved her skill through her own efforts.
@@ -550,25 +551,26 @@ Traditional Craft Conservatives
 
 ### Affiliations
 
-[Independent Artisan Network]{.name data-type="affiliation"}
-: Though she maintains no formal guild affiliation, she is part of an informal network of independent craftspeople in Bizaris who support and promote each other's work.
-
-[The Women's Artistic Collective]{.name data-type="affiliation"}
-: A newer organization dedicated to promoting the work of female artists and craftspeople in all disciplines. Kreneze is increasingly being called upon as a representative of the organization.
+Independent artisans of Bizaris
+: Though she belongs to no guild, she is part of an informal circle of independent craftspeople in the town who support and promote each other's work.
 
 ## Plot Hooks
 
 The Collector's Commission
-: A wealthy collector from a distant city arrives in Bizaris searching for Kreneze Vokoghis specifically. This person—known only as [The Antiquary]{.name data-type="being/npc"}—is willing to pay an unprecedented sum for Kreneze to undertake a commission that is deeply unusual: to recreate a set of ceremonial leather garments from ancient texts and fragments, garments that supposedly held significant magical or spiritual power. The Antiquary claims to have sources that indicate what these garments looked like and roughly how they were constructed, but the project will require Kreneze to work with materials and techniques that go beyond her current knowledge. More troublingly, The Antiquary seems to know things about Kreneze's family history and her parents' work that suggest they may have been involved in creating similar items in the past—items her parents never mentioned to her.
-
-The Contested Inheritance
-: After her father's death, Kreneze inherits his workshop and with it a collection of his personal papers and unfinished projects. Among these, she discovers a series of elaborate leather pieces in various stages of completion—pieces so beautiful and technically accomplished that they rival her own best work. She also discovers journals indicating that her father was working on these pieces for a specific, secret purpose related to an organization or individual he never mentioned. As she investigates, she learns that there are people actively searching for these pieces, people who are willing to pay significant sums or resort to less savory methods to acquire them. Kreneze can sell these works, complete them herself, or investigate further to learn what role they were meant to play.
+: A wealthy collector from a distant city, known only as [The Antiquary]{.name data-type="being/npc"}, comes to Bizaris asking for Kreneze by name. He offers an unprecedented sum for a strange commission: to recreate a set of ceremonial leather garments from old texts and fragments, which he says once held great spiritual power. The work demands materials and methods beyond what she knows, and he talks as if he knew her parents' work. They never spoke to her of anything like it.
 
 The Artistic Competition
-: The town of Bizaris announces a grand artistic competition and festival celebrating craftsmanship in all disciplines. Participating artists will have the opportunity to display their work before the city's most influential patrons and intellectuals. Kreneze is encouraged by her supporters to enter, and with great trepidation, she agrees. However, she soon discovers that several other hideworkers—all male, all established members of the guild—are also entering, and they view her participation as an affront. They begin to spread rumors that her work is derivative, that she has stolen techniques from her father, that she is not a true craftsperson but merely a merchant repackaging men's work. More dangerously, someone breaks into her workshop and damages several of her competition pieces. She can withdraw or continue with the competition despite the sabotage, and she can confront her rivals openly or pursue her goals in spite of them.
+: Bizaris announces a festival and contest of craftsmanship, with a display before the town's most influential patrons. Kreneze enters at her supporters' urging, and finds several established guild hideworkers entering against her. Rumor begins that her work is derivative and her techniques stolen from her father, and then someone breaks into her workshop and damages her competition pieces.
 
-The Guild's Offer
-: Master Raghumon of the Hideworkers' Guild approaches Kreneze with an unexpected proposal: the guild will formally acknowledge her as a master artisan and will offer her a seat on the guild council if she agrees to take on an official role training apprentices within the guild structure and to sign an agreement that any new techniques she develops will be shared with the guild. The offer comes with substantial benefits and recognition, but it also represents a significant constraint on her independence and would require her to work within the traditional hierarchy that has been the source of so much conflict. As she considers the offer, she learns that the guild's sudden willingness to compromise comes from pressure from her patrons and supporters in the broader community—but she also discovers that Master Raghumon may be acting without the full support of the guild's council, and that some members actively oppose the concession.
+The Collective's Offer
+: [[being-raghumonkreg|Raghumon Kregokhash]] of the [[affiliation-hideworkerscltv|Hideworkers' Collective]] offers to recognize her as a master artisan and give her a seat in its council if she trains apprentices within the Collective and shares any new technique she develops. The offer carries real benefit and a real constraint on her independence. Some of the Collective's members oppose the concession.
+
+:::secret {title="What the Game Master knows"}
+Kreneze's father spent his last years making pieces for a patron he never named, and her mother worked on a first set in her youth: both were the same garments the Antiquary asks her to recreate. The garments are real, and the people who seek them will pay or kill for them. Raghumon's sudden generosity is a bid to bring her work, and the secret commission, under the Collective's control. The break-in was the Antiquary's man, looking for her father's papers.
+
+The Contested Inheritance
+: After her father's death Kreneze inherits his workshop and finds unfinished leather pieces in his papers and workbench, so fine they rival her best. His journals say they were made for a specific secret purpose and a person or body he never named. People are searching for the pieces and will pay or use rougher means to get them. She can sell them, finish them or find out what they were for.
 
 The Sacred Commission
-: A representative of a major temple approaches Kreneze with a commission unlike any she has undertaken before: to create a set of sacred leather vestments for use in important religious rituals. The vestments are to be created according to specifications provided by the temple's highest priesthood, and the project is spiritual as well as artistic. The compensation offered is substantial and the commission would cement her reputation as a master artisan of the highest order. However, as she begins the work, she discovers that the garments may be designed for something beyond ceremony—perhaps ritual magic or spiritual transformation.
+: A representative of the priesthood of [[affiliation-olvenia|Ólvenia]] commissions sacred vestments to the priesthood's own specifications. The pay is substantial and would cement her name. As she works, she learns that the garments are designed for a rite beyond ceremony, meant to transform the person who wears them.
+:::

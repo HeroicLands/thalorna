@@ -3,6 +3,7 @@ shortcode: arshzrktkls
 name: {full: Árshazur Gavios, given: Árshazur, clan: Gavios}
 type: being
 subType: character
+description: "A veteran squad captain of the League's joint army posted to the Eastern March, a farmer's son from the coastal hills behind Nesthiros."
 tags: [heroes-and-knaves, soldiery]
 data:
   icon: icon-person
@@ -454,7 +455,7 @@ sohl:
 
 ### The Farmer's Son Drafted
 
-Árshazur was born in a rural agricultural district of the [[affiliation-byzarianlg|Bizarian League]], third son of a moderately successful farmer. His childhood held the ordinary rhythms of rural life—planting seasons, harvest, seasonal festivals, and local religious observances dedicated to [[affiliation-lizelas|Lizelas]]. This peaceful existence ended abruptly at eighteen when the levy officers came to his village seeking healthy young men for the League's expanding military campaigns. Unlike his two older brothers, who managed to negotiate exemptions through various means, Árshazur found himself conscripted without alternative.
+Árshazur was born in the terraced hills behind [[place-nesthiros2|Nesthiros]], in the [[affiliation-byzarianlg|Bizarian League]], third son of a moderately successful farmer. His childhood held the ordinary rhythms of rural life—planting seasons, harvest, seasonal festivals, and local religious observances dedicated to [[affiliation-lizelas|Lizelas]]. This peaceful existence ended abruptly at eighteen when the levy officers came to his village seeking healthy young men for the League's expanding military campaigns. Unlike his two older brothers, who managed to negotiate exemptions through various means, Árshazur found himself conscripted without alternative.
 
 ### The Long War
 
@@ -475,8 +476,6 @@ The soldierly exterior covers a real sensitivity, which he has had to suppress s
 ### Motivation
 
 Árshazur continues his military service not from patriotic fervor or ambitious desire for advancement, but from a combination of duty and inability to imagine alternative paths. The army has become his whole world—it provides structure, purpose, and meaning that civilian life seems incapable of offering. More importantly, he feels a real responsibility for the younger soldiers under his command. He drives forward with the conviction that if he maintains his position, he can protect them, minimize unnecessary casualties, and provide the guidance that might help them survive their service and the aftermath.
-
-Deep down, Árshazur fears civilian life and what it might require of him—the examination of conscience, the accounting of actions, the acceptance that some of the things he has done cannot be undone or justified. Military discipline allows him to defer these reckonings indefinitely.
 
 ### Strengths
 
@@ -522,12 +521,12 @@ Lord Commander Mazitos of the Eastern March
 Lady Merchant [[being-mazhrelenaol|Mazhrelena Olkadakit]]
 : A wealthy merchant widow who provides supplies to the garrison and has developed a private relationship with Árshazur. She offers both material support and emotional companionship.
 
-[The Monastery of Saint Florantine]{.name data-type="affiliation"}
-: A religious order that provides counsel and spiritual support to soldiers scarred by war. Árshazur attends irregularly but finds their refusal to judge helpful.
+A monastery of the eastern rite
+: A brotherhood that provides counsel and spiritual support to soldiers scarred by war. Árshazur attends irregularly but finds their refusal to judge helpful.
 
 ### Enemies
 
-Captain [[being-zhambelikosk|Zhambelikos Kitvarzát]] of the Rival Legion
+Captain [[being-zhambelikosk|Zhambelikos Kitvarzát]] of a rival company
 : A competitor from a neighboring military unit whose unit was chosen for a prestigious campaign over Árshazur's. Zhambelikos harbors deep resentment and seeks opportunities to undermine Árshazur's reputation.
 
 The Bandit Lord [Thessarios]{.name data-type="being/npc"}
@@ -535,28 +534,34 @@ The Bandit Lord [Thessarios]{.name data-type="being/npc"}
 
 ### Affiliations
 
-[The Bizarian League Military]{.name data-type="affiliation"}
-: Serving as a commissioned captain in the League's Eastern March garrison.
+The League's joint army
+: Serving as a commissioned captain in the Eastern March garrison, drawn from the city-states' conscription.
 
 The Order of Lizelas (Fertility Aspect)
 : A nominal adherent who maintains the faith of his childhood, though his military service has complicated his relationship with the goddess of growth and creation.
 
-[The Veterans' Society]{.name data-type="affiliation"}
-: An informal association of long-service soldiers who support each other through the transitions away from active military life.
+Long-service soldiers
+: A loose company of veterans who support each other through the transitions away from active military life.
 
 ## Plot Hooks
 
-The Impossible Order
-: Árshazur receives orders from a superior officer to carry out an action that he recognizes as dishonorable—attacking a civilian settlement to secure the border, or executing prisoners under the guise of military necessity. Refusing would end his service; compliance would shatter something fundamental in his character. He must make this impossible choice while determining whether the order is legitimate or originates from someone with darker motives.
+The Order from Above
+: A superior officer orders Árshazur to do something he recognizes as dishonorable: burn a civilian settlement near the border, or execute prisoners as a matter of necessity. Refusing ends his service, and obeying costs him something he does not name. The order comes down a chain of officers who each say it is not theirs.
+
+The Monks' Evidence
+: A monk of an eastern-rite monastery brings Árshazur papers that he says show part of the command being steered by interests outside the League. The monk asks him to look into it quietly. Doing so means looking at his own officers.
+
+Valen's Account
+: [Valen]{.name data-type="being/npc"}, an old veteran who trained Árshazur twenty years ago, arrives with a request. Decades ago officers spent a whole company for no gain, and he wants them named. Árshazur recognizes the battle he describes, and agreeing means turning against the army he serves.
+
+The Discharge That Never Comes
+: When Árshazur asks for the date of his release, the garrison clerk cannot find the paper. Every record of his long service is in order and his discharge appears in none of them. The army has reasons to keep a squad captain of his worth.
+
+:::secret {title="What the Game Master knows"}
+Árshazur fears civilian life and what it might require of him—the examination of conscience, the accounting of actions, the acceptance that some of the things he has done cannot be undone or justified. Military discipline allows him to defer these reckonings indefinitely.
+
+The monk's papers are half true: a ring of quartermasters has been skimming the garrison's supplies for years, and [[being-mazhrelenaol|Mazhrelena Olkadakit]] has been paid with some of what they took without knowing its source. The order to burn the settlement is [[being-zhambelikosk|Zhambelikos Kitvarzát]]'s, passed through a friendly staff officer to ruin Árshazur whichever way he answers. The missing discharge is the clerk's own work, bought by the same ring, who prefer a captain who trusts them to a free man who talks.
 
 The Recruit with a Secret
-: A promising young recruit in Árshazur's unit proves to be [Polykarin]{.name data-type="being/npc"}, the illegitimate son of an enemy general from a previous conflict. When Árshazur discovers the connection, he can report Polykarin and potentially destroy a promising soldier's prospects, or protect him while risking the garrison's safety and his own authority if discovered.
-
-The Monastery's Message
-: Clergy from the Monastery of Saint Florantine approach Árshazur with evidence that a significant portion of the military leadership is being covertly influenced or manipulated by hidden powers with interests contrary to the League's declared aims. They ask him to investigate and expose the conspiracy, which would require him to betray his own commanders.
-
-The Retired Warrior's Appeal
-: An aging veteran named [Valen]{.name data-type="being/npc"}, who trained Árshazur twenty years ago, appears with a request: help him investigate and execute vengeance against officers who, decades past, sacrificed an entire unit unnecessarily. Árshazur recognizes the truth in Valen's accusations, but agreeing to help would constitute rebellion against military authority.
-
-The War That Never Ends
-: Árshazur discovers that his own retirement, long anticipated as the conclusion of his military obligation, has been quietly canceled by a clerk's hand. The army, recognizing his value, has marked him for service without end. Trapped in an order that no longer permits exit, Árshazur can attempt escape, accept permanent captivity to the army, or find a way to force it to honor its original commitments.
+: A promising recruit in his squad is [Polykarin]{.name data-type="being/npc"}, the illegitimate son of an enemy general from an earlier war. Árshazur can report him and end a young man's career, or shield him at risk to his squad's safety and his own authority if it becomes known.
+:::

@@ -3,6 +3,7 @@ shortcode: klnksprfrkt
 name: {full: Bazebos Porfirakit, given: Bazebos, clan: Porfirakit}
 type: being
 subType: character
+description: "A charming, restless cartographer of Karvashion who funds his own expeditions into unmapped country and returns with maps prized as works of art."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -470,9 +471,9 @@ Bazebos stands 5'9" tall with a medium build. He has warm tanned skin, dark brow
 
 Born into the [Porfirakit family]{.name data-type="affiliation/lineage"} of minor nobility within the [[affiliation-byzarianlg|Bizarian League]], Bazebos was trained in the traditional scholarly arts—mathematics, heraldry, classical texts. He showed early aptitude for drawing, and his family eventually allowed him to apprentice with the cartographer **Master [Kyrillazur]{.name data-type="being/npc"}** rather than forcing him into administrative service. Under Kyrillazur's tutelage, he mastered both the technical precision required of military and merchant cartography and the artistic rendering that transforms maps into objects of beauty.
 
-By his early thirties, Bazebos had established himself as the League's finest cartographer, creating detailed maps commissioned by traders and military commanders. But charts of known territories no longer satisfied him. At thirty-five, he began funding his own expeditions into unmapped regions, often at significant personal expense. Each expedition brought him closer to the edges of the known world—and closer to danger. The thigh scar came during an expedition to the [Shadowpeak Mountains]{.name data-type="place/feature"} five years ago, when he was ambushed by something that should not exist according to any of his sources.
+By his early thirties, Bazebos had established himself as the League's finest cartographer, creating detailed maps commissioned by traders and military commanders. But charts of known territories no longer satisfied him. At thirty-five, he began funding his own expeditions into unmapped regions, often at significant personal expense. Each expedition brought him closer to the edges of the known world—and closer to danger. The thigh scar came during an expedition to the [Zhurvalek range]{.name data-type="place/feature"} five years ago, when, he says, he was ambushed by something that should not exist according to any of his sources.
 
-Now at thirty-nine, Bazebos is something of a legend—part explorer, part artist, part reckless adventurer. He maintains a workshop in the Bizarian capital but spends at least a third of each year on expedition, mapping uncharted lands and returning with stories as intriguing as his maps.
+Now at thirty-nine, Bazebos is something of a legend—part explorer, part artist, part reckless adventurer. He maintains a workshop in [[place-karvashion2|Karvashion]], where caravan masters buy road charts and expeditions outfit, but spends at least a third of each year on expedition, mapping uncharted lands and returning with stories as intriguing as his maps.
 
 ## Psyche
 
@@ -484,7 +485,7 @@ However, beneath this polished exterior lies something more driven and potential
 
 ### Motivation
 
-Bazebos is driven by the deep human desire to know, to map the unmapped, to leave a legacy of discovery and artistic beauty. On the surface, he seeks to expand the League's knowledge and influence, to create maps so beautiful and comprehensive that they become treasured objects themselves. Beneath this lies something darker—a conviction that something important awaits discovery on the edges of the known world, something that might change everything. He cannot articulate what he seeks, but he knows with absolute certainty that he will recognize it when he finds it.
+Bazebos is driven by the deep human desire to know, to map the unmapped, to leave a legacy of discovery and artistic beauty. On the surface, he seeks to expand the League's knowledge and influence, to create maps so beautiful and comprehensive that they become treasured objects themselves.
 
 ### Strengths
 
@@ -524,8 +525,8 @@ Divided Loyalties
 
 ### Patrons
 
-[The Royal Cartographers' Society]{.name data-type="affiliation"}
-: Official patron organization that grants him access to resources, archive materials, and occasionally funding for expeditions of importance to the Order.
+[[affiliation-crtgrphrsgldbyzrnlg|The Cartographers' Guild of the Bizarian League]]
+: The chartered guild grants him access to resources, archive materials, and occasionally funding for expeditions of importance to the League.
 
 Lord Commander [[being-dalveshikosb|Dalveshikos Brirorash]]
 : A military leader who has commissioned numerous military maps and occasionally funds expeditions specifically to gather information on potential threats or expansion opportunities.
@@ -535,33 +536,31 @@ Lady Investress [[being-dezhbaleaarg|Dezhbalea Argirakit]]
 
 ### Enemies
 
-[The Orthodox Cartographers' Alliance]{.name data-type="affiliation"}
+Traditionalist cartographers
 : Conservative practitioners who view Bazebos's artistic approach as compromising precision and his expeditions as wasteful spending on unnecessary discovery.
-
-[The Faceless Warden]{.name data-type="being"}
-: An entity or individual Bazebos encountered during his Shadowpeak expedition, something that clearly does not want him—or anyone—mapping the deep mountain regions. They have tried multiple times to kill him.
 
 ### Affiliations
 
-The Royal Cartographers' Society
+The Cartographers' Guild
 : Official membership providing resources and legitimacy, though his maverick approach creates occasional friction.
-
-[The Explorers' Fellowship]{.name data-type="affiliation"}
-: An informal network of adventurers and naturalists dedicated to expanding geographical knowledge.
 
 ## Plot Hooks
 
-The Disappearing Expedition
-: Bazebos's latest expedition to the western wastes simply vanishes—no contact, no return, no bodies. Three months overdue, sponsors demand answers. When another group sent to investigate finds evidence that Bazebos deliberately eluded them and continued deeper into unmapped territory, the question becomes urgent: did he discover something so important he was willing to fake his expedition's disappearance? Is he alive, dead, or transformed into something else entirely?
+The Overdue Expedition
+: Bazebos's latest expedition into the western wastes is three months overdue. No word has come back, and no bodies. His sponsors demand answers, and the party sent to look for him returns with word that his trail turns deliberately away from every searcher's route and goes deeper into unmapped country.
 
-Maps That Shouldn't Exist
-: Bazebos discovers in an old archive a collection of extraordinarily detailed maps of regions he has never seen, drawn in a style that predates the current age by centuries. The territories depicted no longer exist—or have been lost to time. Among them is a map of his beloved Shadowpeak Mountains, showing a structure or location marked only as "[The Forbidden Archive]{.name data-type="place"}." He must decide whether to attempt to locate the archive, knowing it may be the source of these mysterious maps and possibly the lair of the entity that attacked him.
+Maps Out of Time
+: In an old archive Bazebos finds a set of maps of country he has never seen, drawn in a style centuries older than any he knows. Most of the lands they show are lost or changed past recognition. One sheet shows the Zhurvalek range with a single building marked only as "[The Forbidden Archive]{.name data-type="place"}." He wants to find it, and he wants the party to go with him.
 
 Rival Mapmakers
-: A wealthy merchant house begins employing expeditions specifically to beat Bazebos to unexplored territory, creating rival maps they plan to publish simultaneously. What appears as simple commercial rivalry slowly reveals darker elements—the merchants' expeditions are searching for something specific, and they don't care who dies in the process. Bazebos must either collaborate with his commercial rivals or race against them toward a discovery he doesn't fully understand.
+: A merchant house begins sending expeditions to reach unexplored ground ahead of Bazebos and to publish their own maps beside his. It reads as commerce until two of its survey parties are found dead in the range, and the house's men turn up where Bazebos planned to go next.
 
-The Council Heir's Commission
-: The young heir of a ruling council house of the League commissions Bazebos to create a map of a region explicitly declared forbidden by the ruling council—supposedly to understand what the council is hiding. She claims it is for her education in statecraft, but hints that political factions within the League have compelling reasons to want that territory mapped, reasons that might challenge the current balance of power. Bazebos must decide whether to serve a council heir or maintain his independence.
+The Heir's Commission
+: A young heir of a ruling house in one of the League's city-states commissions Bazebos to chart a district the council has declared closed. She tells him it is for her education in statecraft. She hints that some factions of the League have good reason to want that ground mapped, and she will not say which.
 
-The Cartographer's Curse
-: Bazebos meets a dying explorer who claims that everyone who has attempted to map beyond certain boundaries is doomed—that something actively prevents the full knowledge of the world's true geography. The explorer bequeaths him a partial map hinting at vast territories that should exist but don't appear on any current charts. Bazebos must choose whether to pursue this mystery, knowing it may validate a hypothesis about reality itself that most would consider insane.
+:::secret {title="What the Game Master knows"}
+The thing that ambushed Bazebos in the Zhurvalek range is the Faceless Warden, a watcher that has kept the deep range unmapped for centuries and kills those who chart it. It has tried several times to kill him since, and it works through the merchant house that sends the rival expeditions. The old maps were drawn by people it did not reach in time, and the Forbidden Archive is where they hid what they knew. Bazebos believes the range holds something that will change everything, and the Warden agrees.
+
+The Dying Explorer
+: A dying explorer tells Bazebos that everyone who has charted beyond certain boundaries is doomed, and leaves him half a map of a land that appears on no chart. The map matches the old maps' coastline, and the explorer's last word names the Warden.
+:::

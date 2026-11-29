@@ -3,13 +3,13 @@ shortcode: zhambelikosk
 name: {full: Zhambelikos Kitvarzát, en: [Captain Zhambelikos Kitvarzát]}
 type: being
 subType: npc
-description: Captain of the Rival Legion, a competitor from a neighboring military unit chosen for a prestigious campaign over Árshazur Gavios's.
+description: Captain of a rival company, a competitor from a neighboring military unit chosen for a prestigious campaign over Árshazur Gavios's.
 tags: [generated, draft]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]
-  occupation: Captain of the Rival Legion
+  occupation: Captain of a rival company
   lore: []
   culture: byzarianclt
   homes: []
@@ -42,4 +42,4 @@ Zhambelikos Kitvarzát is a 45-year-old man who stands 6'3" tall with a medium b
 
 # Dossier {#dossier}
 
-Zhambelikos Kitvarzát is the captain of the Rival Legion, a competitor from a neighboring military unit whose unit was chosen over that of [[being-arshzrktkls|Árshazur Gavios]] for a prestigious campaign. He harbors deep resentment and looks for opportunities to undermine Árshazur's reputation.
+Zhambelikos Kitvarzát is the captain of a rival company, a competitor from a neighboring military unit whose unit was chosen over that of [[being-arshzrktkls|Árshazur Gavios]] for a prestigious campaign. He harbors deep resentment and looks for opportunities to undermine Árshazur's reputation.

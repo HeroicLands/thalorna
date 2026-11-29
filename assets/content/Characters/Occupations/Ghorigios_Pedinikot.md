@@ -3,6 +3,7 @@ shortcode: dmtrnpdnkt
 name: {full: Ghorigios Pedinikot}
 type: being
 subType: npc
+description: "A quiet, unremarkable-looking officer of the evening bazaar patrol of Karvashion who reads trouble in a crowd before it starts."
 tags: [draft, soldiery]
 data:
   icon: icon-person
@@ -11,7 +12,7 @@ data:
   occupation: Town Guard
   lore: []
   culture: byzarianclt
-  homes: [byzariargn]
+  homes: [karvashion2]
   affiliations: {byzarianlg: {rank: 3}, arldnpnthn: {rank: 1}}
   gender: male
   species: humanflk
@@ -379,7 +380,7 @@ Ghorigios stands 5'10" with a medium, well-proportioned frame that moves with th
 
 Ghorigios was born into a minor Bizarian merchant family and chose military service partly by inclination and partly by necessity when his family's business fell on difficult times. He joined the bazaar patrol at nineteen and discovered unexpected talent for the work. His career has been unremarkable in the ways that matter for advancement—he has no dramatic arrests, no famous cases—but he has been consistently effective at his work. He has become something of a legend in the bazaar for his ability to recognize trouble before it begins.
 
-Now at thirty-nine, he commands the evening bazaar patrol and maintains order in one of [[place-byzariargn|Bizaria Region]]'s most chaotic and profitable commercial spaces. His hair is receding noticeably and his thick mustache has gone more gray than black. Most people would describe him as unremarkable if they were forced to provide detail: he is neither tall nor short, neither muscular nor weak, neither young nor aged. He appears sleepy half the time, and people tend to underestimate him reflexively.
+Now at thirty-nine, he commands the evening bazaar patrol and maintains order in the bazaars of [[place-karvashion2|Karvashion]], where the spices, silk, incense and gemstones of the east first pass into League hands. His patrol answers to the [[affiliation-karvashion|council of caravansary masters and merchant-princes]]. His hair is receding noticeably and his thick mustache has gone more gray than black. Most people would describe him as unremarkable if they were forced to provide detail: he is neither tall nor short, neither muscular nor weak, neither young nor aged. He appears sleepy half the time, and people tend to underestimate him reflexively.
 
 Ghorigios understands that his apparent unremarkability is one of his greatest assets. Criminals and corrupt merchants are watching for aggressive, obvious authority. They do not notice the sleepy-looking guard who seems to be doing paperwork. He has used this advantage for twenty years to become effective at his work.
 
@@ -405,7 +406,7 @@ Ghorigios is barely noticed by most bazaar users, which is precisely how he pref
 
 ### Patrons
 
-**Bazaar Master [Agóranash Métrakit]{.name data-type="being/npc"}**—The administrator responsible for bazaar operations. Agóranash respects Ghorigios's competence and has supported him consistently. He pays him adequately and has ensured his position is protected from institutional changes.
+**Bazaar Master [Agóranash Métrakit]{.name data-type="being/npc"}**—The administrator the caravansary masters set over the bazaars. Agóranash respects Ghorigios's competence and has supported him consistently. He pays him adequately and has ensured his position is protected from institutional changes.
 
 ### Enemies
 
@@ -413,17 +414,21 @@ Ghorigios is barely noticed by most bazaar users, which is precisely how he pref
 
 ## Plot Hooks
 
-The Pattern Recognition
-: Ghorigios's observations about bazaar behavior accumulate into a troubling pattern: someone is systematically identifying wealthy merchants and arranging their robbery or kidnapping for ransom. The crimes are separated by time and space enough that most observers see them as unrelated. Ghorigios recognizes the orchestration. But when he brings his observations to Bazaar Master Agóranash, he learns that the criminals involved are protected by someone very powerful. The pattern suggests institutional corruption at a level above Agóranash's authority. Ghorigios must choose between pursuing the investigation into dangerous territory or accepting that some crimes will remain unsolved.
+The Pattern in the Bazaar
+: Ghorigios's observations accumulate into a troubling pattern: wealthy merchants of the caravanserais are being picked out and then robbed or kidnapped for ransom. The crimes are spread so far apart in time and place that most observers see them as unrelated. He recognizes one hand behind them. When he takes his findings to Bazaar Master Agóranash, nothing comes of it.
 
-The Competitor's Emergence
-: A new crime boss, **Merchant Captain [[being-kemiashthala|Kemiásh Talassikot]]**, begins moving into the bazaar and encroaching on Khasrikon Damakláhr's territory. The result is an escalating war that threatens the safety of legitimate merchants. Ghorigios is pressured to support whichever criminal faction is paying the most effective bribes. He is being placed in an impossible position: choose a side (which makes him openly complicit in corruption) or remain neutral (which makes him ineffective at his actual job of maintaining order).
+The Rival Boss
+: A new crime boss, Merchant Captain [[being-kemiashthala|Kemiásh Talassikot]], moves into the bazaar and encroaches on [Khasrikon Damakláhr]{.name data-type="being/npc"}'s ground. The war between them threatens honest merchants. Both sides pay bribes, and Ghorigios is pressed to back whichever pays best. Choosing a side makes him complicit, and staying neutral makes him useless.
 
-The Innocent in Custody
-: Ghorigios arrests a merchant on solid evidence of smuggling contraband. Months later, he discovers evidence suggesting the merchant was framed by Khasrikon Damakláhr using paid witnesses and false documentation. The merchant is now serving time for a crime Ghorigios helped prosecute. Ghorigios can attempt to prove the frame-up (which requires proving that Khasrikon committed perjury and bribed witnesses) or accept that he has helped incarcerate an innocent person.
+The Merchant in Irons
+: Months ago Ghorigios arrested a merchant for smuggling contraband on what seemed solid evidence. New evidence now suggests that the merchant was framed with paid witnesses and false documents. To clear him, Ghorigios must prove perjury and bribery. Doing nothing leaves a man in prison for a charge Ghorigios helped prosecute.
 
-The Bazaar Master's Betrayal
-: Ghorigios discovers that Bazaar Master Agóranash has been secretly working with Khasrikon Damakláhr, accepting bribes in exchange for looking the other way during certain criminal operations. Agóranash has been Ghorigios's patron and supporter. The discovery is personally painful. Ghorigios must choose between reporting Agóranash (destroying his patron) or becoming complicit in corruption.
+The Ransom
+: A wealthy merchant who has been paying protection money to Khasrikon comes to Ghorigios privately. She says her family has been taken, and that Khasrikon demands more ransom although she has already paid extraordinary sums. She asks him to help rescue them. Doing so means going against the criminal order that Ghorigios has long managed, and refusing means a family dies.
 
-The Merchant's Plea
-: A wealthy merchant who has been paying protection money to Khasrikon Damakláhr approaches Ghorigios privately with a desperate plea: her family has been kidnapped by Khasrikon, and he is demanding additional ransom despite her already paying extraordinary amounts. She is asking Ghorigios to help her rescue her family. Helping would require direct confrontation with Khasrikon and would mean going against the criminal hierarchy that Ghorigios has carefully managed. Refusing means a family dies.
+:::secret {title="What the Game Master knows"}
+The criminals behind the merchant robberies are protected by Bazaar Master Agóranash, who takes Khasrikon's bribes to look away. Agóranash has been Ghorigios's patron and protector for years, and when Ghorigios brings him the pattern he knows at once what it means.
+
+The Bazaar Master's Price
+: Ghorigios finds proof that Agóranash is in Khasrikon's pay. He can report the man who protected him, or look away and share the corruption.
+:::

@@ -3,6 +3,7 @@ shortcode: damklsmpsn
 name: {full: Damáklios Bridutis, given: Damáklios, clan: Bridutis}
 type: being
 subType: character
+description: "A skilled but withdrawn cartographer of Órashion whose maps are the most accurate in the League and whose fortunes and reputation have been failing."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -463,23 +464,21 @@ Damáklios stands 5'6" tall with a medium build. He has light tanned skin, grayi
 
 Damáklios Bridutis was born in the [[affiliation-byzarianlg|Bizarian League]] to a family of skilled artisans—his father a mapmaker of modest renown, his mother a weaver of great ability. He showed early talent for drawing and composition, and by his teens, he had begun apprenticing formally with **[[affiliation-crtgrphrsgldbyzrnlg|the Cartographers' Guild]]**. His training under **Master Cartographer [[being-khelilazulfr|Kelilazul Frizipáhr]]** was rigorous and exacting; Kelilazul demanded precision to the point of obsession, absolute fidelity to source material, and the integration of artistic sensibility with mathematical accuracy. By his twenties, Damáklios had become a skilled cartographer, creating maps commissioned by merchant houses, the League's administrative bodies, and wealthy collectors.
 
-Yet as his capabilities increased, so did his appetite. He began to recognize that maps were instruments of power as well as documents: they revealed trade routes, revealed the locations of resources, revealed vulnerabilities in defensive positions. Fifteen years ago, facing financial pressures and an opportunity for very high pay, he began accepting commissions from less scrupulous sources—merchant lords engaged in smuggling, foreign powers interested in Bizarian military positions, organized crime syndicates seeking to understand territorial control and opportunity. The money was extraordinary, far exceeding what legitimate cartography could provide. He constructed an elaborate mental framework to justify these sales: he was simply providing accurate information; he was not responsible for how others chose to use his maps; merchants and nations acted as they always had, maps merely making their actions easier.
-
-Over the past decade, however, the machinery of his justification has begun to crack. The Bizarian League's city guard suspects him of espionage and possible treason. His relationship with the Cartographers' Guild has become strained. Rival cartographers have begun openly questioning his integrity. He has made powerful enemies among the criminal syndicates by occasionally providing information to authorities in attempts to mitigate his own culpability, while simultaneously becoming more dependent on criminal patronage as his legitimate commissions have dried up.
+Yet as his capabilities increased, so did his appetite, and his maps became harder to account for. His work is more precise than a draftsman's skill explains, and his fees are larger than his commissions. Over the past decade the town guard has begun to watch him, his relationship with the Cartographers' Guild has strained, and rival cartographers openly question his integrity. His legitimate commissions have dried up, and the rumor in the town is that his money comes from somewhere it should not.
 
 ## Psyche
 
 ### Personality
 
-Damáklios is fundamentally a man caught between conflicting aspects of self. He is an artist and scholar, capable of losing himself entirely in the pursuit of perfect representation of the world; when engaged in pure cartographic work, he experiences states of deep focus and satisfaction. Yet this same man is capable of justifying grave moral compromise, of selling information that results in deaths and exploitation, all while maintaining a narrative in which he is merely an objective observer recording facts rather than an active participant in harm.
+Damáklios is an artist and scholar, capable of losing himself entirely in the pursuit of perfect representation of the world; when engaged in pure cartographic work, he experiences states of deep focus and satisfaction. Outside the work he is guarded, and he speaks of maps as if they were only records of what is there.
 
 He is socially withdrawn and uncomfortable in most situations, preferring the company of maps, measurements, and the abstract inhabitants of far distant places to actual human company. He has few close relationships and little patience for small talk or social performance. When forced into social situations, he can become awkward and irritable, or conversely, he may withdraw entirely into a state of distant formality. His wit is cutting and occasionally cruel when he does speak, a defense against people he fundamentally distrusts.
 
-He is haunted by guilt he does not wish to acknowledge—he drinks more than he admits, experiences nightmares about the places his maps have led to destruction, and occasionally engages in bursts of self-harm disguised as philosophical contemplation. Yet he rationalizes continuously, telling himself that his choices are pragmatic, necessary, and ultimately the fault of those who employ the maps rather than of himself as their creator.
+He drinks more than he admits, and he says that his choices are pragmatic and the fault of no one who only draws.
 
 ### Motivation
 
-Damáklios is driven by a complex tangle of motivations. Primarily, he seeks to accumulate sufficient wealth to retire from his current life, to purchase a property in a remote location far from the Bizarian League, and to spend his remaining years engaged in pure cartographic work focused on mapping regions of the world poorly understood—work with no apparent commercial or military application. This dream of escape and redemption through isolation keeps him engaged in darker work even as it repels him morally. Secondarily, he harbors a petty desire for recognition and respect within the Cartographers' Guild, a status that seems increasingly impossible as his espionage becomes more widely suspected. Beyond these surface motivations, he seeks to prove that his understanding of the world—expressed through maps—is superior to that of politicians, generals, and philosophers; he wishes for his work to be recognized as the truest representation of reality.
+Damáklios is driven by a complex tangle of motivations. Primarily, he seeks to accumulate sufficient wealth to retire from his current life, to purchase a property in a remote location far from the Bizarian League, and to spend his remaining years mapping regions of the world poorly understood, work with no commercial or military application. Secondarily, he harbors a petty desire for recognition and respect within the Cartographers' Guild, a status that seems increasingly impossible as the suspicion against him grows. Beyond these surface motivations, he seeks to prove that his understanding of the world—expressed through maps—is superior to that of politicians, generals, and philosophers; he wishes for his work to be recognized as the truest representation of reality.
 
 ### Strengths
 
@@ -500,8 +499,8 @@ Survival and Practical Knowledge
 
 ### Weaknesses
 
-Moral Compromise and Self-Deception
-: His ability to rationalize away the consequences of his espionage work has become a grave vulnerability. His self-deception is so complete that he cannot accurately assess the danger he is in or the actual moral weight of his choices.
+Misjudging His Danger
+: He cannot accurately assess how closely he is watched or how many people have reason to dislike him.
 
 Physical Fragility
 : He is not physically strong or particularly athletic. His endurance is moderate, and extended physical exertion exhausts him. In any physical confrontation, he would be at severe disadvantage and dependent on others for protection.
@@ -509,35 +508,29 @@ Physical Fragility
 Social Dysfunction and Isolation
 : His inability to connect with people leaves him isolated and vulnerable to manipulation. He has no true allies, only transactional relationships based on commerce.
 
-Alcoholism and Psychological Deterioration
-: He drinks heavily to manage the anxiety and guilt he will not openly acknowledge. His thinking is increasingly clouded by drink, though he believes himself still clear-thinking.
+Drink
+: He drinks heavily, and his thinking is increasingly clouded by it, though he believes himself still clear-thinking.
 
 Notoriety and Legal Vulnerability
-: The Bizarian League's authorities suspect him of espionage, and his name appears in investigations. Should evidence of his intelligence-selling become conclusive, he faces execution for treason.
+: The town's guard suspects him of espionage, and his name appears in investigations. Should the suspicion become proof, he faces execution for treason.
 
 ## Social
 
 ### Patrons
 
-Military Intelligence Operatives of the Bizarian League
-: The League's military establishment remains his primary legitimate patron, even as they suspect him of selling maps to their enemies. The contradiction remains unresolved because Damáklios's maps are so valuable that the military continues to commission them while simultaneously investigating him.
+Officers of the League's garrisons
+: The garrisons keep commissioning his maps, because they are so valuable, even as the town guard watches him.
 
-Merchant-Lord [Davos the Uncouth]{.name data-type="being/npc"}
-: A wealthy merchant with significant smuggling interests throughout the coastal territories. Davos commissions maps identifying hidden coves, unpatrolled routes, and secure locations for illicit goods storage. Davos is also one of Damáklios's few social contacts and occasional drinking companions.
-
-Unknown Foreign Power
-: Damáklios has been receiving increasingly lucrative commissions from intermediaries operating on behalf of a foreign power (possibly the [[affiliation-kingdmtrvn|Kingdom of Tarvénia]] or a distant northern confederation). He does not know the true identity of these patrons, which both attracts him (plausible deniability) and terrifies him.
+Merchant [Davazhos the Uncouth]{.name data-type="being/npc"}
+: A wealthy merchant with interests along the ore roads, who commissions maps of unpatrolled routes and secure places to store goods. Davazhos is also one of Damáklios's few social contacts and occasional drinking companions.
 
 ### Enemies
 
-The Bizarian League's City Guard (Official)
+The town guard
 : Suspicion of espionage has created an official enmity. Damáklios is being watched, and they have commissioned rival **Cartographer [[being-fruzukazselv|Fruzukáz Selvazhazát]]** to produce competing maps to verify whether Damáklios's accuracy is skill or potentially involves access to classified information.
 
 Rival Cartographer Fruzukáz
 : A talented but jealous competitor who suspects Damáklios of receiving commissions through underhanded means. Fruzukáz has been cultivating relationships with city guard officials and spreading insinuations about Damáklios's integrity.
-
-[The Theft Syndicate of the Eastern Docks]{.name data-type="affiliation/criminal"}
-: A criminal organization whose operations were severely disrupted when Damáklios, attempting to reduce his own complicity in harm, provided information to the city guard about their hidden supply caches (which he had previously mapped for them at high cost). They now view him as a traitor and have marked him for death.
 
 ### Affiliations
 
@@ -547,22 +540,23 @@ Rival Cartographer Fruzukáz
 Mystery Cults of the [[affiliation-lizelas|Faith of Lizelas]]
 : His crescent moon tattoo marks him as formally initiated into one of the fertility mystery cults. The cult provides some spiritual comfort and occult understanding, though his involvement has become more distant over the years.
 
-[[affiliation-blackledgr|The Black Ledger]] (Underground Cartography Network)
-: An informal network of cartographers willing to map forbidden territories and create specialized maps for illegal purposes. Membership is by reputation; Damáklios maintains contact with this network as a safeguard and alternative income source.
-
 ## Plot Hooks
 
-The Compromised Archives
-: The [Bizarian League's Cartographic Archive]{.name data-type="place/site"}—the repository of the League's most valuable and sensitive maps, some dating back centuries—is discovered to have been compromised. Several maps have been stolen; others have been copied. The city guard's investigation leads inevitably to Damáklios, who had access to the archive as a commissioned artist tasked with creating updated versions of classical maps. He is arrested and brought in for interrogation, even though the actual theft was orchestrated by agents of a foreign power. Damáklios must either confess to espionage work that he theoretically did not commit, thereby becoming scapegoat for a crime beyond his involvement, or maintain innocence while evidence circumstantially connects him to the theft. His actual espionage work—selling maps to foreign powers—remains undiscovered but vulnerable to exposure during investigation.
-
-The Mapmaker's Betrayal
-: One of the maps Damáklios created and sold to criminal interests is now being used to coordinate what appears to be a major organized crime operation within the town—one involving slavery, exploitation, and political manipulation. **Herald [[being-carengrvth|Kárenna Graveth]]** discovers the conspiracy and—while investigating—discovers that the map documenting the operation was created by Damáklios. She approaches him with an ultimatum: either he provides detailed information about his espionage network, his patrons, and the maps he has sold to hostile interests, thereby assisting in dismantling the criminal operation, or she delivers evidence of his involvement to the city guard, resulting in his execution.
+The Stolen Plates
+: The Guild's map room at [[place-orashion2|Órashion]], which holds the League's most valuable surveys, is found to have been broken into. Several master plates are gone and others have been copied. Damáklios had access as the artist commissioned to renew the old charts, and the guard's inquiry runs to him within the week. He insists he is innocent, and the party can see whether the evidence agrees.
 
 The Perfect Map
-: A mysterious patron commissions Damáklios to create a map of extraordinary specificity and detail—they want him to chart every significant location, building, and structure in the town, along with notations about security, value, and movement patterns. The commission is extraordinarily lucrative, but Damáklios recognizes that such a map could be used to coordinate a systematic robbery of the entire town's wealth, or worse, to stage a coup. Yet the patron hints that refusing the commission will result in catastrophic consequences for people Damáklios cares about (his elderly mother, his former mentor in the Cartographers' Guild). He must either refuse and face uncertain retaliation, create a falsified version of the map, or commit to participation in what may become a coordinated crime/rebellion of unprecedented scale.
+: A patron who gives no name commissions Damáklios to chart every street, strongroom and watch post of a town, with notes on how the guards move and where the money lies. The fee is enormous. The patron says that refusing will cost people Damáklios cares for, among them his elderly mother and his old teacher's family. The work could serve a robbery of a whole town or a coup.
 
-The Cursed Territory
-: Damáklios is commissioned to create a map of a region that local legend holds to be cursed or haunted—a region that several previous cartographers have mapped, all of whom subsequently experienced tragic deaths or madness. The patron is wealthy and secretive, and compensation is extraordinarily high, suggesting real fear regarding the accuracy of existing maps of this region. Damáklios begins the work and experiences strange occurrences: accurate dreams of the territory before visiting it, encounters with figures who seem to exist partially outside normal reality, and the gradual realization that the territory itself may exist outside normal geography. He cannot tell whether he is meeting something supernatural or breaking down under stress and alcohol, and he has not settled whether to complete the commission or abandon it.
+The Cursed Survey
+: A secretive, wealthy patron commissions a map of a district that local legend calls haunted, where each earlier cartographer died or went mad. Damáklios begins the work and dreams the ground before he sees it. Whether the place is truly strange or he is breaking under drink and strain, he cannot say.
 
-The Guild's Reformation
-: The Cartographers' Guild, recognizing that multiple members have sold maps to criminal or hostile interests, votes to enact strict new rules requiring all commissioned maps to be submitted for review by the guild before delivery to patrons. Maps deemed to pose security risks would be embargoed. The new rules would immediately prevent Damáklios from conducting his espionage work and would likely trigger investigation of maps he has previously created. Simultaneously, members of the guild leadership approach him privately, revealing that they are aware of his espionage work and are prepared to offer protection and continued patronage if he will use his "special commissions" to gather intelligence for the guild itself. His options are to submit to the new rules (and risk exposure of past work), to cooperate with the corrupt guild leadership and spy on its behalf, or to manipulate the reform process to protect himself while preventing security measures that would compromise his operations.
+The Guild's New Rules
+: The Cartographers' Guild votes to require that every commissioned map be reviewed by the Guild before it reaches a patron, with security risks embargoed. Members of the Guild's leadership take Damáklios aside afterward and ask him to talk to them privately.
+
+:::secret {title="What the Game Master knows"}
+For fifteen years Damáklios has sold maps to smugglers, to the criminal [[affiliation-blackledgr|Black Ledger]] and, lately, to intermediaries of a foreign power whose identity he does not know and fears to learn. He told himself that he only recorded facts, and the story no longer holds: he drinks to keep the dreams away, and when he tried to make amends by giving the guard the Ledger's hidden caches, the Ledger marked him for death. The Guild's leadership knows all of it and will protect him if he spies for the Guild.
+
+The Ultimatum
+: A map Damáklios sold years ago turns up in a ring of slavers and extortioners working out of the ore roads. The officer who traced it comes to him with a choice: name his patrons, his network and every map he has sold, or be delivered to the guard as a spy, and hanged.
+:::

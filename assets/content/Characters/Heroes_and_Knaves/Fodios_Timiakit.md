@@ -3,6 +3,7 @@ shortcode: angldsthymkt
 name: {full: Fodios Timiakit, given: Fodios, clan: Timiakit}
 type: being
 subType: character
+description: "A tall master perfumer of Nesthiros whose waiting list runs for years, a perfectionist still mourning the bride he lost on his wedding night."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -461,9 +462,9 @@ Fodios stands 6'3" tall with a heavy build. He has tanned weathered skin, black 
 
 ### Early Years and Tragedy
 
-Born to a merchant family in the [[affiliation-byzarianlg|Bizarian League]], Fodios was raised with every advantage—education, connections, and exposure to the finer pleasures of the great cities of the north. His childhood was spent in the marketplace stalls of his family's perfume house, where he learned to distinguish thousands of scents, to understand the poetry of olfaction, and to recognize how fragrance shapes emotion and memory. At seventeen, he was betrothed to a young woman of equal standing, **Lady [[being-sefadethymia|Sefade Timiakit]]**—a marriage that was to unite two powerful merchant families.
+Born to a merchant family in the [[affiliation-byzarianlg|Bizarian League]], Fodios was raised with every advantage—education, connections, and exposure to the finer pleasures of the great ports of the east and west. His childhood was spent in the marketplace stalls of his family's perfume house, where he learned to distinguish thousands of scents, to understand the poetry of olfaction, and to recognize how fragrance shapes emotion and memory. At seventeen, he was betrothed to a young woman of equal standing, **Lady [[being-sefadethymia|Sefade Timiakit]]**—a marriage that was to unite two powerful merchant families.
 
-On the night of their wedding, tragedy struck. A rival merchant house, jealous of his family's dominance in the lucrative perfume trade, orchestrated an attack. Fodios survived only by chance—his would-be assassin's blade struck his neck rather than his heart. His betrothed was not so fortunate. Sefade died in his arms, whispering words of forgiveness rather than recrimination, even as her blood stained the silken wedding garments they both wore.
+On the night of their wedding, tragedy struck. An attack came out of the dark. The assailant was never named, though rumor blamed a rival of his family in the perfume trade. Fodios survived only by chance—his would-be assassin's blade struck his neck rather than his heart. His betrothed was not so fortunate. Sefade died in his arms, whispering words of forgiveness rather than recrimination, even as her blood stained the silken wedding garments they both wore.
 
 ### Transformation Through Craft
 
@@ -471,7 +472,7 @@ For three years afterward, Fodios withdrew from society entirely, nearly taking 
 
 ### Current Station
 
-Now a master perfumer of unquestioned reputation, Fodios operates his own exclusive establishment within the Bizarian League's capital, serving only the most discerning clientele. He has achieved wealth and fame, yet neither brings him satisfaction. His work is exacting, even obsessive—he often spends months perfecting a single fragrance, rejecting batch after batch as insufficiently true to his vision. Nobility and merchants of consequence commission him for signature scents, and his waiting list extends years into the future. Yet he is a man still haunted by loss, still questioning whether his creations truly honor Sefade's memory or merely perpetuate his obsession.
+Now a master perfumer of unquestioned reputation, Fodios operates his own exclusive establishment near the waterfront of [[place-nesthiros2|Nesthiros]], where the eastern caravan goods meet the sea trade, serving only the most discerning clientele. He has achieved wealth and fame, yet neither brings him satisfaction. His work is exacting, even obsessive—he often spends months perfecting a single fragrance, rejecting batch after batch as insufficiently true to his vision. Merchant-princes and merchants of consequence commission him for signature scents, and his waiting list extends years into the future. Yet he is a man still haunted by loss, still questioning whether his creations truly honor Sefade's memory or merely perpetuate his obsession.
 
 ## Psyche
 
@@ -526,30 +527,27 @@ Social Isolation
 
 ### Patrons
 
-Duchess [[being-ginehrankriz|Ginehran Krizusidek]]
-: An aging noblewoman of considerable power who has become Fodios' most steadfast patron and something approaching a confidante. She commissions fragrance for every season and has referred numerous wealthy clients. She has also begun asking him searching questions about his past and future that suggest maternal concern.
+[[being-ginehrankriz|Ginehran Krizusidek]]
+: An aging woman of the merchant-princes' circle with considerable power who has become Fodios' most steadfast patron and something approaching a confidante. She commissions fragrance for every season and has referred numerous wealthy clients. She has also begun asking him searching questions about his past and future that suggest maternal concern.
 
 Lord [[being-tulvazikoske|Tulvazikos Kezhvalzát]]
 : A wealthy merchant prince who collects unique fragrances as investments. He pays extraordinary sums for experimental pieces and has bankrolled several of Fodios' most ambitious botanical expeditions to distant lands.
 
-Master Educator [Frokumes]{.name data-type="being/npc"}
-: The head of the Bizarian League's premier academy has engaged Fodios to create a signature scent for the institution and has begun encouraging him to take apprentices, recognizing that his knowledge is irreplaceable and at risk of being lost if not passed on.
+[Frokumes]{.name data-type="being/npc"}
+: A scholar of the city who has engaged Fodios to create a signature scent for a house of learning and has begun encouraging him to take apprentices, recognizing that his knowledge is irreplaceable and at risk of being lost if not passed on.
 
 ### Enemies
 
 Rival Perfumer [Fritash Fotokar]{.name data-type="being/npc"}
 : The only craftsman working at anywhere near Fodios' level, Fritash is driven by bitter envy and has begun spreading rumors that Fodios' fragrances contain narcotic additives and that he has achieved his reputation through illicit magic rather than legitimate skill. Fritash has also been systematically recruiting away Fodios' few apprentices.
 
-[The Merchant House of Thorne]{.name data-type="affiliation/lineage"}
-: The family responsible for orchestrating the attack that took Sefade's life, though official records list them as innocent. They remain powerful, and recent reports suggest they are commissioning Fritash to create fragrances specifically designed to undermine Fodios' reputation.
-
-The Church Inquisitor [Malthas]{.name data-type="being/npc"}
-: A zealous religious official who suspects Fodios' use of animal musks and certain exotic botanicals to constitute forbidden practices. He has initiated a quiet investigation into whether Fodios' work violates religious law, putting him in legal danger even if unfounded.
+The abbot [Malthas]{.name data-type="being/npc"}
+: A zealous monk of the eastern rite who suspects Fodios's use of animal musks and certain exotic botanicals to constitute forbidden practices. He has begun a quiet inquiry into whether Fodios's work breaks religious law, putting him in danger even if the charge is unfounded.
 
 ### Affiliations
 
-[The Bizarian League Artisans' Guild]{.name data-type="affiliation/guild"}
-: Fodios holds master status and serves on the guild's board, though his attendance at meetings is sporadic. He uses his influence to advocate for rigorous standards in craft and refuses to countenance shortcuts or inferior work.
+The perfumers of the waterfront
+: Fodios holds master standing among the city's perfumers and advocates for rigorous standards in craft, refusing to countenance shortcuts or inferior work.
 
 [[affiliation-linlghrglzkr|Lin'Legharu elu Galezkara]]
 : An informal collective of naturalists, herbalists, and alchemists who correspond with Fodios and occasionally undertake joint expeditions to source rare materials from dangerous or distant locations.
@@ -557,16 +555,20 @@ The Church Inquisitor [Malthas]{.name data-type="being/npc"}
 ## Plot Hooks
 
 The Scent of Resurrection
-: An old woman arrives at Fodios' workshop claiming to be a visitor from the spirit realm, bearing a vial containing fragments of a scent she claims belonged to Sefade in life—impossible, since such a thing cannot exist. Yet when Fodios smells it, it contains elements that match his deepest intuitions about what Sefade would have worn. The woman demands he recreate the full fragrance, claiming it will allow Sefade's spirit to briefly walk the material world once more. The task is technically feasible, but it will require materials of such rarity and moral ambiguity that obtaining them will force Fodios to compromise his ethics. The woman may be what she claims, a fraud, or something far stranger.
+: An old woman arrives at Fodios's workshop on the Nesthiros waterfront and says she comes from the spirit realm. She carries a vial holding traces of a scent she says Sefade wore in life, and when Fodios smells it, it matches his deepest sense of what Sefade would have worn. She demands that he recreate it whole so that Sefade's spirit can walk again for a night, and the materials it needs are rare and morally ambiguous. She may be what she says, a fraud, or something else.
 
-The Poisoner's Gambit
-: A mysterious client commissions a fragrance with precise and unusual specifications—one that must carry specific olfactory properties while concealing the scent of a particular poison. The payment offered is extraordinary, enough to fund years of research. Fodios realizes immediately that the fragrance is intended to mask a murder weapon. Pulling at him are his need of money, his curiosity about an impossible technical challenge, and his moral principles. When he refuses, the client reveals himself as a high-ranking official in the government—and promises to destroy him if he does not comply.
+The Poisoner's Commission
+: A client who will not give his name orders a fragrance that must carry certain notes while hiding a particular poison. The fee would fund years of research. Fodios sees at once what it is for. When he refuses, the client names himself as an official of the League and promises to ruin him.
 
 The Lost Expedition
-: Master Educator Frokumes reveals that a botanical expedition to the fabled [Shimmer Gardens]{.name data-type="place"} in the far south has gone missing. The gardens contain a flowering plant that blooms once every hundred years and produces a nectar with properties that, when properly processed, might create the "perfect fragrance" Fodios has pursued his entire life. Frokumes offers to finance an expedition to locate the lost team and retrieve samples, but the journey will be dangerous, require Fodios to leave his work for months, and likely prove fatal. Yet if the Shimmer Gardens are real, this is his last real chance to achieve the transcendence he seeks.
+: A scholar tells Fodios that a botanical expedition to the fabled [Shimmer Gardens]{.name data-type="place"} in the far south has gone missing. The gardens are said to bear a flower that blooms once in a hundred years, with a nectar that might yield the perfect fragrance. A backer offers to finance a search party, but the road is long and very likely fatal.
+
+:::secret {title="What the Game Master knows"}
+The merchant house of Thorne ordered the attack at Fodios's wedding, and the official records list them as innocent. The rumors that Fodios adds narcotics or sorcery to his scents come from Fritash Fotokar, whom the house pays. His young apprentice, [Karvánikos Farmakakit]{.name data-type="being/npc"}, is Fritash's spy.
 
 The Apprentice's Betrayal
-: A talented young apprentice named [Karvánikos Farmakakit]{.name data-type="being/npc"} whom Fodios has begun to trust with meaningful work is revealed to be a spy for Fritash Fotokar. Karvánikos was planted specifically to steal formulas and learn trade secrets. When confronted, Karvánikos reveals that Fodios' emotional coldness and impossible standards drove him to seek a master elsewhere. Whether he punishes, forgives, or tries to understand, Fodios has to face what his own behavior has been and whether his pursuit of perfection has cost him the relationships that might have eased his isolation.
+: Karvánikos, whom Fodios has begun to trust with real work, is exposed as Fritash's agent, planted to steal formulas. When confronted he says that Fodios's coldness and impossible standards drove him to look for a master elsewhere. Whether Fodios punishes, forgives or tries to understand, he must face what his own conduct has cost him.
 
 The Scent of Magic
-: A scholar arrives claiming to represent an organization of wizards who have identified that Fodios' fragrances produce measurable magical effects on human perception and emotion—effects that border on sorcery. They wish to study his methods and potentially commission fragrances for arcane purposes. The revelation that his work may be inadvertently magical is both thrilling and terrifying. His fragrances may be masterworks of craft, or he may unknowingly be a conduit for forces he doesn't understand. The organization's interest may be purely scholarly, or they may wish to make weapons of his creations.
+: A scholar says that scholars of the occult have measured effects of his fragrances on feeling and perception that border on sorcery. Fodios's work may be a master's craft, or he may be an unwitting conduit for something he does not understand, and the scholar's interest may be only to study it.
+:::

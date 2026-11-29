@@ -3,6 +3,7 @@ shortcode: nmshrprklvs
 name: {full: Nomasáhr Paraklavos, given: Nomasáhr, clan: Paraklavos}
 type: being
 subType: character
+description: "A gray, courteous advocate of Kostaros who once argued the League's great commercial cases and now advises and mentors younger litigants from behind the scenes."
 tags: [heroes-and-knaves, guilded, administration]
 data:
   icon: icon-person
@@ -444,21 +445,21 @@ Nomasáhr stands 5'7" tall with a medium build. He has light weathered skin, gra
 
 Born the son of a successful merchant, Nomasáhr showed early aptitude for rhetoric and logic. His family secured him apprenticeship with **Advocate [[being-kezvunenanom|Kezvunena Nomismakit]]**, the most feared litigant in the [[affiliation-byzarianlg|Bizarian League]]'s commercial courts. Kezvunena was a harsh master but brilliant, training Nomasáhr in the arts of argumentation, negotiation, and the complex web of commercial law that governed the League.
 
-By his early twenties, Nomasáhr had established himself as a feared advocate, known for his ability to find previously unnoticed clauses in contracts and his uncanny ability to sway juries through precise logic presented with devastating eloquence. Over the next two decades, he built an empire of influence, representing major merchant houses, shipping concerns, and craftsmen's guilds. He accumulated wealth, power, and knowledge of the League's secrets—information that could destroy lesser figures.
+By his early twenties, Nomasáhr had established himself as a feared advocate, known for his ability to find previously unnoticed clauses in contracts and his uncanny ability to sway arbitrators through precise logic presented with devastating eloquence. Over the next two decades, he built an empire of influence, representing major merchant houses, shipping concerns, and craftsmen's guilds. He accumulated wealth and power, and a name for knowing the League's confidences.
 
-Five years ago, he was brought before the council accused of using improper methods to win cases. The accusation was carefully orchestrated by a rival advocate and a merchant house he had defeated in court. Rather than face the scandal, Nomasáhr accepted a settlement that required him to step back from directly arguing cases. Now forty-five, he acts primarily as an advisor and mentor to younger litigants, still wielding considerable power behind the scenes, though with somewhat diminished public prominence. The experience left him bitter about the capriciousness of reputation and honor in commercial society.
+Five years ago, he was brought before the League council accused of using improper methods to win cases. He says the accusation was got up by a rival advocate and a merchant house he had defeated in court, and no proof has surfaced. Rather than face the scandal, Nomasáhr accepted a settlement that required him to step back from directly arguing cases. Now forty-five, he acts primarily as an advisor and mentor to younger litigants, still wielding considerable power behind the scenes, though with somewhat diminished public prominence. The experience left him bitter about the capriciousness of reputation and honor in commercial society.
 
 ## Psyche
 
 ### Personality
 
-Nomasáhr is charming by trade—intelligent, thoughtful, and capable of making anyone feel valued during conversation. He is an excellent listener, remembering details that others forget, using this information to build trust and a hold over people. He mentors younger advocates with real dedication, believing he is grooming the next generation of legal minds who will surpass him.
+Nomasáhr is charming by trade—intelligent, thoughtful, and capable of making anyone feel valued during conversation. He is an excellent listener, remembering details that others forget and using it to build trust. He mentors younger advocates with real dedication, believing he is grooming the next generation of legal minds who will surpass him.
 
-The affability covers a deep cynicism. He views the courts as fundamentally corrupt, commerce as inherently predatory, and most people as fundamentally self-interested. He manipulates and maneuvers constantly, finding it almost impossible to trust anyone completely. His relationships with those close to him are cordial but carefully controlled, never truly open. The forced reduction in his public role was a humiliation he has not entirely come to terms with, and it has hardened what was already a somewhat cold personality.
+The affability covers a deep cynicism. He views the courts as fundamentally corrupt, commerce as inherently predatory, and most people as fundamentally self-interested. He maneuvers constantly, finding it almost impossible to trust anyone completely. His relationships with those close to him are cordial but carefully controlled, never truly open. The forced reduction in his public role was a humiliation he has not entirely come to terms with, and it has hardened what was already a somewhat cold personality.
 
 ### Motivation
 
-Nomasáhr is driven by the desire to regain his prominent position within the League through indirect means—to be the invisible architect of victories, the secret strategist behind others' successes. He seeks to prove that his reduction was merely temporary, that he remains the preeminent legal mind in the region. More deeply, he is motivated by the accumulation of power and information; he collects secrets the way other men collect wealth, finding the knowledge itself more satisfying than money.
+Nomasáhr says he is content to teach, and he devotes real effort to the younger advocates he mentors. He speaks of the law as a craft worth handing on and of his own reduction as a closed matter.
 
 ### Strengths
 
@@ -504,13 +505,13 @@ Isolation
 Lord Merchant [[being-yevotashnomi|Yevotash Nomismakit]]
 : A major trader whose commercial interests Nomasáhr has protected through countless suits at law, maintaining a mutually beneficial relationship of considerable depth.
 
-[The Bizarian Consortium of Shipping Merchants]{.name data-type="affiliation"}
-: A trade organization that regularly seeks his counsel on the League's trade rules and how to turn them against rivals.
+The shipmasters of Kostaros
+: The captains and owners who use the quays regularly seek his counsel on the League's trade rules and how to turn them against rivals.
 
 ### Enemies
 
 Advocate [[being-sturashtulva|Sturash Tulvazát]]
-: Younger, more charismatic rival who has been slowly taking Nomasáhr's clients and position. Sturash orchestrated the scandal that forced Nomasáhr's reduction.
+: Younger, more charismatic rival who has been slowly taking Nomasáhr's clients and position. Nomasáhr blames Sturash for the scandal that forced his reduction.
 
 [House Malassian]{.name data-type="affiliation/lineage"}
 : A merchant dynasty Nomasáhr once defeated decisively in court, causing them significant financial harm. They have long memories and resources for vengeance.
@@ -520,22 +521,26 @@ Advocate [[being-sturashtulva|Sturash Tulvazát]]
 Lin'Genzet elu Galezkara of Bizaria
 : Official organization governing advocates and pleaders in commercial law.
 
-[The Council of Master Advocates]{.name data-type="affiliation"}
-: Informal organization of senior litigants who meet to discuss precedent and strategy, though Nomasáhr's position within it has weakened.
+Senior litigants
+: Advocates who meet to discuss precedent and strategy, though Nomasáhr's standing among them has weakened.
 
 ## Plot Hooks
 
-The Incriminating Evidence
-: A clerk from Nomasáhr's earlier years arrives with evidence that some of his greatest victories were achieved through technically illegal methods—suppressed witnesses, forged documents, corrupted judges. The clerk is either blackmailing him or has been sent by rivals. Nomasáhr must determine the truth while protecting his legacy and considering whether justice might actually require that he face consequences for past actions.
+The Clerk's Papers
+: A clerk from Nomasáhr's earlier years arrives with papers that he says prove several of Nomasáhr's greatest victories turned on suppressed witnesses, forged documents and bought arbitrators. Either the clerk is selling his silence or someone sent him. Nomasáhr must learn which, and whether the League is owed an accounting.
 
 The Impossible Defense
-: A client approaches Nomasáhr with a seemingly unwinnable case—they are accused of a crime that carries automatic forfeiture of all property and exile. The evidence against them appears overwhelming, but Nomasáhr realizes the accusation is politically motivated, meant to eliminate a rival of someone powerful. He can take the case knowing that success might make powerful enemies and that the fee will never justify the risk, or turn it away.
+: A client comes to Nomasáhr accused of a crime that carries forfeiture of all property and exile. The evidence looks overwhelming, and Nomasáhr sees that the charge was brought to remove a rival of someone powerful. He can take the case, knowing that a win makes enemies and the fee will never repay the risk, or turn it away.
 
-The Successor's Rebellion
-: A young advocate he mentored approaches him with evidence that his own mentor, Advocate Kezvunena, was corrupt and used illegal methods even more egregiously than Nomasáhr himself. The question becomes whether Nomasáhr will help cover up this truth (protecting his own reputation as Kezvunena's student) or expose it (potentially undermining the entire foundation of his standing and training).
+The Teacher's Ledger
+: A young advocate whom Nomasáhr mentored arrives with papers that, the advocate says, show Kezvunena, the master who trained them both, used corrupt methods, and that Nomasáhr learned them from her. Nomasáhr can bury the papers to protect his name as her student, or expose them and risk the ground his standing is built on.
+
+:::secret {title="What the Game Master knows"}
+Nomasáhr's greatest victories did turn on illegal methods, and he keeps the proofs of his own conduct in a strongbox in his cellar. He wants the prominence of his old position back and works as the unseen architect of other advocates' wins to get it. He collects secrets for the pleasure of holding them. The scandal that reduced him was staged by Sturash Tulvazát together with House Malassian, who paid the witnesses.
 
 Sturash's Fall
-: Evidence emerges that Advocate Sturash, his rival, orchestrated the scandal against Nomasáhr and is currently engaged in even more serious corruptions. Nomasáhr has the means to destroy him through legal action—but doing so would require him to expose evidence that would also implicate him in the original scandal. The choice is between revenge and self-preservation.
+: Evidence reaches Nomasáhr that Sturash is engaged in worse corruption than anything laid against him. He can destroy him through the courts, but doing so means producing proof that also exposes his own part in the original scandal. The choice is between revenge and self-preservation.
 
 The Shadow Counsel
-: An anonymous patron offers Nomasáhr extraordinary payment to act as legal advisor to a merchant operation that appears legitimate on the surface but whose true operations clearly venture into criminal activity. The work is intellectually stimulating, the pay is life-changing, and the patron knows enough about his past indiscretions to compel obedience. Nomasáhr can accept and risk becoming entangled with outright crime, or refuse and face exposure of his secrets.
+: An anonymous patron offers Nomasáhr extraordinary pay to advise a merchant concern that looks legitimate and is not. The patron knows enough about his past to compel obedience if he refuses. Nomasáhr can accept and be drawn into outright crime, or refuse and see his secrets laid open.
+:::
