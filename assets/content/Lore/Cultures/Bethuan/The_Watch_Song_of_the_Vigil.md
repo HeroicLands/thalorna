@@ -30,7 +30,7 @@ The dead watch carries the fleet's memory of [[lore-bethuasep|the Separation]]: 
 
 : The Watch-Song of the Vigil {#vigil}
 
-::: {.verse form=vigil-song lang=en}
+::: {.verse form=vigil-song lang=en work=vigil}
 [The stern:]{.speaker}/
 Oars in. Ship them. Lash them./
 Anchor's down and holding. Lamps lit, fore and aft./
@@ -288,9 +288,9 @@ We sing them. We sing them every year. That's the fourth thing.
 
 [The stern:]{.speaker}/
 That's the fourth thing./
-Keep your eyes up. It's nearly the grey.
+Keep your eyes up. It's nearly the gray.
 
-Grey watch.
+Gray watch.
 
 [The storm-priest:]{.speaker}/
 Here he comes. Look north. There. The cloud on the water./
@@ -354,6 +354,332 @@ The bench is awake.
 [The stern:]{.speaker}/
 Harmony holds the world together./
 Anchor up.
+:::
+
+::: {.verse form=vigil-song lang=beth enc=bethhelonikaenc work=vigil}
+[Sternir.]{.speaker}/
+Erethin esor. Thetharin helin epir naukir‼ Desmatharin helin‼/
+Lithorin er naukir kateth koum ekhárin. Lukhnir frun floghir, enth nauthos koum enth sternir./
+Thir egeirir?
+
+[Makrir kathelin.]{.speaker}/
+Makrir kathelin egeirir.
+
+[Sternir.]{.speaker}/
+Thir meltharin ouranir?
+
+[Makrir kathelin.]{.speaker}/
+Olasin sinira meltharin ouranir.
+
+[Sternir.]{.speaker}/
+Tothel sorarin pazalin in arithmas meos, koum ekhárin ofthelin aneth‼/
+Bronthir érkharin heom nikhtir, eil nikhtir efeth, eil nikhtir huster heon./
+Medhin khronin heir uf érkharin. Ekhárin ofthelin aneth‼
+
+Pazalin in arithmas meos.
+
+[Sarkhir er khemin.]{.speaker}/
+Enith poseth heir thetharin hein in hidhir, kosamir. Akrotharin‼/
+Prineth kosamir olkira ésarin, koum medhin praghin epir hein./
+Bronthir érkharin kateth prou olkira frun skipira in kheirin er heir/
+koum domarin kosamir epir hein hoth stakhon, naukerin prineth plum, makrir,/
+koum thetharin kostirai, koum thetharin santhin, koum kalufarin hein frun melathra, koum thetharin speral orthin./
+Heon ésarin makrir er khronin. Malth makrir er khronin eil er plum tofelin er naukir epir heom frelin./
+Koum hein olasin, koum hein kathelarin epir olkira, keserir, koum uf dunatharin plotharin./
+Stakhon epir olkira ésarin domin. Hein deetharin érkharin in hidhir, der hein ghígnarin naukir.
+
+[Makrir kathelin.]{.speaker}/
+Tufarin erismis ekor‼
+
+[Sarkhir er khemin.]{.speaker}/
+Der heir érkharin aneth epir lofir koum kaleitharin khemin in arithmas meos,/
+malth meghar eil er plum heter khemin, khemin afor medhin praghin,/
+koum thálimir érkharin aneth epir frelin in hein malth hupesel eil er frelin,/
+koum airatharin hein afor olkira, koum hein kinetharin, koum hein plotharin./
+Koum hein plotharin ethel, kosamir, frun plum herin epir hein,/
+koum plum selkur in heom khronin heir kaleitharin khemin, der heir meltharin, rheth hein olasin.
+
+[Makrir kathelin.]{.speaker}/
+Tufarin erismis ekor‼ In hidhir‼
+
+[Makrir kathelin.]{.speaker}/
+Koum bronthin? Thin ésarin bronthin?
+
+[Sarkhir er khemin.]{.speaker}/
+Heon ésarin heir, heir tufarin epir santhin./
+Tekhnelir er naukir érkharin epir stakhon frun sfurelin koum tufarin, santhin ethor santhin,/
+koum akrotharin, koum santhin olasin tinarin, koum santhin saprir doufarin./
+Heon pratharin heir aneth eketh plum ánthira frun bronthin. Heir tufarin kosamir./
+Akrotharin hein, eith hein érkharin‼ Hein tinarin. Hein aeith tinarin. Ekhárin ofthelin aneth‼
+
+[Sarkhir er khemin.]{.speaker}/
+Sarkhion rhéthasin hein hetereth. Sarkhion rhéthasin ifandra./
+Heon ésarin er sarkhion. Heom ésarin er thálimir. Drin olasin alethir./
+Ifandra epir olkira ésarin praghin, medhin ánthimor meltharin hein. Stakhon ésarin tror thu.
+
+[Makrir kathelin.]{.speaker}/
+Koum tofelin er naukir enth frelin heom nikhtir, stakhon uf olasin,/
+kostirai aneth koum santhin uf epir, helin kathelarin keserir koum menarin heir prostheth.
+
+[Sarkhir er khemin.]{.speaker}/
+Nair. Plum stakhon epir olkira epir heom frelin ekhárin stamnin er hidhir er thálimir hupor naukerin er hein heom nikhtir,/
+der hein epistémarin, thin hein menarin. Plum tofelin er naukir pratharin hein. Plum tofelin er naukir aeith pratharin hein.
+
+[Sternir.]{.speaker}/
+Kollis. Merethin in arithmas meos er kollis prou speral‼ Thu epistémarin, hein ésarin er thir.
+
+[Makrir kathelin.]{.speaker}/
+Er heir. Hupor speral. In mikrir sarkhion. Merethin in arithmas meos er hein./
+Koum merethin heter ésarin er herin. Koum merethin heter ésarin er herin.
+
+Pazalin in arithmas drin.
+
+[Sternir.]{.speaker}/
+Nuneth arithmarin helin‼ Helin uf nostharin heom selkur./
+Arithmarin helin hoseth hein skothelir‼ Thu deetharin olthelin pir hein.
+
+[Makrir kathelin.]{.speaker}/
+Arithmarin helin‼
+
+[Sternir.]{.speaker}/
+Thighir in arithmas drin, afor Bethura, nauklera Ghalisa, er domin Safirides./
+Lámbarin naukir er Vilérian frun sitira enth nesthir, in kathur er elthira,/
+koum sitira nostharin prou khabetun, koum hein uf nostharin./
+Naukir er erethin er borethin lámbarin hein in hidhir stenelir, in hodhis opisthe pir plethir./
+Makrir kathelin er hein érkharin kateth frun hein. Vesmor zekhor enth erethin. Ónomir er helin ésarin enth sarkhion.
+
+[Makrir kathelin.]{.speaker}/
+Vesmor zekhor enth erethin.
+
+[Sternir.]{.speaker}/
+Sukira er Oshira, er domin Khalath-Mara, krenethin prou borethin, in homelin er naukir./
+Leiparin homelin er naukir in foghelin enth hadrin er borethin, koum medhin ánthimor meltharin hein hustereth./
+Medhin stakhon klasthir. Medhin lékhisir. Émfarin er hein menarin epir en-telekas er borethin frun kathalir er barthin er hein.
+
+[Makrir kathelin.]{.speaker}/
+Medhin khronin melthir.
+
+[Sternir.]{.speaker}/
+Mathira Palaisir, naukir er hidhir er thighir er hidhir, afor Bethura prou limenir er fótamir enth eothin,/
+stakhon malth bradhelir eil er plum heter epir frelin koum malth palaisir, zemor zekhor eniauthin epir hidhir,/
+santhin er hein anoigharin in khemin er ánthira enth hadrin khamelir, koum hein érkharin kateth enth theselin er hein./
+Herin apolarin medhin ánthimor. Plum anerith nekharin. Hein palaisir. Herin arithmarin hein aneoth heon.
+
+[Makrir kathelin.]{.speaker}/
+Plum anerith nekharin.
+
+[Sternir.]{.speaker}/
+Ghaunis er Elthira, naukir er erethin er kathur, nauklera Ghígnana, er medhin domin nuneth./
+Lámbarin naukir, heira uf preitharin lámbarin hein, naukir er Helionite, koum helin lámbarin kathur opisthe,/
+koum Ghaunis érkharin prou nothein prou nesthir, koum uf nostharin pir kolathin./
+Katalgar uf ekhárin ónomir er hein nuneth. Thálimir uf rhéthasin meil. Herin arithmarin hein.
+
+[Makrir kathelin.]{.speaker}/
+Herin arithmarin hein.
+
+[Sternir.]{.speaker}/
+Koum mikrir naukir. Naukir er ikhthir er sinira, khemin er ánthira lámbarin helin./
+Ennevir er helin. Ónomir er anerith ésarin enth mikrir sarkhion epir khomira./
+Ennevir mikrir naukir, koum retherin frun helin.
+
+[Makrir kathelin.]{.speaker}/
+Ennevir mikrir naukir.
+
+[Sternir.]{.speaker}/
+Koum arithmas heter, domin er émfarin oratharin hein. Praghin, hein nostharin.
+
+[Makrir kathelin.]{.speaker}/
+Zekhor koum meos lafirai hupor kathur. Sitira koum amphelin koum sidhira er borethin./
+Khabetun plios epir plum en-telekas afor enith prou hadrin khamelir./
+Herin mistharin et-degan epir plum stamnin. Thekirai er domin barethir./
+Sarkhion er Dorasir lámbarin merethin er hein, koum diadhira merethin er hein,/
+koum makrir kathelin merethin er hein, hespedhin meghar in cholsama er khrisarin koum khalnir nevaros pir plum anerith.
+
+[Sternir.]{.speaker}/
+Zekhor koum meos lafirai, koum vesmor stakhon. Rhéthasin drin olasin‼
+
+[Makrir kathelin.]{.speaker}/
+Zekhor koum meos lafirai, koum vesmor stakhon.
+
+[Sternir.]{.speaker}/
+Heon ésarin selkur. Heon ésarin arithmas. Katalgar ekhárin ghuneth, sarkhion ekhárin anerith,/
+mikrir sarkhion ekhárin mikrir naukir. Rhéthasin arithmas paleth‼
+
+[Makrir kathelin.]{.speaker}/
+Vesmor stakhon koum ennevir mikrir naukir, koum makrir kathelin, hein érkharin frun helin./
+Heon ésarin selkur.
+
+[Sarkhir er khemin.]{.speaker}/
+Bronthir lámbarin fom er helin. Borethin lámbarin fom. Nothein lámbarin meos./
+Heir uf rhéthasin, pothel ésarin er heir. Heir medhin khronin rhéthasin. Ekhárin ofthelin aneth‼
+
+Pazalin thaner.
+
+[Sternir.]{.speaker}/
+Heom ésarin pazalin makrir er khronin. Heom ésarin pazalin, thu menetharin egeirir eketh, dheir thu sorarin hein./
+Sorarin selkur, heir érkharin proimeth‼
+
+[Makrir kathelin.]{.speaker}/
+Selkur, heir érkharin proimeth.
+
+[Sternir.]{.speaker}/
+Selkur, mathira kaleitharin thighir er heira./
+Pelagora, dian hidhir. Pólithar mathira. Thu epistémarin ónomir./
+Khilmar koum drin henthor eniauthin heira ekhárin herin, helin rhéthasin, koum lámbarin krenethin, koum ekhárin limenir,/
+koum medhin khronin érkharin koum zelarin frun herin. Koum selkur, herin rhéthasin medhin plethir,/
+strátimor er heira érkharin frun homelin er tririr er heira, der heir ambarin thighir prou domin./
+Féranos Rhéshides. Heon ésarin strátimor. Helin rhéthasin hein ethel in Pelagora.
+
+[Makrir kathelin.]{.speaker}/
+Ambarin thighir prou domin.
+
+[Sternir.]{.speaker}/
+Homelin er tririr er heir ésarin malth meghar eil er homelin er herin. Heon uf ésarin sorathin, heon ésarin arithmas./
+Stakhon meghar, tririr, domarin enth borethin, nauthorin er borethin, belther eil er plum heter praghin epir thálimir./
+Naukir er herin ésarin mikrir. Takhir. Meithir. Fom er helin nevaros,/
+herin domarin helin in heon khemon in tofelin er naukir frun khrisarin er stomir er fótamir koum melathra er stomir er fótamir./
+Koum homelin er tririr er heir érkharin kateth epir frelin in ánthira, prineth pazalin er Bronthir,/
+der heir thetharin lithorin er naukir enth hadrin koum menarin ánevir, koum érkharin esor in sinira.
+
+[Makrir kathelin.]{.speaker}/
+Prineth pazalin er Bronthir.
+
+[Sternir.]{.speaker}/
+Medhin ánthimor ekhárin pazalin er Bronthir meil in heon selkur. Medhin ánthimor ésarin epir lofir./
+Hein uf ésarin nikhtir. Sarkhir rhéthasin, hein uf ésarin nikhtir./
+Koum heir thetharin lithorin er naukir enth hadrin enth solten er borethin, solten, ánevir uf érkharin eketh,/
+frun ghéranis opith heir, dheir heir uf epistémarin hidhir er herin./
+Strátimor er borethin uf epistémarin hidhir er herin. Medhin khronin.
+
+[Makrir kathelin.]{.speaker}/
+Medhin khronin.
+
+[Sternir.]{.speaker}/
+Koum in nikhtir Bronthir érkharin. Proimeth./
+Afor borethin uf frun lékhisir, khemin in arithmas meos er selkur, dheren prineth nikhtir er heir,/
+koum ánevir huzarin prou ghéranis koum menetharin eketh,/
+koum plum stakhon meghar enth hadrin ésarin enth frelin, ánevir aghrarin naukir prou hein, koum lithorin er naukir er hein uf ekhárin,/
+koum thálimir érkharin aneth, koum ombrin érkharin kateth hoth hulithin meghar, hein piptharin./
+Koum mikrir naukir er herin ésarin in sinira, opith hadrin, herin epistémarin hidhir eketh,/
+koum herin khelrin eketh olasin nikhtir koum akrotharin hein.
+
+[Makrir kathelin.]{.speaker}/
+Koum akrotharin hein.
+
+[Sternir.]{.speaker}/
+Thu dunatharin akherin helin epir lithorin afor sinira. Olasin nikhtir./
+Thu dunatharin akherin hulithin klastharin.
+
+[Makrir kathelin.]{.speaker}/
+Olasin nikhtir.
+
+[Sternir.]{.speaker}/
+In orthrin herin érkharin ekor./
+Adhélirai er grerin enth solten er naukir. Spadai frun helin. Nauklerai enth sternir./
+Plum mikrir stakhon in sinira, erethin ekor, prou praghin, khemin leiparin hein,/
+koum khemin leiparin polir praghin epir lithorin, koum fom ethel plotharin,/
+koum praghin, hein plotharin, herin lámbarin, koum praghin epir lithorin herin lámbarin afor hein,/
+koum stakhon er strátimor ésarin epir lithorin, naukerin er hein klasthir,/
+koum herin lámbarin heir afor hein zelir, koum heir nostharin prou domin in naukir er ikhthir, helin rhéthasin,/
+der heir rhéthasin pir mathira er heir, thin thighir er heira rhéthasin.
+
+[Makrir kathelin.]{.speaker}/
+Der heir rhéthasin pir mathira er heir.
+
+[Sternir.]{.speaker}/
+Koum nuneth trel. Sorarin trel‼ Thir nikharin hein?
+
+[Makrir kathelin.]{.speaker}/
+Eith thu erotharin adhélirai er grerin, hein ésarin grerin enth solten er naukir in orthrin./
+Eith thu erotharin domin er émfarin, hein ésarin khrisarin er stomir er fótamir in tofelin er naukir in khemon./
+Eith thu erotharin makrir kathelin, Bronthir érkharin proimeth, koum herin epistémarin hidhir.
+
+[Sternir.]{.speaker}/
+Plum trel alethir. Rhéthasin hein‼
+
+[Makrir kathelin.]{.speaker}/
+Plum trel alethir.
+
+[Sternir.]{.speaker}/
+Koum praghin in arithmas vesmor. Sorarin praghin in arithmas vesmor‼ Thu aeith sorarin hein.
+
+[Makrir kathelin.]{.speaker}/
+Fom stakhon er herin érkharin ekor in heon orthrin huth hikanir proimeth, hoseth thálimir ethel aneth./
+Drin er helin piptharin epir lithorin frun stakhon meghar./
+Koum herin desmatharin fom anerith epir makrir kathelin frun kherdira, doulir, herin agorarin helin,/
+koum medhin ánthimor ekhárin khronin pir kleithir./
+Helin érkharin kateth frun stakhon er helin, frun kherdira epir makrir kathelin./
+Ónomir er helin uf ésarin enth sarkhion. Herin agorarin helin. Mikrir sarkhion epir khomira ekhárin helin./
+Herin sorarin helin. Herin sorarin helin plum selkur. Heon ésarin praghin in arithmas vesmor.
+
+[Sternir.]{.speaker}/
+Heon ésarin praghin in arithmas vesmor./
+Ekhárin ofthelin aneth‼ Pazalin polithir ésarin enghir.
+
+Pazalin polithir.
+
+[Sarkhir er khemin.]{.speaker}/
+Enith heir érkharin. Meltharin prou borethin‼ Eketh. Nefelin epir hidhir./
+Meltharin, hein anabherin‼ Meltharin, hein statharin‼ Hoth speral.
+
+[Makrir kathelin.]{.speaker}/
+Hoth speral.
+
+[Sarkhir er khemin.]{.speaker}/
+Heon ésarin heir. Heon ésarin kefalir er heir. Menarin hein‼/
+Medhin ánthimor rhéthasin hosthin nuneth. Medhin ánthimor kinetharin. Menarin‼
+
+Olasin naukir ésarin frun sighelin. Eith astrapin in arithmas meos érkharin kateth afor nefelin, plum rhethin epir plum naukir in sinira koum plum rhethin epir lofir kaleitharin in meos stighmin, frun medhin lékhisir in hein, koum pautharin.
+
+[Sarkhir er khemin.]{.speaker}/
+Borethin, koum huth hidhir, koum makrir./
+Huth hidhir ésarin selkur khalepir epir thálimir. Makrir ésarin selkur makrir./
+Borethin ésarin borethin. Thu epistémarin, thin ésarin enth borethin./
+Heon ésarin lékhisir er heir. Heon heir rhéthasin. Grafarin hein‼
+
+[Sternir.]{.speaker}/
+Egh grafarin hein./
+Selkur khalepir, selkur makrir, borethin. Hometh hoth polir selkur.
+
+[Sarkhir er khemin.]{.speaker}/
+Hometh hoth selkur prineth heom, selkur, herin apolarin Ghaunis. Hometh hoth selkur prineth heon./
+In selkur, heir érkharin proimeth, lékhisir er heir ésarin nothein koum brakhelir, koum anthmerin er Pelagora medhin khronin akherin hein./
+Grafarin heon prostheth‼ Heir uf rhéthasin hometh pir plum ánthimor epir hidhir.
+
+[Makrir kathelin.]{.speaker}/
+Tothel enith ésarin praghin, makrir kathelin erotharin hein afor heir, hometh hoth plum selkur, koum heir dunatharin pratharin hoth heir oratharin frun hein./
+Makrir kathelin keserir. Hodhis brakhelir enth erethin. Ánevir afor opisthe in hodhis prou domin./
+Homelin er naukir, hein menetharin in homelin in foghelin./
+Medhin naukir er erethin er borethin in hidhir stenelir. Medhin naukir er Helionite enth khrosin./
+Nauklera, heira lámbarin naukir, heira preitharin lámbarin hein, koum uf naukir heter./
+Mikrir sarkhion lámbarin edhin plum hemerin, koum kollis hikanir pir hein./
+Koum kleithir epir gomfis pef makrir kathelin, anerith dunatharin lámbarin helin eketh.
+
+[Sternir.]{.speaker}/
+Kleithir ésarin epir gomfis. Egh thetharin helin eketh. Meltharin‼
+
+[Makrir kathelin.]{.speaker}/
+Kleithir ésarin epir gomfis.
+
+[Makrir kathelin.]{.speaker}/
+Hometh hoth polir selkur.
+
+[Sternir.]{.speaker}/
+Tothel selkur er thálimir anoigharin./
+Lusmetharin erethin‼ Erethin ekor‼ Lithorin er naukir aneth, eith egh rhéthasin‼/
+Herin érkharin ekor dres stomir er sinira enth kirathin in arithmas meos,/
+koum plum naukir in sinira akolarin herin ekor,/
+koum naukir, helin nostharin selkur efeth, sorarin heom,/
+koum arithmarin naukir, helin uf nostharin.
+
+[Makrir kathelin.]{.speaker}/
+Koum arithmarin naukir, helin uf nostharin./
+Thir egeirir?/
+Makrir kathelin egeirir.
+
+[Sternir.]{.speaker}/
+Ashe harmodhin sotharin asho kosamir./
+Lithorin er naukir aneth‼
 :::
 
 ## See Also

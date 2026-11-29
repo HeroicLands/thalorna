@@ -330,6 +330,367 @@ data:
       field: Everyday expression
       gloss: Freedom; the state of being free to act.
       concept: freedom
+    - form: ashoi
+      class: art
+      field: Grammar words
+      gloss: "the, masculine plural, in the feminine register; the plural of _asho_"
+    - form: ashai
+      class: art
+      field: Grammar words
+      gloss: "the, feminine plural, in the feminine register; the plural of _ashe_"
+    - form: athoi
+      class: art
+      field: Grammar words
+      gloss: "the, neuter plural, in the feminine register; the plural of _athoth_"
+    - form: ifanarin
+      class: v
+      field: Everyday expression
+      gloss: To weave cloth on a loom, passing the weft through the warp.
+    - form: ifandra
+      class: n
+      field: Everyday expression
+      gloss: A loom; the upright frame on which cloth is woven, its warp hanging from a beam and held taut by weights.
+    - {form: stath-, class: stem, field: Everyday expression, gloss: standing; set upright}
+    - form: stathira
+      class: n
+      field: Everyday expression
+      gloss: The warp; the threads that stand on a loom, knotted to the beam and held taut by the weights.
+      built: [stath-, -ira]
+    - form: dianira
+      class: n
+      field: Everyday expression
+      gloss: The weft; the crossing-thread the shuttle carries through the warp.
+      built: [dian, -ira]
+    - form: dresos
+      class: n
+      field: Everyday expression
+      gloss: A shuttle; the tool that carries the weft through the warp.
+    - form: anethra
+      class: n
+      field: Everyday expression
+      gloss: The beam of a loom; the bar at its top from which the warp hangs.
+    - form: kirthis
+      class: n
+      field: Everyday expression
+      gloss: The comb of a loom, which beats each pass of the weft up against the last.
+    - form: eskira
+      class: n
+      field: Everyday expression
+      gloss: A row; a line of threads, plants or people set side by side.
+    - form: akrira
+      class: n
+      field: Everyday expression
+      gloss: The selvedge; the hard woven edge of a cloth, which does not fray.
+    - form: ghanthos
+      class: n
+      field: Everyday expression
+      gloss: A heap; a mass lying loose and in no order, such as unspun wool.
+    - form: lasmir
+      class: adj
+      field: Everyday expression
+      gloss: Slack; hanging loose, not drawn taut.
+    - {form: lasm-, class: stem, field: Everyday expression, gloss: slack; hanging loose}
+    - form: lasmira
+      class: n
+      field: Everyday expression
+      gloss: Slackness; the state of hanging loose.
+      built: [lasm-, -ira]
+    - {form: tenthir, class: adj, field: Everyday expression, gloss: Taut; drawn tight by a pull.}
+    - form: aiorarin
+      class: v
+      field: Everyday expression
+      gloss: To hang; be suspended from above, or suspend something from above.
+    - {form: desm-, class: stem, field: Everyday expression, gloss: tied; of a tie or knot}
+    - form: desmira
+      class: n
+      field: Everyday expression
+      gloss: A knot; a tie made in a thread, cord or rope.
+      built: [desm-, -ira]
+    - form: kurarin
+      class: v
+      field: Everyday expression
+      gloss: To shear; cut the fleece from a beast.
+    - {form: lousarin, class: v, field: Everyday expression, gloss: To wash something with water.}
+    - form: lanira
+      class: n
+      field: Everyday expression
+      gloss: Grease; the fat that washes out of wool.
+    - form: khunarin
+      class: v
+      field: Everyday expression
+      gloss: To cast metal; pour molten metal into a mold.
+    - form: khalmis
+      class: n
+      field: Everyday expression
+      gloss: Bronze; the metal of copper and tin.
+    - form: kardis
+      class: n
+      field: Everyday expression
+      gloss: A sea-shell, especially the shell from which purple dye is crushed.
+    - form: elthira
+      class: n
+      field: Everyday expression
+      gloss: Purple; the deep dye crushed from sea-shells, and its color.
+    - form: thelasarin
+      class: v
+      field: Everyday expression
+      gloss: To crush; press something until it breaks apart.
+    - form: bafira
+      class: n
+      field: Everyday expression
+      gloss: A dye; a coloring steeped into wool or cloth.
+    - form: bafir
+      class: n
+      field: Everyday expression
+      gloss: A dyer; one who dyes wool or cloth.
+    - form: lenira
+      class: n
+      field: Everyday expression
+      gloss: A vat; a large open vessel for steeping.
+    - form: khaselira
+      class: n
+      field: Everyday expression
+      gloss: Evil; the order broken, and what breaks it.
+      built: [khasel, -ira]
+    - form: erghos
+      class: n
+      field: Everyday expression
+      gloss: Work; the labor or task that belongs to someone.
+    - form: ghonis
+      class: n
+      field: Everyday expression
+      gloss: A corner; the place where two walls or two streets meet.
+    - form: zigharin
+      class: v
+      field: Everyday expression
+      gloss: To weigh; set something in the balance to find its weight or worth.
+      built: [zigh-, -arin]
+    - form: fanira
+      class: n
+      field: The gods
+      gloss: An oracle; the priestess through whom a god answers the question put to her.
+    - form: medira
+      class: n
+      field: Kin, the person and the body
+      gloss: A lap; the hollow of the thighs of one seated, where things are held.
+    - form: plirira
+      class: n
+      field: Everyday expression
+      gloss: Plenty; abundance of food and goods.
+      built: [plir, -ira]
+    - form: drumin er karfelin
+      class: n
+      field: Everyday expression
+      gloss: An orchard; ground planted with fruit trees, literally a wood of fruit.
+    - {form: sukira, class: n, field: Everyday expression, gloss: A fig; the fruit and its tree.}
+    - form: narandis
+      class: n
+      field: Everyday expression
+      gloss: Citrus; the citron and its kin, fruit and tree.
+    - form: sitira
+      class: n
+      field: Everyday expression
+      gloss: Grain; the seed of barley, wheat and the like, as food and as cargo.
+    - form: dhurmis
+      class: n
+      field: Everyday expression
+      gloss: Straw; the dry stalks of grain, and their pale color.
+    - form: gramira
+      class: n
+      field: Everyday expression
+      gloss: A line; a mark drawn, or a boundary followed across the ground.
+    - form: sfalis
+      class: n
+      field: Everyday expression
+      gloss: A flaw; a fault in made work, such as a pucker in cloth.
+    - form: prodharin
+      class: v
+      field: Everyday expression
+      gloss: To betray; break faith with one's own House or with those one is bound to.
+    - form: petikharin
+      class: v
+      field: Everyday expression
+      gloss: To fold cloth or another flat thing over on itself.
+    - form: thekira
+      class: n
+      field: Everyday expression
+      gloss: A chest; a large lidded box for keeping cloth and goods.
+    - form: pásira
+      class: n
+      field: Everyday expression
+      gloss: A bed of a garden; a strip of turned earth for planting.
+    - form: hiora
+      class: n
+      field: The gods
+      gloss: An ordained priestess, one of the working clergy of a temple.
+    - form: spados
+      class: n
+      field: Kin, the person and the body
+      gloss: A Spados; a sworn eunuch-warrior, the only kind of man permitted arms.
+    - form: lorkhissa
+      class: n
+      field: Kin, the person and the body
+      gloss: An officer commanding a company of the Lorkhai, the Spear-Sisterhood.
+    - form: sten-
+      class: stem
+      field: "Kin, the person and the body"
+      gloss: strong; of bodily power
+    - form: stenira
+      class: n
+      field: Kin, the person and the body
+      gloss: Strength; the bodily power of a person.
+      built: [sten-, -ira]
+    - form: kolira
+      class: n
+      field: Everyday expression
+      gloss: A sheath; the case a blade is carried in.
+    - form: sidhira
+      class: n
+      field: Everyday expression
+      gloss: Iron, and the steel made from it; a blade of that metal.
+    - form: diadhira
+      class: n
+      field: Everyday expression
+      gloss: The crown; the sovereign's authority, and the treasury and household that serve it.
+    - form: arsira
+      class: n
+      field: Everyday expression
+      gloss: The realm; the state the sovereign rules.
+    - form: sfradarin
+      class: v
+      field: Everyday expression
+      gloss: To seal; set a seal on a door, a vessel or a warrant.
+      built: [sfrad-, -arin]
+    - form: domin er sitira
+      class: n
+      field: Everyday expression
+      gloss: A granary; a house where grain is stored, literally a house of grain.
+    - form: merethin er limenir
+      class: n
+      field: Everyday expression
+      gloss: The harbor-quarter; the part of a city along its harbor where its oarsmen, fishermen and porters live.
+    - form: homelin er naukir
+      class: n
+      field: Water, works and the island
+      gloss: A convoy; ships sailing together, literally a group of ships.
+    - form: naukir er erethin
+      class: n
+      field: Water, works and the island
+      gloss: A galley; a ship driven by oars, literally a ship of oars.
+    - form: rhoira
+      class: n
+      field: Water, works and the island
+      gloss: The tide; the rise and fall of the sea.
+    - form: khomira
+      class: n
+      field: Water, works and the island
+      gloss: A mole; a stone breakwater that shelters a harbor.
+    - form: sinira
+      class: n
+      field: Water, works and the island
+      gloss: A bay; sea water held in a curve of the coast.
+    - form: kionis
+      class: n
+      field: Water, works and the island
+      gloss: A bollard; a short post on a quay for mooring lines.
+    - form: thorira
+      class: n
+      field: Everyday expression
+      gloss: Armor; the plate and mail that guard a fighter's body.
+    - {form: anabira, class: n, field: Everyday expression, gloss: A stair; a flight of steps.}
+    - form: dhalarin
+      class: v
+      field: Everyday expression
+      gloss: To play, as children play at games.
+    - form: klofarin
+      class: v
+      field: Everyday expression
+      gloss: To steal; take what belongs to another without leave.
+    - form: kadira
+      class: n
+      field: Everyday expression
+      gloss: A cask; a wooden vessel of staves for wine or oil.
+    - form: kampis
+      class: n
+      field: Everyday expression
+      gloss: A hook; a bent metal point for catching or holding.
+    - form: aitharin
+      class: v
+      field: Everyday expression
+      gloss: To answer for something; be held to account for it.
+    - {form: tafarin, class: v, field: Everyday expression, gloss: To bury the dead.}
+    - form: tafira
+      class: n
+      field: Everyday expression
+      gloss: A crypt; the vault where a House lays its dead.
+    - form: dhiamira
+      class: n
+      field: Everyday expression
+      gloss: A testimony; the account of his life a dying man speaks to the priest in his own voice.
+    - form: epanira
+      class: n
+      field: Everyday expression
+      gloss: A rising; a revolt of the many against those who rule them.
+    - form: lithorin er naukir
+      class: n
+      field: Water, works and the island
+      gloss: An anchor; the weight a ship lets down to hold her in place, literally the stone of the ship.
+    - form: olkira
+      class: n
+      field: Water, works and the island
+      gloss: A slip; the sloped way a hull is built on and launched from.
+    - form: tofelin er naukir
+      class: n
+      field: Water, works and the island
+      gloss: A shipyard; the place where ships are built, literally the place of ships.
+    - form: skipira
+      class: n
+      field: Water, works and the island
+      gloss: An adze; the shipwright's tool for shaping timber.
+    - form: kostira
+      class: n
+      field: Water, works and the island
+      gloss: A rib of a hull; one of the curved timbers the planks are fixed to.
+    - form: melathra
+      class: n
+      field: Water, works and the island
+      gloss: Pitch; the black resin that seals a hull's seams.
+    - form: erismis
+      class: n
+      field: Water, works and the island
+      gloss: A prop; a timber set slanting to hold a hull upright on the slip.
+    - form: plotharin
+      class: v
+      field: Water, works and the island
+      gloss: To float; ride on water without sinking.
+    - {form: nekharin, class: v, field: Everyday expression, gloss: To swim.}
+    - form: tinarin
+      class: v
+      field: Everyday expression
+      gloss: To ring; give a clear sound when struck.
+    - form: doufarin
+      class: v
+      field: Everyday expression
+      gloss: To thud; give a dull sound when struck.
+    - {form: saprir, class: adj, field: Everyday expression, gloss: Rotten; decayed and weak.}
+    - {form: kollis, class: n, field: Everyday expression, gloss: Bread; a loaf baked from grain.}
+    - form: nauklera
+      class: n
+      field: Water, works and the island
+      gloss: A ship-mistress; the woman who commands a ship.
+    - {form: ghaunis, class: n, field: Everyday expression, gloss: A hound; a hunting dog.}
+    - form: lafira
+      class: n
+      field: Water, works and the island
+      gloss: A prize; a ship or cargo taken at sea under warrant.
+    - form: kherdira
+      class: n
+      field: Everyday expression
+      gloss: A chain; linked iron rings for binding.
+    - form: gomfis
+      class: n
+      field: Everyday expression
+      gloss: A nail; a metal pin driven into wood to hang or fix things.
   icon: icon-speaking
   templatePriority: null
   packFolder: language
@@ -519,6 +880,36 @@ data:
       - "Yássines"
       - "Yássiros"
       - "Zakinos"
+  tongues:
+    - {tag: bethuan, meaning: a Bethuan name, language: skill-bethunlng}
+    - {tag: helonic, meaning: a Helonik name, language: skill-helonclng}
+  register:
+    - {name: Thuressa Ghodunes, tongue: bethuan}
+    - {name: Metrissa, tongue: bethuan}
+    - {name: Bethura, tongue: bethuan}
+    - {name: Dorashos, tongue: bethuan}
+    - {name: Ghérvanos Bashiros, tongue: bethuan}
+    - {name: Udrisos Zakinos, tongue: bethuan}
+    - {name: Lothion Wadines, tongue: bethuan}
+    - {name: Mubaron Tamides, tongue: bethuan}
+    - {name: Járudon Juminos, tongue: bethuan}
+    - {name: Sifanos, tongue: bethuan}
+    - {name: Rakira Ghotones, tongue: bethuan}
+    - {name: Téikharos Farikos, tongue: bethuan}
+    - {name: Azidás Makithon, tongue: bethuan}
+    - {name: Dámasun Yássines, tongue: bethuan}
+    - {name: Dókhares Yássines, tongue: bethuan}
+    - {name: Wissaros Nimaros, tongue: bethuan}
+    - {name: Khankhor Sufanon, tongue: bethuan}
+    - {name: Krenirtha, tongue: bethuan}
+    - {name: Ghalisa Safirides, tongue: bethuan}
+    - {name: Ghígnana, tongue: bethuan}
+    - {name: Oshira, tongue: bethuan}
+    - {name: Khalath-Mara, tongue: bethuan}
+    - {name: Vilérian, tongue: bethuan}
+    - {name: Helionite, tongue: helonic}
+    - {name: Pelagora, tongue: helonic}
+    - {name: Féranos Rhéshides, tongue: helonic}
   retired:
     - {form: Lonkhai, instead: Lorkhai, why: an Earth word}
     - {form: Lonkhissa, instead: Lorkhissa, why: the officer of a retired name}
