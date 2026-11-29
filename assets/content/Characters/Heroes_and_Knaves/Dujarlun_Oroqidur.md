@@ -3,6 +3,7 @@ shortcode: narisahrvn
 name: {full: Dujarlun Oroqidur, given: Dujarlun, clan: Oroqidur, en: [The Desert Mystic]}
 type: being
 subType: character
+description: "A shaman and healer of the Oroqidur, the hidden-water tribe of the deep Khazrin, who came down to the Oasis of Shirvan and followed a vision across the sea, and who travels with the Bethuan thief-taker Lámbira Pédhinion since her craft saved Lámbira's life."
 tags: [heroes-and-knaves, hero, clergy]
 data:
   icon: icon-person
@@ -443,108 +444,74 @@ sohl:
 
 ![[narisahrvn|Dujarlun Oroqidur]]{float=top-left}
 
-Dujarlun stands 5'5" tall with a light build. She has bronzed skin, dark hair, and brown eyes. Her features include an oblong face, a prominent nose, a narrow chin, slightly pursed lips, and heavy brows. A distinguishing mark is a small scar on one cheek.
+Dujarlun is a slight woman of thirty-two, 5'5" tall, with tawny skin darkened by the desert sun, dark brown hair worn in a single long braid, brown eyes under heavy brows, a long face and a prominent nose. Her fingers are stained green-black from the herbs she crushes, and she moves lightly, as people who walk the sand do.
 
 # Dossier {#dossier}
 
-Dujarlun Oroqidur is a daughter of the deep [[place-khzryndsrtrgn|Khazrin]]—the steppe and desert of the [[lore-sowidesclt|Sovidur]] tribes, far to the north and east, where each tribe keeps the old ways and the old gods and answers to no one beyond its own dowek. Raised a mystic and healer among her people and devoted to the [[affiliation-ashanpnthn|Ashaian faith]], she was taught the traditions of spirit, herb-lore, and the small elemental magics of wind and sand that the tribes have passed down for generations. Her gifts of medicine and divination made her a figure among the clans, a mediator and healer who traveled between camps—until her visions began to point her away from home, south and west across the world, toward a thread she could not yet name.
+Dujarlun Oroqidur is a daughter of the [[affiliation-rqdrtrb|Oroqidur]], a small [[lore-sowidesclt|Sovidur]] tribe of the deep sands of the [[place-khzryndsrtrgn|Khazrin]] that keeps an oasis nobody else knows and sends its rangers out to find the lost. Raised a healer and a reader of the stars in the [[affiliation-korsadra|Faith of Khórsadra]], the goddess who speaks through their courses, she learned the tribe's herb-lore, its star-songs and the small rites of wind and sand, and became one of the tribe's shamans. Between journeys she comes down out of the sands to the [[place-oasishirvn|Oasis of Shirvan]], the holiest city of the oasis belt, where she treats the sick in the pilgrim inns of the lower town and the Oroqidur rangers know where to find her.
 
-Dujarlun and [[being-lmbhrpdhnn|Lámbira]] crossed paths far from the Khazrin, in the southern [[place-midhalnrgn|Midhalion]] borderlands, where a vision had carried Dujarlun and a hunt had carried Lámbira. Despite their initial wariness—the gentle healer and the killer-for-hire made an uneasy pair—they came to respect one another when Dujarlun's craft saved Lámbira from a mortal wound. Dujarlun has read in her sight that Lámbira's thread is tangled with great events, and she travels with her to learn why, bringing her knowledge of the wilds, her mystical gifts, and her talent for healing to the company. To a foreign eye, much of [[affiliation-mtrrchybth|Bethua]] unsettles her—above all what the matriarchy does to its men—and she does not always keep that disquiet to herself.
+Her visions began to point her away from home, south and west across the sea, toward a thread she could not name. She and [[being-lmbhrpdhnn|Lámbira Pédhinion]] crossed paths far from the Khazrin, in the southern borderlands of the [[place-midhalnrgn|Midhalión Region]], where a vision had carried Dujarlun and a hunt had carried Lámbira, and Dujarlun's craft saved Lámbira from a mortal wound. Dujarlun has read in her sight that Lámbira's thread is tangled with great events, and she travels with her to learn why, bringing her knowledge of the wilds, her divinations and her healer's hands to the company. Much of the [[affiliation-mtrrchybth|Matriarchy of Bethua]] unsettles her, above all what the matriarchy does to its men, and she does not always keep that disquiet to herself.
 
 ## Background
 
 ### Skills and Abilities
 
-Strength
-: Dujarlun is not physically strong, as her skills lie more in spiritual and healing practices rather than physical combat.
+Healer and herbalist
+: She treats wounds and fevers with the remedies of the desert and the rites that go with them.
 
-Endurance
-: Dujarlun is accustomed to the harsh desert climate and has developed a steady endurance for long journeys and difficult environments.
+Star-reader
+: She reads the sky for omens and for the way, as Khórsadra's devotees are taught.
 
-Dexterity
-: Dujarlun has precise, deft hands, particularly when it comes to handling herbs and performing delicate healing tasks, though she is not an acrobat.
-
-Agility
-: Her movements are fluid and light, reflecting her grace and ability to move easily through harsh desert terrain.
-
-Perception
-: Dujarlun’s sharp senses allow her to read both people and the environment with clarity. She is skilled at noticing subtle changes in nature and human behavior.
-
-Comeliness
-: Dujarlun possesses a quiet beauty that reflects her inner peace and wisdom. She doesn’t rely on physical beauty but carries herself with calm confidence.
-
-Aura
-: Dujarlun’s spiritual connection to the world is deep, and her mystical presence is strong. She can influence the spiritual world through her rituals and healing magic.
-
-Will
-: Dujarlun is calm and steadfast in her beliefs. While she may seem gentle, her inner strength and conviction are unshakeable.
-
-Reasoning
-: Dujarlun’s intellect is sharp, and her ability to reason through complex situations, both practical and spiritual, is highly developed.
-
-Creativity
-: Dujarlun’s understanding of the natural world and her mystical practices allow her to think creatively, especially when healing or solving problems.
-
-Empathy
-: Dujarlun is deeply attuned to the emotions of others and can read people with great insight. Her role as a healer requires a high level of emotional intelligence.
-
-Eloquence
-: Dujarlun speaks in a calm, measured way, offering wisdom and guidance. She is not a flamboyant speaker, but her words carry weight.
-
-Morality
-: Dujarlun is guided by a deep spiritual connection and the desire to maintain balance in the natural and spiritual world. She upholds her tribe’s sacred values and practices rigorously.
-
-Voice
-: Dujarlun’s voice is calm and soothing, perfect for spiritual chants and rituals. Her connection to the spirit world is reflected in her soft, melodious tone.
-
-Healer and Herbalist
-: Dujarlun is an expert in herbal medicine, able to treat wounds and illnesses with a combination of traditional remedies and mystical healing techniques.
-
-Mystical Abilities
-: Dujarlun possesses a deep connection to the elemental forces of the desert. She can call upon the wind and sand in minor spells to assist the group, and she is skilled in divination, using the stars and elements to provide guidance.
-
-Nomadic Knowledge
-: Dujarlun’s intimate knowledge of the desert and steppe and their tribes makes her a valuable guide in harsh, arid country—including Bethua's [[place-sthmrchsrgn|southern marches]], so like and unlike her own Khazrin home. She can handle treacherous terrain, find hidden water, and treat with nomad leaders whom [[lore-bethuanclt|Bethuan]] people cannot.
+Nomad's knowledge
+: She finds water in dry country and treats with herding peoples who would turn a Bethuan away, the clans of the South Marches among them.
 
 ## Psyche
 
 ### Personality
 
-Dujarlun is calm, wise, and deeply spiritual, often acting as a counterbalance to [[being-lmbhrpdhnn|Lámbira]]’s more direct and action-oriented nature. She believes in the balance of the elements and the spiritual connection between all living things, but she is also practical, using her knowledge of herbs, medicine, and magic to solve problems. While she can seem aloof or hard to read at times, Dujarlun is deeply loyal to those she considers her allies.
+Dujarlun is calm, watchful and practical, and she is often the counterweight to Lámbira's directness. She can seem aloof or hard to read, and she is loyal to those she counts as her allies.
 
 ### Motivation
 
-Dujarlun is driven by her spiritual quest to maintain the balance of the natural world. She believes the great power-struggles she has glimpsed in her visions—the smoldering war between Bethua, its Khelathi patron (the [[affiliation-empireakhlth|Empire of Au'Khelathu]]), and the [[affiliation-vylarinmpr|Vilérian Empire]] over the southern sea—threaten that balance, and she sees her journey with [[being-lmbhrpdhnn|Lámbira]] as her place in restoring it. She is also simply curious about the wider world beyond her desert homeland, and means to understand the strange, rich, troubling lands of Midhalion before her visions are done with her.
+She believes that the quarrel she has glimpsed in her visions, between Bethua, its Khelathi patron, the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the [[affiliation-vylarinmpr|Vilérian Empire]] over the southern sea, threatens a balance she is bound to keep, and she sees her journey with Lámbira as her part in keeping it. She is also curious about the lands across the sea, and means to understand them before her visions are done with her.
 
 ### Strengths
 
 - **Healing**
-- **Mysticism**
+- **Divination**
+- **Desert craft**
+
+### Weaknesses
+
+- **A stranger's eye**: she says what she sees of Bethua, and Bethuans do not thank her for it
+- **No fighter**: she depends on the company when the hunt turns to blades
 
 ## Social
 
+### Companions
+
+- [[being-lmbhrpdhnn|Lámbira Pédhinion]]: the thief-taker whose life she saved and whose thread she follows.
+- [[being-tlnrzyghrs|Tálanira Zighiros]]: the Bethuan merchant's heir who rides with Lámbira.
+
+### Affiliations
+
+- [[affiliation-rqdrtrb|Oroqidur]]: a shaman of the tribe.
+- [[affiliation-korsadra|Faith of Khórsadra]]: a devotee and reader of the stars.
+
 ## Plot Hooks
 
-The Weight of the Rolls
-: Long before the company corners their quarry, Dujarlun's sight troubles her: she dreams of a sealed thing carried north that will, if it reaches the wrong hands, drown the southern sea in fire. As they hunt the renegade **[[being-rshrhssfrn|Rashira]]** and her stolen [Purple Warrant]{.name data-type="miscgear"} register, Dujarlun alone grasps that the prize is not a person but a truth—and that catching it for whoever sent the Hound may bury the truth as surely as losing it would unleash the war. Her counsel pulls against [[being-lmbhrpdhnn|Lámbira]]'s contract and [[being-tlnrzyghrs|Tálanira Zighiros]]'s instinct for advantage, and she presses Lámbira to ask not whether she can take the register, but who is served when she does.
-
-    Dujarlun's Sight
-    : Her divinations give the company leads no tracker could find—and warnings no patron wants to hear.
-
-    The Healer's Objection
-    : To Dujarlun, balance is not the crown's secret kept but the bloodshed prevented; she argues for the harder road of the truth, even against the woman who saved her life by hunting.
+The Weight of the Roll
+: Dujarlun dreams of a sealed thing carried across the dry country that, if it reaches the wrong hands, drowns the southern sea in fire. As the company hunts [[being-rshrhssfrn|Rashira of House Safiron]] and her stolen roll, she presses Lámbira to ask not whether she can take it, but who is served when she does, and she asks a party riding with them to say whether a hunter is bound by a contract she does not understand.
 
 What Bethua Does to Its Men
-: As an outsider, Dujarlun sees plainly what Bethuans have stopped seeing—the bound men, the watched men, the oar-slaves chained to the benches of the very galley of [[affiliation-bethuanflt|the Bethuan Fleet]] that carries the company on its hunt. When she treats a beaten servant or a dying rower against custom and without asking leave, she draws the cold attention of the ship's mistress and the suspicion of the Houses. [[being-lmbhrpdhnn|Lámbira]], a peasant's daughter who has never questioned the order she rose through, is forced to see her own country through a stranger's eyes; [[being-tlnrzyghrs|Tálanira]] must decide whether to shield her foreign friend or protect her House's good name.
+: On the [[affiliation-bethuanflt|Bethuan Fleet]] ship that carries the company along the coast, Dujarlun treats a beaten servant and a dying rower without asking leave, and draws the cold attention of the ship's mistress. Tálanira must decide whether to shield her foreign friend or her House's good name, and the bound men at the oars watch to see what the foreign healer does next.
 
-    A Foreigner's License
-    : A foreign woman may do much in Bethua that a Bethuan would not dare—but only so far, and the line is sharper at sea than on the docks.
+The Jackals' Wells
+: When the chase swings into the South Marches, it is Dujarlun, not the Bethuans, who can treat with the tribute-paying clans of the [[affiliation-dorumbetribe|Dorumbe Tribe]] and the [[affiliation-hasembetribe|Hasembe Tribe]], herding peoples not unlike her own. The wells the company needs are held by [[being-argyrirjckl|Argirira the Jackal]], and Dujarlun asks a party to come with her to the elders' circle and spend her standing among them to buy the company water.
 
-    The Mutiny's Spark
-    : Dujarlun's compassion, in the wrong hold at the wrong moment, could be the small kindness that lights a rising among men with nothing left to lose.
-
-The Marches and [[affiliation-jcklsthmrchs|the Jackals of the South Marches]]
-: When the chase swings into Bethua's arid southern marches, it is Dujarlun—not the Bethuans—who can read the country and treat with the tribute-paying nomads who hold it, peoples not so unlike her own. But the exiled raider-queen [[being-argyrirjckl|Argirira the Jackal]] and her warband, The Jackals of the South Marches, have been paid to bleed the company's time away, and old desert law, hospitality, and blood-debt tangle with [[being-lmbhrpdhnn|Lámbira]]'s hunt. Dujarlun can open doors among the nomads that would stay shut to a Bethuan thief-taker—if she is willing to spend her own standing among kindred peoples to do it.
+:::secret {title="The Jackals' Wells"}
+Argirira has been paid through the cut-outs of the Vilérian agent [[being-casiaveric|Kassa Verris]] to cost Lámbira time, and the warlord wants the Hound dead for reasons of her own. The clans know the Jackals have been hired by someone, and an elder who trusts Dujarlun may tell her so.
+:::
 
 The Thread Home
-: A vision reaches Dujarlun from the deep [[place-khzryndsrtrgn|Khazrin]]—kin in trouble, or a calling she cannot ignore—at the very moment the hunt for Rashira reaches its knife-edge. She must weigh the thread that drew her across the world to [[being-lmbhrpdhnn|Lámbira]]'s side against the pull of the home and people she left behind, and decide whether her place in the balance is here, in another nation's smoldering war, or back among her own.
+: An Oroqidur ranger finds Dujarlun with word from the tribe's dovaq, [Evurlun Oroqidur]{.name data-type="being/npc"}: a traveler the tribe carried to its water and sent home under oath has been offered a fortune at [[place-qisomrktcmp|Qiiso]] for the way back. The dovaq wants her shaman home, and Dujarlun must choose between that call and the hunt at its knife-edge, and asks a party to carry her answer.

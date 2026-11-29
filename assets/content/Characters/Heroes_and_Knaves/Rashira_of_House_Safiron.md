@@ -5,6 +5,7 @@ name:
   en: [The Keeper of the Purple Warrant, The Renegade Grammatissa]
 type: being
 subType: npc
+description: "A former senior Grammatissa of the Bethuan Fleet's records office, born to the lettered House Safiron of Bethura, who has fled south into the South Marches with a sealed roll of the Purple Warrant and been renounced by her House."
 tags: [heroes-and-knaves, hero, administration]
 data:
   icon: icon-person
@@ -415,7 +416,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Rashira is a woman of middle years, slight and upright, with the ink-stained composure of someone who has spent a lifetime among documents rather than in the sun. She stands 5'5" with a medium frame beginning to soften. Her skin is dark and olive-toned, her black hair shot with early gray and bound back severely, and her hazel eyes are quick and appraising. Her hands are fine and careful, the right forefinger permanently calloused where the reed-pen rests. Since taking flight she has traded her office robes for plain traveling worsted and a heavy cloak, and she carries herself with the wary stillness of the hunted.
+Rashira is a woman of thirty-eight, slight and upright, with the ink-stained composure of someone who has spent a lifetime among documents rather than in the sun. She stands 5'5" with a medium frame beginning to soften. Her skin is dark and olive-toned, her black hair shot with early gray and bound back severely, and her hazel eyes are quick and appraising. Her hands are fine and careful, the right forefinger permanently calloused where the reed-pen rests. Since taking flight she has traded her office robes for plain traveling worsted and a heavy cloak, and she carries herself with the wary stillness of the hunted.
 
 # Dossier {#dossier}
 
@@ -427,7 +428,7 @@ Rashira was born to [House Safiron]{.name data-type="affiliation/lineage"}, a le
 
 ### The Grammatissa's Office
 
-She rose through the scribal administration on merit and discretion, the two virtues the [[affiliation-courtveil|Court of the Veil]] prizes above all others, until she was made a senior **Grammatissa** of the Naukrátissa's office in [[affiliation-bethuanflt|the Bethuan Fleet]]—a records-keeper trusted with the most sensitive correspondence of the realm's sea-power. In time she was given charge of the sealed rolls of the [Purple Warrant]{.name data-type="miscgear"}: the master register of the crown's deniable war on [[place-vylarianse|Vilérian]] shipping. For the better part of two decades she kept that secret faithfully, copying, sealing, and amending the rolls as ships were commissioned and lost. Few people alive understood the machinery of Bethua's privateer war as completely as the quiet woman who wrote it all down.
+She rose through the scribal administration on merit and discretion, the two virtues the [[affiliation-courtveil|Court of the Veil]] prizes above all others, until she was made a senior **Grammatissa** of the Naukrátissa's office in [[affiliation-bethuanflt|the Bethuan Fleet]]—a records-keeper trusted with the most sensitive correspondence of the realm's sea-power. In time she was given charge of the sealed rolls of the [Purple Warrant]{.name data-type="miscgear"}: the master register of the crown's deniable war on [[place-vylarianse|Vilérian]] shipping. For twelve years she kept that secret faithfully, copying, sealing, and amending the rolls as ships were commissioned and lost. Few people alive understood the machinery of Bethua's privateer war as completely as the quiet woman who wrote it all down.
 
 ### The Break
 
@@ -439,10 +440,12 @@ The register did not record a hard necessity of state; it recorded a racket. Mos
 Worse than the profiteering is the betrayal woven through it. The rolls showed the matriarchy secretly preying on its own patron, [[affiliation-empireakhlth|Empire of Au'Khelathu]]—the empire whose backing is the sole guarantor of Bethuan independence. Bethuan privateers, in league with the [[affiliation-empireakhlth|Empire of Au'Khelathu]] tomb-robber syndicates, have been raiding [[lore-khelathiclt|Khelathi]] shipping and fencing plundered grave-goods lifted from the royal and noble necropoli: the desecration of the dead, the gravest sacrilege the Khelathi know, an offense against [[lore-qearetdty|Qe'aret]] and the gods themselves. The register names the captains, the backing Houses, the Khelathi fences, the assets and informants—and, in places, reaches high enough to touch a Halzi'a, a temple, perhaps the [[lore-garauu|Gar-Auu]]'s own house. The [[affiliation-marendas|Faith of Marendas]] that Rashira keeps quietly—devoted to [[lore-marendasdty|Marendas]], Keeper of Sacred Wisdom—holds that knowledge is a trust and not a weapon; somewhere in the keeping of so much secret blood, she came to believe she served a rot she could no longer copy out in a fair hand. She took the sealed original, walked out of the Naukrátissa's office, and did not come back.
 :::
 
-She did not come to the decision quite alone. For some time she had been close—closer than was wise—to a foreign trading factor named [[being-casiaveric|Kassa Verris]], a warm, easy woman who listened as no one in the Naukrátissa's office ever had, and who urged her, gently and without relenting, to _do the right thing_: to take what she knew and bring the rot into the light. When the moment came, Rashira did not carry the Warrant to her lover at all. She would not be made anyone's weapon against her own land; if the truth was to do its work, it would be on her terms and no one else's. So she took the original and ran—not to Kassa, and not north to the Vilérian ports she was expected to seek, but the other way entirely.
+She took the original and ran, and not north to the Vilérian ports she was expected to seek, but the other way entirely.
 
 :::secret {title="Kassa Verris is a Vilérian agent"}
-Only later would Rashira fully admit what she had half-known all along: Kassa was a Vilérian agent, and the light she meant was Viléria's own. That knowledge is part of why Rashira did not deliver the Warrant to her lover.
+She did not come to the decision quite alone. For some time she had been close, closer than was wise, to a foreign trading factor named [[being-casiaveric|Kassa Verris]], a warm, easy woman who listened as no one in the Naukrátissa's office ever had, and who urged her, gently and without relenting, to _do the right thing_: to take what she knew and bring the rot into the light. The two were lovers. When the moment came, Rashira did not carry the Warrant to Kassa at all. She would not be made anyone's weapon against her own land; if the truth was to do its work, it would be on her terms.
+
+Rashira has since admitted to herself what she half-knew all along: Kassa is a Vilérian agent, and the light she meant was Viléria's own. That knowledge is part of why Rashira did not deliver the Warrant to her lover.
 :::
 
 ### The Register and the Proof
@@ -457,7 +460,7 @@ She knows, too, the trap inside her own situation. To make herself safer she wou
 
 She did not run the way a defector is expected to run. The northern roads to the Vilérian ports are exactly where the Court of the Veil watches most closely, and so Rashira went the other way—**south, into the [[place-sthmrchsrgn|South Marches]]**, the lawless drylands beyond the matriarchy's frontier where the Veil's writ and its agents have no reach. Where the road ends is known to no one but her. Her gambler's route has had a cost she did not intend: it has drawn the hunt south after her, into country where older and bloodier scores than hers lie waiting. She insists she is no traitor but a woman fleeing a crime she could no longer be party to—though she is clear-eyed enough to know that the proof of conscience and the proof of treason look identical when they are bound in the same roll of vellum.
 
-She is hunted from two sides and courted from a third, and trusts none of them. A thief-taker of Bethura, [[being-lmbhrpdhnn|Lámbira Pédhinion]], is on her trail. A foreign trading factor, [[being-casiaveric|Kassa Verris]], reaches into the Marches to court her, offering protection and passage. And the Marches themselves belong to [[being-argyrirjckl|Argirira the Jackal]], whose blades have their own bloody business with the Hound.
+She is hunted, courted and watched, and trusts none of it. A thief-taker of Bethura, [[being-lmbhrpdhnn|Lámbira Pédhinion]], is on her trail. A foreign trading factor, [[being-casiaveric|Kassa Verris]], reaches into the Marches to court her, offering protection and passage. And the Marches themselves belong to [[being-argyrirjckl|Argirira the Jackal]], whose blades have their own bloody business with the Hound.
 
 :::secret {title="Where Rashira is making for"}
 The Marches are not her destination but her road: beyond them, east, lies [[affiliation-empireakhlth|Empire of Au'Khelathu]]. She means to cross the lawless country, slip the hunt where no Dómissa's law runs, and carry the purple original to the one power with both the reason and the strength to act on it.
@@ -488,7 +491,7 @@ The rot runs both ways: tomb-robbery thrives only because Khelathi hands buy wha
 ### Skills and Abilities
 
 Authenticator of the Truth
-: As the Grammatissa who kept the Purple Warrant for twenty years, Rashira is one of the very few who can vouch that the register is the true crown record and no plant—read its internal ciphers, attest its seals and provenance, and decode the entries that name the guilty. The proof is the vellum; but it is her word that proves the vellum, which is exactly why no one can simply take the rolls and be done with her.
+: As the Grammatissa who kept the Purple Warrant for twelve years, Rashira is one of the very few who can vouch that the register is the true crown record and no plant—read its internal ciphers, attest its seals and provenance, and decode the entries that name the guilty. The proof is the vellum; but it is her word that proves the vellum, which is exactly why no one can simply take the rolls and be done with her.
 
 Scripts and Ciphers
 : A master of Bethuan legal hands, the fleet's internal codes, and the runic and foreign scripts a senior Grammatissa must read. She can spot a forged seal, read a cipher she has never seen, and tell a true warrant from a false one at a glance.
@@ -522,7 +525,7 @@ One fragile object, no copy, no insurance
 : lose or destroy the original and her cause dies with it; she has no dead-man's leverage to make killing her dangerous
 
 A marked woman
-: hunted, courted by false friends, a stranger to the court she runs toward, trusted by none
+: hunted, courted by people whose purposes she cannot read, and trusted by none
 
 Conscience and caution as liabilities
 : her refusal to sell the rolls, and her inability to trust anyone with a copy, leave her isolated and her movements hard for allies to support
@@ -531,63 +534,55 @@ Conscience and caution as liabilities
 
 ### Enemies
 
-[[being-lmbhrpdhnn|Lámbira Pédhinion, the Hound of Bethura]]
-: The thief-taker of Bethura on her trail. Rashira has never met her hunter and yet feels she knows her—and suspects that, of everyone in the affair, this Houseless-hearted woman with no profit in the crime might be the one who could be made to understand why she ran. Whether she can turn the Hound before the Hound takes her is the gamble her flight may come down to.
+- [[being-lmbhrpdhnn|Lámbira Pédhinion]]: the thief-taker of Bethura on her trail, whom Rashira has never met and suspects, of everyone in the affair, might be made to understand why she ran.
+- [[affiliation-courtveil|The Court of the Veil]]: her former masters, the intelligence household of the Metrissa, to whom she is a trusted keeper who walked away with the sealed rolls.
 
 :::secret {title="The Hound's standing orders"}
 The Court of the Veil sent Lámbira to recover or burn the register and silence its keeper. The Veil has foreseen Rashira's hope of turning the Hound and moved to foreclose it: the Hound rides under standing orders never to read the rolls and never to let her quarry speak, so the one argument Rashira means to make may never reach the only ear that might heed it.
-:::
 
-The Court of the Veil
-: Her former masters, the intelligence household of **Metrissa Amithena of House Kervanion**. To them Rashira is the worst kind of failure: a trusted keeper who kept too well and walked away with the sealed rolls.
-
-:::secret {title="What the Veil wants of Rashira"}
 The Veil is the very party the register condemns. It wants the rolls recovered or destroyed and the Grammatissa silenced, in that order.
 :::
 
-### Hunters and False Friends
+### Others
 
-[[being-casiaveric|Kassa Verris]]
-: Once Rashira's lover, and the one who first set her on this road. A foreign trading factor, Kassa spent months listening to Rashira's troubles and urging her, ever so gently, to expose the matriarchy's rot. Rashira takes her help, when she must, with both eyes open, knowing the warm hand may close into a fist the moment the rolls are within reach.
+- [[being-casiaveric|Kassa Verris]]: a foreign trading factor who has followed her into the Marches with offers of protection and passage, and whose help Rashira takes only when she must.
+- [[being-argyrirjckl|Argirira the Jackal]]: the exile-queen whose band holds the road Rashira must cross, no friend to her and an enemy of the matriarchy that renounced them both.
 
 :::secret {title="Kassa's work for Viléria"}
-Kassa's trading-factor's face is a cover. She knew only the general shape of the secret, never its particulars. When Rashira fled south with the Warrant rather than deliver it into Vilérian hands, the confidante became a hunter: she courts her former lover with offers of protection and passage while quietly closing every road east, trading on what lay between them to draw Rashira toward a Vilérian handover. Kassa means the register for Viléria, a weapon to shatter the Khelathi–Bethuan alliance, and will never let it reach Galezkara.
+Kassa was Rashira's lover, and her trading-factor's face is a cover. She knew only the general shape of the secret, never its particulars. When Rashira fled south with the Warrant rather than deliver it into Vilérian hands, the confidante became a hunter: she courts her former lover with offers of protection and passage while quietly closing every road east, trading on what lay between them to draw Rashira toward a Vilérian handover. Kassa means the register for Viléria, a weapon to shatter the Khelathi–Bethuan alliance, and does not let it reach Galezkara if she can stop it.
 :::
 
-[[being-argyrirjckl|Argirira the Jackal]] and [[affiliation-jcklsthmrchs|the Jackals of the South Marches]]
-: The exile-queen who rules the Marches Rashira must cross. Argirira is no friend, but she hates Bethua and hunts the Hound for her own reasons—and a Houseless band that despises the matriarchy might, for the right price or the right grievance, be the unlikeliest of shelters on the road.
+### Affiliations
 
-### Hoped-for Refuge
-
-No refuge is named in the open. She has told no one where she hopes to be sheltered.
+- [[affiliation-mtrrchybth|Matriarchy of Bethua]]: a fugitive from the crown's justice, renounced by House Safiron before the Court of the Veil.
+- [[affiliation-marendas|Faith of Marendas]]: a quiet devotee.
 
 :::secret {title="The refuge she hopes for"}
-[[affiliation-empireakhlth|Empire of Au'Khelathu]]
-: The patron-empire she is running toward, and the one power that might shelter her and act. But its court is cold and self-interested. Her refuge and her gravest gamble are the same place.
 
-The empire's court is salted with the very Khelathi hands that bought the stolen dead.
-:::
+- [[affiliation-empireakhlth|Empire of Au'Khelathu]]: the patron-empire she is running toward, and the one power that might shelter her and act. Its court is cold and self-interested, and it is salted with the very Khelathi hands that bought the stolen dead. Her refuge and her gravest gamble are the same place.
+  :::
 
 ## Plot Hooks
 
 The Race South
-: Every road through the [[place-sthmrchsrgn|Marches]] is watched, bought, or blocked while [[being-lmbhrpdhnn|Lámbira]] closes from behind. Rashira needs guides, passage, and protection she cannot pay for in trust, and must decide which devil on the road to bargain with to keep moving.
+: Every road through the [[place-sthmrchsrgn|Marches]] is watched, bought or blocked while Lámbira closes from behind. Rashira needs guides, passage and protection she cannot pay for in trust, and asks a party she meets at a well to take her one stage further.
 
-:::secret {title="Where the race leads and who blocks the roads east"}
-She is making for the Khelathi frontier and [[affiliation-empireakhlth|Empire of Au'Khelathu]] and Qe'aret's justice, and the roads east are blocked by Kassa's quiet work.
+:::secret {title="The Race South"}
+She is making for the Khelathi frontier, the [[affiliation-empireakhlth|Empire of Au'Khelathu]] and Qe'aret's justice, and the roads east are blocked by Kassa's quiet work.
 :::
 
+The Letter from Bethura
+: A daughter of House Safiron hires a party in [[place-bethura|Bethura]] to carry a sealed letter south to Rashira. The House renounced her before the Court of the Veil to save itself, and the letter begs her to burn what she carries so that the House can live.
+
 The Hunter Turned
-: Cornered at last by [[being-lmbhrpdhnn|Lámbira]], Rashira offers not a fight but the register itself: _read it, and see what you are hunting me for._ It is her one real hope—that the only pursuer with no stake in the crime can be made to carry the truth instead of burning it. The scene is the hinge of the whole affair.
+: Cornered at last by Lámbira, Rashira offers not a fight but the roll itself: _read it, and see what you are hunting me for._ She asks the party riding with either woman to stand witness while the Hound decides.
 
 The Weight of the Original
-: The purple roll is nearly lost—a river crossing, a fire, a blade through a saddlebag—and every party in the Marches must suddenly reckon with how fragile the only proof in the world really is. Rashira, who would rather see it destroyed than fall to the wrong hands, may have to choose whether to burn her life's last leverage.
+: The purple roll is nearly lost at a river crossing, in a fire or to a blade through a saddlebag, and every party in the Marches reckons with how fragile the only proof in the world is. Rashira would rather see it destroyed than fall to the wrong hands, and asks a party to hold the fire ready while she decides.
 
 The End of the Road
-: Should she reach the sanctuary she hopes for, Rashira finds it is no sanctuary but another snake-pit.
+: Rashira reaches the sanctuary she hopes for and finds it no sanctuary, and she has nothing left to buy her life with but the roll and her word.
 
 :::secret {title="No clean hands in Galezkara"}
-She reaches [[affiliation-empireakhlth|Empire of Au'Khelathu]] and finds factions that would wield the register and factions that would bury it. Having crossed the world to deliver the truth, she must now find the one hand clean enough to give it to.
-
-Among the factions are the Khelathi fences of the stolen dead, who want her and her proof gone.
+She reaches the Empire of Au'Khelathu and finds factions that would wield the register and factions that would bury it, among them the Khelathi fences of the stolen dead, who want her and her proof gone. The right hands include a Halzi'a whose tombs were plundered, and she needs a party to find that one hand clean enough to give it to.
 :::

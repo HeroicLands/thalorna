@@ -3,6 +3,7 @@ shortcode: thamiyragezz
 name: {full: Thamiyra Geza'Uzu, given: Thamiyra, clan: Geza'Uzu}
 type: being
 subType: character
+description: "The most sought-after courtesan of Gar-Anlaghet, a scribe's daughter of wit and learning with a scar on her neck from an assassin's knife, who survived a scandal of forged letters with the lord commander Zahura Anlaghet'Zaru and keeps a wide circle of patrons."
 tags: [heroes-and-knaves, administration]
 data:
   banner: khelathubnr
@@ -13,7 +14,7 @@ data:
   lore: []
   culture: deltakhelclt
   homes: [garanlaghet]
-  affiliations: {empireakhlth: {rank: 2}, thubai: {rank: 1}}
+  affiliations: {empireakhlth: {rank: 2}, thubai: {rank: 1}, genzetqelunu: {rank: 1, secret: true}}
   gender: female
   species: humanflk
   born: 684.261
@@ -456,107 +457,91 @@ sohl:
 
 ![[thamiyragezz|Thamiyra Geza'Uzu]]{float=top-left}
 
-Thamiyra stands 5'3" tall with a light build. She has warm bronze skin, jet black hair, and black eyes. Her features include a diamond-shaped face, a tapered chin, and fine brows. She has a faint scar on the left side of her neck.
+Thamiyra is a small, light-built woman of thirty-five, 5'3", with dark brown skin, black hair dressed high, dark brown eyes under fine brows, a diamond-shaped face and a tapered chin. A thin pale scar runs along the left side of her neck, and she moves with a dancer's balance.
 
 # Dossier {#dossier}
 
-Thamiyra was born into the house of a minor imperial scribe during the reign of prosperity in the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Her childhood was spent among ledgers and ceremonial robes, learning the unspoken language of power before she could read formal script. At fourteen, her family's fortunes shifted when her father's loyalty to a disgraced official was discovered. Rather than accept ruin, her mother positioned young Thamiyra in the household of a wealthy merchant lord, where she learned the arts of charm, conversation, and influence. What was meant as a temporary refuge became permanent when Thamiyra discovered she possessed a talent far exceeding expectation—she could make men and women alike believe she understood their deepest desires.
+Thamiyra was born to the house of a minor scribe of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and spent her childhood among ledgers and ceremonial robes, learning the unspoken language of power before she could read formal script. At fourteen her family's fortunes broke when her father's loyalty to a disgraced official came out. Rather than accept ruin, her mother placed her in the household of a wealthy merchant of [[place-garanlaghet|Gar-Anlaghet]], where she learned charm, conversation and influence, and found that she could make men and women alike believe she understood their deepest wishes.
 
-By twenty-eight, Thamiyra had become the most prized courtesan in the imperial capital, not for beauty alone but for an intelligence that rivaled scribes and a wit that could wound or heal with equal precision. She collected patrons like scholars collect texts, each relationship carefully cultivated and maintained. Her apparent scandal—a messy affair involving a high-ranking military officer and forged diplomatic correspondence that nearly destabilized a trade agreement—nearly destroyed her reputation, though careful maneuvering and well-placed allies saw her emerge, if cautiously, intact.
+By her late twenties she was the most prized courtesan in Gar-Anlaghet, a mercantile, pleasure-loving port that pays well for wit, and she was sought for an intelligence that rivaled the scribes' as much as for her beauty. Then came the scandal: an affair with the soldier-lord [[being-zahuraanlagh|Zahura Anlaghet'Zaru]] and a bundle of forged diplomatic letters that nearly broke a trade agreement. It nearly ruined her, and careful maneuvering and well-placed patrons brought her through it, cautiously intact.
 
-Now, at thirty-six, she operates with the wariness of someone who knows how quickly fortune can collapse. She has expanded her network to include not just wealthy nobles but scholars, merchants, and those who move in shadow. The scar on her neck—a gift from an assassin she barely survived five years past—has become a symbol not of weakness but of resilience.
+She is thirty-five, and she works with the wariness of someone who knows how quickly fortune collapses. Her circle reaches past the nobles and merchants of the port to scholars, factors and people who keep to the shadows. The scar on her neck is from an assassin's knife five years ago, and she does not cover it.
 
 ## Psyche
 
 ### Personality
 
-Thamiyra presents two distinct faces to the world. In public gatherings, she is grace itself: witty, charming, and seemingly open-hearted. She listens more than she speaks, a talent that makes others feel heard and valued. Yet behind those gray eyes runs a calculating mind that never stops assessing, evaluating, and planning. She is neither cruel nor purely mercenary; she has a real feeling for people that makes her understanding of them seem authentic rather than manufactured.
-
-In private, she is far more direct. Those who have earned her trust find her surprisingly candid, capable of philosophical discourse on the nature of power, love, and mortality. She maintains emotional distance as a form of self-preservation, having learned that vulnerability is a luxury only the powerful can afford. She values honor in a complex way—not the simple honor of knights and soldiers, but the honor of one's word, of maintaining one's obligations, and of treating those beneath oneself with respect.
+In company Thamiyra is grace itself: witty, charming and seemingly open-hearted, and she listens more than she speaks. Behind it a calculating mind never stops assessing. In private, with the few she trusts, she is direct and candid, and will talk philosophy about power, love and death. She values her word and her obligations, and treats those beneath her with respect.
 
 ### Motivation
 
-Thamiyra's primary motivation is survival combined with the acquisition of security that cannot be stripped away by scandal or politics. She has constructed a network of patrons and allies specifically because she understands the fragility of beauty and favor. More subtly, she seeks to prove that a woman of her origins and profession can accumulate real influence—not the borrowed authority of her patrons' positions, but power that belongs entirely to her. She is driven by a quiet hunger to build something permanent in a world that has shown her nothing is certain.
+She wants security that no scandal or shift of favor can strip from her, and influence that belongs to her rather than to her patrons.
 
 ### Strengths
 
-Master of Social Navigation
-: Her eloquence, charm, and discourse make her unsurpassed in reading rooms and adapting her presentation. She can negotiate, persuade, and charm her way through virtually any gathering.
+Social navigation
+: She reads a room, adapts to it and talks her way through any gathering.
 
-Keen Perception and Awareness
-: She notices the smallest details—a trembling hand, an avoided gaze, the pause before a lie. Few secrets remain hidden from her observation.
+Perception
+: She notices a trembling hand, an avoided glance or the pause before a lie.
 
-Physical Grace and Agility
-: Her agility and dancing are famed among the noble courts. She moves with such fluidity that observers find themselves mesmerized, and she can pass through treacherous ground—both literal and social—with great poise.
+Dance and grace
+: Her dancing is famous among the port's great houses.
 
-Artisan of Words
-: Her talents in singing, script, and theater allow her to craft narratives, forge documents when needed, and present versions of truth that are difficult to refute. She understands language as both art and weapon.
-
-Strategic Intellect
-: Despite not being a warrior, her reasoning and intrigue make her dangerous in political machinations. She thinks several moves ahead.
+Words
+: She sings, writes a fine hand and can shape a story that is hard to refute.
 
 ### Weaknesses
 
-Emotional Isolation
-: Years of maintaining facades have made real vulnerability difficult. She struggles to form truly deep connections, always maintaining a protective distance that can make her seem cold to those who attempt intimacy.
+Distance
+: Years of performance have made real closeness hard for her.
 
-Reputation Fragility
-: Despite her current position, she remains haunted by her past scandal. New revelations or political shifts could destabilize everything she has built. This knowledge makes her overly cautious and sometimes paralyzes her in moments when bolder action might serve her better.
+A fragile reputation
+: The old scandal follows her, and any new one could undo her.
 
-Physical Vulnerability
-: Her strength is among her lowest attributes. She is not built for direct confrontation and cannot win through physical force, making her dependent on allies for protection in dangerous situations.
-
-Limited Survival Skills
-: While she knows survival craft in theory, she is truly a creature of civilization. Without servants, luxuries, and structured society, she quickly becomes uncomfortable. Wilderness terrifies her.
-
-Dependence on Patrons
-: Despite her independence, she still requires the financial and political support of her network. This creates subtle but real constraints on her autonomy.
+No fighter
+: She depends on her patrons and their servants for protection.
 
 ## Social
 
 ### Patrons
 
-Lord [[being-uqerakugz2|Uqeraku Gazemu]]
-: A wealthy master of many workshops and collector of fine arts who values Thamiyra as both companion and intellectual equal. He provides her with significant financial support and protection from those who might exploit her former scandal. Their relationship is perhaps her most stable, built on mutual respect rather than mere attraction.
-
-Lady [[being-themeritshl2|Themerit Shaluku]]
-: An aging widow and powerful political matriarch who has taken Thamiyra under her wing as a protégée and potential heir to her network of influence. Lady Shaluku sees in Thamiyra the ambitious mind she once possessed.
-
-Merchant Prince [[being-veitharikuet|Veithari Kuethori]]
-: A wealthy foreign trader who visits [[place-aukhelathrgq|Au'Khelathu]] regularly for business. He pays handsomely for her companionship and, more importantly, for intelligence about imperial politics and trade agreements. He believes she holds the key to expanding his influence.
-
-High Scribe [[being-zentikhlmgth|Zenti Khelemu'Gathau]]
-: A learned man of letters who employs her to transcribe rare texts and discuss philosophy. He is one of the few patrons with whom she shares a true meeting of minds rather than merely performing companionship.
+- [[being-uqerakugz2|Uqeraku Gazemu]]: a wealthy master of works who values her as companion and equal and shields her from those who would use the old scandal.
+- [[being-themeritshl2|Themerit Shaluku]]: an aging widow and patron of the port who has taken Thamiyra as her protégée.
+- [[being-veitharikuet|Veithari Kuethori]]: a foreign merchant prince who visits on business and pays her for her company and for news of imperial politics.
+- [[being-zentikhlmgth|Zenti Khelemu'Gathau]]: a High Scribe who drafts treaties and trade agreements and hires her to copy rare texts and talk philosophy.
 
 ### Enemies
 
-Lord Commander [[being-zahuraanlagh|Zahura Anlaghet'Zaru]]
-: The military officer involved in her scandal, now openly resentful of her continued elevation while his own advancement stalled following the incident. He harbors fantasies of somehow destroying her reputation thoroughly enough that she cannot recover. He spreads rumors about her whenever possible and has hired informants to discover new scandals he might use against her.
-
-Merchant Rival [Selena Moros]{.name data-type="being/npc"}
-: A younger courtesan who rose to prominence in the years following Thamiyra's scandal, positioning herself as the fresh alternative to Thamiyra's potentially dangerous history. She actively poaches Thamiyra's patrons and spreads insinuations that Thamiyra is aging out of her prime appeal.
+- [[being-zahuraanlagh|Zahura Anlaghet'Zaru]]: the lord commander and Halzi'a of Anlagh-Zetun involved in her scandal, whose advancement stalled after it and who pays informants to find her a new one.
 
 ### Affiliations
 
-[[affiliation-genzetqelunu|Genzet'Qelunu]]
-: An informal network of courtesans, companions, and women of influence throughout Au'Khelathu who exchange information, provide mutual protection, and maintain standards for their profession. Thamiyra is an unofficial advisor to this network.
+- [[affiliation-thubai|Faith of Thuba'i]]: a worshipper at the great temple of the port.
 
-[[affiliation-linzethglzkr|Lin'Zethu elu Galezkara]]
-: A loose association of scholars, historians, and learned individuals who commission her transcription work and include her in their intellectual circles, giving her access to knowledge and protected status as a patron of learning.
+:::secret {title="Thamiyra and the Veil"}
+
+- [[affiliation-genzetqelunu|Genzet'Qelunu]]: Thamiyra is of the Veil, an unofficial advisor to the discreet society of courtesans and companions that trades in what people would rather not have known. Her patrons do not know it.
+  :::
 
 ## Plot Hooks
 
-The Forged Seal
-: Thamiyra discovers that the diplomatic correspondence that caused her scandal—which she always believed authentic—was actually a clever fabrication created by a third party to manipulate both her patrons and their enemies. The original architect of this scheme, whom she has never identified, is now making moves to blackmail her with proof of the forgery. She must uncover who orchestrated the original deception before this unknown enemy can use it against her entire network.
+The Filings Thalegezu Remembers
+: [[being-thalegezu2|Thalegezu]], the old scribe who worked alongside her father and is the last man in his bureau who remembers how the older filings were arranged, sends word that the letters behind her scandal were copied from filings that should not exist. Thamiyra asks a party to fetch the old man and his memory out of the bureau before anyone else learns he has spoken.
 
-The Daughter's Claim
-: A young woman arrives claiming to be Thamiyra's illegitimate daughter from a long-ago affair with a powerful noble, born shortly after he died. The woman seeks to establish her claim to his substantial inheritance, which would require Thamiyra to testify about the relationship. The complication: Thamiyra has no memory of being pregnant or bearing a child. Someone may have carefully orchestrated an elaborate deception, or she may have been deliberately made to forget through mystical means. Either way, this revelation threatens to unravel everything.
+:::secret {title="The Filings Thalegezu Remembers"}
+The letters were forged from real filings by a member of the Genzet'Qelunu, who sold the scandal to Zahura's rivals at the capital. The society has kept the forger's drafts, and its members mean to use them to press Thamiyra into informing on her own patrons.
+:::
 
-The Competitor's Peril
-: A wealthy patron who has recently begun shifting his attention from Thamiyra to her rival Selena Moros asks Thamiyra to help him understand why Selena is suddenly refusing his advances. When Thamiyra investigates, she discovers Selena has been captured and imprisoned by persons unknown, forced into servitude far from Au'Khelathu. Despite their rivalry, Thamiyra can risk her own position attempting a rescue, or use the situation to eliminate her competition permanently.
+The Informer in the Channel
+: One of the informants Zahura Anlaghet'Zaru pays to watch Thamiyra's house is pulled dead from a channel below the quays, and the Halzi'a of Anlagh-Zetun's men say she had him killed. She hires a party to find who did before the Harbor-Master's men come to her door.
 
-The Encrypted Archive
-: While researching a potential new patron's background, Thamiyra discovers references to a secret archive hidden within the imperial archives—a collection of forbidden documents, love letters, and political intelligence gathered over centuries. Multiple factions are searching for it, and they believe she has knowledge of its location because her father worked in the archives. She must pick her way between those who would kill for the information and those who would pay kingdoms to suppress it.
+The Merchant Prince's Questions
+: Veithari Kuethori has begun asking Thamiyra what the Halzi'a of Gar-Anlaghet means to pay for the Bethuan grain, and Uqeraku Gazemu, who has heard of it, wants a party to learn what she is telling the foreigner.
 
-The Scribe's Redemption
-: An elderly scribe named [[being-thalegezu2|Thalegezu]], who once worked alongside Thamiyra's father, approaches her with a deathbed confession. He claims that the scandal that nearly destroyed her was not orchestrated by enemies but by her own mother, as part of a larger scheme to protect Thamiyra from something worse. He cannot fully explain before he dies, but leaves her with a cryptic journal that suggests a dark truth about her early life, her family's loyalties, and her connection to something the imperial court would kill to keep secret.
+:::secret {title="The Merchant Prince's Questions"}
+Veithari sells what Thamiyra tells him to the factors of the Taruzelian houses who hold grain in the port and set their prices by what the Halzi'a can pay. She has guessed it, and has not stopped, because Veithari pays more than any patron in the city.
+:::
+
+The Knife at the Festival
+: At the great festival of Thuba'i, among the crowds of the temple forecourt, Thamiyra sees the face of the assassin whose knife opened her neck five years ago. She asks a party to follow him without being seen and learn who paid him then, and who pays him now.

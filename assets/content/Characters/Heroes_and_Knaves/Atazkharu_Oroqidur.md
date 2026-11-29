@@ -8,6 +8,7 @@ name:
   dunh: [chuyelqiimod, chuel]
 type: being
 subType: character
+description: "An Oroqidur ranger of the Khazrin called the Silent Jackal, who keeps the basin at the hunters' camp of Kherzulakhem between his journeys and guides the astrologer Amqelet-Zelemu Legulu’akun."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
   icon: icon-person
@@ -467,96 +468,66 @@ sohl:
 
 # Appearance {#appearance}
 
-Atazkharu stands 6'2\" tall with a medium build. He has olive-tanned skin, dark hair, and brown eyes. His features include an oval face, a long nose, a pointed chin, full lips, arched brows.
+Atazkharu is a tall, rangy man of forty, 6'2", with olive skin weathered dark, dark brown hair cut short under a head-cloth, brown eyes under arched brows, an oval face, a long nose and full lips. The skin around his eyes is creased from squinting into sand-glare, and he walks without a sound.
 
 # Dossier {#dossier}
 
-Atazkharu, called Chuyelqiimod, “the Silent Jackal,” on the steppe, and Chuel by those who know him, was a desert ranger from the [[affiliation-rqdrtrb|Oroqidur]] nomads, a tribe living in the remote reaches of the [[place-khzryndsrtrgn|Khazrin Desert]]. Skilled in tracking and surviving in one of the harshest environments in the world, Atazkharu developed a connection with the desert and its spiritual forces. During one of his routine desert patrols, Atazkharu stumbled upon [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]], who had wandered deep into the desert after the first of his celestial visions. At the time, Amqelet-Zelemu Legulu’akun was lost, dehydrated, and struggling to interpret the significance of the stars guiding him into the unknown.
+Atazkharu, called Chuyelqiimod, "the Silent Jackal," on the steppe, and Chuel by those who know him, is a ranger of the [[affiliation-rqdrtrb|Oroqidur]], the small tribe of the deep sands of the [[place-khzryndsrtrgn|Khazrin Desert]] that keeps a hidden water and sends its rangers out to find the lost. On one of his patrols he found [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] deep in the sand after the first of the astrologer's celestial visions, lost, parched and struggling to read the stars that had led him there.
 
-Atazkharu, guided by an instinctual pull from the [Jackal Spirit]{.name data-type="lore/spirit"}—a protector of wanderers in the desert—rescued Amqelet-Zelemu Legulu’akun and brought him to a hidden oasis. It was there, as Amqelet-Zelemu Legulu’akun shared his visions of celestial upheaval, that Atazkharu realized their fates were entwined. The same stars that guided Amqelet-Zelemu Legulu’akun through his visions also aligned with the Oroqidur’s ancient prophecies. Believing that Amqelet-Zelemu Legulu’akun’s quest might hold the key to understanding the mysteries of the desert and its spiritual protectors, Atazkharu pledged his assistance, convinced that the Jackal Spirit had chosen him to guide the astrologer through the perils of both the desert and his destiny.
+Atazkharu, guided by what he took for the pull of the [Jackal Spirit]{.name data-type="lore/spirit"}, the protector of wanderers, carried Amqelet-Zelemu to the tribe's hidden oasis. There, as the astrologer told his visions of celestial upheaval, Atazkharu heard in them the Oroqidur's own prophecies of the stars, and the tribe put him in the visionary's service. He pledged to guide the astrologer through the perils of the desert and beyond.
+
+Between his journeys he lives at [[place-kherzulakhem|Kherzulakhem]], the hunters' camp at a small oasis in the north of the [[place-dunhardsrtrgn|Dunhara Desert]], which he found more to his liking than any camp of his own people. In the seasons he spends there he holds the office of Keeper of the Basin, keeping the order in which hunters and their animals water and the peace the [Laws of the Well]{.name data-type="lore/law"} require beside the water.
 
 ## Background
 
 ### Skills and Abilities
 
-Strength
-: Atazkharu is physically capable, though not heavily muscled.
+Desert survivalist
+: He finds shelter, water and food in country that kills strangers.
 
-Endurance
-: He has the stamina for long hunts and journeys in the desert.
+Silent tracker
+: He moves unnoticed through almost any ground and follows a trail across gravel and sand.
 
-Dexterity
-: His hands are skilled with weapons, especially in precise, silent movements.
-
-Agility
-: He moves quietly and quickly, making him hard to catch.
-
-Perception
-: Atazkharu has keen senses, essential for both hunting and survival.
-
-Comeliness
-: His appearance is plain but rugged, shaped by his harsh environment.
-
-Aura
-: He has a quiet, watchful presence, though not overpowering.
-
-Will
-: His discipline and focus keep him on task, no matter how long it takes.
-
-Reasoning
-: Atazkharu’s intelligence is practical, honed by years of surviving in the wild.
-
-Creativity
-: While not highly creative, he’s resourceful in difficult situations.
-
-Empathy
-: He tends to keep his emotions to himself, making him seem detached.
-
-Eloquence
-: He prefers silence over speaking, communicating only when necessary.
-
-Morality
-: Atazkharu’s actions are driven by duty and survival in the harsh desert, but he adheres to the codes of his people when necessary, often balancing pragmatism with tradition.
-
-Voice
-: Atazkharu’s voice is quiet and often soft-spoken, better suited for stealth and secrecy than for singing. He avoids singing when possible.
-
-Desert Survivalist
-: Atazkharu’s mastery of the Khazrin Desert allows him to navigate the harsh environment with ease, so the group can find shelter, water, and food even in the most desolate areas.
-
-Silent Tracker
-: As a ranger, Atazkharu can move unnoticed through almost any terrain, making him useful as a scout and guide. His ability to follow tracks, both physical and spiritual, helps the group avoid danger.
-
-Spiritual Connection to the Jackal Spirit
-: Atazkharu feels a deep bond with the Jackal Spirit, which guides him through intuition and dreams. This connection allows him to sense spiritual disturbances or approaching threats, protecting the group from dangers both seen and unseen.
+The Jackal Spirit
+: He trusts the dreams and intuitions he takes for the spirit's guidance, and acts on them.
 
 ## Psyche
 
 ### Personality
 
-Atazkharu is quiet, observant, and deeply spiritual, drawing his strength from the desert and the ancient spirits that guide his people. He is a calm, reassuring presence, grounded by his connection to the land and its spiritual energies. Atazkharu believes in fate and destiny, but he tempers this with practicality, focusing on survival and on keeping Amqelet-Zelemu Legulu’akun safe as they journey into the unknown.
+Atazkharu is quiet, observant and devout, a calm presence grounded in the desert and its spirits. He believes in fate and tempers it with practicality, attending first to water, shade and keeping Amqelet-Zelemu alive.
 
 ### Motivation
 
-Atazkharu believes that Amqelet-Zelemu Legulu’akun’s visions are tied to the prophecies of his people and that by assisting him, he will fulfill his own spiritual purpose as the Jackal Spirit’s chosen protector. He feels destiny in helping Amqelet-Zelemu Legulu’akun navigate the challenges of the desert and beyond.
+He believes that the astrologer's visions are tied to the prophecies of his people, and that by guiding him he serves as the Jackal Spirit's chosen protector.
 
 ### Strengths
 
-Tracking
-: Master tracker, able to navigate harsh desert terrain.
+- **Tracking**
+- **Stealth**
+- **Desert craft**
 
-Stealth
-: Skilled at moving silently and avoiding detection.
+### Weaknesses
 
-Spiritual Connection
-: Deep bond with the Jackal Spirit, offering protection.
+- **Few words**: he says too little for people who do not already trust him
+- **Bound by omens**: a dream he cannot read can stop him where a plain man would go on
 
 ## Social
+
+### Companions
+
+- [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]]: the astrologer he found lost in the sand and has guided since.
+
+### Affiliations
+
+- [[affiliation-rqdrtrb|Oroqidur]]: a ranger of the tribe.
+- [[affiliation-kherzlkhmcmp|Kherzulakhem Camp]]: Keeper of the Basin in the seasons he spends there.
+- [[affiliation-korsadra|Faith of Khórsadra]]: a devotee.
 
 ## Plot Hooks
 
 The Preacher's Return
-: The Sovidur storm-shaman comes in again to [[place-kherzulakhem|Kherzulakhem]], and the riders of the northern chieftains arrive a day behind him asking that he be handed over. Atazkharu holds the Laws of the Well and asks a party to keep the peace at the water until the shaman and the riders have each been fed and sent their separate ways.
+: The Sovidur storm-shaman comes in again to Kherzulakhem, and the riders of the northern chieftains arrive a day behind him asking that he be handed over. Atazkharu holds the Laws of the Well and asks a party to keep the peace at the water until the shaman and the riders have each been fed and sent their separate ways.
 
 First at the Basin
 : A hunter of the southern desert and a tracker of the Dunhara each claim the first draw at the basin after a long ride, and neither will yield to the other's tribe. Atazkharu asks a party to hold the order of the water while the campers settle the claim by the Laws of the Well.

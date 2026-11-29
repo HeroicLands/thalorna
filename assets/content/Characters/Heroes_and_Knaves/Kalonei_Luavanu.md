@@ -3,6 +3,7 @@ shortcode: klnlvn
 name: {full: Kalonei Luavanu, given: Kalonei, clan: Luavanu}
 type: being
 subType: character
+description: "A Kaliharan charcoaler from the kilns behind Ilovanu harbor who burns the finest charcoal in the Smoke outside Orzara, a quiet, exacting devotee of the Forge-Lord with more orders than his methods let him fill."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
   icon: icon-person
@@ -462,7 +463,7 @@ sohl:
 
 ![[klnlvn|Kalonei Luavanu]]{float=top-left}
 
-Kalonei stands 6'1" tall with a medium build. He has deep ebony skin, black hair, and dark amber eyes. His features include an angular face, a straight nose, a refined jawline, full lips, fine brows, sculpted cheeks.
+Kalonei is a tall man of thirty-six, 6'1", with very dark skin, black hair cut short against the sparks, amber eyes, an angular face, a straight nose and full lips. Charcoal dust lies in the creases of his knuckles and neck however he scrubs, and the hair on his forearms is singed away.
 
 # Dossier {#dossier}
 
@@ -470,109 +471,77 @@ Kalonei stands 6'1" tall with a medium build. He has deep ebony skin, black hair
 
 ### The Kilns Behind the Harbor
 
-Kalonei Luavanu was born in the charcoal-burners' quarter behind the harbor of [[place-ilovanu|Ilovanu]], where the sky over the kilns is gray with woodsmoke most days of the year. His father was a charcoaler of modest name, and the boy understood fire early: where others saw black dust, Kalonei saw endless variation in quality, purity and character, each batch a new thing made by turning wood into something else entirely.
+Kalonei Luavanu was born in the charcoal-burners' quarter behind the harbor of [[place-ilovanu|Ilovanu]], where the sky over the kilns is gray with woodsmoke most days of the year. His father was a charcoaler of modest name, and the boy understood fire early: where others saw black dust, Kalonei saw endless variation in quality, purity and character.
 
 ### The Better Burn
 
-In his early twenties he began to experiment beyond his father's ways, learning how different woods, kiln shapes and careful control of the burn changed what came out. The harbor's best smiths found that his charcoal burned hotter, cleaner and more evenly than any other, and they bought from no one else. Then a foreign factor carried a sack of it across the Doldrum Sea to Orzara, where the smiths of the capital's outskirts tried it and sent word back for more. Fifteen years ago he crossed after it and opened his own kilns among the workshops outside the city, and he is now the most sought charcoaler in [[place-orzara|Orzara]], with more orders than his methods will ever let him fill.
+In his early twenties he began to experiment beyond his father's ways, learning how different woods, kiln shapes and careful control of the burn changed what came out. The harbor's best smiths found that his charcoal burned hotter, cleaner and more evenly than any other. Then a foreign factor carried a sack of it across the sea to [[place-orzara|Orzara]], where the smiths outside the city tried it and sent word back for more. Ten years ago he crossed after it and opened his own kilns in the [Smoke]{.name data-type="place/site"}, the belt of furnaces south of the city in the [[place-outskirtsorz|Outskirts]], where the city's law keeps every forge and kiln. He is now the most sought charcoaler in the Smoke, with more orders than his methods let him fill. He is no citizen, and lives beyond the Clearance with the rest of the people who keep the city running.
 
 ### The God of the Forge
 
-Like many port [[lore-kaliharanclt|Kaliharan]] islanders, Kalonei keeps the faith of the foreigners he grew up among, and he took it with him to Orzara. His devotion to [[lore-ustarondty|Ústaron]], the fire-god of [[affiliation-sacredforge|the Sacred Forge]] in the [[affiliation-arldnpnthn|Aureldian Pantheon]], is less a duty than a part of his work: in a well-tended kiln he sees a small, holy act of transformation, an echo of the god's own fire.
+Like many port [[lore-kaliharanclt|Kaliharan]] islanders, Kalonei keeps the faith of the foreigners he grew up among. His devotion to [[lore-ustarondty|Ústaron]], the Forge-Lord of [[affiliation-sacredforge|the Sacred Forge]] in the [[affiliation-arldnpnthn|Aureldian Pantheon]], is a part of his work: in a well-tended kiln he sees a small, holy act of transformation, and every year in the smiths' month he brings his first burn of the year to the shrine at the Smoke's center with the smiths' first pieces.
 
 ## Psyche
 
 ### Personality
 
-Kalonei is quiet and intense, given to long silences broken by sudden floods of explanation about his craft. He speaks slowly and exactly, and the talk of woods and kilns turns him from a reserved craftsman into an eager teacher. With strangers he keeps his distance; with the smiths and charcoalers he counts as his own, he is warm.
-
-His defining trait is a perfectionism close to obsession. He will spend hours on the moisture of a log or the heat of a burn while a buyer waits and the profit goes elsewhere, which impresses those who share his values and infuriates those who do not. Under the rigor is a dry humor, usually at his own expense and his endless chase after a slightly better burn.
+Kalonei is quiet and intense, given to long silences broken by sudden floods of explanation about his craft. With strangers he keeps his distance; with the smiths and charcoalers he counts as his own, he is warm. His defining trait is a perfectionism close to obsession: he spends hours on the moisture of a log or the heat of a burn while a buyer waits. Under the rigor is a dry humor, usually at his own expense.
 
 ### Motivation
 
-Kalonei wants to make perfect charcoal. He knows there is no such thing, and the knowledge only spurs him on: improving his craft honors Ústaron and the wood, turning one noble material into another by discipline and knowledge. Fame and money matter less to him than the thought of a smith somewhere making something fine with his fire.
-
-He also wants to show that a humble trade can hold as much mastery as any learned one. His charcoal feeds a hundred forges outside the city walls, and he thinks of himself as a servant of the fire, not of the market.
+Kalonei wants to make perfect charcoal, knows there is no such thing, and is spurred on by the knowledge. He also wants to show that a humble trade holds as much mastery as any learned one, and he thinks of himself as a servant of the fire, not of the market.
 
 ### Strengths
 
 Fire
-: he understands burning by instinct, holds a kiln's heat exactly where he wants it and can tell how a burn will end before it is half done.
+: He holds a kiln's heat exactly where he wants it and can tell how a burn will end before it is half done.
 
 Method
-: he tests every change and records the results in journals that by now make a library of the craft.
+: He tests every change and records the results in journals that by now make a library of the craft.
 
 Wood
-: he judges a log's kind, dryness and yield at a glance, and chooses his wood accordingly.
-
-Reliability
-: buyers of his charcoal know exactly what they are getting, and that certainty is worth his prices.
-
-Teaching
-: the few apprentices he accepts learn both the technique and the reverence behind it.
+: He judges a log's kind, dryness and yield at a glance.
 
 ### Weaknesses
 
 Perfectionism
-: he will hold back a delivery for an improvement no buyer could detect, and loses customers and money by it.
+: He holds back a delivery for an improvement no buyer could detect.
 
 Silence
-: he says so little that he seems curt or dismissive, and puts off people who could help him.
-
-Inflexibility
-: inventive inside his craft, he resists every demand from outside it.
-
-Solitude
-: his work leaves no room for the friendships and alliances that would protect his interests.
+: He says so little that he seems curt.
 
 Pride
-: anyone who flatters his skill can talk him into spending his resources on schemes that do not serve him.
+: Anyone who flatters his skill can talk him into schemes that do not serve him.
 
 ## Social
 
 ### Patrons
 
-Master Smith [Melovai]{.name data-type="being/npc"}
-: a famous smith of the Orzara workshops whose forges burn nothing but Kalonei's charcoal, and whose public praise has sent other smiths looking for the same edge.
-
-[The City Watch Armory]{.name data-type="place/structure"}
-: the armory of [[affiliation-citywatchorz|the City Watch]], which forges its blades and fittings and buys his charcoal for the purpose, steadily if not always promptly.
-
-Merchant-Artificer [Sornak]{.name data-type="being/npc"}
-: a dealer in fine tools and materials who holds the sole right to sell Kalonei's best charcoal beyond Orzara's outskirts.
+- [Melovai]{.name data-type="being/npc"}: a famous smith of the Smoke whose forges burn nothing but Kalonei's charcoal, and whose praise sent other smiths looking for the same edge.
 
 ### Enemies
 
-[The Bulk Producers]{.name data-type="affiliation"}
-: an association of larger charcoaling yards on Orzara's outskirts that sees his prices and methods, and his foreign birth, as a threat. They spread rumors about his reliability and try to lure away his best buyers.
-
-The charcoal brokers
-: the outskirts' smiths and the merchants who broker charcoal for the capital want ever more of it, and count Kalonei's refusal to burn more as an obstruction to trade.
-
-Rival Craftsman [Olunavi]{.name data-type="being/npc"}
-: a charcoaler who tried to copy Kalonei's methods and failed, and who tells the outskirts that Kalonei hoards secrets, sooner than admit his own work is worse.
+- [Olunavi]{.name data-type="being/npc"}: a charcoaler of the Smoke who tried to copy Kalonei's methods, failed, and says Kalonei hoards secrets.
 
 ### Affiliations
 
-[[affiliation-kalihara|Kalihara]]
-: an islander's standing among the few port Kaliharans who have crossed to Orzara, and the standard-bearer of quality in the [Charcoalers' Guild]{.name data-type="affiliation/guild"} of the outskirts, increasingly at odds with its push to burn more and burn faster.
-
-[[affiliation-sacredforge|The Sacred Forge]]
-: a quiet member of the [Order of Ústaron's Flame]{.name data-type="affiliation/order"}, the fellowship of fire-workers—smiths, brewers, potters and charcoalers—attached to the god's temple in Orzara.
+- [[affiliation-kalihara|Kalihara]]: an islander's standing among the few port Kaliharans who have crossed to Orzara.
+- [[affiliation-sacredforge|The Sacred Forge]]: a lay devotee who worships at the shrine in the Smoke.
 
 ## Plot Hooks
 
-The Commission of Urgency
-: A foreign agent arrives in Orzara with an enormous order: enough charcoal to fire the forges of an army fitting out across the water for a war of conquest. The price would make Kalonei rich for life, and meeting it would mean bad wood and rushed burns. The brokers press him to accept for the outskirts' sake. Kalonei must weigh his craft against the trade, and find out whose war his fire would feed, and whether the City Watch would let it leave the city.
+The Order from Thalbezara
+: A master of the [Steel Guild]{.name data-type="affiliation/guild"} sends for Kalonei through the single gate of [Thalbezara]{.name data-type="place/site"}, the walled Steel Town, and orders charcoal burned to a dozen exact specifications in small lots, with Kalonei's notes on each burn. The guild pays far above the price and asks him to tell no one. Kalonei asks a party to learn what the guild wants with his notes before he hands over his journals.
 
-The Contaminated Source
-: The coppiced woodland that has supplied his kilns for twenty years has been secretly cut by someone else and replanted with poor trees. Someone has sabotaged his supply on purpose, probably a rival, and Kalonei must find who, and decide whether to retaliate, move his kilns or find new wood without lowering his standards.
+:::secret {title="The Order from Thalbezara"}
+The guild has lost a third of its secret: the Bench of the Fire, how long, how hot and how slowly each firing of Vilérian Steel runs, died with its old master, and the guild is rebuilding the firing by trial. Kalonei's journals are the closest record of controlled burning in the Smoke. The old master's last apprentice, whom the guild has never found, buys his charcoal through a smith of the Smoke, and he knows the firing.
+:::
 
-The Apprentice's Tragedy
-: An apprentice Kalonei has been training is caught stealing from the kilns and selling poor charcoal under his master's name. The betrayal wounds Kalonei as a craftsman, a teacher and a believer. He must choose between handing the boy to the guild, learning what drove him to it—hunger, or a rival's pressure—and finding a way to protect his name that still leaves the boy a road back.
+The Shrine's Kiln-Yard
+: The priests of the shrine at the Smoke's center mean to pull down the old communal kilns beside it, where charcoalers have burned and prayed for generations, and build one great kiln-yard under the shrine's management, a hotter and purer fire for the god. To Kalonei the old kilns are holy ground, and he asks a party to learn who pays for the new yard before he decides whether to oppose a priesthood he reveres.
 
-The Innovation Demand
-: A brilliant, impatient young inventor brings Kalonei a design for a new kiln that could burn three times as much without, he claims, losing quality, and backers among the great merchant houses are ready to pay for it. Kalonei is fascinated by the idea and deeply suspicious of speed and size. He must risk his name on an experiment or watch others build it without him.
+The Cut Coppice
+: The coppiced woodland that has fed Kalonei's kilns since he came to the Smoke has been cut by someone else and replanted with poor trees. He asks a party to find who did it before he must choose between moving his kilns and lowering his standards.
 
-The Sacred Affront
-: The temple of Ústaron in Orzara announces that it will pull down the old communal kilns that have burned on the outskirts for generations and replace them with one great kiln-yard under its own management, a hotter and purer fire for the god. To Kalonei the old kilns are holy ground, where generations of charcoalers have worked and prayed. He must decide whether to oppose a priesthood he reveres, and whether he can win allies among the Kaliharans who have followed him across the sea, for whom a practice kept exactly for centuries is not lightly changed.
+The Apprentice's Sacks
+: Sacks of poor charcoal marked with Kalonei's sign are selling in the gate-yards, and the smiths who bought them blame him. The trail leads to an apprentice of his own, and Kalonei asks a party to learn whether the boy did it from hunger or because Olunavi paid him.

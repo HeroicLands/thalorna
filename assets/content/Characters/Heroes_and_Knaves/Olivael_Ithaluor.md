@@ -3,6 +3,7 @@ shortcode: olvlthlr
 name: {full: Olivael Ithaluor, given: Olivael, clan: Ithaluor}
 type: being
 subType: character
+description: "The white-haired astrologer of Ilovanu, trained at the pilots' observatory on Telvari, whose readings the Kubasari have consulted before every great venture for thirty years and who is finishing an atlas of the heavens she has begun to fear."
 tags: [heroes-and-knaves, guilded, mages]
 data:
   icon: icon-person
@@ -459,7 +460,7 @@ sohl:
 
 ![[olvlthlr|Olivael Ithaluor]]{float=top-left}
 
-Olivael stands 5'4" tall with a medium build. She has rich brown skin, white hair, and dark brown eyes. Her features include a high-cheekboned face, an aquiline nose, a tapered chin, generous lips, and rich brows.
+Olivael is a small woman of fifty-seven, 5'4", with brown skin, white hair cropped short, dark brown eyes under heavy brows, high cheekbones, an aquiline nose and a full mouth. She squints by day from a lifetime of night work, and her fingertips are callused from the brass of her instruments.
 
 # Dossier {#dossier}
 
@@ -471,117 +472,88 @@ Olivael was born in [[place-ilovanu|Ilovanu]], the principal port of [[affiliati
 
 ### The Pilots' Observatory
 
-At fifteen she ran away to [[place-telvari|Telvari]], the pilots' islet off the eastern approaches, where the pilots keep an observatory to reckon tides, currents and the stars they steer by. Its keeper was an old scholar the port called [Olitenei]{.name data-type="being/npc"}, the star-reckoner, who had come out from the west half a lifetime before and never gone home. He took her in, and for twelve years she lived on the islet, holding his tables and her own observations as every Kaliharan child is taught to hold what matters, learning the practical astronomy of navigation and timekeeping by day and, by night, the art he valued more: astrology, the conviction that the heavens move the affairs of people as surely as the moon moves the tide.
+At fifteen she ran away to [[place-telvari|Telvari]], the pilots' islet off the eastern approaches, where the pilots keep an observatory to reckon tides, currents and the stars they steer by. Its keeper was an old scholar the port called [Olitenei]{.name data-type="being/npc"}, the star-reckoner, who had come out from the west half a lifetime before and never gone home. He took her in, and for twelve years she lived on the islet, learning the practical astronomy of navigation and timekeeping by day and, by night, the art he valued more: astrology, the conviction that the heavens move the affairs of people as surely as the moon moves the tide.
 
 Where other astrologers memorized the traditional correspondences, Olivael understood the mechanics of the heavens by instinct and reasoned from them to their meanings. When Olitenei died she was twenty-seven, and her name had already crossed the water. Foreign factors had their voyages charted by her, merchant houses timed their contracts by her, and the [[affiliation-panepistmm|Epistémion]], the scholarly federation of the western part of the [[place-ankrscntnnt|Ankaris Continent]], offered her membership by letter.
 
 ### Present Circumstances
 
-For thirty years her reputation has grown. She is right with unsettling frequency, about marriages, ventures, voyages, the fortunes of houses and the turns of foreign politics, too often to be dismissed as luck. Success has brought its own burdens: clients who expect more than she can give, disasters she foretold that never came, and knowledge she is not sure anyone should be told.
+For thirty years her reputation has grown. She is right with unsettling frequency, about marriages, ventures, voyages, the fortunes of houses and the turns of foreign politics, too often to be dismissed as luck. Success has brought clients who expect more than she can give, disasters she foretold that never came, and knowledge she is not sure anyone should be told.
 
-At fifty-eight she is close to finishing her life's work, an atlas of the heavens for the next two centuries, from which later astrologers could read the influences that will shape their world. The work consumes her, and lately it frightens her: her observations show the heavens departing from the patterns she has trusted all her life, in ways her understanding of the sky cannot allow.
+At fifty-seven she is close to finishing her life's work, an atlas of the heavens for the next two centuries. The work consumes her, and lately it frightens her: her observations show the heavens departing from the patterns she has trusted all her life.
 
 ## Psyche
 
 ### Personality
 
-Olivael is hard to know and harder to talk to. She is not unfriendly, but her withdrawal is so complete that casual conversation with her feels forced. She seldom speaks first, answers questions with startling literalness, and barely hides her contempt for anyone who doubts astrology in the face of her record.
-
-She is tormented by what the stars show her. She sees suffering, failure and tragedy laid out in the heavens, and carries the weight of futures she can sometimes warn against and rarely prevent. It has made her a recluse: company tires her, and she knows things about people that they would rather not.
-
-She can be warm to the few she respects, chiefly those who understand her work and care for truth more than comfort. She is honest to the point of cruelty, and she means it as respect. She distrusts authority of every kind, holding that most government rests on a refusal to see what the heavens show, and she will not shade a reading to suit a patron's politics.
+Olivael is hard to know and harder to talk to. She seldom speaks first, answers questions with startling literalness, and barely hides her contempt for anyone who doubts astrology in the face of her record. She carries the weight of futures she can sometimes warn against and rarely prevent, and it has made her a recluse. She can be warm to the few who care for truth more than comfort, she is honest to the point of cruelty, and she does not shade a reading to suit a patron's politics.
 
 ### Motivation
 
-Olivael wants the truth of how the heavens shape human affairs, and she wants her atlas to be the definitive work that lets later generations see the design she has spent her life mapping.
-
-Lately a darker motive has grown beside that one: the fear that something has gone wrong with the heavens themselves, that the patterns are breaking and that the breaking foretells a catastrophe. She feels bound to find out and to warn, even if the warning means telling the world things about the sky it is not ready to hear.
+Olivael wants the truth of how the heavens shape human affairs, and she wants her atlas to be the definitive work. Beside that has grown a fear that the patterns of the sky are breaking, and that the breaking foretells a catastrophe she is bound to find out and warn of.
 
 ### Strengths
 
 Mastery of her art
-: even skeptics admit her command of astrology is extraordinary. She computes the positions of the heavens precisely and reads them with an intuition that seems uncanny.
+: She computes the positions of the heavens precisely and reads them with an intuition that seems uncanny.
 
 Perception
-: she sees details and correlations others miss, and in the night sky she notices variations most astronomers would never catch.
+: In the night sky she notices variations most astronomers never catch.
 
 Mathematics
-: she performs long calculations in her head and finds patterns in tables of figures that defeat her colleagues.
+: She performs long calculations in her head and finds patterns in tables that defeat her colleagues.
 
 Integrity
-: for all her awkwardness she has a clear moral compass, and on a question of principle she can be trusted absolutely.
-
-Discipline
-: she can work for days without distraction, recording and analyzing every observation.
+: On a question of principle she can be trusted absolutely.
 
 ### Weaknesses
 
 Isolation
-: her bluntness and her contempt for doubters make her counsel easy to ignore, and she cannot explain her knowledge in terms a skeptic would accept.
-
-Moral weight
-: the futures she sees set her apart from everyone around her.
+: Her bluntness makes her counsel easy to ignore, and she cannot explain her knowledge in terms a skeptic accepts.
 
 Frailty
-: at fifty-eight, after decades of a scholar's ascetic life, she is physically frail and cannot defend herself.
+: Decades of a scholar's ascetic life have left her frail, and she cannot defend herself.
 
 Doubt
-: the anomalies she sees may be a real disturbance in the heavens or the start of an obsession, and she cannot tell which.
-
-Paralysis
-: she has never settled whether knowing a future obliges her to act on it, or whether telling a prophecy changes it, and the question sometimes freezes her.
+: The anomalies she sees may be a real disturbance in the heavens or the start of an obsession, and she cannot tell which.
 
 ## Social
 
 ### Patrons
 
-The [Kubasari]{.name data-type="affiliation/lineage"}
-: the eldest of the three merchant families of [[affiliation-housefactors|the House of Factors]], which has consulted Olivael before every great venture for thirty years and paid her well. Its present head, whom the port calls **Lord [[being-mahituatheil|Mahitua]]**, presides at the House as Eldest Factor and counts her essential to his plans, and she thinks most of his plans foolish.
-
-[The Council of the Epistémion]{.name data-type="affiliation"}
-: Olivael's relations with the federation's leadership are uneasy, but several senior scholars are devoted to her work and send her money, rare texts and instruments across the water.
-
-The Telvari observatory
-: the pilots keep a chamber for her in the observatory where she studied, with the best instruments on the island and the quiet her work needs.
-
-[[affiliation-brazemas|Faith of Brazemas]]
-: the priests of the storm god's temple in Ilovanu's foreign quarter, who count her readings of the sky a help to their own and support her with money and counsel.
+- [Kubasari]{.name data-type="affiliation/lineage"}: the eldest of the three merchant families of the House of Factors, which has consulted her before every great venture for thirty years.
+- [[being-mahituatheil|Mahitua Theiluori]]: head of the Kubasari and Eldest Factor of the House, who counts her essential to his plans; she thinks most of them foolish.
+- [[affiliation-brazemas|Faith of Brazemas]]: the priests of the storm god's temple in the foreign quarter, who count her readings a help to their own and support her.
 
 ### Enemies
 
-[Yalonei]{.name data-type="being/npc"}
-: a rival astrologer of the foreign quarter, whom the port calls the gainsayer, who has spent twenty years trying to prove her predictions are luck, coincidence and careful vagueness. He has discredited a few of her failed predictions and is working to have her expelled from the Epistémion (the Academy of Knowledge).
-
-The Ozeli of the quarter
-: priests of the [[affiliation-zunelas|Faith of Zunelas]] in the foreign quarter's Aureldian temple, who hold that what is to come is shown only in the goddess's dreams, so that reading it in the stars is impiety, and who campaign to have her work suppressed.
-
-The ruined merchant
-: a foreign merchant whom she warned against a venture thirty years ago. He went ahead and lost everything exactly as she foretold, and he has concluded that she caused the loss by sorcery. He is obsessed with having her brought before the harbor-wardens as a witch.
+- [Yalonei]{.name data-type="being/npc"}: a rival astrologer of the foreign quarter, called the gainsayer, who has spent twenty years trying to prove her predictions luck and works to have her expelled from the Epistémion.
+- [[affiliation-zunelas|Faith of Zunelas]]: the priests of the foreign quarter's Aureldian temple, who hold that what is to come is shown only in the goddess's dreams and campaign to have her work suppressed.
 
 ### Affiliations
 
-[[affiliation-kalihara|Kalihara]]
-: she holds an islander's standing among the port [[lore-kaliharanclt|Kaliharan]] islanders, as a master of the reckoning the pilots depend on.
-
-[[affiliation-brazemas|Faith of Brazemas]]
-: not ordained, she serves the storm god's priests as an advisor on the heavens, and keeps the faith herself.
-
-[[affiliation-panepistmm|Epistémion]]
-: a senior member by correspondence, at odds with some of its factions.
+- [[affiliation-kalihara|Kalihara]]: an islander's standing among the port Kaliharans, as a master of the reckoning the pilots depend on.
+- [[affiliation-housefactors|The House of Factors]]: an advisor on the heavens to its merchant families.
+- [[affiliation-panepistmm|Epistémion]]: a senior member by correspondence, at odds with some of its factions.
 
 ## Plot Hooks
 
 The Breaking Sky
-: Olivael's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. She cannot tell whether the heavens are truly disordered, with consequences she can only guess at, or whether her own understanding is collapsing. Lord Mahitua wants the findings suppressed for fear of panic, while scholars across the water begin reporting the same anomalies, and Olivael must decide whether she is part of a discovery or of a shared delusion that will ruin her.
+: Olivael's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Mahitua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivael asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
 
-The Prophecy of Ruin
-: A prophecy she made thirty years ago and kept secret, of the death of a great foreign ruler and the upheaval of a whole region, is about to come due. She withheld it believing she would learn how to prevent it, and she now sees that the very events she hoped would prevent it are the ones that will cause it. She can speak publicly, work in secret to change its course, or accept that she cannot stop it.
+The Withheld Prophecy
+: Olivael asks a party to find a foreign captain who sailed out of Ilovanu thirty years ago and learn what became of the passenger he carried. She will not say why.
 
-The Charlatan Unmasked
-: Olivael obtains proof that Yalonei has falsified data and predictions for years. Exposing him would end their feud. But she finds that some of his false predictions kept people from decisions her own stars marked as harmful, and that his lies have done good she would undo.
+:::secret {title="The Withheld Prophecy"}
+Thirty years ago Olivael read the death of a great foreign ruler and the upheaval of a whole region, and kept it to herself in the belief that she could learn how to prevent it. It is about to come due, and she now sees that the very events she hoped would prevent it are the ones that cause it. The captain's passenger was the ruler's envoy, to whom she gave a false and comforting reading.
+:::
+
+The Gainsayer's Tables
+: A clerk of the foreign quarter brings Olivael proof that Yalonei has falsified his figures for years. Exposing him ends their feud, and Olivael asks a party to learn who the clerk works for before she uses it.
+
+:::secret {title="The Gainsayer's Tables"}
+Some of Yalonei's false predictions kept clients from ventures that Olivael's own stars marked as ruinous, and his lies have done good that exposing him undoes. The clerk is paid by the Zunelan priests, who mean to discredit both astrologers at once.
+:::
 
 The Stolen Atlas
-: Someone steals the nearly finished atlas, and with it months of final calculations. The thief was hired by unknown parties who want it suppressed or for themselves, and the trail leads toward the anomalies she has been watching, and toward the possibility that the disturbance in the heavens is being made by someone.
-
-The Price of Knowledge
-: A young scholar of rare promise asks to be her apprentice, and her charts show that he will one day betray her work and her name. She can teach him and try to prevent it, refuse him and perhaps make the enemy the stars foretold, or try to change his destiny by manipulating his life, and each choice compromises her principles or risks the very disaster she fears.
+: Someone steals the nearly finished atlas from her chamber at the Telvari observatory, and with it months of final calculations. Olivael asks a party to find it before a ship leaves the harbor with it, and the harbor-warden's inquiry is the only thing that can hold a ship.

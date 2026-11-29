@@ -3,6 +3,7 @@ shortcode: mertlnlghkhl
 name: {full: Mertelu Anlagh'Khelesu}
 type: being
 subType: npc
+description: "The head housekeeper of Zabegezu, Halzi'a of Gar-Anlaghet, a tall, gray-haired woman of the delta who has run his household for twelve years without a flaw and cannot be bribed."
 tags: [heroes-and-knaves, common-folk]
 data:
   banner: khelathubnr
@@ -454,106 +455,78 @@ sohl:
 
 ![[mertlnlghkhl|Mertelu Anlagh'Khelesu]]{float=top-left}
 
-Mertelu stands 6'0" tall with a medium build. She has dark weathered skin, gray hair, and brown eyes. Her features include a high-cheekboned face, a straight narrow nose, a gentle jawline, an expressive mouth, high-set brows. A distinguishing mark is a tattoo of a bird in flight on the left shoulder.
+Mertelu is a tall woman of forty-five, 6'0", with dark, weathered skin, gray hair pinned close, brown eyes under high brows, high cheekbones, a straight narrow nose and an expressive mouth. A tattoo of a falcon in flight covers her left shoulder, and her hands are red-knuckled from the laundries where she began.
 
 # Dossier {#dossier}
 
-Mertelu was born in one of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]'s coastal villages, the daughter of a fisher woman and a dockworker. As a young girl, she witnessed the great igelu inundation and the fertility cycles that governed her people's lives, learning early the rhythms of labor and duty. At sixteen, she was taken into service by a merchant family's household, initially as a laundress. Her natural gifts for organization and her authority over other servants led to rapid advancement. By her early twenties, she had been promoted to head housekeeper, a position she maintained for over two decades through sheer competence and an unshakeable commitment to excellence.
+Mertelu was born in one of the fishing villages of the channels around [[place-garanlaghet|Gar-Anlaghet]], the daughter of a fisherwoman and a dockworker, and learned the rhythms of labor and duty from the river's seasons. At sixteen she went into service in a merchant family's household as a laundress. Her gift for organization and her authority over the other servants carried her up quickly, and by her early twenties she was its head housekeeper. She kept that post eleven years.
 
-The tattoo on her shoulder—a falcon in flight—marks her devotion to [[lore-gewaatisdty|Gewa'atis]], god of the voyager and horizon. She received it in a moment of youthful rebellion, a secret act of faith and defiance against a former employer who forbade personal religious expression. That same employer is long dead, but Mertelu has never regretted the mark, wearing it as a reminder that even servants possess their own dignity and will.
+The falcon on her shoulder marks her devotion to [[lore-gewaatisdty|Gewa'atis]], god of voyagers and the horizon. She had it cut as a young woman, in defiance of an employer who forbade his servants any devotion of their own, and she has never regretted it.
 
-Currently, she serves the household of Lord [[being-zabegezu2|Zabegezu]], the Halzi'a of [[affiliation-selatgrnlght|Gar-Anlaghet]]. She has managed his domestic affairs for the past twelve years without a flaw. Her position is secure, her authority within the staff absolute, and her life ordered by the rhythms of service.
+Twelve years ago she entered the household of [[being-zabegezu2|Zabegezu]], Halzi'a of [[affiliation-selatgrnlght|the Selat of Gar-Anlaghet]], the wealthiest noble of the empire outside the royal house, and she has managed his domestic affairs since without a flaw. Her authority within the staff is absolute. The household she runs receives Taruzelian factors, the Overseer of the Sea-Gate and the correspondents of the Gar-Hálzi at its table, and nothing is said at that table that Mertelu's servants do not hear.
 
 ## Psyche
 
 ### Personality
 
-Mertelu is a woman of few words and fewer flights of fancy. She speaks directly, without elaboration, and expects the same from others. Her standards are exacting—a crooked cushion offends her sense of proper order as much as a theft would—and she enforces these standards with cool displeasure rather than anger. Those who work under her either learn quickly to meet her expectations or seek employment elsewhere. Yet beneath her stern exterior runs a bedrock of fairness; she never punishes unjustly, and she remembers every servant's capabilities and limitations.
-
-She is neither warm nor cruel, but precisely calibrated. To those who serve well, she shows a kind of respect that approaches affection. She will nurse a sick servant back to health, will see that a bereaved worker has time to grieve, and will defend her staff fiercely against external criticism. To those who shirk or deceive, she is implacable. Her presence commands obedience not through fear but through the absolute certainty that she will do what she says, expect what is due, and accept nothing less than honesty.
+Mertelu is a woman of few words. She speaks directly and expects the same, and a crooked cushion offends her as much as a theft. She enforces her standards with cool displeasure rather than anger, and beneath them she is fair: she nurses a sick servant, gives a bereaved one time to grieve and defends her staff against any outsider. To those who shirk or lie she is implacable.
 
 ### Motivation
 
-Mertelu serves because service is the structure that gives her life meaning. She takes satisfaction in creating and maintaining perfect order, in running a household where everything operates with the precision of gears in a watermill. She is driven by pride in her work and by a deep, unexamined belief that a well-ordered household is a reflection of cosmic harmony. She serves [[affiliation-gewaatis|Gewa'atis]] not through flashy piety but through the daily practice of her labor—she believes the voyager god guides travelers across unknown seas, and she guides her household through the uncertain waters of daily life.
-
-She has no ambition to rise beyond her station, nor does she resent her position. She has built a domain of power within the household that is real and substantial; she needs nothing more.
+Service gives her life its order and meaning. She takes pride in a household that runs like a watermill, and she serves Gewa'atis through her daily work as much as at the temple. She has no wish to rise beyond her station; within the household her power is real, and it is enough.
 
 ### Strengths
 
-Absolute Household Authority
-: Within her domain, Mertelu's word is law. She understands every system, every supply chain, every relationship within the estate. She can reorganize the entire household in hours if necessary.
+Household authority
+: She knows every store, supply and servant of the household and can reorganize it in hours.
 
-Organizational Genius
-: She maintains detailed mental records of inventory, staff schedules, seasonal needs, and long-term planning. Her memory for logistical detail is nearly perfect.
+Memory
+: She holds inventories, schedules and the household's seasons in her head.
 
-Staff Leadership
-: She commands both loyalty and fear. Servants work harder for Mertelu than they do for any other master because they know she will not ask them to work harder than she works herself.
-
-Practical Wisdom
-: Her years of service have taught her the solutions to nearly every household problem. Broken pipes, failing harvests, sick animals, interpersonal conflicts—she has seen them all and knows practical responses.
-
-Imperviousness to Corruption
-: Mertelu cannot be bribed, seduced, or manipulated through her position. She has wealth enough from her salary and has no desire for more.
+Incorruptible
+: She cannot be bribed, flattered or frightened through her position.
 
 ### Weaknesses
 
-Rigidity in Crisis
-: Her reliance on established routine means that unprecedented situations can paralyze her momentarily. She requires time to establish new routines.
+Rigidity
+: A situation without precedent stops her until she has made a rule for it.
 
-Limited Perspective
-: Her entire world is the household and its immediate surroundings. She knows nothing of politics, diplomacy, or the wider world beyond what servants gossip about.
-
-Difficulty with Ambiguity
-: Moral complexity and unclear situations frustrate and disturb her. She prefers clear rules and clear consequences.
-
-Lack of Combat Training
-: She is strong and quick, but entirely untrained in violence. A trained fighter would defeat her easily despite her physical advantages.
+A narrow world
+: She knows the household and little of the politics that pass through it.
 
 Isolation
-: Her position creates a distance between her and actual friendship. Those who work for her cannot also be her equals, and her standards are too high for peers among the serving class.
+: Her standing leaves her no equals among the servants and no friends above them.
 
 ## Social
 
 ### Patrons
 
-Lord [[being-zabegezu2|Zabegezu]]
-: Her employer and the man who has granted her stable, respectful employment for over a decade. Their relationship is formal but based on mutual regard.
-
-[[affiliation-lutgewaatis|Lut-Gewa'atis]] in the [[place-aukhelathrgq|Au'Khelathu Region]]
-: She donates a portion of her wages to the temple and receives their blessing in return.
+- [[being-zabegezu2|Zabegezu]]: the Halzi'a of Gar-Anlaghet, her master for twelve years; their regard is formal and mutual.
 
 ### Enemies
 
-[[being-qelleret|Qelleret]] the Steward
-: A rival household manager working for a neighboring noble family. The two households are in competition for prestige, and Qelleret has suggested (subtly, through other servants) that Mertelu's standards are excessive. Mertelu considers Qelleret sloppy and dangerous.
-
-Disgraced Former Servants
-: Several individuals whom Mertelu dismissed for theft, dishonesty, or incompetence bear her grudges. They tell stories about her severity, though few believe them.
+- [[being-qelleret|Qelleret]]: a servant Mertelu dismissed for sloppiness and dangerous corner-cutting, who holds that the standards were the problem and says so to anyone who hires her.
 
 ### Affiliations
 
-[[affiliation-lutzabegz|Lut-Zabegezu]]
-: Her primary loyalty and the source of her identity.
-
-[[affiliation-linlemuglzkr|Lin'Lemu elu Galezkara]]
-: An informal network of household managers and senior servants who share knowledge about household management and mutual protection.
-
-The [[affiliation-lutgewaatis|Lut-Gewa'atis]]
-: A devotional order where she worships and maintains her private religious practice.
+- [[affiliation-lutzabegz|Lut-Zabegezu]]: head housekeeper of the household.
+- [[affiliation-lutgewaatis|Lut-Gewa'atis]]: a lay worshipper who gives a share of her wages to the temple.
 
 ## Plot Hooks
 
-The Missing Seal Ring
-: Lord Zabegezu's personal seal ring, used to authorize documents of significant importance, has disappeared from the household. Only a handful of servants know where it is kept, and Mertelu knows them all. Her investigation reveals that one of the servants has been replaced by someone who looks similar—possibly a twin, possibly something far stranger. Mertelu must determine if this is a simple substitution, an act of espionage, or something darker. Meanwhile, Lord Zabegezu grows increasingly anxious about the missing ring's implications.
+The Missing Seal-Ring
+: The Halzi'a's seal-ring, which authorizes his letters to the Gar-Hálzi correspondents, is gone from the place only a handful of servants know, and Mertelu knows them all. She asks a party to find the ring before the Halzi'a learns it is missing, and to bring her the name of whoever took it.
 
-The Poisoned Well
-: Several members of the household fall mysteriously ill with symptoms suggesting contamination. Mertelu's suspicion falls upon the water supply, but her investigation reveals that the well has been deliberately tampered with. Someone inside the household—someone with access to the sealed storage areas—has done this. The question is why, and more urgently, who? Mertelu must identify the saboteur before the illness spreads further, knowing that her discovery will expose the household's vulnerability and possibly bring scandal upon Lord Zabegezu.
+:::secret {title="The Missing Seal-Ring"}
+A lamp-boy taken into the household last season is the agent of a Taruzelian factor. He took the ring to an engraver of the foreign quarter to have its seal copied, and meant to put it back before it was missed; the engraver has not finished, so the ring is still out of the house. The factor means to seal a letter of credit in the Halzi'a's name with the copy before the Bethuan grain is sold.
+:::
 
-The Visiting Scholar
-: A young scholar arrives at the household as a guest of Lord Zabegezu's family, claiming to be researching domestic practices in noble households. Mertelu finds her oddly inquisitive, asking detailed questions about the household's layout, the servants' relationships, supply routes, and the lord's daily patterns. When Mertelu discovers that this scholar is actually an agent working for a competing noble house, she must decide whether to confront the woman, expose her to the lord, or use this discovery to her advantage in the household's internal politics.
+The Inquisitive Guest
+: A young scribe staying in the household as a guest of the Halzi'a's family asks Mertelu's servants about the layout of the house, the hours of the Halzi'a's days and who dines with him. Mertelu wants a party to learn who the woman truly is before she decides whether to tell her master.
 
-The Lost Child
-: A servant girl under Mertelu's supervision becomes pregnant and, in desperation, seeks Mertelu's help. Custom and law dictate that Mertelu should report this to Lord Zabegezu immediately. Yet the girl came to her with tears and trust, asking for shelter during the pregnancy and help finding a safe place for the child. Mertelu, for the first time in her adult life, must choose between her absolute adherence to order and a human compassion she thought she had long since mastered. Her decision will set her on a path that challenges everything she believes about duty and propriety.
+:::secret {title="The Inquisitive Guest"}
+The scribe is sent by a faction at the court in [[place-galezkara|Galezkara]], where the delta is suspected of being a bad harvest away from selling the realm for a good freight-rate. She is to learn what the Halzi'a promises the Bethuan Trade-Houses through his correspondents. Exposing her offends the capital, and keeping silent lets the capital read the Halzi'a's table.
+:::
 
-The Restoration of the Old Manor
-: Lord Zabegezu inherits an ancient estate in the provinces, fallen into disrepair for decades, and assigns Mertelu the task of restoring it to habitable condition. Arriving at the site with a team of workers, Mertelu discovers evidence that the manor was not abandoned naturally—something drove the previous inhabitants away, and not cleanly. Strange symbols are carved into certain thresholds, rooms contain inexplicable arrangements, and the local peasants refuse to work after sunset. Mertelu must restore order to a place where order may have been deliberately destroyed, and in doing so, she may uncover secrets that powerful people wish to remain buried.
+The Girl from the Laundries
+: A laundry girl under Mertelu's charge is pregnant and comes to her in tears, asking for shelter through the pregnancy and a safe place for the child afterward. The household's rule says the Halzi'a must be told at once. Mertelu asks a party to find the girl's people in the channel villages and learn whether they take her back.

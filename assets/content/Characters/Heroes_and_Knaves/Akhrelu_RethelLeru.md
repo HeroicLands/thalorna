@@ -3,6 +3,7 @@ shortcode: akhrelrthllr
 name: {full: Akhrelu Reth'el'Leru, given: Akhrelu, clan: Reth'el'Leru}
 type: being
 subType: character
+description: "A beast-trainer and Master Hunter of Gar-Anlaghet, pupil of the old trainer Latari, who keeps a training yard behind the port's quays, supplies the kennels of Lord Vaskan of the Bizarian Southern March, and is known for gentle methods and few words."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
@@ -461,108 +462,83 @@ sohl:
 
 ![[akhrelrthllr|Akhrelu Reth'el'Leru]]{float=top-left}
 
-Akhrelu stands 6'1" tall with a heavy build. He has dark brown skin, jet black hair, and brown eyes. His features include a long face, a prominent nose, a narrow chin, full lips, dark brows, and sculpted cheeks. He has a scar on the back of his left arm.
+Akhrelu is a big, heavy-shouldered man of thirty-seven, 6'1", with dark brown skin, black hair cropped close, brown eyes under dark brows, a long face, a prominent nose, a narrow chin and full lips. A long white scar crosses the back of his left arm where a leopard's claws raked it, and his hands are callused from rope and leash.
 
 # Dossier {#dossier}
 
-Akhrelu was born in the [[affiliation-empireakhlth|Empire of Au'Khelathu]], where the vast grasslands and savannas demanded respect for the creatures that inhabited them. His family had been animal handlers for generations, a lineage stretching back to his great-grandfather who trained the sacred beasts for temple ceremonies. As a child, Akhrelu displayed an almost preternatural ability to communicate with animals—horses would calm in his presence, wild dogs would lower their hackles, and even venomous serpents seemed to sense his lack of fear combined with his lack of malice.
+Akhrelu was born in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] to a family of beast-handlers; his great-grandfather trained beasts for the temple processions. As a child he had an unusual ease with animals: horses calmed near him, and dogs lowered their hackles at his voice.
 
-At fifteen, he apprenticed formally to Master [[being-latari2|Latari]], the Empire's foremost animal trainer, learning not through books or doctrine but through intuition and practice. Latari taught him that animals respond to intention and respect, not dominance and cruelty. For twenty-three years, Akhrelu worked beside Latari, specializing in the training of exotic beasts for noble hunts, military campaigns, and ceremonial purposes. When Latari grew too aged to continue, Akhrelu inherited both his knowledge and his responsibilities.
+At fifteen he was apprenticed to Master [[being-latari2|Latari]], the foremost beast-trainer of the delta, who taught him that animals answer to intention and respect rather than to dominance and cruelty. For twenty-two years Akhrelu worked beside Latari, training hounds, hawks, coursing cats and the beasts of noble hunts, and when Latari grew too old to work he took over the old man's clients and his yard. For much of those years his best animals went across the sea to the kennels and mews of Lord [[being-vaskan|Vaskan]], who holds the [[place-southrnmrch|Southern March]] of the [[affiliation-byzarianlg|Bizarian League]], and some seasons Akhrelu went with them to work the lord's upland estate.
 
-Now, at thirty-eight, Akhrelu maintains a training compound near the Empire's border cities, where he works with creatures brought to him by nobility, hunters, and occasionally desperate merchants. Yet his dedication to his craft has come at a cost—a deep isolation from human society, born of both necessity and choice.
+He keeps his yard behind the quays of [[place-garanlaghet|Gar-Anlaghet]], where nobles, hunters and merchants bring him animals, the traders of the port hire him to judge the stock that comes up the quays, and the great temple of [[lore-thubaidty|Thuba'i]] sends for him when its festival beasts need handling. He is a Master Hunter of [[affiliation-garnul|Gar'Nul]], the chartered hunters' guild, which treats him with the respect and exasperation it keeps for talents it cannot replace. His work has cost him most of his company with people, partly by necessity and partly by choice.
 
 ## Psyche
 
 ### Personality
 
-Akhrelu's nature is fundamentally reserved, though not from shyness. He has simply learned that most humans communicate carelessly, with their attention fractured between multiple concerns. Animals, by contrast, are present in their communication; they speak through body language and scent and subtle shifts in posture. Over decades, Akhrelu has become more fluent in the languages of beasts than in the languages of men.
-
-When forced to interact with people, he is cordial but limited in expression, often answering questions with the fewest possible words. This reticence is frequently misinterpreted as hostility, when in fact it reflects his simple lack of interest in social niceties. He sees through flattery, appreciates directness, and judges individuals entirely on whether their intentions toward animals are honest. Those who befriend him discover an unexpectedly dry wit and a hard-won wisdom about patience and observation.
-
-With animals, he displays a tenderness that surprises those who encounter it. He speaks to creatures in soft tones, celebrates small victories in their training, and mourns their deaths with unguarded emotion. His fellow-feeling—one of his most highly developed qualities—is reserved almost entirely for non-human beings.
+Akhrelu is reserved rather than shy. He answers questions with the fewest words that will serve, which people often take for hostility, and he judges everyone by whether their intentions toward animals are honest. With animals he is gentle, celebrates small progress, and mourns their deaths openly. Those who befriend him find a dry wit and a patient eye.
 
 ### Motivation
 
-Akhrelu's driving force is the preservation of balance between humanity and the wild creatures that share their world. He believes that most of the suffering inflicted upon animals stems from human ignorance rather than malice, and that training animals properly prevents both animal suffering and human harm. He envisions a world where noble hunters rely upon trained beasts that understand their role and take pride in their work, where military forces employ creatures as true partners rather than mindless weapons.
-
-Akhrelu also carries a private mission to discover and preserve knowledge about animal training that his mentor Latari possessed, fearing that if he passes without an heir, centuries of accumulated wisdom will vanish. He takes on apprentices reluctantly, waiting for someone who demonstrates the necessary gifts—and his standards are exacting.
+He believes that most suffering inflicted on animals comes from ignorance, and that a beast properly trained spares both itself and the people around it. He also means to keep what Latari taught him from being lost, and he waits for an apprentice worth it.
 
 ### Strengths
 
-Masterful Animalcraft
-: His ability to train, communicate with, and command animals borders on the mystical. His animalcraft, with four specializations, represents decades of dedicated study and natural talent combined. Wild creatures calm in his presence; aggressive beasts become obedient companions.
+Animal-craft
+: He trains, calms and commands animals, and reads their sickness and fear before anyone else sees it.
 
-Endurance
-: A constitution built for long hours working with demanding animals, often in harsh conditions. His endurance allows him to maintain focus and physical capability even during grueling multi-day training sessions.
+Tracker and woodsman
+: He follows a trail across country, finds lost animals and survives in hard ground.
 
-Superior Tracking and Survival
-: Years living in the borderlands have granted him expert understanding of wilderness navigation, animal signs, and resource procurement. His tracking and survival skills make him much sought for hunting expeditions or locating lost creatures.
-
-Skilled Riding
-: His skill with horses and other mounts, with five riding specializations, makes him a fine mounted combatant and scout.
-
-Keen Awareness
-: A sharp perception and awareness that allow him to notice subtle signs others overlook—the signs of illness in animals, the approach of dangerous creatures, the emotional state of those around him.
-
-Combat Capability
-: While not a warrior by vocation, his work with dangerous beasts has honed his martial skills. His melee and throwing skills make him reasonably competent in direct conflict.
+Rider
+: He rides well and fights competently from the saddle and on foot.
 
 ### Weaknesses
 
-Distrust of Humans
-: Years of isolation and bitter experiences with those who mistreat animals have left Akhrelu skeptical of human motives. He assumes wrongdoing until proven otherwise, making alliance-building difficult.
+Distrust
+: He assumes the worst of people until they prove otherwise.
 
-Poor Communication Skills
-: His minimal eloquence and tendency toward brevity make him ineffective at negotiation, persuasion, or any dealing requiring nuance or a feel for others' moods. He often inadvertently offends through bluntness.
+Bluntness
+: He cannot negotiate, and he offends without meaning to.
 
-Emotional Vulnerability Around Animals
-: While his emotional distance from humans serves him well, his attachment to animals he trains creates a vulnerability. Those who threaten his beasts can manipulate him into poor decisions.
-
-Limited Creativity in Non-Animal Contexts
-: His low creativity means he struggles with unfamiliar problems outside the domain of animal training. Complex social or political puzzles frustrate him.
-
-Aging Frame
-: At thirty-eight, he remains physically capable, but the years of demanding physical labor are accumulating. He tires more easily than he did in youth and recovers more slowly from injury.
+Attachment
+: A threat to his animals moves him to poor decisions.
 
 ## Social
 
 ### Patrons
 
-Lord [[being-vaskan|Vaskan]] of the [[place-southrnmrch|Southern March]]
-: A noble who has contracted Akhrelu for decades, providing both animal resources and payment in exchange for trained beasts for noble hunts and the occasional military campaign. Vaskan is one of the few humans Akhrelu respects, as the lord treats animals with consideration.
-
-[The Temple of Sacred Beasts]{.name data-type="affiliation"}
-: A religious institution that occasionally seeks Akhrelu's skill for the training and care of sacred creatures used in ceremonies, offering both prestige and reasonable compensation.
-
-[[affiliation-linzwrtkhlth|Lin'Zuwaret elu Au'Khelathu]]
-: Wealthy traders occasionally hire Akhrelu to train guard beasts, assess the condition of animals brought through the trade routes, or consult on the transport and care of exotic creatures destined for distant markets.
+- [[being-vaskan|Vaskan]]: lord of the Bizarian Southern March, whose kennels and mews Akhrelu has supplied for two decades, and one of the few men Akhrelu respects.
+- [[being-latari2|Latari]]: his old master, long retired in Gar-Anlaghet.
 
 ### Enemies
 
-[[being-khelarven|Khelarven]] the Brutal
-: A rival animal trainer who believes in domination and fear as training methods. Khelarven has sabotaged several of Akhrelu's commissions, poisoned animals in his care, and spread rumors about Akhrelu's competence. The enmity is personal; years ago, Lord Vaskan chose to employ Akhrelu over Khelarven, a choice Khelarven has never forgiven. Recently, Khelarven has been working with darker patrons, suggesting his malice toward Akhrelu may escalate.
-
-[[affiliation-zeghetzulun|Zeghet'Zulun]]
-: A secret society that captures exotic animals for forced combat spectacles. They view Akhrelu's refusal to train beasts for such purposes as obstruction, and have made several attempts to steal particularly valuable animals from his compound.
+- [[being-khelarven|Khelarven]]: a rival trainer of Gar-Anlaghet who works by domination and fear, who has never forgiven Vaskan's choice of Akhrelu over him, and who has sabotaged Akhrelu's commissions and poisoned animals in his care.
+- [[affiliation-zeghetzulun|Zeghet'Zulun]]: the society that takes exotic beasts and makes them fight for spectacle, which has tried to steal animals from his yard.
 
 ### Affiliations
 
-[[affiliation-linzghtkhlth|Lin'Zeghet elu Au'Khelathu]]
-: A formal organization of hunters and animal specialists. While Akhrelu maintains membership and respects the Guild's codes, he remains something of an outsider due to his unorthodox methods and preference for solitude.
+- [[affiliation-garnul|Gar'Nul]]: a Master Hunter of the guild.
+- [[affiliation-rethsaar|Faith of Reth'Sa'ar]]: a lay devotee.
 
 ## Plot Hooks
 
-The Dying Mentor's Legacy
-: Akhrelu receives word that Master Latari, ancient and ailing, has requested his presence before death. Latari claims to possess knowledge of a storied beast—a creature of immense rarity and power—that he has never taught Akhrelu about, fearing the responsibility too great. Now, believing his end is near, Latari wishes to pass this knowledge forward. The problem: the creature may be more than myth, and powerful forces seek to control it.
+The Beast in the Bonded Store
+: A caged animal comes up the quay in a foreign factor's cargo, and the Customs-Scribes will not enter it in the rolls until someone can say what it is. The Harbor-Master wants it off the quay before it kills a porter, and Akhrelu asks a party to help him move it to his yard and learn where it came from.
 
-The Cursed Animal
-: A desperate merchant brings Akhrelu an animal of obvious quality that nonetheless proves impossible to train—it rages against handlers, resists all conventional methods, and seems to suffer from an internal torment. Akhrelu's investigation reveals signs suggesting magical corruption or curse. To help the creature, he must work where animal care and occult forces meet, seeking allies among those with arcane knowledge.
+:::secret {title="The Beast in the Bonded Store"}
+The animal is a protected beast taken out of the empire's hunting grounds by [[affiliation-zeghetqelunu|Zeghet'Qelunu]], shipped out and brought back in under a foreign factor's seal so that a bought customs-scribe can enter it as a hunting dog. The buyer it was meant for sits close to the selat's own household, and the ring wants the cage back before Akhrelu reads the brand under its fur.
+:::
 
-[[affiliation-zeghetqelunu|Zeghet'Qelunu]]
-: Akhrelu discovers evidence of an organized poaching operation targeting the rarest animals in the Empire. The operation is larger and better-organized than any he has encountered before, with military-style structure and significant resources. Following the trail leads him toward powerful figures in government and nobility, forcing him to choose between his loyalty to Lord Vaskan and his obligation to protect the creatures under threat.
+The Festival Beasts
+: The great temple of Thuba'i has commissioned Akhrelu to train the beasts that walk in its festival procession, and three weeks before the festival his animals begin to sicken one after another. He asks a party to watch his yard by night.
 
-The Stolen Beast
-: One of Akhrelu's prized trained animals—a magnificent creature worth a fortune and irreplaceable to him—is stolen by persons unknown. The investigation leads him into the criminal underworld of Au'Khelathu's cities, where he must employ unfamiliar tactics of deception and information-gathering to track the theft. The trail suggests involvement of Khelarven, but the conspiracy appears far larger than personal rivalry.
+:::secret {title="The Festival Beasts"}
+Khelarven is poisoning the animals. Zeghet'Zulun has paid him to ruin the commission, so that Akhrelu's yard fails, the temple's beasts are bought cheaply from his debts, and the best of them disappear into the society's fighting pits.
+:::
 
-The Sacred Charge
-: The Temple of Sacred Beasts approaches Akhrelu with a desperate commission: a sacred creature, essential to maintaining the religious ceremonies that bind the Empire together, is dying of an unknown affliction. They believe Akhrelu's skills represent the only hope for the animal's recovery. Success would grant him influence and resources unprecedented in his life; failure would devastate both the creature and the social order itself. As Akhrelu works to understand the creature's illness, he uncovers evidence suggesting the affliction was deliberately induced—and the perpetrator is someone high within the Temple hierarchy.
+Latari's Summons
+: Latari, near death, sends for Akhrelu to hand on knowledge of a beast of great rarity that he hunted, declined to kill and has concealed for forty years. Word that the old man is talking reaches people who would pay for a hunt Gar'Nul can neither openly support nor refuse, and Akhrelu asks a party to sit with them while Latari talks and to watch who loiters outside the house afterward.
+
+The Lord's Coursing Cat
+: Lord Vaskan sends word across the sea that a coursing cat of Akhrelu's training has killed a huntsman on the Southern March during the great hunt, and the League's guests saw it. Vaskan wants Akhrelu on his estate to judge the animal before the lord's huntsmen destroy it, and Akhrelu asks a party to cross with him.

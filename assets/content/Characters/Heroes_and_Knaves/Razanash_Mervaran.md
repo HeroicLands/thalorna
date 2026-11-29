@@ -3,6 +3,7 @@ shortcode: rznshmrvrn
 name: {full: Razanash Mervaran, given: Razanash, clan: Mervaran}
 type: being
 subType: character
+description: "A shaman of the Jobizur and its best-known healer and diviner in the south, who learned the water-shrine lore of Zúrathra from Zevarad Dathvarun and keeps her tent by the seep outside Kethramír."
 tags: [heroes-and-knaves, clergy]
 data:
   icon: icon-person
@@ -464,119 +465,92 @@ sohl:
 
 ![[rznshmrvrn|Razanash Mervaran]]{float=top-left}
 
-Razanash stands 5'7" tall with a light build. She has tawny skin, black hair, and green eyes. Her features include a narrow face, an arched nose, an angular jawline, thick dark brows, and sculpted cheeks. She has a scar on her left thigh.
+Razanash is a lean woman of thirty-three, 5'7" tall, with tawny skin, black hair bound with cords of bone beads, green eyes under thick dark brows, a narrow face, an aquiline nose and an angular jaw. A ridged burn-scar marks her left thigh, and she walks with a slight favoring of that leg after a long day.
 
 # Dossier {#dossier}
 
 **The Unquiet Awakening**
 
-**Razanash** was born into the [Mervaran lineage]{.name data-type="affiliation/lineage"} of the [[place-khzryndsrtrgn|Khazrin Desert]], the daughter of a respected hunter and a woman known to possess the gift of prophecy. She showed signs of shamanic potential from childhood—she spoke with animals, sensed approaching storms before any sign appeared in the sky, and occasionally fell into trances during which she seemed to converse with invisible presences. However, her early years were marked by confusion and suffering; without proper training, her abilities manifested as vivid nightmares, unexplained illnesses, and a desperate sense of disconnection from normal reality. By her teenage years, she had become withdrawn and troubled, and some in the tribe questioned whether she was blessed or cursed.
+**Razanash** was born to the [Mervaran lineage]{.name data-type="affiliation/lineage"} of the [[affiliation-jbzrtrb|Jobizur]], the largest tribe of the central steppe of the [[place-khzryndsrtrgn|Khazrin]], the daughter of a respected hunter and a woman said to have the gift of prophecy. She showed signs of the shaman's calling from childhood: she spoke to animals, sensed storms before any sign appeared in the sky, and fell into trances in which she seemed to converse with presences no one else could see. Untrained, the gift came to her as nightmares, unexplained illnesses and a desperate sense of distance from everyone around her, and by her teens some in the tribe asked whether she was blessed or cursed.
 
 **The Trial of Becoming**
 
-At twenty-two, following a severe fever that nearly took her life, Razanash underwent the formal shamanic initiation ordeal. This required her to survive alone in the deep desert for forty days and nights with minimal supplies, sustained only by her wits, her connection to the spirits, and the rituals the tribal elders had taught her. During this ordeal, she encountered a great serpent spirit that marked her thigh with fire and scar—a mark she now understands as a seal of covenant with forces beyond the material world. When she emerged from the desert, her fever had broken, her mind had clarified, and she had returned as a true shaman, able to channel and interpret the voices of the spirit realm with authority and precision.
+At twenty-two, after a fever that nearly took her life, Razanash underwent the shaman's initiation ordeal: forty days and nights alone in the deep desert with little more than the rites the elders had taught her. In the ordeal she met a great serpent spirit that marked her thigh with fire, a mark she takes as the seal of a covenant. She came back with her fever broken and her mind clear, and the circle of shamans received her.
 
-**Current Standing**
+**At Kethramír**
 
-Now in her mid-thirties, Razanash is one of the [Tribal Shamanic Circle]{.name data-type="affiliation"}'s most valued members, though her authority is still somewhat challenged by older shamans who question her youthfulness and her unconventional interpretive style. She maintains a dwelling on the tribe's outskirts—a tent decorated with bones, feathers, and stones from significant spiritual locations. She is consulted for healing, divination, and interpretation of omens, and her herbal medicines are famed for their efficacy. Yet she remains somewhat isolated even within her community, neither fully accepted as a peer by the elder shamans nor able to relate to those without spiritual gifts. Her self-doubt, while diminishing with each successful reading and healing, still surfaces when faced with complex problems that seem beyond her abilities to divine or resolve.
+Razanash is one of the best healers and diviners the Jobizur's circle has had in a lifetime, and the elder shamans still question her youth and her unconventional readings. She keeps her tent by the seep at the foot of the foothills outside [[place-kethramir|Kethramír]], near the shrine of the [[affiliation-zurathra|Faith of Zúrathra]] where [[being-zevaradthvrn|Zevarad Dathvarun]] taught her the water-shrine lore, and she goes north to the tribe's camps when the circle sits. Caravan folk, guides and Tellumi mothers of the old quarter come to her tent for healing, divination and the reading of omens, and her herbal medicines are well known along the spur. She remains somewhat apart even so, neither fully accepted as a peer by the elder shamans nor at ease with those who have no gift.
 
 ## Psyche
 
 ### Personality
 
-Razanash is a woman caught between worlds—the material and the spiritual—and this liminal existence defines her personality. She is quiet by nature, preferring to listen rather than speak, and she moves through her community with the careful grace of one aware that she inhabits a space others cannot fully access or understand. When she does speak, she often answers questions with parables, omens, or references to the spirit realm that can frustrate those seeking practical advice. She possesses a dry sense of humor that emerges unexpectedly, usually in situations where the absurdity of the material world's concerns becomes obvious when compared to spiritual realities.
-
-Despite her gifts, Razanash is deeply humble, even to the point of self-limitation. She questions her own abilities far more than her actual record of accuracy warrants, and she can fall into paralysis when attempting to make decisions that will affect others. Part of this stems from her awareness of how devastating incorrect spiritual interpretation can be; part comes from lingering doubt about whether she truly hears the spirits' voices or whether she is simply a woman prone to vivid imagination. She is loyal to her tribe and to those who treat her with respect, but she maintains emotional distance from most people, finding true communion only with other shamans and the animals that seem drawn to her presence.
+Razanash is quiet by nature and prefers listening to speaking. When she does speak she often answers with parables and omens, which frustrates people who want practical advice, and she has a dry humor that surfaces when the world's concerns look absurd beside the spirits'. She questions her own gift far more than her record warrants, partly because she knows how much harm a wrong reading can do and partly because she cannot always tell whether she hears the spirits or only her own vivid imagination.
 
 ### Motivation
 
-Razanash is motivated primarily by her commitment to her spiritual vows and to the tribe that granted her a place to belong after her frightening childhood. She seeks to develop her shamanic skills to the point of complete mastery, believing that the more powerfully she can commune with the spirit realm, the more effectively she can serve her people. Beyond this, she is driven by a desire to find others like herself—other shamans, other individuals of divided nature between material and spiritual—and to build a community that celebrates the integration of both worlds rather than requiring one to choose between them. She harbors a secret dream of establishing a shamanic academy where the gifted can be trained without the suffering and isolation she experienced.
+She serves the tribe that gave her a place after a frightening childhood, and she wants to master her gift so that she can serve it better. She also wants to find others like herself, and to see the gifted trained without the suffering she knew.
 
 ### Strengths
 
-Spiritual Perception
-: Razanash can sense spiritual currents, presences, and magical auras with great accuracy; she perceives patterns in dreams and signs that others miss entirely.
+Spiritual perception
+: She senses presences and patterns in dreams and signs that others miss.
 
-Master of Herbal Medicine
-: Her knowledge of desert plants and their healing properties is encyclopedic; she can prepare remedies for almost any physical ailment, and her medicines are more effective than conventional healing.
+Herbal medicine
+: She knows the desert plants and their remedies better than any healer on the spur.
 
-Skilled Diviner
-: Her various divination practices—reading bones, interpreting visions, sensing auras—consistently provide accurate information about past events and probable futures.
+Divination
+: She reads bones, visions and omens, and her readings are often right.
 
-Shamanic Trance and Ritual
-: She can enter deep trance states and conduct rituals that connect with spiritual forces; her ceremonies have demonstrable effects on reality.
-
-Animal Empathy
-: Animals are mysteriously drawn to Razanash and respond to her with an intelligence and obedience that far exceeds normal animal behavior; she can communicate with creatures across species boundaries.
-
-Tactical Survival and Movement
-: Her desert upbringing has made her an expert in navigation, survival, and moving silently through rough country; she can track individuals and animals across nearly featureless desert.
+Desert craft
+: She navigates, tracks and survives in open desert.
 
 ### Weaknesses
 
-Chronic Self-Doubt
-: Despite her proven accuracy and power, Razanash constantly questions whether she is truly channeling spirits or self-deluded; this doubt can paralyze her decision-making at critical moments.
+Self-doubt
+: Her doubt can paralyze her at the moment a decision matters most.
 
-Difficulty with Direct Action
-: Her shaman's nature makes her uncomfortable with violence and direct confrontation; while not incapable of combat, she much prefers to resolve conflicts through spiritual or diplomatic means.
+Openness to spirits
+: Her gift leaves her vulnerable to possession and to spirits that mean her harm.
 
-Physical Fragility
-: While not weak, she lacks the robust strength of warriors and hunters; she tires more quickly in sustained physical exertion and is vulnerable in direct physical combat.
-
-Social Isolation and Miscommunication
-: Her tendency to speak in spiritual metaphors and her natural quietness create barriers to understanding with those who are not shamans; she often fails to communicate practical concerns clearly.
-
-Vulnerability to Spiritual Entities
-: Her open connection to the spirit realm makes her susceptible to possession, manipulation, or assault by hostile spiritual forces; her permeability to spiritual influence is both her greatest gift and most dangerous vulnerability.
-
-Limited Trust in Material Solutions
-: She can underestimate the value of practical, mundane approaches to problems, becoming so focused on spiritual dimensions that she misses obvious material solutions.
+Reluctance to act
+: She avoids violence and confrontation, and can miss a plain answer while looking for a spiritual one.
 
 ## Social
 
 ### Patrons
 
-Elder Shaman [[being-tijodorquns|Tijodorghun]]
-: The oldest and most respected shaman in the tribe; he has mentored Razanash in the tribe's own ways since her initiation and continues to provide guidance, though he sometimes worries that her methods are too unconventional.
-
-Chief [[being-khilodlunbii|Khilodlun]]
-: The tribe's leader who respects Razanash's spiritual authority and often consults her on matters of tribal importance; she has granted Razanash considerable autonomy in conducting her shamanic duties.
-
-[The Serpent Spirit]{.name data-type="being/creature"}
-: An entity Razanash encountered during her initiation ordeal and maintains an ongoing relationship with; it communicates with her through dreams and visions and provides guidance (though sometimes cryptic or morally complex guidance).
+- [[being-tijodorquns|Tijodorghun Savaghur]]: the eldest shaman of the Jobizur's circle, who has taught her the tribe's ways since her initiation, defends her in the circle and argues with her in private.
+- [[being-khilodlunbii|Khilodlun Biilokur]]: the tribe's dovaq, who consults her before the elders and gives her wide freedom in her work.
+- [[being-zevaradthvrn|Zevarad Dathvarun]]: the Tellumi keeper of the shrine at the seep outside Kethramír, who taught her its lore.
 
 ### Enemies
 
-Shaman [Kesukyemok]{.name data-type="being/npc"}
-: A rival shamanic practitioner who views Razanash as an upstart and challenges her interpretations publicly; he represents the traditionalist faction that questions her unconventional methods.
-
-[The Shadow Collective]{.name data-type="affiliation"}
-: A mysterious group of rogue shamans and sorcerers who have approached Razanash multiple times with offers of power and knowledge; she has rejected them, but they view her refusal as naive and continue to attempt recruitment.
-
-Skeptical Warriors
-: A faction within the tribe, led by hunter [Tarek]{.name data-type="being/npc"}, who view shamanism generally as superstition and Razanash specifically as a charlatan capitalizing on superstitious fears. Their skepticism creates friction and undermines her authority.
+- [Kesukyemok]{.name data-type="being/npc"}: a rival shaman of the circle who calls her an upstart and says at the fires that Tijodorghun's readings come from her.
 
 ### Affiliations
 
-Tribal Shamanic Circle
-: Razanash holds formal membership and is one of the circle's active practitioners, though her influence within the hierarchy is still secondary to the oldest shamans.
-
-[The Desert Herbalists' Collective]{.name data-type="affiliation"}
-: An informal network of healers and herbalists across multiple desert tribes who share knowledge and recipes; Razanash maintains active correspondence through written symbols and occasional meetings.
+- [[affiliation-jbzrtrb|Jobizur]]: a shaman of the tribe's circle.
+- [[affiliation-zurathra|Faith of Zúrathra]]: a devotee schooled in the water-shrine lore.
 
 ## Plot Hooks
 
-The Severed Spirit
-: Razanash discovers that a member of the tribe has become disconnected from their spiritual essence—their soul or vital spark seems to have been severed or stolen by dark shamanic magic. The victim is still alive but gradually fading, becoming less present, less responsive. Razanash realizes this is beyond her immediate ability to heal, and she enlists the party to help her journey into the spirit realm itself to locate and retrieve the stolen piece of soul, or to track down whoever performed this dark working and force them to reverse it.
+The Child from the Third Well
+: A child of the Tellumi quarter sickens after drinking at the third well, and men in the quarter say the well has begun to taste of salt. The Delkoshekh asks Razanash whether the water or something else made the child ill, and she asks a party to carry water from each of the city's wells out to her tent before the Tozhirod magistrate decides how the wells are shared.
 
-The Prophecy's Burden
-: Through a vision or divination, Razanash receives a prophecy of catastrophe coming to the tribe or the region—a disaster that is approaching but not yet inevitable. The problem is that the prophecy is cryptic and confusing, and Razanash is tormented by doubt about her interpretation of what she saw. She involves the party in attempting to understand the prophecy's meaning while working to prevent the disaster she fears. As events unfold, the party may realize that Razanash's prophecy is accurate but incomplete, or that her interpretation is wrong, or that the act of trying to prevent it may actually bring it about.
+The Rider Who Is Not Himself
+: A string comes down the spur from the interior with a rider who speaks in a voice that is not his own and does things he watches himself do. The guides' company wants him out of the yards before the news reaches the other strings, and Razanash, who has tried to free him and felt the thing in him reach for her, asks a party to hold her down if it takes her.
 
-The Shaman's Challenger
-: A powerful and charismatic shaman from another tribe arrives claiming to represent a new spiritual movement that rejects traditional shamanic practices in favor of a more direct communion with spirits that requires fewer intermediaries. This shaman draws Razanash's students and admirers away, challenging her authority and suggesting publicly that her methods are old, restrictive, and ineffective. Razanash is torn between defending her practices and her doubt that she even deserves to defend them. The party must investigate the newcomer's true intentions and possibly help Razanash decide whether to engage in direct spiritual confrontation with her rival.
+The Tablet from the Shrine
+: A party brings Razanash a small clay tablet from Zevarad Dathvarun, sealed in goat leather, to be opened only after his death. Razanash asks them what the old man said when he gave it to them, and whether he looked ill.
 
-The Spirit Debt
-: Razanash is approached by a desperate individual who claims a hostile spirit has enslaved them and made them a vehicle for its will; they commit terrible acts but experience them as if watching themselves from outside their own body. Razanash attempts a standard spiritual exorcism, but the entity is far more powerful and resilient than she expected. In attempting to free the person, she herself becomes partially possessed, creating a dangerous situation where Razanash becomes a conduit for the entity's manifestation. The party must help her reclaim her body and mind while discovering what the entity wants and why it has become so entrenched.
+:::secret {title="The Tablet from the Shrine"}
+The tablet tells Razanash where a dry cell cut into the rock behind the seep lies and how to open it. The cell holds the tablets of the practices the elders kept from younger keepers, the deeper and more dangerous workings of water and spirit, and Zevarad has decided that she must choose for herself whether to master them or leave them sealed.
+:::
 
-The Hidden Knowledge
-: Razanash's teacher in the water-shrine lore of [[place-kethramir|Kethramír]], the [[lore-khazrynclt|Tellumi]] elder [[being-zevaradthvrn|Zevarad Dathvarun]], reveals on his deathbed that the official shamanic teachings handed down at the shrine and in the tribe for generations are incomplete—that there are deeper, more dangerous spiritual practices and connections that have been deliberately hidden from younger shamans because they are considered too dangerous or too morally ambiguous for those lacking sufficient wisdom and spiritual development. He gives her cryptic instructions to seek out a hidden library or location where these teachings are preserved, and suggests that she may need to decide whether to let this knowledge remain hidden or to master it and decide its use. The party becomes involved in the quest to locate this hidden knowledge while Razanash wrestles with whether some knowledge is too dangerous to possess.
+The Reading in the North
+: Tijodorghun Savaghur sends for Razanash to come north and read the sky with him at the tribe's camps, and Kesukyemok is telling the fires that the old man's readings have been hers for years. Razanash asks a party to ride north with her and stand with the shamans that night.
+
+:::secret {title="The Reading in the North"}
+Tijodorghun has seen a banner in the sky over the Jobizur grass three times, and he believes it is the sign of the union a man is gathering on the steppe. He has told no one, and he means Razanash to see it beside him without warning, so that he knows whether his old eyes are lying.
+:::

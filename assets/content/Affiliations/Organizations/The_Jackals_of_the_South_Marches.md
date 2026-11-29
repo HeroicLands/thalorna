@@ -100,7 +100,11 @@ The Jackals are [[being-argyrirjckl|Argirira the Jackal's]] creation and hers al
 
 **Hired blades:** The band sells deniable violence—escort and protection, muscle for border feuds, and contract killings and ambushes for patrons who want a thing done where no Dómissa's writ runs. Because the Jackals answer to no House and no marcher clan, employing them keeps a patron's own hands clean.
 
-**Brokered grudges:** Argirira's most exploitable trait is that she can be hired to do what she already means to do. A patron who knows the warlord's hatreds can set the pack on a chosen target for a fraction of its worth, letting her own grievance supply the ferocity. It is exactly this lever that [[being-casiaveric|Kassa Verris]]'s Vilérian agents have pulled, paying through cut-outs to set the Jackals on [[being-lmbhrpdhnn|Lámbira Pédhinion]]—a contract Argirira took as much for the oldest debt she owns as for coin.
+**Brokered grudges:** Argirira's most exploitable trait is that she can be hired to do what she already means to do. A patron who knows the warlord's hatreds can set the pack on a chosen target for a fraction of its worth, letting her own grievance supply the ferocity.
+
+:::secret {title="Brokered grudges"}
+It is exactly this lever that [[being-casiaveric|Kassa Verris]]'s Vilérian agents have pulled, paying through cut-outs to set the Jackals on Lámbira Pédhinion, a contract Argirira took as much for the oldest debt she owns as for coin.
+:::
 
 ## Reputation and Relations
 
@@ -110,7 +114,11 @@ The band's loyalty runs only as deep as its make-up. The Houseless core—the ex
 
 ## A Prize Crosses the Marches
 
-For all their standing as raiders and hired blades, the Jackals have lately become a piece in a far larger game than they bargained for. The fugitive Grammatissa [[being-rshrhssfrn|Rashira of House Safiron]] is crossing the Marches with the stolen [Purple Warrant]{.name data-type="miscgear"}—incontrovertible proof of the matriarchy's corruption, sought by Bethua to burn, by Viléria to wield, and by the [[affiliation-empireakhlth|Empire of Au'Khelathu]] to answer. Viléria's coin, through [[being-casiaveric|Kassa Verris's]] cut-outs, hired the band only to delay the Hound, [[being-lmbhrpdhnn|Lámbira]]—but the Jackals rule the one road that prize must travel, and every faction now knows it. Whoever secures the register could buy the band outright or see it destroyed; and the Jackals, who answer to no one and whose queen has her own bitter score to settle with the realm the register condemns, are the wildcard that every power in the affair must reckon with and none can trust.
+The fugitive Grammatissa [[being-rshrhssfrn|Rashira of House Safiron]] is crossing the Marches on the road the Jackals hold, with the thief-taker Lámbira behind her, and every rider on the western stages knows that the Hound of Bethura has come within Argirira's reach.
+
+:::secret {title="A Prize Crosses the Marches"}
+Rashira carries the stolen [Purple Warrant]{.name data-type="miscgear"}, incontrovertible proof of the matriarchy's corruption, sought by Bethua to burn, by Viléria to wield, and by the [[affiliation-empireakhlth|Empire of Au'Khelathu]] to answer. Viléria's coin, through Kassa Verris's cut-outs, hired the band only to delay the Hound, but the Jackals rule the one road that prize must travel. Whoever secures the register could buy the band outright or see it destroyed, and the Jackals, who answer to no one and whose queen has her own score to settle with the realm the register condemns, are the wildcard that every power in the affair must reckon with and none can trust.
+:::
 
 ## The Present {#present}
 

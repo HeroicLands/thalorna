@@ -16,14 +16,14 @@ data:
   affiliations: {}
   gender: "male"
   species: humanflk
-  born: "676.270"
+  born: "646.270"
   died: null
   height: 5' 2"
   weight: 112 lbs
   frame: scant
   appearance:
     eye_color: brown
-    hair_color: dark_brown
+    hair_color: white
     skin_color: tawny
     complexion: [clear]
     hair_texture: coily
@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Latari is a 44-year-old man who stands 5'2" tall with a scant build. He has tawny skin, dark brown hair, and brown eyes.
+Latari is a 73-year-old man who stands 5'2" tall with a scant build. He has tawny skin, white hair, and brown eyes.
 
 # Dossier {#dossier}
 

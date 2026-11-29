@@ -3,7 +3,7 @@ shortcode: meshaqawise
 name: {full: Meshaqa the Wise, given: Meshaqa, clan: the Wise}
 type: being
 subType: character
-description: "An apothecary of Anlagh-Zetun who served the city's poor for decades and went out as a caravan head scout as far as the Nordlands into her old age—the mentor of Shegas Retha'Mogau and Linta Zu'Zereketu, dead now, whose proof of a conspiracy inside the Mercenaries' Guild still lies hidden in the Shattered Peaks."
+description: "An apothecary of Anlagh-Zetun who served the city's poor for decades and went out as a caravan head scout as far as the Nordlands into her old age—the mentor of Shegas Retha'Mogau and Linta Zu'Zereketu, dead now at an extraordinary age."
 tags: [khelathu]
 data:
   icon: icon-person
@@ -19,7 +19,7 @@ data:
   packFolder: regkhhk
 ---
 
-Meshaqa the Wise was an apothecary of [[place-anlaghzetun|Anlagh-Zetun]] who served the city's poor for decades and died at an extraordinary age. She was also, for as long as her legs would carry her, a caravan head scout—a hard woman who ranged as far as the [[place-nrdlndsrgn|Nordlands]] and taught wild-country craft to the porters and guards who showed a gift for it. Two of the most capable people in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] call her their teacher—[[being-shegasrethmg|Shegas Retha'Mogau]], who inherited her shop, and [[being-lintazuzerkt|Linta Zu'Zereketu]], who learned the road from her—and each of them knew a different half of her. She is dead. What she left behind is not.
+Meshaqa the Wise was an apothecary of [[place-anlaghzetun|Anlagh-Zetun]] who served the city's poor for decades and died at an extraordinary age. She was also, for as long as her legs would carry her, a caravan head scout—a hard woman who ranged as far as the [[place-nrdlndsrgn|Nordlands]] and taught wild-country craft to the porters and guards who showed a gift for it. Two of the most capable people in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] call her their teacher—[[being-shegasrethmg|Shegas Retha'Mogau]], who inherited her shop, and [[being-lintazuzerkt|Linta Zu'Zereketu]], who learned the road from her—and each of them knew a different half of her. She is dead.
 
 ## The Shop
 
@@ -29,7 +29,7 @@ Meshaqa set up as an apothecary in Anlagh-Zetun's warehouse district while still
 
 The shop did not hold her. For much of every year Meshaqa went out as head scout to the caravan master **[[being-leftazumeqet|Lefta Zu'Meqetu]] (Lefta the Keen-Eyed)**, whose trains carried the trade of Au'Khelathu across the [[place-vylarianse|Vilérian Sea]] and onward overland through the [[place-midhalnrgn|Midhalión country]] and into the Nordlands, and she kept that post into her old age, leaving the shop in her apprentice's hands while she was gone. She went ahead of the caravan and came back to it: reading the ground and the wind, calling the weather, finding the camps that were hidden and the beasts that were not yet seen, and choosing the one line a laden train could take through country that offered a dozen it could not. She was exact, and she did not forgive carelessness, because a scout who misses a sign gets a caravan killed. Those who worked under her remember a woman in her late sixties with no softness in her at all, who was nonetheless the person every porter wanted beside them when the road went wrong.
 
-The Nordlands run was the longest Lefta's caravans made, and Meshaqa knew the far end of it better than anyone in his service: the pass road climbing from [[place-tvarnmark|Tvarnmark]] in the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], and above it the [[place-shtrdpks|Shattered Peaks]], five leagues of broken stone where a cache set in the right cleft is safe from anyone who does not already know the cleft.
+The Nordlands run was the longest Lefta's caravans made, and Meshaqa knew the far end of it better than anyone in his service: the pass road climbing from [[place-tvarnmark|Tvarnmark]] in the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], and above it the [[place-shtrdpks|Shattered Peaks]], five leagues of broken stone that she crossed more often than any scout in his service.
 
 The two callings were one craft to her. A head scout in wild country is also the caravan's healer, and what grows along a route, what stops bleeding, what brings a fever down and what kills was knowledge she carried in both directions—learned on the road, refined in the shop, and taken back out again.
 
@@ -43,12 +43,12 @@ The two teachings are one. A scout who misses a sign kills a caravan; an apothec
 
 ## Her Death
 
-Meshaqa died in Anlagh-Zetun at an extraordinary age, a few years after Linta came under her, still going out with the caravans until the last season she could. Shegas inherited the shop and its philosophy and has made of it what her teacher would recognize—a destination for the city's poorest, treated whether or not they can pay. Linta, on the road, learned of the death late, and what reached her carried something more than grief.
+Meshaqa died in Anlagh-Zetun at an extraordinary age, a few years after Linta came under her, still going out with the caravans until the last season she could. Shegas inherited the shop and its philosophy and has made of it what her teacher would recognize—a destination for the city's poorest, treated whether or not they can pay. Linta, on the road, learned of the death late.
 
-## What Remains
-
+:::secret {title="What Remains"}
 Wounded men talk to the woman who dresses their wounds. Over her years in the warehouse district Meshaqa treated guards and drivers off caravans that had been reported lost, and she knew the trade well enough to hear what their accounts added up to: senior officers of the Mercenaries' Guild of Au'Khelathu in league with bandit companies, arranging the robberies and sharing the indemnities paid out on a lost caravan. She gathered proof of it, and she gathered it the way she scouted a route—patiently, exactly, and without telling anyone what she was doing.
 
 She did not keep the proof in the shop. On the last Nordlands run she made, she carried it north and set it in the Shattered Peaks, at a spot only Linta knows how to reach—a cleft Meshaqa had shown her on an earlier crossing. Her final message, arranged to reach Linta after her death, says that she is dead and where the proof lies. It says nothing about what Linta should do with it.
 
 The shop holds the rest of what she knew. Her records, now in Shegas's keeping, name who was treated for what and when, and among the names are men from caravans the Guild paid out on. Anyone inside the Guild who learns that Meshaqa kept notes has a reason to want them, and Shegas does not yet know what she is holding.
+:::

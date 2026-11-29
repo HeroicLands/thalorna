@@ -16,14 +16,14 @@ data:
   affiliations: {}
   gender: "male"
   species: humanflk
-  born: "680.104"
+  born: "652.104"
   died: null
   height: 5' 9"
   weight: 161 lbs
   frame: medium
   appearance:
     eye_color: amber
-    hair_color: black
+    hair_color: grey
     skin_color: ebony
     complexion: [clear]
     hair_texture: coily
@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Thalegezu is a 40-year-old man who stands 5'9" tall with a medium build. He has ebony skin, black hair, and amber eyes.
+Thalegezu is a 67-year-old man who stands 5'9" tall with a medium build. He has ebony skin, gray hair, and amber eyes.
 
 # Dossier {#dossier}
 

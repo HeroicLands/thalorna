@@ -3,6 +3,7 @@ shortcode: lintazuzerkt
 name: {full: Linta Zu'Zereketu, given: Linta, clan: Zu'Zereketu}
 type: being
 subType: character
+description: "A caravan scout and guard of Gar-Anlaghet, pupil of the late head scout Meshaqa the Wise, who keeps the retainer of the merchant prince Walrethu Qelt'Lefetu for his house's most dangerous routes and has a blood-feud with the Wagalu bandits."
 tags: [heroes-and-knaves, soldiery]
 data:
   banner: khelathubnr
@@ -451,7 +452,7 @@ sohl:
 
 ![[lintazuzerkt|Linta Zu'Zereketu]]{float=top-left}
 
-Linta stands 5'10" tall with a medium build. She has tawny skin, jet black hair, and honey brown eyes. Her features include a slightly arched nose, a tapered chin, generous lips, and honey brows.
+Linta is a rangy woman of twenty-seven, 5'10", with tawny skin, black hair braided tight against her skull, amber eyes, an aquiline nose and a tapered chin. Her hands and forearms are scarred from rock and rope, and her shoulders are broad from climbing.
 
 # Dossier {#dossier}
 
@@ -459,104 +460,87 @@ Linta stands 5'10" tall with a medium build. She has tawny skin, jet black hair,
 
 ### Early Life
 
-Born to the [Zu'Zereketu clan]{.name data-type="affiliation/lineage"} in the fertile valleys of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], Linta grew up watching her mother's brothers manage trade caravans between distant cities. Where other children played at merchant games, she scrambled up cliffside trails and learned to read the land like her elders read ledgers. Her mother, a priestess of [[affiliation-uznera|Uzn'era]], blessed her daughter's natural agility with sacred oils before each journey, whispering prayers to the goddess of fertility and life's bounty for safe travels. This bond to the divine marked Linta early, though she would never serve in any temple—her calling lay elsewhere.
+Linta was born to the [Zu'Zereketu clan]{.name data-type="affiliation/lineage"} of the delta, and grew up watching her mother's brothers run trade caravans up and down the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Where other children played at merchants, she scrambled up the levees and the walls of the old granaries. Her mother, a priestess of the [[affiliation-uznera|Faith of Uzn'era]], blessed her with sacred oils before each journey, and Linta keeps the goddess's prayers though she never served in a temple.
 
 ### Training and Path
 
-At thirteen, Linta convinced a weathered caravan master named **[[being-leftazumeqet|Lefta]] the Keen-Eyed** to hire her as a porter. Within two seasons, her rare climbing ability and innate awareness caught the attention of the caravan's head scout, [[being-meshaqawise|Meshaqa the Wise]], a hard woman in her late sixties who taught Linta everything about reconnaissance, evasion, and survival in wild country. Under Meshaqa's tutelage, Linta learned to move silently through scrubland and avoid bandits' notice, and to read wind patterns, predict weather, and understand the subtle signs of dangerous predators or hidden camps. She earned her first scout's blade at twenty, marking her official entry into [[affiliation-linqeztkhlth|Lin'Qeztu elu Au'Khelathu]], the Mercenaries' Guild of Au'Khelathu.
+At thirteen Linta talked the caravan master [[being-leftazumeqet|Lefta Zu'Meqetu]], called the Keen-Eyed, into hiring her as a porter. Within two seasons her climbing and her awareness caught the eye of his head scout, [[being-meshaqawise|Meshaqa the Wise]], already an old woman, who taught her reconnaissance, evasion and survival in wild country: how to move silently through scrub, read the wind and the weather, and find a hidden camp by its signs. Meshaqa died a few years later, still going out with the caravans until the last season she could. Linta earned her scout's blade at twenty and entered [[affiliation-linqeztkhlth|Lin'Qeztu elu Au'Khelathu]], the chartered body that vouches for paid soldiers in the empire.
 
 ### Current Situation
 
-Now at twenty-eight, Linta stands as one of the most in-demand caravan guards in the southern routes, known for her ability to spot trouble from miles away and her uncanny luck in avoiding catastrophe. She works regularly for Merchant Prince [[being-walrthqltlft|Walrethu Qelt'Lefetu]], a shrewd trader whose caravans have never been successfully robbed under her watch. Recent seasons have seen her considering other opportunities—rumor speaks of bandits more organized and vicious than before, and Linta wonders if the old ways of caravan guarding are becoming obsolete. She maintains her position with the Mercenaries' Guild while exploring opportunities to guide adventurers through treacherous terrain.
+Linta is the scout the merchant prince [[being-walrthqltlft|Walrethu Qelt'Lefetu]] keeps on permanent retainer for the worst of his house's routes, and his caravans have never been robbed under her watch. Between journeys she lives in [[place-garanlaghet|Gar-Anlaghet]], where the house's wagons load at the bonded warehouses behind the quays. The [[affiliation-wagalu|Wagalu]], the bandit kin who work the southern routes, have sworn a blood-grudge against her for the robberies she has foiled.
 
 ## Psyche
 
 ### Personality
 
-Linta is a woman of few words, her manner of speech honed by years of silent reconnaissance and the constant need to listen to every sound around her. She possesses a sharp, wry humor that emerges in tense moments, using wit as both a relief and a way to put anxious caravan members at ease. Those who work with her appreciate her steadiness—in moments of danger, she never panics, instead becoming almost eerily calm as she assesses threats and charts escape routes. However, her recklessness is well known among her peers; she will often take risks that more cautious scouts would avoid, believing that speed and daring can accomplish what patience cannot. She has little patience for clerkish details or lengthy explanations, preferring action to words.
-
-Despite her dangerous occupation, Linta possesses a real warmth for those she trusts, and she is fiercely loyal to companions who prove themselves reliable. She respects courage and competence above all else, and looks down on cowardice with barely concealed disdain. Her relationship with authority is complicated—she accepts the structure of the Mercenaries' Guild because it provides work, but she chafes at unnecessary hierarchy and rules that seem designed more for comfort than survival.
+Linta is a woman of few words, honed by years of listening for every sound. She has a sharp, wry humor that surfaces in tense moments, and in danger she grows eerily calm. She is also reckless, and takes risks a cautious scout would not. She is warm and fiercely loyal to the few who prove reliable, and has little patience for clerks or long explanations.
 
 ### Motivation
 
-Linta seeks to test herself against increasingly difficult challenges, driven by an unspoken fear that she will one day become predictable, soft, or obsolete. The thrill of a successful scouting mission, the moment when her preparations prevent a disaster, and the quiet satisfaction of bringing a dangerous caravan safely through hostile territory all feed a deeper hunger: the need to know that she is worthy, that her skills matter, that she has not wasted the gifts she believes the goddess of fertility blessed her with. Beyond personal achievement, Linta harbors a protective instinct toward the merchants and common folk she escorts, seeing in their vulnerability a responsibility she takes seriously. She dreams of eventually establishing her own network of scouts and training the next generation, leaving a legacy that will outlast her active years.
+She tests herself against harder and harder routes, afraid of becoming predictable or soft. She feels a real duty to the merchants and common folk she escorts, and she wants one day to train scouts of her own.
 
 ### Strengths
 
-Perception and Awareness
-: Linta's keen honey-brown eyes and heightened senses allow her to perceive threats and opportunities long before others. Her awareness and perception make her indispensable at detecting ambushes, hidden dangers, or suspicious movements.
+Perception
+: She spots an ambush or a hidden camp long before anyone else.
 
-Masterful Stealth and Climbing
-: Linta can cross terrain others find impassable and move through hostile territory unseen. She can scale cliff faces, cross rooftops, and scout enemy positions without detection.
+Stealth and climbing
+: She crosses ground others find impassable and moves through hostile country unseen.
 
-Combat Versatility
-: Her archery and swordplay make her a dangerous fighter in both ranged and close-quarters combat. She can adapt her approach based on the situation, making her effective in almost any conflict.
+Bow and blade
+: She fights well at range and up close.
 
-Survival Mastery
-: Linta can procure food, water, and shelter in harsh wilderness conditions. She reads animal signs, predicts weather patterns, and navigates by stars and landmarks.
-
-Swift Initiative and Tactical Response
-: Her dexterity and agility allow her to act quickly in chaotic situations, position herself advantageously, and change her tactics rapidly during combat.
+Survival
+: She finds food, water and shelter in hard country and navigates by stars and landmarks.
 
 ### Weaknesses
 
-Recklessness and Overconfidence
-: Linta's tendency to rush into dangerous situations without fully evaluating all risks has gotten her companions injured. She sometimes assumes her superior skills can overcome any obstacle, leading to close calls that could have been fatal.
+Recklessness
+: She rushes into danger and has gotten companions hurt.
 
-Weak Reasoning and Creativity
-: Weak in reasoning and invention, Linta struggles with complex problem-solving and long-term planning. She is better at responding to immediate threats than preventing future ones through careful strategy.
+Short sight
+: She answers the danger in front of her better than she plans against the next one.
 
-Limited Diplomatic Skills
-: Her poor eloquence and moderate charm make her ineffective in negotiations or persuasion. She often alienates people through blunt speech and lacks the finesse to handle political situations gracefully.
-
-Emotional Restraint and Empathy
-: Linta can seem cold or indifferent to others' emotional needs. She focuses on practical concerns and may miss important social cues or fail to comfort companions in distress.
-
-Physical Limitations
-: Though athletic and agile, Linta's moderate strength means she cannot match heavily armored warriors in raw power. Prolonged physical contests against superior strength can tire her quickly.
+Bluntness
+: She negotiates badly and alienates people with plain speech.
 
 ## Social
 
 ### Patrons
 
-Merchant Prince [[being-walrthqltlft|Walrethu Qelt'Lefetu]]
-: A shrewd and successful trader who employs Linta as his primary scout and caravan guard. He pays extremely well and respects her independence, making him her most consistent patron. Qelt'Lefetu trusts Linta's judgment implicitly and often acts on her tactical recommendations.
+- [[being-walrthqltlft|Walrethu Qelt'Lefetu]]: the merchant prince who keeps her on retainer as his house's chief scout and acts on her advice.
+- [[being-leftazumeqet|Lefta Zu'Meqetu]]: the caravan master who first hired her as a porter, now a friend and occasional employer who runs his trains from the capital.
 
-Caravan Master Lefta the Keen-Eyed
-: Her early mentor who first hired her as a porter, Lefta remains a friend and occasional employer. Though he rarely travels the trade routes himself anymore, managing a large operation from his warehouse in the capital, he recommends Linta to other caravan masters seeking reliable protection.
+### Teachers
 
-[[affiliation-linqeztkhlth|Lin'Qeztu elu Au'Khelathu]]
-: The formal institution that recognizes her as a guard and provides a steady stream of work. Guild contacts occasionally request her specifically for high-value or dangerous routes.
+- [[being-meshaqawise|Meshaqa the Wise]]: Lefta's head scout, who taught her the scout's craft and is dead.
 
 ### Enemies
 
-[[affiliation-wagalu|The Wagalu]]
-: A bandit gang that has plagued the southern trade routes for three years. Their leader, [Kraed Hardscale]{.name data-type="being/npc"}, harbors deep resentment toward Linta after she foiled six separate robbery attempts, twice escaping their ambushes with minimal losses. Kraed has sworn a blood oath to kill her.
-
-Scout [Malachar]{.name data-type="being/npc"}
-: A rival scout employed by competing merchant houses who views Linta as a threat to his own livelihood. He spreads rumors about her recklessness and has twice attempted to sabotage her caravans, though he lacks Linta's skill and has always been caught.
+- [[affiliation-wagalu|The Wagalu]]: the bandit kin of the southern routes, who hold a blood-grudge against her.
 
 ### Affiliations
 
-Mercenaries' Guild of Au'Khelathu
-: The primary organization that regulates her work and provides access to jobs. She maintains good standing and is considered one of the guild's most valuable members.
-
-[[affiliation-linzwrtqltlf|Lin'Zuwaret elu Qelt'Lefetu]]
-: Informal affiliation with Merchant Prince Qelt'Lefetu's extensive trade network, giving her access to supplies, safe houses, and information along the major trade routes.
+- [[affiliation-linqeztkhlth|Lin'Qeztu elu Au'Khelathu]]: a guard in good standing.
+- [[affiliation-linzwrtqltlf|Lin'Zuwaret elu Qelt'Lefetu]]: the scout on the house's retainer.
+- [[affiliation-uznera|Faith of Uzn'era]]: a lay devotee.
 
 ## Plot Hooks
 
-The Mysterious Caravan
-: A wealthy merchant from a distant land approaches Linta with an unusual proposal—she must escort a sealed caravan across the most dangerous route in the region, but she is forbidden from knowing what cargo she protects or who the true employer is. The pay is extraordinary, enough to fund her dream of establishing a scout school, but rumors suggest the shipment contains something that the Empire itself would desperately want to intercept. As Linta's caravans begin to encounter increasingly organized opposition, she realizes that someone has leaked her route to multiple factions competing for the mysterious cargo.
+The Sealed Wagons
+: Walrethu's house takes a sealed cargo out of the bonded warehouses of Gar-Anlaghet under a foreign factor's seal, bound west by the trade road, and Linta is forbidden to know what it carries or for whom. Two days out the wagons meet an ambush laid exactly where the route turns, and a second one the day after. Linta asks a party to ride with the wagons and learn who sold the route.
+
+:::secret {title="The Sealed Wagons"}
+A customs-scribe who entered the seals in the rolls sold the route twice over, to the Wagalu and to a foreign factor's agents who want the cargo for themselves. The chests hold Khelathi silver going west by the trade road to a Bethuan Trade-House, earnest money from the Halzi'a's correspondents for the grain he presses the Bethuans to sell, and the factor's agents mean the sale to fail.
+:::
 
 Meshaqa's Final Message
-: Word reaches Linta that her old mentor, Meshaqa the Wise, is dead, and that before she died she hid in the [[place-shtrdpks|Shattered Peaks]]—at a spot only Linta knows how to reach—the proof she had gathered of a conspiracy inside the Mercenaries' Guild: senior officers in league with bandit companies, arranging the robberies and sharing the indemnities paid out on a lost caravan. Linta can expose it and break the guild she helped build, or keep silent and live with what she knows.
+: A message from Meshaqa reaches Linta long after the old scout's death, asking her to go to a cleft in the [[place-shtrdpks|Shattered Peaks]] that Meshaqa once showed her on a Nordlands crossing, and to take only people she trusts. Linta asks a party to cross the sea and climb with her.
 
-The Refugee Caravan
-: Linta is hired to protect a caravan of refugees fleeing political persecution in a neighboring kingdom. Unlike her usual merchant runs, these people are desperate, poor, and vulnerable. When the pursuers catch up—elite cavalry sent by the persecuting kingdom—Linta finds herself defending civilians rather than cargo. The situation forces her to choose between her sworn duty to protect goods and her unexpected maternal instinct to shield the refugees, particularly a young girl who reminds her of herself at that age.
+:::secret {title="Meshaqa's Final Message"}
+In the cleft lies the proof Meshaqa gathered in secret from the wounded guards and drivers she treated: senior officers of Lin'Qeztu elu Au'Khelathu in league with bandit companies, arranging the robberies and sharing the indemnity paid out on a lost caravan. The message says where the proof lies and nothing about what Linta should do with it, and exposing it breaks the guild that vouches for her.
+:::
 
-Bandit Leader's Daughter
-: Kraed Hardscale, the bandit leader who has sworn to kill Linta, sends an unexpected visitor—his own daughter, a skilled archer named [Lyra Hardscale]{.name data-type="being/npc"}, who reveals that she can no longer support her father's violent methods. Lyra offers to spy on her father's organization from within, helping Linta dismantle the [Crimson Jackals]{.name data-type="affiliation/criminal"}. Whether the enemy's daughter can be trusted is an open question, and if her father discovers the betrayal, Lyra will almost certainly be executed. This alliance could solve Linta's bandit problem, but at the cost of becoming responsible for a young woman's life.
-
-The Caravan Beyond the Maps
-: An aging cartographer seeking to complete his life's work hires Linta to guide a small expedition into unmapped territory beyond the known trade routes. The regions he wishes to explore are rumored to be haunted by ancient spirits and inhabited by dangerous creatures never documented. As Linta leads them deeper into the unknown, she discovers ruins suggesting a lost civilization far more advanced than the current empire, and evidence that something ancient and immensely powerful sleeps in the depths. The cartographer reveals he is not simply curious—he believes these ruins contain knowledge that could transform the entire empire, and he is willing to stop at nothing to claim it.
+The Wagalu Kinswoman
+: A young archer of the Wagalu comes to Linta at the caravan yards and offers to betray her own kin, who keep no written debts and hold every obligation within the family. Linta does not know whether the girl means it or is the bait for the ambush the Wagalu have sworn, and she asks a party to keep the girl close while they find out.

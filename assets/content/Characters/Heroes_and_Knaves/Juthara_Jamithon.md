@@ -3,6 +3,7 @@ shortcode: juthrjmthn
 name: {full: Júthara Jamithon, given: Júthara, clan: Jamithon}
 type: being
 subType: character
+description: "A physician and natural philosopher of Oshira, pupil of the physician Tabira Thamidon, who fought a fever in the villages of the interior, carries a scar from it across her stomach, and is known for her learning and for five years she does not account for."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -465,104 +466,81 @@ sohl:
 
 ![[juthrjmthn|Júthara Jamithon]]{float=top-left}
 
-Júthara stands 5'11" tall with a medium build. She has warm amber skin, black hair, and brown eyes. Her features include a narrow face, a noble nose, a smooth jawline, elegantly curved brows. A distinguishing mark is a scar running across the stomach.
+Júthara is a tall woman of thirty-three, 5'11", with warm golden skin, shoulder-length wavy black hair, brown eyes under arched brows, a narrow face and a long, fine nose. A puckered scar runs across her stomach where a fever-mad villager's knife opened it. Her fingertips are stained yellow-brown from the herbs she grinds.
 
 # Dossier {#dossier}
 
-Born into the [Jamithon family]{.name data-type="affiliation/lineage"} during the height of the [[affiliation-mtrrchybth|Matriarchy of Bethua]]'s intellectual renaissance, Júthara was destined for scholarly pursuits from birth. Her childhood was spent in vast libraries of the capital, where she devoured texts on mathematics, medicine, and the arcane arts with an insatiable hunger. Under the tutelage of the physician **[[being-tabirathamid|Tabira Thamidon]], called the Wise**, she mastered the complexities of herbal medicine and natural philosophy, earning her credentials as a healer by her early twenties.
+Júthara was born to the [Jamithon family]{.name data-type="affiliation/lineage"} of [[place-ashira|Oshira]], a lettered household of the coastal canton of the [[affiliation-mtrrchybth|Matriarchy of Bethua]] that keeps accounts for the press-yards of [House Khalath-Mara]{.name data-type="affiliation/lineage"}. She read everything the House's factors left lying about and much they did not, and under the physician [[being-tabirathamid|Tabira Thamidon]], called the Wise, she learned herbal medicine and natural philosophy, earning her standing as a healer by twenty-two.
 
-Her career took a darker turn when she accepted a commission from [The Matriarch's Council]{.name data-type="affiliation/governmental"}, the ruling council, to investigate a plague spreading through the outer provinces. During fieldwork in a remote village, she was attacked by infected victims who had turned feral—the source of her abdominal scar. She survived, but the experience transformed her from a clinical scholar into one obsessed with understanding the boundary between disease and corruption of the soul. For five years she disappeared from public life, conducting controversial experiments that earned her considerable censure.
+At twenty-three she took a commission from the [[affiliation-orderwaters|Order of the Waters]] to learn whether a fever spreading through the villages of the interior strips traveled in the channels the priestesses keep. In one village the sick turned on the strangers who came to treat them, and one opened her stomach with a sickle; she survived, and the fever burned out with the dry season. For the next five years she withdrew from the town and from her pupils, and the work she did in those years earned her the censure of the women who had trained her. She has not said what it was.
 
-Now at thirty-four years of age, Júthara has emerged as a controversial but respected voice in [[lore-bethuanclt|Bethuian]] scholarship. She maintains her own research laboratory in the capital and teaches select apprentices, blending traditional knowledge with radical new methodologies. Despite—or perhaps because of—her checkered past, she has become instrumental in advancing the Matriarchy's understanding of medicine and natural philosophy.
+She is thirty-three now, back in Oshira, and a controversial but respected voice in [[lore-bethuanclt|Bethuan]] medicine. She keeps a workroom above the cooperages on the quay, treats the sick of the yards and the wine-houses, and teaches a few apprentices her methods. The House's factors call her when a convoy crew falls ill, and the Hégissa's court calls her when a death needs explaining.
 
 ## Psyche
 
 ### Personality
 
-Júthara is a woman of fierce intellect and equally fierce conviction. Her mind moves with the speed of lightning, grasping implications and connections that escape ordinary scholars. She speaks with precise eloquence, though her words often carry an edge of impatience with slower minds. There is a melancholy undertone to her demeanor, a sense that she carries knowledge of terrible truths the world would prefer to ignore. Yet this darkness is balanced by moments of unexpected warmth, particularly when teaching promising students or discussing theoretical breakthroughs with peers who can match her intellect.
-
-She is deeply self-critical, often more harsh on herself than any external critic could be. This perfectionism drives her brilliance but also creates a tendency toward isolation and doubt. In social settings, she can be awkward and occasionally dismissive of pleasantries, though those who take time to know her discover a dry wit and real (if guarded) affection for those she trusts.
+Júthara has a fierce intellect and less patience for slower minds than a teacher should. She speaks precisely, grasps implications quickly and carries an air of melancholy she does not explain. She is warm with promising students and with peers who can match her, and awkward with everyone else, dismissive of pleasantries and harder on herself than any critic.
 
 ### Motivation
 
-Júthara is driven by an almost obsessive need to understand the forces that corrupt flesh and spirit. She believes that knowledge—no matter how terrible or morally ambiguous—is preferable to ignorance. She seeks not merely academic advancement but actual breakthroughs that might prevent others from suffering the horrors she witnessed in that plague-struck village. Beneath her scholarly facade lies a woman determined to pierce the veil between the natural and supernatural, convinced that such understanding is humanity's best defense against the encroaching darkness.
+She wants to understand what the fever did to the people who turned on her, and whether a sickness can corrupt a mind as well as a body. She believes that knowledge, however it is won, is better than ignorance, and she wants the next outbreak caught before it reaches a second village.
 
 ### Strengths
 
-Brilliant Theorist
-: A reasoning and creativity score of 17-18 makes Júthara capable of formulating entirely new frameworks for understanding complex phenomena. She regularly publishes innovative works that reshape scholarly discourse.
+Physician
+: She diagnoses conditions other healers do not recognize and knows the herbs of the coast and the interior.
 
-Master of Medicine
-: With Physician and multiple language skills at 17, combined with extensive training in Herbal Lore, she is among the finest healers in the Matriarchy, capable of diagnosing conditions others cannot recognize.
+Natural philosopher
+: She reasons from what she sees to new explanations, and writes them down well enough to teach.
 
-Skilled Communicator
-: Her Discourse and Theatrics at 17 allow her to present complex ideas with compelling eloquence, making her an effective teacher and public speaker.
-
-Disciplined Researcher
-: High scores in Script, Mathematics, and Ritual reflect a methodical approach to investigation; she leaves no stone unturned in her scholarly pursuits.
-
-Perceptive Observer
-: With Perception at 16, she notices subtle signs in both nature and human behavior that guide her research and diagnoses.
+Observer
+: She notices the small signs in a body or a room that lead to a diagnosis.
 
 ### Weaknesses
 
-Perfectionist Paralysis
-: Her relentless self-criticism sometimes prevents her from completing projects or sharing work she deems "not yet ready," frustrating colleagues and benefactors alike.
+Perfectionist
+: She withholds work she judges not ready, and frustrates the people who pay for it.
 
-Isolated Scholar
-: Poor physical attributes (Strength 11, Dexterity 13) and minimal combat training mean she is entirely dependent on others for physical protection.
+No fighter
+: She depends on others for protection outside the town.
 
-Morally Ambiguous Methods
-: Her willingness to conduct ethically questionable experiments has made her controversial; some view her as dangerously unhinged.
-
-Time Management
-: Despite her intelligence, she struggles to organize her workload, often emerging from her laboratory after days without proper rest or sustenance.
-
-Emotional Reticence
-: She struggles to form close emotional bonds, sometimes appearing cold or uncaring when she is merely socially uncertain.
+A reputation with a hole in it
+: The five years she does not account for are the first thing her rivals mention.
 
 ## Social
 
 ### Patrons
 
-The Matriarch's Council
-: Officially, she serves the ruling body of [[affiliation-mtrrchybth|Bethua]], conducting investigations and providing medical consultation on matters of state health.
-
-Tabira the Wise
-: Her elderly mentor and former primary teacher, though now retired, continues to provide guidance and occasionally supplies rare components for her experiments.
-
-Master Archivist [Solene]{.name data-type="being/npc"}
-: The keeper of the [Great Library]{.name data-type="place/structure"}, who has protected Júthara's reputation and provided her with access to restricted texts in exchange for her discoveries.
-
-### Enemies
-
-[The Traditionalist Cabal]{.name data-type="affiliation"}
-: A loose coalition of conservative scholars who view her methods as heretical, actively working to discredit her findings and block her publications.
-
-Herald-Priest [Matthias]{.name data-type="being/npc"}
-: A religious authority who considers her research blasphemous and has publicly condemned her medical practices as sorcery.
+- [[being-tabirathamid|Tabira Thamidon]]: the physician who taught her, retired and elderly, who still advises her and supplies the rare herbs she cannot buy on the quay.
 
 ### Affiliations
 
-[The Scholars' Guild of Bethua]{.name data-type="affiliation/guild"}
-: The primary organization of her profession, though her relationship with it is contentious—she frequently challenges their orthodoxies.
+- [[affiliation-mtrrchybth|Matriarchy of Bethua]]: a free woman of Oshira and a physician of standing.
+- [[affiliation-olvenia|Faith of Ólvenia]]: a lay devotee.
 
-[The Circle of Natural Philosophy]{.name data-type="affiliation"}
-: A secret society of reform-minded scholars who meet to discuss radical new ideas beyond the scrutiny of traditionalists.
+:::secret {title="The five years"}
+In the years after the fever Júthara bought the labor-bonds of three bound men of an interior village who had survived it, through a House steward who asked no questions, and kept them in a shed above the press-yards while she tried remedies on them and watched what the fever had left in their minds. One of them died of a preparation she gave him. The steward knows, and nobody else alive does.
+:::
 
 ## Plot Hooks
 
-The Plague Returns
-: A messenger arrives at Júthara's laboratory bearing news that symptoms matching the plague she once fought have appeared in three different settlements simultaneously—far too coordinated to be natural spread. Investigation suggests someone may be deliberately spreading the disease. Júthara must decide whether to alert the authorities (risking her research being seized) or investigate covertly, which requires assistance from people of action she doesn't naturally trust.
+The Fever in the Holds
+: A crew loading wine for the Khelathi convoy falls sick with a fever that looks like the one Júthara fought in the interior. The holds are fuller than the convoy can carry, and the factors of Khalath-Mara want the ship to sail before the Harbor-Mistress can hold it. Júthara asks a party to keep the crew ashore and learn where the first sailor caught it.
 
-The Forbidden Experiment
-: A mysterious patron offers Júthara unlimited resources and access to restricted subjects—criminals and beggars—to continue her most controversial research into the boundary between natural disease and supernatural corruption. The offer is tempting and the patron's motives initially seem purely scientific, but evidence gradually emerges that they are actually seeking a way to weaponize her discoveries. She must navigate whether to proceed for the sake of knowledge or step back from a project that could transform her into a tool of destruction.
+The Jar-Makers' Quarter
+: A cough is spreading through the pallet-houses of the jar-makers' quarter on the road to [[place-avenia|Avenia]], where the carters bound for the Okharik frontier lodge while they wait for an escort. Júthara wants a party to find which road the first sick carter came in on.
 
-Tabira's Secret
-: Her beloved mentor **Tabira the Wise** is dying from a condition Júthara cannot diagnose. During a desperate attempt to understand the illness, she discovers evidence in Tabira's private notes that her mentor was herself involved in the plague research thirty years ago—and may have caused the outbreak Júthara spent five years investigating. Júthara must choose between confronting Tabira and potentially losing her final years together, or burying the truth and living with the knowledge that justice may never come.
+Tabira's Notebooks
+: Tabira Thamidon is dying of a wasting Júthara cannot name, and has asked that her notebooks be burned unread when she is gone. Júthara asks a party to bring the notebooks to her first.
 
-The Alchemical Breakthrough
-: A young alchemist from outside the Matriarchy arrives with evidence of a transmutation process that could revolutionize medicine. However, the process requires components Júthara knows to be fundamentally corrupting—things that should not be mixed in the natural world. She must decide whether to suppress potentially world-changing knowledge or explore it despite her grave reservations about the consequences.
+:::secret {title="Tabira's Notebooks"}
+Tabira's notebooks show that she was in the interior villages the spring before the fever, dosing the channel water of one of them with a preparation of her own, and they do not say why. Whether her mentor began the outbreak Júthara spent five years studying is the question the notebooks raise and do not answer.
+:::
 
-Invitation to Darkness
-: The mysterious individual causing the plague deliberately sends Júthara a message, revealing that they know about her five-year disappearance and her most shameful experiments. They offer her a choice: join them in exploring the true nature of the corruption she discovered, or watch as they reveal her secrets to the Council, destroying her life's work and reputation. Refusal is not really an option, forcing her into an alliance with forces she does not understand.
+The Letter at the Workroom
+: A letter left at Júthara's door names what she did in her five years away and asks for her written remedies in return for silence. She wants a party to find who wrote it before the Hégissa's court hears of it.
+
+:::secret {title="The Letter at the Workroom"}
+The writer is the steward who sold her the bound men's bonds. He means to sell her remedies to the Houses of the interior as his own, and he has kept the bill of sale with her seal on it.
+:::
