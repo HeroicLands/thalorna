@@ -10081,6 +10081,23 @@ data:
     - {name: Delalenna, tongue: vylari, built: ["delal-", "-enna"], gloss: market village}
     - {name: Nekaimenna, tongue: vylari, built: ["nekaim-", "-enna"], gloss: shrine village}
     - {name: Karlenna, tongue: vylari, built: ["karl-", "-enna"], gloss: charcoal village}
+    - {name: Kalpezenna, tongue: vylari, built: ["kalpez-", "-enna"], gloss: gate village}
+    - {name: Kurzalenna, tongue: vylari, built: ["kurzal-", "-enna"], gloss: altar village}
+    - {name: Aistrenna, tongue: vylari, built: ["aistr-", "-enna"], gloss: north village}
+    - {name: Usralenna, tongue: vylari, built: ["usral-", "-enna"], gloss: oil village}
+    - {name: Lizelenna, tongue: vylari, built: ["lizel-", "-enna"], gloss: flower village}
+    - {name: Olthimenna, tongue: vylari, built: ["olthim-", "-enna"], gloss: garden village}
+    - {name: Zirenna, tongue: vylari, built: ["zir-", "-enna"], gloss: middle village}
+    - {name: Kolsamenna, tongue: vylari, built: ["kolsam-", "-enna"], gloss: harvest estate}
+    - {name: Elzenna, tongue: vylari, built: ["elz-", "-enna"], gloss: ash estate}
+    - {name: Grelthenna, tongue: vylari, built: ["grelth-", "-enna"], gloss: stag estate}
+    - {name: Talenna, tongue: vylari, built: ["tal-", "-enna"], gloss: stone estate}
+    - {name: Varthenna, tongue: vylari, built: ["varth-", "-enna"], gloss: ram stead}
+    - {name: Zurgalenna, tongue: vylari, built: ["zurgal-", "-enna"], gloss: camp village}
+    - {name: Ganothora, tongue: vylari, built: ["ganoth-", "-ora"], gloss: pass height}
+    - {name: Drekkarenna, tongue: vylari, gloss: "Drekkar's stead"}
+    - {name: Zedkarenna, tongue: vylari, built: ["zedkar-", "-enna"], gloss: "shepherd's stead"}
+    - {name: Nelvora, tongue: vylari, built: ["nelv-", "-ora"], gloss: cold height}
   retired:
     - {form: Campus Vylaris, instead: Vilarpolthamis, why: an Earth phrase for the city commons}
     - {form: Viridarium, instead: Velmiros, why: an Earth word for the city green}
@@ -10837,6 +10854,36 @@ data:
     - {form: Vylari, instead: Vilari, why: respelled to Pronouncing Thalorna}
     - {form: Vylaris, instead: Vilaris, why: respelled to Pronouncing Thalorna}
     - {form: Helonic, instead: Helonik, why: respelled to Pronouncing Thalorna}
+    - {form: Sorrenza, instead: Kurzalenna, why: "a name from Earth, for a village of Alessa"}
+    - {form: Vellano, instead: Aistrenna, why: "a name from Earth, for a village of Alessa"}
+    - {form: Olivetta, instead: Usralenna, why: "a name from Earth, for a village of Alessa"}
+    - {form: Belluno, instead: Lizelenna, why: "a name from Earth, for a village of Alessa"}
+    - {form: Florenza, instead: Olthimenna, why: "a name from Earth, for a village of Alessa"}
+    - {form: Nervia, instead: Zirenna, why: "a name from Earth, for a village of Alessa"}
+    - {form: Sennfeld, instead: Kolsamenna, why: "a name from Earth, for an estate of Hilen"}
+    - {form: Brennfeld, instead: Elzenna, why: "a word of an Earth tongue, for an estate of Hilen"}
+    - form: Granholt
+      instead: Grelthenna
+      why: "a word of an Earth tongue, for an estate of Hilen"
+    - {form: Stonemere, instead: Talenna, why: "a word of an Earth tongue, for an estate of Hilen"}
+    - form: Greythorn
+      instead: Varthenna
+      why: "a word of an Earth tongue, for a herding stead of Moktur"
+    - form: Ironcamp
+      instead: Zurgalenna
+      why: "a word of an Earth tongue, for a mining camp of Moktur"
+    - form: Highfell
+      instead: Ganothora
+      why: "a word of an Earth tongue, for a watchtower-village of Moktur"
+    - form: "Drekkar's Steading"
+      instead: Drekkarenna
+      why: "a phrase of an Earth tongue, for a herding stead of Moktur"
+    - form: Wolfstead
+      instead: Zedkarenna
+      why: "a word of an Earth tongue, for a herding stead of Moktur"
+    - form: Coldreach
+      instead: Nelvora
+      why: "a word of an Earth tongue, for a watchtower-village of Moktur"
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

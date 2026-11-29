@@ -110,7 +110,7 @@ data:
       population: {actual: 980}
       market: local
       notes: "A village of the grain valleys below Belekos, whose surplus goes up to the merchant houses' granaries."
-    - settlement: Kaldera
+    - settlement: Kalpezenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -119,7 +119,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 650}
       market: local
-      notes: "A village on the great road into the capital, half a day from the market at Delara."
+      notes: "Gate village. A village on the great road into the capital, half a day from the market at Delara."
     - settlement: Tibrenna
       polity: affiliation-provinclys
       location: place-alyssa
@@ -130,7 +130,7 @@ data:
       population: {actual: 900}
       market: local
       notes: "A village of country villas in the hills near Vennara, where senatorial families keep their estates."
-    - settlement: Sorrenza
+    - settlement: Kurzalenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -139,7 +139,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 480}
       market: local
-      notes: "A village below the hilltop precinct of Kalvaris, whose people sell at its temple market."
+      notes: "Altar village. A village below the hilltop precinct of Kalvaris, whose people sell at its temple market."
     - settlement: Marvale
       polity: affiliation-provinclys
       location: place-alyssa
@@ -160,7 +160,7 @@ data:
       population: {actual: 940}
       market: local
       notes: "A village of the inner farm-and-villa country, a half-day's road from Lentora."
-    - settlement: Vellano
+    - settlement: Aistrenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -169,7 +169,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 560}
       market: local
-      notes: "A village on the old north road, a day short of Soraks."
+      notes: "North village. A village on the old north road, a day short of Soraks."
     - settlement: Pradio
       polity: affiliation-provinclys
       location: place-alyssa
@@ -190,7 +190,7 @@ data:
       population: {actual: 840}
       market: local
       notes: "A village of olive and vine terraces in the hills behind Velisara."
-    - settlement: Olivetta
+    - settlement: Usralenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -199,7 +199,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 610}
       market: local
-      notes: "A village of olive terraces in the hill country, whose oil goes to the villa presses."
+      notes: "Oil village. A village of olive terraces in the hill country, whose oil goes to the villa presses."
     - settlement: Tarsenna
       polity: affiliation-provinclys
       location: place-alyssa
@@ -220,7 +220,7 @@ data:
       population: {actual: 430}
       market: local
       notes: "A village of the farm-and-villa country near Alessar, the provincial capital."
-    - settlement: Belluno
+    - settlement: Lizelenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -229,7 +229,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 790}
       market: local
-      notes: "A village near Velisara, a day's ride from the Fenced Ground."
+      notes: "Flower village. A village near Velisara, a day's ride from the Fenced Ground."
     - settlement: Kastellis
       polity: affiliation-provinclys
       location: place-alyssa
@@ -240,7 +240,7 @@ data:
       population: {actual: 960}
       market: local
       notes: "A village of villas and vineyards on the hill road to Vennara."
-    - settlement: Florenza
+    - settlement: Olthimenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -249,8 +249,8 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 760}
       market: local
-      notes: "A village of gardens and orchards that sells its produce in the Great Forum at Lentora."
-    - settlement: Nervia
+      notes: "Garden village. A village of gardens and orchards that sells its produce in the Great Forum at Lentora."
+    - settlement: Zirenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -259,7 +259,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 520}
       market: local
-      notes: "A village on the paved road between Alessar and Delara."
+      notes: "Middle village. A village on the paved road between Alessar and Delara."
     - settlement: Ostrella
       polity: affiliation-provinclys
       location: place-alyssa

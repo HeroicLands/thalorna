@@ -103,7 +103,7 @@ data:
       population: {actual: 400}
       market: local
       notes: "The estate under the snows that names the Nelamen, the provincial family of the province's governor."
-    - settlement: Greythorn
+    - settlement: Varthenna
       polity: affiliation-provncmktr
       location: place-moktur
       type: village
@@ -112,8 +112,8 @@ data:
       holder: "The family that works the stead"
       population: {actual: 340}
       market: local
-      notes: "A fortified herding stead of the mountain valleys whose fleeces go to the Wool Hall at Tirellan."
-    - settlement: Ironcamp
+      notes: "Ram stead. A fortified herding stead of the mountain valleys whose fleeces go to the Wool Hall at Tirellan."
+    - settlement: Zurgalenna
       polity: affiliation-provncmktr
       location: place-moktur
       type: village
@@ -122,7 +122,7 @@ data:
       holder: affiliation-provncmktr
       population: {actual: 260}
       market: local
-      notes: "A mining camp on the lodes above Zargonara, sending its ore down to the town."
+      notes: "Camp village. A mining camp on the lodes above Zargonara, sending its ore down to the town."
     - settlement: Skarrholt
       polity: affiliation-provncmktr
       location: place-moktur
@@ -142,7 +142,7 @@ data:
       population: {actual: 420}
       market: local
       notes: "A Varokh village inside Moktur's nominal borders: the province claims it, but it is governed by its own Shaman, War Chief and Other Chief, and no Vilérian magistrate sits there."
-    - settlement: Highfell
+    - settlement: Ganothora
       polity: affiliation-provncmktr
       location: place-moktur
       type: village
@@ -150,8 +150,8 @@ data:
       stronghold: tower
       population: {actual: 150}
       market: local
-      notes: "A watchtower-village on the heights above the pass road to Korras, whose watch counts the smoke of the Vristwald."
-    - settlement: Drekkar's Steading
+      notes: "Pass height. A watchtower-village on the heights above the pass road to Korras, whose watch counts the smoke of the Vristwald."
+    - settlement: Drekkarenna
       polity: affiliation-provncmktr
       location: place-moktur
       type: village
@@ -160,8 +160,8 @@ data:
       holder: "The family that works the stead"
       population: {actual: 120}
       market: local
-      notes: "A fortified herding stead of the border country that carries the name of Drekkar."
-    - settlement: Wolfstead
+      notes: "Drekkar's stead. A fortified herding stead of the border country that carries the name of Drekkar."
+    - settlement: Zedkarenna
       polity: affiliation-provncmktr
       location: place-moktur
       type: village
@@ -170,8 +170,8 @@ data:
       holder: "The family that works the stead"
       population: {actual: 210}
       market: local
-      notes: "A fortified herding stead of the upper valleys, high among the province's sheep runs."
-    - settlement: Coldreach
+      notes: "Shepherd's stead. A fortified herding stead of the upper valleys, high among the province's sheep runs."
+    - settlement: Nelvora
       polity: affiliation-provncmktr
       location: place-moktur
       type: village
@@ -179,7 +179,7 @@ data:
       stronghold: tower
       population: {actual: 130}
       market: local
-      notes: "A watchtower-village of the northern march near Dolvar, looking out over the Vristwald."
+      notes: "Cold height. A watchtower-village of the northern march near Dolvar, looking out over the Vristwald."
     - settlement: Stennvik
       polity: affiliation-provncmktr
       location: place-moktur

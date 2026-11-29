@@ -110,7 +110,7 @@ data:
       population: {actual: 900}
       market: local
       notes: "A great wheat estate of the plain near Aravantara, the provincial capital, with its manor, tenant village and chapel."
-    - settlement: Sennfeld
+    - settlement: Kolsamenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
@@ -119,7 +119,7 @@ data:
       holder: "An aristocratic family of Hilen"
       population: {actual: 640}
       market: local
-      notes: "A grain estate of the southern district that brings its harvest to the market at Polthara."
+      notes: "Harvest estate. A grain estate of the southern district that brings its harvest to the market at Polthara."
     - settlement: Aurvale
       polity: affiliation-provnchyln
       location: place-hylen
@@ -140,7 +140,7 @@ data:
       population: {actual: 950}
       market: local
       notes: "The greatest estate of House Ganothandis, holding the blood-field of Olkassa, whose wheat is the heaviest in Hilen and goes to the state granaries."
-    - settlement: Brennfeld
+    - settlement: Elzenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
@@ -149,8 +149,8 @@ data:
       holder: "An aristocratic family of Hilen"
       population: {actual: 520}
       market: local
-      notes: "An estate of wheat and olives in the southern district, selling at the harvest market of Polthara."
-    - settlement: Granholt
+      notes: "Ash estate. An estate of wheat and olives in the southern district, selling at the harvest market of Polthara."
+    - settlement: Grelthenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
@@ -159,7 +159,7 @@ data:
       holder: "An aristocratic family of Hilen"
       population: {actual: 430}
       market: local
-      notes: "An estate of field and wood at the edge of the imperial game-reserve near Kervalara."
+      notes: "Stag estate. An estate of field and wood at the edge of the imperial game-reserve near Kervalara."
     - settlement: Vellora
       polity: affiliation-provnchyln
       location: place-hylen
@@ -230,7 +230,7 @@ data:
       population: {actual: 680}
       market: local
       notes: "A vineyard estate whose wine goes to the grain-and-wine market of Aravantara."
-    - settlement: Stonemere
+    - settlement: Talenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
@@ -239,7 +239,7 @@ data:
       holder: "An aristocratic family of Hilen"
       population: {actual: 390}
       market: local
-      notes: "An estate by a lake in the wooded country toward Kervalara."
+      notes: "Stone estate. An estate by a lake in the wooded country toward Kervalara."
     - settlement: Yormalenna
       polity: affiliation-provnchyln
       location: place-hylen
