@@ -24,7 +24,7 @@ data:
     eye_color: dark_brown
     hair_color: dark_brown
     skin_color: medium
-    complexion: [weathered]
+    complexion: []
     hair_style: short
     face_shape: heart
     brow: heavy
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Pushutan Qizikuni is a 40-year-old man who stands 5'7" tall and is of moderate build. He has a heart-shaped face with prominent cheekbones, a narrow forehead, and an angular jaw that leads to a pointed chin. His large dark brown eyes sit beneath heavy brows, lending him an expressive gaze. A strong nose and curved lips complete his features. He has medium-toned skin with a weathered complexion. His dark brown hair is kept practical and short.
+Pushutan Qizikuni is a 40-year-old man who stands 5'7" tall and is of moderate build. He has a heart-shaped face with prominent cheekbones, a narrow forehead, and an angular jaw that leads to a pointed chin. His large dark brown eyes sit beneath heavy brows, lending him an expressive gaze. A strong nose and curved lips complete his features. He has medium-toned skin. His dark brown hair is kept practical and short.
 
 # Dossier {#dossier}
 

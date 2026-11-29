@@ -24,7 +24,7 @@ data:
     eye_color: grey
     hair_color: blonde
     skin_color: tanned
-    complexion: [weathered]
+    complexion: []
     face_shape: long
     nose: narrow
     brow: thin
@@ -395,7 +395,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Mildrun Harden is a 40-year-old woman who stands 5'10" tall and is of moderate build. She has a long face with broad cheekbones, a smooth forehead, and a narrow jaw that leads to a pointed chin. Her bright gray eyes sit beneath thin brows, lending her a lively gaze. A narrow nose and expressive lips complete her features. She has tanned skin with a weathered complexion. Her blonde hair is adorned with simple pins.
+Mildrun Harden is a 40-year-old woman who stands 5'10" tall and is of moderate build. She has a long face with broad cheekbones, a smooth forehead, and a narrow jaw that leads to a pointed chin. Her bright gray eyes sit beneath thin brows, lending her a lively gaze. A narrow nose and expressive lips complete her features. She has tanned skin. Her blonde hair is adorned with simple pins.
 
 # Dossier {#dossier}
 
@@ -420,3 +420,6 @@ The rent meeting
 
 The recruiter upstairs
 : A recruiter pays for a room while the common room fills with opponents of the levy. Mildrun asks for help maintaining her rule that guests may speak, but may not seize another guest's gear or block the stairs.
+
+A full room
+: [[being-kenelmadwl|Kenmund Adwell]] arrives with his convoy and road news on her busiest evening, when tenants and levy-minded guests already fill the benches. Mildrun asks the party to help her seat the carters apart from both camps and to have Kenmund give his news aloud, so neither side owns it.

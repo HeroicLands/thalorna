@@ -399,7 +399,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Harekos Baremzator is a 57-year-old man who stands 5'9" tall and is of moderate build. He has a square face with defined cheekbones, a lined forehead, and an angular jaw that leads to a firm chin. His hooded dark brown eyes sit beneath heavy brows and give him a guarded gaze. He has a strong nose and firm lips. He has olive skin with a weathered complexion. His dark brown hair is receding at the temples, and his hands are callused from years of reed and twine.
+Harekos Baremzator is a 57-year-old man who stands 5'9" tall and is of moderate build. He has a square face with defined cheekbones, a lined forehead, and an angular jaw that leads to a firm chin. His hooded dark brown eyes sit beneath heavy brows and give him a guarded gaze. He has a strong nose and firm lips. He has olive skin weathered by forty years on the farm roofs. His dark brown hair is receding at the temples, and his hands are callused from years of reed and twine.
 
 # Dossier {#dossier}
 

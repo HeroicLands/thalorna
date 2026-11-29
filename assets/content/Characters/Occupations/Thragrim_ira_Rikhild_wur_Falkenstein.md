@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Thragrim ira Rikhild wur Falkenstein is a 48-year-old man who stands 6'3" tall and is broad and solidly built. He has a broad face with prominent cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His bright blue eyes sit beneath thick brows and give him a lively gaze. He has a broad nose and wide lips. He has light skin with a weathered complexion. His gray hair is thick and unkempt.
+Thragrim ira Rikhild wur Falkenstein is a 48-year-old man who stands 6'3" tall and is broad and solidly built. He has a broad face with prominent cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His bright blue eyes sit beneath thick brows and give him a lively gaze. He has a broad nose and wide lips. He has light skin weathered by work among the timber. His gray hair is thick and unkempt.
 
 # Dossier {#dossier}
 

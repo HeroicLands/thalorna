@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Othwin ira Domhár wur Falkholt is a 52-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with sharp cheekbones, a wide forehead, and a strong jaw that leads to a square chin. His almond-shaped hazel eyes sit beneath furrowed brows and give him a measured gaze. He has a broad nose and full lips. He has light skin with a weathered complexion. His gray hair is thick and unkempt. Deep lines mark his weathered brow.
+Othwin ira Domhár wur Falkholt is a 52-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with sharp cheekbones, a wide forehead, and a strong jaw that leads to a square chin. His almond-shaped hazel eyes sit beneath furrowed brows and give him a measured gaze. He has a broad nose and full lips. He has light skin weathered by the marsh. His gray hair is thick and unkempt. Deep lines mark his weathered brow.
 
 # Dossier {#dossier}
 

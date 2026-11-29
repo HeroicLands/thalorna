@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Lartush Genirum is a 49-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with soft cheekbones, a lined forehead, and a sharp jaw that leads to a pointed chin. His round dark brown right eye sits beneath prominent brows and gives him a candid gaze; the left is scarred and blind. He has a prominent nose and thin lips. He has medium-toned skin with a weathered complexion, and an old blade scar runs down the length of his back. His gray hair is tied in a low tail.
+Lartush Genirum is a 49-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with soft cheekbones, a lined forehead, and a sharp jaw that leads to a pointed chin. His round dark brown right eye sits beneath prominent brows and gives him a candid gaze; the left is scarred and blind. He has a prominent nose and thin lips. He has medium-toned skin weathered by his years as a sell-sword, and an old blade scar runs down the length of his back. His gray hair is tied in a low tail.
 
 # Dossier {#dossier}
 

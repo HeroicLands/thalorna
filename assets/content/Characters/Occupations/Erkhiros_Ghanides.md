@@ -394,7 +394,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Érkhiros Ghanides is a 51-year-old man who stands 5'11" tall and is of moderate build. He has a diamond face with prominent cheekbones, a high forehead, and a sharp jaw that leads to a prominent chin. His almond-shaped amber eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and curved lips complete his features. He has olive skin with a weathered complexion. His white hair is tied in a low tail. A notable feature is crow's feet at the corners of sharp eyes.
+Érkhiros Ghanides is a 51-year-old man who stands 5'11" tall and is of moderate build. He has a diamond face with prominent cheekbones, a high forehead, and a sharp jaw that leads to a prominent chin. His almond-shaped amber eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and curved lips complete his features. He has olive skin weathered by thirty years on the trade roads. His white hair is tied in a low tail. A notable feature is crow's feet at the corners of sharp eyes.
 
 # Dossier {#dossier}
 

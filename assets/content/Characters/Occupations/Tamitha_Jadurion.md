@@ -23,7 +23,7 @@ data:
     eye_color: hazel
     hair_color: brown
     skin_color: olive
-    complexion: [weathered]
+    complexion: []
     hair_style: knotted
     nose: straight
     brow: arched
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tamitha Jadurion is a 24-year-old woman who stands 5'11" tall and is slender. She has a diamond face with wide-set cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. Her piercing hazel eyes sit beneath arched brows and give her a penetrating gaze. She has a straight nose and curved lips. She has olive skin with a weathered complexion. Her brown hair is gathered in a practical bun. She has sun-darkened skin on the arms and face.
+Tamitha Jadurion is a 24-year-old woman who stands 5'11" tall and is slender. She has a diamond face with wide-set cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. Her piercing hazel eyes sit beneath arched brows and give her a penetrating gaze. She has a straight nose and curved lips. She has olive skin. Her brown hair is gathered in a practical bun. She has sun-darkened skin on the arms and face.
 
 # Dossier {#dossier}
 
