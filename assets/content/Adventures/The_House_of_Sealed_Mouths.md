@@ -27,7 +27,7 @@ The adventure runs in five scenes. Each can be met with force, stealth, talk, cl
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The story as it is.** The party is the villain of someone else's story. [Gezuhati]{.name data-type="being/creature"} needs living strangers on the witness lines beneath the releases he forged for the dead of [Zu'Lemetu]{.name data-type="affiliation/lineage"}, and the party's names are on them by the end of the first night, from the receipt signed at the gate or copied from the temple's letter. To the dead of the house, the party are the witnesses who closed their mouths for good. The needle at the keyhole is for the party's own mouths, so that it can never disown the witnessing.
+**The story as it is.** The party is the villain of someone else's story. [Gezuhati]{.name data-type="being/creature"} needs living strangers on the witness lines beneath the releases he forged for the dead of [Sa'Lethetu]{.name data-type="affiliation/lineage"}, and the party's names are on them by the end of the first night, from the receipt signed at the gate or copied from the temple's letter. To the dead of the house, the party are the witnesses who closed their mouths for good. The needle at the keyhole is for the party's own mouths, so that it can never disown the witnessing.
 
 > [!IMPORTANT]
 > The reversal changes what the party wants. Before it, the party wants to get out. After it, walking out is the worst thing the party can do: it leaves every release standing, the steward's accounts closed, and a false entry in each character's own account at the Weighing. What the party wants now is to go down into the hall and unsay its witnessing aloud before the dead.
@@ -86,7 +86,7 @@ Leaving no longer saves anyone. Walking out with the party's names on the releas
 
 ## Hooks {#hooks}
 
-[Gezedafu]{.name data-type="being/npc"}, a [[being-wethurscribe|Scribe of Weth'ur]] of the [[affiliation-wethur|Faith of Weth'ur]], holds the older burial records of Zu'Lemetu and has received no new tablets from its estate in years. The house's heirs, a cousin line in a river town, mean to go to law over the estate, and the court wants the estate's own records. Gezedafu hires the party to go up the canal, collect the tablets and bring them back, and he pays a share of whatever salvage the heirs grant on the recovered estate. He gives them a reed skiff and a letter under the temple's seal that names each of them as the temple's agents for the records, and he warns them that the canal is failing.
+[Gezedafu]{.name data-type="being/npc"}, a [[being-wethurscribe|Scribe of Weth'ur]] of the [[affiliation-wethur|Faith of Weth'ur]], holds the older burial records of Sa'Lethetu and has received no new tablets from its estate in years. The house's heirs, a cousin line in a river town, mean to go to law over the estate, and the court wants the estate's own records. Gezedafu hires the party to go up the canal, collect the tablets and bring them back, and he pays a share of whatever salvage the heirs grant on the recovered estate. He gives them a reed skiff and a letter under the temple's seal that names each of them as the temple's agents for the records, and he warns them that the canal is failing.
 
 Other entries suit other heroes:
 
@@ -280,9 +280,9 @@ The steward stands at the second table with a curved needle in his hand, finishi
 
 **Purpose.** The treasure, the truth on record and the road out.
 
-> Behind the hall, in the rock, is a door sealed with the mark of Zu'Lemetu, the wax old and unbroken. Beyond it the air is dry and still, and the lamplight finds gold.
+> Behind the hall, in the rock, is a door sealed with the mark of Sa'Lethetu, the wax old and unbroken. Beyond it the air is dry and still, and the lamplight finds gold.
 
-**Situation.** Behind the hall a sealed door in the rock carries the seal of Zu'Lemetu. The steward's seal-cord opens it, or a long night with chisels. Inside is the endowment's store: the house's burial goods held back for heirs, and the true accounts. In the gatehouse wall above, behind a false offering niche, is the steward's provision store, kept full for the household's living, which is to say for his own use of them.
+**Situation.** Behind the hall a sealed door in the rock carries the seal of Sa'Lethetu. The steward's seal-cord opens it, or a long night with chisels. Inside is the endowment's store: the house's burial goods held back for heirs, and the true accounts. In the gatehouse wall above, behind a false offering niche, is the steward's provision store, kept full for the household's living, which is to say for his own use of them.
 
 **NPCs and threats.** Whatever the party left alive or unended. If the steward lives, he is somewhere in the house, and the vault is the one place in it he wants to keep.
 
@@ -306,7 +306,7 @@ The steward stands at the second table with a curved needle in his hand, finishi
 - **The steward ended, the dead left sewn.** The house is still, but it is a house of the unread dead, and the herders on the margin say its lamps light themselves on the old mistress's death-day.
 - **The steward driven off.** He gathers again in his niche within a season or a year, a little worse in body and stronger in will, and he knows the party's names from the tablets.
 - **The steward left in possession.** The relief boat that Gezedafu sends when the party does not return finds the canal running again, the gate open, and eight people on the stair.
-- **The witnesses.** Every member of the party is on the releases, signed or copied. Each one who left without disowning in the hall carries a false entry into his own account, and a false entry damns its witness with its maker at the Weighing. While the releases stand, the steward's accounts with the dead of Zu'Lemetu are closed, and the party closed them.
+- **The witnesses.** Every member of the party is on the releases, signed or copied. Each one who left without disowning in the hall carries a false entry into his own account, and a false entry damns its witness with its maker at the Weighing. While the releases stand, the steward's accounts with the dead of Sa'Lethetu are closed, and the party closed them.
 
 ## See Also {#see-also}
 

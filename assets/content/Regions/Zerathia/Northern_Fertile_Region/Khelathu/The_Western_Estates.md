@@ -18,7 +18,7 @@ An estate stands at the end of a canal under the cliffs: a walled house with a w
 
 ## How an Estate Fails
 
-An estate lasts as long as its endowment. The restoration guilds keep the honored Ways of the royal necropolis immaculate, but decay creeps in wherever a house's endowment has lapsed, its cult dwindled or its line been forgotten, and the tomb-robbers work those reaches. A dwindled house leaves its steward in charge of dead it can no longer feed. [[place-lutithnet|Lut-Ithnet]], the western estate of the house of [Zu'Lemetu]{.name data-type="affiliation/lineage"}, is one: its last mistress is dead, her heirs live downriver and have never seen it, and the steward keeps its dead and its servants.
+An estate lasts as long as its endowment. The restoration guilds keep the honored Ways of the royal necropolis immaculate, but decay creeps in wherever a house's endowment has lapsed, its cult dwindled or its line been forgotten, and the tomb-robbers work those reaches. A dwindled house leaves its steward in charge of dead it can no longer feed. [[place-lutithnet|Lut-Ithnet]], the western estate of the house of [Sa'Lethetu]{.name data-type="affiliation/lineage"}, is one: its last mistress is dead, her heirs live downriver and have never seen it, and the steward keeps its dead and its servants.
 
 ## The Trade Around Them
 

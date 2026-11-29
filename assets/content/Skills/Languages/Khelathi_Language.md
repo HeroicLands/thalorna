@@ -183,6 +183,7 @@ data:
       - "sa'akutu"
       - "sa'muku"
       - "sa'gathau"
+      - "sa'lethetu"
       - "zeku'maku"
       - "shathu'egu"
       - "shathu'uthu'uku"
@@ -9338,6 +9339,7 @@ in reverse, which is how the trade tongues along the coast came by the words.
 - Sa'Aqethu
 - Sa'Muku
 - Sa'Gathau
+- Sa'Lethetu
 - Uzner'Au
 - Zeku'Maku
 - Zet'Maathu
