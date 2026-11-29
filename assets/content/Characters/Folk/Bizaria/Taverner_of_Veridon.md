@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, trader]
+  archetypes: [trader]
   occupation: Taverner
   lore: []
   culture: byzarianclt

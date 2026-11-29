@@ -15,7 +15,15 @@ data:
     model: oligarchy
     summary: >-
       No charter, roll or head is recorded; the name is carried by rumor among mapmakers.
-    ranks: []
+    ranks:
+      - level: 0
+        title: Left Unintroduced
+        description: >-
+          A mapmaker whom, by trade rumor, no colleague will introduce to such work again.
+      - level: 1
+        title: Introduced Hand
+        description: >-
+          A mapmaker rumored to be offered commissions through an older colleague, with no roll or record of it.
     offices: {}
   seat: null
   population: {actual: null}

@@ -32,7 +32,7 @@ data:
   items:
     - {key: brdswd, model: weapongear-brdswd, kind: weapon}
     - {key: rndsh, model: weapongear-rndsh, kind: weapon}
-    - {key: lbw, model: weapongear-lbw, kind: weapon}
+    - {key: lbw100, model: weapongear-lbw100, kind: weapon}
     - {key: mhbk, model: armorgear-mhbk, kind: armor}
     - {key: mcui, model: armorgear-mcui, kind: armor}
     - {key: wclk, model: armorgear-wclk, kind: clothing}
@@ -77,7 +77,7 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 15}}
     - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
     - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: lbw, model: sohl-sohl-weapongear-lbw}
+    - {key: lbw100, model: sohl-sohl-weapongear-lbw100}
     - {key: mhbk, model: sohl-sohl-armorgear-mhbk}
     - {key: mcui, model: sohl-sohl-armorgear-mcui}
     - {key: wclk, model: sohl-sohl-armorgear-wclk}
