@@ -48,3 +48,6 @@ The two Kostaroses are taken for one another, and a traveler who asks the way to
 
 [[scenario-mptyhldkstrs|The Empty Hold]]
 : the adventure of a late grain ship of the Helionite mother city and its assembly's vote on the grain contract
+
+[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]
+: the adventure of an old herdswoman who names the people of Trianthion at the Iron Wolves' gate in Veridon

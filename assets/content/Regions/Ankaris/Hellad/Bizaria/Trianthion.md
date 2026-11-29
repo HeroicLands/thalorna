@@ -39,4 +39,7 @@ The man is [[being-ghymrhrptrks|Ghimaráhr Rores]], who served in the company's 
 : the company accused in the accounts of the village's fall
 
 [[place-veridon|Veridon]]
-: the town where the company keeps its base
+: the village where the company keeps its base
+
+[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]
+: the adventure of an old herdswoman who names the people of Trianthion at the company's gate while a League official hears her claim

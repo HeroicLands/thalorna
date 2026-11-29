@@ -12,8 +12,8 @@ data:
   occupation: First-Sergeant
   lore: []
   culture: byzarianclt
-  homes: []
-  affiliations: {}
+  homes: [veridon]
+  affiliations: {irnwlvscmpny: {rank: 5}}
   gender: male
   species: humanflk
   born: "669.108"

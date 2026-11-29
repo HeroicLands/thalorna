@@ -31,3 +31,6 @@ Two of the people in the character notes call Selímara home: [[being-morzhrxylk
 
 [[place-byzariargn|Bizaria Region]]
 : the region the town lies in
+
+[[being-hrdswmnslmr|Herdswoman of Selímara]]
+: a herdswoman of the plateau valleys who sells her wool in the town's market

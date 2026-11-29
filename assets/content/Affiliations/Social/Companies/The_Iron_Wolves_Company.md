@@ -144,7 +144,7 @@ Lieutenant [Áneveze Pédhikot]{.name data-type="being/npc"}
 
 ## Territory and Operations
 
-The Iron Wolves maintain a permanent base of operations at a fortified compound outside the small town of [[place-veridon|Veridon]] in the Bizarian hinterland. The compound includes barracks, training fields, an extensive armory, stables for the cavalry detachment, and the company's archives. The town of Veridon depends economically on the company's presence, an arrangement that has produced both stability and a population whose attitudes toward the company are uniformly opaque to outsiders.
+The Iron Wolves maintain a permanent base of operations at a fortified compound outside the small village of [[place-veridon|Veridon]] in the Bizarian hinterland. The compound includes barracks, training fields, an extensive armory, stables for the cavalry detachment, and the company's archives. The village of Veridon depends economically on the company's presence, an arrangement that has produced both stability and a population whose attitudes toward the company are uniformly opaque to outsiders.
 
 Operational deployments take the company throughout western Ankaris under whatever contract is current. Recent work has included:
 
@@ -195,6 +195,16 @@ The company accepts contracts that it understands to be syndicate-funded through
 :::
 
 :::secret {title="Hook"}
+**Hook: the compromised officer.** Ghorigios Aikastos, the administrative First-Sergeant, quietly accepts payments from a [[affiliation-velvethand|Velvet Hand]] handler in exchange for the company's contract and movement records. Its discovery would be a major internal crisis: Ghorigios is universally respected, and his information is operationally devastating.
+:::
 
-- _The Compromised Officer._ Ghorigios Aikastos, the administrative First-Sergeant, has been quietly accepting payments from a [[affiliation-velvethand|Velvet Hand]] handler in exchange for the company's contract and movement records. The discovery, when it comes, will be a major internal crisis—Ghorigios is universally respected, and his information is operationally devastating.
-  :::
+## See Also {#see-also}
+
+[[place-veridon|Veridon]]
+: the village beside the company's compound
+
+[[being-irnwlvsswrn|Iron Wolves Sworn Member]], [[being-irnwlvsffcr|Iron Wolves Officer]]
+: the company's sworn members and officers
+
+[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]
+: the adventure of an old herdswoman who sits at the company's gate naming the people of Trianthion while a League official hears her claim in Veridon
