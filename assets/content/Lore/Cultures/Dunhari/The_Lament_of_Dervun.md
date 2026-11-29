@@ -21,7 +21,7 @@ Nemver was killed by men of the [Sobukan]{.name data-type="affiliation/lineage"}
 
 : The Lament of Dervun {#lament}
 
-::: {.verse form=qorvend lang=en}
+::: {.verse form=qorvend lang=en work=lament}
 [The one who leads:]{.speaker}/
 Light the fire high. Higher. Let it be seen from the ridge, and from the ridge beyond, and from the plain/
 past the ridge, where the road comes in from the south, where a man on the road would see it and turn in./
@@ -143,6 +143,130 @@ Nemver, the tent is open, and you do not come in.
 
 [The women:]{.speaker}/
 He does not come in.
+:::
+
+::: {.verse form=qorvend lang=dunh enc=dunhqalezuenc work=lament}
+[vadevar]{.speaker}/
+tesh varash zavard varmed‼ zavard ravar‼ narav vem vosh qodresh zarem levem, ev vosh qodresh revarav qodresh, ev vosh dovar mevaz/
+revarav qodresh. hevoz pavdar vosh sovem revem, hevoz narav shev pavdar vem zarem ev gholvaz./
+yaz varash ar raver evam varmed. varash re darvaner re vev le evam zavard vorem. vev vem ar raver qevav varmed, ev yaz vez narvaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+yaz navun pavar re mavun re vev ev re parun re vev vorem, navun pavar dovmer, ev vev navun mavar vorem, ev mavun vazun marzhev, ev vazun sarvend zavem davmar vazun tavmaz,/
+ev yesh vazun ar marzav zavem marzem, ev yaz vev shev marvand re qev novirem ed ghavar dovrem, ev ar vev gholvaz,/
+ve novam vev naverim vorem ev shev qodar pavram vez dovner, ev yaz vev ve ghavar ed ravon re vev dovlem, ev vev zarvesh ve ghavar sarvaz,/
+ev yaz ve zarvam re vev lamvez. vev vosh novam re evor zarvam vez dolraz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+tesh tamvesh re yaz shevaz‼ le vazun yazun sevaz ve novam yazun yaz ed gharven dovram, vev tamvesh zavim reva sevaz,/
+ed zavrend. zavrend yazun yorvem novan dovrend, ev yazun revad ev zavim ve davren re vem vorem ravzem. vev yazun ar tamvesh levar vez tavmaz./
+vev tamvesh zavem vosh yazun vez qavram. zav dovrend ed yaz varnav, ev veva darvanir tamvesh levar ve tamvesh re darvaner dovlem, daz dovrend re yaz davriv voren ar temvar yesh sevaz./
+tesh tamvesh re yaz shevaz‼ lamhev zavrend yazun reva shevaz, gharam lom zavrend vez shevaram novaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+tamvesh zavmer. ve nemrand re qodim, zever qazram vosh sovem, qodim gharvesh ve ghavulavad shavrem ed gholrem re gharven, ev zever navmar re doveram le darov vosh pavdar dolrav, ev yaz ed vem gholvaz./
+yaz shalvar shev zavram re qev shavrez, ev shavram davrosh qomvar re qev, ev or qozhar dorvam re vem navmar re doveram vosh qarvend zervam, ev yazun or vem ravren zervem, ev yaz yazun tavmaz,/
+narav pavar mavend devav ev zavem ev rovzhar re yazun, ev yaz yazun ar shavram ed gharvesh dovram, rovzhar zavim, shev shavram yaz vosh gharven re vazun ed dazvar re yazun pavram, ev yazun narvaz./
+ev doveram re navmar shev pavem re yaz zarvesh, ev ghorend ed yaz zavmarav varev, ev yaz merav re qev shev ghorend vez gholmaz./
+evor zavmer vorem. zavrend re dovrend, tesh vem yorvem‼ vev vem le vem tavrev sevaz./
+vev tamvem tarvaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+tamvesh dovmer. narav pavar mavend re sobukan ed varash re vazun revem, ve sarvend novan hazdar, narav re narvad, ar pavin qazram, ev dozhar re yaz ar yaz, narav sarvaz,/
+ev rovzhar re yaz shev pavdar sevad, ravevar re nemram zavem, ar ravom qervav, ev nemver tovar ed yaz qervaz,/
+ev lamesh or tovar dolrav, ev zav nevor tovaram re yaz varnam re yaz sevraz, ev ve novam yaz varnam sobukan shevaz, yaz zavram re qev vez dovmar. ev yaz ed yaz dovem shalvaz/
+dorvam re qev, ar shavrin hazrav, re mavun re vazun, ev narav re narvad or vem ed gharven ravrez, ev vev vem reva zarem. novam re vem vev ed tesh sevaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+tamvesh mevmer. yaz ed ghavulabun revdam ev vem vardez, ve ghavend darom, or nemrand nev belgar, ve novam ghavulabun vazhnar re narvad sevaz,/
+ev narvad re vazun tarvand vorem, ev narvad re darvaz mevon novan narvad re vazun ed ghavar novirem ravrez, ev narvad re vazun ve dolzar seder, ar lazhar noveram lavor, ar ghavraz,/
+ev naravun pavar navremar re shivash novan davren re qev gholvaz ravzem, ev merav re yazun shev qervand vorem, ev yaz ve dolzar seder, rovam ed ghavar, mervar davrav, ev sevaz, «ve novam ghavulabun sevaz.»./
+narav nevan re vazun novan davren re qev ghavam. yaz vem reva vez sevaz, ev ve nemram evor vazun rovzhar shevan novrav tavmaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+tamvesh ve davren re revdar. yaz sharvogar vez vorem. yaz shevrend tamvar vez dovner. ve novam vadevar re darvaz shevrend sevraz, yaz evor sevaz davnar darvaz,/
+ev vadevar zarmesh varum, ev sharvogar re darvaz levar merav re qev zarav ev lamvez tarvem, ev nemver sevaz, «vev shevrend ed tesh tamvar vez dovner. vev ghavar norav qodrim qazram ed tesh sevrav dovner. narav nevan vem ed tesh sevrav. vev vem ed tesh sevrav, ev vev temvar vez qavram.» ev yaz vem ed yazun sevrav. ev vem revad vorem. ev yazun, ar narvad re yazun ev darven re yazun, novav hevoz ghavam ev narvaz,/
+sharvogar evorun, yazun novaz lamvez. evor shevrend vorem. yaz vem tamvar vez dovner. vev vem ed yaz tamvar, ev vev vem sevaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+tamvesh ve davren re zavran tarvand vorem. yaz ed daram ve ghavrend hazrav ravrez, ve nemrash re belgar. hevoz sobukan ar narvad re qev revem, ev vem ed yazun levav vorem, ev narvad re vazun hevoz vorem, ev vem ed vazun levav vorem, ve daram tavir ev lavaz,/
+ev narav zemun temvar zemun sevaz. vev temvar evor vez velmar. sobukan temvar zavem sevaz, ev shivash temvar levar sevaz, ev sharvogar dovam zevand vazhmem, ev sharvogar vazhmem tarvaz./
+yaz qervand dolrev. yazun qervand dolrev. yazun mevon vorem, ev naravun re vazun dovam, ev zav yaz novem. yaz norav mervar ar qerzhar hazvam vorem. qerzhar gholvaz/
+zaver darvav, naravun mavar ruzhen vem sevaz, ve novam yazun yaz ghavnem, ev narvazam re yaz ve novim tarvaz. evor tamvesh tarvand vorem, ev vem tamvesh vez vorem. gharam vem ed yaz varnav, vev vem ar tamvesh levar tavmaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+novav tesh shevaz‼ vev ve qazvar evor ar yaz rovzhem. vazun yaz shev rovzhar dolrand, pavrev ravar zemar temvar levar zevand re vazun, rovzhar qazrim, sobukan vem ve novren zevand sevraz,/
+ev vev marvev yaz shev rovzhar levar rovzhem, ev varghabun ar vazun rovzhem, ev parun re vev vez rovzhem, gharam yaz vem tamvem vez dovner, ev mavun re vev vez rovzhem, gharam vem ed yesh vez varnav, ev vev ravrez, gharam vev darvanir re yaz vorem, ev vev yaz nev darven vez dolraz./
+vazun qazvar zemav ed qodim norvad rovzhem, ve sovem re ghavend darom, ev nemash revem ev davrosh ravrez, hevoz pavdar nevan ev ghavend nevan ev zarvad nevan veram, ev narav nevan narvaz,/
+ev nemav novmar vazun zavemav revem ev zavmar vazun novirem ravrez, ev ve novim novan nemarem vazun vosh rovzhar novirem ravrez, ve novam varghabun hev sevaz./
+vazun yaz ve qodim dovlem. vazun vez dorzem. narav nevan dorzem. varghabun varash ve navred re yaz varmed, ev varver sedvan, ev varmor le qerzhar zavemav ravrez, ev varver vez tarvaz,/
+ev vazun hevoz seder nevrad nemavem, ev novaz vazun shev rovzhar pavrand ev rovzhem ev revram, ev vev novmarav vez zarav, ev vev dazvar vez velmar. narav nevan dazvar velmar. yazun gharven ed novrav vez qarvem, ev yazun ed novrav vez dorzem, ev narav nevan qodar zavem vosh yaz qavram dovner, le vazham re darvaz./
+vev vez velmar, darvaner re vev ve yem dazvar sevad. vev qazvar velmar. vev nemash velmar. vev ravren re varmor velmar. vev velmar, dazvar ve dazvar nevan vorem, ev vev velmar, yaz or vem sevad, ev varash tarvaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+novav tesh sedrend shevaz‼ naravun mavar mavend re shivash, tesh vem shevaz‼ vev vem sevaz, ev tesh vev vez nevrem, gharam vev vem ve qorvend dovlem, ve qazvar evor rovzhar gholvaz./
+sobukan hazvar re nemver re shivash dorvesh, ev hazdabun vem ve yorvar re qev yorvem, ev sharvogar re darvaz mevmer vem vazhmem, ev naravun ruzhen tavrem re dorvaz sevdar, ev yazun vem revnem. tavrem re dorvaz rovzhar mavar devav dovam ev devav dovam vorem, ar marzar, ev dovam re yazun nevarav, ev levar dorvam, le naravun ruzhen sevaz./
+yazun ed gharven re vazun revem, ve nemarem re nemram ve davren re devav dovam. zav sobukan yazun dorvem. ev narav re narvad, yaz rovzhar tarvand dorvem, shev qev varum shalvaz/
+dorvam ar shavrin hazrav, ev yaz vev vez zarav, ev vev yaz vez zarav, ev vev ar parun re vev zavmar hazdabun rovzhar tavmaz, devav dovam ev devav dovam, dovam nevarav, levar dorvam, ev tavren reved vorem, ev hazdabun yorvar gholmaz, ev yazun sedrend sevzar, ev vem shavrez, ev vev vem vardez. vev vem vez sorvaz. vev shevrend zavem vosh vem vez sorvaz./
+rovzhar devav dovam ev devav dovam ve davren re darvaner re vev. dovam nevarav, ev devav dovam ev devav ev marzen dorvam. zavrend re dovrend, tesh evor tev yorvem‼ yazun ar rovzhar mavar ar marzar dorvend. yazun dorvaz zemav dorvend. narav nevan ed vazun dorvesh, ev vazun ed narav nevan dorvesh. vazun dorvaz nevan tavmaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+naravun mavar mavend, tesh vev shevaz‼ vev hazvar vez sevraz. veva narav zelem sevaz, darvanir re nemver hazvar sevraz, daz yaz sevrazam sevaz, ev dovrend re yaz davriv vorem, ev vev evor ed yaz zavmar sobukan sevrav, davnar darvaz./
+sobukan hazvar dorvend tarvaz. hazdar vez gholvav vorem. vem gholresh varum, ev vazun vem qavram, ev parun re vev vem qavram, ev vev marvev yaz seder ev tavmaz, ev vev vem reva qavram. hazdar nev gholresh ed angaros varnav, ev vev ed angaros vez varnav. vev darvanir re darvaner re vev vorem. vev vazham vardez, yaz vem ve dolzar vardez, ar mervar davrav ev rovam ed ghavar, ve novam narvad norav nemar novem ar ghavraz./
+vek vazham vosh evam gholresh vez varum. rovzhar or narvad re vazun vorem, ev marzar or navun re vazun vorem, ev vev vem ghavam, ev qazvar zavim re narvazam re vev vev varash zavard varmed, ev yaz vez gholvaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
+
+[vadevar]{.speaker}/
+zavard ravar‼ tesh vem zavard ravar varmed‼ narav vem vosh qodresh zarem levem, ev vosh qodresh revarav qodresh, ev vosh pavdar vosh sovem, hevoz narav vem zarem ev gholvaz./
+veva narav zelem vem zarem, lamhev yaz gholvaz, re darvaz zelem, re sobukan, re narav nevan. lamhev yaz gholvaz./
+vev tovar ed yaz qervaz ev lamesh or tovar dolrav, ev zav nevor tovaram re yaz varnam re yaz sevraz, le darvaner re vev, ev veva yaz re sobukan vorem, daz vev zavram re qev vez dovmar. vev vem vosh darvaner re vev hamelun, ev darvaner re vev vez narvaz./
+nemver, gharven gholvav vorem, ev tesh vez gholvaz.
+
+[naravun mavar mavend]{.speaker}/
+yaz vez gholvaz.
 :::
 
 ## See Also

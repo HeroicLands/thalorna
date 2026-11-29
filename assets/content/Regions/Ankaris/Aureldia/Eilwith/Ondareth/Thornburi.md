@@ -10,7 +10,7 @@ data:
   lore: []
   parents: [ondareth]
   routes: [{to: stonyford, bearing: E, mode: land, days: 3, terrain: [hills, plain]}]
-  population: {actual: 14000}
+  population: {actual: 10000}
   market: international
   type: city
   packFolder: eilwith
@@ -20,7 +20,7 @@ data:
 ---
 
 **Thornburi** is the seat of the [[affiliation-repblcndrth|Republic of Ondareth]], on [[place-eilwith|Eilwìth]]'s western
-coast: fourteen thousand people, the republic's chief harbor, and the stage on which its entire
+coast: ten thousand people, the republic's chief harbor, and the stage on which its entire
 political performance is mounted.
 
 ## The Senate House

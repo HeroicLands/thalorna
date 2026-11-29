@@ -6879,6 +6879,14 @@ data:
     - {name: The Lodge under the Cairn, tongue: translation}
     - {name: Elder Rándira, tongue: translation}
     - {name: Rándira of the Mirindi, tongue: translation}
+    - {name: dharkhalon, tongue: aelendi, built: [dhar, khalthon], gloss: the oath lodge}
+    - {name: kerdulis, tongue: aelendi, built: [kergis, dulgis], gloss: the stone valley}
+    - {name: ilsegan, tongue: aelendi, built: [ílsepi, gan], gloss: the deer gate}
+    - {name: thanloren, tongue: aelendi, built: [than, lor], gloss: the dark keeping}
+    - {name: dulmiren, tongue: aelendi, built: [dul, mir], gloss: the deep ground}
+    - {name: neltirna, tongue: aelendi, built: [nelis, tirna], gloss: the snow steading}
+    - {name: ronelis, tongue: aelendi, built: [ron, nelis], gloss: the snow horn}
+    - {name: gansathi, tongue: aelendi, built: [gan, sath], gloss: the ice-wind pass}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}

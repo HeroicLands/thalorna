@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [greylevels]
-  population: {actual: 2900}
+  population: {actual: 2000}
   market: regional
   type: town
   packFolder: eilwith

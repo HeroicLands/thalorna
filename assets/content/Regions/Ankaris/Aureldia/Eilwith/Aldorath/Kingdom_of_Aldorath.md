@@ -66,6 +66,149 @@ data:
   seat: dunmere
   population: {actual: 200000}
   territorial_population: {actual: 200000}
+  settlements:
+    - settlement: Aldorhaugh
+      polity: affiliation-kngdmldrth
+      location: place-aldorvale
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The crown"
+      population: {actual: 640}
+      market: local
+      notes: "Kings' River-Meadow. One of the crown's own manors, on the river below Dunmere where it leaves the lake, whose tenants owe their labor on the royal demesne and their suit at the king's manor court."
+    - settlement: Ashslade
+      polity: affiliation-kngdmldrth
+      location: place-aldorvale
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-godwaldstrl
+      population: {actual: 580}
+      market: local
+      notes: "Ash Valley-Floor. A grain manor of the vale held by Godwald Storli, Elder of the Council, whose tenants he keeps at home for the harvest while the march waits for his levy."
+    - settlement: Sunnerdale
+      polity: affiliation-kngdmldrth
+      location: place-aldorvale
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 520}
+      market: local
+      notes: "Sun-Warmed Valley. A wheat village on the well-drained ground between Dunmere and Ashford, whose surplus goes down the river to the Dúnavarran grain buyers."
+    - settlement: Ravenhaugh
+      polity: affiliation-kngdmldrth
+      location: place-aldorvale
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A baron of the Aldorvale"
+      population: {actual: 460}
+      market: local
+      notes: "Raven River-Meadow. A manor of the lake's lower shore whose mill the Durrask burned in the autumn, and whose tenants, armed by their lord, watch the shore by night."
+    - settlement: Brinfold
+      polity: affiliation-kngdmldrth
+      location: place-brynwold
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 310}
+      market: local
+      notes: "Hill Pen. A shepherds' village on the high wold, whose long-stapled clip is driven down to Ashford each summer to be graded and sold."
+    - settlement: Hallowdale
+      polity: affiliation-kngdmldrth
+      location: place-brynwold
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A lord of Brinwold"
+      population: {actual: 380}
+      market: local
+      notes: "Holy Valley. A hill parish under one of the old stones the uplands keep beside the Pantheon's gods, whose tenants wait on Brinhallow's refusal before they answer the levy."
+    - settlement: Nordhaugh
+      polity: affiliation-kngdmldrth
+      location: place-brynwold
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A lord of Brinwold"
+      population: {actual: 340}
+      market: local
+      notes: "North River-Meadow. A lake-shore manor at the northern end of Lake Eilìssa under the Sunderfells, whose tenants cut the reed-beds Koldmere claims and take its boats."
+    - settlement: Ironhollow
+      polity: affiliation-kngdmldrth
+      location: place-sunnerslade
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A lord of Sunnerslade"
+      population: {actual: 290}
+      market: local
+      notes: "Iron Hollow. A vine village in a sheltered fold under the Ironfells, whose cellars hold old vintages that fetch more than ever since the vintage failed."
+    - settlement: Stonislade
+      polity: affiliation-kngdmldrth
+      location: place-sunnerslade
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A lord of Sunnerslade"
+      population: {actual: 350}
+      market: local
+      notes: "Stony Valley-Floor. A vine village on a stony south-facing slope, whose tenants cannot pay their rents in coin this year and whose lord proposes labor service in their place."
+    - settlement: Greihaugh
+      polity: affiliation-kngdmldrth
+      location: place-greylevels
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 410}
+      market: local
+      notes: "Gray River-Meadow. A grazing village on drained marsh, whose dikes the commission of sewers keeps and quarrels over."
+    - settlement: Hushbek
+      polity: affiliation-kngdmldrth
+      location: place-greylevels
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 220}
+      market: local
+      notes: "Silent Stream. A fowlers' village on the seaward edge of the Levels near Threnhallow, whose fowlers say the drowned house's bell has rung with no body brought in."
+    - settlement: Dunwater
+      polity: affiliation-kngdmldrth
+      location: place-greylevels
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 90}
+      market: local
+      notes: "Dark Water. A hamlet of hereditary pilots on the channel below Greiwater, whose families guard the knowledge of the shifting flats and bring every hull in over them."
+    - settlement: Kaerbek
+      polity: affiliation-kngdmldrth
+      location: place-wyndmarch
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 430}
+      market: local
+      notes: "Fort Stream. A march village below Kaerwiind that keeps a fire of the beacon chain and sends its men to the fortress for their season."
+    - settlement: Sunderford
+      polity: affiliation-kngdmldrth
+      location: place-wyndmarch
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 270}
+      market: local
+      notes: "Split Ford. A village on the approach to the western pass over the Sunderfells, through which the smugglers' pack-ponies come and go."
+    - settlement: Dunwood
+      polity: affiliation-kngdmldrth
+      location: place-wyndmarch
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 60}
+      market: subsistence
+      notes: "Dark Wood. A hamlet of the crown's tenants at the edge of the royal forest above Kingshollow, who take the midwinter tree the Forester marks for them, and whose stock the Grukar of Hartfell take as the deer thin."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: []
@@ -139,7 +282,7 @@ the usual way; above them sit a landed aristocracy with real hereditary claims, 
 thin merchant class. There is no equivalent of Dúnavarre's Synod-appointed stewardship, and no
 equivalent of Ondareth's civic politics.
 
-[[place-dunmere|Dunmere]], the seat, holds about **20,000**—the only place in the kingdom that is
+[[place-dunmere|Dunmere]], the seat, holds about **10,000**—the only place in the kingdom that is
 a city rather than a market town, and the only one where anyone lives who is not directly answerable to
 a manor.
 

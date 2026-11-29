@@ -811,9 +811,6 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-kndrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-kngdmldrth
-          scope: urban-share
-          reason: The grain of the Aldorvale feeds the kingdom and much of the island, so the seat Dunmere and the market, port and fortress towns exceed the urban ceiling.
         - address: affiliation-kostaros2
           scope: urban-share
           reason: The two cities hold the urban share of a polity whose grain arrives by sea trade.
@@ -831,9 +828,6 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-qdrrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-repblcndrth
-          scope: urban-share
-          reason: The republic lives by the carrying trade through its chief harbor Thornburi, and the frontier legion buys everything Kaermouth makes, so the listed towns exceed the urban ceiling.
         - address: affiliation-rqdrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-rwlstrb
@@ -921,7 +915,7 @@ packageBuild:
         - address: affiliation-calypsa
           reason: an island port that feeds itself through trade and maritime goods
         - address: affiliation-brdrmltia
-          reason: a military order whose seat is counted under the kingdom that governs it
+          reason: a garrison force attached to the kingdom's town of Valdun, with no territory of its own and so no territorial population or settlement table
 
 sql:
     memoryLimit: 6 GB

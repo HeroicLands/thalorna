@@ -59,6 +59,79 @@ data:
   seat: eshalshldg
   population: {actual: 150000}
   territorial_population: {actual: 150000}
+  settlements:
+    - settlement: Dharkhalon
+      polity: affiliation-aelndntrbs
+      location: place-drenavrspn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Oath Lodge. The hall village of the Dhárgandi, the tribe of the Lodge, whose hall was kindled from the hearth of Ésalosa Lodge."
+    - settlement: Kerdulis
+      polity: affiliation-aelndntrbs
+      location: place-drenavrspn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 420}
+      market: local
+      notes: "Stone Valley. The hall village of the Kháldendi in the gorge country about the Long Stair, whose carvers sell their work to the Stair's pilgrims."
+    - settlement: Ilsegan
+      polity: affiliation-aelndntrbs
+      location: place-silvrfrsts
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Deer Gate. The hall village of the Tírindi, the hunters of the outer margin of the Silver Forests, on the envoys' road toward Sóurimel."
+    - settlement: Thanloren
+      polity: affiliation-aelndntrbs
+      location: place-drenavrspn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Dark Keeping. The hall village of the Thanandi on the lower Spine, where the wood climbs toward it, nearest the Owl Hollow."
+    - settlement: Dulmiren
+      polity: affiliation-aelndntrbs
+      location: place-drenavrspn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 260}
+      market: local
+      notes: "Deep Ground. The hall village of the Dulundi, the herders of the high meadow below the Singing Tarn."
+    - settlement: Neltirna
+      polity: affiliation-aelndntrbs
+      location: place-drenavrspn
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 60}
+      market: subsistence
+      notes: "Snow Steading. The summer huts of the Dulundi on the high meadow, below the line of cairns, from which the flocks are brought farther down each evening."
+    - settlement: Ronelis
+      polity: affiliation-aelndntrbs
+      location: place-drenavrspn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Snow Horn. The hall village of the Ronondi in the valley across the Wandering Ridge from the Dulundi."
+    - settlement: Gansathi
+      polity: affiliation-aelndntrbs
+      location: place-alndntrblnds
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Ice-Wind Pass. The hall village of the Sáthandi below the eastern passes, where the Kervaron faces Viléria and the elders grant safe conduct to merchants who bring passage-gifts."
   economy: [lore-kinhalcrdt, affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []

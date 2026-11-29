@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [ondareth]
-  population: {actual: 3500}
+  population: {actual: 2400}
   market: regional
   type: town
   stronghold: fort

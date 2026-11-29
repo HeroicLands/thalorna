@@ -50,6 +50,67 @@ data:
   seat: ravenmoor
   population: {actual: 75000}
   territorial_population: {actual: 75000}
+  settlements:
+    - settlement: Wreidale
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 620}
+      market: local
+      notes: "Nook Valley. An estate village on the valley road up the Wrei, whose steward sends its wool and hides down to Wreimouth for the Synod."
+    - settlement: Brindale
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 700}
+      market: local
+      notes: "Hill Valley. A grain estate of the coastal plain, administered for the Synod by an appointed steward who answers to the Bursar for its dues."
+    - settlement: Hushmouth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 380}
+      market: local
+      notes: "Silent Mouth. A fishing village on an anchorage between two moor headlands, which salts its catch for the ships out of Wreimouth."
+    - settlement: Threnbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 240}
+      market: local
+      notes: "Lament Stream. An estate in a valley the Order took from the Seilvri, whose steward holds the Seilvri who came out under the Order's terms as unfree tenants."
+    - settlement: Thornhollow
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 310}
+      market: local
+      notes: "Thorn Hollow. A western estate at the forest edge, whose charcoal-burners and swineherds trade with the Seilvri and are hanged for it when the Order learns of it."
+    - settlement: Kaerford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 260}
+      market: local
+      notes: "Fort Ford. A western estate along Seirasto's northern edge, which the Durrask have raided since the Order hanged their raiders by the road."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []

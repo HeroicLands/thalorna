@@ -68,6 +68,93 @@ data:
   seat: stormveil
   population: {actual: 150000}
   territorial_population: {actual: 150000}
+  settlements:
+    - settlement: Hlarthgard
+      polity: affiliation-jrldmstrmvld
+      location: place-stormplain
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A sworn man of the High Jarl"
+      population: {actual: 560}
+      market: local
+      notes: "Hall-Slope Yard. A thrall-worked holding of the plain near Stormveil, whose barley and oats go north out of the haven to the Nordlands."
+    - settlement: Vuldgard
+      polity: affiliation-jrldmstrmvld
+      location: place-stormplain
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A sworn man of the High Jarl"
+      population: {actual: 610}
+      market: local
+      notes: "Grain Yard. A holding in the heart of the plain, where the jarls have doubled the harvest watch since the thralls heard what the Kelgar captives say of the forest."
+    - settlement: Hrundheim
+      polity: affiliation-jrldmstrmvld
+      location: place-stormplain
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A sworn man of a jarl of the plain"
+      population: {actual: 480}
+      market: local
+      notes: "Fast-Set Home. A cattle holding of the open plain, whose thralls herd the beasts and cut the turf that heats the hall."
+    - settlement: Thulmstead
+      polity: affiliation-jrldmstrmvld
+      location: place-stormplain
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A sworn man of a jarl of the plain"
+      population: {actual: 390}
+      market: local
+      notes: "Snow-Lee Farmstead. A rye holding of the wind-scoured plain, worked by its holder's household and the thralls of the land."
+    - settlement: Althmark
+      polity: affiliation-jrldmstrmvld
+      location: place-stormplain
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A sworn man of the jarl of Vuldstead"
+      population: {actual: 420}
+      market: local
+      notes: "Claim's-Edge March. A holding on the plain's western edge under Vuldstead, whose steadings are kept armed against the Kelgar's answer."
+    - settlement: Snalthfell
+      polity: affiliation-jrldmstrmvld
+      location: place-nordfells
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 70}
+      market: subsistence
+      notes: "Frost-Line Fell. A hard upland steading of shepherds and turf-cutters in the central fells, whose sheep the last winter killed."
+    - settlement: Hvilgvík
+      polity: affiliation-jrldmstrmvld
+      location: place-nordfells
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 150}
+      market: local
+      notes: "Sheltering-Bay Inlet. A fishing village on a northern inlet of the Nordfells where the free coasters put in, which the inlet pact's ships now watch."
+    - settlement: Flarndal
+      polity: affiliation-jrldmstrmvld
+      location: place-sunderfells
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 140}
+      market: local
+      notes: "Frost-Flake Dale. A steading in a high, wet valley of the Sunderfells, whose men raid over the passes into Aldorath when the snow allows."
+    - settlement: Anthmark
+      polity: affiliation-jrldmstrmvld
+      location: place-sunderfells
+      type: hamlet
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 60}
+      market: subsistence
+      notes: "Far-Side March. The garrison at the northern head of a Sunderfells pass, kept by whichever of its jarl's men is out of favor and shut in by snow for months."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []
