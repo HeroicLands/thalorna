@@ -33,7 +33,7 @@ data:
     brow: thin
     mouth: wide
     extra_features: [the pale scars of a dozen bee-stings on the neck]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items: [{key: nettingcord, name: "Netting-cord", kind: miscgear, system: {weight: 0.5}}]
 ---
 

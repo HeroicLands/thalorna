@@ -33,7 +33,7 @@ data:
     brow: straight
     mouth: full
     extra_features: [a fine scar down the left shin from a serpent's bite long healed]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items: [{key: vineband, name: "Band of plaited vine", kind: miscgear, system: {weight: 0.1}}]
 ---
 

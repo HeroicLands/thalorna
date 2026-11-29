@@ -33,7 +33,7 @@ data:
     brow: bushy
     mouth: full
     extra_features: [red dye stains on both palms, a thumb missing its nail]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - {key: barkwrap, model: armorgear-ltloin, name: "Bark-cloth wrap", kind: clothing}
     - {key: dyepot, name: "Clay dye-pot", kind: miscgear, system: {weight: 1}}

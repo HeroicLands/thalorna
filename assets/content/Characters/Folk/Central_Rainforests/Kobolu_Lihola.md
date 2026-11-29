@@ -33,7 +33,7 @@ data:
     brow: arched
     mouth: full
     extra_features: [dark paddle calluses on both palms]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - {key: glassbead, name: "Northern glass bead earring", kind: miscgear, system: {weight: 0.1}}
 ---
