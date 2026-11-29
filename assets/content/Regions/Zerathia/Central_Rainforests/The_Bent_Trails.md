@@ -10,6 +10,7 @@ data:
   lore: []
   parents: [cntrlrnfrsts]
   population: {actual: 180, apparent: null}
+  government: nclvslmrst
   packFolder: centralrainforests
 ---
 
@@ -68,11 +69,11 @@ An edge in the forest that cannot be seen and can be walked. The elephant trails
 
 # The Truth of the Bent Trails {#truth .secret}
 
-**The enclave.** The tract is **Solmeristo**, "the place of the smell of rain", from _solmeri_, "the smell of rain", and _-sto_, "the place of it": an enclave of about a hundred and eighty [[lore-flksenali|Senali]], the largest in Zerathia. Its hearths are grown into the old trees at the heart of the tract, around the springs that keep the ground wet through the dry season. The bending trails, and the walk that ends where it began, are the land's keeping, the same that every enclave has, and they harm nobody. The plentiful game past the edge is the tract's own, which the Senali hunt sparingly.
+**The enclave.** The tract is **Solmeristo**, "the place of the smell of rain", from _solmeri_, "the smell of rain", and _-sto_, "the place of it": an enclave of about a hundred and eighty [[lore-flksenali|Senali]], the largest in Zerathia, the [[affiliation-nclvslmrst|Enclave of Solmeristo]], whose Solmerinno is [[being-tellakilahmmrnt|Tellakila Hummarinto]]. Its hearths are grown into the old trees at the heart of the tract, around the springs that keep the ground wet through the dry season. The bending trails, and the walk that ends where it began, are the land's keeping, the same that every enclave has, and they harm nobody. The plentiful game past the edge is the tract's own, which the Senali hunt sparingly.
 
-**The shamans.** Now and then, over long years, an old Kubindo or Yesoma who comes alone, asks for nothing and carries no weapon is let in for a night and walked out again in the morning. Those visits are the root of the shamans' tale. None of the visitors has ever spoken of the hearths to a stranger.
+**The shamans.** Now and then, over long years, an old Kubindo or Yesoma who comes alone, asks for nothing and carries no weapon is let in for a night and walked out again in the morning. [[being-sulmettakssnt|Sulmetta Kossanto]] meets each such visitor at the edge and walks the visitor out. Those visits are the root of the shamans' tale. None of the visitors has ever spoken of the hearths to a stranger.
 
-**The hungry tribe.** The hearths have heard the singing at the eastern edge every night for a month, and they have not agreed on an answer. Some of them would let the tract's game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Others would let the bands in to hunt and walk them out again before they reach the springs. The rest hold the old restraint, that what was not done for the Senali the Senali do not do, and leave the tribe to its own forest. Until the hearths agree, nothing changes at the edge.
+**The hungry tribe.** The hearths have heard the singing at the eastern edge every night for a month, and they have not agreed on an answer. Some of them, with the lord [[being-ilevattislmrnt|Ilevatti Solmerinto]], would let the tract's game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Others, with [[being-kinsavotlknt|Kinsavo Tolkunto]], who keeps the eastern edge, would let the bands in to hunt and walk them out again before they reach the springs. The rest, with [[being-lonkulalprnt|Lonkula Lapurinto]], who keeps the springs, hold the old restraint, that what was not done for the Senali the Senali do not do, and leave the tribe to its own forest. Until the hearths agree, nothing changes at the edge.
 
 **The elephants.** The game left the tribe's range because the elephants left it, and the elephants left for no reason of the enclave's. Nothing at Solmeristo caused the hunger.
 
