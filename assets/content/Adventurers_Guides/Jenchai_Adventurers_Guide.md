@@ -19,9 +19,9 @@ blade that no hand holds.
 :::
 
 ::: {.verse form=counted-verse lang=jurt enc=jurttengchouenc work=jenchai-guide}
-kino shu ⟦CHUEN⟧ chou./
+kino shu ⟦CHWEN⟧ chou./
 teyan jen chai,/
-kei ja ⟦HUO⟧ ⟦MONG⟧ ⟦GWEN⟧.
+kei ja ⟦HWO⟧ ⟦MONG⟧ ⟦GWIN⟧.
 :::
 
 The [[place-jenchairgn|Jenchai Region]] is nine volcanic mountains on two islands: eight on one great island and one on a lesser island at the mouth of the strait that divides them from the mainland, with about 500,000 people between them. The islanders call it Teyan Jenjai, the Nine Mountains Above the Clouds of Heaven, and they mean the name as a ranking. Each mountain is a domain held by a house, each house is led by a great lord called a _Dauzhwo_, and each lord has his own army, his own justice, his own taxes and often his own fleet. Above them stands one Emperor, who commands a household guard and nothing else.
