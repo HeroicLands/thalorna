@@ -28,6 +28,7 @@ data:
     hair_color: dark_brown
     skin_color: dark_brown
     complexion: []
+    face_shape: broad
     extra_features: []
   packFolder: northernfertileregionokharis
   items:

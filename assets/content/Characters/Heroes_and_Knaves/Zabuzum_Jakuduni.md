@@ -25,6 +25,7 @@ data:
     hair_color: brown
     skin_color: medium
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a long scar across his left jaw]
   packFolder: midhaliontaruzel
   items:

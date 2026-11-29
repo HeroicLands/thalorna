@@ -30,6 +30,7 @@ data:
     hair_color: greying_brown
     skin_color: fair
     complexion: [weathered]
+    hair_style: pinned_up
     extra_features:
       - a shipwright's scarred hands
       - the first two fingers of the left hand stiff from an old adze cut

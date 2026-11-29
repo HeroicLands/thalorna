@@ -27,6 +27,7 @@ data:
     hair_color: red
     skin_color: fair
     complexion: [clear]
+    hair_style: pinned_up
     extra_features: []
   packFolder: aureldiaprovenzia
 ---

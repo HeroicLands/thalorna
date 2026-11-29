@@ -27,6 +27,7 @@ data:
     hair_color: chestnut
     skin_color: tanned
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a rope burn scar around the left wrist]
   packFolder: aureldiaaelwyth
 ---

@@ -26,6 +26,7 @@ data:
     skin_color: tanned
     complexion: [weathered]
     hair_style: cropped
+    face_shape: broad
     nose: crooked
     brow: heavy
     extra_features: [missing two fingers on left hand, thick neck, nose broken multiple times]

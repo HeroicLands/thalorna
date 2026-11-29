@@ -27,6 +27,7 @@ data:
     hair_color: black
     skin_color: light
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a burn scar down the right side of the neck]
   packFolder: aureldiaaelwyth
 ---

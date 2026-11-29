@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: fair
     complexion: [weathered, scarred]
+    hair_style: short
     extra_features:
       - a white scar across the bridge of her nose
       - a stiff left shoulder from an old wound

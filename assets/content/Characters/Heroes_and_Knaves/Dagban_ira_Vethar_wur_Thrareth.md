@@ -25,6 +25,7 @@ data:
     hair_color: brown
     skin_color: medium
     complexion: [pockmarked]
+    hair_style: locked
     extra_features: []
   packFolder: ankarisvrystwald
   items:

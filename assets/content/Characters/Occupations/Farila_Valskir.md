@@ -25,6 +25,7 @@ data:
     hair_color: black
     skin_color: fair
     complexion: [sun_kissed]
+    hair_style: pinned_up
     nose: narrow
     mouth: thin
     extra_features: []

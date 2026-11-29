@@ -25,6 +25,7 @@ data:
     hair_color: black
     skin_color: tawny
     complexion: []
+    nose: aquiline
     extra_features: []
   packFolder: regkhhk
   items:

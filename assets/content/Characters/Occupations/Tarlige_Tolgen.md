@@ -25,6 +25,7 @@ data:
     hair_color: greying_brown
     skin_color: fair
     complexion: [clear]
+    hair_style: tied_back
     mouth: wide
     extra_features: []
   packFolder: aureldiaprovenzia

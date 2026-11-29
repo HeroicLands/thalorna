@@ -30,6 +30,7 @@ data:
     hair_color: white
     skin_color: pale
     complexion: [clear]
+    hair_style: long
     extra_features: [a thin white scar across the palm of the left hand]
   packFolder: aureldiaaelwyth
 ---

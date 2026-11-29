@@ -27,6 +27,7 @@ data:
     hair_color: black
     skin_color: fair
     complexion: [smooth]
+    hair_style: shoulder_length
     extra_features: []
   packFolder: aureldiaelavendre
 ---

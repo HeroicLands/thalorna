@@ -25,6 +25,7 @@ data:
     hair_color: black
     skin_color: fair
     complexion: [scarred]
+    hair_style: shoulder_length
     extra_features: [a scar on the right hand]
   packFolder: aureldiaprovenzia
 sohl:

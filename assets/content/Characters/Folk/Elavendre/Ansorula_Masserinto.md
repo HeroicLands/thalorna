@@ -27,6 +27,8 @@ data:
     hair_color: silver
     skin_color: pale
     complexion: [translucent]
+    hair_texture: straight
+    hair_style: long
     extra_features: [a hand that does not cast a shadow in firelight]
   packFolder: aureldiaelavendre
 ---

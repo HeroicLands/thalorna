@@ -27,6 +27,7 @@ data:
     hair_color: black
     skin_color: olive
     complexion: [scarred]
+    hair_style: tied_back
     extra_features: [a nick out of the right ear]
   packFolder: aureldiaprovenzia
 ---

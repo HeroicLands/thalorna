@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: fair
     complexion: [clear]
+    hair_style: tied_back
     extra_features: [soil worked into the creases of both hands]
   packFolder: aureldiaelavendre
 ---

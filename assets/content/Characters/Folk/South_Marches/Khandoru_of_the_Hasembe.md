@@ -28,6 +28,7 @@ data:
     complexion: [sun_kissed]
     hair_style: short
     facial_hair: short_beard
+    nose: crooked
     extra_features: [a braid of red wool in the beard, a broken nose]
   packFolder: xerathia
 ---

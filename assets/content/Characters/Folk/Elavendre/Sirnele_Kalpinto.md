@@ -30,6 +30,7 @@ data:
     hair_color: silver
     skin_color: pale
     complexion: [clear]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaelavendre
 ---

@@ -26,6 +26,7 @@ data:
     hair_color: brown
     skin_color: medium
     complexion: [sun_kissed]
+    hair_style: knotted
     extra_features: [perpetually stained hands]
   packFolder: midhaliontaruzel
   items:

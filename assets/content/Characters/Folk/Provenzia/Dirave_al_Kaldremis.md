@@ -27,6 +27,7 @@ data:
     hair_color: auburn
     skin_color: fair
     complexion: [weathered, freckled]
+    hair_style: long
     extra_features: [a long white scar across the back of the right hand]
   packFolder: aureldiaprovenzia
 ---

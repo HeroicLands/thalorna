@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: olive
     complexion: [clear]
+    hair_style: tied_back
     extra_features: [a deep crease between the brows from close reading]
   packFolder: aureldiaprovenzia
 ---

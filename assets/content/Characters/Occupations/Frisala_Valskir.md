@@ -26,6 +26,7 @@ data:
     hair_color: chestnut
     skin_color: fair
     complexion: [clear]
+    hair_style: pinned_up
     extra_features: [a tattoo of an eagle on the back]
   packFolder: aureldiaprovenzia
 sohl:

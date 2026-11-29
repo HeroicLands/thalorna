@@ -25,6 +25,7 @@ data:
     hair_color: grey
     skin_color: olive
     complexion: []
+    hair_style: short
     extra_features: []
   packFolder: midhaliontaruzel
 sohl:

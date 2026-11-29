@@ -25,6 +25,7 @@ data:
     hair_color: chestnut
     skin_color: medium
     complexion: [weathered]
+    hair_style: long
     extra_features: []
   packFolder: aureldiaaelwyth
 sohl:

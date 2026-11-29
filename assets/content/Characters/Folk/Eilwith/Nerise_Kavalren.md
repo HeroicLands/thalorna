@@ -30,6 +30,7 @@ data:
     hair_color: auburn
     skin_color: fair
     complexion: [freckled]
+    hair_style: pinned_up
     extra_features: []
   packFolder: aureldiaaelwyth
 ---

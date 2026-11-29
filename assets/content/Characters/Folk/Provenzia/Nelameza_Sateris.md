@@ -30,6 +30,7 @@ data:
     hair_color: grey
     skin_color: olive
     complexion: [wrinkled]
+    hair_style: pinned_up
     extra_features: [ink stains on the second finger of the right hand]
   packFolder: aureldiaprovenzia
 ---

@@ -25,6 +25,7 @@ data:
     hair_color: brown
     skin_color: fair
     complexion: [freckled]
+    face_shape: round
     extra_features: []
   packFolder: ankarisvrystwald
   items:

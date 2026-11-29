@@ -25,6 +25,7 @@ data:
     hair_color: blonde
     skin_color: pale
     complexion: []
+    hair_style: long
     face_shape: oval
     brow: straight
     extra_features: [a tattoo of an eagle on the back]

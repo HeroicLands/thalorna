@@ -27,6 +27,7 @@ data:
     hair_color: white
     skin_color: fair
     complexion: [smooth]
+    hair_style: long
     extra_features: [a burn scar across the back of the left hand]
   packFolder: aureldiaelavendre
 ---

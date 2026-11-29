@@ -25,6 +25,7 @@ data:
     hair_color: chestnut
     skin_color: olive
     complexion: [scarred]
+    hair_style: pinned_up
     extra_features: [a scar running down the right leg]
   packFolder: aureldiaprovenzia
 sohl:

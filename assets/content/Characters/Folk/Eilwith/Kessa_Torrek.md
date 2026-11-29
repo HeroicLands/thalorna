@@ -30,6 +30,7 @@ data:
     hair_color: greying_brown
     skin_color: light
     complexion: [clear]
+    hair_style: pinned_up
     extra_features: [a hard callus on the side of her right middle finger]
   packFolder: aureldiaaelwyth
 ---

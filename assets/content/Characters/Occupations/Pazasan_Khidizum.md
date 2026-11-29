@@ -26,6 +26,7 @@ data:
     skin_color: medium
     complexion: [clear]
     hair_texture: curly
+    hair_style: short
     facial_hair: short_beard
     face_shape: long
     nose: straight

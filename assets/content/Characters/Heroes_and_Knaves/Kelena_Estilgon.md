@@ -30,6 +30,7 @@ data:
     hair_color: black
     skin_color: golden
     complexion: []
+    hair_style: long
     face_shape: angular
     brow: heavy
     extra_features: [a tattoo of dark green vines on the right upper arm and shoulder]

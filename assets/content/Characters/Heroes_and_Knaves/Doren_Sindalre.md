@@ -25,6 +25,7 @@ data:
     hair_color: black
     skin_color: olive
     complexion: [scarred]
+    hair_style: short
     extra_features: [Deep ragged scar diagonally across left cheek]
   packFolder: aureldiaprovenzia
   items:

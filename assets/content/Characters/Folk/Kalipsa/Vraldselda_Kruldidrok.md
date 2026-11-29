@@ -27,6 +27,7 @@ data:
     hair_color: dark_blonde
     skin_color: light
     complexion: [clear]
+    hair_style: knotted
     extra_features: [a small mole beside her mouth, pinched marks on the bridge of her nose]
   packFolder: aureldiacalypsa
 ---

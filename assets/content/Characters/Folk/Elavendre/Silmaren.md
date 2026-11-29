@@ -27,6 +27,7 @@ data:
     hair_color: grey
     skin_color: fair
     complexion: [weathered, wrinkled]
+    hair_style: shoulder_length
     extra_features: [a white scar on the left wrist]
   packFolder: aureldiaelavendre
 ---

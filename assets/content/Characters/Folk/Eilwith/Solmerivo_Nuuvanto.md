@@ -27,6 +27,7 @@ data:
     hair_color: black
     skin_color: light
     complexion: [smooth]
+    hair_style: tied_back
     extra_features: [hands stained green-brown to the wrist]
   packFolder: aureldiaaelwyth
 ---

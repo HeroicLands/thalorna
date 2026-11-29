@@ -26,6 +26,7 @@ data:
     hair_color: grey
     skin_color: tanned
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a farmer's broad hands]
   packFolder: aureldiaprovenzia
 ---

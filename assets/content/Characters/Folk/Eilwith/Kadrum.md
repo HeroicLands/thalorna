@@ -30,6 +30,7 @@ data:
     hair_color: black
     skin_color: tanned
     complexion: [weathered, scarred]
+    hair_style: tied_back
     extra_features: [blue lines tattooed across both cheekbones, one for each year sworn]
   packFolder: aureldiaaelwyth
 ---

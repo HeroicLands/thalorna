@@ -24,6 +24,7 @@ data:
     hair_color: black
     skin_color: dark_brown
     complexion: [scarred]
+    hair_style: tied_back
     extra_features: [A long scar from brow to jaw on the left side]
   packFolder: northernfertileregionbethua
   items:

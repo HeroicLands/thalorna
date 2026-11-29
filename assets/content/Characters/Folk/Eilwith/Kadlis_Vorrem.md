@@ -27,6 +27,7 @@ data:
     hair_color: auburn
     skin_color: light
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a flattened, twice-broken left thumb]
   packFolder: aureldiaaelwyth
 ---

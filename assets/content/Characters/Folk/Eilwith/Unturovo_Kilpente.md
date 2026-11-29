@@ -27,6 +27,7 @@ data:
     hair_color: silver
     skin_color: pale
     complexion: [clear]
+    hair_style: long
     extra_features: [eyes that do not reflect firelight]
   packFolder: aureldiaaelwyth
 ---

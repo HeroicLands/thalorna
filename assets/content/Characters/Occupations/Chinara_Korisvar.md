@@ -26,6 +26,7 @@ data:
     hair_color: dark_brown
     skin_color: fair
     complexion: [clear]
+    hair_style: pinned_up
     face_shape: long
     nose: narrow
     extra_features: [a scar on the lower abdomen]

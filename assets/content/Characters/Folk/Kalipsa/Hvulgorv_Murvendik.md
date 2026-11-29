@@ -27,6 +27,7 @@ data:
     hair_color: greying_brown
     skin_color: tanned
     complexion: [leathery, weathered]
+    hair_style: tied_back
     extra_features:
       - three fingers of his left hand scarred white by a running rope
       - deep squint lines at the corners of his eyes

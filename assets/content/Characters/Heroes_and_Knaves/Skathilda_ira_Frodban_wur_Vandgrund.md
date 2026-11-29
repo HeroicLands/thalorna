@@ -29,6 +29,7 @@ data:
     hair_color: dark_blonde
     skin_color: pale
     complexion: [rough]
+    hair_style: short
     extra_features: [a thin scar from ear to jawline on the right side, sharp pointed features]
   packFolder: ankarisvrystwald
   items:

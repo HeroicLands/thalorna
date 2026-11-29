@@ -26,6 +26,7 @@ data:
     hair_color: grey
     skin_color: light
     complexion: [sun_kissed]
+    hair_style: pinned_up
     extra_features: [a scar running down the right leg]
   packFolder: aureldiaprovenzia
 sohl:

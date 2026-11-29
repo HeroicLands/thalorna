@@ -26,6 +26,7 @@ data:
     hair_color: chestnut
     skin_color: olive
     complexion: [weathered]
+    hair_style: tied_back
     nose: aquiline
     mouth: wide
     extra_features: []

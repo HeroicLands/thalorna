@@ -25,6 +25,7 @@ data:
     hair_color: brown
     skin_color: medium
     complexion: [clear]
+    hair_style: tied_back
     extra_features: [a scar on the back of the left arm]
   packFolder: aureldiaprovenzia
 sohl:

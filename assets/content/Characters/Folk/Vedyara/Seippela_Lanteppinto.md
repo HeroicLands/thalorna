@@ -28,6 +28,7 @@ data:
     hair_color: white
     skin_color: olive
     complexion: [clear]
+    hair_texture: straight
     hair_style: long
     extra_features: []
   packFolder: ankarisvedyara

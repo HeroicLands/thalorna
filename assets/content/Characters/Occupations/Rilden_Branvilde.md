@@ -26,6 +26,7 @@ data:
     hair_color: grey
     skin_color: medium
     complexion: [wrinkled]
+    hair_style: shoulder_length
     extra_features: [a scar on the left eye]
   packFolder: aureldiaprovenzia
 sohl:

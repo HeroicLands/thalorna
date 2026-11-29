@@ -25,6 +25,7 @@ data:
     hair_color: greying_brown
     skin_color: olive
     complexion: [sun_kissed]
+    hair_style: tied_back
     extra_features: []
   packFolder: aureldiaprovenzia
 sohl:

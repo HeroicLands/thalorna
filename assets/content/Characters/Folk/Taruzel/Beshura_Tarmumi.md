@@ -31,6 +31,7 @@ data:
     hair_color: brown
     skin_color: golden
     complexion: [sun_kissed]
+    hair_style: tied_back
     extra_features: [a long puckered scar across her left side from ribs to hip]
   packFolder: midhaliontaruzel
 ---

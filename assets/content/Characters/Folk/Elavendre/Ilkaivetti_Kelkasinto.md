@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: fair
     complexion: [smooth]
+    hair_style: tied_back
     extra_features: [salt-whitened eyebrows]
   packFolder: aureldiaelavendre
 ---

@@ -26,6 +26,7 @@ data:
     hair_color: brown
     skin_color: olive
     complexion: []
+    hair_style: pinned_up
     extra_features: []
   packFolder: aureldiaprovenzia
 sohl:

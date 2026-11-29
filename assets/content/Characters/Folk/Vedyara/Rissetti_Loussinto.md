@@ -31,6 +31,7 @@ data:
     hair_color: silver
     skin_color: pale
     complexion: [smooth]
+    hair_texture: straight
     hair_style: long
     extra_features: []
   packFolder: ankarisvedyara
