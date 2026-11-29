@@ -72,7 +72,7 @@ data:
       stronghold: null
       population: {actual: 4800}
       market: local
-      notes: "River Town. A landing on the River Vilaris, where the inland estates load their grain onto barges for Orzara."
+      notes: "River town. A landing on the River Vilaris, where the inland estates load their grain onto barges for Orzara."
     - settlement: Kedrelara
       polity: affiliation-provincvld
       location: place-salkhalon
@@ -81,7 +81,7 @@ data:
       stronghold: null
       population: {actual: 3400}
       market: local
-      notes: "Wool Town. A market town of the inland estate-country, where the estates sell their wool and leather to the ports."
+      notes: "Wool town. A market town of the inland estate-country, where the estates sell their wool and leather to the ports."
     - settlement: Komrelenna
       polity: affiliation-provincvld
       location: place-salkhalon

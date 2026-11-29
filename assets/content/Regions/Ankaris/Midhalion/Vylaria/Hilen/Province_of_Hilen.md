@@ -81,7 +81,7 @@ data:
       stronghold: null
       population: {actual: 3300}
       market: local
-      notes: "Vine Town. A market town of the terraced wine country, below the vineyard estates."
+      notes: "Vine town. A market town of the terraced wine country, below the vineyard estates."
     - settlement: Pirkelara
       polity: affiliation-provnchyln
       location: place-hylen
@@ -90,7 +90,7 @@ data:
       stronghold: null
       population: {actual: 3100}
       market: local
-      notes: "Olive Town. A market town of the olive country, where the estates' oil is sold to the merchants."
+      notes: "Olive town. A market town of the olive country, where the estates' oil is sold to the merchants."
     - settlement: Pozerara
       polity: affiliation-provnchyln
       location: place-hylen
@@ -99,7 +99,7 @@ data:
       stronghold: null
       population: {actual: 2600}
       market: local
-      notes: "Road Town. A market town on the imperial road through the estate country, where carts bound for the capital stop for the night."
+      notes: "Road town. A market town on the imperial road through the estate country, where carts bound for the capital stop for the night."
     - settlement: Kaldóvia
       polity: affiliation-provnchyln
       location: place-hylen

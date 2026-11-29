@@ -72,7 +72,7 @@ data:
       stronghold: null
       population: {actual: 5400}
       market: regional
-      notes: "Bridge Town. A market town of the heartland where a paved road crosses a river on arches of cut stone."
+      notes: "Bridge town. A market town of the heartland where a paved road crosses a river on arches of cut stone."
     - settlement: Venthelara
       polity: affiliation-provinclys
       location: place-alyssa
@@ -81,7 +81,7 @@ data:
       stronghold: null
       population: {actual: 4400}
       market: local
-      notes: "Laurel Town. A market town of the terraced hills, where the oil and wine of the villa-estates are sold."
+      notes: "Laurel town. A market town of the terraced hills, where the oil and wine of the villa-estates are sold."
     - settlement: Linthimara
       polity: affiliation-provinclys
       location: place-alyssa
@@ -90,7 +90,7 @@ data:
       stronghold: null
       population: {actual: 3800}
       market: local
-      notes: "Spring Town. A market town of the farm-and-villa country, built round a spring a day's carting from the next town."
+      notes: "Spring town. A market town of the farm-and-villa country, built round a spring a day's carting from the next town."
     - settlement: Malkothara
       polity: affiliation-provinclys
       location: place-alyssa
@@ -99,7 +99,7 @@ data:
       stronghold: null
       population: {actual: 2900}
       market: local
-      notes: "Hill Town. A market town on a hill above the grain valleys, where the villages round it sell their produce."
+      notes: "Hill town. A market town on a hill above the grain valleys, where the villages round it sell their produce."
     - settlement: Aventis
       polity: affiliation-provinclys
       location: place-alyssa
