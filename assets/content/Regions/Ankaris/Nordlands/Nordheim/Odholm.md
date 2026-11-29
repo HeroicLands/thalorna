@@ -31,6 +31,12 @@ A hierarchy of priests and priestesses keeps the rites, interprets the ravens an
 
 The temple keeps a garrison of elite warriors, the [[affiliation-ravenguard|Raven Guard]], who are sworn to the temple and to the defense of the north's holy places. That combination of mystical authority and martial strength gives Odholm real influence for its size, and it is part of why [[affiliation-kngdmnrdhm|Nordheim]] counts the settlement as strategic as well as holy. Trade flows through it, and merchants come as pilgrims to offer tribute and ask a blessing on their ventures.
 
+## The Present {#present}
+
+Odholm's season is the pilgrims'. Warriors seeking [[affiliation-odvar|Odvar]]'s favor before a battle, explorers before an expedition and people with a hard decision climb from the quay to the temple, where the priests read the ravens' flight and calls for them. Merchants come as pilgrims too and pay tribute for a blessing on their ventures.
+
+The [[affiliation-ravenguard|Raven Guard]] holds the temple against any harm to its birds. The priests advise the hersvaldar of the surrounding districts, and the settlement's word reaches [[affiliation-kngdmnrdhm|Nordheim]]'s northern coast and farther. A stone thrown at a raven, even in anger over a stolen crust, ends in exile or death.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

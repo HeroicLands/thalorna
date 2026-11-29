@@ -29,6 +29,12 @@ There is no hall here, no hersvald and no ting. Kraldstead's business is settled
 
 What Kraldstead argues about is the toll the landvordur sets on a season's loads. The packers reckon it against the price their goods fetch at [[place-knalthstead|Knalthstead]], and the landvordur reckons it against what the king's hall is owed, an argument the scale never quite settles either way.
 
+## The Present {#present}
+
+The yard works the coast road in both directions. Pack-ponies come down from the inland valleys, are loaded, and are unloaded on the way back, and [[being-flrnvrglrvmkh|Flurnvir Glarvumak]] sets amber and northern silver into pieces a courier can carry to either end.
+
+The argument of the season is the landvordur's toll on the loads. The packers measure it against what their goods fetch at [[place-knalthstead|Knalthstead]], the landvordur against what the king's hall is owed, and the scale settles neither. A dispute too large for the tally-stick waits for the next Lawspeaker on circuit.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

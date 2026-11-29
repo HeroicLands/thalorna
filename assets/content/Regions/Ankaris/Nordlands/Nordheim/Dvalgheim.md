@@ -25,6 +25,12 @@ No hersvald or jarl keeps a hall at Dvalgheim worth the name. The landvordur who
 
 The one argument Dvalgheim has needed to settle is who owes the watch when the relief-post itself is short-handed. The ting has ruled on it more than once, and the ruling stands: a traveler asleep on the road because Dvalgheim's watch failed is a debt the whole settlement answers for together.
 
+## The Present {#present}
+
+Dvalgheim lives on the traffic of the inland road. Riders change horses, hand their charge to a fresh watchman and go on, and the settlement keeps a stranger's hours to serve them. The landvordur stops twice a year for the king's dues, and between his visits custom and the eldest voice run the post.
+
+The standing rule is the one the ting has upheld: when the watch is short-handed and a traveler sleeps on the road, the whole settlement answers for the debt. The workshop keeps turning resin into goods a courier can carry, and the relief-post's door is where [[being-rlthyrdrknt|Ralthira Drekanótt]] sits for the travelers who stop.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

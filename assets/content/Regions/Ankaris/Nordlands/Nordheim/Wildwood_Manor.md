@@ -18,6 +18,12 @@ For fifteen years the forest has been kept by the lady's chief huntsman, [[being
 
 Lady Nulthira brings guests to Wildwood Manor to hunt, and Gnarthorv guides and outfits them and, when the season or the ground demands it, refuses them. He serves her because she lets him keep the forest his own way, and keep it for the manor after him.
 
+## The Present {#present}
+
+The forest is the manor's season. [[being-gnrthrvsnrvrkh|Gnarthorv Snarvaruk]] decides which stands are hunted this year and which are left, guides and outfits the guests Lady [[being-nulthyra|Nulthira]] brings to hunt, and refuses them when the season or the ground demands it. He ranks just below her steward and keeps the table in game.
+
+The clans of the fjord bring him their hunting quarrels, and the village of [[place-thraldfjord|Thraldfjord]] below remains the place he came from and returns to between the manor's guests.
+
 ## See Also {#see-also}
 
 [[being-gnrthrvsnrvrkh|Gnarthorv Snarvaruk]]

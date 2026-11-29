@@ -26,6 +26,12 @@ The settlers made their claim in the way their faith teaches. They walked the bo
 
 To the settlers the grove is ground walked and witnessed. To the Eichthúl it is sacred ground, because a Varokhi clan's grove holds its shared identity, its oldest trees house powerful spirits, and no one takes from a protected grove without the shaman's consent. Each claim rests on what its people hold holy, and the two cannot both be satisfied. The fire-walking is part of the quarrel. It shows what the settlers believe, and it does not show that the grove was theirs to take.
 
+## The Present {#present}
+
+The stockade stands on its old posts, and the grove around it remains disputed. The [Eichthúl]{.name data-type="affiliation/lineage"} hold that the oaks are theirs and that no one may take from them without the shaman's consent. The settlers hold that the ground they walked with fire is theirs. Neither side yields the grove, and the second stockade stands on the first one's posts.
+
+Anyone coming down the [[place-nalthmark|Nalthmark]] road arrives in the middle of the quarrel. The oak ring is holy to the Eichthúl and the walked bounds are holy to the settlers, so each cut of wood in the grove is an act one side calls a taking.
+
 ## See Also {#see-also}
 
 [[place-nalthmark|Nalthmark]]

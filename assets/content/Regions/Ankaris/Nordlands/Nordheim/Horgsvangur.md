@@ -33,6 +33,12 @@ Women of the older clans say that the mothers of their oldest lines lie beneath 
 
 The settlement draws pilgrims of a particular kind: people who seek communion with the divine at the deepest level, who will endure hardship and lay their innermost selves open, and whose questions only a priestess of Horgsvangur can answer. The word of the priestesses carries weight throughout Nordheim and beyond, far past what a settlement of 300 would command, and a district's hersvald will travel a long way to ask their counsel on a grave matter.
 
+## The Present {#present}
+
+The priestesses keep the settlement's calendar. Through the seasonal sacrifices the field fills with pilgrims, and the road, hardest on its last day from the final farm, decides how many reach it. The residents feed and house the arrivals from the grove's edge and keep silent about what is done inside it.
+
+When a grave matter troubles a district, its hersvald makes the journey to ask the priestesses' counsel, and Horgsvangur's word then travels back down to the coast far beyond what the settlement's size would give it. The women of the older clans keep the winter-night observance for the mothers beneath the stones apart from the gudar's public rites.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

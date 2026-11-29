@@ -123,7 +123,7 @@ The crown has stayed in one clan since the acclamations: the [Knalthidrok]{.name
 - [Vruthorv]{.name data-type="being/npc"}, about 650 to 689, who sent three kingdoms' fleets to [[place-eilwith|Eilwìth]] ([[lore-stormveldtkn|The Taking of Stormveld]]).
 - [Hvarnorv]{.name data-type="being/npc"}, king since 689.
 
-Hvarnorv is old. He has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the sixty-third sitting, and each knows which seats those are.
+Hvarnorv is old. He has grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the sixty-third sitting, and each knows which seats those are.
 
 ## The People and the Halls
 
@@ -158,6 +158,14 @@ Beyond the north, the [[lore-grukarfolk|Grukar]] to the southeast share the hard
 ## Commerce and Currency
 
 Nordheim strikes no coin. Where a deal is made in money, the money is [[lore-vylrncrncy|Vilérian]] (ethla, ankhra and bit), and no chapter of [[affiliation-danvar|the Danvar]] operates in the Nordlands. Vilérian paper is _not_ honored here: a traveler's note has to be turned into coin before it crosses the border. Anything larger than a purse can carry moves by [[lore-bartercnmy|barter]] in furs, sealskins, smoked meat, ale and iron tools, and by the running obligations of [[lore-kinhalcrdt|hall credit]], which owe nothing to the Vilérian banking houses.
+
+## Current Situation {#present}
+
+The succession is the kingdom's open question. [Hvarnorv]{.name data-type="being/npc"} is old, has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the next sitting on [[place-domsey|Domsei]], and each knows which seats those are.
+
+The edges of the kingdom press as well. Inland, the blight from [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds. To the south, [[place-hrindstead|Hrindstead]] stands in an oak grove the [[lore-varokhiclt|Varokh]] claim as their own, and the forests of [[place-vrystwald|Vristwald]] remain ground where Nordheim's settlers and the Varokh tribes compete. [[affiliation-kingdomlgn|Malagna]] stays the rival for leadership of the Nordmen, and the landvordur ride the dues circuit through halls that weigh each season whether the king is still worth what they pay.
+
+Through all of it the longship fleets sail, the court at Knalthstead names its nidings and reckons its wergilds, and the king keeps his realm for as long as the ting keeps handing back his arm-ring.
 
 ## See Also
 

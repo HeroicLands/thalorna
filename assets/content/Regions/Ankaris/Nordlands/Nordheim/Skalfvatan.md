@@ -33,7 +33,13 @@ The Malagnan shore keeps a ring of standing stones on the headland above the dee
 
 ## What Lies There
 
-Gnirthorv's arm-ring lies under the lake, somewhere below the ring of stones. The man who brings it up holds a token of the oldest Hlurthidrok claim there is, in a kingdom whose aging king has no acclaimed heir and two great clans on the edge of war. A Nordheim jarl who wants the blank stone cut and the grave-ale drunk at last would end the field, and would hand Malagna a wergild claim older than its present king on the day he did it. Both of those are reasons someone will go onto the ice in the anniversary month, and the lake has never yet let anyone who did come back with what he went for.
+Gnirthorv's arm-ring lies under the lake, somewhere below the ring of stones. The man who brings it up holds a token of the oldest Hlurthidrok claim there is, in a kingdom whose aging king has no acclaimed heir and great clans on the edge of war. A Nordheim jarl who wants the blank stone cut and the grave-ale drunk at last would end the field, and would hand Malagna a wergild claim older than its present king on the day he did it. Both of those are reasons someone will go onto the ice in the anniversary month, and the lake has never yet let anyone who did come back with what he went for.
+
+## Converging Interests {#present}
+
+For most of the year Skalfvatan is an ordinary lake. Fishers of the Nordheim shore and the Malagnan one take pike and char under the ice and sell each other bait, and neither shore fishes in the anniversary month, when the ice booms in its marching beat. A fisher who hears his own name called from under the ice goes home and does not go out again that winter.
+
+The stakes lie under the water. Gnirthorv's arm-ring is somewhere below the ring of headland stones, and whoever brings it up holds a token of the oldest claim of the [Hlurthidrok]{.name data-type="affiliation/lineage"} in a kingdom whose aging king has no acclaimed heir and two great clans on the edge of war. A Nordheim jarl who wants the blank stone cut and the grave-ale drunk would end the field and hand [[affiliation-kingdomlgn|Malagna]] a wergild claim older than its present king. Either reason sends someone onto the ice in the anniversary month, and the lake has never yet let anyone who went come back with what he went for.
 
 ## See Also {#see-also}
 

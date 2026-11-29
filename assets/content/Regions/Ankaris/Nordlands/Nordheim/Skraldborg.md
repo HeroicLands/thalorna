@@ -29,6 +29,12 @@ The cove is deep enough to hide a hull under repair from the open water, which i
 
 Skraldborg's tension is the one every watch-post meets. A cry raised too often for a sail that proves friendly costs the hersvald his hearing the one time it matters, and a cry raised too late is not survived to be argued about.
 
+## Politics {#present}
+
+The hersvald's charge is narrow: the watch fires laid and the horn-blower sober, over the height and the cove and nothing else. He holds it jealously, and the office rests on keeping them.
+
+The watch is the fort's pressure. A cry raised too often for a friendly sail costs the hersvald his hearing the one time it matters, and a cry raised too late is not survived. In the cove below, [[being-glrvyndhrfnsvld|Glirvinda Hrafansvald]] repairs hulls out of sight of the open water, so that no rival hall learns which of its neighbors' fleets is a vessel short.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

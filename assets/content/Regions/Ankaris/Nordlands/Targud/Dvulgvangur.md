@@ -35,6 +35,12 @@ Nobody keeps the field. The Lawspeaker's circuit never sits within sight of it, 
 - An old bundi of the eastern districts who wants to drink the grave-ale for his great-grandfather on the field itself, with the reckoning spoken, which is the one rite that might end it, and who needs someone to hold the ford while he does.
 - The king's ride to the howes at Nulthgard, which crosses the ford twice.
 
+## What Is There Now {#present}
+
+Nobody keeps the field. The watch at [[place-tvalgard|Tvalgard]] gives every bundi on his first rotation the rule to cross by noon or not at all, the fort-captains do not take a muster across after noon, and the Lawspeaker's circuit never sits within sight of the ford. In the thaw, when the river runs high and brown, things come through it that can harm the living, and bundi of the rotation have been found at the water's edge in the morning, standing.
+
+The old road to the eastern districts still goes through the ford, because there is nowhere else to go through, and the king's ride to the howes at [[place-nulthgard|Nulthgard]] crosses it twice. A Grukar party that crosses breaks and runs, and a Nordman caught on the gravel at dusk cannot leave his post before dawn.
+
 ## See Also {#see-also}
 
 [[lore-burningeast|The Burning of the East]]

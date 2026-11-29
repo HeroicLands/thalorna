@@ -29,6 +29,12 @@ Nalthmark answers to the [[lore-hersvaldrnk|hersvald]] of the wider district, wh
 
 Nalthmark's quarrel with its own hersvald is the frontier's oldest. A district that measures its worth by what it holds against the wild has to be paid for holding it, and a hersvald counting silver against three other demands does not always agree how much that is worth.
 
+## The Present {#present}
+
+The mark holds its line for one more year, and that is the whole of its business. The palisade yard keeps its paid watch against the plateau clans and whatever else comes down from the high country, the farmers weigh each season against whether the line holds, and the road to [[place-hrindstead|Hrindstead]] carries the settlers who push the claim of [[affiliation-kngdmnrdhm|Nordheim]] further into the forest.
+
+The quarrel with the hersvald stands where it stood. He visits seldom, the settlement settles its disputes by custom first, and the question of what holding the frontier is worth in silver remains between them.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

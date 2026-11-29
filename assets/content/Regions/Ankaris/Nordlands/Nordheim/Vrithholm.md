@@ -23,6 +23,12 @@ Say you cut timber in the forests behind the [[place-nordheim|Nordheim]] coast a
 
 The consortium's agents want more than a share of the trade. They want timber harvested at industrial scale, and the independent woodcutters of the hinterland stand in their way. They have tried repeatedly to buy out or absorb [[being-krldmylvtrdmr|Kralmil Veturdomur]] of [[place-raltholm|Raltholm]], whose independent operation they see as the obstacle, and he has refused every offer. A woodcutter who sells to Vrithholm sells on the consortium's terms.
 
+## The Present {#present}
+
+The consortium's house is the islet's business. The agents of [[affiliation-linzwrtkhlth|Lin'Zuwaret elu Au'Khelathu]] buy the coast's timber on the wharves at terms their own, and a woodcutter who sells here sells on those terms. Independent cutters of the hinterland stand between the agents and the industrial harvest they want.
+
+The standoff centers on [[being-krldmylvtrdmr|Kralmil Veturdomur]] of [[place-raltholm|Raltholm]]. The consortium keeps trying to buy out or absorb his operation, and he refuses every offer.
+
 ## See Also {#see-also}
 
 [[affiliation-linzwrtkhlth|Lin'Zuwaret elu Au'Khelathu]]

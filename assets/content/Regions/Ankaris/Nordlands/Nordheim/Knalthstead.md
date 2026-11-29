@@ -31,6 +31,12 @@ The harbor-reeve who tolls the wharves and the landvordur who rides the king's d
 
 The town's quays and fields draw others. [[being-flrnyndstrmrt|Flirninda Stormrót]] works the town as a ratter, setting her own traps and keeping a trained cat. [[being-thrskrvjrnskl|Thraskorv Jarnskel]] carries a jarl's grain from the farmland around the town to the quays, and [[being-svlthrnskrsdtr|Svalthrinna Skorrsdottir]] was born here, the daughter of a weaponcrafter whose forge stands at the quays.
 
+## Politics {#present}
+
+The hall at Knalthstead is where the king's standing is read. He holds the realm only while the ting hands back his arm-ring, and every clan with business in the hall watches how generously he gives. A hringberi slighted here is slighted before all of them.
+
+The offices that cluster in the capital keep the town busy through the year. The harbor-reeve tolls the wharves, the landvordur rides the king's dues out through the district, the Lawspeaker recites the law at the ting, and the Hirvstjori masters the muster. [[being-hrndmylsnrvrkh|Hrundmil Snarvaruk]] holds the keys to the jail where a niding waits on the ting's word, and the harbor stays at work on the fleet that is the town's wealth.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

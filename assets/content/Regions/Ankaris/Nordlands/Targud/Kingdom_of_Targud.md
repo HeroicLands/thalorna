@@ -130,6 +130,14 @@ Targud lives with one fixed enemy, the Grukar of [[place-grkrhlmrgn|Grukarholm]]
 
 Targud strikes no coin. Where a deal is made in money, the money is [[lore-vylrncrncy|Vilérian]] (ethla, ankhra and bit), and no chapter of [[affiliation-danvar|the Danvar]] operates in the Nordlands. Vilérian paper is _not_ honored: a traveler's note or any other paper instrument has to be turned into coin before it crosses the border. Anything larger than a purse can carry moves by [[lore-bartercnmy|barter]] in furs, sealskins, smoked meat, ale and iron tools, and by the running obligations of [[lore-kinhalcrdt|hall credit]], which have no connection to the Vilérian banking houses.
 
+## Current Situation {#present}
+
+Targud is a kingdom on the wall. Raids from the Grukar come with the seasons, the frontier forts are manned by warriors on rotating duty mustered through [[place-tvalgard|Tvalgard]], and every free farmer takes his turn and goes home to land his neighbors have minded. Nobody in the kingdom reaches middle age without having stood the wall.
+
+The crown has changed hands often of late, a hard run for a kingdom with three seats on [[place-domsey|Domsei]]. [Braldmil II]{.name data-type="being/npc"} holds it now, and the court at Tvalgard watches the men who stand closest to him. He takes advice from his jester and denies it in public.
+
+The watch holds knowledge of the Grukar that comes from patrols and survivors, and a border lord has no peace to buy from a nest or ransom to pay for a person taken in a raid. With the other four kingdoms Targud deals as an equal at the table on Domsei, and the one enemy it keeps is the one on its own border.
+
 ## See Also
 
 [[place-targud|Targud]]

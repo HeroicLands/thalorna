@@ -31,6 +31,12 @@ No hersvald keeps a hall here. Thraldfjord answers to the one at [[place-ralthol
 
 What the village has never had is a season it could fully trust, and that is the whole of its character: good catches come, but nobody here plans a winter on the assumption that they will.
 
+## The Failing or the Quarrel {#present}
+
+The nets are the quarrel. [[being-knlthvrstrmrt|Knulthvir Stormrót]]'s dispute over a drowned kinsman's nets has gone to the district's Lawspeaker twice without a ruling either side accepts, and the households that will not marry into one another keep the fjord's drownings in memory.
+
+The village works through it. The trappers carry their tents into the hinterland, the fishers read the flat water before any child goes out on it, and [[being-knrvrjrnskl|Knarvir Jarnskel]] keeps the small rite for a fair season. When the elders cannot settle a matter, it goes to the hersvald at [[place-raltholm|Raltholm]], a half-day's row away.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

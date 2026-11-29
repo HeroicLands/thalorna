@@ -37,11 +37,17 @@ The members are not all fanatics. The burned east produces a steady supply of th
 - **The wardens of Draskborg** see the lake's dark from the beacon-tower on clear nights, a patch in the north where the stars are fewer. The beacon is set toward the river and not the lake, and the wardens are told to look away.
 - **The hunters of the burned ground** will not cross it, and say the old trails go around.
 - **The refugees** who reach the fortress with tales of the lake are fed and not believed.
-- **Gudar of the Ten of the [[affiliation-asguardian|Asguardian Pantheon]]** know that something in the north is wrong and that the proscribed faith is behind it, and their kingdoms ban Nahild's clergy without being able to find them.
+- **Gudar of the Ten of the [[affiliation-asguardian|Asguardian Pantheon]]** know that something in the north is wrong and that the proscribed faith is behind it, and their kingdoms ban the clergy of [[affiliation-nahild|Nahild]] without being able to find them.
 
 ## Reaching It
 
 From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge road. From Draskborg to the lake is another day up the river, on the frozen channel in winter and on the burned bank in summer. The ice at the shore is safe. The black is not.
+
+## What Is There Now {#present}
+
+The black grows. In a hard winter it spreads outward from the center by a hand's breadth, the ice over it holds no footprint, and the bodies of those who die on it rise again as the [[lore-undead|undead]] the Nordmen call Ginnborn. The hunters of [[place-targud|Targud]] will not cross it and say the old trails go around.
+
+The kingdom does not act on it. The wardens of [[place-driskborg|Draskborg]] see the dark patch in the north on clear nights and are told to look away, the beacon is set toward the river, and refugees who reach the fortress with tales of the lake are fed and not believed. The gudar of the [[affiliation-asguardian|Asguardian Pantheon]] know that something in the north is wrong and that the proscribed faith is behind it. The kingdoms ban the clergy of [[affiliation-nahild|Nahild]] and cannot find them.
 
 ## See Also {#see-also}
 

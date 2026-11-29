@@ -61,6 +61,12 @@ The destruction showed that Senalian enclaves, long thought inviolable, can be f
 
 Among the Nordmen the spreading blight is a growing concern. The highland clans know the hidden valley from the songs, and the older velvur hold that the songs tell the truth about what happened to whatever it once sheltered. Several have gone to look and have not returned.
 
+## What Is There Now {#present}
+
+The blight spreads a little further in each bad year. The valley holds no living inhabitants; its dead trees stand and will not fall, the air is cold and stale in every season, and animals shun it. [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]] holds the necropolis as his stronghold.
+
+The highland clans meet the edge of it in failing hunts, poisoned streams and livestock born wrong, and a hunter whose birdsong stops turns back. The Senali have agents searching for a way to destroy Hlusmil without destroying the spirits bound there, the [[affiliation-ordoarcanis|Thordimalon]] takes keen interest in how he pierced the wards, and the older velvur of the highlands hold that the songs tell true. Several who went to look have not returned.
+
 ## See Also {#see-also}
 
 [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]]

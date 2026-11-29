@@ -35,6 +35,12 @@ The hall is said to hold [Vrellbrandur]{.name data-type="weapongear"}, the blood
 
 Tvalgard's one argument with itself is whether a border town this grim can also be a capital. The [[affiliation-kingdmtrgd|Kingdom of Targud]] has answered it the only way it knows how: by making the wall the capital's whole point and building nothing around it that does not serve that wall.
 
+## The Failing or the Quarrel {#present}
+
+The town argues with itself about its own nature. A border town this grim is also a capital, and the [[affiliation-kingdmtrgd|Kingdom of Targud]] has answered by making the wall the point of everything and building nothing that does not serve it. The wall does not rest: each season a new shift of bundi arrives, stands its weeks, trades news and salt with the Lawspeaker's circuit and goes home to a farm its neighbors have minded.
+
+The levy fills and empties the town with the seasons, [[being-thlmslddrknt|Thilmselda Drekanótt]]'s hall feeds and houses whichever shift is standing, and [[being-knlthnskrldmkh|Knilthann Skraldumak]]'s sagas remind a rotating muster what it is fighting for. Across the burned ground, a day's walk east, the Grukar frontier lies where it lay.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmtrgd|Kingdom of Targud]]
