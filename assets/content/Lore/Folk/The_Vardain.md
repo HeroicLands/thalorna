@@ -36,7 +36,7 @@ always needed farmers at its gate. When the Deep Folk arrived around 5300 BF the
 holds, the Khazari taught the nearest peoples to farm. Water-works, drainage, terracing, the granary.
 They were not making a civilization; they were making a larder.
 
-The Vardain's own line runs back more than a hundred generations, to the country around what is now eastern [[place-aukhelathrgq|Au'Khelathu]] and western [[place-dunharargn|Dunhara]]. Their ancestors were a people of that country before they took service with the Khazari, and that service carried them to Eilwìth. They are neither [[lore-pelwarpepl|Pelwar]] nor [Varkhad]{.name data-type="lore/folk"}, and no kin to either.
+The Vardain's own line runs two ways. Part of it is the people of the island's shore whom Vorgald's founders took into the valley to farm. The rest runs back more than a hundred generations, to the country around what is now eastern [[place-aukhelathrgq|Au'Khelathu]] and western [[place-dunharargn|Dunhara]]: those ancestors were a people of that country before they took service with the Khazari, and that service carried them to Eilwìth in the springs after the founding. They are neither [[lore-pelwarpepl|Pelwar]] nor [Varkhad]{.name data-type="lore/folk"}, and no kin to either.
 
 Every other such arrangement has lapsed in the six thousand years since—the peoples changed, the
 holds closed, the ground was conquered by somebody. The valleys beneath [[place-vorgald|Vorgald]] are

@@ -101,7 +101,7 @@ Like the Senalian enclaves, the holds are remote, and the remoteness is the moun
 
 Human scholars believe there are holds in the mountains of every major continent—the ranges above [[place-vrystwald|Vristwald]], the peaks of [[place-tarvenirgn|Tarvénia]], the great mountains of [[affiliation-tantsouempr|Tantsou]]'s north-western line, and ranges in [[place-xerathia|Zerathia]] and beyond. The Khazari do not confirm or deny any of this, and a Khazár asked about the inner passages of a hold will simply stop talking. The one location kept as a guarded secret is Khazartúrn.
 
-The westernmost of them is [[place-vorgald|Vorgald]], in the mountains of [[place-eilwith|Eilwìth]], founded around **3100 BF** in the late centuries of Khazartúrn—the farthest the Deep Folk ever carried a hold, and the only one whose farmers were brought across open sea. Because a hold feeds itself from its own gate or not at all, the Khazari carried a small company of humans across with them to farm beneath it, and their descendants are [[lore-vardain|the Vardain]].
+The westernmost of them is [[place-vorgald|Vorgald]], in the mountains of [[place-eilwith|Eilwìth]], founded around **3100 BF** in the late centuries of Khazartúrn—the farthest the Deep Folk ever carried a hold, and the only one whose farmers were brought across open sea. Because a hold feeds itself from its own gate or not at all, the Khazari took people of the island's shore into the valley beneath it to farm and carried more humans across in the springs after, and their descendants are [[lore-vardain|the Vardain]].
 
 ## Relations with Humanity
 

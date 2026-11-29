@@ -66,7 +66,7 @@ as they are, and why a few communities did the only thing left and went across t
 
 **[[place-eilwith|Eilwìth]] lies something like two hundred and thirty sea-miles off the coast.** That is
 not a distance barbarian peoples cross—not in the craft they had, not with families and stock
-aboard, not without pilots or charts. The ancestors of [[lore-vardain|the Vardain]] had come to the island as passengers, carried in
+aboard, not without pilots or charts. The mainland ancestors of [[lore-vardain|the Vardain]] had come to the island as passengers, carried in
 [[lore-flkkhazar|Khazari]] bottoms by people who knew the water. The ones who came around 1200 BF came in whatever would
 float, and most of them died.
 

@@ -82,7 +82,7 @@ What was lost there is more than a king and more than a war. It ended in the way
 make it irrecoverable: not in a quarrel, but with the Senali walking away from the Khazari in a
 crisis, for the second time, having spent six hundred years persuading them it would not happen again.
 
-Nearly every human on Eilwìth today descends from those refugees, the Peshtar among them. The exception is [[lore-vardain|the Vardain]], who descend from the humans the Khazari brought across before them, a much older line that is not Pelwar.
+Nearly every human on Eilwìth today descends from those refugees, the Peshtar among them. The exception is [[lore-vardain|the Vardain]], who descend from the island's shore people the Khazari took into their valley and from the humans they brought across in the springs after, a much older line that is not Pelwar.
 
 ## Who Stood There
 

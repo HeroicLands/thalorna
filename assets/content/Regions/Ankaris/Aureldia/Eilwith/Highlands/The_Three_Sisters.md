@@ -51,7 +51,7 @@ Khazari who put them there.
 
 A hold grows nothing and cannot be supplied from outside, so the Deep Folk have always needed farmers
 within reach of the gate—and when they settled this island they did what they had done everywhere
-else: they **brought a small company of humans across with them to work the land**, an older
+else: they **made farmers of the island's shore people and brought more humans across after them to work the land**, an older
 people than the Pelwar, whose descendants are [[lore-vardain|the Vardain]]. Peaceful, patient,
 agricultural, and willing; the arrangement worked here for a very long time.
 
@@ -74,7 +74,7 @@ It should be understood what that means.
 
 Eilwìth lies something like two hundred and thirty sea-miles off the coast. That is not a distance
 barbarian peoples cross—not in the craft they had, not with families and stock aboard, not without
-pilots or charts or any notion of what the weather does out there. The ancestors of the Vardain had come as
+pilots or charts or any notion of what the weather does out there. The mainland ancestors of the Vardain had come as
 **passengers**, carried in Khazari bottoms by people who knew the water. The ones who came in 1200 BF
 came in whatever would float.
 

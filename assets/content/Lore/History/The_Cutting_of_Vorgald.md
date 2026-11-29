@@ -3,7 +3,7 @@ shortcode: vorgaldcut
 name: {full: The Cutting of Vorgald, en: [The Khazari Reach Eilwìth]}
 type: lore
 subType: history
-description: "Around 3100 BF the Khazari cut Vorgald in the eastern Ironfells—the westernmost hold they ever placed—and bring across open sea the farmers beneath it who become the Vardain, the only farmers ever carried to a hold that way."
+description: "Around 3100 BF the Khazari cut Vorgald in the eastern Ironfells—the westernmost hold they ever placed—and make farmers beneath it of the island's shore people and of the humans they bring across open sea in the springs after, who become the Vardain; no other hold has farmers carried to it that way."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [place-ironfells, lore-flkkhazar, lore-grukaraelwyth]
       summary: >-
-        In the late centuries of Khazartúrn the Khazari carry a hold further west than they ever carry another, across open sea, and cut Vorgald in the eastern Ironfells of Eilwìth. Because a hold cannot import what it eats, the Khazari bring a small company of humans across with them to farm beneath it, a much older people than the Pelwar. Their descendants become the Vardain, and Eilwìth becomes the one country where both Elder Races are living on the same ground.
+        In the late centuries of Khazartúrn the Khazari carry a hold further west than they ever carry another, across open sea, and cut Vorgald in the eastern Ironfells of Eilwìth. Because a hold cannot import what it eats, the Khazari take people of the island's shore into the valley beneath it to farm, and bring more humans across from the mainland in the springs after, a much older people than the Pelwar. Their descendants become the Vardain, and Eilwìth becomes the one country where both Elder Races are living on the same ground.
       standing: single-source
       where:
         locus: [place-vorgald]

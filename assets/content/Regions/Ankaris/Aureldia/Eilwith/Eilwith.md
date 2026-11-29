@@ -139,7 +139,7 @@ Central Highlands. The Senali withdrew into Seirasto;
 the Khazari finished the war alone and have not spoken to them since. How the war ended, and what it left
 to the humans who stayed, is told in [[lore-endgreatwar|the Ending of the Great War]].
 
-Nearly every human on Eilwìth today descends from those refugees, the Peshtar among them. The exception is [[lore-vardain|the Vardain]], who descend from the humans the Khazari brought across before them, a much older line that is not Pelwar.
+Nearly every human on Eilwìth today descends from those refugees, the Peshtar among them. The exception is [[lore-vardain|the Vardain]], who descend from the island's shore people the Khazari took into their valley and from the humans they brought across in the springs after, a much older line that is not Pelwar.
 
 ## The Crown Roads {#the-crown-roads}
 
