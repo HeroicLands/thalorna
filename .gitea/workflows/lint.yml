@@ -293,8 +293,8 @@ jobs:
         name: Content, prose, and registry checks
         needs: [gate, format, guards, fonts, build]
         if: ${{ !cancelled() }}
-        # Only reads the other jobs' results, so it takes no lint slot.
-        runs-on: ubuntu-latest
+        # Only reads the other jobs' results, so it runs on the light label and takes no lint slot.
+        runs-on: light
 
         steps:
             - name: Require a ready pull request
