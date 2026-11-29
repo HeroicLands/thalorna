@@ -111,7 +111,13 @@ The college examines in open hall and publishes the question with the answer. It
 
 The college computes the hour. It does not say whether the thing done at the hour will prosper, and it refuses, as an institution, to be asked. A Ganoka who tells a king that the campaign will succeed has left the college's ground and is on his own; a Ganoka who tells him that the eleventh hour of the third day is the one the tables give has not.
 
-### See Also
+## The Present {#present}
+
+The quarrel over the year is the college's standing business, and every sailing season puts it to work. The first sailing out of [[place-chandrmukha|the Moon-Mouth]] is given by the hour: a court's Ganoka gives it by the college's computed year, the **Purohata** holds it by the Surta temple's sighting, and the two can stand a day apart. Masters who mean to be first over the bar wait on which one [[affiliation-chendrapur|Chendrapur]]'s Maharava declares. No authority can settle the dispute, since [[affiliation-triyangasampradeya|the Council of the Triyacharyas]] has no ground to license a calculation, so it is settled court by court, one declaration at a time.
+
+The rest of the work goes on under the same rule. The Tide-reader revises the harbor tables each season, the Reckoner of the Weighing signs the assay at [[place-suvargeri|Suvargeri]], and every figure the college publishes stands for as long as it names its method.
+
+## See Also {#see-also}
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : the cycle-gods

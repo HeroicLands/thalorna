@@ -125,6 +125,12 @@ The [[affiliation-vyalendra2|Loom-Council]] and [[affiliation-mrchntclctvvdyr|th
 The [[affiliation-crmsyndctsthlrn|Crime Syndicates of Thalorna]] more broadly
 : clients on tier two. The House sells to them, they pay handsomely, and the House refuses to be controlled by any one of them.
 
+## The Present Quarrel {#present}
+
+The Mistress of the Long Evening is dying, and her succession is the House's quarrel now. Three candidates contest it at [[place-sandyagrha|Sandyagriha]], the Council of the Veil chooses, and the choice is read across Vyalendra as deciding whether the House's next generation leans toward the Loom-Council, the Merchant Collective or the Adanshreni. Each of those has a candidate it favors.
+
+Outside the House the pressure comes from its clients. The Merchant Collective has opened inquiries into members who hold arrangements with the House beyond what its standing rules permit, and the inquiries have stalled more than once. The partnership with the Adanshreni strains wherever the Shrena's interest crosses a high-paying client's, and the non-aggression arrangement with [[affiliation-velvethand|the Velvet Hand]] in the west holds through its intermediaries.
+
 ## Identifying Marks
 
 Working Companions wear no fixed uniform, but each wears a silver chain at the throat with a single small enamel disc, the _sandhya-mudra_ or twilight-seal. The disc's color marks rank: deep violet for full Companions, dawn-gold for Apprentices and smoke-gray for retired Senior Companions. Handlers wear no mark. Tier-three operatives wear nothing identifiable at all.

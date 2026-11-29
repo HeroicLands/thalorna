@@ -36,7 +36,7 @@ data:
         description: >-
           A pilot who sits on the council and keeps a copy of the season's chart.
     offices: {}
-  seat: null
+  seat: chandrmukha
   population: {actual: null}
   economy: []
   lore: []
@@ -64,6 +64,12 @@ An apprentice rides the pilot boats for years before a master puts a name forwar
 - The [[affiliation-mrchntclctvvdyr|Merchant Collective]] has the cargo and not the bar. Its factors pay the pilots' fee and ask for the chart at the start of each season, and the council refuses.
 - The galley crews of Chendramukhva sail from the same beach and know the pilots by sight. The shrena does not train their captains, and the captains keep their own soundings.
 - Foreign [[doc-vesseljunks|junks]] that lie outside the bar rather than take a pilot are the shrena's standing insult. The council has never found a way to charge them for it.
+
+## The Present Quarrel {#present}
+
+The rains close the coast for four months, and the season after them is the whole of the shrena's year. Every cargo is loaded, carried and sold inside that window, and the master who is first over the bar sells first, so a place near the head of the queue is worth more than the fee. The first sailing is given by the hour, and the hour depends on whose year the Maharava declares: the **Ganoka**'s, computed by [[affiliation-ganokashalda|the Reckoners' College]], or the sighting at [[place-surtatempl|the Surta temple]], which can fall a day later. A master who learns the answer before the queue is drawn knows where to stand, and some pay well for it.
+
+The council's quarrel with [[affiliation-mrchntclctvvdyr|the Merchant Collective]] comes round with every season. The Collective's house at the bar has the cargo and not the chart, its factors ask for the chart when the season opens, and the council refuses. Late in the season the [[lore-tantsouclt|Tantsou]] junks come round the eastern capes and lie in the roadstead unpiloted, which the pilots take as an insult and the junk-masters as a precaution.
 
 ## Plot Hook
 

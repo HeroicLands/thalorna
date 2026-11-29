@@ -61,6 +61,7 @@ data:
       Dutsa: >-
         The envoy who carries the shrena's business to courts, to the temples and to the Twilight House.
   seat: null
+  range: [vedyarargn]
   population: {actual: null}
   economy: []
   lore: []
@@ -124,6 +125,12 @@ Vedyara is a subcontinent, and the Adanshreni is dominant without being sole.
 - **Local gangs.** As everywhere in Thalorna, every town has its own petty operators, who subcontract to the shrena and are the first casualties of any dispute.
 - **The [Chinnasutra]{.name data-type="affiliation/criminal"}.** A schism, perhaps two generations old, of craft-lines that rejected the taboos, chiefly the prohibition on killing, and were cut off. They are the only rivals the shrena treats as an existential matter, because crowns and councils read a Chinnasutra killing during a taking as a shrena killing, and charters have been suspended over it. The shrena pays outsiders very well to deal with them, precisely because it cannot be seen to. The cutting is [[lore-cutthread|the Cut Thread]], about 660 AF.
 - The hill and forest raiders stand outside any charter, any polity and any conversation.
+
+## The Present {#present}
+
+The shrena has no single head and no single present. Forty Shroshtins hold forty charters, each renewed and paid for under its own polity, and they settle what lies between them at the triennial assembly. Most of the work in any year is the work of renewal: a charter is kept clean by what the shrena hands to the magistrates, and by what it is never seen to do.
+
+The Chinnasutra is the matter that occupies every charter at once. The cut lines take from houses in mourning and from places the shrena will not touch, and a killing they make during a taking is read as a shrena killing; charters have been suspended for it. The Sabhra wants the cells removed and pays outsiders to remove them, because it cannot be seen anywhere near them. Inside the shrena the argument over Shroshtins said to accept clean commissions through people who are not quite members goes on, as persistent as it is denied.
 
 ## Adventure Hooks
 

@@ -39,6 +39,7 @@ data:
       High Speaker of the Collective: >-
         Elected by the kulena from among themselves for a seven-year term, presiding over the Assembly of the Compact.
   seat: null
+  range: [vedyarargn]
   population: {actual: null}
   economy: [affiliation-tevran]
   lore: []
@@ -93,7 +94,9 @@ At the apex sits the **High Speaker of the Collective**, elected by the kulena f
 - **Banking and credit.** The Collective issues standardized letters of credit redeemable at any member's house, the closest thing the realm has to a unified currency. The system is the backbone of Vedyaran commerce and the source of the Collective's leverage over the councils and courts themselves, several of which owe it substantial debts.
 - **Grading.** A Collective grade-mark on a bolt of silk, a measure of grain or a refined ingot of silver is a reliable warranty across the seats of the Compact and in most western buyers' markets.
 
-## Internal Tensions
+## Internal Tensions {#present}
+
+Under Subirya Romadasa the Collective is cautious in the Assembly and patient in the rock. Its mining holdings grow quietly, and the questions that divide its members reach a vote only when the High Speaker's procedural rulings let them. In [[place-slvrgorges|the Silver Gorges]] the newer and more dangerous ways of working the faces trouble even the Collective's own foremen, [[being-shlbrvdsmndl|Shilabir Vidsamondal]] among them, who keeps his place in the miners' shrena beside his place in the Collective. The rock itself remains unsettled: the smithing clans lease it to the Collective on prerogatives they hold to be older than [[affiliation-shikhalaya|Shikhalaya]]'s royal charter, and the crown holds the ore to be the crown's.
 
 - **The labor question.** Reform-minded younger kulena have proposed substantial improvements to mining labor conditions. The older houses, whose fortunes were built on the present system, resist, and the reformers have not yet found a champion willing to risk his standing.
 - **The expansion question.** The Foreign Trade Committee is divided between members who want to push aggressively into Amradad's caravan markets and members who fear retaliation from the [[affiliation-kngdmmrdd|Kingdom]] and prefer the present careful cooperation.

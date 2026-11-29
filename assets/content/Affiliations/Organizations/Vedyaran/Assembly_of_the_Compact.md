@@ -36,6 +36,7 @@ data:
       Disputes Committee: >-
         Arbiter of the quarrels between members that the parties would rather not carry into a ruler's court.
   seat: null
+  range: [chendrapur2, vyalendra3]
   population: {actual: null}
   economy: [affiliation-mrchntclctvvdyr, lore-vdyrnbnkng]
   lore: []
@@ -103,6 +104,14 @@ At the head of all of it stands the **High Speaker**, elected by the kulena from
 [[affiliation-suvrgrjnpd|Suvargeri]] is the one inland polity of consequence that holds no seat, and it is outside by its own constitution rather than by anyone's exclusion. A seat obliges its holder to open the metal crossing its territory to the Collective's factors, and the [Gold Constitution]{.name data-type="lore/law"} vests the weighing in the temple station and the lending in the common treasury, where no outside house may reach either. The two instruments cannot both be honored, so Suvargeri honors its own.
 
 The arrangement suits Suvargeri and irritates everybody else. The Assembly would like a sixth seat and the gold standing behind it. It has no means of compelling one, and the gold reaches the coast regardless, through buyers who pay in coin at the edge of the territory and ask no questions inside it.
+
+## What It Is Fighting About {#present}
+
+The sixth seat is the oldest wish in the Assembly's minutes, and Suvargeri's answer does not change, because the Gold Constitution leaves it nothing to sign. The gold weighed out to [[affiliation-bharyastan|the Kingdom of Bharyastan]] leaves the Constitution's reach as tribute and not as trade; the Assembly has raised the point, and never twice in the same decade.
+
+The Collective's own quarrels reach the Assembly as petitions. Younger kulena press for better terms for the miners against the older houses whose fortunes rest on the present ones, and the [Foreign Trade Committee]{.name data-type="affiliation/governmental"} is split between members who want to push into [[place-amradadrgn|Amradad]]'s caravan markets and members who fear what [[affiliation-kngdmmrdd|the Kingdom]] would do in return. The High Speaker decides which of these reaches a vote and in what order, and a petition ruled out of order in the spring waits for the autumn.
+
+The five seats also quarrel over a map. The Assembly has commissioned the [Great Map]{.name data-type="miscgear"} from the cartographer [[being-pdmvldnrkrt|Podmavoli Danurkirti]], and every seat has an interest in how its own ground is drawn: the boundaries, the weight given to the trade routes and the size of its rivals.
 
 ## See Also {#see-also}
 

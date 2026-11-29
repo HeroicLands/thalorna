@@ -47,6 +47,7 @@ data:
       Keeper of the Register: >-
         Holds the record of every consultation made under a warrant, open to the court that issued it and to nobody else.
   seat: null
+  range: [vedyarargn]
   population: {actual: null}
   economy: []
   lore: []
@@ -114,7 +115,13 @@ The reason given for both is the same reason: a practice that will answer a ques
 
 The gap belongs to the household, not to the court. A family that will not have the question put cannot be compelled to have it put, and a family that declines when a court has asked is understood by everyone present to be declining for a reason. That understanding does the work of a great many warrants that are never issued.
 
-### See Also
+## The Present {#present}
+
+The prohibition on trade is the one under pressure. A merchant house of [[place-chendrapur2|Chendrapur]] is trying to have the warrants read to cover a question they refuse, and [[affiliation-triyangasampradeya|the Council of the Triyacharyas]] has never licensed a third use beyond inheritance and an unwitnessed killing. Several polities issue no warrants at all, and in those that do, each consultation answers to the court that warranted it and is entered in the Keeper of the Register's record.
+
+The keepers have one enemy they name. The question put at a killing is the only instrument in Vedyara that reaches past [[affiliation-chayavreta|the Chaya-vreta]]'s unremembered face, and the lines of the vow teach their students that a death is where their work becomes dangerous.
+
+## See Also {#see-also}
 
 [[lore-kalavratadty|Kalavrata]]
 : the Gatekeeper, who is not petitioned
