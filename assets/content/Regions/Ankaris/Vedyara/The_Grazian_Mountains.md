@@ -80,6 +80,26 @@ Each people that looks at the range reads something different in it.
 - For the trans-Grazian peoples themselves, the whole range is the dwelling-place of forces they call by names they do not share with outsiders. The travel-protocols a lowland caravan must keep to cross safely come from that reckoning, and outsiders are told what to do and not why.
 - For the [[lore-tantsouclt|Tantsou]] of the eastern frontier, the Eastern Reach is the western edge of the celestial empire's mandate, beyond which, in the standard Tantsou view, geography itself becomes increasingly suspect.
 
+## Current Situation {#present}
+
+The range is shut for ten months of the year, so its quarrels wait for the thaw, and nearly all of them run along the roads.
+
+On the Vedyari face the oldest standing quarrel is [[place-sangrafort|the Sangra-fort]]. The kingdom of [[affiliation-shikhalaya|Shikhalaya]] counts the whole northern frontier as its own to watch and reads the one garrison of the [[affiliation-janpdsvdyr|Janpodas of Vedyara]] as an intrusion on it, and it raises the matter at every gathering without doing more. The fort eats by [[affiliation-hvarnguides|Hvarn]] pack-trains, on a contract the Hvarn renew with the eastern janpodas at [[place-nurvhrn|Nurvharn]] every third year. Farther west, the crossing-registers of [[place-pssshrines|the Pass-Shrines]] and the customs tally at [[place-suryagarha|Suryagarha]] seldom agree, and the gap between them has ended Shikhalayan careers.
+
+In [[place-slvrgorges|the Silver Gorges]] the smithing clans and the crown each keep an account of who owns the rock, and neither tests it. The clans lease their ore straight to [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] and charge their own toll at the gate on the road to Tamradvar, and the crown taxes the road and leaves the rock alone. The clans' charcoal-burners have found the junipers of Qorshel, the Osket lineage that pastures the valley has told the clans' gate that a burner found there is turned off the mountain, and both sides mean to be in the valley when the snow lets them.
+
+On [[place-estrnreach|the Eastern Reach]] the road to Tantsou runs through Jnanadvar, past the way-station of [[place-kwisen|Kwisen]], which registers every traveler and shows the Vedyari nothing of its register. A [[being-mtricdrg|Mature Ice Dragon]] holds the glaciers and cirques of the high Reach between Jnanadvar and Shankhadvar, and lowland merchants who cross under it without a Hvarn guide, to save the guide's share, are its usual meals. [[being-wyvern|Wyverns]] roost on the cliffs and among the cut stone of the Reach above the open saddles. Beyond Jnanadvar, a silver prospector from the Gorges means to climb the cliff of [[place-hvolvern|Hvolvern]] at the thaw, and the eldest hearth-head of the valley beneath it has asked the Hvarn not to sell him a rope; the winter council has not answered.
+
+In the northern high country the Hvarn hearths carry their own quarrels to the same council. At Mulvern two hearths dispute the water of the spring above the terraces, and one of them offers to pay whoever goes into the empty house and comes out able to say whose it is. At Vrundelv the bridge has lost a parapet stone, and its hearth drives the herd over one beast at a time.
+
+The western wall keeps its quarrels to itself. [[place-tsokhar|Tsokhar]], the poorest Osket village on the range, keeps a watch on its approaches through the open months, which no other village on the wall does, and in most years receives at least one visitor who has come a long way and will not say from where.
+
+On the north face above the Khazrin, two Tellumi houses have expeditions at the doorway of [[place-vurdil|Vurdish]], one hired to find the passage to an ancestral peak and the other hired to stop it. A sign cut on the right lintel would weigh in the oldest quarrel the Tellumi princes keep unruled, and the houses of the Western Descent watch both parties.
+
+:::secret {title="The makers of the ruins"}
+The cut passages, leveled caverns and sealed halls under the glaciers, [[place-grazruins|the Ruins and Labyrinths of the Grazian Mountains]] and Vurdish among them, are the work of a lost high civilization of the range. No people now living on the range descends from it or keeps its name. Any tie between its makers and the strange places of the range is conjecture, and nothing on the range settles it.
+:::
+
 ## The Trade
 
 The trans-Grazian trade is what the range means economically to the lowland civilizations. Three to four caravans a year cross each of the six routes, in the favorable late-summer window. The goods are the high-value, low-weight specialties: silk and porcelain west, gold and gems east, and specialty medicines, manuscripts and certain ritual goods both ways.
