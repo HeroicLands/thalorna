@@ -49,6 +49,8 @@ The **Enclave of Eikkasto** is the community of about a hundred and fifty of the
 
 A Senalo of Eikkasto belongs to a hearth the enclave keeps. The hearths raise a lord for things done, by every voice, and a lord's standing is a rank and not a holding. The enclave's head office is the **Eikkanno**, the Keeper of the Yew, raised by every voice of the hearths and held while they raise no other. The Eikkanno keeps the forest, says aloud what the hearths agree, and drives out an outlaw, a _vyerka_, when the hearths ask it.
 
+The Eikkanno is [[being-esselittatmnt|Esselitta Toimunto]]. [[being-unturottilmsnt|Unturotti Olmasinto]] is a lord of the enclave and a sage who advised a hall at court. Among its members are [[being-lapurilanvnt|Lapurila Nuuvanto]], who reads the stars from the ridge above the wood, [[being-hwomattaklpnt|Hwomatta Kalpinto]], who carves yew for the edge villages, and [[being-almarittintrnt|Almaritti Unturonto]], who keeps the enclave's tellings.
+
 The empire files the enclave's Senali by the work they do for it: most are [[lore-tsaihuo|Tsaihwo]], and the sages of ancient lore, the stars and the natural world who advise the human elite are [[lore-tanchei|Tanchei]]. A sage of Eikkasto who advises a hall at court answers to the hearths of the wood for it.
 
 ## Current Situation {#present}

@@ -7880,6 +7880,21 @@ data:
     - {name: eikkanno, tongue: senali, built: [eikka, -nno]}
     - {name: orvakkasto, tongue: senali, built: [orvakka, -sto]}
     - {name: orvakkanno, tongue: senali, built: [orvakka, -nno]}
+    - {name: nuuvatta talvento, tongue: senali, built: [nuuva, -tta, talve, -nto]}
+    - {name: tirvalivo lapurinto, tongue: senali, built: [tirvali, -vo, lapuri, -nto]}
+    - {name: lorramila nwominto, tongue: senali, built: [lorrami, -la, nwomi, -nto]}
+    - {name: kelkasila pelvainto, tongue: senali, built: [kelkasi, -la, pelvai, -nto]}
+    - {name: toimuvo ressinto, tongue: senali, built: [toimu, -vo, ressi, -nto]}
+    - {name: esselitta toimunto, tongue: senali, built: [esseli, -tta, toimu, -nto]}
+    - {name: unturotti olmasinto, tongue: senali, built: [unturo, -tti, olmasi, -nto]}
+    - {name: lapurila nuuvanto, tongue: senali, built: [lapuri, -la, nuuva, -nto]}
+    - {name: hwomatta kalpinto, tongue: senali, built: [hwoma, -tta, kalpi, -nto]}
+    - {name: almaritti unturonto, tongue: senali, built: [almari, -tti, unturo, -nto]}
+    - {name: porkitta lorraminto, tongue: senali, built: [porki, -tta, lorrami, -nto]}
+    - {name: molluvo kelkasinto, tongue: senali, built: [mollu, -vo, kelkasi, -nto]}
+    - {name: nuuvala hwomanto, tongue: senali, built: [nuuva, -la, hwoma, -nto]}
+    - {name: kalpitti lovanto, tongue: senali, built: [kalpi, -tti, lova, -nto]}
+    - {name: lantavola almarinto, tongue: senali, built: [lantavo, -la, almari, -nto]}
     - {name: kalpisto, tongue: senali, built: [kalpi, -sto]}
     - {name: Enclave of Nelpesto, tongue: translation}
     - {name: The Place of Herbs, tongue: translation}

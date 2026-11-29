@@ -59,6 +59,8 @@ sohl: {system: {commonSkills: [khazarlng, tantsoulng]}}
 
 **Inside the rock** the stronghold is governed as every Khazari hold is, by the council of the elders of its houses, sitting together with no one first among them. The council judges the stronghold's quarrels from its archive, apportions its stores and sends its people to their work, the wall included. It sends one elder to the gate as **Speaker**, to hear the villages and the empire's officers and to give the stronghold's answer. A second elder is **Master of Works**, over the water-works of the terraces and the stronghold's own works, and a third is **Warden of the Watch**, over the approaches and the broken country.
 
+The council's Speaker is [[being-khardanbntkhbn|Khardan Bant-khubán]]. [[being-gisvinprnsmd|Gisvin Parn-sumád]] is Master of Works, and [[being-khiridkhrdvrn|Khirid Khard-vurán]] is Warden of the Watch, who commands the stronghold's people on the wall.
+
 **In the empire** the Khazari of the stronghold carry classification tablets and treat them as paperwork. Most are classed [[lore-tsaihuo|Tsaihwo]], the artisans, for their smithing and stonework; masters of engineering who design the empire's fortresses and mines are [[lore-tanchei|Tanchei]]; and those of proven courage or generalship hold [[lore-wohou|Wohou]] rank on the wall.
 
 **In the valleys** the Nouwen villages keep their own heads, who bring the villages' word up to the gate.

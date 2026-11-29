@@ -49,6 +49,8 @@ The **Enclave of Nelpesto** is the community of about two hundred and fifty of t
 
 A Senalo of Nelpesto belongs to a hearth the enclave keeps. The hearths raise a lord for things done, by every voice, and a lord's standing is a rank and not a holding. The enclave's head office is the **Nelpenno**, the Keeper of the Herbs, raised by every voice of the hearths and held for as long as they do not raise another. The Nelpenno keeps the forest, says aloud what the hearths agree and nothing they have not, and drives out an outlaw, a _vyerka_, when the hearths ask it.
 
+The Nelpenno is [[being-nuuvattatlvnt|Nuuvatta Talvento]]. [[being-tirvalivolprnt|Tirvalivo Lapurinto]] is a lord of the enclave and speaks for its archers and scouts. Among its members are [[being-lorramilanwmnt|Lorramila Nwominto]], who keeps the calendar of the clearings, [[being-kelkasilaplvnt|Kelkasila Pelvainto]], who meets the empire's factor at the forest's edge, and [[being-toimuvorssnt|Toimuvo Ressinto]], who weaves the herb-packs and heals the hearths' sick.
+
 The empire files the enclave's Senali in its caste order by the work they do for it. Most are [[lore-tsaihuo|Tsaihwo]], for their woodwork, weaving and jewelry; sages of ancient lore, the stars and the natural world are [[lore-tanchei|Tanchei]]; archers and scouts who serve as officers hold [[lore-wohou|Wohou]] rank; and the Nelpenno is [[lore-zhazho|Zhazho]], one of the very few Elder lords the empire ranks so, who manages the enclave's dealings with the throne.
 
 ## Current Situation {#present}

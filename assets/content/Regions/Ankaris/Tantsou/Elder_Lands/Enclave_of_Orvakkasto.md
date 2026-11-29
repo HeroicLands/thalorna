@@ -49,6 +49,8 @@ The **Enclave of Orvakkasto** is the community of about a hundred of the [[lore-
 
 A Senalo of Orvakkasto belongs to a hearth the enclave keeps. The hearths raise a lord for things done, by every voice, and a lord's standing is a rank and not a holding. The enclave's head office is the **Orvakkanno**, the Keeper of the Living Wood, raised by every voice of the hearths and held for as long as they raise no other. The Orvakkanno keeps the standing forest, says aloud what the hearths agree, and drives out an outlaw, a _vyerka_, when the hearths ask it.
 
+The Orvakkanno is [[being-porkittalrrmnt|Porkitta Lorraminto]]. [[being-molluvoklksnt|Molluvo Kelkasinto]] is a lord of the enclave and leads its scouts. Among its members are [[being-nuuvalahwmnt|Nuuvala Hwomanto]], who tends the trees of the standing half and heals the archers, [[being-kalpittilvnt|Kalpitti Lovanto]], who makes the enclave's arrows, and [[being-lantavolalmrnt|Lantavola Almarinto]], who counts the packs from the edge.
+
 The empire files the enclave's Senali by the work they do for it. Most are [[lore-tsaihuo|Tsaihwo]], and its archers and scouts who serve as officers hold [[lore-wohou|Wohou]] rank, prized for skirmishing and scouting.
 
 ## Current Situation {#present}

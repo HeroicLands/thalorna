@@ -59,6 +59,8 @@ sohl: {system: {commonSkills: [khazarlng, tantsoulng]}}
 
 **Inside the rock** the council of the elders of the hold's houses governs, with no one first among them, as in every Khazari hold. It judges from the archive, apportions the stores against the long winters, and keeps the watch. It sends one elder to the gate as **Speaker**, to hear the valleys and the officers of the wall's garrisons. A second elder is **Master of Works**, over the valleys' water-works and terraces and the hold's own works, and a third is **Warden of the Watch**, over the approaches.
 
+The council's Speaker is [[being-burthunblgtmk|Burthun Balg-tumák]], among the oldest Khazari living. [[being-halabhmkdnk|Halab Hamk-dunák]] is Warden of the Watch.
+
 **In the empire** the hold's Khazari carry classification tablets like every Elder in the empire, most of them classed [[lore-tsaihuo|Tsaihwo]] for their craft.
 
 **In the valleys** the Nouwen villages keep their own heads, who bring the villages' word up to the gate.
