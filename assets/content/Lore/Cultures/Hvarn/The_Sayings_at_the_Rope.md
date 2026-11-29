@@ -302,8 +302,8 @@ zelv oztevd hvaz‼
 [zvazd nerd az.]{.direction}
 
 [dzalv ledv vher]{.speaker}/
-zhiv drevn tevd, _ev_ dzel‼/
-zvazd drevn tevd, _evmourn_ dzel‼/
+zhiv drevn tevd, ev dzel‼/
+zvazd drevn tevd, evmourn dzel‼/
 ozmourn muln veizk‼
 
 [vhin]{.speaker}/

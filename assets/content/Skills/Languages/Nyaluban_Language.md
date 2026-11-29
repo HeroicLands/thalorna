@@ -6309,6 +6309,42 @@ data:
       field: Everyday speech
       gloss: "the lender's want; a shortage that falls on the one who lent, and the time when it calls a loan home"
       source: {kind: coined}
+    - form: minyenda
+      class: v
+      field: Everyday speech
+      gloss: "I say; to state the following words or proposition"
+      source: {kind: coined}
+      built: [mi-, nyenda]
+    - form: minyendelya
+      class: v
+      field: Everyday speech
+      gloss: "I explain; to make the named matter intelligible by giving its meaning or reasons"
+      source: {kind: coined}
+      built: [mi-, nyendelya]
+    - form: minyendemi
+      class: v
+      field: Everyday speech
+      gloss: "I know; to have knowledge of the named thing or fact"
+      source: {kind: coined}
+      built: [mi-, nyendemi]
+    - form: milabweyelo
+      class: v
+      field: Everyday speech
+      gloss: "I lift; to raise the named thing by exerting force"
+      source: {kind: coined}
+      built: [mi-, labweyelo]
+    - form: mindeyoshi
+      class: v
+      field: Everyday speech
+      gloss: "I wait; to remain pending the arrival, event or opportunity named"
+      source: {kind: coined}
+      built: [mi-, ndeyoshi]
+    - form: mizhone
+      class: v
+      field: Everyday speech
+      gloss: "I stay; to abide, to stay near"
+      source: {kind: coined}
+      built: [mi-, zhone]
   icon: icon-speaking
   templatePriority: null
   packFolder: language
@@ -6678,6 +6714,80 @@ data:
     - {name: The Night Grass, tongue: translation}
     - {name: The Settling at the Two Figs, tongue: translation}
     - {name: The Song of the Two Dispersals, tongue: translation}
+    - name: kenzowa
+      tongue: nyaluban
+      gloss: "a Ruwozi woman, the second holder of the title Nyoli Ruwozi"
+    - name: sawemi
+      tongue: nyaluban
+      gloss: "a Ruwozi woman, the third holder of the title Nyoli Ruwozi"
+    - name: hayeba
+      tongue: nyaluban
+      gloss: "a Ruwozi woman, the fourth holder of the title Nyoli Ruwozi"
+    - name: temoyi
+      tongue: nyaluban
+      gloss: "a Ruwozi woman, the fifth holder of the title Nyoli Ruwozi"
+    - name: rabesi
+      tongue: nyaluban
+      gloss: "the captain of the Sengala regiment called the Night Grass"
+    - {name: tobesho, tongue: nyaluban, gloss: "a warrior of the Night Grass regiment"}
+    - name: pikesa
+      tongue: nyaluban
+      gloss: "a girl taken by the slavers, the one of the taken who did not come home"
+    - {name: mbuka, tongue: nyaluban, gloss: "the father of Pikesa"}
+    - name: nyolimbuka
+      tongue: nyaluban
+      gloss: "daughter of Mbuka, Pikesa's name by her father: nyoli joined to Mbuka"
+    - {name: fadewa, tongue: nyaluban, gloss: "a woman brought home from the slavers' rope"}
+    - {name: kasimo, tongue: nyaluban, gloss: "the father of Fadewa"}
+    - name: nyolikasimo
+      tongue: nyaluban
+      gloss: "daughter of Kasimo, Fadewa's name by her father: nyoli joined to Kasimo"
+    - {name: bakeni, tongue: nyaluban, gloss: "a man brought home from the slavers' rope"}
+    - {name: jelo, tongue: nyaluban, gloss: "the father of Bakeni"}
+    - name: nyebalijelo
+      tongue: nyaluban
+      gloss: "child of Jelo, Bakeni's name by his father: nyebali joined to Jelo"
+    - {name: habishe, tongue: nyaluban, gloss: "a woman brought home from the slavers' rope"}
+    - name: nyolilobezo
+      tongue: nyaluban
+      gloss: "daughter of Lobezo, Habishe's name by her father: nyoli joined to Lobezo"
+    - {name: salumo, tongue: nyaluban, gloss: "a man brought home from the slavers' rope"}
+    - name: nyebalizakesho
+      tongue: nyaluban
+      gloss: "child of Zakesho, Salumo's name by his father: nyebali joined to Zakesho"
+    - {name: yameto, tongue: nyaluban, gloss: "a man brought home from the slavers' rope"}
+    - name: nyebalikadewo
+      tongue: nyaluban
+      gloss: "child of Kadewo, Yameto's name by his father: nyebali joined to Kadewo"
+    - {name: wendasi, tongue: nyaluban, gloss: "a woman brought home from the slavers' rope"}
+    - name: nyolipanza
+      tongue: nyaluban
+      gloss: "daughter of Panza, Wendasi's name by her father: nyoli joined to Panza"
+    - name: gongwelo
+      tongue: nyaluban
+      gloss: "a Kolembozi man who keeps a fish-camp above the Two Figs"
+    - {name: fodemi, tongue: nyaluban, gloss: "the father of Gongwelo"}
+    - {name: kobesa, tongue: nyaluban, gloss: "a forebear of Gongwelo through his mother"}
+    - name: mashelo
+      tongue: nyaluban
+      gloss: "the brother of Gongwelo's grandmother, taken at the Two Figs by the Old One of the Left Fig"
+    - {name: lolewa, tongue: nyaluban, gloss: "a Kolembozi girl, the daughter of Gongwelo"}
+    - {name: talemo, tongue: nyaluban, gloss: "the griot of Bwelende"}
+    - name: kishela
+      tongue: nyaluban
+      gloss: "an old woman of the Kubola, who stayed at Bwelende"
+    - {name: kubola, tongue: nyaluban, gloss: "a household of Bwelende that went to Lombesa"}
+    - {name: lusiro, tongue: nyaluban, gloss: "a household of Bwelende that went to Lombesa"}
+    - {name: bandala, tongue: nyaluban, gloss: "a household of Bwelende that went to Ndawelo"}
+    - {name: opala, tongue: nyaluban, gloss: "a household of Bwelende that went to Ndawelo"}
+    - {name: mpalude, tongue: nyaluban, gloss: "a household of Bwelende that went to Nyelambe"}
+    - {name: nentoli, tongue: nyaluban, gloss: "the griot of Shendala"}
+    - {name: malazuli, tongue: nyaluban, gloss: "a household of Shendala that went to Lombesa"}
+    - {name: komaludi, tongue: nyaluban, gloss: "a household of Shendala that went to Lombesa"}
+    - {name: undala, tongue: nyaluban, gloss: "a household of Shendala that went to Ndawelo"}
+    - {name: pendala, tongue: nyaluban, gloss: "a household of Shendala that went to Nyelambe"}
+    - {name: orindi, tongue: nyaluban, gloss: "a household of Shendala that went to Nyelambe"}
+    - {name: talamba, tongue: nyaluban, gloss: "a household of Shendala that went to Ndawelo"}
   retired:
     - {form: lushey, instead: lushei, why: closing y is not a spelling}
     - {form: Mvuzi, instead: Ruwozi, why: "built on an Earth word, the lion-clan"}
