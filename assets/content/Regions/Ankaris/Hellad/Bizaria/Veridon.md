@@ -23,7 +23,7 @@ Before a traveler sees Veridon, he sees the compound outside it: the fortified p
 
 ## A Company Village
 
-The company is the village's employer, its customer and its protection, and it is also the company that did what it did at [[place-trianthion|Trianthion]]. The arrangement has given Veridon stability, and it has given its people a manner a stranger cannot read: their attitudes toward the company are opaque to outsiders. About the company next door, Veridon's people say what it drinks and what it pays, and nothing more.
+The company is the village's employer, its customer and its protection, and it is also the company that is said to have done what was done at [[place-trianthion|Trianthion]]. The arrangement has given Veridon stability, and it has given its people a manner a stranger cannot read: their attitudes toward the company are opaque to outsiders. About the company next door, Veridon's people say what it drinks and what it pays, and nothing more.
 
 ## See Also {#see-also}
 
@@ -31,4 +31,4 @@ The company is the village's employer, its customer and its protection, and it i
 : the free company based outside the village
 
 [[place-trianthion|Trianthion]]
-: the massacre the company is known for
+: the village the company is said to have emptied

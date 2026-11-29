@@ -88,7 +88,7 @@ Master **[[being-khelilazulfr|Kelilazul Frizipáhr]]** (deceased)
 : mentor of Damáklios, famous for the dictum, _the map is not the territory but the territory is judged against the map._
 
 Master **[[being-fruzukazselv|Fruzukáz Selvazhazát]]**
-: a younger, jealous talent, cultivating relationships with the city guard and quietly spreading insinuations against Damáklios. Fruzukáz's motives are not entirely pure: he hopes to inherit Damáklios's commissions and is not above hastening the outcome.
+: a younger, jealous talent, cultivating relationships with the city guard and quietly spreading insinuations against Damáklios. Other masters say he hopes to inherit Damáklios's commissions.
 
 ## Doctrine and Practice
 
@@ -117,7 +117,9 @@ The **Rozimoi of the Tevran** have written to the guild's leadership, in corresp
 :::
 
 :::secret {title="The selling of League maps"}
-At least one master of standing has been selling League military maps for fifteen years to foreign powers and to the [[affiliation-crmsyndctsthlrn|Crime Syndicates of Thalorna]], and the leadership does not yet know how deep the compromise runs. The Syndicates, particularly the [Theft Syndicate of the Eastern Docks]{.name data-type="affiliation/criminal"}, are quiet major purchasers of guild work for purposes the charter forbids. [[affiliation-kingdmtrvn|Tarvénia]], an unidentified northern confederation and at least one Vilérian province pay handsomely for League maps procured through irregular channels. The compromise runs deep because Olara Marenies is politically isolated and nobody checks the masters' dies.
+At least one master of standing has been selling League military maps for fifteen years to foreign powers and to the [[affiliation-crmsyndctsthlrn|Crime Syndicates of Thalorna]], and the leadership does not yet know how deep the compromise runs. The Syndicates are quiet major purchasers of guild work for purposes the charter forbids. [[affiliation-kingdmtrvn|Tarvénia]], an unidentified northern confederation and at least one Vilérian province pay handsomely for League maps procured through irregular channels. The compromise runs deep because Olara Marenies is politically isolated and nobody checks the masters' dies.
+
+Fruzukáz's motives are not pure: he hopes to inherit Damáklios's commissions and is not above hastening the outcome.
 
 Behind the public hooks: the spy network that sells these maps is almost certainly inside the Archive's building, and the investigation must not alert it. Some Council members are themselves compromised and want the Master's Trial to disappear. The reform would cripple the espionage trade, and several Council seats would lose substantial private income from it. [[affiliation-blackledgr|The Black Ledger]] is the guild's shadow: most Ledger members are guild-trained and many use guild credentials as cover. The Council pretends the Ledger does not exist, and the city guard pretends the Council does not know.
 :::

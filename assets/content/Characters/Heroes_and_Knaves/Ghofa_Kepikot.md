@@ -471,7 +471,7 @@ Her family wealth meant she never needed to rely on commissions for survival, wh
 
 ### The Present Uncertainty
 
-Now twenty-eight, Ghofa finds herself at a strange crossroads. Her success in her trade is complete, her reputation without rival, yet an undefined restlessness has begun to stir in her spirit. She has realized that her gift for understanding animals exceeds her understanding of humans, that she communicates more clearly with birds than with her own family. A voice within her whispers that there might be greater purposes to which her talents could be devoted—that the connection she shares with creatures might hold keys to mysteries far larger than the training of pampered pets.
+Now twenty-eight, Ghofa is at the top of her trade, with a reputation without rival. Her family notes that she talks more easily to birds than to them, and that she has begun to turn down commissions for no reason she gives.
 
 ## Psyche
 
@@ -485,7 +485,7 @@ She maintains warmth and connection with those she trusts, but forms such bonds 
 
 ### Motivation
 
-Ghofa is driven by a sense that her understanding of animals might represent something spiritually significant—perhaps that creatures possess wisdom humans have lost, or that her gift is a calling to be a bridge between the human and animal worlds. She seeks to discover whether her talents can be applied to a larger purpose: healing wounds both literal and spiritual, perhaps even unraveling secrets that creatures might possess about the world's deeper nature. The thought that she might merely be an ornament in the lives of wealthy nobles, however competently she performs that role, troubles her increasingly.
+Ghofa is driven by a refusal to see animals treated as goods or ornaments. She seeks work that heals wounds, literal and spiritual, and the thought that she might merely be an ornament in the lives of wealthy nobles, however competently she performs that role, troubles her increasingly.
 
 ### Strengths
 
@@ -528,8 +528,8 @@ Caravan masters
 
 ### Affiliations
 
-[The Sanctuary of Ólvenia]{.name data-type="affiliation"}
-: A spiritual fellowship devoted to the goddess of prosperity and natural harmony, which sponsors rehabilitation work with injured and mistreated animals
+[[affiliation-olvenia|Faith of Ólvenia]]
+: The faith of the goddess of prosperity and natural harmony, whose temple sponsors rehabilitation work with injured and mistreated animals
 
 ## Plot Hooks
 
@@ -543,7 +543,7 @@ The Healing Commission
 : A patron who will not give a name asks Ghofa to train a creature to calm the sick and the wounded. The patron says certain creatures soothe fever when attuned to a human voice. If true, it could restore her faith in her gift's purpose, and it would take her into places of mysticism she barely understands.
 
 :::secret {title="What the Game Master knows"}
-The bird is what the smuggling ring has been seeking for years, and the falcons she was asked to train were test birds for it; the patron who offered the healing commission is the ring's go-between and wants her gift close. Ghofa already hears more than birds. In the weeks since the bird arrived she has understood the speech of hawks on the walls and the pass mules, and she has told no one.
+The bird is what the smuggling ring has been seeking for years, and the falcons she was asked to train were test birds for it; the patron who offered the healing commission is the ring's go-between and wants her gift close. Ghofa already hears more than birds, and the restlessness her family sees is a voice within her that says her talent holds keys to mysteries far larger than the training of pampered pets, and that creatures may hold wisdom humans have lost. In the weeks since the bird arrived she has understood the speech of hawks on the walls and the pass mules, and she has told no one.
 
 The Voices of the Pass
 : A hermit of a mountain monastery, who has watched her work for years, comes to her with an urgent plea. The balance between the people of the pass and the wild country behind it is failing, he says, and her gift can hold it. She must decide whether to devote herself to the cause, with all its unknowns and dangers.

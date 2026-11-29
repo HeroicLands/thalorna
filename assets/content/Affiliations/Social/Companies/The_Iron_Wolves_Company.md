@@ -3,7 +3,7 @@ shortcode: irnwlvscmpny
 name: {full: The Iron Wolves Company, en: [The Iron Wolves]}
 type: affiliation
 subType: venture
-description: "Bizarian mercenary company of brutal efficiency—willing to take the contracts other companies refuse, and the standing antagonist of one of the realm's most haunted veterans."
+description: "Bizarian mercenary company of brutal efficiency—willing to take the contracts other companies refuse."
 tags: [company, mercenary, byzaria, hellad]
 data:
   culture: byzarianclt
@@ -91,21 +91,23 @@ They are not the largest free company in the western part of the [[place-ankrscn
 
 The company's reputation is what makes it valuable to its employers and what makes it loathed by everyone else. An employer who hires the Iron Wolves knows what he is getting: a unit that will execute the contract as written, that will not flinch at orders that other companies would refuse, and that will not, afterward, complain. The premium charged for this dependability is substantial. So is the body count that has accumulated, over more than forty years of operation, in the wake of the company's contracts.
 
-The current captain, [Filazur Zighidek]{.name data-type="being/npc"}, is the third in the company's history. He inherited a company already widely feared and has, by all accounts, made it more so. He is professional, methodical, and personally disinclined to cruelty; the cruelty is institutional and predates him. Filazur's working philosophy is that the company exists to execute paid work without sentiment, that the moral character of the work is the employer's problem, and that the company's reputation for ferocity is itself an asset that should be cultivated. He is, in his own assessment, a businessman.
+The current captain, [Filazur Zighidek]{.name data-type="being/npc"}, is the third in the company's history. He inherited a company already widely feared and has, by all accounts, made it more so. He is professional and methodical, with no record of personal cruelty; the company's severity predates him. By his own account the company exists to execute paid work without sentiment, the moral character of the work is the employer's problem, and the company's reputation for ferocity is an asset to be cultivated. He calls himself a businessman.
 
 ## Backstory
 
 The Iron Wolves were founded forty years ago by [Arshkar Zighidek]{.name data-type="being/npc"} (no relation to the current captain, despite the shared house name; the coincidence is one of the company's running internal jokes) as a small heavy-infantry outfit operating in the Amradi border country of the [[place-southrnmrch|Southern March]]. Arshkar was a former officer of the [[affiliation-byzarianlg|League]]’s joint army cashiered for ordering reprisals on civilians during a frontier campaign; the cashiering had cost him his career but not his connections, and the company found steady contract work with merchant houses and minor lords whose interests the League's regular forces would not serve.
 
-The defining incident in the company's history occurred twenty-six years ago, in a small village called [[place-trianthion|Trianthion]] in the Bizarian hinterland. The village had refused to submit to a local lord's authority—refused his tax collectors, refused his garrison, and (most provocatively) sheltered a fugitive bandit chief who had robbed the lord's caravan. The lord hired the Iron Wolves to take the village. The company's instructions were standard: enter the village, seize the bandit chief, and demonstrate the cost of resistance. The standard demonstration, in such cases, was the burning of a few houses and the public hanging of the bandit chief.
+The incident the company is known for occurred twenty-six years ago, in a small village called [[place-trianthion|Trianthion]] in the Bizarian hinterland. The village is said to have refused a local lord's authority, and the lord hired the Iron Wolves to take it. The company collected its rate and departed, and the village did not survive. The company does not discuss what was done, and accounts of the day differ.
 
-What occurred at Trianthion was substantially more than the standard. By the end of the day every adult in the village had been killed. The bandit chief was among them but indistinguishable, by the time the bodies were counted, from any other victim. The company collected its standard rate and departed. The lord paid without comment.
+:::secret {title="What happened at Trianthion"}
+The village had refused the lord's tax collectors and his garrison, and, most provocatively, sheltered a fugitive bandit chief who had robbed the lord's caravan. The company's instructions were standard: enter the village, seize the bandit chief, and demonstrate the cost of resistance, which in such cases meant burning a few houses and hanging the chief in public. What occurred was substantially more. By the end of the day every adult in the village had been killed. The bandit chief was among them but indistinguishable, by the time the bodies were counted, from any other victim. The company collected its standard rate and departed. The lord paid without comment.
+:::
 
 :::secret {title="The man who walked out"}
 The man is [[being-ghymrhrptrks|Ghimaráhr Rores]], who served in the company's ranks and never returned to the company's camp after Trianthion. The company's standing position is that he is a deserter and a security risk whose silence cannot be assumed. A quiet bounty stands on him, and [[being-parzheliontr|Parzhelion Trividek]] is the reason it has never been retired. No one in the company knows where he is.
 :::
 
-Trianthion is the central wound in the company's modern history. It produced a story the barracks tell, that one of the company's swordsmen walked out the next night and was never seen again. It produced the lasting reputation that has since made the company synonymous, in League political discourse, with the kinds of work that the League prefers not to acknowledge purchasing. And it produced the internal culture—a self-perception of professional ruthlessness—that has shaped the company's recruitment, training, and contract selection ever since.
+Trianthion is said to be the central wound in the company's modern history. It is said to have produced a story the barracks tell, that one of the company's swordsmen walked out the next night and was never seen again. It is said to have produced the lasting reputation that has since made the company synonymous, in League political discourse, with the kinds of work that the League prefers not to acknowledge purchasing. And it is said to have produced the internal culture—a self-perception of professional ruthlessness—that has shaped the company's recruitment, training, and contract selection ever since.
 
 ## Organization
 
@@ -129,10 +131,10 @@ Standing Cadre of Sergeants
 ### Notable Personnel
 
 Captain Filazur Zighidek
-: professional, methodical, cold-blooded by selection rather than by temperament. He has no record of personal cruelty and is regarded by his men as fair, even generous. His decisions about which contracts to accept are the moral question that he, alone among the company, refuses to ask.
+: professional and methodical. He has no record of personal cruelty and is regarded by his men as fair, even generous. He is not known to question which contracts he accepts.
 
 First-Sergeant [[being-parzheliontr|Parzhelion Trividek]]
-: Filazur's senior field deputy and a Trianthion veteran. Parzhelion was a lieutenant at Trianthion under the previous captain. He is said to keep a standing inquiry running for any rumor of the man who walked out after it, and the company's older hands say he is the reason a quiet bounty has never been retired.
+: Filazur's senior field deputy and said to be a Trianthion veteran. Parzhelion is said to have been a lieutenant at Trianthion under the previous captain. He is said to keep a standing inquiry running for any rumor of the man who walked out after it, and the company's older hands say he is the reason a quiet bounty has never been retired.
 
 First-Sergeant [Ghorigios Aikastos]{.name data-type="being/npc"}
 : the administrative deputy; a former Vilérian quartermaster recruited for his logistics. Universally respected, occasionally feared.
@@ -153,26 +155,26 @@ Operational deployments take the company throughout western Ankaris under whatev
 
 ## Methods
 
-The company's operational doctrine is conventional military, applied at mercenary scale. The Iron Wolves favor disciplined heavy infantry supported by archery and light scouting elements; they do not specialize in any exotic warfare style but execute conventional tactics with notable competence. What distinguishes them is their willingness to apply this competence in contexts other professional companies refuse: against civilian populations, against insurrectionary movements with substantial popular support, against targets that the company's officers privately understand to be legitimately defending themselves.
+The company's operational doctrine is conventional military, applied at mercenary scale. The Iron Wolves favor disciplined heavy infantry supported by archery and light scouting elements; they do not specialize in any exotic warfare style but execute conventional tactics with notable competence. What distinguishes them is their willingness to apply this competence in contexts other professional companies refuse: against civilian populations, against insurrectionary movements with substantial popular support, against targets that others say were defending themselves.
 
-Training is rigorous and selective. The company recruits primarily from cashiered League regulars, from frontier-hardened freemen, and from the surviving children of villages it has previously suppressed (a recruitment pipeline that the officers privately consider valuable; a recruit with personal cause to hate the company is a recruit who will execute its work without questioning whether it should be done).
+Training is rigorous and selective. The company recruits primarily from cashiered League regulars, from frontier-hardened freemen, and from the surviving children of villages it has previously suppressed (a recruitment pipeline the company's critics call cynical).
 
 ## Internal Dynamics
 
-- _The Parzhelion Question._ First-Sergeant Parzhelion's search for the man who walked out after Trianthion consumes administrative bandwidth and produces standing tensions with Filazur, who considers it a personal grievance being conducted on the company's time. Filazur tolerates it because Parzhelion is otherwise indispensable.
-- _The Reform Whisper._ Lieutenant Áneveze Pédhikot has, quietly, begun arguing in officers' council for the company to refuse the worst class of contracts—strike-breaking and civilian suppression—on the grounds that such work is increasingly attracting League investigation. Filazur has not ruled but is privately persuadable.
+- _The Parzhelion Question._ First-Sergeant Parzhelion's inquiries after the man who walked out after Trianthion are known in the camp, and the older hands say they strain his dealings with Captain Filazur.
+- _The Reform Whisper._ Lieutenant Áneveze Pédhikot is said to argue in officers' council for the company to refuse the worst class of contracts, strike-breaking and civilian suppression. The council keeps its debates to itself.
 - _The Generational Split._ The younger officers, recruited under Filazur's tenure, have less personal investment in the company's hard reputation than the older sergeants do. A succession crisis on Filazur's eventual retirement (he is fifty-three) is likely to be defined by which faction holds the senior cadre's vote.
 
 ## Relations
 
 The Bizarian League
-: formally at arm's length; informally, the League knows what the company does and lets it operate because the company occasionally executes contracts the League itself would have preferred to commission. League investigations into Iron Wolves activity are reliably inconclusive.
+: formally at arm's length; informally, the company is widely said to operate because it occasionally executes contracts the League itself would have preferred to commission. League investigations into Iron Wolves activity are reliably inconclusive.
 
 The [[affiliation-malldbndlg|Málalidabandalag]]
 : unsigned and unwelcome. The Compact has refused the Iron Wolves' application for membership twice, both times for the company's pattern of civilian-target contracts. The Compact's senior captains regard the company with professional disdain; one of them puts it in a sentence: "They will sign anything, and that is the whole of what is wrong with them."
 
 The [[affiliation-crmsyndctsthlrn|Crime Syndicates of Thalorna]]
-: interested counterparty. Both [[affiliation-velvethand|the Velvet Hand]] and [[affiliation-theashroad|the Ash Road]] have, at various points, attempted to retain the company; the company has declined direct syndicate retainers while accepting contracts that it understood to be syndicate-funded through intermediaries.
+: interested counterparty. Both [[affiliation-velvethand|the Velvet Hand]] and [[affiliation-theashroad|the Ash Road]] have, at various points, attempted to retain the company; the company declines direct syndicate retainers.
 
 ## Identifying Marks
 
@@ -180,7 +182,19 @@ The company's heraldry is a wolf's head, in profile, in dull gray on a black fie
 
 ## Plot Hooks
 
-- _The Located Deserter._ A rumor reaches First-Sergeant Parzhelion that the man who walked out after Trianthion has been seen, still alive, in a particular village. The company is contracted in the field; Parzhelion requests detachment of a small unit to pursue the rumor. Filazur's response—grant the request, refuse it, or grant it under modified terms—will shape the company's next several months.
-- _The Refused Contract._ A wealthy patron offers the company a very large fee to suppress a developing peasant rebellion in the Aureldian countryside. The contract is, by Iron Wolves standards, well within scope; Áneveze Pédhikot is the first officer in years to argue formally against accepting. The officers' council vote will be the company's first real test of the reformist faction's strength.
+- _The Sighting._ A rumor reaches First-Sergeant Parzhelion that the man who walked out after Trianthion has been seen, still alive, in a particular village. The company is contracted in the field; Parzhelion requests detachment of a small unit to pursue the rumor. Filazur's response—grant the request, refuse it, or grant it under modified terms—will shape the company's next several months.
+- _The Refused Contract._ A wealthy patron offers the company a very large fee to suppress a developing peasant rebellion in the Aureldian countryside. The contract is, by Iron Wolves standards, well within scope; Áneveze Pédhikot is said to be the first officer in years to argue against accepting. The officers' council vote will show how many officers side with her.
+- _The Trianthion Survivor._ An elderly woman has begun, openly and publicly, claiming to be a survivor of Trianthion and demanding the League's intervention against the company. Whether her claim is true is the Game Master's to settle. The company must decide between waiting out the political storm and acting to silence her—and acting carries risks neither Captain Filazur nor the League's quiet patrons are quite ready to authorize.
+
+:::secret {title="Inside the company"}
+Parzhelion's search for the man who walked out is real and consumes administrative bandwidth. It produces standing tensions with Filazur, who considers it a personal grievance conducted on the company's time and tolerates it because Parzhelion is otherwise indispensable.
+
+Áneveze argues in officers' council against the worst class of contracts on the grounds that such work increasingly attracts League investigation. Filazur has not ruled and is privately persuadable.
+
+The company accepts contracts that it understands to be syndicate-funded through intermediaries, while declining direct syndicate retainers.
+:::
+
+:::secret {title="Hook"}
+
 - _The Compromised Officer._ Ghorigios Aikastos, the administrative First-Sergeant, has been quietly accepting payments from a [[affiliation-velvethand|Velvet Hand]] handler in exchange for the company's contract and movement records. The discovery, when it comes, will be a major internal crisis—Ghorigios is universally respected, and his information is operationally devastating.
-- _The Trianthion Survivor._ An elderly woman has begun, openly and publicly, claiming to be a survivor of the Trianthion massacre and demanding the League's intervention against the company. The woman's claim is plausible. Her testimony, if credited, would force the League to act. The company must decide between waiting out the political storm and acting to silence her—and acting carries risks neither captain Filazur nor the League's quiet patrons are quite ready to authorize.
+  :::

@@ -26,7 +26,7 @@ Companies are among the groups of individuals of note in [[place-worldthlrn|the 
 : A tribal hunting company of seven skilled hunters from the central Vristwald, tasked with feeding the Garskald clan of two hundred. Ecological collapse—shifting elk migrations and a mysterious boar plague—is driving them beyond the [[place-blackthornrdg|Blackthorn Ridge]] into wild, uncharted territory where the elders warn of things that are "not animals."
 
 [[affiliation-irnwlvscmpny|The Iron Wolves Company]]
-: A Bizarian free company that takes the contracts other companies refuse—village suppressions, unlawful concerns, broken strikes—and charges a premium for never flinching. Captain Filazur Zighidek runs it as a business; the massacre at [[place-trianthion|Trianthion]], twenty-six years past, is the reputation he trades on and the wound the company has never closed.
+: A Bizarian free company that takes the contracts other companies refuse—village suppressions, unlawful concerns, broken strikes—and charges a premium for never flinching. Captain Filazur Zighidek runs it as a business; the killing at [[place-trianthion|Trianthion]], laid to the company twenty-six years past, is the reputation he trades on and the wound the company has never closed.
 
 [[affiliation-zeghetnelgu|Zeghet'Nelgu]]
 : A hereditary order of hunter-wardens from the Meglai caste, charged under a seven-generation Gar-Au's charter with conducting sacred ritual hunts of hippopotami and crocodiles along the Upper Zumelesh River. With herds surging to unprecedented levels and the temple priesthood questioning their worthiness, Steersman Azunmat Khelafiru has called for the most ambitious hunt in a generation to save their charter—and their legacy.

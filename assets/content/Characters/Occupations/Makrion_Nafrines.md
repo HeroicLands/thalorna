@@ -427,7 +427,7 @@ Practical approach to astrology, good rapport with common folk.
 
 ## Social
 
-Mákrion is affiliated with the [Rural Astrologers' Circle]{.name data-type="affiliation"}.
+Mákrion holds no place in the colleges of the [[affiliation-panepistmm|Epistémion]] at Thirenae; his standing rests on the farmers and villagers who plant by his dates.
 
 As a Helionite astrologer, Mákrion occupies a recognized social niche within Helionis society.
 

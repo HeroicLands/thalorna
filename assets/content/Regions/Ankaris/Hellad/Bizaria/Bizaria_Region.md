@@ -133,7 +133,7 @@ The eastern hinterland is the region's open danger, and [[affiliation-blackflame
 : a farming village, a harbor and a soldiers' village
 
 [[place-trianthion|Trianthion]], [[place-ravenswood|Ravenswood]]
-: the village of the massacre and the brigands' wood
+: the village said to have been emptied by the Iron Wolves, and the brigands' wood
 
 [[affiliation-rvnswdbrgnds|Ravenswood Brigands]]
 : the bandits who take tribute on the eastern routes

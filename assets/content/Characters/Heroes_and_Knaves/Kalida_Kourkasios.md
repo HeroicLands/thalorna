@@ -524,26 +524,26 @@ Weak Combat Skills
 Lord Arsir [[being-krorighosgha|Krorighos Gharazur]]
 : A wealthy collector and patron of the arts who has commissioned several major pieces and provides her with occasional capital for experiments.
 
-[The Bizarian Merchant Consortium]{.name data-type="affiliation/venture"}
-: Her family's organization, which, despite initial disapproval, now takes pride in her success and occasionally sponsors commissions for diplomatic gifts.
+[[affiliation-mrchntcnsrtchr|Merchant Consortia of Krisamar]]
+: The consortia of the harbor through which her family's wine trade runs, which, despite initial disapproval, now take pride in her success and occasionally sponsor commissions for diplomatic gifts.
 
 Master Timolkar
 : Though retired, her elderly teacher remains her confidant and advisor, and she still seeks his input on technically difficult glazing problems.
 
 ### Enemies
 
-[The Conservative Artisans' Guild Faction]{.name data-type="affiliation"}
-: Traditional potters view her revolutionary techniques as a threat to established standards and have worked to exclude her from certain prestigious exhibitions.
+Traditionalist potters of her trade guild
+: They view her revolutionary techniques as a threat to established standards and have worked to exclude her from certain prestigious exhibitions.
 
 Rival Artist [Andronash]{.name data-type="being/npc"}
 : A jealous sculptor who was once romantically involved with Kalida and now actively spreads rumors about her methods being "mere trickery" rather than true art.
 
 ### Affiliations
 
-[The Artisans' Guild of Bizaria]{.name data-type="affiliation/guild"}
-: Despite occasional friction with traditionalists, she maintains official membership and participates in guild exhibitions.
+Her trade guild
+: Despite occasional friction with traditionalists, she holds her seal in the guild's chartered trade and shows work at its exhibitions.
 
-[The Circle of Innovators]{.name data-type="affiliation"}
+Circle of innovators
 : A loose association of artists, craftspeople, and patrons committed to new techniques and challenging classical orthodoxy.
 
 ## Plot Hooks
@@ -552,7 +552,7 @@ Copies at Half the Price
 : A rival workshop in a neighboring city has somehow obtained Kalida's exact glazing formula and is selling near-perfect copies of her work far cheaper, flooding the market. She must find out how the formula left her studio while holding her reputation against the imitations.
 
 Barred from the Exhibition
-: The Conservative Artisans' Guild Faction moves to keep Kalida out of the Artisans' Guild of Bizaria's next exhibition, while Lord Arsir [[being-krorighosgha|Krorighos Gharazur]] wants a major piece finished in the same season. She can fight the exclusion inside the guild, or give the season to her patron and leave the hall to the traditionalists.
+: The traditionalist potters of her trade guild move to keep Kalida out of the guild's next exhibition, while Lord Arsir [[being-krorighosgha|Krorighos Gharazur]] wants a major piece finished in the same season. She can fight the exclusion inside the guild, or give the season to her patron and leave the hall to the traditionalists.
 
 Timolkar's Journal
 : Her retired teacher Timolkar gives Kalida his private collection of classical pottery and a journal that hints at techniques beyond even his own achievements. Kalida must decide whether to build on them and whether to credit the journal for what she builds.
