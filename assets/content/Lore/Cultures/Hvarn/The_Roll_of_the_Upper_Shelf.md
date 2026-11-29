@@ -27,7 +27,7 @@ Each entry has the same six parts: the name and the hearth, the place, what the 
 
 ## The Recitation
 
-::: {.verse form=rouzen lang=en}
+::: {.verse form=rouzen lang=en work=geivrouzen}
 [Dzorin, the Bone-bringer:]{.speaker}/
 Bank the fire to the half./
 Put the rope down. Put the awl down./
@@ -443,6 +443,424 @@ None.
 Then it is the roll, as said./
 Build the fire up./
 Pick the rope up.
+:::
+
+::: {.verse form=rouzen lang=hvar work=geivrouzen}
+[dzorin, dzevdpoudz]{.speaker}/
+hvord ouzn uz ledv‼/
+zvazd ledv‼ zhelvkleiv ledv‼/
+ez hourd geiv rouzen ezv./
+ev oztevd vral. zhiv ev imv oztevd vral‼/
+ev vrelk hvol az vrol ledv izv, dzel‼
+
+[douzenzourd]{.speaker}/
+ev vhard rouzen imz drezl./
+dzevdpoudz, oztevd zourd‼
+
+[dzorin]{.speaker}/
+ev mourn redven brevnedv, geiv./
+oztevd drak vhel az mold,/
+vredn vuz bozhd imz bouv,/
+vuz oztevd vourd, vuz oztevd ev mourn tevd muln ezv,/
+vuz mulnvher oztevd urz vould./
+oz rouzen redven hvol ezv./
+oz hvol nemv muln havd./
+oztevd geiv ezv.
+
+geiv zhend gend az drevz,/
+oz hvol az vredn veld,/
+vuz vredn gev vher lourd uz, meivzheivl uz, vhord./
+oz hvol urz, muven geiv en zvazd az vhord./
+oz hvol urz, rouzen zourd.
+
+[douzenzourd]{.speaker}/
+geiv. drelv veld‼
+
+[dzorin]{.speaker}/
+vezd havd vrolhvol./
+meivzheivl gend brouln az redven delrn,/
+hvorn drevz edv az zhend vezd drak vhel az lourd uz vrok,/
+vuz vrolhvol az vrendvezd zhelv mold,/
+hvald hourd ezd edv gend uz./
+hvald hourd ezd broulnedv oztevd vral‼ env veln az oztevd vral‼
+
+ourn, tsedvern kuzh./
+vezd havd vrolhvol./
+verned, hvald vourd ezd az vrendvezd vrolhvol az ezv./
+ozbozhd redven, ouvd gend az, zelv vrek./
+tsedvern kuzh vrod./
+tsedvern kuzh ozbozhd poudz,/
+ved en zvazd az, zoum zhel hvaldezd env az./
+nemv klemverd hvord az ezv.
+
+[klemverd kuzh mezhdvhin]{.speaker}/
+vezd havd vrolhvol.
+
+[dzorin]{.speaker}/
+termen, vrestun kuzh./
+vezd havd vrolhvol./
+verned, hvald vourd ezd az vrendvezd vrolhvol az ezv./
+ozbozhd redven, ouvd gend az, zelv vrek./
+vrestun kuzh vrod./
+vrestun kuzh ozbozhd poudz./
+nemv vrestun hvord az ezv.
+
+[vrestun kuzh bozhdvhin]{.speaker}/
+vezd havd vrolhvol.
+
+[dzorin]{.speaker}/
+ouz vezd havd vrolhvol az, vuz zoum vrendvezd,/
+vuz zoum gend, vuz ozmourn ouz env az lounezd./
+hvald hourd ezd broulnedv. env veln az.
+
+dzalv delrn./
+niv vern zoum nerd havd zhoul delrn,/
+geiv urz drevk,/
+vuz wuvd veln az, somn veln az, vral,/
+drak vhel veln brouzdtevd imz bev dorz meiz nouv ezv drez./
+oztevd rouvd imz oz nemv havd,/
+vuz hvel oztevd az ledv dzalv imz./
+somn veln az vral edv env az, oztevd az hvel ledv‼ somnvher oztevd drevn.
+
+melerhu, nurvharn kuzh./
+dzalv delrn./
+verned, delrn lourd az mezvvrez, wuvd veln az,/
+vrend vold edv az./
+ozbozhd brouzdtevd imv somn veln az vrek./
+nurvharn kuzh vrod./
+nurvharn kuzh ozbozhd poudz./
+nemv hvurnash hvord az ezv.
+
+[hvurnash kuzh bozhdvhin]{.speaker}/
+dzalv delrn.
+
+[dzorin]{.speaker}/
+sulzhe, klemverd kuzh./
+dzalv delrn./
+verned, delrn lourd az mezvvrez, wuvd veln az,/
+vrend vold edv az, ouz hvorn nevddolv broulnedv./
+ozmezhd brouzdtevd imv somn veln az vrek./
+klemverd kuzh vrod./
+klemverd kuzh ozmezhd poudz./
+nemv rhonzhel hvord az ezv.
+
+[rhonzhel kuzh vrun mezhd]{.speaker}/
+dzalv delrn. wuvd veln az, vrend vold edv az.
+
+[dzorin]{.speaker}/
+zhavel, nurvharn kuzh./
+dzalv delrn./
+verned, delrn lourd az mezvvrez, wuvd veln az,/
+redven vrend edv kleizd az, ozbozhd muvez vredn lourd az./
+nurvharn kuzh vrod./
+rhistne, klemverd kuzh, ozbozhd poudz,/
+vrend vold edv az, lourd uz en hvaldezd drelv./
+nemv nurvharn hvord az ezv.
+
+[nurvharn kuzh bozhdvhin]{.speaker}/
+dzalv delrn.
+
+[dzorin]{.speaker}/
+oz dzalv delrn az rouzen redven ved ezv,/
+vuz somn ouz vharn voldgend dzel redven ezv.
+
+vurn, rhonzhel kuzh./
+dzalv delrn./
+verned, delrn lourd az mezvvrez, wuvd veln az,/
+vrend vold edv az meiv hveln zhendv, vuz mulnvher oztevd klevd./
+ozmezhd brouzdtevd imv somn veln az vrek./
+rhonzhel kuzh vrod./
+rhonzhel kuzh ozmezhd poudz,/
+voulddelrn urz, lourd uz en hvaldezd drelv./
+nemv dzelbern hvord az ezv.
+
+[dzelbern kuzh bozhdvhin]{.speaker}/
+dzalv delrn.
+
+[dzorin]{.speaker}/
+tsevrel, nurvharn kuzh./
+dzalv delrn./
+verned, delrn lourd az mezvvrez, wuvd veln az./
+mezvvrez redvved delrn brouzdtevd vredn lourd az somn drevzh,/
+vuz vredn vould, vuz zvazd ozbozhd vredn imv gevn—.
+
+[rhonzhel kuzh vrun mezhd, vhard urz]{.speaker}/
+redvouz delrn./
+redvved muln ezv. mezvvrez redvouz delrn./
+ev mezhn broulnedv oztevd vral./
+ozmezhd redvved az vrol ledv, vuz oztevd gevn./
+ozmezhd redvouz az vralvroun ledv, vuz oztevd vould./
+redvouz.
+
+[dzorin]{.speaker}/
+mezvvrez redvouz delrn brouzdtevd vredn lourd az somn drevzh,/
+vuz vredn vould, vuz zvazd ozbozhd vredn imv gevn,/
+vuz ozbozhd zelv zvazd kleiv imv drevzh, vuz oz gend brouln edv ezv,/
+vuz ozbozhd vredn brouln uz vould./
+nurvharn kuzh vrod./
+nurvharn kuzh ozbozhd vredn imv poudz./
+nemv shulner hvord az ezv.
+
+[shulner kuzh mezhdvhin]{.speaker}/
+dzalv delrn. mezvvrez redvouz delrn.
+
+[dzorin]{.speaker}/
+ozmezhd oztevd ozmezhd vrunmezhn zoum hveln az havd./
+redvouz delrn./
+mezvvrez vralvroun imv klevd‼ somnedv oztevd klevd‼
+
+vrelgezv./
+oz hvol az geiv brouln uz gezv hveln vhedz,/
+drak rhouvdzevd somn veln az,/
+vuz brevn vher zhurn hveln zhendv,/
+brouln vher gezv uz vrok brevnedv,/
+vuz ozmourn ouz env az en dolv zvazd ezv./
+vrelgezv az zvazd lun ezv./
+vrelgezv az brevn vher nemv dzel.
+
+rhanvi, hvurnash kuzh./
+vrelgezv./
+verned, muln. verned gevn./
+nemv muln dzel, vuz zvazd loun ezv,/
+vuz brouln vher ozmezhd vrekd muln zevd,/
+vuz brevn uz vral, vuz zvazd bev dorz meiz dolv vrevd vold./
+hvurnash kuzh vrod./
+hvurnash kuzh ozmezhd poudz./
+nemv tsedvern hvord az ezv.
+
+[tsedvern kuzh bozhdvhin]{.speaker}/
+vrelgezv.
+
+[dzorin]{.speaker}/
+verned gevn. oztevd imv oz dzel‼/
+rouzen env az somntevd verned muln ezv.
+
+klemsi, vrestun kuzh./
+vrelgezv./
+verned, gezv env veln,/
+oz hvol az geiv somn dorz meiz bouv ezv, vuz hveln az somn dorz meiz vremrheln havd,/
+zhend brouln az, drak vhel nerd az, geiv drak vhel urz drevzh,/
+vuz zhend vuz geiv somn ouz imv vould./
+ozbozhd vrod vral vher ezv. ozbozhd brevn vrek vher zvazd az ezv./
+brevn vrek vher tudzelv, vrestun kuzh, ezv./
+ozmezhd douzenmuvel az zevn dzel./
+vrestun kuzh vrod./
+tudzelv vuz dzevdpoudz ozbozhd poudz,/
+vrend vold edv az, ouz en zvazd az, redvouz lourd uz vhord edv az./
+nemv rhonzhel hvord az ezv.
+
+[rhonzhel kuzh mezhdvhin]{.speaker}/
+vrelgezv. gezv env veln.
+
+[dzorin]{.speaker}/
+gezv env veln./
+bouv hvol. zhend brouln az hvaz‼
+
+ouz kenv./
+geiv urz drevk ouz delrn,/
+ozmourn ouz env az brouzdtevd env vrod az muln vrek,/
+vouz bozhd veln imv vrek,/
+vuz brouzdtevd hourd az hvel urz hvel uz zhav./
+oztevd zhav‼ uzv vher oztevd drev edv gend uz, oztevd muln drevzh‼
+
+habvern, klemverd kuzh./
+ouz kenv./
+verned, lun nerd az kenv lourd az muln gevn./
+brouzdtevd zhav edv az, vher oztevd az veln zeld./
+oztevd vould, vuz ozbozhd oztevd imv vould./
+klemverd kuzh vrod./
+klemverd kuzh ozbozhd poudz./
+nemv hvurnash hvord az ezv.
+
+[klemverd kuzh vrun bozhd, vhard urz]{.speaker}/
+loun nerd az kenv./
+loun nerd az kenv muln gevn./
+ozbozhd loun nerd az kenv az veln zeld.
+
+[dzelbern kuzh vrun mezhd, vhard urz]{.speaker}/
+lun nerd az kenv. ev oztevd az hvel ledv./
+oztevd hvol zhendv.
+
+[klemverd kuzh vrun bozhd]{.speaker}/
+ev loun nerd az kenv az hvel ledv./
+oztevd hvol zhendv.
+
+[douzenzourd]{.speaker}/
+somn ouz vher oztevd vral. somn ouz drevk,/
+ev mezhn brevnedv edv gend urz ozmourn drevk zoum hveln az./
+dzevdpoudz, oztevd ouz vrod az zourd‼
+
+[dzorin]{.speaker}/
+verned, lun nerd az kenv lourd az muln gevn./
+verned, loun nerd az kenv lourd az muln gevn./
+brouzdtevd zhav edv az, vher oztevd az veln zeld./
+oztevd vould, vuz ozbozhd oztevd imv vould./
+klemverd kuzh ozbozhd poudz./
+nemv hvurnash hvord az ezv.
+
+[hvurnash kuzh bozhdvhin]{.speaker}/
+ouz kenv.
+
+[dzorin]{.speaker}/
+hevrel, klemverd kuzh./
+hourd geiv lourd az, ouz kenv lourd az./
+verned, ouz kenv env az rheiv./
+ozbozhd brouzdtevd hourd az zhav,/
+vuz rheiv brouzdtevd drev, vuz ozbozhd oztevd muln drevzh./
+klemverd kuzh vrod./
+klemverd kuzh ozbozhd hourd geiv lourd az urz poudz./
+nemv klemverd hvord az ezv.
+
+[hevrel, klemverd kuzh, vhezdvern bravn vher, drevk]{.speaker}/
+zevn vher delv hourd geiv lourd az.
+
+[dzorin]{.speaker}/
+ez douzen bozhd oztevd imz drevk./
+ozbozhd drevk kenz havd edv gend urz oztevd imz drevk./
+rheiv brouzdtevd drev izv, rheiv oztevd havd luzn zhav‼
+
+[dzorin]{.speaker}/
+ouz muln kenv az veln zeld‼/
+oz ouz kenv imz rouzen ezv, ouz en ezv.
+
+dzun./
+geiv hourd az, drak vhel az env,/
+rheiv oz env vrok vuz ouvd vrek,/
+dzun az hvev zoum hveln az vhezrndzovn imv./
+dzun lourd az geiv vrem ezv./
+kleizd redven dzun uz vourd./
+hvaldezd az dzun dzelnv edv az, kleizdnezen dzelnv brevn edv vold.
+
+delzh, dzelbern kuzh./
+dzun./
+verned, muln. verned vrem ezv./
+kleizd hvolenv urz dzun uz vourd,/
+vuz muven vrelgezv lourd az vreln dzolv havd,/
+vuz muln vreln./
+dzelbern kuzh vrod./
+dzelbern kuzh poudz, kleizd vold broulnedv./
+nemv vrestun hvord az ezv.
+
+[vrestun kuzh mezhdvhin]{.speaker}/
+dzun.
+
+[dzorin]{.speaker}/
+verned vrem ezv./
+oztevd imv oz dzel‼
+
+venesh, rhonzhel kuzh./
+dzun./
+verned, muln./
+kleizd zhurnezd az dzun uz vrok./
+muven dzun lourd az, vrem geiv az, zvazd az veld,/
+vuz hvald vourd ezd az shev zhevn vuz en muln zhevn,/
+vrendzhviz zern az, zeld edv env az./
+muven zoum hvaldezd az zvazd imv hourd uz bravn./
+nemv nurvharn hvord az ezv.
+
+[nurvharn kuzh bozhdvhin]{.speaker}/
+dzun.
+
+[dzorin]{.speaker}/
+shev zhevn. oztevd imv oz dzel‼
+
+loun mezvvrez./
+drak hourd lourd az geiv voldgend,/
+oz hvol az geiv nouv hveln zhendv, delrn mezvvrez hveln zhendv,/
+wuvd somn dorz meiz lourd dolv hourd az,/
+vuz oztevd loun ezv, vuz uzv tevd muln ezv,/
+vuz vhel drak uz vral, zvazd delrn uz muvez broulnedv./
+oz voldgend az rhezd vern gev vher zheld, vuz hvord, vuz drak hourd./
+loun mezvvrez hourd az somntevd ozmourn havd tevd ezv./
+ozmourn vezd gev hvol zheld az ozmourn zelv zeil gev./
+evmourn ozmourn zeil muln dzel. ozmourn ev mourn zeil muln dzel.
+
+berdnu, tsedvern kuzh./
+loun mezvvrez./
+verned, bozhd nerd mezvvrez dolv/
+muven redvved vher lourd az vould./
+zvazd delrn az gezv havd. gezv gevn./
+zvazd gend hourd az ezv hvol az, zvazd zheln drevzh havd,/
+vuz oz hvol az somn drevzh./
+rhonzhel kuzh vrod./
+klemverd kuzh vrod./
+tsedvern kuzh poudz,/
+ouz zvazd imv, ved hvaldezd env az./
+nemv klemverd hvord az ezv.
+
+[klemverd kuzh bozhdvhin]{.speaker}/
+loun mezvvrez.
+
+[dzorin]{.speaker}/
+zvazd az dzalv ledv‼ zvazd gend hourd az ezv hvol az, zvazd hvaz‼/
+oz berdnu imz rouzen ezv.
+
+shemli, dzelbern kuzh./
+loun mezvvrez./
+verned, mezvvrez, meir az, zhurnezd az./
+ozmezhd lourd hvol vher vredn vrun hvol uz brouzd imz vrek,/
+oztevd zelv mezvvrez nerd az brevn uz vrek,/
+vuz ozmezhd zelv zvazd urz vrek./
+dzelbern kuzh vrod./
+muln poudz.
+
+[douzenzourd]{.speaker}/
+muln poudz.
+
+[dzorin]{.speaker}/
+muln poudz./
+dzelbern kuzh ouzedv lourd uz vhord./
+ev ozmourn imv enedv lourd uz vhord./
+ozmezhd mezvvrez meir lourd az ezv,/
+zvazd muln vrok niv geiv az,/
+vuz niv geiv somn hvorn nevddolv az vezd havd./
+nemv en hvord az muln ezv./
+dzelbern kuzh oztevd muln zhav./
+vhin hvouz vher imz nemv havd,/
+vuz ozmezhd hvouz ez edv muln vold.
+
+[dzelbern kuzh vrun mezhd, vhard urz]{.speaker}/
+evmourn vrend vold edv az brouln en edv lourd uz vhord.
+
+[dzorin]{.speaker}/
+vrend vold edv az./
+ev zvazd az veld./
+shemli, dzelbern kuzh./
+loun mezvvrez. poudz ez edv muln vold.
+
+[douzenzourd]{.speaker}/
+poudz ez edv muln vold. oz oztevd imz nemv ezv./
+oztevd zhendv edv gend uz, oztevd oz hveln az gev‼
+
+[dzorin]{.speaker}/
+oz hourd geiv ezv./
+meivzheivl urz rhezd vern gev vher zheld uz./
+vezd havd vrolhvol, dzalv delrn, vrelgezv,/
+ouz kenv, dzun, loun mezvvrez./
+hvald hourd ezd broulnedv. delrn somn veln az, vralvroun imv./
+vrelgezv az nemv dzel‼ vuz zhend brouln az hvaz‼/
+ouz muln kenv az veln zeld‼ rheiv brouzdtevd havd luzn zhav‼/
+dzun dzelnv edv az, vrelgezv lourd az ezv‼/
+zvazd gend hourd az ezv hvol az, zvazd hvaz‼/
+en vher, poudz ez edv muln vold.
+
+ev mourn redven brevnedv, geiv./
+oztevd ezedv oz hvol az ezv./
+ez nevd drelvher oztevd vral, sevd dzel./
+oztevd vral vher, ez hvol az, vhard az, oztevd vral brevn edv vold,/
+ozmourn hozd az dourn havd vher imv./
+rouzen imz zevl vhardzhev ezv kezv?
+
+[douzenzourd]{.speaker}/
+rouzen imz zevl vhardzhev ezv kezv?
+
+[vharn]{.speaker}/
+muln.
+
+[douzenzourd]{.speaker}/
+oz edv az, oztevd rouzen ezv, dzel zoum hveln az./
+hvord meiz vhedz‼/
+zvazd hourd brouzd‼
 :::
 
 ## See Also

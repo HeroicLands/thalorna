@@ -21,7 +21,7 @@ The sayings are said by whoever is greasing, and anyone in earshot may put a wor
 
 ## The Rope
 
-::: {.verse form=sayings lang=en}
+::: {.verse form=sayings lang=en work=zvazddreiv}
 [At the knot.]{.direction}
 
 [The one greasing:]{.speaker}/
@@ -281,6 +281,268 @@ Hang it where the whole house can see it.
 
 [The child:]{.speaker}/
 Where the whole house can see it.
+:::
+
+::: {.verse form=sayings lang=hvar work=zvazddreiv}
+[gezv az.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+zvazd muven havd tevd ezv./
+dzalv zhivtevd ezv./
+gezv az drevz‼
+
+gezv oztevd muvez somn dorz meiz vrelk hvel/
+zoum hveln az vrem ezv./
+zelv oztevd muvez‼/
+zelv oztevd hvaz‼
+
+[vhin]{.speaker}/
+zelv oztevd hvaz‼
+
+[zvazd nerd az.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+zhiv drevn tevd, _ev_ dzel‼/
+zvazd drevn tevd, _evmourn_ dzel‼/
+ozmourn muln veizk‼
+
+[vhin]{.speaker}/
+ozmourn muln veizk‼
+
+[dzalv ledv vher]{.speaker}/
+vredn gev vher vredn gev./
+vredn gev vher vosh muln vrek.
+
+zvazd,/
+zhiv menzd muln zevd./
+vhard oz dolv vuz muln zevd.
+
+ouz hvord, en zvazd.
+
+[vhin]{.speaker}/
+ouz hvord, en zvazd.
+
+[dzalv ledv vher]{.speaker}/
+verned redven oz hvol az ezv./
+oztevd zhiv uz zhav devn muln havd./
+zhiv oztevd uz zhiv hvezh zhav devn havd.
+
+zhend,/
+en tevd voz uzv tevd hourd az rheln zhelv havd.
+
+bouv hvol hveln az vremrheln havd./
+zhend brouln az hvaz‼
+
+[vhin]{.speaker}/
+zhend brouln az hvaz‼
+
+[dzalv ledv vher]{.speaker}/
+vralvroun imv oztevd klevd‼/
+somnedv oztevd klevd‼/
+brevn nevd az gevn delrn/
+en nevd meiz vrun ezv.
+
+vrelgezv az, nemv dzel‼/
+vrelgezv az, zvazd lun ezv./
+vrelgezv az, mulnvher zhiv hvaz kenz havd./
+nemv dzel‼
+
+mezvvrez redvouz delrn.
+
+[vhin]{.speaker}/
+mezvvrez redvouz delrn.
+
+[dzalv ledv vher]{.speaker}/
+ouz muln delrn az veln zeld‼
+
+[vrun bozhd, broulnen hvord urz]{.speaker}/
+ouz muln kenv./
+delrn mezvvrez ezv./
+kenv kenv ezv.
+
+[dzalv ledv vher]{.speaker}/
+ouz muln kenv az veln zeld‼
+
+[vhin]{.speaker}/
+ouz muln kenv az veln zeld‼
+
+[dzalv ledv vher]{.speaker}/
+ouz en ezv.
+
+vredn muven muln ezv./
+vredn kleiv imv drevzh‼
+
+[vhin]{.speaker}/
+vredn kleiv imv drevzh‼
+
+[dzalv ledv vher]{.speaker}/
+hvorn nevddolv az geiv az zhend,/
+geiv zhiv zevd geiv muln ezv./
+oztevd niv geiv zoum hveln az vral‼
+
+hvaldezd az dzun dzelnv edv az,/
+kleizdnezen dzelnv brevn edv vold.
+
+kleizdnezen «ez hvald ezd muln.» dzel./
+oz dzel tevd ezv./
+oz broulnedv uzv dzel tevd muln ezv.
+
+[vhin]{.speaker}/
+oz broulnedv uzv dzel tevd muln ezv.
+
+[dzalv ledv vher]{.speaker}/
+vrodvernd geiv muln vral./
+lourd hvol vher geiv vral,/
+vuz vrodvernd ozbozhd meirzheln az veld.
+
+lourd hvol vher zern drel dzel./
+ozbozhd hvol dzel‼
+
+[meir az, zvazd brouzd imz gezv hveln vhedz hvol az.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+ruven dzel‼/
+muln dzel ruven/
+muln poudz mavd ezv.
+
+[vhin]{.speaker}/
+muln poudz mavd.
+
+[dzalv ledv vher]{.speaker}/
+oztevd ev bozhn lourd az vould./
+oztevd ev breln lourd az vould.
+
+[vhin]{.speaker}/
+oztevd ev bozhn lourd az vould./
+oztevd ev breln lourd az vould.
+
+[dzalv ledv vher]{.speaker}/
+mulnvher vrod havd./
+vrod sevd brevnedv oz hvol az ezv,/
+vuz vher sevd muln tevd urz vhedz.
+
+douzenmuvel zhiv uz devn zhav kenz muln havd./
+douzenmuvel oztevd drevn devn muln havd.
+
+muven hvoun kuzh/
+vrod uz vhord brevnedv/
+wuvd uz vhord.
+
+dourn havd vher hvol muln drel dzel‼/
+ozmourn hozd drel dzel‼
+
+[vhin]{.speaker}/
+ozmourn hozd drel dzel‼
+
+[dzalv ledv vher]{.speaker}/
+ozbozhd poudz‼/
+ozedv zeld‼
+
+dzevdpoudz/
+verned ezd az lourd uz vrek,/
+zhiv ezd az muln.
+
+voulddelrn az mavd/
+muln vold zevn ezv.
+
+vrodvernd kuzh uz vrok./
+ruven kuzh ouz env az ezv./
+hvord az hvol zhivtevd ezv.
+
+zhiv nemv hozd havd./
+geiv zevd brevnedv,/
+hozd zevd‼
+
+[vhin]{.speaker}/
+ev hozd zevd.
+
+[dzalv ledv vher]{.speaker}/
+oztevd dzel‼/
+ev uz muln. zvazd uz‼
+
+[vhin, oztevd nemv havd vher hozd dzel.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+vrem. oz zhiv zvazd dolv ezv./
+zelv oztevd az dzalv ledv‼
+
+[loun nerd az voldgend uz.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+rouzen verned ezv./
+vrunvher verned vral kenz muln havd./
+vrunvher rouzen dzoun kenz havd.
+
+rouzen sern hveln vhedz‼/
+oztevd zhiv mezhn ezv izv, sern hveln vhedz‼/
+oztevd zhiv ezv izv, sern hveln vhedz‼
+
+zhiv zelv verndolv/
+zhiv vould edv az/
+mulnvher env vrok verndolv ezv.
+
+vharn dolv zhav imz bev somn zvend gev‼/
+zhiv oztevd dolv zhav.
+
+douzen az dzalv,/
+hvorn nevddolv az vern.
+
+[vhin]{.speaker}/
+hvorn nevddolv az vern.
+
+[dzalv ledv vher]{.speaker}/
+zhiv brouzd en en nemv/
+zhiv brevnedv verned az ezv.
+
+vrend drevz edv az ozmourn zeil drevn‼/
+vrend vold edv az brouln en edv ozmourn zeil drevn‼/
+somn ouz edv az, drelvher ez hvol az muln ezv, dzel‼
+
+vrelk nevd az, lourd hvol urz lourdzhein./
+oz dorz meiz vrelk nevd az, kuzh ruven./
+somn dorz meiz vrelk nevd az, meivzheivl.
+
+vhezdvern mezd havd./
+oz vhezdvern dreiv ezv.
+
+[vhin]{.speaker}/
+oz vhezdvern dreiv ezv.
+
+[dzalv ledv vher]{.speaker}/
+zhiv hvord az muln zevn vher uz mezd zhav‼/
+enmezhd vhin uz mezd zhav‼/
+vrod vhin uz mezd zhav‼
+
+[vhin]{.speaker}/
+vrod vhin uz mezd zhav‼
+
+[dzalv ledv vher]{.speaker}/
+vharn nemv zhav vher uz/
+somn kuzh mezd muln zhav.
+
+[vhin muln zhev. ez imz mulnvher zhev.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+voldgend uz dzalv ledv‼/
+voldgend hvel zhalv hvol ezv.
+
+rouzen loun ezv./
+zhurnezd meiz loun ezv./
+ez edv gend uz.
+
+[loun nerd az gezv az.]{.direction}
+
+[dzalv ledv vher]{.speaker}/
+ez zvazd voldgend/
+broulnen muven brevn ezv.
+
+gezv hvaz‼/
+zelv oztevd hvaz‼
+
+somn vharn oztevd hvaz kenz havd hvol az oztevd drolv‼
+
+[vhin]{.speaker}/
+somn vharn oztevd hvaz kenz havd hvol az.
 :::
 
 ## See Also
