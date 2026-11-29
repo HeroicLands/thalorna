@@ -110,140 +110,140 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 900}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A great wheat estate of the plain near Aravantara, the provincial capital, with its manor, tenant village and chapel."
     - settlement: Sennfeld
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 640}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A grain estate of the southern district that brings its harvest to the market at Polthara."
     - settlement: Aurvale
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 780}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A vineyard estate of the terraced wine country near Vindara."
     - settlement: Olkassa
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: affiliation-ganothandis
       population: {actual: 950}
       market: local
-      notes: "A great estate of the province, holding the blood-field of Olkassa, whose grain is the best in Hilen and goes to the state granaries."
+      notes: "The greatest estate of House Ganothandis, holding the blood-field of Olkassa, whose wheat is the heaviest in Hilen and goes to the state granaries."
     - settlement: Brennfeld
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 520}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "An estate of wheat and olives in the southern district, selling at the harvest market of Polthara."
     - settlement: Granholt
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 430}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "An estate of field and wood at the edge of the imperial game-reserve near Kervalara."
     - settlement: Vellora
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 700}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "An olive estate whose oil goes to the presses and oil-merchants of Olivenna."
     - settlement: Kalvenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 360}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A grain estate of the estate country that sells its harvest at Messora."
     - settlement: Marenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 580}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "An estate of wheat and vines between Messora and the wine country."
     - settlement: Tallenza
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 820}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A wheat estate of the central province whose wagons are weighed in the granary yards of Kelborara."
     - settlement: Oksenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 290}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A small estate on the province's march, near the border town of Ashenmere."
     - settlement: Harvenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 470}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "An estate of olive groves on the slopes of the olive country near Olivenna."
     - settlement: Winnara
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 680}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "A vineyard estate whose wine goes to the grain-and-wine market of Aravantara."
     - settlement: Stonemere
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provnchyln
+      holder: "An aristocratic family of Hilen"
       population: {actual: 390}
       market: local
-      notes: "A great estate of the province: a manor with its tenant village, chapel and labor force."
+      notes: "An estate by a lake in the wooded country toward Kervalara."
     - settlement: Yormalenna
       polity: affiliation-provnchyln
       location: place-hylen

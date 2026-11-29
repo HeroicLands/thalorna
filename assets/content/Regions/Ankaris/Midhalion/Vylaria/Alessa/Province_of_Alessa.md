@@ -110,180 +110,180 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 980}
       market: local
-      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+      notes: "A village of the grain valleys below Belekos, whose surplus goes up to the merchant houses' granaries."
     - settlement: Kaldera
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 650}
       market: local
-      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+      notes: "A village on the great road into the capital, half a day from the market at Delara."
     - settlement: Tibrenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 900}
       market: local
-      notes: "A village and villa-estate of the inner farm-and-villa country."
+      notes: "A village of country villas in the hills near Vennara, where senatorial families keep their estates."
     - settlement: Sorrenza
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 480}
       market: local
-      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+      notes: "A village below the hilltop precinct of Kalvaris, whose people sell at its temple market."
     - settlement: Marvale
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 720}
       market: local
-      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+      notes: "A village of the river valleys whose grain goes down to the barges at Ostenna."
     - settlement: Korennis
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 940}
       market: local
-      notes: "A village and villa-estate of the inner farm-and-villa country."
+      notes: "A village of the inner farm-and-villa country, a half-day's road from Lentora."
     - settlement: Vellano
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 560}
       market: local
-      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+      notes: "A village on the old north road, a day short of Soraks."
     - settlement: Pradio
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 380}
       market: local
-      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+      notes: "A village near the garrison town of Korvenara, which buys its bread and fodder."
     - settlement: Sennara
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 840}
       market: local
-      notes: "A village and villa-estate of the inner farm-and-villa country."
+      notes: "A village of olive and vine terraces in the hills behind Velisara."
     - settlement: Olivetta
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 610}
       market: local
-      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+      notes: "A village of olive terraces in the hill country, whose oil goes to the villa presses."
     - settlement: Tarsenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 870}
       market: local
-      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+      notes: "A village on the valley road up to Belekos, among the granaries of the merchant houses."
     - settlement: Quirnis
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 430}
       market: local
-      notes: "A village and villa-estate of the inner farm-and-villa country."
+      notes: "A village of the farm-and-villa country near Alessar, the provincial capital."
     - settlement: Belluno
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 790}
       market: local
-      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+      notes: "A village near Velisara, a day's ride from the Fenced Ground."
     - settlement: Kastellis
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 960}
       market: local
-      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+      notes: "A village of villas and vineyards on the hill road to Vennara."
     - settlement: Florenza
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 760}
       market: local
-      notes: "A village and villa-estate of the inner farm-and-villa country."
+      notes: "A village of gardens and orchards that sells its produce in the Great Forum at Lentora."
     - settlement: Nervia
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 520}
       market: local
-      notes: "A village of the heartland's farm-and-villa country, within a half-day's road of a market town and a magistrate."
+      notes: "A village on the paved road between Alessar and Delara."
     - settlement: Ostrella
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 340}
       market: local
-      notes: "A village among the country villas of the heartland, on the paved roads between the towns."
+      notes: "A small village of the river valleys, whose men work the grain barges at Ostenna's Landing."
     - settlement: Aravenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-provinclys
+      holder: "A landed family of the heartland"
       population: {actual: 690}
       market: local
-      notes: "A village and villa-estate of the inner farm-and-villa country."
+      notes: "A village beside a country villa in the hills near Kalvaris."
   economy:
     - affiliation-tarmex
     - affiliation-danvar
