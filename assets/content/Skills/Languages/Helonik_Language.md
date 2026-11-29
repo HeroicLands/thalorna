@@ -5632,11 +5632,14 @@ data:
     - {name: Alikos, tongue: byzarian}
     - {name: Ambarena Linakit, tongue: byzarian}
     - {name: Amithara Bisanis, tongue: helonic}
+    - {name: Ammethea, tongue: helonic, built: [ammethin, -ea], gloss: sand place}
     - {name: Ánevira Tabires, tongue: helonic, built: [ánev-, -ira, tabir-, -es]}
+    - {name: Anevlofos, tongue: helonic, built: [ánev-, lof-, -os], gloss: wind hill}
     - {name: Arsir Rabekara Neorikot, tongue: translation}
     - {name: Arsir Thérores Safithos, tongue: translation}
     - {name: Argirira, tongue: bethuan, built: [argir-, -ira]}
     - {name: Argirira's Jackals, tongue: translation}
+    - {name: Argirkrenos, tongue: helonic, built: [argir-, kren-, -os], gloss: silver spring}
     - {name: Argirteikhos, tongue: byzarian, built: [argir-, téikh-, -os]}
     - {name: Arkhea, tongue: byzarian}
     - {name: Árshazur, tongue: byzarian, built: [ársh-, -azur]}
@@ -5714,6 +5717,9 @@ data:
     - {name: Duke Dekheghash Pilikot, tongue: translation}
     - {name: Dumares Rafiros, tongue: helonic}
     - {name: Eastern March, tongue: translation}
+    - {name: Elaisfrelos, tongue: helonic, built: [elaís-, frél-, -os], gloss: olive shore}
+    - {name: Elaislofos, tongue: helonic, built: [elaís-, lof-, -os], gloss: olive hill}
+    - {name: Elaispedhon, tongue: helonic, built: [elaís-, pédh-, -on], gloss: olive plain}
     - {name: Elder Chelvazeon Pedinikot, tongue: translation}
     - {name: Elspeth Rowen, tongue: translation}
     - {name: Epistémion, tongue: helonic, built: [epistém-, -ion]}
@@ -5723,6 +5729,7 @@ data:
     - {name: Fefes, tongue: byzarian}
     - {name: Fibakon, tongue: byzarian}
     - {name: Fodios, tongue: byzarian}
+    - {name: Frelea, tongue: helonic, built: [frél-, -ea], gloss: shore place}
     - {name: Fritia, tongue: byzarian}
     - {name: Frolázira Fabidek, tongue: byzarian}
     - {name: Fruzukáz Selvazhazát, tongue: byzarian}
@@ -5768,6 +5775,7 @@ data:
     - {name: High Priestess Pazhurena Gefirikot, tongue: translation}
     - {name: High Priestess Chirnalina Agorikot, tongue: translation}
     - {name: Hodikot, tongue: byzarian, built: [hod-, -íkot]}
+    - {name: Hulithea, tongue: helonic, built: [hulithin, -ea], gloss: wood place}
     - {name: Investress Dezhbalea Argirakit, tongue: translation}
     - {name: Hidalis, tongue: helonic, built: [hidalis]}
     - {name: Incantation Hidalis, tongue: translation}
@@ -5777,6 +5785,7 @@ data:
     - {name: Incantation Pirethos, tongue: translation}
     - {name: Incantation Sideris, tongue: translation}
     - {name: Incantation Zefaris, tongue: translation}
+    - {name: Ithrea, tongue: helonic, built: [ithr-, -ea], gloss: fire place}
     - {name: Jadharos Basiron, tongue: helonic}
     - {name: Jalimea, tongue: helonic}
     - {name: Jamithon, tongue: bethuan}
@@ -5795,18 +5804,21 @@ data:
     - {name: Khaddaria, tongue: helonic}
     - {name: Khalidra, tongue: helonic}
     - {name: Khasidon, tongue: helonic}
+    - {name: Khemlofos, tongue: helonic, built: [khem-, lof-, -os], gloss: storm hill}
     - {name: Kelilazul Frizipáhr, tongue: byzarian}
     - {name: Kezoton Trosuskar, tongue: byzarian}
     - {name: Krusteikhos, tongue: byzarian, built: [khrish-, téikh-, -os]}
     - {name: Kiladehran Ambarzát, tongue: byzarian}
     - {name: Kitvarion, tongue: byzarian, built: [kitvar, -ion]}
     - {name: Kléandir, tongue: helonic, built: [kléandir]}
+    - {name: Klorea, tongue: helonic, built: [klorir, -ea], gloss: green place}
     - {name: Knight of the Black Flame, tongue: translation}
     - {name: Korinthea, tongue: helonic}
     - {name: Kostaros, tongue: byzarian}
     - {name: Kostaros District, tongue: translation}
     - {name: Kourkásios, tongue: byzarian}
     - {name: Kreneze, tongue: byzarian, built: [kren-, -éze]}
+    - {name: Krenlofos, tongue: helonic, built: [kren-, lof-, -os], gloss: spring hill}
     - {name: Krorighos Gharazur, tongue: byzarian}
     - {name: Krozerazur Pazhurzát, tongue: byzarian}
     - {name: Krusidade Plavidek, tongue: byzarian}
@@ -5828,7 +5840,9 @@ data:
     - {name: Lady Tulvazea Melitakit, tongue: translation}
     - {name: Lámbira, tongue: bethuan, built: [lámb-, -ira]}
     - {name: Lifizin Kregokhash, tongue: byzarian}
+    - {name: Lithorea, tongue: helonic, built: [lithorin, -ea], gloss: stone place}
     - {name: Lofáhr, tongue: byzarian, built: [lof-, -áhr]}
+    - {name: Lofanthia, tongue: helonic, built: [lof-, ánth-, -ia], gloss: hill bloom}
     - {name: Lokios, tongue: byzarian}
     - {name: Lomaris Umarides, tongue: helonic}
     - {name: Lopebáz Halikot, tongue: byzarian}
@@ -5880,7 +5894,9 @@ data:
     - {name: Nesharzát, tongue: byzarian, built: [neshar, -zát]}
     - {name: Nesthiros, tongue: byzarian, built: [nesthir, -os]}
     - {name: Neumenos, tongue: helonic, built: [neumenos]}
+    - {name: Nevaria, tongue: helonic, built: [nevar-, -ia], gloss: new place}
     - {name: Nevarina Habiles, tongue: helonic, built: [nevar-, -in, -a, habil-, -es]}
+    - {name: Nevarlofos, tongue: helonic, built: [nevar-, lof-, -os], gloss: new hill}
     - {name: Nimaris Tabinides, tongue: helonic}
     - {name: Nomasáhr, tongue: byzarian, built: [nomas-, -áhr]}
     - {name: Northern March, tongue: translation}
@@ -5888,6 +5904,7 @@ data:
     - {name: Nikhtion, tongue: byzarian, built: [nikht-, -ion]}
     - {name: Órashion, tongue: byzarian, built: [órash-, -ion]}
     - {name: Órashkar, tongue: byzarian, built: [órash-, -kar]}
+    - {name: Oraskrenos, tongue: helonic, built: [óras-, kren-, -os], gloss: mountain spring}
     - {name: Oreinikot, tongue: byzarian, built: [orein-, -íkot]}
     - {name: Overseer Karvashena Halikot, tongue: translation}
     - {name: Fisera, tongue: helonic, built: [fisera]}
@@ -5943,6 +5960,7 @@ data:
     - {name: Sotharion Khalithon, tongue: helonic}
     - {name: Southern March, tongue: translation}
     - {name: Sfradira Tabires, tongue: helonic, built: [sfrad-, -ira, tabir-, -es]}
+    - {name: Sporpedhon, tongue: helonic, built: [spór-, pédh-, -on], gloss: sowing plain}
     - {name: Stemios, tongue: byzarian}
     - {name: Stenikot, tongue: byzarian, built: [sten-, -íkot]}
     - {name: Stetes, tongue: byzarian}
@@ -5961,6 +5979,8 @@ data:
     - {name: Chirnaleon Validek, tongue: byzarian}
     - {name: Chirnalina Agorikot, tongue: byzarian}
     - {name: Thálassos, tongue: byzarian}
+    - {name: Thalimea, tongue: helonic, built: [thálim-, -ea], gloss: sea place}
+    - {name: Thalimteikhos, tongue: helonic, built: [thálim-, téikh-, -os], gloss: sea wall}
     - {name: The Academy, tongue: translation}
     - {name: The Afternoon on the Plain, tongue: translation}
     - {name: The Annexation of the League, tongue: translation}
@@ -6055,6 +6075,7 @@ data:
     - {name: Théldina, tongue: helonic, built: [théld-, -in, -a]}
     - {name: Theradon, tongue: helonic}
     - {name: Thérores Safithos, tongue: helonic}
+    - {name: Therislofos, tongue: helonic, built: [théris-, lof-, -os], gloss: reaping hill}
     - {name: Thessalon, tongue: byzarian}
     - {name: Timiakit, tongue: byzarian}
     - {name: Thirenae, tongue: helonic}
@@ -6062,6 +6083,7 @@ data:
     - {name: Trianthion, tongue: byzarian}
     - {name: Trokhazul Petrikot, tongue: byzarian}
     - {name: Trufios, tongue: byzarian}
+    - {name: Trughea, tongue: helonic, built: [trúgh-, -ea], gloss: vintage place}
     - {name: Trupazios Dragidek, tongue: byzarian}
     - {name: Tulvazea Melitakit, tongue: byzarian}
     - {name: Tulvazikos Kezhvalzát, tongue: byzarian}

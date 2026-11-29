@@ -48,6 +48,57 @@ data:
   seat: kalydria2
   population: {actual: 180000}
   territorial_population: {actual: 180000}
+  settlements:
+    - settlement: Frelea
+      polity: affiliation-kalydria
+      location: place-helionis
+      type: village
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-kalydria
+      population: {actual: 900}
+      market: local
+      notes: "Shore Place. A harbor village of Kalidria, where the audiences who cross the Vilérian Sea for the theater festivals come ashore."
+    - settlement: Klorea
+      polity: affiliation-kalydria
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-kalydria
+      population: {actual: 760}
+      market: local
+      notes: "Green Place. A village of vineyards and gardens in the valleys of Kalidria."
+    - settlement: Elaislofos
+      polity: affiliation-kalydria
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-kalydria
+      population: {actual: 540}
+      market: local
+      notes: "Olive Hill. A village of olive terraces in the hills of Kalidria."
+    - settlement: Oraskrenos
+      polity: affiliation-kalydria
+      location: place-khaddaria
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-kalydria
+      population: {actual: 420}
+      market: local
+      notes: "Mountain Spring. A palisaded village around a mountain spring near Jalimea, whose people dig the pigment earths."
+    - settlement: Hulithea
+      polity: affiliation-kalydria
+      location: place-khaddaria
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-kalydria
+      population: {actual: 380}
+      market: local
+      notes: "Wood Place. A palisaded village on the wooded slopes near Zarakia, which sells charcoal and timber to the caravan town."
   economy:
     - affiliation-tarmex
     - affiliation-danvar

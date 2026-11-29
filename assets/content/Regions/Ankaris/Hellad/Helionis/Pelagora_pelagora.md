@@ -48,6 +48,67 @@ data:
   seat: pelagora2
   population: {actual: 160000}
   territorial_population: {actual: 160000}
+  settlements:
+    - settlement: Thalimteikhos
+      polity: affiliation-pelagora
+      location: place-helionis
+      type: village
+      fortification: walled
+      stronghold: null
+      holder: affiliation-pelagora
+      population: {actual: 900}
+      market: local
+      notes: "Sea Wall. A walled harbor village of the Pelagoran coast, named for the mole that shelters its anchorage."
+    - settlement: Elaisfrelos
+      polity: affiliation-pelagora
+      location: place-helionis
+      type: village
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-pelagora
+      population: {actual: 780}
+      market: local
+      notes: "Olive Shore. A harbor village whose quays load the oil of the coastal groves for the Taruzelian ports."
+    - settlement: Elaispedhon
+      polity: affiliation-pelagora
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-pelagora
+      population: {actual: 720}
+      market: local
+      notes: "Olive Plain. A village among the olive groves of the coastal belt behind the harbors."
+    - settlement: Thalimea
+      polity: affiliation-pelagora
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-pelagora
+      population: {actual: 650}
+      market: local
+      notes: "Sea Place. A fishing village that draws its boats up on a beach of the Pelagoran coast."
+    - settlement: Nevaria
+      polity: affiliation-pelagora
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-pelagora
+      population: {actual: 480}
+      market: local
+      notes: "New Place. A grain village of the Pelagoran hinterland."
+    - settlement: Anevlofos
+      polity: affiliation-pelagora
+      location: place-helionis
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: affiliation-pelagora
+      population: {actual: 60}
+      market: subsistence
+      notes: "Wind Hill. A hamlet of shepherds on the bare hills above the Pelagoran coast."
   economy:
     - affiliation-tarmex
     - affiliation-danvar
