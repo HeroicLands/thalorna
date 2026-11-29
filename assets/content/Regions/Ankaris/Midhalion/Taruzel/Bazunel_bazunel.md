@@ -56,6 +56,43 @@ data:
   seat: bazunel2
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}
+  settlements:
+    - settlement: Barular
+      polity: affiliation-bazunel
+      location: place-tashilar
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 680}
+      market: local
+      notes: "Where the Red Is Kept. A hilltop village on the ridge road, painted red and ochre, whose square holds a wooden stage where the traveling companies of Bazunel play in summer."
+    - settlement: Neshikel
+      polity: affiliation-bazunel
+      location: place-tashilar
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 260}
+      market: local
+      notes: "Ground in Sight. A village near the highest hill of the ridge, below the viewing station of the Academy of the Tides, whose students walk up through it in pairs to keep the night watch."
+    - settlement: Lulumar
+      polity: affiliation-bazunel
+      location: place-tashilar
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 470}
+      market: local
+      notes: "Smooth Place. A village of almond and fig terraces watered by the rock-cut channels that carry the winter rain down from the hilltops to its cisterns."
+    - settlement: Sazilun
+      polity: affiliation-bazunel
+      location: place-tashilar
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 390}
+      market: local
+      notes: "Where It Is Cool. A fishing harbor in one of the small coves of Tashilar's northern shore, facing Milazun across a channel its boats cross in an hour or two."
   economy: [affiliation-tarmex, lore-trzlncrncy]
   lore: [humanflk]
   parents: [cnfdrtntrzlnstts]

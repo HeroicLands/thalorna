@@ -769,7 +769,7 @@ packageBuild:
         - address: affiliation-bdkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-besikar
-          reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted.
+          reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Besikar is a capital with the Grand Harbor and an international port, so its urban share exceeds the ceiling.
         - address: affiliation-bjlrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-bnchvzhmvd

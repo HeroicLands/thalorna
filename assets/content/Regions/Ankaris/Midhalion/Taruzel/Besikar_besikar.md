@@ -53,6 +53,53 @@ data:
   seat: besikar2
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}
+  settlements:
+    - settlement: Lumizel
+      polity: affiliation-besikar
+      location: place-qalirel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A Besikar guild family"
+      population: {actual: 720}
+      market: local
+      notes: "Soft Ground. An estate village of the north-western plain within a day's ride of Besikar, its terraced vines and fruit trees round the walled gardens of a guild family's country house."
+    - settlement: Belginun
+      polity: affiliation-besikar
+      location: place-qalirel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 560}
+      market: local
+      notes: "Where the Boats Put Out. A fishing harbor in one of the smaller bays of the north-western coast, its boats moored beside the private quay of a guild estate."
+    - settlement: Kusadun
+      polity: affiliation-besikar
+      location: place-qalirel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 430}
+      market: local
+      notes: "Where They Carry. A village of the dry eastern plain on the pass road above Pashinar, keeping mule lines and a caravanserai for the trains starting over the spine."
+    - settlement: Dalurel
+      polity: affiliation-besikar
+      location: place-qalirel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Low Ground. A fishing harbor on Qalirel's north-eastern cape, facing Nishurel across the ten-mile channel, on a shore whose salvage rights a Besikar house holds."
+    - settlement: Salimel
+      polity: affiliation-besikar
+      location: place-qalirel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 310}
+      market: local
+      notes: "White Ground. A fishing village under the low pale cliffs of the strait shore south of Pashinar, its boats drawn up on the sand."
   economy: [affiliation-tarmex, lore-trzlncrncy]
   lore: [humanflk]
   parents: [cnfdrtntrzlnstts]

@@ -52,6 +52,52 @@ data:
   seat: sazumun2
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}
+  settlements:
+    - settlement: Numarun
+      polity: affiliation-sazumun
+      location: place-visizel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 790}
+      market: local
+      notes: "Where They Value. A brick village of the lower Alz valley at a bridge on the valley road, with a mill on the river and a guild toll post that stops every timber cart."
+    - settlement: Yashilel
+      polity: affiliation-sazumun
+      location: place-visizel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 920}
+      market: local
+      notes: "Green Ground. A farm village of Visizel's western plain whose grain, orchards and vegetable gardens are watered from springs."
+    - settlement: Tasirun
+      polity: affiliation-sazumun
+      location: place-visizel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Salt Place. A village of salt-makers on the beaches south of the Alz mouth, whose salt Sazumun sells as its own."
+    - settlement: Bibudun
+      polity: affiliation-sazumun
+      location: place-visizel
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 120}
+      market: local
+      notes: "Great Place. A summer felling camp of bark-and-board huts in the upper Alz woods, below the Haduruni's stone heaps, whose trunks go down the river on the winter flood."
+    - settlement: Pazasar
+      polity: affiliation-sazumun
+      location: place-visizel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 330}
+      market: local
+      notes: "Where the Lookout Is Kept. A fishing harbor of Visizel's dry eastern coast, looking out over the Tamzir Shoals and trading with Khamisar."
   economy: [affiliation-tarmex, lore-trzlncrncy]
   lore: [humanflk]
   parents: [cnfdrtntrzlnstts]

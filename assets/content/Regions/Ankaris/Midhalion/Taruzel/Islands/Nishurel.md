@@ -38,7 +38,7 @@ On the hilltops stand small fire-shrines of the Ashaian faith, each a domed room
 
 ## Settlements
 
-[[place-qudumel2|Kudumel]] (~220,000)
+[[place-qudumel2|Kudumel]] (~9,900)
 : the easternmost city of Taruzel, a polyglot crossroads of mudbrick and tile where the sea trade meets the caravan goods ferried over the strait.
 
 The rest of the island lives in walled farm villages on the plain, in fishing harbors, and in the tribes' hill settlements.
