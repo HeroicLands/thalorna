@@ -208,7 +208,7 @@ The mire exists to consume and grow. It senses prey through the vibration of the
 
 ## What the Grukar and Their Neighbors Do
 
-The Grukar tribes of the marshes move their settlements away from the mire's track and do not use the cause-walks it has crossed until a season has passed. They will not fight it hand to hand. When it comes near a longhouse, they burn the reed-beds in front of it, because fire destroys its body and stops it healing, and a burned strip of bog turns it aside. Varokh traders who cross the edges of Grukarholm by river ask at every landing where the mire was last seen, and the answer is worth paying for. The Nordmal, who have learned not to send armies into [[place-skathengrund|Skathengrund]], their Drowned Country, count the mire among the reasons.
+A Grukar tribe stays where its nest is, so the nests that stand on the mire's track are the ones that die, and none is founded there. The tribes of the marshes do not use the cause-walks it has crossed until a season has passed. They will not fight it hand to hand. When it comes near a longhouse, they burn the reed-beds in front of it, because fire destroys its body and stops it healing, and a burned strip of bog turns it aside. Varokh traders who cross the edges of Grukarholm by river ask at every landing where the mire was last seen, and the answer is worth paying for. The Nordmal, who have learned not to send armies into [[place-skathengrund|Skathengrund]], their Drowned Country, count the mire among the reasons.
 
 ## Signs
 
