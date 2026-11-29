@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 An oath is only as good as the person who remembers it, and in [[affiliation-eidgar|Eidgar's faith]] the person who remembers it is an Oathsworn.
 
 Eidringur, the Oathsworn, are priests who oversee the swearing of oaths and the keeping of honor, and who mediate wherever a dispute turns on a man's sworn word. A member witnesses the oath and keeps its memory. Either side of a quarrel can call on him, because he answers to neither. A Drottmadur witnesses and remembers but does not yet mediate a quarrel alone; the mediating belongs to the Dróttstjori.
+
+## The Order Now {#present}
+
+The Oathsworn are called wherever a dispute turns on a sworn word. A member witnesses the oath when it is given and keeps its memory afterward, so that when the oath is questioned there is someone both sides will hear, because he answers to neither. A Drottmadur witnesses and remembers; the mediating, when a quarrel turns on the oath, is the Dróttstjori's.

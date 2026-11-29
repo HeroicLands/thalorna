@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 When raiders come to a coastal hov of [[affiliation-thrunvald|Thrunvald]], the war-hammers that meet them belong to the Hammer of Thrunvald.
 
 Hamardrengir are the faith's fighting order: elite warriors who wield mighty war-hammers and carry the thunder-god's strength into battle. Their members defend his coastal hovs and the ships that sail under his blessing, and stand apart from the ordinary clergy as the faith's answer to raiders and worse.
+
+## The Order Now {#present}
+
+The Hammer of Thrunvald stands at the coast. When raiders come to a coastal hov, its members meet them with war-hammers, and the order defends the hov and the ships that sail under the god's blessing. It is the faith's answer to raiders and worse, and it stands apart from the ordinary clergy. At sea the same ships are defended by [[affiliation-hafskel|Hafskel]].

@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 Say two neighbors are quarreling over a strayed heifer. Before it reaches the ting, either can send for a Herald of Peace, and both will accept him, because the peace of the [[affiliation-frodvin|Faith of Frodvin]] is understood to serve neither party over the other.
 
 Fródberi, the Heralds of Peace, mediate disputes in Frodvin's name, keeping harmony within a household and between neighboring ones. Both sides seek out a Dróttstjori to mediate; a Drottmadur carries word between the households and does not yet settle a quarrel alone.
+
+## The Order Now {#present}
+
+The Heralds of Peace are sent for before a quarrel reaches the ting. Both sides accept a Herald because the peace of [[affiliation-frodvin|Frodvin]]'s faith serves neither party over the other. A dispute the Heralds settle in a household or between neighbors never goes to the ting, and one they cannot settle is left to the ting. A Drottmadur carries word between the households; a Dróttstjori settles the quarrel.

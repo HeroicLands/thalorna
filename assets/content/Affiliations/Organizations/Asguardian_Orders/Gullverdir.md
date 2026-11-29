@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 Every coin that passes through the doors of a feast-hall is somebody's to answer for, and in the temples of the [[affiliation-solrun|Faith of Solrún]] that somebody is a Keeper of the Golden Veil.
 
 Gullverdir guard Solrún's sacred wealth and see that her feast-hall temples stay prosperous and well kept. A member holds the gold given away at her rites in trust until the giving itself takes place, and answers for every coin that passes through a hov's doors. Holding that gold in trust is a Drottmadur's work; a Dróttstjori directs the order's keeping of the temples.
+
+## The Order Now {#present}
+
+Every coin that passes through a feast-hall's doors is a Keeper's to answer for, and the faith measures standing by what a hall gives away. A Keeper holds the gold given at the rites of [[affiliation-solrun|Solrún]] in trust until the giving takes place, and the order sees that her feast-hall temples stay prosperous and well kept. Holding the gold in trust is a Drottmadur's work; a Dróttstjori directs the keeping of the temples.

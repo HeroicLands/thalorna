@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 "Most of us heal and dream," an Iltorin of [[affiliation-bjartur|Bjart]] tells a newcomer who has asked about swords. "The Lightning Swords are the exception."
 
 Bjartbrandur, the Lightning Swords, are fighters trained by the elder races themselves in the techniques and magic that uphold [[lore-bjarturdty|Bjart]]'s will. They are the one body in Bjart's service built for battle, and they stand apart from the faith's priests. Those who lead its fighters are Dróttstjori; a new Drottmadur trains under the elder races and carries none of the order's authority yet.
+
+## The Order Now {#present}
+
+The Lightning Swords are the only body in Bjart's service built for battle, in a faith whose human followers are mostly seers, healers and dreamers, and they stand apart from its priests. The elder races train them, not the clergy. A Dróttstjori leads the fighters; a new Drottmadur is still being taught and carries none of the order's authority.

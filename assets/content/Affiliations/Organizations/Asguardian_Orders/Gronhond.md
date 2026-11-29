@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 Come to one of the valley infirmaries of the [[affiliation-frodvin|Faith of Frodvin]] in the growing season and you find the Green Hand, in the herb-beds and the sacred groves as often as at a bedside.
 
 Gronhond, the Order of the Green Hand, trains priests as herbalists and as caretakers of the groves attached to the infirmaries. A member tends the sick alongside the hov's own clergy and keeps the herb-lore that Frodvin's healing depends on, laboring in the fields as readily as at a bedside. The herbalists and caretakers of the infirmaries' groves are led by a Dróttstjori, and a Drottmadur tends the sick and the groves and learns the herb-lore.
+
+## The Order Now {#present}
+
+The Green Hand's year follows the growing season. Its members work the herb-beds and sacred groves of the valley infirmaries and keep the herb-lore that [[affiliation-frodvin|Frodvin]]'s healing depends on, in the fields as readily as at a bedside, and the faith's monthly Blessing of the Fields and its Festival of the First Harvest fall in their working months. Outdoors is their ground, as indoors is that of [[affiliation-hallarvinir|Hallvinir]]. A Dróttstjori leads the herbalists and caretakers; a Drottmadur tends the sick and the groves while learning the lore.

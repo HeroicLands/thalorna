@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 Say you are carried into a valley infirmary of [[affiliation-frodvin|Frodvin]] with a fever. The one who sits with you tends your body and your fear together, and does not distinguish between them.
 
 Hallvinir, the Healers of the Hearth, are priests devoted to the body and the soul at once, caring for the sick and comforting the distressed at the infirmaries the faith keeps. Their work is indoor and constant, set beside the outdoor work of [[affiliation-gronhond|Gronhond]] in the fields and groves.
+
+## The Order Now {#present}
+
+The Healers of the Hearth keep the sickrooms of the valley infirmaries, which are the faith's temples and serve the sick first. Their work is indoor and constant, and it treats the body and the soul at once, comforting the distressed as it tends the sick. [[affiliation-gronhond|Gronhond]] keeps the herb-beds and groves outside; the Healers keep the beds within.
