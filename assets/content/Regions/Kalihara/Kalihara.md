@@ -50,6 +50,193 @@ data:
   seat: ilovanu
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}
+  settlements:
+    - settlement: Marithoa
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Marithoa
+      population: {actual: 20000}
+      market: subsistence
+      notes: "River Bend. The terrace village at a bend of a river coming down to the lake, counted with its households. Its tending-stone kept the terraces draining in the rains and has gone white, and the village keeps its terraces without it."
+    - settlement: Luakovan
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Luakovan
+      population: {actual: 18000}
+      market: subsistence
+      notes: "Sun Path. A terrace village holding and working the sun terraces it is named for, counted with its households. The stone of the sun terraces has gone white, and a custodian of Mirthaan has said the Last Tending over it."
+    - settlement: Reikovael
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Reikovael
+      population: {actual: 18000}
+      market: subsistence
+      notes: "Red Earth. A terrace village holding and working the red terraces it is named for, counted with its households. The stone of the red terraces has gone white, and a custodian of Mirthaan has said the Last Tending over it."
+    - settlement: Koaluthei
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Koaluthei
+      population: {actual: 16000}
+      market: subsistence
+      notes: "Thunder Root. A terrace village holding the terrace stone its lineage is named for, and the terraces the stone kept, counted with its households. The terrace stone has gone white, and a custodian of Mirthaan has said the Last Tending over it."
+    - settlement: Naelithuri
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Naelithuri
+      population: {actual: 12000}
+      market: subsistence
+      notes: "Tall Fern. A village holding and tending the fern gully it is named for, counted with its households. The stone of the gully has gone white, and a custodian of Mirthaan has said the Last Tending over it."
+    - settlement: Theiluori
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Theiluori
+      population: {actual: 14000}
+      market: subsistence
+      notes: "Bright Canopy. A village holding and tending the grove it is named for, counted with its households. The stone of the grove has gone white, and a custodian of Mirthaan has said the Last Tending over it."
+    - settlement: Tavunithei
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Tavunithei
+      population: {actual: 9000}
+      market: subsistence
+      notes: "Bird Call. A village holding and tending the nesting reeds it is named for, counted with its households. The stone of the reeds has gone white, and a custodian of Mirthaan has said the Last Tending over it."
+    - settlement: Koamanei
+      polity: affiliation-kalihara
+      location: place-klhrestrrc
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Koamanei
+      population: {actual: 15000}
+      market: subsistence
+      notes: "Deep Root. The lineage village of the deep root it is named for, counted with its households. Its stone answered Ithavori Koamanei, who was taken to Mirthaan at eight and held the village's rain from the sanctuary every Walk of her life."
+    - settlement: Marivoel
+      polity: affiliation-kalihara
+      location: place-klhrmassif
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Marivoel
+      population: {actual: 3000}
+      market: subsistence
+      notes: "Warm Stone. The households of the Massif and its shores below the sanctuary of Veshvaan, named for the mount. They keep the landings, the boats and the gardens, and carry the custodians across the lake."
+    - settlement: Avothani
+      polity: affiliation-kalihara
+      location: place-klhrsthstr
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Avothani
+      population: {actual: 9000}
+      market: subsistence
+      notes: "High Ridge. The households of the ridge the Southern Stair climbs, holding the upper terraces, the steps and the crest above the valley lineages. Each household keeps a stretch of the stair and its walls and rebuilds what the rains bring down, and the lineage walks the wind-stone at the head of the stair with its custodians."
+    - settlement: Theinuvael
+      polity: affiliation-kalihara
+      location: place-klhrwstsddl
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Theinuvael
+      population: {actual: 6000}
+      market: subsistence
+      notes: "Silver Mist. The households of the Western Saddle and its outer slope, named for the mist that pours through the saddle. They keep the road from the western coast to the crest past Thal-ari, and walk the saddle's wind-stone with its custodians."
+    - settlement: Kuathivel
+      polity: affiliation-kalihara
+      location: place-klhrdpfrst
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Kuathivel
+      population: {actual: 5000}
+      market: subsistence
+      notes: "Deep Forest. The eldest of the forest lineages, holding the oldest stand of the Deep Forest on the northern shore of the lake. It lives by hunting and gathering, keeps an account of what it takes, and leads a traveler along its own paths to the next reach."
+    - settlement: Maethukoa
+      polity: affiliation-kalihara
+      location: place-klhrdpfrst
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Maethukoa
+      population: {actual: 4000}
+      market: subsistence
+      notes: "Wild Orchid. A forest lineage holding a reach of the Deep Forest between the Kuathivel's stand and the Ring. It lives by hunting and gathering, and leads a traveler through its reach to the next."
+    - settlement: The River Village behind Nalurithan
+      polity: affiliation-kalihara
+      location: place-kaliharargn
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage that holds the river
+      population: {actual: 12000}
+      market: local
+      notes: "The village of the lineage that holds a river coming down from the Ring behind Nalurithan. When the rains turn its gravel over, the lineage takes out the gem stones, and they reach the coasters of Nalurithan about two weeks after the rain."
+    - settlement: Thavurithei
+      polity: affiliation-kalihara
+      location: place-kaliharargn
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Thavurithei
+      population: {actual: 10000}
+      market: subsistence
+      notes: "Tide Pool. A lineage village of the coast holding and tending the tide pools it is named for, counted with its households; the lineage of the Mirthaan custodian Reithuano Thavurithei."
+    - settlement: Ithavanu
+      polity: affiliation-kalihara
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Ithavanu
+      population: {actual: 15000}
+      market: subsistence
+      notes: "Still Water. The lineage village of the still water it is named for, counted with its households; the lineage of the Mirthaan custodian Kualorei Ithavanu."
+    - settlement: Reiluvao
+      polity: affiliation-kalihara
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Reiluvao
+      population: {actual: 15000}
+      market: subsistence
+      notes: "Old Vine. The lineage village of the old vine it is named for, counted with its households; the lineage of the Mirthaan custodian Tavaelith Reiluvao."
+    - settlement: Ithevanoa
+      polity: affiliation-kalihara
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Ithevanoa
+      population: {actual: 15000}
+      market: subsistence
+      notes: "Mossy Stone. The lineage village of the mossy stone it is named for, counted with its households; the lineage of the Mirthaan custodian Koatheni Ithevanoa."
+    - settlement: Avonithei
+      polity: affiliation-kalihara
+      type: village
+      fortification: null
+      stronghold: null
+      holder: the lineage Avonithei
+      population: {actual: 15000}
+      market: subsistence
+      notes: "Star Current. The lineage village of the star current it is named for, counted with its households; the lineage of the Mirthaan custodian Kuaelithei Avonithei."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []
