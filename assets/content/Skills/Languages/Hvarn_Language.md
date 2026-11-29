@@ -4374,6 +4374,75 @@ data:
       field: The people and the house
       gloss: "a hearth-telling, prose told at the fire in the closed months while the hands work, with the others at the fire cutting in"
       built: [kuzh, dzel]
+    - form: dzalv
+      class: "n"
+      field: Everyday speech
+      gloss: "butter, grease; the rendered fat worked into a rope and eaten with bread"
+    - form: klevd
+      class: v
+      field: The road and the party
+      gloss: "to test, to try whether a footing, a stone or a knot will hold"
+    - {form: zhoul, class: adj, field: Everyday speech, gloss: "round"}
+    - {form: rouvd, class: "n", field: Everyday speech, gloss: "color, hue"}
+    - {form: zvend, class: adj, field: Everyday speech, gloss: "clean; free of dirt"}
+    - {form: zhalv, class: v, field: Everyday speech, gloss: "to slip, to slide off a hold"}
+    - {form: drolv, class: v, field: Everyday speech, gloss: "to hang, to hang a thing up"}
+    - form: vralvroun
+      class: "n"
+      field: The road and the party
+      gloss: "a stick, the walking staff a guide tests the ground with"
+      built: [vral, vroun]
+    - form: brouzdtevd
+      class: "n"
+      field: The road and the party
+      gloss: "a pack, a load carried on the back or on a beast"
+      built: [brouzd, tevd]
+    - form: vrodvernd
+      class: "n"
+      field: The road and the party
+      gloss: "a fee, the price a traveler pays to be taken over a crossing"
+      built: [vrod, vernd]
+    - form: vrolhvol
+      class: "n"
+      field: The road and the party
+      gloss: "a step, a foothold in rock"
+      built: [vrol, hvol]
+    - form: voulddelrn
+      class: "n"
+      field: The road and the party
+      gloss: "scree, the loose fallen stone below a face"
+      built: [vould, delrn]
+    - form: vourdzevd
+      class: "n"
+      field: Everyday speech
+      gloss: "a shell, a conch"
+      built: [vour, dzevd]
+    - {form: rhouvdzevd, class: "n", field: Everyday speech, gloss: "a rib", built: [rhouv, dzevd]}
+    - form: zhelvkleiv
+      class: "n"
+      field: Everyday speech
+      gloss: "an awl, the pointed tool that pierces hide"
+      built: [zhelv, kleiv]
+    - form: vhezdvern
+      class: "n"
+      field: Everyday speech
+      gloss: "a fort, a house of soldiers"
+      built: [vhezd, vern]
+    - form: lourdzhein
+      class: "n"
+      field: Everyday speech
+      gloss: "barley, the grain that comes up from the lowland"
+      built: [lourd, zhein]
+    - form: zhevtevd
+      class: "n"
+      field: Everyday speech
+      gloss: "an answer, what is said in reply, as a hearth's answer at the winter council"
+      built: [zhev, tevd]
+    - form: douzenmuvel
+      class: "n"
+      field: The people and the house
+      gloss: "the winter council, the gathering of the hearths in the long house"
+      built: [douzen, muvel]
   icon: icon-speaking
   templatePriority: null
   packFolder: language
