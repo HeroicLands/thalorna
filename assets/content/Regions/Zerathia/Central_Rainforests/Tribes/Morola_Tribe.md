@@ -42,6 +42,25 @@ data:
   seat: morolalanding
   population: {actual: 390}
   territorial_population: {actual: 390}
+  settlements:
+    - settlement: Daboko Dalon
+      polity: affiliation-morolatribe
+      location: place-luwabolu
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 120}
+      market: local
+      notes: "The Low Place. The lower landing at the foot of the portage trail, where the porters set down the cargo carried round the rapids of the Luwa Bolu."
+    - settlement: Salu Selan
+      polity: affiliation-morolatribe
+      location: place-luwabolu
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 70}
+      market: subsistence
+      notes: "White Water. A Morola hamlet on a bench above the rapids, with ridge gardens on the slope and fish-traps in the white water."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []
@@ -52,7 +71,7 @@ sohl: {system: {commonSkills: [ekpelulng]}}
 
 ## Overview {#overview}
 
-The Morola Tribe is seven bands of gorge-folk who hold the landings where the [[place-luwabolu|Luwa Bolu]] cuts through the highland spurs. Its seat is [[place-morolalanding|Morola Landing]], on the bench above the first rapid. The tribe speaks the [[skill-ekpelulng|Ekpelu Language]] and keeps the forest's offerings and restraints, but it is not one of the four traditions: the [[lore-gorgfolkclt|Gorge-folk]] hold ground where the river-keepers pass through as guests.
+The Morola Tribe is seven bands of gorge-folk who hold the landings where the [[place-luwabolu|Luwa Bolu]] cuts through the highland spurs. Its seat is [[place-morolalanding|Morola Landing]], on the bench above the first rapid. The tribe speaks the [[skill-ekpelulng|Ekpelu Language]] and keeps the forest's offerings and restraints, but it is not one of the four traditions: the [[lore-gorgfolkclt|Gorge-folk]] hold ground where the river-keepers pass through as guests. The tribe has no town, so its urban share is zero.
 
 ## How It Is Led {#how-it-is-led}
 

@@ -42,6 +42,25 @@ data:
   seat: luwalacamp
   population: {actual: 260}
   territorial_population: {actual: 260}
+  settlements:
+    - settlement: Salu Moro
+      polity: affiliation-luwalatribe
+      location: place-luwagbasa
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 80}
+      market: subsistence
+      notes: "Deep Water. The camp of a Luwala band on the black water, which fishes the river with weirs and spears."
+    - settlement: Kolu Dalon
+      polity: affiliation-luwalatribe
+      location: place-luwagbasa
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 80}
+      market: subsistence
+      notes: "The Low Shelter. The camp of a Luwala band in pole houses over the bank, lower down the reach toward the flooded forest."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []
@@ -52,7 +71,7 @@ sohl: {system: {commonSkills: [ekpelulng]}}
 
 ## Overview {#overview}
 
-The Luwala Tribe is four bands of [[lore-luwandoclt|Luwando]] who hold the lower reach of the [[place-luwagbasa|Luwa Gbasa]], the Dark River, below the drowned plain. Its seat is [[place-luwalacamp|Luwala Camp]], the last river camp on the black water. Every boat that goes up the river meets the Luwala first.
+The Luwala Tribe is four bands of [[lore-luwandoclt|Luwando]] who hold the lower reach of the [[place-luwagbasa|Luwa Gbasa]], the Dark River, below the drowned plain. Its seat is [[place-luwalacamp|Luwala Camp]], the last river camp on the black water. Every boat that goes up the river meets the Luwala first. The tribe has no town, so its urban share is zero.
 
 ## How It Is Led {#how-it-is-led}
 

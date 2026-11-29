@@ -44,6 +44,25 @@ data:
   seat: magarthubad
   population: {actual: 1600}
   territorial_population: {actual: 1600}
+  settlements:
+    - settlement: Hukhank
+      polity: affiliation-mgrthbdhld
+      location: place-nrthrnsprs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "The Channel-Head. The garden village of the Pewaye of the gate, below the hold, where the channels the hold keeps meet and water the gardens."
+    - settlement: Hubadar
+      polity: affiliation-mgrthbdhld
+      location: place-nrthrnsprs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "The Farm. A village of the Pewaye of the gate by the river below the hold, which keeps goats and fowl and fishes the river."
   economy: []
   lore: [flkkhazar]
   parents: []
@@ -54,7 +73,7 @@ sohl: {system: {commonSkills: [khazarlng, ekpelulng]}}
 
 ## Overview {#overview}
 
-**Magar-thubád Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-magarthubad|Magar-thubád]], in a limestone range above [[place-cntrlrnfrsts|the Central Rainforests]] of [[place-xerathia|Zerathia]], and the [[lore-pewayeclt|Edge-people]] community of the Pewaye at its gate. About four hundred Khazari of nine houses live in the rock and about twelve hundred Pewaye garden, herd and fish below it. It holds no relationship with any realm, and no realm knows where it is.
+**Magar-thubád Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-magarthubad|Magar-thubád]], in a limestone range above [[place-cntrlrnfrsts|the Central Rainforests]] of [[place-xerathia|Zerathia]], and the [[lore-pewayeclt|Edge-people]] community of the Pewaye at its gate. About four hundred Khazari of nine houses live in the rock and about twelve hundred Pewaye garden, herd and fish below it. It holds no relationship with any realm, and no realm knows where it is. The hold has no town, so its urban share is zero.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

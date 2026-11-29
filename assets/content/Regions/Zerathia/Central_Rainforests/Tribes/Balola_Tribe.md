@@ -42,6 +42,27 @@ data:
   seat: balolacamp
   population: {actual: 260}
   territorial_population: {actual: 260}
+  settlements:
+    - settlement: Pewa Gbasa
+      polity: affiliation-balolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Balola band"
+      population: {actual: 80}
+      market: subsistence
+      notes: "The Dark Edge. The camp of a Balola band where the flooded forest of the Luwa Gbasa gives way to the savannah."
+    - settlement: Kiro Ndolu
+      polity: affiliation-balolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Balola band"
+      population: {actual: 70}
+      market: subsistence
+      notes: "The South Trail. The camp of a Balola band on a trail that comes into the forest from the grass."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []
@@ -52,7 +73,7 @@ sohl: {system: {commonSkills: [ekpelulng]}}
 
 ## Overview {#overview}
 
-The Balola Tribe is four bands of [[lore-pewayeclt|Pewaye]] who hold the southern edge of the Central Rainforests, where the flooded forest of the [[place-luwagbasa|Luwa Gbasa]] gives way to savannah. Its seat is [[place-balolacamp|Balola Camp]], a camp that has stood in one place for a generation.
+The Balola Tribe is four bands of [[lore-pewayeclt|Pewaye]] who hold the southern edge of the Central Rainforests, where the flooded forest of the [[place-luwagbasa|Luwa Gbasa]] gives way to savannah. Its seat is [[place-balolacamp|Balola Camp]], a camp that has stood in one place for a generation. The tribe has no town, so its urban share is zero.
 
 ## How It Is Led {#how-it-is-led}
 

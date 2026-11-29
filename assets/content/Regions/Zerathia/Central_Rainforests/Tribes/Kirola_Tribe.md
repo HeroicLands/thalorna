@@ -42,6 +42,27 @@ data:
   seat: kirolacamp
   population: {actual: 300}
   territorial_population: {actual: 300}
+  settlements:
+    - settlement: Pewa Ngoto
+      polity: affiliation-kirolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Kirola band"
+      population: {actual: 90}
+      market: local
+      notes: "The Elephant's Edge. The camp of a Kirola band on the northern edge, whose garden is fenced with thorn against the elephants."
+    - settlement: Kiro Bolu
+      polity: affiliation-kirolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Kirola band"
+      population: {actual: 80}
+      market: subsistence
+      notes: "The Great Trail. The camp of a Kirola band where a trail from the herders' pasture crosses the edge."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []
@@ -52,7 +73,7 @@ sohl: {system: {commonSkills: [ekpelulng]}}
 
 ## Overview {#overview}
 
-The Kirola Tribe is five bands of [[lore-pewayeclt|Pewaye]] who hold the northern edge of the Central Rainforests, where the forest breaks into the dry pasture that [[lore-okharinclt|Okharik]] herders use. Its seat is [[place-kirolacamp|Kirola Camp]], a camp that stays in one place for a generation.
+The Kirola Tribe is five bands of [[lore-pewayeclt|Pewaye]] who hold the northern edge of the Central Rainforests, where the forest breaks into the dry pasture that [[lore-okharinclt|Okharik]] herders use. Its seat is [[place-kirolacamp|Kirola Camp]], a camp that stays in one place for a generation. The tribe has no town, so its urban share is zero.
 
 ## How It Is Led {#how-it-is-led}
 

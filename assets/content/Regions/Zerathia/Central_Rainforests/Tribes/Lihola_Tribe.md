@@ -44,6 +44,34 @@ data:
   seat: liholacamp
   population: {actual: 380}
   territorial_population: {actual: 380}
+  settlements:
+    - settlement: Kolu Tolon
+      polity: affiliation-liholatribe
+      location: place-luwabolu
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 80}
+      market: subsistence
+      notes: "The High Shelter. The camp of a Lihola band on the high bank of the Luwa Bolu, above the reach of the water in the rains."
+    - settlement: Hoba Liho
+      polity: affiliation-liholatribe
+      location: place-luwabolu
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 80}
+      market: subsistence
+      notes: "The Fish Fire. The camp of a Lihola band on the Luwa Bolu, where the band smokes its catch over the fire."
+    - settlement: Salu Dagbe
+      polity: affiliation-liholatribe
+      location: place-luwabolu
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 70}
+      market: subsistence
+      notes: "Still Water. The camp of a Lihola band beside a slow reach of the Luwa Bolu, where the band sets its weirs and basket-traps."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []
@@ -54,7 +82,7 @@ sohl: {system: {commonSkills: [ekpelulng]}}
 
 ## Overview {#overview}
 
-The Lihola Tribe is five bands of [[lore-luwandoclt|Luwando]] river-keepers who hold a stretch of the upper [[place-luwabolu|Luwa Bolu]], a few days by dugout from end to end. Its seat is [[place-liholacamp|Lihola Camp]], on the high bank at the head of the reach. The tribe keeps the four standings of every forest tribe, and its place on the river makes it one of the forest's doors to the north.
+The Lihola Tribe is five bands of [[lore-luwandoclt|Luwando]] river-keepers who hold a stretch of the upper [[place-luwabolu|Luwa Bolu]], a few days by dugout from end to end. Its seat is [[place-liholacamp|Lihola Camp]], on the high bank at the head of the reach. The tribe keeps the four standings of every forest tribe, and its place on the river makes it one of the forest's doors to the north. The tribe has no town, so its urban share is zero.
 
 ## How It Is Led {#how-it-is-led}
 

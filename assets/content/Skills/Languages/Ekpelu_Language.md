@@ -5756,6 +5756,7 @@ data:
     - {name: Caller of the Sogola, tongue: translation}
     - {name: Canopy Foragers, tongue: translation}
     - {name: Court-keepers, tongue: translation}
+    - {name: Daboko Dalon, tongue: ekpelu, built: [daboko, dalon]}
     - {name: Dagbe Kpalula, tongue: ekpelu, built: [dagbe, kpalu, -la]}
     - {name: Dano Kirola, tongue: ekpelu, built: [dano, kiro, -la]}
     - {name: The Dark River, tongue: translation}
@@ -5772,6 +5773,7 @@ data:
     - {name: Gbulu Lihola, tongue: ekpelu, built: [gbulu, liho, -la]}
     - {name: Hanger of Offerings, tongue: translation}
     - {name: Hira Wenela, tongue: ekpelu, built: [hira, wene, -la]}
+    - {name: Hoba Liho, tongue: ekpelu, built: [hoba, liho]}
     - {name: Keeper of the Hokpe, tongue: translation}
     - {name: Keeper of the Honey Trees, tongue: translation}
     - {name: Keeper of the Iron, tongue: translation}
@@ -5781,11 +5783,15 @@ data:
     - {name: Keeper of the Upper Landing, tongue: translation}
     - {name: Kele Morola, tongue: ekpelu, built: [kele, moro, -la]}
     - {name: Kelendo, tongue: ekpelu, built: [kelendo]}
+    - {name: Kiro Bolu, tongue: ekpelu, built: [kiro, bolu]}
+    - {name: Kiro Ndolu, tongue: ekpelu, built: [kiro, ndolu]}
     - {name: The Kirola, tongue: translation}
     - {name: Kirola, tongue: ekpelu, built: [kiro, -la]}
     - {name: Kirola Camp, tongue: translation}
     - {name: Kirola Tribe, tongue: translation}
     - {name: Kobolu Lihola, tongue: ekpelu, built: [kobolu, liho, -la]}
+    - {name: Kolu Dalon, tongue: ekpelu, built: [kolu, dalon]}
+    - {name: Kolu Tolon, tongue: ekpelu, built: [kolu, tolon]}
     - {name: The Kpalula, tongue: translation}
     - {name: Kpalula, tongue: ekpelu, built: [kpalu, -la]}
     - {name: Kpalula Tribe, tongue: translation}
@@ -5820,11 +5826,16 @@ data:
     - {name: Ngotola Camp, tongue: translation}
     - {name: Ngotola Tribe, tongue: translation}
     - {name: The Old River, tongue: translation}
+    - {name: Pewa Gbasa, tongue: ekpelu, built: [pewa, gbasa]}
+    - {name: Pewa Ngoto, tongue: ekpelu, built: [pewa, ngoto]}
     - {name: Pewaye, tongue: ekpelu, built: [pewa, -ye]}
     - {name: Rano Ngotola, tongue: ekpelu, built: [rano, ngoto, -la]}
     - {name: Receiver of Gifts, tongue: translation}
     - {name: Red-Spear, tongue: translation}
     - {name: River-keepers, tongue: translation}
+    - {name: Salu Dagbe, tongue: ekpelu, built: [salu, dagbe]}
+    - {name: Salu Moro, tongue: ekpelu, built: [salu, moro]}
+    - {name: Salu Selan, tongue: ekpelu, built: [salu, selan]}
     - {name: Sepo Balola, tongue: ekpelu}
     - {name: The Serpent Court, tongue: translation}
     - {name: The Sewila, tongue: translation}

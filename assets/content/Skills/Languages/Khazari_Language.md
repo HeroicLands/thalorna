@@ -13164,6 +13164,8 @@ data:
     - {name: The Watching of the Cold, tongue: translation}
     - {name: sarv-rumák, tongue: khazari, built: [s-r-v, r-m-k, compound]}
     - {name: The Laying of the Slate, tongue: translation}
+    - {name: hukhank, tongue: khazari, built: [kh-n-k, place]}
+    - {name: hubadar, tongue: khazari, built: [b-d-r, place]}
   tongues:
     - {tag: khazari, meaning: a Khazari name, language: skill-khazarlng}
     - {tag: older, meaning: "a word older than the rules, which keeps a shape no frame makes"}
