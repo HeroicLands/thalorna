@@ -448,13 +448,13 @@ Anuraja is a medium-built man of 6'0" with golden skin, dark brown hair, a strai
 
 ## The Merchant's Son
 
-Anuraja was born in [[place-chendrapur2|Chendrapur]], the youngest child of a middling merchant household whose living came from careful friendships more than from trade. When he was eight his father paid for instruction that no school in the city offers: the poisons, the silent step, the clean killing and the patience that a shadow-brotherhood hires out. The lessons were arranged through the counter of [[place-waitinghouse|the Waiting House]], and the brotherhoods' work reaches its buyers that way, with neither side learning the other's name. By twenty-three he had taken his first paid contract.
+Anuraja was born in [[place-chendrapur2|Chendrapur]], the youngest child of a middling merchant household whose living came from careful friendships more than from trade. When he was eight his father paid for instruction that no school in the city offers: the poisons, the silent step, the clean killing and the patience that a shadow-brotherhood hires out. The lessons were arranged through a broker, the way the brotherhoods' work reaches its buyers, with neither side learning the other's name. By twenty-three he had taken his first paid contract.
 
-He is thirty-one now. He takes work only through the Broker's Room on the Waiting House's ground floor, where a parcel and a fee go in and a different parcel and a different fee come back, and both appear on the ledger as storage. He keeps a record of contracts finished and none abandoned, because he drops any contract that shows a sign of being watched before it is dropped for him.
+He is thirty-one now. He takes work only through a broker: a parcel and a fee go in, and a different parcel and a different fee come back. He keeps a record of contracts finished and none abandoned, because he drops any contract that shows a sign of being watched before it is dropped for him.
 
 ## The Craft and the Vow
 
-The shadow-brotherhoods are not the [[affiliation-chayavreta|Chaya-vreta]]. They are the arrangement that carries a line's work to a buyer, and they supply poisons, watchers and instruction in killing; the vow's own work, the unremembered face and the errand nobody recalls, is taught in the upper rooms of the Waiting House to one student at a time. Anuraja buys the vow's preparation for a contract by the job and holds none of it himself. A house of [[affiliation-chendrapur|the Nine]] has hired him for eight years, always for a rival's ruin, and pays him as it pays its cutters, in advance and without conversation.
+The shadow-brotherhoods are not the [[affiliation-chayavreta|Chaya-vreta]]. They are the arrangement that carries a line's work to a buyer, and they supply poisons, watchers and instruction in killing; the vow's own work, the unremembered face and the errand nobody recalls, is taught by the vow's own lines, one student at a time. Anuraja buys the vow's preparation for a contract by the job and holds none of it himself. A house of [[affiliation-chendrapur|the Nine]] has hired him for eight years, always for a rival's ruin, and pays him as it pays its cutters, in advance and without conversation.
 
 ## The Gap Between the Conch and the Pyre
 
@@ -503,8 +503,8 @@ Light Frame
 A house of the Nine
 : A house that has hired him for eight years and pays in advance.
 
-The Broker's Room
-: The ground-floor counter of the Waiting House, which stands between him and every contract.
+His broker
+: The go-between who stands between him and every contract, so that he and a buyer never learn each other's names.
 
 ### Rivals
 
@@ -512,7 +512,7 @@ The Ritrija of the Varnuka temples
 : Several have sworn to hunt the paid killers of the coast, and one of them has begun asking about a death he thinks was not a sleeper's.
 
 A Threshold-keeper
-: One keeper of the city holds a warrant for a counting-room death, and the question it carries could cross the Waiting House's ledger.
+: One keeper of the city holds a warrant for a counting-room death, and the question it carries could reach his broker's ledger.
 
 ### Affiliations
 
@@ -525,16 +525,18 @@ A Threshold-keeper
 ## Plot Hooks
 
 The Warrant
-: The Kulena whose factor died in his counting-room has found a Threshold-keeper willing to frame the question as one of inheritance, and the Broker's Room has heard that the keeper means to ask who bought the death. Anuraja hires the party to learn which keeper it is and what he has been told, before the warrant is granted. If the question is asked and answered, the contracts end, and every house that bought from him has its own reason to bury him.
+: The Kulena whose factor died in his counting-room has found a Threshold-keeper willing to frame the question as one of inheritance, and his broker has heard that the keeper means to ask who bought the death. Anuraja hires the party to learn which keeper it is and what he has been told, before the warrant is granted. If the question is asked and answered, the contracts end, and every house that bought from him has its own reason to bury him.
 
 The Cook
 : A Ritrija of the temple that cremated a dyer-factor of one of the Nine Houses swears the death was not a sleeper's, and the dyer-factor's cook is held for it. She will be put out of the order unless the cause is shown. Anuraja asks the party to see that the Ritrija is quieted without the death being opened again. They can clear the cook by pointing at some other cause, or leave her to the judgment.
 
 The Silent Room
-: The line in the upper rooms of the Waiting House has stopped taking parcels, and the preparer Anuraja needs for his next contract has not come down in a month. The client's deadline falls in the dry season. Anuraja wants the party to learn whether the Waiting House has been noticed, and by whom, and he cannot ask at the counter without telling it who is asking.
+: The line that supplies Anuraja's preparers has stopped taking parcels, and the preparer he needs for his next contract has not answered in a month. The client's deadline falls in the dry season. Anuraja wants the party to learn whether the line has been noticed, and by whom, and he cannot ask his broker without telling it who is asking.
 
 :::secret {title="What the Game Master knows"}
-The dyer-factor in The Cook died of Anuraja's work, and the cook is innocent. He has told no one. If the Ritrija is shown a death that was not a sleeper's, the next question is carried through the Broker's Room to him.
+The dyer-factor in The Cook died of Anuraja's work, and the cook is innocent. He has told no one. If the Ritrija is shown a death that was not a sleeper's, the next question is carried through his broker to him.
+
+His broker is the Broker's Room on the ground floor of [[place-waitinghouse|the Waiting House]], and the line his preparers come from is taught in its upper rooms.
 
 The line in The Silent Room has stopped because a returned parcel carried a Threshold-keeper's seal. Nobody has noticed the Waiting House. The keeper's question concerns a contract of Anuraja's, and the preparer is waiting to see whether it reaches the ledger.
 :::

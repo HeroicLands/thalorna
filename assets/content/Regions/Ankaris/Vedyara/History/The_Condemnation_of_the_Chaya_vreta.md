@@ -12,17 +12,11 @@ data:
     - when: ~470
       kind: schism
       depth: region
-      sources: [affiliation-chayavreta, affiliation-svapnasarisameja, place-waitinghouse]
+      sources: [affiliation-chayavreta, affiliation-svapnasarisameja]
       summary: >-
         The Council of the Dream of the Svapnasari-sameja condemns the line that works the waking dream on a person who is awake and unwilling, and holds the condemnation open. The Sameja's monasteries will not seat a Chaya-vreta and will not name one; the vow goes on being taught outside them, one student at a time, and the shadow-brotherhoods grow from it.
       standing: attested
-      where:
-        locus: [place-vedyarargn]
-        reach:
-          - place: place-waitinghouse
-            how: >-
-              a line of the vow is taught in the upper rooms of the Waiting House in Chendrapur
-            knowledge: named
+      where: {locus: [place-vedyarargn]}
       who:
         - {ref: affiliation-svapnasarisameja, role: actor}
         - {ref: affiliation-chayavreta, role: victim}
@@ -49,9 +43,12 @@ The monasteries closed to the line's students at once. No monastery will seat a 
 
 ## What It Left {#what-it-left}
 
-- **The vow outside the Sameja.** [[affiliation-chayavreta|The Chaya-vreta]] has been taught ever since one student at a time, master to student, with no house and no register.
+- **The vow outside the Sameja.** [[affiliation-chayavreta|The Chaya-vreta]] has been taught ever since one student at a time, master to student, with no house and no register, and nobody outside a line can say where it is taught.
 - **The shadow-brotherhoods**, which grew from it and train Vedyara's assassins.
-- **[[place-waitinghouse|The Waiting House]].** A line of the vow has been taught in the upper rooms of the Waiting House in [[place-chendrapur2|Chendrapur]] for most of that building's history.
+
+:::secret {title="Where one line is taught"}
+One line of the vow is taught in the upper rooms of [[place-waitinghouse|the Waiting House]] in [[place-chendrapur2|Chendrapur]], and has been for most of that building's history.
+:::
 
 ## See Also {#see-also}
 
