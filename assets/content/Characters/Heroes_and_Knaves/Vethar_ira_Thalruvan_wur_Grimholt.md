@@ -3,6 +3,7 @@ shortcode: vthargrmhlt
 name: {full: Vethar ira Thalruvan wur Grimholt, given: Vethar, clan: Thalruvan}
 type: being
 subType: character
+description: "The Shaman of Grimholt, keeper of the village's sturgeon totem, who journeys in trance to tend the sacred grove on the riverbank."
 tags: [heroes-and-knaves, hero, clergy]
 data:
   icon: icon-person
@@ -12,7 +13,7 @@ data:
   lore: [sturgeonttm, owlttm, sturgeonroad]
   culture: varokhiclt
   homes: [grimholt]
-  affiliations: {vrystwldtrbs: {rank: 5}}
+  affiliations: {vrystwldtrbs: {rank: 5, office: Weskár}}
   gender: male
   species: humanflk
   born: null

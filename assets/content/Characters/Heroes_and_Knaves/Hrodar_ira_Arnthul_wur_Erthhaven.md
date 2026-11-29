@@ -3,6 +3,7 @@ shortcode: hrodrrnthl
 name: {full: Hrodar ira Arnthúl wur Erthhaven, given: Hrodar, clan: Arnthúl, en: [the Crow]}
 type: being
 subType: character
+description: "A gaunt Varokh timber cutter turned woodsman of the Blackpine Wolves, nicknamed the Crow, who bears the Vilérian Empire a cold, personal grudge."
 tags: [blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
@@ -434,6 +435,8 @@ His reliability, toughness, and forest skills make him a valuable gang member. H
 
 ## Social
 
+He keeps no house. Home is wherever [[affiliation-blckpnwlvs|the Blackpine Wolves]] camp among the Vristwald pines, and no village shelters him now.
+
 ## Companions
 
 The Blackpine Wolves. He respects [[being-thrwldhldskrn|Thrawald ira Hildskorn wur Thrastein]]'s steadiness and tolerates Vandarik's usefulness. He is wary of [[being-skthldfrdbn|Skathilda ira Frodbán wur Vandgrund]] and indifferent to [[being-brunjarskathhel|Brunjár ira Skathhelm wur Druthholt]]. He follows Dagbán's orders because the gang serves his purpose, not out of loyalty.
@@ -448,11 +451,17 @@ The Vilérian timber concession's current operators. The garrison that pursued h
 
 ## Plot Hooks
 
-The Factor's Return
-: The Vilérian factor whose jaw Hrodar broke nine years ago has returned to Vristwald as part of a new imperial delegation. Hrodar learns of his presence and abandons the gang to pursue a personal vendetta. Dagbán sends the party—or the party is independently hired—to find the missing bandit before he does something that brings the full weight of the garrison down on the Blackpine Wolves.
+The Factor's Delegation
+: An imperial delegation arrives in Vristwald, and among its clerks is a factor with a crooked jaw who once ran a timber concession in the pines. The delegation's leader hires the party as escorts and warns of bandits on the old road.
 
 The Timber War
-: A [[lore-varokhiclt|Varokh]] logging settlement is being squeezed by the same exploitative imperial concession system that destroyed Hrodar's family. The loggers are considering armed resistance and have sent word into the forest looking for men willing to fight. Hrodar is eager to join them, which would pull him away from the gang and potentially spark a broader conflict. The party arrives in the middle of escalating tensions.
+: A [[lore-varokhiclt|Varokh]] logging settlement is squeezed by the same concession system that ground down the family of a man now in the forest, and its loggers are considering armed resistance. They have sent word into the forest for men willing to fight, and the party arrives while the argument is hot.
 
 The Silent Guide
-: The party needs a guide through a particularly treacherous stretch of the Vristwald interior. Hrodar, separated from the gang after a botched robbery, is the only person in the area who knows the route. He will help—for a price, and only if the party is not traveling with Vilérian soldiers or imperial merchants. His knowledge of the forest is real, but his hatred of the empire could make him a dangerous companion if the party's allegiances are not what they seem.
+: The party needs a guide through a treacherous stretch of the Vristwald interior, and the only person who knows the route is a long-limbed woodsman separated from his companions after a robbery. He will help for a price, and only if the party travels without Vilérian soldiers or imperial merchants.
+
+:::secret {title="What the Game Master knows"}
+The woodsman is Hrodar. His father died of exhaustion rushing to meet an impossible quota, and he broke the factor's jaw for it. If he learns the factor is in Vristwald he leaves the gang that night to find him, and [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]] sends the party, or hires another, to bring the missing woodsman back before the garrison learns where the Wolves are.
+
+The loggers' appeal is the one he cannot refuse. If he joins them, the gang loses its best woodsman and the settlement gains a fighter whose hatred outruns its plans.
+:::

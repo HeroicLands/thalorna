@@ -3,6 +3,7 @@ shortcode: athlwvthrnd
 name: {full: Athalwa ira Vithrúnd wur Eichengrund, given: Athalwa, clan: Vithrúnd}
 type: being
 subType: character
+description: "The War Chief of Eichengrund, acclaimed by her warband and one of the few women in Vristwald memory to hold a village war seat, whose victories and foreign contacts divide the village."
 tags: [heroes-and-knaves, administration]
 data:
   icon: icon-person
@@ -452,7 +453,7 @@ sohl:
 
 ![[athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]]{float=top-left}
 
-Athalwa ira Vithrúnd wur Eichengrund stands 5'10" tall with a medium build. She has pale fair skin, blonde hair, and blue eyes. Her features include an oval face, a long nose, a strong jawline, a slightly downturned mouth, straight brows, high cheeks. A distinguishing mark is a tattoo of an eagle on the back.
+Athalwa is a tall woman in her early forties, with pale skin, long blonde hair and blue eyes under straight brows. Her face is oval, with high cheekbones, a long nose, a strong jaw and a mouth that turns slightly down at the corners. She wears hunting leathers and the bone-and-silver necklace that marks her seat, and she moves through her hall without glancing for the next chair. An eagle is tattooed across her back, which shows only when she strips for the river. She waits until the others in a room have finished before she speaks, and what she says is short.
 
 # Dossier {#dossier}
 
@@ -464,15 +465,15 @@ Athalwa was the second child of [Vorthgar ira Vithrúnd]{.name data-type="being/
 
 ### The Warrior's Calling
 
-Rather than surrender to the role of priestess-advisor that the conservative elders pushed upon her, Athalwa demanded to be trained as a warrior. Her father, recognizing potential that went beyond tradition, allowed it. She trained with the best hunters and raiders of Eichengrund, surpassing most of them by her early twenties. Her tactical visions, once considered mystical quirks, proved to be accurate predictions of enemy movements and environmental dangers. She led three successful raids against the [Tzar Kingdom]{.name data-type="affiliation/polity"}'s southern outposts and returned with no losses to her war band—an unprecedented achievement.
+Rather than surrender to the role of priestess-advisor that the conservative elders pushed upon her, Athalwa demanded to be trained as a warrior. Her father, recognizing potential that went beyond tradition, allowed it. She trained with the best hunters and raiders of Eichengrund, surpassing most of them by her early twenties. Her tactical visions, once considered mystical quirks, proved to be accurate predictions of enemy movements and environmental dangers. She led three successful raids against the Vilérian forward posts on the northern margin of the [[affiliation-provncmktr|Province of Moktur]] and returned with no losses to her war band—an unprecedented achievement.
 
 ### The Unexpected Succession
 
-When her brother Domrik died mysteriously while hunting at age thirty-eight, the path to leadership became complicated. The elder council, bound by tradition to prefer a male leader, suggested her cousin [Harthak Orossun]{.name data-type="being/npc"} should take the War Chief's seat. Athalwa challenged this decision not through overt rebellion but through demonstrated merit. When raiders from the [Shadowpine Clan]{.name data-type="affiliation/lineage"} threatened the borders, Athalwa organized a devastating counteroffensive that repelled the invasion and secured Eichengrund’s woodland approaches. The warriors who fought alongside her demanded she be acclaimed War Chief. After months of negotiation and ritual, the elders relented, creating unprecedented conditions: Athalwa could lead, but only under enhanced scrutiny and with certain traditional privileges revoked.
+When her brother Domrik died mysteriously while hunting at age thirty-eight, the path to leadership became complicated. The elder council, bound by tradition to prefer a male leader, suggested her cousin [Harthak]{.name data-type="being/npc"} should take the War Chief's seat. Athalwa challenged this decision not through overt rebellion but through demonstrated merit. When raiders from a rival village threatened the borders, Athalwa organized a devastating counteroffensive that repelled the invasion and secured Eichengrund’s woodland approaches. The warriors who fought alongside her demanded she be acclaimed War Chief. After months of negotiation and ritual, the elders relented, creating unprecedented conditions: Athalwa could lead, but only under enhanced scrutiny and with certain traditional privileges revoked.
 
 ### Present Challenges
 
-Athalwa directs Eichengrund’s war-band as one of its three coequal elders. She favors aggressive defense and closer ties with neighboring villages, and has cultivated contacts with [[lore-byzarianclt|Bizarian]] merchants and eastern envoys. Trade agreements belong to the village’s Other Chief, and those contacts give her no authority over another village. Her hope of drawing neighboring clans into lasting allegiance is her own political project. Only imminent danger permits their elders to acclaim a common War Chief, whose wider command ends with the response. Many Eichengrund households welcome her victories and contacts. But the conservative elders grow increasingly restless, and whispers suggest that some among the clan believe her visions are demonic rather than divine, that she leads them away from ancient truths toward ruin.
+Athalwa directs Eichengrund’s war-band as one of its three coequal elders. She favors aggressive defense and closer ties with neighboring villages, and has cultivated contacts with [[lore-byzarianclt|Bizarian]] merchants and Velanthian envoys. Trade agreements belong to the village’s Other Chief, and those contacts give her no authority over another village. Her hope of drawing neighboring clans into lasting allegiance is her own political project. Only imminent danger permits their elders to acclaim a common War Chief, whose wider command ends with the response. Many Eichengrund households welcome her victories and contacts. But the conservative elders grow increasingly restless, and whispers suggest that some among the clan believe her visions are demonic rather than divine, that she leads them away from ancient truths toward ruin.
 
 ## Psyche
 
@@ -527,41 +528,44 @@ Dependence on Visions
 [The War Band of Eichengrund]{.name data-type="affiliation"}
 : Young warriors and ambitious raiders who benefit from Athalwa's expansionist policies and see in her a leader who can elevate them to power within the broader world.
 
-Merchant Prince [[being-druzesxylaki|Druzes]] of the Bizarian League
+Merchant Prince [[being-druzesxylaki|Druzes Zilakit]] of the Bizarian League
 : A canny trader who has secured access to Eichengrund’s furs and amber through village trade agreements and his relationship with Athalwa. They maintain a respectful commercial and diplomatic relationship.
 
 ### Enemies
 
-Harthak Orossun (Cousin and Rival Claimant)
+Harthak (Cousin and Rival Claimant)
 : Athalwa's cousin was denied the War Chief's seat she claimed. He maintains a competing claim and leads a faction of conservative warriors who would gladly see her deposed.
 
 Elder Council Speaker [Vorthrim]{.name data-type="being/npc"}
 : The most influential of the conservative elders, **Vorthrim** views Athalwa's innovations as a betrayal of ancient tradition. He orchestrates political challenges to her authority.
 
-[Shadow Throne Empire]{.name data-type="affiliation/polity"}
-: A distant but expanding southern empire that views the Vristwald Tribes as an obstacle to continental domination. They have begun secretly funding Athalwa's internal enemies.
+[[being-thrnkbldtscbr|Thornak Bludtusk Barsk]]
+: The leader of Eichengrund's hunting band, whose standing makes him the likeliest of the village's Hrodthúl to be raised to a war seat. Athalwa needs his hunters for the village's defense, and his ambition makes him her best captain and her likeliest successor.
 
 ### Affiliations
 
 [Eichengrund’s Three Elders]{.name data-type="affiliation/governmental"}
 : Athalwa is the village’s War Chief alongside its Weskár and Other Chief, with one vote among the three. Her seat remains contested within Eichengrund. A council of several villages can give her wider command only for an agreed response to imminent danger; it disperses and that command ends with the response.
 
-[The Eastern Trade Consortium]{.name data-type="affiliation/venture"}
-: Athalwa has recently been instrumental in establishing formal trading relationships with merchants from eastern kingdoms, creating new economic dependencies and opportunities.
-
 ## Plot Hooks
 
+The Acclamation Disputed
+: The elders of Eichengrund call a gathering to hear again how the warband acclaimed Athalwa. The conservative elders want the witnesses questioned, and her warriors want the matter closed. The party is asked to find the people who were in the hall that night and bring them to the clearing before the gathering convenes.
+
+The Rite of Testing
+: Conservative elders propose a rite to test whether Athalwa's visions are true. She asks the party to read its terms before she agrees, because she cannot tell whether the rite was framed by people who understand it or by people who want her to fail.
+
+The Envoy's Terms
+: The [[affiliation-byzarianlg|Bizarian League]]'s envoy proposes a marriage alliance between Athalwa and a Bizarian noble, to settle the trade the village already does. Refusing reads as hostility, and accepting ties her to foreign politics. The Other Chief, who holds the village's trade, wants a say.
+
+The Old Post
+: Athalwa's warriors train in siegecraft against the stones of an abandoned Vilérian post at the forest's southern edge. A neighboring village's elders say the ground belongs to their hunters and send a band to stop the drill. Neither side wants a feud, and neither will be the first to leave.
+
+:::secret {title="What the Game Master knows"}
+Domrik did not die in a hunting accident. A boar-spear took him in the back during a hunt, thrown by the nephew of the elder Vorthrim in a quarrel over the succession. Vorthrim has known since that day and has said nothing. Harthak does not know, and would turn on Vorthrim if he learned it.
+
+Athalwa's visions are real but partial, and she has begun to suspect that some of the elders who test them know more than they say.
+
 The Vision of Betrayal
-: Athalwa experiences a terrible vision of betrayal from someone she trusts—but the vision is deliberately unclear about who the traitor is or what form the betrayal will take. As paranoia begins to grip her leadership, she must distinguish between threats and the anxiety that her visions create. The investigation leads to uncomfortable truths about which relationships are truly built on loyalty versus political convenience.
-
-The Coalition Against Prophecy
-: Conservative elders, supported secretly by the Shadow Throne Empire, begin openly challenging Athalwa's claim that her visions are true. They propose a ritual to test them—a ritual designed to fail even if her visions are real. Athalwa must navigate this political trap while maintaining her authority and the support of her warriors.
-
-The Lost Kingdom
-: Athalwa's visions begin revealing a civilization that existed centuries before even the oldest Vristwald legends—an advanced kingdom in the far north that was deliberately hidden or destroyed. Investigation into these visions leads toward territories no Vristwald explorer has ventured into in living memory, promising both discovery and terrible danger from whatever drove the ancients away.
-
-The Diplomatic Gambit
-: The Bizarian League formally proposes a marriage alliance between Athalwa and a powerful Bizarian noble—ostensibly to cement trade relationships and prevent future conflicts. Athalwa recognizes this as an attempt to diminish her authority by tying her to foreign politics, yet rejecting it would be interpreted as hostility and isolation. She must navigate this delicate negotiation while protecting her independence.
-
-The Curse Upon the Land
-: A blight begins spreading across Vristwald territory—crops fail, livestock sicken, and newborns are stillborn with increasing frequency. The conservative elders declare this proof of divine punishment for Athalwa's unorthodox leadership. Athalwa's visions are clouded and unclear about the cause. She must investigate what appears to be either supernatural curse, systematic poisoning, or enemy magic, while simultaneously defending her authority against those claiming the blight is divine punishment.
+: Athalwa sees a betrayal by someone she trusts and cannot see who, and a man who rode on the hunt where Domrik died lies dying of a fever and asks to speak to her alone. As suspicion grips her leadership, she must tell real threats from the fear her visions breed. The betrayer is one of her sworn warriors, who has been carrying the warband's muster dates to Vorthrim, and the dying man's words can break the conservative elders or the peace of the village.
+:::

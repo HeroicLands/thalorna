@@ -3,6 +3,7 @@ shortcode: hrdrskldrth
 name: {full: Hrodar ira Skaldrith wur Waldburg}
 type: being
 subType: npc
+description: "A Varokh mercenary of Waldburg who has hired his sword out beyond the forest for twenty-five years and now leads the village's war-band for hire."
 tags: [draft, soldiery]
 data:
   icon: icon-person
@@ -395,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hrodar ira Skaldrith wur Waldburg is a 42-year-old man who stands 6'4" tall and is broad and solidly built. He has a long face with soft cheekbones, a smooth forehead, and an angular jaw that leads to a strong chin. His narrow gray eyes sit beneath furrowed brows and give him a keen gaze. He has a strong nose and expressive lips. He has medium-toned skin with a ruddy complexion. His red hair is long and gathered with a leather thong. He has a chipped front tooth.
+Hrodar is a very tall man in his early forties, heavy through the chest and shoulders, with a long, ruddy face and narrow gray eyes under furrowed brows. His red hair is long and gathered at the nape with a leather thong. A front tooth is chipped. He wears campaign-worn leather over wool and walks with the unhurried stride of someone who has covered a great deal of ground on foot. He says little to strangers and watches the boys of the war-band more closely than he watches them. A serpent is tattooed across his back, and shows only when he strips at the river.
 
 # Dossier {#dossier}
 

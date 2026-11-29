@@ -3,6 +3,7 @@ shortcode: brunjarskathhel
 name: {full: Brunjár ira Skathhelm wur Druthholt, given: Brunjár, clan: Skathhelm}
 type: being
 subType: character
+description: "The youngest of the Blackpine Wolves, a freckle-faced Varokh lookout who signals the gang's ambushes with bird calls and carries a sling."
 tags: [blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
@@ -417,7 +418,7 @@ Brunjár grew up in a small [[lore-varokhiclt|Varokh]] village not far from [[be
 
 His trouble began when his father was accused of stealing a neighbor's ram—a charge that was true, as it happened, though born of desperation during a hard winter. The village's Other Chief ordered a beating that left his father crippled, and the family's small holding was forfeit. Brunjár's mother died of fever the following spring, and his sister married into another village to survive. At seventeen, alone and landless, Brunjár drifted into poaching, then petty theft, and finally stumbled into Dagbán's orbit when the gang raided a caravan Brunjár happened to be robbing at the same time.
 
-Dagbán kept him because he was useful—a good lookout, quiet on his feet, and too frightened to disobey. Brunjár has been with the Blackpine Wolves for two years now and hates every moment of it, but sees no way out. He has witnessed things that haunt him, and participated in acts he cannot undo.
+Dagbán kept him because he was useful—a good lookout, quiet on his feet, and quick to obey. Brunjár has been with the Blackpine Wolves for two years.
 
 # Skills and Abilities
 
@@ -427,17 +428,19 @@ Brunjár is the gang's primary lookout and scout. His perception is good, he mov
 
 ### Personality
 
-Brunjár is anxious, guilt-ridden, and desperately unhappy. He is not a bad person—he has empathy, a functioning conscience, and the moral awareness to know that what the gang does is wrong. He simply lacks the will to leave and the courage to resist. He is eager to please and quick to obey, which makes him useful to Dagbán but contemptible to [[being-skthldfrdbn|Skathilda ira Frodbán wur Vandgrund]]. He talks too much when nervous, apologizes compulsively, and sleeps badly.
+Brunjár is anxious, eager to please and quick to obey, which makes him useful to Dagbán but contemptible to [[being-skthldfrdbn|Skathilda ira Frodbán wur Vandgrund]]. He talks too much when nervous, apologizes compulsively, and sleeps badly.
 
 ### Motivation
 
-Brunjár wants out. He dreams of a quiet life—a small farm, a wife, honest work—but cannot see how to get there from where he is. He fears Dagbán's retribution if he tries to leave, and he fears the law if he turns himself in. He is paralyzed between guilt and cowardice, and each day he stays makes the next departure harder.
+Brunjár does what the gang asks of him and no more, and he is never heard to argue.
 
 ### Strengths
 
-His perception and stealth make him a useful scout. His empathy, though it torments him, means he occasionally shows kindness to captives when no one is watching. His sling skill is underestimated by those who don't take the weapon seriously.
+His perception and stealth make him a useful scout. His sling skill is underestimated by those who don't take the weapon seriously.
 
 ## Social
+
+He keeps no house. Home is wherever [[affiliation-blckpnwlvs|the Blackpine Wolves]] camp among the Vristwald pines, and no village shelters him now.
 
 ## Companions
 
@@ -454,10 +457,17 @@ No personal enemies beyond those the gang has made collectively. His sister, [Hi
 ## Plot Hooks
 
 The Reluctant Informant
-: Brunjár is captured during a botched ambush and, terrified, offers to lead the party to the Blackpine Wolves' camp in exchange for mercy. He is telling the truth and will cooperate fully, but his information may be incomplete—and if Dagbán learns of the betrayal before the party can act, Brunjár's life is forfeit.
+: Brunjár is captured during a botched ambush and, terrified, offers to lead the party to the Wolves' camp in exchange for mercy. What he tells them is true, but he knows only part of it, and if [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]] learns of the betrayal before the party moves, Brunjár's life is forfeit.
 
 A Sister's Letter
-: The party encounters a Varokh woman who is searching for her younger brother. She carries a scrap of cloth he'd recognize and asks strangers on the road if they've seen a young man with freckles and a sling. If the party has already dealt with the Blackpine Wolves, they must decide what to tell her about her brother's fate.
+: A Varokh woman on the road is searching for her younger brother. She carries a scrap of cloth he would recognize and asks strangers whether they have seen a young man with freckles and a sling. If the party has already dealt with the Wolves, they must decide what to tell her.
 
 The Captive's Friend
-: After a robbery, one of the gang's captives reports that a freckle-faced young bandit secretly loosened their bonds and whispered where to find help. The party can use this information to identify a potential ally within the gang—if they can reach Brunjár before Dagbán discovers his treachery.
+: After a robbery, a captive reports that a freckle-faced young bandit loosened their bonds and whispered where to find help. The party can use the account to find a possible ally inside the gang, if they reach him before the gang's leader learns of it.
+
+:::secret {title="What the Game Master knows"}
+Brunjár hates every moment with the gang and sees no way out. He wants out. He dreams of a small farm, a wife and honest work, and cannot see how to get there. He fears Dagbán's retribution if he leaves and the law if he gives himself up, and he is guilt-ridden by what he has seen and done. He has hoarded a few coins and a plan to reach his sister [Hildara]{.name data-type="being/npc"}, two days' walk south, but he has never found a night when the camp sleeps and the dogs are quiet. He loosens captives' bonds when no one is watching, and he has done it often enough that Skathilda has begun to count heads after a robbery.
+
+A Way Out
+: Brunjár asks the party to carry a bundle of coin to Hildara and to tell her nothing about where it came from. If they agree, the bundle draws Dagbán's eye to the one member of the gang who has been leaving gaps in his ambushes.
+:::

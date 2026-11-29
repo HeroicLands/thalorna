@@ -3,6 +3,7 @@ shortcode: skldrblthlm
 name: {full: Skaldár ira Balthhelm wur Falkenstein}
 type: being
 subType: npc
+description: "A former war-band fighter of Falkenstein, lamed by a Grukar spear, who carves jointed wooden animals for the fort's children and the river-traders."
 tags: [draft, tradesfolk]
 data:
   icon: icon-person
@@ -397,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Skaldár ira Balthhelm wur Falkenstein is a 51-year-old man who stands 5'10" tall and is of moderate build. He has a diamond face with defined cheekbones, a smooth forehead, and a heavy jaw that leads to a square chin. His narrow green eyes sit beneath heavy brows and give him a keen gaze. He has a broad nose and curved lips. He has fair skin with a ruddy complexion. His dark brown hair is matted from years of outdoor work. He has laugh lines around the eyes.
+Skaldár is a man past fifty of middle height and spare build, with a limp that favors one leg and a ruddy face creased at the eyes by laughter. His dark brown hair hangs in thick, matted locks from years of working outdoors. His green eyes are narrow and quick, and his hands are nicked and calloused from the carving knife. A shoulder bag holds his newest animals, wrapped in scraps of hide so that their joints do not catch. Children follow him through the fort, and he lets them.
 
 # Dossier {#dossier}
 

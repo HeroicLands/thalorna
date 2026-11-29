@@ -3,6 +3,7 @@ shortcode: vndrcgrwld
 name: {full: Vandarik ira Garwald wur Fródhaven, given: Vandarik, clan: Garwald, en: [the Liar]}
 type: being
 subType: character
+description: "A smooth-spoken Varokh confidence man and gambler who gathers word of caravans for the Blackpine Wolves in the taverns of the border towns."
 tags: [blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
@@ -435,6 +436,8 @@ His social skills are outstanding. He can talk his way into guarded camps, extra
 
 ## Social
 
+He keeps no house. Home is wherever [[affiliation-blckpnwlvs|the Blackpine Wolves]] camp among the Vristwald pines, and no village shelters him now.
+
 ## Companions
 
 The Blackpine Wolves, by convenience. He maintains a surface friendliness with everyone and closeness with no one. [[being-skthldfrdbn|Skathilda ira Frodbán wur Vandgrund]] sees through him completely, which makes him nervous.
@@ -449,11 +452,18 @@ The Vilérian merchant he cheated in Edrenburg has not forgotten. There may be o
 
 ## Plot Hooks
 
-The Friendly Stranger
-: The party meets Vandarik in a tavern where he is posing as a traveling merchant. He is charming, helpful, and full of useful information about the road ahead—all of it carefully curated to steer the party into an ambush. If the party sees through him, he becomes a valuable source of information about the Blackpine Wolves, provided the price is right.
+The Helpful Merchant
+: A traveling merchant in a border tavern is charming, well informed and generous with directions. He knows which inns are clean, which patrols are lazy and which stretch of the road has been quiet this season, and his advice costs the party nothing.
 
-The Double Cross
-: Vandarik approaches a Vilérian merchant guild offering to betray the Blackpine Wolves for gold and safe passage. At the same time, he is feeding Dagbán information about the guild's caravan routes. He is playing both sides, and the party—hired by the guild—walks into a situation far more tangled than a simple bandit hunt.
+A Man with Three Names
+: The [[lore-vylarianclt|Vilérian]] merchant Vandarik cheated at dice at [[place-edrenburg|Edrenburg]] posts a reward, and two other border towns have warrants under different names for a man who fits the same description. The party is hired to run the man down, and no two descriptions agree.
 
 The Gambler's Debt
-: Vandarik has racked up a dangerous gambling debt with a criminal syndicate in a border town, and they have sent enforcers to collect. He is desperate enough to make an offer to the party: help him deal with the enforcers, and he will lead them to the Blackpine Wolves' hidden cache of stolen goods. The offer is real—but Vandarik always has a second plan.
+: A criminal syndicate in a border town sends enforcers to collect a dangerous gambling debt. The man they want offers the party a share of a hidden cache if they deal with the enforcers.
+
+:::secret {title="What the Game Master knows"}
+The merchant in the tavern is Vandarik, and the advice is true for the first stretch of the road. After that, it steers the party onto the stretch where [[affiliation-blckpnwlvs|the Blackpine Wolves]] wait. If the party sees through him, he sells what he knows about the gang, at a price. The cache he offers exists, and so does his second plan for it.
+
+The Double Cross
+: Vandarik offers a Vilérian merchant guild the gang's camp for gold and safe passage, and the same week feeds [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]] the guild's caravan routes. The party, hired by the guild, walks into a situation far more tangled than a bandit hunt.
+:::

@@ -3,6 +3,7 @@ shortcode: frdwyndmhr
 name: {full: Frodwin ira Domhár wur Dunkelwald}
 type: being
 subType: npc
+description: "A Varokh woman of a War Chief's house at Dunkelwald who walks the forest with the wise-women of a dozen villages and writes their healing lore down in Varokhi."
 tags: [draft, tradesfolk]
 data:
   icon: icon-person
@@ -401,7 +402,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Frodwin ira Domhár wur Dunkelwald is a 34-year-old woman who stands 5'8" tall and is of moderate build. She has a long face with sharp cheekbones, a wide forehead, and an angular jaw that leads to a square chin. Her wide-set green eyes sit beneath heavy brows and give her an open gaze. She has a broad nose and narrow lips. She has fair skin with a lightly freckled complexion. Her dark blonde hair is plaited in a single thick braid.
+Frodwin is a tall woman in her mid-thirties with a long, freckled face, sharp cheekbones and wide-set green eyes under heavy brows. Her dark blonde hair is plaited into a single thick braid. Her fingers are stained green and brown at the nails, and she carries a satchel of sewn books and pressed leaves that she checks whenever she sets it down. She speaks quickly and listens with her whole attention, and she will stop in the middle of a path to examine a plant.
 
 # Dossier {#dossier}
 

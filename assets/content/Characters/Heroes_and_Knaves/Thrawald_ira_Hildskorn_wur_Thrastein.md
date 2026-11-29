@@ -3,6 +3,7 @@ shortcode: thrwldhldskrn
 name: {full: Thrawald ira Hildskorn wur Thrastein, given: Thrawald, clan: Hildskorn}
 type: being
 subType: character
+description: "The largest man in the Blackpine Wolves, a Varokh deserter from an imperial border garrison who swings a battleaxe for the gang on the old trade road."
 tags: [blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
@@ -423,13 +424,15 @@ Thrawald is quiet, incurious, and accepts the world as it is without complaint. 
 
 ### Motivation
 
-Thrawald wants to be left alone. He has no grand desires, no grudges to settle, and no loyalties beyond the immediate practical value of the gang. If a better opportunity appeared—steadier food, warmer shelter, less risk—he would take it without a backward glance. He stays with Dagbán because the alternative is worse.
+Thrawald wants to be left alone. He has no grand desires, no grudges to settle, and no loyalties beyond the immediate practical value of the gang. He stays with Dagbán because the alternative is worse.
 
 ### Strengths
 
 His strength and toughness are real assets in a fight. He is also calm under pressure—not brave, exactly, but too dull to panic. He can endure cold, hunger, and discomfort without complaint.
 
 ## Social
+
+He keeps no house. Home is wherever [[affiliation-blckpnwlvs|the Blackpine Wolves]] camp among the Vristwald pines, and no village shelters him now.
 
 ## Companions
 
@@ -445,11 +448,18 @@ The Vilérian garrison he deserted from may still have his name on a list somewh
 
 ## Plot Hooks
 
+The Deserter's Price
+: A retired Vilérian officer, now a magistrate in a border town, recognizes the largest of the Wolves in a tavern and sends word to the northern garrison. The party is hired to bring the deserter in alive for trial. He will not go willingly, and cornering him means meeting the whole gang.
+
+The Mare in the Pines
+: A merchant's mare is led off from a night camp on the old road, and nothing else is touched. The owner offers a reward, and the tracks run into the pines toward the Wolves' ground.
+
+The Merchant's Grudge
+: A cattle merchant in a border town has waited years to see Thrawald hanged for an old theft. He will pay the party well to deliver the man, and his evidence is thinner than his purse.
+
+:::secret {title="What the Game Master knows"}
+Thrawald took the mare because a drover had been beating her, and something in him gave way. He keeps her in a gully a mile from camp and feeds her before he feeds himself. Dagbán knows nothing of it, and would kill the animal to make the point that nothing leaves the gang's hands without his word.
+
 The Slow Defection
-: Thrawald is growing tired of Dagbán's increasingly erratic leadership. If approached carefully—perhaps with the promise of a warm bed and steady work—he might be persuaded to betray the gang's camp location. But his loyalty, such as it is, comes cheap, and whoever buys it should not expect it to last.
-
-The Deserter's Reckoning
-: A retired Vilérian officer, now a local magistrate, recognizes Thrawald in a border tavern and sends word to the garrison. The party is hired to bring the deserter in alive for trial. Thrawald will not go willingly, and cornering him means cornering the entire gang.
-
-The Horse Thief
-: Thrawald has stolen a horse from a traveling merchant—not to sell, but because the animal was being mistreated and something in him snapped. Dagbán is furious because the theft draws attention to their territory. The party encounters Thrawald alone in the forest with the stolen horse, and must decide what to do with a bandit who committed a crime for something resembling a decent reason.
+: Thrawald is tired of [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]]'s erratic rule and wants steadier food and a warmer shelter. Offered both, he sells the camp's location. His loyalty follows the next better offer, and whoever buys it should not expect it to last.
+:::

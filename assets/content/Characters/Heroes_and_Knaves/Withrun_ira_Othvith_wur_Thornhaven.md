@@ -3,6 +3,7 @@ shortcode: wthrnthrnhvn
 name: {full: Withrún ira Othvith wur Thornhaven, given: Withrún, clan: Othvith}
 type: being
 subType: character
+description: "A boatwoman and spear fighter of Thornhaven who escorts households along the river and carries an ox token beside the village's fox totem."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
   icon: icon-person

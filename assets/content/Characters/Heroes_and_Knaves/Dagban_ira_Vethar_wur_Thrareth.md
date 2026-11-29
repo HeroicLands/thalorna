@@ -3,6 +3,7 @@ shortcode: dagulfvthr
 name: {full: Dagbán ira Vethar wur Thrareth, given: Dagbán, clan: Vethar}
 type: being
 subType: character
+description: "A pockmarked, ice-eyed Varokh runaway serf who leads the Blackpine Wolves along the old Vilérian trade road through Vristwald."
 tags: [blackpine-wolves, brigand, serf, vrystwald, underworld]
 data:
   icon: icon-person
@@ -420,7 +421,7 @@ Dagbán grew up the second son of a sheepherder in [Thrareth]{.name data-type="p
 
 By fifteen, a cruel streak had surfaced. He began striking his father, then his mother and sister. The village reeve—a scarred former soldier who had served the [[lore-vylarianclt|Vilérian]] garrison—beat him bloody more than once, but punishment only hardened Dagbán's defiance. When the men of the village finally came together to thrash him after he struck his mother in the open square, Dagbán vanished into the deep woods with a bow, a dagger, and a burning hatred for the life he'd left behind.
 
-His years tracking lost sheep through the fog-filled valleys and hiding from chores served him well as a fugitive. He fell in with a roving band of runaway serfs preying on the old imperial trade road that threads through Vristwald toward [[place-vylariargn|Viléria]], and within a season had murdered three of their strongest men in their sleep to seize control. The gang now operates along a stretch of that crumbling road, ambushing merchants and travelers in the shadow of ancient ruins under Dagbán's cold direction.
+His years tracking lost sheep through the fog-filled valleys and hiding from chores served him well as a fugitive. He fell in with a roving band of runaway serfs preying on the old imperial trade road that threads through Vristwald toward [[place-vylariargn|Viléria]], and within a season had taken command of it. The gang now operates along a stretch of that crumbling road, ambushing merchants and travelers in the shadow of ancient ruins under Dagbán's cold direction.
 
 ## Psyche
 
@@ -430,7 +431,7 @@ Dagbán is quiet, watchful, and deliberate in a way that unnerves those around h
 
 ### Motivation
 
-Dagbán craves power and the fear it brings. He never wants to feel helpless again—not under his father's hand, not under the reeve's boot, not under any Vilérian lord's authority. Every robbery, every captive brought low, feeds a hunger that no amount of stolen silver can satisfy. Somewhere beneath the cruelty is a terrified boy who learned that the world only respects strength, and he will never be weak again.
+Dagbán craves power and the fear it brings. He never wants to feel helpless again—not under his father's hand, not under the reeve's boot, not under any Vilérian lord's authority. Every robbery, every captive brought low, feeds a hunger that no amount of stolen silver can satisfy. He answers any show of strength with a harder one.
 
 ### Strengths
 
@@ -438,9 +439,11 @@ He is a skilled fighter, particularly with a bow and in close-quarters melee. Hi
 
 ### Weaknesses
 
-Dagbán suffers from a moderate fear of dogs—a phobia rooted in a childhood mauling by a Vilérian lord's hounds—which can paralyze him at the worst moments. His indecisive will means he is prone to sudden panic when his plans unravel, and his low empathy and comeliness make it nearly impossible for him to operate in civilized settings without drawing suspicion. He is also deeply immoral, which limits his alliances to those who fear him.
+His indecisive will means he is prone to sudden panic when his plans unravel, and his low empathy and comeliness make it nearly impossible for him to operate in civilized settings without drawing suspicion. He is also deeply immoral, which limits his alliances to those who fear him.
 
 ## Social
+
+He keeps no house. Home is wherever [[affiliation-blckpnwlvs|the Blackpine Wolves]] camp among the Vristwald pines, and no village shelters him now.
 
 ### Patrons
 
@@ -457,16 +460,20 @@ He leads a small gang of brigands—runaway Varokh serfs and petty criminals—w
 ## Plot Hooks
 
 Ambush on the Imperial Road
-: Dagbán and his brigands waylay the party while they travel a remote stretch of the old Vilérian trade road through Vristwald. The bandits are well-positioned among the dark pines and crumbling milestones, and fight with desperate ferocity, but Dagbán will flee into the fog-filled valleys if the tide turns against him, leaving his men to die.
+: The party travels a remote stretch of the old Vilérian trade road through Vristwald, where the dark pines, fog-filled valleys and crumbling milestones favor an ambush. The bandits fight with desperate ferocity from both sides of the road.
 
 The Burned Caravan
-: The party discovers a merchant caravan that has been looted and torched along the Vristwald road. Survivors describe a blue-eyed man with a pocked face who seemed to enjoy their suffering. The local Vilérian lord offers a reward for the brigands' capture or proof of their deaths.
-
-The Unwelcome Drinker
-: Dagbán slips into a village tavern in disguise, gathering intelligence about upcoming caravans heading south to Viléria. He strikes up conversation with the party, probing for useful information. If recognized or cornered, he has an escape route planned through the back alley and into the treeline.
+: The party finds a merchant caravan looted and torched along the road. Survivors describe a blue-eyed man with a pocked face who seemed to enjoy their suffering, and the local Vilérian lord offers a reward for proof of the brigands' deaths.
 
 A Mother's Plea
-: An aging Varokh woman from Dagbán's home village approaches the party. She wants her son brought back alive—not for justice, but because she still loves him despite everything. She offers what little she has, and her grief is real. The party must decide whether to honor her wish or take the easier bounty.
+: An aging Varokh woman from a Moktur herding village approaches the party. She wants her son brought back alive, not for justice but because she still loves him. She offers what little she has, and her grief is real.
+
+:::secret {title="What the Game Master knows"}
+Dagbán has a fear of dogs that dates from a mauling by a lord's hounds, and in a tight spot it paralyzes him. When an ambush turns against him he flees into the fog and leaves his men to die. He killed three of the runaway band's strongest men in their sleep to take it over, and the village he fled remembers. Beneath the cruelty is a terrified boy who learned that the world respects only strength.
+
+The Unwelcome Drinker
+: Dagbán slips into a village tavern in disguise to learn which caravans head south to Viléria. He strikes up conversation with the party and probes for what they carry. If he is recognized or cornered, he has an escape planned through the back alley and into the treeline.
 
 Dogs of War
-: A clever reeve has heard of the brigand leader's fear of dogs and proposes using hounds to flush the gang from the forest. The party is hired to accompany the hunt through the ancient pines of Vristwald, but the dense woodland, the fog, and Dagbán's traps make the pursuit treacherous.
+: A reeve hears of the brigand leader's fear of dogs and proposes flushing the gang out with hounds. The party is hired to go with the hunt through the pines, where the fog and Dagbán's traps make the pursuit treacherous.
+:::

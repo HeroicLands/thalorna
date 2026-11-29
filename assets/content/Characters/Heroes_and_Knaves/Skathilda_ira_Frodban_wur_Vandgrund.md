@@ -7,6 +7,7 @@ name:
   en: [the Weasel]
 type: being
 subType: character
+description: "The Blackpine Wolves' scout and knife-fighter, a small, pale Varokh woman the gang calls the Weasel behind her back."
 tags: [blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
@@ -416,7 +417,7 @@ Skathilda ira Frodbán wur Vandgrund is small, pale, and terrifying. She stands 
 
 Skathilda was born the youngest of four children in a woodcutter's family deep in the [[place-vrystwald|Vristwald]] pines. Her father drank, her mother died young, and her three older brothers treated her as a servant and a target. She endured it until she was thirteen, when her eldest brother came home drunk and tried to sell her to a passing [[lore-vylarianclt|Vilérian]] merchant for a cask of wine. She stabbed her brother in the thigh with his own belt knife, fled into the forest, and never went back.
 
-She survived alone in the pines for nearly a year—stealing from traplines, raiding smokehouse stores, sleeping in hollowed logs. A roving band of poachers took her in when they found her half-starved in a snowdrift, and she repaid their charity by learning everything they could teach her about moving unseen, picking pockets, and cutting throats. When the poachers' leader tried to force himself on her two years later, she opened his belly with a skinning knife while he slept and vanished before dawn.
+She survived alone in the pines for nearly a year—stealing from traplines, raiding smokehouse stores, sleeping in hollowed logs. A roving band of poachers took her in when they found her half-starved in a snowdrift, and she repaid their charity by learning everything they could teach her about moving unseen, picking pockets, and cutting throats. When the poachers' leader tried to force himself on her two years later, she left the band in the night.
 
 She joined [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]]'s gang three years ago, drawn by the practical arrangement: safety in numbers, a share of the takings, and no one stupid enough to lay a hand on her twice. Dagbán recognized her value immediately—she is the gang's best scout, its most reliable killer in close quarters, and the member most likely to slit his throat if he ever shows weakness. They maintain a wary mutual respect built on the understanding that each is dangerous to the other.
 
@@ -440,6 +441,8 @@ Her speed, stealth, and ruthlessness make her the most dangerous fighter in the 
 
 ## Social
 
+She keeps no house. Home is wherever [[affiliation-blckpnwlvs|the Blackpine Wolves]] camp among the Vristwald pines, and no village shelters her now.
+
 ## Companions
 
 The Blackpine Wolves. She maintains a functional working relationship with Dagbán based on mutual wariness. She tolerates Thrawald because he is predictable. She openly despises [[being-brunjarskathhel|Brunjár ira Skathhelm wur Druthholt]] for his cowardice and considers the younger members beneath her notice.
@@ -450,15 +453,22 @@ None. Skathilda answers to no one.
 
 ### Enemies
 
-Her surviving brothers, if they still live, would not welcome a reunion. The families of the poacher leader and at least one other man she has killed might seek vengeance if they knew who was responsible. More immediately, her cold manner has made enemies within the gang itself.
+Her surviving brothers, if they still live, would not welcome a reunion. Her cold manner has made enemies within the gang itself.
 
 ## Plot Hooks
 
 The Weasel's Offer
-: Skathilda approaches the party covertly, offering to sell out the Blackpine Wolves' camp location, patrol routes, and Dagbán's habits in exchange for guaranteed safe passage and a modest sum. She is planning to leave the gang anyway and sees an opportunity. Whether she can be trusted is another question entirely.
+: Skathilda approaches the party in secret, offering the Wolves' camp, patrol routes and [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]]'s habits in exchange for safe passage and a modest sum. Whether she can be trusted is another question.
 
-A Knife in the Dark
-: Someone is murdering travelers on the Vristwald road with a single cut to the throat, but the killings don't match the Blackpine Wolves' usual pattern of ambush and robbery. Nothing is stolen. The party investigates and discovers Skathilda has been settling old scores on her own time—the victims are all connected to the men who wronged her in childhood.
+The Cut Throats
+: Someone is killing travelers on the Vristwald road with a single cut to the throat. Nothing is stolen, and the pattern does not match the Wolves' ambushes. The Wolves say it is not their work.
+
+The Poacher's Kin
+: The kin of a poacher leader who was found gutted in his bed years ago hire the party to learn who did it. They have asked in every village between the trade road and the river, and the answer they want is the one they fear.
+
+:::secret {title="What the Game Master knows"}
+The throat-cuts are Skathilda's, and so is the death of the poacher leader, whom she opened with a skinning knife while he slept. Each victim is a man connected to her brothers or to the merchant her eldest brother tried to sell her to, and she kills on her own days, away from the camp. Nothing is stolen because she is not robbing.
 
 The Better Offer
-: A Vilérian merchant guild wants to hire the party to eliminate the Blackpine Wolves, but Skathilda has independently approached the same guild offering to deliver the gang herself—for a price. The party arrives to find the situation more complicated than a simple bandit hunt, and must decide whether to work with, against, or around the most dangerous member of the gang.
+: A Vilérian merchant guild hires the party to destroy the Wolves, and Skathilda has already approached the same guild offering to deliver the gang herself for a price. The party arrives to find the situation more complicated than a bandit hunt, and must decide whether to work with her, against her or around her.
+:::

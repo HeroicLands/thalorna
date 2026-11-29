@@ -3,6 +3,7 @@ shortcode: dmvthflknstn
 name: {full: Domvith ira Harskorn wur Falkenstein, given: Domvith, clan: Harskorn}
 type: being
 subType: character
+description: "A spear fighter and woodsman of Falkenstein who holds the crossing's watches under younger captains; the village tells his tale twice at the winter fire."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
   icon: icon-person

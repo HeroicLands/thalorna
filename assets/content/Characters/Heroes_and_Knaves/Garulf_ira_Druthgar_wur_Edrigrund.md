@@ -3,6 +3,7 @@ shortcode: grlfdrthgr
 name: {full: Garulf ira Druthgar wur Edrigrund, given: Garulf, clan: Druthgar}
 type: being
 subType: character
+description: "A huge Varokh sellsword who has served as the Tamzir's muscle for eight years and carries a battleaxe he calls Vara."
 tags: [tamzir-crew, soldiery]
 data:
   banner: tamzirbnr
@@ -12,7 +13,7 @@ data:
   occupation: Sellsword
   lore: []
   culture: varokhiclt
-  homes: [vrystwald]
+  homes: [taruzelrgn]
   affiliations: {thetamzir: {rank: 2}, vrystwldtrbs: {rank: 3}}
   gender: male
   species: humanflk
@@ -446,7 +447,7 @@ Garulf's career as a freelance thug came to an abrupt end when a robbery went ca
 
 ### Aboard the Tamzir
 
-Garulf has been the Tamzir's muscle for eight years. He is not particularly loyal to [[being-zbzmjkdn|Zabuzum Jakuduni]], known as Bu, or to the crew—he is loyal to the coin, to regular meals, and to a place to sleep where nobody is trying to arrest him. But over the years, something has shifted. The crew has become, against his will and his better judgment, something resembling a family. He would never admit this, and he continues to grumble about pay and threaten to leave for better offers. But he has had better offers, and he is still here.
+Garulf has been the Tamzir's muscle for eight years. He is not particularly loyal to [[being-zbzmjkdn|Zabuzum Jakuduni]], known as Bu, or to the crew—he is loyal to the coin, to regular meals, and to a place to sleep where nobody is trying to arrest him. He grumbles about pay and threatens to leave for better offers, and he is still here.
 
 ## Psyche
 
@@ -456,7 +457,7 @@ Garulf is crude, blunt, self-interested, and perpetually dissatisfied with his c
 
 ### Motivation
 
-Coin. Comfort. Survival. Garulf's motivations are refreshingly uncomplicated. He wants to be paid, fed, and left alone. He does not have causes or ideals. He has needs, and he meets them through the application of violence and intimidation. Beneath this, there is something he would never acknowledge: the need to belong somewhere, to matter to someone, even if that someone is a crew of misfits on a leaky ship.
+Coin. Comfort. Survival. Garulf's motivations are refreshingly uncomplicated. He wants to be paid, fed, and left alone. He does not have causes or ideals. He has needs, and he meets them through the application of violence and intimidation.
 
 ### Strengths
 
@@ -467,6 +468,8 @@ Garulf is a devastating fighter—one of the most dangerous individuals on the [
 Garulf is selfish, morally flexible, and unreliable when his interests conflict with the crew's. He has betrayed partners before and everyone aboard knows it. His abrasive personality creates friction, and his lack of education and social refinement limit his usefulness in any situation requiring subtlety. He drinks heavily and gambles poorly.
 
 ## Social
+
+Garulf keeps no house ashore. The [[affiliation-thetamzir|Tamzir]] has been his only home since he left the Vristwald.
 
 ### Patrons
 
@@ -483,10 +486,18 @@ Crewman of the **Tamzir**. No other formal affiliations. He maintains a grudging
 ## Plot Hooks
 
 Vara's Origin
-: Someone recognizes Garulf's beloved battleaxe and claims it was stolen from a Vristwald clan chief's tomb. The claim may be legitimate—Garulf won the axe in a card game years ago and never asked its history. Now a Varokh war party wants it back, and they do not care about the niceties of possession.
+: Someone recognizes Garulf's battleaxe and claims it was taken from a Vristwald clan chief's tomb. A Varokh war party wants it back, and its members do not care about the niceties of possession.
 
 Blood Debt
-: The partner Garulf abandoned during the botched robbery survived, served time, and has spent years tracking Garulf down. Now free and vengeful, this former associate knows every port the Tamzir visits and is closing in.
+: The partner Garulf left behind in a failed robbery survived, served his time and has spent years tracking him. Now free, the man knows every port the Tamzir visits and is closing in.
 
-Better Offer
-: A rival captain offers Garulf triple his current pay to betray the Tamzir—specifically, to put the ship in a particular location at a particular time. The money is tempting. But the rival's employer is connected to the [[affiliation-ordoarcanis|Thordimalon]], and the real target is [[being-cibelasrnt|Kivella Serenthis]]. Garulf must decide what he is willing to sell and what he is not.
+A Better Offer
+: A rival captain offers Garulf triple his pay to put the Tamzir in a particular place at a particular time. The money is tempting, and the crew has begun to notice that he has stopped complaining about the rate.
+
+:::secret {title="What the Game Master knows"}
+Over the years the crew has become, against his will and his better judgment, something resembling a family. Garulf needs to belong somewhere and to matter to someone, and he has had better offers and refused them. He would never say so.
+
+Garulf won the axe at cards and never asked its history. The claim is true: it came from a chief's tomb, and the man who lost it to him had sold it with a clear conscience. The war party will not stop at asking.
+
+The rival captain's employer is tied to [[affiliation-ordoarcanis|the Thordimalon]], and the real target of the offer is [[being-cibelasrnt|Kivella Serenthis]]. Garulf must decide what he is willing to sell and what he is not.
+:::

@@ -8,6 +8,7 @@ name:
   varo: [bludtusk barsk, thornak ira mahnlin]
 type: being
 subType: character
+description: "A Hrodthúl of Eichengrund who leads the village's hunting band under its boar totem and is known beyond it by the byname Bludtusk Barsk, the bloody tusk of the boar."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
   icon: icon-person
@@ -461,7 +462,7 @@ sohl:
 
 ![[thrnkbldtscbr|Thornak Bludtusk Barsk]]{float=top-left}
 
-Thornak is a hulking figure, standing at 6'6" and weighing around 270 pounds, with a body built for battle. His skin is pale and scarred from countless battles, and his long, untamed reddish-brown hair falls wildly over his shoulders, often tied back with leather straps. His fierce dark brown eyes reflect a primal rage that he channels in combat, and his face is adorned with ritualistic scars, including a prominent one across his nose. His heavy jaw is framed by a thick beard, also reddish-brown, that he keeps long and untrimmed. Thornak wears furs and hides, practical for the harsh environment of the [[affiliation-vrystwldtrbs|Vristwald tribes]], and he wields a massive boar spear, a symbol of [[place-eichengrnd|Eichengrund]]’s boar wesk, along with a bone-handled axe.
+Thornak is a very large man, six and a half feet tall and heavy through the shoulders, with pale skin scarred by old fights and long, untamed reddish-brown hair that he ties back with leather straps. His eyes are dark brown. A thick reddish beard, long and untrimmed, frames a heavy jaw, and ritual scars mark his face, among them a deep one across the nose. He dresses in furs and hides and carries a boar spear, the sign of Eichengrund's boar totem, with a bone-handled axe at his belt. He speaks plainly, and when he sings the voice that comes out of him is deep, clear and unexpectedly beautiful.
 
 # Dossier {#dossier}
 
@@ -584,83 +585,31 @@ Captain [[being-cuthwincoldw|Mildwald Koldwik]]
 : A southern military commander who has been leading expeditions into Vristwald territory. Koldwik views the Vristwalds as backward savages standing in the way of civilization’s progress. His raids have been particularly destructive, and he has gained a reputation for cruelty, often executing captured Vristwalds to instill fear.
 
 [[affiliation-sonsmuspell|The Sons of Eldheim]]
-: This Black Flame military order seeks to seize Varokhi lands in Vristwald as a route into the Nordlands. Its Blazewarden [[being-sirethoskhol|Sirethos]] has personally sworn to burn the Vristwald forests and offer the villages' Shamans as sacrifices to [[lore-ustarondty|Ústaron]]. Thornak has clashed with Sirethos's forces on several occasions, but the Sons are numerous and well armed, making them a deadly threat.
+: This Black Flame military order seeks to seize Varokhi lands in Vristwald as a route into the Nordlands. Its Blazewarden [[being-sirethoskhol|Sirethos Kolsamis]] has personally sworn to burn the Vristwald forests and offer the villages' Shamans as sacrifices to [[lore-ustarondty|Ústaron]]. Thornak has clashed with Sirethos's forces on several occasions, but the Sons are numerous and well armed, making them a deadly threat.
+
+[[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]]
+: Eichengrund's War Chief, whose seat his hunting band's leader might one day hold. She needs his hunters for the village's defense, and his ambition makes him her best captain and her likeliest successor.
 
 Sigulf the Crowcaller
 : The tribe's shaman who believes that Thornak’s connection to the Boar Spirit is outdated and that Eichengrund must embrace a new path of survival through cunning and deception. Sigulf emphasizes his connection to the spirit world to create awe and fear in the tribespeople. While not an outright enemy yet, Sigulf’s growing power threatens Thornak’s ambition to lead the Eichengrund tribe and win wider allegiance beyond the temporary command Varokhi custom permits.
 
 ## Plot Hooks
 
-The barrow stories below are adventure possibilities, not established accounts of a shared Varokhi past. Thornak’s visions and the spirits’ claims can be mistaken or deceptive; discovering what is true is part of play. Seeking ancestral power for battle also breaches the ordinary prohibition on questioning the dead about combat or revenge, giving Eichengrund’s Weskár grounds to oppose his quest.
+The Crow's Followers
+: Sigulf the Crowcaller gathers households around his claim that Eichengrund should take the crow for its totem. A village keeps one totem, and the boar's rites fall due at the next hunt. Thornak asks the party to hear what Sigulf teaches in the groves before the village is asked to choose.
 
-War with the Sons
-: The [[affiliation-sonsmuspell|Sons of Eldheim]] plan a larger invasion of Vristwald, and Thornak must lead his people in a desperate defense. Players could assist the villages, raid the Sons' camps, or confront Blazewarden Sirethos in a climactic battle.
+The Sons at the Ford
+: The [[affiliation-sonsmuspell|Sons of Eldheim]] burn a village two days from Eichengrund, and its survivors arrive at the palisade. Thornak wants the muster called now. [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]] holds that the neighboring villages' elders must agree to a joint response first, and every day of waiting is another day of smoke. Meanwhile Captain [[being-cuthwincoldw|Mildwald Koldwik]]'s company raises a post on a ridge sacred to the boar and cuts the groves around it, and Thornak intends to burn it.
 
-Rivalry of the Crow
-: As Sigulf gathers power, the rivalry between him and Thornak could erupt into a full-blown conflict that threatens the unity of the Eichengrund tribe. Players may have to choose sides, either supporting Thornak’s vision of strength through the Boar Spirit or aiding Sigulf in his quest for a new path.
+The Barrow Road
+: Thornak means to seek the Forgotten Barrows and ask the first ancestors for strength against the Sons. Eichengrund's Weskár holds that questioning the dead about combat or revenge breaches the ordinary prohibition and opposes the journey. Thornak asks the party to guide him on a road no one in the village has walked.
 
-The Curse of the Ancients
-: Thornak has long believed that the Forgotten Barrows hold the key to unlocking ancient power. However, the spirits of the barrows are not at rest. When Thornak and his companions disturb the tombs, they awaken an ancient curse that binds the living and the dead. The spirits of long-dead Vristwalds now roam the wilderness, attacking villages and turning nature itself against Thornak’s tribe.
+A Voice at the Gathering
+: Athalwa's rivals tell Thornak that the Mahnlin would be heard at the next gathering of elders if his band stood with them. He has not answered, and he asks the party what the Mahnlin gain and lose by it.
 
-    To break the curse, Thornak must uncover the truth behind the spirits’ anger—whether these ancestors were betrayed by their own people, or made a pact with a dark force. Players must investigate sacred sites and ancient ruins scattered across Vristwald territory, piecing together a long-forgotten betrayal. Thornak’s success could lead to the spirits blessing him with their power—or cursing him with their eternal wrath.
-
-    Key Challenges
-    : Confronting malevolent spirits, comparing remembered burial songs and conflicting oral accounts, passing the dangerous traps in the barrows, and negotiating with the spirits to uncover the truth.
-
-    Potential Rewards
-    : The spirits grant Thornak the [Totemic Rite of the Ancients]{.name data-type="lore/custom"}, allowing him to call upon the collective strength of long-dead warriors in battle, or bestow him with the [Eyes of the Spirits]{.name data-type="mysticalability"}, which allow him to see into the spirit world.
+:::secret {title="What the Game Master knows"}
+The spirits that answer at the barrows call themselves the Khern and claim a blood pact with those buried there. Thornak has only their word for it, and what they offer, power over the wilderness for his blood, would bind him to them. The ancestors' own account of the barrows is different, and none of the village's songs agrees with another about it.
 
 The Blood Pact
-: As Thornak ventures deeper into the Forgotten Barrows, spirits calling themselves the [Khern]{.name data-type="being/creature"} claim that those buried there made a blood pact with them. They describe themselves as ancient forest rulers, but Thornak has only their word for this history. In their account, blood sealed the pact and bought power over nature at the cost of freedom.
-
-    Thornak now faces a dilemma: he can restore the ancient blood pact by offering his own blood to the Khern, which will grant him power over the wilderness beyond any other, but at a steep price. The Khern will demand servitude, and Thornak can submit to their will or defy them.
-
-    Key Challenges
-    : Navigating the barrows, uncovering the nature of the blood pact, resisting or succumbing to the will of the Khern spirits, and making a sacrificial offering in the depths of the barrows.
-
-    Potential Rewards
-    : If Thornak submits, he gains the [Mark of the Khern]{.name data-type="mysticalability"}, allowing him to summon powerful nature spirits to fight alongside him. If he refuses, he may uncover the [Rite of Defiance]{.name data-type="lore/custom"}, which gives him the ability to bend the natural world to his will without being bound by the Khern.
-
-[Trial of the First Shaman]{.name data-type="lore/custom"}
-: A spirit in the deepest chamber of the Forgotten Barrows claims to be the [First Shaman]{.name data-type="being/creature"} and the greatest warrior-shaman in Vristwald history. Its identity and claim to speak for every village are unverified. The spirit promises that whoever proves themselves worthy by completing the Trial of the First Shaman can inherit the full power of their village’s wesk, in Thornak’s case Eichengrund’s boar, granting him incredible strength and the ability to control the boars of the forest.
-
-    To complete the trial, Thornak must perform ancient rites, battle the spiritual manifestations of the First Shaman, and endure immense physical and spiritual hardship. The spirits of the Boar will test his strength and also his wisdom and compassion.
-
-    Key Challenges
-    : The trial involves entering the spirit world and battling the Boar Spirit, enduring visions of past and future battles, and making sacrifices to prove his worth. The final test involves a duel with the spectral form of the First Shaman.
-
-    Potential Rewards
-    : If successful, Thornak will earn the [Boar’s Mantle]{.name data-type="miscgear"}, a sacred artifact that grants him increased physical power and the ability to shapeshift into the form of a fierce boar. He also gains the [Blessing of the Wild]{.name data-type="mysticalability"}, allowing him to commune with boars.
-
-[The Sacred Pools of Véthengrund]{.name data-type="place/feature"}
-: The Sacred Pools of [[place-vethengrund|Véthengrund]] are a series of ancient, hidden springs believed to be the dwelling places of water spirits who are said to possess knowledge of the natural world and the secrets of immortality. Legends tell that bathing in the waters of Véthengrund can cleanse the soul and grant visions of the future, as well as empower a warrior with deep wisdom.
-
-    Thornak could undertake a pilgrimage to these pools to seek greater insight into the spirits. However, the pools are guarded by nature spirits, and gaining access requires performing a complex series of rituals, offerings, and trials to prove one’s worth.
-
-    Key Challenges
-    : Performing purification rituals, solving riddles posed by water spirits, and overcoming the natural obstacles surrounding the pools. Thornak may need to defeat rivals who also seek to gain the pools' blessings.
-
-    Potential Rewards
-    : Thornak gains the **Gift of Foresight**, allowing him to see visions of possible future events, or the **Waters of Vitality**, a power that grants him enhanced physical regeneration and the ability to heal others.
-
-Spirit Hunt
-: Thornak receives a vision from the Boar Spirit, commanding him to undertake a **spirit hunt**, a sacred rite that requires him to track and defeat a powerful, elusive beast deep within the forests of Vristwald. This beast, known as the [Grimstalker]{.name data-type="being/creature"}, is a massive creature that carries both the savagery and mystery of the wilderness. Thornak believes that consuming the heart of the Grimstalker can grant him immense power, as well as a deeper connection to the spirits of the forest.
-
-    The hunt takes Thornak far from his tribal lands into uncharted forests, where the denizens of the wild rule. The Grimstalker is no ordinary beast—it is as much a spirit as it is flesh, capable of vanishing into the trees and striking without warning. To survive the hunt, Thornak will need to rely on both his physical strength and his connection to the Boar Spirit.
-
-    Key Challenges
-    : Tracking the Grimstalker through dense, treacherous wilderness, battling rival hunters and territorial beasts, and facing the forest’s trials to prove his worth. The Grimstalker is highly intelligent and will not be easy prey.
-
-    Potential Rewards
-    : If Thornak succeeds, he gains the [Spiritheart]{.name data-type="mysticalability"}, which grants him the ability to enter the spirit world, communicating directly with the spirits of the wild. He may also gain the [Beastcaller’s Gift]{.name data-type="mysticalability"}, which allows him to summon and control powerful beasts during battle.
-
-[The Sundered Talisman]{.name data-type="miscgear"}
-: During a ritual, Thornak experiences a vision of the Sundered Talisman—an artifact he interprets as a symbol of unity among the Vristwald villages. His vision shows it breaking in battle and its pieces scattering across the wilderness. The tellings of [[lore-skathhrethlss|the Loss of the Legion at Skathhreth]] say the elders broke it themselves at [[place-waldburg|Waldburg]], the spring after [[place-skathhreth|Skathhreth]], so that no War Chief could keep a common command, and they disagree about everything after that; Thornak's vision agrees with none of them. He hopes reassembling it can win other villages’ allegiance; neither the vision nor possession of a relic gives him authority over them.
-
-    However, the pieces of the talisman are jealously guarded by rivals, powerful spirits, and even southern warlords who have stolen these fragments as trophies. Thornak’s quest to reassemble the totem will take him to the farthest reaches of Vristwald territory and beyond, forcing him to confront old enemies and forge new alliances.
-
-    Key Challenges
-    : Recovering each fragment of the Sundered Talisman will involve defeating powerful guardians, solving ancient riddles, and crossing dangerous territories. Thornak will need to confront his rival, Sigulf the Crowcaller, who holds the final piece of the talisman and seeks to claim its power for himself.
-
-    Potential Rewards
-    : The restored talisman could grant the [Spirit of Unity]{.name data-type="mysticalability"}, a supernatural bond through which willing warriors share strength during a common defense. Their villages’ elders still decide whether to appoint Thornak to temporary command, which ends with the response. Any power to invoke another village’s rites depends on that village and its spirit accepting him; lasting allegiance remains his hope, not a promised reward.
+: In the deepest chamber of the barrows the Khern show Thornak what the pact would cost. He can refuse and be cursed, offer his blood and serve, or find a third way that costs the village something else. There he also sees the Sundered Talisman break and its pieces scatter. The tellings say the elders broke it themselves at [[place-waldburg|Waldburg]] so that no War Chief could keep a common command, and his vision agrees with none of them. Possession of a relic gives him no authority over the villages.
+:::
