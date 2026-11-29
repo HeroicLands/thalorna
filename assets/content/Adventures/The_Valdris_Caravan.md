@@ -9,13 +9,13 @@ data:
   parents: []
   locations: [ravenswood]
   cast: [orshkrnlkt, zhambelinake, bruzanazghig, shdwstlk]
-  factions: [byzarianlg, blackflame]
+  factions: [byzarianlg, blackflame, rvnswdbrgnds]
   follows: []
   party: {size: null, archetypes: []}
   packFolder: adventures
 ---
 
-Three weeks ago a shipment of [Merchant House Valdris]{.name data-type="affiliation/venture"}, eight wagons of the house's most valuable goods, went into [[place-ravenswood|Ravenswood]] on a road [[being-orshkrnlkt|Órashkar Naulakit]] has driven a hundred times, and it never came out the other side. Nobody has found a wheel, a body or a broken harness. The house blames the [Ravenswood Brigands]{.name data-type="affiliation/criminal"}, who have hunted Órashkar's loads ever since he refused them their tribute. Órashkar searched the road himself and found nothing a band of brigands leaves behind. Now the house that was to receive the load has taken its loss to an arbitrator, and the hearing sits in Krisamar in ten days. House Valdris means to answer it by naming the brigands, because a load taken by raiders on the agreed road is a loss the two houses share, and it has hired armed men to go into the wood and take its goods back from them.
+Three weeks ago a shipment of [Merchant House Valdris]{.name data-type="affiliation/venture"}, eight wagons of the house's most valuable goods, went into [[place-ravenswood|Ravenswood]] on a road [[being-orshkrnlkt|Órashkar Naulakit]] has driven a hundred times, and it never came out the other side. Nobody has found a wheel, a body or a broken harness. The house blames the [[affiliation-rvnswdbrgnds|Ravenswood Brigands]], who have hunted Órashkar's loads ever since he refused them their tribute. Órashkar searched the road himself and found nothing a band of brigands leaves behind. Now the house that was to receive the load has taken its loss to an arbitrator, and the hearing sits in Krisamar in ten days. House Valdris means to answer it by naming the brigands, because a load taken by raiders on the agreed road is a loss the two houses share, and it has hired armed men to go into the wood and take its goods back from them.
 
 ## Overview {#overview}
 
@@ -287,6 +287,9 @@ Read or paraphrase:
 
 [[being-shdwstlk|Shadowstalker]]
 : the spirit that hunts the brigands of the wood
+
+[[affiliation-rvnswdbrgnds|Ravenswood Brigands]]
+: the bandits of the wood, blamed for the loss
 
 [[affiliation-blackflame|The Black Flame]]
 : the faith of destructive fire, strong in the eastern hinterland

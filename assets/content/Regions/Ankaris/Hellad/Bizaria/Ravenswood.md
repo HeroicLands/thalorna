@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-Ravenswood lies along the eastern trade routes of [[place-byzariargn|Bizaria]], and it gives its name to the men who live off those routes: **the [Ravenswood Brigands]{.name data-type="affiliation/criminal"}**, a loose confederation of bandits who target merchant caravans and demand tribute for safe passage. A teamster who drives the eastern roads either pays them or plans around them.
+Ravenswood lies along the eastern trade routes of [[place-byzariargn|Bizaria]], and it gives its name to the men who live off those routes: **the [[affiliation-rvnswdbrgnds|Ravenswood Brigands]]**, a loose confederation of bandits who target merchant caravans and demand tribute for safe passage. A teamster who drives the eastern roads either pays them or plans around them.
 
 ## The Vendetta
 
@@ -28,6 +28,9 @@ Ravenswood lies along the eastern trade routes of [[place-byzariargn|Bizaria]], 
 
 [[place-byzariargn|Bizaria]]
 : the region whose trade routes run past it
+
+[[affiliation-rvnswdbrgnds|Ravenswood Brigands]]
+: the bandits who hold the wood
 
 [[scenario-vldrscrvn|The Valdris Caravan]]
 : the adventure of the shipment that vanished in the wood

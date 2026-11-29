@@ -142,7 +142,7 @@ WHERE type = 'being'
 ORDER BY name.full COLLATE NOCASE
 ```
 
-In the Eastern March, [[being-arshzrktkls|Árshazur Gavios]] has held a garrison captaincy for a decade, and the mercenary [[being-lofrflmds|Lofáhr Vuzaghios]] has taken the League's silver for twenty years. [[being-orshkrnlkt|Órashkar Naulakit]], a teamster of Krisamar, refused to pay the [Ravenswood Brigands]{.name data-type="affiliation/criminal"} their tribute on the eastern routes and has been paying for it since.
+In the Eastern March, [[being-arshzrktkls|Árshazur Gavios]] has held a garrison captaincy for a decade, and the mercenary [[being-lofrflmds|Lofáhr Vuzaghios]] has taken the League's silver for twenty years. [[being-orshkrnlkt|Órashkar Naulakit]], a teamster of Krisamar, refused to pay the [[affiliation-rvnswdbrgnds|Ravenswood Brigands]] their tribute on the eastern routes and has been paying for it since.
 
 ## Ways In
 

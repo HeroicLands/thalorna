@@ -527,7 +527,7 @@ Lady Merchant [[being-bruzanazghig|Bruzanaz Ghigidek]]
 
 ### Enemies
 
-[The [[place-ravenswood|Ravenswood]] Brigands]{.name data-type="affiliation/criminal"}
+[[affiliation-rvnswdbrgnds|The Ravenswood Brigands]]
 : A loose confederation of bandits who have targeted merchant caravans throughout the eastern trade routes; Órashkar famously refused their demands for tribute, leading to an ongoing vendetta that has made those routes increasingly dangerous for his shipments.
 
 Merchant [Castellan Thorne]{.name data-type="being/npc"}

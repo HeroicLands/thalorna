@@ -135,6 +135,9 @@ The eastern hinterland is the region's open danger, and [[affiliation-blackflame
 [[place-trianthion|Trianthion]], [[place-ravenswood|Ravenswood]]
 : the village of the massacre and the brigands' wood
 
+[[affiliation-rvnswdbrgnds|Ravenswood Brigands]]
+: the bandits who take tribute on the eastern routes
+
 [[skill-byzarnlng|Bizarian Language]]
 : the trade tongue
 
