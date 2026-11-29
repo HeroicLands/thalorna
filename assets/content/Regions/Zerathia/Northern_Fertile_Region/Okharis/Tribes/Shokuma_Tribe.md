@@ -50,6 +50,25 @@ data:
   seat: shokumavlg
   population: {actual: 120000}
   territorial_population: {actual: 120000}
+  settlements:
+    - settlement: Thangelu Lemin
+      polity: affiliation-shokumatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 150}
+      market: local
+      notes: "The Sweet Tree. A forest village of honey-gatherers who climb the canopy for wild comb and render it into the beeswax the temples burn."
+    - settlement: Ngoru Ombing
+      polity: affiliation-shokumatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 120}
+      market: local
+      notes: "River of the Forest. A village of dugout canoes on a river that winds through the forest toward the rainforest."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk, zohira]
   parents: [okharis]

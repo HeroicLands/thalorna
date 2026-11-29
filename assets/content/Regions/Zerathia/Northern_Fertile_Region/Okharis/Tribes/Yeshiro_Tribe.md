@@ -50,6 +50,25 @@ data:
   seat: yeshirovlg
   population: {actual: 130000}
   territorial_population: {actual: 130000}
+  settlements:
+    - settlement: Thangelu Mboloring
+      polity: affiliation-yeshirotrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 200}
+      market: local
+      notes: "Tree of Leather. A village on the forest margin that strips acacia bark for the tanning pits."
+    - settlement: Ombe Mboloring
+      polity: affiliation-yeshirotrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 150}
+      market: local
+      notes: "Forest of Leather. A tanners' village whose pits sit downwind of the houses, where the plains tribes' hides come in and leave as leather for Kuyoro."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: [okharis]

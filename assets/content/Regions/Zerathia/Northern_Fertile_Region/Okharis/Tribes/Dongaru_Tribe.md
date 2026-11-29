@@ -50,6 +50,25 @@ data:
   seat: dongaruvlg
   population: {actual: 150000}
   territorial_population: {actual: 150000}
+  settlements:
+    - settlement: Ombe Nkarking
+      polity: affiliation-dongarutrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 250}
+      market: local
+      notes: "Forest of the Coal. A charcoal-burners' village on the forest margin, whose earth-covered stacks smolder in the clearings and whose charcoal goes to the temple smithies by way of Mbuloro."
+    - settlement: Ombe Thangoring
+      polity: affiliation-dongarutrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 180}
+      market: local
+      notes: "Forest of Wood. A timber village on the southern forest edge, where the households fell the hardwoods for the building work of the temple-cities."
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [okharis]

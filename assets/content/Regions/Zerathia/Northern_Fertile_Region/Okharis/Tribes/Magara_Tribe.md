@@ -50,6 +50,25 @@ data:
   seat: magaravlg
   population: {actual: 220000}
   territorial_population: {actual: 220000}
+  settlements:
+    - settlement: Khuthin Vuthring
+      polity: affiliation-magaratrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Plain of Battle. A horse-breeding village on the open grassland, whose riders go out under the War-Leader."
+    - settlement: Thokili Ngorening
+      polity: affiliation-magaratrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 200}
+      market: local
+      notes: "Hill of the Wind. A village whose paddocks run out onto the grassland, where the young horses are broken before they go to the fair at Zendari."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk, shengelspr]
   parents: [okharis]

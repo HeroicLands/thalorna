@@ -218,7 +218,13 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
         ),
         "0e5519f5591f21f6f82d34e6a3ed95541a68ae0ed46b3cdf420044fe74690615",
     );
-    const beforeData = { ...note.fm.data, words: words.slice(0, 85), fields: fields.slice(0, -1) },
+    // The original note: its first words and fields, and the register before the settlement rows.
+    const beforeData = {
+            ...note.fm.data,
+            words: words.slice(0, 85),
+            fields: fields.slice(0, -1),
+            register: historicalRegister(note.fm.data.register, settlementRegisterRows()),
+        },
         before = pieceGlosses(beforeData),
         after = pieceGlosses(note.fm.data),
         forms = new Set();
@@ -383,14 +389,46 @@ const approvedRegisterRows = () => [
     { name: "Tarembe", tongue: "okharik" },
     { name: "Thumbel", tongue: "okharik" },
     { name: "Ukhedo", tongue: "okharik" },
+    ...settlementRegisterRows(),
 ];
+/** Settlement names coined for the Okharis tables, each a head word and a word of belonging. */
+const settlementRegisterRows = () =>
+    [
+        ["Thokili Zheking", ["thokili", "zheku", "-ing"]],
+        ["Yenor Zhabing", ["yenor", "zhab-", "-ing"]],
+        ["Ngorelku Ngweloring", ["ngorelku", "ngweloru", "-ing"]],
+        ["Ombe Vuthring", ["ombe", "vuthr-", "-ing"]],
+        ["Ndozhoru Nkaring", ["ndozhoru", "nkaru", "-ing"]],
+        ["Ombelu Shimbing", ["ombelu", "shimb-", "-ing"]],
+        ["Ombe Nkarking", ["ombe", "nkarku", "-ing"]],
+        ["Ombe Thangoring", ["ombe", "thangoru", "-ing"]],
+        ["Ngorelu Khubeling", ["ngorelu", "khubelu", "-ing"]],
+        ["Ombelu Meboruling", ["ombelu", "meborulu", "-ing"]],
+        ["Ngoru Pembomeling", ["ngoru", "pembomelu", "-ing"]],
+        ["Ngoru Thangeling", ["ngoru", "thangelu", "-ing"]],
+        ["Khuthin Vuthring", ["khuthin", "vuthr-", "-ing"]],
+        ["Thokili Ngorening", ["thokili", "ngorenu", "-ing"]],
+        ["Ngoru Ngweloring", ["ngoru", "ngweloru", "-ing"]],
+        ["Thokenu Nkareming", ["thokenu", "nkaremu", "-ing"]],
+        ["Thangelu Lemin", ["thangelu", "lemin"]],
+        ["Ngoru Ombing", ["ngoru", "ombe", "-ing"]],
+        ["Khuthin Nkombiring", ["khuthin", "nkombira", "-ing"]],
+        ["Ngorelu Zhebething", ["ngorelu", "zhebethu", "-ing"]],
+        ["Thokili Pembening", ["thokili", "pembenu", "-ing"]],
+        ["Khuthin Pembiling", ["khuthin", "pembilu", "-ing"]],
+        ["Ombelu Pembiling", ["ombelu", "pembilu", "-ing"]],
+        ["Thangelu Mboloring", ["thangelu", "mboloru", "-ing"]],
+        ["Ombe Mboloring", ["ombe", "mboloru", "-ing"]],
+        ["Ngoru Ngemboring", ["ngoru", "ngemboru", "-ing"]],
+        ["Ombelu Ngembeling", ["ombelu", "ngembelu", "-ing"]],
+    ].map(([name, built]) => ({ name, tongue: "okharik", built }));
 /**
- * The register without the approved additions. Each approved row must appear once with exactly
- * its name and tongue; every other row stays in place and in order.
+ * The register without the given approved additions, by default all of them. Each approved row
+ * must appear once exactly as fixed; every other row stays in place and in order.
  */
-function historicalRegister(register) {
+function historicalRegister(register, additions = approvedRegisterRows()) {
     const rows = [...register];
-    for (const approved of approvedRegisterRows()) {
+    for (const approved of additions) {
         const at = rows.flatMap((r, i) => (r?.name === approved.name ? [i] : []));
         if (at.length === 0) throw new Error(`missing approved register row ${approved.name}`);
         if (at.length > 1) throw new Error(`duplicate approved register row ${approved.name}`);
@@ -417,11 +455,54 @@ function originalDigest(fm) {
 }
 const cloneFm = () => structuredClone(note.fm);
 const approvedNames = new Set(approvedRegisterRows().map((r) => r.name));
-test("Okharik register additions are exactly the approved twelve rows", () => {
-    assert.equal(approvedRegisterRows().length, 12);
+test("Okharik register additions are exactly the approved rows", () => {
+    assert.equal(approvedRegisterRows().length, 12 + settlementRegisterRows().length);
     assert.equal(originalDigest(note.fm), ORIGINAL_DIGEST);
     const present = note.fm.data.register.filter((r) => approvedNames.has(r.name));
     assert.deepEqual(present.map((r) => r.name).sort(), [...approvedNames].sort());
+});
+/** The reviewed meaning of every piece the settlement names are built from. */
+const SETTLEMENT_PIECE_MEANINGS = {
+    "-ing": "of it, belonging to it; set after the word it qualifies",
+    khubelu: "clay; fine earth molded when wet and fired hard",
+    khuthin: "a plain; broad flat open land",
+    lemin: "sweet in taste, as honey is",
+    mboloru: "leather; animal skin prepared for use by tanning or another curing process",
+    meborulu: "a jar; a broad-mouthed storage vessel",
+    ndozhoru: "a gate; a closure across an entrance in a fence or wall",
+    ngembelu: "cloth; woven fabric",
+    ngemboru: "thread; a fine spun line used for weaving or sewing",
+    ngorelku: "a shore; the edge where land meets a sea or lake",
+    ngorelu: "a stream; a small natural flowing watercourse",
+    ngorenu: "wind; moving air",
+    ngoru: "a river",
+    ngweloru: "a fish",
+    nkaremu: "smoke",
+    nkarku: "a coal; a lump of carbon fuel or a glowing ember",
+    nkaru: "flame, fire",
+    nkombira: "the cattle, the herd",
+    ombe: "a forest",
+    ombelu: "an abode; a house or home",
+    pembenu: "grass",
+    pembilu: "a seed",
+    pembomelu: "a fruit; a seed-bearing part of a plant, especially one eaten",
+    "shimb-": "to gleam yellow; gold",
+    thangelu: "a tree",
+    thangoru: "wood; the material of a tree's trunk and branches",
+    thokenu: "a valley; low land between higher slopes",
+    thokili: "a hill; a rounded or sloping natural rise of land",
+    "vuthr-": "to clash in the battle line",
+    "zhab-": "to trade",
+    zhebethu: "milk",
+    zheku: "light",
+    yenor: "a path, a way",
+};
+test("Okharik settlement names are built from pieces with their reviewed meanings", () => {
+    const meaning = pieceGlosses(note.fm.data);
+    const pieces = new Set(settlementRegisterRows().flatMap((r) => r.built));
+    assert.deepEqual([...pieces].sort(), Object.keys(SETTLEMENT_PIECE_MEANINGS).sort());
+    for (const piece of pieces)
+        assert.equal(meaning(piece), SETTLEMENT_PIECE_MEANINGS[piece], piece);
 });
 test("Okharik register rejects approved rows that are missing, duplicated, misspelled or altered", () => {
     const at = (fm, name) => fm.data.register.findIndex((r) => r.name === name);

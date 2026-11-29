@@ -6136,6 +6136,12 @@ data:
     - {name: Keeper of the Stores, tongue: translation}
     - {name: Bethua, tongue: bethuan}
     - {name: Bizaria, tongue: byzarian}
+    - {name: Elaísa, tongue: bethuan, built: [elaís-, -a]}
+    - {name: Fréla, tongue: bethuan, built: [frél-, -a]}
+    - {name: Spórira, tongue: bethuan, built: [spór-, -ira]}
+    - {name: Thérisira, tongue: bethuan, built: [théris-, -ira]}
+    - {name: Ághrira, tongue: bethuan, built: [ághr-, -ira]}
+    - {name: Ghimarira, tongue: bethuan, built: [ghimar-, -ira]}
   retired:
     - {form: Altinkale, instead: Krusteikhos, why: a town named with an Earth phrase}
     - {form: Altinkalan, instead: Krustéikhian, why: the demonym of a retired name}

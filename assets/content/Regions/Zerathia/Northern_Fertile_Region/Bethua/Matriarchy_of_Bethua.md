@@ -75,6 +75,66 @@ data:
   seat: bethura
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}
+  settlements:
+    - settlement: Elaísa
+      polity: affiliation-mtrrchybth
+      location: place-bethuargn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A Great House"
+      population: {actual: 900}
+      market: local
+      notes: "Of the Olive. An estate village on the coastal strip, where the tenants of a Great House work the olive orchards and presses around its clan-villa."
+    - settlement: Fréla
+      polity: affiliation-mtrrchybth
+      location: place-bethuargn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A House of the coast"
+      population: {actual: 500}
+      market: local
+      notes: "Of the Shore. A fishing village on the western coast, whose boats belong to the House that holds its land."
+    - settlement: Spórira
+      polity: affiliation-mtrrchybth
+      location: place-bethuargn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A House of the interior grain-lands"
+      population: {actual: 800}
+      market: local
+      notes: "The Sowing. A grain village on an irrigated strip below an aqueduct head, growing wheat and barley on the water the Order of the Waters lets out to its fields."
+    - settlement: Thérisira
+      polity: affiliation-mtrrchybth
+      location: place-bethuargn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A House of the qanat-fed cantons"
+      population: {actual: 500}
+      market: local
+      notes: "The Reaping. A qanat village in the dry southern interior, whose tenants send what their households do not need to the House's granary."
+    - settlement: Ághrira
+      polity: affiliation-mtrrchybth
+      location: place-bethuargn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A Great House"
+      population: {actual: 300}
+      market: local
+      notes: "The Driving. A horse-stud village on the open grassland between the irrigated strips, where a Great House keeps a stud of the fine Bethuan horse."
+    - settlement: Ghimarira
+      polity: affiliation-mtrrchybth
+      location: place-bethuargn
+      type: hamlet
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 60}
+      market: subsistence
+      notes: "The Training. A Spear-Sisterhood frontier post on the southern edge of the cantons, answering to the Hégissa of the canton, where the levy of the southern villages drills beside the post."
   economy: [lore-aukhlthcrncy, affiliation-bthntrdhss, affiliation-garhalzi]
   lore: [humanflk]
   parents: []

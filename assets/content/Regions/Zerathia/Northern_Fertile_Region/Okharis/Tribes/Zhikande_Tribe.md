@@ -50,6 +50,25 @@ data:
   seat: zhikandevlg
   population: {actual: 300000}
   territorial_population: {actual: 300000}
+  settlements:
+    - settlement: Ngoru Ngemboring
+      polity: affiliation-zhikandetrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "River of Thread. A flax village on the river-watered fields, retting its flax in the shallows."
+    - settlement: Ombelu Ngembeling
+      polity: affiliation-zhikandetrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "House of Cloth. A weaving village whose looms are rarely idle once the harvest is in, and whose linen the Keeper of the Looms judges before it goes to Chivel."
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [okharis]

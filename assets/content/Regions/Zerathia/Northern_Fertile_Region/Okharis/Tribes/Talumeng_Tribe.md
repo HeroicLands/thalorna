@@ -50,6 +50,34 @@ data:
   seat: talumengvlg
   population: {actual: 420000}
   territorial_population: {actual: 420000}
+  settlements:
+    - settlement: Khuthin Nkombiring
+      polity: affiliation-talumengtrb
+      location: place-okharisrgn
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Plain of the Cattle. A herding village ringed with thorn-fenced folds, where the Herd-Reckoner counts the tribute beasts before they go on the hoof to Gwandoro."
+    - settlement: Ngorelu Zhebething
+      polity: affiliation-talumengtrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Stream of Milk. A village on a stream where the herds are brought close when the heat is hardest."
+    - settlement: Thokili Pembening
+      polity: affiliation-talumengtrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 250}
+      market: local
+      notes: "Hill of Grass. A village on the open grassland, whose herds graze far out across the plain in the rains."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: [okharis]

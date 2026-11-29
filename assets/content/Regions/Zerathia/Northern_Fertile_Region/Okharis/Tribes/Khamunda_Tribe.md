@@ -50,6 +50,25 @@ data:
   seat: khamundavlg
   population: {actual: 240000}
   territorial_population: {actual: 240000}
+  settlements:
+    - settlement: Ngorelu Khubeling
+      polity: affiliation-khamundatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Stream of Clay. A village of clay-diggers beside the tribe's pits, who carry the wet clay to the kilns."
+    - settlement: Ombelu Meboruling
+      polity: affiliation-khamundatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 250}
+      market: local
+      notes: "House of Jars. A potters' village that fires the great storage jars in which the temple-cities keep their grain and dried fruit."
   economy: []
   lore: [humanflk]
   parents: [okharis]

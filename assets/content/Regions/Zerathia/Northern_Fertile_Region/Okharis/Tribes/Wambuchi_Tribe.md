@@ -50,6 +50,25 @@ data:
   seat: wambuchivlg
   population: {actual: 340000}
   territorial_population: {actual: 340000}
+  settlements:
+    - settlement: Khuthin Pembiling
+      polity: affiliation-wambuchitrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Plain of the Seed. A farming village of barley and sorghum on the rain-fed plain, sending its grain to the market at Sembari."
+    - settlement: Ombelu Pembiling
+      polity: affiliation-wambuchitrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "House of the Seed. A village of threshing floors and clay granaries, where the Keeper of the Threshing Floors measures the grain owed to the temple registers."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: [okharis]

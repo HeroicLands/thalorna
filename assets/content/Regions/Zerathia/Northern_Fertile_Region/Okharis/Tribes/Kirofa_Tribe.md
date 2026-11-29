@@ -50,6 +50,25 @@ data:
   seat: kirofavlg
   population: {actual: 280000}
   territorial_population: {actual: 280000}
+  settlements:
+    - settlement: Ngoru Pembomeling
+      polity: affiliation-kirofatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "River of Fruit. An orchard village on the watered banks, whose dried dates and figs go to Zarhanis through Lumbari."
+    - settlement: Ngoru Thangeling
+      polity: affiliation-kirofatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 280}
+      market: local
+      notes: "River of Trees. A village of date palms and fig trees crowding the bank, where the Keeper of the Groves calls the harvest."
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [okharis]

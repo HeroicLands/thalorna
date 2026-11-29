@@ -50,6 +50,25 @@ data:
   seat: ngorashavlg
   population: {actual: 200000}
   territorial_population: {actual: 200000}
+  settlements:
+    - settlement: Ngoru Ngweloring
+      polity: affiliation-ngorashatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "River of Fish. A fishing village whose reed boats net the river shallows that the Keeper of the Reaches allots among them."
+    - settlement: Thokenu Nkareming
+      polity: affiliation-ngorashatrb
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 200}
+      market: local
+      notes: "Valley of Smoke. A river village of smoke-racks, where the catch is smoked over slow fires for the herding camps and the market at Wangel."
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [okharis]

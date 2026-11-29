@@ -53,6 +53,63 @@ data:
   seat: zarhanis
   population: {actual: 4000000}
   territorial_population: {actual: 4000000}
+  settlements:
+    - settlement: Thokili Zheking
+      polity: affiliation-okharis
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Hill of Light. A barley-and-sorghum village on the crown lands of Zarhanis, on a rise from which the temple pyramid shows over the fields."
+    - settlement: Yenor Zhabing
+      polity: affiliation-okharis
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Way of the Market. A village on the coast road, where the grain carts from Sembari pass on their way to the granaries of Kaljekor."
+    - settlement: Ngorelku Ngweloring
+      polity: affiliation-okharis
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Shore of Fish. A fishing village on the north coast, with orchards behind the beach, whose boats sell their catch at the quays of Kaljekor."
+    - settlement: Ombe Vuthring
+      polity: affiliation-okharis
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Forest of Battle. A village of the crown lands near Vuthraka, where the track south into the forest leaves the grassland."
+    - settlement: Ndozhoru Nkaring
+      polity: affiliation-okharis
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The temple of Zarhanis"
+      population: {actual: 200}
+      market: local
+      notes: "Gate of the Flame. A temple estate on the grazing country east of Zarhanis, with a granary for the tribute-grain, pens for the temple's herds, a yard of bondsmen and the flame-marked cairn at its gate."
+    - settlement: Ombelu Shimbing
+      polity: affiliation-okharis
+      location: place-okharisrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The temple of Kaljekor"
+      population: {actual: 250}
+      market: local
+      notes: "House of Gold. A temple estate of the Golden Flame behind the coast, whose bondsmen work its fields and herds for the temple's granaries."
   economy: [lore-aukhlthcrncy, affiliation-crwntrdskhrs, affiliation-garhalzi]
   lore: [humanflk]
   parents: []

@@ -4889,6 +4889,33 @@ data:
     - {name: Lakhor, tongue: okharik}
     - {name: Ngoro, tongue: okharik}
     - {name: Khamunda, tongue: okharik}
+    - {name: Thokili Zheking, tongue: okharik, built: [thokili, zheku, -ing]}
+    - {name: Yenor Zhabing, tongue: okharik, built: [yenor, zhab-, -ing]}
+    - {name: Ngorelku Ngweloring, tongue: okharik, built: [ngorelku, ngweloru, -ing]}
+    - {name: Ombe Vuthring, tongue: okharik, built: [ombe, vuthr-, -ing]}
+    - {name: Ndozhoru Nkaring, tongue: okharik, built: [ndozhoru, nkaru, -ing]}
+    - {name: Ombelu Shimbing, tongue: okharik, built: [ombelu, shimb-, -ing]}
+    - {name: Ombe Nkarking, tongue: okharik, built: [ombe, nkarku, -ing]}
+    - {name: Ombe Thangoring, tongue: okharik, built: [ombe, thangoru, -ing]}
+    - {name: Ngorelu Khubeling, tongue: okharik, built: [ngorelu, khubelu, -ing]}
+    - {name: Ombelu Meboruling, tongue: okharik, built: [ombelu, meborulu, -ing]}
+    - {name: Ngoru Pembomeling, tongue: okharik, built: [ngoru, pembomelu, -ing]}
+    - {name: Ngoru Thangeling, tongue: okharik, built: [ngoru, thangelu, -ing]}
+    - {name: Khuthin Vuthring, tongue: okharik, built: [khuthin, vuthr-, -ing]}
+    - {name: Thokili Ngorening, tongue: okharik, built: [thokili, ngorenu, -ing]}
+    - {name: Ngoru Ngweloring, tongue: okharik, built: [ngoru, ngweloru, -ing]}
+    - {name: Thokenu Nkareming, tongue: okharik, built: [thokenu, nkaremu, -ing]}
+    - {name: Thangelu Lemin, tongue: okharik, built: [thangelu, lemin]}
+    - {name: Ngoru Ombing, tongue: okharik, built: [ngoru, ombe, -ing]}
+    - {name: Khuthin Nkombiring, tongue: okharik, built: [khuthin, nkombira, -ing]}
+    - {name: Ngorelu Zhebething, tongue: okharik, built: [ngorelu, zhebethu, -ing]}
+    - {name: Thokili Pembening, tongue: okharik, built: [thokili, pembenu, -ing]}
+    - {name: Khuthin Pembiling, tongue: okharik, built: [khuthin, pembilu, -ing]}
+    - {name: Ombelu Pembiling, tongue: okharik, built: [ombelu, pembilu, -ing]}
+    - {name: Thangelu Mboloring, tongue: okharik, built: [thangelu, mboloru, -ing]}
+    - {name: Ombe Mboloring, tongue: okharik, built: [ombe, mboloru, -ing]}
+    - {name: Ngoru Ngemboring, tongue: okharik, built: [ngoru, ngemboru, -ing]}
+    - {name: Ombelu Ngembeling, tongue: okharik, built: [ombelu, ngembelu, -ing]}
   retired:
     - form: Táluméng
       instead: Tálumeng
