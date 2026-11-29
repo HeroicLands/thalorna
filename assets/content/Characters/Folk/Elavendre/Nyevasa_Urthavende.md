@@ -14,7 +14,7 @@ data:
   culture: elavendriclt
   homes: [liranel]
   affiliations: {kngdmlvndr: {rank: 2}}
-  socialTies: {being-alyrklmrth: nemesis, being-afzndhprnzr: acquaintance}
+  socialTies: {being-alyrklmrth: nemesis}
   gender: female
   species: humanflk
   born: "679.138"
@@ -39,7 +39,7 @@ Nyevasa Úrthavende is a 40-year-old woman who stands 5'6" tall and is of medium
 
 # Dossier {#dossier}
 
-Nyevasa Úrthavende is a sorcerer and the former master of [Selith Halren]{.name data-type="being/npc"}. She has been destroying enchanted objects throughout the realm, seemingly hunting for something specific, as [[being-alyrklmrth|Álira Kálmereth]] learns. In the account of [[being-afzndhprnzr|Afzandah Parnazar]] she is a sorcerer-lord who seeks mithral for a dark ritual. The two accounts do not agree, and she gives neither.
+Nyevasa Úrthavende is a sorcerer and the former master of [Selith Halren]{.name data-type="being/npc"}. She has been destroying enchanted objects throughout the realm, seemingly hunting for something specific, as [[being-alyrklmrth|Álira Kálmereth]] learns. She gives no account of herself.
 
 She has come to [[place-liranel|Liranel]], where the Order's expeditions are outfitted and the crown's guides are found. The town is where enchanted things are carried out of the old wood and sold, and where licenses to cut are argued. She buys nothing, and she walks the tally-house yard every morning.
 

@@ -3,6 +3,7 @@ shortcode: afzndhprnzr
 name: {full: Afzandah Parnazar, given: Afzandah, clan: Parnazar}
 type: being
 subType: character
+description: "A Tellumi armorer of Kethramír's old quarter, a daughter of the Parnazar stone-traders and pupil of Vemuna Tamkerun, whose ornamented blades caravan masters and collectors buy and the traditional smiths despise."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -438,7 +439,7 @@ sohl:
 
 ![[afzndhprnzr|Afzandah Parnazar]]{float=top-left}
 
-Afzandah stands 5'8" tall with a medium build. She has golden olive skin, dark black hair, and green eyes. Her features include an oval face, a strong nose, a pointed chin, slightly pursed lips, arched brows, and angular cheeks. She has a scar on her left ankle.
+Afzandah is a woman of 5'8" with golden olive skin, black hair and green eyes, an oval face and arched brows. Her forearms are freckled with small burn marks from the forge, and an old scar runs across her left ankle where a prospector's pick once caught it.
 
 # Dossier {#dossier}
 
@@ -446,104 +447,81 @@ Afzandah stands 5'8" tall with a medium build. She has golden olive skin, dark b
 
 ### Early Years
 
-Afzandah was born into the [Parnazar clan]{.name data-type="affiliation/lineage"} in the oasis city of [[place-kethramir|Kethramír]], where her family had long held a modest reputation as merchants trading in minerals and semi-precious stones. Her father, [Rezan Parnazar]{.name data-type="being/npc"}, encouraged her curiosity about gemstones and their properties, often taking her to the prospecting camps in the surrounding desert. Her mother, [Isaira]{.name data-type="being/npc"}, was the daughter of a [[lore-khazrynclt|Tellumi]] weaponsmith, and it was through her mother's lineage that Afzandah gained early exposure to metalworking. While her brothers were groomed to continue the family's trading enterprise, Afzandah was quietly apprenticed at age twelve to the master armorer [[being-vemunatamker|Vemuna Tamkerun]], a gruff but brilliant craftsman who recognized her dexterity and creative instinct.
+Afzandah was born into the [Parnazar]{.name data-type="affiliation/lineage"} merchant house of the old quarter of [[place-kethramir|Kethramír]], a [[lore-khazrynclt|Tellumi]] family that trades in the minerals and stones that come down from [[place-dkrqrrgn|Diqraqor]], the Stone Uplands. Her father, [Rezan Parnazar]{.name data-type="being/npc"}, encouraged her curiosity about stones and took her with him to the upland prospecting camps. Her mother, [Isaira]{.name data-type="being/npc"}, was the daughter of a Tellumi weaponsmith, and through her Afzandah came to the forge. While her brothers were raised to the family's trade, she was apprenticed at twelve to the master armorer [[being-vemunatamker|Vemuna Tamkerun]], a gruff and brilliant craftswoman who saw her dexterity and creative instinct.
 
 ### Mastery and Innovation
 
-Under Vemuna's tutelage for seven years, Afzandah absorbed the technical skills of armor-smithing and weapon-crafting and her mentor's philosophy of form and function. Where traditional Tellumi craftsmanship prized durability and martial practicality, Afzandah became fascinated by the intersection of artistry and utility—how decorative metalwork could enhance rather than compromise a weapon's effectiveness. After achieving the rank of Guildmaster at age twenty-five, she established her own workshop in Kethramír's artisan district, earning the patronage of wealthy travelers, minor nobility, and adventurers seeking unique arms. Her signature style blends geometric Tellumi patterns with flowing arabesques influenced by her study of ancient texts and ritual metalwork. Devotion to the Voyager aspect of [[affiliation-sirvadar|Sirvadar]] drew her deeper into understanding the spiritual significance of the tools that aid travelers in their journeys.
+Seven years under Vemuna gave Afzandah the technical skills of armor-smithing and weapon-crafting and her teacher's philosophy of form and function. Where the quarter's craft prized durability and martial practicality, Afzandah was drawn to the meeting of art and use: how decorative work could serve a blade's purpose instead of spoiling it. She was made a master at twenty-five and opened her own workshop in the Tellumi quarter, where wealthy travelers, caravan masters and collectors come for arms of her making. Her style sets the geometric patterns of the Tellumi tablets beside flowing ornament learned from old texts and ritual metalwork, and her devotion to the [[affiliation-sirvadar|Faith of Sirvadar]], the Wandering Guide, draws her to the tools that carry travelers on their roads.
 
 ### Current Situation
 
-Now thirty-three, Afzandah operates her workshop independently, having secured standing within the local artisans' guild—though not without friction from more traditional smiths who view her work as impractical embellishment. Her reputation has grown among discerning clients, and she receives commissions from across the desert kingdoms. However, she struggles with the commercial reality that her best work commands prices that many adventurers cannot afford, while those who can afford her creations often seek her for purely decorative pieces rather than functional arms. This tension between artistic vision and market demand gnaws at her, and she has begun taking on more dangerous commissions simply to fund her experimental designs. A nagging suspicion that her talent is being wasted on wealthy collectors who will never use their weapons in true combat drives many of her recent decisions.
+Now thirty-two, Afzandah keeps her workshop independently and holds her standing in the [Kethramír Artisans' Guild]{.name data-type="affiliation/guild"}, though the quarter's traditional smiths call her work impractical ornament. Vemuna tells everyone that it is a waste of good steel, and sends her the problems nobody else can solve. Afzandah's best work commands prices few caravan guards can pay, while those who can pay want pieces for a wall. The tension gnaws at her, and she has begun taking dangerous commissions to fund her experiments. Like every Tellumi of a held city she may carry no weapon in its streets, and she tests her blades on the prospecting trips beyond the walls.
 
 ## Psyche
 
 ### Personality
 
-Afzandah possesses a restless creative energy that manifests as both brilliance and stubbornness. In her workshop, she is methodical and absorbed, capable of focusing for hours on minute details that others would dismiss. She speaks confidently about her craft, her reasoning sharp and her design choices articulate. Yet away from metalwork, she can be aloof and reserved, uncomfortable with small talk and dismissive of those she perceives as intellectually shallow. She is not cruel in this assessment—merely honest to the point of social friction. Her sense of humor, when it surfaces, tends toward dry observation and witty commentary about the foibles of her clients.
+Afzandah has a restless creative energy that shows as both brilliance and stubbornness. In her workshop she is methodical and absorbed, able to spend hours on details others would dismiss. She speaks confidently about her craft and explains her designs sharply. Away from metalwork she is aloof and reserved, uncomfortable with small talk and dismissive of those she thinks shallow, and honest to the point of friction. Her humor is dry, and most of it is at her clients' expense.
 
-She is also restless. Afzandah is fascinated by movement, travel, and exploration—interests rooted in her devotion to Sirvadar—and she envies the adventurers who commission her weapons and then vanish into the great wide world to use them. She wants her creations to be tested in the furnace of real experience, not left gathering dust in a noble's vault. This hunger for something beyond her current life occasionally surfaces as impatience and a willingness to take risks that pragmatism would counsel against.
+She is also restless. Movement, travel and exploration fascinate her, as befits a devotee of the Wandering Guide, and she envies the travelers who buy her weapons and ride away up the spur to use them. She wants her work tested in earnest, not left gathering dust in a collector's house.
 
 ### Motivation
 
-Afzandah is driven by two competing desires that threaten to tear her life in opposite directions. She seeks artistic recognition and the freedom to pursue her creative vision without compromise—to create objects of beauty and power that will be remembered and treasured. Yet she also craves the tangible satisfaction of seeing her work used in earnest, tested against real adversity, acknowledged by the world not as decorative luxury but as essential tools in stories worth telling. She would leave her comfortable workshop in an instant if she believed it would grant her the opportunity to watch her weapons change the course of events in the great world beyond the desert.
+Afzandah wants two things that pull against each other. She wants recognition and the freedom to work as she sees fit, and she wants to see her work used in earnest, as tools in stories worth telling. She would leave her workshop at once for the chance to watch her weapons change the course of events beyond the belt.
 
 ### Strengths
 
 Masterful Metalcraft
-: Afzandah's technical skill in metalworking lets her create weapons and armor of superior quality and unique design. Her weapons balance lethal function with artistic beauty in ways that few craftspeople can achieve.
+: Afzandah's weapons and armor are of superior quality and unique design, balancing lethal function with beauty in ways few craftspeople can match.
 
 Detailed Perception
-: Her perception and drawing ability give her an eye for structural detail, material properties, and visual nuance. She can spot flaws in materials and design with great accuracy.
+: Her eye for structural detail, material properties and visual nuance lets her spot flaws in materials and designs with great accuracy.
 
 Creative Innovation
-: Afzandah constantly imagines new designs, novel approaches to ancient problems, and experimental applications of traditional techniques. She refuses to be bound by "how things have always been done."
+: She constantly imagines new designs and new uses for old techniques, and she refuses to be bound by how things have always been done.
 
 Resourcefulness in Scarcity
-: Her skill in mineralogy and tracking, combined with survival skills, makes her capable of sourcing rare materials and even prospecting for valuable stones herself when commissions require extraordinary components.
+: Her knowledge of stones and the skills of the prospecting camps let her source rare materials and prospect for stones herself when a commission needs them.
 
 Dual Competence
-: Her skills in melee, throwing, archery, and climbing make her capable in the field, a rarity among workshop-bound craftspeople.
+: She can fight, throw, shoot and climb, a rarity among workshop-bound craftspeople.
 
 ### Weaknesses
 
 Artistic Stubbornness
-: Afzandah's high creativity and strong reasoning often manifest as inflexibility. Once she has determined the "correct" way to execute a design, she resists clients' requests and practical modifications, sometimes to the detriment of commissions.
+: Once she has decided the correct way to execute a design, she resists clients' requests and practical changes, sometimes to the ruin of a commission.
 
 Commercial Blindness
-: She struggles to understand or appreciate the commercial value of her work, often underpricing her best pieces or refusing profitable but creatively "uninteresting" commissions. This has left her perpetually struggling financially despite her reputation.
+: She underprices her best pieces and refuses profitable work that bores her, and she is always short of money despite her reputation.
 
-Restlessness and Wanderlust
-: Her indifference to others' feelings and her driving need for travel and adventure make her poor at sustained client relationships. She can abandon a workshop full of half-finished commissions if the call to adventure grows strong enough.
+Restlessness
+: Her need for travel makes her poor at keeping clients, and she can leave a workshop full of half-finished commissions when the road calls.
 
 Low Interpersonal Grace
-: Neither eloquent nor warm, she is poor at charm and persuasion. She cannot negotiate effectively, cannot manipulate social situations, and often alienates potential patrons with undiplomatic honesty.
+: She is neither eloquent nor warm, cannot negotiate well and alienates patrons with undiplomatic honesty.
 
-Physical Limitations in Combat
-: While capable, her strength is modest. In prolonged martial engagement, she would be outmatched by dedicated warriors, limiting her ability to truly "test" her creations in the field.
+Modest Strength
+: In a long fight she is outmatched by trained warriors, which limits how far she can test her own creations.
 
 ## Social
 
-### Patrons
+### Others
 
-Zephyr-Merchant [Kaelus]{.name data-type="being/npc"}
-: A wealthy trader in exotic materials who regularly commissions Afzandah for unique decorative arms to gift to minor nobility. His consistent business sustains her workshop, though she finds his taste uninspired.
-
-Lady [Sava d'Anur]{.name data-type="being/npc"}
-: A desert knight of some renown who appreciates Afzandah's work and has commissioned several functional war-weapons. Their relationship is based on mutual respect for each other's craft, and Sava occasionally invites Afzandah to hear tales of her campaigns.
-
-High Artisan Vemuna Tamkerun
-: Her former master, now retired, who takes pride in Afzandah's accomplishments and occasionally directs difficult technical problems to her for consultation.
-
-### Enemies
-
-Master-Smith [Thordun Blackforge]{.name data-type="being/npc"}
-: A traditional weaponsmith who views Afzandah's ornamental designs as frivolous and has actively discouraged clients from commissioning her work. He sees her as a threat to the reputation of "serious" arms-craft and spreads rumors about the durability of her weapons.
-
-[The Ferric Brotherhood]{.name data-type="affiliation"}
-: A loose association of traditionalist craftspeople who have formally protested her advancement within the artisans' guild, claiming her work violates the guild's standards for martial functionality. They have attempted, thus far unsuccessfully, to have her expelled.
+- [[being-vemunatamker|Vemuna Tamkerun]]: her teacher, the retired High Artisan of the guild, who takes pride in her and criticizes her ornament to anyone who will listen.
 
 ### Affiliations
 
-[Kethramír Artisans' Guild]{.name data-type="affiliation/guild"}
-: Afzandah holds full Guildmaster standing, though her relationship with the organization is fraught. She pays her dues and maintains the minimum necessary involvement, frustrated by their conservatism.
-
-[The Devotees of Sirvadar]{.name data-type="affiliation"}
-: She maintains loose affiliation with the temple of the Voyager in Kethramír, participating in seasonal rituals and seeking spiritual guidance regarding her wanderlust. The priests encourage her to see travel and adventure as forms of sacred service.
+- [[affiliation-khzrncnfdrtn|Tellumi Confederation]]: of the tablets, her household's name kept by the quarter's court.
+- Kethramír Artisans' Guild: a master of the guild, at odds with its traditional smiths.
+- [[affiliation-sirvadar|Faith of Sirvadar]]: a devotee of the Wandering Guide.
 
 ## Plot Hooks
 
-The Caravan Master's Commission
-: A caravan master named [Hesud al-Kethrim]{.name data-type="being/npc"} arrives in Kethramír with an extraordinary offer. He has been hired by a distant noble to assemble a company of capable warriors and craftspeople for a dangerous expedition into the [[place-shtrdpks|Shattered Peaks]], where mithral deposits are rumored to exist. He seeks Afzandah specifically, having heard that she can work with exotic materials under harsh conditions. The commission is substantial—enough to fund a year of experimental work—but it requires her personal involvement in the expedition's field operations. Hesud is vague about the precise dangers, mentioning only "environmental hazards" and "territorial complications." Afzandah's knowledge of mineralogy and material sourcing is what he needs, but she would be away from her workshop for months. The real danger is that Hesud's patron is actually the sorcerer-lord [[being-nyevasaurtha|Nyevasa]], who seeks mithral not for legitimate commerce but for a dark ritual. Afzandah and her party would discover this truth only after accepting the contract.
+The Broken Blade
+: A caravan guard's sword snapped at the hilt in a fight on the spur, and the blade bears Afzandah's mark. The traditional smiths of the guild have brought it before the masters as proof that her ornament weakens steel. Afzandah swears she never made it, and she asks a party to find the smith who did before the guild rules.
 
-The Stolen Masterwork
-: One of Afzandah's greatest creations—a ceremonial curved blade commissioned by Lady Sava d'Anur three years ago—vanishes from a secure vault in the noble's estate. Investigation reveals that the theft was neither simple burglary nor accident: the weapon was specifically targeted by a group of assassins affiliated with a rival noble house. Sava fears the blade will be used to commit murder, and then the evidence of stolen craftsmanship will create a scandal that damages both their reputations. She asks Afzandah to help track down the weapon before it can be used. The search would take Afzandah out of her workshop and into unfamiliar territory.
+The Quartermaster's List
+: The quartermaster of the [Tozhirod]{.name data-type="affiliation"} warrior society has brought a list twice as long as any in forty years to Vemuna's old workshop, and the former apprentice who runs it asks Afzandah to forge half of it. The pay is good. She wants to know why the Tozhirod need so many arms before she takes their silver.
 
-The Experimental Forge
-: An eccentric scholar and self-proclaimed alchemist named [Pazhvan Tirazun]{.name data-type="being/npc"} arrives at Afzandah's workshop with a proposal that captivates her. He claims to have discovered a method to infuse metalwork with elemental essences, creating weapons that carry magical properties inherent to their material structure. Pazhvan offers to share his research in exchange for a specific weapon crafted to his exacting specifications. The project consumes her attention for months, but gradually she realizes that Pazhvan's "essences" are derived from dangerous alchemical processes, and the weapon they are creating is designed to channel something far darker and more unstable than mere elemental force. Her choices are to continue the project, sabotage it, or betray Pazhvan to the authorities.
-
-The Wanderer's Return
-: An old acquaintance from Afzandah's years of apprenticeship—a traveling merchant named [Mehzar Khordavan]{.name data-type="being/npc"}—returns to Kethramír after a decade away. Mehzar once purchased several of Afzandah's early works and used them in dangerous mercenary work across the known world. He brings back stories of how her weapons saved his life, turned battles, and earned respect in places beyond the desert. More importantly, he brings an invitation: a warlord in the eastern kingdoms has heard of Afzandah's creations and wants to commission an entire arsenal. The pay is extraordinary, but the warlord's reputation is dark—rumors of slavery, conquest, and cruelty. Mehzar insists the stories are exaggerated and that Afzandah's work would only strengthen the position of a powerful leader. The chance to see her creations used in earnest tempts her.
-
-[The Challenge of the Desert Kings]{.name data-type="lore/gathering"}
-: A gathering of desert warriors and craftspeople is announced—a competition and festival held once every seven years. The Challenge features tests of combat prowess, craftsmanship, and survival. For the first time in a decade, the artisan categories include a specific event: creating a functional weapon under pressure, in full view of judges and spectators. Victory would cement Afzandah's reputation and earn her contracts beyond the [[place-khzryndsrtrgn|Khazrin Desert]]. However, one of the competitors is her old rival, Thordun Blackforge, who has been training intensely and has acquired some advantage—perhaps a powerful new technique or mysterious sponsorship. Afzandah must travel to the Challenge site, prepare her greatest work under the scrutiny of the Desert Kings, and face down a competitor who has made it clear he intends to humiliate her in front of the entire region's craftspeople.
+The Upland Stones
+: A caravan master leaving Kethramír for the interior wants a set of ceremonial arms set with upland stones, and he wants Afzandah to choose the stones herself at the prospecting camps of Diqraqor. The camps lie along the spur, where every tribe takes a toll and one of them is not honoring its own passage this year. She hires a party to ride with her.

@@ -3,6 +3,7 @@ shortcode: krmdnsbrkrtys
 name: {full: Koremdanis Barkratis, given: Koremdanis, clan: Barkratis}
 type: being
 subType: character
+description: "Counted the foremost swordmaster of the Vilérian Empire and one of the three living masters of the Path of Breath, who keeps a fencing academy at Delalara for the children of powerful houses."
 tags: [heroes-and-knaves, soldiery]
 data:
   icon: icon-person
@@ -11,7 +12,7 @@ data:
   occupation: Swordmaster
   lore: []
   culture: vylarianclt
-  homes: [salkhalon]
+  homes: [mercavia]
   affiliations: {provincvld: {rank: 5}, lizelas: {rank: 1}}
   gender: female
   species: humanflk
@@ -446,7 +447,7 @@ sohl:
 
 ![[krmdnsbrkrtys|Koremdanis Barkratis]]{float=top-left}
 
-Koremdanis stands 6'0" tall with a medium build. She has light olive skin, auburn hair, and amber eyes. Her features include an oblong face, a prominent nose, a narrow chin, slightly pursed lips, heavy brows, and angular cheeks. She has a tattoo of a dragonfly on her neck.
+Koremdanis is a tall woman of six feet with light olive skin, auburn hair and amber eyes, a long face under heavy brows, and a dragonfly tattooed on the side of her neck. She stands with her weight even on both feet, and she watches a stranger's hands before his face.
 
 # Dossier {#dossier}
 
@@ -454,7 +455,7 @@ Koremdanis stands 6'0" tall with a medium build. She has light olive skin, aubur
 
 ### Early Life
 
-Koremdanis was born into [House Barkratis]{.name data-type="affiliation/lineage"}, a noble family of the [[affiliation-vylarinmpr|Empire of Viléria]] whose historical prominence had faded by the time of her birth into obscurity and reduced means. Where her brothers were expected to pursue military or administrative service, Koremdanis showed from childhood an obsessive interest in the art of the blade. Her father, Lord [[being-thelvarosbar|Thelvaros Barkratis]], indulged her unusual passion as a whim, but when she persisted through adolescence with singular focus, he recognized it as a gift and sought out the finest instruction available. At age twelve, she was placed under the tutelage of Swordmaster [[being-pelerarsathe|Pelerar]], a celebrated figure in the dueling circles of [[place-salkhalon|Salkalon]].
+Koremdanis was born into [House Barkratis]{.name data-type="affiliation/lineage"}, a noble family of the [[affiliation-vylarinmpr|Empire of Viléria]] whose historical prominence had faded by the time of her birth into obscurity and reduced means. Where her brothers were expected to pursue military or administrative service, Koremdanis showed from childhood an obsessive interest in the art of the blade. Her father, Lord [[being-thelvarosbar|Thelvaros Barkratis]], indulged her unusual passion as a whim, but when she persisted through adolescence with singular focus, he recognized it as a gift and sought out the finest instruction available. At age twelve, she was placed under the tutelage of Swordmaster [[being-pelerarsathe|Pelerar Satheris]], a celebrated figure in the dueling circles of [[place-salkhalon|Salkalon]].
 
 ### Training and Ascension
 
@@ -462,7 +463,7 @@ Under Pelerar's exacting instruction, Koremdanis proved to be talented beyond th
 
 ### Current Situation
 
-Now established as perhaps the foremost swordmaster in the Empire of Viléria, Koremdanis operates a prestigious fencing academy in Salkalon that is attended by the children of the realm's most powerful families. She teaches philosophy as well as technique, selecting students with care and maintaining rigorous standards of both skill and character. Her reputation extends far beyond the Empire—rival duelists from other realms travel to challenge her, poets compose verses about her victories, and noble families from distant lands send their heirs to study with her. Despite her renown, she remains austere, accepting only students who demonstrate real commitment and refusing to teach those she believes would abuse their skills.
+Now counted the foremost swordmaster in the Empire of Viléria, Koremdanis keeps a fencing academy in [[place-mercavia|Delalara]], the provincial capital of Salkalon, attended by the children of the shipping houses and of the empire's most powerful families. She teaches philosophy as well as technique, chooses her students with care and holds them to rigorous standards of skill and character. Rival duelists travel to challenge her, poets compose verses about her victories, and families from distant lands send their heirs to study with her. She remains austere, and she refuses to teach anyone she believes would abuse what she teaches.
 
 ## Psyche
 
@@ -521,58 +522,30 @@ Vulnerability to Magic
 
 ## Social
 
-### Patrons
+### Others
 
-[The Imperial House of Viléria]{.name data-type="affiliation/lineage"}
-: The royal family employs her as unofficial advisor on martial matters and frequently commissions her to teach their scions. The Emperor himself has attended her demonstrations.
-
-House Barkratis
-: Her own noble family relies on her to restore their reputation and standing, and she has successfully elevated their status from declining house to one of prestige in Salkalon.
-
-[The Wyvern-Sword Company]{.name data-type="affiliation"}
-: A mercenary military company hires her as a consultant for combat training and occasionally seeks her counsel on matters of war.
-
-Wealthy Merchant Families
-: Several prominent merchant families, eager to have their children trained by the famous master, pay enormous sums for private instruction and commission special training regimens.
-
-### Enemies
-
-Swordmaster [[being-khofiosbolal|Kofios]] the Undefeated
-: Officially, no rival; practically, Kofios is in the service of the Empire's rival power and harbors intense envy of Koremdanis's reputation. They have not yet formally dueled, though both know it is inevitable.
-
-[The Iron Circle]{.name data-type="affiliation/criminal"}
-: A shadowy assassin's guild views Koremdanis as a threat to their operations, as her students often become bodyguards and protectors. They have made subtle attempts to undermine her reputation.
-
-Her own ambition, an inner enemy
-: In a sense, her greatest enemy is her perfectionist drive, which drives her forward endlessly but allows her no rest or satisfaction.
+- [[being-thelvarosbar|Thelvaros Barkratis]]: her father, the head of House Barkratis, whose fortunes her renown has restored.
+- [[being-pelerarsathe|Pelerar Satheris]]: her teacher, the one person she truly respects.
+- [[being-khofiosbolal|Kofios Bolalidek]]: the swordmaster called the Undefeated, in the service of the Empire's rival, who envies her reputation; both know that they must meet.
 
 ### Affiliations
 
-[The City Fencing Guild of Salkalon]{.name data-type="affiliation/guild"}
-: She is the Guild's acknowledged master and is the final arbiter in disputes over technique and conduct within the dueling circles.
-
-[[affiliation-pthbrthordr|The Path of Breath]]
-: The sacred martial order to which she belongs, comprising only the most accomplished warriors devoted to uniting technique with spiritual discipline.
-
-House Barkratis
-: Her noble family, whose honor she has restored and whose name she continues to elevate through her accomplishments.
+- [[affiliation-pthbrthordr|The Path of Breath]]: one of its three living masters.
+- House Barkratis: her family, whose name she has made synonymous with martial excellence.
 
 ## Plot Hooks
 
-The Challenge from the East
-: Word arrives that a famed swordmaster from distant [[place-jenchairgn|Jenchai]], a figure named [Weja the Unbound]{.name data-type="being/npc"}, wishes to challenge Koremdanis to a duel. This master is said to practice a form of swordsmanship completely unknown in Viléria, based on principles fundamentally different from the Path of Breath. Accepting the challenge could result in either triumph or her first real defeat. The duel would draw attention from every court and could have diplomatic consequences; it would be no simple test of martial skill.
+The Moneylender's Son
+: A moneylender of Delalara holds House Barkratis's old debts, and he offers to forgive them if Koremdanis takes his son as a student. The boy is clumsy, idle and cruel to the servants. Her father wants the debt gone and dares not ask her, so he asks a party to learn whether the boy can be made worth teaching.
 
-The Poisoned Student
-: One of her most promising students, Lord [Cassian]{.name data-type="being/npc"}, falls mysteriously ill with a poison that no physician can identify or cure. As Koremdanis investigates, she discovers evidence suggesting he was poisoned not by an enemy but by a rival student jealous of his progress. The discovery raises the question of what her teaching, taken to extremes, can make of a student.
+The Ground for Kofios
+: Intermediaries of Kofios Bolalidek come to Delalara to agree where the two masters will meet, who will witness the bout and what counts as victory. Each side wants the bout where its own patrons can watch, and the shipping houses are already laying wagers at the Colonnade. Koremdanis asks a party to speak for her at the table, because she will not haggle over a duel herself.
 
-The Imperial Succession Crisis
-: The Emperor dies without a clear heir, and several claimants to the throne emerge. A faction supporting one of the claimants approaches Koremdanis, offering her enormous wealth and power if she will publicly endorse their candidate. Her endorsement would likely determine the succession, making her responsible for the future of the Empire. The political intrigue threatens to embroil her in conflict far beyond her control.
+The Claimant's Son
+: With the succession open, the house of a claimant asks Koremdanis to teach its son through a season at Orzara, in public, so that the city sees the foremost swordmaster of the empire at his side. The fee is enormous. Two other houses let her know, through her students' fathers, what they will think of her if she accepts.
 
-The Betrayal of the Path
-: An ancient text surfaces suggesting that the Path of Breath was originally taught by a mystical order now lost to history, and that true mastery requires spiritual practices beyond martial training. A mysterious wanderer named [The Ascetic]{.name data-type="being/npc"} appears in Salkalon and challenges Koremdanis's understanding of the path she's devoted her life to mastering. Koremdanis must journey with this mysterious teacher to discover whether she's been incomplete in her pursuit of mastery.
-
-The Master's Retirement
-: Swordmaster Pelerar, Koremdanis's ancient teacher and the only person she truly respects, approaches his end. He summons her while there is still time. Koremdanis must reach him before age takes away their last chance to speak.
+The Master's Summons
+: Pelerar Satheris writes to Koremdanis asking her to come to him while there is still time. The road is long, and she asks a party to ride ahead with her answer and see that the old man waits for her.
 
 :::secret {title="The master’s heir"}
 Pelerar has identified an heir, a student whose potential matches Koremdanis’s own, and asks her to finish that student’s training. The heir trained first in a rival tradition. Koremdanis must decide whether accepting the request compromises the integrity of the teaching Pelerar gave her.

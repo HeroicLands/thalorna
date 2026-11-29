@@ -3,6 +3,7 @@ shortcode: kamdkhvndr
 name: {full: Kamid Khavandar, given: Kamid, clan: Khavandar}
 type: being
 subType: character
+description: "A borderland farm foreman ruined by two dry seasons, now a vagrant poet of the Tellumi quarter of Kethramír whose verses are recited in its wineshops and whom the watch drives from its streets."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
@@ -420,98 +421,84 @@ sohl:
 
 ![[kamdkhvndr|Kamid Khavandar]]{float=top-left}
 
-Kamid stands 6'0" tall with a medium build. He has tanned ruddy skin, black hair, and dark brown eyes. His features include a narrow face, a prominent nose, a pointed chin, full lips, dark brows, sculpted cheeks. A distinguishing mark is a tattoo of a phoenix on the chest.
+Kamid is a tall, rawboned man of six feet with ruddy, sun-darkened skin, black hair going gray at the temples and dark brown eyes, a narrow face and full lips. A phoenix is tattooed across his chest, and he wears his shirt open so that it shows. He carries his few possessions in a canvas sack and a carved wooden phoenix on a cord at his neck.
 
 # Dossier {#dossier}
 
-Kamid was born to farming families in the borderlands of the [[place-khzryndsrtrgn|Khazrin Desert]], one of twelve children in a household where survival was never guaranteed. From childhood, he learned the hard work of coaxing sustenance from unforgiving soil, managing water resources, and reading the desert's moods. By his twenties, he had become the foreman of a productive farm, overseeing dozens of workers and managing the complex work of desert farming.
+Kamid was born to a farming family in the borderlands of the [[place-khzryndsrtrgn|Khazrin Desert]], one of twelve children in a household where survival was never certain. He learned young to coax a crop from hard soil, to keep the channels running and to read the desert's moods, and in his twenties he became the foreman of a good farm, with dozens of workers under him.
 
-At thirty-five, Kamid's life changed irrevocably when a severe drought struck the region. For two seasons, the rains did not come, and water sources dried. His farm failed along with dozens of others. He attempted to hold the operation together, selling off livestock and equipment to maintain wages for his workers. By the time the drought broke and rains returned, he had nothing left—the farm was seized by creditors, and his workers were scattered.
+At thirty-four, a drought struck the borderlands. For two seasons the rains did not come and the channels dried. Kamid sold the livestock and the tools to keep paying his workers, and when the rains returned he had nothing: the creditors took the farm and the workers scattered. Without water-hours, a deed or a house to stand to, his household had nothing to be counted under on the tablets.
 
-For the past thirteen years, Kamid has lived as a vagrant, begging in the streets of various desert settlements, occasionally finding temporary work but never managing to accumulate enough to re-establish himself. He sleeps rough, keeps his few possessions in a canvas sack, and maintains a wooden charm carved by his now-deceased mother. The phoenix tattoo, applied during a brief period when he still harbored hope of rebirth, has become a cruel mockery of his actual circumstances.
+For the past thirteen years Kamid has lived as a vagrant, and for most of them in the Tellumi quarter of [[place-kethramir|Kethramír]]. He begs, takes day work when it comes and sleeps rough, and when the watch drives him from the streets he sleeps in the back court of the Northern Temple, whose Delkoshekh, [[being-kenbeshay|Kenbeshai]], feeds him and likes his poems. The poems are what the quarter knows him for. He composes them in the street, about the drought, the creditors and the Breaking, and the wineshops of the quarter recite them. The phoenix on his chest was tattooed in the year he still hoped to begin again, and he wears the carved phoenix his mother made him.
 
 ## Psyche
 
 ### Personality
 
-Kamid is a man of few words and hard pride. He speaks little unless directly addressed, and his words are generally practical and unemotional. Despite his circumstances, he maintains dignity and refuses—sometimes violently—to be treated as less than human. He is capable of kindness, particularly toward other vagrants and those society has discarded, though his generosity comes from understanding their pain rather than from warmth.
+Kamid is a man of few words in conversation and many in verse. He speaks little unless addressed, and what he says is plain. He keeps his dignity and refuses, sometimes violently, to be treated as less than a man. He is kind to other vagrants and to anyone the quarter has thrown away, out of knowing their pain more than out of warmth.
 
-Beneath the stoicism lies deep frustration and bitterness. He views his circumstances as a betrayal by the gods themselves, and his faith in **[[lore-bazhramisdty|Bazhrámish]]** (god of storms) has become complicated—anger mixed with desperate hope that some storm will come to sweep away the current order and restore what he has lost. He is prone to bouts of dark introspection and has contemplated ending his suffering, though something—possibly the phoenix tattoo's symbolism—prevents final despair.
+Beneath the stoicism is a deep bitterness. He feels betrayed by the gods, and his faith in **[[lore-bazhramisdty|Bazhrámish]]**, the storm god, is anger mixed with a desperate hope that some storm will come to sweep the present order away. He has dark days, and his poems are darkest then.
 
 ### Motivation
 
-Kamid is driven by a desperate desire to re-establish himself, to prove that the desert has not truly broken him. He dreams of returning to farming, of accumulating enough capital to acquire land and laborers again. More fundamentally, he is driven by rage—at the drought, at the creditors, at a society that casts aside men who have given their lives to productive work. This rage is sometimes directed outward (at authorities and those he perceives as oppressors) and sometimes inward (manifesting as self-destructive behavior). He clings to the phoenix symbol as a reminder that rebirth is possible, even if his rational mind doubts it.
+Kamid wants to stand on his own land again and prove that the desert has not broken him. He dreams of water-hours and a deed in his own name. Under the dream is rage at the drought, at the creditors and at a world that casts aside men who have given their lives to work, and the rage goes into the poems.
 
 ### Strengths
 
 Desert Hardened
-: His Survival score of 13 combined with practical years of experience makes him one of the most capable people at navigating the desert, finding water, and identifying edible plants. He knows the Khazrin as intimately as most people know their homes.
+: Years of farming and wandering have taught him to cross the desert, find water and know which plants can be eaten.
 
 Physical Resilience
-: His Endurance of 14 and hardened physique allow him to endure conditions that would break others—heat, hunger, thirst, and exhaustion barely slow him down.
+: Heat, hunger, thirst and exhaustion barely slow him.
 
 Practical Skills
-: His knowledge of farming, animal husbandry, basic construction, and managing supplies makes him useful in creating temporary settlements or managing supplies.
-
-Combat Readiness
-: Despite his apparent poverty, his Initiative score of 13 and practical combat training with his wooden club mean he is stronger in a street fight than his appearance suggests.
+: He knows farming, animals, rough building, the keeping of channels and the husbanding of supplies.
 
 Street Sense
-: His Stealth and Awareness scores of 13 each, honed by years of navigating hostile streets and avoiding authorities, make him difficult to catch or surprise.
+: He is hard to catch and harder to surprise, and with his wooden club he is more dangerous in a street fight than he looks.
+
+The Poems
+: The quarter knows his verses by heart, and a new one draws a crowd in an afternoon.
 
 ### Weaknesses
 
 Stubborn Pride
-: He refuses assistance that comes with conditions or that he perceives as charity, limiting his options for improvement. His pride has prevented him from accepting jobs that he considers beneath his former station.
+: He refuses any help that comes with conditions or smells of charity, and any work he thinks beneath the foreman he was.
 
-Limited Combat Training
-: While street-smart, his Melee score of only 11 and lack of proper weapons training mean he will be outmatched by trained fighters.
+Untrained
+: Against a trained fighter his club and his speed are not enough.
 
-Emotional Vulnerability
-: Despite his stoicism, he is prone to depression and despair, and his judgment becomes questionable when he falls into these states.
+Despair
+: He falls into black moods, and his judgment fails in them.
 
-Suspicious Nature
-: Years of being treated as a vagabond have made him deeply suspicious of others' motives, sometimes seeing betrayal where none is intended.
+Suspicion
+: Years of being driven off have taught him to see betrayal where none is meant.
 
-Minimal Resources
-: He owns essentially nothing of value and lacks the capital or connections to execute any plan requiring investment or influence.
+Poverty
+: He owns nothing of value and has no money or friends of standing to put behind any plan.
 
 ## Social
 
-### Patrons
+### Others
 
-Old Merchant [Khalib]{.name data-type="being/npc"}
-: A spice trader who knew Kamid's family decades ago, occasionally employs him for temporary work and sees that he doesn't starve, though he is careful not to patronize.
-
-[The Desert Monks]{.name data-type="affiliation"}
-: Wandering spiritual practitioners who sometimes provide shelter and accept him as a fellow pilgrim in the desert's harshness.
-
-### Enemies
-
-Captain [[being-kireshay|Kireshai]] and the [City Guard]{.name data-type="affiliation"}
-: The local garrison commander has made begging and vagrancy a personal crusade, and views Kamid specifically as a troublemaker and vagrant to be driven out or arrested.
-
-[The Creditor's Guild]{.name data-type="affiliation/guild"}
-: The organization that seized his farm decades ago, though they no longer actively pursue him, he views them as the architects of his destruction and failure.
+- [[being-kenbeshay|Kenbeshai]]: the Delkoshekh of the Northern Temple, who lets him sleep in its back court and likes his poems.
+- [[being-kireshay|Kireshai]]: the captain of the quarter's City Guard, who has driven him from the streets four times and counts him a troublemaker.
 
 ### Affiliations
 
-[The Vagrant Collective]{.name data-type="affiliation"}
-: An informal network of beggars and homeless in the desert settlements who share information, resources, and protection.
+- [[affiliation-khzrncnfdrtn|Tellumi Confederation]]: of the tablets, though his household has nothing left to be counted under.
+- [[affiliation-bazhramis|Faith of Bazhrámish]]: a believer, and an angry one.
 
 ## Plot Hooks
 
-The Land Returns
-: A courier arrives in the settlement bearing a legal document indicating that Kamid's original farm property has been seized for unpaid taxes from the current owners—and he has a legal claim to it. To exercise this claim, he must travel days to the provincial capital, produce evidence of original ownership, and pay substantial court fees. The opportunity is simultaneously a potential restoration of everything lost and an obvious trap where creditors might ambush or discredit him.
+The Crowd in the Square
+: Kamid has drawn a crowd in the quarter's square with a new poem about the Breaking, and the crowd grows every afternoon. Kireshai wants it dispersed before the Atarzád fire-wardens see it, and he asks a party of strangers to do it, because the crowd will not listen to the watch. Kamid asks the same party to stand at the edge of the square and see that nobody lays a hand on him first.
 
-The Desert Oath
-: A dying man Kamid shelters reveals that he was commissioned by someone to find Kamid specifically, and before dying, gives him a location in the deep desert where something of value is hidden—something the dying man claims belongs to Kamid's past. The location is dangerous, the revelation cryptic, and Kamid must decide whether to pursue this mystery or remain safe in his established routine of survival.
+The Taste of the Third Well
+: Kamid says the third well in the Tellumi quarter has begun to taste of salt, as the wells of the borderlands did the year before the drought. Nobody listens to a beggar. Kenbeshai believes him, and asks a party to draw water from the well at dawn for a month and keep a record before he takes the matter to the quarter's court.
 
-Recruitment for the Storm
-: A mysterious figure appears claiming to represent a gathering of desert people planning a rebellion against the settled urban centers, particularly against the city authorities that have oppressed them. They want Kamid to lead them, promising restoration of his dignity and station. Whether this is real opportunity or elaborate trap designed to eliminate a troublemaker remains unclear.
+The Pledged Hours
+: A clerk of the quarter's court, copying old tablets, finds that the water-hours of Kamid's family farm were pledged to the creditors, not sold, and that the pledge has run out. If Kamid can carry the tablet to the borderlands and stand before the court there, the hours may be his again. The creditors' heirs know the tablet exists.
 
-The Stolen Farm
-: Kamid encounters evidence that his original farm failure may not have been entirely due to drought—that someone deliberately sabotaged water systems and spread false information about the drought's severity, profiting from the chaos while farming families lost everything. Pursuing this revelation would require resources he lacks and would make him dangerous to powerful interests.
-
-Phoenix Rising
-: A wealthy investor approaches with a business proposition: reestablish a farm operation in a new location, with the investor providing capital and Kamid providing expertise and labor. The terms are fair, the opportunity seems real, but Kamid's suspicion and pride make him doubt whether it's real. Accepting requires trusting someone when trust has become a dangerous luxury.
+The Man from Amradad
+: A well-dressed man from the [[affiliation-kngdmmrdd|Kingdom of Amradad]] buys Kamid a meal and asks him to write a poem about the exiled house of Kethramír, to be recited in every wineshop of the quarter. He pays in silver. Kamid asks a party to find out who sent the man before he decides whether to take it.

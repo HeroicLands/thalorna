@@ -3,6 +3,7 @@ shortcode: mkthsvnrds
 name: {full: Makithos Vanardis, given: Makithos, clan: Vanardis}
 type: being
 subType: character
+description: "A playwright and director of the Theater District at Orzara, called a genius by half the critics of the capital and a pretender by the other half, whose most ambitious works the widow Pramiza Thelvaris pays for."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -11,8 +12,8 @@ data:
   occupation: Thespian
   lore: []
   culture: vylarianclt
-  homes: [polthara]
-  affiliations: {provnchyln: {rank: 3}, sacredforge: {rank: 1}}
+  homes: [orzara]
+  affiliations: {vylarinmpr: {rank: 3}, sacredforge: {rank: 1}}
   gender: male
   species: humanflk
   born: 679.147
@@ -448,7 +449,7 @@ sohl:
 
 ![[mkthsvnrds|Makithos Vanardis]]{float=top-left}
 
-Makithos stands 5'7" tall with a medium build. He has light tanned skin, black hair, and hazel eyes. His features include an oblong face, an aquiline nose, a pointed chin, a wide mouth, heavy brows, and angular cheeks. He has a scar on the right side of his face.
+Makithos is a slight man of 5'7" with light skin, black hair and hazel eyes, a long face and an aquiline nose. A burn scar covers the right side of his face from the cheekbone to the jaw, and he touches it when he is thinking.
 
 # Dossier {#dossier}
 
@@ -456,11 +457,11 @@ Makithos stands 5'7" tall with a medium build. He has light tanned skin, black h
 
 ### The Wanderer's Child
 
-Makithos was born to a family of traveling performers—musicians, acrobats, and storytellers who moved from city to city across the [[affiliation-vylarinmpr|Empire of Viléria]]. Unlike his siblings, who found contentment in the transient performer's life, young Makithos was haunted by a hunger for something deeper: to craft stories rather than only perform them, to shape language and emotion into compelling architecture. By his teenage years, he was composing pieces for his family's performances, demonstrating an uncommon gift for understanding human motivation and emotional truth. A visiting scholar from the capital saw one of his works and recognized genius; the scholar invited the promising youth to study in the city's prestigious [Academy of Dramatic Arts]{.name data-type="affiliation"}.
+Makithos was born to a family of traveling performers—musicians, acrobats, and storytellers who moved from city to city across the [[affiliation-vylarinmpr|Empire of Viléria]]. Unlike his siblings, who found contentment in the transient performer's life, young Makithos was haunted by a hunger for something deeper: to craft stories rather than only perform them, to shape language and emotion into compelling architecture. By his teenage years, he was composing pieces for his family's performances, demonstrating an uncommon gift for understanding human motivation and emotional truth. A scholar from the capital saw one of his works and recognized genius, and invited the youth to come to [[place-orzara|Orzara]] and learn the craft under the playwrights of the [[place-magntheatredstr|Theater District]].
 
 ### The Path of Fire
 
-The Academy years were transformative and torturous. Makithos threw himself into study with an intensity that alarmed his instructors—he seemed never to sleep, never satisfied, never willing to complete a work. His plays grew longer and more complex, layered with philosophical depth and linguistic precision that audiences found challenging and critics called incomprehensible. During a performance of his most ambitious work, "[The Sovereign Burning]{.name data-type="lore"}," a theatrical accident during the finale consumed a portion of the set and scarred his face. Rather than retreat, Makithos saw the scar as a mark of his devotion—physical proof of the fires of his art. He transformed it into a badge of authenticity, refused to have it treated properly, and emerged from the Academy as the most talented and most controversial artist the city had produced in a generation.
+His years of apprenticeship in the district were transformative and torturous. Makithos threw himself into study with an intensity that alarmed his instructors—he seemed never to sleep, never satisfied, never willing to complete a work. His plays grew longer and more complex, layered with philosophical depth and linguistic precision that audiences found challenging and critics called incomprehensible. During a performance of his most ambitious work, "[The Sovereign Burning]{.name data-type="lore"}," a theatrical accident during the finale consumed a portion of the set and scarred his face. Rather than retreat, Makithos saw the scar as a mark of his devotion—physical proof of the fires of his art. He transformed it into a badge of authenticity, refused to have it treated properly, and came out of his apprenticeship as the most talented and most controversial playwright the city had produced in a generation.
 
 ### The Controversial Genius
 
@@ -474,7 +475,7 @@ Makithos is a man of passionate intensity held in barely controlled check by int
 
 ### Motivation
 
-Makithos is driven by a vision of theater as the highest form of human artistic expression—capable of capturing and communicating truths about the human condition that no other medium can reach. He believes that compromise is betrayal of this sacred calling, and that to lower one's standards for any reason is to fail in fundamental duty to the art. Yet he is also desperately motivated by recognition and validation; his arrogance covers a persistent fear that his work, despite its complexity and brilliance, may ultimately be dismissed as incomprehensible pretension. He seeks to create a legacy—plays that will be performed for centuries, works that will define the age. He also harbors a desire, though one he would never admit, for personal connection and true love; his intense, demanding nature makes this almost impossible to achieve.
+Makithos is driven by a vision of theater as the highest form of human artistic expression—capable of capturing and communicating truths about the human condition that no other medium can reach. He believes that compromise is betrayal of this sacred calling, and that to lower one's standards for any reason is to fail in fundamental duty to the art. Yet he is also desperately motivated by recognition and validation; his arrogance covers a persistent fear that his work, despite its complexity and brilliance, may ultimately be dismissed as incomprehensible pretension. He seeks to create a legacy—plays performed for centuries after him, works that will define the age. His friends say he is lonely, and his demanding nature keeps every attachment short.
 
 ### Strengths
 
@@ -514,44 +515,27 @@ Isolation and Loneliness
 
 ### Patrons
 
-Lady [[being-pramizathelv|Pramiza Thelvaris]]
-: An immensely wealthy widow and patron of the arts who has championed Makithos's work despite critical controversy, commissioning his most ambitious productions and providing financial stability.
-
-[The Imperial Theater Company]{.name data-type="affiliation"}
-: The state-sanctioned theatrical institution, which despite tensions with Makithos's nonconformity, regularly produces his works and provides him with resources and prestige.
+- [[being-pramizathelv|Pramiza Thelvaris]]: the wealthy widow of Orzara who has championed his work through every controversy and pays for his most ambitious productions.
 
 ### Enemies
 
-[Díthranos the Savage]{.name data-type="being/npc"}
-: The city's most influential theater critic, whose scathing reviews of Makithos's early works were instrumental in establishing the controversial reputation that has followed him; they share a complex relationship of mutual contempt.
-
-[Delgos Vánarthes]{.name data-type="being/npc"}
-: A former collaborator and rival playwright whose prospects Makithos effectively destroyed through public criticism and sabotage; Delgos now works to undermine every project Makithos attempts.
+- [Díthranos]{.name data-type="being/npc"}: the most influential critic of the capital, whose scathing reviews of Makithos's early work made his reputation for him; the two share a complicated contempt.
+- [Delgos Vánarthes]{.name data-type="being/npc"}: a rival playwright and former collaborator whose prospects Makithos wrecked with public criticism, and who now works against every production Makithos mounts.
 
 ### Affiliations
 
-[[affiliation-linshlnglzkr|Lin'Shelun elu Galezkara]]
-: Principal playwright and frequent director; maintains a complicated relationship with the institution despite his central importance to its prestige.
-
-[The Writers' Guild]{.name data-type="affiliation/guild"}
-: Member in good standing, though frequently at odds with the guild's standards and expectations.
-
-[The Circle of Artistic Innovation]{.name data-type="affiliation"}
-: An informal collective of avant-garde artists and thinkers who view Makithos as a central figure in reshaping the city's arts.
+- [[affiliation-vylarinmpr|Vilérian Empire]]: a commoner of the capital, writing and directing for whichever company of the Theater District his patron funds.
 
 ## Plot Hooks
 
-The Masterwork Commission
-: The [Imperial Court]{.name data-type="affiliation/governmental"} commissions Makithos to create a theatrical work celebrating the Emperor's upcoming jubilee—an enormous honor with impossible requirements. The play must be completed in months, must satisfy both artistic integrity and political expectations, and must involve the participation of various court factions whose interests directly conflict. The party becomes entangled as Makithos's assistants, investigators of backstage intrigue, and potentially the unwilling subjects of his dramatic experimentation. They discover that the commission itself is part of a larger political scheme, and that the play's success or failure will determine the course of imperial succession.
+The Jubilee Commission
+: The court commissions a play from Makithos for the Orzas's jubilee: an enormous honor, months to write it, and terms that satisfy no one. With the succession open, every claimant's house wants a scene that flatters it, and the court's men have begun rewriting his drafts at night. Pramiza Thelvaris hires a party to keep them out of his rooms.
+
+The Lost Engine
+: Makithos's new tragedy ends with a fire on the stage, worked by an engine a machinist of the district has built for him. The night before the season opens, the drawings of the engine are stolen from the machinist's yard, and a rival company is rumored to be staging a fire of its own. Makithos wants the drawings back, and he wants the thief's patron named.
 
 The Burned Manuscript
-: The only copy of Makithos's most ambitious work—a sweeping epic tragedy that represents the culmination of his artistic vision—is destroyed in a fire at his chambers. Whether the fire is accident or deliberate sabotage remains unclear. Devastated but determined, Makithos becomes obsessed with reconstructing the work through the memories of those who have read portions of it and the scattered notes he has preserved. The party helps him gather fragments and reconstruct the manuscript while also investigating whether enemies deliberately destroyed his masterwork. In the process, they discover that the destroyed manuscript contained truths about the city's power structure that powerful people wanted suppressed.
+: The only copy of Makithos's greatest work burns with his chambers. Makithos is rebuilding it from his notes and from the memories of the actors who read parts of it, and he hires a party to find them, since half his old company has left him. Pramiza wants to know whether the fire was an accident before she pays for anything.
 
-The Impossible Performance
-: Makithos creates a play so technically complex and emotionally demanding that no traditional theatrical company can mount it. He approaches the party (or characters the party recruits) to become his actors, offering generous compensation but demanding absolute commitment. As they rehearse, they discover that the play is more than art—it contains elements of real ritual magic, embedded within the script in ways Makithos himself may not fully understand. The performance itself becomes dangerous, with each rehearsal bringing participants closer to a real transformation of the mind and actual magical consequence.
-
-The Critic's Revenge
-: Díthranos the critic dies under mysterious circumstances, and evidence suggests Makithos may be responsible. As the party investigates, they uncover a complex relationship between artist and critic far deeper than rivalry—perhaps a real friendship twisted by misunderstanding, or a collaboration that went tragically wrong. The resolution requires untangling truth from performance and determining whether Makithos is guilty of murder or merely guilty of living a life so theatrical that any event becomes susceptible to dramatic reinterpretation.
-
-The Actor's Curse
-: One of Makithos's most devoted performers begins to show signs of a disordered mind, unable to distinguish between the complex characters he performs and his own identity. As the condition worsens, other members of the theatrical company report similar experiences. Makithos suspects that his plays have become so searching and emotionally demanding that they are damaging the minds of those who perform them. The party must investigate whether this is real danger or theatrical delusion, and whether the cure lies in a physician's care, in revising the plays, or in something more occult entirely.
+The Critic's Death
+: Díthranos dies in doubtful circumstances a week after the worst review of Makithos's career, and suspicion falls on the playwright, who was seen arguing with him in the street. Pramiza hires a party to clear him, and she expects them to succeed.

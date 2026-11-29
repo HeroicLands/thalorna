@@ -3,6 +3,7 @@ shortcode: klstrtsxrchds
 name: {full: Kalestratos Zarkedis, given: Kalestratos, clan: Zarkedis}
 type: being
 subType: character
+description: "A fire-mage of the Thordimalon's chapter at Velisara, the heir of the fallen House Zarkedis of Soraks, known for his talent, his temper and his research into the fire-work of the age before the Order."
 tags: [heroes-and-knaves, hero, mages]
 data:
   icon: icon-person
@@ -485,7 +486,7 @@ His arcane talent manifested early. At seven, he set fire to a curtain by starin
 
 The Order assigned him to the chapter at [[place-velysara|Velisara]]—a city famous for its Pirethos tradition, home to some of the most accomplished Fire mages in western [[place-ankrscntnnt|Ankaris]]. The chapter maintained extensive training facilities, a respected library of arcane texts, and a close relationship with the Sekran's regional office, which gave its students practical field experience alongside theoretical instruction. It was an excellent posting for a young _kosthemos_ with strong Pirethos potential, and Kalestratos arrived at eleven with the earnest determination of a boy who understood, even then, that his family was counting on him.
 
-He spent four years as a _kosthemos_—longer than average, but not unusually so for a student whose raw talent outstripped his discipline. The Order's evaluators noted arcane potential, strong reasoning and creativity, but a persistent difficulty with the collaborative aspects of training. Kalestratos learned fastest when working alone, pushed hardest when competing, and responded poorly to correction he perceived as unjust. At fifteen, he was advanced to _galethos_ (student) and assigned to _Marendos_ (master) [[being-melvaristhar|Melvaris]] as his mentor.
+He spent four years as a _kosthemos_—longer than average, but not unusually so for a student whose raw talent outstripped his discipline. The Order's evaluators noted arcane potential, strong reasoning and creativity, but a persistent difficulty with the collaborative aspects of training. Kalestratos learned fastest when working alone, pushed hardest when competing, and responded poorly to correction he perceived as unjust. At fifteen, he was advanced to _galethos_ (student) and assigned to _Marendos_ (master) [[being-melvaristhar|Melvaris Tharkis]] as his mentor.
 
 _Marendos_ Melvaris—a veteran of the Zulen Pirethos, a former Sekran operative, and one of the chapter's most respected practitioners—saw in Kalestratos the combination of talent and anger that produces either mages or spectacular disasters. He trained the boy accordingly: rigorous technical instruction in Pirethos theory and application, combined with the physical conditioning and tactical awareness that the Sekran demands of its field operatives. Melvaris understood that Kalestratos's temperament—the intensity, the impatience, the conviction that fire was not merely a tool but a philosophy—would either serve the Order brilliantly or consume its host. His approach was to channel the fire rather than suppress it, giving Kalestratos increasingly demanding challenges that required both power and control.
 
@@ -495,7 +496,7 @@ The apprenticeship lasted eight years—the standard duration. Kalestratos passe
 
 ### The Fall of House Zarkedis
 
-The blow fell during his final year as a _galethos_. Political intrigue, misalliances, and internal betrayals led to the collapse of House Zarkedis. The details were sordid and predictable—a commercial venture backed by borrowed money, partners who proved faithless, debts called in by creditors who had been positioned to profit from the family's failure. Kalestratos's father, once a trusted bureaucrat in Soraks's provincial administration, was disgraced and driven into obscurity. The family's remaining land was seized, their house in Soraks sold to cover debts, and the Zarkedis name—already faded—became something closer to a cautionary tale.
+The blow fell during his final year as a _galethos_. Political intrigue, misalliances, and internal betrayals led to the collapse of House Zarkedis. The details were sordid and predictable—a commercial venture backed by borrowed money, partners who proved faithless, debts called in by creditors who had been positioned to profit from the family's failure. His father, [[being-kldrmszrkds|Kaldremas Zarkedis]], once a trusted bureaucrat in Soraks's provincial administration, was disgraced and driven into obscurity. The family's remaining land was seized, their house in Soraks sold to cover debts, and the Zarkedis name—already faded—became something closer to a cautionary tale.
 
 Kalestratos received the news at Velisara, in the middle of his examination preparations. He passed his examinations anyway, which tells you something about his temperament: the anger did not paralyze him. It refined him. The fall of his house became the furnace in which his adult personality was forged. If the Zarkedis had been destroyed by political maneuvering—by the weak arts of alliance and betrayal that his father had practiced so poorly—then the lesson was clear: those arts were unreliable. Power was the only reliable currency, and arcane power, properly wielded, could not be taken by creditors or undermined by faithless partners.
 
@@ -503,11 +504,11 @@ This conviction—that strength earned through mastery was the only true foundat
 
 ### Mirene Kalethos and the Black Flame
 
-It was in Velisara, during one of Mirene’s visits to her temple as a mendicant, that Kalestratos first encountered [[being-myrnklypss|Mirene Kalethos]], a priestess of [[affiliation-blackflame|the Black Flame]]. Though Kalestratos was raised in the [[affiliation-lizelas|Lizelasan tradition]] and had never given the Black Flame much thought, Mirene's philosophy struck a nerve. She didn't preach at him—she simply talked, asked questions, and listened. When he spoke of his family's downfall, she nodded and asked whether the houses that destroyed them had done so through moral virtue or through strength. When he described his vision of fire as a purifying force, she smiled and said he already understood what most people spent their lives denying. She never told him he was wrong about anything. She only made him feel that his instincts—that power was earned, that weakness invited ruin, that fire burned away what deserved to burn—were not just personal convictions but ancient truths that [[lore-ustarondty|Ústaron]] himself had ordained.
+It was in Velisara that Kalestratos first encountered [[being-myrnklypss|Mirene Kalethos]], on one of her visits to her temple as a mendicant. She is a priestess of [[affiliation-blackflame|the Black Flame]]. Though Kalestratos was raised in the [[affiliation-lizelas|Lizelasan tradition]] and had never given the Black Flame much thought, Mirene's philosophy struck a nerve. She didn't preach at him—she simply talked, asked questions, and listened. When he spoke of his family's downfall, she nodded and asked whether the houses that destroyed them had done so through moral virtue or through strength. When he described his vision of fire as a purifying force, she smiled and said he already understood what most people spent their lives denying. She never told him he was wrong about anything. She only made him feel that his instincts—that power was earned, that weakness invited ruin, that fire burned away what deserved to burn—were not just personal convictions but ancient truths that [[lore-ustarondty|Ústaron]] himself had ordained.
 
-Kalestratos has not formally embraced the Black Flame. He still considers himself a follower of Lizelas, and he would say that his reverence for Ústaron is a natural extension of his work as a Pirethos mage, nothing more. But Mirene's influence runs deeper than he admits. She has given him a framework for his anger, a theology for his ambition, and a sense that his desire to reshape the world through fire is not just justified but divinely mandated. Whether he realizes it or not, she is grooming him—patiently, warmly, and with absolute conviction—toward the Black Flame's doctrine that might makes right.
+Kalestratos has not formally embraced the Black Flame. He still considers himself a follower of Lizelas, and he says that his reverence for Ústaron is a natural extension of his work as a Pirethos mage, nothing more. He is seen with Mirene in Velisara and on the road, and he speaks of her as a friend and a counselor.
 
-The Order would take a dim view of this association if it became known. The Thordimalon maintains strict institutional neutrality in matters of religion, but the Black Flame's philosophy—that destruction is sacred, that the strong have a divine right to rule—runs directly counter to the Order's founding principle that arcane power must be regulated and controlled. A _therman_ drifting toward the Black Flame's theology of unrestricted power would attract Sekran attention, and Kalestratos is not yet senior enough to survive that kind of scrutiny.
+The Order would take a dim view of a closer tie. The Thordimalon keeps strict neutrality in matters of religion, but the Black Flame's philosophy, that destruction is sacred and that the strong have a divine right to rule, runs directly counter to the Order's founding principle that arcane power must be regulated and controlled. A _therman_ who took up the Black Flame's theology of unrestricted power would attract Sekran attention, and Kalestratos is not senior enough to survive that kind of scrutiny.
 
 ### Current Situation
 
@@ -515,7 +516,7 @@ At thirty-three, Kalestratos operates as a field _therman_ out of the Velisara c
 
 This research puts him in tension with the Order's institutional conservatism. The Order has good reasons for controlling what its members study—the Helionite wars demonstrated what happens when fire magic is wielded without restraint. But Kalestratos sees the restrictions as evidence of institutional cowardice, a powerful organization so frightened of its own potential that it cripples its best practitioners. _Marendos_ Melvaris encourages his research, quietly and with plausible deniability; the Velisara chapter's conservative faction views it with growing alarm.
 
-His personal quest remains the restoration of House Zarkedis—not through the political maneuvering that failed his father, but through the accumulation of enough arcane power and institutional standing that the name cannot be ignored. He wants a seat on the chapter council, eventually the [Verdan Maldor]{.name data-type="affiliation/governmental"}, and—though he would not yet say it aloud—the authority to reshape how the Order governs the practice of Pirethos magic. Mirene, for her part, reads in his ambition the fulfillment of a prophecy she saw in the flames.
+His personal quest remains the restoration of House Zarkedis—not through the political maneuvering that failed his father, but through the accumulation of enough arcane power and institutional standing that the name cannot be ignored. He wants a seat on the chapter council and, beyond it, on the [Verdan Maldor]{.name data-type="affiliation/governmental"}.
 
 ## Psyche
 
@@ -525,15 +526,13 @@ Kalestratos is a man of few words but intense passions. He is deeply loyal to hi
 
 Though his magic is destructive, Kalestratos sees fire as a tool of renewal, a force that purges the weak and corrupt to make way for the strong. His reverence for Ústaron runs deeper than his nominal Lizelasan faith would suggest, and Mirene's presence in his life has only sharpened this tendency. He has begun to speak of strength and weakness, of purging and renewal.
 
-He is not yet aware of how thoroughly Mirene has shaped his thinking. He sees her as a trusted advisor, a fellow devotee of fire, and a source of spiritual insight. The idea that she is deliberately cultivating him toward a particular faith has not occurred to him—in part because her approach is so gentle, so reasonable, and so perfectly aligned with convictions he already held.
-
 Within the Order, he is respected for his raw talent and field competence but regarded with wariness by those who sense the volatility beneath the discipline. His cooking—an incongruous domestic skill he takes pride in—is the one area where his intensity manifests as warmth rather than danger. He feeds his companions well, and the campfire meals he prepares are, by general agreement, unreasonably good for a man who sets things on fire for a living.
 
 ### Motivation
 
 Kalestratos's immediate goal is the recovery of lost Pirethos knowledge—the pre-Order fire techniques that he believes the institution has buried. He is convinced that these ancient methods, if mastered, would give him capabilities that the modern Order's standardized training cannot match, and that this mastery is the foundation on which everything else rests: reputation within the Zulen, eventual elevation to _marendos_, and the restoration of his family's standing.
 
-His deeper motivation—the one Mirene has identified and is carefully feeding—is transformation. Not just of himself or his family, but of the systems that failed them. The Order that regulates fire magic out of institutional fear. The Vilérian nobility that destroys families through debt and political manipulation. The empire that rewards cunning over strength. Kalestratos does not yet have a coherent political vision for this transformation, but the emotional conviction is fierce, and Mirene is patient.
+He speaks often of changing the systems that failed his family: the Order that regulates fire magic out of institutional fear, the Vilérian nobility that destroys families through debt and political manipulation, and the empire that rewards cunning over strength. He has no coherent political program for it, but the conviction is fierce.
 
 ### Strengths
 
@@ -547,11 +546,11 @@ He is physically capable—tall, fit, and trained in the Order's combat conditio
 
 Kalestratos's most significant weakness is his contempt for institutional politics, which he regards as the domain of the weak and the dishonest. This contempt is emotionally satisfying but strategically crippling. Advancement within the Order requires exactly the kind of alliance-building, favor-trading, and careful positioning that he despises, and his refusal to engage with these realities means he is building his career on raw merit in a system that rewards political skill at least as much. _Marendos_ Melvaris has tried to teach him this; Kalestratos has not listened.
 
-His anger, while controlled, is not resolved. The fall of House Zarkedis left him with a deep well of fury that he has channeled into his arcane practice but not processed. Mirene has recognized this anger as her primary tool—it is the crack through which the Black Flame's philosophy enters, and she feeds it carefully, so it burns hot enough to drive him but not so hot that it consumes him before he is useful.
+His anger, while controlled, is not resolved. The fall of House Zarkedis left him with a deep well of fury that he has channeled into his arcane practice but not set down, and those who know him well can see it.
 
 His empathy is limited. He is not cruel, but he often fails to register the emotional dimensions of situations that others find obvious. He approaches interpersonal problems as engineering challenges—identify the variable, apply force, observe result—and this mechanical approach to human relationships limits both his friendships and his understanding of his own emotions.
 
-His association with Mirene Kalethos is a growing liability. The Black Flame's philosophy is antithetical to the Order's founding principles, and if the nature of Mirene's influence became known to the Sekran, Kalestratos would face investigation at minimum and sanction at worst. He does not recognize this risk because he does not recognize the extent of her influence.
+His friendship with Mirene Kalethos is a growing liability. The Black Flame's philosophy is antithetical to the Order's founding principles, and the conservative _marendoi_ of the chapter have begun to ask how often a priestess of that faith visits a _therman_ of theirs.
 
 ## Social
 
@@ -560,12 +559,12 @@ His association with Mirene Kalethos is a growing liability. The Black Flame's p
 _Marendos_ Melvaris
 : A veteran of the Zulen Pirethos and former Sekran operative, now a senior _marendos_ on the Velisara chapter council. Melvaris was Kalestratos's mentor during his _galethos_ years and continues to guide his career, though increasingly from a distance as Kalestratos's independence—and his research into forbidden techniques—creates complications that Melvaris must manage carefully. He sees greatness in his former student, and he also sees the danger, and he is not certain which will win.
 
-Lady [[being-iltherethalu|Ilthere]] of [[affiliation-thalurates|House Thalurates]]
+Lady [[being-iltherethalu|Ilthere Thalurates]] of [[affiliation-thalurates|House Thalurates]]
 : A noblewoman with close ties to the imperial court, Lady Ilthere offers Kalestratos political support in exchange for his assistance in manipulating key figures within Viléria. She is pragmatic, self-serving, and well-connected—precisely the kind of political operator that Kalestratos despises in theory and finds indispensable in practice. Her interest in him is transactional, but her connections could help him rebuild his family's fortunes if he is willing to play her game.
 
 ### Enemies
 
-Arsir [[being-lophiriaghal|Lofiria]]
+Arsir [[being-lophiriaghal|Lofiria Ghaliros]]
 : Once an ally of House Zarkedis, Lofiria turned against them in their moment of need, hastening their downfall. Now a minor ruler on the empire's borders, Lofiria views Kalestratos as an insignificant remnant of a dead house. Kalestratos is determined to correct this assessment, permanently.
 
 [The Guilded Talon]{.name data-type="affiliation"}
@@ -588,15 +587,15 @@ The Zulen Pirethos
 : The diplomatic blade dancer, whose social skills and cultural fluency open doors that Kalestratos's temperament would keep firmly shut.
 
 [[being-myrnklypss|Mirene Kalethos]]
-: The mendicant priestess of the Black Flame, who travels with the group as a spiritual advisor and fire diviner. Her influence on Kalestratos is the most significant and least recognized danger in his life.
+: The mendicant priestess of the Black Flame, who travels with the group as a spiritual advisor and fire diviner.
 
 ## Plot Hooks
 
 The Forgotten Forge of Velisara
 : Kalestratos uncovers references in pre-Order texts to an ancient forge hidden beneath the city of Velisara—a facility used by Helionite fire mages before the Order's founding to craft arcane artifacts of extraordinary power. The knowledge of how to activate the forge has been lost for centuries—or suppressed by the Order, depending on who is telling the story. Recovering the forge's techniques could give Kalestratos capabilities that no modern _therman_ possesses, but the Guilded Talon has learned of his research and is actively working to stop him, and the Sekran's interest in pre-Order magical sites makes any unsanctioned excavation a serious disciplinary risk.
 
-The War of the Flames
-: Ústaran warlords in a border region of Viléria are locked in a bitter civil war, and the Velisara chapter assigns Kalestratos to a Sekran team monitoring the conflict for unauthorized arcane activity. The assignment gives him field experience and access to combat magic on a scale he has never encountered—but it also exposes him to the kind of unregulated fire magic that the Order was founded to prevent. Mirene sees the conflict as an opportunity to show Kalestratos what Pirethos power looks like when freed from institutional constraints. The Guilded Talon sees his involvement as a dangerous test of his loyalties.
+The Carried Offer
+: A courier from the capital carries sealed offers to Kalestratos at the chapter, and one of them is from Lady Ilthere of House Thalurates. Kalestratos wants a party to learn who else is writing to him and what they want before he answers any of them, and the chapter council wants to know why a _therman_ receives letters from the court at all.
 
 The Council of Flames
 : Kalestratos learns that an ancient conclave of Helionite fire mages—predating the Order by centuries—once maintained a hidden sanctum where they conducted research too dangerous for their own city-states. The sanctum's location has been lost, but legends claim that those who find it will gain access to the accumulated knowledge of the greatest Fire mages in pre-Order history. The Guilded Talon seeks to reach the sanctum first and seal it permanently. Kalestratos needs a route to the site before his opponents close it to him.
@@ -606,4 +605,10 @@ The Sekran's Eye
 
 :::secret {title="The Council of Flames"}
 Lady Ilthere knows of the sanctum and wants its secrets for her own purposes. She offers Kalestratos aid at the price of total loyalty to House Thalurates. Melvaris knows more about the sanctum’s location than he has told his student, and withholds it for reasons Kalestratos would not guess. If Kalestratos accepts Ilthere’s offer, Melvaris hires a party to reach it first with the directions he has kept back.
+:::
+
+:::secret {title="Mirene's work"}
+Mirene Kalethos is shaping Kalestratos toward the Black Flame on purpose, patiently and warmly, and he has not seen it. She has given him a framework for his anger, a theology for his ambition and a sense that his wish to remake the world through fire is divinely mandated, and she feeds the anger so that it burns hot enough to drive him and not so hot that it consumes him before he is useful. She reads in his ambition the fulfillment of a vision she saw in the flames.
+
+Kalestratos takes her for a trusted counselor and a fellow devotee of fire. The idea that she is cultivating him for her faith has not occurred to him, because her approach is gentle, reasonable and perfectly matched to convictions he already held. His deeper wish, which he does not say aloud, is the authority to reshape how the Order governs the practice of Pirethos magic, and it is the wish she tends most carefully. If the Sekran learned the nature of her influence, he would face investigation at the least and sanction at worst.
 :::

@@ -3,6 +3,7 @@ shortcode: phltsklfts
 name: {full: Filezos Klethes, given: Filezos, clan: Klethes, en: [The Fire-Sworn Strategist]}
 type: being
 subType: character
+description: "A strategist cast out of the army for burning a fortress, who lives at Alessar selling his advice and buying suppers for strangers who might carry a letter to Velisara."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
   icon: icon-person
@@ -444,13 +445,13 @@ sohl:
 
 ![[phltsklfts|Filezos Klethes]]{float=top-left}
 
-Filezos stands 5'11\" tall with a heavy build. He has olive weathered skin, dark brown hair, and brown eyes. His features include a long face, a prominent nose, a pronounced chin, a wide mouth, arched brows, high cheeks.
+Filezos is a heavy, weathered man of 5'11" with olive skin, dark brown hair and brown eyes. He has a long face, a prominent nose, a strong chin and a wide mouth under arched brows, and in any room he takes the seat with its back to the wall and its face to the door.
 
 # Dossier {#dossier}
 
-Filezos Klethes once was a military strategist in [[affiliation-vylarinmpr|Viléria’s armies]], known for his ability to devise bold, unorthodox strategies. His cunning earned him many victories, but his methods were seen as too destructive and unpredictable by the conservative military hierarchy. After a particularly devastating campaign where he employed fire as a weapon, burning an entire enemy fortress to the ground, Filezos was forced into exile, accused of reckless conduct. The experience only hardened his conviction that the empire’s leaders were weak men who feared the very tools that could save them—a conviction that drew him naturally to [[affiliation-blackflame|the Black Flame]] and its doctrine that might makes right.
+Filezos Klethes was a strategist of [[affiliation-vylarinmpr|Viléria’s armies]], known for bold, unorthodox plans. His cunning won him victories, but the conservative officers above him called his methods destructive and unpredictable. After a campaign in which he burned an enemy fortress to the ground with everyone in it, he was charged with reckless conduct and cast out of the army. He took the judgment as proof that the empire’s leaders were weak men who feared the tools that could save them, and the conviction drew him to [[affiliation-blackflame|the Black Flame]] and its doctrine that might makes right.
 
-Bitter and exiled, Filezos turned to mercenary work, selling his tactical skill to whoever could afford him. His faith in the Black Flame gave shape to his resentment: the empire hadn’t exiled him for being wrong, it had exiled him for being strong in a way it couldn’t control. When he met [[being-klstrtsxrchds|Kalestratos Zarkedis]] at a political gathering in [[place-velysara|Velisara]], their shared fascination with fire as both a weapon and a tool for transformation brought them together. Filezos saw in Kalestratos a kindred spirit, someone willing to embrace the destructive power of fire to achieve greater goals. He believes that Kalestratos’s ambitions to reshape the empire through fire and arcane power align perfectly with his own desire for redemption and vengeance—and with the Black Flame’s vision of a world where strength, not politics, determines who rules.
+He turned to mercenary work afterward, selling his skill to whoever could afford him, and he now lives in [[place-alyssar|Alessar]], the provincial capital, where he sells his advice to petitioners and buys suppers at the [Two Seals]{.name data-type="place/structure"} for strangers who might carry a letter for him. He met [[being-klstrtsxrchds|Kalestratos Zarkedis]] at a political gathering in [[place-velysara|Velisara]], and their shared fascination with fire as a weapon and a means of change brought them together. Filezos holds that Kalestratos’s wish to restore his house through fire and arcane power matches his own wish to see his name cleared, and the Black Flame’s vision of a world where strength, not politics, decides who rules.
 
 ## Background
 
@@ -475,10 +476,10 @@ Comeliness
 : Filezos’s appearance is rugged and battle-worn, with a certain charisma.
 
 Aura
-: His presence commands respect, especially among his troops.
+: His presence commands respect, especially among soldiers.
 
 Will
-: Filezos’s will is strong, honed through years of command and leadership.
+: Filezos’s will is strong, honed through years of command.
 
 Reasoning
 : His tactical mind allows him to plan and strategize effectively.
@@ -487,35 +488,35 @@ Creativity
 : Filezos devises bold, unorthodox tactics and adapts them quickly when a battle changes.
 
 Empathy
-: He is focused on his duty as a commander, often appearing emotionally distant.
+: He is focused on the work in front of him and often appears emotionally distant.
 
 Eloquence
-: Filezos speaks with authority, his words often having the power to inspire his men.
+: Filezos speaks with authority, and his words carried his men when he still had them.
 
 Morality
-: Filezos lives by the Black Flame's creed: the strong have the right to act, and victory justifies the method. As a mercenary commander, he professes loyalty to his soldiers and their shared culture, but his moral compass is ultimately calibrated to strength and results, not sentiment.
+: Filezos lives by the Black Flame's creed: the strong have the right to act, and victory justifies the method. He professes loyalty to the soldiers he has led and to his friends, but his moral compass is calibrated to strength and results, not sentiment.
 
 Voice
-: Unexpectedly, Filezos possesses a rich, smooth voice that can carry a tune with surprising beauty. Despite his rough exterior as a mercenary, his voice is deep and full, suited for songs that reflect tales of battle and camaraderie.
+: Filezos has a rich, smooth voice that carries a tune with surprising beauty, and at the Two Seals he sings the old campaign songs when the advocates ask him.
 
 Master Strategist
-: Filezos excels in devising military strategies, particularly ones that use fire and heat as central elements in warfare. He is always thinking several steps ahead and can adapt quickly in chaotic situations.
+: Filezos excels at strategies that use fire and heat as central elements in warfare. He thinks several steps ahead and adapts quickly in chaotic situations.
 
 Warrior of Flame
-: Filezos isn’t just a strategist—he has learned to use fire in battle, employing incendiary tactics such as firebombs and burning oil to enhance his combat abilities.
+: He has learned to use fire in battle himself, with firebombs and burning oil.
 
 Cold and Calculated
-: Filezos has no qualms about using extreme measures to achieve victory. His mind for campaigns allows him to see opportunities where others see chaos, and he is unafraid to take risks if the potential rewards are high.
+: Filezos has no qualms about extreme measures. He sees opportunities where others see chaos, and he takes risks when the rewards are high.
 
 ## Psyche
 
 ### Personality
 
-Filezos is pragmatic and ruthless, unafraid to make hard decisions or sacrifice others for the greater good. His experience with fire as a tool of war has made him appreciate both its power and its uncontrollable nature, and the Black Flame's teachings have given him a framework for what others might call cruelty: the weak fall so that the strong may build something better. Though he is fiercely loyal to Kalestratos, his moral flexibility often puts him at odds with others in the group.
+Filezos is pragmatic and ruthless, unafraid to make hard decisions or to sacrifice others for what he judges the greater good. His experience with fire as a tool of war has taught him both its power and its uncontrollable nature, and the Black Flame's teachings give him a framework for what others call cruelty: the weak fall so that the strong may build something better. He is fiercely loyal to Kalestratos, and his moral flexibility often puts him at odds with the others around the mage.
 
 ### Motivation
 
-Filezos seeks both personal redemption and revenge. He believes that helping Kalestratos harness the power of fire to restore his family’s status will not only lead to personal glory but also vindicate the Black Flame’s doctrine—proving that fire can be a weapon of genius, not madness, and that the empire was wrong to exile the man who understood this first.
+Filezos wants his name cleared and his judgment proved right. He believes that helping Kalestratos restore his family's standing through fire will vindicate the Black Flame's doctrine, and show that fire is a weapon of genius, not madness, and that the army was wrong to cast out the man who understood it first.
 
 ### Strengths
 
@@ -527,20 +528,26 @@ Swordsmanship
 
 ## Social
 
+### Companions
+
+- [[being-klstrtsxrchds|Kalestratos Zarkedis]]: the fire-mage of the Velisara chapter whose cause he has made his own.
+- [[being-myrnklypss|Mirene Kalethos]]: the mendicant priestess of the Black Flame who travels with Kalestratos, and whose faith Filezos shares.
+
 ### Enemies
 
-The conservative officers who condemned his destructive methods stand against his return to imperial service. Survivors of the fortress he burned seek revenge, and their militia disrupts trade to keep his campaign’s cost before the public.
+The conservative officers who condemned his methods stand against any return to imperial service. Survivors of the fortress he burned want him tried for it.
 
 ## Plot Hooks
 
-The Ashen Pact
-: A rogue general from Viléria’s armies approaches Filezos, offering him a position as their chief strategist for a campaign to conquer a rebellious province. The province holds significant cultural and personal meaning for Filezos, as it was once his family’s home. Accepting the offer could grant him a chance to restore his name, but at the cost of destroying his ancestral lands.
+The Sealed Letter
+: Filezos buys a party a supper at the Two Seals in Alessar and asks what they would charge to carry a sealed letter to [[place-velysara|Velisara]] without opening it. He pays half at the table and promises the rest when the answer comes back.
 
-The Scorched Earth Legacy
-: Survivors of the fortress Filezos burned during his infamous campaign have formed a militia seeking revenge. Their tactics disrupt local trade routes, painting Filezos as the cause of continued suffering. To address the growing threat, he must track down the militia’s leader, only to discover a former comrade leading the group with evidence of Viléria’s betrayal.
+The Boy from the Fortress
+: A man who says he was a boy inside the fortress Filezos burned has come to [Petitioners' Row]{.name data-type="place/feature"} with a petition before the _therkos_'s court, asking that Filezos be tried for the dead. The man is poor, and his advocate is one of the dearest on the Long Stair. Filezos asks a party to find out who is paying the advocate.
 
-The Calculated Rebellion
-: A resistance group within Viléria’s borders contacts Filezos, requesting his help to overthrow a corrupt governor. Though the mission aligns with his disdain for the empire’s decay, Filezos suspects the group’s leader is motivated more by personal ambition than justice. He must decide whether to manipulate the rebellion for his gain or risk exposing its leader’s true motives.
+The Vennara Road
+: Filezos offers a party good money to sit three nights by the gate where the road from [[place-vennara|Vennara]] enters Alessar and to count the riders who come down from the hills. He does not say why.
 
-The Flame Forged Alliance
-: A minor noble aligned with Kalestratos offers Filezos a chance to lead a coalition of mercenary companies in exchange for pledging loyalty to their cause. While the deal promises substantial resources and influence, Filezos uncovers evidence that the noble is sabotaging Kalestratos’s ambitions. Choosing to expose the plot could secure Kalestratos’s trust but might cost Filezos the alliance and his growing network.
+:::secret {title="The Vennara Road"}
+Filezos has noticed that the _therkos_'s acts are read from the steps of the Governor's House on mornings when no rider has come down from Vennara the night before. He suspects that the _therkos_ seals nothing himself and that his seal-ring is in the city, and he wants the count to prove it. He means to sell the proof to whoever will pay most for it: the advocate of the _karezos_ who drinks at the Two Seals, a family that lost its case this year, or [[being-nethoren|Nethoren]] himself, for his silence.
+:::

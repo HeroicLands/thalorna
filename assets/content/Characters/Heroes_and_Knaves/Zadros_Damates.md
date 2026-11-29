@@ -3,6 +3,7 @@ shortcode: xadrosdmts
 name: {full: Zadros Damates, given: Zadros, clan: Damates}
 type: being
 subType: character
+description: "The relief carver of Dremenna and master of the six-generation Damates workshop, whose altar-panels go to the temples of Nartun and who is too shy to sell his own work."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   icon: icon-person
@@ -446,7 +447,7 @@ sohl:
 
 ![[xadrosdmts|Zadros Damates]]{float=top-left}
 
-Zadros stands 6'1" tall with a medium build. He has light tanned skin, dark brown hair, and brown eyes. His features include a long face, a snub nose, a strong jawline, dark brows, and rounded cheeks.
+Zadros is a tall, quiet man of 6'1" with light skin browned at the forearms, dark brown hair and brown eyes, a long face, a snub nose and round cheeks. His hands are scarred across the knuckles from chisels, and there are always shavings in his hair.
 
 # Dossier {#dossier}
 
@@ -456,7 +457,7 @@ Zadros was born into a family of woodcrafters in the [[affiliation-hlykngdmnrtm|
 
 **The Artisan's Mastery**
 
-By the time Zadros reached maturity, he had become a master craftsman. His work—finely carved boxes, elaborately finished furniture, decorative panels that adorned homes and temples throughout the region—earned consistent praise for the quality of execution and the elegance of design. His particular specialty is relief carving: the creation of detailed scenes and patterns that emerge from wood's surface through patient, careful chiseling. He possesses an intuitive understanding of how light interacts with carved depth, how the grain of wood can be used to enhance a design, how the finish can bring out the inherent beauty of the material. His work is technically superb and aesthetically moving, often commissioned by wealthier villagers for important occasions or by religious orders seeking altar adornments of especial beauty.
+By the time Zadros reached maturity, he had become a master craftsman. His work—finely carved boxes, elaborately finished furniture, decorative panels that adorned homes and temples throughout the region—earned consistent praise for the quality of execution and the elegance of design. His particular specialty is relief carving: the creation of detailed scenes and patterns that emerge from wood's surface through patient, careful chiseling. He possesses an intuitive understanding of how light interacts with carved depth, how the grain of wood can be used to enhance a design, how the finish can bring out the inherent beauty of the material. His work is technically superb and aesthetically moving, and his best panels go up the valley to the temples of the holy city of [[place-nartum|Nartun]] as altar-panels and screens.
 
 **The Limited Horizon**
 
@@ -464,7 +465,7 @@ However, Zadros' work, for all its quality, has remained confined to his village
 
 **The Present Complication**
 
-Now at thirty-seven winters, with his father deceased and the workshop responsibilities entirely his own, Zadros finds himself at an unexpected crossroads. The village itself is slowly changing—younger people departing for cities, traditional crafts becoming less valued as manufactured goods become available, patrons becoming fewer and their commissions smaller. His prices, set according to the cost of materials and the traditional rates his family has always charged, seem inadequate to the labor involved. He struggles to understand pricing in commercial terms rather than as a matter of fairness and tradition. The security of inherited position is eroding, and Zadros faces a choice: remain in his village and watch his craft fade, or overcome his doubts and seek the broader recognition his skill deserves.
+Now at thirty-seven winters, with his father deceased and the workshop responsibilities entirely his own, Zadros finds himself at an unexpected crossroads. The village itself is changing: younger people leave for the cities, mass-made bowls and boxes from the south sell in the market at half the craftsmen's price, and the timber that comes down from the forest above the village comes in stained and dying. His prices, set according to the cost of materials and the traditional rates his family has always charged, seem inadequate to the labor involved. He struggles to understand pricing in commercial terms rather than as a matter of fairness and tradition. The security of inherited position is eroding, and Zadros faces a choice: remain in his village and watch his craft fade, or overcome his doubts and seek the broader recognition his skill deserves.
 
 ## Psyche
 
@@ -508,39 +509,24 @@ Learned Fatalism
 
 ## Social
 
-### Patrons
+### Others
 
-[The Temple of Ólvenia]{.name data-type="affiliation"}
-: The local religious order regularly commissions altar adornments, decorative panels, and ceremonial objects from Zadros, valuing both his skill and his personal piety.
-
-Merchant [Peldan the Prosperous]{.name data-type="being/npc"}
-: A wealthy local trader who appreciates fine craftsmanship and has commissioned several pieces for his home, serving as Zadros' most reliable repeat customer.
-
-Village Elder [[being-pirkelarrevo|Pirkelar]]
-: The village's governing elder who treasures Zadros' work and regularly recommends him to visiting dignitaries, serving as an informal advocate for the craftsman's talents.
-
-### Enemies
-
-None formally, though tensions exist with imported goods manufacturers who have begun selling cheaper, mass-produced items in the village market, undercutting local craftspeople's prices.
+- [[being-pirkelarrevo|Pirkelar Revothandis]]: the village elder, who treasures his work and recommends him to every visitor of standing who comes down the street.
 
 ### Affiliations
 
-The Damates Family Workshop
-: Operating for six generations, this establishment remains Zadros' primary identity and focus.
+- [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]]: a freeman of Dremenna, master of the Damates Family Workshop.
 
 ## Plot Hooks
 
-The Unexpected Patron
-: A wealthy merchant from a major city visits the village and discovers Zadros' work, and is impressed by its quality. The merchant offers a substantial commission for a series of pieces to be created for his family home, along with an invitation for Zadros to travel to the city to oversee installation and to meet other potential patrons. The offer is a real opportunity but requires Zadros to overcome his anxiety, leave his comfortable village, and risk rejection in a broader market. Zadros seeks traveling companions to inspect the proposed work and help him judge the patron’s terms before he commits his workshop to the commission.
+The Merchant's Commission
+: A rich merchant from a distant city has seen a Damates panel and offers Zadros a commission for his family's house and a place in his household while it is installed. Zadros is afraid of the city and afraid of saying no. Pirkelar Revothandis wants a party to go with him, judge the patron's terms and bring him home again.
 
-The Craft's Defense
-: A faction seeking to rebuild the village proposes eliminating the old craftspeople's quarter and replacing it with larger workshops. Zadros finds himself at the center of resistance against cultural erasure, forced to become an advocate for traditional methods despite his natural disinclination toward conflict. He asks for advocates to help the artisans put their case before the village’s governing elder.
+The Pedlars' Bowls
+: Mass-made bowls and boxes from the south are selling in the village market at half the craftsmen's price, and Zadros's apprentices are leaving for work that pays. Pirkelar suspects that someone in the village is letting the pedlars in, and Zadros, who cannot bear to accuse a neighbor, asks a party to find out who.
 
-The Storied Wood
-: A traveler arrives in the village bearing wood from a distant, storied forest—timber reputed to possess unique properties and beauty. The traveler commissions Zadros to create something extraordinary from this material, offering payment sufficient to change his life. However, the wood itself presents unexpected challenges: it is difficult to work, seems to resist certain carving approaches, and carries rumors of strange properties. Zadros must meet the technical challenge while coming to see that the wood itself may have a significance or history beyond the material.
+The Stranger's Timber
+: A traveler arrives with a load of wood from a distant forest and offers Zadros enough to change his life for a single carved screen. The timber resists the chisel, the old coopers will not touch it, and Pirkelar wants to know where it came from before she lets Zadros take the work.
 
-The Inheritance Question
-: Zadros receives word that a distant relative—a family member he never knew existed—has died and left a significant collection of tools, materials, and notes related to an advanced woodworking technique that has been lost to the broader craft for several generations. The relative's family approaches Zadros with the inheritance, but there are complications: the notes are in a language he doesn't fully understand, the materials may belong to museums or historical societies, and learning the technique would require him to travel and study under mentors in distant lands. The adventure turns on whether Zadros can overcome his self-doubt and leave his village to reclaim something precious from his family's history.
-
-The Curse of Beauty
-: Zadros creates a particularly beautiful and elaborate piece and sells it to a collector from the city. Within months, reports reach him that the piece has become the focus of obsession and tragedy for those who own it—relationships destroyed, fortunes lost, lives ruined, all centered around possession of the beautiful wooden object. Zadros is devastated by the belief that his work has somehow been cursed or has brought misfortune, leading him to question whether creating beauty is worth the potential for causing harm. He seeks help to investigate whether the piece is truly cursed, whether coincidence and human obsession are being mistaken for supernatural cause, or whether something deeper is occurring—all while Zadros carries the guilt he feels for his creation's effects.
+The Stained Logs
+: The logs that come down from the forest above Dremenna come in with a black stain under the bark, and the panels Zadros carves from them split in the drying. He asks a party to go up to the cutting with him and learn whether the stands that feed the village are dying.

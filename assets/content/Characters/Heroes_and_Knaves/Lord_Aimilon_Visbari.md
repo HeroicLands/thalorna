@@ -3,7 +3,8 @@ shortcode: lrdmlnvsbr
 name: {full: Lord Aimilon Visbari, given: Aimilon, clan: Visbari}
 type: being
 subType: character
-tags: [heroes-and-knaves, herald, noble, spymaster, vylaria, administration]
+description: "An old herald of the Imperial College of Heralds who keeps a school for pursuivants at his family's house outside Polthara, and whose pupils can name every steward's mark in the market."
+tags: [heroes-and-knaves, herald, noble, vylaria, administration]
 data:
   icon: icon-person
   templatePriority: null
@@ -440,57 +441,65 @@ Lord Aimilon Visbari presents the image of a distinguished [[lore-vylarianclt|Vi
 
 # Dossier {#dossier}
 
-The [Visbari family]{.name data-type="affiliation/lineage"} has served the [[affiliation-vylarinmpr|Vilérian Empire]]'s imperial throne for generations, and Aimilon was groomed from boyhood for a life of quiet service. Officially, he trained at the [[affiliation-imprlhrlds|Imperial College of Heralds]] in the capital, where he excelled in heraldry, genealogy, diplomacy, and the thousand small courtesies that oil the machinery of Vilérian noble society. Unofficially, his real education began afterward—years of travel across the empire's former provinces and the wider shores of the [[place-vylarianse|Vilérian Sea]], during which he built and inherited a network of informants, agents, and assets woven through every level of society from [[place-provenzrgn|Provénzia Region]] to the [[place-taruzelrgn|Taruzel Region]].
+The [Visbari family]{.name data-type="affiliation/lineage"} has served the [[affiliation-vylarinmpr|Vilérian Empire]]'s imperial throne as heralds for generations, and Aimilon was raised from boyhood for a life of quiet service. He trained at the [[affiliation-imprlhrlds|Imperial College of Heralds]] in the capital, where he excelled in heraldry, genealogy, diplomacy and the thousand small courtesies that oil the machinery of Vilérian noble society. In the years after, he traveled for the College across the empire and the shores of the [[place-vylarianse|Vilérian Sea]], to coronations, funerals and embassies, and his memory for names, faces, arms and marriages is famous in the College. He speaks several languages of the [[place-midhalnrgn|Midhalión Region]] and writes several scripts.
 
-When his father died over twenty years ago, Aimilon inherited the full weight of the family's secret vocation: spymaster to the Emperor. He has spent the decades since expanding the network, improving the speed and reliability of its communications, and quietly seeing that certain secrets reach the imperial ear while others are buried forever. He is fluent in multiple languages of the [[place-midhalnrgn|Midhalión Region]] and several scripts, including ciphers of his own devising, and his memory for names, faces, and relationships is famous among those few who know what he truly does.
+He keeps a small school at the family's country house a mile outside [[place-polthara|Polthara]], up the north road behind a long wall and an avenue of cypresses. A handful of young men at a time live there, learning the arms, marks, liveries and precedence of every house in the empire, and on market days he walks them into the town to practice on the stewards' boards. [[being-nthrnthlmrs|Nethoren Tholmaris]], the Master of the College, examines the pursuivants the school sends him, and few of them fail.
 
-Now in his fifties, Lord Aimilon faces a problem he cannot solve with information alone. He has no children, and the network must survive him—especially now, as the empire's power wanes and its enemies grow bolder. He has identified a candidate—a woman of uncommon ability—but training a successor requires time he may not have, and trust he finds difficult to extend. The limp that slows his step grows worse each year, a reminder that even spymasters grow old.
+Now in his fifties, Lord Aimilon has no children. He has said in Polthara that he is looking for someone to keep the school after him, and that he has not found them. The limp that slows his step grows worse each year.
 
 ## Psyche
 
 ### Personality
 
-Lord Aimilon is courteous, measured, and deeply private. He has spent a lifetime cultivating the appearance of a benign, slightly tedious old herald—the sort of man people forget is in the room—and he plays this role with consummate skill. Beneath the surface, he is sharp, calculating, and occasionally ruthless, though he takes no pleasure in the harder aspects of his work. He has a love of learning and can hold forth on Vilérian genealogy, the history of the empire's rise and decline, and the art of heraldic design with unfeigned enthusiasm. He treats servants and nobles with equal courtesy, which makes him popular and makes people want to talk to him—which is, of course, the point.
+Lord Aimilon is courteous, measured and deeply private. He seems a benign, slightly tedious old herald, the sort of man people forget is in the room. He loves learning and holds forth on Vilérian genealogy, the empire's rise and decline and the art of heraldic design with unfeigned enthusiasm. He treats servants and nobles with equal courtesy, which makes him popular and makes people want to talk to him.
 
 ### Motivation
 
-Aimilon serves the imperial throne out of deep family loyalty and a principled belief that the stability of what remains of the [[affiliation-vylarinmpr|Vilérian Empire]] depends on good intelligence—perhaps now more than ever, as the empire contracts and its rivals circle. He fears what would happen if the network collapsed—the plots it would fail to uncover, the wars it would fail to prevent. Finding and training a worthy successor has become his consuming purpose. He also carries guilt for the agents he has had to sacrifice over the years, and for the few he ordered killed when they knew too much.
+Aimilon serves the imperial throne out of family loyalty and a principled belief that the stability of what remains of the empire depends on the old forms being kept: the right houses in the right order, the right heirs on the roll. He wants his pupils to carry that knowledge after him, and he wants a successor worthy of the school.
 
 ### Strengths
 
-His reasoning and creativity are extraordinary, allowing him to see connections others miss and devise solutions to seemingly impossible problems. His empathy makes him a judge of character, and his iron will keeps him steady under pressures that would break lesser men. His command skill reflects decades of quietly directing people who don't always know they're being directed. He is also still a competent swordsman, though age and his limp have slowed him.
+His reasoning and creativity let him see connections others miss. He is a fine judge of character, and his will keeps him steady under pressure. He is still a competent swordsman, though age and his limp have slowed him.
 
 ### Weaknesses
 
-Lord Aimilon's greatest weakness is his isolation. He has sacrificed personal relationships for the work, leaving him childless and with few friends. His secrecy is so ingrained that he struggles to fully trust even those closest to him. His limp limits his mobility, and his age means he can no longer personally handle the more physical demands of intelligence work. He also carries secrets that could destroy powerful Vilérian families and foreign agents alike, making him a target for assassination if his true role were ever exposed.
+Lord Aimilon has sacrificed his personal life to the work, and he is childless and has few friends. He trusts slowly, even those closest to him. His limp limits how far and how fast he can travel.
 
 ## Social
 
-### Patrons
+### Others
 
-The Emperor himself, though their relationship is carefully concealed. Several senior Vilérian nobles who have benefited from Lord Aimilon's intelligence without knowing its true source.
-
-### Enemies
-
-Lord Aimilon has many enemies who don't know they are his enemies—[[lore-taruzelianclt|Taruzelian]] merchant-spies whose operations he has disrupted, [[lore-provenzianclt|Provénzian]] conspirators whose plots he has quietly dismantled, and ambitious Vilérian _kurthoi_ (senators) who would seize power if they knew how fragile the empire's grip truly is. A few suspect what he truly is, and those are the most dangerous.
+- [[being-nthrnthlmrs|Nethoren Tholmaris]]: the Master of the College, who examines the pursuivants of his school.
+- [Brazemos]{.name data-type="being/npc"}: the senior _tavemos_ of Polthara, who seals the market's copies and greets the old herald's pupils on market days.
 
 ### Affiliations
 
-The Imperial College of Heralds (his public affiliation), the imperial intelligence network (his true affiliation), and the Visbari family's extensive web of informants among common clans throughout the Midhalión Region who have prospered through the family's secret patronage.
+- [[affiliation-imprlhrlds|Imperial College of Heralds]]: a herald, and the keeper of one of its country schools.
 
 ## Plot Hooks
 
+The Torn Page
+: A buyer in the capital is being sued for a silver service he bought at Polthara, and the page of the market register for that day is gone. The buyer's agent comes to the Visbari house to ask whether the pupils remember the sale. Aimilon tells him they do not, and that evening he sends for a party.
+
 The Discreet Errand
-: An intermediary hires the party to shadow a certain individual through the streets of the Vilérian capital for three days and report their every movement. The pay is generous, the instructions precise, and no questions are to be asked. If the party succeeds without being detected, more lucrative work follows—drawing them deeper into Lord Aimilon's network without ever meeting the man himself.
+: An intermediary hires a party to shadow a certain person through the streets of [[place-orzara|Orzara]] for three days and report every movement. The pay is generous, the instructions are precise and no questions are to be asked. If the party succeeds without being seen, more work follows from the same hand.
 
-The Clan Obligation
-: One of the party members learns that their clan owes an old and binding debt to an unnamed benefactor. When a stranger presents the agreed-upon sign, the character is honor-bound to comply—even if the task puts them at odds with their companions. The trail leads back, eventually, to Lord Aimilon.
+The Young Woman of Polthara
+: Lord Aimilon asks a party to escort a young woman of Polthara to the capital and to tell him afterward how she conducted herself on the road. He says he is considering her for a place in his household.
 
-Too Much Knowledge
-: The party is hired to uncover certain information about Taruzelian merchant operations and dutifully reports what they find. Shortly afterward, they are declared outlaws. Someone powerful wants them silenced, and Lord Aimilon must decide whether to protect useful assets or let them burn to preserve the network's secrecy.
+The Roll for the Master
+: Lord Aimilon asks a party to carry a sealed roll of arms from his house to the College in Orzara by hand, and to give it to nobody but the Master. He pays more than the errand is worth, and he asks them to take the wooded road, not the post road.
 
-The Heir Apparent
-: Lord Aimilon approaches the party through intermediaries to evaluate a young woman he believes could succeed him as the empire's next spymaster. He wants them to test her—discreetly—by placing her in situations that reveal her judgment, loyalty, and resourcefulness. The woman has no idea she is being assessed.
+:::secret {title="The throne's spymaster"}
+Lord Aimilon Visbari is the Orzas's spymaster, as his father was before him. When his father died more than twenty years ago, Aimilon inherited the family's true vocation and the network of informants and agents that runs through every level of society from the [[place-provenzrgn|Provénzia Region]] to the [[place-taruzelrgn|Taruzel Region]], and he has spent the decades since widening it and quickening its communications. The College is its cover, and its heralds carry their reports in a second key of the College's cipher of arms. The Orzas keeps the relationship concealed, and several senior nobles have used Aimilon's intelligence without knowing its source. The benign old herald is a role he plays with great skill; beneath it he is sharp, calculating and, when he must be, ruthless. He carries guilt for the agents he has sacrificed and for the few he ordered killed when they knew too much, and his secrets would make him a target for assassination if his role were known.
 
-The Old Spy's Gambit
-: Lord Aimilon has uncovered a conspiracy that threatens the imperial throne, but his usual channels have been compromised. He must rely on outsiders—the party—to deliver critical intelligence to the Emperor before the conspirators act. The catch: Lord Aimilon himself may be the target of an assassination attempt before the delivery can be made.
+Common clans throughout the Midhalión Region owe the Visbari old debts for their patronage, and a stranger who presents the agreed sign can call those debts in.
+
+**The torn page.** Aimilon knows that Brazemos uses the register to wash goods the bandits of the wooded margins steal, and he has let the ring run, because a register Brazemos keeps for thieves is one he does not suspect anyone else of reading. A court case would end it. He wants the party to find the clerk who kept the register that day, who has been sent to a cousin's farm in the south, and to bring the clerk to him before the buyer's agent finds him.
+
+**The discreet errand.** The intermediary is one of Aimilon's people. The errand is a test, and a party that passes it is drawn deeper into the network without ever meeting the man who runs it.
+
+**The young woman.** She is the successor Aimilon has chosen for the network, not for the school. The road is a test of her judgment, her loyalty and her resourcefulness, and she does not know she is being assessed.
+
+**The roll.** Under the roll of arms, in the second key, is Aimilon's report of a conspiracy against the throne. His usual channels have been compromised, and he does not know by whom. Someone in the conspiracy knows that a report is moving, and an attempt on the party, or on Aimilon himself, comes before the roll reaches the Master's hands.
+:::

@@ -3,6 +3,7 @@ shortcode: kharnhkhfr
 name: {full: Kharanah Khafur, given: Kharanah, clan: Khafur}
 type: being
 subType: character
+description: "A perfumer of the craft quarter of Ashkarad, heir to a lineage that counts its descent from the ancient perfumer Vurinai, who blends only from plants gathered with restraint and sells through the Teghumod strings."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -448,7 +449,7 @@ sohl:
 
 ![[kharnhkhfr|Kharanah Khafur]]{float=top-left}
 
-Kharanah stands 5'10" tall with a medium build. She has light olive skin, dark black hair, and green eyes. Her features include a narrow face, a strong nose, a strong jawline, full lips, strong brows, and high cheeks.
+Kharanah is a tall woman of 5'10" with light olive skin, black hair and green eyes, a long face, a strong nose and full lips. She smells faintly of whatever she was blending that morning, and her fingertips are stained amber with resin.
 
 # Dossier {#dossier}
 
@@ -456,116 +457,90 @@ Kharanah stands 5'10" tall with a medium build. She has light olive skin, dark b
 
 ### Early Life
 
-Kharanah was born into the merchant family of [Khafur]{.name data-type="affiliation/lineage"}, whose caravans once traced the major trade routes of the [[place-khzryndsrtrgn|Khazrin Desert]]. Her father, [Farukh Khafur]{.name data-type="being/npc"}, was a trader in spices and rare botanicals, while her mother, [Salira]{.name data-type="being/npc"}, possessed an innate gift for blending and distillation. From childhood, Kharanah spent her days in her mother's workshop, learning to identify hundreds of plant essences by scent alone—a skill that bordered on the mystical. When she came of age, her family expected her to marry into another merchant house to consolidate trade alliances, but Kharanah had other ambitions. She saw in her mother's craft something far greater than commerce: an art form worthy of mastery.
+Kharanah was born into the merchant family of [Khafur]{.name data-type="affiliation/lineage"}, whose caravans once traced the major trade routes of the [[place-khzryndsrtrgn|Khazrin Desert]]. Her father, [Farukh Khafur]{.name data-type="being/npc"}, traded in spices and rare botanicals, and her mother, [Salira]{.name data-type="being/npc"}, had a gift for blending and distillation. Kharanah spent her childhood in her mother's workshop, learning to name hundreds of plant essences by scent alone. When she came of age her family expected her to marry into another merchant house, but she saw in her mother's craft an art worth a life.
 
-### Training and Discovery
+### Training and Inheritance
 
-At seventeen, Kharanah apprenticed herself to Master [Vasun the Sage]{.name data-type="being/npc"}, an ancient perfumer whose shop in the city of [[place-ashkarad|Ashkarad]] had been known for three generations. Under his patient tutelage, she learned to blend fragrances and to understand the deeper science and spirituality behind them. Vasun taught her that each scent carries within it the memory of its source—the soil that nourished it, the sun that ripened it, the hands that harvested it. She studied fermentation, the geometry of crystalline compounds, and the rituals of the faiths of the [[affiliation-ashanpnthn|Ashaian Pantheon]] that honored [[lore-ahurdaendty|Ahurdaen]], god of order and harmony. For eleven years, she perfected her craft, and when Vasun finally passed to the [Eternal Gardens]{.name data-type="place"}, he left her his shop and his private grimoire of formulas.
+At seventeen she apprenticed herself to the old perfumer [Vasun]{.name data-type="being/npc"}, whose shop in the craft quarter of [[place-ashkarad|Ashkarad]] had stood for three generations. Under him she learned to blend fragrances and the lore behind them. Vasun taught her that each scent carries the memory of its source: the soil that fed it, the sun that ripened it, the hands that gathered it. She studied fermentation, distillation and the rites of the faiths of the [[affiliation-ashanpnthn|Ashaian Pantheon]] that honor [[lore-ahurdaendty|Ahurdaen]], god of order and harmony. Vasun's teaching came down, master to pupil, from one of the two pupils of the ancient perfumer [[being-vurinay|Vurinai]], and when he died he left her his shop, his formulas and the lineage's place in that descent.
 
 ### Current Situation
 
-Now established as one of the finest perfumers in the Khazrin Desert, Kharanah operates her perfumery in a restored building of pale sandstone with gardens cascading down its southern face. She has earned the title "Master" by her thirty-second season of work, though she demurs from using it publicly, preferring the simpler designation of craftsperson. Her commitment to using only materials harvested with restraint and to preserving threatened plant species has made her something of a controversy among competitors who favor cheaper, artificial substitutes. Yet her creations are bought by nobility, merchants, and wise folk across many lands, and her reputation for integrity has only deepened her client base.
+Kharanah keeps her perfumery in a house of pale sandstone in the craft quarter, with a garden terraced down its southern face that takes the quarter's water last, after the vats and the clay. The perfumers' council of the city counts her a master, though she does not use the title. She uses only plants gathered with restraint and refuses the cheaper oils cut with tallow that some of her rivals sell, and the council's quarrels over price have made her enemies as well as admirers. Her perfumes go out of the city with the caravans of the [Teghumod]{.name data-type="affiliation"}, the merchant tribe that holds Ashkarad, at a price their factor sets, and come back to her as orders from the courts of the Taruzelian ports and the houses of the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
 
 ## Psyche
 
 ### Personality
 
-Kharanah has the assurance of a true artisan—a woman who knows the value of her work without needing to trumpet it. She is thoughtful and deliberate in speech, choosing words with the same precision she applies to blending essences. In conversation, she listens far more than she speaks, a habit instilled by years of learning to hear the unspoken wisdom in scents and silences alike. There is a dreamer's quality to her, a tendency to lose herself in contemplation of a single bloom or drop of oil, seeing infinite possibility within finite materials. Yet this dreaming nature coexists with fierce practicality—she keeps careful records, manages her garden with military precision, and negotiates fiercely for her suppliers' welfare.
+Kharanah has the assurance of a true artisan, who knows the worth of her work without trumpeting it. She is thoughtful and deliberate in speech and listens far more than she speaks. There is a dreamer in her who can lose an hour in a single bloom, and a practical woman who keeps careful records, runs her garden with military precision and bargains hard for her suppliers.
 
-Her warmth extends to those around her, but never at the cost of principle. She will offer friendship freely to customers and competitors alike, but cannot abide cruelty to the natural world or deception in matters of craft. She serves the [[affiliation-ahurdaen|deity Ahurdaen]] not through rigid orthodoxy but through her dedication to creating order and harmony through her art, believing that a perfectly balanced fragrance speaks to something divine in the soul.
+She offers friendship freely to customers and rivals alike, but she cannot abide cruelty to growing things or deceit in the craft. She serves Ahurdaen through her art more than through ritual, and believes that a perfectly balanced fragrance speaks to something divine in the soul.
 
 ### Motivation
 
-Kharanah is driven by a dual vision: to elevate the art of perfumery to its highest possible expression while preserving the wilderness from which it draws its soul. She believes that the world's plant life is a sacred trust, and that her work as a perfumer carries the responsibility of a custodian. She envisions a future in which the beauty of rare botanicals is known and valued precisely because it is protected—not exploited. She is compelled to prove that restraint in craftsmanship need not yield to greed, and that artistry can flourish in harmony with nature rather than despite it. She also harbors a quiet ambition to establish her legacy as one of the great masters of her craft, creating formulas that will endure for centuries and perhaps inspire future perfumers to embrace her philosophy of conservation and responsibility.
+Kharanah wants to take perfumery to its highest expression while keeping the wild places it draws on. She holds the plant life of the desert a sacred trust and her craft a custodian's. She wants to prove that restraint and artistry can thrive together, and she wants her formulas to outlast her, as Vurinai's lineage has outlasted him.
 
 ### Strengths
 
 Master of Botanicals
-: Possesses encyclopedic knowledge of plants, minerals, and their properties. Can identify rare species by scent alone and understands their medicinal and alchemical uses in depth.
+: She knows plants, minerals and their properties encyclopedically and can name a rare species by scent alone.
 
-Artistic Genius
-: Her creativity allows her to imagine and execute fragrance compositions of breathtaking complexity and emotional resonance. Her blends tell stories and evoke deep memories.
+Artistic Gift
+: Her blends are compositions of great complexity and feeling, and they tell stories.
 
-Ethical Leadership
-: Holds firm principles on the husbanding of wild plants and the fair treatment of suppliers, earning her the loyalty and respect of everyone in her supply chain and inspiring competitors to reconsider their own practices.
+Principled Dealing
+: Her fair treatment of suppliers has won her the loyalty of everyone who gathers for her.
 
 Dexterous Craftsmanship
-: Superior manual skill allows her to perform delicate distillations, blend volatile essences, and inscribe fine labels with nearly supernatural precision.
+: Her hands are fine enough for the most delicate distillations and the most volatile essences.
 
 Perceptive Judgment
-: Keen perception lets her detect subtle shifts in a scent's composition and read people's emotional states through their reactions to fragrances.
+: She notices subtle shifts in a scent and reads people's moods from their reactions to one.
 
 Charismatic Presence
-: Natural comeliness and charm make her a magnetic presence in social situations, and people instinctively trust her judgment and integrity.
+: She is handsome and warm, and people instinctively trust her judgment.
 
 ### Weaknesses
 
 Perfectionism Under Pressure
-: When faced with competition or tight deadlines, her perfectionist standards can lead to decision paralysis. She sometimes cannot settle on a formula, endlessly refining when "good enough" would serve a customer adequately.
+: Faced with a deadline, she can refine a formula endlessly when good enough would serve.
 
 Business Acumen Gaps
-: Though her craft is flawless, she struggles with keeping her suppliers in order, her accounts, and her stock. She has lost money on several occasions through poor negotiation or oversight.
+: Her accounts, her stock and her suppliers' contracts slip, and she has lost money through poor bargaining.
 
 Vulnerability to Doubt
-: When criticized by someone whose judgment she respects, she questions herself deeply and can become withdrawn until she resolves the conflict internally.
+: Criticism from someone she respects sends her into herself until she has settled it.
 
 Limited Physical Defense
-: Her focus on craft has left her with minimal training in combat or physical hardship. She is not frail, but would be outmatched in any direct confrontation.
+: She has no training in fighting and little in hardship.
 
 Isolation Through Excellence
-: Her renown sometimes isolates her from peers. Many see her as elevated above their level, making friendship with other artisans difficult.
+: Many in the quarter think her above them, and friendship with other artisans comes hard.
 
 ## Social
 
-### Patrons
+### Others
 
-Lord [Fahir]{.name data-type="being/npc"} of [House Kaza]{.name data-type="affiliation/lineage"}
-: A wealthy merchant lord who has commissioned exclusive fragrances for his household for five years. He values her judgment and occasionally asks her counsel on matters of trade policy.
-
-[The Temple of Ahurdaen]{.name data-type="affiliation"}
-: The priesthood regularly commissions liturgical scents and offerings. They view her as a keeper of sacred tradition and seek her perspective on matters of spiritual significance.
-
-Master Healers of Ashkarad
-: The city's physicians and herbalists purchase rare essences from Kharanah and value her knowledge of plant properties for their own healing work.
-
-Merchant Caravans
-: Various caravan masters rely on her to source specialty materials and preserve valuable goods through her scent-preservation techniques.
-
-### Enemies
-
-[Makuth the Synthetic]{.name data-type="being/npc"}
-: A rival perfumer who has embraced cheap synthetic alternatives and undercuts Kharanah's prices. He views her as a sanctimonious obstacle to progress and spreads rumors about her business practices.
-
-[[affiliation-linleghargzr|Lin'Legharu elu Gezru]]
-: A loose association of merchants who exploit rare plant species for quick profit. They see Kharanah's conservation efforts as a direct threat to their profits and have attempted to undercut her suppliers.
-
-Rival Guild Masters
-: A few jealous artisans within the [Artisans' Guild of Ashkarad]{.name data-type="affiliation/guild"} view her rise as a stain on their own reputations and work subtly to exclude her from prestigious commissions.
+- [[being-nimeshayashk|Nimeshai of Ashkarad]]: the heir-in-exile of the House of Ashkarad, whose factors sell her the oils of the kingdom and who thinks her the best nose in the belt.
+- [[being-sunhemakarve|Sunhema Karvemun]]: the head of a caravan house of Mernagord, who wants Kharanah's money for an expedition and thinks her too cautious.
+- [[being-revunaykishn|Revunai Kishneshun]]: the collector the western merchants call the Duke, her rival for Vurinai's formula.
+- [[affiliation-linleghargzr|Lin'Legharu elu Gezru]]: merchants who strip rare plants for quick profit and count her care for them a threat to their trade.
 
 ### Affiliations
 
-Artisans' Guild of Ashkarad
-: A full member and respected voice in matters concerning craft quality and ethical standards.
-
-[The Green Covenant]{.name data-type="affiliation"}
-: A loose informal network of craftspeople and merchants dedicated to harvesting with restraint in the Khazrin Desert.
-
-Temple of Ahurdaen
-: Regular contributor of liturgical scents and consulted as a crafts-keeper of sacred tradition.
+- [[affiliation-khzrncnfdrtn|Tellumi Confederation]]: of the tablets.
+- [[affiliation-ahurdaen|Faith of Ahurdaen]]: a devotee, who blends the scents for its rites on the central plaza.
 
 ## Plot Hooks
 
-The Lost Essence
-: A perfumer of the ancient age, **Saint [[being-vurinay|Vurinai]] the Ascendant**, is said to have created a fragrance so perfectly balanced that merely smelling it could induce states of spiritual clarity. Fragments of his formula have surfaced in a crumbling monastery high in the [Kuran Mountains]{.name data-type="place/feature"}, and Kharanah learns that an unscrupulous collector, **Duke [[being-revunaykishn|Revunai]]**, is assembling an expedition to find it. She can let the formula remain lost, or seek it first to see it properly used. The journey will take her far from her shop and into danger—mountains harbor both natural obstacles and those who would kill for such secrets.
+The Formula in the Mountains
+: Fragments of Vurinai's lost formula, the fragrance said to bring spiritual clarity to anyone who breathes it, have surfaced in a crumbling monastery high in the [Kuran Mountains]{.name data-type="place/feature"}. Revunai Kishneshun is assembling an expedition to find them first. Kharanah hires a party to reach the monastery before him and bring the fragments to a perfumer, not a collector.
 
-The Plague Blooms
-: A mysterious blight spreads through the Khazrin Desert, causing certain rare flowers—sources for three of Kharanah's most precious essences—to wither and die. The blight moves too methodically to be natural, and she suspects sabotage. Investigation leads her to discover that **Makuth** has hired desert nomads to poison her supplier's gardens, hoping to force her out of business. She must deal with tribal politics, prove the sabotage, and find a way to preserve the threatened species before they vanish forever.
+The Fabled Land
+: Sunhema Karvemun sends a sample of dried leaves from Mernagord, from a land across the desert where she says plants grow that grow nowhere else, and asks Kharanah to fund an expedition there. The leaves are like nothing Kharanah knows. She hires a party to carry her questions to Sunhema and to tell her honestly what they make of the house.
 
-The Alchemist's Demand
-: A reclusive alchemist named [Thunus]{.name data-type="being/npc"} approaches Kharanah with an unusual request: she must create a fragrance designed specifically to counteract the scent-based tracking abilities of a creature—either a magical beast or a sentient being is hunting him, and he cannot reveal which. Completing this commission requires her to venture into dangerous territories to gather rare materials and may entangle her in a conflict between forces far greater than merchant houses and guild rivalries.
+The Factor's Price
+: The Teghumod factor who buys Kharanah's perfumes for the western strings has cut his price by a third this season, and the perfumers' council will not quarrel with him for her sake. An agent of Nimeshai offers a loan to carry her through the year. Everybody in the quarter knows whose money it is, and the Teghumod have begun to notice who takes it.
 
-The Monastery's Succession
-: When **Master Vasun's** distant cousin arrives from a remote monastery, claiming that ancient texts prove Kharanah's beloved master was duty-bound to pass on his knowledge to the priesthood rather than to her, it threatens her legitimacy. She must prove her right to his legacy and his formulas by submitting to a trial of craftsmanship overseen by the Temple, while contending with the politics of the **Priesthood of Ahurdaen**. The trial will push her to create her greatest work yet.
-
-The Merchant Fleet's Gambit
-: A major caravan enterprise headed by **Merchant Princess [[being-sunhemakarve|Sunhema]]** proposes a bold venture: fund an expedition to a fabled land across the desert where unique plants are said to grow nowhere else in the world. The investment would transform Kharanah's business but carries significant risk. The choice is between the safety of her current success and a once-in-a-lifetime opportunity that could make her name—or destroy everything she has built.
+:::secret {title="The Formula in the Mountains"}
+Vurinai's two pupils split the formula when they came down from the mountains, each keeping half, so that the fragrance could not be made without both lineages agreeing. Kharanah's lineage keeps one half, on a tablet that reads as a list of gardens and hours rather than oils, and nobody living has learned to read it as a recipe. The monastery's fragments are the other half. Revunai does not know there are two halves, and Kharanah has told nobody outside the lineage.
+:::

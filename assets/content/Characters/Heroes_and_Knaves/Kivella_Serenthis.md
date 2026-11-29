@@ -13,7 +13,7 @@ data:
   occupation: Ward
   lore: []
   culture: vylarianclt
-  homes: [vylariargn]
+  homes: [belekos]
   affiliations: {thetamzir: {rank: 1}, vylarinmpr: {rank: 4}}
   gender: female
   species: humanflk

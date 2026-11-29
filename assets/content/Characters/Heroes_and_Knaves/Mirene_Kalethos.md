@@ -7,6 +7,7 @@ name:
   en: [The Mendicant Priestess of the Black Flame]
 type: being
 subType: character
+description: "A mendicant priestess and fire reader of the Black Flame, a grain merchant's daughter of Belekos who preaches in the towns of Alessa by conversation and travels with the fire-mage Kalestratos Zarkedis."
 tags: [heroes-and-knaves, hero, clergy]
 data:
   icon: icon-person
@@ -502,13 +503,9 @@ Her success has been notable. She has not built a mass movement—that is not he
 
 ### Kalestratos
 
-Mirene met [[being-klstrtsxrchds|Kalestratos Zarkedis]] in Velisara, where she had returned to the temple for one of her periodic visits. Kalestratos came to the temple seeking what he called "perspective"—drawn by an interest in Ústaron that his training in the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) framed as academic but that Mirene recognized immediately as spiritual hunger. She saw in him a potential convert and, beyond that, a figure of real significance: a man of extraordinary arcane talent, noble blood, burning anger, and the kind of driven ambition that the Black Flame teaches is the truest expression of Ústaron's will.
+Mirene met [[being-klstrtsxrchds|Kalestratos Zarkedis]] in Velisara, where she had returned to the temple for one of her periodic visits. Kalestratos came to the temple seeking what he called "perspective," drawn by an interest in Ústaron that his training in the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) framed as academic. They talked for an evening, and then for many evenings.
 
-She also saw something in the flames. During a private divination shortly after their first meeting, Mirene read in the fire a vision of Kalestratos at the center of a great conflagration—a transformation as much as a physical fire, a burning-away of old structures that would leave something new in its wake. The vision was vivid but ambiguous, as all true fire readings are: it might mean his ascension to power, or his destruction, or both. What it meant with certainty to Mirene was that Ústaron had marked him, and that Mirene's path was now bound to his.
-
-She has attached herself to his company since then, serving as spiritual advisor, fire reader, and—though he does not fully realize it—guide. Her approach with Kalestratos is the same one she uses with every conversion, refined to perfection: she does not preach. She asks questions. She listens. She affirms. When he speaks of fire as purification, she agrees. When he rages against the political maneuvering that destroyed his family, she asks whether the houses that defeated them were virtuous or simply strong. When he describes his vision of arcane mastery freed from institutional constraint, she smiles and says he already understands what the Black Flame teaches. She is patient. She is warm. She is absolutely certain that she is doing Ústaron's work. And she is aware—with the pragmatic clarity that defines her character—that Kalestratos's value to the Black Flame depends on his not realizing he is being cultivated until the cultivation is complete.
-
-This is not cynicism. Mirene cares for Kalestratos. She believes his anger is righteous, his ambition is divinely ordained, and his potential is extraordinary. She believes she is helping him become what Ústaron intends him to be. The fact that this process also serves the Black Flame's worldly interests does not create a conflict for her—in her theology, divine purpose and earthly advantage are the same thing. The strong serve Ústaron by being strong. Mirene serves Ústaron by making others strong. There is no contradiction.
+She has traveled with his company since then, as spiritual advisor and fire reader. Her approach with him is the one she uses with everyone: she asks questions, she listens and she agrees. When he speaks of fire as purification, she says he already understands what the Black Flame teaches.
 
 ## Psyche
 
@@ -528,7 +525,7 @@ Mirene is motivated by three things, and she does not perceive them as separate.
 
 First: the expansion of the Black Flame. She wants to see the doctrine of strength-as-virtue become the common wisdom of the age—not through conquest or inquisition, but through the slow, patient work of changing minds. She wants the Sacred Forge's softer teachings recognized as comfortable lies. She wants the Árdavan idealization of weakness-as-virtue exposed for the hypocrisy it is. She does not expect to see this in her lifetime, but she intends to lay the groundwork.
 
-Second: the fulfillment of the prophecy she read in Kalestratos's flames. She believes his destiny is entwined with a great transformation—the burning-away of old orders and the forging of something new. Guiding him to that destiny is her sacred charge, and she approaches it with the seriousness and patience it demands.
+Second: Kalestratos. She believes in him, and she means to stand beside him in whatever he becomes.
 
 Third: her own mastery. The Black Flame teaches that stagnation is death, that every practitioner of might—physical, intellectual, spiritual—must constantly sharpen their edge or see it dulled. Mirene pushes herself relentlessly: refining her rhetoric, deepening her fire reading, maintaining her combat skills, studying the political and theological ground she works. She is twenty-three years old and already one of the Black Flame's most effective evangelists. She does not intend to plateau.
 
@@ -544,16 +541,16 @@ In combat, she is a trained and dangerous fighter. Her sword-and-net style empha
 
 Mirene's fellow-feeling is limited—not absent, but constrained by a doctrine that classifies compassion as weakness when it is not paired with strength. She is capable of understanding others, even of caring for them, but she does not instinctively register suffering the way someone with a stronger feel for others would. This blind spot sometimes makes her misjudge people whose motivations are rooted in emotions she considers irrelevant: grief, guilt, tenderness unmoored from strength. She can fail to see why a grieving parent or a guilty survivor would refuse the Black Flame's offer of purpose and power, because the refusal makes no sense within her framework.
 
-Her certainty, while a source of strength, also limits her. Mirene has never seriously entertained the possibility that the Black Flame's theology might be wrong—not just tactically flawed but fundamentally mistaken about the nature of virtue. She has no framework for doubt, and a faith without doubt has no mechanism for self-correction. If the vision she read in Kalestratos's flames proves to be a misinterpretation, or if her doctrine's definition of might leads somewhere that even she cannot follow, she has no internal tools with which to change course.
+Her certainty, while a source of strength, also limits her. Mirene has never seriously entertained the possibility that the Black Flame's theology might be wrong—not just tactically flawed but fundamentally mistaken about the nature of virtue. She has no framework for doubt, and a faith without doubt has no mechanism for self-correction. If her doctrine's definition of might leads somewhere that even she cannot follow, she has no internal tools with which to change course.
 
-Her relationship with Kalestratos is both her greatest work and her greatest vulnerability. She has invested years and her deepest convictions in his cultivation. If he rejects the Black Flame's path—if he sees through her influence and resents it, or if his loyalty to the Arcane Order proves stronger than his anger—she will lose an ally and, worse, the central purpose around which she has organized her life since the flames showed her his face. She has no contingency for this outcome because she has never seriously imagined it.
+Her bond with Kalestratos is both her greatest work and her greatest vulnerability. If he turns away from the Black Flame, or if his loyalty to the Arcane Order proves stronger than his anger, she loses an ally and the purpose around which she has organized her life since she met him. She has no plan for that outcome because she has never seriously imagined it.
 
 ## Social
 
 ### Companions
 
 [[being-klstrtsxrchds|Kalestratos Zarkedis]]
-: The young Thordimalon (the Arcane Order) fire mage whom Mirene considers her life's most important work. She acts as his spiritual advisor, fire reader, and—from her perspective—the instrument of Ústaron's will in his life. Their relationship is warm, sincere, and deeply unequal in ways Kalestratos has not yet perceived.
+: The young fire-mage of the Thordimalon whom Mirene counts the most important person in her life. She is his spiritual advisor and fire reader, and the two are warm and close.
 
 [[being-phltsklfts|Filezos Klethes]]
 : The company's tactician. Mirene respects his mind and his usefulness but considers him a man of limited vision—capable of solving problems but incapable of grasping the larger purpose that drives her.
@@ -564,7 +561,7 @@ Her relationship with Kalestratos is both her greatest work and her greatest vul
 ### Patrons
 
 Aralona Melikhron
-: Senior priestess at the Temple of the Black Flame in Velisara, Mirene's teacher in fire divination and her primary sponsor within the faith's hierarchy. Aralona recognized Mirene's gift and invested years in training her. Now in her late fifties, Aralona views Mirene as both her greatest student and a source of concern—the girl's talent is undeniable, but her certainty about the Kalestratos prophecy unsettles a woman who has spent decades learning how easily fire readings can deceive. She supports Mirene's mendicant work but monitors her reports carefully.
+: Senior priestess at the Temple of the Black Flame in Velisara, Mirene's teacher in fire divination and her primary sponsor within the faith's hierarchy. Aralona recognized Mirene's gift and invested years in training her. Now in her late fifties, Aralona counts Mirene her greatest student. She supports Mirene's mendicant work and reads her reports carefully.
 
 [Aralén Kalethos]{.name data-type="being/npc"}
 : Mirene's eldest brother, who has taken over the family's grain trading operations in Belekos. Aralén did not convert to the Black Flame, but he respects his sister's success and finds her philosophy commercially useful. He provides Mirene with occasional financial support and, more importantly, with the merchant-class contacts that give her access to the minor nobility and the emerging commercial elite where the Black Flame's doctrine resonates most powerfully. Their relationship is affectionate and pragmatic—the Kalethos family does not disown its own, and a priestess with connections is an asset regardless of the faith she serves.
@@ -574,30 +571,29 @@ Aralona Melikhron
 Archimandrite [[being-ankhelossath|Ankelos Satheris]]
 : A senior Sacred Forge clergyman based in [[place-orzara|Orzara]], the imperial capital, who has made the Black Flame's growing influence a personal crusade. He cannot act against Mirene directly—Vilérian law protects the Black Flame's legal right to exist—but he has used his influence to pressure local authorities to restrict Black Flame preaching, discredit known sympathizers, and fund counter-sermons in towns where Mirene has been active. He considers her one of the most dangerous agents the Black Flame has produced in a generation, precisely because her methods are so difficult to counter: no one can arrest a woman for having conversations.
 
-[The Árdavan Watch in Viléria]{.name data-type="affiliation"}
-: While the Faith of Árdavon has less institutional power in Viléria than in kingdoms where it is the state religion, its military orders maintain a watchful presence. The Árdavan knights stationed in Alessa province regard the Black Flame with theological hatred that overrides local law, and they have agents tracking known Black Flame clergy—including Mirene. They cannot touch her legally, but they can make her life difficult: warning innkeepers, alerting local lords, seeing that doors close before she reaches them. Mirene treats their interference as proof that the Árdavans fear what she represents.
-
 ### Affiliations
 
 The Black Flame
-: Mirene's faith and her life's work. She is ordained, authorized as a mendicant, and recognized as a fire reader—a combination that gives her unusual independence within the faith's loose hierarchy. She reports to the Temple in Velisara but operates with significant autonomy.
-
-[The Mendicant Circuit]{.name data-type="affiliation"}
-: An informal network of itinerant Black Flame priests who travel the empire, sharing information about sympathetic communities, hostile territories, and opportunities for the faith. Mirene is one of approximately two dozen active mendicants in the Province of Alessa, and her success as a proselytizer has made her a respected voice within this network.
+: Mirene's faith and her life's work. She is ordained, authorized as a mendicant, and recognized as a fire reader—a combination that gives her unusual independence within the faith's loose hierarchy. She reports to the Temple in Velisara but operates with significant autonomy, and she trades news of sympathetic towns and hostile ones with the faith's other mendicants on the roads of Alessa.
 
 ## Plot Hooks
 
-A Flame Rekindled
-: While passing through a remote village, Mirene discovers a series of ritualistic arson attacks that bear the unmistakable signs of Black Flame rites—but performed crudely, without purpose or discipline. The villagers, already hostile toward anyone associated with Ústaron, blame Mirene on sight. She could simply leave—the Black Flame teaches that the weak deserve their suffering—but the sloppy rituals offend her sense of doctrine. Proper destruction serves a purpose; this is just vandalism. Investigating, she finds either that a rogue faction within the faith has abandoned its principles, or that agents of the Sacred Forge are staging the attacks under a false banner to turn public sentiment against the Black Flame and justify a new wave of crackdowns—even in Viléria, where the law currently protects them.
+The Daughter in the Temple
+: A grain family of [[place-belekos|Belekos]] hires a party to bring their daughter home from the Temple of the Black Flame at [[place-velysara|Velisara]]. The girl says that she heard Mirene speak in the market at Belekos last spring and walked to the temple a month later, and she does not want to come home. Mirene's eldest brother, Aralén Kalethos, trades grain with the girl's father and would rather the matter were settled quietly.
 
-The Herald of Renewal
-: At a gathering of the faithful, Mirene's fire divination reveals a prophecy: a leader will rise to carry the Black Flame's banner into the heart of the empire and reshape the order of things. The prophecy spreads quickly, and several ambitious figures within the faith—warlords, priests, merchant-princes who fund the temples—begin competing for Mirene's endorsement, each pressuring her to name them as the chosen one. Some offer patronage, others make veiled threats. Mirene must make her way through the faith's internal politics without compromising her integrity or her reading of Ústaron's will, all while Árdavan agents circle the gathering, eager to identify and arrest the Black Flame's leadership in a jurisdiction where they might have the authority to act.
+The Houses That Receive Her
+: Archimandrite [[being-ankhelossath|Ankelos Satheris]] pays a party to follow Mirene through the towns of Alessa and write down every house that receives her. She notices them on the second day, and invites them to supper.
 
-The Bonds of Fire and Blood
-: A young orphaned boy who survived a village fire begins following Mirene, claiming she saved him through her prayers. The boy exhibits a strange affinity for flame—an apparent immunity to its burn and an instinctive ability to coax fire into unnatural shapes. Such gifts are extraordinarily rare and would mark him as either blessed by Ústaron or something else entirely. Senior priests within the order are divided: some see the boy as a living sign of Ústaron's favor and want to raise him within the faith, while others see a dangerous liability—a child who draws attention from exactly the sort of people the Black Flame would rather not deal with. Mirene is determined to protect the boy and uncover the truth of his origins, even as powerful forces on all sides begin taking an interest in him.
+The Convert's Estate
+: One of Mirene's converts, a minor landholder of Alessa who embraced the Black Flame and reorganized his estate along its principles, is dispossessing his tenants and arming his retainers. The Sacred Forge points to him as proof that the Black Flame makes tyrants, and the temple at Velisara sends Mirene to deal with him. She asks a party to come with her, because the man has stopped answering her letters.
 
-The Convert's Reckoning
-: One of Mirene's most successful conversions—a minor noble who publicly embraced the Black Flame and reorganized his estates along its principles—has taken the doctrine of might-makes-right to a brutal extreme, dispossessing tenants, arming retainers, and provoking border conflicts with neighboring lords. The Sacred Forge points to him as proof that the Black Flame creates tyrants. The Árdavan Watch demands that the faith repudiate him. Mirene is sent to deal with the situation and faces a theological crisis: the man is doing exactly what the doctrine teaches, applied without the nuance she preaches. She can correct him, admitting that might-makes-right requires interpretation, which undermines the doctrine's simplicity; or she can defend him, and accept that the faith's harshest critics may have a point about where its teachings lead.
+The Summons to Velisara
+: Aralona Melikhron, Mirene's teacher at the temple in Velisara, gives a party a sealed summons calling Mirene back to the temple to give an account of her readings, and asks them to deliver it to her wherever Kalestratos's company is lodged.
 
-The Forge-Sister's Offer
-: A senior priestess of the Sacred Forge approaches Mirene in private with a proposal: a secret theological dialogue between the two Ústaran faiths, aimed at finding common ground. The priestess argues that the five-century schism has weakened both traditions and that reunification—or at least détente—would serve Ústaron's interests better than eternal fratricidal war. The offer is sincere, but it carries enormous risks. If Mirene's superiors learn she is negotiating with the Sacred Forge, she could be branded a traitor to the Black Flame's foundational doctrine. If the Sacred Forge's hierarchy learns their priestess is consorting with the heresy, the consequences would be equally severe. And somewhere in the background, Archimandrite Ankelos Satheris is watching, prepared to use any rapprochement as evidence that the Black Flame is weakening—and that now is the time to strike.
+:::secret {title="The Summons to Velisara"}
+In a private divination soon after they met, Mirene read in the fire a vision of Kalestratos at the center of a great conflagration, a burning-away of old structures that would leave something new in its wake. It might mean his rise to power, his destruction or both. What it meant with certainty to Mirene was that Ústaron had marked him and that her path was bound to his. She has told Aralona of the reading, and Aralona, who has spent decades learning how easily fire readings deceive, is unsettled by how certain she is of it.
+
+She is cultivating him toward the Black Flame on purpose, and she knows that his value to the faith depends on his not seeing it until the work is done. It is not cynicism. She cares for him, believes his anger righteous and his ambition divinely ordained, and sees no conflict between his good and the faith's: in her theology, divine purpose and earthly advantage are the same thing.
+
+Aralona suspects the second half and fears the first. She wants Mirene back at the temple, away from him, long enough to test the reading, and she does not trust a letter to bring her. Mirene will not come without Kalestratos's leave, and she will ask the party which of the two of them they think she should obey.
+:::

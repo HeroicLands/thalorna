@@ -3,6 +3,7 @@ shortcode: lucernsrnt
 name: {full: Lukeros Serenthis, given: Lukeros, clan: Serenthis}
 type: being
 subType: character
+description: "A physician of a wealthy Belekos family who stole his sister Kivella out of the Thordimalon's hands and now pays for their passage aboard the Tamzir with his skill and his dwindling gold."
 tags: [tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
@@ -12,7 +13,7 @@ data:
   occupation: Physician
   lore: []
   culture: vylarianclt
-  homes: [vylariargn]
+  homes: [belekos]
   affiliations: {thetamzir: {rank: 2}, vylarinmpr: {rank: 5}}
   gender: male
   species: humanflk
@@ -423,11 +424,11 @@ Lukeros was born in the [[lore-vylarianclt|Vilérian]] city of [[place-belekos|B
 
 ### Training
 
-Lukeros apprenticed to a surgeon-physician in [Azerya]{.name data-type="place/settlement"}, the intellectual capital of the southern coast, where medical training is considered the finest in the known world. He proved to be a prodigy—his hands were supernaturally steady, his mind was sharp as a scalpel, and his capacity for absorbing complex medical knowledge was extraordinary. By twenty-two he had completed his training and was poised for a brilliant career in the Vilérian medical establishment.
+Lukeros apprenticed to a surgeon-physician in [[place-orzara|Orzara]], among the best in the capital. He proved to be a prodigy—his hands were supernaturally steady, his mind was sharp as a scalpel, and his capacity for absorbing complex medical knowledge was extraordinary. By twenty-two he had completed his training and was poised for a brilliant career in the Vilérian medical establishment.
 
 ### The Rescue
 
-Everything changed when Lukeros's younger sister, [[being-cibelasrnt|Kivella]], was taken by the [[affiliation-ordoarcanis|Thordimalon]].
+Everything changed when Lukeros's younger sister, [[being-cibelasrnt|Kivella Serenthis]], was taken by the [[affiliation-ordoarcanis|Thordimalon]].
 
 Kivella had always been different—brilliant, mercurial, with an extraordinary arcane aura that drew attention from the moment it manifested. The Order identified her at thirteen and invited her to study at one of their academies. The family was honored. For two years, Kivella wrote glowing letters home. Then the letters stopped. When Lukeros finally gained access to the academy, what he found destroyed his world. The Order had been experimenting on his sister, pushing her abilities beyond safe limits, and the process had left her damaged—erratic, traumatized, and partially broken.
 
@@ -435,7 +436,7 @@ Lukeros sacrificed everything to get her out. He used his family's wealth, calle
 
 ### Aboard the Tamzir
 
-Lukeros and Kivella boarded the Tamzir eighteen months ago in a desperate arrangement brokered through the contact network of [[being-zbzmjkdn|Zabuzum Jakuduni]], known as Bu. Lukeros pays well for their passage and provides the crew with medical care they could never otherwise afford. In return, the Tamzir's constant movement and the crew's discretion keep the siblings one step ahead of the Order's agents. It is a fragile arrangement, and Lukeros lives in constant fear that it will collapse.
+Lukeros and Kivella boarded the Tamzir eighteen months ago in a desperate arrangement brokered through the contact network of [[being-zbzmjkdn|Zabuzum Jakuduni]], known as Bu. Lukeros pays well for their passage and provides the crew with medical care they could never otherwise afford. In return, the Tamzir's constant movement and the crew's discretion keep the siblings one step ahead of the Order's agents. It is a fragile arrangement, and Lukeros lives in constant fear that it will collapse. The family house in Belekos is still the siblings' home, and Lukeros cannot safely set foot in it while the Order hunts them.
 
 ## Psyche
 
@@ -471,14 +472,14 @@ Passenger aboard the **Tamzir**. Brother and guardian of [[being-cibelasrnt|Kive
 
 ## Plot Hooks
 
-The Cure That Isn't
-: Lukeros hears of a physician in a distant port who claims to have treated patients with damage similar to Kivella's. The treatment is experimental and risky, but it offers hope where there has been none. Reaching the physician means sailing into waters heavily patrolled by Vilérian naval forces.
+The Physician of the Helionite Quarter
+: Lukeros hears of a physician in the Helionite Quarter of [[place-mercavia|Delalara]] who claims to have treated patients with damage like Kivella's. The treatment is untried and risky, and it offers hope where there has been none. Reaching her means bringing the Tamzir into an imperial harbor where every ship is chalked at the Customs House and the Order's agents read the sailing-lists.
 
-The Order Closes In
-: An Order agent boards the Tamzir disguised as a passenger. Lukeros recognizes the signs too late, and the agent has already sent a message revealing their location. The crew has hours to decide whether to run, fight, or negotiate with an organization that does neither in good faith.
+The Quiet Passenger
+: An agent of the Order comes aboard the Tamzir as a paying passenger. Lukeros recognizes the signs too late, after the agent has sent word of the ship's course from the last port. The crew has hours to decide whether to run, fight or bargain with an Order that does neither in good faith.
 
-Bleeding Dry
-: Lukeros's funds are running out. Without coin, he cannot pay for passage or buy the drugs that keep Kivella stable. He is approached with an offer to practice medicine in a port city—but taking the position would mean staying in one place long enough for the Order to find them.
+The Post Ashore
+: Lukeros's gold is nearly gone, and without it he cannot pay for passage or for the drugs that keep Kivella calm. A shipping house offers him a post as its physician, with a house and a salary, in a port where he would have to stay long enough for the Order to find him.
 
-Brother's Burden
-: Kivella, in a moment of clarity, tells Lukeros that she does not want to be protected anymore—she wants to understand what was done to her and use her abilities on her own terms. Lukeros must confront the possibility that his desperate need to save his sister has become its own kind of cage.
+Kivella's Wish
+: In a lucid hour Kivella tells her brother that she does not want his protection. She wants to understand what was done to her and to use her abilities on her own terms. Lukeros asks a party he trusts to tell him whether she means it, because he cannot bring himself to believe her.

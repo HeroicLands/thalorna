@@ -72,7 +72,7 @@ She is old, half deaf and her hands shake. She has made arms for the people who 
 
 ### Companions
 
-- [[being-afzndhprnzr|Afzandah Parnazar]]: Her finest student, who sends her the problems nobody else can solve.
+- [[being-afzndhprnzr|Afzandah Parnazar]]: Her finest student, to whom she sends the problems nobody else can solve.
 
 ### Affiliations
 

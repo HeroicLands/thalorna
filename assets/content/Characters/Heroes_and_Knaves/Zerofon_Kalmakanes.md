@@ -3,6 +3,7 @@ shortcode: xrphnklmkns
 name: {full: Zerofon Kalmakanes, given: Zerofon, clan: Kalmakanes}
 type: being
 subType: character
+description: "The jailer of Kezrora, the great prison on the crag above Ulthora, an old soldier of the Tirellan watch who keeps the key to every door but the Sekran's and whose word nobody questions."
 tags: [heroes-and-knaves, soldiery]
 data:
   icon: icon-person
@@ -440,21 +441,21 @@ sohl:
 
 ![[xrphnklmkns|Zerofon Kalmakanes]]{float=top-left}
 
-Zerofon stands 5'11" tall with a medium build. He has tanned weathered skin, dark brown hair, and green eyes. His features include a narrow face, a hawkish nose, an angular jawline, a wide mouth, dark brows, and sculpted cheeks. He has a scar on his left ear.
+Zerofon is a lean man of 5'11" with weathered, tanned skin, dark brown hair and green eyes, a narrow face, a hooked nose and a wide mouth that seldom moves. The top of his left ear is notched by an old blade scar, and a ring of keys hangs at his belt.
 
 # Dossier {#dossier}
 
 **The Soldier's Path**
 
-Zerofon was not born to the work of imprisonment. He entered adulthood as a soldier of the [City Watch of Moktur]{.name data-type="affiliation"} in the [[affiliation-provncmktr|Province of Moktur]], the [[affiliation-vylarinmpr|Vilérian Empire]]'s mountainous northern province, distinguishing himself as a reliable, methodical officer willing to perform the less glamorous work of law enforcement. Where younger officers sought glory and advancement through dramatic arrests or visible patrols, Zerofon specialized in the tedious work of evidence gathering, the keeping of records, and the patient questioning of suspects. His superiors recognized in him an unusual combination: a man of integrity who refused to participate in corruption, coupled with the flexibility to understand that law existed on a spectrum and that rigid application of rules without consideration of context served justice poorly.
+Zerofon was not born to the work of imprisonment. He entered adulthood as a soldier of the city watch of [[place-tyrellan|Tirellan]], one of the urban cohorts of the [[affiliation-provncmktr|Province of Moktur]], the [[affiliation-vylarinmpr|Vilérian Empire]]'s mountainous northern province, distinguishing himself as a reliable, methodical officer willing to perform the less glamorous work of law enforcement. Where younger officers sought glory and advancement through dramatic arrests or visible patrols, Zerofon specialized in the tedious work of evidence gathering, the keeping of records, and the patient questioning of suspects. His superiors recognized in him an unusual combination: a man of integrity who refused to participate in corruption, coupled with the flexibility to understand that law existed on a spectrum and that rigid application of rules without consideration of context served justice poorly.
 
 **The Jailer's Burden**
 
-At the age of twenty-one, following a street altercation that left him with the scar on his ear—a wound inflicted by a suspect's desperate blade—Zerofon made the difficult choice to move from street patrol to incarceration work. The Empire of Viléria operated an extensive prison system, and the position of Jailer—a guard supervisor responsible for the daily management and discipline of confined prisoners—carried significant authority and responsibility. Zerofon's seventeen years in this position have been marked by a reputation for fairness, consistency, and an almost eerie competence in maintaining order without resorting to excessive violence. He understands the minds of prisoners in an intuitive way, recognizing the hierarchies and tensions that develop among confined populations, and he manages these forces with the delicacy of someone playing a complex game while aware that a single miscalculation could result in riot and death.
+At the age of twenty, following a street altercation that left him with the scar on his ear—a wound inflicted by a suspect's desperate blade—Zerofon made the difficult choice to move from street patrol to incarceration work. He went up the rock road to [Kezrora]{.name data-type="place/structure"}, the province's great prison on the crag above [[place-sanctara|Ulthora]], and the post of jailer there, the guard supervisor who runs the prison day to day, carries significant authority and responsibility. Zerofon's eighteen years in this post have been marked by a reputation for fairness, consistency, and an almost eerie competence in maintaining order without resorting to excessive violence. He understands the minds of prisoners in an intuitive way, recognizing the hierarchies and tensions that develop among confined populations, and he manages these forces with the delicacy of someone playing a complex game while aware that a single miscalculation could result in riot and death.
 
 **The Iron Structure**
 
-Over nearly two decades, Zerofon has become, in many respects, the de facto ruler of the largest detention facility in Moktur. Prison officials defer to his judgment regarding prisoner classification, security arrangements, and disciplinary measures. Younger guards look to him for guidance and mentorship. Even the prisoners, despite their natural enmity toward their captors, recognize in him a man of rigid principle who maintains order through consistent, predictable responses rather than through arbitrary cruelty. Zerofon is not gentle, but he is just, and in a prison, justice is a form of mercy.
+Over nearly two decades, Zerofon has become, in many respects, the ruler of Kezrora in all but name. The warden, a _kurthos_'s cousin who visits once a month, defers to his judgment regarding prisoner classification, security arrangements, and disciplinary measures. Younger guards look to him for guidance and mentorship. Even the prisoners, despite their natural enmity toward their captors, recognize in him a man of rigid principle who maintains order through consistent, predictable responses rather than through arbitrary cruelty. Zerofon is not gentle, but he is just, and in a prison, justice is a form of mercy.
 
 **The Approaching Obsolescence**
 
@@ -504,46 +505,33 @@ Limited Vision Beyond Duty
 
 ## Social
 
-### Patrons
+### Others
 
-Commander [[being-tharozatalot|Tharoza]], the Zoralus of Moktur
-: The highest official in Moktur's law enforcement structure who values Zerofon's judgment and regularly defers to his recommendations regarding prison management.
-
-[The Imperial Council of Moktur]{.name data-type="affiliation/governmental"}
-: Various officials who have depended upon Zerofon's discretion and integrity in managing sensitive prisoners and classified matters.
-
-Magistrate [[being-revothakalme|Revotha Kalmethis]] the Strict
-: A justice official known for harsh sentencing who appreciates Zerofon's reliable implementation of punishment and consequence.
-
-### Enemies
-
-[Ferun the Escaped]{.name data-type="being/npc"}
-: A cunning prisoner who orchestrated an attempted escape eight years ago that resulted in the death of three guards. Though captured and returned, the incident damaged Zerofon's reputation for complete control, and Ferun remains in the facility as a subtle ongoing insult to his authority.
-
-Overseer [[being-tharkhosthar|Tharkos]]
-: The political administrator appointed to manage the prison bureaucratically, a man who Zerofon views as incompetent and corrupt. They maintain an awkward relationship of mutual necessity while harboring deep disdain for one another.
-
-[The Brotherhood of the Freed]{.name data-type="affiliation/criminal"}
-: A criminal organization dedicated to liberating imprisoned members through violence, bribery, or escape. Zerofon has thwarted multiple attempts at incarcerated members' release, making him a known enemy to the organization.
+- [[being-tharozatalot|Tharoza Talothates]]: the _zoralus_ of Moktur, who commands the urban cohorts he once served in and defers to his recommendations on the prison.
+- [[being-revothakalme|Revotha Kalmethis]]: the magistrate at Tirellan called the Strict, who values him because her sentences are carried out exactly as she gives them.
+- [Nethoren Melvarandis]{.name data-type="being/npc"}: the warden of Kezrora, appointed by the court at Tirellan, who lives in the best house below the temple and signs what Zerofon puts in front of him.
+- [[being-tharkhosthar|Tharkos Tharozates]]: the Overseer who administers the prison's accounts, whom Zerofon thinks incompetent and corrupt and cannot do without.
+- [Ferun]{.name data-type="being/npc"}: a prisoner who led an escape attempt eight years ago that left three guards dead. He was taken and brought back, and he remains in the outer prison as a standing insult to Zerofon's authority.
 
 ### Affiliations
 
-The City Watch of Moktur
-: Zerofon maintains formal affiliation with the Watch though he works primarily in the prison system, and his judgment on matters of law enforcement carries significant weight.
+- [[affiliation-provncmktr|Province of Moktur]]: the jailer of its great prison.
 
 ## Plot Hooks
 
-The Political Prisoner
-: A high-status prisoner of unclear guilt is placed under Zerofon's custody, with covert instructions from government officials to see to the prisoner's "safety" while also effectively removing them from political relevance. Zerofon begins to suspect that the prisoner is innocent and that corruption exists at the highest levels of government. The prisoner actually committed the charged crime, but powerful people have orchestrated the imprisonment to consolidate power. Conflicting accounts reach Zerofon, who seeks an investigator outside the prison’s chain of command. Zerofon can maintain order and follow orders, or act on suspicions that challenge the legitimacy of his entire system.
+The Prisoner's Letter
+: A guard of Kezrora is selling, below the Shrine Stair, a letter smuggled out of the prison by a prisoner who claims to be held without trial. Zerofon allows no letters out, and he wants the guard named. Tharkos Tharozates wants the letter brought to his office, and Revotha Kalmethis wants to know whether the writer was sentenced from her bench.
 
-The Brotherhood's Infiltration
-: The Brotherhood of the Freed successfully places an agent inside the prison disguised as a guard. This agent slowly begins to organize a coordinated escape attempt and to subtly undermine Zerofon's control without making it obvious. Zerofon becomes increasingly aware that something is wrong but cannot identify the source of the problem. He seeks help from outside the guard to identify the infiltrator before a major uprising occurs, all while Zerofon struggles with the realization that his control was not as complete as he believed.
+The Record That Does Not Match
+: Zerofon has found that the record of a long-term prisoner's trial names a witness who, by the prison's own logbook, was in Kezrora's outer cells on the day he testified. He asks a party to go down to Tirellan and find the officer who brought the evidence, quietly, before he takes the matter to anyone.
 
-The Innocence Revelation
-: Zerofon discovers irrefutable evidence that a prisoner he has overseen for eight years is actually innocent of the crime for which they were imprisoned, imprisoned through judicial error or deliberate framing. The prisoner is long resigned to their fate, but Zerofon becomes obsessed with securing their release or pardon. This personal quest puts him in conflict with the legal system he has served his entire life, forcing him to either undermine his own role or compromise his integrity.
+The Lamp Oil
+: A muleteer claims payment for lamp oil that the prison's storekeeper denies receiving, and Ferun's corridor has gone dark three nights running. Zerofon asks a party to follow the next delivery from the shop in Ulthora up the rock road to the gate, and to watch who meets it.
 
-The Reformer's Challenge
-: A reforming new administrator is appointed to manage the prison system and introduces sweeping changes to Zerofon's carefully maintained routines—new ways of watching the cells, different approaches to discipline, altered hierarchies designed to reduce guard authority. Zerofon is convinced these changes will result in chaos and bloodshed, and he is partially correct, though not entirely in the ways he anticipates. Zerofon and the administrator each seek witnesses to the changes’ effects. An outside assessment could settle which practices protect the prisoners and which put them at risk.
+:::secret {title="The prisoner of the inner keep"}
+The inner keep of Kezrora holds a Varokh Shaman, [Vithwin]{.name data-type="being/npc"} of [Gargrund]{.name data-type="place/settlement"}, taken on the march twelve years ago as a raider and handed to the Sekran as an unregistered practitioner of arcane arts. The Sekran's register carries her as a number. Zerofon's own logbook carries the number too, and beside it, in his hand, the name Vithwin, which he learned from her by asking every day. He does not have the key to the inner keep, but he feeds its prisoners, and he has spoken with her through the door every week for ten years.
 
-The Escape Conspiracy
-: A particularly dangerous and charismatic prisoner, recognized to have significant support among the general population, is discovered to be planning an elaborate escape. Zerofon finds signs that the escape is a cover for a larger conspiracy—possibly involving officials outside the prison, possibly involving external organizations with stakes in the prisoner's freedom or death. He seeks investigators who can follow its connections beyond the prison walls. Those who uncover the conspiracy must decide whether to prevent the escape, allow it and track the prisoner, or treat the conspiracy as a threat to the city itself that outweighs the prisoner's own importance.
+He believes she is held against the law, since the Kandrol gives the Sekran its powers over the empire's subjects and she is not one, and he has written to the warden three times saying so. Nethoren Melvarandis has sent the letters on to nobody. Zerofon wants the guard who sells letters named because the next letter sold may be the one that tells Gargrund where its Shaman is, and because he has begun to wonder whether he should send that letter himself.
+
+**Hook: the word to Gargrund.** Zerofon asks a party bound for the [[place-vandstein|Vandstein]] villages to find the kin of a woman who went over the passes alone in winter twelve years ago and did not come back, and to tell them she is alive. He gives them nothing in writing.
+:::

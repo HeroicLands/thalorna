@@ -3,6 +3,7 @@ shortcode: nushirnrsf
 name: {full: Nushir Narsafi, given: Nushir, clan: Narsafi}
 type: being
 subType: character
+description: "A Tellumi chandler of Zargandur whose oil burns in the lamps the quarter keeps lit at every door until dawn, who sells to the Zhoqarod garrison as well and is losing her customers to a cheaper rival."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -449,7 +450,7 @@ sohl:
 
 ![[nushirnrsf|Nushir Narsafi]]{float=top-left}
 
-Nushir stands 5'6" tall with a medium build. She has light olive skin, gray hair, and brown eyes. Her features include a diamond-shaped face, a strong nose, an angular jawline, a firm-set mouth, arched brows, and prominent cheeks.
+Nushir is a small, round woman of 5'6" with light olive skin, gray hair pinned close and brown eyes under arched brows. Her hands are reddened and a little swollen at the knuckles, and her clothes smell of tallow and smoke whatever she does to them.
 
 # Dossier {#dossier}
 
@@ -457,108 +458,88 @@ Nushir stands 5'6" tall with a medium build. She has light olive skin, gray hair
 
 ### Apprenticeship and Early Mastery
 
-Nushir Narsafi was born to a family of modest means in the [[place-khzryndsrtrgn|Khazrin Desert Region]]'s scattered settlements, where reliable light is both precious commodity and constant concern. Her parents operated a small chandlery, and from her earliest years she was immersed in the work—tending to rush lights, learning to render tallow from animal fats, understanding the properties of various waxes. While her brothers inherited other aspects of the family business or pursued other trades, Nushir found in chandlery both practical necessity and passion. The work was meditative yet technically demanding, requiring precise judgment about temperatures, precise measurement of ingredients, careful attention to timing.
+Nushir Narsafi was born in the Tellumi quarter of [[place-zargandur|Zargandur]], in the shadow of the walls the Atarzád raised after the war. Her parents kept a small chandlery there, and from her earliest years she worked in it: tending rush lights, rendering tallow, learning the properties of the waxes and the oils. Her brothers went to other trades, and Nushir found in chandlery both a living and a passion. The work is meditative and exacting, a matter of temperatures, measures and timing.
 
-Under her mother's exacting tutelage, Nushir became skilled in the craft by her twentieth year. Her candles burned cleaner and longer than those of competitors, and her soap possessed a quality that left skin soft rather than raw. She earned guild certification at twenty-three, marking her as a master craftsperson worthy of independent commission.
+Under her mother's teaching she was skilled by twenty, and the quarter's chandlers counted her a master at twenty-three. Her candles burned cleaner and longer than anyone's, her lamp-oil smoked less, and her soap left skin soft instead of raw.
 
 ### Years of Dominance
 
-For nearly two decades, Nushir operated the family business with steady success. She made changes slowly but persistently—developing new scent combinations by infusing herbs and oils into wax, experimenting with different wick configurations to achieve more consistent flames, perfecting the proportions of lye and animal fat that would produce soap of superior quality. Her reputation grew steadily. She could command premium prices for her goods, and merchants from across the region sought her products. The Narsafi chandlery became synonymous with quality in the Khazrin Desert's scattered settlements.
+For nearly two decades Nushir ran the family business with steady success. She changed things slowly and persistently: scents infused into wax, wicks that burned more evenly, lye and fat in better proportion. The trade is one of the steadier ones in the quarter, because the Tellumi quarter keeps lamps burning at every door until dawn, and the Narsafi chandlery became the name the quarter trusted for its oil. She sells to the [Zhoqarod]{.name data-type="affiliation"} garrison as well, and the quarter has learned not to hold it against her.
 
-She married late, at thirty-two, to [Jahren Narsafi]{.name data-type="being/npc"}, a man of modest merchant connections who was content to allow his wife's work to define their family's position and income. Though they had no children of their own, Nushir took on apprentices, though her exacting standards meant few remained long in her service.
+She married late, at thirty-two, [Jahren Narsafi]{.name data-type="being/npc"}, a man of modest merchant connections who was content to let her work define the household. They have no children. Nushir has taken apprentices, but her standards are exacting, and few stay.
 
 ### Present Circumstances and Challenge
 
-Now forty-seven, Nushir finds herself increasingly challenged by economic forces she cannot control. Three years ago, a younger woman named [Salira the Innovator]{.name data-type="being/npc"} established herself as a competing chandler in the region. Though Salira's work lacks the sophistication and quality of Nushir's products, her prices are substantially lower. More troublingly, Salira seems willing to adapt to new market demands—experimenting with color additives from foreign traders, offering candles shaped and scented according to the latest fashions from distant cities, accepting lower margins in exchange for higher volume sales.
-
-Nushir initially dismissed these novelties as cheap tricks that would fade once customers recognized the inferior quality. Instead, she watched in growing alarm as many of her regular clients defected, seduced by lower prices and fashionable novelties. Her income, stable for nearly two decades, has begun to decline noticeably. The decision she now faces—whether to adapt her methods and risk diluting her standards, or to hold firm to her principles while watching her business gradually erode—weighs on her increasingly.
+Now forty-six, Nushir is losing ground. Three years ago a younger chandler opened a shop near the garrison and began selling oil and candles far cheaper than hers, in new colors and shapes and scents brought in by foreign traders. Nushir dismissed it as a fashion that would pass when customers noticed the smoke. Instead many of her regular customers left her, and her income has begun to fall. She must decide whether to bend her methods and risk her standards or hold to them and watch the business wear away.
 
 ## Psyche
 
 ### Personality
 
-Nushir is, above all, practical. She does not indulge in sentimentality or elaborate explanation. When asked why her candles cost more than others, she will provide a detailed technical comparison of wick burn rates and wax purity rather than an emotional appeal to tradition. This directness, while refreshing to some, comes across as coldness to others. She has little patience for imprecision, for excuses, or for compromise on matters of quality.
+Nushir is, above all, practical. With a customer she is watchful and amiable, counting their wants while she talks, and she has a story for every door in the quarter that burns a lamp until dawn. About her craft she is exacting: asked why her candles cost more, she gives a technical comparison of wick and wax, not an appeal to tradition. She has no patience for imprecision, excuses or compromise on quality.
 
-Under the austere manner she is a person of quiet integrity. She honors her commitments, pays her debts scrupulously, and maintains a strict code of conduct in trade. She is a woman of few close relationships but deep loyalty to those few she calls friends. Her marriage to Jahren, while lacking obvious displays of affection, is stable and companionable—they have built a life together based on mutual respect and shared purpose.
-
-She is also lonely in ways she does not readily acknowledge. The absence of children, combined with her single-minded focus on her craft, has left her without the social connections and family ties that provide meaning and comfort to most people. Her work is who she is, and the gradual erosion of her business is therefore an erosion of herself.
+Under the austerity she has a quiet integrity. She honors her commitments, pays her debts to the copper and keeps a strict code in trade. She has few close friends and is loyal to them. Her marriage to Jahren shows little affection in public and is stable and companionable. She is lonelier than she admits, and the erosion of her business is an erosion of herself.
 
 ### Motivation
 
-Nushir's primary motivation is the maintenance of her standards and the preservation of her craft as she understands it. Quality is a moral principle to her, not only a standard of trade—she believes that producing inferior goods in exchange for increased profit would be a form of dishonesty that she cannot countenance. Simultaneously, she faces the painful realization that the market does not necessarily reward this integrity, and that her refusal to compromise may result in economic hardship.
-
-Secondarily, she is motivated by a fear of irrelevance—the fear that she is becoming an anachronism, that her methods and values belong to a previous generation and have no place in a world that is changing in ways she does not fully understand and does not particularly like.
+Nushir wants her standards kept and her craft preserved as she understands it. Quality is a moral principle to her, and selling worse goods for more profit would be a kind of dishonesty she cannot countenance. She fears becoming an anachronism, a woman whose methods belong to a generation the quarter is leaving behind.
 
 ### Strengths
 
-Uncompromising Quality Standards
-: Nushir's candles and soaps are unquestionably superior in quality to those of competitors. They burn more cleanly, last longer, produce superior light, and are gentler on skin. This quality is not a matter of opinion but technical fact, measurable and verifiable.
+Uncompromising Quality
+: Her candles, oil and soap are better than any rival's: cleaner, longer-burning, brighter and gentler.
 
 Precise Technical Knowledge
-: Her decades of work have given her intuitive mastery of the variables affecting her craft. She can judge temperature by sight alone, diagnose problems in products before they become apparent, and execute techniques with exacting precision.
+: She judges temperature by eye, diagnoses a fault before it shows and works with great precision.
 
 Steady Production
-: Despite her small operation, Nushir produces a volume of goods that would require significantly more staff elsewhere, managing through careful organization and elimination of waste.
+: Careful organization lets her small shop turn out what would need twice the hands elsewhere.
 
 Established Reputation
-: Her name is synonymous with quality throughout the region, and those who truly value excellence continue to seek her products regardless of price.
+: Her name means quality in the quarter, and those who value it still buy from her at her price.
 
 Integrity and Reliability
-: Customers know they will receive exactly what Nushir has promised, delivered on time, in perfect condition. This reliability is increasingly rare in an age of shortcuts and compromises.
+: Customers receive exactly what she promised, on time and in perfect condition.
 
 ### Weaknesses
 
 Inability to Adapt
-: Nushir's strength—her unwillingness to compromise on quality—becomes a weakness when the market does not reward that stance. She refuses to experiment with cost-cutting measures or novelties, viewing them as shortcuts that undermine the integrity of her work.
+: She refuses cheaper methods and novelties as shortcuts that betray the work.
 
 Limited Business Acumen
-: While excellent at the technical aspects of chandlery, Nushir has limited understanding of how goods are sold, what draws customers, or the broader economic forces affecting her business. She views such concerns as beneath her attention.
+: She knows little of what draws customers or of the forces that move a market, and thinks such things beneath her.
 
 Price Inflexibility
-: Nushir bases her prices on her costs of materials plus a reasonable profit margin. She is often astonished to learn that other chandlers charge less despite lower quality, and she cannot bring herself to raise prices artificially or to compete on price by cutting quality.
+: She prices at cost plus a fair margin and cannot bring herself to compete on price.
 
 Social Isolation
-: Her lack of close relationships means she has no network of supporters or advisors to provide perspective on her challenges. She faces her difficulties alone and unaided.
+: She has nobody to advise her and faces her difficulties alone.
 
-Aging and Physical Limitations
-: At forty-seven, Nushir remains capable of her work, but the physical demands of chandlery—prolonged exposure to heat, caustic materials, the physical labor of rendering and production—are beginning to take a visible toll. She tires more easily and her hands have begun to show signs of arthritis.
+Age
+: The heat, the lye and the rendering are beginning to tell on her; she tires sooner, and her hands are stiffening.
 
 ## Social
 
-### Patrons
+### Others
 
-[The Temple of Khórsadra]{.name data-type="affiliation"}, Keeper of Flames [Morhan]{.name data-type="being/npc"}
-: The desert temple dedicated to the deity of knowledge maintains an exclusive contract with Nushir for high-quality candles used in religious observance. **Morhan** has quietly assured Nushir that this contract will remain regardless of economic circumstances, reflecting the temple's commitment to supporting craftspeople of real excellence.
-
-[The Desert Caravans Consortium]{.name data-type="affiliation/venture"}
-: A confederation of merchants who travel the dangerous desert routes contracts with Nushir for high-quality candles for use in their camps. The reliability and superior burn characteristics of her products are valued for the safety they provide.
-
-House Merchants of the Khazrin
-: The wealthy merchant families of the region maintain standing orders for Nushir's products, both for personal use and for prestigious gifts. Though some have begun experimenting with cheaper alternatives, several still refuse to compromise.
-
-### Enemies
-
-Salira the Innovator
-: The younger chandler who has established herself as Nushir's rival, Salira represents everything Nushir despises—shortcuts, low standards, chasing fashions rather than perfecting craft. Though Salira has shown Nushir no deliberate disrespect, Nushir views her as a threat to everything she has spent her life building. Salira, for her part, is unaware of how deeply Nushir resents her, viewing the older chandler as merely a stuck-in-the-mud competitor who refuses to adapt to changing times.
+- Jahren Narsafi: her husband, who keeps the shop's accounts and her company.
 
 ### Affiliations
 
-[Village Craft Guild]{.name data-type="affiliation/guild"}
-: Nushir maintains active membership and has served on the guild's quality standards committee, though her increasingly rigid positions on what constitutes acceptable craftwork have begun to create tension with guild members who favor a broader definition of acceptable quality.
+- [[affiliation-khzrncnfdrtn|Tellumi Confederation]]: of the tablets, the head of her household.
+- [[affiliation-korsadra|Faith of Khórsadra]]: a devotee, who makes the candles for its rites in the quarter.
 
 ## Plot Hooks
 
-The Foreign Innovation
-: A traveling merchant brings samples of candles and soaps from distant lands, made using techniques and materials wholly unfamiliar to Nushir. While some are clearly inferior, others exhibit qualities Nushir must acknowledge are equal or superior to her own work—achieved through methods that represent a complete departure from everything she believes about her craft. The merchant offers to supply her with these materials and teach her the techniques, at a cost that would require her to significantly lower her prices.
+The Oil for the Wash
+: Nushir is taking skins of lamp-oil out to the Zhoqarod patrol camped on the bank above a dry wash east of the city, where the patrol has orders to watch and do nothing, and she hires a party to guard her mules on the road. She will not say why a patrol needs so much oil, and she sells more of it to anyone who asks.
 
-The Apprentice with Promise
-: A young person of real talent arrives seeking apprenticeship, showing raw ability that suggests they could eventually rival Nushir herself. However, their approach to learning is haphazard and impatient—they want to understand the philosophy before mastering the technique, want to experiment before understanding basics. She can invest the time and effort in training this potential master, risking frustration with their methods, or turn them away and further isolate herself.
+The Fire in the Lane
+: A lamp left burning at a door in the quarter set a house alight, and the family says the oil spat and flared. The quarter blames the chandlers, and Nushir's customers have begun asking whose oil it was. She wants a party to find out, because she suspects her young rival's oil and cannot prove it.
 
-The Malicious Competitor
-: Nushir discovers that several of her customers have become ill after using products from a chandler undercutting her prices. Investigation suggests deliberate adulteration of products with toxic substances, possibly to drive competitors out of business through association with poisoning. Nushir can simply distance herself from the scandal or take action to expose the truth, potentially becoming embroiled in legal and political complications.
+The Cousin's Offer
+: Jahren falls seriously ill, and Nushir, sitting up with him, faces the fact that she has no heir. A younger cousin she has never met arrives from the [[affiliation-kngdmmrdd|Kingdom of Amradad]] with money and an offer to take over the shop and change everything about it. She asks a party to find out who the cousin really is before she answers.
 
-The Temple's Secret Request
-: The Keeper of Flames approaches Nushir with an unusual request—to produce specialized candles for a sacred ritual, using specific ingredients and techniques that the keeper describes only vaguely. The project is lucrative and prestigious, but the keeper's secrecy about the purpose troubles Nushir. As she works on the candles, she begins to suspect they may have applications beyond normal religious use, potentially involving magic or harm.
-
-The Desperate Inheritance
-: Jahren falls seriously ill, and during his recovery, Nushir begins contemplating mortality and legacy. She realizes she has no heir, no one to carry forward the family business, and no savings adequate to sustain her if she becomes unable to work. A distant relative she has never met, a younger cousin with business ambitions, approaches her about taking over the business and modernizing it. She has to weigh whether letting go is surrender or wisdom, and whether her methods matter more than the survival of the family name.
+:::secret {title="The Oil for the Wash"}
+Grave-robbers have dug into [[place-relvanvesul|Relvanvesut]], the trench where the palace household of Zargandur was driven on the third day after the fall, and the dead they have uncovered rise at dusk. The garrison's priests have learned that fire stops them, and the patrol buys oil by the skin. Nushir knows what the quarter's lamps at every door are for, and that some in the quarter mean them for the household in the wash. She tells a customer who buys from her at a fair price more than she tells anyone else. The situation is played out in [[scenario-trenchprinces|Masks in the Dry Wash]].
+:::
