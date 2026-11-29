@@ -149,12 +149,13 @@ A party can arrive by sea at Pelagora, overland from Viléria with students boun
 
 At the first agorin, ask three questions: **Which city-state's law are you standing under? Who will speak for you in its assembly? What can you defend in public?** The answers give a party its patron, its standing and its first argument.
 
-Campaigns start well from a contest. A city-state needs a team for the games and its best wrestler has broken his arm. A playwright's patron family wants the rival family's production to fail on the night. A magistrate cannot leave his city until his accounts balance, and someone has made sure they never will. An ambassador must reach a city-state its own city-state is at war with, and needs escorts who are not citizens of either. A student of the College of Ethics has found a manuscript that proves an Order theorem was argued first in a different college, by someone who also argued about justice.
+Campaigns start well from a contest. A city-state needs a team for the games and its best wrestler has broken his arm. A playwright's patron family wants the rival family's production to fail on the night. A magistrate cannot leave his city until his accounts balance, and someone has made sure they never will. An ambassador must reach a city-state its own city-state is at war with, and needs escorts who are not citizens of either. A student of the College of Ethics has found a manuscript that may prove an Order theorem was argued first in a different college, by someone who also argued about justice.
 
-Two adventures begin here, one at the Sanctuary of the Games and one in Kostaros and on the quays of Mirtelos:
+Three adventures begin here, one at the Sanctuary of the Games, one in Kostaros and on the quays of Mirtelos, and one in the Library of Thirenae:
 
 - [[scenario-gmssnsnctry|The Games Season at the Sanctuary]]: the herald chosen to speak the season's truce words is found dead at the heralds' altar on the morning the Games open, and the bench of arbiters must name the guilty before the Games close.
 - [[scenario-mptyhldkstrs|The Empty Hold]]: the last grain ship of the sailing year is three weeks late to Kostaros, and the assembly votes in ten days on taking the grain contract from the house whose ship it is.
+- [[scenario-scndwtnsthrn|The Second Witness]]: a codex vanishes from the Library of Thirenae the night before a student's find in it can be witnessed, and in seven days the Epistémion's common assembly hears the loss and the Order's petition to close the library's presses of arcane theory.
 
 :::secret
 **For the GM:** The sharpest tool Helionis offers is that every decision is public and every city-state is sovereign. A party that wins an argument in one agorin has made an enemy who will be in the next one, and a decree that binds one city-state means nothing over the pass. The shared festivals bring rival city-states to one sacred site, where taking part is a duty to the gods, and that duty is the one thing the party can count on both sides to honor.

@@ -67,3 +67,9 @@ Thirenae holds three hinterland towns. [[place-khasidon|Khasidon]] sends iron, a
 
 [[affiliation-cllgofethcs|College of Ethics]]
 : the Epistémion's college of moral philosophy
+
+[[being-thrnrdrclrk|Clerk of the Thordimalon at Thirenae]]
+: the Order's scribe and reader in the town
+
+[[scenario-scndwtnsthrn|The Second Witness]]
+: the adventure of a codex that goes missing from the library before a student's find in it can be witnessed

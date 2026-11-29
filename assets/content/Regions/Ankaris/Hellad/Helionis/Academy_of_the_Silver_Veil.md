@@ -96,3 +96,6 @@ The Academy protects its graduates, and the two accounts of what it is for do no
 
 [[lore-helioniteclt|Helionite]]
 : the place of the hetairin in the culture
+
+[[being-slvrvlhtrn|Hetairin of the Silver Veil]]
+: a licensed companion of the Academy

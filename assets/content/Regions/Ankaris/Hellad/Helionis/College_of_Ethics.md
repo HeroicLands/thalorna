@@ -72,7 +72,7 @@ The Epistémion began as a federation of all inquiry in which a scholar of ethic
 
 ## Hooks {#hooks}
 
-- **The manuscript.** A student of the college has found a manuscript that proves an Order theorem was argued first in a different college, by someone who also argued about justice, and she needs witnesses before it is learned in an Order chapterhouse.
+- **The manuscript.** A student of the college has found a manuscript that may prove an Order theorem was argued first in a different college, by someone who also argued about justice, and she needs witnesses before it is learned in an Order chapterhouse.
 - **The count.** A lecturer says students are quietly counted for a talent the Order wants. A party is asked to find who keeps the count.
 
 ## See Also
@@ -94,3 +94,9 @@ The Epistémion began as a federation of all inquiry in which a scholar of ethic
 
 [[affiliation-ordoarcanis|Thordimalon]]
 : the order that grew out of the Epistémion's arcane college
+
+[[being-cllgethlctrr|Lecturer of the College of Ethics]], [[being-cllgethstdnt|Student of the College of Ethics]]
+: the college's teachers and its students from abroad
+
+[[scenario-scndwtnsthrn|The Second Witness]]
+: the adventure of a student of the college whose find goes missing from the library before it can be witnessed
