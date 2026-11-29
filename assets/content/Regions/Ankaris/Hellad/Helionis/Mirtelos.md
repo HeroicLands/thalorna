@@ -28,3 +28,9 @@ Two of its people are worth a visitor's time. The first is [[being-sthrnkhlthn|S
 
 [[affiliation-kostaros2|Kostaros]]
 : the city-state that governs it
+
+[[being-mrtlshrbrcpt|Captain of the Mirtelos Harbor Watch]], [[being-mrtlsqyprtr|Mirtelos Quay Porter]]
+: the watch and the porters of the quays
+
+[[scenario-mptyhldkstrs|The Empty Hold]]
+: the adventure of the late grain ship and the stopped quays

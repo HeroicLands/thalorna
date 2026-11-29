@@ -39,3 +39,6 @@ The hills behind the harbor are terraced for olives and vines and cannot feed a 
 
 [[place-chrysamar|Krisamar]], [[place-thalassos|Thálassos]]
 : the neighboring harbors of the coast
+
+[[scenario-mptyhldkstrs|The Empty Hold]]
+: the adventure of a late grain ship of the Helionite mother city and its assembly's vote on the grain contract

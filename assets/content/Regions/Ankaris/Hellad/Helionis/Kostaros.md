@@ -57,3 +57,9 @@ Kostaros joined the Games later than the other six city-states, and its place in
 
 [[being-grnptrnkstrs|Grain Patron of Kostaros]]
 : a patron of a family that charters the grain ships
+
+[[being-kstrngrnmstr|Kostaran Grain Ship Master]]
+: a master who sails a chartered grain ship
+
+[[scenario-mptyhldkstrs|The Empty Hold]]
+: the adventure of the late grain ship and the assembly's vote on the grain contract
