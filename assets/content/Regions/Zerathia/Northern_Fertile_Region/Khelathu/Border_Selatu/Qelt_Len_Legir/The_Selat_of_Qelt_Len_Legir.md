@@ -48,6 +48,45 @@ data:
   seat: qeltlen
   population: {actual: 280000}
   territorial_population: {actual: 280000}
+  settlements:
+    - settlement: Lut-Theqet
+      polity: affiliation-seltqltlnlgr
+      location: place-qeltlenlegirnome
+      type: town
+      fortification: none
+      stronghold: null
+      holder: "Its Legha'lutu"
+      population: {actual: 1400}
+      market: local
+      notes: "Estate of Wheat. An estate-town of manor, fields and village on the widest stretch of cultivable ground behind the forward forts."
+    - settlement: Lut-Mazqat
+      polity: affiliation-seltqltlnlgr
+      location: place-qeltlenlegirnome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-qeztu
+      population: {actual: 800}
+      market: local
+      notes: "Estate of the Threshing Floor. A temple estate of Qeztu, whose farmers owe their share of the harvest to the war-god's temple."
+    - settlement: Zel-Qalthun
+      polity: affiliation-seltqltlnlgr
+      location: place-qeltlenlegirnome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Place of the Sluice. A canal village whose farmers keep the sluice-gates of the irrigated ground as their labor owed on the canals."
+    - settlement: Yath-Galzar
+      polity: affiliation-seltqltlnlgr
+      location: place-qeltlenlegirnome
+      type: village
+      fortification: minimal
+      stronghold: tower
+      population: {actual: 400}
+      market: local
+      notes: "Mound of the Tower. A village on a mound under a watchtower of the forward line, among the farmers the forts exist to cover."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

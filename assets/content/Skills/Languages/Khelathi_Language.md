@@ -8256,6 +8256,66 @@ data:
     - {name: zu-zalu-legulu, tongue: khelathi}
     - {name: zu-zel-iaqtet, tongue: khelathi}
     - {name: zulaten, tongue: khelathi}
+    - {name: zel-qedgel, tongue: khelathi, built: [zel-, qedgel], gloss: the place of the hill}
+    - {name: zel-qenuwa, tongue: khelathi, built: [zel-, qenuwa], gloss: the place of gold}
+    - {name: yath-qedun, tongue: khelathi, built: [yath-, qedun], gloss: the mound of stone}
+    - {name: zel-qalwun, tongue: khelathi, built: [zel-, qalwun], gloss: the place of the cistern}
+    - name: zel-galthar
+      tongue: khelathi
+      built: [zel-, galthar]
+      gloss: the place of the river-bank
+    - {name: lut-barqet, tongue: khelathi, built: [lut-, barqet], gloss: the estate of barley}
+    - {name: zel-galzar, tongue: khelathi, built: [zel-, galzar], gloss: the place of the tower}
+    - {name: lut-theqet, tongue: khelathi, built: [lut-, theqet], gloss: the estate of wheat}
+    - name: lut-mazqat
+      tongue: khelathi
+      built: [lut-, mazqat]
+      gloss: the estate of the threshing floor
+    - {name: zel-qalthun, tongue: khelathi, built: [zel-, qalthun], gloss: the place of the sluice}
+    - {name: yath-galzar, tongue: khelathi, built: [yath-, galzar], gloss: the mound of the tower}
+    - {name: lut-thalmur, tongue: khelathi, built: [lut-, thalmur], gloss: the estate of the palm}
+    - {name: yath-qenuwa, tongue: khelathi, built: [yath-, qenuwa], gloss: the mound of gold}
+    - {name: zel-barqet, tongue: khelathi, built: [zel-, barqet], gloss: the place of barley}
+    - name: zel-zewaret
+      tongue: khelathi
+      built: [zel-, zewaret]
+      gloss: the place of the caravan
+    - {name: lut-mazget, tongue: khelathi, built: [lut-, mazget], gloss: the estate of grain}
+    - {name: lut-lamnar, tongue: khelathi, built: [lut-, lamnar], gloss: the estate of grass}
+    - {name: zel-qalthur, tongue: khelathi, built: [zel-, qalthur], gloss: the place of the canal}
+    - {name: yath-tharqat, tongue: khelathi, built: [yath-, tharqat], gloss: the mound of the ox}
+    - {name: lut-qalthur, tongue: khelathi, built: [lut-, qalthur], gloss: the estate of the canal}
+    - {name: zel-tamgar, tongue: khelathi, built: [zel-, tamgar], gloss: the place of pasture}
+    - {name: lut-tulqat, tongue: khelathi, built: [lut-, tulqat], gloss: the estate of horses}
+    - {name: yath-malqar, tongue: khelathi, built: [yath-, malqar], gloss: the mound of the herd}
+    - {name: zel-qelwun, tongue: khelathi, built: [zel-, qelwun], gloss: the place of the well}
+    - {name: yath-thalmur, tongue: khelathi, built: [yath-, thalmur], gloss: the mound of the palm}
+    - name: lut-qatlun
+      tongue: khelathi
+      built: [lut-, qatlun]
+      gloss: the estate of the tunnel-well
+    - {name: zel-qedmin, tongue: khelathi, built: [zel-, qedmin], gloss: the place of sand}
+    - {name: zel-qedun, tongue: khelathi, built: [zel-, qedun], gloss: the place of stone}
+    - {name: zel-zegaru, tongue: khelathi, built: [zel-, zegaru], gloss: the place of the field}
+    - {name: lut-zagul, tongue: khelathi, built: [lut-, zagul], gloss: the estate of the crocodile}
+    - name: yath-qalwun
+      tongue: khelathi
+      built: [yath-, qalwun]
+      gloss: the mound of the cistern
+    - name: lut-galthar
+      tongue: khelathi
+      built: [lut-, galthar]
+      gloss: the estate of the river-bank
+    - {name: zel-qaltaru, tongue: khelathi, built: [zel-, qaltaru], gloss: the place of the barge}
+    - name: zel-mazqat
+      tongue: khelathi
+      built: [zel-, mazqat]
+      gloss: the place of the threshing floor
+    - {name: yath-qalnar, tongue: khelathi, built: [yath-, qalnar], gloss: the mound of fish}
+    - {name: lut-tamzel, tongue: khelathi, built: [lut-, tamzel], gloss: the estate of bread}
+    - {name: yath-qalthar, tongue: khelathi, built: [yath-, qalthar], gloss: the mound of the dyke}
+    - {name: zel-galzat, tongue: khelathi, built: [zel-, galzat], gloss: the place of the wall}
+    - {name: lut-geqet, tongue: khelathi, built: [lut-, geqet], gloss: the estate of goats}
   naming:
     nearName:
       minSyllables: 4

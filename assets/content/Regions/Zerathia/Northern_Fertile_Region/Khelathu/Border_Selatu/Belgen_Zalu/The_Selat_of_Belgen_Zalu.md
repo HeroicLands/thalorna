@@ -48,6 +48,45 @@ data:
   seat: belgen
   population: {actual: 200000}
   territorial_population: {actual: 200000}
+  settlements:
+    - settlement: Lut-Tamzel
+      polity: affiliation-selatbelgnzl
+      location: place-belgenzalunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-qeztu
+      population: {actual: 900}
+      market: local
+      notes: "Estate of Bread. A temple estate of Qeztu near Belgen, whose harvest feeds the garrison's families first."
+    - settlement: Yath-Qalthar
+      polity: affiliation-selatbelgnzl
+      location: place-belgenzalunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Mound of the Dyke. A canal village on the cultivable strip, planting what the canals still carry and selling nothing outside the selat."
+    - settlement: Zel-Galzat
+      polity: affiliation-selatbelgnzl
+      location: place-belgenzalunome
+      type: village
+      fortification: walled
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Place of the Wall. A walled village near the last fort, which bars its gates early in the evening."
+    - settlement: Lut-Geqet
+      polity: affiliation-selatbelgnzl
+      location: place-belgenzalunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its Legha'lutu"
+      population: {actual: 300}
+      market: local
+      notes: "Estate of Goats. A manor village at the southern edge of the cultivable ground, where the villages thin and the forts stand closer together."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

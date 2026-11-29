@@ -48,6 +48,44 @@ data:
   seat: khuqet
   population: {actual: 220000}
   territorial_population: {actual: 220000}
+  settlements:
+    - settlement: Zel-Qelwun
+      polity: affiliation-seltkhqtmntq
+      location: place-khuqetimntiqnome
+      type: village
+      fortification: walled
+      stronghold: fort
+      population: {actual: 600}
+      market: local
+      notes: "Place of the Well. An oasis-fort on the western trade-track, holding its well and charging the caravans' tolls under its walls."
+    - settlement: Yath-Thalmur
+      polity: affiliation-seltkhqtmntq
+      location: place-khuqetimntiqnome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Mound of the Palm. A date-palm village of the oasis chain, farming the little ground its water reaches."
+    - settlement: Lut-Qatlun
+      polity: affiliation-seltkhqtmntq
+      location: place-khuqetimntiqnome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-uqaa
+      population: {actual: 400}
+      market: local
+      notes: "Estate of the Tunnel-Well. A temple estate of Uqa'a, whose barley is watered by a tunnel-well that carries the water underground."
+    - settlement: Zel-Qedmin
+      polity: affiliation-seltkhqtmntq
+      location: place-khuqetimntiqnome
+      type: village
+      fortification: walled
+      stronghold: fort
+      population: {actual: 150}
+      market: local
+      notes: "Place of Sand. A small well-fort at the edge of the empty desert, the last water the garrison keeps on the track west."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

@@ -51,6 +51,53 @@ data:
   seat: balehen
   population: {actual: 320000}
   territorial_population: {actual: 320000}
+  settlements:
+    - settlement: Mirgis
+      polity: affiliation-selatzuzllgl
+      location: place-zuzalulegulunome
+      type: village
+      fortification: fortress
+      stronghold: fort
+      population: {actual: 900}
+      market: local
+      notes: "A double fortress on the west bank, holding the river's desert flank with its garrison and the garrison's families."
+    - settlement: Zel-Galthar
+      polity: affiliation-selatzuzllgl
+      location: place-zuzalulegulunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "Place of the River-Bank. A mixed Khelathi-and-southern farm-and-trade village on the irrigated strip, whose settlers go hungry first when the flood is low."
+    - settlement: Iken
+      polity: affiliation-selatzuzllgl
+      location: place-zuzalulegulunome
+      type: village
+      fortification: walled
+      stronghold: fort
+      population: {actual: 700}
+      market: local
+      notes: "The river toll-fort beyond the cataract, where the garrison tolls the boats and caravans coming up from the south."
+    - settlement: Lut-Barqet
+      polity: affiliation-selatzuzllgl
+      location: place-zuzalulegulunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its Legha'lutu"
+      population: {actual: 600}
+      market: local
+      notes: "Estate of Barley. A manor village on the thin valley farmland below Balehen, growing barley in sight of the desert on both banks."
+    - settlement: Zel-Galzar
+      polity: affiliation-selatzuzllgl
+      location: place-zuzalulegulunome
+      type: village
+      fortification: none
+      stronghold: tower
+      population: {actual: 500}
+      market: local
+      notes: "Place of the Tower. A garrison-post on the desert flank of the river, whose watchtower looks out over the tribal country."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

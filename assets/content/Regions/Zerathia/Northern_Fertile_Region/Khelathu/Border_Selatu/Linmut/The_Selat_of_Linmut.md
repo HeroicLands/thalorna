@@ -48,6 +48,44 @@ data:
   seat: linmut
   population: {actual: 200000}
   territorial_population: {actual: 200000}
+  settlements:
+    - settlement: Lut-Galthar
+      polity: affiliation-selatlinmut
+      location: place-linmutselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-wethur
+      population: {actual: 700}
+      market: local
+      notes: "Estate of the River-Bank. A temple estate of Weth'ur on the river's bank below the island fortress."
+    - settlement: Zel-Qaltaru
+      polity: affiliation-selatlinmut
+      location: place-linmutselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Place of the Barge. A boatmen's village below the cataract, where the barges tie up to wait for the toll and the boatmen who shoot the rapids."
+    - settlement: Zel-Mazqat
+      polity: affiliation-selatlinmut
+      location: place-linmutselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Place of the Threshing Floor. A farm village on the river's banks, whose farmers owe a share of the harvest and labor on the canals."
+    - settlement: Yath-Qalnar
+      polity: affiliation-selatlinmut
+      location: place-linmutselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Mound of Fish. A fishing village on a mound above the cataract, whose catch goes to the fortress and the landing town."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

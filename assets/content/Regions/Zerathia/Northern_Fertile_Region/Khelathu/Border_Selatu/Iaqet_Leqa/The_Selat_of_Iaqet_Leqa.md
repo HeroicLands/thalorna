@@ -48,6 +48,44 @@ data:
   seat: iaqetleqa
   population: {actual: 210000}
   territorial_population: {actual: 210000}
+  settlements:
+    - settlement: Zel-Qedun
+      polity: affiliation-selatiaqetlq
+      location: place-iaqetleqaslt
+      type: village
+      fortification: none
+      stronghold: fort
+      population: {actual: 800}
+      market: local
+      notes: "Place of Stone. A quarry camp at a quarry head in the hills, where the crown's share of the cut stone waits for carts to the valley."
+    - settlement: Zel-Zegaru
+      polity: affiliation-selatiaqetlq
+      location: place-iaqetleqaslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Place of the Field. A farm village where a canal reaches, whose grain pays the quarry gangs."
+    - settlement: Lut-Zagul
+      polity: affiliation-selatiaqetlq
+      location: place-iaqetleqaslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-chelsur
+      population: {actual: 600}
+      market: local
+      notes: "Estate of the Crocodile. A temple estate of Chelsur beside a well, named for the crocodile-god's beast."
+    - settlement: Yath-Qalwun
+      polity: affiliation-selatiaqetlq
+      location: place-iaqetleqaslt
+      type: village
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 250}
+      market: local
+      notes: "Mound of the Cistern. A well-station on the quarry-road, kept by a garrison post for the stone gangs and their escorts."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

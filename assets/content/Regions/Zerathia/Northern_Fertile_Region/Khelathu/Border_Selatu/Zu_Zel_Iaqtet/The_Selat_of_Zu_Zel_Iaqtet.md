@@ -51,6 +51,44 @@ data:
   seat: balqu
   population: {actual: 350000}
   territorial_population: {actual: 350000}
+  settlements:
+    - settlement: Zel-Qedgel
+      polity: affiliation-selatzuzlqtt
+      location: place-zuzeliaqtetnome
+      type: town
+      fortification: none
+      stronghold: fort
+      population: {actual: 3200}
+      market: local
+      notes: "Place of the Hill. A smelter-town below the copper hills, around the temple-workshop of Saq'aru, whose smelters run short of fuel."
+    - settlement: Zel-Qenuwa
+      polity: affiliation-selatzuzlqtt
+      location: place-zuzeliaqtetnome
+      type: town
+      fortification: minimal
+      stronghold: fort
+      holder: "The crown"
+      population: {actual: 2400}
+      market: local
+      notes: "Place of Gold. A gold-mine camp of the hills, a crown monopoly worked under an appointed mine-captain and a garrison guard, whose gold goes under arms to Balku to be weighed."
+    - settlement: Yath-Qedun
+      polity: affiliation-selatzuzlqtt
+      location: place-zuzeliaqtetnome
+      type: village
+      fortification: none
+      stronghold: fort
+      population: {actual: 900}
+      market: local
+      notes: "Mound of Stone. A hard-stone quarry-camp of the desert, cutting the building-stone that is dragged to the river for the empire's monuments."
+    - settlement: Zel-Qalwun
+      polity: affiliation-selatzuzlqtt
+      location: place-zuzeliaqtetnome
+      type: village
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 300}
+      market: local
+      notes: "Place of the Cistern. A water-station on the desert quarry-road, its cistern filled by water-caravan from the river and guarded by a small fort."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

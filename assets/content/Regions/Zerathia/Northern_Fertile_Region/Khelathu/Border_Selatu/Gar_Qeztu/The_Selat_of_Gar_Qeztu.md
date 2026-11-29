@@ -48,6 +48,45 @@ data:
   seat: garqeztu
   population: {actual: 240000}
   territorial_population: {actual: 240000}
+  settlements:
+    - settlement: Lut-Mazget
+      polity: affiliation-selatgarqezt
+      location: place-garqeztuselt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-qeztu
+      population: {actual: 950}
+      market: local
+      notes: "Estate of Grain. A temple estate of Qeztu, whose grain goes in carts to the drill-grounds and the officer schools."
+    - settlement: Lut-Lamnar
+      polity: affiliation-selatgarqezt
+      location: place-garqeztuselt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its Legha'lutu"
+      population: {actual: 800}
+      market: local
+      notes: "Estate of Grass. A manor village whose fields grow fodder for the chariot horses of the drill-grounds."
+    - settlement: Zel-Qalthur
+      polity: affiliation-selatgarqezt
+      location: place-garqeztuselt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Place of the Canal. A canal village of the farming country behind the drill-grounds, whose farmers owe their labor on the canals."
+    - settlement: Yath-Tharqat
+      polity: affiliation-selatgarqezt
+      location: place-garqeztuselt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Mound of the Ox. A village on a canal mound, whose ox teams draw the grain carts in toward the drill-grounds."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

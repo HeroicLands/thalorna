@@ -48,6 +48,44 @@ data:
   seat: wagaru
   population: {actual: 260000}
   territorial_population: {actual: 260000}
+  settlements:
+    - settlement: Lut-Thalmur
+      polity: affiliation-selatwagaru
+      location: place-wagaruselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-psaqaru
+      population: {actual: 900}
+      market: local
+      notes: "Estate of the Palm. A temple estate of Saq'aru beside the gold-road, whose dates and grain are sold to the caravans."
+    - settlement: Yath-Qenuwa
+      polity: affiliation-selatwagaru
+      location: place-wagaruselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Mound of Gold. A mining village in the hills off the gold-road, whose ore goes down to be weighed at Wagaru."
+    - settlement: Zel-Barqet
+      polity: affiliation-selatwagaru
+      location: place-wagaruselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Place of Barley. A farm village on the cultivable ground, raising barley for the road's traffic, whose nearest customer is a caravan."
+    - settlement: Zel-Zewaret
+      polity: affiliation-selatwagaru
+      location: place-wagaruselat
+      type: village
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 500}
+      market: local
+      notes: "Place of the Caravan. A caravan-station on the gold-road, where the garrison counts, taxes and escorts each load and the drivers water their beasts."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]

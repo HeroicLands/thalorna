@@ -48,6 +48,45 @@ data:
   seat: zileti
   population: {actual: 220000}
   territorial_population: {actual: 220000}
+  settlements:
+    - settlement: Lut-Qalthur
+      polity: affiliation-selatzuqeztu
+      location: place-zuqeztunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-uqaa
+      population: {actual: 700}
+      market: local
+      notes: "Estate of the Canal. A temple estate of Uqa'a on the last canal, where the farmed ground meets the herders' grazing."
+    - settlement: Zel-Tamgar
+      polity: affiliation-selatzuqeztu
+      location: place-zuqeztunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Place of Pasture. A herding village west of the last canal, whose cattle and sheep graze the chaparral and grass of the margin."
+    - settlement: Lut-Tulqat
+      polity: affiliation-selatzuqeztu
+      location: place-zuqeztunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its Legha'lutu"
+      population: {actual: 350}
+      market: local
+      notes: "Estate of Horses. A stud estate on the horse-pasture, breeding foals for the remounts owed to the chariot corps."
+    - settlement: Yath-Malqar
+      polity: affiliation-selatzuqeztu
+      location: place-zuqeztunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Mound of the Herd. A village at the edge of the pastures, where the herding clans come to trade and sometimes to raid."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [borderselatu]
