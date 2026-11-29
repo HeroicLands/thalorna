@@ -24,7 +24,7 @@ data:
     eye_color: dark_brown
     hair_color: dark_brown
     skin_color: tawny
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: shoulder_length
     nose: hooked
     mouth: thin
@@ -395,7 +395,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Zattuya Balinuni is a 30-year-old woman who stands 6'0" tall and is of moderate build. She has a diamond face with high cheekbones, a wide forehead, and a narrow jaw that leads to a strong chin. Her almond-shaped dark brown eyes sit beneath straight brows and give her a measured gaze. She has a hawkish nose and thin lips. She has tawny skin with a sun-kissed complexion. Her dark brown hair falls loose to her shoulders in the city and is bound under a cap in the woods. She carries a marking-axe on her belt and the smell of resin with her.
+Zattuya Balinuni is a woman of thirty, 6' and medium in build, with tawny skin, dark brown eyes under straight brows, a hooked nose and thin lips. Her dark brown hair falls loose to her shoulders in the city and is bound under a cap in the woods. She carries a marking-axe on her belt and the smell of resin with her.
 
 # Dossier {#dossier}
 

@@ -24,7 +24,7 @@ data:
     eye_color: hazel
     hair_color: brown
     skin_color: tawny
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: knotted
     face_shape: long
     brow: arched
@@ -392,7 +392,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kesara Kaselmakis is a 28-year-old woman who stands 5'4" tall and is slender. She has a long face with sharp cheekbones, a high forehead, and a strong jaw that leads to a strong chin. Her almond-shaped hazel eyes sit beneath arched brows, lending her a measured gaze. A strong nose and firm lips complete her features. She has tawny skin with a sun-kissed complexion. Her brown hair is gathered in a practical bun, and a small dragonfly is tattooed on the side of her neck, painted over when a part calls for it.
+Kesara Kaselmakis is a slender woman of twenty-eight, 5'4", with tawny skin, a long face, hazel eyes under arched brows and a strong nose. Her brown hair is gathered in a practical bun, and a small dragonfly is tattooed on the side of her neck, painted over when a part calls for it.
 
 # Dossier {#dossier}
 

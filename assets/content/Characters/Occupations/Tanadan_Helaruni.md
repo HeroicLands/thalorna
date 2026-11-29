@@ -24,7 +24,7 @@ data:
     eye_color: hazel
     hair_color: grey
     skin_color: tawny
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: short
     face_shape: long
     brow: arched
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tanadan Helaruni is a 35-year-old man who stands 5'8" tall and is of moderate build. He has a long face with wide-set cheekbones, a smooth forehead, and an angular jaw that leads to a pointed chin. His hooded hazel eyes sit beneath arched brows, lending him a guarded gaze. A prominent nose and curved lips complete his features. He has warm tawny skin with a sun-kissed complexion. His hair went gray early and is kept practical and short. A tattoo of a knight's helmet is inked on his shoulder.
+Tanadan Helaruni is a man of thirty-five, 5'8" and medium in build, with tawny skin, a long face and hooded hazel eyes under arched brows. His hair went gray early and is kept short and practical. A knight's helmet is tattooed on his shoulder.
 
 # Dossier {#dossier}
 

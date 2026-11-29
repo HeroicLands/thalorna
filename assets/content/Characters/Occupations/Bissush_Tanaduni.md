@@ -24,7 +24,7 @@ data:
     eye_color: grey
     hair_color: dark_brown
     skin_color: golden
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: short
     nose: straight
     mouth: full
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Bissush Tanaduni is a 33-year-old man who stands 5'10" tall and is of moderate build. He has a diamond face with wide-set cheekbones, a prominent forehead, and a narrow jaw that leads to a prominent chin. His sharp gray eyes sit beneath prominent brows, lending him an incisive gaze. A straight nose and full lips complete his features. He has golden skin with a sun-kissed complexion. His dark brown hair is short and swept back off his forehead, out of the steam.
+Bissush Tanaduni is a lean, medium-built man of thirty-three, 5'10", with golden skin, gray eyes under a heavy brow, a straight nose and full lips. His dark brown hair is cut short and swept back off his forehead, out of the steam.
 
 # Dossier {#dossier}
 

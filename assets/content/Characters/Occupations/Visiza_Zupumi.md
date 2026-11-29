@@ -24,7 +24,7 @@ data:
     eye_color: brown
     hair_color: dark_brown
     skin_color: golden
-    complexion: [sun_kissed]
+    complexion: []
     hair_texture: wavy
     face_shape: long
     nose: hooked
@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Visiza Zupumi is a 24-year-old woman who stands 6'3" tall and is of moderate build. She has a long face with sharp cheekbones, a high forehead, and a narrow jaw that leads to a prominent chin. Her round brown eyes sit beneath heavy brows, lending her a candid gaze. A hawkish nose and curved lips complete her features. She has golden skin with a sun-kissed complexion. Her dark brown hair falls in loose waves when it is down, and she braids it tight before she goes out to work. She stands a head above most of a crowd in Jiramun, which is half of what she is paid for.
+Visiza Zupumi is a woman of twenty-four, 6'3" and medium in build, with golden skin, a long face, round brown eyes under heavy brows and a hooked nose. Her dark brown hair falls in loose waves when it is down, and she braids it tight before she goes out to work. She stands a head above most of a crowd in Jiramun, which is half of what she is paid for.
 
 # Dossier {#dossier}
 

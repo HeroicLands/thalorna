@@ -24,7 +24,7 @@ data:
     eye_color: dark_brown
     hair_color: greying_black
     skin_color: medium
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: braided
     face_shape: long
     mouth: full
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Teshuda Funatum is a 49-year-old woman who stands 5'9" tall and is solidly built. She has a long face with high cheekbones, a lined forehead, and a strong jaw that leads to a pointed chin. Her piercing dark brown eyes sit beneath prominent brows and give her a penetrating gaze. She has a prominent nose and full lips. She has medium-toned skin with a sun-kissed complexion. Her graying black hair is braided and coiled at the nape. She has laugh lines around the eyes, though her kitchen rarely sees her laugh, and a horse tattooed high on her thigh that nobody in it has seen.
+Teshuda Funatum is a solidly built woman of forty-nine, 5'9", with medium-toned skin, a long face, dark brown eyes under prominent brows and a full mouth. Her black hair, graying, is braided and coiled at the nape. She has laugh lines around the eyes, though her kitchen rarely sees her laugh, and a horse tattooed high on her thigh that nobody in it has seen.
 
 # Dossier {#dossier}
 

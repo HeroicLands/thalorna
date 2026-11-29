@@ -24,7 +24,7 @@ data:
     eye_color: amber
     hair_color: black
     skin_color: medium
-    complexion: [sun_kissed]
+    complexion: []
     face_shape: heart
     brow: straight
     mouth: thin
@@ -402,7 +402,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kusadan Yushudum is a 37-year-old man who stands 6'0" tall and is of moderate build. He has a heart-shaped face with angular cheekbones, a broad forehead, and a sharp jaw that leads to a strong chin. His piercing amber eyes sit beneath straight brows and give him a penetrating gaze. He has a strong nose and narrow lips. He has medium-toned skin with a sun-kissed complexion. His black hair is combed neatly to one side. His hands are scarred by the furnace from wrist to fingertip, and a tattoo of a compass is inked on his chest.
+Kusadan Yushudum is a man of thirty-seven, 6' and medium in build, with medium-toned skin, a heart-shaped face, amber eyes under straight brows and thin lips. His black hair is combed neatly to one side. His hands are scarred by the furnace from wrist to fingertip, and a compass is tattooed on his chest.
 
 # Dossier {#dossier}
 

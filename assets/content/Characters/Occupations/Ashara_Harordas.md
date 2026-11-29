@@ -24,7 +24,7 @@ data:
     eye_color: brown
     hair_color: dark_brown
     skin_color: tanned
-    complexion: [sun_kissed]
+    complexion: []
     face_shape: square
     mouth: thin
     extra_features: [a tattoo of a dragonfly on the neck]
@@ -395,7 +395,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ashara Harordas is a 33-year-old woman who stands 6'0" tall and is of moderate build. She has a square face with angular cheekbones, a high forehead, and a square jaw that leads to a square chin. Her round brown eyes sit beneath prominent brows and give her a candid gaze. She has a prominent nose and thin lips. She has sun-tanned skin with a sun-kissed complexion. Her dark brown hair is swept up and held with carved combs, which leaves bare the small dragonfly tattooed on the side of her neck.
+Ashara Harordas is a woman of thirty-three, 6' and medium in build, with tanned skin, a square face, round brown eyes under prominent brows and thin lips. Her dark brown hair is swept up and held with carved combs, which leaves bare the small dragonfly tattooed on the side of her neck.
 
 # Dossier {#dossier}
 

@@ -24,7 +24,7 @@ data:
     eye_color: green
     hair_color: auburn
     skin_color: medium
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: knotted
     face_shape: angular
     nose: aquiline
@@ -399,7 +399,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kalendris Korkalenis is a 29-year-old woman who stands 5'6" tall and is slender. She has an angular face with broad cheekbones, a broad forehead, and a strong jaw that leads to a prominent chin. Her sharp green eyes sit beneath arched brows, lending her an incisive gaze. An aquiline nose and curved lips complete her features. She has medium-toned skin with a sun-kissed complexion. Her auburn hair is gathered in a practical bun stuck with pins, and a knotted measuring cord usually hangs round her neck.
+Kalendris Korkalenis is a slender woman of twenty-nine, 5'6", with medium-toned skin, an angular face, green eyes under arched brows and an aquiline nose. Her auburn hair is gathered in a bun stuck with pins, and a knotted measuring cord usually hangs round her neck.
 
 # Dossier {#dossier}
 

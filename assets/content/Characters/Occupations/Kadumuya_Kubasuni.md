@@ -24,7 +24,7 @@ data:
     eye_color: hazel
     hair_color: dark_brown
     skin_color: olive
-    complexion: [sun_kissed]
+    complexion: []
     hair_style: braided
     face_shape: long
     brow: straight
@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kadumuya Kubasuni is a 25-year-old woman who stands 5'11" tall and is slender. She has a long face with broad cheekbones, a smooth forehead, and an angular jaw that leads to a strong chin. Her large hazel eyes sit beneath straight brows and give her an expressive gaze. She has a prominent nose and curved lips. She has olive skin with a sun-kissed complexion, and a thin pale scar on the side of her neck. Her dark brown hair is braided and coiled at the nape.
+Kadumuya Kubasuni is a slender woman of twenty-five, 5'11", with olive skin, a long face and large hazel eyes under straight brows. Her dark brown hair is braided and coiled at the nape, and a thin pale scar runs along the side of her neck.
 
 # Dossier {#dossier}
 

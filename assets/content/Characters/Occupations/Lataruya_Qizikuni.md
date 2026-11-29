@@ -24,7 +24,7 @@ data:
     eye_color: dark_brown
     hair_color: black
     skin_color: olive
-    complexion: [sun_kissed]
+    complexion: []
     face_shape: long
     brow: arched
     mouth: thin
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Lataruya Qizikuni is a 27-year-old woman who stands 5'8" tall and is slender. She has a long face with broad cheekbones, a high forehead, and a strong jaw that leads to a pointed chin. Her wide-set dark brown eyes sit beneath arched brows and give her an open gaze. She has a strong nose and narrow lips. She has olive skin with a sun-kissed complexion. Her black hair is tucked beneath a kerchief, and a small leaf is tattooed on the inside of her wrist, where her cuff covers it in court.
+Lataruya Qizikuni is a slender woman of twenty-seven, 5'8", with olive skin, a long face, dark brown eyes under arched brows and thin lips. Her black hair is tucked beneath a kerchief, and a small leaf is tattooed on the inside of her wrist, where her cuff covers it in court.
 
 # Dossier {#dossier}
 

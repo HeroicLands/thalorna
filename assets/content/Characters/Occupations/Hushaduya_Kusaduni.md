@@ -24,7 +24,7 @@ data:
     eye_color: brown
     hair_color: black
     skin_color: medium
-    complexion: [sun_kissed]
+    complexion: [freckled]
     hair_style: braided
     nose: straight
     brow: heavy
@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hushaduya Kusaduni is a 32-year-old woman who stands 5'8" tall and is of moderate build. She has a diamond face with soft cheekbones, a smooth forehead, and a sharp jaw that leads to a prominent chin. Her piercing brown eyes sit beneath heavy brows and give her a penetrating gaze. She has a straight nose and wide lips. She has medium-toned skin with a sun-kissed complexion, freckled on the forearms by forge-sparks. Her black hair is braided and coiled at the nape, out of the fire's way, and an old scar crosses her left ankle above the shoe.
+Hushaduya Kusaduni is a woman of thirty-two, 5'8" and medium in build, with medium-toned skin freckled on the forearms by forge-sparks. Her brown eyes sit under heavy brows, above a straight nose and a wide mouth. Her black hair is braided and coiled at the nape, out of the fire's way, and an old scar crosses her left ankle above the shoe.
 
 # Dossier {#dossier}
 

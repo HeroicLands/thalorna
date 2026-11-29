@@ -24,7 +24,7 @@ data:
     eye_color: green
     hair_color: grey
     skin_color: tawny
-    complexion: [sun_kissed]
+    complexion: [weathered]
     hair_style: cropped
     nose: hooked
     mouth: full
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Niburan Fusanuni is a 41-year-old man who stands 6'1" tall and is broad and solidly built. He has a diamond face with prominent cheekbones, a lined forehead, and an angular jaw that leads to a pointed chin. His narrow green eyes sit beneath prominent brows and give him a sharp gaze. He has a hawkish nose and full lips. He has warm tawny skin with a sun-kissed complexion. His gray hair is cropped short, and a tattoo of a horse is inked on his thigh.
+Niburan Fusanuni is a broad, heavy-built man of forty-one, 6'1", with weathered tawny skin, green eyes under prominent brows, a hooked nose and full lips. His gray hair is cropped short, and a horse is tattooed on his thigh.
 
 # Dossier {#dossier}
 
