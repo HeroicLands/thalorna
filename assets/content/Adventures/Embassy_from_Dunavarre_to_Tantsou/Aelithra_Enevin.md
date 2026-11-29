@@ -2,11 +2,9 @@
 shortcode: aelithraenewyn
 name:
   full: Áelithra Énevin
-  given: Áelithra
-  clan: Énevin
   en: [Royal Loremaster, Mistress Áelithra]
 type: being
-subType: character
+subType: npc
 description: "The Royal Loremaster of Élavendre, a Mistress of the Order and a wealthy commoner of Péravel, who holds a scroll that places the Heart of Dirikri in Úkua-Araelwen and wants a party to bring it out."
 tags: [embassy-to-tantsou]
 data:

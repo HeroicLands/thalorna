@@ -1,8 +1,8 @@
 ---
 shortcode: baridanalendavel
-name: {full: Baridan Aléndavel, given: Baridan, clan: Aléndavel}
+name: {full: Baridan Aléndavel}
 type: being
-subType: character
+subType: npc
 description: "Chamberlain of Dúnavarre’s embassy to Tantsou, responsible for the household, its supplies and onward arrangements."
 tags: [embassy-to-tantsou]
 data:
@@ -31,6 +31,11 @@ Baridan Aléndavel manages the household and supplies of the embassy from [[plac
 The household’s time
 : At [[place-beravel|Péravel]], Baridan asks travelers to establish how long the Loremaster’s proposed expedition takes before he commits supplies and onward arrangements. A long unexplained absence leaves him accounting for both the missing staff and the embassy’s delayed departure.
 
+The onward passage
+: Baridan needs lodging and passage arranged for the embassy’s road east of Péravel, and he wants an agent who can bargain in Élavendri and bring back a receipt for every coin.
+
 :::secret {title="Further hooks"}
 Secretly resents the Ambassador's authority, believing his own loyalty and hard work earned him a higher place. Susceptible to bribery or to conspiring against him.
+
+**Hook: the open purse.** A Vilérian factor in Péravel offers Baridan money for an account of the ambassador’s mistakes, and says that a better man would hold the post.
 :::

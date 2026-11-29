@@ -71,5 +71,5 @@ aboard, not without pilots or charts. The ancestors of [[lore-vardain|the Vardai
 float, and most of them died.
 
 Tens of thousands arrived, which means something on the order of a hundred thousand set out. They were
-not a host and not an expedition. They were the surviving third of a people who had looked at a
-hundred and twenty miles of open water and judged it the better risk.
+not a host and not an expedition. They were the surviving third of a people who had looked at two
+hundred and thirty miles of open water and judged it the better risk.

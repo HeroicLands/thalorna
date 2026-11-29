@@ -54,6 +54,11 @@ archetypes:
     - entertainer
     - guildsperson
 
+# A species whose beings hold no archetype for any land's count: species
+# shortcode, then the reason.
+archetypeUncountedSpecies:
+    grukarfolk: "The Grukar are never cast; a scenario meets them only as the danger, so a Sha or Hushk note covers no archetype of the land it threatens."
+
 # An archetype a land's canon excludes: land id, then archetype, then the reason.
 archetypeAbsences:
     grukarholm:

@@ -52,7 +52,8 @@ sea cliffs: [[place-vorgald|Vorgald]]. That it exists is known. Very little else
 The [[lore-flkkhazar|Khazár Folk]], the Deep Folk, came to this range while the city described in [[lore-khazarturn|the Fall of Khazartúrn]] still stood and its people were
 still carrying holds outward from it. Vorgald is the far western end of that reach: a hold on an
 island, across open water, at the edge of the country its founders knew. Because a hold cannot import
-what it eats, making one here meant bringing farmers across with the founders, and
+what it eats, making one here meant farmers: the founders took people of the island's shore into the
+valley and brought more across from the mainland in the springs after them, and
 [[lore-vardain|the Vardain]] of the valleys below, their descendants, have fed this mountain ever since.
 
 What it settles is the ground everything else in the island's elder history stands on. Seven centuries

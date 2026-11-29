@@ -1,8 +1,8 @@
 ---
 shortcode: arrenthabavel
-name: {full: Sir Arren Thábavel, given: Arren, clan: Thábavel}
+name: {full: Sir Arren Thábavel}
 type: being
-subType: character
+subType: npc
 description: "Knight and bodyguard to the ambassador of Dúnavarre’s embassy to Tantsou, champion of the Royal Kelivren Tournament of Chivalry."
 tags: [embassy-to-tantsou]
 data:

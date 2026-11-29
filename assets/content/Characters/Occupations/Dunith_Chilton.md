@@ -415,7 +415,7 @@ Dunith delights in making a room turn toward her. She is inventive, flattering a
 
 ## Social
 
-[[being-godrunwinley|Godrun Winli]], the high priestess, values the income of the suppers. Fellow priest [[being-edwalddunmor|Edwald Dunmore]] insists that worship needs room among the negotiations. Dunith treats his objections politely and gives her best seats to the people paying for them.
+[[being-godrunwinley|Godrun Winli]], the high priestess, values the income of the suppers. Fellow priest [[being-edwalddunmor|Edwald Dunmore]] insists that worship needs room among the negotiations. Dunith treats his objections politely and gives her best seats to the people paying for them. [[being-leofwingreyw|Mildstan Greiwik]], the wool merchant who holds the bridge tolls, has paid for her suppers for five years and counts them as his own.
 
 ## Plot Hooks
 
@@ -423,4 +423,4 @@ A chair between creditors
 : Two merchant families funding opposite sides of the barons' dispute each demand the same place of honor. Dunith needs a host or performer capable of giving both attention without presenting either as the temple's choice.
 
 A blessing with conditions
-: Drovers ask Dunith to bless their passage through the ford while a patron who profits from bridge tolls sits at her table. She asks the party to arrange a public meeting at the crossing, where the competing claims concern actual carts and cattle.
+: Drovers ask Dunith to bless their passage through the ford while Mildstan, her patron, who profits from the bridge tolls, sits at her table. She asks the party to arrange a public meeting at the crossing, where the competing claims concern actual carts and cattle.

@@ -1,8 +1,8 @@
 ---
 shortcode: loristaravel
-name: {full: Loris Taravel, given: Loris, clan: Taravel}
+name: {full: Loris Taravel}
 type: being
-subType: character
+subType: npc
 description: "Diplomatic aide and translator of Dúnavarre’s embassy to Tantsou, who made the embassy’s Tantsou fair copy on the road."
 tags: [embassy-to-tantsou]
 data:

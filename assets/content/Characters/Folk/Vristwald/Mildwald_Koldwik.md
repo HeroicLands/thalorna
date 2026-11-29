@@ -3,7 +3,7 @@ shortcode: cuthwincoldw
 name: {full: Mildwald Koldwik, en: [Captain Mildwald Koldwik, Captain Mildwald]}
 type: being
 subType: npc
-description: A southern military commander who has been leading expeditions into Vristwald territory, named in Thornak Bludtusk Barsk.
+description: A captain of one of the realms south of Vristwald, who leads destructive expeditions into Vristwald territory.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -33,7 +33,7 @@ data:
     brow: straight
     mouth: full
     extra_features: []
-  packFolder: aureldiaaelwyth
+  packFolder: ankarisvrystwald
 ---
 
 # Appearance {#appearance}
@@ -42,4 +42,4 @@ Mildwald Koldwik is a 40-year-old man who stands 5'9" tall with a heavy build. H
 
 # Dossier {#dossier}
 
-Mildwald Koldwik is a captain and a southern military commander who leads expeditions into [[place-vrystwald|Vristwald]] territory. He regards the Vristwalds as backward savages in the way of civilization's progress, and his raids are destructive, with captured Vristwalds often executed to instill fear. He is an enemy of [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]].
+Mildwald Koldwik is a captain of one of the realms south of [[place-vrystwald|Vristwald]], who leads expeditions into its territory. He regards the Vristwalds as backward savages in the way of civilization's progress, and his raids are destructive, with captured Vristwalds often executed to instill fear. He is an enemy of [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]].

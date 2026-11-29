@@ -1,19 +1,34 @@
 ---
 shortcode: geldarpanivel
-name: {full: "Geldar Panivel, the Younger", given: Geldar, clan: Panivel}
+name: {full: "Geldar Panivel, the Younger"}
 type: being
-subType: character
-tags: [draft, embassy-to-tantsou]
+subType: npc
+description: "Chief cook of Dúnavarre’s embassy to Tantsou, whose kitchen feeds the household on the road and keeps its spirits up."
+tags: [embassy-to-tantsou]
 data:
+  icon: icon-person
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Chief Cook
   lore: []
   culture: aelwythanclt
-  homes: []
-  affiliations: {kingdmdnvr: {rank: 2}}
+  homes: [ravenmoor]
+  affiliations: {kingdmdnvr: {rank: 2}, selmoros: {rank: 2, secret: true}}
+  socialTies: {being-baridanalendavel: patron, being-rickarluavel: acquaintance}
   gender: male
   species: humanflk
+  born: "688.200"
+  died: null
+  height: 5' 9"
+  weight: 175 lbs
+  frame: medium
+  appearance:
+    eye_color: hazel
+    hair_color: red
+    skin_color: fair
+    complexion: [freckled]
+    hair_style: short
+    extra_features: [an old burn scar along the inside of the left forearm]
   packFolder: adventures
 sohl:
   items:
@@ -374,14 +389,63 @@ sohl:
 
 # Appearance {#appearance}
 
-Geldar Panivel the Younger is broad in the hands and quick on his feet, in a stained apron over travel clothes. He keeps a knife roll at his belt and carries himself with the easy good humor of a man the whole camp is glad to see at mealtime.
+Geldar Panivel the Younger is a 31-year-old man who stands 5'9" tall and is of medium build. He has fair, freckled skin, short red hair and hazel eyes, and an old burn scars the inside of his left forearm. He is broad in the hands and quick on his feet, in a stained apron over travel clothes. He keeps a knife roll at his belt and carries himself with the easy good humor of a man the whole camp is glad to see at mealtime.
 
 # Dossier {#dossier}
 
-**Role.** Ensures the embassy is fed, and its morale with it.
+**Age 31. Chief cook of the embassy to Tantsou. Wants the household fed well every night of the road, whatever the market sells.**
 
-**Background.** Well known for his culinary skill.
+Geldar Panivel the Younger feeds the embassy from [[place-dunavarre|Dúnavarre]] to the [[affiliation-tantsouempr|Empire of Tantsou]], and its morale with it.
+
+## Background
+
+He is the son of a cook of the same name, he has cooked in great houses on both sides of [[place-eilwith|Eilwìth]], and his name for a feast made from a poor market went before him to [[place-ravenmoor|Ravenmoor]].
+
+He runs the embassy's kitchen wagon and its two kitchen hands, buys in every market the embassy passes, and asks each town's cooks what they do that his do not.
+
+## Psyche
+
+### Personality
+
+Geldar is jovial, generous and good company, and he remembers what everyone likes to eat.
+
+### Motivation
+
+He wants every table he sets to be talked about, and he wants to learn the kitchens of the east.
+
+### Strengths
+
+He can feed forty people from a poor market, he cooks the dishes of half a dozen countries, and the whole household likes him.
+
+### Weaknesses
+
+He is careless with money and always a week ahead of his wages.
+
+## Social
+
+### Companions
+
+- [[being-rickarluavel|Rikar Lúavel]]: the stable master, who shares his fire at night.
+
+### Patrons
+
+- [[being-baridanalendavel|Baridan Aléndavel]]: the chamberlain, who orders the household's stores.
+
+### Enemies
+
+None he names.
+
+### Affiliations
+
+- **[[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]**: Geldar is a Subject.
+
+## Plot Hooks
+
+1. **The market run.** In a town on the road, Geldar needs fresh stores bought before the embassy moves on at dawn, and the sellers are asking a foreigner's prices. He asks the party to come with him and bargain.
+2. **The dinner for the hosts.** At [[place-beravel|Péravel]], the ambassador means to return the Loremaster's hospitality with a dinner, and Geldar needs what the town's cooks will not sell to a rival kitchen. He asks the party to find another seller.
 
 :::secret {title="What the Game Master knows"}
-Secretly an acolyte and spy for the [[affiliation-selmoros|Faith of Sélmoros]]. In 717 he took part in the kidnapping and murder of the Senator [[being-balothnemirina|Baloth Nemirina]]—a past that can be used against him, and that he may use himself, as a bargaining chip or to raise his standing among the Sélmorans. May be planning poisonings or sabotage.
+Geldar is an acolyte and spy of the [[affiliation-selmoros|Faith of Sélmoros]], a Novice of the Silent Watch who reports to the faith on the households he serves. In 717 he cooked in the house of the Ondarethan senator [[being-balothnemirina|Baloth Nemirina]] at [[place-thornbury|Thornburi]], and he let in the men who kidnapped and murdered the senator. That past can be used against him, and he may use it himself, as a bargaining chip or to raise his standing among the Sélmorans. He may be planning poisonings or sabotage.
+
+**Hook: a face from Thornburi.** A traveler from Thornburi who knew the senator's household recognizes the cook. Exposed, Geldar bargains, runs or turns to sabotage.
 :::

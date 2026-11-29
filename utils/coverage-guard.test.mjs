@@ -305,3 +305,64 @@ test("casting leaves an absence and a finished land's severity alone", () => {
     assert.equal(scout("the-fen").length, 1);
     assert.equal(scout("the-fen")[0].severity, "warning");
 });
+
+/** The bare, typed and complete addresses of one species note. */
+const NESTFOLK = ["nestfolk", "lore-nestfolk", "thalorna-note-lore-nestfolk"];
+
+/** A cast tree with a species note and one being of it, whose species is written as `form`. */
+function speciesTree(form) {
+    return castTree({
+        "Nestfolk.md": { shortcode: "nestfolk", type: "lore", subType: "folk", tags: [], data: {} },
+        "Raider.md": {
+            shortcode: "raider",
+            type: "being",
+            subType: "npc",
+            tags: [],
+            data: {
+                archetypes: ["healer"],
+                homes: ["town"],
+                occupation: "Raider",
+                affiliations: { band: { rank: 1, office: "Scout" } },
+                species: form,
+            },
+        },
+    });
+}
+
+test("a being of an unlisted species holds its archetypes", () => {
+    const result = check({ root: speciesTree("nestfolk"), registry: castRegistry });
+    assert.equal(countIn(result, "the-reach", "healer"), 1);
+});
+
+for (const form of NESTFOLK)
+    for (const entry of NESTFOLK)
+        test(`a being of species ${form} is uncounted when the registry names ${entry}`, () => {
+            const result = check({
+                root: speciesTree(form),
+                registry: {
+                    ...castRegistry,
+                    archetypeUncountedSpecies: { [entry]: "Never cast." },
+                },
+            });
+            const reach = result.summaries.get("the-reach");
+            assert.equal(countIn(result, "the-reach", "healer"), 0);
+            assert.equal(reach.beings, 2);
+            assert.equal(reach.occupations.get("Raider"), 1);
+            assert.equal(reach.offices.get("Scout"), 1);
+            assert.ok(
+                result.findings.some(
+                    (f) =>
+                        f.rule === "archetype-coverage" &&
+                        f.land === "the-reach" &&
+                        /healer/.test(f.message),
+                ),
+            );
+        });
+
+test("an uncounted entry that resolves to no note leaves every being counted", () => {
+    const result = check({
+        root: speciesTree("nestfolk"),
+        registry: { ...castRegistry, archetypeUncountedSpecies: { ghostfolk: "No such note." } },
+    });
+    assert.equal(countIn(result, "the-reach", "healer"), 1);
+});

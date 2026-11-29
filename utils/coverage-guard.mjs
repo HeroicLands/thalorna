@@ -33,8 +33,12 @@
  *    `archetypeAbsences` records the absence for that land. A being is of the
  *    land its home reaches and of every land of a scenario whose `data.cast`
  *    names it; casting only adds a being to a land's count and moves no
- *    finding's severity. The summary also counts the land's beings by
- *    `data.occupation` and by office (`data.affiliations.<id>.office`).
+ *    finding's severity. A being whose `data.species` resolves to a note the
+ *    registry's `archetypeUncountedSpecies` names holds no archetype for any
+ *    land; both sides compare by the note they resolve to, so a bare, typed or
+ *    complete address of one species is the same species. The
+ *    summary also counts the land's beings by `data.occupation` and by office
+ *    (`data.affiliations.<id>.office`).
  * 4. **`unpointed-child`** — a note whose `data.parents` names a parent that
  *    does not point back. A parent points to a child when its body holds a
  *    wikilink outside code to the child's address (`[[place-x|Name]]`, written bare or
@@ -240,6 +244,17 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         return found ? byNote.get(found) : undefined;
     };
     const ALL = [...index.vocabulary.types];
+    // A species reference resolves to its note's address; one that resolves to
+    // no note names nothing and matches nothing.
+    const speciesOf = (value) => {
+        const found = resolveRef(index, value, ALL);
+        return found ? `${found.type}-${found.shortcode}` : undefined;
+    };
+    const uncountedSpecies = new Set(
+        Object.keys(registry.archetypeUncountedSpecies ?? {})
+            .map(speciesOf)
+            .filter(Boolean),
+    );
     // A note kind whose parents are not places takes its lands from its
     // place-valued references.
     for (const n of notes) {
@@ -352,7 +367,9 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             const s = summary(land);
             s.beings++;
             const bump = (map, key) => map.set(key, (map.get(key) ?? 0) + 1);
-            for (const a of asList(n.fm.data?.archetypes)) bump(s.archetypes, a);
+            const species = speciesOf(n.fm.data?.species);
+            if (!(species && uncountedSpecies.has(species)))
+                for (const a of asList(n.fm.data?.archetypes)) bump(s.archetypes, a);
             if (typeof n.fm.data?.occupation === "string")
                 bump(s.occupations, n.fm.data.occupation);
             for (const link of Object.values(n.fm.data?.affiliations ?? {}))

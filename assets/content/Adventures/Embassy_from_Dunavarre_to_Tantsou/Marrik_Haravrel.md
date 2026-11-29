@@ -1,8 +1,8 @@
 ---
 shortcode: marricharavrel
-name: {full: Marrik Háravrel, given: Marrik, clan: Háravrel}
+name: {full: Marrik Háravrel}
 type: being
-subType: character
+subType: npc
 description: "Sergeant-at-Arms of Dúnavarre’s embassy to Tantsou, responsible for its security and the training of its guards."
 tags: [embassy-to-tantsou]
 data:
@@ -388,6 +388,9 @@ The boundary report
 
 The walk to the bridge
 : At [[place-zhowen|Zhowen]], Marrik wants the embassy's walk from its compound to the bridge foot planned before its hearing, and every member to know the archers' rule ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+
+The road watch
+: Between [[place-beravel|Péravel]] and the high forest, Marrik wants the embassy's camps scouted a day ahead, and he asks for riders who know the country.
 
 :::secret {title="Further hooks"}
 He secretly gathers intelligence. The retinue knows him as Sergeant-at-Arms; he deliberately confides his office as Spymaster only to [[being-arancelavren|Aran Kélavren]].

@@ -1,8 +1,8 @@
 ---
 shortcode: toradhtaravren
-name: {full: Dame Torad Taravren, given: Torad, clan: Taravren}
+name: {full: Dame Torad Taravren}
 type: being
-subType: character
+subType: npc
 description: "Knight-Captain of the Order of the Just Blade, who holds the Dúnavarre embassy’s compound for the ambassador and gives him military counsel."
 tags: [embassy-to-tantsou]
 data:
