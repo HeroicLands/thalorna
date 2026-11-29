@@ -23,6 +23,12 @@ Six thousand people live in Kostaros, one of the lesser harbors that string out 
 
 The hills behind the harbor are terraced for olives and vines and cannot feed a town of this size, so Kostaros buys its bread from the plateau villages by way of Krusteikhos and pays for it in fish, oil and the dues of its quays.
 
+## The Present {#present}
+
+The [[affiliation-cnclkstrsh|Council of Kostaros Harbor]] governs the town and answers to the [[affiliation-byzarianlg|Bizarian League]], which the empire holds as a province. The council charges anchorage dues to the ships that lie in the harbor, and it wants them paid and its own bread bought cheap. Coasting ships call here, and the harbor's merchants buy grain from a ship that sells it.
+
+The two Kostaroses are taken for one another, and a traveler who asks the way to Kostaros on this coast needs to say which he means. The Helionite city lies along the coast, no more than about 23 leagues away, under a day by a coaster under sail ([[doc-seatravel|Travel at Sea]]).
+
 ## Who Comes from Kostaros
 
 - [[being-fylzstnkt|Fileze Stenikot]] is a mercenary whom the [Village Council of Marshfeld]{.name data-type="affiliation/governmental"} hires every year against bandits and raiders.
