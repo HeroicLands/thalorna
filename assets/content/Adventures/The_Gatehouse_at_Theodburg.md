@@ -18,6 +18,7 @@ data:
     - wthrnthrnhvn
     - thrnlrkhld
     - frstwrbndrdr
+    - thrnwldlndng
   factions: [prncdmbrvvsh, vrystwldtrbs]
   follows: []
   party: {size: null, archetypes: []}
@@ -86,7 +87,7 @@ The upper hall of the stone fort at Brevavesh, after the quarter's rolls. A youn
 
 **Situation.** Thornwald is the forest's most permeable border: the families of its landings and the river-folk beyond have traded and married across the frontier for generations, and the road passes landings where a Velanthian is a neighbor and a Varokh is a cousin. A day out, the road passes in sight of the gatehouse at the crossing, standing gray above the half-burned timber of the fort.
 
-**NPCs and threats.** Landing-folk who know the heir's house by its badge and ask whether the prince wants tribute again. Varokh scouts on the bank opposite the gatehouse, watching the party without hiding.
+**NPCs and threats.** [[being-thrnwldlndng|Landing-folk]] who know the heir's house by its badge and ask whether the prince wants tribute again. Varokh scouts on the bank opposite the gatehouse, watching the party without hiding.
 
 **Player choices.** Stop at the landings and ask what the frontier remembers of the fort, cross to speak with the scouts, or go straight to Thornhaven.
 

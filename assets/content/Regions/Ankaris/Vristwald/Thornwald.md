@@ -40,5 +40,8 @@ Thornwald is where eastern [[place-vrystwald|Vristwald]] meets [[place-velanthrg
 
 [[place-vethholt|Vethholt]]
 
+[[being-thrnwldlndng|Landing Trader of Thornwald]]
+: the landing families who trade and marry across the frontier
+
 [[scenario-gthsthdbrg|The Gatehouse at Theodburg]]
 : a scenario: the heir of Brevavesh's bid to hold the shared fort at Theodburg again with a forest war-band

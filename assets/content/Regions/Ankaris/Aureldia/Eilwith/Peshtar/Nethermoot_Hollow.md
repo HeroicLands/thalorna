@@ -62,5 +62,8 @@ The hollow lies a hard three days' walk into the interior forest from the neares
 [[lore-theshadow|The Shadow]]
 : the danger the neighboring shamans fear
 
+[[being-nnfrdswrrr|Warrior of the Nine Fords]], [[being-nnfrdsshmn|Shaman of the Nine Fords]]
+: the war-chief's warriors and the shamans of the clans whose moot the hollow was
+
 [[scenario-yearsinoaks|Ten Winters in the Bark]]
 : a scenario: a witch whose cures are paid for in years, and the oaks around her hollow

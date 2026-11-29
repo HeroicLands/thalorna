@@ -8,7 +8,7 @@ tags: []
 data:
   parents: []
   locations: [reedgill, koldmere, brynwold, stonyford]
-  cast: [elfithwgdn, alfmundkrtn]
+  cast: [elfithwgdn, alfmundkrtn, brnwldtnnt]
   factions: [kngdmldrth, repblcndrth]
   follows: []
   party: {size: null, archetypes: []}
@@ -17,13 +17,13 @@ data:
 
 ## Overview {#overview}
 
-[[being-elfithwgdn|Elfith Wigden]] wants Koldmere’s missing boat and two cutters found. She blames [[place-brynwold|Brinwold]], whose tenants really have impounded other boats. [[being-stillwader|Stillwader]], the Sha of [[place-reedgill|Reedgill]], keeps the shores looking at each other while its nest raids their beds. The party’s evidence can stop a reprisal without settling who owns the water.
+[[being-elfithwgdn|Elfith Wigden]] wants [[place-koldmere|Koldmere]]’s missing boat and two cutters found. She blames [[place-brynwold|Brinwold]], whose [[being-brnwldtnnt|tenants]] really have impounded other boats. [[being-stillwader|Stillwader]], the Sha of [[place-reedgill|Reedgill]], keeps the shores looking at each other while its nest raids their beds. The party’s evidence can stop a reprisal without settling who owns the water.
 
 ## What Is Really Happening {#what-is-really-happening}
 
 The autumn boat and its two cutters fall to Reedgill. Both cutters are dead; their remains and belongings lie in an outer den beside the boat. The nest cuts about half the nets on both shores. The rest of the damage and the winter impoundments are human. Stillwader understands enough shore speech to steer suspicion, but the nest is not a diplomatic party and offers no lasting peace. Its need is fish, boats and access to the reed-beds.
 
-The Grukar are not cast. The nest is the danger on the beds, never a side to bargain with. Its raiders are [[being-grukaruk|Grukar-Uk]] and the warriors holding the bank are [[being-grkrhshk|Grukar-Hushk]], and their numbers are on those bestiary notes. Stillwader is a [[being-grkrsh|Grukar-Sha]] that keeps its distance, retreats from any boat that comes near and never speaks with the party. The spawner stays deep in the nest; this adventure does not require reaching or fighting it. [[being-alfmundkrtn|Alfmund Kaerton]] is the Stoniford breeder and senator to whom the village’s petition can go, while his northern levy competes for his attention.
+The Grukar are not cast. The nest is the danger on the beds, never a side to bargain with. Its raiders are [[being-grukaruk|Grukar-Uk]] and the warriors holding the bank are [[being-grkrhshk|Grukar-Hushk]], and their numbers are on those bestiary notes. Stillwader is a [[being-grkrsh|Grukar-Sha]] that keeps its distance, retreats from any boat that comes near and never speaks with the party. The spawner stays deep in the nest; this adventure does not require reaching or fighting it. [[being-alfmundkrtn|Alfmund Kaerton]] is the Stoniford breeder and senator to whom the village’s petition can go, while his northern levy competes for his attention. Use [[being-brnwldtnnt|Lake-Shore Tenant of Brinwold]] for the Brinwold tenants who drive Koldmere’s boats off their shingle and answer the party on their own beach.
 
 ## Hooks {#hooks}
 

@@ -8,7 +8,7 @@ tags: []
 data:
   parents: []
   locations: [nethermootholw, thornbury, aldorathrgn, pshtrwldrns]
-  cast: [nanwithkrake, haldrekvane, rootedchief, damut, cat]
+  cast: [nanwithkrake, haldrekvane, rootedchief, damut, cat, nnfrdswrrr, nnfrdsshmn]
   factions: [selmoros, kngdmldrth]
   follows: []
   party: {size: null, archetypes: []}
@@ -30,7 +30,7 @@ A witch in a forest dell sells cures at the price of years, and the years feed t
 
 ## Cast and Stakes
 
-[[being-nanwithkrake|Brodet]] gives the bargains; [[being-haldrekvane|Gorlen]] commissioned the binding; [[being-rootedchief|Rooted Chief]] is the Shadow’s mouth in the oldest oak. Use [[being-damut|Damut]] for the root-sworn, with fragments of their clan memories, and [[being-cat|Cat]] for Brodet’s watcher. The Grukar are not cast: they are the danger of the forest on the way to the hollow, and the numbers of their [[being-grukaruk|Grukar-Uk]] hunters are on that bestiary note. The Faith of Sélmoros has a stake in the abandoned rites, and Aldorath’s border households send their sick along the trackstones.
+[[being-nanwithkrake|Brodet]] gives the bargains; [[being-haldrekvane|Gorlen]] commissioned the binding; [[being-rootedchief|Rooted Chief]] is the Shadow’s mouth in the oldest oak. Use [[being-damut|Damut]] for the root-sworn, with fragments of their clan memories, and [[being-cat|Cat]] for Brodet’s watcher. Use [[being-nnfrdswrrr|Warrior of the Nine Fords]] for Gorlen’s warriors, among them the six who ride with him to the hollow, and [[being-nnfrdsshmn|Shaman of the Nine Fords]] for the shamans of the clans, who judge a chief’s conduct at their gathering. The Grukar are not cast: they are the danger of the forest on the way to the hollow, and the numbers of their [[being-grukaruk|Grukar-Uk]] hunters are on that bestiary note. The Faith of Sélmoros has a stake in the abandoned rites, and Aldorath’s border households send their sick along the trackstones.
 
 ## The Opening {#opening}
 
@@ -108,9 +108,9 @@ A jar clicks against another inside the cottage. At the foot of the path a gray 
 
 **Situation.** In the cottage the witch, if she lives, gives the party what she has: a chest of her own making and the loom's cloth. The names woven in it run back ten years. The first thread is the war-chief's.
 
-**NPCs and threats.** If the witch is dead, her cat sits on the chest and watches. Gorlen arrives within the day, with six warriors, to see what became of his debt.
+**NPCs and threats.** If the witch is dead, her cat sits on the chest and watches. Gorlen arrives within the day, with six [[being-nnfrdswrrr|warriors of the nine fords]], to see what became of his debt.
 
-**Player choices.** Force: confront the war-chief with the cloth. Stealth: take the cloth and the chest and leave him ignorant. Guile: trade the cloth to the war-chief for the sum he owes. Parley: take it to the shamans of the neighboring clans and let them judge him.
+**Player choices.** Force: confront the war-chief with the cloth. Stealth: take the cloth and the chest and leave him ignorant. Guile: trade the cloth to the war-chief for the sum he owes. Parley: take it to the [[being-nnfrdsshmn|shamans]] of the neighboring clans and let them judge him.
 
 **Clues and rewards.** The chest holds a few jars of cures, a handful of old silver, a charm against the Grukar and the witch's tally-cord, knotted for every year bought and sold. The cloth names the war-chief as the one who asked for the binding to win a feud against a rival clan. The dead have been fighting his battles for ten years.
 
