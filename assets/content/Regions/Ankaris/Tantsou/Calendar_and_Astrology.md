@@ -19,7 +19,7 @@ data:
     - {name: Youjwi, days: 30}
     - {name: Chyauyou, days: 30}
     - {name: Zhenyou, days: 30}
-    - {name: Chenyou, days: 30}
+    - {name: Chwenyou, days: 30}
   eras:
     - {shortcode: bgc, name: Before the Great Convergence, abbreviation: BGC, start: null}
     - shortcode: celestial
@@ -72,7 +72,7 @@ Shouyou - "Month of Water"
 [Zhenyou]{.name data-type="lore/calendar"} - "Month of Snow"
 : Mid-Winter. The month of the dead. The [Festival of the Dead]{.name data-type="lore/gathering"} (Singlei Jwi) is held here—the most elaborate and expensive ritual in the Tantsou calendar, when families settle their annual accounts with their ancestor spirits. Massive quantities of spirit money and goods are burned, ancestral ledgers are reviewed, and the Leigen commune with the dead to receive their instructions for the coming year.
 
-[Chenyou]{.name data-type="lore/calendar"} - "Month of Frost"
+[Chwenyou]{.name data-type="lore/calendar"} - "Month of Frost"
 : Late Winter. Closure and preparation. The final administrative period of the year. All outstanding filings must be completed, all spiritual debts settled, all unresolved petitions either processed or formally withdrawn. The [New Year Purification]{.name data-type="lore/custom"} (Shwi Nye Wo) ritual cleanses homes, temples, and administrative offices to prepare for the fresh cycle. Hearth Monitors (Tsaiken) file their final annual reports on each household's moral conduct.
 
 ## Dynasty-Based Year Naming (Secular Calendar)
@@ -197,7 +197,7 @@ The most elaborate and expensive festival in the calendar, held during Zhenyou i
 
 ## New Year Purification (Shwi Nye Wo)
 
-The final administrative event of the year, held during Chenyou. Every household, temple and office is ritually cleansed and its accounts closed. Old spirit documents are burned (transmitting them to the celestial archive), expired filings are cleared, and the Hearth Monitors (Tsaiken) submit their final annual moral reports on each household. The purification closes the books, and the new year's audit opens them again.
+The final administrative event of the year, held during Chwenyou. Every household, temple and office is ritually cleansed and its accounts closed. Old spirit documents are burned (transmitting them to the celestial archive), expired filings are cleared, and the Hearth Monitors (Tsaiken) submit their final annual moral reports on each household. The purification closes the books, and the new year's audit opens them again.
 
 ## See Also {#see-also}
 

@@ -6471,7 +6471,7 @@ data:
     - {form: Thōklëi, instead: Choulei, why: the name's earlier spelling}
     - {form: Thōk Sëi, instead: Chou Sei, why: the name's earlier spelling}
     - {form: Thōkvōr, instead: Chouwo, why: the name's earlier spelling}
-    - {form: Thürtyüt, instead: Chenyou, why: the name's earlier spelling}
+    - {form: Thürtyüt, instead: Chwenyou, why: the name's earlier spelling}
     - {form: Thürzhük, instead: Chenzhwo, why: the name's earlier spelling}
     - {form: Touhen, instead: Touhwen, why: the name's earlier spelling}
     - {form: Tuidao, instead: Tuizho, why: the name's earlier spelling}
@@ -7185,7 +7185,7 @@ Every word below is built from the roots in [[skill-tantsoulng#lexicon|the lexic
 | 9   | Youjwi   | Moon Festival (Month) |
 | 10  | Chyauyou | Winter Month          |
 | 11  | Zhenyou  | Snow Month            |
-| 12  | Chenyou  | Frost Month           |
+| 12  | Chwenyou | Frost Month           |
 
 ### Calendar—Spirit Animals
 
