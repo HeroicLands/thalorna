@@ -274,16 +274,64 @@ const digest = (value) =>
         .update(typeof value === "string" ? value : JSON.stringify(value))
         .digest("hex");
 const currentWords = daughter.fm.data.words;
-const registeredName = (word) =>
+/**
+ * Why a coined word does not carry a Jurthati register entry's parts, or
+ * undefined when it does. The word states the entry's parts in a nonempty
+ * `built`, or states a writing of its own in place of `built`, as the encoding
+ * note allows a compound; then the entry's parts are words or affixes of the
+ * lexicon that spell the word's form. An empty `built` states no parts.
+ */
+const registerWordFinding = (
+    entry,
+    word,
+    words = currentWords,
+    affixes = daughter.fm.data.affixes ?? [],
+) => {
+    const parts = JSON.stringify(entry.built);
+    if (word.source?.kind !== "coined") return `${word.form} is not a coined word`;
+    if (Array.isArray(word.built) && word.built.length > 0)
+        return parts === JSON.stringify(word.built) ?
+                undefined
+            :   `built ${parts} differs from the built ${JSON.stringify(word.built)} of ${word.form}`;
+    if (word.native === undefined) return `${word.form} states neither built nor a writing`;
+    const pieces = Array.isArray(entry.built) ? entry.built : [];
+    const known = (piece) =>
+        words.some(({ form }) => form === piece) || affixes.some(({ form }) => form === piece);
+    if (!pieces.length) return `the entry states no parts for ${word.form}`;
+    if (!pieces.every(known)) return `built ${parts} names a piece the lexicon does not hold`;
+    if (pieces.join("").replaceAll("-", "") !== word.form.normalize("NFC"))
+        return `built ${parts} does not spell ${word.form}`;
+    return undefined;
+};
+/**
+ * Why a Jurthati register entry is not a registered name, or undefined when it
+ * is: an `exonym:<tag>` entry that the named tongue registers, or a `jurthati`
+ * entry whose coined word of the same form carries its parts.
+ */
+const registerFinding = (entry, words = currentWords, affixes) => {
+    if (registeredExonym(entry)) return undefined;
+    if (entry.tongue !== "jurthati") return `${entry.name}: ${entry.tongue} registers no such name`;
+    const form = entry.name.normalize("NFC").toLowerCase();
+    const candidates = words.filter((word) => word.form.normalize("NFC") === form);
+    if (!candidates.length) return `${entry.name}: the lexicon holds no word ${form}`;
+    const findings = candidates.map((word) => registerWordFinding(entry, word, words, affixes));
+    return findings.includes(undefined) ? undefined : `${entry.name}: ${findings[0]}`;
+};
+/**
+ * Whether a word is a registered name: a name word with nonempty parts that the
+ * lexicon holds, or a writing of its own, whose `jurthati` register entry it
+ * carries.
+ */
+const registeredName = (word, words = currentWords, register = daughter.fm.data.register ?? []) =>
     word.class === "name" &&
-    word.source?.kind === "coined" &&
-    word.built?.length > 0 &&
-    word.built.every((piece) => currentWords.some(({ form }) => form === piece)) &&
-    (daughter.fm.data.register ?? []).some(
-        ({ name, tongue, built }) =>
-            tongue === "jurthati" &&
-            name.normalize("NFC").toLowerCase() === word.form.normalize("NFC") &&
-            JSON.stringify(built) === JSON.stringify(word.built),
+    (word.built?.length > 0 ?
+        word.built.every((piece) => words.some(({ form }) => form === piece))
+    :   word.native !== undefined) &&
+    register.some(
+        (entry) =>
+            entry.tongue === "jurthati" &&
+            entry.name.normalize("NFC").toLowerCase() === word.form.normalize("NFC") &&
+            registerWordFinding(entry, word, words) === undefined,
     );
 /**
  * Whether a current row keeps an established row's vocabulary. Its writing
@@ -528,12 +576,12 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
         "9a9d26a7a03d70038ea897d1156a9b0350aa8c86dfcf554ee601dd7a2207c4c4",
     );
     // The rest of the frontmatter matches its baseline revision, except for
-    // inserted names. A register entry is accepted in one of three forms:
-    // a Jurthati name that a registered name word builds; a Jurthati name whose
-    // citation is a coined word of any class built from the same pieces (a
-    // common noun that lends its name, as _rija_ does the war junk); or an
-    // `exonym:<tag>` name that the language the tag declares registers with the
-    // same pieces, which records another tongue's name for a Jurthati thing. A
+    // inserted names. A register entry is accepted in one of two forms: a
+    // Jurthati name whose citation is a coined word of any class that carries
+    // its parts (a common noun that lends its name, as _rija_ does the war
+    // junk), in `built` or through a writing of its own; or an `exonym:<tag>`
+    // name that the language the tag declares registers with the same pieces,
+    // which records another tongue's name for a Jurthati thing. A
     // given name is accepted when it is the citation of a name word, inserted or
     // replacing a given name that cites none. An affix's `native` writing is
     // not vocabulary, and the contract test checks it.
@@ -554,14 +602,19 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
                 word.class === "name" &&
                 word.form.normalize("NFC") === name.normalize("NFC").toLowerCase(),
         );
-    const keepsBaseline = (before, after, allowed, label) => {
+    const keepsBaseline = (before, after, findingOf, label) => {
         let kept = 0;
         for (const [index, entry] of after.entries()) {
             if (kept < before.length && digest(entry) === digest(before[kept])) {
                 kept++;
                 continue;
             }
-            assert(allowed(entry), `${label}: ${JSON.stringify(entry)} is not a registered name`);
+            const finding = findingOf(entry);
+            assert.equal(
+                finding,
+                undefined,
+                `${label}: ${JSON.stringify(entry)} is not a registered name: ${finding}`,
+            );
             const replaces =
                 kept < before.length &&
                 typeof before[kept] === "string" &&
@@ -576,16 +629,7 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     keepsBaseline(
         baseline.data.register ?? [],
         current.data.register ?? [],
-        (entry) =>
-            (entry.tongue === "jurthati" &&
-                currentWords.some(
-                    (word) =>
-                        word.form.normalize("NFC") === entry.name.normalize("NFC").toLowerCase() &&
-                        (registeredName(word) ||
-                            (word.source?.kind === "coined" &&
-                                JSON.stringify(word.built) === JSON.stringify(entry.built))),
-                )) ||
-            registeredExonym(entry),
+        (entry) => registerFinding(entry),
         "register",
     );
     for (const [list, path] of [
@@ -597,7 +641,8 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
         keepsBaseline(
             at(baseline.data.names),
             at(current.data.names),
-            (name) => typeof name === "string" && nameWord(name),
+            (name) =>
+                typeof name === "string" && nameWord(name) ? undefined : "cites no name word",
             list,
         );
     }
@@ -630,4 +675,54 @@ test("an exonym register entry needs the named tongue to register the same name 
     assert(!registeredExonym(entry("Rijari", "exonym:tanvuri", ["ja", "ri"])));
     assert(!registeredExonym(entry("Jari", "exonym:nowhere", ["ja", "ri"])));
     assert(!registeredExonym(entry("Jari", "jurthati", ["ja", "ri"])));
+});
+
+test("a register entry's word carries its parts in built or through its own writing", () => {
+    const entry = { name: "Rija", tongue: "jurthati", built: ["ri", "ja"] };
+    const {
+        built: _built,
+        native: _native,
+        ...unbuilt
+    } = currentWords.find(({ form }) => form === "rija");
+    const rija = { ...unbuilt, built: ["ri", "ja"] };
+    const writing = [{ text: String.fromCodePoint(0xf10c6, 0xf102e), enc: "jurttengchouenc" }];
+    const lexicon = (word) => [...currentWords.filter(({ form }) => form !== "rija"), word];
+    assert.equal(registerFinding(entry, lexicon({ ...unbuilt, native: writing })), undefined);
+    assert.equal(registerFinding(entry, lexicon(rija)), undefined);
+    assert.equal(
+        registerFinding(entry, lexicon(unbuilt)),
+        "Rija: rija states neither built nor a writing",
+    );
+    assert.equal(
+        registerFinding(entry, lexicon({ ...rija, built: ["ri", "jo"] })),
+        'Rija: built ["ri","ja"] differs from the built ["ri","jo"] of rija',
+    );
+    assert.equal(
+        registerFinding(
+            { ...entry, built: ["ri", "zzz"] },
+            lexicon({ ...unbuilt, native: writing }),
+        ),
+        'Rija: built ["ri","zzz"] names a piece the lexicon does not hold',
+    );
+    assert.equal(
+        registerFinding(
+            { ...entry, built: ["ja", "ri"] },
+            lexicon({ ...unbuilt, native: writing }),
+        ),
+        'Rija: built ["ja","ri"] does not spell rija',
+    );
+    const empty = { ...entry, built: [] };
+    assert.equal(
+        registerFinding(empty, lexicon({ ...unbuilt, built: [] })),
+        "Rija: rija states neither built nor a writing",
+    );
+    assert.equal(
+        registerFinding(empty, lexicon({ ...unbuilt, native: writing })),
+        "Rija: the entry states no parts for rija",
+    );
+    const name = { ...unbuilt, class: "name" };
+    assert(!registeredName({ ...name, built: [] }, lexicon({ ...name, built: [] }), [empty]));
+    assert(!registeredName(name, lexicon(name), [empty]));
+    assert(registeredName({ ...name, built: ["ri", "ja"] }, currentWords, [entry]));
+    assert(registeredName({ ...name, native: writing }, currentWords, [entry]));
 });
