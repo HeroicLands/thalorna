@@ -36,6 +36,7 @@ data:
   territorial_population: {actual: 180, apparent: null}
   economy: []
   lore: [flksenali]
+  culture: senaliclt
   parents: []
   relations: {}
   packFolder: centralrainforests
