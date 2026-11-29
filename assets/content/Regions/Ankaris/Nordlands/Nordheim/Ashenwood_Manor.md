@@ -16,6 +16,10 @@ A feast at Ashenwood Manor begins with a hunt. Guests ride out with the manor's 
 
 The grounds are in the keeping of the head huntsman, [[being-sklfvrasgrnd|Skilfvir Asgrind]], whose work is to see that the game is never hunted out. He is a fine tracker who knows the local wildlife well, and his loyalty to the lord is unquestioned. When the lord feasts, Skilfvir leads the hunting parties. A guest who wants a good day's sport does well to listen to him: a cautious huntsman who manages the grounds for next year also decides which stands this year's guests may hunt.
 
+## The Present {#present}
+
+At Ashenwood Manor the lord's feasts open with a hunt: Skilfvir Asgrind leads the parties out in the morning, and the guests eat what they bring down by evening. Between feasts he manages the grounds so that the game is not hunted out, and he decides which stands guests may hunt. Lord Gnildurmil keeps the feasting hall for the occasion.
+
 ## See Also {#see-also}
 
 [[being-sklfvrasgrnd|Skilfvir Asgrind]]

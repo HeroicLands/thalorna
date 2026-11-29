@@ -28,6 +28,10 @@ Three powers pull at the city, and a newcomer should know all three before choos
 
 The name fits the way the city does business: _gnaldur-_ is floes grinding on one another, and the generic that follows is the one for an islet.
 
+## The Present {#present}
+
+Gnaldurholm lives by the contest among its three powers. The Gilded Cage trades in invitations and in what Knirvthira Goldenhair's informants and clients carry to her, the Underworld Guild plans the next heist or con with Dvirnmil the Deceiver and shields him from the law, and the Morality Council presses to have the salon shut and its mistress exiled. A newcomer who crosses on the ferry pays before the crossing and learns which of the three a person answers to before trusting a word.
+
 ## See Also {#see-also}
 
 [[being-knrvthyrgldnhr|Knirvthira Goldenhair]]

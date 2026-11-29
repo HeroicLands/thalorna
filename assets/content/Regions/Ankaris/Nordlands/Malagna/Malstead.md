@@ -29,6 +29,10 @@ Málstead's one recurring argument is whether a verdict given here binds as firm
 
 The quarrel the kingdom's two great clans remember differently is called the Málstead wergild. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and Málstead to seek a peace between the [[affiliation-grimvar|Grimvar]] and the [[affiliation-hrafanvar|Hrafanvar]], and both jarls marked a split oath-stave. [[lore-mlgnahstry|Histories and Legends of Malagna]] tells both sides.
 
+## The Present {#present}
+
+Málstead is a town of suitors. Farmers from the western farms wait in the market square by the marked stone for the Lawspeaker's circuit to reach them, bringing bread against a long wait, and the market runs around them. Whether a verdict given here binds as firmly as one at Gnarthborg is asked again whenever a losing party considers an appeal to the king's ting. The wergild between the Grimvar and the Hrafanvar is remembered differently by each clan.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]

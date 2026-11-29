@@ -22,6 +22,10 @@ The Hall keeps archives of ancient sagas, and its members guard both the archive
 
 A traveler who comes asking for a saga is welcome to hear it recited in the Hall. Reading it from the archive is a privilege the Hall grants to its own. _Rilth-_ is how far a voice carries over water, and the settlement that grew up around the Hall is a place where voices are the trade.
 
+## The Present {#present}
+
+The settlement gathers around the Skalds' Hall, where skalds and loremasters meet and sagas are recited. A traveler who asks for a saga is seated to hear it; the archive stays open only to the Hall's own. Rilthorv Runaskald speaks with the Hall's authority and reads in its archives, as a skald the Hall counts among its finest.
+
 ## See Also {#see-also}
 
 [[being-rlthrvrnskld|Rilthorv Runaskald]]

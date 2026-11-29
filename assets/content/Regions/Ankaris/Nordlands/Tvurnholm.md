@@ -26,6 +26,10 @@ The city's rulers outlasted the riots and have not forgiven them. In the song, [
 
 The name is a reckoner's word: _tvurn-_ is two things that must be counted as one, and the generic that follows is the one for an islet.
 
+## The Present {#present}
+
+Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The Rulers of Tvurnholm govern it as a council, and at every new year they read the bounty on Skulfmil Fire-Tongue into their rolls. A bard who passes the gates is looked at twice.
+
 ## See Also {#see-also}
 
 [[being-sklfmylfrtng|Skulfmil Fire-Tongue]]

@@ -472,6 +472,10 @@ komri‼ halv ner thru hvitna‼/
 berva hondi na gang bak‼
 :::
 
+## The Present {#present}
+
+Two groups work the summit, each under its own vows. The Hofgudi of the hov keeps its rites and the sea-blessings, and ships from the harbor below come for them. The Storm-Speakers teach weather-craft in their mother-hall, and an aspirant stands out on the exposed height during a thunderstorm for the receptive examination. Every storm that comes in off the water reaches the summit, and the work of both goes on in it.
+
 ## See Also {#see-also}
 
 [[affiliation-ordrstrmspkrs|The Order of the Storm-Speakers]]

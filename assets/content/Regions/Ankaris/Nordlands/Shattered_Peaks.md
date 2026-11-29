@@ -45,6 +45,10 @@ The Peaks hide things as readily as they swallow people. A cache set in the righ
 
 The Nordmen do not think the Shattered Peaks are cursed. They think they are honest: a place that makes no promises and kills the unready without malice. A Norgaadian who has crossed the saddle says so, and is believed. One who claims to have brought mithral out of the spires is not, and is asked to show it.
 
+## The Present {#present}
+
+Expeditions leave Tvarnmark for the Peaks with hired guides, sledges and tents built for extreme cold, chasing the mithral rumor that Norgaad's miners keep alive, and a fair number are never heard of again. The clans of the surrounding plateau graze caribou on the lower shoulders in summer and guide strangers over the saddle, but they go no higher than the grazing and do not stay past the first snow. Anyone with reasons of their own to reach a place nobody else visits can hide a cache in a cleft here, and the same rumor covers the trip.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]

@@ -28,6 +28,10 @@ The songs of the [[doc-heroessgrd|Heroes of Asguard]] put [[being-krldthnshldbr|
 
 The songs spell it Driskborg, and the Targud accounts Draskborg. The name is what a refugee looks for on the road at night: _drask-_ is a light kept burning on a headland, whose beacon is the _dresk_, and the generic that follows is the one for a stronghold on a height.
 
+## The Present {#present}
+
+A hirvman of the king keeps the tower, and every bundi of Targud stands his weeks at the fort in his turn. The refugees inside the palisade are people driven off their land, fed by a fortress that has one more mouth to feed with each arrival and opens the gate regardless. In the dark months, when the river freezes and the Grukar have a road up past the rise, the watch is the turn no district wants, and the beacon is laid ready to be lit so that Tvalgard sees it.
+
 ## See Also {#see-also}
 
 [[being-krldthnshldbr|Krildthann Shieldbearer]]

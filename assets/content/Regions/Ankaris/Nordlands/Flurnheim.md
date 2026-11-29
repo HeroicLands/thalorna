@@ -26,6 +26,10 @@ The people hailed Rilthorv as their savior, and his song entered their harvest r
 
 The name is a hard country's: _flurn-_ is a flake of stone split off by frost, and the generic that follows is the one for a settled place.
 
+## The Present {#present}
+
+Flurnheim is farming country, and its year turns on the harvest. The verses of Odvar are part of the harvest feasts, and the farmers sing them. The country remembers the failed crop better than any good year, so a poor season is spoken of here with more weight than elsewhere.
+
 ## See Also {#see-also}
 
 [[being-rlthrvrnskld|Rilthorv Runaskald]]

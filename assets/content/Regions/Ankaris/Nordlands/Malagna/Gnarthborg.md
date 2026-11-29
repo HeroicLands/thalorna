@@ -27,6 +27,10 @@ The jaw that will not open cuts both ways. Gnarthborg's shipwrights guard their 
 
 The killing that began the [[place-malstead|Málstead]] wergild happened in a Gnarthborg shipyard, three generations ago, between a [[affiliation-hrafanvar|Hrafanvar]] shipwright and a [[affiliation-grimvar|Grimvar]] boy. [[lore-mlgnahstry|Histories and Legends of Malagna]] tells what followed.
 
+## The Present {#present}
+
+Gnarthborg's wharves are busy with western trade. Élavendrian and Eilwìthan traders deal with its merchant households under standing arrangements, and the hersvaldar and harbor-reeves spend much of their time brokering toll disputes with foreign factors. In the yards the shipwrights keep their craft to themselves. King Hlurthann III holds his hall in the town and does not lean on the clans that work the yards, because a strike by shipwrights is the one pressure a levy cannot answer.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]

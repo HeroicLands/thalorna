@@ -22,6 +22,10 @@ Jarl Hlaskinda is known as a wise ruler, and the clearest proof of it is whom sh
 
 A farmer of Hvulgdal with a quarrel over seed-corn or a share of the threshing takes it to Bruldorv before the jarl, and the dale accepts his word on it. The name says what the first settlers valued: _hvulg-_ is a bay that shelters in any wind, and the generic that follows is the one for a dale.
 
+## The Present {#present}
+
+The farming year at Hvulgdal runs through Bruldorv Greenshield. When the fields are sown, what is stored against the winter and what goes to market are settled by him on Jarl Hlaskinda's authority, and a quarrel over seed-corn or a share of the threshing is brought to him before it reaches her. The halls on the slopes watch the fields below, because the dale's wealth is its grain.
+
 ## See Also {#see-also}
 
 [[being-brldrvgrnshld|Bruldorv Greenshield]]

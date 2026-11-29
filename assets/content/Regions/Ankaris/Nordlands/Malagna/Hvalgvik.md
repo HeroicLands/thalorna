@@ -29,6 +29,10 @@ A sheltering bay draws more boats in a storm than it can always feed afterward. 
 
 The village tells a tale as a warning. A woman of Hvalgvík went down after her dead husband and brought him home, and the tale says a Green Warden ended what she had brought back. It is a lesson about trying to reclaim someone from [[lore-nahilddty|Nahild]]. [[lore-mlgnahstry|Histories and Legends of Malagna]] keeps it.
 
+## The Present {#present}
+
+Boats caught out by weather run for the bay and find calm water at the headland, and a wind-bound crew eats at a village hearth until the custom of the place says it must work for its keep. The village fishes from the sheltered bay, its free men answer the hersvald's levy when the kingdom's turn of duty comes, and Hrandrinna Drekanótt thatches the houses and crosses each season to thatch Glarvei's roofs.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]

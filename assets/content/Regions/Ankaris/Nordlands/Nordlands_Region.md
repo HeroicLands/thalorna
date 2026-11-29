@@ -105,6 +105,10 @@ The two great crowns fought each other for two generations and settled it under 
 
 Three fields of the dead lie in the north, Domsei, Skalfvatan and [[place-dvulgvangur|Dvulgvangur]], and a fourth that northern hands made in [[place-provenzrgn|Provénzia]]; [[lore-bloodfield|Blood-fields]] says what a _vrellvoll_ is and what the halls do about one. The sixty-third sitting is due at the next Somarmál, with Malagna's crown unsettled, Vithgard's truce waiting on a funeral and the sea going wrong, and every kingdom's history, from [[lore-nrdhmhstry|Nordheim]]'s to [[lore-vthgdhstry|Vithgard]]'s, ends on a question the sitting will have to hear.
 
+## The Present {#present}
+
+The Nordlands live by the sea and by the season. The longships carry the north's trade south and, when trade falls short, its raiders. The five kingdoms wait on the next sitting at Domsei, due at the next Somarmál, with Malagna's crown unsettled, Vithgard's truce waiting on a funeral and the sea going wrong. Targud keeps one hand on a weapon against the Grukar on its eastern border, while the frontier with Vristwald stays a long, wooded contest between Nordmen settlers and the Varokh tribes. On the Eilwìthan plain the thralls of Stormveld work land the conquerors hold, and Grukar raids on the coastal settlements draw punitive expeditions in return.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

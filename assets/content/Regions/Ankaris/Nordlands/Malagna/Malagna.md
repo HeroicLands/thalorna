@@ -47,6 +47,10 @@ The kingdom is known for its shipbuilding. Malagnan longships are considered the
 [[place-dvilgborg|Dvilgborg]]
 : a garrisoned stronghold on a height.
 
+## The Present {#present}
+
+Malagna works from its coast. Longships built in the yards at Gnarthborg sail to sell in other harbors, and the kingdom's decisions are made at Gnarthborg or at Málstead. Charcoal-burners work the homesteads of Braldheim, where the Grimvar keep the Crown of the Wyrm in their howe. Hvalgvík shelters boats in any wind, Glarvei holds under its hersvald, and the garrison at Dvilgborg watches from its height.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]

@@ -27,6 +27,10 @@ The ranking priest, **Hofgudi [[being-brildmyl|Brildmil]] of Braldfjall**, regar
 
 The name suits the god's fire: _brald-_ is a fire banked to keep overnight, and the generic that follows it is the one for a mountain.
 
+## The Present {#present}
+
+Pilgrims of Svartbrandur climb toward the fires, and the Flame Temple receives them as the seat of the faith. The high priests decide whom the god has blessed. They arm and supply Vrithorv Flameheart for the fights he takes the god's name into, and Brildmil keeps Svilthselda Ashenmaiden close and shields her from rivals within the faith.
+
 ## See Also {#see-also}
 
 [[affiliation-svartbrandur|Faith of Svartbrandur]]

@@ -28,6 +28,10 @@ The Court grants standing to judges who ride far beyond the town, and it traces 
 
 The name is a plain statement of what the town is for: _log-_ is the law as it is recited, and _-thul_ is a seat where the law is recited.
 
+## The Present {#present}
+
+The town is built around its court, and its business is the cases the district tings cannot carry. A suitor arrives with a witness and prepares to wait. Itinerant judges who hold the standing of Vraldorv One-Hand ride out from the town to halls many days away, and the rulings they give there carry the court's weight.
+
 ## See Also {#see-also}
 
 [[being-knlthnlwgvr|Knalthann Lawgiver]]

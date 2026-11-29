@@ -26,6 +26,10 @@ In the song, Jarl Hvurnvir is a cautious ruler who makes no major decision witho
 
 The name warns of the water: _snarv-_ is the hour before weather arrives, and the generic that follows is the one for a fjord.
 
+## The Present {#present}
+
+The court at the head of the fjord decides slowly and on counsel. The jarl takes no major step on war or diplomacy before the counselor in Hnirmil's seat has been heard, so an envoy or petitioner is routed to that seat first and the hall moves only after. Boatmen read the sky before they leave the shore, because squalls come down the fjord fast.
+
 ## See Also {#see-also}
 
 [[being-hnirvmylwise|Hnirmil the Wise]]

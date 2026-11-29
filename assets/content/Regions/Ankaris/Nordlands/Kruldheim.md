@@ -24,6 +24,10 @@ A factor who sells at Kruldheim puts the terms to a first-time buyer in one sent
 
 The sale holds wherever the buyer takes the thrall. The five kingdoms hold the standing under one Nordmal law, and the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] holds it under the same name, so a thrall bought at Kruldheim is a thrall in every hall from the Nalthmark to the northern coast.
 
+## The Present {#present}
+
+Kruldheim is a market for people. A household that wants a thrall comes here or to the Nalthmark road, a factor names the terms, and the buyer leaves with the thrall. The standing goes with the thrall to the buyer's hall, and whatever shelter and food the thrall has there comes from that household.
+
 ## See Also {#see-also}
 
 [[lore-thrallrnk|Thrall]]

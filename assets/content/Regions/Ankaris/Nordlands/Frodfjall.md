@@ -27,6 +27,10 @@ The temple counts her its most gifted healer, and supplies and trains her. She c
 
 The danger the temple fears most is to the source itself. If the summit waters were ever poisoned, the temple's healing would fade with them, and someone would have to go up the mountain again to face whatever had fouled them.
 
+## The Present {#present}
+
+Pilgrims climb Frodfjall for the waters of life, and the spirit at the summit guards them. Below, the healers of the Temple of Frodvin keep the mountain's knowledge of healing close. Brildselda Sun-Blessed works from the temple with the phial of summit water at her neck. The temple's healing depends on the summit waters staying clean, so the danger the temple fears most is to the source itself.
+
 ## See Also {#see-also}
 
 [[being-brldsldsnsblsng|Brildselda Sun-Blessed]]

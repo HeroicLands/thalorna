@@ -25,6 +25,10 @@ Targud is the land of the [[affiliation-kingdmtrgd|Kingdom of Targud]], the east
 
 The kingdom's eastern border is a contested no-man's-land of burned farmsteads, abandoned watchtowers and forests where neither Nordmen nor Grukar can safely travel alone. West of it, the forts that hold the line pass their duty from one district to the next, by the order King [Skruldmil II]{.name data-type="being/npc"} gave in 613 after his hirv died holding a ford for the farms behind it ([[lore-burningeast|The Burning of the East]]), and the people behind them are hunters, trappers and fur-traders. [[place-tvalgard|Tvalgard]], the seat, stands on the last defensible ridge before the burned ground.
 
+## The Present {#present}
+
+Targud lives with its border. East of the forts lies burned ground where neither Nordmen nor Grukar travel alone, and the forts pass their duty from one district to the next. Behind them hunters, trappers and fur-traders work the forest and tundra, and Tvalgard holds the last defensible ridge before the burned farmsteads and abandoned watchtowers.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmtrgd|Kingdom of Targud]]
