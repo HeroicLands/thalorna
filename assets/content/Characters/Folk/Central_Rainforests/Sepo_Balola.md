@@ -33,7 +33,7 @@ data:
     brow: straight
     mouth: thin
     extra_features: [a limp from a half-healed spear wound]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - {key: barkwrap, model: armorgear-ltloin, name: "Bark-cloth wrap", kind: clothing}
     - {key: savannahcloak, model: armorgear-hsclk, name: "Cloak of savannah cloth", kind: clothing}

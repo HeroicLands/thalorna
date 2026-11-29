@@ -32,7 +32,7 @@ data:
     nose: straight
     brow: arched
     mouth: full
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - key: okharikcape
       model: armorgear-hsclk

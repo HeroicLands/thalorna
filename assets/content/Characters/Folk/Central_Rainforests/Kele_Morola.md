@@ -33,7 +33,7 @@ data:
     brow: heavy
     mouth: wide
     extra_features: [a thick rope-scar over both shoulders]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items: [{key: northcape, model: armorgear-hsclk, name: "Northern cloth cape", kind: clothing}]
 ---
 

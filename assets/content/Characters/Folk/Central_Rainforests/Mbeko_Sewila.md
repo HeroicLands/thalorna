@@ -32,7 +32,7 @@ data:
     nose: broad
     brow: bushy
     mouth: small
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - {key: blackstaff, model: weapongear-stf, name: "Walking-staff of black wood", kind: weapon}
 ---

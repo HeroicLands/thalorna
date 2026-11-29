@@ -33,7 +33,7 @@ data:
     brow: straight
     mouth: full
     extra_features: [a weir-cord scar across the right wrist]
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - key: snailnecklace
       name: "Necklace of river-snail shells"

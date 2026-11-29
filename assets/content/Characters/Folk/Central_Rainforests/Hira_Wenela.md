@@ -32,7 +32,7 @@ data:
     nose: upturned
     brow: arched
     mouth: small
-  packFolder: centralrainforests
+  packFolder: xerathiacentralrainforests
   items:
     - {key: shellbracelets, name: "Nut-shell bracelets", kind: miscgear, system: {weight: 0.2}}
     - {key: barkskirt, model: armorgear-hsskirt, name: "Bark-cloth skirt", kind: clothing}
