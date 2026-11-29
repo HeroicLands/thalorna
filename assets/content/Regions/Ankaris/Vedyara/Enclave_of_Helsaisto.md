@@ -34,6 +34,16 @@ data:
   seat: hermitshollw
   population: {actual: 90, apparent: null}
   territorial_population: {actual: 90, apparent: null}
+  settlements:
+    - settlement: Helsaisto
+      polity: affiliation-nclvhlsst
+      location: place-hermitshollw
+      type: hamlet
+      fortification: null
+      stronghold: null
+      population: {actual: 90}
+      market: local
+      notes: "The hearths of the enclave among the great trees at the head of the valley the hostel-keepers call the Hermits' Hollow, guarded by the hollow itself rather than by walls."
   economy: []
   lore: [flksenali]
   parents: []

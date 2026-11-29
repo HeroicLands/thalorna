@@ -46,6 +46,17 @@ data:
   seat: hvolvern
   population: {actual: 2400}
   territorial_population: {actual: 2400}
+  settlements:
+    - settlement: The Valley Hearths of the Lunvharn
+      polity: affiliation-talgnugarhld
+      location: place-hvolvern
+      type: village
+      fortification: null
+      stronghold: null
+      holder: affiliation-talgnugarhld
+      population: {actual: 1800}
+      market: local
+      notes: "The Lunvharn hearths on the terraces of the valley below the hold, counted together; each keeps its own hearth-head, the eldest of whom speaks for the valley at the gate, and the Master of Works keeps their channels, terraces and granaries."
   economy: []
   lore: [flkkhazar]
   parents: []

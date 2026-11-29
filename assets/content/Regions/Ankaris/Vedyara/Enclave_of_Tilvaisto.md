@@ -34,6 +34,16 @@ data:
   seat: standlights
   population: {actual: 150, apparent: null}
   territorial_population: {actual: 150, apparent: null}
+  settlements:
+    - settlement: Tilvaisto
+      polity: affiliation-nclvtlvst
+      location: place-standlights
+      type: village
+      fortification: null
+      stronghold: null
+      population: {actual: 150}
+      market: local
+      notes: "The hearths of the enclave among the old trees of the ridge the gatherers call the Standing Lights, whose lamps show from the forest margin on clear nights."
   economy: []
   lore: [flksenali]
   parents: []

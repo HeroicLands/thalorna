@@ -67,6 +67,16 @@ data:
   seat: null
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}
+  settlements:
+    - settlement: The Rojni's Standing Camp
+      polity: affiliation-gomarga
+      location: place-vandyabhumi
+      type: encampment
+      fortification: null
+      stronghold: null
+      population: {actual: null}
+      market: local
+      notes: "The crown's one fixed establishment, at the winter wells in the north-east where the tanks are largest, kept by the Rojni: the treasury, the written record, the granary bought out of the river valleys, and such hostages as the crown is holding."
   economy: [lore-vdyrnbnkng, affiliation-mrchntclctvvdyr]
   lore: [vedyariclt]
   parents: []
