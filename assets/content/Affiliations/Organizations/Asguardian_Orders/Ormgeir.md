@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 "You do not see them fight," a [[place-malagna|Malagna]] harbor guard says of the Serpentfangs. "You see the other man slow down."
 
 Ormgeir fight for [[affiliation-velgrimur|Velgrimur]] by poison as much as by blade, trained in the toxins that weaken a foe before the fight is joined. A member carries venom prepared at one of the hidden hovs in Malagna's ports and is relied on to finish what a blade alone would leave unsettled.
+
+## The Order Now {#present}
+
+The Serpentfangs fight for [[affiliation-velgrimur|Velgrimur]] by poison as much as by blade. A member carries venom prepared at one of the hidden hovs in the ports of [[place-malagna|Malagna]] and weakens a foe before the fight is joined. A Dróttstjori leads the poison-fighters and is relied on to finish what a blade alone would leave unsettled. Harbor guards in Malagna see the result, not the fighting.

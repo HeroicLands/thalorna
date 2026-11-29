@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 If the Order of the Shifting Veil, does its work well, you never learn that you met it.
 
 Skigrimur trains priests of [[affiliation-velgrimur|Velgrimur]] in illusion and disguise, and serves his hidden hovs in [[place-malagna|Malagna]]'s ports as spies and infiltrators. A member moves through a port city under a face not his own and reports to a hov whose location he alone may be trusted to know. Spies and infiltrators are led by a Dróttstjori; a Drottmadur still trains in illusion and disguise and is not yet trusted as an infiltrator.
+
+## The Order Now {#present}
+
+The Order of the Shifting Veil works in the ports of [[place-malagna|Malagna]] as spies and infiltrators for the hidden hovs of [[affiliation-velgrimur|Velgrimur]]. A member moves through a port city under a face not his own and reports to a hov. A Dróttstjori leads the spies and infiltrators and alone may be trusted with a hov's location; a Drottmadur still trains in illusion and disguise and is not yet trusted to infiltrate.

@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 Those who seek [[lore-solrundty|Solrún's favor]] and have power to lose often take counsel from the Order of the Enchanted Rose.
 
 Sólvinir trains priests in the arts of love and beauty, and advises the powerful and the influential. A member is as likely to be found counseling a jarl's court as attending the rites of a feast-hall. A Dróttstjori advises jarls and others of influence in Solrún's name; a Drottmadur trains in those arts at a feast-hall's hov and does not yet counsel the powerful.
+
+## The Order Now {#present}
+
+The Order of the Enchanted Rose counsels those who seek [[lore-solrundty|Solrún's favor]] and have power to lose. A member attends the rites of a feast-hall, and a Dróttstjori is as likely to be found counseling a jarl's court, advising jarls and others of influence in her name. A Drottmadur trains in the arts of love and beauty at a feast-hall's hov and does not yet counsel the powerful.
