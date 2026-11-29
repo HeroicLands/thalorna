@@ -921,7 +921,7 @@ packageBuild:
         - address: affiliation-calypsa
           reason: an island port that feeds itself through trade and maritime goods
         - address: affiliation-brdrmltia
-          reason: a military order whose seat is counted under the kingdom that governs it
+          reason: a garrison force attached to the kingdom's town of Valdun, with no territory of its own and so no territorial population or settlement table
 
 sql:
     memoryLimit: 6 GB

@@ -92,6 +92,217 @@ data:
   seat: beravel
   population: {actual: 1850000}
   territorial_population: {actual: 1900000}
+  settlements:
+    - settlement: Athrilmis
+      polity: affiliation-kngdmlvndr
+      location: place-ellive
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hsehalvireth
+      population: {actual: 760}
+      market: local
+      notes: "Hay Field. A village of the river-meadows of the Berav below Péravel, held by the House of Hálvireth, whose tenants cut the meadows for hay and graze the house's cattle on the aftermath."
+    - settlement: Tarnaulde
+      polity: affiliation-kngdmlvndr
+      location: place-ellive
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 640}
+      market: local
+      notes: "Grain Hill. A grain village of the upper basin, which sends its harvest down to the market at Ruthelmar."
+    - settlement: Omrilthon
+      polity: affiliation-kngdmlvndr
+      location: place-ellive
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 880}
+      market: local
+      notes: "Wool House. A weaving village of the basin, which spins the wool driven down from the hills of Áuldalon and sends its cloth to the workshops of Péravel."
+    - settlement: Lánthemar
+      polity: affiliation-kngdmlvndr
+      location: place-ellive
+      type: town
+      fortification: none
+      stronghold: null
+      population: {actual: 2200}
+      market: local
+      notes: "River Town. A market town of the lower basin where the barges stop, which sells the grain and cattle of its stretch of the Berav to the capital's factors."
+    - settlement: Lámaulde
+      polity: affiliation-kngdmlvndr
+      location: place-ellive
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 720}
+      market: local
+      notes: "Apple Hill. An orchard village of the middle basin, whose apples go by cart to the presses at Lámanis."
+    - settlement: Selkemar
+      polity: affiliation-kngdmlvndr
+      location: place-lirve
+      type: town
+      fortification: none
+      stronghold: null
+      population: {actual: 1800}
+      market: local
+      notes: "Fish Town. A coastal town on a cove of Lirve, which lives on the cold western fishery and salts its catch for the wharves of Port Aelion."
+    - settlement: Kerlirve
+      polity: affiliation-kngdmlvndr
+      location: place-lirve
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 460}
+      market: local
+      notes: "Stone Shore. A fishing village under the cliffs, whose boats are hauled up a cove too narrow for anything larger."
+    - settlement: Sulmilmis
+      polity: affiliation-kngdmlvndr
+      location: place-lirve
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 340}
+      market: local
+      notes: "Salt Field. A village of salt pans on a drowned river-mouth, which makes the salt the coast's fish is cured in."
+    - settlement: Ryedaulde
+      polity: affiliation-kngdmlvndr
+      location: place-lirve
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Red Hill. A village on the cleared ground behind the cliffs, which grows woad and gathers the coastal lichens for the dyers of Éllive."
+    - settlement: Saldyelve
+      polity: affiliation-kngdmlvndr
+      location: place-lirve
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 320}
+      market: local
+      notes: "Timber Fold. A woodcutters' village of the licensed belt at the margin of Siralonke, whose every stem is measured at the tally-house at Liranel."
+    - settlement: Yelnaulde
+      polity: affiliation-kngdmlvndr
+      location: place-lirve
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hsekardeth
+      population: {actual: 360}
+      market: local
+      notes: "Yew Hill. One of the estates of the House of Kardeth, inland of Port Aelion on the road toward Elanmere."
+    - settlement: Auldemar
+      polity: affiliation-kngdmlvndr
+      location: place-auldalon
+      type: town
+      fortification: palisade
+      stronghold: null
+      population: {actual: 1600}
+      market: local
+      notes: "Hill Town. A ditched market town on a drove road west to Éllive, where the wool and cattle of its valleys are gathered for the drove."
+    - settlement: Gerdyelve
+      polity: affiliation-kngdmlvndr
+      location: place-auldalon
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 540}
+      market: local
+      notes: "Metal Fold. An iron village of the hills, whose bloomeries smelt the ordinary iron of Áuldalon that arms the kingdom."
+    - settlement: Hendyelve
+      polity: affiliation-kngdmlvndr
+      location: place-auldalon
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 280}
+      market: local
+      notes: "Fire Fold. A charcoal village of the lower slopes, which burns their timber for the bloomeries."
+    - settlement: Drunilmis
+      polity: affiliation-kngdmlvndr
+      location: place-auldalon
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 320}
+      market: local
+      notes: "Pony Field. A palisaded village that breeds the hill ponies sold across Aureldia for baggage and border patrol."
+    - settlement: Omruthon
+      polity: affiliation-kngdmlvndr
+      location: place-auldalon
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 460}
+      market: local
+      notes: "Sheep Ford. A village of clustered steadings at a ford of a drove road, whose stock grazes within a day's drive of its palisade."
+    - settlement: Mirlagorth
+      polity: affiliation-kngdmlvndr
+      location: place-morthalmrch
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 240}
+      market: local
+      notes: "High Steading. One of the hill steadings of the Morthal March above the bay road, whose families feed the riders of the Morthal Watch."
+    - settlement: Selkalthon
+      polity: affiliation-kngdmlvndr
+      location: place-lisere
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Fish House. A fishing village of the Lísere shore, set back from the shingle, with its boats drawn up where they can be got away."
+    - settlement: Herselthon
+      polity: affiliation-kngdmlvndr
+      location: place-lisere
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Pine House. A village of the coastal forest that cuts timber and boils pitch for the shipyards."
+    - settlement: Ilmirve
+      polity: affiliation-kngdmlvndr
+      location: place-lisere
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 440}
+      market: local
+      notes: "Shore Field. A farming village of the low ground behind the shore, which sends its men up to the fort at Durmelen when the levy rolls call its turn."
+    - settlement: Dulnilmis
+      polity: affiliation-kngdmlvndr
+      location: place-sorvanda
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: affiliation-hseveldarin
+      population: {actual: 90}
+      market: local
+      notes: "Lake Field. The lake-shore farms of the House of Véldarin below its hall at Elanmere, let to tenants."
+    - settlement: Karnalthon
+      polity: affiliation-kngdmlvndr
+      location: place-sorvanda
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 280}
+      market: local
+      notes: "Cheese House. A village of the high pasture at the foot of the mountains, whose cheeses come down to the autumn fairs."
+    - settlement: Gerkerlon
+      polity: affiliation-kngdmlvndr
+      location: place-sorvanda
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 90}
+      market: local
+      notes: "Metal Cave. A mining hamlet at the fringe of the mountains, worked on ground released by arrangement with the tribes."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: []

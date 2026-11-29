@@ -7223,6 +7223,29 @@ data:
     - {name: Salvegeiland, tongue: elavendri, built: [salve, geiland], gloss: the tree-keeper}
     - {name: The Grove-Warden, tongue: translation}
     - {name: lirthelkon, tongue: elavendri, built: [lirve, thelkon], gloss: the shore-load}
+    - {name: Athrilmis, tongue: elavendri, built: [athra, ilmis], gloss: the hay field}
+    - {name: Tarnaulde, tongue: elavendri, built: [tarnon, aulde], gloss: the grain hill}
+    - {name: Omrilthon, tongue: elavendri, built: [omrila, halthon], gloss: the wool house}
+    - {name: Lánthemar, tongue: elavendri, built: [lántheve, mirlar], gloss: the river town}
+    - {name: Lámaulde, tongue: elavendri, built: [lámaine, aulde], gloss: the apple hill}
+    - {name: Selkemar, tongue: elavendri, built: [selkon, mirlar], gloss: the fish town}
+    - {name: Kerlirve, tongue: elavendri, built: [kergis, lirve], gloss: the stone shore}
+    - {name: Sulmilmis, tongue: elavendri, built: [sulmis, ilmis], gloss: the salt field}
+    - {name: Ryedaulde, tongue: elavendri, built: [ryedar, aulde], gloss: the red hill}
+    - {name: Saldyelve, tongue: elavendri, built: [saldon, dyelve], gloss: the timber fold}
+    - {name: Yelnaulde, tongue: elavendri, built: [yelne, aulde], gloss: the yew hill}
+    - {name: Auldemar, tongue: elavendri, built: [aulde, mirlar], gloss: the hill town}
+    - {name: Gerdyelve, tongue: elavendri, built: [gerone, dyelve], gloss: the metal fold}
+    - {name: Hendyelve, tongue: elavendri, built: [henda, dyelve], gloss: the fire fold}
+    - {name: Drunilmis, tongue: elavendri, built: [drun, ilmis], gloss: the pony field}
+    - {name: Omruthon, tongue: elavendri, built: [omris, ruthon], gloss: the sheep ford}
+    - {name: Mirlagorth, tongue: elavendri, built: [mirlathon, gorth], gloss: the high steading}
+    - {name: Selkalthon, tongue: elavendri, built: [selkon, halthon], gloss: the fish house}
+    - {name: Herselthon, tongue: elavendri, built: [hersel, halthon], gloss: the pine house}
+    - {name: Ilmirve, tongue: elavendri, built: [ilmis, lirve], gloss: the shore field}
+    - {name: Dulnilmis, tongue: elavendri, built: [dulnon, ilmis], gloss: the lake field}
+    - {name: Karnalthon, tongue: elavendri, built: [karnel, halthon], gloss: the cheese house}
+    - {name: Gerkerlon, tongue: elavendri, built: [gerone, kerlon], gloss: the metal cave}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}

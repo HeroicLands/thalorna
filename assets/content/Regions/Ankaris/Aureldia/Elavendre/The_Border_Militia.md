@@ -45,7 +45,7 @@ data:
         Held by a Serjeant. Keeps the levy rolls of a district and calls each village's turn to its post.
   seat: valdun
   population: {actual: null}
-  territorial_population: {actual: 5200}
+  territorial_population: {actual: null}
   economy: []
   lore: [humanflk]
   parents: [kngdmlvndr]
