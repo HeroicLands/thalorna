@@ -37,7 +37,7 @@ data:
 
 Some six hundred and seventy thousand people on one island conduct their affairs with the seriousness of continental powers. The great kingdoms' rivalries are followed as great politics; a family's place in the order of its realm is weighed, argued and remembered. A single province of the [[affiliation-vylarinmpr|Vilérian Empire]] holds many times the island's people, but most people of Eilwìthan culture have no functional idea of that scale. Those told tend to take it for a traveler's exaggeration.
 
-The manorial households of the [[affiliation-kngdmldrth|Kingdom of Aldorath]], the mage-ruled courts of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] and the citizen soldiery of the [[affiliation-repblcndrth|Republic of Ondareth]] make different demands. The [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] is ruled by [[lore-nordheimnclt|Nordmen]], and its thralls from [[lore-vardain|the Vardain]] are not simply another Eilwìthan estate. The western Peshtar clans are descended from the [[lore-pelwarpepl|Pelwar People]] like nearly every human on the island, and so Eilwìthans by descent, but they live by clan law and herd rather than by realm, and stand apart from the realms' common life by that way of living.
+The manorial households of the [[affiliation-kngdmldrth|Kingdom of Aldorath]], the mage-ruled courts of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] and the citizen soldiery of the [[affiliation-repblcndrth|Republic of Ondareth]] make different demands. The [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] is ruled by [[lore-nordheimnclt|Nordmen]], and its thralls from [[lore-vardain|the Vardain]] are not simply another Eilwìthan estate. The western Peshtar clans are descended from the [[lore-pelwarpepl|Pelwar People]] like nearly every human on the island, and so Eilwìthans by descent, but they live by clan law and herd rather than by realm, and stand apart from the realms' common life by that way of living. The tribal peoples keep cultures of their own, which this note does not describe; among them are the [[lore-kelgarclt|Kelgar]], the [[lore-bradharclt|Bradhar]] and the [[lore-lonagarclt|Lonagar]] of the Peshtar country, the [[lore-durraskclt|Durrask]] of [[place-thornwold|the Thornwold]], and the [[lore-seilvriclt|Seilvri]] of western Dúnavarre.
 
 ## Good Name, Bad Name
 
@@ -140,6 +140,9 @@ Inheritance and marriage tie households into the realm's order. A baron's claim 
 
 [[place-pshtrwldrns|Peshtar Wilderness]]
 : the distinct highland clans and their traditions
+
+[[lore-kelgarclt|Kelgar]] · [[lore-bradharclt|Bradhar]] · [[lore-lonagarclt|Lonagar]] · [[lore-durraskclt|Durrask]] · [[lore-seilvriclt|Seilvri]]
+: the cultures of the island's tribal peoples
 
 [[affiliation-arldnpnthn|Aureldian Pantheon]]
 : the gods of the southern and eastern realms

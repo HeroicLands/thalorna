@@ -3,10 +3,10 @@ shortcode: kelgar
 name: {full: The Kelgar, en: [Kelgar]}
 type: affiliation
 subType: polity
-description: "The cattle tribe of the Stormwood, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 718 and at war with the Jarldom since they burned the High Jarl's steadings in 719."
+description: "The mounted raiding tribe of the Stormwood, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 718 and at war with the Jarldom since they burned the High Jarl's steadings in 719."
 tags: [tribe]
 data:
-  culture: aelwythanclt
+  culture: kelgarclt
   templatePriority: null
   demonym: Kelgar
   epithet: null
@@ -43,12 +43,12 @@ data:
   parents: []
   relations: {jrldmstrmvld: nemesis, bradhar: rival, lonagar: unaligned}
   packFolder: eilwith
-sohl: {system: {commonSkills: [aelwthlng]}}
+sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 
 ## Overview {#overview}
 
-**The Kelgar** (_KEL-gar_) are the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-two thousand people in some forty clans in [[place-stormwood|the Stormwood]], the forest between [[place-stormplain|the Stormplain]] and the western [[place-nordfells|Nordfells]]. They are cattle people before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and their shamans hold [Kalmara]{.name data-type="lore/deity"}, the mother of herds, first of the gods.
+**The Kelgar** (_KEL-gar_) are the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-two thousand people in some forty clans in [[place-stormwood|the Stormwood]], the forest between [[place-stormplain|the Stormplain]] and the western [[place-nordfells|Nordfells]]. They are riders and raiders before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and they win as many of those cattle from their enemies as they breed. Their shamans hold [Kalmara]{.name data-type="lore/deity"}, the mother of herds, first of the gods.
 
 They are at war with [[affiliation-jrldmstrmvld|the Jarldom of Stormveld]]. Two of its jarls raided their pastures in 718, and in 719 the Kelgar burned four of the High Jarl's steadings in the Nordfells.
 
@@ -104,3 +104,6 @@ The Kelgar gather at a ring of standing stones in the largest of the Stormwood g
 
 [[being-bronnakh|Bronnakh]]
 : the War-Leader
+
+[[lore-kelgarclt|Kelgar]]
+: the culture: the raid, the war and Kalmara's pasture

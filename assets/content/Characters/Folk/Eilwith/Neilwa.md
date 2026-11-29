@@ -11,7 +11,7 @@ data:
   archetypes: [cleric, woodsman]
   occupation: Elder of the Seilvri
   lore: []
-  culture: aelwythanclt
+  culture: seilvriclt
   homes: [teilvari]
   affiliations: {saelvri: {rank: 1, office: Elder}}
   socialTies: {being-arvanir: friend, being-merraddovvrn: nemesis, being-edrintalvvl: rival}

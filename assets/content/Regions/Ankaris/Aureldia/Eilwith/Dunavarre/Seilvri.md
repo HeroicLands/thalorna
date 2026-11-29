@@ -6,7 +6,7 @@ subType: polity
 description: "A peaceful forest people of western Dúnavarre, perhaps two thousand strong, who keep the old woods of Teilvari on the edge of Seirasto and are losing a war the Order of the Just Blade has waged on them since about 694 AF."
 tags: [tribe]
 data:
-  culture: aelwythanclt
+  culture: seilvriclt
   templatePriority: null
   demonym: Seilvri
   epithet: null
@@ -37,7 +37,7 @@ data:
   parents: []
   relations: {kingdmdnvr: nemesis, justbladeordr: nemesis}
   packFolder: eilwith
-sohl: {system: {commonSkills: [aelwthlng]}}
+sohl: {system: {commonSkills: [peshtarilng]}}
 
 # terran_analog: "The Britons of the woods and hills under the Saxon settlement, a people pushed back from their valleys by a stronger neighbor; names take a soft Welsh-like shape without copying Welsh words."
 ---
@@ -66,7 +66,7 @@ Before the war the Seilvri held the wooded valleys between Dúnavarre's estates 
 
 ## History {#history}
 
-The Seilvri held their valleys before Dúnavarre's first estate was cut from them, by their own telling and by the kingdom's oldest charters, which grant land "to the edge of the Seilvri woods." Dúnavarre traded with them for centuries. In about 694 AF the Synod declared them a danger to the island, and the Order took the field. At the turn of the year about 703 the Order trapped several thousand of the people in [[place-hushwood|the Hushwood]], the oldest of their woods and the ground of their dead, and killed them in three days. The survivors went west into Teilvari, and the Order has followed them there.
+The Seilvri descend from Peshtar clans who came south into these woods long before the realms, and their speech and rites have grown into their own. They held their valleys before Dúnavarre's first estate was cut from them, by their own telling and by the kingdom's oldest charters, which grant land "to the edge of the Seilvri woods." Dúnavarre traded with them for centuries. In about 694 AF the Synod declared them a danger to the island, and the Order took the field. At the turn of the year about 703 the Order trapped several thousand of the people in [[place-hushwood|the Hushwood]], the oldest of their woods and the ground of their dead, and killed them in three days. The survivors went west into Teilvari, and the Order has followed them there.
 
 ## The Present Pressure {#present}
 
@@ -80,7 +80,7 @@ The households gather at the turn of each season in a clearing in the heart of T
 
 ## The Names of the People
 
-Seilvri names are their own, and no Eilwìthi element builds them. They run to two or three syllables and favor _v_, _l_, _r_, _n_, _w_ and _s_, the vowel groups _ei_ and _ai_, and the clusters _lv_, _lw_ and _vr_ inside a word. Women's names end in _-a_, men's in _-ir_ or _-an_, and the names of woods and places in _-ri_. They avoid _th_, _k_, _g_ and _sh_, and the endings _-e_ and _-el_ of the Élavendri the kingdom's court speaks. A Seilvri carries one name and is known, among strangers, by the clearing of their household.
+Seilvri names are shaped in the softest way of [[skill-peshtarilng|Peshtari]], and no Eilwìthi element builds them. They run to two or three syllables and favor _v_, _l_, _r_, _n_, _w_ and _s_, the vowel groups _ei_ and _ai_, and the clusters _lv_, _lw_ and _vr_ inside a word. Women's names end in _-a_, men's in _-ir_ or _-an_, and the names of woods and places in _-ri_. They avoid _th_, _k_, _g_ and _sh_, and the endings _-e_ and _-el_ of the Élavendri the kingdom's court speaks. A Seilvri carries one name and is known, among strangers, by the clearing of their household.
 
 ## Hooks {#hooks}
 
@@ -89,6 +89,9 @@ Seilvri names are their own, and no Eilwìthi element builds them. They run to t
 - **The road.** The Order is buying axes, oxen and labor for this summer's stretch of road, and pays well for scouts who know the forest edge.
 
 ## See Also {#see-also}
+
+[[lore-seilvriclt|Seilvri]]
+: the culture: the clearings, the peace and the rite of three nights
 
 [[place-teilvari|Teilvari]]
 : the woods the people keep

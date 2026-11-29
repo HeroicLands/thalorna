@@ -3,10 +3,10 @@ shortcode: durrask
 name: {full: The Durrask, en: [Durrask]}
 type: affiliation
 subType: polity
-description: "The warlike hill people of the Thornwold, between Lake Eilìssa's south-western shore and Seirasto, who keep a count of every death the lowlands owe them and raid Aldorath, Dúnavarre and Ondareth without end to settle it."
+description: "The warlike forest people of the Thornwold, between Lake Eilìssa's south-western shore and Seirasto, who keep a count of every death the lowlands owe them and raid Aldorath, Dúnavarre and Ondareth without end to settle it."
 tags: [tribe]
 data:
-  culture: aelwythanclt
+  culture: durraskclt
   templatePriority: null
   demonym: Durrask
   epithet: null
@@ -43,12 +43,12 @@ data:
   parents: []
   relations: {kngdmldrth: nemesis, kingdmdnvr: nemesis, repblcndrth: nemesis}
   packFolder: eilwith
-sohl: {system: {commonSkills: [aelwthlng]}}
+sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 
 ## Overview {#overview}
 
-**The Durrask** (_DOOR-rask_) are a hill people of [[place-thornwold|the Thornwold]], the rough upland between the south-western shore of [[place-eilissa|Lake Eilìssa]] and the edge of [[place-hallowwood|Seirasto]]. About nine thousand of them live in walled steads of a few households on the ridges, herd cattle and pigs in the oak copses, hunt, and raid. They are of the same forest stock as [[lore-peshtarclans|the Peshtar]] and have no dealings with them.
+**The Durrask** (_DOOR-rask_) are a forest people of [[place-thornwold|the Thornwold]], the rough wooded upland between the south-western shore of [[place-eilissa|Lake Eilìssa]] and the edge of [[place-hallowwood|Seirasto]]. About nine thousand of them live in walled steads of a few households on the ridges above the oak folds, herd cattle and pigs in the oakwoods, hunt, and raid. They descend from [[lore-peshtarclans|the Peshtar]] and have no dealings with them.
 
 They are at war with every realm they can reach, and they always have been. Their raiders take cattle, horses and grain from [[affiliation-kngdmldrth|Aldorath]]'s lake-shore manors, from the eastern upland grazing of [[affiliation-repblcndrth|Ondareth]] and the horse-runs of the Highlands, and from [[affiliation-kingdmdnvr|Dúnavarre]]'s western estates, and every killing a realm answers with goes into the Durrask's count.
 
@@ -76,7 +76,7 @@ The Thornwold is gorse and thorn on the ridges, oak in the folds and bog in the 
 
 ## History {#history}
 
-The Durrask descend from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kingshollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Grey Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
+The Durrask descend from Peshtar clans who went south into the Thornwold, and through them from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kingshollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Grey Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
 
 Kadrum was first sworn War-Leader at the autumn fire of 717.
 
@@ -94,7 +94,7 @@ The steads gather each autumn at the largest of the hill ramparts, a ring of ear
 
 ## The Names of the People
 
-Durrask speech is its own, and no [[skill-aelwthlng|Eilwìthi]] element builds its names. Its words are short and hard: mostly one or two syllables, closed on _k_, _d_, _m_, _r_ or _sk_. The vowels _u_ and _a_ lead and _o_ follows, and _e_ and _i_ are rare. The consonants it favors are _d_, _r_, _k_, _s_, _h_ and _m_, often doubled. Men's names end in _-um_, _-ud_ or _-osk_, women's in _-ka_ or _-ra_, and the people's own name in _-ask_. It leaves out the soft _dh_ and _gh_ and the _-ar_ endings of the Peshtar, and _v_, _w_, _z_, _th_ and the glides. A Durrask carries one name and is known among strangers by the stead.
+The Durrask speak the hardest way of [[skill-peshtarilng|Peshtari]], and no [[skill-aelwthlng|Eilwìthi]] element builds their names. Their words are short and hard: mostly one or two syllables, closed on _k_, _d_, _m_, _r_ or _sk_. The vowels _u_ and _a_ lead and _o_ follows, and _e_ and _i_ are rare. The consonants it favors are _d_, _r_, _k_, _s_, _h_ and _m_, often doubled. Men's names end in _-um_, _-ud_ or _-osk_, women's in _-ka_ or _-ra_, and the people's own name in _-ask_. It leaves out the soft _dh_ and _gh_ and the _-ar_ endings of the Peshtar, and _v_, _w_, _z_, _th_ and the glides. A Durrask carries one name and is known among strangers by the stead.
 
 ## Hooks {#hooks}
 
@@ -109,6 +109,9 @@ Durrask speech is its own, and no [[skill-aelwthlng|Eilwìthi]] element builds i
 
 [[being-kadrum|Kadrum]]
 : the War-Leader
+
+[[lore-durraskclt|Durrask]]
+: the culture: the steads, the count and the dead who wait
 
 [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] · [[affiliation-repblcndrth|Republic of Ondareth]]
 : the three realms the Durrask raid

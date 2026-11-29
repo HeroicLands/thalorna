@@ -11,7 +11,7 @@ data:
   archetypes: [skirmisher, woodsman]
   occupation: War-Leader of the Bradhar
   lore: []
-  culture: aelwythanclt
+  culture: bradharclt
   homes: [highwood]
   affiliations: {bradhar: {rank: 2, office: War-Leader}}
   socialTies: {being-godstanhrdl: nemesis, being-alfmundkrtn: rival, being-bronnakh: rival}

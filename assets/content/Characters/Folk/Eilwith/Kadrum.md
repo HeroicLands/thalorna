@@ -11,7 +11,7 @@ data:
   archetypes: [warrior, skirmisher]
   occupation: War-Leader of the Durrask
   lore: []
-  culture: aelwythanclt
+  culture: durraskclt
   homes: [thornwold]
   affiliations: {durrask: {rank: 2, office: War-Leader}}
   socialTies:

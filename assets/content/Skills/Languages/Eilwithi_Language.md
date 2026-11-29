@@ -4461,8 +4461,6 @@ data:
     - name: Teilvari
       kind: place
       why: A Seilvri name for the forest the people keep; no Eilwìthi element builds it.
-    - {name: Neilwa, kind: given, why: A Seilvri name; no Eilwìthi element builds it.}
-    - {name: Arvanir, kind: given, why: A Seilvri name; no Eilwìthi element builds it.}
     - name: Velisande
       kind: given
       why: "An Élavendri-form name, borne by a Dúnavarran of the Synod's court."
@@ -4585,12 +4583,8 @@ data:
     - {name: Brambledene, kind: place, built: [bramble, dene]}
     - {name: Grimfold, kind: place, built: [grim, fold]}
     - {name: Koldfell, kind: place, built: [kold, fell]}
-    - {name: Bronnakh, kind: given, why: A Peshtar name; no Eilwìthi element builds it.}
-    - {name: Taskain, kind: given, why: A Peshtar name; no Eilwìthi element builds it.}
-    - {name: Sennog, kind: given, why: A Peshtar name; no Eilwìthi element builds it.}
     - {name: Gorlen, kind: given, why: A Peshtar name; no Eilwìthi element builds it.}
     - {name: Brodet, kind: given, why: A Peshtar name; no Eilwìthi element builds it.}
-    - {name: Kadrum, kind: given, why: A Durrask name; no Eilwìthi element builds it.}
     - {name: Davrim, kind: given, why: A Vardain given name; no Eilwìthi element builds it.}
     - {name: Kessa, kind: given, why: A Vardain given name; no Eilwìthi element builds it.}
     - {name: Brenik, kind: given, why: A Vardain given name; no Eilwìthi element builds it.}

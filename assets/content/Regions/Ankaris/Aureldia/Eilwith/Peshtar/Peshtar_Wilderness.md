@@ -98,8 +98,8 @@ and disposition, sharing chiefly the fact that no realm's writ reaches them. Alo
 and the north-west the tribes are principally herders, fishers and hunters, and their dealings with the
 settled realms are intermittent, wary and mostly commercial.
 
-Beyond Peshtar proper live two more tribal peoples. The Durrask keep walled
-steads in the thorn-grown hills of the Thornwold, south of the lake, and are
+Beyond Peshtar proper live two more tribal peoples, both descended from Peshtar clans who went south. The Durrask keep walled
+steads on the ridges of the Thornwold, south of the lake, and live in its oak folds, and are
 markedly **more warlike** than the northern tribes—they raid, they are raided, and they have long
 memories about which is owed—and the settled realms treat the Thornwold's margins as frontier rather
 than as border. The Seilvri keep the old forest of [[place-teilvari|Teilvari]]
@@ -127,13 +127,13 @@ The lowland realms use the word _barbarian_ for all of them indiscriminately.
 ## The Three Tribes {#realms}
 
 [[affiliation-kelgar|The Kelgar]]
-: about twenty-two thousand cattle people in [[place-stormwood|the Stormwood]], the eastern forest against Stormveld's plain.
+: about twenty-two thousand mounted raiders and cattle people in [[place-stormwood|the Stormwood]], the eastern forest against Stormveld's plain.
 
 [[affiliation-bradhar|The Bradhar]]
-: about twenty-four thousand hunters and herders in [[place-highwood|the Highwood]], the pine highlands above Ondareth's frontier.
+: about twenty-four thousand horse-breeders and hunters in [[place-highwood|the Highwood]], the pine highlands above Ondareth's frontier.
 
 [[affiliation-lonagar|The Lonagar]]
-: about seventeen thousand herders and fishers on [[place-nordmoor|the Nordmoor]], the cliff coast of the north and north-west.
+: about seventeen thousand forest people of the wooded folds of [[place-nordmoor|the Nordmoor]], herders and fishers of the cliff coast of the north and north-west.
 
 ## Places {#places}
 

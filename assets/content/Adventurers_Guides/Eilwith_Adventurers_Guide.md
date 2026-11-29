@@ -84,6 +84,7 @@ The common people of Eilwìth keep their customs in a few works, each tied to a 
 
 - [[place-eilwith|Eilwìth]] for the island, its elder kingdom, its peoples and the Synod
 - [[lore-aelwythanclt|The Eilwìthans]] for parochialism, the land and what a person owes
+- [[lore-kelgarclt|The Kelgar]], [[lore-bradharclt|the Bradhar]], [[lore-lonagarclt|the Lonagar]], [[lore-durraskclt|the Durrask]] and [[lore-seilvriclt|the Seilvri]] for the island's tribal peoples, each with a way of life of its own
 - [[place-ravenmoor|Ravenmoor]] and [[affiliation-kingdmdnvr|Dúnavarre]] for the compulsory call and how the Synod enforces it
 - [[affiliation-kngdmldrth|Aldorath]], [[affiliation-repblcndrth|Ondareth]] and [[affiliation-jrldmstrmvld|Stormveld]] for the other realms
 - [[place-vardainvalleys|The Vardain Valleys]] and [[place-hallowwood|Seirasto]] for the island's elder neighbors

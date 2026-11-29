@@ -117,6 +117,8 @@ export const SOURCES = {
     "skill-okharclng": ["tamazight", "hausa"],
     // The word lists hold no mohawk or seneca list, so an Osetakona coinage is checked by reading.
     "skill-osetakonalng": ["mohawk", "seneca"],
+    // Irish writes no k and no v, so most Peshtari words cannot meet an Irish one.
+    "skill-peshtarilng": ["irish", "old-irish"],
     "skill-provnzlng": ["occitan", "galician", "portuguese"],
     // The word lists hold no chumash list, so a Shuqash coinage is checked by reading.
     "skill-shuqashlng": ["barbareno-chumash", "ventureno-chumash"],

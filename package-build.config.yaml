@@ -34,6 +34,7 @@ languages:
     okha: { tag: art-x-okha, note: skill-okharclng }
     oset: { tag: art-x-oset, note: skill-osetakonalng }
     oske: { tag: art-x-oske, note: skill-osketlng }
+    pesh: { tag: art-x-pesh, note: skill-peshtarilng }
     prov: { tag: art-x-prov, note: skill-provnzlng }
     shuq: { tag: art-x-shuq, note: skill-shuqashlng }
     sina: { tag: art-x-sina, note: skill-senalilng }
@@ -119,19 +120,19 @@ pdf:
           contents:
               - sectionName: Introduction
                 contents:
-                    - filter: type = 'doc' AND subType = 'settingguide' AND data.culture = 'thalorna-note-lore-aelwythanclt'
+                    - filter: type = 'doc' AND subType = 'settingguide' AND data.culture IN ('thalorna-note-lore-aelwythanclt', 'thalorna-note-lore-kelgarclt', 'thalorna-note-lore-bradharclt', 'thalorna-note-lore-lonagarclt', 'thalorna-note-lore-durraskclt', 'thalorna-note-lore-seilvriclt')
               - sectionName: Places
                 contents:
-                    - filter: type = 'place' AND data.culture = 'thalorna-note-lore-aelwythanclt'
+                    - filter: type = 'place' AND data.culture IN ('thalorna-note-lore-aelwythanclt', 'thalorna-note-lore-kelgarclt', 'thalorna-note-lore-bradharclt', 'thalorna-note-lore-lonagarclt', 'thalorna-note-lore-durraskclt', 'thalorna-note-lore-seilvriclt')
               - sectionName: Affiliations
                 contents:
-                    - filter: type = 'affiliation' AND data.culture = 'thalorna-note-lore-aelwythanclt'
+                    - filter: type = 'affiliation' AND data.culture IN ('thalorna-note-lore-aelwythanclt', 'thalorna-note-lore-kelgarclt', 'thalorna-note-lore-bradharclt', 'thalorna-note-lore-lonagarclt', 'thalorna-note-lore-durraskclt', 'thalorna-note-lore-seilvriclt')
               - sectionName: People
                 contents:
-                    - filter: type = 'being' AND data.culture = 'thalorna-note-lore-aelwythanclt'
+                    - filter: type = 'being' AND data.culture IN ('thalorna-note-lore-aelwythanclt', 'thalorna-note-lore-kelgarclt', 'thalorna-note-lore-bradharclt', 'thalorna-note-lore-lonagarclt', 'thalorna-note-lore-durraskclt', 'thalorna-note-lore-seilvriclt')
               - sectionName: Lore
                 contents:
-                    - filter: type = 'lore' AND data.culture = 'thalorna-note-lore-aelwythanclt'
+                    - filter: type = 'lore' AND data.culture IN ('thalorna-note-lore-aelwythanclt', 'thalorna-note-lore-kelgarclt', 'thalorna-note-lore-bradharclt', 'thalorna-note-lore-lonagarclt', 'thalorna-note-lore-durraskclt', 'thalorna-note-lore-seilvriclt')
         - id: aukhelathu
           title: Au'Khelathu
           abbreviation: "Khel."

@@ -11,7 +11,7 @@ data:
   archetypes: [mariner, trader]
   occupation: War-Leader of the Lonagar
   lore: []
-  culture: aelwythanclt
+  culture: lonagarclt
   homes: [nordmoor]
   affiliations: {lonagar: {rank: 2, office: War-Leader}}
   socialTies:

@@ -3,10 +3,10 @@ shortcode: bradhar
 name: {full: The Bradhar, en: [Bradhar]}
 type: affiliation
 subType: polity
-description: "The hunting and herding tribe of the Highwood, the pine highlands of the southern Peshtar Wilderness, which has raided Ondareth's northern frontier for as long as the republic has stood and burned two of the legion's watch-burgs north of Kaermouth in the autumn of 719."
+description: "The horse-breeding tribe of the Highwood, the pine highlands of the southern Peshtar Wilderness, which has raided Ondareth's northern frontier for as long as the republic has stood and burned two of the legion's watch-burgs north of Kaermouth in the autumn of 719."
 tags: [tribe]
 data:
-  culture: aelwythanclt
+  culture: bradharclt
   templatePriority: null
   demonym: Bradhar
   epithet: null
@@ -43,12 +43,12 @@ data:
   parents: []
   relations: {repblcndrth: nemesis, kelgar: rival, lonagar: unaligned}
   packFolder: eilwith
-sohl: {system: {commonSkills: [aelwthlng]}}
+sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 
 ## Overview {#overview}
 
-**The Bradhar** (_BRAH-dhar_) are the largest of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-four thousand people in some forty clans in [[place-highwood|the Highwood]], the pine highlands of the southern [[place-pshtrwldrns|Peshtar Wilderness]]. They hunt deer and boar in the pines, run sheep and goats on the high moor, and keep a few cattle in the sheltered glens. Their shamans hold [Vharoth]{.name data-type="lore/deity"}, the hunter of the high moor, first of the gods, and their war-leaders swear by him.
+**The Bradhar** (_BRAH-dhar_) are the largest of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-four thousand people in some forty clans in [[place-highwood|the Highwood]], the pine highlands of the southern [[place-pshtrwldrns|Peshtar Wilderness]]. They are horse-people: their herds of moor horses run on the open heights above the pines, and a clan's standing is reckoned in mares. They hunt deer and boar from the saddle on the moor and on foot in the pines, run sheep and goats behind the horses, and keep a few cattle in the sheltered glens. Their shamans hold [Vharoth]{.name data-type="lore/deity"}, the hunter of the high moor, first of the gods, and their war-leaders swear by him.
 
 Their country comes down to the frontier of the [[affiliation-repblcndrth|Republic of Ondareth]] at [[place-kaermouth|Kaermouth]], and the Bradhar have raided across it for as long as the republic has stood.
 
@@ -105,3 +105,6 @@ The Bradhar gather on a bare shoulder of moor above the pines, at a ring of ston
 
 [[being-taskain|Taskain]]
 : the War-Leader
+
+[[lore-bradharclt|Bradhar]]
+: the culture: the herds, the winter hunt and the dead who ride

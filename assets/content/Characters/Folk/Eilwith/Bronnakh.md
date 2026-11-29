@@ -11,7 +11,7 @@ data:
   archetypes: [warrior, woodsman]
   occupation: War-Leader of the Kelgar
   lore: []
-  culture: aelwythanclt
+  culture: kelgarclt
   homes: [stormwood]
   affiliations: {kelgar: {rank: 2, office: War-Leader}}
   socialTies:

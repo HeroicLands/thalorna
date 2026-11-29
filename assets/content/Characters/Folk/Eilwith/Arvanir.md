@@ -11,7 +11,7 @@ data:
   archetypes: [skirmisher, woodsman]
   occupation: War-Leader of the Seilvri
   lore: []
-  culture: aelwythanclt
+  culture: seilvriclt
   homes: [teilvari]
   affiliations: {saelvri: {rank: 1, office: War-Leader}}
   socialTies: {being-neilwa: patron, being-merraddovvrn: nemesis, being-orvandkthvl: nemesis}

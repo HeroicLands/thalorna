@@ -48,7 +48,7 @@ behind it.
 
 **The middle** belongs to no realm. [[place-cntrlhghlnds|The Central Highlands]] rise between Ondareth and
 the lake's western shore, and south of the lake they fall into [[place-thornwold|the Thornwold]], the
-thorn-grown hill country of the [[affiliation-durrask|Durrask]], who raid every realm they can reach.
+thorn ridges and oak folds of the forest-dwelling [[affiliation-durrask|Durrask]], who raid every realm they can reach.
 
 **The south coast**, between Ondareth and Dúnavarre, is [[place-hallowwood|Seirasto]]—deep
 fae forest where the [[lore-flksenali|Senali]] of Eilwìth live, and which does not welcome visitors.
@@ -300,7 +300,7 @@ They fall into several groups, and the Vardain are not a tribe and should not be
 The **tribal peoples**—about a tenth of the island—live outside every realm, in the
 Peshtar Wilderness across the north-west and much of the northern coast, in the Thornwold,
 and in the old woods of western Dúnavarre. The lowland realms
-call all of them barbarians. The Durrask of the Thornwold are
+call all of them barbarians. All of them descend from Peshtar clans, and each keeps a culture of its own. The Durrask of the Thornwold are
 markedly more warlike than the northern tribes, and the settled realms treat the Thornwold's margins as
 frontier rather than border. The Seilvri of western Dúnavarre are a peaceful people, and the war in
 their forest is the Synod's.
