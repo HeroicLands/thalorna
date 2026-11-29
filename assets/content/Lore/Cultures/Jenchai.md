@@ -221,6 +221,12 @@ The sin is the [[lore-empseatwar|War of the Empty Seat]] (709–712 AF). The hou
 [[skill-jurthatlng#lexicon|Jurthati Lexicon]]
 : the words in their native and learned readings
 
+[[lore-straitverse|A Verse of the Eastern Strait]]
+: a counted verse of the crossing of the strait
+
+[[lore-tsaigenverse|A Verse of the Forge of Tsaigen]]
+: a counted verse of the swordsmiths' forge-yard on the iron mountain
+
 ## Glossary {#glossary}
 
 The full dictionary is in the [[skill-jurthatlng#lexicon|Jurthati Language note]].

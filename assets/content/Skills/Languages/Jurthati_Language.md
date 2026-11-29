@@ -1128,7 +1128,7 @@ data:
       field: Houses and granted names
       gloss: "Iron Peak, a mountain of the Nine, and the great lord's house named for it"
       source: {kind: coined}
-      built: [tsui, "-jai"]
+      native: [{text: 󱀑󱀆, enc: jurttengchouenc}]
     - form: shuiwojai
       class: name
       field: Houses and granted names
@@ -2311,7 +2311,7 @@ data:
       field: "Needs and common things"
       gloss: "a sail-blade; the war junk"
       source: {kind: coined}
-      built: [ri, ja]
+      native: [{text: 󱃆󱀮, enc: jurttengchouenc}]
     - form: hei
       class: n
       field: Senses and passions
