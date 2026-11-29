@@ -55,6 +55,12 @@ The watch stands at its morning posts, waiting for its lord's word. Each one ros
 
 By the pass road through the Flarnfjall, a day's climb above the last summer pasture, and then by a switchback track up the spur to the gatehouse. The workings under the fortress run through the mountain, and an old haulage tunnel carries ore down from them to a sledge-road on the far side of the pass, below the snow line. Late in the year, snow closes the pass road behind a party that goes up.
 
+## The Present {#present}
+
+From the pass road, Vruthborg looks like a hold in good order, because its chimney smokes through the worst of the winter. Close to, the gate is unbarred and warm under the hand in snow that freezes a man's breath, a hammer strikes slowly in the foundry and the household's drengir stand rimed with ice on the wall-walk and in the courtyard, every one facing the foundry.
+
+The valley has its own telling. The district calls the jarl Brildorv the Ashen Jarl, and says the smoke is his household still burning. The district's officer has not gone up to ask why the tally has not come down, the miners of [[place-skulfheim|Skulfheim]] say the Vruthborg workings knock back every time, and travelers on the pass road pass under the spur quickly. The north credits any stranger who teaches a dying man a way not to die to the [[affiliation-nghtwghtcncl|Nightwight Council]].
+
 ## See Also {#see-also}
 
 [[scenario-furnaceashnjarl|The Furnace of the Ashen Jarl]]

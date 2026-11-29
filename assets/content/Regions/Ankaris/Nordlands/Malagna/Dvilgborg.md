@@ -27,6 +27,10 @@ Land
 Master-at-Arms
 : Gnaldurthann Solvargur, who answers for drill, kit and the watch.
 
+## The Present {#present}
+
+Dvilgborg keeps its watch through the night. The garrison holds its height in [[place-malagna|Malagna]] under the crown at [[place-gnarthborg|Gnarthborg]], and recruits answer to the Master-at-Arms, [[being-gnldrthnslvrgr|Gnaldurthann Solvargur]], for drill, kit and every watch kept or missed.
+
 ## See Also {#see-also}
 
 [[being-gnldrthnslvrgr|Gnaldurthann Solvargur]]

@@ -12,6 +12,10 @@ The **Shield-Hall** stands at the heart of [[place-vrathavan|Vrathavan]]. The ho
 
 She is renowned for her victories in the shield-wall and has trained generations of warriors. Her word is law in the settlement.
 
+## The Present {#present}
+
+The Shield-Hall is where the crews of [[place-vrathavan|Vrathavan]] seal their honor-bonds, and it is where the town's most distinguished shield-maiden holds court. Her word is law in the settlement, and a crew that wants a bond sealed comes to her hall for it.
+
 ## See Also {#see-also}
 
 [[place-vrathavan|Vrathavan]]

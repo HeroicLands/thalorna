@@ -52,6 +52,12 @@ The people of Vithgard are renowned for whaling and seal-hunting, and the hunts 
 [[place-snilthborg|Snilthborg]], [[place-inthstead|Inthstead]], [[place-askholm|Askholm]] and [[place-isdal|Isdal]]
 : the barracks, the border steading, the skerry and the empty dale.
 
+## The Present {#present}
+
+Vithgard lives by its two seasons. In the brief summer the light does not set, and fishing, hunting and trading run at a frantic pace to stock the winter. In the dark months communities turn inward and live on stored provisions, hunting skills and the warmth of the longhouse.
+
+The sea routes along the coast join the scattered settlements. The royal hall at [[place-thrunborg|Thrunborg]] draws the hersvaldar for the winter, the ting sits at [[place-logstead|Logstead]], and the whale-oil and ivory of the whalers and carvers leave for southern markets.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

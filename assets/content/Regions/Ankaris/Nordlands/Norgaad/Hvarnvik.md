@@ -29,6 +29,12 @@ Hvarnvík's tension is the ordinary one of a place whose value is seasonal and w
 
 Fishers here tell two tales of the sea: an island that rises without birds and takes a boat down with it when it dives, and a thumb tucked under when the Ten of the [[affiliation-asguardian|Asguardian Pantheon]] are counted at [[lore-sumarmal|Somarmál]]. [[lore-nrgadhstry|Histories and Legends of Norgaad]] records both, and neither adds an eleventh god to the Ten.
 
+## The Present {#present}
+
+Hvarnvík is a winter harbor. While ice locks every other bay in [[place-norgaad|Norgaad]], a harbor-reeve posted for the cold months keeps the lane open for the cargoes the inland mines need to move, and [[being-knlthrnhfrngr|Knalthrinna Hafringur]] hauls in winter what the frozen rivers elsewhere cannot carry.
+
+The village is watched hard in the cold months and left to its own fishing in the rest of the year, and the hersvald's visits thin out when the winter work is heaviest. At [[lore-sumarmal|Somarmál]] its fishers row out to [[place-glurvholm|Glurvholm]] with the year's first catch.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]

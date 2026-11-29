@@ -33,6 +33,12 @@ Vrathavan is foremost a military settlement, though commerce follows strength. T
 
 A smith of Vrathavan is the center of one of the kingdom's grimmer tales, of a guard made from iron plates and human bones in the [[lore-stormveldtkn|Stormveld year]], while much of the fleet was away ([[lore-nrgadhstry|Histories and Legends of Norgaad]] has the account).
 
+## The Present {#present}
+
+Vrathavan is a garrison harbor in every season. The bells sound dawn and dusk from the watchtowers, the garrison of professional warriors drills, and young fighters from across [[place-norgaad|Norgaad]] arrive hoping to earn a seat in a raider's crew. Longships are repaired and provisioned, crews recruit for the summer raids and tribute comes in from the outlying settlements, while the smithies work day and night.
+
+Honor-bonds between crews are sealed in [[place-shieldhall|the Shield-Hall]], where the shield-maiden's word is law. The coast beyond the headlands belongs to the town's dead, since the crews raise their stones for the drowned on the black cape along the coast.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]

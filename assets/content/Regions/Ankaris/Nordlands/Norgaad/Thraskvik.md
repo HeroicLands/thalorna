@@ -25,6 +25,12 @@ Thraskvík is a port town on the coast of [[place-norgaad|Norgaad]], counted amo
 
 The town's standing rests on those families, and a renowned yard passes its craft down the line from parent to child. Children of the yards learn to shape a strake before they learn their letters, and a yard measures its pride in the hulls it built that are still sailing. Not every child stays. [[being-vrthmylfrhr|Vrathmil Firehair]] was the son of one of Thraskvík's renowned shipwright families and trained in the craft from a young age, until the arcane drew him away from the yard, for all his family's pride in their trade.
 
+## The Present {#present}
+
+The yards of Thraskvík are the town. Each renowned shipwright family builds on the strand and passes the craft to its children, who learn to shape a strake before they learn their letters, and the hulls the yards launch are the longships the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] is known for. A yard measures its pride in the hulls it built that are still sailing.
+
+Not every child works the adze. [[being-vrthmylfrhr|Vrathmil Firehair]], the son of one of the renowned yards, follows the arcane and not the family craft, and the yard keeps its pride in its trade.
+
 ## See Also {#see-also}
 
 [[place-norgaad|Norgaad]]

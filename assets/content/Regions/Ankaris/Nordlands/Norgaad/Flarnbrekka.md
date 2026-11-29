@@ -27,6 +27,12 @@ No hersvald keeps a permanent hall at this altitude. The district's officer come
 
 Flarnbrekka's real argument is with the calendar, not with any neighbor. The frost that splits stone for the settlement also closes its one road for months at a stretch, and ore mined in a good season is worth nothing until the pass opens enough to carry it down. A tale of the camp, in which nine dead kin return after a sickness and sit silent at the hearth until a [[affiliation-eidhond|Sworn Hand]] hears them at the door, is told in [[lore-nrgadhstry|Histories and Legends of Norgaad]].
 
+## The Present {#present}
+
+Flarnbrekka works its mountainside in the order the frost allows: fire, then water, then wait. The camp is a small one beside the great workings that give [[place-norgaad|Norgaad]]'s mines their name, and its season is ruled by the pass. Ore mined in a good season sits at the camp until the road opens enough to carry it down.
+
+Twice a year the district's officer climbs from the valley to weigh the ore against what the king's smiths at [[place-asgarthul|Asgarthul]] are owed. Between his visits the council of elders settles any claim on a vein, and [[being-dagmrskaald|Ralthvir the Skald]] keeps the winter hearth with the camp's cold hospitality in his verse.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]

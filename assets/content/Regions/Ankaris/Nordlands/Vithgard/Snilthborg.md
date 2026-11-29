@@ -33,6 +33,12 @@ Trains
 Sword-master
 : Glarvorv Mirvaruk.
 
+## The Present {#present}
+
+Snilthborg takes in the sons who have no claim to their families' holdings and sends out warriors-for-hire. The regime is brutal by design, and the sword-master [[being-glarvorvmirv|Glarvorv Mirvaruk]] runs it. Not every boy survives.
+
+The fortress carries marks on those who left it. [[being-thrldrvvrnhm|Thraldorv Vornheim]], who now guards merchants at [[place-dvarnvik|Dvarnvík]], says in one short answer that it took what was soft. The death of his brother in training remains a grievance against the place, and any young warrior who turned up in Vithgard's settlements claiming to be that brother would send an inquiry back to Snilthborg.
+
 ## See Also {#see-also}
 
 [[being-thrldrvvrnhm|Thraldorv Vornheim]]

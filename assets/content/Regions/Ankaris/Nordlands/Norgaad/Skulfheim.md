@@ -26,6 +26,12 @@ The knock is the first thing a new hand learns at Skulfheim and the last thing a
 
 The same lore reaches the saddle on the upper road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]]. A great stone there has gathered cloaks, left for travelers the mountains took. Some are for men of the king's brother's expedition, which went up that road thirty-two years ago seeking mithral. The king's brother and most of his forty companions never came back, and memorial stones on the upper road name some of the lost. Mountain lore holds that the great stones are the walking remnants of [[lore-hrimthurspr|Hrimthur]], the Rime-Giant. The memorials and the miners' caution stand without proving it.
 
+## The Present {#present}
+
+Every shift at Skulfheim begins at the timber. A hand raps the roof-prop of the gallery, waits for the mountain's answer and goes in only when none comes, and a new hand learns the habit before anything else.
+
+The upper road toward the [[place-shtrdpks|Shattered Peaks]] is part of the place's ground. Travelers who climb it leave cloaks at the great stone on the saddle for the people the mountains took, and the memorial stones along it name some of the lost.
+
 ## See Also {#see-also}
 
 [[lore-thursaett|Thursaett]]

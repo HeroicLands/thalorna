@@ -22,6 +22,12 @@ The pilgrimage that leads to it is [The Walk to Holafell]{.name data-type="lore/
 
 The Giant's Children at Holafell tell the famine of [[lore-threewinters|the Three Winters]] differently from the halls below. In their account a predecessor failed to keep the wound open, and winter did not end until the next elder cut it again. That is their explanation of the famine and not an attested cause of it; the valley halls remember failed harvests, deaths and disputed acts without accepting the Children's claim. A visitor who repeats the Holafell telling at a valley hearth starts an argument.
 
+## The Present {#present}
+
+Holafell stands bare for most of the year and fills at the turn of winter. Pilgrims make [The Walk to Holafell]{.name data-type="lore/custom"} on foot by the high ground, the adherent whom the Holafell faction has put forward cuts into the rock, and the members of [[affiliation-thursborn|the Giant's Children]] who have made the journey stand by to watch [[lore-renewalwound|the Renewal of the Wound]]. The Children hold their senior initiations here in the same season.
+
+The Children's account of [[lore-threewinters|the Three Winters]] belongs to the hill too. A visitor who repeats it at a valley hearth starts an argument, because the halls below keep their own account of the famine.
+
 ## See Also {#see-also}
 
 [[affiliation-hrimthur|Faith of Hrimthur]]

@@ -36,6 +36,10 @@ People
 Holds
 : the royal hall, the garrison and the winter markets.
 
+## The Present {#present}
+
+With the first snow the kingdom's hersvaldar come within the walls of Thrunborg for the long dark. The king's hall stands in the middle of the town, the garrison holds the gate against the ice-choked coast, and the ting's business is done by firelight with cloaks kept on. The velvur read the season's portents for the year ahead, and the winter markets draw traders from across [[place-vithgard|Vithgard]]'s scattered settlements.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

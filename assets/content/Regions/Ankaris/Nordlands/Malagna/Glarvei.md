@@ -25,6 +25,10 @@ For the past decade every roof on Hvilgthann's holdings has been thatched by one
 
 The island's name describes the water around it on a still day: _glarv-_, light lying flat on water, set before the generic for an island.
 
+## The Present {#present}
+
+Glarvei is held by its hersvald for the king, and its men muster under him. [[being-hvilgthanngl|Hvilgthann Glarvidrok]] stewards what he can afford, and his pride is the roofs of his holdings. [[being-hrndrndrknt|Hrandrinna Drekanótt]] crosses from [[place-hvalgvik|Hvalgvík]] each season to thatch them, and he counts her among his most reliable people. Nothing on the island comes from the mainland quickly, so a roof that holds through a Malagna winter matters more here than ashore.
+
 ## See Also {#see-also}
 
 [[place-malagna|Malagna]]

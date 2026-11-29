@@ -29,6 +29,12 @@ The valley's quarrel with the wider kingdom is the reckoning-post's authority ag
 
 Hnarvdal's fell is the setting of the kingdom's best-known tale of a seer. **Velva [Aldurhildur]{.name data-type="being/npc"}**, the story says, vanished into the fell as a child and came back seven winters later with older words and a seer's knowledge. Some say hidden folk kept her and that a hearth-woman in the mountain taught her. The tale explains why Vithgard seeks her sight; it does not establish a public path into the fell. [[lore-vthgdhstry|Histories and Legends of Vithgard]] tells it.
 
+## The Present {#present}
+
+Hnarvdal keeps the count. When two jarls disagree how many winters have passed since an oath was sworn, the king's reeve sends to the valley, and the elders read the year off the reckoning-post. The valley holds to the notch against any reeve who wants a year dated differently, because a kingdom that cannot agree what year it is loses more than the valley does by insisting.
+
+Through the polar night [[being-althyndeldskr|Althinda Eldskari]]'s chandlery supplies the tallow lights, and the post's notch is what the valley trusts to say when the dark ends. No hersvald keeps a hall here, and the valley answers to the one at [[place-dvarnvik|Dvarnvík]]. The fell above it carries the tale of Velva [Aldurhildur]{.name data-type="being/npc"}, which [[lore-vthgdhstry|Histories and Legends of Vithgard]] tells.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

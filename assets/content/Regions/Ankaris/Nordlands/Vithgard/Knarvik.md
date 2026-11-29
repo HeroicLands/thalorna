@@ -25,6 +25,12 @@ A hersvald holds the district, and a skipstjori answers to him for the town's ow
 
 Knarvík's standing tension is with the ships' owners and not with the crown. A repair that takes longer than a captain wants to wait costs the yard its reputation for one job and its custom for the next ten, and the yardmasters argue constantly with a hersvald who would rather see every hull patched fast than patched well.
 
+## The Present {#present}
+
+Knarvík is a yard harbor. Skippers bring ribs and strakes to be reinforced before a whaling run or a winter crossing, and a joint cut here is known to hold under ice-pressure. The slipways and timber-yards crowd the frontage, and most of the townsfolk keep some skill at arms beside their craft, since no trade here is safe from the levy.
+
+The yardmasters answer to the ships' owners, and a repair that takes longer than a captain wants to wait costs the yard custom. They argue with a hersvald who would rather see every hull patched fast than patched well. [[being-dvrnvrhrfnsvld|Dvarnvir Hrafansvald]] works the yards as a tentmaker and stands ready as a trained hand should the levy call him.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

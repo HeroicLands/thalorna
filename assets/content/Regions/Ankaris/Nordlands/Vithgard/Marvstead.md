@@ -25,6 +25,12 @@ The name is the grain inside worked antler. The town is one of the larger Vithga
 
 Marvstead's quarrel with its own hersvald runs on supply and not on law. Ivory is only as good as what the hunters bring in, and a thin season at the ice edge means carvers with empty workbenches and a hersvald still expecting the same dues he collected the year before.
 
+## The Present {#present}
+
+Marvstead lives by the ice edge. The hunters bring in tusk, horn and antler, the carvers read the grain and turn it into the goods that carry [[place-vithgard|Vithgard]]'s name south, and the hersvald collects the dues that ivory and whale-oil owe the crown before either leaves for market. [[being-tvlgthnblthl|Tvalgthann Bletholl]] keeps the town's winter company as a jester.
+
+A thin season at the ice edge leaves carvers with empty workbenches and a hersvald who still expects the dues of the year before.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

@@ -43,6 +43,12 @@ A name cut in rune-stone is a handle. The jarl calls the drowned by the names on
 
 By boat on the low ebb, past the headland stones, through a mouth that clears the water only in the hour of the lowest tide. On foot, a gully behind the stones drops to a ledge above the mouth, and from the ledge a person can climb down to the entrance at the ebb. At the flood the sea fills the vault to the roof.
 
+## The Present {#present}
+
+The ship at Thraldholl is manned every night of the tide. The lamps burn rendered oil that living servants bring down the one dry stair, the oars rise and fall without moving the hull, and the jarl [Svilthmil]{.name data-type="being/npc"} sits the hall as its host. He draws on [[lore-theshadow|the Shadow]], and it shows: he does not eat at the high seat, his skin is the color of tallow and the lamps burn low when he passes.
+
+Ashore, the cape works on the people of [[place-vrathavan|Vrathavan]]. Crews call it bad ground and stay off it after dark, kin deface the stones that carry their dead's names, and the bereaved ask the shield-maiden of [[place-shieldhall|the Shield-Hall]] what became of the drowned. She cannot spare the warriors for a cave she cannot reach on foot. A fisher who works the cape sees the cave mouth open at the lowest ebb and a skiff with two rowers go in.
+
 ## See Also {#see-also}
 
 [[place-vrathavan|Vrathavan]]

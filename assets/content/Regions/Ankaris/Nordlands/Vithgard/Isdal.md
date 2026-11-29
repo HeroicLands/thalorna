@@ -18,6 +18,12 @@ The emptiness is a ruling as much as a memory. The [[place-hrandstead|Hrandstead
 
 A second telling gives the sickness a body: a woman called the **Grey Walker**, carrying a sieve and a sack. Some say she served [[lore-nahilddty|Nahild]]; others say she is only a face given to disease and winter. The emptying and the ting's judgment are remembered history. Who the Walker is, nobody knows.
 
+## The Present {#present}
+
+Isdal stands empty and stays empty. A traveler on the dale road passes roofless steadings with their doors still standing, and nobody farms the dale. The [[place-hrandstead|Hrandstead]] ting holds the farms for their dead until the last owner is laid, and that ruling stands as a claim against any descendant who wants to reclaim the grazing, however good it looks from the road.
+
+The tellings of the sickness differ. The Loft-Girl is the one child remembered alive, and the Grey Walker with her sieve and sack is a figure some tie to [[lore-nahilddty|Nahild]] and others take for a face given to disease and winter.
+
 ## See Also {#see-also}
 
 [[place-hrandstead|Hrandstead]]

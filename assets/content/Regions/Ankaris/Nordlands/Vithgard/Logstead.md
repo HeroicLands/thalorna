@@ -42,6 +42,12 @@ Keeps
 Offices
 : the Hofgudi of Logstead; the Council of Hands; the Voice of Logstead.
 
+## The Present {#present}
+
+Logstead is the place where the kingdom's ting sits and where an oath is sworn before the hov of the [[affiliation-eidgar|Faith of Eidgar]]. When the ting sits, the stead fills with claimants, witnesses and their kin, and every bench in every hall is spoken for. When the [Council of Hands]{.name data-type="affiliation/governmental"} meets each quarter, the white surcoats of Sworn Hands from all five kingdoms crowd the yard of the mother-hall.
+
+The Hofgudi of Logstead binds the oaths that rulings rest on, and the knights of [[affiliation-eidhond|the Order of the Sworn Hand]] ride out to enforce those rulings where the ting cannot reach. The Voice of Logstead, [Knilthvir Logstadar]{.name data-type="being/npc"}, carries a wand wrapped in black leather, and a black-wrapped wand at a ting marks the order's highest authority in person. Between sittings the talk at the hearth turns on precedent.
+
 ## See Also {#see-also}
 
 [[place-vithgard|Vithgard]]

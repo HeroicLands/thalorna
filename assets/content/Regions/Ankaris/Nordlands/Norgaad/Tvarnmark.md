@@ -31,6 +31,12 @@ Tvarnmark's reputation rests on its weavers and textile workers. The looms produ
 
 The town council is dominated by the great merchant families and the guild masters, and its decisions are made over ale, not in a shield-hall. Tvarnmark also keeps a strong militia, because the road from the mountains is not always peaceful and caravans need protection. The upper road from the town runs toward the [[place-shtrdpks|Shattered Peaks]], and a king's brother set out along it thirty-two years ago with forty companions seeking mithral ([[lore-nrgadhstry|Histories and Legends of Norgaad]] has the account).
 
+## The Present {#present}
+
+Tvarnmark's market is a square ringed by warehouses, where coast goods meet the timber, iron and salt that come south from the mining regions. The great merchant families and the guild masters run the town council, and they decide over ale, not in a shield-hall. The militia rides the road from the mountains, and a merchant asks which stretch is quiet before he loads a mule.
+
+The looms keep the town's name abroad. The master textile craftsperson takes commissions for jarls and merchants, and customers come from as far as the [[place-vylariargn|Viléria Region]] and the [[place-provenzrgn|Provénzia Region]] while apprentices learn the workshop's secrets. The upper road toward the [[place-shtrdpks|Shattered Peaks]] begins at the town, and [[lore-nrgadhstry|Histories and Legends of Norgaad]] tells of the expedition that went up it.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]

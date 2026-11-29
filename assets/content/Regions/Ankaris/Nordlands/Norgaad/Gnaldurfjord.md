@@ -37,6 +37,12 @@ The village sustains itself by fishing, by hunting seal and whale, and by trade 
 
 Gnaldurfjord is the only place in the north whose boats have crossed the western ocean. The household of [Hafthann the Surf-Farer]{.name data-type="being/npc"}, a whaling jarl, made a probing crossing in 699 and led three longboats west in 707, when a storm swamped two of them and drowned him with thirty-five of his men. His son [Skeldvir Hafthannsen]{.name data-type="being/npc"} brought one boat home from a modest raid in 719, with a few thralls and some artifacts that now sit on the household's shelves. The widows of 707 and the whalers who need every oar at home argue against another voyage, and Skeldvir and the younger men argue for it. Nothing has settled the question, and [[lore-westrnvoyages|The Western Voyages]] tells all three crossings and both sides of it.
 
+## The Present {#present}
+
+Gnaldurfjord lives by its boats while the weather allows: fishing, hunting seal and whale, and trading with the other fjord settlements. In summer, merchant ships that venture in take furs, amber and the seid's carvings.
+
+At the fjord's head the seid keeps her stead, and pilgrims from across [[place-norgaad|Norgaad]] come to ask her counsel on fate, weather and the will of the gods, paying in services, secrets or trials as she sets the price. The household of Skeldvir Hafthannsen keeps the shelves of artifacts from the crossing he led home. The widows and the whalers argue against another voyage west, and Skeldvir and the younger men argue for one; [[lore-westrnvoyages|The Western Voyages]] tells both sides.
+
 ## See Also {#see-also}
 
 [[lore-westrnvoyages|The Western Voyages]]

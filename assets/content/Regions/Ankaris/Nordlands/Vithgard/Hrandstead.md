@@ -43,6 +43,12 @@ Ruled by
 Known for
 : its garrison, its fair markets and its contracts.
 
+## The Present {#present}
+
+Hrandstead runs on its garrison and its contracts. Stalls trade under terms read aloud before signing and read back by the clerk, the jarl of the [Bjarnaett]{.name data-type="affiliation/lineage"} holds court in the hall and settles the province's disputes, and the garrison enforces what is written without the capricious cruelty of some northern strongholds. The workshops, tanneries and smithies keep the tools of war in repair, and the settlement serves as the mustering point for the province in a defense and as a refuge in a harsh winter.
+
+The ting also keeps a judgment on the living's behalf: on a Sworn Hand's word, the empty farms of [[place-isdal|Isdal]] stay held for their dead until the last owner is laid.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

@@ -31,6 +31,12 @@ The jarl's hall dominates the settlement: a timber structure with high carved ra
 
 Asgarthul is a market town and the administrative center for the inland regions, with a permanent fair-ground where goods are traded year-round. Nobility, commerce and patronage of the arts together give it a character distinct from the other settlements of Norgaad: more refined, but no less fierce in its loyalties.
 
+## The Present {#present}
+
+Asgarthul runs on the jarl's hall and the fair-ground that stands beside it. The market trades year-round for the inland communities, the craftspeople who made the wedding gown keep the town's name as a place for fine handiwork, and the hall hosts the alliances, settlements and great feasts of the year.
+
+As the seat of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], it is where Norgaad's Lawspeaker can call the [Great Moot]{.name data-type="lore/gathering"}. A caller of the Moot finds the jarl's hospitality ready, and the market is the one place in the town where the inland farms and the town's patrons meet.
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]

@@ -29,6 +29,12 @@ Dvarnvík's recurring argument is the hersvald's own custom turned against him. 
 
 Dvarnvík's ting is remembered for a darker judgment. Forty-one years ago, after a winter of failed whaling, it accused eleven people of working the winds, and all eleven were burned on [[place-askholm|Askholm]], the skerry off the port. Some plateau clans still avoid Dvarnvík, and the descendants of the accused keep their own accounts of who spoke against whom. [[lore-vthgdhstry|Histories and Legends of Vithgard]] tells the burning and the ruling that followed it.
 
+## The Present {#present}
+
+The harbor door at Dvarnvík stays unbarred, and the port lives on what an open door brings in. Ships that Vithgard has reason to distrust tie up beside the rest, [[being-thrldrvvrnhm|Thraldorv Vornheim]] finds steady work guarding the merchants who deal with their crews, and the glassblower [[being-thlmthnslvrgr|Thalmthann Solvargur]] and the potter [[being-flrnthyrstnblt|Flarnthira Steinblet]] sell fine work that the traffic pays for.
+
+The door also lets a debtor out. A trading dispute here can end with the ship gone before the ting rules on what it owed, and the hersvald answers for the custom that allowed it. [[place-askholm|Askholm]] lies off the port, and some plateau clans still avoid the harbor because of the ting that sent eleven people there.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]
