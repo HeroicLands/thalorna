@@ -51,6 +51,67 @@ data:
   seat: kwozheng
   population: {actual: 20000000}
   territorial_population: {actual: 20000000}
+  settlements:
+    - settlement: Chwensen
+      polity: affiliation-kwozhengprv
+      location: place-kwozhngmrch
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-kwozhengprv
+      population: {actual: 640}
+      market: local
+      notes: "Frost Gate. A garrison colony of the northern march under a Wohou commander; its colonists hold their land by the muster roll and keep the signal fires of its tower."
+    - settlement: Hozheng
+      polity: affiliation-kwozhengprv
+      location: place-kwozhngmrch
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-kwozhengprv
+      population: {actual: 480}
+      market: local
+      notes: "Beacon Wall. A garrison colony below the Palewall, whose tower passes the smoke and fire signals between the garrisons."
+    - settlement: Wonou
+      polity: affiliation-kwozhengprv
+      location: place-kwozhngmrch
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-kwozhengprv
+      population: {actual: 820}
+      market: local
+      notes: "Soldier Field. A garrison colony of soldier-settlers who farm the thin fields behind the wall between musters."
+    - settlement: Hingchai
+      polity: affiliation-kwozhengprv
+      location: place-kwozhngmrch
+      type: village
+      fortification: palisade
+      stronghold: tower
+      holder: affiliation-kwozhengprv
+      population: {actual: 390}
+      market: local
+      notes: "Watch Hill. A garrison colony on a rise behind the wall, whose tower watches toward the Black Wilds."
+    - settlement: Dochai
+      polity: affiliation-kwozhengprv
+      location: place-kwozhngmrch
+      type: town
+      fortification: walled
+      stronghold: null
+      holder: affiliation-kwozhengprv
+      population: {actual: 6200}
+      market: regional
+      notes: "Pine Peak. A walled town of the northern basins below a pine hill, on the barge route that carries the tribute grain north to the garrisons."
+    - settlement: Chwenwong
+      polity: affiliation-kwozhengprv
+      location: place-kwozhngmrch
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-kwozhengprv
+      population: {actual: 3400}
+      market: regional
+      notes: "Frost Sea. A fishing port of the cold coast."
   economy: []
   lore: [humanflk]
   parents: [tantsouempr]

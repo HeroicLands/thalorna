@@ -57,6 +57,87 @@ data:
   seat: wongsen
   population: {actual: 34000000}
   territorial_population: {actual: 34000000}
+  settlements:
+    - settlement: Gwoshou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: city
+      fortification: walled
+      stronghold: null
+      holder: affiliation-wongsenprv
+      population: {actual: 26000}
+      market: international
+      notes: "Tortoise Shore. A port of the southern coast with a walled foreign merchant quarter, from which Tantsou ships work the southern ports and sail for Nilatir."
+    - settlement: Mwoshou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: city
+      fortification: walled
+      stronghold: null
+      holder: affiliation-wongsenprv
+      population: {actual: 19000}
+      market: regional
+      notes: "Green River. A river city of the delta, where the rice of the Prince's granaries goes into the barges bound upriver."
+    - settlement: Rishou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: town
+      fortification: walled
+      stronghold: null
+      holder: affiliation-wongsenprv
+      population: {actual: 4800}
+      market: regional
+      notes: "Sail Shore. A port of the eastern coast facing the Eastern Strait, where the Commandant of the Coast keeps a garrison and war junks against the Jenchai raiders."
+    - settlement: Zhaiwong
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-wongsenprv
+      population: {actual: 4400}
+      market: regional
+      notes: "Crane Sea. A fishing port at the mangrove margin of the southern coast."
+    - settlement: Bawou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: town
+      fortification: walled
+      stronghold: null
+      holder: "A tributary lord of the southern coast"
+      population: {actual: 8500}
+      market: regional
+      notes: "Plum Court. The seat of one of the older tributary kingdoms of the southern coast, whose lord keeps its shrines and festivals under the Empire's seal and sends tribute to the court."
+    - settlement: Jinwou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: town
+      fortification: walled
+      stronghold: null
+      holder: "A tributary lord of the southern coast"
+      population: {actual: 4700}
+      market: regional
+      notes: "Warm Court. The seat of a tributary kingdom of the southern coast, and a port whose foreign merchants trade from a walled quarter."
+    - settlement: Rowou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: town
+      fortification: palisade
+      stronghold: null
+      holder: "A tributary lord of the southern coast"
+      population: {actual: 3100}
+      market: local
+      notes: "Reed Court. The seat of a small tributary kingdom among the paddies and fishing channels behind the southern coast."
+    - settlement: Rongnou
+      polity: affiliation-wongsenprv
+      location: place-wongsendlta
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-wongsenprv
+      population: {actual: 4600}
+      market: local
+      notes: "Myriad Fields. A market town of the delta's rice country, whose harvests rise under the rain credited to the Prince's Wandwo."
   economy: []
   lore: [humanflk]
   parents: [tantsouempr]

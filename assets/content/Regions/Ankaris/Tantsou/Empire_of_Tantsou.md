@@ -74,6 +74,67 @@ data:
   seat: zhowen
   population: {actual: 120000000}
   territorial_population: {actual: 120000000}
+  settlements:
+    - settlement: Wenshou
+      polity: affiliation-tantsouempr
+      location: place-tantsouregin
+      type: city
+      fortification: walled
+      stronghold: null
+      holder: affiliation-tantsouempr
+      population: {actual: 48000}
+      market: regional
+      notes: "Middle River. A walled river city of the throne's own basins, on the river road the tribute barges take to Zhowen."
+    - settlement: Lwoshou
+      polity: affiliation-tantsouempr
+      location: place-tantsouregin
+      type: city
+      fortification: walled
+      stronghold: null
+      holder: affiliation-tantsouempr
+      population: {actual: 31000}
+      market: regional
+      notes: "Lotus River. A walled river city of the throne's basins, ringed by the rice and mulberry villages that feed it."
+    - settlement: Linou
+      polity: affiliation-tantsouempr
+      location: place-tantsouregin
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-tantsouempr
+      population: {actual: 7400}
+      market: regional
+      notes: "Silk Field. A market town among the mulberry groves, which buys the cocoons and raw silk of the villages around it."
+    - settlement: Kengnou
+      polity: affiliation-tantsouempr
+      location: place-tantsouregin
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-tantsouempr
+      population: {actual: 3900}
+      market: local
+      notes: "Thousand Fields. A market town of the rice valleys, where the villages of its district bring their grain to be weighed and sold."
+    - settlement: Mwochai
+      polity: affiliation-tantsouempr
+      location: place-tantsouregin
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-tantsouempr
+      population: {actual: 2600}
+      market: local
+      notes: "Green Peak. A market town below the tea terraces of the foothills."
+    - settlement: Kandou
+      polity: affiliation-tantsouempr
+      location: place-tantsouregin
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-tantsouempr
+      population: {actual: 5100}
+      market: regional
+      notes: "Wide Road. A market town where the roads between the river cities cross."
   economy: []
   lore: [humanflk]
   parents: []

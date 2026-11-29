@@ -61,6 +61,46 @@ data:
       population: {actual: null}
       market: local
       notes: "The gate of the Palewall on the western pass, where the Celestial Road enters the empire: a hot, dusty desert village of garrison and customs-house behind walls of Khazari stone."
+    - settlement: Gaushou
+      polity: affiliation-doulwenprv
+      location: place-doulwenbsns
+      type: city
+      fortification: walled
+      stronghold: null
+      holder: affiliation-doulwenprv
+      population: {actual: 42000}
+      market: regional
+      notes: "Stone River. The river city below Doulwen where the caravan goods, documented and taxed at Doulwen, go onto the barges for the river cities."
+    - settlement: Mainou
+      polity: affiliation-doulwenprv
+      location: place-doulwenbsns
+      type: town
+      fortification: walled
+      stronghold: null
+      holder: affiliation-doulwenprv
+      population: {actual: 5800}
+      market: regional
+      notes: "Horse Field. A market town of the basins on the Celestial Road, where the horses that come east with the caravans are sold on."
+    - settlement: Hounou
+      polity: affiliation-doulwenprv
+      location: place-doulwenbsns
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-doulwenprv
+      population: {actual: 3600}
+      market: local
+      notes: "Plain Field. A market town of the irrigated basins, which grow most of the grain Doulwen eats."
+    - settlement: Gauchai
+      polity: affiliation-doulwenprv
+      location: place-doulwenbsns
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-doulwenprv
+      population: {actual: 350}
+      market: local
+      notes: "Stone Peak. A mountain village above the western passes, whose soldier families man the garrisons there."
   economy: []
   lore: [humanflk]
   parents: [tantsouempr]
