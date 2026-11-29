@@ -114,6 +114,10 @@ data:
     - {name: leparena, tongue: eskari}
     - {name: oldena, tongue: eskari}
     - {name: egozena, tongue: eskari}
+    - {name: uzarain, tongue: eskari, built: [uzar, -ain], gloss: the place of the stream}
+    - {name: soraibun, tongue: eskari, built: [sorai, ibun], gloss: the valley of the high meadow}
+    - {name: otsanibun, tongue: eskari, built: [otsan, ibun], gloss: the valley of the wolves}
+    - {name: elutsain, tongue: eskari, built: [eluts, -ain], gloss: the place of the snow}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

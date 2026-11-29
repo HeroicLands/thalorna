@@ -788,7 +788,7 @@ packageBuild:
         - address: affiliation-dqrkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-frctyvlthr
-          reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted.
+          reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Valthari is a great port fed by grain it buys from Lyenrik, so its urban share exceeds the ceiling.
         - address: affiliation-ghtkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-grdrtrb

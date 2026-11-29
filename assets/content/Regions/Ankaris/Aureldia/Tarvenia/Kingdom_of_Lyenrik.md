@@ -80,6 +80,64 @@ data:
   seat: torvaleth
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}
+  settlements:
+    - settlement: Palthemba
+      polity: affiliation-kingdmlnrk
+      location: place-leonrik
+      type: town
+      fortification: walled
+      stronghold: null
+      population: {actual: 3400}
+      market: local
+      notes: "Brick Square. A walled brick town of the plain, a day's ride from the next, where the crown's bailiff holds the court of his district."
+    - settlement: Kermaltho
+      polity: affiliation-kingdmlnrk
+      location: place-leonrik
+      type: town
+      fortification: walled
+      stronghold: null
+      population: {actual: 2600}
+      market: local
+      notes: "Grain Hill. A walled brick town on a rise above the wheat plain, whose mills grind the harvest of the villages around it."
+    - settlement: Selkorma
+      polity: affiliation-kingdmlnrk
+      location: place-leonrik
+      type: village
+      fortification: none
+      stronghold: "fortified manor"
+      holder: "A landed lord of Lyenrik"
+      population: {actual: 720}
+      market: local
+      notes: "Granary Land. A village of the open wheat plain under its lord's fortified manor, whose tenants owe labor on his fields and a share of the harvest."
+    - settlement: Thalpoltha
+      polity: affiliation-kingdmlnrk
+      location: place-leonrik
+      type: village
+      fortification: none
+      stronghold: "fortified manor"
+      holder: "A landed lord of Lyenrik"
+      population: {actual: 640}
+      market: local
+      notes: "Red Field. A village of wheat strips on the red clay of the Thalsira's water meadows, which keeps its stretch of the flood bank."
+    - settlement: Hrethaldor
+      polity: affiliation-kingdmlnrk
+      location: place-leonrik
+      type: village
+      fortification: none
+      stronghold: "tower"
+      holder: "A landed lord of Lyenrik"
+      population: {actual: 480}
+      market: local
+      notes: "Ford Bank. A river village at a ford of the Thalsira below one of the watchtowers, which pays the light-due in grain to the tower's keeper."
+    - settlement: Thresulma
+      polity: affiliation-kingdmlnrk
+      location: place-leonrik
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 190}
+      market: local
+      notes: "Salt Water. A village of the marsh people below Bruthena, who cut reed, net eels and wildfowl and boil salt from the pans in summer."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: [kingdmtrvn]

@@ -47,7 +47,7 @@ sohl: {system: {commonSkills: [tarvenlng]}}
 
 ## Overview {#overview}
 
-The **Temple City of Polthamis** is the government of [[place-polthamis|Polthamis]], the city of [[place-grttmplrdvn|the Great Temple of Árdavon]] in [[place-tarvenirgn|Tarvénia]]. The city lies under none of the three kingdoms. The High King of [[affiliation-kingdmtrvn|Tarvénia]] has chartered it to the temple, and the prelate of the Great Temple rules it with his chapter.
+The **Temple City of Polthamis** is the government of [[place-polthamis|Polthamis]], the city of [[place-grttmplrdvn|the Great Temple of Árdavon]] in [[place-tarvenirgn|Tarvénia]]. The city lies under none of the three kingdoms. The High King of [[affiliation-kingdmtrvn|Tarvénia]] has chartered it to the temple, and the prelate of the Great Temple rules it with his chapter. Its territorial population is the figure for Polthamis, which counts the farms around the city.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

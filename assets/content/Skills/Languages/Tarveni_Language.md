@@ -5289,6 +5289,34 @@ data:
     - {name: The Hearth-Keeper, tongue: translation}
     - {name: kemthrena, tongue: tarveni, built: [kemtho, threna], gloss: the wall-ship}
     - {name: palthrena, tongue: tarveni, built: [palgo, threna], gloss: the oar-ship}
+    - {name: Ozkalga, tongue: tarveni, built: [ozkur, kalga], gloss: the wind gate}
+    - {name: Thorgitsur, tongue: tarveni, built: [thorga, itsur], gloss: the tower gorge}
+    - {name: Beruztal, tongue: tarveni, built: [beruzta, talor], gloss: the chestnut stone}
+    - {name: Tsukurmal, tongue: tarveni, built: [tsukur, maltho], gloss: the beech hill}
+    - {name: Ugarnis, tongue: tarveni, built: [ugar, nis], gloss: the little spring}
+    - {name: Guztaber, tongue: tarveni, built: [guzta, tsaber], gloss: the goat fold}
+    - {name: Bedarthol, tongue: tarveni, built: [bedar, thol], gloss: the hut lake}
+    - {name: Korvolka, tongue: tarveni, built: [korema, volkema], gloss: the cliff harbor}
+    - {name: Palgorne, tongue: tarveni, built: [palgo, orne], gloss: the oar sea}
+    - {name: Brazkalga, tongue: tarveni, built: [brazema, kalga], gloss: the storm gate}
+    - {name: Iltorne, tongue: tarveni, built: [ilto, orne], gloss: the white sea}
+    - {name: Ulhersa, tongue: tarveni, built: [ulhis, thersa], gloss: the fish island}
+    - {name: Durkithra, tongue: tarveni, built: [durka, ithra], gloss: the fog lamp}
+    - {name: Tsolnebra, tongue: tarveni, built: [tsolur, nebra], gloss: the hay valley}
+    - {name: Kaldrenis, tongue: tarveni, built: [kaldre, nis], gloss: the little wood}
+    - {name: Palthemba, tongue: tarveni, built: [paltho, emba], gloss: the brick square}
+    - {name: Kermaltho, tongue: tarveni, built: [kernra, maltho], gloss: the grain hill}
+    - {name: Selkorma, tongue: tarveni, built: [selka, orma], gloss: the granary land}
+    - {name: Thalpoltha, tongue: tarveni, built: [thal, poltha], gloss: the red field}
+    - {name: Hrethaldor, tongue: tarveni, built: [hreth, aldor], gloss: the ford bank}
+    - {name: Thresulma, tongue: tarveni, built: [thres, ulmer], gloss: the salt water}
+    - {name: Iltothres, tongue: tarveni, built: [ilto, thres], gloss: the white salt}
+    - {name: Tholnis, tongue: tarveni, built: [thol, nis], gloss: the little lake}
+    - {name: Ulhemba, tongue: tarveni, built: [ulhis, emba], gloss: the fish square}
+    - {name: Palgonis, tongue: tarveni, built: [palgo, nis], gloss: the little oar}
+    - {name: Gandathor, tongue: tarveni, built: [gando, thorga], gloss: the pass tower}
+    - {name: Oztunis, tongue: tarveni, built: [oztuka, nis], gloss: the little crag}
+    - {name: Galtsando, tongue: tarveni, built: [galtsur, gando], gloss: the meadow pass}
   retired:
     - form: Consejarath
       instead: Konsezarath
