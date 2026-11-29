@@ -12,9 +12,9 @@ import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics"
 import { pieceGlosses } from "@heroiclands/package-build/engine/word-rows";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { CONTENT_DIR, addressOf, notePath } from "./note-index.mjs";
-import { respellVileria } from "./vileria-sweep.mjs";
+import { respellVileria } from "../contrib/vileria-sweep.mjs";
 import { withGuidePairSpellings, withGuidePairProse } from "./guide-pair-preservation.mjs";
-import { respellVowelYText } from "./vowel-y-sweep.mjs";
+import { respellVowelYText } from "../contrib/vowel-y-sweep.mjs";
 
 // The utility CI checkout explicitly fetches full history for pinned git-show
 // baselines. This is the last published-dependency commit before the migration;

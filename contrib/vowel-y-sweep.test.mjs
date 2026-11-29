@@ -5,8 +5,8 @@ import fs from "node:fs";
 import test from "node:test";
 import YAML from "yaml";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
-import { assertEncodingMigrationPreserved } from "./encoding-preservation.mjs";
-import { notePath } from "./note-index.mjs";
+import { assertEncodingMigrationPreserved } from "../utils/encoding-preservation.mjs";
+import { notePath } from "../utils/note-index.mjs";
 import {
     TONGUES,
     addRetired,

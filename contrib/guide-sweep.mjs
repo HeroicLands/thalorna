@@ -37,7 +37,7 @@
  * When writing changes, the sweep renames every touched note using its
  * suggested file name. Running the sweep is optional; check mode writes nothing.
  *
- * Usage: node utils/guide-sweep.mjs [--check] [path ...]
+ * Usage: node contrib/guide-sweep.mjs [--check] [path ...]
  * Without paths it sweeps `assets/content` and `.changeset`. `--check` writes
  * nothing and exits 1 when a file would change.
  */
@@ -46,8 +46,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 import { inScope } from "@heroiclands/package-build/engine/language-rows";
-import { CONTENT_DIR, noteIndex } from "./note-index.mjs";
-import { expectedNames } from "./note-filename.mjs";
+import { CONTENT_DIR, noteIndex } from "../utils/note-index.mjs";
+import { expectedNames } from "../utils/note-filename.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 

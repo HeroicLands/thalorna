@@ -19,7 +19,7 @@
  * script on any tree, including one that merged other work first, finishes
  * the job and a second run changes nothing.
  *
- * Further respellings are read from `utils/fixtures/place-name-respellings.json`,
+ * Further respellings are read from `contrib/fixtures/place-name-respellings.json`,
  * each a `from` and a `to`. Such a form changes only as written, all in capitals
  * or capitalized, never in lowercase, so an English word of the same letters and
  * a shortcode stay as they are.
@@ -30,7 +30,7 @@
  * directories are not. This organization step is optional; content validity
  * does not depend on file names.
  *
- * Usage: node utils/vileria-sweep.mjs [--check] [path ...]
+ * Usage: node contrib/vileria-sweep.mjs [--check] [path ...]
  * Without paths it sweeps `assets/content` and `.changeset`. `--check`
  * writes nothing and exits 1 when a file would change.
  */
@@ -38,7 +38,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
-import { CONTENT_DIR, noteIndex } from "./note-index.mjs";
+import { CONTENT_DIR, noteIndex } from "../utils/note-index.mjs";
 
 export const MAPPING = new Map([
     ["vylarians", "vilérians"],

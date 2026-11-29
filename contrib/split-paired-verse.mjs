@@ -41,7 +41,7 @@
  * Without it, every newline is a line end and the output is what a build
  * without those features renders.
  *
- * Usage: node utils/split-paired-verse.mjs [--target-366] <note.md>...
+ * Usage: node contrib/split-paired-verse.mjs [--target-366] <note.md>...
  *
  * A div that cannot be converted is reported as `file:line: error: message`
  * and its note is left untouched; the exit status is 1.

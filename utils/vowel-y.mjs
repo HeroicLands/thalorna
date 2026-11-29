@@ -3,7 +3,7 @@
 
 /**
  * The vowel-y rule of Pronouncing Thalorna and its fixture: _y_ is never a
- * vowel, so a vowel _y_ is respelled. `vowel-y-sweep.mjs` applies it to the
+ * vowel, so a vowel _y_ is respelled. `contrib/vowel-y-sweep.mjs` applies it to the
  * tree, and the Eilwithi respelling applies it to every Eilwithi word.
  *
  * @module

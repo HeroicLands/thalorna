@@ -194,7 +194,7 @@ jobs:
             # that before merge.
             - name: Run the utility tests
               if: ${{ !cancelled() }}
-              run: node --test 'utils/**/*.test.mjs'
+              run: node --test 'utils/**/*.test.mjs' 'contrib/**/*.test.mjs'
 
     # Every Khazari, Nordmal and Khelathi word in this pull request's language
     # notes is set through its font; a word the font cannot set fails by name.

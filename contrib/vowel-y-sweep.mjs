@@ -32,7 +32,7 @@
  * Note files whose names carry a respelled form are renamed to the accent-free
  * form; directories are not.
  *
- * Usage: node utils/vowel-y-sweep.mjs [--check] [path ...]
+ * Usage: node contrib/vowel-y-sweep.mjs [--check] [path ...]
  * Without paths it sweeps `assets/content` and `.changeset`. `--check`
  * writes nothing and exits 1 when a file would change.
  */
@@ -40,10 +40,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
-import { scopedEdits } from "./aelwythi-respell.mjs";
-import { notePath } from "./note-index.mjs";
+import { scopedEdits } from "../utils/aelwythi-respell.mjs";
+import { notePath } from "../utils/note-index.mjs";
 import { PROTECTED, SPANS, excludedRanges } from "./vileria-sweep.mjs";
-import { FIXTURE, TONGUES, loadFixture, respellVowelY } from "./vowel-y.mjs";
+import { FIXTURE, TONGUES, loadFixture, respellVowelY } from "../utils/vowel-y.mjs";
 
 export { FIXTURE, TONGUES, loadFixture, respellVowelY };
 

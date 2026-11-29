@@ -52,8 +52,6 @@
         "push:dev": "package-build deploy dev",
         "push:qa": "package-build deploy qa",
         "push:prod": "package-build deploy prod",
-        "push:local-dev": "npm run push:qa",
-        "deploy:local": "npm run deploy:qa",
         "deploy:qa": "run-s build push:qa",
         "deploy:dev": "run-s build push:dev",
         "deploy:prod": "run-s build push:prod",

@@ -5,10 +5,10 @@
  */
 
 /**
- * The Araelwen sweep (`node utils/araelwen-sweep.mjs`).
+ * The Araelwen sweep (`node contrib/araelwen-sweep.mjs`).
  *
  * Respells the thin places' name in note and changeset prose, reading the
- * respellings from `utils/fixtures/araelwen-respellings.json`: each `from` is a
+ * respellings from `contrib/fixtures/araelwen-respellings.json`: each `from` is a
  * whole word that becomes its `to`, longest first, so _Úkua-Arálwen_ is
  * _Úkua-Araelwen_ and _aralwain_ is _Araelwen_.
  *
@@ -22,7 +22,7 @@
  * Rerunning it on any tree, including one that merged other work first,
  * finishes the job, and a second run changes nothing.
  *
- * Usage: `node utils/araelwen-sweep.mjs [--check] [path ...]`. Without paths
+ * Usage: `node contrib/araelwen-sweep.mjs [--check] [path ...]`. Without paths
  * it sweeps `assets/content` and `.changeset`. `--check` writes nothing and
  * exits 1, listing each file that would change.
  *
