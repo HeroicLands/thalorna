@@ -54,8 +54,8 @@ By boat on the low ebb, past the headland stones, through a mouth that clears th
 [[lore-nrdlndsfnrl|The Pyre, the Ship and the Howe]]
 : the stone raised for the drowned
 
-[[lore-jol|Jel]]
-: the Jel-Ride of the unmourned dead
+[[lore-jelride|Jel-Ride]]
+: the ride of the unmourned dead
 
 [[affiliation-nghtwghtcncl|Nightwight Council]]
 : the cabal that lends the jarl its craft

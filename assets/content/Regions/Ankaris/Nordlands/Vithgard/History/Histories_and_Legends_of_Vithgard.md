@@ -89,7 +89,7 @@ establish a public path into the fell or prove that every missing child can be c
 
 ## The Ride over Hringstead
 
-At neutral [[place-hringstead|Hringstead]], on the Nordheim–[[place-vithgard|Vithgard]] border, people tell of a high ride on [[lore-jol|Jel]]'s ninth
+At neutral [[place-hringstead|Hringstead]], on the Nordheim–[[place-vithgard|Vithgard]] border, people tell of [[lore-jelride#ride-over-hringstead|a high ride]] on [[lore-jol|Jel]]'s ninth
 night. The tale says it once descended after a killing under [The Hall's Truce]{.name data-type="lore/custom"} and carried off the killer.
 The Truce's living keepers need no supernatural verdict to forbid a murder there. Whether the ride
 passed overhead, or answered that particular breach, remains a matter of belief.

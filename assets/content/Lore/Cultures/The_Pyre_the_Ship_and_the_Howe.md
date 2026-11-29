@@ -38,7 +38,7 @@ The rite follows the person's standing and the manner of their death, and the no
 - **The great.** The ship and the howe over it, or the ship set burning on the water.
 - **A thrall.** Buried in the ground without a pyre, near the hall he served; a master who honors a good thrall puts a tool in the grave with him.
 - **A niding.** No rite at all. A man outlawed at the ting is laid at the tide-line, between the land and the sea, where no ground claims him and no line can raise a howe for him.
-- **The drowned and the lost.** Where the sea keeps the body, the kin raise a carved stone on the headland with the name cut in runes, and hold the grave-ale over the stone. A drowned man nobody raises a stone for rides with the [Jel-Ride]{.name data-type="lore/spirit"} (see [[lore-jol|Jel]]).
+- **The drowned and the lost.** Where the sea keeps the body, the kin raise a carved stone on the headland with the name cut in runes, and hold the grave-ale over the stone. A drowned man nobody raises a stone for rides with the [[lore-jelride|Jel-Ride]].
 
 ## The Grave-Ale
 
@@ -54,7 +54,10 @@ The gudja of Solrún tells newcomers why the grave-ale cannot be skipped. The de
 : the first death and the first grave-ale
 
 [[lore-jol|Jel]]
-: the midwinter season, and the Jel-Ride of the unmourned dead
+: the midwinter season
+
+[[lore-jelride|Jel-Ride]]
+: the ride of the unmourned dead
 
 [[lore-nordheimnclt|Nordheimn]]
 : the reckoning after death and the dead near home

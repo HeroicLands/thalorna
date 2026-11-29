@@ -89,7 +89,7 @@ The year turns on four great blets. Somarmál puts the ships back on the water a
 
 > In the Jel nights the hall where you lodge smells of roast pork, tallow and spruce boughs, and the benches roar with a skald's saga and the stamping that answers it. A girl of eight climbs on a stool to trim the lamp burning in the doorway, then the sheaf of barley lashed above it. The wind gets up over the roof-peak. Somewhere outside, a voice calls your name. The girl catches your sleeve and holds it, and the whole near bench goes quiet and does not look at the door until the wind drops.
 
-The wind is the [Jel-Ride]{.name data-type="lore/spirit"}: the dead who never had their grave-ale, abroad on the longest nights. So a household keeps a lamp in the doorway and a sheaf on the roof-peak, speaks the names of its dead at the Jel table, and sends nobody out alone. The mistake every child is warned against is answering a voice that calls your name from outside.
+The wind is the [[lore-jelride|Jel-Ride]]: the dead who never had their grave-ale, abroad on the longest nights. So a household keeps a lamp in the doorway and a sheaf on the roof-peak, speaks the names of its dead at the Jel table, and sends nobody out alone. The mistake every child is warned against is answering a voice that calls your name from outside.
 
 ## The Ten and the Last Fire
 

@@ -36,7 +36,7 @@ Each people explains the wound by the rite its dead went without:
 : no conch was sounded, no threshold lamp lit and no pyre kindled, so the way behind the souls never closed.
 
 [[place-nrdlndsrgn|Nordlands Region]]
-: no grave-ale was drunk for them, so the dead ride with the [Jel-Ride]{.name data-type="lore/spirit"} and never leave.
+: no grave-ale was drunk for them, so the dead ride with the [[lore-jelride|Jel-Ride]] and never leave.
 
 [[lore-varokhiclt|Varokhi]]
 : no Shaman called the dead home to their totem.

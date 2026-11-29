@@ -70,7 +70,7 @@ The year is divided by the sky rather than by the moon, into the four turns ever
 | [[lore-sumarmal\|Somarmál]]     | 122  | the first morning of summer    | ships to the water, warriors from winter quarters, cattle to the high pasture; the tings and the boundary walk; the sitting on Domsei in its year |
 | [[lore-midsumar\|Midsomar]]     | 91   | the summer solstice            | the bonfires, the raiding and trading season, the hay and the whale strand                                                                        |
 | [[lore-veturnetur\|Veturnetur]] | 61   | the autumn turn                | the slaughter, the salting and the honoring of the dead; the sixty-one nights to midwinter                                                        |
-| [[lore-jol\|Jel]]               | 91   | the first of the twelve nights | the midwinter vigil, the Jel-Ride, the hero-sagas; then the long dark to the thaw                                                                 |
+| [[lore-jol\|Jel]]               | 91   | the first of the twelve nights | the midwinter vigil, the [[lore-jelride\|Jel-Ride]], the hero-sagas; then the long dark to the thaw                                               |
 
 A date is written as the night and the turn, then the count year and its age: the thirty-fourth sitting's oath was sworn on 9 Somarmál 232 HF, the ninth night of the summer turn in the two hundred and thirty-second year of the count, in the age named [The Hunger and the Fleets]{.name data-type="lore/calendar"}. The summer half of the year runs from Somarmál to [[lore-veturnetur|Veturnetur]] and the winter half from Veturnetur to Somarmál, and a contract for a half-year is the commonest bargain in the north.
 

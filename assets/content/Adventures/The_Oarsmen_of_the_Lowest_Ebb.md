@@ -115,7 +115,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 - **If the sons were freed and the ledger burned.** The jarl dies on the ebb, a man at last, and the bereaved of Vrathavan raise their stones again. The cave floods and does not clear.
 - **If Thilmorv escaped.** The Council has a new debtor, and the hafnár that remain are his.
 - **If the drowned were freed.** The kin of Vrathavan hold a grave-ale on the cape. The Shield-Hall seals a new bond in the party's honor, and the shield-maiden asks them to find the captain named in the ledger.
-- **If the party failed.** The cave keeps its hall, the Reeve leaves with the jarl's debt paid, and the [Jel-Ride]{.name data-type="lore/spirit"} has more riders than the coast can name.
+- **If the party failed.** The cave keeps its hall, the Reeve leaves with the jarl's debt paid, and the [[lore-jelride|Jel-Ride]] has more riders than the coast can name.
 
 ## See Also {#see-also}
 
@@ -129,7 +129,10 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 : where the bereaved bring their questions
 
 [[lore-jol|Jel]]
-: the Jel-Ride and the longest night
+: the longest night
+
+[[lore-jelride|Jel-Ride]]
+: the unmourned dead who ride it
 
 [[affiliation-nghtwghtcncl|Nightwight Council]]
 : the cabal that lends the jarl its craft
