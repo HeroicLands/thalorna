@@ -369,11 +369,17 @@ Ch'akul Tsa'kul is sand seas in the north, rocky plateaus, mesas and badlands in
 
 ## Key Behaviors
 
-A mature fire dragon is a strategist. It studies its prey before it strikes, chooses the weakest point, and strikes once, decisively. It holds grudges for centuries and seeks its revenge when the revenge will be complete. It keeps a careful hoard and knows every piece in it. It speaks, and it can bargain: a mature dragon has learned that words can be worth more than fire, and it will exact tribute, or trade safe passage for something it wants, and keep the bargain exactly as long as it suits it. It does not trust humans and does not forget that it has reason not to. It tolerates no rival large enough to be one.
+A mature fire dragon is a strategist. It studies its prey before it strikes, chooses the weakest point, and strikes once, decisively. It holds grudges for centuries and seeks its revenge when the revenge will be complete. It keeps a careful hoard and knows every piece in it. It speaks, though few who cross its ground hear it speak: to the dragon, nearly everything that crosses its ground is prey. It does not trust humans and does not forget that it has reason not to. It tolerates no rival large enough to be one.
 
 ## What the Peoples of the Border Do
 
-No nation claims Ch'akul Tsa'kul. The tribal peoples to the north and the Kì'ìch'chik to the south both cross it, by the routes they know, and both pay for crossing the dragon's badlands. The traders who carry northern goods south have learned to leave a tribute at the foot of a particular mesa, metal, worked stone, things that shine, and to cross only in the season when the dragon has fed. Itsani priests at the southern edge read the dragon as a sign of something, and do not agree on what. Travelers who come to the badlands for the ruins of the older age, scholars and treasure-hunters both, are told by the guides which mesas not to climb, and the guides keep their fees whether or not the warning is taken. The survivors of a Kì'ìch'chik war party sent to kill it came back at the end of a season with a message, which they would not repeat.
+No nation claims Ch'akul Tsa'kul. The tribal peoples to the north and the Kì'ìch'chik to the south both cross it, by the routes they know, and both pay for crossing the dragon's badlands in animals and in lives. Caravans cross only in the season when the dragon has fed, and go far round its ground where the country allows. The traders who carry northern goods south leave a tribute at the foot of one particular mesa, metal, worked stone, things that shine, and say nothing of what it buys them. Itsani priests at the southern edge read the dragon as a sign of something, and do not agree on what. Travelers who come to the badlands for the ruins of the older age, scholars and treasure-hunters both, are told by the guides which mesas not to climb, and the guides keep their fees whether or not the warning is taken. The survivors of a Kì'ìch'chik war party sent to kill it came back at the end of a season with a message, which they would not repeat.
+
+:::secret {title="The tribute at the mesa"}
+
+The dragon takes what the traders leave at the foot of its mesa, and lets their caravans cross its badlands in return. A mature dragon has learned that words can be worth more than fire, and it keeps this bargain exactly as long as it suits it. The bargain is the traders' alone; the rest of what crosses its ground is prey.
+
+:::
 
 ## Signs
 
