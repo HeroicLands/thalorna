@@ -46,6 +46,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: lutchelsur
+  settlements:
+    - settlement: Lut-Zagul
+      polity: affiliation-selatltchlsr
+      location: place-lutchelsrslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Chelsur"
+      population: {actual: 820}
+      market: local
+      notes: "Estate of the Crocodile. A farm village on the richest ground of the marsh, among the estates of the chief temple of Chelsur."
+    - settlement: Zel-Linhur
+      polity: affiliation-selatltchlsr
+      location: place-lutchelsrslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 470}
+      market: local
+      notes: "Hunter's Place. An outer village of river-beast hunters, which lives by the hide trade."
+    - settlement: Yath-Qelmaru
+      polity: affiliation-selatltchlsr
+      location: place-lutchelsrslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 390}
+      market: local
+      notes: "Marsh Mound. A fishing village on a mound in the eastern marsh, which draws its water from the pools and keeps its children back from the banks."
   population: {actual: 500000}
   territorial_population: {actual: 500000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

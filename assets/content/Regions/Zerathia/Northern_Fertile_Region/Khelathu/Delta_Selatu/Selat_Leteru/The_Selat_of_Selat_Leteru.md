@@ -46,6 +46,26 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: yathleteru
+  settlements:
+    - settlement: Yath-Shebigel
+      polity: affiliation-selatseltltr
+      location: place-selatleterunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 540}
+      market: local
+      notes: "Mound of the Reed Boat. A village of the shrine-islands that hires out reed boats and rooms to the pilgrims bound for the marsh-temples."
+    - settlement: Lut-Mazgar
+      polity: affiliation-selatseltltr
+      location: place-selatleterunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Uzn'era"
+      population: {actual: 760}
+      market: local
+      notes: "Estate of the Grain Measure. A farm village on the estates of the chief temple of Uzn'era, whose grain goes to the temple granaries that feed the pilgrims."
   population: {actual: 150000}
   territorial_population: {actual: 150000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

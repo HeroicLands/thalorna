@@ -46,6 +46,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: khelaga
+  settlements:
+    - settlement: Yath-Igelar
+      polity: affiliation-selatkhelaga
+      location: place-khelagaselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 430}
+      market: local
+      notes: "Boatman's Mound. A ferry village on a mound at the fork, whose boats cross the two channels below the apex."
+    - settlement: Lut-Galuqet
+      polity: affiliation-selatkhelaga
+      location: place-khelagaselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Uqa'a"
+      population: {actual: 690}
+      market: local
+      notes: "Estate of the Island. A village of barley and onion growers on a silt-island, on the estates of the chief temple of Uqa'a."
+    - settlement: Zel-Zamlet
+      polity: affiliation-selatkhelaga
+      location: place-khelagaselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "Place of the Hymn. A village beside one of the old shrines of Uqa'a at the apex, which the petitioners pass on their way to pray for the river."
   population: {actual: 350000}
   territorial_population: {actual: 350000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

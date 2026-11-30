@@ -46,6 +46,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: garzanit
+  settlements:
+    - settlement: Lut-Githar
+      polity: affiliation-selatgarzant
+      location: place-garzanitselt
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: "The chief temple of Saq'aru"
+      population: {actual: 2600}
+      market: local
+      notes: "Estate of the Loom. A weaving estate-town on the estates of the chief temple of Saq'aru, whose looms turn the selat's flax into linen bolts sold up and down the river."
+    - settlement: Yath-Shenin
+      polity: affiliation-selatgarzant
+      location: place-garzanitselt
+      type: town
+      fortification: minimal
+      stronghold: null
+      population: {actual: 1700}
+      market: local
+      notes: "Mound of Thread. A linen town on a mound above the flax fields, where the beaten fiber is spun into thread for the looms of Gar-Zanit."
+    - settlement: Zel-Qalthur
+      polity: affiliation-selatgarzant
+      location: place-garzanitselt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 780}
+      market: local
+      notes: "Canal Place. A flax village beside a canal, whose growers pull the plants by hand and ret the stems in the channel water."
   population: {actual: 450000}
   territorial_population: {actual: 450000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

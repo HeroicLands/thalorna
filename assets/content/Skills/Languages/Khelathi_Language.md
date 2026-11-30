@@ -8256,6 +8256,41 @@ data:
     - {name: zu-zalu-legulu, tongue: khelathi}
     - {name: zu-zel-iaqtet, tongue: khelathi}
     - {name: zulaten, tongue: khelathi}
+    - {name: yath-qezun, tongue: khelathi, built: [yath-, qezun], gloss: the salt mound}
+    - {name: zel-qalgen, tongue: khelathi, built: [zel-, qalgen], gloss: the shore place}
+    - {name: zel-theqet, tongue: khelathi, built: [zel-, theqet], gloss: the wheat place}
+    - {name: magu-lazqet, tongue: khelathi, built: [magu-, lazqet], gloss: the garden of oil}
+    - {name: zel-khalnar, tongue: khelathi, built: [zel-, khalnar], gloss: the bird place}
+    - {name: yath-shequn, tongue: khelathi, built: [yath-, shequn], gloss: the mound of reeds}
+    - {name: lut-shebar, tongue: khelathi, built: [lut-, shebar], gloss: the reed-cutter's estate}
+    - {name: yath-shenulet, tongue: khelathi, built: [yath-, shenulet], gloss: the mound of nets}
+    - {name: zel-mazget, tongue: khelathi, built: [zel-, mazget], gloss: the grain place}
+    - {name: lut-githar, tongue: khelathi, built: [lut-, githar], gloss: the estate of the loom}
+    - {name: yath-shenin, tongue: khelathi, built: [yath-, shenin], gloss: the mound of thread}
+    - {name: zel-qinlat, tongue: khelathi, built: [zel-, qinlat], gloss: the place of sweet oil}
+    - {name: magu-wazel, tongue: khelathi, built: [magu-, wazel], gloss: the green garden}
+    - {name: lut-qalnar, tongue: khelathi, built: [lut-, qalnar], gloss: the estate of fish}
+    - {name: zel-hodir, tongue: khelathi, built: [zel-, hodir], gloss: the road place}
+    - {name: yath-qethmal, tongue: khelathi, built: [yath-, qethmal], gloss: the mound of silt}
+    - {name: lut-zamel, tongue: khelathi, built: [lut-, zamel], gloss: the sweet estate}
+    - {name: zel-shalmur, tongue: khelathi, built: [zel-, shalmur], gloss: the rope place}
+    - {name: yath-barqet, tongue: khelathi, built: [yath-, barqet], gloss: the mound of barley}
+    - {name: yath-igelar, tongue: khelathi, built: [yath-, igelar], gloss: the boatman's mound}
+    - name: lut-galuqet
+      tongue: khelathi
+      built: [lut-, galuqet]
+      gloss: the estate of the island
+    - {name: zel-zamlet, tongue: khelathi, built: [zel-, zamlet], gloss: the place of the hymn}
+    - {name: zel-linhur, tongue: khelathi, built: [zel-, linhur], gloss: the hunter's place}
+    - {name: yath-qelmaru, tongue: khelathi, built: [yath-, qelmaru], gloss: the marsh mound}
+    - name: yath-shebigel
+      tongue: khelathi
+      built: [yath-, shebigel]
+      gloss: the mound of the reed boat
+    - name: lut-mazgar
+      tongue: khelathi
+      built: [lut-, mazgar]
+      gloss: the estate of the grain measure
     - {name: yath-theqet, tongue: khelathi, built: [yath-, theqet], gloss: mound of wheat}
     - {name: zu-qalthar, tongue: khelathi, built: [zu-, qalthar], gloss: land of the dyke}
     - {name: zu-malzathnet, tongue: khelathi, built: [zu-, malzathnet], gloss: land of milking}

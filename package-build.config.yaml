@@ -834,7 +834,7 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-selatgrnlght
           scope: urban-share
-          reason: The selat holds the delta's metropolis and a second port, and the valley's grain barges and the sea trade feed both, so the listed towns exceed the urban ceiling.
+          reason: Gar-Anlaghet is the empire's first port and imports its bread-grain, so the listed towns exceed the urban ceiling.
         - address: affiliation-selatgrrthsr
           scope: urban-share
           reason: Khelunu is the great temple-city of learning, so the listed towns exceed the urban ceiling.

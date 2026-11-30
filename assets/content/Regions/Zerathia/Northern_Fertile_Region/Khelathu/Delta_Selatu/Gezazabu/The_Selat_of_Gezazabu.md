@@ -46,6 +46,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: gezazabu
+  settlements:
+    - settlement: Lut-Qalnar
+      polity: affiliation-selatgezazab
+      location: place-gezazabuselt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Thuba'i"
+      population: {actual: 740}
+      market: local
+      notes: "Estate of Fish. A village beside the curing-houses, on land the chief temple of Thuba'i holds there, whose people split and salt the night's catch."
+    - settlement: Zel-Hodir
+      polity: affiliation-selatgezazab
+      location: place-gezazabuselt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 560}
+      market: local
+      notes: "Road Place. A village on the trade road to Bethua, which sells the carters fish and lodging."
+    - settlement: Yath-Qethmal
+      polity: affiliation-selatgezazab
+      location: place-gezazabuselt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 480}
+      market: local
+      notes: "Mound of Silt. A farm village of the inland fields, which draw on the tail of the river and are poorer than the coast."
   population: {actual: 750000}
   territorial_population: {actual: 750000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

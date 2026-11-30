@@ -46,6 +46,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: chathu
+  settlements:
+    - settlement: Yath-Qezun
+      polity: affiliation-selatchathu
+      location: place-chathuselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Weth'ur"
+      population: {actual: 620}
+      market: local
+      notes: "Salt Mound. A village of salt-rakers on the shore pans, on the estates of the chief temple of Weth'ur that hold much of the shore, with its white heaps drying beside the brine beds."
+    - settlement: Zel-Qalgen
+      polity: affiliation-selatchathu
+      location: place-chathuselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Shore Place. One of the lesser coast villages, whose boats bring their catch to Zma-Chathu to be salted."
+    - settlement: Zel-Theqet
+      polity: affiliation-selatchathu
+      location: place-chathuselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 840}
+      market: local
+      notes: "Wheat Place. A grain village of the inland fields, beside the carters' road on which the natron goes upriver and the grain comes back."
   population: {actual: 550000}
   territorial_population: {actual: 550000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

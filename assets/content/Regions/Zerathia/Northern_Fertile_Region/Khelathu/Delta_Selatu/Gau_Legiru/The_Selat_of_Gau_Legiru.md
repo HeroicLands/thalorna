@@ -49,6 +49,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: gau
+  settlements:
+    - settlement: Zel-Qinlat
+      polity: affiliation-selatgaulegr
+      location: place-gaulegirunome
+      type: town
+      fortification: minimal
+      stronghold: null
+      population: {actual: 3200}
+      market: local
+      notes: "Place of Sweet Oil. A market town of the garden strip, where the orchard villages bring their oil, wine and fruit to be bought and carted to the coast."
+    - settlement: Lut-Thalmur
+      polity: affiliation-selatgaulegr
+      location: place-gaulegirunome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A villa-owning merchant family"
+      population: {actual: 690}
+      market: local
+      notes: "Estate of the Palm. A village of the eastern date plantations, on a villa-estate run for the market and worked by tenants and seasonal labor."
+    - settlement: Magu-Wazel
+      polity: affiliation-selatgaulegr
+      location: place-gaulegirunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 520}
+      market: local
+      notes: "Green Garden. A village of orchard smallholders among the olive and fig terraces, which sends its oil and fruit to the market towns."
   population: {actual: 900000}
   territorial_population: {actual: 900000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

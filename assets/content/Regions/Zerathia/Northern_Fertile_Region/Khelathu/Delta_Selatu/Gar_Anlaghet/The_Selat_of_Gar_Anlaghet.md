@@ -49,6 +49,43 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: garanlaghet
+  settlements:
+    - settlement: Zma-Belgen
+      polity: affiliation-selatgrnlght
+      location: place-garanlghtslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "A channel village of the marshes around the port, living by its boats, its nets and the custom of the great city. A village of the Capital Selat's hinterland shares its name."
+    - settlement: Magu-Lazqet
+      polity: affiliation-selatgrnlght
+      location: place-garanlghtslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 760}
+      market: local
+      notes: "Garden of Oil. A village of the selat's share of the garden coast, west of the port, whose terraces grow wine and oil for export."
+    - settlement: Zel-Khalnar
+      polity: affiliation-selatgrnlght
+      location: place-garanlghtslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Bird Place. A fowlers' village of the marshes behind the port, which sends fowl and fish to the city by the channels."
+    - settlement: Yath-Shequn
+      polity: affiliation-selatgrnlght
+      location: place-garanlghtslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 410}
+      market: local
+      notes: "Mound of Reeds. A village on a mound in the marsh, whose people cut papyrus and rake salt on the flats around it."
   population: {actual: 1100000}
   territorial_population: {actual: 1100000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

@@ -46,6 +46,35 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: garshebazet
+  settlements:
+    - settlement: Lut-Shebar
+      polity: affiliation-selatgrshbzt
+      location: place-garshebztslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Shebazet"
+      population: {actual: 680}
+      market: local
+      notes: "Estate of the Reed-Cutter. A village of reed-cutters on the marsh estates of the chief temple of Shebazet, who pole out to the papyrus beds and bring the stems back for the estate-towns to press."
+    - settlement: Yath-Shenulet
+      polity: affiliation-selatgrshbzt
+      location: place-garshebztslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 430}
+      market: local
+      notes: "Mound of Nets. A fowlers' village on a mound in the open water, whose people take birds with nets and throw-sticks from reed boats."
+    - settlement: Zel-Mazget
+      polity: affiliation-selatgrshbzt
+      location: place-garshebztslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 920}
+      market: local
+      notes: "Grain Place. A farm village inland of the marshes, whose river farms sell grain and beer at the market of Zel-Telgu."
   population: {actual: 650000}
   territorial_population: {actual: 650000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]

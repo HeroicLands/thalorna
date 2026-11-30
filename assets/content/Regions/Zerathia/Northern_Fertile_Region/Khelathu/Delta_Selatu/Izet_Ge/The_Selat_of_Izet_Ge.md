@@ -46,6 +46,36 @@ data:
       Canal-Warden: >-
         Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
   seat: izet
+  settlements:
+    - settlement: Lut-Zamel
+      polity: affiliation-selatizetge
+      location: place-izetgenome
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: "The chief temple of Thuba'i"
+      population: {actual: 2300}
+      market: local
+      notes: "Sweet Estate. An estate-town of the palm country, on the estates of the chief temple of Thuba'i, which dries and presses the dates of its groves for the sweet wine."
+    - settlement: Zel-Shalmur
+      polity: affiliation-selatizetge
+      location: place-izetgenome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The chief temple of Thuba'i"
+      population: {actual: 540}
+      market: local
+      notes: "Rope Place. A village of palm-climbers on the temple's palm estates, who go up the trunks on a loop of rope to cut the clusters."
+    - settlement: Yath-Barqet
+      polity: affiliation-selatizetge
+      location: place-izetgenome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 610}
+      market: local
+      notes: "Mound of Barley. A farm village whose barley fields lie between the date groves."
   population: {actual: 600000}
   territorial_population: {actual: 600000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
