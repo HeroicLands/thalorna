@@ -68,15 +68,15 @@ Q'aptel Tsa'kul holds the land of the [[place-qapteltzaklrgn|Q'aptel Tsa'kul Reg
 
 ## Fortress-Temples
 
-The realm has two fortress-temples, and its people live inside them:
+The realm has two fortress-temples, and they are its only settlements:
 
 [[place-qapteltzakl2|Q'aptel Tsa'kul]]
-: the realm's seat, about 4,000 people, where the Q'aptelmah sits and the fee for the south is set
+: the realm's seat, about 490 people, where the Q'aptelmah sits and the fee for the south is set
 
 [[place-xelemchalix|Shelem Ch'alish]]
 : the gate of the south, about 900 people, the last fortress-temple on the continent and the gate every party goes out by
 
-The realm's kin groups live within the walls. They serve their labor turn on the deep wells and the walls, and they farm the few patches of sweet ground below the fortresses that the threshold allows.
+The kin groups of the fortress-temples serve their labor turn on the deep wells and the walls, and they farm the few patches of sweet ground below the fortresses that the threshold allows. The rest of the realm's people live dispersed across the countryside around the two fortresses, so the two places hold only part of its population.
 
 ## The Passes South
 
