@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Mildmund Dunwell is a 44-year-old man who stands 6'1" tall and is broad and solidly built. He has a long face with sharp cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. His piercing green eyes sit beneath arched brows and give him a penetrating gaze. He has a rounded nose and curved lips. He has fair skin weathered by herding. His brown hair is short and swept back.
+Mildmund Dunwell is a 44-year-old man who stands 6'1" tall and is broad and solidly built. He has a long face with sharp cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. His green eyes sit beneath arched brows and count his animals without seeming to look at them. He has a rounded nose and curved lips. He has fair skin weathered by herding. His brown hair is short and swept back.
 
 # Dossier {#dossier}
 

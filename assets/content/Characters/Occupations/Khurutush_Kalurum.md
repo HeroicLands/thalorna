@@ -395,7 +395,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Khurutush Kalurum is a 44-year-old man who stands 6'1" tall and is of moderate build. He has a diamond face with soft cheekbones, a narrow forehead, and an angular jaw that leads to a firm chin. His piercing brown eyes sit beneath prominent brows, lending him a penetrating gaze. A hawkish nose and expressive lips complete his features. He has tanned skin with a smooth complexion. His brown hair is cropped short. He stands very straight, and favors his right hip when he thinks nobody is watching.
+Khurutush Kalurum is a 44-year-old man who stands 6'1" tall and is of moderate build. He has a diamond face with soft cheekbones, a narrow forehead, and an angular jaw that leads to a firm chin. His brown eyes sit beneath prominent brows and miss nothing of a pupil's footwork. A hawkish nose and expressive lips complete his features. He has tanned skin with a smooth complexion. His brown hair is cropped short. He stands very straight, and favors his right hip when he thinks nobody is watching.
 
 # Dossier {#dossier}
 

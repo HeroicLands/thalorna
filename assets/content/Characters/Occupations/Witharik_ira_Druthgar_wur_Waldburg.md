@@ -402,7 +402,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Wítharik ira Druthgar wur Waldburg is a 38-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with broad cheekbones, a lined forehead, and a heavy jaw that leads to a strong chin. His piercing blue eyes sit beneath thick brows, lending him a penetrating gaze. A broad nose and thin lips complete his features. He has medium-toned skin weathered by outdoor work. His dark brown hair is matted from years of outdoor work. A notable feature is a burn scar on the right forearm.
+Wítharik ira Druthgar wur Waldburg is a 38-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with broad cheekbones, a lined forehead, and a heavy jaw that leads to a strong chin. His blue eyes sit beneath thick brows and run along a hull plank to find the line it should follow. A broad nose and thin lips complete his features. He has medium-toned skin weathered by outdoor work. His dark brown hair is matted from years of outdoor work. A notable feature is a burn scar on the right forearm.
 
 # Dossier {#dossier}
 

@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dekela Baremzates is a 27-year-old woman who stands 5'11" tall and is of moderate build. She has an angular face with prominent cheekbones, a broad forehead, and an angular jaw that leads to a strong chin. Her piercing brown eyes sit beneath heavy brows and give her a penetrating gaze. She has a hawkish nose and wide lips. She has olive skin with a ruddy complexion. Her auburn hair is swept up and held with carved combs, and there is clay under her nails whatever she does.
+Dekela Baremzates is a 27-year-old woman who stands 5'11" tall and is of moderate build. She has an angular face with prominent cheekbones, a broad forehead, and an angular jaw that leads to a strong chin. Her brown eyes sit beneath heavy brows and narrow when she turns a bowl in the light to judge its glaze. She has a hawkish nose and wide lips. She has olive skin with a ruddy complexion. Her auburn hair is swept up and held with carved combs, and there is clay under her nails whatever she does.
 
 # Dossier {#dossier}
 

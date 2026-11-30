@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tamitha Jadurion is a 24-year-old woman who stands 5'11" tall and is slender. She has a diamond face with wide-set cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. Her piercing hazel eyes sit beneath arched brows and give her a penetrating gaze. She has a straight nose and curved lips. She has olive skin. Her brown hair is gathered in a practical bun. She has sun-darkened skin on the arms and face.
+Tamitha Jadurion is a 24-year-old woman who stands 5'11" tall and is slender. She has a diamond face with wide-set cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. Her hazel eyes sit beneath arched brows and sight along a course of stone to see whether it is level. She has a straight nose and curved lips. She has olive skin. Her brown hair is gathered in a practical bun. She has sun-darkened skin on the arms and face.
 
 # Dossier {#dossier}
 

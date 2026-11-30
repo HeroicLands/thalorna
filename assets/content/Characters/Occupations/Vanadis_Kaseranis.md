@@ -392,7 +392,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Vanadis Kaseranis is a 27-year-old woman who stands 5'7" tall and is slender. She has an oval face with wide-set cheekbones, a high forehead, and a strong jaw that leads to a strong chin. Her piercing hazel eyes sit beneath heavy brows, lending her a penetrating gaze. A straight nose and firm lips complete her features. She has medium-toned skin with a smooth complexion. Her dark brown hair is pinned in an elegant twist, and she dresses better than anyone else in Polthara on a market night and plainly on every other.
+Vanadis Kaseranis is a 27-year-old woman who stands 5'7" tall and is slender. She has an oval face with wide-set cheekbones, a high forehead, and a strong jaw that leads to a strong chin. Her hazel eyes sit beneath heavy brows and give each listener the look of full attention. A straight nose and firm lips complete her features. She has medium-toned skin with a smooth complexion. Her dark brown hair is pinned in an elegant twist, and she dresses better than anyone else in Polthara on a market night and plainly on every other.
 
 # Dossier {#dossier}
 

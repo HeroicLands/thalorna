@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Pazirush Ilammuni is a 28-year-old man who stands 5'7" tall and is lean and wiry. He has a long face with angular cheekbones, a wide forehead, and an angular jaw that leads to a pointed chin. His piercing brown eyes sit beneath arched brows and give him a penetrating gaze. He has a straight nose and thin lips. He has tawny skin, and his black hair is kept practical and short. A waterfall is tattooed on his shoulder, under the house's livery coat.
+Pazirush Ilammuni is a 28-year-old man who stands 5'7" tall and is lean and wiry. He has a long face with angular cheekbones, a wide forehead, and an angular jaw that leads to a pointed chin. His brown eyes sit beneath arched brows and stay lowered at the table, lifting only to see whose cup is empty. He has a straight nose and thin lips. He has tawny skin, and his black hair is kept practical and short. A waterfall is tattooed on his shoulder, under the house's livery coat.
 
 # Dossier {#dossier}
 

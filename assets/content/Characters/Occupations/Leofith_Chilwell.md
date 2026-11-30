@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Leofith Chilwell is a 29-year-old woman who stands 5'11" tall and is slender. She has a round face with broad cheekbones, a wide forehead, and an angular jaw that leads to a pointed chin. Her piercing hazel eyes sit beneath arched brows and give her a penetrating gaze. She has a narrow nose and full lips. She has fair skin with a lightly freckled complexion. Her red hair is woven with small braids.
+Leofith Chilwell is a 29-year-old woman who stands 5'11" tall and is slender. She has a round face with broad cheekbones, a wide forehead, and an angular jaw that leads to a pointed chin. Her hazel eyes sit beneath arched brows and read the ground for tracks as she walks. She has a narrow nose and full lips. She has fair skin with a lightly freckled complexion. Her red hair is woven with small braids.
 
 # Dossier {#dossier}
 

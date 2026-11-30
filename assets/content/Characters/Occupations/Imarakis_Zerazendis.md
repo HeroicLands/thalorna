@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Imarakis Zerazendis is a 30-year-old woman who stands 5'11" tall and is of moderate build. She has an angular face with broad cheekbones, a lined forehead, and an angular jaw that leads to a square chin, with a pale scar along the jawline. Her piercing brown eyes sit beneath prominent brows, lending her a penetrating gaze. A hawkish nose and full lips complete her features. She has tanned skin with a ruddy complexion. Her black hair is adorned with simple pins, and the heels of her hands are hard as horn from the drum.
+Imarakis Zerazendis is a 30-year-old woman who stands 5'11" tall and is of moderate build. She has an angular face with broad cheekbones, a lined forehead, and an angular jaw that leads to a square chin, with a pale scar along the jawline. Her brown eyes sit beneath prominent brows and follow the action on the arena floor so that her drumming stays just ahead of it. A hawkish nose and full lips complete her features. She has tanned skin with a ruddy complexion. Her black hair is adorned with simple pins, and the heels of her hands are hard as horn from the drum.
 
 # Dossier {#dossier}
 

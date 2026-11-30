@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ghígnaros Makithon is a 50-year-old man who stands 5'10" tall and is of moderate build. He has an oval face with high cheekbones, a smooth forehead, and a sharp jaw that leads to a firm chin. His piercing blue eyes sit beneath prominent brows, lending him a penetrating gaze. A straight nose and expressive lips complete his features. He has fair skin with a bronzed complexion. His white hair is combed neatly to one side.
+Ghígnaros Makithon is a 50-year-old man who stands 5'10" tall and is of moderate build. He has an oval face with high cheekbones, a smooth forehead, and a sharp jaw that leads to a firm chin. His blue eyes sit beneath prominent brows and pass over a crowd while he waits for it to quiet before he cries a notice. A straight nose and expressive lips complete his features. He has fair skin with a bronzed complexion. His white hair is combed neatly to one side.
 
 # Dossier {#dossier}
 

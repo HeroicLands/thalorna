@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Métrimos Thálimides is a 42-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with sharp cheekbones, a prominent forehead, and an angular jaw that leads to a prominent chin. His piercing hazel eyes sit beneath heavy brows, lending him a penetrating gaze. A strong nose and firm lips complete his features. He has tanned skin with an olive-toned complexion. His dark brown hair is tied in a low tail.
+Métrimos Thálimides is a 42-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with sharp cheekbones, a prominent forehead, and an angular jaw that leads to a prominent chin. His hazel eyes sit beneath heavy brows and follow a trainee's feet and shield arm rather than his face. A strong nose and firm lips complete his features. He has tanned skin with an olive-toned complexion. His dark brown hair is tied in a low tail.
 
 # Dossier {#dossier}
 
