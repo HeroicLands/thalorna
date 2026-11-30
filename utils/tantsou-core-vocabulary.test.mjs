@@ -5,7 +5,11 @@ import fs from "node:fs";
 import test from "node:test";
 import YAML from "yaml";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
-import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/engine/word-classes";
+import {
+    WORD_CLASS_BASES,
+    parseWordClass,
+    wordIdentity,
+} from "@heroiclands/package-build/engine/word-classes";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { coreReport } from "@heroiclands/package-build/engine/core-report";
 import { lintNote } from "@heroiclands/package-build/engine/frontmatter-lint";
@@ -41,6 +45,90 @@ const initials = language.fm.data.sounds.edges.find((e) => e.edge === "openConso
 const finals = language.fm.data.sounds.finals.map((f) => f.final);
 /** Whether a Tantsou form is a root: one syllable, an opening consonant and a final. */
 const isTantsouRoot = (form) => initials.some((i) => finals.some((f) => i + f === form));
+/**
+ * The findings for lexicon entries that share one identity: the same NFC form,
+ * normalized class and declared sense. A spelling may stand in several entries
+ * of one class only when each declares a distinct `sense`, so a shared identity
+ * is one `identity: problem` line naming what to declare.
+ */
+function lexiconIdentityFindings(entries) {
+    const counts = new Map();
+    for (const entry of entries) {
+        const identity = wordIdentity(entry.form, entry.class, entry.sense);
+        counts.set(identity, (counts.get(identity) ?? 0) + 1);
+    }
+    return [...counts]
+        .filter(([, count]) => count > 1)
+        .map(
+            ([identity, count]) =>
+                `${identity}: ${count} entries share one identity; declare a distinct sense on each`,
+        );
+}
+/**
+ * The dictionary row of one lexicon entry, selected by the entry's NFC form,
+ * normalized class and declared sense, never by form alone. An entry that no
+ * row matches fails naming the senses its spelling and class do carry; a
+ * selection that several rows match fails as ambiguous.
+ */
+function dictionaryRowFor(dictionary, entry) {
+    const identity = wordIdentity(entry.form, entry.class, entry.sense);
+    const rows = dictionary.filter((r) => wordIdentity(r.name, r.class, r.sense) === identity);
+    if (rows.length === 1) return rows[0];
+    if (rows.length > 1)
+        assert.fail(
+            `${identity}: ambiguous, ${rows.length} dictionary rows; declare a distinct sense on each entry`,
+        );
+    const group = wordIdentity(entry.form, entry.class);
+    const senses = dictionary
+        .filter((r) => wordIdentity(r.name, r.class) === group)
+        .map((r) => r.sense ?? "unmarked");
+    assert.fail(
+        senses.length ?
+            `${identity}: no dictionary row; the spelling's senses in this class are ${senses.join(", ")}`
+        :   `${identity}: no dictionary row`,
+    );
+}
+test("a dictionary row is selected by form, class and declared sense", () => {
+    const row = (name, wordClass, sense, text) => ({
+        name,
+        class: wordClass,
+        ...(sense === undefined ? {} : { sense }),
+        senses: [{ text, bodies: [] }],
+    });
+    const dictionary = [
+        row("chen", "n", "emperor", "emperor"),
+        row("chen", "n", "frost", "frost"),
+        row("chen", "v", undefined, "to rule"),
+        row("teng", "n", undefined, "sky"),
+        row("teng", "n", undefined, "heaven"),
+    ];
+    const text = (entry) => dictionaryRowFor(dictionary, entry).senses[0].text;
+    assert.equal(text({ form: "chen", class: "n", sense: "frost" }), "frost");
+    assert.equal(text({ form: "chen", class: "n", sense: "emperor" }), "emperor");
+    assert.equal(text({ form: "chen", class: "v" }), "to rule");
+    assert.throws(() => dictionaryRowFor(dictionary, { form: "chen", class: "n" }), {
+        message: `["chen","n"]: no dictionary row; the spelling's senses in this class are emperor, frost`,
+    });
+    assert.throws(() => dictionaryRowFor(dictionary, { form: "chen", class: "n", sense: "hail" }), {
+        message: `["chen","n","hail"]: no dictionary row; the spelling's senses in this class are emperor, frost`,
+    });
+    assert.throws(() => dictionaryRowFor(dictionary, { form: "wo", class: "n" }), {
+        message: `["wo","n"]: no dictionary row`,
+    });
+    assert.throws(() => dictionaryRowFor(dictionary, { form: "teng", class: "n" }), {
+        message: `["teng","n"]: ambiguous, 2 dictionary rows; declare a distinct sense on each entry`,
+    });
+    assert.deepEqual(
+        lexiconIdentityFindings([
+            { form: "chen", class: "n", sense: "emperor" },
+            { form: "chen", class: "n", sense: "frost" },
+            { form: "chen", class: "v" },
+            { form: "teng", class: "n" },
+            { form: "teng", class: "n" },
+        ]),
+        [`["teng","n"]: 2 entries share one identity; declare a distinct sense on each`],
+    );
+});
 /**
  * The findings for a lexicon's `native` writings under its Teng Chou encoding,
  * one `form: problem` line each. A writing is a single `{text, enc}` entry whose
@@ -126,10 +214,10 @@ test("Tantsou dictionary preserves every actual form, class and meaning", () => 
         (r) => r.language === "thalorna-note-skill-tantsoulng",
     );
     const ordinary = words.filter((w) => glossary.has(parseWordClass(w.class).base));
+    assert.deepEqual(lexiconIdentityFindings(ordinary), []);
     assert.equal(dictionary.length, ordinary.length);
     for (const w of ordinary) {
-        const row = dictionary.find((r) => r.name === w.form);
-        assert(row, w.form);
+        const row = dictionaryRowFor(dictionary, w);
         assert.equal(row.class, w.class, w.form);
         assert.deepEqual(
             row.senses.map((s) => s.text),
@@ -390,11 +478,12 @@ test("Jurthati has its own actual dictionary expression for every core concept",
     const dictionary = dictionaryAndTermRows(daughterRecords).dictionary.filter(
         (r) => r.language === "thalorna-note-skill-jurthatlng",
     );
-    for (const w of daughter.fm.data.words.filter((w) =>
+    const ordinary = daughter.fm.data.words.filter((w) =>
         glossary.has(parseWordClass(w.class).base),
-    )) {
-        const row = dictionary.find((r) => r.name === w.form);
-        assert(row, w.form);
+    );
+    assert.deepEqual(lexiconIdentityFindings(ordinary), []);
+    for (const w of ordinary) {
+        const row = dictionaryRowFor(dictionary, w);
         assert.equal(row.depth, 0, w.form);
         assert.equal(row.class, w.class, w.form);
         assert.deepEqual(

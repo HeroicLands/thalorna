@@ -366,10 +366,11 @@ it sits on. Vylari's `ulthas` and `zalvon`:
 
 | Key             | Meaning                                                                                                                                                                                                                                                               |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `form`          | The word as the setting writes it, in the roman spelling. A form stands once in a language; a second is an error at the second.                                                                                                                                       |
+| `form`          | The word as the setting writes it, in the roman spelling. A form may stand in several classes; two entries with the same form and class are an error unless each declares a distinct `sense`.                                                                         |
 | `class`         | A base and its modifiers, separated by spaces: `n`, `v`, `adj`, `adv`, `pron`, `num`, `part`, `art`, `conj`, `dem`, `rel`, `call`, `name`, `stem`, `pref`. `n f` is a feminine noun, `n n` a neuter. A modifier must be declared in the note's `data.classModifiers`. |
 | `field`         | One of the names in the note's `data.fields`. A field the note does not declare is an error.                                                                                                                                                                          |
 | `gloss`         | What the word means: one sense as a string, or a list of senses.                                                                                                                                                                                                      |
+| `sense`         | A lowercase slug naming this entry among the entries that share its form and class, such as `frost`. Needed only where the form and class repeat; a citation selects the entry with `[chen]{sense=frost}`.                                                            |
 | `plural`        | Only where the noun's plural differs from the language's plural rule. `zalvon` is `n n` with the plural `zalvar`.                                                                                                                                                     |
 | `built`         | The pieces the word is made of: lexicon words and affixes, written as the lexicon writes them (`ulth-`, `-as`). A piece that no word, affix or element of the lineage glosses is a warning.                                                                           |
 | `source`        | `kind` is one of `borrowed` (with the `language`), `inherited`, `kept`, `worn`, `coined`, `substrate`, `island`. `inherited`, `kept` and `worn` give the older `form` where the note knows it.                                                                        |
@@ -1369,6 +1370,11 @@ where the third column says where each writing comes from: `own`, `parts`,
 own writing. Pick the entry by its gloss, and write those signs directly in the
 run. Signs typed in a run hold no letter, so they are no word and pass through
 as typed.
+
+Where the entries declare `sense`, select one in the roman text with
+`[chen]{sense=frost}`: the reader sees `chen`, the marker adds no spoken text or
+verse beat, and the run takes that entry's writing. An unknown sense, or a bare
+form whose entries have different writings, is an error.
 
 **Foreign names are spelled deliberately.** A registered name is written like
 any other word, so a name with no writing is an error. A foreign name is written
