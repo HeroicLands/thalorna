@@ -777,7 +777,7 @@ packageBuild:
         - address: affiliation-bodekrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-brnyzrvln
-          reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted.
+          reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Eltrembis is the market, fair and drying yards for both Zuravlen and the neighboring Kivarel, and counting them together the urban share is about 7 percent.
         - address: affiliation-capitalselat
           scope: urban-share
           reason: The selat's seat is the metropolis Galezkara, fed by the flood's surplus and the tribute grain of the whole valley, so the listed towns exceed the urban ceiling.
