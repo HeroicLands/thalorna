@@ -7483,6 +7483,7 @@ data:
         - "rìssetti"
         - "huvettavo"
         - "lernuvo"
+        - "lanteppivo"
     lineage:
       - "nuuvanto"
       - "kalpinto"
@@ -7864,6 +7865,10 @@ data:
     - {name: huvettavo tìrkente, tongue: senali, built: [huvetta, -vo, tìrke, -nte]}
     - {name: nelpela aunekkento, tongue: senali, built: [nelpe, -la, aunekke, -nto]}
     - {name: lernuvo vaultinto, tongue: senali, built: [lernu, -vo, vaulti, -nto]}
+    - name: lanteppivo ìlkenne
+      tongue: senali
+      built: [lanteppi, -vo, ìlkenne]
+      gloss: "a river, the one who crosses"
     - {name: tilvaisto, tongue: senali, built: [tilvai, -sto]}
     - {name: tilvainno, tongue: senali, built: [tilvai, -nno]}
     - {name: helsaisto, tongue: senali, built: [helsai, -sto]}

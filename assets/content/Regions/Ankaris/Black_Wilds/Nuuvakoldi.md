@@ -54,6 +54,9 @@ The city is the seat of the Sovereign and the dead of the city answer to him. Th
 [[place-tantsouwall|The Palewall]]
 : the wall that stops the horde of the north
 
+[[being-lanteppivolkn|Lanteppivo Ìlkenne]]
+: the Sensitive One who led the survivors of the city south
+
 [[lore-flksenali|Senali Folk]] and [[lore-flkkhazar|Khazár Folk]]
 : the peoples of the compact whose council ruled the city
 
