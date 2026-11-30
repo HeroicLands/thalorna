@@ -133,6 +133,12 @@ Malagna trades with Élavendre, with the northern communities of Eilwìth, and o
 
 Malagna strikes no coin. Where a deal is made in money, the money is [[lore-vylrncrncy|Vilérian]] (ethla, ankhra and bit), and no chapter of [[affiliation-danvar|the Danvar]] operates in the [[place-nrdlndsrgn|Nordlands]]. Vilérian paper is _not_ honored: a traveler's note or any other paper instrument has to be turned into coin before it crosses the border. Anything larger than a purse can carry moves by [[lore-bartercnmy|barter]] in furs, sealskins, smoked meat, ale and iron tools, and by the running obligations of [[lore-kinhalcrdt|hall credit]], which have no connection to the Vilérian banking houses.
 
+## Current Situation {#present}
+
+The question of Malagna is who follows [[being-knghlrthni|King Hlurthann III]]. He is aging and has no acclaimed heir, the ting will choose among the [Hlurthidrok]{.name data-type="affiliation/lineage"} when he dies, and the [[affiliation-grimvar|Grimvar]] and the [[affiliation-hrafanvar|Hrafanvar]] each mean to be the clan whose candidate it chooses. The Málstead wergild still divides them, and the Grimvar's keeping of [[miscgear-crwnwyrm|the Crown of the Wyrm]] in the howe at [[place-braldheim|Braldheim]] feeds the argument.
+
+Meanwhile the ships go west. The yards at [[place-gnarthborg|Gnarthborg]] work for buyers from Élavendre, Eilwìth and Kalipsa and keep their hulls' lines to themselves, and the king does not try to rule Gnarthborg the way he rules the rest of the kingdom, because a crown that leans on one clan's yards risks a strike it cannot compel. The merchant households of the port towns keep standing arrangements with foreign traders. In the farms, disputes are heard at the marked stone in [[place-malstead|Málstead]] before whichever Lawspeaker is riding circuit, and Nordheim stays the sister kingdom Malagna competes with for leadership of the Nordmen.
+
 ## See Also
 
 [[place-malagna|Malagna]]

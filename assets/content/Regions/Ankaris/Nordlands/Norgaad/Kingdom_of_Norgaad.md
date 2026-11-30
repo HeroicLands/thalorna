@@ -121,6 +121,12 @@ Norgaad's iron and silver mines are the richest in the north, which makes it the
 
 The kingdom strikes no coin. Where a deal is made in money, the money is [[lore-vylrncrncy|Vilérian coinage]] (ethla, ankhra and bit), and no chapter of [[affiliation-danvar|the Danvar]] operates in the Nordlands. Vilérian paper is _not_ honored here, so a traveler's note has to be exchanged for coin before it crosses the border. Anything larger than a purse can carry moves by [[lore-bartercnmy|barter]] in furs, sealskins, smoked meat, ale and iron tools, and by the running obligations of [[lore-kinhalcrdt|hall credit]], which have no connection to the Vilérian banking houses.
 
+## Current Situation {#present}
+
+The crown carries a quarrel of right that the ting has not closed. [Ilthmil]{.name data-type="being/npc"} holds it and has sons of his own, while the line of his elder brother [Ilthorv]{.name data-type="being/npc"}, lost on the road toward the [[place-shtrdpks|Shattered Peaks]], keeps its claim that the assembly chose wrongly. At [[place-asgarthul|Asgarthul]] the Lawspeaker recites the law, and the king holds the realm on the assembly's continuing consent.
+
+Norgaad keeps the part of go-between that its central place gives it. When Nordheim and Malagna quarrel it brokers the peace, when the [[lore-grukarfolk|Grukar]] press north the Lawspeaker's voice can call the Great Moot, and on [[place-domsey|Domsei]] it holds that its seats undercount the realm. The mines work through the seasons: a district's officer weighs each camp's ore against what the king's smiths are owed, silver comes out of [[place-flarnbrekka|Flarnbrekka]], and the road carries iron, timber and salt south to [[place-tvarnmark|Tvarnmark]]. Pilgrims cross the kingdom to the seid of [[place-gnaldurfjord|Gnaldurfjord]], and at [[place-holafell|Holafell]] the Wound is renewed at the turn of each winter.
+
 ## See Also
 
 [[place-norgaad|Norgaad]]

@@ -132,6 +132,12 @@ Vithgard's sister kingdoms, the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], 
 
 Vithgard strikes no coin. Where a deal is made in money, the money is [[lore-vylrncrncy|Vilérian]] (ethla, ankhra and bit), and no chapter of [[affiliation-danvar|the Danvar]] operates in the Nordlands. Vilérian paper is _not_ honored: a traveler's note or any other paper instrument has to be turned into coin before it crosses the border. Anything larger than a purse can carry moves by [[lore-bartercnmy|barter]] in furs, sealskins, smoked meat, ale and iron tools, and by the running obligations of [[lore-kinhalcrdt|hall credit]], which have no connection to the Vilérian banking houses.
 
+## Current Situation {#present}
+
+Vithgard lives under a truce. [Snirvmil]{.name data-type="being/npc"} is king at [[place-thrunborg|Thrunborg]], acclaimed by the kingdom's ting, and his half-brother [Glirvorv]{.name data-type="being/npc"} holds the [[place-hrandstead|Hrandstead]] district as jarl for his life, with a ting of his own and no voice in the succession. The truce is silent on what becomes of Hrandstead when Glirvorv dies, and both halls watch that silence.
+
+The coast works to the hunt's calendar. Whalers and sealers bring in the oil, bone and hides that light halls across the north, the carvers of [[place-marvstead|Marvstead]] turn tusk and antler into trade goods, and [[place-knarvik|Knarvík]] reinforces ships before a whaling run or a winter crossing. In the long dark the hersvaldar come within the walls at Thrunborg, and the kingdom's seers are consulted by messengers from all five kingdoms. A prophecy alone is not treated as sorcery, because the Sworn Hand's ruling binds every ting. The burning at [[place-askholm|Askholm]] remains a grievance, and some plateau clans still avoid [[place-dvarnvik|Dvarnvík]]. On the border the levies camp near [[place-inthstead|Inthstead]], and [[place-hringstead|Hringstead]] stays neutral ground where Vithgard and Nordheim meet as equals.
+
 ## See Also
 
 [[place-vithgard|Vithgard]]
