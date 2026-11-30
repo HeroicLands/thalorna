@@ -110,6 +110,76 @@ data:
       population: {actual: 200}
       market: local
       notes: "The held breath. The hearth of the singer Lovatta Hìssente, who goes north alone to Haulonna and brings word back down to the wood."
+    - settlement: Ropelinto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 270}
+      market: local
+      notes: "The lifted stone. A hearth on one of the long ridges that run down toward the south coast, above the coast road. It calls its own dead of Haulonna, whose people in the valley came first to the spring with the big jar."
+    - settlement: Lorraminto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 240}
+      market: local
+      notes: "The woven cloth. A hearth near the eastern edge, where the forest of Teilvari comes up to the trees. It calls its own dead of Haulonna, whose people in the valley came last to the spring and talked."
+    - settlement: Lovanto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 240}
+      market: local
+      notes: "The far bank. A hearth near the western edge, inside the bank of oaks where the Crown Road stops. It calls its own dead of Haulonna when word comes down from the valley."
+    - settlement: Olmasinto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 280}
+      market: local
+      notes: "Moss on stone. A hearth in one of the deep valleys, among yews and the moss-covered fall of trees older than any human kingdom. Its name is older than the first yew, and it calls its own dead of Haulonna."
+    - settlement: Nìlkinte
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 230}
+      market: local
+      notes: "The deep root. A hearth on the low ground in the south of the wood, beside one of the streams that run out to the sea. It calls its own dead of Haulonna, whose people in the valley kept the alders at the valley's foot."
+    - settlement: Mollunto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 200}
+      market: local
+      notes: "The deep pool. A hearth in a yew valley at the head of one of the streams that run south to the sea. It calls its own dead of Haulonna when word comes down from the valley."
+    - settlement: Lonkunto
+      polity: affiliation-nclvhllwwd
+      location: place-hallowwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-nclvhllwwd
+      population: {actual: 160}
+      market: local
+      notes: "The deep wood. A hearth near the heart of the deep wood, where the hearths gather. It is the hearth of the long-watcher of Haulonna, whom the hearths leave at his watch and do not call until it is done."
   economy: []
   lore: [flksenali]
   parents: []

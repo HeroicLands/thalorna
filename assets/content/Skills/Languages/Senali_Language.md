@@ -7779,6 +7779,7 @@ data:
     - {name: mollunto, tongue: senali, built: [mollu, -nto]}
     - {name: esselinto, tongue: senali, built: [esseli, -nto]}
     - {name: kilpente, tongue: senali, built: [kilpe, -nte]}
+    - {name: lonkunto, tongue: senali, built: [lonku, -nto]}
     - {name: The Gathering on the End, tongue: translation}
     - {name: oltandiren aulirakko, tongue: senali, built: [oltandi, -ren, aulira, -kko]}
     - {name: tellakitta eilavanto, tongue: senali, built: [tellaki, -tta, eilava, -nto]}
