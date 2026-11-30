@@ -49,3 +49,9 @@ The lodge owners of the Forks, led by [[being-shewantiyu|Shewantiyu]], have agre
 He is fifty, soft-spoken, with a trader's memory for every debt on the river. He lost a sister's son in the raid. A party at the Forks this autumn is asked to witness the trading, and a party that can carry a word to the Coyote band's camp on the winter grass, and bring one back, is doing what he cannot be seen to do.
 
 What he wants is the Forks' cache pits open to every band under the Corn Pipe this autumn, the Coyote band among them.
+
+## Plot Hooks
+
+1. **Witnesses at the trading.** Hetanwinte asks the party to witness the autumn trading at the Forks, because strangers who belong to no band can say afterward what was done.
+2. **A word to the Coyote camp.** A party that can carry a word to the Coyote band's camp on the winter grass, and bring one back, is doing what Hetanwinte cannot be seen to do.
+3. **The price of corn.** Hetanwinte sets the price of corn in meat and robes, and a band accuses him of setting it too high this year. He asks the party to sit with him while he answers.

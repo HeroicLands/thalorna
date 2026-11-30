@@ -49,3 +49,9 @@ The price of every canoe goes into the boxes of his chief, [[being-dusdoltalwa|D
 He knows every war canoe on the coast by the set of its bow, and he knows which house owns it now. A party hunting a raiding canoe, or the captive it carried, can ask him whose it is, and he can answer if he chooses. A party that wants a canoe of its own must get it from his chief.
 
 What he wants is a seat at a feast for the man who built the coast's canoes, before his hands give out.
+
+## Plot Hooks
+
+1. **The raiding canoe.** A party hunting the canoe that carried off a captive asks Kelwatsuma whose hull it was. He knows it by its bow, and he answers if the party tells him why it wants to know.
+2. **The cedar that will not give.** Kelwatsuma has walked to a great cedar in the island forest three winters running, and it has not agreed to give. He asks the party to go with him and watch, because he wants a witness who is not his chief's man.
+3. **A seat at a feast.** A chief who wants the Thunderbird House's best canoes asks the party how to win them. The answer is to seat the man who built them, which no chief on the coast has done.

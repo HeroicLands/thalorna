@@ -49,3 +49,9 @@ A rememberer keeps the Grove's agreements in memory, reads the memory belts and 
 He is seventy-eight. He has outlived two apprentices, and has not taken a third, because he says nobody now alive has the patience to learn it right. A party that wants to know what the Grove agreed, and when, and in whose words, can ask him and get the whole answer whether it wanted the whole answer or not. A rememberer who can tell a true belt from a false one by the feel of the rows is a rarer thing than the Grove knows, and he is one.
 
 What he wants is one young rememberer who can recite the Founding as he does, word for word, before he dies.
+
+## Plot Hooks
+
+1. **What the Grove agreed.** A party that needs to know what the Grove agreed, and when, and in whose words, asks Ohnakensakwenta, and gets the whole answer.
+2. **A true belt.** A belt is brought to First Sugar that its owner swears is old. Ohnakensakwenta can tell a true belt from a false one by the feel of the rows, and the party is asked to carry his judgment back.
+3. **A third apprentice.** Ohnakensakwenta asks the party to find, anywhere in the Grove, one young person with the patience to learn the Founding word for word.

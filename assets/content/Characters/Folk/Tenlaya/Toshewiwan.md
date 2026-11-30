@@ -49,3 +49,9 @@ Last autumn the drive went too well: well over a thousand animals went over the 
 He is honest, stubborn and not cruel, and he has the warrior societies behind him, whose members police the drive. A party in the valley below Thunder Cliff this autumn is asked which of the two it believes, and a party that can find where the herd has gone has found what both of them need.
 
 What he wants is the drive at Thunder Cliff run this autumn, with the bundle opened or without it.
+
+## Plot Hooks
+
+1. **Which of the two.** A party in the valley below Thunder Cliff is asked by Toshewiwan which of the two it believes, the bundle keeper or the hunt chief.
+2. **Find the herd.** A party that can find where the herd has gone has found what both Toshewiwan and Mahintayu need.
+3. **The societies.** The warrior societies police the drive. One of them means to drive without the bundle opened, and Toshewiwan asks the party to learn whether it will wait for his word.

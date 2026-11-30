@@ -49,3 +49,9 @@ Last winter a family of [Barren-Ground People]{.name data-type="lore/culture"} c
 The lodge-shaker of the [[affiliation-apowak|Apowak]], the Loon band, [[being-yahkinisa|Yahkinisa]], has proposed that the strangers be given the hot fat in front of the whole lake at the summer gathering, so that everyone can see whether there is ice in them. Osipisa has refused. The fat is for one of the people whose heart is turning, she says, and giving it to the strangers says that they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have been asked nothing.
 
 What she wants is a hearing for the strangers before anyone at the lake judges them.
+
+## Plot Hooks
+
+1. **A hearing.** Osipisa asks the party to find someone who can speak with the Barren-Ground family at the lake, so that the lake can hear them before it judges them.
+2. **The weirs.** Osipisa opens the weirs each spring, and one of them has been broken in the night. She asks the party to learn by whom.
+3. **A debt between bands.** Two bands at the lake dispute an old debt, and Osipisa remembers it. She asks the party to carry her ruling to the band that will not like it.

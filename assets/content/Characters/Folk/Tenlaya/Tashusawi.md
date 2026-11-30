@@ -49,3 +49,9 @@ The falls are the great market of the west, and every summer the [[affiliation-k
 Tashusawi is seventy-two, white-haired and slow, and he has not decided. The traders are packing to go back before the snow. A party at the falls is asked what its own people do with a bought child, and its answer is weighed.
 
 What he wants is an answer about the girl that the whole camp at the falls can live with after the traders have gone.
+
+## Plot Hooks
+
+1. **A bought child.** A party at the falls is asked what its own people do with a bought child, and its answer is weighed.
+2. **The traders packing.** The Cedar People's traders are packing to go back before the snow, and Tashusawi asks the party to keep them at the falls until the camp has decided about the girl.
+3. **The first fish.** Tashusawi owns the platform where the first fish is taken, and a band disputes another's platform. He asks the party to stand by while he settles it.

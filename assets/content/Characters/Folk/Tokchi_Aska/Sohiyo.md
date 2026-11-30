@@ -55,3 +55,15 @@ The Shell Chiefs mean to make Sohiyo the next Great Sun. They have told the Sun 
 A party that comes up the river from the coast finds him an easy host and a curious one. A party that serves him well in the next year serves the man who may hold the fire on the great mound, and makes an enemy of the man who also wants it.
 
 What he wants is to be chosen Great Sun, and to keep the Shell Promise whole once he is.
+
+## Plot Hooks
+
+1. **A curious host.** A party coming up the river from the coast finds Sohiyo an easy and curious host at Sun Mound.
+2. **A swim on the gulf.** Sohiyo misses the coast, and asks the party to take him down the river in secret for a day on the gulf.
+3. **Friends from far away.** Sohiyo asks the party to stay at Sun Mound as his guests, because a Sun with friends from far away is worth watching, and the Falcon Chief's friends notice.
+
+:::secret {title="The coast's candidate"}
+
+The Shell Chiefs mean Sohiyo to be the next Great Sun, and Otoki means to give him a sea road to the south for a lighter tribute. A party that serves Sohiyo serves the coast's plan whether he knows all of it or not.
+
+:::

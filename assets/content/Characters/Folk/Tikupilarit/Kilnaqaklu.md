@@ -49,3 +49,9 @@ He is a great-grandson of one of the two children of the eastern camp whom [Kiln
 He is forty-five, deliberate, broad in the shoulder from twenty springs at the paddle. He has never said in the men's house what he thinks of the Taking. A party that has traveled east along the northern ice, or met the people the coast calls Those Who Give Way, is someone he will feed and question for a week.
 
 What he wants is a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
+
+## Plot Hooks
+
+1. **Those Who Give Way.** A party that has traveled east along the northern ice, or met the people the coast calls Those Who Give Way, is someone Kilnaqaklu will feed and question for a week.
+2. **A gift sent east.** Kilnaqaklu asks the party to carry a gift east from his own boat to whatever is left of the people his great-grandfather came from.
+3. **The silent house.** At the Asking the second men's house is silent while the first sings. Kilnaqaklu asks the party to sit with the silent house, and to say afterward what it saw.

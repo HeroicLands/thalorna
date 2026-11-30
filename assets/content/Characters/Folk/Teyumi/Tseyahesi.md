@@ -49,3 +49,9 @@ In the last dry run her own grandchildren went hungry while the jars stood full,
 She is sixty-two, small and straight-backed, and she knows the corn of every clan in the canyons: which seed comes up in a dry spring, which in a wet one, which the south sends and which the north grows. A party that brings seed from another country is the most interesting thing she has seen in years. A party that asks her to open the jars to anyone outside her clan is refused, politely, every time.
 
 What she wants is the Corn clan planting from its own seed in the first wet spring, whatever the dry years cost before it.
+
+## Plot Hooks
+
+1. **Seed from another country.** A party that brings seed from another country is the most interesting thing Tseyahesi has seen in years.
+2. **Open the jars.** A party asked by a hungry family to persuade Tseyahesi to open the seed jars to anyone outside her clan is refused, politely, every time.
+3. **A dry spring's corn.** Tseyahesi asks the party to bring her seed of the southern corn the desert traders carry, so she can learn whether it comes up in a dry spring.

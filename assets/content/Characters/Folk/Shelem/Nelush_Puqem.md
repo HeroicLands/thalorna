@@ -47,3 +47,9 @@ Nelush Puq'em is the P'ik'ulmah, the head, of one of [[affiliation-riverhouses|T
 She is the council rival of [[being-chakulneshlm|Ch'akul Ne' Shelem]], this year's speaker of the town. A family of Ts'alukul holds its seat by its canoes and its trade, and one that loses its fleet loses its seat, so hers holds by what her factor sends home from the north.
 
 **Motivation:** to make her house the greatest on the river without the dugouts the others count by.
+
+## Plot Hooks
+
+1. **The factor in Tsa'mash.** Nelush Puq'em asks the party to carry a message to her factor in Tsa'mash and bring his answer home.
+2. **The council seat.** Nelush Puq'em's family holds its seat by what her factor sends home. A dugout of hers is lost on the river, and she asks the party to find it before the council counts the fleet.
+3. **The speaker's charge.** Ch'akul Ne' Shelem says in council that Nelush Puq'em's factor sells below the landings' price. She asks the party to find out who is really selling.

@@ -47,3 +47,9 @@ Shelem Ishtem Tsul is the First of the Wall of [[affiliation-wallsworn|The Wall-
 He is a small, bow-legged man with a voice like gravel, and he has guided more expeditions across the flats of [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]] to the gate of [[place-xelemchalix|Shelem Ch'alish]] than any brother living. A Severer at the gate of the town has named one of his brothers as a priest who fled the Blood-Denied sentence in the north, and he refuses to say what name that brother set aside.
 
 **Motivation:** that a brother's wall-name stands on him in place of whatever the north still holds against him.
+
+## Plot Hooks
+
+1. **Across the flats.** A party bound south across the flats of Q'aptel Tsa'kul can hire the Wall-Sworn as guides, and Shelem Ishtem Tsul guides it himself if it pays the garrison's storehouse.
+2. **The named brother.** Shelem Ishtem Tsul asks the party to say nothing at the gate about the brother a Severer named.
+3. **The guide families.** The guide families of Q'aptel Tsa'kul call the Wall-Sworn's guiding their paths sold by soldiers of another realm, and one family's guide confronts Shelem Ishtem Tsul on the flats while the party is with him.

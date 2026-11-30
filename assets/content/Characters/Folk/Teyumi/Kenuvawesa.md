@@ -49,3 +49,9 @@ This winter a southern trader came up out of the desert by a western route to th
 He is exact, unsmiling and fair, and the plain trusts him more than it likes him. A party coming up out of the desert by the western route arrives at his door, and he feeds it, asks what it carries, and lets it trade. A party that wants water for its animals on the plain takes it in turn, like everyone else, or finds out how far his word runs.
 
 What he wants is every turn of water on the plain kept, and no house in the canyons telling the Canal House whom it may feed.
+
+## Plot Hooks
+
+1. **By the western route.** A party coming up out of the desert by the western route arrives at Kenuvawesa's door, and he feeds it, asks what it carries and lets it trade.
+2. **Water in turn.** A party that wants water for its animals on the plain takes it in turn, like everyone else, or finds out how far Kenuvawesa's word runs.
+3. **The Keeper's runner.** The Keeper of the South Road sends another runner to the Canal House with a harder message. Kenuvawesa asks the party to carry his answer back.

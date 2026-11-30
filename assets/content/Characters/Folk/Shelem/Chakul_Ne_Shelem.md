@@ -47,3 +47,9 @@ Ch'akul Ne' Shelem is the head of the family with the most dugouts on the rivers
 His rival on the council is [[being-nelushpuqem|Nelush Puq'em]]. He has heard that feathers of the river are being sold in [[place-tsamash|Tsa'mash]] below every landing's price, and he wants to know whose feathers they are.
 
 **Motivation:** to keep the rivers closed to the north, so that the price is set on the landings.
+
+## Plot Hooks
+
+1. **Feathers below price.** Ch'akul Ne' Shelem pays the party to learn whose feathers are being sold in Tsa'mash below every landing's price.
+2. **At the landing.** A party buying at Ts'alukul meets Ch'akul Ne' Shelem on his own landing, where he opens the bundles himself and names his price.
+3. **The envoys.** Ch'akul Ne' Shelem bargains for Ts'alukul with the envoys of Ish'ilankul and K'ankul, and asks the party to learn what each envoy will pay before he meets them.

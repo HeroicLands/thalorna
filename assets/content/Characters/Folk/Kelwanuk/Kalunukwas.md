@@ -55,3 +55,15 @@ The seventh Kalunukwas holds that the first was right, and that the ruling reach
 Three winters ago Kwemulkita wanted to give a feast to shame a rival, and she told him before his whole house that the count could not pay it and the house would be in debt for ten years. He did not give it. The [[affiliation-bearhouse|Bear House]] has asked her whether she will count the [Northern Strand]{.name data-type="lore/custom"} as its gift, and she has said that she will count what is given at the feast and nothing about where it came from.
 
 What she wants is a freed slave counted as a person on every beach of the coast.
+
+## Plot Hooks
+
+1. **An old debt.** Two houses dispute a gift given forty winters ago and send for Kalunukwas to say what was owed. One of them hires the party to make sure she arrives, and the other hires it to make sure she is late.
+2. **A feast the count cannot pay.** A chief wants to give a feast to shame a rival, and his Keeper is too young to stop him. He asks Kalunukwas for her count of the rival's debts, and the party carries the request.
+3. **Counting the Strand.** The Bear House sends to ask Kalunukwas again whether she will count the Northern Strand as its gift, and the party is at her fire when the herald comes.
+
+:::secret {title="Why the fifth Kwemulkita frees slaves"}
+
+A party that asks Kalunukwas privately why the Orca House frees slaves is answered with the first Kalunukwas's ruling, and nothing more. She has not told Kwemulkita what she believes it means. A party that tells him has put the question neither of them has asked between them.
+
+:::

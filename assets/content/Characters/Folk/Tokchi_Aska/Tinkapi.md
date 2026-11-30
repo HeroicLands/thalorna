@@ -57,3 +57,15 @@ What she wants is a coal of the Eastern Sun's fire kept alive, and never needed.
 A party in the hill towns hears her name in every quarrel, and a party that needs the hills' help, salt, mica, skins or a safe road east, gets it through her or not at all.
 
 What she wants is the hill towns' quarrels settled in the hills, and the river's men kept out of them.
+
+## Plot Hooks
+
+1. **A safe road east.** A party that needs the hills' help, salt, mica, skins or a safe road east, gets it through Tinkapi or not at all.
+2. **A hill quarrel.** The river's men come into the hills to settle a quarrel between two hill clans, and Tinkapi asks the party to see it settled in the hills before they arrive.
+3. **The walking coal.** At the New Fire the Other Fire's Keeper carries the town's coal home from the great mound on foot. Tinkapi asks the party to walk with him.
+
+:::secret {title="The fire in the hills"}
+
+A coal of the Eastern Sun's fire burns in a clay pot in a hill farmer's house a day up a side valley, kept by a woman of Tinkapi's household. A party that walks the hills long enough hears of a house where the fire never goes out, and Tinkapi learns that it has heard.
+
+:::

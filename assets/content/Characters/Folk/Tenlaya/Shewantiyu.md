@@ -49,3 +49,9 @@ The war party came because the Coyote band of the [[place-watotenlargn|Long Gras
 She is a thin, hard woman of fifty-five, living in a lodge her sisters' husbands are still roofing. The village's speaker, [[being-hetanwinte|Hetanwinte]], says the Forks is doing what the [Burned Village]{.name data-type="place/site"} did; she says the Burned Village shut its pits against the hungry, and the Coyote band is not hungry. A party willing to go east into the One Fire's country after the captives has her blessing, her best robes, and the whole village's.
 
 What she wants is her youngest daughter brought home from the One Fire, by the band whose raid let her be taken.
+
+## Plot Hooks
+
+1. **East after the captives.** A party willing to go east into the One Fire's country after the people the Forks lost has Shewantiyu's blessing, her best robes and the whole village's.
+2. **The bundle lodge.** Shewantiyu asks the party to sit in the bundle lodge and say, as strangers, whether the Forks is doing what the Burned Village did.
+3. **Roofing a lodge.** Shewantiyu's lodge is still being roofed, and winter is coming. A party that helps with the sod is heard in the village's council.

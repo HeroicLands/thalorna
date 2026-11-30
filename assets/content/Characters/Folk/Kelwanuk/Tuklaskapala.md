@@ -47,3 +47,9 @@ Tuklaskapala, Returns from the Mountain, is a nephew of [[being-lukwahakwa|Lukwa
 At the last council the delegates of the [[affiliation-teyumi|Turquoise People]] asked him what the [[affiliation-kelwanuk|Cedar People]] would do if the [[affiliation-shuqash|Shell-Bead People]] smoked the compact's pipe and became pipe kin of every nation, the Cedar People included. He had no answer to give, and he has carried the question home. He has told his uncle that the [[affiliation-bearhouse|Bear House]]'s wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has refused, saying that a house that asks where its rival's wealth came from invites the same question about its own.
 
 What he wants is an answer to carry back to the compact, and a coast willing to give one.
+
+## Plot Hooks
+
+1. **The walk to the Quarry.** A party going east over the mountains can walk with Tuklaskapala and the grease carriers to the Red Quarry, and he is glad of company that knows what lies beyond the plains.
+2. **A question carried home.** The Turquoise People asked Tuklaskapala what the Cedar People would do if the Shell-Bead People smoked the compact's pipe. He asks the party to learn, on the Shell-Bead coast, whether they mean to.
+3. **Saying it aloud.** Tuklaskapala wants witnesses from outside the coast when he says, at the Eagle House's feast, that the Bear House's beads are paid by frightened towns. He asks the party to be seated where it can be heard.

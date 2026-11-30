@@ -57,3 +57,15 @@ What she wants is the eastern pits left quiet, and no work party sent down them 
 She is thirty-eight, strong-armed and calm. A party that wants turquoise can dig for it at the camp if it works, and a party that wants to go down the eastern pits is told, firmly, that they are not safe.
 
 What she wants is every work party up out of the pits with as many hands as it took down.
+
+## Plot Hooks
+
+1. **Digging for turquoise.** A party that wants turquoise can dig for it at the camp if it works, and Teyukwa shows it which pits are safe.
+2. **The eastern pits.** A party that wants to go down the eastern pits is told, firmly, that they are not safe.
+3. **A work party.** A work party from the canyon goes down a pit Teyukwa has not braced, and she asks the party to help bring them up.
+
+:::secret {title="What is in the pits"}
+
+A band of the Dry lives in the worked-out galleries under the eastern hill, and some of the camp's families, Teyukwa's among them, leave food for them. A party that goes down the eastern pits finds them, and Teyukwa does not forgive a party that brings the canyon after them.
+
+:::

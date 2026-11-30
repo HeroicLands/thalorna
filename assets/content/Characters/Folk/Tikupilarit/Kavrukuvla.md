@@ -47,3 +47,9 @@ Kavrukuvla, Walrus Hunting, is a provider of [[place-kavrumiq|Walrus Place]], an
 He is past forty now, and his catch feeds eleven houses. The first share of every animal he takes goes to the orphans and widows of the village before his own wife's kin take theirs, and he has done this every year since his first walrus. He takes walrus at the ice edge in spring with a crew of three kayaks, and he goes out in weather when others stay in, because a hungry village is worse than a rough sea. He sits nearest the elders in the men's house and speaks little there, and when he does, the elders stop talking. He has lost two kayak partners to the sea in twenty years, and his wife's family complains that the orphans of the village eat before her sisters do.
 
 What he wants is a village where no child eats last, as he did.
+
+## Plot Hooks
+
+1. **Out in weather.** Kavrukuvla goes out to the ice edge in weather when others stay in, and asks the party to crew a kayak when one of his partners is hurt.
+2. **The orphans' share.** Kavrukuvla's wife's family complains that the orphans eat before her sisters do. They ask the party to persuade him otherwise.
+3. **A lost partner.** Kavrukuvla's kayak partner does not come back from the ice edge, and he asks the party to help him search.

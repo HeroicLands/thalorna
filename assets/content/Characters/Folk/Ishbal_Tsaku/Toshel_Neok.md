@@ -49,3 +49,9 @@ Toshel Ne'ok leads the largest of the six kin groups of [[place-nekiahkul|Ne' Ki
 Steel beyond the Ts'enmah's weight goes down to [[place-nepaxel|Ne' P'ashel]] struck with the mark of the kin group that made it, and a piece without a mark is steel that should have been in the Sun Lord's weight. She has seen unmarked steel on sale in that market, and she wants the seller's name before the inspectors hear of it.
 
 **Motivation:** to keep the making of the steel within the six kin groups, and every piece of it marked.
+
+## Plot Hooks
+
+1. **Unmarked steel.** Toshel Ne'ok wants the name of whoever sells unmarked steel in the market of Ne' P'ashel before the inspectors hear of it, and hires the party to find it.
+2. **Walked from forge to forge.** A party that comes up to Ne' Ki'ahkul is met at the edge of the town by Toshel Ne'ok and walked from forge to forge, as the inspectors are.
+3. **A breastplate.** A party that wants a steel breastplate of the Steel Kin's make must persuade Toshel Ne'ok it is worthy of one, and she has no patience for visitors.

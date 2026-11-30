@@ -57,3 +57,15 @@ A party that asks her a direct question about the shelf at low tide gets a long 
 A party bringing its dead to the headland may be given her as its singer.
 
 What she wants is to give every family that asks for her the singing its dead are owed.
+
+## Plot Hooks
+
+1. **A singer for the dead.** A party bringing its dead to the headland at Crossing Shore may be given Sitiqyush as its singer, and she gives it more time than the house pays her for.
+2. **A name by the sky.** Sitiqyush names children by the sky of their birth night, and asks a party from far away what its own sky was on the night one of its members was born.
+3. **The painted caves.** Sitiqyush paints the priests' caves, and needs a pigment that comes from the oak country. She asks the party to fetch it.
+
+:::secret {title="The strands in the surf"}
+
+The strands Sitiqyush throws for the dead land on a shelf the lowest tides uncover, and the town's divers bring them up at night for the chief and the priests to divide. She has stopped spending her share. A party that offers her a way to end the dives without ending the Feast of Strands has her full attention.
+
+:::

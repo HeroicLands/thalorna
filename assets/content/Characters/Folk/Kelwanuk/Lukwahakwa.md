@@ -49,3 +49,9 @@ The first to hold his name gave the [Killing Feast]{.name data-type="lore/histor
 The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not yet given. If he cannot answer, the next feast of the coast seats the Bear House first. Tuklaskapala has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
 
 What he wants is a feast great enough to answer the Bear House, so that the first seat stays with the Eagle House.
+
+## Plot Hooks
+
+1. **Gifts from far away.** Lukwahakwa asks the party what its own people give at a feast to shame a rival, and wants some of it brought to Eagle Beach before his answering feast.
+2. **The commoners' summers.** The commoners of the Eagle House have worked two summers for a feast still to be given, and some of them say so aloud. Lukwahakwa asks the party to learn how many will work a third.
+3. **The nephew's speech.** Tuklaskapala means to say at the Eagle House's feast where the Bear House's wealth comes from, whether his uncle permits it or not. Lukwahakwa asks the party to keep his nephew at his place until the gifts are given.

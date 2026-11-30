@@ -290,6 +290,13 @@ Reasoning
 Creativity
 : 4-7 (1d4+3)
 
+## Plot Hooks
+
+1. **A warm plate.** A craftsman in the north pays well for a kulikok plate that is still warm, and a plate goes cold a month after it is picked up. A party is hired to bring one north before it cools.
+2. **The stone that rang.** A returner in the court of Shelem Ch'alish sells an account of a safe camp in the Ash Country, a ring of heaped stones on a ridge. Nobody in his party rang a spear on them.
+3. **The one the size of a hut.** The returners' cords record a kulikok in the Thirst the size of a hut, above a spring a party must reach.
+4. **A stung man talking.** A member of a band that went south is carried back to the gate stiff from a sting, still able to talk, and he keeps talking about what his band left behind.
+
 ## See Also
 
 [[place-ashcountry|The Ash Country]]

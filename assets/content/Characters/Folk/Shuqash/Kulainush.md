@@ -49,3 +49,9 @@ He is sixty-six and has not paddled to the islands in ten years. His hands still
 The chief of Kulaiwil, [[being-shuqkanan|Shuqkanan]], would like the store's beads in her storehouse at a good rate of keeping, and he has refused her three times. A party can meet him at the brotherhood's house, where he hears requests for crossings and for canoes, and a party that brings home the body of a drowned brother, or news of one, is owed by the store and paid.
 
 What he wants is no brother's widow left to her kin while the store holds a strand.
+
+## Plot Hooks
+
+1. **A drowned brother.** A party that brings home the body of a drowned brother of the Canoe Kin, or news of one, is owed by the store and paid.
+2. **A crossing.** Kulainush hears requests for crossings and for canoes at the brotherhood's house. A party that needs a canoe asks him.
+3. **The chief's offer.** Shuqkanan offers the store a good rate of keeping a fourth time, and Kulainush asks the party what other peoples do with a common store.

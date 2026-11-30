@@ -327,6 +327,12 @@ Reasoning
 Creativity
 : 5-8 (1d4+4)
 
+## Plot Hooks
+
+1. **One more.** A party below the Ash Stair counts the pack at dusk, counts itself after, and finds the pack one more than the party.
+2. **The cough.** A member of the party hears a cough from inside the firelight, and the others hear only the night.
+3. **A rope from wrist to wrist.** A party that ties itself together at night wakes to find the cord cut between two of its members, and both still asleep.
+
 ## See Also
 
 [[place-ashcountry|The Ash Country]]

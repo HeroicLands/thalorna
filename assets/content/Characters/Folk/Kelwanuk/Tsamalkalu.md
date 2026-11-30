@@ -59,3 +59,15 @@ What she wants is a count she can say aloud at the feast without lying, and a ho
 A party that trades in grease, copper or blankets at Lamekis deals with her in the end, because every gift the house receives passes through her memory. She pays fairly and remembers everything.
 
 What she wants is every gift counted right, at every feast, as she has counted them for thirty years.
+
+## Plot Hooks
+
+1. **Trade at Lamekis.** A party trading in grease, copper or blankets at Bear Beach deals with Tsamalkalu in the end, and finds that she pays fairly and remembers everything.
+2. **The Keepers' question.** Kalunukwas sends the party to Tsamalkalu with a question between Keepers about how a freed slave is counted at another house's feast. Tsamalkalu answers it exactly.
+3. **A strand's worth.** Tsamalkalu asks a party that has come up from the south what a strand of beads buys on the Shell-Bead coast this year, and she listens very closely to the answer.
+
+:::secret {title="The Strand buys less"}
+
+Tsamalkalu knows the Bear House is deeper in debt than the coast knows, and that Yaldukita means to cover it with raids on the Shell-Bead coast towns. A party that brings her a true account of what a strand buys in the south, and offers to stand witness, gives her what she needs to read the count at the new worth before the whole coast.
+
+:::

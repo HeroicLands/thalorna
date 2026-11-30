@@ -49,3 +49,9 @@ When the [[affiliation-bearhouse|Bear House]] asked him to send a captive girl o
 He is fifty-six, careful and affable, and he keeps on good terms with every house that might sit above him. His house's healer, [[being-dimasnilkwa|Dimasnilkwa]], charges him what she charges everyone, and he pays it without remark. A party that wants to walk the Grease Trail pays him his box in ten or its value, and a party that wants a favor from the Bear House finds him eager to carry the message.
 
 What he wants is a seat near the Bear House's fire when its feasts are given, whatever it asks of him for one.
+
+## Plot Hooks
+
+1. **The box in ten.** A party that wants to walk the Grease Trail pays Ulsemhakwa his box in ten or its value, and he names the value himself.
+2. **A message to the Bear House.** A party that wants a favor from the Bear House finds Ulsemhakwa eager to carry the message, and he carries it in the words that flatter Yaldukita most.
+3. **The Grass People's answer.** Word comes over the pass that the Grass People at Falling Water took the Cedar captive amiss. Ulsemhakwa asks the party to cross the mountains and learn whether the summer trade will still be welcome.

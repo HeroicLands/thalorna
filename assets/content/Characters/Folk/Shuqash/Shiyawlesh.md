@@ -49,3 +49,9 @@ He is thirty-eight, strong, cheerful and openly greedy, and he does not think of
 A party that wants to reach Bead Island hires him or one of his brothers; he takes passengers for strands and decides who comes aboard. A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first.
 
 What he wants is a larger share of every cargo that crosses to Bead Island, and a chief who gives it without being pushed.
+
+## Plot Hooks
+
+1. **Passage to Bead Island.** A party that wants to reach Bead Island hires Shiyawlesh or one of his brothers, and he decides who comes aboard.
+2. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went.
+3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first.

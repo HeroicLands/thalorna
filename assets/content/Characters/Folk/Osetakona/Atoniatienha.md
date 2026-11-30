@@ -49,3 +49,9 @@ The young men call her old and cold. Some of them want to take a canoe out along
 He has been asking every trader who comes to the [[place-tsiorhenrgn|Dawn Shore]] what lies across the sea and who builds boats that cross it. A party that has seen such a boat, or the country it came from, is the first thing in a year he has wanted more than the end of his promise.
 
 What he wants is the men from the water found, and made to answer for the four.
+
+## Plot Hooks
+
+1. **What lies across the sea.** Atoniatienha asks every trader on the Dawn Shore who builds boats that cross the sea. A party that has seen such a boat, or the country it came from, is questioned for a night and offered whatever the young men have.
+2. **The signal fire.** The watch on the headland lights the fire, and the young men run to the cove expecting a whale. The party is on the shore when they arrive, and the thing in the water is not a whale.
+3. **One more year.** The year Atoniatienha promised to wait is nearly over, and he means to take a canoe along the coast. Tsiorhensiwen asks the party to go with him, and to bring him home.

@@ -49,3 +49,9 @@ The Keepers of the Fire distrust the knowers, because a knower who can bargain w
 She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Great Sun, and she has been asked more often than any. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
 
 What she wants is the knowers left to work the swamp without the Keepers' leave.
+
+## Plot Hooks
+
+1. **A lost companion.** A party with a sickness, a lost companion or a question about the swamp can hire Kachima, and she sets her price by what she thinks the party can bear.
+2. **The seeing stone.** The Keepers say there is no such stone as the one Kachima is said to keep. A rich household of the Suns hires the party to find out.
+3. **What happens to those who go.** A household of Sun Mound hires Kachima to say what will happen to those who go with the old Great Sun, and she brings the party as her bearers up the river.

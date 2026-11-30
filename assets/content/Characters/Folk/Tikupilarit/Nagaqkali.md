@@ -49,3 +49,9 @@ The boat-holders of Whale Point count it a blessing that so many crews stay east
 She is thirty-six, sharp-tongued and unafraid of the boat-holders. A party that wants to know what the east is really like should ask her before it ships with anyone. She knows the eastern points, the leads and the camps, and she can be persuaded to go back only for a reason she believes.
 
 What she wants is Whale Point's boats kept home in spring, so that no other wife buries a husband in the east.
+
+## Plot Hooks
+
+1. **What the east is like.** A party that wants to know what the east is really like should ask Nagaqkali before it ships with anyone.
+2. **Going back.** Nagaqkali knows the eastern points, the leads and the camps, and can be persuaded to go back only for a reason she believes.
+3. **Her husband's grave.** Nagaqkali asks the party, if it goes east, to find her husband's grave among the East People and leave something there.

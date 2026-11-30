@@ -49,3 +49,9 @@ Qalaktayu has sat at that fire for twelve springs, longer than anyone but the ol
 A party coming down the river from the forest is met at the fire by her first. A party going up it needs someone who can make the signs, and she has been waiting years for a reason to go.
 
 What she wants is to go up the river past the first spruce and see where the forest hunters live.
+
+## Plot Hooks
+
+1. **Met at the fire.** A party coming down the river from the forest is met at the trading fire by Qalaktayu first.
+2. **The signs.** A party going up the river needs someone who can make the forest hunters' signs, and Qalaktayu has been waiting years for a reason to go.
+3. **Three names.** One of the forest hunters whose names Qalaktayu knows does not come down to the trade this spring. She asks the party to go upriver with her and learn why.

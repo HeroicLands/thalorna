@@ -55,3 +55,15 @@ He does not like what the southern merchants pay for, and he has not said so to 
 A party that wants to go south by sea needs a captain who can find the way, and he is the best on the coast. He takes passengers who can paddle and keep quiet, and he sets his own course once the shore is out of sight.
 
 What he wants is to sail south again, farther than the southern run goes, and see where the coast ends.
+
+## Plot Hooks
+
+1. **South by sea.** A party that wants to go south by sea needs a captain who can find the way. Chasise takes passengers who can paddle and keep quiet, and sets his own course once the shore is out of sight.
+2. **The storm season.** Chasise is late back from the southern run, and the storm season is near. Tiloho sends the party down the islands in a double canoe to look for him.
+3. **Fewer stories.** A party that has heard every one of Tiloho's tall stories asks Chasise which of them are true. He watches the sky and answers one.
+
+:::secret {title="The bell"}
+
+Chasise has made the voyage to the river mouth where the southern merchants trade, and he did not like what they pay for. He means to sail past it and see the merchants' own country. A party that sails with him goes farther south than the coast's Shell Chiefs know any canoe has gone.
+
+:::

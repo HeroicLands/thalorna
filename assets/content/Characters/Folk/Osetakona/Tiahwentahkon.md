@@ -49,3 +49,9 @@ He is thirty, scarred along one arm, and the best fighter in the [[place-tionhse
 He posts the young men on the ridges while the women work the black bottomland. A party passing through the Southern Rivers meets his scouts first. A party willing to go south and bring back word of the One Fire's northern towns, their walls and their war parties, can name its price to him.
 
 What he wants is a mourning war raised from every River People village for the fourteen dead of New Clearing.
+
+## Plot Hooks
+
+1. **Word from the south.** Tiahwentahkon pays a party willing to go south and bring back word of the One Fire's northern towns, their walls and their war parties.
+2. **The scouts.** A party passing through the Southern Rivers meets Tiahwentahkon's scouts first, and is taken to him to say who it is.
+3. **The war without consent.** Tiahwentahkon means to raise the young men of New Clearing himself if the council refuses again. He asks the party to fight with him, and the clan mothers ask it to stop him.

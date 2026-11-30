@@ -49,3 +49,9 @@ Three short summers have sent families down the roads from the [[place-wahaulahu
 She is tall, tired and stubborn, and she does not ask the people at her door where they came from. A party that arrives hungry is fed. A party that brings corn is welcome beyond anything it expects, and a party that stands with the Door House at the canyon feast, when the two houses meet over this, is remembered.
 
 What she wants is to keep the Door House's door open through another short summer without the canyon turning on the people inside it.
+
+## Plot Hooks
+
+1. **Fed at the door.** A party that arrives hungry at the Door House is fed without being asked where it came from.
+2. **Corn for the storerooms.** A party that brings corn to the Door House is welcome beyond anything it expects, and Teyuhesi asks it to bring more.
+3. **Standing with the house.** Teyuhesi asks the party to stand with the Door House at the canyon feast, when the two houses meet over the Dry Search.

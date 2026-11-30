@@ -47,3 +47,9 @@ Ch'akul Ish is the Ne'kalmah of [[place-tzalamne|Ts'alam Ne']], the lord of the 
 He is a tall, cheerful man who has sailed every reach of the coast from shrine to shrine, and he is said to keep a second set of cords that the inspectors never see. [[being-kushiqaptel|K'ushi Q'aptel]], Captain of [[affiliation-stormfleet|The Storm Fleet]], counts the Ne'kalmah's ships by what he sees rather than by what the Ne'kalmah's cords say, and the two fleets share one harbor.
 
 **Motivation:** to keep his ships and his own counsel, whoever counts them.
+
+## Plot Hooks
+
+1. **A cargo uncounted.** The Captain of the Storm Fleet pays for proof of a cargo that came into Ts'alam Ne' uncounted. Ch'akul Ish pays the party more to bring that proof to him first.
+2. **Shrine to shrine.** Ch'akul Ish hires the party to sail with one of his ships along the coast from shrine to shrine and to count, honestly, what it carries.
+3. **The inspectors' appointment.** The capital's inspectors arrive at Ts'alam Ne' a day before their appointment, and Ch'akul Ish asks the party to keep them busy in the city for a day.

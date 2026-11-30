@@ -49,3 +49,9 @@ Three summers have come up short of rain. At last year's feast Waimahalu said al
 This summer, on the last day of the rain dances, the clowns swept the plaza with a turkey feather looking under the pots for dry hearts, and named every dog and child they passed through a lump of quartz. Waimahalu laughed as he had to. He has not sent the clowns' chamber its corn. He is fifty-five, gaunt, devout and frightened for his people, and he believes every word he says. A party at the feast is watched by his bear doctors, and a party of strangers who eat from the canyon's corn in a dry year are the first thing they will look at.
 
 What he wants is the dry hearts found and named at the canyon feast, so that the rain can find the canyon again.
+
+## Plot Hooks
+
+1. **Watched.** A party at the canyon feast is watched by Waimahalu's bear doctors, and strangers who eat from the canyon's corn in a dry year are the first thing they look at.
+2. **The clowns' corn.** Waimahalu has not sent the clowns' chamber its corn since the turkey feather. A member of the chamber asks the party to carry a gift to him that might end it.
+3. **Who comes down the roads.** Waimahalu asks the party to go up the roads to the dry towns and learn who is coming to the Door House, and why.

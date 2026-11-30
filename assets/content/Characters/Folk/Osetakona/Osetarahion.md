@@ -49,3 +49,9 @@ Osetarahion has offered First Sugar, which stands between the two, beside the st
 She is sixty-two, warm, patient and relentless. Her village's rememberer, [[being-ohnakensakwenta|Ohnakensakwenta]], is the best in the Grove, and she makes sure every clan mother knows it. A party carrying word between the Grove's nations is useful to her, and a party that brings a Falls clan mother's answer, either way, is welcome at her fire for as long as it likes.
 
 What she wants is the great council's Kettle at First Sugar, beside the trees where the Grove began.
+
+## Plot Hooks
+
+1. **Sugar for the Falls.** Osetarahion asks the party to carry sugar from the First Grove to a Falls clan mother with her offer, and to bring back any answer at all.
+2. **The best rememberer.** Osetarahion wants every clan mother in the Grove to hear Ohnakensakwenta recite the Founding. She asks the party to bring a doubting clan mother to First Sugar in spring.
+3. **The Dawn People's offer.** The Dawn People want the Kettle by the sea. Osetarahion asks the party to learn what they would trade for supporting First Sugar instead.

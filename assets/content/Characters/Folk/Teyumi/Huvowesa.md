@@ -49,3 +49,9 @@ The last Dry Search he took part in, as a boy carrying the meal, named his mothe
 He is seventy, stooped, and gentle with the sick. He has cured more people in the canyon than anyone living, and he has named only three of them as having had a sickness put into them by a neighbor, all three in his first years. The bear doctors are on both sides of the quarrel, and the younger ones look to him. A party with a sickness in the canyon is taken to him, and a party that asks him about his mother is answered, once, and not again.
 
 What he wants is to learn, before he looks through his crystal at the canyon, whether his mother's heart was dry.
+
+## Plot Hooks
+
+1. **A sickness in the canyon.** A party with a sickness in the canyon is taken to Huvowesa, who cures more than anyone living.
+2. **His mother.** A party that asks Huvowesa about his mother is answered once, and not again. He asks in return whether the party has heard anywhere of two sisters who walked out of a canyon town together.
+3. **The younger doctors.** The younger bear doctors look to Huvowesa and wait to see whether he will lead the Dry Search. One of them asks the party what its own healers do when a town asks them to name a neighbor.

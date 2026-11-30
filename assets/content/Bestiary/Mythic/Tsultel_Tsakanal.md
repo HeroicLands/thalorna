@@ -228,6 +228,12 @@ Reasoning
 Creativity
 : 3-6 (1d4+2)
 
+## Plot Hooks
+
+1. **A long smooth swell.** A party in the Long Winter must cross a snowfield where one long swell lies smoother and higher than the rest, or lose days going round it.
+2. **The buzz in the snow.** A party on a slope feels the first buzz in the snow, and the nearest level ice is far below.
+3. **A landmark moved.** A party steering by a mountain finds it in the wrong place after a night of shaking, and its returner's account does not match the land.
+
 ## See Also
 
 [[place-longwinter|The Long Winter]]

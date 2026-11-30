@@ -59,3 +59,15 @@ What he wants is to see the Eagle House shamed out of the first seat by gifts it
 Last winter the Hungry Power took a slave boy of his house into the forest, and the Keeper of the Masks, [[being-gunistalwa|Gunistalwa]], sang him back and gave him a winter name. The boy is a slave again in summer. Kwemulkita has not freed him and has not said why. A party that comes to Malkisis at feast time can be seated as witnesses, and a chief who means to free a slave before the Eagle House wants witnesses who will remember it on every beach.
 
 What he wants is the Orca House's feasts remembered on every beach, and the fifth Kwemulkita's name remembered apart from the first's.
+
+## Plot Hooks
+
+1. **Witnesses for a gift.** Kwemulkita seats the party as witnesses at his feast, because a chief who frees a slave before the Eagle House wants the act remembered on every beach.
+2. **The boy with a winter name.** The slave boy whom Gunistalwa sang back from the Hungry Power asks the party why the chief has not freed him. The party can carry the question to Kwemulkita.
+3. **The first chief's box.** Children of the village dare the party to climb to the mortuary pole where the first Kwemulkita lies. The fifth wants to know who sent them, and why anyone would disturb that box now.
+
+:::secret {title="Why the fifth Kwemulkita frees slaves"}
+
+Kwemulkita believes he frees slaves to shame the Eagle House out of the first seat, and Kalunukwas believes the first Kalunukwas was right. A party that learns both reasons can tell either of them the other's, and the Orca House's feasts change with whichever reason wins.
+
+:::

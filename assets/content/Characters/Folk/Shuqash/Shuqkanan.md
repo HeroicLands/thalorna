@@ -49,3 +49,9 @@ She has never joined a quarrel between towns, and every quarrel on the coast com
 She is about fifty, heavy, slow-moving and very hard to surprise. A party that wants anything done on the [[place-shuqhalaqrgn|Bead Coast]], a canoe found, a debt collected, a quarrel ended, comes to her in the end. She helps in exchange for a favor named later, and she always names it.
 
 What she wants is every quarrel on the coast settled in her house, and none of them fought on her beach.
+
+## Plot Hooks
+
+1. **Anything on the Bead Coast.** A party that wants anything done on the coast, a canoe found, a debt collected, a quarrel ended, comes to Shuqkanan in the end. She helps in exchange for a favor named later.
+2. **The favor named.** Shuqkanan names her favor: bring the valley headman of Oak Place to her fire for the Holding of the Sun.
+3. **A quarrel on her beach.** Two canoe crews of different towns come to blows on Kulaiwil's beach. Shuqkanan asks the party to end it without either town owing the other.

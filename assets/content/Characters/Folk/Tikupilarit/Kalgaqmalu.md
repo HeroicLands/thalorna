@@ -49,3 +49,9 @@ Every few years the canoes come north with warriors instead of goods and land at
 He is fifty, gray at the temples, patient, and he trusts the Cedar leader who comes every year, [[being-kwayukapala|Kwayukapala]] of the [[affiliation-eaglehouse|Eagle House]], as far as he trusts anyone who comes by sea. A party that comes north with the Cedar canoes is met on the beach by him and watched until it leaves.
 
 What he wants is a midsummer trade that never turns into a raid, and seven names he can give to children again.
+
+## Plot Hooks
+
+1. **On the beach.** A party that comes north with the Cedar canoes is met on the beach by Kalgaqmalu and watched until it leaves.
+2. **Seven names.** Kalgaqmalu asks a party going south to the Cedar beaches to look for any of the seven people the last raid took.
+3. **A canoe at night.** A canoe comes into the bay at night out of season, and Kalgaqmalu puts on his armor and asks the party to stand with the village on the beach.

@@ -51,3 +51,9 @@ This summer the [[affiliation-bearhouse|Bear House]] sent a captive girl of abou
 She is forty-three, sun-dark from the dry country, and as sure-footed on the trail as anyone alive. A party crossing the mountains in summer can walk with her carriers, and she has a use for strangers who are not Cedar People and owe the Wolf House nothing.
 
 What she wants is the Grease Trail kept a road for grease, and never a road for slaves.
+
+## Plot Hooks
+
+1. **The summer crossing.** A party crossing the mountains in summer walks the Grease Trail with Melumniksala's carriers, and pays the Wolf House its box in ten.
+2. **The girl at the falls.** The captive girl Melumniksala carried to Falling Water has a price on her that nobody has paid, and the carriers turn for home soon. Melumniksala will not carry her back, and she asks the party, as strangers who owe the Wolf House nothing, to do what she cannot be seen to do.
+3. **A road for grease.** The Bear House sends a second captive up the inlets for the trail. Melumniksala asks the party to meet the canoe before it reaches Wolf Beach.

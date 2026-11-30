@@ -47,3 +47,9 @@ P'enqal Ts'alam K'ushi is the eldest of the Ch'eshmah of [[place-tsamash|Tsa'mas
 The four lords of the city's quarters are heads of trading houses and Ch'eshmah of the guild, and they choose the prince who will trouble them least. Every market day she sits in the shade on the judges' platform cut into the side of the market's rock and judges nobody, because the judges all owe her money.
 
 **Motivation:** to be owed by everyone who matters.
+
+## Plot Hooks
+
+1. **Owed by everyone.** A party that does business in Tsa'mash finds, sooner or later, that it owes P'enqal Ts'alam K'ushi something.
+2. **The ravine paths.** P'enqal Ts'alam K'ushi's porters climb the ravine paths with the cacao harvest, and a string has gone missing on the way up. She asks the party to find it.
+3. **A prince who troubles nobody.** The four lords of Tsa'mash's quarters must choose a prince, and P'enqal Ts'alam K'ushi asks the party to learn which candidate owes her least.

@@ -57,3 +57,15 @@ What he wants is the Last Shore made the coast's door to the south, with the tol
 A party that wants to go south by sea, or to have a double canoe built, comes to him. He takes its measure over a meal and a story, and he gives nothing away that he has not been paid for.
 
 What he wants is a Last Shore canoe under every chief on the gulf who can pay for one.
+
+## Plot Hooks
+
+1. **A double canoe.** A party that wants a double canoe built comes to Tiloho, and he takes its measure over a meal and a story.
+2. **Tall stories.** Tiloho tells of islands with no people and towns of strangers who paint their faces blue. A party with a reason to find one of them is sent to Chasise.
+3. **The war fleet.** The great double canoes of the One Fire's war fleet are built at Last Shore. A party sent to learn how many are on the stocks finds Tiloho delighted to show it everything except the count.
+
+:::secret {title="The bell"}
+
+Tiloho and Otoki have kept Chasise's voyage to the southern merchants' river mouth quiet, and mean to sell the route to the next Great Sun. Tiloho wants Last Shore made the coast's door to the south, with the tolls that come of keeping it.
+
+:::

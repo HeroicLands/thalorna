@@ -63,3 +63,15 @@ The Last Shore's captain [[being-chasise|Chasise]] followed the coast south for 
 A party at the Shell Fair deals with his people, and a party that wants anything carried up the river to the great mound can send it with his tribute canoes.
 
 What he wants is the Shell Promise kept to the letter at the Great Sun's funeral.
+
+## Plot Hooks
+
+1. **The Shell Fair.** A party at the Shell Fair deals with Otoki's people, and Otoki recites the Shell Promise for it word for word.
+2. **Up the river.** A party that wants anything carried up the river to the great mound can send it with Otoki's tribute canoes, and Otoki asks it to carry a message in return.
+3. **Thirty towns.** One of the smaller towns that sends tribute to the Great Shell has fallen behind. Otoki asks the party to learn why before he must answer for it at Sun Mound.
+
+:::secret {title="The coast's candidate"}
+
+Otoki means Sohiyo to be the next Great Sun, and means to offer him, and no one else, the sea road to the south that Last Shore's captain found. The message he sends up the river with the tribute is for the Sun Mother, through Sohiyo's mother.
+
+:::

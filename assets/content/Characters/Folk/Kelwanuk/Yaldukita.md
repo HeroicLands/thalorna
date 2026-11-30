@@ -55,3 +55,15 @@ She knows what he has not admitted. Each strand buys less every year, the debts 
 :::
 
 What he wants is the first seat, taken before the count catches up with him.
+
+## Plot Hooks
+
+1. **Guests from far away.** Yaldukita invites the party to his feast as strangers, so that his gifts are remembered on beaches his canoes do not reach.
+2. **Sitiqnush's price.** The Shell-Bead canoe master buying captives back on Yaldukita's beach cannot meet the price. Yaldukita offers the party the difference as a gift, which the party then owes.
+3. **Canoes from Gwemlasis.** Yaldukita sends the party to Thunderbird Beach for more war canoes, and asks it to learn on the way what the Eagle House has in its storehouses.
+
+:::secret {title="The Strand buys less"}
+
+Yaldukita means to take the first seat before his house's debts come due at the new worth of the beads. A party that learns what a strand buys on the Shell-Bead coast this year knows the one thing he cannot afford the coast to hear.
+
+:::

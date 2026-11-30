@@ -49,3 +49,9 @@ He goes to hear the doctor. The healers of the Grove call it witchcraft: a power
 He is fifty, a hunter as much as a farmer, and he likes the bands better than he likes the healers. A party traveling north into the pines passes through his village, and a party with a question no healer of the Grove can answer may be taken by him to the doctor's lodge after dark.
 
 What he wants is the doctor's lodge left standing in his village, and the bands left welcome at his fires.
+
+## Plot Hooks
+
+1. **The doctor's lodge.** A party with a question no healer of the Grove can answer is taken by Okwiahasterio to the spirit-doctor's lodge after dark.
+2. **The bands' winter.** The hunting bands come south into the Pine Country early this year, hungrier than before. Okwiahasterio asks the party to help him find them enough to eat before the other villages turn them away.
+3. **The Dawn People's question.** The Dawn People quietly ask whether the doctor can see across the sea. Okwiahasterio asks the party to carry the doctor's answer to the Dawn Place, whatever it is.

@@ -49,3 +49,9 @@ He sells canoes to every house that pays. In five years he has sold six to the [
 He is fifty-two, heavy and genial, a generous host and a slow payer. His master builder, [[being-kelwatsuma|Kelwatsuma]], has never sat at his feasts. A party that wants a canoe, or wants to know who is buying them, talks to Dusdoltalwa. He tells the truth about a buyer when the truth weakens a rival, and the party that carries it does his work for him.
 
 What he wants is the Thunderbird House first on the coast again, whichever house has to fall to put it there.
+
+## Plot Hooks
+
+1. **Who is buying.** A house that has lost a canoe to raiders wants to know who bought the hull. Dusdoltalwa tells the party, because the answer weakens a rival.
+2. **A winter's grease.** The salmon run fails, and Dusdoltalwa sends the party up the Long Inlets with a war canoe to trade for a winter's grease, at a price the Wolf House sets.
+3. **A canoe of one's own.** The party wants a canoe. Dusdoltalwa sells one at a fair price and asks, as part of it, that the party paddle it past Eagle Beach on the day the Eagle House gives its answering feast.

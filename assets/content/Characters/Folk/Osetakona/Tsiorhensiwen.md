@@ -55,3 +55,15 @@ The raiders also took the Dawn People's joining belt, the memory belt that recor
 :::
 
 What she wants is the four taken people brought home, or a true word that they are dead.
+
+## Plot Hooks
+
+1. **The four names.** Tsiorhensiwen holds four names open for the people carried over the sea, neither lying down nor given. She asks the party for any word of where they are.
+2. **The Feast of Bones.** The old village's dead are still in the ground by the sea. Tsiorhensiwen asks the party to stand guard at the old site while the clan mothers decide where to hold the feast.
+3. **The young men's canoe.** Atoniatienha's year of waiting is nearly over. Tsiorhensiwen asks the party to go with the canoe if it goes, and to bring the young men home.
+
+:::secret {title="The belt over the sea"}
+
+The men from the water also took the Dawn People's joining belt. Tsiorhensiwen and the rememberer Tsihkwakariote are making a new one in secret, which the Grove counts as witchcraft. A party that brings back the old belt from across the sea ends the secret, and with it the risk that the copy is found out.
+
+:::

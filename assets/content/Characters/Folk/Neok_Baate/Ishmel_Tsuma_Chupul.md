@@ -47,3 +47,9 @@ Ish'mel Ts'uma Ch'upul, Ish'mel to her household, is a Warden of the Sealed Cham
 Her branch sent her to [[place-kulqattzumul|The Red Steps]] to bring back the temple's seal-stone, the [[miscgear-stormseye|Storm's Eye]], and its codices before the seals are next inspected. She trusted the register of the Warden of the Ruins, which records the temple's guardian as failed, and she went with a boy attendant, two guards of the household and porters with an empty chest.
 
 **Motivation:** to present the Storm's Eye at the next inspection, for her branch's standing.
+
+## Plot Hooks
+
+1. **The Red Steps.** A party hired to guard a Warden's household on the road finds itself at the Red Steps with Ish'mel Ts'uma Ch'upul, a boy attendant, two guards and porters with an empty chest.
+2. **The Storm's Eye.** Ish'mel Ts'uma Ch'upul's branch wants the Storm's Eye presented at the next inspection of the seals, and she asks the party to help her bring it out.
+3. **The register.** The Warden of the Ruins' register records the temple's guardian as failed. Ish'mel Ts'uma Ch'upul asks the party to learn who last checked it.

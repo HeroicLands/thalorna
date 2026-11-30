@@ -51,3 +51,9 @@ This winter his hold on the trade has a crack in it. A southern trader came up o
 He is forty-five, sleek, courteous and quick, and he wears more southern copper than any man in the north. A party that comes up out of the desert meets him first, and a party that can tell him who uses the western route, and when, can name its price.
 
 What he wants is every trader out of the desert brought to the South House, and to no other door.
+
+## Plot Hooks
+
+1. **Out of the desert.** A party that comes up out of the desert meets Aalohalu first, is fed once and asked what it carries, and he decides what of it goes north.
+2. **The western route.** A party that can tell Aalohalu who uses the western route to the Canal House, and when, can name its price.
+3. **A southern expedition.** Aalohalu hears first when a southern expedition is on the way, and asks the party to carry word of it along the straight roads faster than his runners can.

@@ -49,3 +49,9 @@ He is thirty-five, lean, quiet, and owns almost nothing; what he takes he gives,
 A party on the eastern grass that needs a guide, a hunter or a fighter who keeps his word can do no better. A party that offers him wealth finds he has nowhere to keep it.
 
 What he wants is to die with nothing left in his lodge to give.
+
+## Plot Hooks
+
+1. **A guide who keeps his word.** A party on the eastern grass that needs a guide, a hunter or a fighter who keeps his word can do no better than Keshunwinte.
+2. **Wealth with nowhere to keep it.** A party that offers Keshunwinte wealth for a service finds he has nowhere to keep it, and gives it away before the party has left the camp.
+3. **The valley below the cliff.** Keshunwinte asks the party to ride with him to find where the herd has gone, because the bands below Thunder Cliff are running short of meat.

@@ -49,3 +49,9 @@ The autumn before last he raided two of the One Fire's western towns and brought
 He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Forks' demand in public and has not laughed at it in private. A party that wants to ride east to the One Fire's towns, or wants the Coyote band's help in a fight, finds him delighted. A party that asks him to go and fetch the thirty-one is asking him to raid the One Fire again, which he has been waiting to be asked.
 
 What he wants is his mother's brother's death at the Red Quarry paid for by the One Fire.
+
+## Plot Hooks
+
+1. **East to the One Fire.** A party that wants to ride east to the One Fire's towns finds Kanwewiwe delighted to ride with it.
+2. **The thirty-one.** A party that asks Kanwewiwe to fetch the people the Forks lost is asking him to raid the One Fire again, which he has been waiting to be asked.
+3. **The robe with the hole.** Kanwewiwe's band keeps the robe his mother's brother wore when a One Fire noble killed him at the Red Quarry. Kanwewiwe asks the party to learn the noble's name.

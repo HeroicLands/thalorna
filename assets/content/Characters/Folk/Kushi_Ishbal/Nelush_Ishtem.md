@@ -47,3 +47,9 @@ Nelush Ishtem is the Ch'alish Tq'an of the lake temples of [[place-ixkulchalix|I
 He is famous for his memory and for never raising his voice. The lake's southern shore has turned bitter over a long reach, and the priests have closed it. At each turning of the moon's count a priestess tastes the water at the edge of the bitter reach and reports to him, and what she reports goes no farther, not even to the Ts'enmah, who has asked.
 
 **Motivation:** to keep the lake's secrets with the temples, beyond the Sun Lord's reach.
+
+## Plot Hooks
+
+1. **The bitter shore.** The kin groups of the garrison towns ask whether the bitter ground of the lake is spreading, and hire the party to go and see what the priests have closed.
+2. **The Ts'enmah's question.** The Ts'enmah has asked what the water priestesses report each month and been refused. He hires the party to learn it.
+3. **A herd for the garrison.** The garrison lord of Q'aptel'ul Ne'ok sends the party to Nelush Ishtem to ask the temples for a herd, with his count of cloaks.

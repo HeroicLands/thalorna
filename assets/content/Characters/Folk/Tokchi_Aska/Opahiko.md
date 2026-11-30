@@ -61,3 +61,9 @@ Naksochi wants a war before the Great Sun dies, to win the choice and to give th
 :::
 
 What he wants is to die without his funeral breaking the Gathering.
+
+## Plot Hooks
+
+1. **Gifts for a dying Sun.** The towns of the One Fire send gifts up the river to the dying Great Sun, and the party is hired to carry one and to see who else is waiting on the mound.
+2. **The volunteers.** Opahiko asks to see the coastal volunteers who have offered to go with him, and the party is the only company the Keepers and the Shell Chiefs will both let bring them.
+3. **A last word.** Opahiko wants a message carried to the Eastern Mothers of the Other Fire in the hills before he dies, and he will not tell the party what it says.

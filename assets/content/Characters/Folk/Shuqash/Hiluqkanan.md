@@ -49,3 +49,9 @@ He is a great-grandson of [Hiluqchim]{.name data-type="being/npc"}, the chief wh
 The town's most famous man is the canoe master [[being-sitiqnush|Sitiqnush]], who sails north three times a year to buy captives back from the Cedar villages. Hiluqkanan praises him at every feast and has never paid toward a voyage. He is forty-five, handsome, a fine speaker at a feast, and careful of his town's walls and his own name. A party that wants to go north to the Cedar beaches by land or sea starts at his town, and he is glad to give it hospitality and advice and nothing that costs him beads.
 
 What he wants is his great-grandfather's name out of every mouth on the coast.
+
+## Plot Hooks
+
+1. **North by land or sea.** A party that wants to go north to the Cedar beaches starts at North Door, and Hiluqkanan gives it hospitality and advice and nothing that costs him beads.
+2. **Counting the Strand.** Hiluqkanan counts the Northern Strand to the bead before the other chiefs' heralds every spring, and asks the party to witness the count this year.
+3. **A great-grandfather's name.** A valley man at North Door says aloud what Hiluqkanan's great-grandfather did in the Pointing. Hiluqkanan asks the party to see the man out of the town before the feast.

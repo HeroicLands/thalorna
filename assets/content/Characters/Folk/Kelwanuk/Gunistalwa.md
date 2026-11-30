@@ -51,3 +51,9 @@ The [[affiliation-eaglehouse|Eagle House]] says that a power meets a person, tha
 A party wintering at Malkisis lives under his order whether it likes it or not. He can teach a stranger which dances may be watched, and he wants to know what the powers of other countries do with the people nobody counts.
 
 What he wants is the winter's order kept, so that what a power gives in the dance house no summer name can take back.
+
+## Plot Hooks
+
+1. **A winter at Orca Beach.** A party wintering at Malkisis lives under Gunistalwa's order. He teaches it which dances may be watched, and expects it to keep to what it is told.
+2. **Taken into the forest.** A member of the party wanders into the forest in the dark months, and the village says the Hungry Power has met a stranger. Gunistalwa must decide whether to sing back someone the coast has no name for.
+3. **The Eagle House's challenge.** Eagle House guests come to Malkisis to watch the winter dances and say aloud that a slave cannot dance with a seat. Gunistalwa asks the party, as strangers, to say what the powers of its own country do with the people nobody counts.

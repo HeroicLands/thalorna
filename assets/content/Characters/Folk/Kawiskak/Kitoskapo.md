@@ -49,3 +49,9 @@ Two winters ago he gave half his ground for a winter to a band of the [Barren-Gr
 He is forty-one, short, very strong, and patient on a trail. A party lost in the forest in winter is lucky to find his band. A party that wants a guide to the treeline, or to the copper trade beyond it, needs a trail-breaker who knows the barrens' people, and he has fed them.
 
 What he wants is every family that winters with him alive at the summer lake.
+
+## Plot Hooks
+
+1. **Lost in winter.** A party lost in the forest in winter is lucky to find Kitoskapo's band, and the band feeds it and asks nothing until spring.
+2. **To the treeline.** A party that wants a guide to the treeline, or to the copper trade beyond it, needs a trail-breaker who knows the barrens' people, and Kitoskapo has fed them.
+3. **Moving early.** The hares begin to fail, and Kitoskapo moves the band to the fish before anyone is weak. A family of the band will not move, and he asks the party to persuade them.

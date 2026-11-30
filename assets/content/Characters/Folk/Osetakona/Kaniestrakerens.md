@@ -49,3 +49,9 @@ Years ago a mourning war brought home a boy of nine from the [[affiliation-tenla
 She is seventy-five, nearly deaf, and sharper than most people half her age. A clan mother can take back a speaker's title, and she is the only person in Birches who could take back his. A party that wants the Birch People's help on the grass, or wants a word carried to the Grass People's camps, can ask her son, and it will find that his mother has already heard about them.
 
 What she wants is to see her son's truce with the grass outlive her.
+
+## Plot Hooks
+
+1. **A word for the grass.** A party that wants the Birch People's help on the grass, or a word carried to the Grass People's camps, asks Skahniotiaro, and finds that his mother has already heard about it.
+2. **The two hostages.** The two sons of Skahniotiaro's birth band who are raised in Birches as Elk kin want to visit their birth camp. Kaniestrakerens asks the party to take them and bring them back.
+3. **The title.** The half of Birches that doubts Skahniotiaro asks Kaniestrakerens to take back his title. She asks the party to go out on the grass and learn why the raid came from his band.

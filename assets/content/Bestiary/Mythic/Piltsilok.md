@@ -291,6 +291,12 @@ Reasoning
 Creativity
 : 2-5 (1d4+1)
 
+## Plot Hooks
+
+1. **The warmest sleeper.** A party camped in the Sick Forest wakes a sleeper at the change of watch and finds pale threads in his hair.
+2. **Burned at the edge.** A returner comes up to the gate having kept a cloak he should have burned at the forest's edge, and the herbalists of Ch'al Pu'uts want to buy it.
+3. **A dome that moves.** A party in the Sick Forest marks one of the great domes by day and finds it nearer the camp each morning.
+
 ## See Also
 
 [[place-sickforest|The Sick Forest]]

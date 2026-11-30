@@ -49,3 +49,9 @@ Eighteen years ago the fish failed. Taluqivi took charge of every cache in the v
 She is seventy-six, nearly blind, and still sews. She sits by the racks in summer and tells the women which fish are cut badly. A party that winters at Weir Place eats from shares she has counted, and a party that needs a parka, a boot or a boat cover sewn to keep out the sea has nobody better to ask.
 
 What she wants is to see the girls she taught give the seals their drink as well as she did, before she goes beneath.
+
+## Plot Hooks
+
+1. **A winter's shares.** A party that winters at Weir Place eats from shares Taluqivi has counted.
+2. **A seam that holds.** A party that needs a parka, a boot or a boat cover sewn to keep out the sea has nobody better to ask than Taluqivi.
+3. **The Feast of the Dead.** The families Taluqivi fed in the hungry winter come back from all along the river for the Feast of the Dead at Weir Place. She asks the party to help feed them.

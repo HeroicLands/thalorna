@@ -49,3 +49,9 @@ He is a runner (_ponuyo_) as well, one of the young men who carry word along the
 He is thirty-five, wiry, and talks very little. A party that needs word carried along the roads can ask a runner, and a party that needs it carried fast and exactly asks for him. A party that wants a guide to the desert's edge, or to the Old Houses beyond it, finds that he leaves cornmeal at every one.
 
 What he wants is his corn up on the mesa top in a dry year, and nobody's help in getting it there.
+
+## Plot Hooks
+
+1. **Word carried exactly.** A party that needs word carried fast and exactly along the straight roads asks for Lumawesa.
+2. **To the desert's edge.** A party that wants a guide to the desert's edge, or to the Old Houses beyond it, finds that Lumawesa leaves cornmeal at every one.
+3. **Deep corn.** Lumawesa's neighbors want to learn how he plants on the mesa top in a dry year, and he will teach nobody who has not waited for corn. He asks the party to wait with him.

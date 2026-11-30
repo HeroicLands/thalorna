@@ -49,3 +49,9 @@ At the Bladder Feast four winters ago, Kavrukali said that the [Taking]{.name da
 He is seventy-eight, bald, with a voice that fills the men's house without effort. A party that comes to Walrus Place as guests at a Messenger Feast sits where he tells it to sit. He listens to strangers' accounts of other peoples' customs with real hunger, because he is looking for one that answers a gift to the dead.
 
 What he wants is the Taking answered before he dies, by Whale Point or by the coast for it.
+
+## Plot Hooks
+
+1. **Guests at a Messenger Feast.** A party that comes to Walrus Place as guests at a Messenger Feast sits where Kavrukali tells it to sit.
+2. **A gift to the dead.** Kavrukali listens to strangers' accounts of other peoples' customs with real hunger, because he is looking for one that answers a gift to the dead.
+3. **The harpoon.** Someone touches the harpoon that hangs above the speaker's place. Kavrukali asks the party to learn who.

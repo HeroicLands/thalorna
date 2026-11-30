@@ -49,3 +49,9 @@ Hammerstone sells copper to the traders of the [[affiliation-tokchiaska|One Fire
 His clan mother, [[being-kenrisatsiotie|Kenrisatsiotie]], has not told him which answer she wants him to give at the next council, and the village knows she is thinking about it.
 
 What he wants is the copper trade kept open, and Hammerstone's right to sell its own copper with it.
+
+## Plot Hooks
+
+1. **A throat plate.** A party that wants a throat plate of the Grove's best work comes to Tsikenhakahtiron, who makes it and asks where the party has been.
+2. **The fourth asking.** The River People's speakers ask the great council a fourth time to stop the copper trade. Tsikenhakahtiron asks the party to learn, before the council, whether his clan mother means him to refuse.
+3. **Another market.** Tsikenhakahtiron asks the party to find a buyer for Hammerstone's copper who does not carry it into the River People's valleys, so that he can keep the trade and give the River People something.

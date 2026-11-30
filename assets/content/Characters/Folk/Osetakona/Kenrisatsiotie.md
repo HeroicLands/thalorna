@@ -49,3 +49,9 @@ Hammerstone sells copper to the traders of the [[affiliation-tokchiaska|One Fire
 She is sixty, broad and quiet, with burn scars on her hands from her girlhood at the hearths. She has grandchildren married into River People longhouses. A party that brings her news from the south, of who carries Hammerstone's copper and what it is used for, gets a hearing and a meal, and a party that tells her what the One Fire would pay for copper elsewhere has given her something to weigh.
 
 What she wants is a council answer that costs Hammerstone neither its copper nor its kin downriver.
+
+## Plot Hooks
+
+1. **News from the south.** Kenrisatsiotie gives a hearing and a meal to a party that can tell her who carries Hammerstone's copper south and what it is used for.
+2. **Another buyer.** Kenrisatsiotie asks the party what the One Fire would pay for copper elsewhere, and whether anyone else in the north would buy it.
+3. **Kin downriver.** Kenrisatsiotie's grandchildren in River People longhouses send word that they are spoken against at the River People's fires. She asks the party to carry her answer to them, and to say nothing of it at Hammerstone.

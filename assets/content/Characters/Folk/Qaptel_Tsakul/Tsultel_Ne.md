@@ -47,3 +47,9 @@ Ts'ultel Ne' is the Ch'alish Tq'an of the fortress-temple of [[place-xelemchalix
 He is a lean, soft-spoken man. He has never been through the south gate himself, and he says so to every captain who asks. Toward the camp of the Blood-Denied outside the north wall he keeps a silence: he does not forbid its people to go out on a morning of their own choosing, and he does not name the gods for them when they do. A woman of that camp went out alone and came back a season later. [[affiliation-shaqalob|The Severers]] hold that her sentence still stands, and whether the gate gives her a gate-name is his to decide. He has not decided.
 
 **Motivation:** to keep the gate's rites whole and to give no ruling the gate cannot take back.
+
+## Plot Hooks
+
+1. **The gate's accounts.** A party waiting at the gate asks Ts'ultel Ne' for the returners' accounts, and he shares them only with the worthy and the desperate.
+2. **A gate-name.** A woman of the Blood-Denied camp came back from the waste, and Ts'ultel Ne' asks the party what its own people do with someone who earns a name the law denies.
+3. **Never through the gate.** Ts'ultel Ne' has never been through the south gate himself. A captain asks the party to persuade him to come to the guides' turning-place once.

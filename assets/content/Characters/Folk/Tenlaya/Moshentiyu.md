@@ -49,3 +49,9 @@ Four winters ago, when the herds went west and three bands came to Tanshe Yawa s
 She is forty-five, heavy-handed and warm, with a laugh that carries across the village. A party that comes to Bison Ford hungry is fed at her lodge before anyone asks what it wants. A party that wants robes quilled for a gift that must impress a chief brings them to her, and waits a winter.
 
 What she wants is a winter in which no band comes to Bison Ford starving.
+
+## Plot Hooks
+
+1. **Fed first.** A party that comes to Bison Ford hungry is fed at Moshentiyu's lodge before anyone asks what it wants.
+2. **Quilled robes.** A party that wants robes quilled for a gift that must impress a chief brings them to Moshentiyu, and waits a winter.
+3. **Unpaid debts.** Some of the bands Moshentiyu fed four winters ago have not repaid her, and her daughters want the debt collected. Moshentiyu asks the party to remind the bands gently, and not to collect it.

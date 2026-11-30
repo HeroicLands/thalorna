@@ -51,3 +51,9 @@ She is forty-six, broad-handed and impatient with ceremony she has no part in. S
 A party can be sent up the inlet by a chief who wants a soul brought back and cannot persuade her to come, or can bring her a sickness from another country that no power of the coast has taught her to sing out.
 
 What she wants is to be owed nothing by any chief and to owe none of them anything, whatever they pay.
+
+## Plot Hooks
+
+1. **A canoe of the dead.** A chief of the inlets wants a stolen soul brought back and has sent for Dimasnilkwa twice. She has not come. He asks the party to go up the inlet and learn what she wants, since it is not his blankets.
+2. **A sickness from away.** A member of the party falls ill of a fever from another country. Dimasnilkwa agrees to try, charges the party what she charges every chief, and asks it to tell her everything about the land the fever came from.
+3. **The price for a slave.** A commoner of Wolf Beach asks the party to carry a question to Dimasnilkwa that no one on the coast has put to her: what she would ask to go to the Village of the Dead for a slave, and from whom.

@@ -59,3 +59,15 @@ A party that has been across the sea, or means to go, may find her asking, very 
 A party that comes to the Dawn Place on council business finds her the one who can say what any old agreement of the Grove says, and who was there when it was made.
 
 What she wants is every belt of the Dawn People read aright at the next great council.
+
+## Plot Hooks
+
+1. **An old agreement.** A party on council business at the Dawn Place finds Tsihkwakariote the one who can say what any old agreement of the Grove says, and who was there when it was made.
+2. **Purple shell.** Tsihkwakariote is a quiet, generous buyer of purple shell, the hardest bead to come by on the Dawn Shore, and asks the party to bring her all it can find.
+3. **Across the sea.** A party that has been across the sea, or means to go, finds Tsihkwakariote asking it, very carefully, what the people there keep on their shelves.
+
+:::secret {title="The belt over the sea"}
+
+Tsihkwakariote is stringing a new joining belt at night, in a closed longhouse, to replace the one the men from the water carried off, and means to carry it to the great council as the old one. The purple shell is for that belt. Ohnakensakwenta of First Sugar can tell a true belt from a false one by the feel of the rows.
+
+:::

@@ -49,3 +49,9 @@ The one is [[place-imlakkagaq|Whale Point]]. Since the speaker of his men's hous
 A party traveling the coast can travel with a messenger, who is welcome everywhere he goes and fed in every men's house, and a party that carries a message between Walrus Place and Whale Point that neither speaker can be seen to send is doing something Nalaqmalu would like to do himself.
 
 What he wants is to carry Walrus Place's invitation into Whale Point's men's house and bring back a list of what it wants.
+
+## Plot Hooks
+
+1. **Travel with a messenger.** A party traveling the coast can travel with Nalaqmalu, who is welcome everywhere he goes and fed in every men's house.
+2. **A message between villages.** A party that carries a message between Walrus Place and Whale Point that neither speaker can be seen to send is doing something Nalaqmalu would like to do himself.
+3. **The list of requests.** Nalaqmalu brings back from a village a list of things its guests want at the Messenger Feast that Walrus Place cannot find. He asks the party to help him find them.

@@ -51,3 +51,9 @@ Yahkinisa has proposed a middle way: the strangers should be given the hot fat, 
 She is forty-three, thin, with a carrying voice and no patience with what she calls the lake's shame. A party at Loon Lake in summer may be asked to stand witness when the fat is given, or to take the strangers away before it is.
 
 What she wants is the strangers tested in front of the whole lake, so that nobody need be afraid of them or of the lake's old shame.
+
+## Plot Hooks
+
+1. **Witness to the fat.** Yahkinisa asks the party to stand witness at the summer gathering when the hot fat is given to the strangers.
+2. **A question for the lodge.** A party that needs to know something no one can see asks Yahkinisa to build the shaking lodge, and the lodge answers.
+3. **Take them away.** A party at Loon Lake in summer may be asked by some of the bands to take the strangers away before the fat is given, and Yahkinisa asks it not to.

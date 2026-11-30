@@ -59,3 +59,15 @@ What she wants is Pakalo's bones left where they lie, and the Keepers never told
 She is sixty-nine, deaf in one ear and impossible to hurry. A party fleeing the heartland can ask her for a place in the swamp, and she asks hard questions before she gives one. A party sent by the Keepers is shown round Ash courteously and slowly.
 
 What she wants is Ash kept a refuge, and the Keepers' men kept out of it.
+
+## Plot Hooks
+
+1. **A place in the swamp.** A party fleeing the heartland asks Kelkawa for a place in the swamp, and she asks hard questions before she gives one.
+2. **The coast women's story.** At the New Fire Kelkawa tells the story of the coast women who founded Ash, and the shell towns send a canoe to hear it. The party arrives with the canoe.
+3. **The Keepers' men.** The Keepers send men to Ash to look for something, and Kelkawa asks the party to show them round courteously and slowly.
+
+:::secret {title="Pakalo's grave"}
+
+Pakalo, whom the Keepers count a traitor, lies in a cedar box under the Mound Chief's house in Ash's mound. If the Keepers' men find the post that marks it, the shell towns will go to war to keep the bones where they are.
+
+:::

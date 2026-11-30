@@ -47,3 +47,9 @@ P'enqal Q'aptel is the Ts'ikmah of [[place-tzalamtzltl|Ts'alam Ts'ultel]], the f
 Every load that crosses the mountains is opened, named and knotted at his gates, and the inspectors read the cords of the pass against the cords of the towns the trains came from. A merchant whose loads were lighter at the pass than at the market below swears they were not, so either the market's count or the pass's is false, and P'enqal Q'aptel wants to know which.
 
 **Motivation:** that no count of the pass is ever found false.
+
+## Plot Hooks
+
+1. **Lighter at the pass.** A merchant's loads were lighter at the pass than at the market below, and P'enqal Q'aptel hires the party to learn which count is false.
+2. **Opened at the gate.** A party crossing the mountains has every load opened, named and knotted at P'enqal Q'aptel's gates, and he asks about anything he cannot name.
+3. **Both walls.** P'enqal Q'aptel walks both walls twice a day, and on one walk finds something that should not be on the upper wall. He asks the party to learn who left it.

@@ -49,3 +49,9 @@ He has wintered twice in the east, with the East People, the coast's kin who fol
 He is thirty-eight, handsome, generous with his catch and well liked by his crew, and he has said in the men's house that a point the whales give is a point the whales meant to be taken. The speaker of [[place-kavrumiq|Walrus Place]] says the Taking was a gift not answered; Nalvaqkuvla says it was a gift received. A party that wants to go east along the northern ice can ship in his boat, and finds out on the way what he means to do when he gets there.
 
 What he wants is a point of his own in the east, whoever hunts from it now.
+
+## Plot Hooks
+
+1. **East along the ice.** A party that wants to go east along the northern ice can ship in Nalvaqkuvla's boat, and finds out on the way what he means to do when he gets there.
+2. **A full boat.** Nalvaqkuvla comes home with a full boat and stories of a coast of good points and few people, and asks the party to winter with him in the east.
+3. **A gift received.** Nalvaqkuvla says the Taking was a gift received, and asks the party, as strangers, to say so at Walrus Place.

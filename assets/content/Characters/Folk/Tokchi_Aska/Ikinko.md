@@ -57,3 +57,15 @@ A party that rides with the plains bands, or speaks their tongue, is the kind of
 A party crossing between the One Fire and the grass passes his walls, and he can find it a band that will receive it.
 
 What he wants is the autumn trade with the plains bands kept, and no war west while he holds the mound.
+
+## Plot Hooks
+
+1. **A band that will receive you.** A party crossing between the One Fire and the grass passes Ikinko's walls, and he can find it a band that will receive it.
+2. **The autumn trade.** Ikinko asks the party to witness the autumn trading under the red pipe below the outer wall, and to tell him if anyone breaks the peace of the ground.
+3. **Captives across the grass.** A captive of the plains bands held at Falcon Mound has kin who want to buy him back. Ikinko asks the party to carry the offer west.
+
+:::secret {title="The Falcon Chief's war"}
+
+Ikinko is quietly warning the band leaders he trades with that Naksochi wants a war west. A party that rides with the bands or speaks their tongue is the messenger he needs and cannot be seen to use.
+
+:::

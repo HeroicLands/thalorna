@@ -49,3 +49,9 @@ He holds that the Third Gathering has lasted because its Suns kept the rites, an
 He is seventy, thin, and courteous in a way that makes most people uneasy. He distrusts the knowers of the swamp towns and has twice tried to have [[being-kachima|Kachima]] of Ash put out. A party that needs the Keepers' leave for anything on the great mound needs his, and a party that can tell him something true about a knower is very welcome.
 
 What he wants is Opahiko sent up to the sky with the full following the rites require.
+
+## Plot Hooks
+
+1. **The Keepers' leave.** A party that needs anything on the great mound needs the Eldest Keeper's leave, and Ipasho gives it only after he has learned whose the party is.
+2. **A knower's truth.** Ipasho asks the party to go into the swamp towns and bring him something true about the knower Kachima of Ash.
+3. **The volunteers.** Young people of the coast offer to go with the old Great Sun. Ipasho asks the party to learn whether anyone sent them.

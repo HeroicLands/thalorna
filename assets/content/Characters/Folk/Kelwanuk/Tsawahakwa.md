@@ -55,3 +55,15 @@ Yaldukita has told his war canoe captains that after this winter's feast they ma
 A party can meet him on the beach at Lamekis, buy a captive from him, sign on as paddlers, or meet his canoe coming up a river in the oak valleys. He fights well and keeps his word to anyone who has paid him.
 
 What he wants is a name high enough to seat him beside his chief, and the captives to buy it.
+
+## Plot Hooks
+
+1. **Paddlers wanted.** Tsawahakwa needs paddlers for the raiding season and offers the party places in his Gwemlasis hull. He tells it plainly where the canoe goes.
+2. **A canoe on the river.** A party in the oak valleys behind the Shell-Bead coast meets Tsawahakwa's canoe coming upriver, and he keeps his word to anyone who has paid him.
+3. **A captive bought.** A party buying a captive on the beach at Lamekis deals with Tsawahakwa, who names the house's price and will not move from it.
+
+:::secret {title="The Strand buys less"}
+
+Tsawahakwa means to be the first captain to raid the Shell-Bead coast towns themselves when Yaldukita lets the canoes go after this winter's feast. A party that signs on as his paddlers learns where the canoe is going only when it is past the river bar.
+
+:::

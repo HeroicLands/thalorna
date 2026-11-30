@@ -49,3 +49,9 @@ Twice a year, at the thaw and in the Long Night, the healers go through every lo
 The healers of the Grove call it witchcraft that the Pine People's speaker, [[being-okwiahasterio|Okwiahasterio]], has let a band's spirit-doctor build a lodge outside his village, and the question has gone to the great council. A party that tells her its dreams is answered in front of the household, as the Answering requires. A party that asks her about the doctor's lodge hears a long account of what can be seen and what cannot.
 
 What she wants is every power answered where the people can see what is asked and what is given.
+
+## Plot Hooks
+
+1. **A dream told.** A member of the party dreams something it cannot shake. Kwentsatiatoren answers the dream before the household, as the Answering requires, and asks a question in return.
+2. **The Long Night.** A party at the Kettle in the Long Night sees the healers go through every longhouse in their Faces. Kwentsatiatoren asks a stranger to carry the rattle for her, because the young healer who usually carries it is ill.
+3. **The doctor's lodge.** The great council asks Kwentsatiatoren to go north to the Pine Country and see the spirit-doctor's lodge for herself. She asks the party to come as witnesses who belong to neither side.

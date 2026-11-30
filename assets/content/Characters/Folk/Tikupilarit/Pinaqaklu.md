@@ -47,3 +47,9 @@ Pinaqaklu, Wind Diving, is the shaman of [[place-napamiq|Cliff Place]], the isla
 Last winter the boat-holders of [[place-imlakkagaq|Whale Point]] sent for her. Their leading boat-holder, [[being-tikumalu|Tikumalu]], holds that the whales chose the Whale Point crews when they led them east, and that the [Taking]{.name data-type="lore/history"} was the whales' choice and no breach. He asked her to go beneath to the whales' house and ask them. She went. When the lamps were lit again she said that she would tell what the whales said at a Telling, and only at a Telling held by Whale Point and [[place-kavrumiq|Walrus Place]] together, in one men's house, with both villages on the benches. Neither village has asked the other.
 
 What she wants is Whale Point and Kavrumiq on one set of benches, to hear what the whales said together.
+
+## Plot Hooks
+
+1. **The Asking.** A party that crosses the ice in late winter to see the Asking danced at Napamiq sees the dancers come down the ladders from the cliff in the dark carrying lamps.
+2. **A Telling.** A party with a breach it cannot mend asks Pinaqaklu for a Telling, and she asks what the party will confess on the benches.
+3. **One set of benches.** Pinaqaklu asks the party to bring Whale Point and Walrus Place to one men's house, to hear what the whales said together.

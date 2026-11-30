@@ -49,3 +49,9 @@ He is a Crane man of the Falls People with Island blood. The Crane clan of the F
 He is forty-five, lean from walking, and the best talker on the grass the Grove has. He speaks for nobody's line, so he says what he thinks, which no titled speaker may. A party at the great council finds him the easiest man there to approach and the hardest to bargain with, because nobody can order him to agree.
 
 What he wants is a seat the Crane clan can pass on to someone after him.
+
+## Plot Hooks
+
+1. **The easiest man to approach.** A party at the great council finds Taroskwakerens the easiest man there to talk to and the hardest to bargain with, because nobody can order him to agree.
+2. **A pipe in a war year.** Taroskwakerens is asked to carry a pipe across the grass again, in a year when the bands are fighting. He asks the party to come, because it took a deed of that size to seat him.
+3. **A seat to pass on.** The Crane clan of the Falls People asks the party to find a way for Taroskwakerens's seat to outlive him, in a council where a sapling's seat dies with its holder.

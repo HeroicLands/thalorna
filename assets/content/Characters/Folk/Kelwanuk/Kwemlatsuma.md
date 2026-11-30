@@ -49,3 +49,9 @@ He chooses his cedar in winter, walks to it, tells it what it will be and asks i
 The commoners of a house do the fishing, rendering, weaving and carving that make a feast's gifts, and the chief gives them away. Kwemlatsuma's poles stand before other men's doors, and some of the coast's commoners hold that this is the whole of the arrangement.
 
 What he wants is work done in the time the cedar gives it, whoever is waiting for it.
+
+## Plot Hooks
+
+1. **A pole in a hurry.** A chief orders a crest pole from Kwemlatsuma for a feast this winter. Kwemlatsuma says the pole takes a year, and the chief asks the party to find him another carver.
+2. **The tree by the stream.** A chief's men have marked a cedar for felling beside a salmon stream, and Kwemlatsuma will not cut it or let it be cut. He asks the party to stand with him at the tree.
+3. **Other men's doors.** A commoner of Eagle Beach says that Kwemlatsuma's poles stand before other men's doors and that this is the whole of the coast's arrangement. He asks the party to put the question to the carver, who answers it with a story about cedar.

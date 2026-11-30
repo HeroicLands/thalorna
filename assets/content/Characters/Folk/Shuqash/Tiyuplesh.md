@@ -57,3 +57,15 @@ A party that walks the headland at night in winter, at the lowest tides, sees so
 He is fifty-five, gray, courteous to grief and generous to the priests' house. A party that brings a dead companion to the Crossing Shore is treated with every kindness.
 
 What he wants is the Crossing Shore as crowded with mourners in his grandchildren's time as in his own.
+
+## Plot Hooks
+
+1. **A dead companion.** A party that brings a dead companion to the Crossing Shore is treated with every kindness, and pays for each of them.
+2. **The Feast of Strands.** Tiyuplesh hires the party to help house and feed the mourners at the Feast of Strands, when every bed in the town is taken.
+3. **The path of the dead.** A party that wants to walk the path along the headland to the ledge, as the dead do, is told courteously by Tiyuplesh what the town takes for each part of it.
+
+:::secret {title="The strands in the surf"}
+
+On winter nights at the lowest tides the town's divers bring up the strands thrown for the dead from a rock shelf below the ledge, and Tiyuplesh and the priests divide them. A party that walks the headland at night in winter sees something the town will pay a great deal to keep unseen.
+
+:::

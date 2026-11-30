@@ -49,3 +49,9 @@ He keeps nothing. Every hide he brings home goes to the longhouse, and he is the
 The last raid on Birches, two springs ago, came from his birth band, and two of the village's young men died. He carried the pipe to the band that summer and brought home a truce and two of their sons as hostages, raised in the village as Elk kin. Half the village calls it the best answer anyone could have given. The other half asks why the raid came from his band, and why the truce was so easy to get. No one, Skahniotiaro included, can say which people he would stand with if a truce failed, and some in his village still watch him after thirty years.
 
 What he wants is a peace that never makes him choose between the people who bore him and the people who raised him.
+
+## Plot Hooks
+
+1. **The pipe on the grass.** The great council sends Skahniotiaro with a compact pipe to his birth band, and he asks the party to walk with him as witnesses neither side can call kin.
+2. **The Red Quarry.** A party going to the Red Quarry walks with the Grove's speakers, and Skahniotiaro carries the council's word without adding to it.
+3. **Watched.** Someone in Birches asks the party to follow Skahniotiaro on his next visit to his birth band and report what he says there.

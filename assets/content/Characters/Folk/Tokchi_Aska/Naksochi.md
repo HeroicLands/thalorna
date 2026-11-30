@@ -61,3 +61,15 @@ The war parties of Two Rivers go up the valleys on Naksochi's orders while their
 :::
 
 What he wants is to be named the Great Sun's heir.
+
+## Plot Hooks
+
+1. **A war west.** Naksochi raises warriors at Falcon Mound and offers the party places among them, with a share of whatever comes home.
+2. **The falcon dancers.** A member of the party is invited to train with the falcon dancers, and Naksochi watches.
+3. **The heir's rival.** Naksochi asks the party what it knows of Sohiyo, and pays for anything true.
+
+:::secret {title="The Falcon Chief's war"}
+
+Naksochi wants a war before the Great Sun dies, west against the plains or north into Ha'nal Shi'lan, to win the Sun Mother's choice and to give the Keepers captives for the funeral. A party that rides with him helps stock that funeral.
+
+:::

@@ -49,3 +49,9 @@ She is fifteen now, tall for her age, and quicker than the island's canoe master
 A party that can paddle, or that owns a canoe outside the brotherhood's reach, is worth a great deal to her, and she knows it. She is careful not to say so to anyone of the [[affiliation-canoekin|Canoe Kin]].
 
 What she wants is to be a chief the canoe masters stop testing.
+
+## Plot Hooks
+
+1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms.
+2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it, and Shiyawliq asks the party to help her pay it.
+3. **The spring test.** A canoe master tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms.

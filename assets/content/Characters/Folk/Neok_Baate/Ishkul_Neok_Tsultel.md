@@ -47,3 +47,9 @@ Ishkul Ne'ok Ts'ultel is the Ts'enmah of [[place-neokbaate2|Ne'ok Ba'ate]], the 
 He keeps the forms of the [[affiliation-itzanpnthn|Itsani Pantheon]] with a local flavor, and he resents the demands of tributary status. His envoy at the court of [[place-ixilankul2|Ish'ilankul]] speaks for him there and is answered as if he were the Ts'enmah himself. Every cord the isthmus sends north passes through the dispatch at [[place-kultaqan|Kul'taq'an]], and Ishkul Ne'ok trusts a sealed gourd carried by his own household, by road and by sea to [[place-tzililnetzik|The Island of Swallows]], more than any runner.
 
 **Motivation:** that the isthmus, and not the north, sets what the isthmus sends.
+
+## Plot Hooks
+
+1. **A sealed gourd.** Ishkul Ne'ok Ts'ultel trusts a sealed gourd carried by his own household more than any runner, and asks the party to carry one by road and by sea.
+2. **The weighing houses.** A merchant complains that the weighing houses on the great plaza took twice their share of his load. Ishkul Ne'ok Ts'ultel asks the party to weigh it again.
+3. **What the isthmus sends.** Ishkul Ne'ok Ts'ultel asks the party to learn what Ish'ilankul means to ask of the isthmus in the new round.

@@ -47,3 +47,9 @@ Toshel Ishtem Ts'ultel is the Ts'enmah of [[place-kultaqan|Kul'taq'an]], a city-
 He is a lean man who has led the city's captive-hunts against [[place-qokulqat|Q'o Kul'qat]] in nine war months and taken eleven captives himself, and he wears the white cloak of the Patterned Cloaks of [[affiliation-takingsocs|The Taking Societies]] to his court. The round turns at the Living Flame of 722. He needs new feather regalia for his warriors before it does, and the price of plumes from [[place-xelem2|Shelem]] is already climbing.
 
 **Motivation:** to stand his warriors before the new fire dressed as no other city's are.
+
+## Plot Hooks
+
+1. **Plumes for the new fire.** Toshel Ishtem Ts'ultel hires the party to bring plumes from Shelem for his warriors before the Living Flame, below the price his steward was quoted.
+2. **A hunt against Q'o Kul'qat.** Toshel Ishtem Ts'ultel leads the city's captive-hunt in the war month, and offers the party a place in it.
+3. **The precinct.** The Sacred Foundation is not his to rule. Toshel Ishtem Ts'ultel asks the party to learn what the precinct's steward means to ask of the city before the conclave.

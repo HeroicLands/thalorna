@@ -49,3 +49,9 @@ He is among the Cairn band's lodges in the valley below [[place-kuntontoshe|Thun
 He is twenty, wiry and very serious, and he finds being a contrary harder than any fight. A party that meets him is asked the opposite of what he means, and a party that answers him the right way round is the first company in months that has not watched him for omens.
 
 What he wants is to learn what the Thunders dreamed him for, and to be freed once he has done it.
+
+## Plot Hooks
+
+1. **The right way round.** A party that answers Kuntonsawi's yes as a no is the first company in months that has not watched him for omens, and he attaches himself to it.
+2. **First into the fight.** A contrary is the first into any fight. Kuntonsawi follows the party into one it would rather have avoided.
+3. **What the Thunders dreamed.** Kuntonsawi asks the party, backward, to help him learn what the Thunders dreamed him for.

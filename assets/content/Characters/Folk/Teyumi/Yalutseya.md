@@ -49,3 +49,9 @@ Her younger brother, [[being-waimahalu|Waimahalu]], is the rain chief. At the ca
 A party at the Grandmother House for the feast is fed from her storerooms, and a party that can tell her truly who is coming down the roads, and why, gives her something to say when she decides to speak.
 
 What she wants is the canyon feast ended without a Dry Search, and with every town fed.
+
+## Plot Hooks
+
+1. **Fed from the storerooms.** A party at the Grandmother House for the feast is fed from Yalutseya's storerooms.
+2. **Something to say.** A party that can tell Yalutseya truly who is coming down the roads, and why, gives her something to say when she decides to speak.
+3. **Corn across the canyon.** Yalutseya sends corn to the Door House a third time, and asks the party to carry it across the canyon floor by night.

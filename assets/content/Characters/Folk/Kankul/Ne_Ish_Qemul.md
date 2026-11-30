@@ -47,3 +47,9 @@ Ne' Ish Q'emul is the court reckoner of [[place-nechakalkul|Ne' Ch'akalkul]], a 
 In K'ankul a city's new calculation is announced as its Ts'enmah's own, and the stones record it as his. This season the court reckoners of Ne' Ch'akalkul are dining well and saying nothing, and the Keeper of Errors of [[affiliation-ishilanshulum|The Star House]] wants to know what she has found.
 
 **Motivation:** to see her count proved right before every city's envoys.
+
+## Plot Hooks
+
+1. **What she has found.** The Star House's Keeper of Errors asks the party to learn what Ne' Ish Q'emul has found.
+2. **Copying the tables.** A party that wants Ne' Ish Q'emul's tables copied pays a fee and a gift, and she asks where it means to carry them.
+3. **The dawn sight.** Ne' Ish Q'emul takes the dawn sight from the crown of the Smooth Step every morning of the bright star's season, and her stoop is worse this year. She asks the party to help her climb.

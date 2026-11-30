@@ -55,3 +55,9 @@ The Shell Chiefs have told her, through Sohiyo's mother, that the coast will kee
 She is sixty-eight, small, sharp-eyed and very hard to read. A party that brings her true news from the coast, the plains or the north is heard. A party that is caught carrying a message for either candidate is not heard again.
 
 What she wants is an heir from whom every town of the nation takes the coal.
+
+## Plot Hooks
+
+1. **True news.** Shimaya hears a party that brings her true news from the coast, the plains or the north, and asks for more.
+2. **A message for a candidate.** A party asked to carry a message to the Sun Mother for either candidate learns that she does not hear such a party again.
+3. **Every town's coal.** Shimaya asks the party whether it believes every town would take the coal from her son, and sends it to find out.

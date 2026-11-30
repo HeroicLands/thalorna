@@ -47,3 +47,9 @@ Ts'ultel Ishkul K'ushi is the Ts'enmah of [[place-kankul2|K'ankul]], the seat of
 He is a thin, nearsighted man. The court of [[place-ixilankul2|Ish'ilankul]] calls K'ankul's partnership in the faith a courtesy, and an envoy of its Q'emulmah is on the road to settle what the realm sends in the new round. Ts'ultel Ishkul wants to know what the envoy means to ask before he arrives. He trusts the fast net of [[affiliation-chumishlan|Ch'um Ish'lan]] no further than its dispatch at [[place-kultaqan|Kul'taq'an]], which he believes reads more than it carries, and his letters to [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] of [[place-neokbaate2|Ne'ok Ba'ate]] go by other roads.
 
 **Motivation:** to keep K'ankul a partner in the faith and never a tributary.
+
+## Plot Hooks
+
+1. **Before the envoy arrives.** Ts'ultel Ishkul K'ushi asks the party to learn what Ish'ilankul's envoy means to ask before he reaches K'ankul.
+2. **Other roads.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to Ne'ok Ba'ate by any road but the Speaking Road.
+3. **His reckoner's figures.** Ts'ultel Ishkul K'ushi checks his own reckoner's figures and finds one wrong. He asks the party to learn whether it was an error.

@@ -47,3 +47,9 @@ Tiyupliq, Clear Sky, is the [Sky Elder]{.name data-type="lore/custom"} (_tiyup t
 The dream drink belongs to the priests by the society's oath, and in the [[place-tulishlumuqrgn|Oak Valleys]] the grandmothers give it to their own grandchildren without beads and without a priest. This autumn a girl of a valley village above [[place-tulishwil|Oak Place]] died of a cup too strong, given her by her grandmother. At the [Acorn Gathering]{.name data-type="lore/gathering"} Tiyupliq asked the headmen of the valleys to forbid the grandmothers' cup. [[being-ayullesh|Ayullesh]], the headman of Tulishwil, said that he would forbid it in the year a priest gave the drink to a valley child for the price of a basket. The priests have not lowered their price.
 
 What she wants is the dream drink back in the priests' keeping, in the valleys as on the coast.
+
+## Plot Hooks
+
+1. **The Measure.** A town's counter swears his strands match the Measure of Kulaiwil and another town's counter swears they do not. Tiyupliq unwraps the Measure before the party as witness.
+2. **The grandmothers' cup.** Tiyupliq asks the party, as strangers no valley can call coast people, to carry her offer about the dream drink up the river.
+3. **The sun pole.** The sun pole is raised at midwinter on the sacred ground behind the priests' house, and Tiyupliq needs a new one cut. She asks the party to bring the tree she names.

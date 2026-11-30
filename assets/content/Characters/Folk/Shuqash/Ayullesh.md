@@ -49,3 +49,9 @@ The valleys pay no Northern Strand and remember the [Pointing]{.name data-type="
 He is fifty-one, lean, a good hunter and a better arguer, and he is the first man a stranger meets who comes up the river into the valleys. A party that wants the valleys' help, against raiders or against the coast, has to persuade him, and he trusts nobody who arrived in a coast canoe.
 
 What he wants is the dream drink given to valley children at a price a valley family can pay.
+
+## Plot Hooks
+
+1. **Up the river.** A party coming up the river into the valleys meets Ayullesh first, and he trusts nobody who arrived in a coast canoe.
+2. **Help against raiders.** A party that wants the valleys' help, against raiders or against the coast, has to persuade Ayullesh, and he asks what it will give the valleys in return.
+3. **The price of a basket.** Ayullesh asks the party to carry his words about the dream drink to the Holding of the Sun at Kulaiwil, exactly as he said them.

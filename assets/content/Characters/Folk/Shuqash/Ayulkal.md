@@ -49,3 +49,9 @@ This autumn the thirty-first, her daughter's daughter, died of a cup too strong.
 She is sixty-eight, small and bent, and she does not explain herself to strangers. She knows the valley's plants better than anyone in it, and a party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask. A party sent by the priests to stop her finds the whole village between her house and the path.
 
 What she wants is to give her grandchildren the sky's dreams with her own hands, whatever the priests or the dead girl's mother say.
+
+## Plot Hooks
+
+1. **A poison named.** A party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask than Ayulkal.
+2. **The priests' errand.** A party sent by the priests to stop Ayulkal finds the whole village between her house and the path.
+3. **Weighing the cup.** Ayulkal asks the party how the priests weigh the dream drink to the child, because she has always weighed it by eye.

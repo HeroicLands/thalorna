@@ -49,3 +49,9 @@ This summer, on the last day of the rain dances, two clowns swept the plaza with
 She is twenty-eight, small, quick and very funny, and off the plaza she is shy. Her chamber is eating from its members' own stores, and some of its older members blame her for it. A party at the Grandmother House at feast time may find itself mocked by name in front of the whole canyon, which is an honor, and a party that helps her chamber through the winter finds her a loyal friend.
 
 What she wants is to dance at the canyon feast and make the whole plaza laugh at the Dry Search before the bear doctors begin it.
+
+## Plot Hooks
+
+1. **Mocked by name.** A party at the Grandmother House at feast time may find itself mocked by name in front of the whole canyon, which is an honor.
+2. **A winter's stores.** A party that helps Yalusana's chamber through the winter finds her a loyal friend.
+3. **The plaza laughing.** Yalusana asks the party to help her make the whole plaza laugh at the Dry Search before the bear doctors begin it.

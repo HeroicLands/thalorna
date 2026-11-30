@@ -305,6 +305,12 @@ Reasoning
 Creativity
 : 4-7 (1d4+3)
 
+## Plot Hooks
+
+1. **The last skin.** A party in the Thirst wakes to find the buried skin gone, and the rest of its water under the sleepers with something trying to reach it.
+2. **The scale that turns cold.** A treasure-seeker sells the party a ne'lumal scale that turns cold near water, and swears it led him to every spring in the Thirst.
+3. **A raft in the Dead Water.** A party poling a raft through the channels of the Dead Water counts the eye ridges in the water near the casks.
+
 ## See Also
 
 [[place-thethirst|The Thirst]]

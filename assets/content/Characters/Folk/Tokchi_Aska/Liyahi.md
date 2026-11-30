@@ -57,3 +57,15 @@ What he wants is his landing kept open, whichever of his masters he has to betra
 He is tall, cheerful and sharp, and he makes strangers welcome on his landing because strangers pay. A party going north into Ha'nal Shi'lan or to the Red Quarry starts from his landing, and a party that can tell him which way the Maple People's councils are leaning has something he will buy.
 
 What he wants is his landing kept open.
+
+## Plot Hooks
+
+1. **North from the landing.** A party going north into Ha'nal Shi'lan or to the Red Quarry starts from Liyahi's landing, and he makes strangers welcome because strangers pay.
+2. **Which way the councils lean.** Liyahi buys news of the Maple People's councils, and pays well for word of what the Grove means to do about the copper.
+3. **The compact's delegates.** Liyahi sees off the One Fire's delegates to the Red Stone Compact each summer, and asks the party to travel with them and come back with what was said.
+
+:::secret {title="Raiding under the pipe"}
+
+Liyahi's war parties go up the Maple People's valleys while their pipe kinship still runs, on the Falcon Chief's orders. He has worked out that a war would close his landing. A party that can show him a way to keep both his landing and his master's favor is worth more to him than any trader.
+
+:::

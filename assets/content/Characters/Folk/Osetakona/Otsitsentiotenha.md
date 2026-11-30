@@ -59,3 +59,15 @@ What she wants is no mourning war sent against the town where her sister's daugh
 She is fifty-eight, tall and grave, and she speaks less in council than any clan mother of the River People.
 
 What she wants is no mourning war, and New Clearing left standing on its own ground.
+
+## Plot Hooks
+
+1. **The refusal.** Tiahwentahkon asks the party to persuade Otsitsentiotenha to consent to the mourning war. She answers that the village came too far south.
+2. **The village's ground.** The One Fire's traders tell the party that New Clearing stands on One Fire land. Otsitsentiotenha asks the party to learn whose land the rememberers say it is.
+3. **A small thing to carry.** A party traveling south from New Clearing into the One Fire's country is asked to carry something small for her, a belt or a pair of moccasins, to a household she names only once the party agrees.
+
+:::secret {title="The third captive"}
+
+The household is the one at the One Fire's northern landing that took in Otsitsentiotenha's sister's daughter, the third captive of New Clearing, who would not come home. A party that delivers the gift meets the girl, and knows why the clan mother refuses the war.
+
+:::

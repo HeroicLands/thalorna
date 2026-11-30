@@ -49,3 +49,9 @@ Since the speaker of his men's house, [[being-kavrukali|Kavrukali]], said at the
 A party that wants a guide on the tundra, or a bow in a fight, finds him eager and good. A party that brings word from Whale Point is questioned hard, and a party that insults Walrus Place in his hearing has a feud on its hands.
 
 What he wants is Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
+
+## Plot Hooks
+
+1. **A guide on the tundra.** A party that wants a guide on the tundra, or a bow in a fight, finds Tikukuvla eager and good.
+2. **Word from Whale Point.** A party that brings word from Whale Point is questioned hard by Tikukuvla.
+3. **The armor.** Tikukuvla asks the party to help him find a family that still keeps a set of the old bone armor, and to learn how it was laced.

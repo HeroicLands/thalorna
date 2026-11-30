@@ -49,3 +49,9 @@ The watch on the headland at Trading Shore looks for Cedar war canoes, and has r
 This winter the Eagle House must answer the [[affiliation-bearhouse|Bear House]]'s third feast, and its chief, [[being-lukwahakwa|Lukwahakwa]], needs every tusk and fur she can bring. Her canoes take a few passengers who can paddle, and a party that wants to reach the [[place-tikumanikrgn|Ice Coast]], or to come home from it, can earn a place in one.
 
 What she wants is a road to the north that only the Eagle House can paddle.
+
+## Plot Hooks
+
+1. **Passage north.** The party needs to reach the Ice Coast. Kwayukapala takes passengers who can paddle, lands under the headland at Trading Shore where she is expected, and keeps every paddler on the Cedar side of the beach.
+2. **Words for the trade.** Kwayukapala wants someone who can learn the Ice-Edge People's speech faster than she has, and offers the party a share of the ivory if it stays a winter at Trading Shore and comes home with words.
+3. **Every tusk.** Lukwahakwa needs every tusk Kwayukapala brings for the answering feast, and a storm has kept her canoes on a beach in the north past their time. The Eagle House sends the party to find them.

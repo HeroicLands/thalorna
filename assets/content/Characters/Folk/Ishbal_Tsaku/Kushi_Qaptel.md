@@ -47,3 +47,9 @@ K'ushi Q'aptel is the Captain of [[affiliation-stormfleet|The Storm Fleet]], the
 He holds that the cords of [[being-chakulish|Ch'akul Ish]], the Ne'kalmah, are not the only ones that count the Ne'kalmah's ships. He pays for proof of any cargo that came into the harbor uncounted, and pays best for proof of one of the Ne'kalmah's.
 
 **Motivation:** to catch the lord of the sea with a cargo the temple never counted.
+
+## Plot Hooks
+
+1. **Proof in the harbor.** K'ushi Q'aptel pays for proof of any cargo that came into the harbor uncounted, and pays best for proof of one of the Ne'kalmah's.
+2. **The sea levy.** K'ushi Q'aptel presents the account of the sea levy to the temple at each month's close, and a ship's cords do not match what he saw. He asks the party to find the ship.
+3. **A war canoe's crew.** The Storm Fleet needs paddlers for a voyage down the coast, and K'ushi Q'aptel takes the party aboard without asking whose it is.
