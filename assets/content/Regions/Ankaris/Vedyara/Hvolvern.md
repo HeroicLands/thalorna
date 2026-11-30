@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
-  population: {actual: null}
+  population: {actual: 600, apparent: null}
   type: village
   market: subsistence
   culture: hvarnclt
@@ -38,6 +38,12 @@ A stranger who climbs the valley is met in the lower fields, fed, and walked bac
 ## The Present {#present}
 
 Last summer a silver prospector of the smithing clans of [[place-slvrgorges|the Silver Gorges]] crossed Jnanadvar behind a Hvarn party with two porters of his own, turned up the valley and was walked back down from the upper fields. He has spent the winter in the Gorges talking about a piece of silver ore he picked up on the valley track, dressed on three faces, and he is hiring porters and rope to try the cliff from the slopes above the terraces when the thaw opens the col. [Ourn]{.name data-type="being/npc"}, the eldest of the Lunvharn hearth-heads, has sent word over to Nurvharn asking that no Hvarn hearth sell him a rope or walk him a stage. The winter council has not answered him, and the prospector has already offered the fee of a whole season to any Roadwalker who will take him up.
+
+## History {#history}
+
+Nobody in the Eastern Reach dates the valley. The Lunvharn answer the question by pointing at the terraces and the channels that lead meltwater to every field. The iron the valley works and the barley it ripens above the Hvarn's own limit are the only record anyone outside the valley has of how long it has been farmed this way.
+
+The rumor of halls above the tree line is older than any account of the valley, and it has never been confirmed. What the cliff shows is what it has always shown: lights after dark, a haze along the face, and herds that go up laden and come down light.
 
 ## Hooks {#hooks}
 

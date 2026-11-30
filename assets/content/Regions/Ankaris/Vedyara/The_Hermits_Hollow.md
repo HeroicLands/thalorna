@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [forestnoroad]
-  population: {actual: null}
+  population: {actual: 90, apparent: null}
   packFolder: vedyara
 ---
 

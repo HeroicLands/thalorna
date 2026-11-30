@@ -111,9 +111,9 @@ Very rarely—perhaps a handful of times in a human generation—a Khazár will 
 
 No human _realm_ except Tantsou has a sustained relationship with them, no human scholar has been invited into a hold, and no crown on Thalorna has ever received an embassy from one. Whatever the Khazari think of humanity—if they think of humanity at all—they keep it behind walls of stone and silence. In Tantsou the Khazari are in charge of the key parts of the empire's great wall, [[place-tantsouwall|the Palewall]], which the Elder peoples were among the first to raise.
 
-There is exactly one exception, and it is not a realm. The [[lore-vardain|Vardain]] of Eilwìth have lived beneath [[place-vorgald|Vorgald]] for millennia: they farm for the hold, factor for it in human markets, and are protected by it, and Khazari engineers work openly in their valleys. It is a closer and older relationship than [[place-elavendre|Élavendre]]'s with the Senali, and almost nobody outside those valleys knows it exists.
+The Khazari's dealings with humans are not with realms but with the farming peoples tied to their lived-in holds, and those ties are kept quietly. The best known is that of the [[lore-vardain|Vardain]] of Eilwìth, who have lived beneath [[place-vorgald|Vorgald]] for millennia: they farm for the hold, factor for it in human markets, and are protected by it, and Khazari engineers work openly in their valleys. It is a closer and older relationship than [[place-elavendre|Élavendre]]'s with the Senali, and almost nobody outside those valleys knows it exists. The other lived-in holds keep ties of their own with the peoples who feed them, and those peoples are not named here.
 
-## What the Vardain Are the Last Of
+## The Oldest Tie Still Kept
 
 The Vardain are not an anomaly. They are a **survival**.
 
@@ -121,7 +121,7 @@ A hold grows nothing and will not be supplied by strangers, so every Khazari hol
 
 That was not generosity and was never framed as such. It was a larder, built by a people who required one. What became of the knowledge afterward—that it ran downhill into the river valleys and grew into human civilization—happened without their participation and, so far as any evidence goes, without their interest.
 
-Most of those arrangements have lapsed in the six thousand years since: the peoples changed, the holds closed, the countries were conquered by somebody. The Vardain are the one that never lapsed. They are the oldest of those ties still kept.
+Most of those arrangements have lapsed in the six thousand years since: the peoples changed, the holds closed, the countries were conquered by somebody. The Vardain never lapsed. They are the oldest of those ties still kept.
 
 ## Seen From Within
 
