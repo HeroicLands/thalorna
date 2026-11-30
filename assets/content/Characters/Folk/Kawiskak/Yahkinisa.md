@@ -12,8 +12,8 @@ data:
   occupation: Lodge-shaker
   lore: []
   culture: kawiskakclt
-  homes: [kawiskakrgn]
-  affiliations: {}
+  homes: [apowosipa]
+  affiliations: {apowak: {rank: 2, office: Lodge-shaker}}
   gender: female
   species: humanflk
   born: "676.190"
@@ -42,7 +42,7 @@ Yahkinisa is a 43-year-old woman who stands 5'2" tall with a light build. She ha
 
 # Dossier {#dossier}
 
-Yahkinisa, Watches the North Wind, is the lodge-shaker of the Apowak, the Loon band of the [[lore-kawiskakclt|Spruce People]], who summer at the [Apowosipa]{.name data-type="place/feature"}, the Loon Lake, in the forests of the [[place-kawiskakrgn|Kawiskak Region]]. When a band needs to know something no one can see, she builds a shaking lodge (_tisoman_), a narrow tower of poles wrapped in hides, and goes in alone at dusk. The lodge sways and shakes, voices speak from inside it, and the spirits answer the band's questions through her mouth. A lodge-shaker has no authority beyond the answers, and one whose answers keep failing is not asked again. Yahkinisa is asked often.
+Yahkinisa, Watches the North Wind, is the lodge-shaker of the [[affiliation-apowak|Apowak]], the Loon band of the [[lore-kawiskakclt|Spruce People]], who summer at the [[place-apowosipa|Apowosipa]], the Loon Lake, in the forests of the [[place-kawiskakrgn|Kawiskak Region]]. When a band needs to know something no one can see, she builds a shaking lodge (_tisoman_), a narrow tower of poles wrapped in hides, and goes in alone at dusk. The lodge sways and shakes, voices speak from inside it, and the spirits answer the band's questions through her mouth. A lodge-shaker has no authority beyond the answers, and one whose answers keep failing is not asked again. Yahkinisa is asked often.
 
 A family of [Barren-Ground People]{.name data-type="lore/culture"} came starving to the lake last winter and is still there. The lake keeper, [[being-osipisa|Osipisa]], fed them from her own stores, and half the bands that meet at the lake have not forgiven her. Four generations ago, at the same lake, a lodge-shaker's voices named a starving party of the same people _mohkisk_, the starving spirit in human bodies, and the bands killed them on the ice. Since then no lodge-shaker's word can name a person _mohkisk_ on its own; the whole lake must hear the case in summer.
 

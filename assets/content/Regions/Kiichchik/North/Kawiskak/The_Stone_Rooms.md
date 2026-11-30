@@ -30,7 +30,7 @@ The Barren-Ground hunters say the rooms were there before their own people came 
 
 The crossing is the trouble. Last spring a party of hunters of the [[affiliation-tikupilarit|Ice-Edge People]]'s eastern kin came inland from the coast with their dogs and took caribou at the crossing in the spring run, before the band had its own kill. They went back to the coast, and the band expects them again at the thaw, in greater numbers. If they take the crossing, the band loses its winter meat and the rooms with it.
 
-The band did not come to the treeline this year to trade its copper. [Tapiskostin]{.name data-type="being/npc"} of the Tapiskak, the Copper band of the Spruce People, has met it at the edge of the trees every late summer of his life, and he went north to look for it and found its tracks going back toward the crossing. He has the band's copper to lose and no wish to go onto the barrens alone.
+The band did not come to the treeline this year to trade its copper. [[being-tapiskostin|Tapiskostin]] of the [[affiliation-tapiskak|Tapiskak]], the Copper band of the Spruce People, has met it at the edge of the trees every late summer of his life, and he went north to look for it and found its tracks going back toward the crossing. He has the band's copper to lose and no wish to go onto the barrens alone.
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 

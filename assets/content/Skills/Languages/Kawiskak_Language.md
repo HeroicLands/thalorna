@@ -37,9 +37,12 @@ data:
     - {form: kawisk, position: opening, sense: a spruce, examples: [kawiskak, kawiskasin]}
     - {form: ahpik, position: opening, sense: a caribou, examples: [ahpikapo, ahpikak]}
     - {form: tomask, position: opening, sense: a moose, examples: [tomaskasin]}
-    - {form: kopisk, position: opening, sense: a beaver, examples: [kopiskak]}
+    - {form: kopisk, position: opening, sense: a beaver, examples: [kopiskak, kopiskosipa]}
     - {form: okisk, position: opening, sense: a fish, examples: [okiskikwa, okiskak, okiskosipa]}
-    - {form: osipa, position: either, sense: a lake, examples: [osipisa, okiskosipa, apowosipa]}
+    - form: osipa
+      position: either
+      sense: a lake
+      examples: [osipisa, okiskosipa, apowosipa, kopiskosipa, tapiskosipa]
     - {form: wanosk, position: opening, sense: snow, examples: [wanoskomin]}
     - {form: kitosk, position: opening, sense: a wolf, examples: [kitoskapo, kitoskak]}
     - {form: apowa, position: opening, sense: a loon, examples: [apowisa, apowak, apowosipa]}
@@ -47,7 +50,10 @@ data:
     - {form: kipota, position: opening, sense: a river}
     - {form: ospin, position: opening, sense: fire, examples: [ospinosi]}
     - {form: wasona, position: opening, sense: the sun, examples: [wasonomin]}
-    - {form: tapisk, position: opening, sense: copper, examples: [tapiskostin, tapiskak]}
+    - form: tapisk
+      position: opening
+      sense: copper
+      examples: [tapiskostin, tapiskak, tapiskosipa]
     - {form: sinapa, position: opening, sense: a canoe, examples: [sinapitak]}
     - {form: pastok, position: opening, sense: a snowshoe, examples: [pastokitak]}
     - {form: ospahk, position: opening, sense: the sky}
@@ -87,6 +93,14 @@ data:
     - {name: apowosipa, tongue: kawiskak}
     - {name: Loon Lake, tongue: translation}
     - {name: Loon Lake Killing, tongue: translation}
+    - {name: kopiskosipa, tongue: kawiskak}
+    - {name: Beaver Lake, tongue: translation}
+    - {name: tapiskosipa, tongue: kawiskak}
+    - {name: Copper Lake, tongue: translation}
+    - {name: Beaver band, tongue: translation}
+    - {name: Loon band, tongue: translation}
+    - {name: Fish band, tongue: translation}
+    - {name: Copper band, tongue: translation}
     - name: ostinak
       tongue: kawiskak
       gloss: "the Givers: the animals, who give themselves to a hunter who deserves them"
