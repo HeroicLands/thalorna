@@ -29,6 +29,10 @@ A [[lore-frodradrnk|War Chief]] of sufficient standing keeps the fort manned yea
 
 Falkenstein's argument is the frontier's oldest one, repeated in both directions: a Nordman who loses cattle to a Varokh raid and a Varokh who loses a cousin to a Nordmal expedition both call the other side the aggressor, and the hill fort has never once settled which account is owed. Inside the timber ring the same logic holds in miniature: a War Chief who commands every season commands every season's harvest and every season's dispute as well, so the two seats beside his hold less of the village's business than their counterparts do anywhere further from the border.
 
+## The Present {#present}
+
+The War Chief keeps the fort manned year-round, and the Shaman and the Other Chief answer to his drum before anything of their own. Frithgár serves him as his sworn huscarl. The forges and workshops run busier than the farms, with Harmund arming the warband and Thragrim cutting the timber the palisade constantly needs. The hill commands the easiest crossing for leagues, so whoever holds it decides who moves between the Varokh and Nordmal country, and each side calls the other the aggressor after every expedition and counter-raid.
+
 ## See Also {#see-also}
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]

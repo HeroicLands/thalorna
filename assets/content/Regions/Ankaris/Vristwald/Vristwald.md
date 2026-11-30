@@ -355,6 +355,10 @@ The Vilérian Ruins
 The Common Council
 : A brief gathering of village elders when imminent danger requires several villages to act together. The agreement ends with their response.
 
+## The Present {#present}
+
+The forest holds its villages one by one, each under its own three seats, and nothing larger governs them. The fur trade goes down the rivers to Waldburg's market, and the Garskald's elders watch a Vilérian logging camp fell sacred trees along the Moldún while the War Chief of their village cannot afford a confrontation with the Empire. Along the western bay the Sons of Eldheim burn villages, and Nordheim settlers hold a grove at the Posts at Hrindstead. In Skathwald the villages keep watches against small Grukar incursions that come again without a campaign behind them, and on the Velanthian frontier the princes treat the mixed villages as useful auxiliaries and nothing more. When a danger is too great for one village the elders meet in a Common Council, and it ends with their response.
+
 ## See Also {#see-also}
 
 [[place-nrdlndsrgn|Nordlands Region]]

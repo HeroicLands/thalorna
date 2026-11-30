@@ -17,6 +17,10 @@ data:
 
 No Varokh village uses the landing. Varokh boat crews cut across it, and the [[affiliation-alndnwrdns|Wardens]] turn them back.
 
+## The Present {#present}
+
+The landing stands empty of Varokh. No village sends anyone to it, and the Varokh boat crews that cut across the bay give the quay a wide berth because the Wardens turn back any that come in. The rock-cut shrines are left as the Pelwar made them, and the bay shore is watched rather than abandoned.
+
 ## See Also {#see-also}
 
 [[place-edriwald|Edriwald]]

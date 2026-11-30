@@ -27,6 +27,10 @@ data:
 
 The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-crowttm|crow]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path. Past the copse the forest runs out into alder and reed at the marsh edge, where the paths toward the cause-walk at [[place-grimhreth|Grimhreth]] begin, and the palisade's night watch listens toward them.
 
+## The Present {#present}
+
+The refuge is the village's open argument. The Other Chief has promised neighboring villages room inside the palisade during a Grukar alarm, the War Chief wants the gate shut after the first warning horn, and families who sheltered here last winter have begun bringing food in ahead of time. The night watch listens toward the marsh edge, where the paths to Grimhreth begin, and the stores hold two hundred and fifty residents and no more.
+
 ## See Also {#see-also}
 
 [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]]

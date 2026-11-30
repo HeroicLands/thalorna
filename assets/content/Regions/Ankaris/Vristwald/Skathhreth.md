@@ -39,6 +39,10 @@ The ford is crossed by day or not at all, and never in the thaw-week. Each sprin
 - A Mokturan _Lusar_ hires a party to raise the eagle from the riverbed. Raising it brings the column up the bank, and the column has been looking for its eagle for four hundred years.
 - A Shaman laying the ash line finds it already laid, by somebody who did not know the words.
 
+## The Present {#present}
+
+The ford is crossed by day or not at all. Each spring the Shamans of the nearest villages walk to the north bank together and lay a line of ash from the trees to the water, and in the week of the battle the column is seen wading at dusk. Treasure-hunters come for the legion iron the river gives up after a flood, and the Vilérian loggers upstream water their oxen below the ford and call the column fog. Mokturan officers want the lost eagle back, and every village near the Moldún can name someone found on the gravel after a thaw-week.
+
 ## See Also {#see-also}
 
 [[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]

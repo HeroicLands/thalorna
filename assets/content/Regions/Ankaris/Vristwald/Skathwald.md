@@ -24,6 +24,10 @@ Grukar parties come in small numbers and repeatedly. No ahk can command all the 
 
 The concentration gives this reach its character, but it grants no common command to the Varokh villages. Their elders may join only for a danger they cannot meet alone, and that command ends with the response.
 
+## The Present {#present}
+
+The villages of the reach keep watches and defenses, and they hold fewer goods than their neighbors because the labor goes there. Grukar parties come in small numbers and come again, and the elders of each village answer them alone unless a danger is too great for one village, when they join for the response and part when it ends. The blood-field at Grimak stays as it was left, and a traveler on a familiar river toward Grukar country checks each landing before relying on it.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

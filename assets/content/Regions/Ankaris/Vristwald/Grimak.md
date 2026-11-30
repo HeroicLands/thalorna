@@ -37,6 +37,10 @@ Mahnreth raises its lament at the empty mound, [[place-mahnhrom|Mahnhrum]], and 
 - A Mahnreth girl answers the voice and walks into the thicket. Her mother wants her brought back before dark, and the Shaman wants nobody else going in after her.
 - A new nest is found inside the old ring of burned stumps. Skathwald must decide whether to muster again, and the elders who must agree on it are the grandchildren of the villages that argued last time.
 
+## The Present {#present}
+
+The thicket stays silent, and the voice that calls by a Varokh name still comes out of the thorn. Every Shaman in Skathwald forbids answering it. Radholt's grove council sounds its alarm the moment anyone is missing near the ring, and the whole village goes out with torches before dark. Young men walk the ring by night to prove themselves and do not always walk out. A new Grukar tribe is budding at the thicket's edge, and nobody in Skathwald can say whether the place draws it or whether it found unclaimed ground.
+
 ## See Also {#see-also}
 
 [[lore-grimakburning|The Burning at Grimak]]

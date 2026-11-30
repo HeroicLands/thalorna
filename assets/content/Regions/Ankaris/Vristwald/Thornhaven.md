@@ -29,6 +29,10 @@ A War Chief's standing at Thornhaven rests on managing that frontier rather than
 
 Thornhaven's tension runs along the same frontier that built it: a village this mixed is useful to the Velanthian princes as an auxiliary and trusted by them as nothing more, and the village's own elders know it, which is why Thornhaven's loyalty to the wider [[affiliation-vrystwldtrbs|Vristwald tribes]] is asserted more often and more loudly here than in a village that has never had reason to doubt it—and it is the Other Chief who does the asserting loudest, since a seat with less left to decide has more left to prove.
 
+## The Present {#present}
+
+The War Chief answers the Velanthian river-princes' agents directly, because the agents do not wait for a council to convene, and the Other Chief's seat is left arguing custom and kinship debts while the frontier's business is settled around it. Ermina fishes the lake, Thaldrá crews the river-boats that carry the village's goods toward the grain-belt, and the village is useful to the princes as an auxiliary and trusted by them as nothing more. The elders say loudly, and the Other Chief loudest, that Thornhaven belongs among the Vristwald tribes.
+
 ## See Also {#see-also}
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]
