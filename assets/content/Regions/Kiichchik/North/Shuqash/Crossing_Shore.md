@@ -46,3 +46,6 @@ The strands thrown from the ledge land on a rock shelf that the lowest tides of 
 
 [[place-shuqhalaqrgn|Bead Coast]]
 : the coast, the channel and the islands
+
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+: a scenario set here

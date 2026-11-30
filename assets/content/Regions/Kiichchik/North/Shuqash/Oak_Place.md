@@ -51,3 +51,6 @@ On the ridge across the canyon stands the first watch fire that [Kowiqnaq]{.name
 
 [[place-kulaywil|Kulaiwil]]
 : Canoe Place, over the pass on the coast
+
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+: a scenario set here

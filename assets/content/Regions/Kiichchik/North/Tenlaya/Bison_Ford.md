@@ -62,3 +62,6 @@ The village trades on to the east and the southwest: robes and hides to the Mapl
 
 [[place-tenlayargn|Tenlaya Region]]
 : the grasslands
+
+[[scenario-pitsatforks|The Pits at the Forks]]
+: a scenario set here

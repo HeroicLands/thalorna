@@ -51,3 +51,6 @@ At midwinter the chiefs of many towns paddle or walk to Kulaiwil for the [Holdin
 
 [[place-shuqwil|Shuqwil]]
 : Bead Place, across the channel on Bead Island
+
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+: a scenario set here

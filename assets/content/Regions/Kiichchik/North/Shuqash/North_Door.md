@@ -47,3 +47,6 @@ In autumn the Cedar People come to Tikoq Hipai to trade in peace, and their cano
 
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People, to the north
+
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: a scenario set here

@@ -54,3 +54,6 @@ Chasise has made the voyage both ways. Two years ago he followed the coast south
 
 [[place-koyohasko|Koyo Hasko]]
 : the Great Shell, to which the town pays its tribute
+
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: a scenario set here

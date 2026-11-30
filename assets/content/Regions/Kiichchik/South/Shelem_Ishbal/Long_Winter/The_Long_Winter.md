@@ -56,3 +56,6 @@ The Long Winter quarrels over what a man may claim. The southern cities rank a w
 
 [[place-deadwater|The Dead Water]]
 : the swamps to the north-east
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: a scenario set here

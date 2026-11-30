@@ -58,3 +58,6 @@ Robes, hides and dried meat go east, to the One Fire's towns for shell beads, en
 
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the peace sworn at the Red Quarry
+
+[[scenario-pitsatforks|The Pits at the Forks]]
+: a scenario set here

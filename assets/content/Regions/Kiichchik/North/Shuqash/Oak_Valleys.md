@@ -57,3 +57,6 @@ The Oak Valleys pay no Northern Strand and have no watchers on headlands. Since 
 
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
+
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+: a scenario set here

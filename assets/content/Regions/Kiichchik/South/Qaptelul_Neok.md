@@ -54,3 +54,6 @@ The town is plain and quiet. There is little music, little painted stone and alm
 
 [[affiliation-tsumulob|The Blood-Workers]]
 : the order that keeps its southern garrison here
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: a scenario set here

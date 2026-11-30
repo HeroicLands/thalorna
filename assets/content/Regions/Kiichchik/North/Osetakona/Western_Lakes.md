@@ -64,3 +64,6 @@ The Copper People sell copper to the One Fire, which uses it for the plates and 
 
 [[place-tionhsekargn|Southern Rivers]]
 : the River People's valleys, where the copper comes back as war
+
+[[scenario-coppersouth|Copper Going South]]
+: a scenario set here

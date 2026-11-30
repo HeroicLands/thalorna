@@ -56,3 +56,6 @@ Ishkul Ne'ok sends his most private letters by canoe. A painted fold of bark pap
 
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the four realms of the heartland
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: a scenario set here

@@ -69,3 +69,6 @@ Outside the north wall is a second, poorer camp. It belongs to the **Blood-Denie
 
 [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]
 : the death-walkers who recite for the departing
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: a scenario set here

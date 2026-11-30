@@ -61,3 +61,6 @@ The third captive taken from New Clearing, a girl of twelve of the Sturgeon clan
 
 [[affiliation-osetakona|Osetakona]]
 : the Maple People and their Grove
+
+[[scenario-coppersouth|Copper Going South]]
+: a scenario set here

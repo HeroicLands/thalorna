@@ -40,3 +40,6 @@ Napamiq's shaman, [[being-pinaqaklu|Pinaqaklu]], Wind Diving, is a woman, and th
 
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and its islands
+
+[[scenario-bladdericehole|Bladders for the Ice Hole]]
+: a scenario set here

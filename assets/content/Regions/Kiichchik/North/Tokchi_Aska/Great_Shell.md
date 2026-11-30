@@ -61,3 +61,6 @@ The Shell Chiefs mean to make Sohiyo the next Great Sun. They have told the Sun 
 
 [[place-hayopokta|Hayo Pokta]]
 : the Sun Mound, where the coast's tribute goes
+
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: a scenario set here

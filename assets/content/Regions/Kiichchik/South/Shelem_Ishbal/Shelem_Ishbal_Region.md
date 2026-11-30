@@ -123,3 +123,6 @@ No one lives in the waste to quarrel over it, and the bodies that send people in
 
 [[place-xelemixbal2|The Dead Jaguar]]
 : the place the waste is named for
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: a scenario set here

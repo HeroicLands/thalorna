@@ -59,3 +59,6 @@ Pakalo is buried in Ishochi's mound. He came to the town with the coast women, l
 
 [[lore-tokchihapaka|Fire-Keeping]]
 : the faith of the fire, and the knowers it distrusts
+
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: a scenario set here

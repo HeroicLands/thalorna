@@ -68,3 +68,6 @@ The Ts'enmah knows that the court of Ish'ilankul wants K'ankul's partnership red
 
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the four realms of the heartland
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: a scenario set here

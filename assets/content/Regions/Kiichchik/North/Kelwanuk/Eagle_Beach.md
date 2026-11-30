@@ -59,3 +59,6 @@ The salmon run is the pulse of the village's year. In late summer the whole vill
 
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the northern nations
+
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: a scenario set here

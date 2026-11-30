@@ -59,3 +59,6 @@ Naksochi wants a war, and wants it before the Great Sun dies. A victory would ma
 
 [[place-hayopokta|Hayo Pokta]]
 : the Sun Mound, downriver
+
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: a scenario set here

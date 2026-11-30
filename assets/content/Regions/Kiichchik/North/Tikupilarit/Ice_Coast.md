@@ -54,3 +54,6 @@ The coast trades with itself at the Messenger Feast: oil, ivory and walrus hide 
 
 [[place-kelwanukrgn|Kelwanuk Region]]
 : the Cedar People's fjords to the south
+
+[[scenario-bladdericehole|Bladders for the Ice Hole]]
+: a scenario set here

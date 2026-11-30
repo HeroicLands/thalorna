@@ -53,3 +53,6 @@ Where the council sits matters. The Dawn People want the next Kettle closer to t
 
 [[lore-osetakonaclt|Osetakona]]
 : the culture, the councils and the Feast of Bones
+
+[[scenario-coppersouth|Copper Going South]]
+: a scenario set here

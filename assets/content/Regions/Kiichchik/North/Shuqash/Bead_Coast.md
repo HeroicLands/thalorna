@@ -66,3 +66,6 @@ The danger comes from the north. The Cedar People's war canoes come down the coa
 
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
+
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+: a scenario set here

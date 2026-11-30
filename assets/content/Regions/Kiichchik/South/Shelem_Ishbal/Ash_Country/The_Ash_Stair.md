@@ -42,6 +42,9 @@ More parties turn back on the Stair than anywhere else in the waste. A party see
 [[place-boilingground|The Boiling Ground]]
 : the next landmark, two days south
 
+[[scenario-namesouthgate|A Name at the South Gate]]
+: a scenario set here
+
 # The Truth of the Ash Stair {#truth .secret}
 
 The standing dead are only dead. Nothing on the Stair walks, and the open eyes are ash-glazed and blind. The returners' warning is about a sight that breaks a party's nerve, and it is a good warning: more parties turn back after a long look at the dead than after any storm.

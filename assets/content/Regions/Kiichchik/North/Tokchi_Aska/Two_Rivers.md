@@ -64,3 +64,6 @@ The Maple People accuse the One Fire of raiding Ha'nal Shi'lan under cover of pi
 
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the compact whose delegates set out from the town's landing
+
+[[scenario-coppersouth|Copper Going South]]
+: a scenario set here

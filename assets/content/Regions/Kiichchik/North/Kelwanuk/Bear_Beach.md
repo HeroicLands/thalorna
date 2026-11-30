@@ -61,3 +61,6 @@ The houses stand in a double row on the sandspit, the only village on the coast 
 
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People and the order of seats
+
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: a scenario set here
