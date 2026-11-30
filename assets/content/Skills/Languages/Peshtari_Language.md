@@ -247,6 +247,18 @@ data:
     - {name: garrad, tongue: peshtari, built: [garbod, humrad], gloss: the cattle stead}
     - {name: skarrad, tongue: peshtari, built: [skarod, humrad], gloss: the horse stead}
     - {name: barrad, tongue: peshtari, built: [barod, humrad], gloss: the pig stead}
+    - {name: vailenri, tongue: peshtari, built: [vailen], gloss: the still wood}
+    - {name: ardelri, tongue: peshtari, built: [ardel], gloss: the deer wood}
+    - {name: sedalri, tongue: peshtari, built: [sedal], gloss: the stream wood}
+    - {name: lobanri, tongue: peshtari, built: [loban], gloss: the glen wood}
+    - {name: olbenri, tongue: peshtari, built: [olben], gloss: the gift place}
+    - {name: nainri, tongue: peshtari, built: [nain], gloss: the mother's place}
+    - {name: slounri, tongue: peshtari, built: [sloun], gloss: the wind place}
+    - {name: barodri, tongue: peshtari, built: [barod], gloss: the pig wood}
+    - {name: velwari, tongue: peshtari, gloss: the honey wood}
+    - {name: ailwari, tongue: peshtari, gloss: the oak wood}
+    - {name: neswari, tongue: peshtari, gloss: the nut wood}
+    - {name: brounri, tongue: peshtari, built: [broun], gloss: the rain wood}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

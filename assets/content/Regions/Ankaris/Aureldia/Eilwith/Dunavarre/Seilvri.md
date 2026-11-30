@@ -32,6 +32,126 @@ data:
   seat: teilvari
   population: {actual: 2000}
   territorial_population: {actual: 2000}
+  settlements:
+    - settlement: Vailenri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 7}
+      market: subsistence
+      notes: "Still wood. The clearing beside a grove of Teilvari's dead, whose household takes only deadfall for its fire."
+    - settlement: Ardelri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 6}
+      market: subsistence
+      notes: "Deer wood. A hunters' clearing at a valley head, below the ridges where the bowmen keep watch on the Order's road."
+    - settlement: Sedalri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 8}
+      market: subsistence
+      notes: "Stream wood. A clearing on a valley stream, moved up the valley when the Order's road came near its old place."
+    - settlement: Lobanri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 9}
+      market: subsistence
+      notes: "Glen wood. A clearing in a steep side valley, its garden worked hard for the households crowded around it in the late winter."
+    - settlement: Olbenri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 3}
+      market: subsistence
+      notes: "Gift place. A new clearing the gathering gave a young household when it married."
+    - settlement: Nainri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 2}
+      market: subsistence
+      notes: "Mother's place. A widow's clearing, which the households around it keep supplied with what she cannot gather."
+    - settlement: Slounri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 6}
+      market: subsistence
+      notes: "Wind place. The highest of the clearings, on a ridge shoulder under the bare ridges along Seirasto's edge."
+    - settlement: Barodri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 8}
+      market: subsistence
+      notes: "Pig wood. A clearing known for its pigs, which its household drives to the autumn gathering."
+    - settlement: Velwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 7}
+      market: subsistence
+      notes: "Honey wood. A clearing of hollowed-log hives, whose honey and wax go to the forest edge for iron and cloth."
+    - settlement: Ailwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 9}
+      market: subsistence
+      notes: "Oak wood. A clearing under old oaks whose household has taken in orphans as its own children."
+    - settlement: Neswari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      holder: "Its household"
+      population: {actual: 5}
+      market: subsistence
+      notes: "Nut wood. A clearing among hazels, whose nuts are its share at the autumn gathering."
+    - settlement: Brounri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: homestead
+      fortification: none
+      stronghold: null
+      population: {actual: 0}
+      market: subsistence
+      notes: "Rain wood. A clearing beside the Order's road in the southernmost valley, burned when the road reached it and left empty."
   economy: []
   lore: [humanflk]
   parents: []
