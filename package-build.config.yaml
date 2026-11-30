@@ -779,6 +779,8 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-bodekrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-borderselatu
+          reason: The polity's population is the sum of its selatu, and each selat carries its own settlement table.
         - address: affiliation-brnyzrvln
           reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Eltrembis is the market, fair and drying yards for both Zuravlen and the neighboring Kivarel, and counting them together the urban share is about 7 percent.
         - address: affiliation-capitalselat
@@ -788,6 +790,10 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-cmmndnpdfrt
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-ctysttshlns
+          reason: The polity's population is the sum of its seven member city-states, and each member carries its own settlement table.
+        - address: affiliation-deltaselatu
+          reason: The polity's population is the sum of its selatu, and each selat carries its own settlement table.
         - address: affiliation-dqrkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-frctyvlthr
@@ -820,6 +826,8 @@ packageBuild:
           reason: The tribe lives in camps and has no town, so its urban share is zero.
         - address: affiliation-kndrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-kopiskak
+          reason: The band ranges over its winter ground and has no seat and no settlement; its summer lake is a place, not a settlement.
         - address: affiliation-kostaros2
           scope: urban-share
           reason: The two cities hold the urban share of a polity whose grain arrives by sea trade.
@@ -851,6 +859,8 @@ packageBuild:
           reason: The tribe lives in camps and has no town, so its urban share is zero.
         - address: affiliation-nqkhkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-okiskak
+          reason: The band ranges over its winter ground and has no seat and no settlement; its summer lake is a place, not a settlement.
         - address: affiliation-osetakona
           scope: urban-share
           reason: The Maple People live in palisaded longhouse villages, so the urban share stays below the floor.
@@ -884,6 +894,8 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-svghrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-tapiskak
+          reason: The band ranges over its winter ground and has no seat and no settlement; its summer lake is a place, not a settlement.
         - address: affiliation-tenlaya
           scope: urban-share
           reason: The Grass People live in moving hunting bands and earth-lodge villages, so the urban share stays below the floor.
@@ -900,6 +912,8 @@ packageBuild:
           reason: The One Fire lives in many mound towns and coastal shell towns, and only a few are listed, so the urban share stays below the floor.
         - address: affiliation-tribestrzd
           reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted.
+        - address: affiliation-upperrivrslt
+          reason: The polity's population is the sum of its selatu, and each selat carries its own settlement table.
         - address: affiliation-vghlrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-vrgldhld
@@ -907,6 +921,8 @@ packageBuild:
           reason: The Khazari who live in the rock are not farmers, so the urban share is high by design; the hold is fed from the valley granaries and water-works its engineers keep, and Vargate lives by the hold's trade at the Weighing Yard.
         - address: affiliation-vrkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-vrystwldtrbs
+          reason: The name gathers a people, not a government; its villages are recorded under the Vristwald Village Council.
         - address: affiliation-wenelatribe
           scope: urban-share
           reason: The tribe lives in camps and has no town, so its urban share is zero.

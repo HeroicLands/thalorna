@@ -40,6 +40,17 @@ data:
         The one who builds the shaking lodge when the band needs to know what no one can see, and speaks the spirits' answers; paid in tobacco, a pelt or a share of the next kill, and not asked again when the answers fail.
   range: [apowosipa]
   population: {actual: 30}
+  territorial_population: {actual: 30}
+  settlements:
+    - settlement: Apowosipa
+      polity: affiliation-apowak
+      location: place-apowosipa
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 30}
+      market: subsistence
+      notes: "Loon Lake. The band's camp beside the weirs below the rapid at the lake's southern end, where the band camps all year."
   economy: []
   lore: [kawiskakclt]
   parents: []
