@@ -484,7 +484,7 @@ Perception
 : Her attunement to the shadow realm heightens her awareness of her surroundings, allowing her to sense disturbances in both the physical and spiritual worlds.
 
 Comeliness
-: Izaret’s beauty is understated, but her mysterious aura and piercing gaze give her an allure.
+: Izaret’s beauty is understated: an oval face with hollow cheeks, a narrow straight nose and well-shaped lips, set off by dark brown eyes and a black bob, and kept quiet by plain dress.
 
 Aura
 : Her deep connection to the spirit realm and her mystical talents give her a powerful, almost otherworldly presence.

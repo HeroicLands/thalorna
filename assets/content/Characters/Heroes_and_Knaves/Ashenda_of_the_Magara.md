@@ -492,7 +492,7 @@ Perception
 : Ashenda’s connection to the Spirit Blade gives her heightened senses, allowing her to detect both physical and spiritual threats with ease.
 
 Comeliness
-: Ashenda’s rugged appearance is not traditionally beautiful, but her strength and confidence give her a powerful presence that commands respect.
+: Ashenda’s wide face, strong brows and prominent lips are not traditionally beautiful, but her strength and confidence give her a powerful presence that commands respect.
 
 Aura
 : Her bond with the Spirit Blade and her spiritual training give her a significant presence in the spirit realm, making her a strong force against spiritual enemies.

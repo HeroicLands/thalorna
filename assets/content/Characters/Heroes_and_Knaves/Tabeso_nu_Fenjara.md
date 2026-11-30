@@ -490,7 +490,7 @@ Perception
 : His heightened senses are his greatest asset, allowing him to see, hear, and even sense things that others cannot. This, combined with his spiritual abilities, makes him unrivaled in tracking.
 
 Comeliness
-: Tabeso’s appearance is unassuming, reflecting his practical nature. His looks are rugged and functional, suited to his life as a tracker and hunter.
+: Tabeso’s appearance is unassuming, reflecting his practical nature. His square face and heavy build suit his life as a tracker and hunter.
 
 Aura
 : His spiritual connection to the jungle and the unseen forces around him is deep, allowing him to interact with the spirit world in ways few others can.

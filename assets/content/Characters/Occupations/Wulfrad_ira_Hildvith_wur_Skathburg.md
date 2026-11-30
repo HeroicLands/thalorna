@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Wulfrád ira Hildvith wur Skathburg is a 36-year-old man who stands 6'1" tall and is broad and solidly built. He has a diamond face with prominent cheekbones, a narrow forehead, and a strong jaw that leads to a broad chin. His hooded blue eyes sit beneath furrowed brows, lending him a guarded gaze. A prominent nose and expressive lips complete his features. He has light skin with a rugged complexion. His white hair is braided at the temples.
+Wulfrád ira Hildvith wur Skathburg is a 36-year-old man who stands 6'1" tall and is broad and solidly built. He has a diamond face with prominent cheekbones, a narrow forehead, and a strong jaw that leads to a broad chin. His hooded blue eyes sit beneath furrowed brows, lending him a guarded gaze. A prominent nose and expressive lips complete his features. He has light skin reddened by work in the open air. His white hair is braided at the temples.
 
 # Dossier {#dossier}
 

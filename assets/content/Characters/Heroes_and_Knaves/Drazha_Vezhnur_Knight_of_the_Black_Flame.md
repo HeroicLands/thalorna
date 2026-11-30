@@ -457,7 +457,7 @@ sohl:
 
 ![[drzhvzhnr|Drazha Vezhnur, Knight of the Black Flame]]{float=top-left}
 
-Drazha Vezhnur, Knight of the Black Flame, is a towering figure at 6'4" with a heavily muscled frame, weighing around 235 pounds. His skin is a deep brown, and his body bears many scars from battles fought. His black hair is shaved close to his scalp, and his piercing dark eyes give him a predatory air. His face is hardened, with a broad nose, full lips, and a square jaw, often set in a grim expression. A tattoo of a flaming sword adorns his right arm, signifying his devotion to [[affiliation-blackflame|the Black Flame]]. Drazha wears heavy, blackened steel armor engraved with Black Flame symbols, and his weapon of choice is a wickedly curved greatsword that he wields with ease.
+Drazha Vezhnur, Knight of the Black Flame, is a towering figure at 6'4" with a heavily muscled frame, weighing around 235 pounds. His skin is a deep brown, and his body bears many scars from battles fought. His black hair is shaved close to his scalp, and his dark eyes give him a predatory air. His face is hardened, with a broad nose, full lips, and a square jaw, often set in a grim expression. A tattoo of a flaming sword adorns his right arm, signifying his devotion to [[affiliation-blackflame|the Black Flame]]. Drazha wears heavy, blackened steel armor engraved with Black Flame symbols, and his weapon of choice is a wickedly curved greatsword that he wields with ease.
 
 # Dossier {#dossier}
 
@@ -501,7 +501,7 @@ Perception
 : He has a keen situational awareness.
 
 Comeliness
-: His rugged appearance and battle-worn features give him a respectable, if not handsome, look.
+: His scarred body, hardened face and square jaw give him a respectable, if not handsome, look.
 
 Aura
 : Drazha's metaphysical presence is unremarkable.

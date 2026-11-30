@@ -495,7 +495,7 @@ Perception
 : His awareness of his surroundings is sharp, though not extraordinary.
 
 Comeliness
-: His appearance is rugged and noble, with an air of chivalry.
+: His broad frame, faint scars and calm, deep-set eyes give him a noble air of chivalry.
 
 Aura
 : Sir Dalven has an unusually strong metaphysical power and awareness.

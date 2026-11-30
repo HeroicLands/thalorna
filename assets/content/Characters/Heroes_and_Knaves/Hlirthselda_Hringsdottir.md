@@ -452,7 +452,7 @@ sohl:
 
 ![[hlrthsldhrngsdtr|Hlirthselda Hringsdottir]]{float=top-left}
 
-Hlirthselda is 5’10" with a strong, athletic build, weighing about 180 pounds. Her fiery red hair is kept short, and her green eyes burn with the passion of a seasoned warrior. Her facial features are rugged but attractive, with a square jaw and a broad nose. Her scarred cheek adds to her warlike appearance. She wears chainmail and carries her round shield and axe.
+Hlirthselda is 5’10" with a strong, athletic build, weighing about 180 pounds. Her fiery red hair is kept short, and her green eyes burn with the passion of a seasoned warrior. Her face is strong and attractive, with a square jaw and a broad nose. Her scarred cheek adds to her warlike appearance. She wears chainmail and carries her round shield and axe.
 
 # Dossier {#dossier}
 
@@ -478,7 +478,7 @@ Perception
 : Hlirthselda is observant in battle but not particularly keen on details outside of combat.
 
 Comeliness
-: Her appearance is rugged but not unattractive, giving her a tough beauty.
+: Her scarred cheek and square jaw give her a tough beauty.
 
 Aura
 : Hlirthselda commands respect, but her presence is more physical than spiritual.

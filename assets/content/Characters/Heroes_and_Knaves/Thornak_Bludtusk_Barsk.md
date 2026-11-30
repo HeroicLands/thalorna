@@ -520,7 +520,7 @@ Perception
 : His senses are finely tuned, making him an excellent hunter.
 
 Comeliness
-: Thornak’s appearance is rugged and weathered from years outdoors, more intimidating than attractive.
+: Thornak’s scarred face, heavy jaw and untamed beard are more intimidating than attractive.
 
 Aura
 : His aura reflects his strong presence and powerful connection to the spirit world.
@@ -544,7 +544,7 @@ Morality
 : Thornak is fiercely loyal to his tribe’s mores but is not above bending rules and acting in his own self-interest if it serves to protect or advance his people.
 
 Voice
-: Despite his fierce appearance and battle-hardened exterior, Thornak has an unexpectedly beautiful singing voice, full of deep, resonant tones. His songs are haunting and powerful, a surprising contrast to his rugged persona.
+: Despite his fierce appearance and battle-hardened exterior, Thornak has an unexpectedly beautiful singing voice, full of deep, resonant tones. His songs are haunting and powerful, a surprising contrast to his fierce persona.
 
 Berserker Rage
 : Thornak can enter a ferocious battle rage in the heat of combat, enhancing his strength and resilience. In this state, he becomes nearly unstoppable, shrugging off pain and injuries that would incapacitate others. His connection to Eichengrund’s boar wesk strengthens his fury, allowing him to channel the primal spirit of the wild boar, attacking with unrelenting ferocity and fearlessness.

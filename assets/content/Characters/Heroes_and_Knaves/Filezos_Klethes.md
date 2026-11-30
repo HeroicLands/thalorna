@@ -473,7 +473,7 @@ Perception
 : His awareness of the battlefield is sharp.
 
 Comeliness
-: Filezos’s appearance is rugged and battle-worn, with a certain charisma.
+: Filezos’s heavy, weathered frame and long face carry a certain charisma.
 
 Aura
 : His presence commands respect, especially among soldiers.

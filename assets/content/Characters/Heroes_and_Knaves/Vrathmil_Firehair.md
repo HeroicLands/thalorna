@@ -457,7 +457,7 @@ Vrathmil Firehair stands 6'1" tall with a light build. He has weather-roughened 
 
 Vrathmil is the son of a shipwright family in the port town of [[place-thraskvik|Thraskvík]], one of the most vital coastal towns in [[place-norgaad|Norgaad]]. From a young age, Vrathmil was trained in the art of shipbuilding, mastering the craft of creating the sleek and deadly longships that Norgaad is famous for. However, despite his family’s pride in their trade, Vrathmil felt a strong pull toward the arcane. As a child, he witnessed a mysterious fire spirit in the shipyard, sparking a lifelong fascination with magic and the spirit world.
 
-Vrathmil’s striking red hair and fiery temper earned him the nickname “Firehair,” but it was his latent magical talent—an affinity for fire magic—that truly set him apart. He met [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] when she sought passage across the fjords, and he was immediately intrigued by her connection to the spirit world. Over time, Vrathmil became one of Tvarninda’s trusted companions, eager to learn more about his mystical inclinations and to explore the deeper mysteries of magic.
+Vrathmil’s vivid red hair and fiery temper earned him the nickname “Firehair,” but it was his latent magical talent—an affinity for fire magic—that truly set him apart. He met [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] when she sought passage across the fjords, and he was immediately intrigued by her connection to the spirit world. Over time, Vrathmil became one of Tvarninda’s trusted companions, eager to learn more about his mystical inclinations and to explore the deeper mysteries of magic.
 
 ## Skills and Abilities
 
@@ -477,7 +477,7 @@ Perception
 : Attentive to details, important in crafting and navigation.
 
 Comeliness
-: Ruggedly handsome with a fiery presence.
+: Oval-faced and straight-nosed, with a prominent chin and red hair that draws the eye.
 
 Aura
 : His latent magical abilities enhance his aura.
@@ -501,7 +501,7 @@ Morality
 : Vrathmil follows his culture’s values of craftsmanship and strength but is willing to bend the rules for practical reasons, especially when it comes to survival.
 
 Voice
-: Vrathmil’s voice is rugged, reflecting his life as a shipwright. While his singing isn’t unpleasant, it lacks the smoothness of a trained performer.
+: Vrathmil’s voice is weather-roughened, reflecting his life as a shipwright. While his singing isn’t unpleasant, it lacks the smoothness of a trained performer.
 
 Shipbuilding and Navigation
 : Vrathmil is a master shipwright, skilled in constructing and maintaining longships. His deep knowledge of ships and the sea makes him useful when traveling across the fjords and open waters of [[place-nordheim|Nordheim]].

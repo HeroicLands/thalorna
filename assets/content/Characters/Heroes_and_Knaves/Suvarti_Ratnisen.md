@@ -557,5 +557,5 @@ The Scholarly Validation
 The Accident and Aftermath
 : A child is injured while playing with one of Suvarti's toys—not through any fault of design or craftsmanship, but through an unforeseen circumstance. The child's family sues for damages before the Kulena of their quarter. Suvarti must defend both her work and her philosophy while confronting the reality that even the most carefully crafted object cannot prevent all harm. The trial becomes a referendum on the value of artisanship itself.
 
-The Expansion Dilemma
+The Offer to License Her Designs
 : Arghika Ghotranyasa proposes that Suvarti license her designs to mass producers, allowing her vision to reach thousands of children while generating passive income that would allow her to focus entirely on her most ambitious creative work. This offers everything Suvarti has claimed to want—broader impact and financial security—yet accepting would mean surrendering control of her designs to commercial interests, seeing them manufactured cheaply, and fundamentally compromising her principles. Her decision forces her to confront what she actually values most: purity of craft or authentic impact.

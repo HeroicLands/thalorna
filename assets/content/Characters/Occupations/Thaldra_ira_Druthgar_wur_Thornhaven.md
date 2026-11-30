@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Thaldrá ira Druthgar wur Thornhaven is a 23-year-old woman who stands 5'10" tall and is of moderate build. She has a square face with defined cheekbones, a broad forehead, and a heavy jaw that leads to a strong chin. Her hooded hazel eyes sit beneath prominent brows, lending her a guarded gaze. A straight nose and firm lips complete her features. She has light skin with a rugged complexion. Her brown hair is loose and wavy.
+Thaldrá ira Druthgar wur Thornhaven is a 23-year-old woman who stands 5'10" tall and is of moderate build. She has a square face with defined cheekbones, a broad forehead, and a heavy jaw that leads to a strong chin. Her hooded hazel eyes sit beneath prominent brows, lending her a guarded gaze. A straight nose and firm lips complete her features. She has light skin browned by sun and river wind. Her brown hair is loose and wavy.
 
 # Dossier {#dossier}
 
