@@ -51,6 +51,44 @@ data:
   seat: galezkara
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}
+  settlements:
+    - settlement: Lut-Halzathal
+      polity: affiliation-capitalselat
+      location: place-galezkaraslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-uqaa
+      population: {actual: 950}
+      market: local
+      notes: "Estate of the Scale Beam. A temple estate of Uqa'a in the hinterland, one of the farms the great temple-complexes own across the selat."
+    - settlement: Zel-Qalnazgar
+      polity: affiliation-capitalselat
+      location: place-galezkaraslt
+      type: town
+      fortification: none
+      stronghold: null
+      population: {actual: 2400}
+      market: local
+      notes: "Place of the Brewing Vat. A workshop-town in the ring round Galezkara, whose brewers render beer to the capital and the temples."
+    - settlement: Zel-Qezgar
+      polity: affiliation-capitalselat
+      location: place-galezkaraslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 680}
+      market: local
+      notes: "Place of the Shaft. A tomb-workers' settlement behind Zu-Gezer on the western bank, whose workers the temples pay in grain."
+    - settlement: Zel-Qazemnet
+      polity: affiliation-capitalselat
+      location: place-galezkaraslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 870}
+      market: local
+      notes: "Place of Payment. A market-village within a half-day's barge of Galezkara, selling the yield of its dense plots to the city."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [empireakhlth]

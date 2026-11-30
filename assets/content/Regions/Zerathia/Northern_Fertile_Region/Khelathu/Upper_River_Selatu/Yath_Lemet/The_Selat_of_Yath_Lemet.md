@@ -48,6 +48,26 @@ data:
   seat: yathlemet
   population: {actual: 80000}
   territorial_population: {actual: 80000}
+  settlements:
+    - settlement: Zel-Zagul
+      polity: affiliation-selatyathlmt
+      location: place-yathlemetslt
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 60}
+      market: subsistence
+      notes: "Place of the Crocodile. A few families on a narrow strip of the gorge, who fetch water at dawn and keep watch for crocodiles."
+    - settlement: Lut-Igelzut
+      polity: affiliation-selatyathlmt
+      location: place-yathlemetslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-chelsur
+      population: {actual: 190}
+      market: local
+      notes: "Estate of the Hippopotamus. A small temple estate of Chelsur in the gorge, its fields sharing the bank with the river-beasts."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

@@ -48,6 +48,26 @@ data:
   seat: gadjumulu
   population: {actual: 360000}
   territorial_population: {actual: 360000}
+  settlements:
+    - settlement: Zu-Qelmaru
+      polity: affiliation-selatgadjuml
+      location: place-gadjumuluslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 530}
+      market: local
+      notes: "Land of the Marsh. A fowlers' village in the reed-beds, whose people know the channels and take waterfowl from the pools that remain."
+    - settlement: Lut-Walir
+      polity: affiliation-selatgadjuml
+      location: place-gadjumuluslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-thubai
+      population: {actual: 780}
+      market: local
+      notes: "Estate of the Weaver. A temple estate of Thuba'i on the wet ground, whose flax goes to the linen the valley is known for."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

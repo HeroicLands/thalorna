@@ -51,6 +51,26 @@ data:
   seat: khelunu
   population: {actual: 700000}
   territorial_population: {actual: 700000}
+  settlements:
+    - settlement: Lut-Rethgal
+      polity: affiliation-selatgrrthsr
+      location: place-garrethsaarnome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-rethsaar
+      population: {actual: 880}
+      market: local
+      notes: "Estate of the School. A temple estate of Reth'Sa'ar with one of the lesser temple-schools that feed the great one at Khelunu."
+    - settlement: Zel-Gallun
+      polity: affiliation-selatgrrthsr
+      location: place-garrethsaarnome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 760}
+      market: local
+      notes: "Place of Rooms. A school-and-farm village on the road to Khelunu that lets rooms to the families of pupils."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

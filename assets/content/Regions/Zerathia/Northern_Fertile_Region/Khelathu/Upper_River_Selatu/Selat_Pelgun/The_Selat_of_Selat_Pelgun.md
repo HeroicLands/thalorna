@@ -48,6 +48,26 @@ data:
   seat: iqu
   population: {actual: 460000}
   territorial_population: {actual: 460000}
+  settlements:
+    - settlement: Yath-Zewaret
+      polity: affiliation-selatsltplgn
+      location: place-selatpelgunnome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 290}
+      market: local
+      notes: "Mound of the Caravan. A village where the eastern desert road comes down out of the hills, selling what it can spare to the caravans bound for Iku."
+    - settlement: Lut-Nelazar
+      polity: affiliation-selatsltplgn
+      location: place-selatpelgunnome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-pelgun
+      population: {actual: 820}
+      market: local
+      notes: "Estate of the Giver. A temple estate of Pelgun, whose harvest is gathered in for the god's festivals."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

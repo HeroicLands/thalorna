@@ -48,6 +48,26 @@ data:
   seat: khelenetzu
   population: {actual: 420000}
   territorial_population: {actual: 420000}
+  settlements:
+    - settlement: Zu-Zethat
+      polity: affiliation-selatkhelntz
+      location: place-khelenetzslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 690}
+      market: local
+      notes: "Land of the Account Entry. A village of disputed fields, whose headman walks to the assize-courts at the seat after every flood."
+    - settlement: Lut-Qathur
+      polity: affiliation-selatkhelntz
+      location: place-khelenetzslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-qearet
+      population: {actual: 830}
+      market: local
+      notes: "Estate of the Seal. A temple estate of Qe'aret between the canals and the dykes, held by the faith whose lawyer-priests rule on the boundary disputes."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

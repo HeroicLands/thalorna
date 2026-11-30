@@ -48,6 +48,26 @@ data:
   seat: garlut
   population: {actual: 240000}
   territorial_population: {actual: 240000}
+  settlements:
+    - settlement: Magu-Zalethar
+      polity: affiliation-selatgarlut
+      location: place-garlutselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-uznera
+      population: {actual: 590}
+      market: local
+      notes: "Garden of the Healer. A temple estate of Uzn'era whose herb-beds supply the healers of the shrines, first in line when the Canal-Warden rations the water."
+    - settlement: Yath-Qelwun
+      polity: affiliation-selatgarlut
+      location: place-garlutselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 420}
+      market: local
+      notes: "Mound of the Well. A village on a mound with a well of its own, which keeps its herb plots alive when the canal water reaches it last."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

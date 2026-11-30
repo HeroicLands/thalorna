@@ -48,6 +48,26 @@ data:
   seat: maguathen
   population: {actual: 300000}
   territorial_population: {actual: 300000}
+  settlements:
+    - settlement: Lut-Nelmat
+      polity: affiliation-selatmaguthn
+      location: place-maguathenslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-uqaa
+      population: {actual: 680}
+      market: local
+      notes: "Estate of the Gift. A temple estate of Uqa'a, one of the estates the chief temple in the half-empty temple-city still holds."
+    - settlement: Zel-Galnar
+      polity: affiliation-selatmaguthn
+      location: place-maguathenslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 520}
+      market: local
+      notes: "Place of the Neighbor. An estate village near the old planned city, whose Legha'lutu takes in families from the dry villages as bondsmen for their food."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]
