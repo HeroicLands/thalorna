@@ -14,7 +14,7 @@ data:
   culture: senaliclt
   homes: [ilkaivesto]
   affiliations: {nclvlkvst: {rank: 2}}
-  socialTies: {being-tessikalavllrn: friend, being-aspelittihrsnt: friend}
+  socialTies: {being-aspelittihrsnt: friend}
   gender: male
   species: flksenali
   born: "-629.95"

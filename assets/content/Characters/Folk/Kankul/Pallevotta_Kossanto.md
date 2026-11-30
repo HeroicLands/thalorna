@@ -14,7 +14,7 @@ data:
   culture: senaliclt
   homes: [lirnasto]
   affiliations: {nclvlrnst: {rank: 1}}
-  socialTies: {being-hellurivotlknt: friend, being-ruvalittanrlln: friend}
+  socialTies: {being-ruvalittanrlln: friend}
   gender: female
   species: flksenali
   born: "-579.95"

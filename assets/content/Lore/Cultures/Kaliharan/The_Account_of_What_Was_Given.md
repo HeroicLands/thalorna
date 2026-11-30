@@ -9,14 +9,7 @@ data:
   culture: kaliharanclt
   packFolder: settinglore
   form: account
-  subjects:
-    - lore-theithari
-    - lore-ithariarrv
-    - lore-kaliharupl
-    - lore-itharidprt
-    - affiliation-tharivaan
-    - lore-sarisul
-    - lore-kaliharanclt
+  subjects: [lore-theithari, affiliation-tharivaan, lore-sarisul, lore-kaliharanclt]
   lang: kali
 
 # terran_analog: "The priest of Saïs in Plato's Timaeus, who tells a visitor that his people keep in their temples a record older than anyone else's; the Hawaiian Kumulipo and Māori whakapapa as a recited opening of the world that a child is placed at the end of. Departs: nothing before the coming is told, no god appears, and the givers are people who did not speak."

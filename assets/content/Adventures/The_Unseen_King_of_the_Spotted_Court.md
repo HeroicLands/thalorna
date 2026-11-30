@@ -8,15 +8,7 @@ tags: [draft, central-rainforests]
 data:
   parents: []
   locations: [lpdkngcrt]
-  cast:
-    - lpdkngldr
-    - leopard
-    - dagbekpalula
-    - ndokokpalula
-    - spottedguard
-    - cordkeeper
-    - liholabearer
-    - ngotolahoney
+  cast: [lpdkngldr, leopard, dagbekpalula, ndokokpalula, spottedguard, liholabearer, ngotolahoney]
   factions: [kpalulatribe, liholatribe, ngotolatribe, sengala]
   follows: []
   party: {size: null, archetypes: []}
