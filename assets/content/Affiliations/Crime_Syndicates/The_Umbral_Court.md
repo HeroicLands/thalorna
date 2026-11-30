@@ -169,8 +169,8 @@ position that it does not exist is the least embarrassing one available.
 - **The [[affiliation-justbladeordr|Order of the Just Blade]].** The Court's greatest hope and its
   greatest danger. The Order is Árdavonian, sworn to order and justice, answerable to the Synod, and
   commands enormous respect in its own right—and a knight sworn to _justice_ serving a state where
-  the governed have no voice is a man with a private difficulty. The Court has sympathizers among the
-  Knight-Captains. It also has enemies there who regard it as everything [[affiliation-ardavon|Árdavon]] abhors, and who are
+  the governed have no voice is a man with a private difficulty. The Court has enemies among the
+  Knight-Captains, who regard it as everything [[affiliation-ardavon|Árdavon]] abhors, and who are
   correct.
 - **[[affiliation-kngdmldrth|Aldorath]] and [[affiliation-repblcndrth|Ondareth]].** Foreign money.
   Aldorath's feudal lords find the restoration of a Dúnavarran monarchy an agreeable idea and fund it
@@ -206,7 +206,7 @@ wrecked is a question its own officers disagree about, and Larad has not been to
 
 ## The Present {#present}
 
-Aldorath's lords fund the idea of a restored Dúnavarran monarchy intermittently, and proof of foreign money would cost the Court the popular standing it survives on at home. The Synod holds that the Court does not exist and has never been able to show that it does. The Court has sympathizers among the Knight-Captains of the [[affiliation-justbladeordr|Order of the Just Blade]], and enemies there as well.
+Aldorath's lords fund the idea of a restored Dúnavarran monarchy intermittently, and proof of foreign money would cost the Court the popular standing it survives on at home. The Synod holds that the Court does not exist and has never been able to show that it does. The Court has enemies among the Knight-Captains of the [[affiliation-justbladeordr|Order of the Just Blade]].
 
 ## Adventure Hooks
 
@@ -221,9 +221,9 @@ Aldorath's lords fund the idea of a restored Dúnavarran monarchy intermittently
   destroyed.
 - **The unmasking.** A Herald's register surfaces that bears on who the Veiled Crown is. Every possible
   answer is catastrophic for somebody.
-- **A Knight-Captain's conscience.** The Court has sympathizers among the Knight-Captains of the
-  Just Blade, and a knight who acts on that sympathy believes he is serving Árdavon. He may be
-  right, and it will get him killed either way.
+- **A Knight-Captain's conscience.** A knight of the Just Blade asks the party to carry a sealed
+  letter he will not explain, and believes he is serving Árdavon. He may be right, and it will get
+  him killed either way.
 
 ## See Also {#see-also}
 

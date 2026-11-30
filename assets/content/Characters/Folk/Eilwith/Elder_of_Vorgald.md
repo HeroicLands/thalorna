@@ -35,7 +35,7 @@ data:
 
 # Appearance {#appearance}
 
-The Elder of Vorgald is a Khazár woman of about three hundred and fifty years, 4'10" and of heavy build, with pale, weathered and lined skin, grey hair braided close to the head, a long grey beard bound at the end, and dark brown eyes. Her fingers are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her under a reading lamp, and she does not look up until a question is finished.
+The Elder of Vorgald is a Khazár woman of about three hundred and fifty years, 4'10" and of heavy build, with pale, weathered and lined skin, gray hair braided close to the head, a long gray beard bound at the end, and dark brown eyes. Her fingers are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her under a reading lamp, and she does not look up until a question is finished.
 
 # Dossier {#dossier}
 
