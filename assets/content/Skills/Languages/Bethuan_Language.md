@@ -21,6 +21,43 @@ data:
     - name: Everyday expression
       holds: "The native citations of inherited words and the ordinary expressions used with them."
   grammar: {plural: [{ending: a, becomes: ai}, {ending: os, becomes: ai}]}
+  sounds:
+    letters:
+      - a
+      - e
+      - i
+      - o
+      - u
+      - ai
+      - au
+      - ei
+      - oi
+      - ou
+      - b
+      - d
+      - f
+      - h
+      - l
+      - m
+      - n
+      - p
+      - s
+      - t
+      - v
+      - w
+      - z
+      - g
+      - k
+      - ch
+      - sh
+      - th
+      - dh
+      - kh
+      - gh
+      - j
+      - y
+      - ng
+      - r
   words:
     - form: dómissa
       class: n
@@ -963,7 +1000,7 @@ Bethuan is the open, vowel-final daughter of Helonik, with a layer of desert wor
 
 Bethuan's vowels are fuller and longer-holding than Helonik's. It uses the guide's five vowels _a_, _e_, _i_, _o_ and _u_, each said as the guide gives it.
 
-Diphthongs are richer and more common than in Bizarian: _ou_ and _au_ are native pairs, and other vowels standing together are said apart. **Hiatus** (two adjacent vowels not forming a pair) is common and pronounced distinctly: _theo-on_ (god-ACC) is pronounced as three syllables.
+Diphthongs are richer and more common than in Bizarian: _ai_, _ei_, _oi_, _ou_ and _au_ are native pairs, and other vowels standing together are said apart. **Hiatus** (two adjacent vowels not forming one of those pairs) is common and pronounced distinctly: _theo-on_ (god-ACC) is pronounced as three syllables.
 
 ### Consonant System
 
