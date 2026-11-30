@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: tanned
     complexion: [weathered]
+    hair_style: pinned_up
     extra_features: []
   packFolder: midhalionvylaria
 ---

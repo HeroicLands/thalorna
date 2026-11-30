@@ -27,6 +27,7 @@ data:
     hair_color: silver
     skin_color: pale
     complexion: [smooth]
+    hair_style: long
     extra_features: [a thin ring of old scarring around the right wrist]
   packFolder: aureldiaelavendre
 ---

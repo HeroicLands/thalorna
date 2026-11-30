@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: tanned
     complexion: [weathered, ruddy]
+    hair_style: tied_back
     extra_features: [two fingers on the left hand stiff from a frost-break]
   packFolder: aureldiaelavendre
 ---

@@ -27,6 +27,7 @@ data:
     hair_color: dark_brown
     skin_color: olive
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a charcoal smudge she never quite washes off]
   packFolder: aureldiatarvenia
 ---

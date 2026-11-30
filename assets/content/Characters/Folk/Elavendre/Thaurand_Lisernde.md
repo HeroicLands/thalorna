@@ -31,6 +31,7 @@ data:
     hair_color: brown
     skin_color: tanned
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [a squint in the left eye]
   packFolder: aureldiaelavendre
 ---

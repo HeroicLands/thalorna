@@ -27,6 +27,7 @@ data:
     hair_color: null
     skin_color: null
     complexion: []
+    facial_hair: none
     extra_features: []
   packFolder: helladhelionis
   items:

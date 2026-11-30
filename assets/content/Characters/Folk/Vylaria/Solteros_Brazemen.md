@@ -27,6 +27,7 @@ data:
     hair_color: brown
     skin_color: olive
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: []
   packFolder: midhalionvylaria
 ---

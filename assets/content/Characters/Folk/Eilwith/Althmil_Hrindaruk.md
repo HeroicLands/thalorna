@@ -27,6 +27,7 @@ data:
     hair_color: blonde
     skin_color: fair
     complexion: [ruddy]
+    hair_style: tied_back
     extra_features: []
   packFolder: aureldiaaelwyth
 ---

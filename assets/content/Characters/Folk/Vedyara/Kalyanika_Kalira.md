@@ -24,6 +24,7 @@ data:
     hair_color: black
     skin_color: tawny
     complexion: [smooth]
+    hair_style: pinned_up
     extra_features: [Ink on the fingers of the right hand]
   packFolder: ankarisvedyara
   items:

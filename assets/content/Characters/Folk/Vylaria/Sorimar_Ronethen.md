@@ -27,6 +27,7 @@ data:
     hair_color: brown
     skin_color: medium
     complexion: [sun_kissed]
+    hair_style: pinned_up
     extra_features: [a carver's hands scarred across the knuckles]
   packFolder: midhalionvylaria
 ---

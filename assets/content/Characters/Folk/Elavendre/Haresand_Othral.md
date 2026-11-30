@@ -27,6 +27,7 @@ data:
     hair_color: brown
     skin_color: tanned
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: [deep sun-creases on the face]
   packFolder: aureldiaelavendre
 ---

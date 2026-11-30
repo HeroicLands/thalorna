@@ -30,6 +30,7 @@ data:
     hair_color: grey
     skin_color: light
     complexion: [pasty]
+    hair_style: short
     extra_features: [spectacles on a ribbon]
   packFolder: aureldiaaelwyth
 ---

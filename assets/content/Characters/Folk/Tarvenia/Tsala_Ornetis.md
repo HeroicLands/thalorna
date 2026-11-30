@@ -26,6 +26,7 @@ data:
     hair_color: greying_brown
     skin_color: tanned
     complexion: [weathered]
+    hair_style: tied_back
     extra_features: []
   packFolder: aureldiatarvenia
 ---
