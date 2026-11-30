@@ -3,7 +3,7 @@ shortcode: hvurnvir
 name: {full: Hvurnvir, en: [Jarl Hvurnvir]}
 type: being
 subType: npc
-description: The cautious jarl of Snarvfjord, who decides nothing of weight without Hnirmil the Wise; also named in Snarvfjord.
+description: The cautious jarl of Snarvfjord in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise; also named in Snarvfjord.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -16,8 +16,8 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "676.258"
-  died: null
+  born: unknown
+  died: unknown
   height: 5' 11"
   weight: 161 lbs
   frame: medium
@@ -38,8 +38,8 @@ data:
 
 # Appearance {#appearance}
 
-Hvurnvir is a 43-year-old man who stands 5'11" tall with a medium build. He has light skin, freckled complexion, auburn hair, and blue eyes.
+Hvurnvir is a man who stands 5'11" tall with a medium build. He has light skin, freckled complexion, auburn hair, and blue eyes.
 
 # Dossier {#dossier}
 
-Hvurnvir is the cautious jarl of [[place-snarvfjord|Snarvfjord]], who decides nothing of weight without [[being-hnirvmylwise|Hnirmil the Wise]]. He provides Hnirmil with shelter, resources and access to his court in exchange for guidance on matters of war and diplomacy. Hvurnvir is named in Snarvfjord.
+Hvurnvir is the cautious jarl of [[place-snarvfjord|Snarvfjord]], who decides nothing of weight without [[being-hnirvmylwise|Hnirmil the Wise]]. He provides Hnirmil with shelter, resources and access to his court in exchange for guidance on matters of war and diplomacy. He is the jarl of the songs of the [[doc-heroessgrd|Heroes of Asguard]] in [The Age of Halls]{.name data-type="lore/calendar"}; the jarls who hold the court after him keep the counselor's seat beside their own.

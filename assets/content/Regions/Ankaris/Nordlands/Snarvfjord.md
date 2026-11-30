@@ -3,7 +3,7 @@ shortcode: snarvfjord
 name: {full: Snarvfjord}
 type: place
 subType: settlement
-description: "A fjord seat of the Nordlands and court of the cautious Jarl Hvurnvir, who decides nothing of weight without Hnirmil the Wise."
+description: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
 tags: [draft]
 data:
   demonym: null
@@ -11,7 +11,7 @@ data:
   parents: [nrdlndsrgn]
   population: {actual: null}
   packFolder: nordlands
-  notes: "A fjord seat of the Nordlands and court of the cautious Jarl Hvurnvir, who decides nothing of weight without Hnirmil the Wise."
+  notes: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
 ---
 
 An envoy who has ridden three days to see the jarl at Snarvfjord is sent to put his case to the jarl's counselor first, because the jarl will ask him anyway. An envoy who tries to hurry the jarl past his counselor finds the hall suddenly in no hurry at all.
@@ -20,7 +20,7 @@ Snarvfjord is a fjord seat of the [[place-nrdlndsrgn|Nordlands]], and the songs 
 
 ## A Cautious Court
 
-In the song, Jarl Hvurnvir is a cautious ruler who makes no major decision without first hearing [[being-hnirvmylwise|Hnirmil the Wise]], to whom he gives shelter, resources and access to his court in exchange for guidance on war and diplomacy. The jarls of Snarvfjord have kept a counselor's seat beside their own since, and the court still runs at the pace of that caution. A petitioner who wants an answer from Snarvfjord learns to put the case to whoever sits in Hnirmil's seat first.
+In the song, Jarl Hvurnvir is a cautious ruler who makes no major decision without first hearing [[being-hnirvmylwise|Hnirmil the Wise]], to whom he gives shelter, resources and access to his court in exchange for guidance on war and diplomacy. Hvurnvir belongs to the song. The jarls of Snarvfjord who come after him have kept a counselor's seat beside their own, and the court still runs at the pace of that caution. A petitioner who wants an answer from Snarvfjord learns to put the case to whoever sits in Hnirmil's seat first.
 
 ## The Name
 
