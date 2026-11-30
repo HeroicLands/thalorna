@@ -47,6 +47,25 @@ data:
   seat: null
   population: {actual: 50000}
   territorial_population: {actual: 50000}
+  settlements:
+    - settlement: "Pilukmiq"
+      polity: affiliation-tikupilarit
+      location: place-tikumanikrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Seal Place. A sea hunters' village on a spit, a men's house dug half into a beach ridge with the women's sod houses around it."
+    - settlement: "Taluqmiq"
+      polity: affiliation-tikupilarit
+      location: place-taluqnapiqrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 200}
+      market: local
+      notes: "Lake Place. A river village on the highest bank of its channel among the tundra lakes, with fish racks along the water and a weir below it."
   economy: []
   lore: [tikupilaritclt]
   parents: []

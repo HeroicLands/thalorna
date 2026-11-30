@@ -6000,6 +6000,8 @@ data:
     - {name: nalvaqkuvla, tongue: tikupilarit, built: [nalvaq, kuvla]}
     - {name: kavrukali, tongue: tikupilarit, built: [kavru, kali]}
     - {name: tikukuvla, tongue: tikupilarit, built: [tiku, kuvla]}
+    - {name: pilukmiq, tongue: tikupilarit, built: [piluk, -miq], gloss: Seal Place}
+    - {name: taluqmiq, tongue: tikupilarit, built: [taluq, -miq], gloss: Lake Place}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

@@ -73,6 +73,34 @@ data:
   seat: neokbaate2
   population: {actual: null}
   territorial_population: {actual: 190000}
+  settlements:
+    - settlement: "Ts'okil Ne'chek"
+      polity: affiliation-neokbaate
+      location: place-neokbaatergn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Cliff of Fish. A fishing village under the cliffs of the rocky western coast, which has few good harbors but rich fishing grounds."
+    - settlement: "Ts'uqan Ul'om"
+      polity: affiliation-neokbaate
+      location: place-neokbaatergn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "Ravine of Maize. A highland valley village growing maize, beans and cacao."
+    - settlement: "Ts'alu Ha'ik"
+      polity: affiliation-neokbaate
+      location: place-neokbaatergn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Otter Stream. A village on a tributary of one of the great rivers, along the corridor the jungle goods travel north."
   economy: []
   lore: [kiichchikclt]
   parents: []

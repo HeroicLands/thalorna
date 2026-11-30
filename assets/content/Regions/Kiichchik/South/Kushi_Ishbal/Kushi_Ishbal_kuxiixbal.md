@@ -69,6 +69,34 @@ data:
   seat: kuxiixbal2
   population: {actual: null}
   territorial_population: {actual: 50000}
+  settlements:
+    - settlement: "Ts'alam Kulum"
+      polity: affiliation-kuxiixbal
+      location: place-kuxiixbalrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Stone Spring. A village clustered near a freshwater spring in one of the plateau's hidden valleys."
+    - settlement: "Ts'uqan Ha'nak"
+      polity: affiliation-kuxiixbal
+      location: place-kuxiixbalrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Green Ravine. A village in a sheltered gorge of the plateau."
+    - settlement: "Ts'amik Ch'upul"
+      polity: affiliation-kuxiixbal
+      location: place-kuxiixbalrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "White Plateau. A herding village on the open plateau, whose herds give the temples their largest share."
   economy: []
   lore: [southkiichchikclt]
   parents: []

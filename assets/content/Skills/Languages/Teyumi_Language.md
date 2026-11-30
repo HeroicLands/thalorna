@@ -5952,6 +5952,9 @@ data:
     - {name: Grandmother Below, tongue: translation}
     - {name: Dry Search, tongue: translation}
     - {name: Feeding the Serpent, tongue: translation}
+    - {name: mehuhosa, tongue: teyumi, built: [mehu, hosa], gloss: the Storeroom House}
+    - {name: sumihosa, tongue: teyumi, built: [sumi, hosa], gloss: the Cotton House}
+    - {name: huvohosa, tongue: teyumi, built: [huvo, hosa], gloss: the Mesa House}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

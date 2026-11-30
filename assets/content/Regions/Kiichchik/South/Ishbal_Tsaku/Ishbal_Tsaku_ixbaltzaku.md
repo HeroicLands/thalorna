@@ -69,6 +69,34 @@ data:
   seat: ixbaltzaku2
   population: {actual: null}
   territorial_population: {actual: 150000}
+  settlements:
+    - settlement: "Ts'amik Ul'om"
+      polity: affiliation-ixbaltzaku
+      location: place-ixbaltzakurgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Plateau of Maize. A highland farming village of two halves, upper and lower, with its rows of storehouses above it."
+    - settlement: "Ch'imik Ts'umul"
+      polity: affiliation-ixbaltzaku
+      location: place-ixbaltzakurgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Red Hill. A village of the highlands above the rivers, each of its halves with its own kin groups and fields."
+    - settlement: "Ilkan Ne'chek"
+      polity: affiliation-ixbaltzaku
+      location: place-ixbaltzakurgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Shore of Fish. A fishing village on the realm's coast."
   economy: []
   lore: [southkiichchikclt]
   parents: []

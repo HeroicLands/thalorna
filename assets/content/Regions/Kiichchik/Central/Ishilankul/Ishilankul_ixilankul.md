@@ -77,6 +77,34 @@ data:
   seat: ixilankul2
   population: {actual: null}
   territorial_population: {actual: 380000}
+  settlements:
+    - settlement: "Ch'imik Ul'om"
+      polity: affiliation-ixilankul
+      location: place-ixilankulrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Hill of Maize. A ward village on the terraces that step down a hillside of the plateau, sending its tribute in maize and cloth to the city below."
+    - settlement: "Ts'alu Ha'nak"
+      polity: affiliation-ixilankul
+      location: place-ixilankulrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Green Stream. A farming village where a stream comes down off the terraces, growing maize, beans and amaranth for the plateau cities."
+    - settlement: "Ch'al Ts'okil"
+      polity: affiliation-ixilankul
+      location: place-ixilankulrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Beneath the Cliff. A village under a cliff of the southern highlands, where cacao is grown for the market plazas of Tsa'mash."
   economy: []
   lore: [kiichchikclt]
   parents: []

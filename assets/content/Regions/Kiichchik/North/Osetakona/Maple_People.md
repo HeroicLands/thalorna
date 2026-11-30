@@ -53,6 +53,43 @@ data:
   seat: ostakaten
   population: {actual: 750000}
   territorial_population: {actual: 750000}
+  settlements:
+    - settlement: "Kenhiostaten"
+      polity: affiliation-osetakona
+      location: place-kahnionrgn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "Shore Place. A palisaded village of bark longhouses on a lakeshore, with its fields cleared from the forest and its own sugar bush."
+    - settlement: "Tahiontoten"
+      polity: affiliation-osetakona
+      location: place-kahsiotargn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Rapid Place. A palisaded village beside a rapid, where canoes are carried around the broken water."
+    - settlement: "Kahtseraten"
+      polity: affiliation-osetakona
+      location: place-tsitarargn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Bark Place. A palisaded village of the pine forests, which strips bark for its longhouse roofs and canoes."
+    - settlement: "Otsienkwaten"
+      polity: affiliation-osetakona
+      location: place-tionhsekargn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Seed Place. A palisaded village of the southern valleys, whose women clear fields for corn, beans and squash."
   economy: []
   lore: [osetakonaclt]
   parents: []
