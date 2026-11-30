@@ -36,6 +36,10 @@ A well-spoken traveler from the north gave the council a large artifact of unkno
 The council became undead and killed hundreds. The dead rose within moments to kill others, and a fifth of the people survived. The city became the city of the Damned. The survivors fled south with the horde behind them. They crossed a large river, the [Pale]{.name data-type="place/feature"}, just ahead of it and found the dead hampered by the water, so they made their stand there and began the Palewall. Some labored on it section by section near the river while others fought the incursions across the water.
 :::
 
+:::secret {title="Where the artifacts came from"}
+The black artifact and the white artifact were once one object: two halves of one thing, split before the council's time. The white artifact, Hwomamervel to the Senali, Malz-bugán to the Khazari and Bwigau at the court of Tantsou, still nullifies the black on contact, and sealing the halves back together restores the one object. The traveler from the north who brought the council the black artifact was its agent and was already in its grip when he came.
+:::
+
 ## What Is There Now {#present}
 
 :::secret {title="The city today"}

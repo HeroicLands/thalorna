@@ -42,6 +42,10 @@ Hadarin was one of the twelve original elders who became Dreadlords, and one of 
 
 Everything Hadarin knew as a councillor passed to the Sovereign when he rose, and nothing that came after his destruction takes it back. His knowledge dated from before the Wall.
 
+:::secret {title="Where the artifact came from"}
+The black artifact, _Dhamv-vulád_, and the white artifact, _Malz-bugán_, were once one object: two halves of one thing, split before the council's time. The white artifact still nullifies the black on contact, and sealing the halves back together restores the one object. The traveler from the north was an agent of the black artifact and was already in its grip when he came to the council.
+:::
+
 ## Psyche
 
 ### Personality
