@@ -65,7 +65,7 @@ The Earthshatter brought down Khazari holds and tore up Senalian woods on the li
 
 ## Suspicion on Both Sides
 
-The Elder peoples are inside the caste system and remain distinct from it, and the tension never goes away. Humans regard them with suspicion, envy and awe, for their long lives and their magic; the Elder peoples find humans short-sighted and driven by ambition instead of wisdom.
+The Elder peoples are inside the caste system and remain distinct from it, and the tension never goes away. Humans regard them with suspicion, envy and awe, for their long lives and their magic. A Khazár typically lives four hundred years, four hundred and twenty-five is not uncommon, and some reach four hundred and fifty. The Elder peoples find humans short-sighted and driven by ambition instead of wisdom.
 
 **The human view.** The ruling castes fear that the Elder peoples could unsettle the human order, and laws and customs limit their power and influence, some openly and many quietly.
 

@@ -123,7 +123,7 @@ Tunnels follow the rock's own lines, so the stone provides its own buttressing. 
 
 Apprenticeship begins with listening, samg. An apprentice, a _nabaf_, spends years learning to read stone (its kinds, its flaws, its stresses and its moods) before being trusted to strike it. The first years are spent sounding stone, following seams, watching masters decide where not to cut, and writing down what the stone did. An apprentice who asks too early for a hammer is told to listen another year, and taught the saying that is older than the chain of masters and closes [[lore-gatharbuzan|The Sayings of the Masters]]: _Dalkir sumág dalk, dalkir khusáp._ [The mason listens to the stone; the mason cuts little.]{.verse}
 
-The ladder of a life follows the same order:
+The ladder of a life follows the same order, over a span that typically runs to four hundred years, with four hundred and twenty-five not uncommon and some reaching four hundred and fifty:
 
 - **Children** learn the hand form of Pirzath on slate, learn the inner passages of their hold, and learn to tell sound stone from rotten by ear.
 - **Apprentices** listen, read and record, and strike nothing that matters.
