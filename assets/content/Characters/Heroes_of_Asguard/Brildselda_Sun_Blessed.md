@@ -412,5 +412,5 @@ The Plague Bearer
 The Corrupted Waters
 : The sacred waters of Frodfjall have been poisoned, and the temple's healing power is fading. Brildselda must ascend the mountain again and confront whatever force has tainted the source.
 
-The Healer's Dilemma
+The Dying War Criminal
 : A notorious war criminal lies dying, and only Brildselda can save him. Healing him would infuriate his many victims; letting him die would betray her oath as a healer. The situation is further complicated by what the criminal knows about an impending attack.

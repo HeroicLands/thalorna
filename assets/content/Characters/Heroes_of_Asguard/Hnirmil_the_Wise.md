@@ -411,7 +411,7 @@ The Shattered Rune
 The Silent Ravens
 : [[lore-hugvin|Hugvin]] and [[lore-munvin|Munvin]] have gone silent. Hnirmil can no longer hear their whispers and fears something terrible has happened in the spirit realm. He needs companions to journey to the [World Tree]{.name data-type="place/feature"}'s roots and investigate what has disrupted the ravens' flight.
 
-The Jarl's Dilemma
+The Accused Son
 : Jarl Hvurnvir's son has been accused of murder, and the evidence is damning. Hvurnvir begs Hnirmil to use his sight to uncover the truth, but what Hnirmil sees in the runes implicates someone far more dangerous than anyone suspected.
 
 The Apprentice's Betrayal
