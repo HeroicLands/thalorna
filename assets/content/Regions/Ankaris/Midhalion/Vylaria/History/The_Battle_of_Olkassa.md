@@ -32,7 +32,7 @@ data:
         reach:
           - place: place-hylen
             how: >-
-              the great estates take the war as a family's worst memory, and a Hilen house will not applaud a general who marches on another Vilérian army
+              the great estates take the war as a family's worst memory, and a general who marches on another Vilérian army earns no applause from a Hilen house
             knowledge: named
           - place: place-olcassafld
             how: >-

@@ -85,7 +85,7 @@ The house wants its fees and its freedom at once. The League offers part of what
 
 A party meets the Rusakuni in the loft or in the theaters below it, through [Lushar Rusakuni]{.name data-type="being/npc"}, Abarash's nephew and the house's keeper of the drawings. He is thirty-one, handsome, idle in the evenings and very good at his work in the mornings, and he spends the evenings at the theaters of the [[place-paintedharbor|Painted Harbor]] and at their card tables. He shows visitors the half-models, charms them into commissions and remembers which of them own ships.
 
-:::secret
+:::secret {title="Lushar and the broker"}
 **For the GM:** Lushar is the one who carries the drawings to the Merchantry's broker, on his uncle's order, and he has begun carrying more than his uncle orders, to pay his own debts at the card tables. Among the drawings now in the broker's hands is the set for the League's newest galley, and the broker has a buyer for it in the [[affiliation-byzarianlg|Bizarian League]], Taruzel's great rival at sea.
 
 When the League's captains learn that a Bizarian yard is building to Rusakuni lines, they will want to know who sold them, and the answer will end the house's bond to the League. A party can be hired by Abarash to recover the drawings before they sail, by the broker to see them safely aboard, or by the League to find out who in Bazunel is selling its galleys. Belgina is the house's other trouble. When the shipwrights' guild leans on Jiraman to recall his daughter from the Tamzir, the masters who do the leaning are Rusakuni.

@@ -53,7 +53,7 @@ Beneath them, the [[affiliation-vezakuni|Vezakuni]] at Besikar charters the guil
 
 Inside a city, standing follows the register. A freeman of the city may trade in its markets and plead in its courts; a resident lives and works under its protection without that freedom; the unfree are bound in service or debt. Above the freemen stand the guild masters, the house factors who run a great house's ships and warehouses, and the house heads who elect the councils. A person struck from the roll loses every charter and every contract at once.
 
-:::secret
+:::secret {title="The three guilds"}
 **For the GM:** The three guilds need each other and trust nothing about each other. The Compact finances voyages that the League protects; the League resents the Compact's purse and keeps a romantic attachment to the war's ideals; both quietly buy the Merchantry's information. Any cargo, debt or witness that moves between them gives a party three patrons with three different reasons to want it delivered—or lost.
 :::
 
@@ -90,13 +90,13 @@ The merchant princes answer that they never lied. They spoke of freedom, and Tar
 
 Unrest rises and is put down: a harbor strike in Yamuzel, a tax riot in Besikar's dock districts, a tribal raid on a guild caravan. The guilds answer with revoked licenses, called-in debts, blacklisted families and quiet enforcers. They send no soldiers, because soldiers make martyrs. [[affiliation-thetamzir|The Tamzir]], a battered coastal trader whose captain fought at the Shoals, works the margins of that order, and her crew is a ready-made company for a campaign.
 
-:::secret
+:::secret {title="The factions and their grievances"}
 **For the GM:** Every faction here has a legitimate grievance and a ledger of its own wrongs. The guilds kept the islands solvent and out of Vilérian hands; the veterans were cheated; the Free Captains are heroes to the waterfront and murderers to the families whose cargoes they burn. A party that takes a job for one side is quickly offered a better one by another. Let the players choose whom to believe.
 :::
 
 ## Faith and Magic
 
-Taruzelians are not much interested in doctrine and are very interested in omens, luck and the god who governs a particular sea route. The [[affiliation-arldnpnthn|Aureldian Pantheon]], brought by the Vilérian conquest, holds the coastal cities. Merchants favor [[lore-olveniadty|Ólvenia]] for prosperity and [[lore-marendasdty|Marendas]] for knowledge, and sailors pray to [[lore-brazemasdty|Brazemas]] of the storms before a sailing. The eastern states and the hill tribes keep the older [[affiliation-ashanpnthn|Ashaian Pantheon]], and in Kudumel it is the dominant faith; its [Temple of Two Fires]{.name data-type="place/structure"} holds the rites of both pantheons under one roof. Houses endow temples and publicize the endowments. A foreign priest who arrives with theology finds the ports polite and inattentive; one who arrives with a reputation for effective blessings finds them generous.
+Taruzelians are not much interested in doctrine and are very interested in omens, luck and the god who governs a particular sea route. The [[affiliation-arldnpnthn|Aureldian Pantheon]], brought by the Vilérian conquest, holds the coastal cities. Merchants favor [[lore-olveniadty|Ólvenia]] for prosperity and [[lore-marendasdty|Marendas]] for knowledge, and sailors pray to [[lore-brazemasdty|Brazemas]] of the storms before a sailing. The eastern states and the hill tribes keep the older [[affiliation-ashanpnthn|Ashaian Pantheon]], and in Kudumel it is the dominant faith; its [[place-twofirestemple|Temple of Two Fires]] holds the rites of both pantheons under one roof. Houses endow temples and publicize the endowments. A foreign priest who arrives with theology finds the ports polite and inattentive; one who arrives with a reputation for effective blessings finds them generous.
 
 The [[affiliation-ordoarcanis|Thordimalon]] keeps chapters in the major cities, but the guilds suspect it of serving Vilérian interests and restrict its work. Hedge mages, alchemists and fortune-tellers are more common here than in Viléria, and in Kudumel the traditions that come with the caravans are practiced openly.
 
@@ -139,11 +139,11 @@ A party can arrive on a merchant ship at Besikar, cross the strait from Amradad 
 
 Campaigns start well from a debt. A house calls in a loan from a captain who cannot pay, and the party is hired to collect, to hide him, or to sail his last cargo. A guild needs a witness moved quietly between two cities whose laws disagree about what she saw. A Free Captain offers a fair price for a manifest the Corsair League would kill to keep. A Vilérian agent wants something from the [[place-grandcnclhall|Grand Council Hall]] and will pay in coin no Taruzelian changer will touch.
 
-:::secret
+:::secret {title="The debts of Taruzel"}
 **For the GM:** Taruzel's debts are the engine of play. The Confederation owes the Compact; the merchant princes owe Au'Khelathu and the veterans; the veterans owe nobody and know it. A party that learns who holds which debt can bring down a house, free a prisoner or start the second revolution the waterfront has been waiting for. Decide early how far the guilds will go to keep that ledger closed.
 :::
 
-:::secret
+:::secret {title="How the ways in fit together"}
 **For the GM:** These ways in are written as scenarios. [[scenario-mnthbfrrvw|The Month Before the Review]] is the campaign frame for the month before the Fleet Review, and it gathers four: [[scenario-lstbtnrrws|The Last Boat Through the Narrows]] for the Review and the rising, [[scenario-frmnspttn|The Freeman's Petition]] for a Free Captain's claim carried into the Grand Council Hall, [[scenario-clsdroll|The Closed Roll]] for the Qizikuni's letters and the treasury's audit, and [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] for the strait seen from the Vilérian side. Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the frame in the capital of the empire Taruzel left.
 :::
 

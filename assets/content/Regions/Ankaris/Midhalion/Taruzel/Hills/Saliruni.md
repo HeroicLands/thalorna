@@ -72,7 +72,7 @@ The Saliruni keep goats like every hill tribe, and camels besides, bred from ani
 
 ## The Fires
 
-The small domed shrines of whitewashed stone on Nishurel's hilltops are Saliruni shrines of [[affiliation-ashanpnthn|The Twelve of the Flame]] (the Ashaian Pantheon), each with a fire kept burning inside it. Every camp's hearth is lit from the nearest shrine's fire, and a camp that moves to a new ground carries a coal from the old shrine in a clay pot and lights its hearth from that until it reaches the next. The Saliruni hold that the hills' faith is older than Kudumel's, and the priests of the [Temple of Two Fires]{.name data-type="place/structure"} in Kudumel come up to the shrines at midsummer and do not dispute it.
+The small domed shrines of whitewashed stone on Nishurel's hilltops are Saliruni shrines of [[affiliation-ashanpnthn|The Twelve of the Flame]] (the Ashaian Pantheon), each with a fire kept burning inside it. Every camp's hearth is lit from the nearest shrine's fire, and a camp that moves to a new ground carries a coal from the old shrine in a clay pot and lights its hearth from that until it reaches the next. The Saliruni hold that the hills' faith is older than Kudumel's, and the priests of the [[place-twofirestemple|Temple of Two Fires]] in Kudumel come up to the shrines at midsummer and do not dispute it.
 
 ## The Unpaid Share
 

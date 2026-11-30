@@ -139,7 +139,7 @@ What the merchant princes made of the victory is told in [[lore-taruzelbetrayal|
 ## What It Left {#what-it-left}
 
 - **The wrecks.** Most of the squadron still lies in the Shoals, and its bronze rams lie with it (see [[place-tamzirshoals|Tamzir Shoals]]).
-- **The prizes.** The six captured warships were the first warships of the Confederation, and one of them stands in a dry-dock at [[place-besikar2|Besikar]] as the [Tamzir Monument]{.name data-type="place/site"}.
+- **The prizes.** The six captured warships were the first warships of the Confederation, and one of them stands in a dry-dock at [[place-besikar2|Besikar]] as the [[place-tamzirmonument|Tamzir Monument]].
 - **The day.** Yamuzel's Fleet Review on the fourteenth of Brazemandi, the veterans' song [[lore-paidattheshoals|What Was Paid at the Shoals]] on the night after it, and the reading of the names on the mole at Kastamar on the same day.
 - **The League.** The captains who fought at the Shoals founded the [[affiliation-corsairleg|Corsair League]] as a brotherhood of veterans.
 - **A reckoning in the empire.** The Dukran's report on the war, and the reform it forced on the commission system ([[lore-commissioncmp|The Commission Compromise]]).

@@ -46,7 +46,7 @@ data:
 
 ## The Day
 
-The fourteenth of Brazemandi falls in early summer, when the sailing season is properly open. The narrows are closed to merchant traffic from dawn to noon, and the convoys waiting in the roads below the [Strait Fortress]{.name data-type="place/structure"} lie at anchor another day with their crews on deck to watch. The whole city turns out on the walls, the quays and the cliff stairs, and the inns of the switchback road have been let for weeks.
+The fourteenth of Brazemandi falls in early summer, when the sailing season is properly open. The narrows are closed to merchant traffic from dawn to noon, and the convoys waiting in the roads below the [[place-straitfortress|Strait Fortress]] lie at anchor another day with their crews on deck to watch. The whole city turns out on the walls, the quays and the cliff stairs, and the inns of the switchback road have been let for weeks.
 
 The line forms in the roads at first light and goes through the narrows on the slack water of the morning tide, north to south, past the walls of the city and the fortress, where the [Admiral's Council]{.name data-type="affiliation/governmental"} and the councilors the [[affiliation-grandcouncil|Grand Council]] sends stand on the wall to take the salute. The Arch-Consul of the year stands among them. The order of the line has not changed since the first Review in 709:
 

@@ -95,7 +95,7 @@ The treasury also keeps the scales of the Grand Council. Each city's weight in t
 
 The Merazuni and the Vilérian treasury, [[affiliation-tarmex|the Tarmeks Orzan]], do not honor each other's paper. A merchant who trades across the border keeps accounts with both, or converts through physical coin at a heavy spread, or goes through one of the Helionite moneylender houses that keep accounts with both treasuries and grow rich on the difference.
 
-:::secret
+:::secret {title="The strongroom"}
 **For the GM:** The strongroom holds less than the treasury's books say. Among the reserves Yushuduya has entered as held is the war indemnity that Viléria owes the Confederation and refuses to pay, written in the ledger as though it were gold in the vault. It was the only way to make the first script good when there was almost nothing behind it, and it has stayed on the books since. The script is sound so long as nobody counts the strongroom against the ledger.
 
 An audit would find the gap in a day. The Qizikuni want the audit because they believe the strongroom is short and want the chair when it is proven; Yushuduya knows the audit would ruin her and might ruin the script with her. A clerk of the ledger who has seen both the vault and the book is the most valuable person in Besikar this season, and does not yet know it.

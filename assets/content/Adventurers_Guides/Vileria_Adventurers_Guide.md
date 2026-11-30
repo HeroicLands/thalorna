@@ -48,7 +48,7 @@ What a newcomer has to grasp about the [[affiliation-vylrnmltry|legions]] is tha
 
 The reform after the Taruzelian war, an examination set by the _Dukran_ and a panel of generals, tightened only the commoner's road into the officer ranks, and the senior centurions count it an insult. Mercenaries, often Tarvenan or Nordmen, fill gaps in the line, and the loyalty of the auxiliaries has been a live question since Taruzelian units defected.
 
-:::secret
+:::secret {title="The two tracks"}
 **For the GM:** The gap between the tracks is the best tension in the empire: a noble who needs a centurion's counsel and cannot be seen to take it, or a _Hundar Maldor_ failed by an examination rigged against him. The [[affiliation-vylrnmltry|military note]] carries six hooks built on it, among them a lost orkaima that may have been found.
 :::
 
@@ -60,7 +60,7 @@ The ranks run from _kosthemos_, a newly inducted child, through _galethos_ (stud
 
 Two silences sit at the root of the Order, and scholars who pursue either are discouraged. In 75 BF an unchanneled release killed most of the Republic's arcanists, gathered with their books in the Alessan country to be registered ([[lore-recensio|the Therona of Alessa]]). The land is fenced at the Order's charge to this day. Around 45 BF the Dragon Riders were disbanded and the [[place-eyriearvel|Eyrie of the Dragon Riders]], under the palace hill, was sealed. The reason given is that the dragons made the Order's work impossible. The Helionite academies hold that there were never any dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes.
 
-:::secret
+:::secret {title="The dragons"}
 **For the GM:** The dragons were real. In 330 BF the Republic took the workshop of a mage-warlord of [[place-theradon2|Theradon]] and found the souls of dead dragons bound in lead-sealed jars ([[lore-dragondead|The Dragon Dead at Theradon]]). Their return was the price of the war, on a lease renewed yearly and never written down ([[lore-thebargain|The Bargain]]); around 45 BF the return was refused ([[lore-ridersdisb|The Lease Refused]]). Something of the dragons' dead is still kept, and the debt is unpaid. When the [Kandral]{.name data-type="affiliation/governmental"} counted its holdings again after the release, the count came up short, and the Sekran's first commission, to find out what happened at Alessa and who did it, has never been closed.
 :::
 
@@ -140,11 +140,11 @@ A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Ke
 
 Campaigns start well from the forms. A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_ wants proof that his examination was rigged. A grain convoy is late and the Circles are turning ugly.
 
-:::secret
+:::secret {title="What tests the forms"}
 **For the GM:** A forged waiver, a commission bought with worthless script, a pension paid short, or an unregistered mage in a _kurthos_'s household each tests whether the forms still hold, and each draws the Watch, the Sekran, or the Senate's lobbies into the answer.
 :::
 
-:::secret
+:::secret {title="How the ways in fit together"}
 **For the GM:** These ways in are written as scenarios. [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the campaign frame for a season in Orzara, and it gathers the capital's three: [[scenario-sndbnthcrst|The Sand Beneath the Crust]] for the late grain convoy and the granaries, [[scenario-hlfwrdshrt|Half a Ward Short]] for a pension paid short on the Circles, and [[scenario-prmsndcoin|The Promise and the Coin]] for the Guard's donative. Each province and the holy kingdom has its own: [[scenario-rdtsrks|The Road to Soraks]] in Alessa, [[scenario-rtbfrwddng|The Rite Before the Wedding]] in Hilen, [[scenario-lttrnbdypnd|The Letter Nobody Opened]] in Moktur, [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] from Salkalon across the strait, and [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]] in Nartun.
 :::
 

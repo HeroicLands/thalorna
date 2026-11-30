@@ -87,7 +87,7 @@ This season the house is reaching. Its factors call in Pashinar's debts one at a
 
 A party arriving at the Caravan Gate meets [Nirabu Balinuni]{.name data-type="being/npc"}, the ferry-master, a stocky, sunburned man of thirty-four with a gold ring in one ear who knows every caravan master on both shores. A stranger who has no one to stand for him cannot trade in Kudumel's markets, and Nirabu will stand surety (_rumukum_) for a stranger he likes, on the quay, on the spot. He does it gladly, and the stranger owes the house from that moment.
 
-:::secret
+:::secret {title="The hill road"}
 **For the GM:** The tribes have stopped asking. Their councilors have told Ellamuna that if the hill-road share is not paid by the end of the sailing season, the next Balinuni caravan into the hills will not come out, and Ellamuna believes them. She does not mean to pay, because paying an unwritten debt would tell every partner at the Gate that the house can be made to. She means to send the caravan anyway, with guards who do not know what they are walking into.
 
 Nirabu is the obvious choice to command the guards, and a party he has stood surety for is the obvious choice to be the guards. A party that learns of the debt can pay it, carry the tribes' grievance to the Grand Council, or find that Danashu Kumuni, who owes the house his office, has been asked to keep the grievance off the Council's agenda.

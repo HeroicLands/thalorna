@@ -29,7 +29,7 @@ The Eyrie has one door that anyone can point to. It is set in the north face of 
 
 Two guardsmen of the Sorvan stand at the court's mouth day and night. The post is the dullest in the palace, and the Sorvan gives it to men it trusts. No order book in the guard's keeping says why the post exists, and the officer of the watch reads it into the duty roster every morning in the same words: "the door under the hill."
 
-From the [Platan District]{.name data-type="place/site"} below, a sharp eye can pick out a second mark on the hill's face, a darker patch of stone halfway down the north slope where an opening has been filled with masonry of a different color. The palace engineers call it the old vent, and it is too small for a man to crawl through.
+From the [[place-platandstr|Platan District]] below, a sharp eye can pick out a second mark on the hill's face, a darker patch of stone halfway down the north slope where an opening has been filled with masonry of a different color. The palace engineers call it the old vent, and it is too small for a man to crawl through.
 
 ## What Orzara Says of It
 

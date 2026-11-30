@@ -87,7 +87,7 @@ The toll is the house's summer business. Delzuru wants it read early in the Gran
 
 A party meets the Tanaduni on the roads, through [Katira Tanaduni]{.name data-type="being/npc"}, the admiral's daughter and the house's convoy master. She is twenty-nine, sharp-voiced and quick to laugh, and she keeps the convoy book in a canvas bag on her shoulder. She sells the middle places dearly and gives them away to captains she likes, and a party that needs to leave Yamuzel safely deals with her. She is betrothed to [Zarutan Qizikuni]{.name data-type="being/npc"}, the heir of the house that holds her father's mortgage.
 
-:::secret
+:::secret {title="The galleys and the convoy fees"}
 **For the GM:** Katira knows exactly what the galleys owe, and she knows that a marriage merges the debts of two houses. Before she signs the marriage contract she wants to read the Qizikuni books, because she suspects the house she is marrying owes something it has never written down. She is right: it is the Qizikuni's war debt to Khelathi lenders, on notes no ledger of the house records. She will pay a party in convoy places, or in coin, to find out.
 
 Katira also pays a share of the convoy fees, quietly, to old sailors of her father's Shoals squadron who were discharged with a small purse and nothing else. She tells them it is the house's pension. It is not: Delzuru does not know, and the money comes out of the places she sells. If the League learns where it goes, the house will be asked why its convoy master is paying the veterans the League is meant to keep quiet, and Delzuru will have to choose between his daughter and his guild.

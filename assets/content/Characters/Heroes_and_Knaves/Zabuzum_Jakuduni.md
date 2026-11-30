@@ -3,6 +3,7 @@ shortcode: zbzmjkdn
 name: {full: Zabuzum Jakuduni, given: Zabuzum, clan: Jakuduni, taru: [Bu]}
 type: being
 subType: character
+description: "A Taruzelian veteran of the Battle of Tamzir Shoals who captains the trading ship The Tamzir as a freelance trader and smuggler, running the jobs respectable captains refuse."
 tags: [tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr

@@ -42,7 +42,7 @@ The Racecourse is where the city shouts, and every claimant to the next reign wa
 - **The claimants' seats.** A man who hopes to be named comes to the races and is seen in the stands, and the crowd's welcome is reported to the palace by nightfall. The factions decide that welcome, and the claimants know it.
 - **The Watch between the colors.** The watchmen at the Racecourse Circle are veteran-citizens, and the brawls grow with every race day. The captain of the watch-house has asked the Veramus of Order for more men and has been told the city cannot pay for them.
 
-:::secret
+:::secret {title="The master of the leading faction"}
 **For the GM:** The master of the leading faction fixed a race last season for a _kurthos_ (senator) who owed more than he could pay, and the senator sent his instructions in his own hand. The master keeps the letter. It is his strongest hold over the Senate and his worst danger: the faction's followers would tear him apart for a fixed race, and the senator would pay a great deal to have the letter burned. A party hired by either side, or by a rival faction's master, can find the letter in the master's strongbox in the vaults under the tiers.
 :::
 
