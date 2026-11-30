@@ -6626,6 +6626,10 @@ data:
     - {name: The Riddle-Warden, tongue: translation}
     - {name: qavrogar, tongue: dunhari, built: [qavr-, -ogar], gloss: the taker}
     - {name: The Crag-Roc, tongue: translation}
+    - {name: revnarakhem, tongue: dunhari, built: [revnar, -akhem], gloss: the meeting camp}
+    - {name: sevnemakhem, tongue: dunhari, built: [sevnem, -akhem], gloss: the waiting camp}
+    - {name: shamvarakhem, tongue: dunhari, built: [shamvar, -akhem], gloss: the wool camp}
+    - {name: qazramavad, tongue: dunhari, built: [qazram, -avad], gloss: the black spring}
     - {name: behfard, tongue: dunhari}
     - {name: beluri, tongue: dunhari}
     - {name: bergoz, tongue: dunhari}

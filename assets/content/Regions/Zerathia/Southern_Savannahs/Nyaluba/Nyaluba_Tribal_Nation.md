@@ -56,6 +56,79 @@ data:
   range: [sthrnsvnhs]
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}
+  settlements:
+    - settlement: Ndawelo
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "A Lobwezi village by a red pan, round its baobab, which took in households of Bwelende and of Shendala when the trees of those villages died."
+    - settlement: Nyelambe
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 250}
+      market: local
+      notes: "A Lobwezi village in the far grass, round its baobab, where households of Bwelende and of Shendala went when the trees of those villages died."
+    - settlement: Mashebo Mbowa
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 250}
+      market: local
+      notes: "Well of the Cattle. A Ruwozi herding village at a well on the central grasslands, where the herds are watered when the pans dry."
+    - settlement: Ngabyolu Nzabi
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Red Plain. A Ruwozi herding village beside a seasonal pan, whose herds graze the open plains in the wet season."
+    - settlement: Mashelela Mbesha
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "River of Reeds. A Kolembozi landing at the edge of the eastern wetlands, where canoe-reed is cut and the long reed canoes are drawn up."
+    - settlement: Mashelwe Labeshewa
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 200}
+      market: local
+      notes: "Salty Shore. A Kolembozi village at the coastal pans, whose salt goes up the eastern rivers in the clan's canoes."
+    - settlement: Ngayela Ngobela
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Escarpment of Gold. A Ngonzi village on the highland terraces, behind stone livestock walls, whose households pan gold from the highland rivers."
+    - settlement: Ndeyola Sengala
+      polity: affiliation-nylbtrblntn
+      location: place-sthrnsvnhs
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Forest Edge of the Leopard-Clan. A Sengala village on the forest margin, where worked gold goes north to the rainforest peoples and metal goods and beads come south."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

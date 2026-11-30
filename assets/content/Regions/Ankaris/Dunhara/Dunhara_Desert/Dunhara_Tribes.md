@@ -64,6 +64,43 @@ data:
   seat: ghavulavad
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}
+  settlements:
+    - settlement: Revnarakhem
+      polity: affiliation-dunhartrbs
+      location: place-dunhardsrtrgn
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "The Meeting Camp. A half-permanent camp of one of the richest tribes at a great oasis, which serves the caravans as a caravanserai and a market for the season."
+    - settlement: Sevnemakhem
+      polity: affiliation-dunhartrbs
+      location: place-dunhardsrtrgn
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 120}
+      market: local
+      notes: "The Waiting Camp. A camp of black tents at the last well of the Amradi road, where guides fill every skin twice before leading a caravan into the open desert."
+    - settlement: Shamvarakhem
+      polity: affiliation-dunhartrbs
+      location: place-dunhardsrtrgn
+      type: encampment
+      fortification: none
+      stronghold: null
+      population: {actual: 250}
+      market: local
+      notes: "The Wool Camp. A herding camp on the northern margin, pitched where the winter rain greens the grazing for a month or two."
+    - settlement: Qazramavad
+      polity: affiliation-dunhartrbs
+      location: place-dunhardsrtrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "The Black Spring. A small oasis of date palms on the March Road, where caravans water on the way round the end of the Grazian wall."
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

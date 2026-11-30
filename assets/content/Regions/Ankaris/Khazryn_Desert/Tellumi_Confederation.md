@@ -68,6 +68,43 @@ data:
   seat: null
   population: {actual: 800000}
   territorial_population: {actual: 800000}
+  settlements:
+    - settlement: Yisurpedin
+      polity: affiliation-khzrncnfdrtn
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "The Salt Field. A village of salt-workers by the pans on the dry lake-bed west of Mernagord, whose white and gray salt is sold over the Western Descent and west to the Dunhari oases."
+    - settlement: Birvatyashgem
+      polity: affiliation-khzrncnfdrtn
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "The Date Garden. A village of date groves and walled gardens in the oasis country of Mernagord, watered by buried channels that its households clear by turns before the melt."
+    - settlement: Tehiresh
+      polity: affiliation-khzrncnfdrtn
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "The High Stream. A terraced village high in the valley of Ushtra-ber, growing barley, apricots and walnuts above the height where the cold kills dates."
+    - settlement: Deratyelun
+      polity: affiliation-khzrncnfdrtn
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "The Dry Canal. A village on the irrigated strips of Vahurdash, whose families are known by the stretch of the channel they keep."
   economy: [lore-bartercnmy, lore-kinhalcrdt, lore-vdyrnbnkng]
   lore: [humanflk]
   parents: []
@@ -82,7 +119,7 @@ The **Tellumi Confederation** is what survives of an oasis civilization older th
 
 The Tellumi call their country **[[place-swoasisbelt|Tellumel]]**, and by that name they mean only the belt: the narrow band of springs, canals and gardens between the mountains and the dry uplands. The waste north of it is the [[place-khzryndsrtrgn|Khazrin Desert]], and most of it was never theirs. The Confederation holds three oases of Tellumel and claims all seven cities.
 
-There are perhaps eight hundred thousand Tellumi. About two hundred and fifty thousand live in the three oases still under their own princes: some one hundred and forty thousand at [[place-mehrnagord|Mernagord]] with its gardens, ninety thousand at [[place-ushtraber|Ushtra-ber]], and twenty thousand around the revived settlement at [[place-vahurdash|Vahurdash]]. About five hundred and fifty thousand live under Atarzád rule in the four conquered cities and the irrigated districts around them, as a subject class of merchants, craftsmen, water-engineers, scribes, physicians and palm-grove tenders. The four princely houses of the lost cities are in continuous exile, mostly in [[affiliation-kngdmmrdd|Amradad]], where they keep their genealogies, their household priests, their court ceremonial and their explicit claim to the thrones from which their forebears were driven. The exile courts number a few hundred souls each and are scrupulous about continuity: a Tellumi prince in Amradad can recite the names of every ancestor back to the founding of his line.
+There are perhaps eight hundred thousand Tellumi. About two hundred and fifty thousand live in the three oases still under their own princes: some one hundred and forty thousand at [[place-mehrnagord|Mernagord]] with its gardens, ninety thousand at [[place-ushtraber|Ushtra-ber]], and twenty thousand around the revived settlement at [[place-vahurdash|Vahurdash]]. About five hundred and fifty thousand live under Atarzád rule in the four conquered cities and the irrigated districts around them, as a subject class of merchants, craftsmen, water-engineers, scribes, physicians and palm-grove tenders. The Confederation's territorial population is the whole eight hundred thousand: the three oases hold the free Tellumi, and the five hundred and fifty thousand under Atarzád rule are counted with them because the Confederation claims all seven cities. The four princely houses of the lost cities are in continuous exile, mostly in [[affiliation-kngdmmrdd|Amradad]], where they keep their genealogies, their household priests, their court ceremonial and their explicit claim to the thrones from which their forebears were driven. The exile courts number a few hundred souls each and are scrupulous about continuity: a Tellumi prince in Amradad can recite the names of every ancestor back to the founding of his line.
 
 The Atarzád hold that the Tellumi are the people whose oases [[lore-atarosdty|Ataros]], the Sacred Flame, promised to the Flame-born, and that the [Promise of the Tellumel]{.name data-type="lore"} has been fulfilled. The Tellumi hold that the Atarzád are trespassers whose theology cannot create a fact that history did not establish, and that no god may give one people the land of another.
 

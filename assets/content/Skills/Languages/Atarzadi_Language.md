@@ -4600,6 +4600,13 @@ data:
       tongue: atarzadi
       gloss: "the lie, disorder: the principle the Ashaian faith opposes; `Druj` is retired"
       built: [ghuzdak]
+    - {name: yudeshez, tongue: atarzadi, built: [yudesh, -ez], gloss: "the holding of the toll"}
+    - name: hozhirez
+      tongue: atarzadi
+      built: [hozhir, -ez]
+      gloss: "the holding of the date palms"
+    - {name: leqoshez, tongue: atarzadi, built: [leqosh, -ez], gloss: "the holding of gardens"}
+    - {name: kelumez, tongue: atarzadi, built: [kelum, -ez], gloss: "the holding of sheep"}
   retired:
     - {form: Teqemod, instead: Ozhmarod, why: too like Teghumod to tell apart at the table}
     - {form: teqemod, instead: ozhmarod, why: too like teghumod to tell apart at the table}

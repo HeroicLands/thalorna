@@ -6714,6 +6714,27 @@ data:
     - {name: The Night Grass, tongue: translation}
     - {name: The Settling at the Two Figs, tongue: translation}
     - {name: The Song of the Two Dispersals, tongue: translation}
+    - name: mashebo mbowa
+      tongue: nyaluban
+      built: [mashebo, mbowa]
+      gloss: "the well of the cattle"
+    - {name: ngabyolu nzabi, tongue: nyaluban, built: [ngabyolu, nzabi], gloss: "the red plain"}
+    - name: mashelela mbesha
+      tongue: nyaluban
+      built: [mashelela, mbesha]
+      gloss: "the river of reeds"
+    - name: mashelwe labeshewa
+      tongue: nyaluban
+      built: [mashelwe, labeshewa]
+      gloss: "the salty shore"
+    - name: ngayela ngobela
+      tongue: nyaluban
+      built: [ngayela, ngobela]
+      gloss: "the escarpment of gold"
+    - name: ndeyola sengala
+      tongue: nyaluban
+      built: [ndeyola, sengala]
+      gloss: "the forest edge of the leopard-clan"
     - name: kenzowa
       tongue: nyaluban
       gloss: "a Ruwozi woman, the second holder of the title Nyoli Ruwozi"

@@ -6681,6 +6681,10 @@ data:
       tongue: tellumi
       built: [varmesh, hagmen]
       gloss: "the keeper of the branchings: the maze-keeper"
+    - {name: Yisurpedin, tongue: tellumi, built: [yisur, pedin], gloss: "the salt field"}
+    - {name: Birvatyashgem, tongue: tellumi, built: [birvat, yashgem], gloss: "the date garden"}
+    - {name: Tehiresh, tongue: tellumi, built: [te, hiresh], gloss: "the high stream"}
+    - {name: Deratyelun, tongue: tellumi, built: [derat, yelun], gloss: "the dry canal"}
   older:
     - {form: Ashkarad}
     - {form: Kaldar}

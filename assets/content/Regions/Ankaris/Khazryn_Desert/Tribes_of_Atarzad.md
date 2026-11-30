@@ -54,6 +54,44 @@ data:
   seat: beitshofar
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}
+  settlements:
+    - settlement: Yudeshez
+      polity: affiliation-tribestrzd
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The fire-temples of Ataros"
+      population: {actual: 150}
+      market: local
+      notes: "The Holding of the Toll. A caravanserai at a gate of the belt, where caravans coming down from the steppe pay a toll on every loaded camel and a levy for their lodging."
+    - settlement: Hozhirez
+      polity: affiliation-tribestrzd
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "The Holding of the Date Palms. A lesser oasis of the belt, held by one of the smaller tribes, whose dates go out with the caravans."
+    - settlement: Leqoshez
+      polity: affiliation-tribestrzd
+      location: place-swoasisbelt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "The Holding of Gardens. A village of the irrigated district round one of the held cities, where Tellumi palm-grove tenders work the gardens."
+    - settlement: Kelumez
+      polity: affiliation-tribestrzd
+      location: place-dkrqrrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "The Holding of Sheep. A herding village on the uplands round Mount Shofar, whose households pay the herding tribes' tithe in cattle and horses."
   economy: [lore-bartercnmy, lore-kinhalcrdt, lore-vdyrnbnkng]
   lore: [humanflk]
   parents: []
