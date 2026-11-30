@@ -13,7 +13,10 @@ import {
     WRANGLER_VERSION,
 } from "./site-publication.mjs";
 
-const SHARED = "37b1fa7cb6eb63fe6e54531e66a4d0ca61094442";
+// Commit of the shared workflows that the workflows call.
+const SHARED = "e6ae1e7736d7e5857b15d3442b05b2312d0a18f9";
+// Commit of the shared repository that the build job checks out.
+const TRUSTED = "37b1fa7cb6eb63fe6e54531e66a4d0ca61094442";
 
 test("a tag that matches v* but not the version pattern names the event and ref", () => {
     assert.throws(() => selectPublication("push", "refs/tags/v2"), /push refs\/tags\/v2/);
@@ -151,7 +154,7 @@ test("site workflow builds secret-free pages and delegates only internal artifac
         "raising the heap limit needs aggregate runner memory evidence; see docs/publishing.md",
     );
     const trusted = build.steps.find((step) => step.with?.repository === "HeroicLands/.github");
-    assert.equal(trusted.with.ref, SHARED);
+    assert.equal(trusted.with.ref, TRUSTED);
     assert.equal(trusted.with["github-server-url"], "https://git.pupluppy.org");
     const manifest = build.steps.find((step) => step.run?.includes("publish.mjs manifest"));
     assert.match(manifest.if, /internal/);
