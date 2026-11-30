@@ -5687,6 +5687,46 @@ data:
       gloss: last record; the testament a person of rank writes before Tseising or Rwising, burned after the rite and kept in copies
       built: [kwo, chou]
       field: Heaven, law and the order of things
+    - form: cheng wan
+      class: n
+      gloss: "credit; an entry in a ledger's favor, literally rising tally"
+      built: [cheng, wan]
+      field: "Heaven, law and the order of things"
+    - form: jong wan
+      class: n
+      gloss: "debit; an entry against a ledger, literally falling tally"
+      built: [jong, wan]
+      field: "Heaven, law and the order of things"
+    - form: kwolei mou
+      class: n
+      gloss: "ancestor tablet; the wooden tablet on a household shrine that is a dead person's address, literally ancestor wood"
+      built: [kwo, lei, mou]
+      field: "Heaven, law and the order of things"
+    - form: zhau mou
+      class: n
+      gloss: "classification tablet; the hardwood plaque that states a person's caste, clan, district and issuing seal, literally clan wood"
+      built: [zhau, mou]
+      field: "Heaven, law and the order of things"
+    - form: tei dou
+      class: n
+      gloss: "stroke; one line drawn with the brush, literally ink path"
+      built: [tei, dou]
+      field: "Needs and common things"
+    - form: bwi ta
+      class: n
+      gloss: "rice; the grain of the flooded terrace, literally white food"
+      built: [bwi, ta]
+      field: "Needs and common things"
+    - form: cheng wou
+      class: n
+      gloss: "tower; a watchtower of the wall, literally rising hall"
+      built: [cheng, wou]
+      field: "Needs and common things"
+    - form: dwo ja dou
+      class: n
+      gloss: "sigil; a sign of sorcery carved into stone, literally sorcery blade path"
+      built: [dwo, ja, dou]
+      field: "Heaven, law and the order of things"
   icon: icon-speaking
   templatePriority: null
   packFolder: language

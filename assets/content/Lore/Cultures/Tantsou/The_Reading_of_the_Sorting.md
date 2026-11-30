@@ -32,294 +32,458 @@ The reading is the public copy of the cosmological treatises, made for the hall.
 
 : The Reading of the Sorting {#reading-sorting}
 
-::: {.verse form=recitation lang=en}
+::: {.verse form=recitation lang=en work=reading-sorting}
 [The reader:]{.speaker}/
-Hear the reading, in the hall of the audit,/
-on the first day of Jwiyou, with the brazier lit./
-The seal is on the table. The old ledger is closed and tied./
-The new one lies beside it, and no stroke is on it./
-Before it is opened, the reading is read,/
-so that nobody in this hall begins the year/
-without knowing what the year is for.
+Listen. In the hall of accounts, as Jwiyou begins, the fire rises./
+The seal is on the table. The old ledger is closed./
+The new ledger has no ink on it./
+The new ledger unopened, the Sorting is told./
+Each person knows the year, and begins the year.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-Before the first distinction, nothing was one thing,/
-and nothing was another./
-Water was not wet, for nothing was dry to tell it by./
-Fire was not hot, for nothing was cold./
-There was no above and no below, no inside and no out,/
-no before and no after, no near and no far./
-It was not dark. Dark is a thing, and there were no things./
-It was not empty. Empty is a bowl with nothing in it,/
-and there was no bowl./
-That is the Hwenlei, the Unclassified./
-It is not a place you could have walked to./
-It is what you would be, if nobody had sorted you.
+When no rank was made, there was no one and no two./
+Fire had no warmth. Nothing froze./
+No heaven, no earth./
+No shadow. A shadow has a rank./
+That is the Hwenlei./
+There is no place to walk to it./
+A person whose rank is not made is the Hwenlei.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-Then the stroke./
-No hand made it, and no brush, and no wish./
-The stroke itself, from the top to the bottom, once:/
-this side, and that side./
-That is Tanzho, the First Classifier./
-He is not petitioned. He is not fed./
-No paper goes up to him and no answer comes down./
-His room is empty but for one mark on the far wall,/
-and the Son of Heaven alone goes in, and nobody asks him what he does there./
-Where the stroke fell, above was above and below was below./
-That was the first entry./
-Every entry since is a copy of it:/
-the clerk's stroke on the return, the boundary-stone in the field,/
-the line of the terrace wall, the seal on the tablet at your belt.
+One stroke./
+No hand made it. No person made it./
+One stroke: heaven, and earth./
+That is Tanzho, the first maker of ranks./
+No record comes to him. No food is given him./
+On the wall of Tanzho's hall there is one stroke./
+The Son of Heaven goes in, one alone. No one looks./
+Where the stroke fell, heaven was heaven, and earth was earth./
+That is the first record./
+Each record is the first record:/
+the official's stroke, the terrace wall, the seal on the clan tablet.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-After above and below, the second distinction:/
-the bright and the dark, Leng and Ha, and the line between them./
-Day was given the bright, and night the dark,/
-and neither was given the whole of the year./
-After the bright and the dark, the third distinction:/
-the five that every made thing is made of./
-Hear the five.
+Second: bright, and shadow./
+Third: the five. Hear the five.
 
-Air was entered: what moves, and is not seen./
-It was given the wind for a road and the breath for a house./
-Fire was entered: what turns one thing into another./
-It was given the hearth and the forge, and the road up out of the brazier./
-Earth was entered: what stays where it is put./
-It was given the terrace, the dike and the grave./
-Metal was entered: what cuts one thing from the next./
-It was given the blade, the boundary and the court in the Month of Metal./
-Water was entered: what carries a thing from here to there./
-It was given the river, the rain and the barges on the river./
-Five strokes. Five entries. The world can be built.
+Air is entered. It goes, and is not seen./
+The wind is its road, the breath its house./
+Fire is entered. It takes old wood and gives smoke./
+The hearth, the iron fire, the road that rises./
+Earth is entered. Where it is put, it stands./
+The terrace, the river wall, the house of the dead./
+Metal is entered: the blade, the wall, the court of the Month of Metal./
+Water is entered. It carries, and it goes./
+The river, the rain, the barges./
+Five strokes, five records. The world is made.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-After the five, the kinds./
-Rice was entered as rice, and it comes up rice./
-Bamboo was entered as bamboo, and the carp as a fish of Water,/
-the horse as Earth, the hawk as Air,/
-and the serpent that bites as Water and Metal both./
-Every kind was given a pattern, and the pattern breeds true,/
-and the Bureau of Creation keeps the pattern on its shelf/
-and needs to do no more than dust it./
-A few commissions are still open on that desk./
-They are not read in this hall.
+After the five, the groups./
+Rice is entered as rice. The rice comes up./
+The horse, earth. The bird, air. The serpent, water and metal./
+Each group has its own record./
+The Bureau of Creation holds the record./
+A few records are open. The hall of accounts does not say them.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-After the kinds, the persons:/
-the ones who were given a ledger,/
-who can move a thing out of its place, and so can keep it in place,/
-who can be credited, and can owe./
-To the persons the Sorting gave eight places, and no ninth./
+Persons: those who have an account./
+They have credits, and they have debits./
+Persons have eight ranks. There is no ninth rank./
 Hear the eight.
 
-The Sons of the Dragon, to hold the post and the provinces./
-The Wandwo, to carry the great petitions, and to be kept as a seal is kept./
-The Wohou, to enforce, as the Minister of Storms enforces./
-The Tanchei, to read and to keep, as the Jade Sovereign keeps./
-The Tsaihwo, to make the thing, and to stand on the wall./
-The Nouwen, to feed the empire out of the terraces./
-The Shwonong, to carry what others have made, and to be counted carrying it./
-The Nwitsou, at the floor, so that the floor is known./
-Eight places. Every person stands in one./
-The stranger in the street stands in none,/
-and he is placed low, and given tea, until a bureau says otherwise.
+The Zhazho, holding the lands./
+The Wandwo, carrying the records of heaven. They are a seal./
+The Wohou, holding the law./
+The Tanchei, saying the record and keeping the record./
+The Tsaihwo, making, and standing on the wall./
+The Nouwen, giving food from the terraces./
+The Shwonong, carrying, and entered in the count./
+The Nwitsou are the floor. The floor is known./
+Eight ranks. Each person stands in one rank./
+The stranger has no rank./
+He sits on the floor, and he has a drink./
+A bureau speaks, and he has a rank.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-Then the work wanted workers, and the workers were appointed./
-Nobody was born to it. Every one of them was posted./
-The Jade Sovereign was given the Master Registry,/
-every classified thing in one index,/
-and she has not looked up from it since./
-The Minister of Storms was given the rain to allot by districts,/
-the lightning to strike where it is ordered,/
-and the thunder, which is the sound of a ruling./
-The Keeper of the Jade Seal was given the night,/
-the hours when a line grows thin,/
-and a lantern in one hand and the sealed dispatches in the other./
-The Five Lords were given the five, one each,/
-and the bureaus were staffed beneath them, office by office,/
-the Court of the Dead and the Bureau of Night Counsel,/
-the Bureau of Transformation that takes your paper up in smoke,/
-the Bureau of Passage that keeps the roads, and the rest./
-If you write to the wrong one,/
-the clerk will cross out the address and write the right one,/
-and send it on, and it will be late./
-That is not cruelty. That is the Sorting.
+The bureaus of heaven want officials. Each official of heaven is posted./
+The Jade Sovereign holds the Master Registry./
+She looks at the record. Her head does not rise./
+The Minister of Storms gives rain to each place,/
+and sets down the lightning. The thunder is the voice of the law./
+The Five Lords each hold one./
+The Court of the Dead, the Dream Bureau,/
+the Fire Bureau, which makes records into smoke,/
+the Journey Bureau, which holds the roads./
+A record that does not find its bureau: an official sets the bureau, and the record goes on./
+There is no wrath in it. It is rank.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-And the earth wanted an administrator./
-Six thousand nine hundred and fifty-eight years ago,/
-every body in heaven stood in its place at once,/
-every element sorted, every bureau staffed, every boundary drawn,/
-and the business of heaven was opened./
-That was the Great Convergence, and every bureau files against it./
-On that day a mortal line was classified fit for the post,/
-and the first Son of Heaven was appointed./
-His filings went up into the keeping of heaven,/
-for no office on the earth was staffed yet to hold a copy./
-Do not ask the archive for them. They are in custody./
-An entry in custody is an entry./
-The appointment has been reviewed, and reviewed,/
-and passed from house to house when a house was found unfit,/
-and it has not once been left vacant./
-A line is not appointed because it is loved./
-It is appointed because the work must be done.
+The earth wants an official./
+Six thousand nine hundred and fifty-eight years ago/
+every star stood in its own rank,/
+the five had their ranks, every bureau had its officials, and the bureaus of heaven opened./
+It is the zero of every bureau./
+A lineage was set in rank: the first Son of Heaven./
+His records, heaven holds. There was no bureau on earth./
+A record heaven holds is a record./
+The Mandate is looked at, and looked at, and goes from house to house./
+In every year the Mandate has a lord./
+A lineage is set in rank without love. It holds the world.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-Now hear the hard part. No hall is spared it./
+Listen. Every hall hears it./
 The Sorting is not finished./
-The stroke divided, and the Unclassified was pushed to the edges,/
-and the edges were never closed./
-It is there at the margin of the map, where no surveyor has walked,/
-in the crack between two bureaus where neither will sign,/
-in the dream of the one who cannot tell his sleeping from his waking,/
-in the four of anything, the number that belongs to no domain./
-It does not come in like an army./
-It comes in like damp into a wall.
+The Hwenlei: its gate is not shut./
+It is in the place that has no record,/
+in the middle of two bureaus, where neither sets its seal,/
+in the dream of one who does not know he sleeps,/
+in the four, which has no rank./
+No army comes. Water comes into the wall.
 
-Five stand at the edges who refused the stroke./
-The treatises give their names and their titles./
-This hall does not./
-A name is a small entry,/
-and the scholars have not ruled, in all the years they have argued it,/
-whether to name them binds them or feeds them./
-Until they rule, the hall says: five,/
-and leaves the five unwritten.
+Five refused the stroke./
+The records of the scholars hold the five./
+The hall of accounts does not say them./
+The scholars do not know. The hall says "five," and sets down no ink for the five.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-Hear how it ends, if it ends./
-It does not burn. Fire is a thing, and the end is not a thing./
-It does not fall. Falling needs a below./
+The world ends. Listen./
+It does not burn. Fire has a rank./
+It does not fall. There is no ground./
 It goes back./
-First the boundary-stones lean, and nobody sets them straight./
-Then a man forgets which clan he is of, and is not ashamed./
-Then the Nouwen plants in the wrong month, and the rice comes up anyway, and nobody remarks it./
-Then the river forgets that it runs to the sea,/
-and the night forgets to hand the morning its dispatches,/
-and the five forget each other's edges./
-Then the ledger is not burned, and it is not lost./
-It goes blank./
-The ink goes back into the water it was ground in,/
-and the water is not wet, for nothing is dry to tell it by.
+First the field walls fall, and no one sets them up./
+A person forgets his own clan./
+The Nouwen set down the rice in no month, the rice comes up, and no one looks./
+The river forgets the sea./
+The shadow does not give the dawn its records./
+The five forget the five./
+The ledger does not burn, and it is not lost./
+It has no ink./
+The ink goes back into water./
+Fire has no warmth. Nothing freezes.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-Every twenty-seven years the work of heaven is filed and closed:/
-nine years ascending, when new filings are opened,/
-nine years in balance, when the bureaus run without arrears,/
-nine years descending, when the old filings lapse/
-and the clerks of heaven are tired, and the lines are thin./
-This is the twentieth year of the two hundred and fifty-eighth Generation,/
-the year of the Golden Dragon, in the descending nine./
-The reader does not hide it. It is on the calendar on the wall./
-Seven years are left of this Generation./
-Then the first year comes again, and the filing is opened again./
-Two hundred and fifty-eight times it has been opened./
-It has not once failed to open./
-That is not a promise. Heaven makes no promises./
-Heaven makes appointments, and the appointed come to work.
+Every twenty-seven years the record of heaven is closed./
+Nine years rising: new records open./
+Nine years in balance: the bureaus have no debit./
+Nine years falling. The records are old. The officials are old./
+The two hundred and fifty-eighth, the twentieth year,/
+the year of the Golden Dragon, in the falling nine./
+The Tanchei does not hide it. The wall has the record./
+Seven years remain. The first year comes, and the record opens./
+Two hundred and fifty-eight times it has opened./
+Heaven says nothing. Heaven sets ranks. The ranked come.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-The year was sorted as the world was sorted,/
-into twelve offices, and no month does another's work./
+The year has twelve months. Each month has its own rank./
 Hear the twelve.
 
-The Month of Festivals was given the opening:/
-the old accounts settled, the new ledger opened, and this reading./
-The Month of Wood was given the planting,/
-and the seed entered with the bureau that keeps its pattern./
-The Month of Fire was given the spent paper to burn,/
-the denied petition and the lapsed contract, and the forge to bless./
-The Month of Balance was given the middle of the year,/
-when heaven reviews its bureaus and no office may hold more than its share./
-The Month of Earth was given the mending:/
-the road, the wall, the granary and the dike./
-The Month of Metal was given the line drawn hard:/
-the court, the inspection and the caste roll./
-The Month of Water was given what moves:/
-the caravan, the barge, the rain and the traveller's petition./
-The Month of Winds was given the dispatches,/
-heaven's directives coming down, and the omens read./
-The Month of the Moon was given the long night,/
-the lanterns on the terraces, and the line kept where it thins./
-The Month of Winter was given the drawing in,/
-the stores counted and the offerings made ready./
-The Month of Snow was given the dead,/
-the account read before the shrine and the spirit money burned./
-The Month of Frost was given the closing:/
-every filing finished or withdrawn, and the house made clean./
-Twelve months, and no thirteenth./
-A month that does another month's work/
-has filed in the wrong office.
+The Month of Festivals: the old ledger closed, the new ledger opened, the Sorting told./
+The Month of Wood: the field opened./
+The Month of Fire: the old ledgers burned, and the iron fire./
+The Month of Balance: the middle of the year. Heaven looks at the bureaus./
+The Month of Earth: roads made, walls made, river walls made./
+The Month of Metal: the court, and the record of the Caste Laws./
+The Month of Water: horses, barges, rain, and the traveler's record./
+The Month of Winds: the records of heaven come down./
+The Month of the Moon: the lamps on the terraces, and the lineage held./
+The Month of Winter: the food counted./
+The Month of Snow: the dead, the hearth account said, the baskets burned./
+The Month of Frost: every record closed./
+Twelve months. There is no thirteenth./
+A month that does not stand in its own rank is chaos.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-So hear what the year is for./
-The Sorting is not finished, and so it is ours to finish,/
-a stroke at a time, and none of us will see the end of it./
-Sweep the shrine, and set the rice before the tablets before you eat./
-Do Leichei in the yard at first light, and set the body in its order./
-Mend the dike in the Month of Earth, though the river is low and the sun is on your back./
-Write to the right bureau./
-Keep the death-days. Keep the caste your tablet gives you./
-Pay what you owe, in the year you owe it, and do not hide a debt,/
-for the account stands whether or not you admit it./
-Each of these is a stroke, from the top to the bottom, once:/
-this side, and that side./
-Each of these is the first entry, copied out again./
-Do them badly, and the damp comes in./
-Do them well, and the wall stands one more year,/
-and that is all a wall has ever done.
+Listen./
+The Sorting is not finished. Each person sorts./
+One stroke, and one stroke. The world is not finished./
+Give the dawn rice to the ancestors. The ancestors eat, and the house eats./
+At dawn, Leichei: set yourself in your rank./
+In the Month of Earth, make the river wall./
+Carry the record to the record's bureau./
+Keep the death festivals. Hold the rank of your clan tablet./
+Give the debit in the year it falls due. Do not hide a debit./
+The account stands./
+Each of these is one stroke: heaven, and earth./
+Each is the first record./
+Not done, and water comes into the wall./
+Done, and the wall stands one year.
 
 [The hall:]{.speaker}/
 It is entered.
 
 [The reader:]{.speaker}/
-The reading is read./
-The old ledger goes to the brazier, and up./
-The new one is opened, here, before you,/
-and the first stroke on it is the Dragon's stroke:/
-this side, and that side.
+The Sorting is told./
+The old ledger burns, and rises./
+The new ledger is opened. The first stroke is the Dragon's stroke:/
+heaven, and earth.
 
-[The reader dips the brush, draws one stroke down the first leaf of the new ledger, top to bottom, and lifts the brush clear.]{.direction}
+[The reader carries the ink, sets one stroke on the new ledger, and raises the hand.]{.direction}
 
 [The hall:]{.speaker}/
 It is entered.
+:::
+
+::: {.verse form=recitation lang=tant enc=tanttengchouenc work=reading-sorting}
+[tan chei.]{.speaker}/
+ten‼ wan wou, jwi you chau, ho cheng./
+zhau kin gan dei. kwo wan chou seng./
+shwi wan chou tei mong kai./
+shwi wan chou mong ka, chwo shau ya./
+tsi tsi nong nye tsing, nye chau.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+chwo mong shau, mong tsi, mong len./
+ho jin mong kai. mong chyau./
+mong teng, mong tou./
+mong ha. ha, chwo kai./
+hwenlei dei./
+twen chai mong kai./
+chwo mong shau nong, hwenlei dei.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+tsi tei dou./
+hwo mong shau. nong mong shau./
+tsi tei dou, teng, tou./
+tan zho dei, chwotsi chwo shau nong./
+chou mong nau. ta mong zhan./
+tan zho wou zheng, tsi tei dou dei./
+teng zhei, tsi nong, rou. mong nong hing./
+tei dou jong, teng teng dei, tou tou dei./
+chwotsi chou dei./
+tsi tsi chou, chwotsi chou dei,/
+gwi tei dou, chai nou zheng, zhau mou zhau kin.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+chwolen, leng, ha./
+chwotau, chi. chi ten‼
+
+tenglei chou ra. rou, mong hing./
+weng dou, lei zhong./
+ho chou ra. kwo mou dwi, ho yan zhan./
+ken, tui ho, cheng dou./
+tou chou ra. ra, gye./
+chai nou, shou zheng, sing zhong./
+jing chou ra. ja, zheng, jing you wou./
+shou chou ra. hai, rou./
+shou, yan shou, haimou./
+chi tei dou, chi chou. teng tou shau.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+chi, tsou./
+bwi ta, bwi ta chou ra. bwi ta cheng./
+mai, tou. zhai, tenglei. sou, shou, jing./
+tsi tsi tsou, tsei chou kai./
+tsai sei chou gwin./
+bo chou ka. wan wou mong ya.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+nong, wan kai nong./
+cheng wan kai, jong wan kai./
+nong mo chwo kai. chwo jen mong kai./
+mo ten‼
+
+zha zho, chai gwin./
+wan dwo, teng chou hai. zhau kin dei./
+wo hou, lou gwin./
+tan chei, chou ya, chou gwin./
+tsai hwo, shau, zheng gye./
+nou wen, chai nou ta zhan./
+shwo nong, hai, wan ra./
+nwi tsou, tong dei. tong tsing./
+mo chwo. tsi tsi nong tsi chwo gye./
+mong chou nong chwo mong kai./
+tong den, sa kai./
+sei ya, chwo kai.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+teng sei gwi yei. tsi tsi teng gwi ra./
+wei zhwo, dau chou lei gwin./
+chou hing. hau mong cheng./
+rau gwi, tsi tsi chai yan shou zhan,/
+la ra. rau, lou yong dei./
+chi zhwo, tsi tsi tsi kai./
+sing wou, mei sei,/
+ho sei, chou ho yan shau,/
+dou sei, dou gwin./
+sei mong zhing chou, gwi sei ra, chou rou./
+hotsen mong kai. chwo dei.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+tou gwi yei./
+jou keng jen gou chi wai mo kwo nye,/
+zhi tsi tsi tsei chwo gye,/
+chi chwo kai, sei tsi tsi gwi kai, teng sei ka./
+tsi tsi sei, mong wan dei./
+zhau dou chwo ra. chwotsi teng zhei./
+chou, teng gwin. tou sei mong kai./
+teng gwin chou, chou dei./
+tengwo hing, hing, zhau, zhau rou./
+tengwo, nye tsi tsi zhwo kai./
+zhau dou chwo ra, hin mong. teng tou gwin.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+ten‼ tsi tsi wou ten./
+chwo shau mong lwen./
+hwenlei, sen mong seng./
+chou mong kai chai,/
+len sei wen, tsi tsi mong zhau kin ra,/
+min mong tsing nong mei,/
+fei, chwo mong kai./
+wo tsou mong nau. zheng shou nau.
+
+chi nong tei dou mong yei ya./
+chei chou chi kai./
+wan wou mong ya./
+chei mong tsing. wan wou «chi.» ya, chi tei mong ra.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+teng tou lwen. ten‼/
+mong ho tsyau. ho chwo kai./
+mong jong. mong tou./
+kwo chai nau./
+chwotsi, nou zheng jong, mong nong ra./
+nong tsei zhau kwo chou shin./
+nou wen mong you bwi ta ra, bwi ta cheng, mong nong hing./
+shou wong kwo chou shin./
+ha, leng chou mong zhan./
+chi chi kwo chou shin./
+wan chou mong ho tsyau, mong shin./
+tei mong kai./
+tei, shou kwo chai nau./
+ho jin mong kai. mong chyau.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+tsi tsi lenwai tai nye, teng chou seng./
+jen nye cheng, shwi chou ka./
+jen nye hou, sei jong wan mong kai./
+jen nye jong. chou kwo dei. gwi kwo dei./
+chwo len gou chi wai mo, chwo lenwai nye,/
+jing zho nye, jong jen./
+tan chei mong ha ra. zheng chou kai./
+tai nye dei. chwotsi nye nau, chou ka./
+len gou chi wai mo ka lwen./
+teng mong ya. teng chwo ra. chwo nong nau.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+nye, wai len you. tsi tsi you tsei chwo kai./
+wai len ten‼
+
+jwi you, kwo wan chou seng, shwi wan chou ka, chwo shau ya./
+mou you, nou ka./
+ho you, kwo wan chou ho tsyau, tui ho./
+hou you, nye wen. teng sei hing./
+tou you, dou shau, zheng shau, shou zheng shau./
+jing you, wou, zhaulou chou./
+shou you, mai, haimou, yan shou, dou nong chou./
+weng you, teng chou jong./
+you jwi, chai nou lengho, zhau dou gwin./
+chyau you, ta wan tsyau./
+zhen you, sing nong, ken wan ya, mou ban ho tsyau./
+chwen you, tsi tsi chou seng./
+wai len you. chwo wai tau mong kai./
+you, tsei chwo mong gye, hwen dei.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+ten‼/
+chwo shau mong lwen. tsi tsi nong chwo shau./
+tsi tei dou, tsi tei dou. teng tou mong lwen./
+leng bwi ta kwolei zhan‼ kwolei sho, zhau sho‼/
+leng leichei, tsei chwo ra‼/
+tou you shou zheng shau‼/
+chou sei, chou hai‼/
+sing jwi gwin‼ zhau mou chwo gwin‼/
+jong wan zhan nye, jong wan zhan‼ jong wan mong ha ra‼/
+wan gye./
+tsi tsi, tsi tei dou. teng, tou./
+tsi tsi, chwotsi chou./
+mong tsyau, zheng shou nau./
+tsyau, zheng tsi nye gye.
+
+[wou.]{.speaker}/
+chou ra lwen.
+
+[tan chei.]{.speaker}/
+chwo shau ya lwen./
+kwo wan chou ho tsyau, cheng./
+shwi wan chou ka. chwotsi tei dou, zho tei dou dei./
+teng, tou.
+
+[tan chei tei hai, shwi wan chou tsi tei dou ra, hwo cheng.]{.direction}
+
+[wou.]{.speaker}/
+chou ra lwen.
 :::
 
 ## See Also

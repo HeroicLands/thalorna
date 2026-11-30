@@ -121,16 +121,28 @@ My lord, I ask one thing of you, and it is within your jurisdiction, and you may
 
 I have written this in my own hand. I have read it back nine times. It is correct.
 
-::: {.verse form=kwo-chou lang=en}
-I held a gate once, in the snow, on the head of the pass,/
-and nothing came through it that I had not let in./
-The gate is the matter. The gate was the only matter./
-My lord gave me another gate, and this is the gate:/
-a shelf in a terrace house, at dawn, with rice on it./
-I cannot open it. I cannot hold it shut./
-I stand in it./
-Ministry, here is my account, and here is the question./
-Weigh them. I have weighed them myself, and I am done.
+::: {.verse form=kwo-chou lang=en work=last-record}
+In a year long gone I held the gate at the snowy head of the mountain road,/
+and through the gate I did not open not one person came./
+The gate is the account. The gate is the one account./
+My lord gave me a new gate:/
+an ancestors' table in a terrace house, with the dawn rice on it./
+I do not open it. I do not hold it shut./
+I stand in the gate./
+Ministry of Final Account, I give you the account, I give you the gate./
+Reckon it. The reckoning is done, and the last record is ended.
+:::
+
+::: {.verse form=kwo-chou lang=tant enc=tanttengchouenc work=last-record}
+kwo nye, zhen chai dou hau sen gwin,/
+mong ka sen, tsi nong mong nau./
+sen wan dei. sen tsi wan dei./
+zhwo shwi sen zhan,/
+chai nou zhong kwolei gan, leng bwi ta kai./
+mong ka, mong seng gwin./
+sen gye./
+wan sou zhwo, wan zhan, sen zhan./
+wan tsyau‼ wan tsyau lwen, kwo chou lwen.
 :::
 
 ## See Also
