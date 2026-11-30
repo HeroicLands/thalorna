@@ -10064,6 +10064,7 @@ data:
     - {name: Silkara, tongue: vylari, built: [silkar-, -a]}
     - {name: Kermandar, tongue: vylari, built: [kerm-, -andar]}
     - {name: Holthorgila, tongue: vylari, built: [hol-, thorgila]}
+    - {name: Ólvenia, tongue: vylari}
     - {name: Bruthekara, tongue: vylari, built: ["bruthek-", "-ara"], gloss: bridge town}
     - {name: Venthelara, tongue: vylari, built: ["venthel-", "-ara"], gloss: laurel town}
     - {name: Linthimara, tongue: vylari, built: ["linthim-", "-ara"], gloss: spring town}

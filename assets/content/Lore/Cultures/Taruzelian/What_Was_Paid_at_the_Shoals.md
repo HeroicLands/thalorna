@@ -29,7 +29,7 @@ Every hall sings the same account and its own dead. The catalog of the small boa
 
 : What Was Paid at the Shoals {#song}
 
-::: {.verse form=song lang=en}
+::: {.verse form=song lang=en work=song}
 [The leader:]{.speaker}/
 Turn the lamp to the wall, so the wall can read./
 Turn the lamp to the sheet, so the sheet can see who is here./
@@ -255,6 +255,234 @@ The account is open.
 
 [The hall:]{.speaker}/
 The account is open. Write it down.
+:::
+
+::: {.verse form=song lang=taru work=song}
+[tu dirabum]{.speaker}/
+badalam hamuru salillu so bashuru qamzu, so zam bashuru qamzu qash nesham jiramam‼/
+badalam hamuru salillu so baziru helaran, so zam baziru helaran qash nesham, shirum buram shiu‼/
+shia buram tu rusakush mi zabiru, qattiran, ki shia buram tu hamilu, nizu qaduram tulmu./
+shia buram tu jakudu, ki baziru be tulmu tu jakudu, ki jiramush be dalmu tu jakudu./
+nesham jiramam ji bash, birum, nizir bash qash nesham jiramam‼ birum baz mi nizim, jiramam ji bash‼
+
+[tu bashuru selku bibudan]{.speaker}/
+nizum bash banilam kadumu so qullanu, nizu hiziram zu yez so nizum bash mi bash baz rusakush mi zabiru.
+
+[tu dirabum]{.speaker}/
+ju buram merazush yez sik mi tu merazar. ju buram tu bashimush./
+zu birum be ju mani qamzu nadiram, tu bashimush qatam be./
+nizir bash helaram nizu be bashirun mi vezaku, ki vezaku yutalam,/
+ki padiram nizu be hadiru mi besiku, ki merazam nukalush, birum bash mi taruzel./
+birum bash mi taruzel nesham jiramam nizu, ki birum bash mi taruzel nazulam./
+merazam nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+nizir bash yadukam bazzu vub, ki nizir bash yadukam ji bash be bashirun bibudan,/
+dabiru bibudan, so birum, nizir bash kadulam zu yez, be dabiru be mani, nizum bash gadiram so zabuzu mi ji bash,/
+vezaku, so birum, vezaku zu laziru kalurukam nizir bash be hadiru,/
+yutalush qatan, so birum, nizir bash kudumam ral, kadulam zu kamulu so zam dagiram,/
+maziru mi birum, be gatitush mi yamuzel, dazilu mi nizum bash basharam nizu./
+bazzu vub. kubasam ji bash be kamulu‼ dabiru bibudan, vezaku, yutalush qatan, maziru mi birum./
+merazam ji bash‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam ji bash‼
+
+[tu dirabum]{.speaker}/
+so bazzu zem tu besiku nazulam so tamzir,/
+ki so bazzu vub nizu zu kudumam ral nizu qel,/
+zam gadirum mi qullanu radum geniram qiziru nabzu mi nizu so gadirush, nizu zu buram gadirush mi nizu,/
+zam bashuru mi sazumum radum geniram bashil mi nizu so pashinu, nizu zu buram pashinu,/
+zam tu baziru helaran be hadiru jiramam zabuzu, ki tu besiku qash nesham jiramam ji jiramush,/
+ki zam nabzu, nizir bash merazam tu baziru helaran, qaduram be besiku qamzu ki nukalam nizir bash zamulu.
+
+jakudu mi taruzi nazulam, jakudu mi gadirush ki jakudu mi mardum, kadulam qipiru,/
+tu jakudu bibudan, bashirun mi jakudu be yamuzel basharam ji bash so gadirush,/
+zu birum jiramam, nizu kudumam, so laziru bashirun mi jakudu baduram./
+jakudu khidizan mi bashil nazulam, ki zabiru be tarmu ji bash/
+mi kamalum mi zabiru, nizir bash zu laziru kamalam ji, ki kamalam nizu mi qipiru mi dabiru./
+jakudu khidizan mi besiku nazulam, ki tadirum sadilam be tulmu sadilu bibudan/
+qamir be bamar, zim nabzu zu qash sharram, zu zir nizir gattam birum be bashuru mi nizash ki qumilu./
+nabzu mi dabaru khidizan nazulam, nizir bash zu laziru buram be mani,/
+nizir bash buram bazilan be qamzu mi jakudu be namulu yez sik, ki gadiram be hamulu lel sik./
+zu birum radum gadiram be qamzu birum ur. zu birum qazirukam tu qalamush./
+birum bash qazirukam tu saliru./
+merazam nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+nizir bash hadiram be tamzir be hamilu namiram, tu jakudu mi qullanu,/
+tu jakudu kaduman vish bash be mani mi hamilu namiram, daluran be saliru, zam ji bash buram kaduman./
+nizir bash yazurukam saliru qaliran so dalmu, ki saliru be tamzir zu buram qaliran so dalmu./
+nizir bash kudumam, kadulam lamirush, ki tamzir zu nadiram mi nizir bash./
+qadiru khidizan geniram tu yez sik be sinnush, ki nizu qaturam, ki tu lel sik gattam nizu be darmu./
+tu visizush nazulam mi dalmu tu zem sik, ki nizu namalam qel neshush baliru bibudan./
+nizum bash kudumam mi tazilush mi saliru, nizir bash zu qazirukam ji bash,/
+nizum bash kudumam be qamzu ral hitusu, zu birum jiramam ji bash so nizir bash,/
+nizum bash gashuram nizir bash, qel dagiram baliru kudumam be qamzu ral baliru baz be dabaru khidizan,/
+mi nazulush bash yez, be hamulu yez, ki be namulu, ki be hamulu lel sik./
+be hamulu darmu lel sik zu yez mi nizir bash buram be tulmu mani qatan lazi,/
+zu zir birum mi taruzel buram be tulmu nizu./
+dirabum mi yamuzu mi nizir bash buram nabiran. nizum bash zu qazirukam nukalush mi nizir. nizum bash zu naziram nizu./
+merazam nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+lazi tu merazush mi birum nabiran, qel dagiram nizu buram be ju bashuru selku bibudan./
+bashuru selku bibudan bash yez kadulam merazush mi nizash. ju buram mi nizum bash.
+
+shabaru hitusuni, nabzu mi bashil mi besiku qamzu mi nashur,/
+nizir nazulam so tamzir be jakudu khidizan mi nizash, ki qipiru mi dabiru be tarmu nizu,/
+ki padiram nizu be selku so sharru mi jakudu, ji buram qaliran vish ral yet,/
+ki nizir buram be dalmu nizu, qel laziru nizu tazurukam, ki jakudu khidizan mi nizir ki nizir./
+jakudu khidizan mi nizir buram tu tazuru lel sik. tazuru yez sik mi nizir qaduram be besiku qamzu./
+shabaru hitusuni. merazam nizir‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizir‼
+
+[tu dirabum]{.speaker}/
+tirmana zadduni, nidru, nizir nidru temadam rusakush mi bashil be besiku qamzu mi sashur,/
+nizir nidru sharram jakudu khidizan mi besiku ki tadirum yet ki lel so hamuru maziru,/
+zam nabzu, nizir kadulam tu jakudu khidizan, saluram bamar gashirukan, ki zu qash sharram nizu,/
+ki sharram nizu ral, kadulam tadirum fom, ki nazulam be selku ral so zam tadirum baz,/
+ki be hamulu tarmu birum nashumam nizir nidru, ki sharru be kamulu mi nizir nidru qatan lazi./
+tirmana zadduni. merazam nizir nidru‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizir nidru‼
+
+[tu dirabum]{.speaker}/
+gadarun, mi dabaru khidizan, mi taruzi bash, mani qamzu zu nukalam nizu,/
+nizir kudumam so dalmu be tazilush raluman, sabku qamzu bashuru mi gadirum, kadulam qipiru be gabilu qaliran ki baziru dazilu mi qashir/
+ki zu laziru nesham jakudu so laziru tu hamulu, nizir hadiram be jakudu be nizu,/
+nizir nazulam be tulmu qamzu mi jakudu mi gadirush mi qullanu, ki qipiru be taniru mi nizash/
+qel dagiram shudarush mi taruzi bash mi nizir jiramam, nizir bash nazulam be tulmu bashuru qamzu so yutalush mi qullanu,/
+ki zu kudumam ral be tulmu nizu./
+taruzi bash mi nizir kudumam so dalmu so besiku qamzu so nizir be raniru mi yashilu paluru./
+zu birum qash jiramam so nizir bash shiqel jakudu. zu birum qash jiramam so nizir bash shiqel saliru./
+gadarun mi dabaru khidizan. merazam nizir‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizir‼
+
+[tu dirabum]{.speaker}/
+ki birum, ju bashuru selku bibudan zu kadulam nukalush mi nizir bash,/
+ki birum, nukalush mi nizir bash tazurukam so dalmu ki jakudu, ji bash tazurukam so dalmu,/
+ki birum, zu birum merazam nukalush mi nizir bash, zam zu birum nadiram so zam merazam ji bash,/
+zam birum bash nadiram, laziru so merazam buram, qel laziru nizum bash geniram tu gadirush./
+merazam ji bash‼ merazam, nizum bash zu kadulam ji bash‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+lazi tu merazush baz. lazi bazzu, birum yutalam nizu./
+qullanu yutalam. nizu nazulam so bashuru. nizu kadulam barimush qatan lazi. ji buram temadan./
+birum yutalam so taruzi pashinu mi jakudu, qullanu hamulam ji bash,/
+jakudu bash yez be pashinu mi nizu, be hushadu merazan, nizir bash helaram nizu laziru darmu,/
+ki birum merazam tu pashinu be merazar, ki tu merazar buram temadan./
+birum yutalam so tu telmush mi kadumu. birum yutalam so nizu qatan lazi. birum yutalam so nizu laziru bibudan./
+nizu sadilam be bashuru bibudan mi therkos, ki tu therkos sadilam shia ral nizu,/
+ki tu hadiru buram tu hadiru qel, ki tu bashurum buram bashurum zu qel./
+birum yutalam so jakudum, nizir bash yazimam bazunam be dalmu baziru mi yamuzu./
+nizir bash kadulam barum lazi, ki qipiru bibudan be besiku qamzu bash yez, ki bashuru mi sazumum kalurukam nizir bash be selku so./
+merazam nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+ki so nizum bash, zatturush./
+baziru merazan ki helaru be tulmu nizu, nizu jiramam, birum zu yazurukam nizim lazi./
+ki so nizum bash, qaduru lumiz mi zabiru saliman. qaduru lumiz khidizan./
+kubasam nizu ki nizum, birum, nizir bash kadulam nizu qatan lazi, birum, nizir bash zu laziru yutalam nizu‼/
+hushadu yez so dabiru bibudan. hushadu yez so vezaku./
+hushadu yez so yutalush qatan. hushadu yez so maziru mi birum./
+hushadu baz buram so belginu so bashuru, ki tu belginu so bashuru buram tazilush qaluran./
+hushadu vub. kubasam ji bash be kamulu‼ dabiru bibudan, vezaku, yutalush qatan, maziru mi birum./
+merazam nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+laza nizir bash jiramam, birum besh mi nizum bash fusanam kadumu, ki nizum bash zu fusanam nizu./
+laza nizir bash jiramam, birum besh mi nizum bash geniram hitusam, ki nizum bash zu geniram hitusam./
+laza nizir bash jiramam, jakudum, nizir bazunam be yamuzu, buram genirum be mani,/
+ki tu mani buram qamulan, ki jakudum besh jiramam, hiz, genirum be mani./
+laza nizir bash hiziram so birum besh mi nizum bash bashirul be hadiru bibudan, ki yutalush qatan, khidizan,/
+qadar so zam nabikam, ki zu qadar so zam kudumam so ju bashuru selku bibudan, ki birum besh mi nizum bash geniram nizu./
+zu hiziram gashirush so birum, nizir bash geniram nizu‼ nizir bash kadulam qiziru. merazam nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+so bazzu zem fusanush badiram temadan be ju mani qamzu,/
+ki zu bazzu vub sik buram,/
+birum yutalam nizu, ki tu birum, nizir yutalam, ki tu birum, nizir geniram tu yutalush, pushutam be nizu,/
+birum mushiram nizu, ki tu birum, nizir mushiram, merazam, nizir mushiram nizu,/
+ur tu fusanum nabiram, ki taruzi mi nizir rumukam nizir./
+zu birum yutalam so nizum bash. merazam nizu‼/
+nizum bash zu mushiram. merazam nizu‼/
+ki birum, nizir bash fusanam nizu, buram nabikan. nizir bash buram be paluru bibudan be namulu lazi, mi qamzu so yamuzel./
+nizum bash qash maziram mazirush mi nizir bash mi shiu.
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+nizir bash jiramam, nizum bash zu laziru jiramam jiramush gashirukan. nizum bash jiramam zabuzu, ki nizim buram zabuzan./
+zabuzan mi tu therkos. zabuzan mi gadirum mi qullanu. zabuzan mi yutalush, nizu nazulam so qullanun./
+nizir bash jiramam, nizum bash zu yadukam so nizim bazzu, nizim maziram nizu. nizim maziram nizu mi nizash./
+maziram nizir bash‼ nizir bash zu jiramam jiramush gashirukan. ju buram gashirukan vish bash./
+nizir bash bashimam, ki nizum bash zu niburam nizu,/
+zam nabzu zu niburam so zamulu mi nizash be hamulu tarmu mi gadirush./
+nizum bash zu sadilam. nizum bash zu saluram. nizum bash zu kadulam paziru./
+nizum bash pushutam be tu bashimush. nizir bash qazirukam, nizum bash pushutam. nizir bash buram mardum./
+merazam ji ki qatan‼ merazam bazzu, nizum bash zu dagiram nizu‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+lazi pazirukam bashuru qamzu‼/
+qel laziru tu yez sik mi besikar nazulam so qashu mi qadiru be raniru nabanan,/
+nizir qattiram tu rasunush ki tadiram lel paz so tu mani, ki qatam tu baz be kadumar,/
+ki nizir jiramam so mani, kudulam nizu ral, qel laziru nizim yazimam baduram tu rasunush‼/
+tu mani zu laziru kudulam nizu ral. tu mani zu yazimam baduram tu rasunush./
+ju buram shikam besikar qatam besiku mi nizash, ki fusanam bazzu, birum zu laziru qalamam nizu./
+ju baziru helaran be bashuru qamzu buram lel paz mi nizum bash./
+tu qattirush buram be nizu. tu bazzu vub buram be nizu. tu merazush mi birum nabiran buram be nizu./
+nizum bash zu buram tu mani. nizum bash yazulam kudulam nizu ral./
+zu be namulu lazi. nizir bash buram be paluru bibudan be namulu lazi, ki tu mazirush buram lamuran./
+kir nizum bash qatam lel paz mi nizum bash be ji, hamuru salillu qash nesham jiramam nizu./
+nizum bash buram tu birum, nizir bash qatam tu kubasush. merazam ji‼
+
+[tu bashuru selku bibudan]{.speaker}/
+merazam nizu‼
+
+[tu dirabum]{.speaker}/
+badalam hamuru salillu mi bashuru qamzu‼ bashuru qamzu radum nesham jiramam qadar./
+badalam hamuru salillu so bashuru selku‼ bashuru selku nesham, shirum buram shiu‼/
+nizum bash buram qimar vish mi raniru bash baduran./
+qiziru mi nizum bash buram bamar vish mi raniru bash baduran./
+bissiram so nizir bash tu merazush‼ bissiram so nizir bash tu hushadu vub‼/
+bissiram so nizir bash tu bashimush, ki shikam nizim niburam nizu‼/
+ki qel laziru yez mi nizum bash nabiram be raniru bash, kudulam nukalush mi nizir so ju bashuru selku bibudan,/
+ki nizum bash padiram nizu be tu merazush, ki shudaram nizu rad gadarun‼/
+tu merazar buram zu temadan.
+
+[tu bashuru selku bibudan]{.speaker}/
+tu merazar buram zu temadan. merazam nizu‼
 :::
 
 ## See Also

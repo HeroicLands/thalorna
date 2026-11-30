@@ -6517,6 +6517,329 @@ data:
       "field": "Everyday speech"
       "gloss": "rain; fall as rain"
       "built": ["raniz-", "-am"]
+    - "form": "yushudam"
+      "class": "v"
+      "field": "Reckoning, credit and debt"
+      "gloss": "lends"
+      "built": ["yushud-", "-am"]
+    - "form": "rumukam"
+      "class": "v"
+      "field": "Reckoning, credit and debt"
+      "gloss": "stands for another; stands surety"
+      "built": ["rumuk-", "-am"]
+    - "form": "bashimam"
+      "class": "v"
+      "field": "The bargain and the word"
+      "gloss": "opens a price"
+      "built": ["bashim-", "-am"]
+    - "form": "pushutam"
+      "class": "v"
+      "field": "The bargain and the word"
+      "gloss": "clasps hands on a bargain"
+      "built": ["pushut-", "-am"]
+    - "form": "merazam"
+      "class": "v"
+      "field": "Reckoning, credit and debt"
+      "gloss": "enters in a book; writes down"
+      "built": ["meraz-", "-am"]
+    - "form": "kubasush"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a count; the reckoning kept of a thing"
+      "built": ["kubas-", "-ush"]
+    - "form": "kubasun"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a counting-room"
+      "built": ["kubas-", "-un"]
+    - "form": "merazar"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a ledger, a house's book: where its entries are kept"
+      "built": ["meraz-", "-ar"]
+    - "form": "jazirush"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "an answer"
+      "built": ["jazir-", "-ush"]
+    - "form": "zarutush"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "gain; profit taken"
+      "built": ["zarut-", "-ush"]
+    - "form": "tasirush"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "salt, what the salt-pan leaves behind"
+      "built": ["tasir-", "-ush"]
+    - "form": "tamirum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a healer, a physician"
+      "built": ["tamir-", "-um"]
+    - "form": "hizirum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a giver"
+      "built": ["hizir-", "-um"]
+    - "form": "ranuzum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "the Thunderer, one who thunders"
+      "built": ["ranuz-", "-um"]
+    - "form": "tazilush"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a road, a path walked"
+      "built": ["tazil-", "-ush"]
+    - "form": "tazilum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a walker; the Wayfarer"
+      "built": ["tazil-", "-um"]
+    - "form": "bashurum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a defender, a keeper of a place"
+      "built": ["bashur-", "-um"]
+    - "form": "dimar-"
+      "class": "stem"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a power the temples address"
+    - "form": "dimaru"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a god; one of the powers the temples address"
+      "built": ["dimar-", "-u"]
+    - "form": "yaduk-"
+      "class": "stem"
+      "field": "The bargain and the word"
+      "gloss": "to promise"
+    - "form": "yadukam"
+      "class": "v"
+      "field": "The bargain and the word"
+      "gloss": "promises; gives one's word for a thing to come"
+      "built": ["yaduk-", "-am"]
+    - "form": "yadukush"
+      "class": "n"
+      "field": "The bargain and the word"
+      "gloss": "a promise"
+      "built": ["yaduk-", "-ush"]
+    - "form": "bashuru mi dimaru"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a temple"
+      "built": ["bashuru", "mi", "dimaru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "gatum mi dimaru"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a priest or priestess; a servant of the god"
+      "built": ["gatum", "mi", "dimaru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "tamiru mi dimaru"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "an altar"
+      "built": ["tamiru", "mi", "dimaru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "raniru mi yashilu paluru"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "the harvest; the season the fruit comes in"
+      "built": ["raniru", "mi", "yashilu paluru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "saluru mi yashilu paluru"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "wine"
+      "built": ["saluru", "mi", "yashilu paluru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "besiku qamzu"
+      "class": "n"
+      "field": "Hull, tide and knot"
+      "gloss": "a quay; the harbor's built edge"
+      "built": ["besiku", "qamzu"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "baziru merazan"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a roll; a written roll read aloud"
+      "built": ["baziru", "merazan"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "nesham jiramam"
+      "class": "v"
+      "field": "Everyday speech"
+      "gloss": "reads aloud; reads what is written"
+      "built": ["nesham", "jiramam"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "kadumar"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a strongroom, where the gold is kept"
+      "built": ["kadum-", "-ar"]
+    - "form": "kusadush"
+      "class": "n"
+      "field": "Hull, tide and knot"
+      "gloss": "a carrying; the carriage of goods"
+      "built": ["kusad-", "-ush"]
+    - "form": "nazirush"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a question"
+      "built": ["nazir-", "-ush"]
+    - "form": "zabimam"
+      "class": "v"
+      "field": "Everyday speech"
+      "gloss": "boasts"
+      "built": ["zabim-", "-am"]
+    - "form": "khurutam"
+      "class": "v"
+      "field": "Law, oath and the Confederation"
+      "gloss": "weighs a dispute; judges between parties"
+      "built": ["khurut-", "-am"]
+    - "form": "gadirum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a fighter"
+      "built": ["gadir-", "-um"]
+    - "form": "helaran"
+      "class": "adj"
+      "field": "Law, oath and the Confederation"
+      "gloss": "pressed with marks; printed"
+      "built": ["helar-", "-an"]
+    - "form": "qullan-"
+      "class": "stem"
+      "field": "Law, oath and the Confederation"
+      "gloss": "to rule many lands from one seat"
+    - "form": "qullanu"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "an empire; a realm ruled from one seat"
+      "built": ["qullan-", "-u"]
+    - "form": "qaduru qatt"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a box"
+      "built": ["qaduru", "qatt"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "raniru nabanan"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "spring; the new season"
+      "built": ["raniru", "nabanan"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "qamzu mi qadiru"
+      "class": "n"
+      "field": "Hull, tide and knot"
+      "gloss": "a breakwater; the stone barrier of a harbor"
+      "built": ["qamzu", "mi", "qadiru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "hushadu merazan"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "script; written money issued against bullion"
+      "built": ["hushadu", "merazan"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "rusakush mi zabiru"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a chain"
+      "built": ["rusakush", "mi", "zabiru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "baziru helaran"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a printed sheet; a broadsheet"
+      "built": ["baziru", "helaran"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "geniram hitusam"
+      "class": "v"
+      "field": "Everyday speech"
+      "gloss": "steals; takes and hides"
+      "built": ["geniram", "hitusam"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "vezaku"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a guild; the standing of a chartered trade"
+      "built": ["vezak-", "-u"]
+    - "form": "zatturush"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a release; a discharge from service"
+      "built": ["zattur-", "-ush"]
+    - "form": "tadirum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "one who throws or shoots from a distance: an archer or slinger"
+      "built": ["tadir-", "-um"]
+    - "form": "shudarush"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a war song"
+      "built": ["shudar-", "-ush"]
+    - "form": "shudaram"
+      "class": "v"
+      "field": "Law, oath and the Confederation"
+      "gloss": "sings of a war"
+      "built": ["shudar-", "-am"]
+    - "form": "genirum"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a seizer; one who takes by force"
+      "built": ["genir-", "-um"]
+    - "form": "qattirush"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a break; a notch cut in a tally"
+      "built": ["qattir-", "-ush"]
+    - "form": "yutalush qatan"
+      "class": "n"
+      "field": "Reckoning, credit and debt"
+      "gloss": "a pension; a payment that continues"
+      "built": ["yutalush", "qatan"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "dabiru be mani"
+      "class": "n"
+      "field": "Hull, tide and knot"
+      "gloss": "an island"
+      "built": ["dabiru", "be", "mani"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "genirum be mani"
+      "class": "n"
+      "field": "Hull, tide and knot"
+      "gloss": "a pirate; a seizer at sea"
+      "built": ["genirum", "be", "mani"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "raniru saziran"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "winter; the cold season"
+      "built": ["raniru", "saziran"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "mani be dabiru"
+      "class": "n"
+      "field": "Hull, tide and knot"
+      "gloss": "a bay"
+      "built": ["mani", "be", "dabiru"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
+    - "form": "padirush"
+      "class": "n"
+      "field": "Everyday speech"
+      "gloss": "a burial; the laying of the dead in the tomb"
+      "built": ["padir-", "-ush"]
+    - "form": "qullanun"
+      "class": "n"
+      "field": "Law, oath and the Confederation"
+      "gloss": "a capital; the seat an empire is ruled from"
+      "built": ["qullan-", "-un"]
+    - "form": "geniram tu gadirush"
+      "class": "v"
+      "field": "Law, oath and the Confederation"
+      "gloss": "wins the war"
+      "built": ["geniram", "tu", "gadirush"]
+      "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
   icon: icon-speaking
   templatePriority: null
   packFolder: language
@@ -6717,6 +7040,8 @@ data:
     addresses: [lore-taruzelianclt, skill-taruzelilng, skill-merazanscrpt]
   tongues:
     - {tag: taruzeli, meaning: a Taruzeli name, language: skill-taruzelilng}
+    - tag: other:<tongue>
+      meaning: "a name in another tongue of the setting, as its speakers give it"
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
     - {name: Kadumuya Telmuni, tongue: taruzeli, built: [kadum-, -uya, telm-, -uni]}
@@ -6937,6 +7262,14 @@ data:
     - {name: Taruzelian, tongue: taruzeli}
     - {name: Qaturum, tongue: taruzeli, built: [qatur-, -um], gloss: the one that stops}
     - {name: The Hull-Gripper, tongue: translation}
+    - {name: Ólvenia, tongue: other:vylari}
+    - {name: Brazemas, tongue: other:vylari}
+    - {name: Pozeras, tongue: other:vylari}
+    - {name: Sélmoros, tongue: other:elavendri}
+    - {name: Therkos, tongue: other:vylari}
+    - {name: Helionis, tongue: other:helonic}
+    - {name: khelathi, tongue: other:khelathi}
+    - {name: bazhrámish, tongue: other:ashaian}
     - {name: Lumizel, tongue: taruzeli, built: [lumiz-, -el], gloss: the soft ground}
     - {name: Belginun, tongue: taruzeli, built: [belgin-, -un], gloss: where the boats put out}
     - {name: Kusadun, tongue: taruzeli, built: [kusad-, -un], gloss: where they carry}
