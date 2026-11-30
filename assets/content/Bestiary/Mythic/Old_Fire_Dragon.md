@@ -357,7 +357,7 @@ The ash plain runs to a horizon that glows a sullen red, and the air tastes of s
 
 # Dossier {#dossier}
 
-The Old Fire Dragon is a fire dragon more than a thousand years old: thirty-two feet from snout to rump, its wings nearly fifty feet across, a weight of eight thousand pounds, and a mind that has watched kingdoms rise and fall. It speaks human tongues and tongues dead for centuries, composes, bargains and threatens, and it remembers everything. Like every dragon it is mortal, a creature of the material world with a soul of a scale no human approaches, and its channeling floods the magic round it so that no mage's working holds near it. It is old enough to have seen [[lore-helionscnq|the Helionite war]], when the [Vilérian Republic]{.name data-type="affiliation/polity"} bought the dragons' help with the return of their bound dead, and the betrayal that followed, when the Republic refused the return and began the killing. It lives now in the forsaken wastes of [[place-xelemixbalrgn|Shelem Ish'bal]], at the southern end of [[place-kiichchik|Kì'ìch'chik]], a world away from [[place-vylariargn|Viléria]].
+The Old Fire Dragon is a fire dragon more than a thousand years old: thirty-two feet from snout to rump, its wings nearly fifty feet across, a weight of eight thousand pounds, and a mind that has watched kingdoms rise and fall. It speaks human tongues and tongues dead for centuries, composes and threatens, and it remembers everything. Like every dragon it is mortal, a creature of the material world with a soul of a scale no human approaches, and its channeling floods the magic round it so that no mage's working holds near it. It is old enough to have seen [[lore-helionscnq|the Helionite war]], when the [Vilérian Republic]{.name data-type="affiliation/polity"} bought the dragons' help with the return of their bound dead, and the betrayal that followed, when the Republic refused the return and began the killing. It lives now in the forsaken wastes of [[place-xelemixbalrgn|Shelem Ish'bal]], at the southern end of [[place-kiichchik|Kì'ìch'chik]], a world away from [[place-vylariargn|Viléria]].
 
 ## Presentation
 
@@ -365,11 +365,17 @@ An old fire dragon is a creature of terrible majesty. Its scales are thick and l
 
 ## In the Land
 
-Shelem Ish'bal is forsaken country, blasted rock and ash, fields of ice, geysers and fire breaking from the ground, poisoned water and fungi the size of houses, and no one truly rules it; the [[affiliation-itzanpnthn|Itsani priesthood]] watches it from its threshold, and the warriors and priests who go into it to test themselves mostly do not come back. The dragon holds the ash plains of [[place-ashcountry|the Ash Country]], where the fire comes up out of the earth, and its lair is in a cavern under a dead volcano, where its hoard lies: the tribute and plunder of a thousand years, from more lands than anyone in Kì'ìch'chik has heard of. It hunts the wastes and the margins of the wastes, and it leaves them when it chooses, on errands of its own, and comes back.
+Shelem Ish'bal is forsaken country, blasted rock and ash, fields of ice, geysers and fire breaking from the ground, poisoned water and fungi the size of houses, and no one truly rules it; the [[affiliation-itzanpnthn|Itsani priesthood]] watches it from its threshold, and the warriors and priests who go into it to test themselves mostly do not come back. The dragon holds the ash plains of [[place-ashcountry|the Ash Country]], where the fire comes up out of the earth, and its lair is in a cavern under a dead volcano, where its hoard lies: the plunder of a thousand years, taken from more lands than anyone in Kì'ìch'chik has heard of. It hunts the wastes and the margins of the wastes, and it leaves them when it chooses, on errands of its own, and comes back.
 
 ## Key Behaviors
 
-An old fire dragon is a mind of vast intellect and perfect memory. It remembers every significant event of its life with clarity: the names of the warriors who wounded it, the lineages of the kingdoms that paid it tribute, the places where it buried what it buried. It plans across decades. It speaks and bargains and enjoys both, and it is a dangerous negotiator because it knows exactly what everyone wants and how long it can wait. It is vengeful beyond anything human: it does not forgive and does not forget, and it holds the Vilérian betrayal, which it saw, as a debt still owed. It keeps servants and lesser creatures. It hunts when it is hungry and kills when it is offended, and both are rarer than they were.
+An old fire dragon is a mind of vast intellect and perfect memory. It remembers every significant event of its life with clarity: the names of the warriors who wounded it, the lineages of the kingdoms it has watched rise and fall, the places where it buried what it buried. It plans across decades. It speaks and enjoys speaking, and anyone who stands before it is at a disadvantage, because it knows exactly what everyone wants and how long it can wait. It is vengeful beyond anything human: it does not forgive and does not forget, and it holds the Vilérian betrayal, which it saw, as a debt still owed. It keeps servants and lesser creatures. It hunts when it is hungry and kills when it is offended, and both are rarer than they were.
+
+:::secret {title="The rare tribute"}
+
+Once in a long while the dragon accepts a tribute from a petitioner whose offer interests it, and keeps the arrangement exactly as long as it suits the dragon. Some of the hoard came to it this way, as tribute, rather than by plunder. The bones at its cavern mouth belong to those who brought tribute it did not want.
+
+:::
 
 ## What the Priests and the Seekers Do
 
@@ -380,7 +386,7 @@ The Itsani priesthood that watches the wastes from their threshold regards the d
 - An ash plain glazed into glass in long, broad swathes where fire has been breathed across it.
 - Heat that grows as one walks toward a dead volcano, until metal gear is too hot to touch.
 - Tracks in ash the size of a cart, and the drag of a tail like a tree-trunk.
-- Old tribute and the bones of those who brought it, lying in rows at the mouth of a cavern.
+- Gear, coin and the bones of travelers lying in rows at the mouth of a cavern.
 - A voice heard at night across the wastes, speaking a language the listener does not know, and answering itself.
 
 ## Combat Strategy
@@ -441,7 +447,7 @@ In its lair and the country round it, it knows everything that moves and everyth
 
 ### Speech and Sapience
 
-It speaks human tongues, its own, and tongues dead for centuries, and it bargains, argues, composes and threatens with equal skill.
+It speaks human tongues, its own, and tongues dead for centuries, and it argues, composes and threatens with equal skill.
 
 ### Immortal Memory
 
