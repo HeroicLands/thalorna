@@ -48,6 +48,26 @@ data:
   seat: iqeru
   population: {actual: 440000}
   territorial_population: {actual: 440000}
+  settlements:
+    - settlement: Yath-Mazgar
+      polity: affiliation-selatiqeru
+      location: place-iqeruselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-uqaa
+      population: {actual: 920}
+      market: local
+      notes: "Mound of the Grain Measure. A temple estate of Uqa'a in the irrigated wheat, whose harvest fills the temple granaries at Iqeru."
+    - settlement: Yath-Qalgaz
+      polity: affiliation-selatiqeru
+      location: place-iqeruselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Mound of the River Crest. A farm village at the far end of a canal, the first ground to go dry in a low flood, which asks the temple for seed-grain."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

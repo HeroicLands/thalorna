@@ -48,6 +48,26 @@ data:
   seat: gekhenu
   population: {actual: 400000}
   territorial_population: {actual: 400000}
+  settlements:
+    - settlement: Zel-Shenqar
+      polity: affiliation-selatgekhenu
+      location: place-gekhenuselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 460}
+      market: local
+      notes: "Place of Marsh Paper. A reed-cutting village whose reeds go downstream to the paper-makers of Yath-Gekhenu."
+    - settlement: Lut-Zethqen
+      polity: affiliation-selatgekhenu
+      location: place-gekhenuselat
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-rethsaar
+      population: {actual: 710}
+      market: local
+      notes: "Estate of the Tablets. A temple estate of the library-temples of Reth'Sa'ar, which reports the water's stage to the astronomers each week."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

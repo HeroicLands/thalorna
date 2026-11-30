@@ -24,7 +24,7 @@ data:
     eye_color: brown
     hair_color: grey
     skin_color: olive
-    complexion: [weathered]
+    complexion: []
     hair_style: cropped
     nose: straight
     brow: straight
@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Brazenlas Vanamyes is a 51-year-old man who stands 6'0" tall and is of moderate build. He has a diamond face with soft cheekbones, a narrow forehead, and a square jaw that leads to a firm chin. His piercing brown eyes sit beneath straight brows and give him a penetrating gaze. He has a straight nose and expressive lips. He has olive skin with a weathered complexion. His gray hair is cropped short, and he smells faintly of resin and cedar oil.
+Brazenlas Vanamyes is a 51-year-old man who stands 6'0" tall and is of moderate build. He has a diamond face with soft cheekbones, a narrow forehead, and a square jaw that leads to a firm chin. His piercing brown eyes sit beneath straight brows and give him a penetrating gaze. He has a straight nose and expressive lips. He has olive skin. His gray hair is cropped short, and he smells faintly of resin and cedar oil.
 
 # Dossier {#dossier}
 

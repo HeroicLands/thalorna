@@ -73,6 +73,85 @@ data:
   seat: durvolka
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}
+  settlements:
+    - settlement: Korvolka
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-kngdmglvrn
+      population: {actual: 2200}
+      market: regional
+      notes: "Cliff Harbor. A lesser harbor under a headland of bare rock, which elects one master to the Long Table and keeps the crown's salt store under its Harbor Reeve."
+    - settlement: Palgorne
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-kngdmglvrn
+      population: {actual: 1600}
+      market: regional
+      notes: "Oar Sea. A lesser harbor at the head of a drowned valley, whose herring boats work the inlet from late summer into winter."
+    - settlement: Brazkalga
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-kngdmglvrn
+      population: {actual: 1300}
+      market: regional
+      notes: "Storm Gate. A lesser harbor on a point open to the south-west gales, whose boats run for shelter up the inlet behind it."
+    - settlement: Iltorne
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: town
+      fortification: minimal
+      stronghold: null
+      holder: affiliation-kngdmglvrn
+      population: {actual: 1100}
+      market: regional
+      notes: "White Sea. A lesser harbor behind a reef where the swell breaks white, whose boats take the tuna along the headlands in early summer."
+    - settlement: Ulhersa
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 420}
+      market: local
+      notes: "Fish Island. A fishing village in a cove behind a small island of seal rock."
+    - settlement: Durkithra
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Fog Lamp. A fishing village in a cove, where every house sets a lamp in its seaward window on the fog mornings."
+    - settlement: Tsolnebra
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A valley lord of Galvaren"
+      population: {actual: 690}
+      market: local
+      notes: "Hay Valley. A valley village of hay meadows and cattle on the road from Durvolka over the hills to Lyenrik."
+    - settlement: Kaldrenis
+      polity: affiliation-kngdmglvrn
+      location: place-galvaren
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A valley lord of Galvaren"
+      population: {actual: 560}
+      market: local
+      notes: "Little Wood. A village of oats, rye and apple orchards where the forest opens, whose tenants owe their lord labor and a share of the harvest."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: [kingdmtrvn]

@@ -24,7 +24,7 @@ data:
     eye_color: dark_brown
     hair_color: greying_brown
     skin_color: medium
-    complexion: [weathered]
+    complexion: []
     hair_style: short
     face_shape: square
     nose: aquiline
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sáferus Gholaris is a 52-year-old man who stands 5'9" tall and is of moderate build. He has a square face with sharp cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His round dark brown eyes sit beneath prominent brows, lending him a candid gaze. An aquiline nose and expressive lips complete his features. He has medium-toned skin with a weathered complexion. His graying brown hair is short and swept back.
+Sáferus Gholaris is a 52-year-old man who stands 5'9" tall and is of moderate build. He has a square face with sharp cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His round dark brown eyes sit beneath prominent brows, lending him a candid gaze. An aquiline nose and expressive lips complete his features. He has medium-toned skin. His graying brown hair is short and swept back.
 
 # Dossier {#dossier}
 

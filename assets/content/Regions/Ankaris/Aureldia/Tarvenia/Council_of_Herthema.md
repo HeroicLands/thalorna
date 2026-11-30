@@ -49,7 +49,7 @@ sohl: {system: {commonSkills: [tarvenlng]}}
 
 ## Overview {#overview}
 
-The **Council of Herthema** governs [[place-herthema|Herthema]], a walled town on the coast of [[place-tarvenirgn|Tarvénia]]. It is a council of merchants and master craftsmen, the kind of council that governs a free city or a coastal town in Tarvénia, and it sits inside the walls.
+The **Council of Herthema** governs [[place-herthema|Herthema]], a walled town on the coast of [[place-tarvenirgn|Tarvénia]]. It is a council of merchants and master craftsmen, the kind of council that governs a free city or a coastal town in Tarvénia, and it sits inside the walls. Its territorial population is the figure for Herthema, which counts the farms around the town.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

@@ -56,6 +56,10 @@ The ministry keeps the tax rolls and land grants, the records on which the empir
 
 A record entered at a temple archive can be read back for a fee. A record in the ministry has no such guarantee, which is reason enough to ask for both.
 
+## The Order Now {#present}
+
+The Zeglar runs the ministry, and its ministers hold the realm's records in the bureaus at [[place-garmedjatozo|Gar-Medjatozo]]: tax rolls, land grants and appointments. Each minister holds a portion of those records. Through the year the ministry files them, retrieves them for those who petition and decides what is found. A petitioner brings a copy of what is asked for and waits, because the ministry is slow and does not welcome anyone who exposes what its files contain.
+
 ## See Also {#see-also}
 
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]

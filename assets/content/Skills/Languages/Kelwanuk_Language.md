@@ -5971,6 +5971,8 @@ data:
     - {name: Bear House, tongue: translation}
     - {name: tsawahakwa, tongue: kelwanuk, built: [tsawa, hakwa]}
     - {name: kwayukapala, tongue: kelwanuk, built: [kwayu, kapala]}
+    - {name: telukis, tongue: kelwanuk, built: [teluk, -is], gloss: Raven Beach}
+    - {name: telikis, tongue: kelwanuk, built: [telik, -is], gloss: Frog Beach}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

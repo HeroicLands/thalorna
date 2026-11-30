@@ -5886,6 +5886,11 @@ data:
     - {name: Water Panther, tongue: translation}
     - {name: wiko pihipo, tongue: tokchili, built: ["wiko", "pihipo"]}
     - {name: wiko yohaka, tongue: tokchili, built: ["wiko", "yohaka"]}
+    - {name: osaki pokta, tongue: tokchili, built: ["osaki", "pokta"], gloss: Maize Hill}
+    - {name: talko falisi, tongue: tokchili, built: ["talko", "falisi"], gloss: New Town}
+    - {name: tasoki wikali, tongue: tokchili, built: ["tasoki", "wikali"], gloss: Bird Lake}
+    - {name: kalaso koyalo, tongue: tokchili, built: ["kalaso", "koyalo"], gloss: Fish Shore}
+    - {name: sakko pokta, tongue: tokchili, built: ["sakko", "pokta"], gloss: Stone Hill}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

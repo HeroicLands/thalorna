@@ -28,7 +28,7 @@ The works answer people unevenly and not by rank ([[mysticalability-hearingstone
 
 : The Holding at the River Bend {#the-holding}
 
-::: {.verse form=holding lang=en}
+::: {.verse form=holding lang=en work=holding}
 [The Vaarnei:]{.speaker}/
 I am Luothivei Ithorinu, Vaarnei, and I say a holding I hold./
 I say it in the words it was made in, and I say nothing that is not in it./
@@ -88,9 +88,69 @@ That is the holding./
 It is held as it was said, and so I hold it.
 :::
 
+::: {.verse form=holding lang=kali work=holding}
+[vaarnei]{.speaker}/
+vaei ni luothivei ithorinu, vaarnei, naei sarei ni vaarari, vaarei ni mi./
+sarei ni mi ke saruvao, sarei manei mi ir loria ia mi, naei nu sarei ni vonarei arai, nu vaei mi ir mi./
+nire nu vaei saruvao ia ni naravae ke saruvao relarei, nirelo vaei silinei irenei tore sarei sao,/
+naei retarei ni a torevaro.
+
+vaei sai vaarari ia kethivori marithoa, reinei ia marithoa,/
+naei navokai luanithei, vaarei marithoa mi serelo saruei./
+torarei mi mi ir marithoa, ir sari-sul,/
+ir loraroa vanurei, ir lorianu thinaroa lerua tavunao ir serarei unoroa unarua naei unoro unora naei unioa,/
+ir theialo, lerua varovei vanurai ur moraselo thinaroa larue theianu unao./
+vaei korevai naothuri silinei, kaan-vaar ia sari-sul,/
+naei thulianei marithoa, mavalo marai ia reinei.
+
+sarei kethivori marithoa./
+varovei vanuei ur moraselo thinaroa theianu unao lerua vanurai./
+nu varevei maarei sai, varovei mi ironao./
+nurai toravei sari-sul ia marithoa./
+nu saruvei sari-sul ni./
+saruvei mi vi./
+sarurei ni vi ir luarei lo, naei ir lori arai larue vanurai,/
+naei turei vi a sari-sul, naei sarei vi noraru vaei mi./
+sarei vi noraru vaei mi, naei nu sarei vi vonarei nuruei.
+
+sarei navokai luanithei./
+turei ni ir loria lo, sarurei vi ni, ir lori arai,/
+naei sarei ni noraru vaei sari-sul, naei nu vonarei nuruei./
+vaei sai vararue ia ni./
+nire sarurei vi ni, nirelo turei vi a ilorei ia ni, naei nu manei nuruei torelo vi./
+nu taarei mavua noei mavalo marai ia vi torelo vi, tore sarurei ni./
+tavunei vi ke ni a sari-sul./
+lerua sarei ni noraru vaei mi, sararei vi mi lararei a ni ke saruvao ia ni,/
+tore sirarei marithoa, neruei vi mi./
+merarei marithoa pural ia morua ia marithoa a mavua marai ia ni, tore toravei mi vaan-ari ia mi,/
+varoli vanuroa tha marithoa a karun thinarei,/
+sere merarei maarei pural a mavua marai ia maarei./
+naei vaarei vaarnei vaarari sai,/
+tore vaarei manei mi sere sarei narei mi.
+
+sarei kethivori marithoa./
+vaei sai vararue ia vi, naei meravei ni mi./
+larue varovei sari-sul ir marithoa,/
+turei ni a ilorei ia vi, naei nu manei nuruei torelo ni, ir theialo lo naei ir lori arai larue vanurai,/
+naei tavunei ni ke vi a sari-sul,/
+naei sararei ni lararei a vi vonarei, sarei vi mi, ke saruvao ia vi./
+vaarei mavua marai ia vi vanuroa tha marithoa a karun thinarei,/
+naei toravei mi vaan-ari ia mi sere mavua marai ia maarei./
+laru vaarei vaarnei mi‼
+
+sarei korevai naothuri./
+vaei ni silinei.
+
+sarei thulianei marithoa./
+vaei ni silinei.
+
+vaei sao vaarari./
+vaarei manei mi sere sarei manei mi, naei mirelo vaarei ni mi.
+:::
+
 : The holding of the dispute {#the-dispute}
 
-::: {.verse form=holding lang=en}
+::: {.verse form=holding lang=en work=dispute}
 [The Vaarnei:]{.speaker}/
 I am Luothivei Ithorinu, Vaarnei, and I say the second holding,/
 which is the holding of the dispute over the first./
@@ -182,6 +242,100 @@ It does not give.
 Then they went back up the bank./
 That is what I saw./
 I have not been asked to hold the mornings after.
+:::
+
+::: {.verse form=holding lang=kali work=dispute}
+[vaarnei]{.speaker}/
+vaei ni luothivei ithorinu, vaarnei, naei sarei ni vaarari thinarei,/
+varoli vaarari, nuvare manei mirei vaarari thinal./
+torarei manei mi ir marithoa, ir sari-sul,/
+ir loraroa noravei, ir lorianu thinal lerua tavunao ir serarei unoroa unarua naei unoro unora naei unora,/
+ir theialo./
+varurei sari-sul nerurei ir loraroa vanuei koarei./
+sarei ithakan ia mirthaan sari-kaan norurei urarua mi,/
+naei vaei avunethei theilavori reinoa ia mi./
+vaei korevai naothuri silinei, kaan-vaar ia sari-sul, laruei nu vaarei mi sari-sul,/
+naei thulianei marithoa, mavalo marai ia reinei.
+
+sarei varel ia mavaloa ia marithoa./
+vaei sari-sul nerurei./
+saruvei mi manei nurei, naei vanirei manei, saruvei mi mi, toruroa ia mi./
+nu vaei vonarei arai ia mi, tore sarurei narei mi./
+vaei vaarari tore sarei noraru vaei sari-sul./
+vaei vaarari ir toruroa ia mi./
+lararei vaei vanuroa tha marithoa a karun thinarei ia maarei./
+naei sai,/
+laruaro varurei sari-sul nerurei, sorarei manei nurei ir marithoa a navokai luanithei./
+ir vaarari sorarei reinei a mi ir theialo lo, ir ilorei ia mi./
+sorarei manei nurei ir marithoa a mi, senuei reinei.
+
+sarei reinei./
+sarei vi vaarari‼
+
+sarei ni vaarari, tha torevaro a toruroa, sere sarei ni mi laravei./
+sarei manei nurei, toruvei saruvao arai ia mi.
+
+sarei varel ia mavaloa ia marithoa./
+vaarnei, sarei vaarari, larue saruvei sari-sul mi?
+
+sarei ni./
+nu sarei mi./
+sarei mi, larue varovei sari-sul ir marithoa.
+
+sarei varel ia mavaloa ia marithoa./
+vaarnei, sarei reinei norue ke saruvao varovei?
+
+sarei ni./
+nu vaarei vaarari vonarei, torirua mi mi./
+vaarei mi vonarei, sarei mi mi./
+sarei mi saruvao varovei.
+
+sarei varel ia mavaloa ia marithoa./
+varovei sari-sul?
+
+sarei ni./
+nu vaei sao vonarei ia vaarari./
+taarei vi naei silanu vi mi‼
+
+[vaarei vaarari, taarei varel ia mavaloa a sari-sul, naei silanu mi mi, naei retarei mi, naei nu sarei mi vonarei arai.]{.direction}
+
+sarei reinei./
+sarei ni saruvao varovei./
+vaarei ni vonarei, sarei ni mi.
+
+sarei navokai luanithei./
+vaarei ni vonarei, sarei ni mi.
+
+sarei korevai naothuri./
+vaei ni silinei.
+
+sarei thulianei marithoa./
+vaei ni silinei.
+
+vaei sao vaarari thinarei./
+varovei vaarari thinal sere sarei manei mi./
+vaei vanuroa tha marithoa a karun thinarei ia mavua marai./
+vaarei manei mi sere sarei manei mi, naei mirelo vaarei ni mi.
+
+[vaarnei]{.speaker}/
+vaarei ni vonarei nuruei unai, mire sararua reinei a ni tore vaarei ni mi, naei nu vaei mi vaarari./
+vaei mi vonarei, silanu ni mi ir theialo naroa, naei sararua reinei tore sarei manei mi lerua vaarari unao, ir serana lo, sarei manei mi.
+
+ir luarei naruaro taarei kethivori marithoa ur vanuroa a ilorei ia navokai luanithei./
+taarei mi, naei nu manei nuruei torelo mi. nu taarei mavua noei mavalo marai ia mi torelo mi./
+ilarua mi, naei tavunei mi unao lo a sari-sul.
+
+sarei navokai luanithei./
+vaei mi nerurei./
+nu kularei mi.
+
+sarei kethivori marithoa./
+vaei mi nerurei./
+nu kularei mi.
+
+larua uruei retarei mi ur vanuroa./
+vaei sao vonarei, silanu ni mi./
+nu sararua manei arai a ni tore vaarei ni theialo lerua sao.
 :::
 
 ## See Also

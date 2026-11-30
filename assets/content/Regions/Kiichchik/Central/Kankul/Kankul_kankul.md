@@ -75,6 +75,34 @@ data:
   seat: kankul2
   population: {actual: null}
   territorial_population: {actual: 240000}
+  settlements:
+    - settlement: "Ilkan Ne'shik"
+      polity: affiliation-kankul
+      location: place-kankulrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "Salty Shore. A coast village of evaporation pans, whose salt goes inland in exchange for the grain of Ish'ilankul."
+    - settlement: "Ch'uqil Ha'nak"
+      polity: affiliation-kankul
+      location: place-kankulrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Green Pool. A farming village beside a sacred pool, which reaches down to the water the limestone country holds underground."
+    - settlement: "Tq'an Shikesh"
+      polity: affiliation-kankul
+      location: place-kankulrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Edge of the Forest. A village at the forest's edge, where the old trees begin and hunters, rubber-tappers and gatherers are turned back."
   economy: []
   lore: [kiichchikclt]
   parents: []

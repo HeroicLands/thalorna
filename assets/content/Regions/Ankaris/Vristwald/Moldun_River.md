@@ -21,6 +21,10 @@ The Moldún River is the southern bound of the [Garskald]{.name data-type="affil
 
 The river is also where the forest is under threat. A Vilérian logging operation has set itself up along the Moldún, within sight of the Garskald's southern boundary markers, and its loggers are cutting deep into the forest and felling ancient trees the Varokh hold sacred. The War Chief of the Garskald's village wants them gone and cannot afford a military confrontation with the empire, so the Moldún is where anyone with a quieter answer—sabotage, negotiation, or leverage over the logging company—finds the Garskald willing to listen. The camp stands upstream of [[place-skathhreth|Skathhreth]], the ford where a Vilérian legion was destroyed in 291, and its loggers water their oxen in a blood-field without knowing it.
 
+## The Present {#present}
+
+The Garskald hunt the crossings in the season of the migrating herds, and the Swift-Elk Camp is where they take them. The Vilérian loggers upstream of Skathhreth keep felling, and the War Chief of the Garskald's village keeps refusing to answer them with arms. Anyone who comes to the river with a quieter answer than a raid, whether sabotage, negotiation or leverage over the logging company, finds the clan willing to listen.
+
 ## See Also {#see-also}
 
 [[affiliation-wldjgrrndgrskld|Wuljagar of the Garskald]]

@@ -70,6 +70,179 @@ data:
   seat: jalnazdal
   population: {actual: 5000000}
   territorial_population: {actual: 5000000}
+  settlements:
+    - settlement: Melvalera
+      polity: affiliation-kngdmprvnz
+      location: place-degavel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-rutalplnvr
+      population: {actual: 900}
+      market: local
+      notes: "Great Road. A market village of Degavel on the road between the chartered cities, where the manors around it sell their grain and wine."
+    - settlement: Cholnebris
+      polity: affiliation-kngdmprvnz
+      location: place-degavel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-rutalplnvr
+      population: {actual: 640}
+      market: local
+      notes: "Harvest Vale. A manor village of Degavel's farmed country, whose tenants answer to the southern levy."
+    - settlement: Ralpoltis
+      polity: affiliation-kngdmprvnz
+      location: place-ravenshold
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-melvrelvns
+      population: {actual: 470}
+      market: local
+      notes: "Horse Field. A village of Ravenshold's horse pastures, inland of the salt flats of Lizela."
+    - settlement: Jentamalve
+      polity: affiliation-kngdmprvnz
+      location: place-ravenshold
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-melvrelvns
+      population: {actual: 720}
+      market: local
+      notes: "Wine Hill. A village of vineyards and orchards on the warm slopes of Ravenshold."
+    - settlement: Iltremura
+      polity: affiliation-kngdmprvnz
+      location: place-korvathis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "White Pan. A village of panmen on the salt flats east of Lizela, whose salt pays into the crown's salt revenue."
+    - settlement: Relsurena
+      polity: affiliation-kngdmprvnz
+      location: place-korvathis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Net Cove. A fishing village on a cove of the warm southern shore between the great ports."
+    - settlement: Talankele
+      polity: affiliation-kngdmprvnz
+      location: place-thuravelhills
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 210}
+      market: local
+      notes: "Old Stone. A small, old village at the edge of the Túravel Hills, which holds to old customs and sends its flocks up onto the hills."
+    - settlement: Kaurela
+      polity: affiliation-kngdmprvnz
+      location: place-thuravelhills
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 140}
+      market: local
+      notes: "Black Flower. A small, inward village of shepherds in the Túravel Hills."
+    - settlement: Nelvenebris
+      polity: affiliation-kngdmprvnz
+      location: place-gwefavel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-itrolaldrvn
+      population: {actual: 430}
+      market: local
+      notes: "Cold Vale. A farming and grazing village in the valleys of Gefavel, cooler and poorer than the villages of the south."
+    - settlement: Chedralza
+      polity: affiliation-kngdmprvnz
+      location: place-gwefavel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-itrolaldrvn
+      population: {actual: 240}
+      market: local
+      notes: "Sheep Pass. A shepherds' village at the last farms of Gefavel, below the climb to the pass of Hidralza."
+    - settlement: Velmijora
+      polity: affiliation-kngdmprvnz
+      location: place-sathvothe
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 560}
+      market: local
+      notes: "Green Earth. A farming village of the Satvote's coastal plain by the Gulf of Bataren, which sells its produce at Bataren City."
+    - settlement: Selpoltis
+      polity: affiliation-kngdmprvnz
+      location: place-athavel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-velzoreaitv
+      population: {actual: 950}
+      market: local
+      notes: "Granary Field. A market village of Atavel's basin farmland, whose grain feeds the levy that musters at Durvalis."
+    - settlement: Polmelvar
+      polity: affiliation-kngdmprvnz
+      location: place-athavel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The younger brother of the Count of Atavel"
+      population: {actual: 820}
+      market: local
+      notes: "Great Field. One of the richest manors of Atavel, which the count's younger brother holds under their father's will."
+    - settlement: Pelizmara
+      polity: affiliation-kngdmprvnz
+      location: place-tiravellake
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 540}
+      market: local
+      notes: "Fish Lake. A fishing village of Lake Tiravel, whose catch helps provision the garrisons of the frontier."
+    - settlement: Gurimara
+      polity: affiliation-kngdmprvnz
+      location: place-tiravellake
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 470}
+      market: local
+      notes: "Vineyard Lake. A village of terraced vines on the warmer shore of Lake Tiravel, which runs cattle on the summer grass."
+    - settlement: Talurfrel
+      polity: affiliation-kngdmprvnz
+      location: place-ceravelvale
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 260}
+      market: local
+      notes: "Red Ford. A Tanevar village of Keravel Vale, among the villages that shelter the vale's outlaws."
+    - settlement: Kaldrevala
+      polity: affiliation-kngdmprvnz
+      location: place-leravren
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: being-kaldinlnvl
+      population: {actual: 70}
+      market: subsistence
+      notes: "Wood Road. A timber camp in the forest of Leravren, which sends its timber down the mountain road."
+    - settlement: Anchrapila
+      polity: affiliation-kngdmprvnz
+      location: place-leravren
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: being-kaldinlnvl
+      population: {actual: 90}
+      market: local
+      notes: "Silver Ledge. A mining settlement in the high valleys of Leravren, which works its vein and keeps to itself."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: []

@@ -24,7 +24,7 @@ data:
     eye_color: grey
     hair_color: auburn
     skin_color: light
-    complexion: [weathered]
+    complexion: []
     hair_style: braided
     extra_features: []
   packFolder: aureldiaaelwyth
@@ -399,7 +399,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dunith Chilton is a 25-year-old woman with gray eyes, auburn hair braided at the nape and a weathered complexion. She dresses carefully for her suppers and turns toward a speaker with an attention that draws the rest of the table after her.
+Dunith Chilton is a 25-year-old woman with gray eyes and auburn hair braided at the nape. She dresses carefully for her suppers and turns toward a speaker with an attention that draws the rest of the table after her.
 
 # Dossier {#dossier}
 
@@ -424,3 +424,6 @@ A chair between creditors
 
 A blessing with conditions
 : Drovers ask Dunith to bless their passage through the ford while Mildstan, her patron, who profits from the bridge tolls, sits at her table. She asks the party to arrange a public meeting at the crossing, where the competing claims concern actual carts and cattle.
+
+Room for worship
+: [[being-edwalddunmor|Edwald Dunmore]] asks for an evening of plain devotion in Dunith's rooms, on the night she has promised the best seats to her paying guests. She offers a short blessing before the meal and asks the party to carry the offer to Edwald and to [[being-godrunwinley|Godrun Winli]], who values the income of the suppers.

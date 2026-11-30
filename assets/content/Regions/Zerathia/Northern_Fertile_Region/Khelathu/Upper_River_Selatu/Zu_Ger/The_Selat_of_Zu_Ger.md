@@ -48,6 +48,26 @@ data:
   seat: chegu
   population: {actual: 520000}
   territorial_population: {actual: 520000}
+  settlements:
+    - settlement: Lut-Qalmar
+      polity: affiliation-selatzuger
+      location: place-zugernome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hezmuiri
+      population: {actual: 730}
+      market: local
+      notes: "Estate of the Bowl. A temple estate of Hezmu'iri below the old burial-ground, rendering its harvest to the temple at Chegu."
+    - settlement: Zu-Qalzeqat
+      polity: affiliation-selatzuger
+      location: place-zugernome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 560}
+      market: local
+      notes: "Land of the Maintenance Dues. A village that carries the throne's offerings of grain and oil up to the tombs of the first kings."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

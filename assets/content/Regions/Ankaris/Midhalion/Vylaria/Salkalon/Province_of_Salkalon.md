@@ -63,6 +63,165 @@ data:
   seat: mercavia
   population: {actual: 5000000}
   territorial_population: {actual: 5000000}
+  settlements:
+    - settlement: Sirethara
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: town
+      fortification: minimal
+      stronghold: null
+      population: {actual: 4800}
+      market: local
+      notes: "River town. A landing on the River Vilaris, where the inland estates load their grain onto barges for Orzara."
+    - settlement: Kedrelara
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: town
+      fortification: minimal
+      stronghold: null
+      population: {actual: 3400}
+      market: local
+      notes: "Wool town. A market town of the inland estate-country, where the estates sell their wool and leather to the ports."
+    - settlement: Komrelenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A landed family of the inland country"
+      population: {actual: 650}
+      market: local
+      notes: "Villa Estate. An estate village of the inland country, whose tenants work the grain fields round the master's villa."
+    - settlement: Kalmethenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Teremos Kalmethen"
+      population: {actual: 950}
+      market: local
+      notes: "The estate of the Kalmethen near Therkara, the largest in the district."
+    - settlement: Nizelenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 820}
+      market: local
+      notes: "A fishing village near Volkemara, whose catch goes to that town's salt-fish curing-houses."
+    - settlement: Satherenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 640}
+      market: local
+      notes: "A fishing village near Thremuzara, whose catch is cured with salt from that town's pans."
+    - settlement: Zambelenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 950}
+      market: local
+      notes: "A fishing village on a deep bay near Bralvik, which smokes part of its catch in that town's manner."
+    - settlement: Thersolenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 530}
+      market: local
+      notes: "A fishing village facing an island off the coast, whose boats work the island's waters."
+    - settlement: Tholmarenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 710}
+      market: local
+      notes: "A fishing village by a coastal lagoon, whose boats fish both the lagoon and the sea."
+    - settlement: Talothenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 580}
+      market: local
+      notes: "A fishing village by a standing stone on the coast between Thremuzara and Volkemara."
+    - settlement: Ornethenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 880}
+      market: local
+      notes: "A fishing village near Tholkezora, some of whose men crew that town's deep-water boats."
+    - settlement: Palgezenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 600}
+      market: local
+      notes: "A fishing village near Delalara, which sells fresh fish in the capital's markets."
+    - settlement: Huradenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 760}
+      market: local
+      notes: "A fishing village near Kastamar that sells its catch to the shipyards' crews."
+    - settlement: Kedrilenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 520}
+      market: local
+      notes: "A fishing village with sheep on the hills behind it, which sends its catch to Thremuzara."
+    - settlement: Lenthizenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 690}
+      market: local
+      notes: "A fishing village near Bralvik, whose catch goes to that town's smoke-houses."
+    - settlement: Iltherenna
+      polity: affiliation-provincvld
+      location: place-salkhalon
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 900}
+      market: local
+      notes: "A fishing village under white cliffs, whose catch goes to the curing-houses of Volkemara."
   economy:
     - affiliation-tarmex
     - affiliation-danvar

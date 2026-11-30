@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 A priest of the [[affiliation-svartbrandur|Faith of Svartbrandur]] in Smideldur, the Order of the Inferno, is judged on the work he turns out of the fire as much as on the devotion behind it.
 
 Smideldur trains priests in the mastery of fire, serving the forge-hovs as blacksmiths and forge-masters through the [[lore-fireweeks|Fire-Weeks]] and beyond them. A member tends the bellows that keep a forge-hov's ordeals burning. Tending the bellows through the Fire-Weeks, a Drottmadur learns the mastery of fire, and the order's forge-masters are led by a Dróttstjori.
+
+## The Order Now {#present}
+
+The Order of the Inferno serves the forge-hovs of [[affiliation-svartbrandur|Svartbrandur]] as blacksmiths and forge-masters, through the [[lore-fireweeks|Fire-Weeks]] and beyond them. A member tends the bellows that keep a forge-hov's ordeals burning, and the work he turns out of the fire counts as much as his devotion. A Drottmadur learns the mastery of fire at the bellows; a Dróttstjori leads the forge-masters.

@@ -24,7 +24,7 @@ data:
     eye_color: green
     hair_color: greying_brown
     skin_color: fair
-    complexion: [weathered]
+    complexion: []
     face_shape: long
     mouth: thin
     extra_features: [a tattoo of a crescent moon on the neck]
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Zádimeros Makithon is a 45-year-old man who stands 5'6" tall and is of moderate build. He has a long face with broad cheekbones, a narrow forehead, and an angular jaw that leads to a prominent chin. His almond-shaped green eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and narrow lips complete his features. He has fair skin with a weathered complexion. His graying brown hair is tied in a low tail.
+Zádimeros Makithon is a 45-year-old man who stands 5'6" tall and is of moderate build. He has a long face with broad cheekbones, a narrow forehead, and an angular jaw that leads to a prominent chin. His almond-shaped green eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and narrow lips complete his features. He has fair skin. His graying brown hair is tied in a low tail.
 
 # Dossier {#dossier}
 

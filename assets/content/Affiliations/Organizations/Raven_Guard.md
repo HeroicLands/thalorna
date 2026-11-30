@@ -42,6 +42,10 @@ The **Raven Guard** is the garrison of elite warriors kept by the temple of [[af
 
 Mystical authority and martial strength together give Odholm real influence for its size, and the Guard is the martial half. [[affiliation-kngdmnrdhm|Nordheim]] counts the settlement as strategic as well as holy for that reason.
 
+## The Guard Now {#present}
+
+The Guard is the garrison of elite warriors kept by the temple of [[affiliation-odvar|Odvar]] at [[place-odholm|Odholm]], a settlement on the northern coast of [[place-nordheim|Nordheim]]. Its Sworn Warriors hold the oath to the temple and the defense of the north's holy places. They stand beside the hierarchy of priests and priestesses who keep the rites, read the ravens and advise the hersvaldar of the surrounding districts. Pilgrims come up to Odholm in every season, among them warriors before a great battle and explorers before an expedition, and merchants arrive as pilgrims to offer tribute and ask a blessing on their ventures. The Guard is the martial half of the authority that makes [[affiliation-kngdmnrdhm|Nordheim]] count the settlement as strategic as well as holy. A warrior put out of the Guard loses the oath and the holy places it defended.
+
 ## See Also {#see-also}
 
 [[place-odholm|Odholm]]

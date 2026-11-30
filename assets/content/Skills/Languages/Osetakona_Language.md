@@ -6558,6 +6558,10 @@ data:
     - {name: Great Sturgeon, tongue: translation}
     - {name: tsiakwen, tongue: osetakona, built: [tsiakwen]}
     - {name: Faces, tongue: translation}
+    - {name: kenhiostaten, tongue: osetakona, built: [kenhiosta, -ten], gloss: the Shore Place}
+    - {name: tahiontoten, tongue: osetakona, built: [tahionto, -ten], gloss: the Rapid Place}
+    - {name: kahtseraten, tongue: osetakona, built: [kahtsera, -ten], gloss: the Bark Place}
+    - {name: otsienkwaten, tongue: osetakona, built: [otsienkwa, -ten], gloss: the Seed Place}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

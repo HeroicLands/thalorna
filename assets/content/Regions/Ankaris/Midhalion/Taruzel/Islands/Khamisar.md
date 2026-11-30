@@ -36,7 +36,7 @@ The southern slopes, in the lee of the ridge, are terraced from the shore to the
 
 ## Settlements
 
-[[place-yamuzel2|Yamuzel]] (~180,000)
+[[place-yamuzel2|Yamuzel]] (~9,900)
 : the naval stronghold on the narrows, home of the Strait Fortress, the Naval Yards, the Admiral's Council and the Veterans' Quarter.
 
 The farm villages of the southern terraces and the fishing harbors of the northern coves make up the rest of the island.

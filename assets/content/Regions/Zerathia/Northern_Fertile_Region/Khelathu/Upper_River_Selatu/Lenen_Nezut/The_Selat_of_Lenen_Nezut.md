@@ -48,6 +48,25 @@ data:
   seat: lenennezut
   population: {actual: 340000}
   territorial_population: {actual: 340000}
+  settlements:
+    - settlement: Zu-Tamgar
+      polity: affiliation-selatlennnzt
+      location: place-lenenneztslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "Land of Pasture. A herders' village where the irrigated ground gives out, its herds watered from cisterns on the margin."
+    - settlement: Yath-Tulqat
+      polity: affiliation-selatlennnzt
+      location: place-lenenneztslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 450}
+      market: local
+      notes: "Mound of the Horse. A village of the horse-pastures, whose small, sturdy horses go to the chariot corps."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

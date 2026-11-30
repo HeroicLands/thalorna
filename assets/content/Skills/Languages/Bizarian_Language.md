@@ -3369,32 +3369,60 @@ data:
   tongues: [{tag: byzarian, meaning: a Bizarian name, language: skill-byzarnlng}]
   register:
     - {name: Agórankar, tongue: byzarian}
+    - {name: Ampelena, tongue: byzarian, built: [ámpel-, -ena], gloss: vine place}
+    - {name: Argirlofos, tongue: byzarian, built: [argir-, lof-, -os], gloss: silver hill}
     - {name: Argirteikhos, tongue: byzarian}
+    - {name: Badelvarion, tongue: byzarian, built: [badelvar, -ion], gloss: ford place}
+    - {name: Barzhelion, tongue: byzarian, built: [barzhel, -ion], gloss: barley place}
     - {name: Bruzash, tongue: byzarian}
     - {name: Dezhbalara, tongue: byzarian}
+    - {name: Elaisena, tongue: byzarian, built: [elaís-, -ena], gloss: olive place}
+    - {name: Erinvarion, tongue: byzarian, built: [erinvar, -ion], gloss: herders' place}
+    - {name: Gevarlofos, tongue: byzarian, built: [gevar, lof-, -os], gloss: goat hill}
     - {name: Ghéranides, tongue: byzarian}
     - {name: Halzikos, tongue: byzarian}
+    - {name: Hidirvelion, tongue: byzarian, built: [hidirvel, -ion], gloss: trough place}
+    - {name: Hodisena, tongue: byzarian, built: [hodis, -ena], gloss: road place}
+    - {name: Hulition, tongue: byzarian, built: [hulit-, -ion], gloss: wood place}
+    - {name: Ikhtirion, tongue: byzarian, built: [ikhtir, -ion], gloss: fish place}
     - {name: Karvashion, tongue: byzarian}
+    - {name: Kelvashion, tongue: byzarian, built: [kelvash, -ion], gloss: bell place}
     - {name: Kezvunash, tongue: byzarian}
+    - {name: Kezvunion, tongue: byzarian, built: [kezvun, -ion], gloss: hawk place}
+    - {name: Kionlofos, tongue: byzarian, built: [kion-, lof-, -os], gloss: snow hill}
+    - {name: Kionteikhos, tongue: byzarian, built: [kion-, téikh-, -os], gloss: snow wall}
     - {name: Kladerash, tongue: byzarian}
     - {name: Krenel, tongue: byzarian}
     - {name: Kreniza, tongue: byzarian}
     - {name: Krusteikhos, tongue: byzarian}
+    - {name: Limenteikhos, tongue: byzarian, built: [limen-, téikh-, -os], gloss: harbor wall}
+    - {name: Litorion, tongue: byzarian, built: [litor-, -ion], gloss: stone place}
     - {name: Marendas, tongue: byzarian}
+    - {name: Melvarion, tongue: byzarian, built: [melvar, -ion], gloss: watch place}
+    - {name: Mulvarion, tongue: byzarian, built: [mulvar, -ion], gloss: mule place}
     - {name: Nesthiros, tongue: byzarian}
     - {name: Nevarash, tongue: byzarian}
     - {name: Oinelena, tongue: byzarian}
     - {name: Parzhenar, tongue: byzarian}
+    - {name: Pilvelion, tongue: byzarian, built: [pilvel, -ion], gloss: threshold place}
     - {name: Ruzhveleze, tongue: byzarian}
+    - {name: Ruzhvelion, tongue: byzarian, built: [ruzhvel, -ion], gloss: rose place}
+    - {name: Selvazhion, tongue: byzarian, built: [selvazh, -ion], gloss: tent place}
     - {name: Siderash, tongue: byzarian}
+    - {name: Sithelion, tongue: byzarian, built: [sithel, -ion], gloss: grain place}
+    - {name: Skitena, tongue: byzarian, built: [skit-, -ena], gloss: leather place}
     - {name: Strátimos, tongue: byzarian}
     - {name: Tchirnalash, tongue: byzarian}
     - {name: Teíkhazur, tongue: byzarian}
     - {name: Tolzur, tongue: byzarian}
+    - {name: Tulvazena, tongue: byzarian, built: [tulvaz, -ena], gloss: horse place}
     - {name: Turash, tongue: byzarian}
+    - {name: Turvarion, tongue: byzarian, built: [turvar, -ion], gloss: porters' place}
     - {name: Vezhrelion, tongue: byzarian}
     - {name: Zalvarion, tongue: byzarian}
+    - {name: Zalzhelena, tongue: byzarian, built: [zalzhel, -ena], gloss: mine place}
     - {name: Zavan, tongue: byzarian}
+    - {name: Zhevranion, tongue: byzarian, built: [zhevran, -ion], gloss: gem place}
     - {name: Zighahr, tongue: byzarian}
     - {name: Ánevazur, tongue: byzarian}
     - {name: Ánevkar, tongue: byzarian}

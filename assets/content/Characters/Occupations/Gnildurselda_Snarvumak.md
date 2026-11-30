@@ -399,7 +399,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Gnildurselda Snarvumak carries herself with the natural authority of the [[lore-nordheimnclt|Nordheimn]] nobility, though her features speak of someone who keeps her own counsel. Slender and lithe, she stands with the practiced grace of someone trained from childhood to command attention. Her face is angular and striking, with sharp cheekbones, a broad forehead, and a steady gaze framed by thick brows that give her a perpetually appraising expression. Her green eyes are luminous and steady. Her blonde hair, plaited in a thick braid, is bound with silver wire wound in fine patterns.
+Gnildurselda Snarvumak carries herself with the natural authority of the [[lore-nordheimnclt|Nordheimn]] nobility, though her features speak of someone who keeps her own counsel. Slender and lithe, she stands with the practiced grace of someone trained from childhood to command attention. Her face is angular and striking, with sharp cheekbones, a broad forehead, and thick brows that give her a perpetually appraising expression. Her green eyes are luminous and steady. Her blonde hair, plaited in a thick braid, is bound with silver wire wound in fine patterns.
 
 # Dossier {#dossier}
 

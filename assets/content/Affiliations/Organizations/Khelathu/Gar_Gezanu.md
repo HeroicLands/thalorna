@@ -56,6 +56,10 @@ Say you bring six sacks of barley to a market gate. An assessor weighs them, a c
 
 The business of the service is weighing and taxing goods at the point of sale or in transit, and the sack that missed the scale is the one a court hears about. Carry your goods to the weights, and keep your temper while you do.
 
+## The Order Now {#present}
+
+Assessors of the Exaction Service stand at every market and ford worth taxing, each with a weighmaster who keeps the service's weights. Goods are weighed and taxed where they are sold or where they cross, a clerk enters the weight, and the dues follow from it. Every season is a season of carts and sacks, because the service works wherever goods change hands, and a taking of anything unweighed is treated as theft. The service collects for the [[lore-garauu|Gar-Au]] across [[place-aukhelathrgq|Au'Khelathu]].
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

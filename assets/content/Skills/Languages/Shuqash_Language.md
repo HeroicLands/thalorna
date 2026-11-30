@@ -5906,6 +5906,8 @@ data:
     - {name: ayullesh, tongue: shuqash, built: [ayul, lesh]}
     - {name: kulainush, tongue: shuqash, built: [kulai, nush]}
     - {name: shiyawlesh, tongue: shuqash, built: [shiyaw, lesh]}
+    - {name: moqawil, tongue: shuqash, built: [moqa, -wil], gloss: Fish Place}
+    - {name: kowiqwil, tongue: shuqash, built: [kowiq, -wil], gloss: Acorn Place}
   retired:
     - {form: Hipay, instead: Hipai, why: closing y is not a spelling}
     - {form: alkulay, instead: alkulai, why: closing y is not a spelling}

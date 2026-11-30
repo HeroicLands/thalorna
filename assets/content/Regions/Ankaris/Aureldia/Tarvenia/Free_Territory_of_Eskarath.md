@@ -50,6 +50,47 @@ data:
   seat: gaztorai
   population: {actual: 200000}
   territorial_population: {actual: 200000}
+  settlements:
+    - settlement: Uzarain
+      polity: affiliation-frtrtryskrth
+      location: place-eskarath
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The clans of the valley"
+      population: {actual: 420}
+      market: local
+      notes: "Stream Place. A highland village of scattered households along a mountain stream."
+    - settlement: Soraibun
+      polity: affiliation-frtrtryskrth
+      location: place-eskarath
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The clans of the valley"
+      population: {actual: 310}
+      market: local
+      notes: "Meadow Valley. A village of herders in a valley below a high meadow, whose flocks go up to it each summer."
+    - settlement: Otsanibun
+      polity: affiliation-frtrtryskrth
+      location: place-eskarath
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The clans of the valley"
+      population: {actual: 280}
+      market: local
+      notes: "Wolf Valley. A village of herders in a wooded side valley, with a shrine to the spirit of the place at its spring."
+    - settlement: Elutsain
+      polity: affiliation-frtrtryskrth
+      location: place-eskarath
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The clans of the valley"
+      population: {actual: 230}
+      market: local
+      notes: "Snow Place. A village of herders in a high valley that the snow shuts from late autumn to spring."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [kingdmtrvn]

@@ -28,6 +28,36 @@ data:
   seat: elthrembis
   population: {actual: 12000}
   territorial_population: {actual: 12000}
+  settlements:
+    - settlement: Perzela
+      polity: affiliation-brnyzrvln
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A manor lord of Zuravlen"
+      population: {actual: 360}
+      market: local
+      notes: "Peach Flower. An orchard manor of the upper terraces, whose tenants keep the frost vigil through the blossom."
+    - settlement: Poltulmera
+      polity: affiliation-brnyzrvln
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A manor lord of Zuravlen"
+      population: {actual: 420}
+      market: local
+      notes: "Terrace Water. A manor of peaches and vines on the terraces of the middle valley, whose water-turns on the reva channels are recorded at Eltrembis."
+    - settlement: Melvorela
+      polity: affiliation-brnyzrvln
+      location: place-zuravlenrgn
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 70}
+      market: subsistence
+      notes: "Honey Flower. A hamlet of the uplands above the terraces, among the chestnut and scrub, whose honey-crocks go to the autumn fair at Eltrembis."
   economy: []
   lore: [humanflk]
   parents: [erldmhrvrn]

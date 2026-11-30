@@ -51,6 +51,25 @@ data:
   seat: khelzuret
   population: {actual: 700000}
   territorial_population: {actual: 700000}
+  settlements:
+    - settlement: Yath-Qinlat
+      polity: affiliation-selatkhelzrt
+      location: place-khelzuretslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 540}
+      market: local
+      notes: "Mound of Unguent. A west-bank village beside the resin-stores, whose people carry resin and natron to the embalmers' workshops."
+    - settlement: Wal-Nelgat
+      polity: affiliation-selatkhelzrt
+      location: place-khelzuretslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 970}
+      market: local
+      notes: "Road of the Offering. A pilgrim village on the east bank's pilgrim-road, which lodges mourners on their way to the necropolis."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

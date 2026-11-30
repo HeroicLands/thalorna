@@ -68,6 +68,77 @@ data:
   seat: lezkora
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}
+  settlements:
+    - settlement: Ozkalga
+      polity: affiliation-kngdmstrth
+      location: place-asturath
+      type: town
+      fortification: minimal
+      stronghold: "tower"
+      holder: "A mountain lord of Asturath"
+      population: {actual: 2400}
+      market: local
+      notes: "Wind Gate. A market town on the valley road to Kávrenath, one of the two roads in the kingdom a cart can use, where the valleys sell their wool and cheese below their lord's tower."
+    - settlement: Thorgitsur
+      polity: affiliation-kngdmstrth
+      location: place-asturath
+      type: village
+      fortification: none
+      stronghold: "tower"
+      holder: "A mountain lord of Asturath"
+      population: {actual: 540}
+      market: local
+      notes: "Tower Gorge. A valley village at the mouth of a narrow gorge, below the tower its lord's castellan holds."
+    - settlement: Beruztal
+      polity: affiliation-kngdmstrth
+      location: place-asturath
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A mountain lord of Asturath"
+      population: {actual: 450}
+      market: local
+      notes: "Chestnut Stone. A village under the chestnut woods of the lower slopes, whose chestnuts feed its households when the grain runs short."
+    - settlement: Tsukurmal
+      polity: affiliation-kngdmstrth
+      location: place-asturath
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A mountain lord of Asturath"
+      population: {actual: 320}
+      market: local
+      notes: "Beech Hill. A valley village of rye, barley and beans below a beech wood."
+    - settlement: Ugarnis
+      polity: affiliation-kngdmstrth
+      location: place-grayhghlnds
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A mountain lord of Asturath"
+      population: {actual: 380}
+      market: local
+      notes: "Little Spring. A village of stone houses roofed with stone in a high valley, around a spring in the rock."
+    - settlement: Guztaber
+      polity: affiliation-kngdmstrth
+      location: place-grayhghlnds
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "A mountain lord of Asturath"
+      population: {actual: 260}
+      market: local
+      notes: "Goat Fold. A village of goatherds in a high valley, whose flocks go up to the high meadows in the summer drive."
+    - settlement: Bedarthol
+      polity: affiliation-kngdmstrth
+      location: place-grayhghlnds
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "A mountain lord of Asturath"
+      population: {actual: 60}
+      market: subsistence
+      notes: "Hut Lake. A hamlet of shepherds by a lake under the high meadows, the last houses below the scree."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: [kingdmtrvn]

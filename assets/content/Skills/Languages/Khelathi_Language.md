@@ -8256,6 +8256,77 @@ data:
     - {name: zu-zalu-legulu, tongue: khelathi}
     - {name: zu-zel-iaqtet, tongue: khelathi}
     - {name: zulaten, tongue: khelathi}
+    - {name: yath-theqet, tongue: khelathi, built: [yath-, theqet], gloss: mound of wheat}
+    - {name: zu-qalthar, tongue: khelathi, built: [zu-, qalthar], gloss: land of the dyke}
+    - {name: zu-malzathnet, tongue: khelathi, built: [zu-, malzathnet], gloss: land of milking}
+    - name: lut-nelgatnet
+      tongue: khelathi
+      built: [lut-, nelgatnet]
+      gloss: estate of the dedication
+    - {name: zu-qalwun, tongue: khelathi, built: [zu-, qalwun], gloss: land of the cistern}
+    - {name: zu-qelmaru, tongue: khelathi, built: [zu-, qelmaru], gloss: land of the marsh}
+    - {name: lut-walir, tongue: khelathi, built: [lut-, walir], gloss: estate of the weaver}
+    - name: magu-zalethar
+      tongue: khelathi
+      built: [magu-, zalethar]
+      gloss: garden of the healer
+    - {name: yath-qelwun, tongue: khelathi, built: [yath-, qelwun], gloss: mound of the well}
+    - {name: lut-rethgal, tongue: khelathi, built: [lut-, rethgal], gloss: estate of the school}
+    - {name: zel-gallun, tongue: khelathi, built: [zel-, gallun], gloss: place of rooms}
+    - {name: zel-shenqar, tongue: khelathi, built: [zel-, shenqar], gloss: place of marsh paper}
+    - {name: lut-zethqen, tongue: khelathi, built: [lut-, zethqen], gloss: estate of the tablets}
+    - name: yath-mazgar
+      tongue: khelathi
+      built: [yath-, mazgar]
+      gloss: mound of the grain measure
+    - name: yath-qalgaz
+      tongue: khelathi
+      built: [yath-, qalgaz]
+      gloss: mound of the river crest
+    - name: lut-zethqel
+      tongue: khelathi
+      built: [lut-, zethqel]
+      gloss: estate of the grain chit
+    - {name: zel-lazqet, tongue: khelathi, built: [zel-, lazqet], gloss: place of oil}
+    - {name: zu-zethat, tongue: khelathi, built: [zu-, zethat], gloss: land of the account entry}
+    - {name: lut-qathur, tongue: khelathi, built: [lut-, qathur], gloss: estate of the seal}
+    - {name: yath-qinlat, tongue: khelathi, built: [yath-, qinlat], gloss: mound of unguent}
+    - {name: wal-nelgat, tongue: khelathi, built: [wal, nelgat], gloss: road of the offering}
+    - name: zel-qedlarar
+      tongue: khelathi
+      built: [zel-, qedlarar]
+      gloss: place of the stoneworker
+    - {name: lut-qedzun, tongue: khelathi, built: [lut-, qedzun], gloss: estate of the obelisk}
+    - {name: zu-tamgar, tongue: khelathi, built: [zu-, tamgar], gloss: land of pasture}
+    - {name: yath-tulqat, tongue: khelathi, built: [yath-, tulqat], gloss: mound of the horse}
+    - {name: zu-lagun, tongue: khelathi, built: [zu-, lagun], gloss: land of timber}
+    - {name: lut-habtun, tongue: khelathi, built: [lut-, habtun], gloss: estate of the storehouse}
+    - {name: lut-nelmat, tongue: khelathi, built: [lut-, nelmat], gloss: estate of the gift}
+    - {name: zel-galnar, tongue: khelathi, built: [zel-, galnar], gloss: place of the neighbor}
+    - {name: yath-zewaret, tongue: khelathi, built: [yath-, zewaret], gloss: mound of the caravan}
+    - {name: lut-nelazar, tongue: khelathi, built: [lut-, nelazar], gloss: estate of the giver}
+    - {name: zel-zagul, tongue: khelathi, built: [zel-, zagul], gloss: place of the crocodile}
+    - name: lut-igelzut
+      tongue: khelathi
+      built: [lut-, igelzut]
+      gloss: estate of the hippopotamus
+    - {name: zel-duras, tongue: khelathi, built: [zel-, duras], gloss: place of washing-salt}
+    - {name: lut-khalqet, tongue: khelathi, built: [lut-, khalqet], gloss: estate of the shadow}
+    - {name: lut-qalmar, tongue: khelathi, built: [lut-, qalmar], gloss: estate of the bowl}
+    - name: zu-qalzeqat
+      tongue: khelathi
+      built: [zu-, qalzeqat]
+      gloss: land of the maintenance dues
+    - name: lut-halzathal
+      tongue: khelathi
+      built: [lut-, halzathal]
+      gloss: estate of the scale beam
+    - name: zel-qalnazgar
+      tongue: khelathi
+      built: [zel-, qalnazgar]
+      gloss: place of the brewing vat
+    - {name: zel-qezgar, tongue: khelathi, built: [zel-, qezgar], gloss: place of the shaft}
+    - {name: zel-qazemnet, tongue: khelathi, built: [zel-, qazemnet], gloss: place of payment}
     - {name: zel-qedgel, tongue: khelathi, built: [zel-, qedgel], gloss: the place of the hill}
     - {name: zel-qenuwa, tongue: khelathi, built: [zel-, qenuwa], gloss: the place of gold}
     - {name: yath-qedun, tongue: khelathi, built: [yath-, qedun], gloss: the mound of stone}

@@ -59,6 +59,34 @@ data:
   seat: null
   population: {actual: 150000}
   territorial_population: {actual: 150000}
+  settlements:
+    - settlement: "Mehuhosa"
+      polity: affiliation-teyumi
+      location: place-kenuvasokorgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "Storeroom House. A lowland town of adobe household compounds around a great house on a platform mound, spread along a canal."
+    - settlement: "Sumihosa"
+      polity: affiliation-teyumi
+      location: place-kenuvasokorgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Cotton House. A lowland town along a canal, whose fields grow the cotton for the cloth the towns trade."
+    - settlement: "Huvohosa"
+      polity: affiliation-teyumi
+      location: place-wahaulahuvorgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Mesa House. A town that still lives on its mesa top beside its fields, in houses of a few dozen rooms around open chambers."
   economy: []
   lore: [teyumiclt]
   parents: []

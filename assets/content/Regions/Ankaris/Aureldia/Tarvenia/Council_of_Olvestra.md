@@ -51,7 +51,7 @@ sohl: {system: {commonSkills: [tarvenlng]}}
 
 ## Overview {#overview}
 
-The **Council of Ólvestra** governs [[place-olvestria|Ólvestra]], the moneylenders' city of [[place-tarvenirgn|Tarvénia]] behind [[place-twingate|the Twin Gate]]. Ólvestra is a royal city: it lies under no kingdom of the three, and it holds its government by a charter of the High King of [[affiliation-kingdmtrvn|Tarvénia]], which grants it its own courts and markets for a yearly due. The council that rules it is made up of the heads of its great merchant and moneylending houses.
+The **Council of Ólvestra** governs [[place-olvestria|Ólvestra]], the moneylenders' city of [[place-tarvenirgn|Tarvénia]] behind [[place-twingate|the Twin Gate]]. Ólvestra is a royal city: it lies under no kingdom of the three, and it holds its government by a charter of the High King of [[affiliation-kingdmtrvn|Tarvénia]], which grants it its own courts and markets for a yearly due. The council that rules it is made up of the heads of its great merchant and moneylending houses. Its territorial population is the figure for Ólvestra, which counts the farms around the city.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

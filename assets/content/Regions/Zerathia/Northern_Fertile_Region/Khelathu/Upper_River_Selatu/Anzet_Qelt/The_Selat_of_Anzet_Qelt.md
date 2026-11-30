@@ -48,6 +48,26 @@ data:
   seat: anzet
   population: {actual: 320000}
   territorial_population: {actual: 320000}
+  settlements:
+    - settlement: Lut-Nelgatnet
+      polity: affiliation-selatanztqlt
+      location: place-anzetqeltnome
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hezmuiri
+      population: {actual: 640}
+      market: local
+      notes: "Estate of the Dedication. A temple estate of Hezmu'iri near Anzet, whose people work in the embalmers' workshops between harvests."
+    - settlement: Zu-Qalwun
+      polity: affiliation-selatanztqlt
+      location: place-anzetqeltnome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 310}
+      market: local
+      notes: "Land of the Cistern. A village at the desert edge, beyond the reach of the canals, that drinks from its cistern and sends its sons to the tomb-guards' posts."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

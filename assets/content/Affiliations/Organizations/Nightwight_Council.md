@@ -44,6 +44,10 @@ The Council supplies Hvirnorv with Helspawn servants and with intelligence. It g
 
 Hvirnorv's ambition has drawn the suspicion of the other Nightwight lords, who fear that he plans to usurp Nahild's authority. A power struggle among the Helspawn could be exploited, or could make matters far worse.
 
+## The Council Now {#present}
+
+The Council is a cabal of Helspawn lords, and its seats are held by [[being-tereb|Nightwights]] who serve [[affiliation-nahild|Nahild]]. In a season it passes Helspawn servants and intelligence to [[being-hvrnrvdthmg|Hvirnorv the Deathmage]], and the same intelligence, with new targets named, to [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]]. Hvirnorv is recognized by the rest as the most powerful member, and the other lords watch him with suspicion, since they fear he means to usurp Nahild's authority. A lord cast out of the seats and of Nahild's service is sheltered by none of the others.
+
 ## See Also {#see-also}
 
 [[being-hvrnrvdthmg|Hvirnorv the Deathmage]]

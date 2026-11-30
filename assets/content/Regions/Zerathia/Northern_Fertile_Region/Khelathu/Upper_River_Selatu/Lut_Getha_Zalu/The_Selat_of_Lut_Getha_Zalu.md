@@ -48,6 +48,25 @@ data:
   seat: lutgetha
   population: {actual: 480000}
   territorial_population: {actual: 480000}
+  settlements:
+    - settlement: Zu-Lagun
+      polity: affiliation-selatltgthzl
+      location: place-lutgethazalunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 430}
+      market: local
+      notes: "Land of Timber. A village that cuts wood and reed for the fuel the smith-towns burn."
+    - settlement: Lut-Habtun
+      polity: affiliation-selatltgthzl
+      location: place-lutgethazalunome
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 860}
+      market: local
+      notes: "Estate of the Storehouse. A grain village whose storehouse sends its grain to feed the smiths."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 At a hov where the local ting sits, the person who hears your dispute may be the same person who enforces the ruling. In [[affiliation-eidgar|Eidgar's faith]] that person is often of the Order of the Sword.
 
 Logbrandur, the Order of the Sword, trains priests in the mastery of combat and the upholding of justice. They serve the hovs where the ting sits as judges and defenders in one, hearing a dispute as readily as they draw a blade to enforce its outcome, and they answer to the hov's own gudi for both.
+
+## The Order Now {#present}
+
+The Order of the Sword serves the hovs where a ting sits, and its priests answer to the hov's own gudi. A Drottmadur hears disputes and trains in the combat that enforces a ruling; a Dróttstjori leads the order's work at the hov, judging and enforcing alike. The person who hears a dispute at a hov of [[affiliation-eidgar|Eidgar]] is often the same person who draws a blade to see the ruling kept.

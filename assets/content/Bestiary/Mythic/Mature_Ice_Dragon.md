@@ -353,7 +353,7 @@ sohl:
 
 # Appearance {#appearance}
 
-The storm came up the valley with no warning, as the guide said they do, and now it has passed, and the col is white and silent. On the far side of the col, where the ice runs down to a frozen lake, the snow is moving. A shape rises out of it that is the size of a ship, pale blue and white and gray, scarred across the shoulders and the neck with old, long-healed wounds, and it unfolds a pair of wings that cover half the lake. The air between you warps, like heat-shimmer made of cold, and in it you see the col doubled, and a second dragon beside the first that is not there. The real one lowers its head. "[[lore-hvarnclt|Hvarn]]," it says to your guide, in your guide's own tongue. "You have brought me someone new."
+The storm came up the valley with no warning, as the guide said they do, and now it has passed, and the col is white and silent. On the far side of the col, where the ice runs down to a frozen lake, the snow is moving. A shape rises out of it that is the size of a ship, pale blue and white and gray, scarred across the shoulders and the neck with old, long-healed wounds, and it unfolds a pair of wings that cover half the lake. The air between you warps, like heat-shimmer made of cold, and in it you see the col doubled, and a second dragon beside the first that is not there. The real one lowers its head, and its pale eyes go from your [[lore-hvarnclt|Hvarn]] guide to you, and stay there.
 
 # Dossier {#dossier}
 
@@ -365,23 +365,22 @@ A mature ice dragon is massive and long, its scales pale blue, white and gray, t
 
 ## In the Land
 
-The Eastern Reach is lower and narrower than [[place-sthrnwall|the Southern Wall]] and colder for it, with storms that come up the eastern valleys without warning, and its crossings, [[place-jnanadvar|Jnanadvar]] and [[place-shankhadvr|Shankhadvar]], are Hvarn ground. The dragon holds the glaciers and cirques of the high Reach between the two crossings, with lairs in ice caves at several of them, and it moves between them with the seasons. It hunts the wild yaks, sheep and goats of the high pastures and, now and then, a caravan's beasts. It does not take Hvarn parties. The Tantsou way-station beyond Jnanadvar, which keeps a register of everything that comes through, has an entry for it.
+The Eastern Reach is lower and narrower than [[place-sthrnwall|the Southern Wall]] and colder for it, with storms that come up the eastern valleys without warning, and its crossings, [[place-jnanadvar|Jnanadvar]] and [[place-shankhadvr|Shankhadvar]], are Hvarn ground. The dragon holds the glaciers and cirques of the high Reach between the two crossings, with lairs in ice caves at several of them, and it moves between them with the seasons. It hunts the wild yaks, sheep and goats of the high pastures and, now and then, a caravan's beasts. The Tantsou way-station of [[place-kwisen|Kwisen]] beyond Jnanadvar, which keeps a register of everything that comes through, has an entry for it.
 
 ## Key Behaviors
 
-A mature ice dragon is patient past any human sense of the word. It waits years for revenge and decades for an opportunity; it watches kingdoms for generations and learns their defenses. It hunts deliberately and seldom, and it can go a long time between meals. It cultivates its own legend: it lets itself be seen, at the right moment, by the right people, and it shapes the stories told of it, so that the peoples round it do what it wants because the stories tell them to. It speaks several tongues and bargains well, and it keeps the bargains it makes for exactly as long as they serve it. It holds grudges for centuries.
+A mature ice dragon is patient past any human sense of the word. It waits years for revenge and decades for an opportunity; it watches kingdoms for generations and learns their defenses. It hunts deliberately and seldom, and it can go a long time between meals. It cultivates its own legend: it lets itself be seen, at the right moment, by the right people, and it shapes the stories told of it, so that the peoples round it do what it wants because the stories tell them to. It speaks several tongues. It seldom bargains, because it needs little that it cannot take, and a bargain it does make it keeps for exactly as long as the bargain serves it. It holds grudges for centuries.
 
 ## What the Hvarn Do
 
-The Hvarn share their roads out each winter among their hearths, and every hearth that draws a crossing under the dragon's glaciers draws the dragon with it. The Hvarn have an arrangement with it, whose terms they do not tell lowlanders: their parties are not touched, a share of every caravan's goods is left on a particular stone at the top of the col, and the dragon is told who is crossing and why. [[place-sangrafort|The Sangra-fort]]'s garrison, which runs on Hvarn pack-trains, pays its part without being told what it is paying for. The Tantsou way-station's [[lore-tanchei|Tanchei]] registrar has the dragon in the register as a classified creature of the frontier, with notes on its habits that go back two centuries; she believes it reads the register, and she may be right. Lowland merchants who try to cross without a Hvarn guide, to save the guide's share, are the dragon's usual meals.
+The Hvarn share their roads out each winter among their hearths, and every hearth that draws a crossing under the dragon's glaciers draws the dragon with it. Its guides know the lairs, the seasons in which the dragon moves between them and the weather it hunts in, and they take their parties round its ground or hold them in camp until it has passed. Parties under a Hvarn guide cross the high Reach and come down again. Lowland merchants who try to cross without one, to save the guide's share, are the dragon's usual meals. Lowlanders on the eastern road say the Hvarn have an understanding with it; the Hvarn say that they know its ground, and say nothing more. Kwisen's register carries the dragon as a classified creature of the frontier, with notes on its habits that go back two centuries.
 
 ## Signs
 
-- A flat stone at the top of a col heaped with goods nobody comes back for.
 - Mirages in still, bitter air: doubled peaks, a second figure beside the first.
 - Yaks and sheep frozen where they stood on a high pasture, with nothing else disturbed.
 - Ice formed overnight across a stream in summer, in a band, where something cold has crossed.
-- Guides who stop at a particular place on the road and speak aloud to an empty mountainside.
+- A Hvarn guide who turns a party off the road, or holds it in camp, and does not say why.
 
 ## Combat Strategy
 
@@ -472,3 +471,20 @@ Empathy
 
 Eloquence
 : 11-16 (1d6+10)
+
+## Plot Hooks
+
+1. **No guide's share.** A lowland merchant means to cross Jnanadvar without a Hvarn guide, to save the guide's share, and hires the party as his escort instead.
+2. **The register's notes.** A scholar of dragons from the west wants a copy of Kwisen's notes on the dragon, two centuries of its habits, and Kwisen keeps its register to itself.
+
+:::secret {title="The Hvarn arrangement"}
+
+The Hvarn have an arrangement with the dragon, a rare thing among dragons, and they keep its terms from lowlanders. Their parties are not touched. A share of every caravan's goods is left on a flat stone at the top of the col, heaped there for the dragon to take, and the guides stop at a particular place on the road and tell the empty mountainside aloud who is crossing and why, and the dragon hears them. [[place-sangrafort|The Sangra-fort]]'s garrison, which runs on Hvarn pack-trains, pays its part without being told what it is paying for. The station's [[lore-tanchei|Tanchei]] registrar at Kwisen believes the dragon reads the register, and he may be right.
+
+:::
+
+:::secret {title="A hook from the arrangement"}
+
+- **Short every season.** An officer of the Sangra-fort's garrison finds the pack-train accounts short by the same share every season, and asks the party to go up with the next train and see where it goes.
+
+:::

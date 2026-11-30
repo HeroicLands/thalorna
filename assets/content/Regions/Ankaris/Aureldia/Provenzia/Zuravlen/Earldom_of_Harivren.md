@@ -28,6 +28,73 @@ data:
   seat: harivrencity
   population: {actual: 750000}
   territorial_population: {actual: 750000}
+  settlements:
+    - settlement: Karpolta
+      polity: affiliation-erldmhrvrn
+      location: place-kyvarel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-selvarezrvl
+      population: {actual: 640}
+      market: local
+      notes: "Bread Field. A grain village of Kivarel, which takes its crop to market at Eltrembis."
+    - settlement: Lurimalve
+      polity: affiliation-erldmhrvrn
+      location: place-kyvarel
+      type: village
+      fortification: none
+      stronghold: null
+      holder: being-selvarezrvl
+      population: {actual: 420}
+      market: local
+      notes: "Fruit Hill. An orchard and pasture village of Kivarel, whose fruit goes to the baron's drying yards at Eltrembis."
+    - settlement: Pelkorena
+      polity: affiliation-erldmhrvrn
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 330}
+      market: local
+      notes: "Fish Cliff. A fishing village on the cliff coast above the cold ocean, whose salt-fish goes inland to Hárivren City."
+    - settlement: Satremura
+      polity: affiliation-erldmhrvrn
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 260}
+      market: local
+      notes: "Wind Pan. A salt village on the clifftop, whose pans the ocean wind dries through the summer."
+    - settlement: Chedrimalve
+      polity: affiliation-erldmhrvrn
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Sheep Hill. An upland wool village of the march, whose fleeces are sold and taxed at Hárivren City."
+    - settlement: Tarovala
+      polity: affiliation-erldmhrvrn
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 290}
+      market: local
+      notes: "Cedar Road. A timber village of the valleys behind the coast, which carts its timber inland to Hárivren City."
+    - settlement: Torvalera
+      polity: affiliation-erldmhrvrn
+      location: place-zuravlenrgn
+      type: village
+      fortification: none
+      stronghold: tower
+      holder: "A baron of the march"
+      population: {actual: 560}
+      market: local
+      notes: "Tower Road. A village of small mixed farming in the valleys behind the coast, held from the tower of one of the Earl's barons."
   economy: []
   lore: [humanflk]
   parents: [kngdmprvnz]

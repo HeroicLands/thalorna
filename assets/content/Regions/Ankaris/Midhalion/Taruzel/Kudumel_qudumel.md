@@ -50,6 +50,43 @@ data:
   seat: qudumel2
   population: {actual: 2300000}
   territorial_population: {actual: 2300000}
+  settlements:
+    - settlement: Qadilar
+      polity: affiliation-qudumel
+      location: place-nishurel
+      type: village
+      fortification: walled
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Rough Place. A walled farm village of Nishurel's stony coastal plain, growing barley, beans and figs behind walls of piled stone, every roof draining into its cistern."
+    - settlement: Palurar
+      polity: affiliation-qudumel
+      location: place-nishurel
+      type: village
+      fortification: walled
+      stronghold: null
+      population: {actual: 640}
+      market: local
+      notes: "Where the Food Is Kept. A walled farm village of the plain built round a well ringed with date palms, below the hills where a fire-shrine stands on the skyline."
+    - settlement: Hadirun
+      polity: affiliation-qudumel
+      location: place-nishurel
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 480}
+      market: local
+      notes: "Where One Goes Through. A fishing harbor at the foot of the western descent of the hill roads, whose boats trade with Qalirel and carry passengers over the channel."
+    - settlement: Khidizel
+      polity: affiliation-qudumel
+      location: place-nishurel
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 40}
+      market: subsistence
+      notes: "Little Ground. A cluster of fishermen's huts on the long open beaches of Nishurel's northern end, which have no harbor."
   economy: [affiliation-tarmex, lore-trzlncrncy]
   lore: [humanflk]
   parents: [cnfdrtntrzlnstts]

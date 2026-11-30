@@ -24,7 +24,7 @@ data:
     eye_color: amber
     hair_color: black
     skin_color: fair
-    complexion: [weathered]
+    complexion: []
     hair_style: long
     face_shape: angular
     nose: straight
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ánevira Tabires is a 32-year-old woman who stands 5'7" tall and is slender. She has an angular face with soft cheekbones, a broad forehead, and a sharp jaw that leads to a prominent chin. Her deep-set amber eyes sit beneath prominent brows, lending her a watchful gaze. A straight nose and narrow lips complete her features. She has fair skin with a weathered complexion. Her black hair is flowing past her shoulders.
+Ánevira Tabires is a 32-year-old woman who stands 5'7" tall and is slender. She has an angular face with soft cheekbones, a broad forehead, and a sharp jaw that leads to a prominent chin. Her deep-set amber eyes sit beneath prominent brows, lending her a watchful gaze. A straight nose and narrow lips complete her features. She has fair skin. Her black hair is flowing past her shoulders.
 
 # Dossier {#dossier}
 

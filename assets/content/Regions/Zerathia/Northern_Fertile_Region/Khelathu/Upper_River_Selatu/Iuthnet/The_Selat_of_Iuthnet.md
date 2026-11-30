@@ -48,6 +48,26 @@ data:
   seat: iuthnet
   population: {actual: 560000}
   territorial_population: {actual: 560000}
+  settlements:
+    - settlement: Lut-Zethqel
+      polity: affiliation-selatiuthnet
+      location: place-iuthnetselat
+      type: town
+      fortification: none
+      stronghold: null
+      holder: "The mistress of its manor"
+      population: {actual: 1300}
+      market: local
+      notes: "Estate of the Grain Chit. An estate-town of a manor near Iuthnet, whose mistress hands out the shrines' grain to the pregnant women who come for it."
+    - settlement: Zel-Lazqet
+      polity: affiliation-selatiuthnet
+      location: place-iuthnetselat
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 570}
+      market: local
+      notes: "Place of Oil. A village whose oil goes to the river-road market at Gar-Iuthnet and on to the shrines."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

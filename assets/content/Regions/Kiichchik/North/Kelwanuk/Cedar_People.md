@@ -51,6 +51,25 @@ data:
   seat: tsilkasis
   population: {actual: 200000}
   territorial_population: {actual: 200000}
+  settlements:
+    - settlement: "Telukis"
+      polity: affiliation-kelwanuk
+      location: place-hapasrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Raven Beach. A village of cedar-plank houses at the head of an inlet where a eulachon river comes down, named for the Raven crest of the house that first came ashore there; it renders grease in pits and sells it in boxes along the coast."
+    - settlement: "Telikis"
+      polity: affiliation-kelwanuk
+      location: place-yatsalargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Frog Beach. A village on a sheltered beach of the Outer Islands facing the strait, named for the Frog crest of the house that first came ashore there."
   economy: []
   lore: [kelwanukclt]
   parents: []

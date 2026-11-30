@@ -51,6 +51,34 @@ data:
   seat: anlaghzetun
   population: {actual: 800000}
   territorial_population: {actual: 800000}
+  settlements:
+    - settlement: Yath-Theqet
+      polity: affiliation-selatnlghztn
+      location: place-anlaghztnslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 950}
+      market: local
+      notes: "Mound of Wheat. A grain-village deep in the flood-basin, whose wheat goes up the chain to the granaries at Anlagh-Zetun."
+    - settlement: Zu-Qalthar
+      polity: affiliation-selatnlghztn
+      location: place-anlaghztnslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 720}
+      market: local
+      notes: "Land of the Dyke. A village strung along a dike of the basin, whose men make up a canal-and-dike gang in the flood season."
+    - settlement: Zu-Malzathnet
+      polity: affiliation-selatnlghztn
+      location: place-anlaghztnslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 480}
+      market: local
+      notes: "Land of Milking. A village on the basin margin, where cattle graze and flax grows beyond the wheat."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

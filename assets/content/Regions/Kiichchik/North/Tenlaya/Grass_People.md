@@ -59,6 +59,25 @@ data:
   seat: tansheyawa
   population: {actual: 300000}
   territorial_population: {actual: 300000}
+  settlements:
+    - settlement: "Taspe Mokin"
+      polity: affiliation-tenlaya
+      location: place-hesunshewanrgn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Red Hill. An earth-lodge village on a terrace above its floodplain fields, inside its ditch and palisade, which trades corn to the hunting bands for meat and robes."
+    - settlement: "Menpan Yawa"
+      polity: affiliation-tenlaya
+      location: place-hesunshewanrgn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Stream Ford. An earth-lodge village where a tributary of the Village River is crossed, whose lodge owners keep its cache pits."
   economy: []
   lore: [tenlayaclt]
   parents: []

@@ -58,6 +58,10 @@ The house keeps no forge. It commissions arms and armor from the empire's finest
 
 If you are the smith, your reputation does not begin with the blade. It begins with the house's name beside yours, and it ends where that name is withdrawn.
 
+## The Order Now {#present}
+
+The house commissions arms and armor from the finest smiths of [[place-aukhelathrgq|Au'Khelathu]] and keeps no forge of its own. Its master answers at law for the house and for each smith it vouches for. Through the year the house places commissions, lends its name to the smiths whose work satisfies it, and gives its word to peers who are too impatient to test a new maker themselves. A smith whose work disappoints it is not spoken for again.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

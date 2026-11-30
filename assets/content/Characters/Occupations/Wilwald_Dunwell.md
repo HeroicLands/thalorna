@@ -24,7 +24,7 @@ data:
     eye_color: grey
     hair_color: blonde
     skin_color: pale
-    complexion: [weathered]
+    complexion: []
     hair_style: short
     face_shape: long
     nose: straight
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Wilwald Dunwell is a 28-year-old man who stands 6'0" tall and is of moderate build. He has a long face with sharp cheekbones, a high forehead, and a narrow jaw that leads to a rounded chin. His wide-set gray eyes sit beneath expressive brows and give him an open gaze. He has a straight nose and firm lips. He has pale skin with a weathered complexion. His blonde hair is short and swept back.
+Wilwald Dunwell is a 28-year-old man who stands 6'0" tall and is of moderate build. He has a long face with sharp cheekbones, a high forehead, and a narrow jaw that leads to a rounded chin. His wide-set gray eyes sit beneath expressive brows and give him an open gaze. He has a straight nose and firm lips. He has pale skin. His blonde hair is short and swept back.
 
 # Dossier {#dossier}
 
@@ -423,3 +423,6 @@ The unpaid fines
 
 The oak petition
 : The village asks Wilwald to support its request for a particular midwinter oak. He offers to inspect the tree with the Forester and asks the party to bring tenant witnesses, so the conversation concerns the wood and the need rather than rival claims of loyalty.
+
+The household contribution
+: With the king away at midwinter and the fines unpaid, [[being-aldrithwlfl|Aldrith Wolfli]] still expects the manor's contribution to the household. Wilwald asks the party to carry what the tenants can spare, with a letter, and to ask Aldrith to accept it in that form.

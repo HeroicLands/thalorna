@@ -65,6 +65,10 @@ The ledge road is the lineage's second charge. Nobody goes down the gorge withou
 
 The Kuethori sit in [[affiliation-councilisland|the Council of the Island]] through their Elder, and they stand with the custodianship of [[affiliation-tharivaan|Thári-vaan]] in the tending of the sill. The Master of the Terraces and the Elder of the lineage [Koathevoi]{.name data-type="affiliation/lineage"}, whose lowest terraces the lake has taken, have each counted the loss, and the two counts do not agree on its cause.
 
+## The Lineage Now {#present}
+
+The Kin of the Lineage live in the households at [[place-kuethori|Kuethori]] on the southern lakeshore, and the Elder speaks for them in [[affiliation-councilisland|the Council of the Island]]. The Tender of the Sill walks [[place-stillwatersill|the Still-Water Sill]] with the custodians of [[place-mirthaan|Mirthaan]] and tends it jointly with them, while the Keeper of the Marks reads the lineage's marks on the gorge wall and recites each season's reading. The lake stands three hands above those marks, and every household consults the sill's work before planning its planting. The Ledge-Walker guides others along the ledge road, and the Keeper of the Ledge says when it is closed, which is the whole of [Deepwater]{.name data-type="lore/calendar"}, when the lower ledge goes under. Bondservants of the lineage serve under the Elder, who sends for them when the sill answers one of them. The village argues, openly and often, whether a live work can be given up, and the present Elder will treat with anyone who can say what the lake will do.
+
 ## See Also {#see-also}
 
 [[place-kuethori|Kuethori]]

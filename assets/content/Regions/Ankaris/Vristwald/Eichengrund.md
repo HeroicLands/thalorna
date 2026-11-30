@@ -25,6 +25,10 @@ Several kindreds share the clearing. Athalwa's [Vithrúnd]{.name data-type="affi
 
 Eichengrund's tension is the one that follows its War Chief rather than the village itself: Athalwa's seat is contested by kin who would rather see a man hold it, and a visitor who stays long enough hears both sides argued with equal conviction—by her sworn warband, who credit her visions and her victories, and by elders who have never fully forgiven the council that let her claim the hall at all.
 
+## The Present {#present}
+
+Athalwa's hall is the busiest building in the clearing, with envoys, petitioners and her sworn warriors coming and going, and the warband trains for siegecraft as much as for the field. The kin who want a man in her seat make their case to anyone who stays long enough, and her warband answers with her visions and her victories. Thornak's hunting band and the Weskár's boar rites go on alongside the quarrel, and the village works its forest rather than merely living in it.
+
 ## See Also {#see-also}
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]

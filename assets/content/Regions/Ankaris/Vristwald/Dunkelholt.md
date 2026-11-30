@@ -48,6 +48,10 @@ The grate is the head of the legions' sally passage, the one way into the cellar
 
 By the Legions' Road from the passes, two days north of the last farms of Vandgrund, down into the gorge and across the span on the four piers. The span is the only crossing within a day's walk in either direction. Below it the river runs fast and deep between rock walls.
 
+## The Present {#present}
+
+The guesthouse takes in every party that comes down off the passes in bad weather: a fire, a stable and dry beds in the barracks loft, a lamp lit in the window facing the road from dusk, and a keeper from Vandgrund who charges in aurions or furs and does not haggle. Vandgrund's pass guides send their parties to it as the only roof on the road. The villages of Vandstein keep their talk of a hrag on the old road, the Shaman of Thrastein tells her people not to cross the gorge after dark, and the Blackpine Wolves turn back at the river and blame the house for two of their own. Travelers who have stayed praise the fire and the venison.
+
 ## See Also {#see-also}
 
 [[place-vandstein|Vandstein]]

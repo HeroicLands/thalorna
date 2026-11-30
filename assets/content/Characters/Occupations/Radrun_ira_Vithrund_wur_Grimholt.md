@@ -24,7 +24,7 @@ data:
     eye_color: blue
     hair_color: brown
     skin_color: light
-    complexion: [weathered]
+    complexion: []
     hair_texture: wavy
     face_shape: long
     nose: straight
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Radrún ira Vithrúnd wur Grimholt is an 18-year-old woman who stands 5'9" tall and is slender. She has a long face with angular cheekbones, a lined forehead, and a strong jaw that leads to a broad chin. Her almond-shaped blue eyes sit beneath heavy brows and give her a measured gaze. She has a straight nose and expressive lips. She has light skin with a weathered complexion. Her brown hair is loose and wavy.
+Radrún ira Vithrúnd wur Grimholt is an 18-year-old woman who stands 5'9" tall and is slender. She has a long face with angular cheekbones, a lined forehead, and a strong jaw that leads to a broad chin. Her almond-shaped blue eyes sit beneath heavy brows and give her a measured gaze. She has a straight nose and expressive lips. She has light skin. Her brown hair is loose and wavy.
 
 # Dossier {#dossier}
 

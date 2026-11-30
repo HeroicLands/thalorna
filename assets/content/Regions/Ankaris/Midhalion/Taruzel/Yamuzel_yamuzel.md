@@ -55,6 +55,62 @@ data:
   seat: yamuzel2
   population: {actual: 2200000}
   territorial_population: {actual: 2200000}
+  settlements:
+    - settlement: Hamirel
+      polity: affiliation-yamuzel
+      location: place-khamisar
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 850}
+      market: local
+      notes: "Warm Ground. A farm village on the southern terraces in the lee of Khamisar's ridge, selling its wine and bread on the shore road, where many of the farmers served in the fleet in the war."
+    - settlement: Lamuzel
+      polity: affiliation-yamuzel
+      location: place-khamisar
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-tanaduni
+      population: {actual: 520}
+      market: local
+      notes: "Content Ground. A terrace village above the shore on the stretch of the southern slope leased to the Tanaduni, beside the plots marked out with numbered white stones."
+    - settlement: Ramuzun
+      polity: affiliation-yamuzel
+      location: place-khamisar
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 340}
+      market: local
+      notes: "Loud Place. A fishing harbor in a northern cove under Khamisar's rough slopes, where the sheep are grazed and the timber the Naval Yards can use is cut."
+    - settlement: Sufilun
+      polity: affiliation-yamuzel
+      location: place-milazun
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 610}
+      market: local
+      notes: "Where the Fragrance Is Made. A rose village at the head of one of Milazun's southern valleys, built round its still-house and its cistern, whose whole people pick the roses before sunrise in the harvest."
+    - settlement: Namurel
+      polity: affiliation-yamuzel
+      location: place-milazun
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 290}
+      market: local
+      notes: "Ground of Rest. A village below the thyme scrub of Milazun's hills, where its hives stand in rows of clay pipes and its honey tastes of thyme."
+    - settlement: Lamizun
+      polity: affiliation-yamuzel
+      location: place-milazun
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 230}
+      market: local
+      notes: "Blue Place. A fishing cove on Milazun's northern shore, whose boats cross daily to Khamisar's southern shore in a few hours."
   economy: [affiliation-tarmex, lore-trzlncrncy]
   lore: [humanflk]
   parents: [cnfdrtntrzlnstts]

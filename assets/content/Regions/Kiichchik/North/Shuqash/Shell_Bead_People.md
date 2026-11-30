@@ -49,6 +49,34 @@ data:
   seat: null
   population: {actual: 350000}
   territorial_population: {actual: 350000}
+  settlements:
+    - settlement: "Pitashwil"
+      polity: affiliation-shuqash
+      location: place-shuqhalaqrgn
+      type: town
+      fortification: none
+      stronghold: null
+      population: {actual: 1500}
+      market: local
+      notes: "Tar Place. A town east along the channel from Kulaiwil, which sells the tar that every canoe needs."
+    - settlement: "Moqawil"
+      polity: affiliation-shuqash
+      location: place-shuqhalaqrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Fish Place. A settlement of domed reed houses where a stream reaches the sea, living on the fish of the kelp beds."
+    - settlement: "Kowiqwil"
+      polity: affiliation-shuqash
+      location: place-tulishlumuqrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 300}
+      market: local
+      notes: "Acorn Place. A village where a stream leaves the foothills, with its acorn granaries and a flat rock pitted with mortar holes."
   economy: []
   lore: [shuqashclt]
   parents: []

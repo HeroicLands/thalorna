@@ -395,7 +395,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Erthran ira Hildvith wur Waldburg is a 44-year-old man who stands 6'0" tall and is of moderate build. He has a diamond face with defined cheekbones, a narrow forehead, and a strong jaw that leads to a firm chin. His large hazel eyes sit beneath furrowed brows and give him an expressive gaze. He has a prominent nose and firm lips. He has light skin with a weathered complexion. His dark blonde hair is long and gathered with a leather thong.
+Erthran ira Hildvith wur Waldburg is a 44-year-old man who stands 6'0" tall and is of moderate build. He has a diamond face with defined cheekbones, a narrow forehead, and a strong jaw that leads to a firm chin. His large hazel eyes sit beneath furrowed brows and give him an expressive gaze. He has a prominent nose and firm lips. He has light skin weathered by a trapper's seasons outdoors. His dark blonde hair is long and gathered with a leather thong.
 
 # Dossier {#dossier}
 

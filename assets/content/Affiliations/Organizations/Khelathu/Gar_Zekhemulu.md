@@ -60,6 +60,10 @@ The household is large enough to need a dedicated steward, who manages its affai
 
 If you are hired into such a house, remember whose name is on the entries you write. They are the master's, and the steward keeps them.
 
+## The Order Now {#present}
+
+The household of [[place-galezkara|Galezkara]] is large enough that a steward manages its affairs on the master's behalf, and the master answers at law for the house. The household's money moves through the steward's hands, and the steward's ledgers are its memory. Through the year the steward keeps the house in order under the eyes of the other great houses of the capital, and a steward whose work falls short is replaced.
+
 ## See Also {#see-also}
 
 [[place-galezkara|Galezkara]]

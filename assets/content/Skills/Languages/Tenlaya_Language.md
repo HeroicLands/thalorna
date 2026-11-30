@@ -6030,6 +6030,8 @@ data:
     - {name: kiyawaya, tongue: tenlaya, built: [kiyawa, -ya]}
     - {name: wonaya, tongue: tenlaya, built: [wona, -ya]}
     - {name: chatunya, tongue: tenlaya, built: [chatun, -ya]}
+    - {name: taspe mokin, tongue: tenlaya, built: [taspe, mokin], gloss: Red Hill}
+    - {name: menpan yawa, tongue: tenlaya, built: [menpan, yawa], gloss: Stream Ford}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

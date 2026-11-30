@@ -47,7 +47,7 @@ sohl: {system: {commonSkills: [tarvenlng]}}
 
 ## Overview {#overview}
 
-The **Council of Nebralis** governs [[place-nebralis|Nebralis]], a port town on the coast of [[place-tarvenirgn|Tarvénia]]. It is a council of aldermen, and as the town grows rich on its harbor, the merchant houses that control the harbor trade hold more of its seats every year.
+The **Council of Nebralis** governs [[place-nebralis|Nebralis]], a port town on the coast of [[place-tarvenirgn|Tarvénia]]. It is a council of aldermen, and as the town grows rich on its harbor, the merchant houses that control the harbor trade hold more of its seats every year. Its territorial population is the figure for Nebralis, which counts the farms and villages that surround the town.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

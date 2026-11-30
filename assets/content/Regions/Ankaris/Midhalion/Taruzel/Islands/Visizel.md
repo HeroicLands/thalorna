@@ -38,7 +38,7 @@ The interior is high, broken hill country, wooded on its western slopes and bare
 
 ## Settlements
 
-[[place-sazumun2|Sazumun]] (~200,000)
+[[place-sazumun2|Sazumun]] (~9,900)
 : the white-walled port at the mouth of the Alz, whose guilds govern the flow of goods between the desert trade and the western sea.
 
 [[place-hitusel|Hitusel]] (~2,000)

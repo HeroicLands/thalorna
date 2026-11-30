@@ -54,6 +54,10 @@ The council handles no trade and no coin. What it holds is the weight its famili
 
 A reformer who brings a proposal should take a long view. A hearing here is long and an answer is short, and the answer is shaped before the proposal is read.
 
+## The Order Now {#present}
+
+A council meets in each district where enough noble households sit close enough together to gather regularly; a district of scattered estates has none. The titled families attend as neighbors first and councilors second, and the families most willing to attend are the ones least interested in change, so traditionalist and military thinking generally carries the room. Each season it hears the district's families and sets the tone for the area. A reformer who brings a proposal here gets a long hearing and a short answer.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

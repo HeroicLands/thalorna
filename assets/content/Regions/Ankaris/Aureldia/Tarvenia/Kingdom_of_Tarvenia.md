@@ -50,6 +50,37 @@ data:
   seat: lezkora
   population: {actual: 3500000}
   territorial_population: {actual: 3500000}
+  settlements:
+    - settlement: Gandathor
+      polity: affiliation-kingdmtrvn
+      location: place-westernmrch
+      type: village
+      fortification: palisade
+      stronghold: "tower"
+      holder: "A baron of the Western March"
+      population: {actual: 620}
+      market: local
+      notes: "Pass Tower. A valley village under a pass of the Western March, held from its baron's tower."
+    - settlement: Oztunis
+      polity: affiliation-kingdmtrvn
+      location: place-westernmrch
+      type: village
+      fortification: none
+      stronghold: "fortified manor"
+      holder: "A baron of the Western March"
+      population: {actual: 430}
+      market: local
+      notes: "Little Crag. A valley village under a crag, held from its baron's fortified house."
+    - settlement: Galtsando
+      polity: affiliation-kingdmtrvn
+      location: place-westernmrch
+      type: village
+      fortification: palisade
+      stronghold: "tower"
+      holder: "A baron of the Western March"
+      population: {actual: 350}
+      market: local
+      notes: "Meadow Pass. A valley village below the summer pastures the March fights over, whose palisade keeps out the raiders from the far side of the passes."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: []

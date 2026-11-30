@@ -119,6 +119,10 @@ The Taruzelian schism has introduced a particular complication: post-secession T
 
 The continent's traders, scholars, and travelers maintain various informal compendia of inter-system equivalencies—a Vedyaran merchant traveling in Tevran territory consults a guidebook explaining which Tevran chapters his Vedyaran federation credentials may be presented to, and on what terms; a Khelathi house-master planning trade abroad consults equivalents from the other direction—but no formal continent-wide recognition exists, and the Tevran's reach defines, in practice, where credentials simply work and where they have to be argued for.
 
+## The Guilds Now {#present}
+
+A guild in any Tevran territory holds its charter by Tevran recognition, registers its masters' seals with the Tevran and examines its apprentices by the Tevran's standard procedures. Disputes between guilds go to the Council of the Tevran at Orzara, and the _rozimoi_ summon a guildmaster whose conduct has escaped his home guild's discipline. A master from Tarvénia, Provénzia, Bizaria, Helionis or Viléria seals work anywhere in that territory without re-examination. Taruzelian guilds answer to the [[affiliation-vezakuni|Vezakuni]], whose credentials are not recognized in Tevran territory. In the Northern Fertile Region the guilds and houses deal with the Tevran as peers under per-trade agreements. In the Nordlands, Vedyara, the tribal regions and the far continents the trades follow hall-cohorts, kin-craft, kulas and tribal structures, with no Tevran charter.
+
 ## Plot Hooks
 
 - **The Charter Revocation Hearing.** The _rozimoi_ of the Tevran have brought charges against a major Aureldian guild whose Tevran charter is at risk of revocation; the guild's home crown is loudly committed to its defense; the case is the most politically charged in a generation. The Council at Orzara will rule.

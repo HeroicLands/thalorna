@@ -23,6 +23,10 @@ A hunter can stand on the ridge and see game trails in the valleys beyond, and n
 
 The ridge also has a season. The deep snows close it in early winter, and a party caught on the far side when they come stays there until spring. [[affiliation-wldjgrrndgrskld|Wuljagar erund Garskald]], the clan's hunting company, is planning a great hunt across it to find elk herds untouched by the shift in the migrations, and its leader has given the crossing three weeks for exactly that reason.
 
+## The Present {#present}
+
+The ridge is the edge of the Garskald's grounds and the elders' warning line. The clan's hunting company is planning a great hunt across it after elk herds untouched by the shift in the migrations, and its leader has given the crossing three weeks, because the deep snows close the ridge in early winter and a party caught on the far side stays there until spring. Hunters who have seen the stone circles in the northern forest from a distance speak of being watched, and the elders hold to the stories.
+
 ## See Also {#see-also}
 
 [[affiliation-wldjgrrndgrskld|Wuljagar of the Garskald]]

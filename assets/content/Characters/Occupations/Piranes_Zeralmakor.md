@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Piranes Zeralmakor is a 38-year-old man who stands 5'9" tall and is of moderate build. He has a square face with angular cheekbones, a wide forehead, and a strong jaw that leads to a strong chin. His almond-shaped brown eyes sit beneath prominent brows, lending him a measured gaze. A straight nose and firm lips complete his features. He has olive skin with a weathered complexion from years of walking fields in all weathers. His brown hair is combed neatly to one side. A long scar on his left thigh, from a fall down a ravine in the wooded margins of the district, gives him a slight hitch on stairs.
+Piranes Zeralmakor is a 38-year-old man who stands 5'9" tall and is of moderate build. He has a square face with angular cheekbones, a wide forehead, and a strong jaw that leads to a strong chin. His almond-shaped brown eyes sit beneath prominent brows, lending him a measured gaze. A straight nose and firm lips complete his features. He has olive skin weathered by years of walking fields in all weathers. His brown hair is combed neatly to one side. A long scar on his left thigh, from a fall down a ravine in the wooded margins of the district, gives him a slight hitch on stairs.
 
 # Dossier {#dossier}
 

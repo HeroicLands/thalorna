@@ -7641,6 +7641,34 @@ data:
     - {name: Ronalza, tongue: provenzal, built: [ronal, ralzena], gloss: the ridge pass}
     - {name: The Ridge Pass, tongue: translation}
     - {name: satralena, tongue: provenzal, built: [sater, ralena], gloss: the wind-boat}
+    - {name: Melvalera, tongue: provenzal, built: [melvar, valera], gloss: the great road}
+    - {name: Cholnebris, tongue: provenzal, built: [cholsama, nebralis], gloss: the harvest vale}
+    - {name: Ralpoltis, tongue: provenzal, built: [ralume, poltamis], gloss: the horse field}
+    - {name: Jentamalve, tongue: provenzal, built: [jentize, malvote], gloss: the wine hill}
+    - {name: Iltremura, tongue: provenzal, built: [iltere, tremurena], gloss: the white pan}
+    - {name: Relsurena, tongue: provenzal, built: [relven, surena], gloss: the net cove}
+    - {name: Talankele, tongue: provenzal, built: [talon, ankele], gloss: the old stone}
+    - {name: Kaurela, tongue: provenzal, built: [kaure, lizela], gloss: the black flower}
+    - {name: Nelvenebris, tongue: provenzal, built: [nelve, nebralis], gloss: the cold vale}
+    - {name: Chedralza, tongue: provenzal, built: [chedrilis, ralzena], gloss: the sheep pass}
+    - {name: Velmijora, tongue: provenzal, built: [velmire, joreza], gloss: the green earth}
+    - {name: Selpoltis, tongue: provenzal, built: [selchora, poltamis], gloss: the granary field}
+    - {name: Polmelvar, tongue: provenzal, built: [poltamis, melvar], gloss: the great field}
+    - {name: Pelizmara, tongue: provenzal, built: [pelize, tolmara], gloss: the fish lake}
+    - {name: Gurimara, tongue: provenzal, built: [gurimal, tolmara], gloss: the vineyard lake}
+    - {name: Talurfrel, tongue: provenzal, built: [talure, frel], gloss: the red ford}
+    - {name: Kaldrevala, tongue: provenzal, built: [kaldrema, valera], gloss: the wood road}
+    - {name: Anchrapila, tongue: provenzal, built: [anchraze, pilona], gloss: the silver ledge}
+    - {name: Karpolta, tongue: provenzal, built: [karvela, poltamis], gloss: the bread field}
+    - {name: Lurimalve, tongue: provenzal, built: [lurima, malvote], gloss: the fruit hill}
+    - {name: Pelkorena, tongue: provenzal, built: [pelize, koremena], gloss: the fish cliff}
+    - {name: Satremura, tongue: provenzal, built: [sater, tremurena], gloss: the wind pan}
+    - {name: Chedrimalve, tongue: provenzal, built: [chedrilis, malvote], gloss: the sheep hill}
+    - {name: Tarovala, tongue: provenzal, built: [taroze, valera], gloss: the cedar road}
+    - {name: Torvalera, tongue: provenzal, built: [torvila, valera], gloss: the tower road}
+    - {name: Perzela, tongue: provenzal, built: [perzima, lizela], gloss: the peach flower}
+    - {name: Poltulmera, tongue: provenzal, built: [poltara, ulmera], gloss: the terrace water}
+    - {name: Melvorela, tongue: provenzal, built: [melvora, lizela], gloss: the honey flower}
   retired:
     - form: Provenzia
       instead: Provénzia

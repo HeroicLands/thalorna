@@ -58,6 +58,10 @@ The house is not a trading house. Its wealth is its land, held by the master, an
 
 An outsider who wants the house's favor does not offer coin. The currency is a good placement, an introduction, or a promotion that serves a plan the master has already made.
 
+## The Order Now {#present}
+
+The master of the house holds its land, answers at law for everyone attached to it, and sets the course of each generation. Sons of the house serve in the officer ranks of the army of [[affiliation-empireakhlth|Au'Khelathu]]; daughters are placed at court. Through the year the house arranges promotions and introductions so that each supports the other. It does not trade, and its favor is bought with a good placement, an introduction or a promotion that serves the master's plan.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

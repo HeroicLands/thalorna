@@ -57,6 +57,52 @@ data:
   seat: hayopokta
   population: {actual: 1500000}
   territorial_population: {actual: 1500000}
+  settlements:
+    - settlement: "Osaki Pokta"
+      polity: affiliation-tokchiaska
+      location: place-hokpargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Maize Hill. A farming town on the higher ground of the river valley, round its plaza and its mound."
+    - settlement: "Talko Falisi"
+      polity: affiliation-tokchiaska
+      location: place-hokpargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 800}
+      market: local
+      notes: "New Town. A farming town of the river valley, sited where the old people say the water has never reached."
+    - settlement: "Tasoki Wikali"
+      polity: affiliation-tokchiaska
+      location: place-wikopihirgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Bird Lake. A swamp-edge town that hunts and fishes the margins of the cypress swamps and leaves the deep swamps alone."
+    - settlement: "Kalaso Koyalo"
+      polity: affiliation-tokchiaska
+      location: place-koyalorgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 600}
+      market: local
+      notes: "Fish Shore. A shell town on an island of heaped shell, with canals between the heaps, paying tribute under its own Shell Chief."
+    - settlement: "Sakko Pokta"
+      polity: affiliation-tokchiaska
+      location: place-poktaskorgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Stone Hill. A hill town of the Old Ranges, farming the narrow bottomlands between the ridges and hunting the hills."
   economy: []
   lore: [tokchiliclt]
   parents: []

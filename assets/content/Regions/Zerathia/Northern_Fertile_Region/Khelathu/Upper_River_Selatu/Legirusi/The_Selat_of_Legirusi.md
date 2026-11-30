@@ -48,6 +48,26 @@ data:
   seat: legirusi
   population: {actual: 500000}
   territorial_population: {actual: 500000}
+  settlements:
+    - settlement: Zel-Qedlarar
+      polity: affiliation-selatlegirus
+      location: place-legirusiselt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 740}
+      market: local
+      notes: "Place of the Stoneworker. A village below the quarry cliffs, whose farmers become quarry gangs while the fields are drowned."
+    - settlement: Lut-Qedzun
+      polity: affiliation-selatlegirus
+      location: place-legirusiselt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-psaqaru
+      population: {actual: 610}
+      market: local
+      notes: "Estate of the Obelisk. A temple estate of Saq'aru, whose grain feeds the temple-workshops that carve the monuments."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

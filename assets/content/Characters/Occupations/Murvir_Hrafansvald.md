@@ -24,7 +24,7 @@ data:
     eye_color: brown
     hair_color: dark_blonde
     skin_color: fair
-    complexion: [weathered]
+    complexion: []
     face_shape: angular
     nose: straight
     brow: straight
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Murvir Hrafansvald is a 44-year-old man who stands 5'10" tall and is broad and solidly built. He has an angular face with defined cheekbones, a smooth forehead, and a strong jaw that leads to a broad chin. His round brown eyes sit beneath straight brows and give him a candid gaze. He has a straight nose and curved lips. He has fair skin with a weathered complexion. His dark blonde hair is thick and unkempt.
+Murvir Hrafansvald is a 44-year-old man who stands 5'10" tall and is broad and solidly built. He has an angular face with defined cheekbones, a smooth forehead, and a strong jaw that leads to a broad chin. His round brown eyes sit beneath straight brows and give him a candid gaze. He has a straight nose and curved lips. He has fair skin. His dark blonde hair is thick and unkempt.
 
 # Dossier {#dossier}
 

@@ -24,7 +24,7 @@ data:
     eye_color: brown
     hair_color: chestnut
     skin_color: tanned
-    complexion: [weathered]
+    complexion: []
     hair_style: short
     face_shape: angular
     nose: aquiline
@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Zathron Kaseranis is a 43-year-old man who stands 5'9" tall and is of moderate build. He has an angular face with high cheekbones, a narrow forehead, and a sharp jaw that leads to a square chin. His sharp brown eyes sit beneath prominent brows, lending him an incisive gaze. An aquiline nose and wide lips complete his features. He has tanned skin with a weathered complexion. His chestnut hair is kept practical and short, and his fingers are often stained with the salts and powders he grinds.
+Zathron Kaseranis is a 43-year-old man who stands 5'9" tall and is of moderate build. He has an angular face with high cheekbones, a narrow forehead, and a sharp jaw that leads to a square chin. His sharp brown eyes sit beneath prominent brows, lending him an incisive gaze. An aquiline nose and wide lips complete his features. He has tanned skin. His chestnut hair is kept practical and short, and his fingers are often stained with the salts and powders he grinds.
 
 # Dossier {#dossier}
 

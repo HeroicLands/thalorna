@@ -45,7 +45,7 @@ sohl: {system: {commonSkills: [tarvenlng]}}
 
 ## Overview {#overview}
 
-The **Council of Dúrgalis** is the assembly of the free men of [[place-durgalis|Dúrgalis]], a castle town in [[place-tarvenirgn|Tarvénia]], and of the hill farms in the valley under it. Asked who governs the valley, its people answer that the assembly does.
+The **Council of Dúrgalis** is the assembly of the free men of [[place-durgalis|Dúrgalis]], a castle town in [[place-tarvenirgn|Tarvénia]], and of the hill farms in the valley under it. Asked who governs the valley, its people answer that the assembly does. Its territorial population is the figure for Dúrgalis, which counts the hill farms of the valley.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

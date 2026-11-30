@@ -3808,6 +3808,64 @@ data:
     - {name: "P'enqal Ts'alam K'ushi", tongue: kiichek, built: ["p'enqal", "ts'alam", "k'ushi"]}
     - {name: "Ne' Ish Q'emul", tongue: kiichek, built: ["ne'", ish, "q'emul"]}
     - {name: "Ch'akul Ne' Shelem", tongue: kiichek, built: ["ch'akul", "ne'", shelem]}
+    # The villages of the polities' settlement tables
+    - name: "Ch'imik Ul'om"
+      tongue: kiichek
+      built: ["ch'imik", "ul'om"]
+      gloss: the hill of maize
+    - name: "Ts'alu Ha'nak"
+      tongue: kiichek
+      built: ["ts'alu", "ha'nak"]
+      gloss: the green stream
+    - name: "Ch'al Ts'okil"
+      tongue: kiichek
+      built: ["ch'al", "ts'okil"]
+      gloss: beneath the cliff
+    - {name: "Ilkan Ne'shik", tongue: kiichek, built: [ilkan, "ne'shik"], gloss: the salty shore}
+    - name: "Ch'uqil Ha'nak"
+      tongue: kiichek
+      built: ["ch'uqil", "ha'nak"]
+      gloss: the green pool
+    - name: "Tq'an Shikesh"
+      tongue: kiichek
+      built: ["tq'an", shikesh]
+      gloss: the edge of the forest
+    - name: "Ts'okil Ne'chek"
+      tongue: kiichek
+      built: ["ts'okil", "ne'chek"]
+      gloss: the cliff of fish
+    - name: "Ts'uqan Ul'om"
+      tongue: kiichek
+      built: ["ts'uqan", "ul'om"]
+      gloss: the ravine of maize
+    - {name: "Ts'alu Ha'ik", tongue: kiichek, built: ["ts'alu", "ha'ik"], gloss: the otter stream}
+    - {name: "Ish'ik Tsul", tongue: kiichek, built: ["ish'ik", tsul], gloss: the lagoon of reeds}
+    - name: "Ch'imik Ts'uma"
+      tongue: kiichek
+      built: ["ch'imik", "ts'uma"]
+      gloss: the hill of mist
+    - name: "Ts'alu Shaq'ik"
+      tongue: kiichek
+      built: ["ts'alu", "shaq'ik"]
+      gloss: the stream of water blossoms
+    - name: "Ts'amik Ul'om"
+      tongue: kiichek
+      built: ["ts'amik", "ul'om"]
+      gloss: the plateau of maize
+    - name: "Ch'imik Ts'umul"
+      tongue: kiichek
+      built: ["ch'imik", "ts'umul"]
+      gloss: the red hill
+    - {name: "Ilkan Ne'chek", tongue: kiichek, built: [ilkan, "ne'chek"], gloss: the shore of fish}
+    - {name: "Ts'alam Kulum", tongue: kiichek, built: ["ts'alam", kulum], gloss: the stone spring}
+    - name: "Ts'uqan Ha'nak"
+      tongue: kiichek
+      built: ["ts'uqan", "ha'nak"]
+      gloss: the green ravine
+    - name: "Ts'amik Ch'upul"
+      tongue: kiichek
+      built: ["ts'amik", "ch'upul"]
+      gloss: the white plateau
   retired:
     - {form: h'ulkay, instead: h'ulkai, why: closing y is not a spelling}
     - {form: k'ay, instead: k'ai, why: closing y is not a spelling}

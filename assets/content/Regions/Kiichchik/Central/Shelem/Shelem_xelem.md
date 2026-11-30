@@ -75,6 +75,34 @@ data:
   seat: xelem2
   population: {actual: null}
   territorial_population: {actual: 93000}
+  settlements:
+    - settlement: "Ish'ik Tsul"
+      polity: affiliation-xelem
+      location: place-xelemrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 700}
+      market: local
+      notes: "Lagoon of Reeds. A coastal settlement on a lagoon, where the river canoes meet the sea trade."
+    - settlement: "Ch'imik Ts'uma"
+      polity: affiliation-xelem
+      location: place-xelemrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 500}
+      market: local
+      notes: "Hill of Mist. A village on the higher ground above the Misty River, which takes its fish, its water and its news from the current."
+    - settlement: "Ts'alu Shaq'ik"
+      polity: affiliation-xelem
+      location: place-xelemrgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 400}
+      market: local
+      notes: "Stream of Water Blossoms. A farming village whose fields are laid out to take the river's seasonal flood."
   economy: []
   lore: [kiichchikclt]
   parents: []

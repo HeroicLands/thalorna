@@ -54,6 +54,10 @@ The council administers the temple's holdings and sanctions voyages. Insurers an
 
 Say you want to carry silk to a port across the sea. Before a merchant house lends you the cargo, ask whether the council has blessed the voyage. If not, the merchant has already decided.
 
+## The Order Now {#present}
+
+The council is made up of the senior priests of [[affiliation-lutgewaatis|Lut-Gewa'atis]] and the captains whose voyages are held to be protected by Gewa'atis, so the people who bless a crossing have usually made one. Each season it administers the temple's holdings and decides which voyages sail under the god's protection. A captain with a plan for a hard crossing puts it to the council, and insurers and investors wait for its sanction before they back the venture. A voyage without the sanction sails without the protection the council claims for the god.
+
 ## See Also {#see-also}
 
 [[affiliation-lutgewaatis|Lut-Gewa'atis]]

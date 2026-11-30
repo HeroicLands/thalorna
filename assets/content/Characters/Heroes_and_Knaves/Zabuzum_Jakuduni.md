@@ -422,7 +422,7 @@ sohl:
 
 ![[zbzmjkdn|Zabuzum Jakuduni]]{float=top-left}
 
-Zabuzum Jakuduni is a tall, rangy man with the sun-darkened skin and salt-roughened hands of a lifelong sailor. His brown hair is streaked prematurely gray at the temples and hangs to his collar, usually tied back with a leather cord. His blue eyes are striking against his weathered complexion—sharp, watchful, and carrying the weight of things he does not discuss. A long scar traces his left jaw from ear to chin, a souvenir of [[lore-tamzirbattle|The Battle of Tamzir Shoals]]. He moves with the easy economy of a man accustomed to rolling decks, and his lean, hard-bitten frame carries more strength than it advertises. He favors a long brown oiled-canvas coat over practical clothing, with his broadsword belted at his hip and a dagger in his boot.
+Zabuzum Jakuduni is a tall, rangy man with skin burned dark and creased by years of sun, wind and salt spray. His brown hair is streaked prematurely gray at the temples and hangs to his collar, usually tied back with a leather cord. His blue eyes are pale against that dark skin and follow whoever he is speaking to. A long scar traces his left jaw from ear to chin, a souvenir of [[lore-tamzirbattle|The Battle of Tamzir Shoals]]. He moves with the easy economy of a man accustomed to rolling decks, and his lean, hard-bitten frame carries more strength than it advertises. He favors a long brown oiled-canvas coat over practical clothing, with his broadsword belted at his hip and a dagger in his boot.
 
 # Dossier {#dossier}
 

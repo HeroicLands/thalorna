@@ -24,7 +24,7 @@ data:
     eye_color: green
     hair_color: black
     skin_color: fair
-    complexion: [weathered]
+    complexion: []
     face_shape: angular
     nose: narrow
     extra_features: []
@@ -394,7 +394,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Osrun Barnwell is a 24-year-old woman who stands 5'7" tall and is slender. She has an angular face with prominent cheekbones, a prominent forehead, and an angular jaw that leads to a firm chin. Her deep-set green eyes sit beneath expressive brows, lending her a watchful gaze. A narrow nose and firm lips complete her features. She has fair skin with a weathered complexion. Her black hair is adorned with simple pins.
+Osrun Barnwell is a 24-year-old woman who stands 5'7" tall and is slender. She has an angular face with prominent cheekbones, a prominent forehead, and an angular jaw that leads to a firm chin. Her deep-set green eyes sit beneath expressive brows, lending her a watchful gaze. A narrow nose and firm lips complete her features. She has fair skin. Her black hair is adorned with simple pins.
 
 # Dossier {#dossier}
 
@@ -419,3 +419,6 @@ A firing held cold
 
 Cups for an uncertain feast
 : A household servant requests a set of cups for the gathering at the crowning chapel but offers payment only if the council attends. Osrun asks for a deposit that covers the firing regardless of the barons' answer.
+
+A mineral to try
+: [[being-alfrdbrnwl|Wilred Barnwell]] brings a mineral he says will make a clear red and asks for a full firing of it. Osrun will fire a test shard first and asks the party to fetch dry, documented fuel so the trial does not cost a whole load.

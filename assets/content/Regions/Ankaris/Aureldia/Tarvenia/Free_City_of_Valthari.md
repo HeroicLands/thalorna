@@ -72,6 +72,44 @@ data:
   seat: valthari
   population: {actual: 300000}
   territorial_population: {actual: 300000}
+  settlements:
+    - settlement: Iltothres
+      polity: affiliation-frctyvlthr
+      location: place-tarvenirgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The great houses of Valthari"
+      population: {actual: 520}
+      market: local
+      notes: "White Salt. A village of panmen on the lagoon flats of the sandy southern coast, working pans that the great houses of Valthari own."
+    - settlement: Tholnis
+      polity: affiliation-frctyvlthr
+      location: place-tarvenirgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Little Lake. A village of panmen beside a shallow lagoon behind the dunes, whose salt goes to Valthari's warehouses by cart."
+    - settlement: Ulhemba
+      polity: affiliation-frctyvlthr
+      location: place-tarvenirgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 610}
+      market: local
+      notes: "Fish Square. A fishing village of the sandy coast whose boats are drawn up on the beach and whose catch goes by cart to Valthari."
+    - settlement: Palgonis
+      polity: affiliation-frctyvlthr
+      location: place-tarvenirgn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 290}
+      market: local
+      notes: "Little Oar. A fishing village among the dunes of the sandy coast, whose boats work the inshore water."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [kingdmtrvn]

@@ -48,6 +48,26 @@ data:
   seat: zebtrelepet
   population: {actual: 380000}
   territorial_population: {actual: 380000}
+  settlements:
+    - settlement: Zel-Duras
+      polity: affiliation-selatzbtrlpt
+      location: place-zebtrelptslt
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 470}
+      market: local
+      notes: "Place of Washing-Salt. A natron-diggers' village beside the flats, whose carts take natron to the embalmers."
+    - settlement: Lut-Khalqet
+      polity: affiliation-selatzbtrlpt
+      location: place-zebtrelptslt
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-wethur
+      population: {actual: 650}
+      market: local
+      notes: "Estate of the Shadow. A temple estate of Weth'ur below the cliffs of the cavern-tombs, whose stores feed the estate-towns in a hungry year."
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
   lore: [humanflk]
   parents: [upperrivrslt]

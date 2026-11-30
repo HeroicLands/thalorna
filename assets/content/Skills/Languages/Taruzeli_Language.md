@@ -6937,6 +6937,30 @@ data:
     - {name: Taruzelian, tongue: taruzeli}
     - {name: Qaturum, tongue: taruzeli, built: [qatur-, -um], gloss: the one that stops}
     - {name: The Hull-Gripper, tongue: translation}
+    - {name: Lumizel, tongue: taruzeli, built: [lumiz-, -el], gloss: the soft ground}
+    - {name: Belginun, tongue: taruzeli, built: [belgin-, -un], gloss: where the boats put out}
+    - {name: Kusadun, tongue: taruzeli, built: [kusad-, -un], gloss: where they carry}
+    - {name: Dalurel, tongue: taruzeli, built: [dalur-, -el], gloss: the low ground}
+    - {name: Salimel, tongue: taruzeli, built: [salim-, -el], gloss: the white ground}
+    - {name: Hamirel, tongue: taruzeli, built: [hamir-, -el], gloss: the warm ground}
+    - {name: Lamuzel, tongue: taruzeli, built: [lamuz-, -el], gloss: the ground of contentment}
+    - {name: Ramuzun, tongue: taruzeli, built: [ramuz-, -un], gloss: where it is loud}
+    - {name: Sufilun, tongue: taruzeli, built: [sufil-, -un], gloss: where the fragrance is made}
+    - {name: Namurel, tongue: taruzeli, built: [namur-, -el], gloss: the ground of rest}
+    - {name: Lamizun, tongue: taruzeli, built: [lamiz-, -un], gloss: where it is blue}
+    - {name: Qadilar, tongue: taruzeli, built: [qadil-, -ar], gloss: where the rough is kept}
+    - {name: Palurar, tongue: taruzeli, built: [palur-, -ar], gloss: where the food is kept}
+    - {name: Hadirun, tongue: taruzeli, built: [hadir-, -un], gloss: where one goes through}
+    - {name: Khidizel, tongue: taruzeli, built: [khidiz-, -el], gloss: the little ground}
+    - {name: Barular, tongue: taruzeli, built: [barul-, -ar], gloss: where the red is kept}
+    - {name: Neshikel, tongue: taruzeli, built: [neshik-, -el], gloss: the ground in sight}
+    - {name: Lulumar, tongue: taruzeli, built: [lulum-, -ar], gloss: where the smooth is kept}
+    - {name: Sazilun, tongue: taruzeli, built: [sazil-, -un], gloss: where it is cool}
+    - {name: Numarun, tongue: taruzeli, built: [numar-, -un], gloss: where they value}
+    - {name: Yashilel, tongue: taruzeli, built: [yashil-, -el], gloss: the green ground}
+    - {name: Tasirun, tongue: taruzeli, built: [tasir-, -un], gloss: where it is salted}
+    - {name: Bibudun, tongue: taruzeli, built: [bibud-, -un], gloss: where it is large}
+    - {name: Pazasar, tongue: taruzeli, built: [pazas-, -ar], gloss: where the lookout is kept}
   retired:
     - {form: Tamavar, instead: Besikar, why: one letter from an Earth word}
     - {form: Kethara, instead: Yamuzel, why: an Earth word}

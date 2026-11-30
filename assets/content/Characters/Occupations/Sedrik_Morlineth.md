@@ -24,7 +24,7 @@ data:
     eye_color: hazel
     hair_color: black
     skin_color: light
-    complexion: [weathered]
+    complexion: []
     hair_style: long
     face_shape: long
     nose: narrow
@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sedrik Mórlineth is a 48-year-old man who stands 6'3" tall and is of heavy build. He has a long face with soft cheekbones, a lined forehead and a rounded jaw that leads to a firm chin. His hooded hazel eyes sit beneath arched brows and give him a guarded gaze. He has a narrow nose, narrow lips and light skin with a weathered complexion. His black hair is long and gathered with a leather thong, and a ring of iron keys hangs at his belt.
+Sedrik Mórlineth is a 48-year-old man who stands 6'3" tall and is of heavy build. He has a long face with soft cheekbones, a lined forehead and a rounded jaw that leads to a firm chin. His hooded hazel eyes sit beneath arched brows and give him a guarded gaze. He has a narrow nose, narrow lips and light skin. His black hair is long and gathered with a leather thong, and a ring of iron keys hangs at his belt.
 
 # Dossier {#dossier}
 

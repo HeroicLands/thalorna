@@ -56,6 +56,10 @@ The house has no wealth or trade to account for. Its name, its image and its hou
 
 A treasure-seeker who wants to follow the dynasty's trail should know what the account omits. The road to the last sovereign's tomb is death on sight.
 
+## The Order Now {#present}
+
+The house holds no wealth and no trade. The dynasty is struck from every wall of [[place-aukhelathrgq|Au'Khelathu]], and the official records name its last sovereign only as [[being-falseuqaa|the False Uqa'a]]. Its memory is kept by the oldest servants of the necropolis, who do not say the name aloud to strangers. A scholar who wants the dynasty's account looks among the people the erasure never reached.
+
 ## See Also {#see-also}
 
 [[place-aukhelathrgq|Au'Khelathu Region]]

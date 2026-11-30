@@ -17,6 +17,10 @@ The **Swift-Elk Camp** is one of the three seasonal camps of the [[affiliation-w
 
 The other two camps are the [Summer Lodge]{.name data-type="place/site"} in the eastern meadows and the [Winter Hold]{.name data-type="place/site"} in the protected valleys of [[place-vethwald|Vethwald]] (the Deepwood). The Moldún is the southern bound of the [Garskald]{.name data-type="affiliation/lineage"}'s hunting grounds, and a Vilérian logging operation has set itself up along it within sight of the clan's southern boundary markers.
 
+## The Present {#present}
+
+The camp is a working hunting station on the Moldún, and the hunters of the Garskald's company use its crossings when the herds move. The Vilérian logging operation sits along the same river within sight of the clan's southern boundary markers, on the same river as the camp. The Summer Lodge and the Winter Hold carry the company through the rest of the year.
+
 ## See Also {#see-also}
 
 [[affiliation-wldjgrrndgrskld|Wuljagar of the Garskald]]

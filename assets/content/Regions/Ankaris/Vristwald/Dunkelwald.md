@@ -25,6 +25,10 @@ Dunkelwald sits inside [[place-vethwald|Vethwald]] (the Deepwood) itself, where 
 
 Dunkelwald's argument with the wider tribes is the oldest kind a conservative village has: younger Varokh who leave for a landing village's trade and a War Chief's warband are, in the elders' telling, choosing the easier road. What the elders say less readily is that Dunkelwald's own War Chief feels the loss first—a seat that has never been let grow past the Shaman's shadow holds less to offer an ambitious hunter than a hall where the War Chief's word actually carries, and the warband thins for it every generation. The village's standing answer—that the Deepwood's way has outlasted every easier one tried against it—has not persuaded a single one of them to come home.
 
+## The Present {#present}
+
+The village keeps its full rites by the clock of the hunt and the hearth. Eldrún tends the sacred groves, and the council's vote turns on her word first. Frodwin keeps the oral history, and Theodbán works the small vein that supplies the village's tools. The young hunters who leave for a landing village's trade and a War Chief's warband do not come home, and the warband thins each generation, though the elders keep their answer that the Deepwood's way has outlasted every easier one.
+
 ## See Also {#see-also}
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]

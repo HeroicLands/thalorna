@@ -27,6 +27,10 @@ The Frithmund who holds the peace at Waldburg's seasonal market, at present [Arn
 
 Waldburg has no treasury, no standing garrison and no wall around anything but the village itself, and that absence is not a weakness anyone here has had reason to correct: there is nothing at Waldburg worth an army's season to take, which is exactly what has kept it standing while armies that tried to take something else never left the forest again.
 
+## The Present {#present}
+
+Furs, amber and captives pass through the crossing in every trading season, and Wítharik's river-boats carry them down to the Nordmen buyers. The Frithmund Arnhilda holds the peace at the seasonal market, where traders swear on the ringed stone and a killing is answered at once by every tribe present. The Other Chief hears more bargains and kin debts than one person can settle promptly, and the War Chief guards the palisade and the visiting war-bands. Wíthgar forges weapons for the visiting warriors. The elders of other villages come only when imminent danger needs several villages to act together, bring their fragments of the Sundered Talisman and acclaim a common Harthúl; when the response ends they leave.
+
 ## See Also {#see-also}
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]

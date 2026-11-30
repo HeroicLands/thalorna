@@ -44,3 +44,7 @@ sohl: {system: {commonSkills: []}}
 "If you ever see the work of Nalok," says a gudi who keeps a farm hov in the [[place-norgaad|Norgaad]] passes, "you will not see it done."
 
 Nalok, the Order of the Void, serves the hidden cult of the [[affiliation-nahild|Faith of Nahild]] in secret, working to widen the influence of [[lore-ginnauga|Ginnauga]] (the Eye of the Void) over whatever ground its members can reach. A member answers only to a hidden hov's own gudi. The order's work is never done where an outsider can see it, and what outsiders know of it is what they fear.
+
+## The Order Now {#present}
+
+Nalok works only where no outsider can see it. Its members serve the hidden cult of the [[affiliation-nahild|Faith of Nahild]], answer only to a hidden hov's own gudi, and spread the influence of [[lore-ginnauga|Ginnauga]] over whatever ground they can reach. Outsiders in the [[place-norgaad|Norgaad]] passes know the order by what they fear of it, not by anything they have watched it do.
