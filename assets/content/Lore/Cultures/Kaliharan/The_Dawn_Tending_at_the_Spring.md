@@ -30,7 +30,7 @@ The lines on the water divide the custodians. They are said as they are held, wh
 
 : The Dawn Tending at the Spring {#dawn-tending}
 
-::: {.verse form=tending lang=en}
+::: {.verse form=tending lang=en work=dawn-tending}
 [The kaan-vaar comes up the path in the dark, with nothing in the hands, and stops below the stone, facing it, with the water on the left hand.]{.direction}/
 [The kaan-vaar:]{.speaker}/
 I come to the stone at the hour./
@@ -132,9 +132,111 @@ Tomorrow, at the hour.
 [The kaan-vaar goes down the path. The sequence takes as long as the dark takes to go gray over the Ring. If the light comes before the face is reached, the sequence is not hurried.]{.direction}
 :::
 
+::: {.verse form=tending lang=kali work=dawn-tending}
+[uruei turei kaan-vaar ur tavoanu ir nurolua, sen vonarei ir valua, naei tarovei mi naruvoa sari-sul, norarei mi, vanuei ir lanorei.]{.direction}/
+[kaan-vaar]{.speaker}/
+turei ni a sari-sul ir luarei./
+turei ni sen vonarei ir valua./
+turei ni sere turei manei relarei.
+
+[saruvao unao. nu siraloa manei mi. nirei sarei kaan-vaar mi, naei sarei mi saruvao thinarei ir loria unao.]{.direction}
+
+vaei vanuei ir minurel./
+vaei minurel koruvei./
+vaei lithuri ir minurel naorao.
+
+[tavunei kaan-vaar a navorei, sari-sul ir lanorei, tavuli unoro naei unai, a varanu ia sari-sul, naei tararei mi valora puravei ia valua ia navorei ur mi, valinu a vanuei.]{.direction}/
+vaei sai varanu./
+vaei mi nurarua./
+kularei mi urarei valua./
+vaei mi kalavei sere valua, naei nu kalavei raorei serei valua.
+
+[saruvao unua. nu siraloa manei mi. sarei kaan-vaar mi ir nirarei unai.]{.direction}
+
+varovei valua ur mi larue telarei ni vanuei./
+[telarei kaan-vaar loria, tavarai vanuei tha minurel, narua, laruarei unora, naei valarua mi valua ir unora.]{.direction}/
+unora, naei valarua ni valua./
+unora, naei nu unarei./
+unora, naei nu unoro.
+
+[tavunei kaan-vaar, sari-sul ir lanorei, a roranu ia sari-sul, ir serana, tavurie karun koruloa, tavoroa sari-sul tha karun sao, naei tararei mi valua unao lo ur mi, unai uravei nuruei, valua ia lanorei uravei.]{.direction}/
+vaei sai roranu./
+vaei mi nurarua./
+kularei mi urarei valua unao./
+nu ruvarei vonarei arai ur mi./
+ir loranei relarei nu ruvarei vonarei arai ur mi./
+ir loranei naroa nu ruvarei vonarei arai ur mi.
+
+[saruvao revao. siraloa ithakan mi sere sai, vaarei manei vonarei rorarei narei. sirurei ithakan, sarei kaan-vaar mi a koruloa, naei nu a sari-sul.]{.direction}
+
+vaarei manei vonarei rorarei narei./
+vaarei manei vonarei rorarei narei./
+vaarei manei vonarei rorarei narei.
+
+[tavunei kaan-vaar, sari-sul ir lanorei, a serana urarei lithuri, uraroa sari-sul tha tavoanu, naei taviri mi, naei tararei mi valua ia lanorei ur sari-sul naei valua ia navorei ur morua.]{.direction}/
+vaei sai serana urarei lithuri./
+vaei sari-sul nurarua ir serana, tavurie mi morua./
+vaei morua morua./
+seruai mi vaei vonarei nurei.
+
+[saruvao unurei. nu siraloa manei mi. sarei kaan-vaar mi, taviri mi, naei naruaro vaei koranu ia mi, naei narua sarei mi saruvao ir serarei unua.]{.direction}
+
+[tavoroa kaan-vaar, naei tavunei mi, sari-sul ir lanorei, a tavua ia sari-sul, ilarua vanuei urarei mi ironao, naei tararei mi valua puravei ia navorei ir vanuei, naei nu valanu, naei valua ia lanorei ur sari-sul uravei.]{.direction}/
+vaei sai tavua./
+ilarua vanuei urarei mi./
+ilarua mi ir tavua, naei nu serue mi./
+ilarua mi nuravei./
+ilarua mi koruvei./
+rithan mi./
+rithan mi a moraselo thinal naei thinarei naei thinaroa,/
+naei a selanuo ia mi lo,/
+naei vaei mi vanuei ia mavaloa ia selanuo lo, rithan mi a mi.
+
+[meravei kaan-vaar valua tha vanuei, naei nu noralei mi mi.]{.direction}
+
+valua vanurei a sari-sul./
+[tararei mi valua vanurei ia navorei ur sari-sul ir tavua, serue valua ia lanorei.]{.direction}/
+vaei mi nurarua urarei vanuei./
+kularei mi urarei vanuei./
+nu meravei mi silunao ia vanuei./
+nu meravei mi silunao arai.
+
+[saruvao revao. siraloa ithakan mi sere sai, manei naroa. sirurei ithakan, sarei kaan-vaar mi a kaan-vaar naroa, lararua nu sulorei mi, naei sarei manei mi a kaan-vaar lo ia sari-sul sai leruei mavarua ia mi.]{.direction}
+
+manei naroa./
+turei manei naroa ir luarei./
+turei manei naroa sen vonarei ir valua.
+
+[tavunei kaan-vaar, sari-sul ir lanorei, a minurel, tavarai vanuei ironao, naei tararei mi korarei ur sari-sul, naei nu valua.]{.direction}/
+vaei sai minurel./
+vaei mi nurarua./
+kularei mi urarei korarei./
+tavarai vanuei tha mi./
+tavarai mi ir loria unora larue varovei korarei ur mi./
+[nerao nurei larue loria unora. nu telarei manei vonarei arai narua.]{.direction}
+
+[saruvao unei. nu siraloa manei mi. sarei kaan-vaar mi, vaei korarei ur sari-sul, naei sarei mi mi irei a sari-sul, naei vaei mi saruvao nirele ia torario, nu tunarei mavuroa neruei mi.]{.direction}
+
+[tavunei kaan-vaar, sari-sul ir lanorei, a silao ia sari-sul, tavoroa tavoanu ironao, naei tavurei mi naruvoa mi sere ir torevaro, vanuei ir lanorei. torurei mi tavunei serorei sari-sul ir serana ir serarei unarua.]{.direction}/
+vaei sai silao./
+tavunei ni serorei sari-sul./
+varanu, roranu, serana urarei lithuri, tavua, valua vanurei, minurel, silao./
+vaei mi nurarua./
+kularei mi./
+rithan vanuei koruvei.
+
+[saruvao unao. nu siraloa manei mi. vaei mi saruvao unao ia torevaro, nirei sarei mi mi naravae, naei saruvao thinarei ir loria unao.]{.direction}
+
+vaarei narei mi./
+vaarei narei mi sere vaarei manei mi./
+nalanu, ir luarei.
+
+[naruaro taarei kaan-vaar ur tavoanu. loravei torario sere varurei nurolua nurarua urarua korua. nire turei luarei leruei taruvei kaan-vaar a silao, nirelo nu thuanei sarei mi torario.]{.direction}
+:::
+
 : The close of the Last Tending {#last-tending}
 
-::: {.verse form=tending lang=en}
+::: {.verse form=tending lang=en work=last-tending}
 [At the end of the Rite of Last Tending, when the extended tending has been said, and the held stone taken if the stone has cracked and given one, the eldest of the custodians comes to the face of the white stone and stands below it, facing it, with the water on the left hand, as at the beginning of every morning's round.]{.direction}/
 [The eldest:]{.speaker}/
 This is the face./
@@ -165,6 +267,39 @@ Turn to what remains, and look at it properly./
 Tomorrow, at the hour, the spring.
 
 [Nobody weeps at a Last Tending. The custodians go down the path, and the kaan-vaar of the stone goes with them and does not come up the path again in the dark.]{.direction}
+:::
+
+::: {.verse form=tending lang=kali work=last-tending}
+[ir toruroa ia sari-kaan norurei, lerua sarei ithakan sari-kaan loravei, naei meravei mi kaan-sul nire karithao sari-sul naei merarei mi kaan-sul, turei reinoa ia ithakan a silao ia sari-sul nerurei, naei tavurei mi naruvoa mi, norarei mi, vanuei ir lanorei, sere ir torevaro ia tavunei serorei ir theialo lo.]{.direction}/
+[reinoa]{.speaker}/
+vaei sai silao./
+tavunei ni serorei sari-sul./
+varanu, roranu, serana urarei lithuri, tavua, valua vanurei, minurel, silao./
+vaei mi nerurei./
+nu kularei mi./
+rithan vanuei.
+
+[nu sarei mi saruvao unao ia torevaro.]{.direction}
+
+ir loranei relarei vaarei narei mi./
+ir loranei relarei vaarei narei mi sere vaarei manei mi./
+vaarei silivaar mi ir korua ir vanuaro./
+nalanu nu vaei luarei ia mi.
+
+[tarorei ithakan lo tha sari-sul, naei vaei sari-sul rorarei mi.]{.direction}/
+[ithakan]{.speaker}/
+vaarei manei vonarei rorarei narei.
+
+[reinoa]{.speaker}/
+tarorei vi a vonarei, varovei mi‼/
+varovei thararoa vanuei. vaei mi ia mavaloa./
+varovei moraselo. vaei mi ia mavaloa./
+varovei selanuo. toralua mavaloa lo selanuo ia nia lararei./
+varovei sílhari. vaei mi ia manei lo, naei nu moruvei mi sari-sul./
+tarorei vi a vonarei, varovei mi, naei silanu vi mi ke sílhari‼/
+nalanu, ir luarei, thararoa vanuei.
+
+[nu vaarei manei arai silavanu ir sari-kaan norurei. naruaro taarei ithakan ur tavoanu, naei taarei kaan-vaar ia sari-sul ke mi, naei ir nurolua nu lararei uruei turei mi ur tavoanu.]{.direction}
 :::
 
 ## See Also

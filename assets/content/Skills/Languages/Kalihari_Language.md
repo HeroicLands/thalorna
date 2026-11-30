@@ -5741,6 +5741,181 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: sweat-verb
+    - form: silivaar
+      class: n
+      gloss:
+        - "an account; the record of what one has watched, held word for word and said through"
+        - "the record; the island's first account, which every house holds"
+      built: ["sili-", "vaar-"]
+      source: {kind: coined}
+      field: The keeping
+    - form: vaarari
+      class: n
+      gloss:
+        - "the holding; doing a thing as it was done and teaching it as it was taught"
+        - "a holding; what a custodian receives from her teacher to hold and hand on"
+        - "a holding; an agreement kept word for word by a holder of record"
+      built: ["vaar-", "ari-"]
+      source: {kind: coined}
+      field: The keeping
+    - form: valithoa
+      class: n
+      gloss: a knot of a keepers' thread; the knot that holds one custodian of the line
+      source: {kind: coined}
+      field: The keeping
+    - form: tavunao
+      class: n
+      gloss:
+        - "a Walk; the custodians' circuit of a region's works in every tenth year"
+        - "a Walk; the ten years from one circuit to the next, by which long spans are counted"
+      source: {kind: coined}
+      field: The keeping
+    - form: koarei
+      class: adj
+      gloss: deep; reaching far down from the surface
+      source: {kind: coined}
+      field: "Water, stone and growing things"
+    - form: loraroa noravei
+      class: n
+      gloss: Dry-Turn; the turning that ends the wet season
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: loraroa ithavanu
+      class: n
+      gloss: Stillwater; the mid-dry turning, the height of the sun's strength
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: loraroa vanurei
+      class: n
+      gloss: Wet-Turn; the turning that brings back the rains
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: loraroa vanuei koarei
+      class: n
+      gloss: Deepwater; the turning at the heart of the wet season
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: moraselo
+      class: n
+      gloss: a terrace; a step of earth held by its wall on a hillside
+      source: {kind: coined}
+      field: "Water, stone and growing things"
+    - form: kularei
+      class: v
+      gloss: to give under the hand; to yield to pressure and come back, as the substance of the works does
+      source: {kind: coined}
+      field: The keeping
+    - form: serumanei
+      class: n
+      gloss: a council; people who sit to hear each side of a matter and settle it
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: saruvao
+      class: n
+      gloss: a word; one spoken word
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: lithuri
+      class: n
+      gloss: a fern
+      source: {kind: coined}
+      field: "Water, stone and growing things"
+    - form: liruei
+      class: n
+      gloss: a reed
+      source: {kind: coined}
+      field: "Water, stone and growing things"
+    - form: tavoanu
+      class: n
+      gloss: a path; a way walked on foot
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: karalovei
+      class: v
+      gloss: to cut; to part a thing with a blade
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: vaanoa
+      class: n
+      gloss: the Whole; all that lives together as one thing, every part answering to every other
+      source: {kind: coined}
+      field: The keeping
+    - form: thararoa vanuei
+      class: n
+      gloss: a spring; water rising out of the ground
+      source: {kind: coined}
+      field: "Water, stone and growing things"
+    - form: karun vanuara
+      class: n
+      gloss: a reef; stone lying in the sea
+      source: {kind: coined}
+      field: "Water, stone and growing things"
+    - form: luorun tavaru
+      class: n
+      gloss: a splint; wood bound along a broken leg
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: morurei
+      class: v
+      gloss: to dig; to open the ground
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: nelurei
+      class: v
+      gloss: to laugh
+      source: {kind: coined}
+      field: Senses and feelings
+    - form: silinei
+      class: n
+      gloss: a witness; one who watches a holding made and says that it was made
+      built: ["sili-", "-nei"]
+      source: {kind: coined}
+      field: The keeping
+    - form: tavuli
+      class: n
+      gloss: a pace; one step in walking
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: silunao
+      class: n
+      gloss: a mark; a trace left on a surface where the eye can find it
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: saruelei
+      class: v
+      gloss: to raise; to confer a rank on the named person, with the rank introduced by a
+      source: {kind: coined}
+      field: The keeping
+    - form: reinoa
+      class: n
+      gloss: the eldest; the one of greatest age in the group introduced by ia, or in the group present
+      source: {kind: coined}
+      field: People and the house
+    - form: noralei
+      class: v
+      gloss: to dry; to take the wet off the named thing
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: karithao
+      class: v
+      gloss: to crack; to split open without coming apart, as a white work cracks
+      source: {kind: coined}
+      field: The keeping
+    - form: selaro toruroa
+      class: n
+      gloss: the eaves; the lower edge of a roof, standing out past the wall
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: selaro luorun uralei
+      class: n
+      gloss: a ridge-pole; the high timber along the top of a roof
+      source: {kind: coined}
+      field: Ordinary life and speech
+    - form: korua toruroa
+      class: n
+      gloss: the crest; the high line along the top of a mountain ridge
+      source: {kind: coined}
+      field: "Water, stone and growing things"
   icon: icon-speaking
   templatePriority: null
   packFolder: language
@@ -6093,6 +6268,32 @@ data:
     - {name: Navatei Koathevoi, tongue: kalihari}
     - {name: Guild Master Navatei, tongue: translation}
     - {name: Veithari Kuethori, tongue: kalihari}
+    - {name: Marithoa, tongue: kalihari}
+    - {name: Luothivei Ithorinu, tongue: kalihari}
+    - {name: Kethivori Marithoa, tongue: kalihari}
+    - {name: Navokai Luanithei, tongue: kalihari}
+    - {name: Korevai Naothuri, tongue: kalihari}
+    - {name: Thulianei Marithoa, tongue: kalihari}
+    - {name: Avunethei Theilavori, tongue: kalihari}
+    - {name: Koatheni Ithevanoa, tongue: kalihari}
+    - {name: Thaekunei Reikovael, tongue: kalihari}
+    - {name: Tavunithei, tongue: kalihari}
+    - {name: Luakovan, tongue: kalihari}
+    - {name: Reikovael, tongue: kalihari}
+    - {name: Koaluthei, tongue: kalihari}
+    - {name: Kuaelithei Avonithei, tongue: kalihari}
+    - {name: Thovunei Naothuri, tongue: kalihari}
+    - {name: Ithavori Koamanei, tongue: kalihari}
+    - {name: Reithuano Thavurithei, tongue: kalihari}
+    - {name: Naethivari Luanithei, tongue: kalihari}
+    - {name: Kualorei Ithavanu, tongue: kalihari}
+    - {name: Tavaelith Reiluvao, tongue: kalihari}
+    - {name: Olathen Theiluori, tongue: kalihari}
+    - {name: Inovari Naelithuri, tongue: kalihari}
+    - {name: Manotua Ithorinu, tongue: kalihari}
+    - {name: Kaluvao Koathevoi, tongue: kalihari}
+    - {name: Aneithovai Ithevanoa, tongue: kalihari}
+    - {name: Avolitha Reiluvao, tongue: kalihari}
     - {name: Merchant Prince Veithari, tongue: translation}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
