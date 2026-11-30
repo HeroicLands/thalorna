@@ -63,6 +63,43 @@ data:
   seat: karvashion2
   population: {actual: 170000}
   territorial_population: {actual: 170000}
+  settlements:
+    - settlement: Sithelion
+      polity: affiliation-karvashion
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 880}
+      market: local
+      notes: "Grain Place. A village of grain fields on the green valley floor of Karvashion, watered from its river."
+    - settlement: Ruzhvelion
+      polity: affiliation-karvashion
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 820}
+      market: local
+      notes: "Rose Place. A village of rose gardens in the valley of Karvashion, which presses rosewater for the bazaars."
+    - settlement: Badelvarion
+      polity: affiliation-karvashion
+      location: place-byzariargn
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 680}
+      market: local
+      notes: "Ford Place. A village at a ford of Karvashion's river, where the caravans cross on the road from the east."
+    - settlement: Kezvunion
+      polity: affiliation-karvashion
+      location: place-byzariargn
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 70}
+      market: subsistence
+      notes: "Hawk Place. A hamlet in the dry hills above the valley, which takes hawks for the bazaar."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [byzarianlg]

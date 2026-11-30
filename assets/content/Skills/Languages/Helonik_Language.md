@@ -5660,6 +5660,7 @@ data:
     - {name: Bethura, tongue: bethuan}
     - {name: Bishop Trupazios Dragidek, tongue: translation}
     - {name: Bokhenon, tongue: byzarian}
+    - {name: Botherea, tongue: helonic, built: [bother-, -ea], gloss: pasture place}
     - {name: Bridutis, tongue: byzarian}
     - {name: Brother Lifizin Kregokhash, tongue: translation}
     - {name: Bruzanaz Ghigidek, tongue: byzarian}
@@ -5718,8 +5719,10 @@ data:
     - {name: Dumares Rafiros, tongue: helonic}
     - {name: Eastern March, tongue: translation}
     - {name: Elaisfrelos, tongue: helonic, built: [elaís-, frél-, -os], gloss: olive shore}
+    - {name: Elaiskrenos, tongue: helonic, built: [elaís-, kren-, -os], gloss: olive spring}
     - {name: Elaislofos, tongue: helonic, built: [elaís-, lof-, -os], gloss: olive hill}
     - {name: Elaispedhon, tongue: helonic, built: [elaís-, pédh-, -on], gloss: olive plain}
+    - {name: Elaisthornos, tongue: helonic, built: [elaís-, thorn-, -os], gloss: olive ridge}
     - {name: Elder Chelvazeon Pedinikot, tongue: translation}
     - {name: Elspeth Rowen, tongue: translation}
     - {name: Epistémion, tongue: helonic, built: [epistém-, -ion]}
@@ -5775,6 +5778,7 @@ data:
     - {name: High Priestess Pazhurena Gefirikot, tongue: translation}
     - {name: High Priestess Chirnalina Agorikot, tongue: translation}
     - {name: Hodikot, tongue: byzarian, built: [hod-, -íkot]}
+    - {name: Holkhea, tongue: helonic, built: [holkh-, -ea], gloss: furrow place}
     - {name: Hulithea, tongue: helonic, built: [hulithin, -ea], gloss: wood place}
     - {name: Investress Dezhbalea Argirakit, tongue: translation}
     - {name: Hidalis, tongue: helonic, built: [hidalis]}
@@ -5791,6 +5795,7 @@ data:
     - {name: Jamithon, tongue: bethuan}
     - {name: Júbenos Safithes, tongue: helonic}
     - {name: Júthara, tongue: bethuan}
+    - {name: Kafelea, tongue: helonic, built: [kafel-, -ea], gloss: smoke place}
     - {name: Kalida, tongue: byzarian}
     - {name: Kalidria, tongue: helonic}
     - {name: Karvashena Halikot, tongue: byzarian}
@@ -5813,12 +5818,14 @@ data:
     - {name: Kléandir, tongue: helonic, built: [kléandir]}
     - {name: Klorea, tongue: helonic, built: [klorir, -ea], gloss: green place}
     - {name: Knight of the Black Flame, tongue: translation}
+    - {name: Konethea, tongue: helonic, built: [koneth-, -ea], gloss: dust place}
     - {name: Korinthea, tongue: helonic}
     - {name: Kostaros, tongue: byzarian}
     - {name: Kostaros District, tongue: translation}
     - {name: Kourkásios, tongue: byzarian}
     - {name: Kreneze, tongue: byzarian, built: [kren-, -éze]}
     - {name: Krenlofos, tongue: helonic, built: [kren-, lof-, -os], gloss: spring hill}
+    - {name: Krithpedhon, tongue: helonic, built: [krith-, pédh-, -on], gloss: barley plain}
     - {name: Krorighos Gharazur, tongue: byzarian}
     - {name: Krozerazur Pazhurzát, tongue: byzarian}
     - {name: Krusidade Plavidek, tongue: byzarian}
@@ -5919,6 +5926,7 @@ data:
     - {name: Pissakit, tongue: byzarian, built: [piss-, -ákit]}
     - {name: Plantash, tongue: byzarian, built: [plánth-, -ash]}
     - {name: Plasáhr Olkadakit, tongue: byzarian}
+    - {name: Poltharea, tongue: helonic, built: [polthar-, -ea], gloss: terrace place}
     - {name: Porfirakit, tongue: byzarian, built: [porfyr-, -ákit]}
     - {name: Holmarendos Kezoton Trosuskar, tongue: translation}
     - {name: Priestess Zhevranela Aktikot, tongue: translation}
@@ -6076,6 +6084,7 @@ data:
     - {name: Theradon, tongue: helonic}
     - {name: Thérores Safithos, tongue: helonic}
     - {name: Therislofos, tongue: helonic, built: [théris-, lof-, -os], gloss: reaping hill}
+    - {name: Therispedhon, tongue: helonic, built: [théris-, pédh-, -on], gloss: reaping plain}
     - {name: Thessalon, tongue: byzarian}
     - {name: Timiakit, tongue: byzarian}
     - {name: Thirenae, tongue: helonic}

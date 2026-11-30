@@ -64,6 +64,88 @@ data:
   seat: khryshteikhos2
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}
+  settlements:
+    - settlement: Pilvelion
+      polity: affiliation-byzarianlg
+      location: place-northrnmrch
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 460}
+      market: local
+      notes: "Threshold Place. A village on the grain road where the Lord of the Northern March keeps his household and holds his court."
+    - settlement: Hulition
+      polity: affiliation-byzarianlg
+      location: place-northrnmrch
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 390}
+      market: local
+      notes: "Wood Place. A village of barley and cattle in a sheltered valley of oak and pine, which sells its timber down to Krusteikhos."
+    - settlement: Tulvazena
+      polity: affiliation-byzarianlg
+      location: place-northrnmrch
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 340}
+      market: local
+      notes: "Horse Place. A border village by the frontier where the autumn horse-fair meets, whose families have married Velanthian drovers for generations."
+    - settlement: Melvarion
+      polity: affiliation-byzarianlg
+      location: place-northrnmrch
+      type: hamlet
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 60}
+      market: subsistence
+      notes: "Watch Place. A hamlet beside a way-fort at a pass of the grain road, which the League pays and staffs, where snow closes the pass for a third of the year."
+    - settlement: Zalzhelena
+      polity: affiliation-byzarianlg
+      location: place-eastrnmrch
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 520}
+      market: local
+      notes: "Mine Place. A palisaded mining village in the passes, which feeds the smelters of Argirteikhos."
+    - settlement: Kionteikhos
+      polity: affiliation-byzarianlg
+      location: place-eastrnmrch
+      type: hamlet
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 90}
+      market: local
+      notes: "Snow Wall. A hamlet of garrison families around a way-fort on the pass road, snowbound from late autumn to spring."
+    - settlement: Hidirvelion
+      polity: affiliation-byzarianlg
+      location: place-eastrnmrch
+      type: hamlet
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 80}
+      market: subsistence
+      notes: "Trough Place. A hamlet at a spring-fort and caravanserai on the steppe margin, where the camps that winter under the League's truce sell horses."
+    - settlement: Selvazhion
+      polity: affiliation-byzarianlg
+      location: place-southrnmrch
+      type: village
+      fortification: minimal
+      stronghold: fort
+      population: {actual: 420}
+      market: local
+      notes: "Tent Place. A village by a caravanserai-fort on the Dunhara road, where Dunhari caravans camp under the League's truce and conscript foot keep the post."
+    - settlement: Skitena
+      polity: affiliation-byzarianlg
+      location: place-southrnmrch
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 310}
+      market: local
+      notes: "Leather Place. A herding village under poplar and plane by a watercourse of the upland, whose hides go down to the hideworkers of Bizaris."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [vylarinmpr]

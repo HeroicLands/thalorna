@@ -63,6 +63,34 @@ data:
   seat: argyrteikhos2
   population: {actual: 190000}
   territorial_population: {actual: 190000}
+  settlements:
+    - settlement: Argirlofos
+      polity: affiliation-argyrteikhos
+      location: place-byzariargn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 610}
+      market: local
+      notes: "Silver Hill. A palisaded mining village in the peaks around Argirteikhos, whose men work the silver galleries."
+    - settlement: Kelvashion
+      polity: affiliation-argyrteikhos
+      location: place-byzariargn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 480}
+      market: local
+      notes: "Bell Place. A palisaded village around a monastery of the eastern rite, whose bell marks the hours."
+    - settlement: Erinvarion
+      polity: affiliation-argyrteikhos
+      location: place-byzariargn
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 430}
+      market: local
+      notes: "Herders' Place. A palisaded village of upland herders in the mountains below the eastern pass."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [byzarianlg]

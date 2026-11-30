@@ -63,6 +63,34 @@ data:
   seat: orashion2
   population: {actual: 210000}
   territorial_population: {actual: 210000}
+  settlements:
+    - settlement: Litorion
+      polity: affiliation-orashion
+      location: place-byzariargn
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 640}
+      market: local
+      notes: "Stone Place. A quarry village in the mountainous interior, whose men cut the black basalt of Órashion."
+    - settlement: Zhevranion
+      polity: affiliation-orashion
+      location: place-byzariargn
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 480}
+      market: local
+      notes: "Gem Place. A village whose men dig the semi-precious stones of the interior for the workshops of Órashion."
+    - settlement: Turvarion
+      polity: affiliation-orashion
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Porters' Place. A village of ore-wagon drivers and porters on the mountain road down from Órashion."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [byzarianlg]

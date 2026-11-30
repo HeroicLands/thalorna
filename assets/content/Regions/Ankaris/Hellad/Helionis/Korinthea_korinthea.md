@@ -49,6 +49,43 @@ data:
   seat: korinthea2
   population: {actual: 160000}
   territorial_population: {actual: 160000}
+  settlements:
+    - settlement: Therispedhon
+      polity: affiliation-korinthea
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 900}
+      market: local
+      notes: "Reaping Plain. A village of valley farms whose grain goes to the market of Korinthea."
+    - settlement: Elaisthornos
+      polity: affiliation-korinthea
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 720}
+      market: local
+      notes: "Olive Ridge. A village of olive terraces on a ridge above the valley of Korinthea."
+    - settlement: Holkhea
+      polity: affiliation-korinthea
+      location: place-khaddaria
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 460}
+      market: local
+      notes: "Furrow Place. A palisaded village of plowland on the paved road to Hadrithon, whose oxen and grain the marauders of the road prey on."
+    - settlement: Kafelea
+      polity: affiliation-korinthea
+      location: place-khaddaria
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 380}
+      market: local
+      notes: "Smoke Place. A palisaded village below Sufanos, under its yellow smoke, whose men cut the sulfur."
   economy: []
   lore: [humanflk]
   parents: [ctysttshlns]

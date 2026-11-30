@@ -48,6 +48,52 @@ data:
   seat: athenikos2
   population: {actual: 210000}
   territorial_population: {actual: 210000}
+  settlements:
+    - settlement: Krithpedhon
+      polity: affiliation-athenikos
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 940}
+      market: local
+      notes: "Barley Plain. A grain village on the floor of the valley of Athenikos."
+    - settlement: Poltharea
+      polity: affiliation-athenikos
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 780}
+      market: local
+      notes: "Terrace Place. A village of olive terraces on the hillsides of the valley of Athenikos."
+    - settlement: Elaiskrenos
+      polity: affiliation-athenikos
+      location: place-helionis
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 610}
+      market: local
+      notes: "Olive Spring. A village of olive groves and grain around a spring in the valley of Athenikos."
+    - settlement: Botherea
+      polity: affiliation-athenikos
+      location: place-khaddaria
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 420}
+      market: local
+      notes: "Pasture Place. A palisaded village of herders near Daminea, whose wool and horses go to its fair."
+    - settlement: Konethea
+      polity: affiliation-athenikos
+      location: place-khaddaria
+      type: village
+      fortification: palisade
+      stronghold: null
+      population: {actual: 350}
+      market: local
+      notes: "Dust Place. A palisaded village on the high shelf below Rakiria, whose men work the gold diggings."
   economy: []
   lore: [humanflk]
   parents: [ctysttshlns]

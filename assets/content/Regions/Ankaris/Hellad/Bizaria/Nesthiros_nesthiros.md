@@ -63,6 +63,43 @@ data:
   seat: nesthiros2
   population: {actual: 300000}
   territorial_population: {actual: 300000}
+  settlements:
+    - settlement: Limenteikhos
+      polity: affiliation-nesthiros
+      location: place-byzariargn
+      type: village
+      fortification: walled
+      stronghold: null
+      population: {actual: 920}
+      market: local
+      notes: "Harbor Wall. A walled harbor village on the coast of the straits, whose boats carry the produce of the coast to Nesthiros."
+    - settlement: Ampelena
+      polity: affiliation-nesthiros
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 760}
+      market: local
+      notes: "Vine Place. A village of terraced vineyards on the hills behind the harbors."
+    - settlement: Elaisena
+      polity: affiliation-nesthiros
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 690}
+      market: local
+      notes: "Olive Place. A village of terraced olive groves on the coastal hills, which presses its oil for the ships of Nesthiros."
+    - settlement: Ikhtirion
+      polity: affiliation-nesthiros
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 540}
+      market: local
+      notes: "Fish Place. A fishing village on the indented shore near the straits."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [byzarianlg]

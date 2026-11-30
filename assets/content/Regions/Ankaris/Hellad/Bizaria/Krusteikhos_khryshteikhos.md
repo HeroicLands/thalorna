@@ -63,6 +63,52 @@ data:
   seat: khryshteikhos2
   population: {actual: 300000}
   territorial_population: {actual: 300000}
+  settlements:
+    - settlement: Barzhelion
+      polity: affiliation-khryshteikhos
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 950}
+      market: local
+      notes: "Barley Place. A grain village in a valley bottom of the plateau, which sends its barley up to the market of Krusteikhos."
+    - settlement: Hodisena
+      polity: affiliation-khryshteikhos
+      location: place-byzariargn
+      type: village
+      fortification: minimal
+      stronghold: null
+      population: {actual: 640}
+      market: local
+      notes: "Road Place. A village on the lowland road between Nesthiros and Krusteikhos, below the escarpments, whose wells water the wagons before the climb."
+    - settlement: Gevarlofos
+      polity: affiliation-khryshteikhos
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 520}
+      market: local
+      notes: "Goat Hill. A herding village of the plateau, whose flocks move between seasonal pastures and whose wool and hides go to Krusteikhos."
+    - settlement: Mulvarion
+      polity: affiliation-khryshteikhos
+      location: place-byzariargn
+      type: village
+      fortification: none
+      stronghold: null
+      population: {actual: 470}
+      market: local
+      notes: "Mule Place. A village of muleteers at the foot of the escarpments, whose teams carry loads up to the edge of the plateau."
+    - settlement: Kionlofos
+      polity: affiliation-khryshteikhos
+      location: place-byzariargn
+      type: hamlet
+      fortification: none
+      stronghold: null
+      population: {actual: 60}
+      market: subsistence
+      notes: "Snow Hill. A hamlet of shepherds on the high grass of the plateau, cold in winter and baked in summer."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: [byzarianlg]
