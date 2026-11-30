@@ -12,7 +12,7 @@ data:
   occupation: Merchant Captain
   lore: []
   culture: nordheimnclt
-  homes: []
+  homes: [knalthstead]
   affiliations: {}
   gender: female
   species: humanflk

@@ -14,7 +14,7 @@ data:
   occupation: Pirate Captain
   lore: []
   culture: nordheimnclt
-  homes: []
+  homes: [knalthstead]
   affiliations: {}
   gender: male
   species: humanflk
