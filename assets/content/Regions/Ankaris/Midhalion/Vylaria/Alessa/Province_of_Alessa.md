@@ -100,7 +100,7 @@ data:
       population: {actual: 2900}
       market: local
       notes: "Hill town. A market town on a hill above the grain valleys, where the villages round it sell their produce."
-    - settlement: Aventis
+    - settlement: Selkorenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -109,7 +109,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 980}
       market: local
-      notes: "A village of the grain valleys below Belekos, whose surplus goes up to the merchant houses' granaries."
+      notes: "Granary village. A village of the grain valleys below Belekos, whose surplus goes up to the merchant houses' granaries."
     - settlement: Kalpezenna
       polity: affiliation-provinclys
       location: place-alyssa
@@ -140,7 +140,7 @@ data:
       population: {actual: 480}
       market: local
       notes: "Altar village. A village below the hilltop precinct of Kalvaris, whose people sell at its temple market."
-    - settlement: Marvale
+    - settlement: Ulmerenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -149,7 +149,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 720}
       market: local
-      notes: "A village of the river valleys whose grain goes down to the barges at Ostenna."
+      notes: "Water village. A village of the river valleys whose grain goes down to the barges at Ostenna."
     - settlement: Korennis
       polity: affiliation-provinclys
       location: place-alyssa
@@ -230,7 +230,7 @@ data:
       population: {actual: 790}
       market: local
       notes: "Flower village. A village near Velisara, a day's ride from the Fenced Ground."
-    - settlement: Kastellis
+    - settlement: Kormerenna
       polity: affiliation-provinclys
       location: place-alyssa
       type: village
@@ -239,7 +239,7 @@ data:
       holder: "A landed family of the heartland"
       population: {actual: 960}
       market: local
-      notes: "A village of villas and vineyards on the hill road to Vennara."
+      notes: "Wall village. A village of villas and vineyards on the hill road to Vennara."
     - settlement: Olthimenna
       polity: affiliation-provinclys
       location: place-alyssa

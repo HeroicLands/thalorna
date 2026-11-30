@@ -120,7 +120,7 @@ data:
       population: {actual: 640}
       market: local
       notes: "Harvest estate. A grain estate of the southern district that brings its harvest to the market at Polthara."
-    - settlement: Aurvale
+    - settlement: Yenthizenna
       polity: affiliation-provnchyln
       location: place-hylen
       type: village
@@ -129,7 +129,7 @@ data:
       holder: "An aristocratic family of Hilen"
       population: {actual: 780}
       market: local
-      notes: "A vineyard estate of the terraced wine country near Vindara."
+      notes: "Wine estate. A vineyard estate of the terraced wine country near Vindara."
     - settlement: Olkassa
       polity: affiliation-provnchyln
       location: place-hylen

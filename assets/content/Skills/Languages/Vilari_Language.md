@@ -10099,6 +10099,33 @@ data:
     - {name: Drekkarenna, tongue: vylari, gloss: "Drekkar's stead"}
     - {name: Zedkarenna, tongue: vylari, built: ["zedkar-", "-enna"], gloss: "shepherd's stead"}
     - {name: Nelvora, tongue: vylari, built: ["nelv-", "-ora"], gloss: cold height}
+    - {name: Selkorenna, tongue: vylari, built: ["selkor-", "-enna"], gloss: granary village}
+    - {name: Ulmerenna, tongue: vylari, built: ["ulmer-", "-enna"], gloss: water village}
+    - {name: Kormerenna, tongue: vylari, built: ["kormer-", "-enna"], gloss: wall village}
+    - {name: Yenthizenna, tongue: vylari, built: ["yenthiz-", "-enna"], gloss: wine estate}
+    - {name: Tibrenna, tongue: vylari}
+    - {name: Korennis, tongue: vylari}
+    - {name: Pradio, tongue: vylari}
+    - {name: Sennara, tongue: vylari}
+    - {name: Tarsenna, tongue: vylari}
+    - {name: Quirnis, tongue: vylari}
+    - {name: Ostrella, tongue: vylari}
+    - {name: Aravenna, tongue: vylari}
+    - {name: Kaldóvia, tongue: vylari}
+    - {name: Vellora, tongue: vylari}
+    - {name: Kalvenna, tongue: vylari}
+    - {name: Marenna, tongue: vylari}
+    - {name: Tallenza, tongue: vylari}
+    - {name: Oksenna, tongue: vylari}
+    - {name: Harvenna, tongue: vylari}
+    - {name: Winnara, tongue: vylari}
+    - {name: Yormalenna, tongue: vylari}
+    - {name: Ronalenna, tongue: vylari}
+    - {name: Klivenna, tongue: vylari}
+    - {name: Nelamenna, tongue: vylari}
+    - {name: Skarrholt, tongue: other}
+    - {name: Vargmoot, tongue: other}
+    - {name: Stennvik, tongue: other}
   retired:
     - {form: Campus Vylaris, instead: Vilarpolthamis, why: an Earth phrase for the city commons}
     - {form: Viridarium, instead: Velmiros, why: an Earth word for the city green}
@@ -10885,6 +10912,16 @@ data:
     - form: Coldreach
       instead: Nelvora
       why: "a word of an Earth tongue, for a watchtower-village of Moktur"
+    - {form: Aventis, instead: Selkorenna, why: "a name from Earth, for a village of Alessa"}
+    - form: Marvale
+      instead: Ulmerenna
+      why: "a word of an Earth tongue, for a village of Alessa"
+    - form: Kastellis
+      instead: Kormerenna
+      why: "a word of an Earth tongue, for a village of Alessa"
+    - form: Aurvale
+      instead: Yenthizenna
+      why: "a word of an Earth tongue, for an estate of Hilen"
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"
