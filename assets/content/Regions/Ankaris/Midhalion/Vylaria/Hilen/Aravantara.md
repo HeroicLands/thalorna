@@ -4,7 +4,7 @@ name: {full: Aravantara}
 type: place
 subType: settlement
 description: "The provincial capital of Hilen: a walled city of yards, scales and granaries where the breadbasket's grain, wine and oil are weighed and taxed on their way to the capital, governed by an appointed therkos and run by the councils of the old landed houses."
-tags: [capital, provincial]
+tags: [city, capital, provincial]
 data:
   demonym: null
   lore: []
@@ -24,7 +24,7 @@ In the weeks after harvest Aravantara works like a scale. Wagons from a hundred 
 
 The forums hold fewer _kurthoi_ (senators) than a province so full of senatorial families might lead you to expect. The voices belong to estate-factors and grain-brokers, and the city's calendar turns on the harvest rather than on any festival. The old landed families keep townhouses here. A broker tells a new clerk where the real conversation is: "The _therkos_ (governor) holds the audience, but the councils decide what is said at it, and the councils are the houses." Hilen's conservative temper, traditionalist and suspicious of merchants and mages alike, is nowhere stronger than in those councils.
 
-## Arriving
+## Arriving {#arriving}
 
 [[place-orzara|Orzara]] lies ten days west by road.
 
@@ -69,11 +69,19 @@ Order in the city rests on the houses first. A servant robbed, a tenant in a bra
 
 Aravantara waits on the harvest and on the capital. The _therkos_, Linthimas Orvelis, suspects that every petition at his morning audience has been agreed on the Street of the Houses the night before, and he is the one man in the city with no house to ask. The yard clerks answer to the _karezos_, yet on one morning of last harvest every one of them refused the wagons of the [[affiliation-mardovanes|Mardovanes]] factor until noon, and the factor still does not know who gave the order. The houses watch the succession closely, because the capital's bread is weighed here and the old Orzas has adopted nobody. The [[affiliation-ordoarcanis|Thordimalon]]'s officer behind the forum has lost three letters to the province's posting-station this year.
 
-## Where a Party Lodges
+## Where a Party Lodges {#lodging}
 
 The carters' inns stand outside the wall along the road below the Yards. They are cheap, loud and full in harvest weeks, and empty enough the rest of the year that an innkeeper offers a party the whole upper floor for the price of a room. The best of them is the [Last Sheaf]{.name data-type="place/structure"}, which keeps a wheatsheaf standing uncut in a pot by its door all year in the province's custom for the dead, and whose yard can take a dozen wagons.
 
 Inside the wall, the [Bronze Bushel]{.name data-type="place/structure"} on the forum is the inn of the brokers and the advocates, and the place where a stranger learns what the split tallies are fetching. A party carrying a patron's letter to one of the houses lodges on the Street of the Houses instead, as guests, and is fed, housed and watched with the correctness Hilen's houses pride themselves on. A guest of a house is that house's business for the length of his stay, and every other house on the street knows whose guest he is by supper.
+
+## History {#history}
+
+No account dates Aravantara's founding, and the city's record of itself is the front of the Council House, cut with the name of every man who has held an office of the town and his years.
+
+The war the city remembers is the one fought for its granaries. When the Orzas [Barnakis]{.name data-type="being/npc"} died in 389 with no heir named, [[affiliation-sorvan|the Imperial Guard]], the Senate and the legions of [[place-moktur|Moktur]] each acclaimed a man of their own ([[lore-brkensuccsn|The Broken Succession]]), and whoever held Hilen's granaries held the capital's bread. The Senate's army came south to hold them and the Moktur legions came south to take them, and about 401 the two met on the Olkassa estate, legions against legions under the same eagle ([[lore-olcassabtl|The Battle of Olkassa]]). [Makandas]{.name data-type="being/npc"} won the field and lost half his army on it, and the harvest was lost with the granaries. About 403 the bread ran short in Orzara and the dole went unpaid ([[lore-greatburnng|The Great Burning]]).
+
+The houses of the province took the war as a family's worst memory. The Praise of the Masks, spoken from the Speakers' Stone and taught in the schools of the forum, praises two brothers of one house who died on opposite sides of that field, and the masters of Hilen say in the councils that no Vilérian should draw a sword on another.
 
 ## Hooks {#hooks}
 

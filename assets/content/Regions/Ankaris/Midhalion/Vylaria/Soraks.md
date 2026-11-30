@@ -57,6 +57,12 @@ Soraks pays a large city's assessment and sells its colonnades to meet it. Ilthe
 
 The [Last Mile]{.name data-type="place/structure"}, on the Bench Square opposite the court-house, is full of litigants and lets its rooms by the week, not the night. It is clean, slow and dear. The old post-house inns along the colonnade are shut, but the cookhouse by the gate lets a loft to travelers who arrive after the Last Mile has closed its door.
 
+## History {#history}
+
+No account dates the building of Soraks or the fall of its bridge. The town was laid out for the traffic of the old north road from Orzara, to the measure of thirty thousand people, and it holds four thousand now that the road ends at the broken arch and the traffic goes by another road a day to the east. The Northern Bench and its registry are what still bring people up the road.
+
+Among the old families, House Zarkedis fell within living memory. Three generations ago a Zarkedis was a provincial magistrate, and the name carried weight in the local courts long after the wealth behind it had gone. In the present master's time a venture on borrowed money, faithless partners and creditors placed to profit from it ruined the house: [[being-kldrmszrkds|Kaldremas Zarkedis]] was disgraced in the provincial administration, the house's land was seized, and its house on the Bench Square was sold with its masks to cover the debts.
+
 ## Hooks {#hooks}
 
 - **The column sold twice.** A villa-builder's agent has come up from Vennara with a bill of sale for twelve columns of the western portico, sealed by the council. A second agent holds a bill for the same twelve, sealed by the council a month later, and Iltheros Gurimandis's ledger shows one sale.

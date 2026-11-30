@@ -4,7 +4,7 @@ name: {full: Alessar}
 type: place
 subType: settlement
 description: "The provincial capital of Alessa: a city of colonnades, clerks and petitioners on its ridge, which keeps the province's rolls, hears its appeals and governs everything in Alessa except the imperial capital standing inside it."
-tags: [capital, provincial]
+tags: [city, capital, provincial]
 data:
   demonym: null
   lore: []
@@ -24,7 +24,7 @@ Alessar is the capital of a province whose greatest city it does not govern. Abo
 
 A clerk on the _therkos_'s staff explains the arrangement to a newcomer sent to deliver a petition: "Everyone who writes to us wants the capital, and the capital is not ours. What is ours is everything else in Alessa—the towns, the roads, the estates, the tax rolls—and that is charge enough for one _therkos_."
 
-## Arriving
+## Arriving {#arriving}
 
 Orzara lies one day east by road.
 
@@ -61,11 +61,17 @@ Alessar is also a chartered town in its own right, with two _tavemoi_ elected ea
 
 Alessar governs Alessa without its governor. The _therkos_, Kaldremas Elthezis, has not been seen in the city since the spring; his acts come down from his villa at [[place-vennara|Vennara]] sealed, and Nethoren reads them from the steps the morning after they arrive. The _karezos_ reports past the _therkos_ as always, and the two men seldom agree. Petitioners crowd the inns, the board of the court's list is for sale at the innkeepers' tables, and water has reached a box of old citizen rolls under the gallery of the Hall. The north road's levy is assessed here with the rest, and the north road's bridge is still broken. Filezos Klethes buys suppers at the Two Seals for strangers who might carry a letter to [[place-velysara|Velisara]].
 
-## Where a Party Lodges
+## Where a Party Lodges {#lodging}
 
 Strangers lodge on [Petitioners' Row]{.name data-type="place/feature"}, the street of inns that runs along the foot of the Long Stair. Every inn there keeps a painted board by its door listing the hearings the court has called that day, copied each morning by a boy sent up to the Governor's House, and a guest pays partly for the board. Beds go by the night between the assizes and by the session during them, and an inn full for the session still finds room for a guest who brings a patron's letter.
 
 The best of the inns is the [Two Seals]{.name data-type="place/structure"}, where the advocates drink and where most of the business before the court is settled before it is heard. The cheapest are at the bottom of the row, beside the tombs, and are full of people whose cases have been waiting more than a year. Innkeepers on the Row say that a place on the court's list can be bought from the right clerk; the clerks say that the innkeepers sell it.
+
+## History {#history}
+
+No account dates Alessar's founding or names the first _therkos_ to hold Alessa from it, and the city keeps its past the way it keeps its business, in rolls and in stone. The tombs along the Orzara road record the families that rose in the provincial service, and the Hall of the Rolls keeps the province's citizen rolls, the oldest of them under its north gallery. A family's entry on those rolls has carried its citizenship and its dole since about 34, when the Orzas [Arkanamos]{.name data-type="being/npc"} made citizenship the reward of twenty years under the eagles and tied the dole to it ([[lore-veteranslaw|The Veterans' Law]]).
+
+Between about 418 and 425 the Orzas [Arzanas]{.name data-type="being/npc"} constituted [[affiliation-tolvan|the Tolvan]], which administers imperial taxation, and founded [[affiliation-tevran|the Tevran Maldor]], under whose charter the Danvar lend ([[lore-arzanasedict|The Edicts of Arzanas]]). Through the two centuries of decline the far provinces stopped paying ([[lore-empirdclne|The Decline of the Vilérian Empire]]), and since the Empire recognized the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] about 709 ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]) the heartland has carried what the lost provinces paid. Every assessment of that burden in Alessa is written and sealed in Alessar.
 
 ## Hooks {#hooks}
 

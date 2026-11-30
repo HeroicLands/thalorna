@@ -66,6 +66,12 @@ Sharimun is full of litigants and short of patience. The Arbitrators' session fi
 
 The harbor inns take sailors and quarry buyers and are cheap outside the court's sessions. In a session the lodging-houses on the square fill with litigants' clients, charge by the week and expect payment in advance. A party that comes by the coast road can eat better than anywhere in the town at the roadside tavern an hour short of the gate, where the cook [[being-bssshtndn|Bissush Tanaduni]] feeds carters and travelers on the plain food of the country, and the carters stop whether they are hungry or not.
 
+## History {#history}
+
+No account dates the first fire on Sharimun's headland or the first block cut from its hill. The quarries have been worked long enough that the arena stands in the oldest of their pits, and the guild houses of Besikar build their fronts in the town's pale stone.
+
+Under the Empire, Sharimun looked across the narrows at the Strait Fortress, which Vilérian engineers built to close them to the empire's enemies and an imperial garrison held until the war of 707 ([[lore-taruzelwar|The Taruzelian War of Independence]]). By the marines' account the garrison gave it up by treaty in the months after the victory at the [[place-tamzirshoals|Tamzir Shoals]] in 708 ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]), and it has been Yamuzel's since. The Khurutun belongs to the independent Confederation: the Grand Council's Arbitrators hear disputes between its member cities there, and the Guild Board, which governs the town from the guild hall across the square, has kept out of their cases.
+
 ## Hooks {#hooks}
 
 - **The witness.** A Kudumel merchant has a suit before the Arbitrators against a Besikar house, and the case turns on a ship's master who signed the charter and has since gone to sea. The session closes in twenty days. The merchant's litigant wants the master found and brought to the porch of the Khurutun to swear.

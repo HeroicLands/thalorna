@@ -4,7 +4,7 @@ name: {full: Delalara}
 type: place
 subType: settlement
 description: "The provincial capital of Salkalon and the busiest harbor left to the empire: a city of quays, warehouses and shipping houses whose eastern trade pays Taruzelian dues, whose Taruzelian and Helionite factors live by yearly waiver, and whose merchants share the province with an appointed therkos."
-tags: [capital, provincial]
+tags: [city, capital, provincial]
 data:
   demonym: null
   lore: []
@@ -26,7 +26,7 @@ A Taruzelian factor who has kept a counting-room in its foreign quarter for twen
 
 Delalara is the most cosmopolitan city outside the capital, and the loudest voice in the [[affiliation-vylarinmpr|empire]] for engagement with [[affiliation-cnfdrtntrzlnstts|Taruzel]] rather than enmity. Its foreign quarters hold Taruzelian and [[place-helionis|Helionite]] factors. The provincial _therkos_ (governor) sits here, but real power is shared with the merchant houses whose money the province runs on.
 
-## Arriving
+## Arriving {#arriving}
 
 [[place-orzara|Orzara]] lies five days north by the imperial road.
 
@@ -73,11 +73,17 @@ Order on the waterfront rests on the houses. Each house keeps quay-masters and w
 
 Delalara trades with the enemy and is governed by a man chosen to have no ships. The _therkos_, Korvathas Revothandis, has renewed every Taruzelian waiver so far, a fortnight late, and one factor's waiver has not come this spring at all while three houses owe him money. Ornetha Venthelis is sending the houses' treaty petition to Orzara by a trusted hand, and the admirals' men at the Orzara Gate watch who carries it. The customs farmer, Solteras Tharozates, bid more than any _tolar_ before him and collects accordingly, and a Hilen wine merchant has paid twice on one cargo. A ship reported lost off the Tamzir Shoals has been seen in [[place-qudumel2|Kudumel]] repainted, and the slaver Devorin works from a dock no harbor-master admits to.
 
-## Where a Party Lodges
+## Where a Party Lodges {#lodging}
 
 The inns of the quays are for sailors, and a party that wants to sleep goes up the hill. The [Two Anchors]{.name data-type="place/structure"}, on the street that climbs from the Customs House to the forum, is the inn of masters and supercargoes, and its common room is where a captain looks for a crew and a passenger looks for a ship. Its keeper lets rooms by the week and keeps the sailing-lists of every house in a book behind the counter. In the Helionite Quarter the house of a widow by the fountain lets rooms to scholars and travelers, serves the best food in the city and asks to know where her guests are going.
 
 A party with business in the Eastern Quarter can lodge there, at a Taruzelian lodging-house within the quarter's walls, where the rooms are clean, the prices are written on the door in two scripts and the keeper reports every guest to the factors. Captain [[being-nebralenelth|Nebralen Elthezis]] of the _[Tempest's Mercy]{.name data-type="vehicle"}_ takes passengers when his holds are light and asks no more questions of them than they ask of him.
+
+## History {#history}
+
+No account dates Delalara's founding. The landward city round the forum is older than the waterfront, and the two foreign quarters stand where the quays are oldest. For most of the Empire's life Salkalon's harbors were its gateway to the eastern trade, and Delalara's ships sailed to the Taruzelian harbors as to any other port of the empire.
+
+The war that cost the city most was Taruzel's. The islands rose in 707 ([[lore-taruzelwar|The Taruzelian War of Independence]]), and in 708 the largest squadron the Empire had ever sent into the eastern sea, some forty warships out of Kastamar, was destroyed at the Shoals ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]). Ornetha Venthelis has run her house since her husband's ship was lost in that war. About 709 the Empire recognized the Confederation, and Taruzelian ships have competed with Salkalon's directly since. Every Delalara hull in a Taruzelian harbor now pays the islands' dues, and every Taruzelian factor who keeps a house in the city holds it by the _therkos_'s waiver.
 
 ## Hooks {#hooks}
 

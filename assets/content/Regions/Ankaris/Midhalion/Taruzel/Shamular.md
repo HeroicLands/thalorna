@@ -31,7 +31,7 @@ From the land, the walled lanes of the valleys come down into the town from the 
 
 ## The Market Square
 
-The square stands one street above the quay, under the plane trees of the guild hall's garden, and it holds the perfumers, the rose-water sellers, the honey merchants and the money changers. The attar is sold by the drop, weighed against silver on a small balance, and only the guild families of the Confederation can pay the price. Ambergris comes in rarely, carried in corsair hulls, and changes hands on the square early in the morning, quietly and for a great deal of silver.
+The square stands one street above the quay, under the plane trees of the guild hall's garden, and it holds the perfumers, the rose-water sellers, the honey merchants and the money changers. The attar is sold by the drop, weighed against silver on a small balance, and only the guild families of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] can pay the price. Ambergris comes in rarely, carried in corsair hulls, and changes hands on the square early in the morning, quietly and for a great deal of silver.
 
 The perfumers are the square's pride. [[being-kdmyqbsn|Kadumuya Kubasuni]] keeps the oldest shop on it, a narrow front with stills and oils in the back room, and the guild families of Shamular come to her for scents made for a single wearer, blended over weeks and never sold to anyone else. Her shop is the one whose smell fills the square. A street behind it, the locksmith [[being-tndnhlrn|Tanadan Helaruni]] makes the high-security locks for the strongboxes in which the merchants of Shamular keep attar, ambergris and silver, and he has made them here for twenty years for nobles and wealthy merchants of every island.
 
@@ -52,6 +52,10 @@ Shamular's quarrels are quiet and expensive, and they turn on seals and debts. S
 ## Where a Party Lodges {#lodging}
 
 Shamular has two inns on the quay, both clean and both full in the harvest, when buyers come from every island. Outside the harvest a party can take rooms above a honey merchant's or a rose-water seller's shop, where the hosts feed their guests on bread, cheese and candied fruit and charge by the week. The guild families' houses on the hills above the town take only guests who come with a letter.
+
+## History {#history}
+
+No account dates the first still-house on Milazun or the founding of the town on its harbor. The seals are the town's oldest custom: the board has governed the scent trade from the guild hall for as long as the still-houses have sealed their flasks, and the oldest perfumer's license on the square has carried a seat on the board without election. Lamiran Dammuni's house has lent to the still-houses against the harvest for three generations. Since independence the Confederation has given Khelathi commerce reduced harbor fees, and the resins of the square come in on Khelathi ships.
 
 ## Hooks {#hooks}
 

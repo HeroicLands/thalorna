@@ -66,6 +66,10 @@ Pashinar is losing its trade one debt at a time. The [[affiliation-balinuni|Bali
 
 A party that comes with a caravan lodges in its caravanserai, sleeps on the gallery above its animals and eats at the common fire. The caravanserais by the quay are noisy and cheap, and those by the western gate are quieter and kept for trains about to go over the pass. A party with a letter to a factor's house lodges in the guest rooms off its courtyard, eats at its table among the caravan masters, and is expected to be a guest worth having.
 
+## History {#history}
+
+Pashinar's main street is the foot of the old military road over Qalirel's pass, which the eastern legions cut between about 316 and 330, when they raised a line of hill forts across the interior of Taruzel's larger islands and paid the hill horsemen to garrison them ([[lore-easternline|The Eastern Line]]). The Empire kept the road up and paid the tribes to keep the forts. The Confederation does neither, and the forts stand ruined on the island's spine with the road running between them. On the spine above the valley stands [[place-ralumar|Ralumar]], a walled hilltop older than the conquest. The hill tribes' winter telling [[lore-roadpaidthrice|The Road Paid Three Times]] remembers the time of the forts, when the caravan masters who crossed the strait paid the empire's road toll at Pashinar.
+
 ## Hooks {#hooks}
 
 - **A name on the roll.** A Dunhari caravan master has landed to find his name read on the Forgetting, and he swears he broke no bargain in Pashinar or anywhere. He cannot trade, cannot lodge his mules and cannot go home without a cargo, and he offers a party half his freight to find out who swore against him.

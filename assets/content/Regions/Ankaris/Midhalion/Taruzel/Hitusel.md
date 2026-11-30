@@ -46,6 +46,10 @@ Hitusel has no watch. A theft from a boat or a house is taken to the council, an
 
 Hitusel's pits are failing with their master. [[being-dpmnjkdn|Dapuman Jakuduni]]'s hands and back are going, he has no son and no apprentice, and the Sazumun buyers who ride up for his hides fear the old way of tanning will end with him. The council's quarrel is the reef. A boat from Sazumun went out round it at night with no Hitusel man aboard and came back whole, so somebody in the village has shown the channel to strangers. The fishermen want the seller found, and [[being-tasrnzttni|Tasiran Zattuni]], First of the Council for the fourth spring, will have to judge a neighbor.
 
+## History {#history}
+
+No account dates the first boats on Hitusel's coves. The households that own the boats and the pits have governed the southern cove together for longer than anyone counts, and they deal with the city-state's tax collectors as one, so that no collector deals with a household alone. The pits are the village's other inheritance: Dapuman Jakuduni tans in them the old way, as his father did before him.
+
 ## Hooks {#hooks}
 
 - **The apprentice.** Dapuman Jakuduni has no son and no apprentice, and the Sazumun buyers fear his pits will close with him. One of them offers a party the price of a good horse to find a young hideworker in the city willing to go to Hitusel and learn the old way.
