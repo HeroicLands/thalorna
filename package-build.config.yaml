@@ -766,9 +766,6 @@ packageBuild:
               url: modules/thalorna/assets/images/media/thalornabanner.webp
         socket: true
     settlementExemptions:
-        - address: affiliation-balolatribe
-          scope: urban-share
-          reason: The tribe lives in camps and has no town, so its urban share is zero.
         - address: affiliation-bdkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-besikar
@@ -798,9 +795,6 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-frctyvlthr
           reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Valthari is a great port fed by grain it buys from Lyenrik, so its urban share exceeds the ceiling.
-        - address: affiliation-gbelelatribe
-          scope: urban-share
-          reason: The tribe's bands range through the forest around its court and the tribe has no town, so its urban share is zero.
         - address: affiliation-ghtkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-grdrtrb
@@ -821,9 +815,6 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-khqdrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-kirolatribe
-          scope: urban-share
-          reason: The tribe lives in camps and has no town, so its urban share is zero.
         - address: affiliation-kndrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-kopiskak
@@ -831,39 +822,18 @@ packageBuild:
         - address: affiliation-kostaros2
           scope: urban-share
           reason: The two cities hold the urban share of a polity whose grain arrives by sea trade.
-        - address: affiliation-kpalulatribe
-          scope: urban-share
-          reason: The tribe's bands live around the Leopard King's Court and the tribe has no town, so its urban share is zero.
         - address: affiliation-kskrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-ksrrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-liholatribe
-          scope: urban-share
-          reason: The tribe lives in camps and has no town, so its urban share is zero.
-        - address: affiliation-luwalatribe
-          scope: urban-share
-          reason: The tribe lives in camps and has no town, so its urban share is zero.
-        - address: affiliation-mgrthbdhld
-          scope: urban-share
-          reason: The hold's people live in the rock and in the gate villages below it and it has no town, so its urban share is zero.
-        - address: affiliation-morolatribe
-          scope: urban-share
-          reason: The tribe lives at the river landings it holds and in hamlets above them and has no town, so its urban share is zero.
         - address: affiliation-morthalwtch
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-mrjlrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-ngotolatribe
-          scope: urban-share
-          reason: The tribe lives in camps and has no town, so its urban share is zero.
         - address: affiliation-nqkhkrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-okiskak
           reason: The band ranges over its winter ground and has no seat and no settlement; its summer lake is a place, not a settlement.
-        - address: affiliation-osetakona
-          scope: urban-share
-          reason: The Maple People live in palisaded longhouse villages, so the urban share stays below the floor.
         - address: affiliation-qbdrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-qdrrtrb
@@ -884,32 +854,14 @@ packageBuild:
         - address: affiliation-selatnlghztn
           scope: urban-share
           reason: The selat holds a capital and a grain port, so the listed towns exceed the urban ceiling.
-        - address: affiliation-sewilatribe
-          scope: urban-share
-          reason: The tribe's bands range through the forest around its court and the tribe has no town, so its urban share is zero.
-        - address: affiliation-shuqash
-          scope: urban-share
-          reason: The Shell-Bead People live in coastal towns and in many villages in the valleys inland, and only a few towns are listed, so the urban share stays below the floor.
         - address: affiliation-sqrtrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-svghrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-tapiskak
           reason: The band ranges over its winter ground and has no seat and no settlement; its summer lake is a place, not a settlement.
-        - address: affiliation-tenlaya
-          scope: urban-share
-          reason: The Grass People live in moving hunting bands and earth-lodge villages, so the urban share stays below the floor.
-        - address: affiliation-teyumi
-          scope: urban-share
-          reason: The Turquoise People live in many towns of stone great houses, and only a few are listed, so the urban share stays below the floor.
-        - address: affiliation-tikupilarit
-          scope: urban-share
-          reason: The Ice-Edge People live in small sea-hunting villages and have no town, so the urban share is zero.
         - address: affiliation-tjdrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-tokchiaska
-          scope: urban-share
-          reason: The One Fire lives in many mound towns and coastal shell towns, and only a few are listed, so the urban share stays below the floor.
         - address: affiliation-tribestrzd
           reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted.
         - address: affiliation-upperrivrslt
@@ -923,9 +875,6 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-vrystwldtrbs
           reason: The name gathers a people, not a government; its villages are recorded under the Vristwald Village Council.
-        - address: affiliation-wenelatribe
-          scope: urban-share
-          reason: The tribe lives in camps and has no town, so its urban share is zero.
         - address: affiliation-wojaidmn
           scope: urban-share
           reason: The seat Yuwu is a trading port that buys its food with harbor tolls and trade, so its share of the domain exceeds the urban ceiling.

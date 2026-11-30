@@ -7269,7 +7269,7 @@ data:
     - {name: Therkos, tongue: other:vylari}
     - {name: Helionis, tongue: other:helonic}
     - {name: khelathi, tongue: other:khelathi}
-    - {name: bazhrámish, tongue: other:ashaian}
+    - {name: bazhrámish, tongue: other}
     - {name: Lumizel, tongue: taruzeli, built: [lumiz-, -el], gloss: the soft ground}
     - {name: Belginun, tongue: taruzeli, built: [belgin-, -un], gloss: where the boats put out}
     - {name: Kusadun, tongue: taruzeli, built: [kusad-, -un], gloss: where they carry}

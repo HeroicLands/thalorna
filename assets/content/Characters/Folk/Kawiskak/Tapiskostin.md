@@ -34,7 +34,7 @@ data:
     nose: aquiline
     brow: straight
     mouth: thin
-    extra_features: [narrow eyes creased deep at the corners from the glare of snow]
+    extra_features: [narrow eyes creased deep at the corners]
   packFolder: kiichchikkawiskak
 ---
 

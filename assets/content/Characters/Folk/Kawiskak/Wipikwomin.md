@@ -33,7 +33,7 @@ data:
     nose: snub
     brow: thin
     mouth: thin
-    extra_features: [hair gone mostly gray, and fingers stiff and bent at the knuckles]
+    extra_features: [fingers stiff and bent at the knuckles]
   packFolder: kiichchikkawiskak
 ---
 
