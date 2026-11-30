@@ -373,7 +373,7 @@ A mature fire dragon is a strategist. It studies its prey before it strikes, cho
 
 ## What the Peoples of the Border Do
 
-No nation claims Ch'akul Tsa'kul. The tribal peoples to the north and the Kì'ìch'chik to the south both cross it, by the routes they know, and both pay for crossing the dragon's badlands in animals and in lives. Caravans cross only in the season when the dragon has fed, and go far round its ground where the country allows. The traders who carry northern goods south leave a tribute at the foot of one particular mesa, metal, worked stone, things that shine, and say nothing of what it buys them. Itsani priests at the southern edge read the dragon as a sign of something, and do not agree on what. Travelers who come to the badlands for the ruins of the older age, scholars and treasure-hunters both, are told by the guides which mesas not to climb, and the guides keep their fees whether or not the warning is taken. The survivors of a Kì'ìch'chik war party sent to kill it came back at the end of a season with a message, which they would not repeat.
+No nation claims Ch'akul Tsa'kul. The tribal peoples to the north and the Kì'ìch'chik to the south both cross it, by the routes they know, and both lose animals and lives to the dragon's badlands, and neither has found a safe way through. Caravans cross only in the season when the dragon has fed, and go far round its ground where the country allows. Some traders who carry northern goods south set metal, worked stone and things that shine at the foot of one particular mesa, and say nothing of why. Itsani priests at the southern edge read the dragon as a sign of something, and do not agree on what. Travelers who come to the badlands for the ruins of the older age, scholars and treasure-hunters both, are told by the guides which mesas not to climb, and the guides keep their fees whether or not the warning is taken. The survivors of a Kì'ìch'chik war party sent to kill it came back at the end of a season with a message, which they would not repeat.
 
 :::secret {title="The tribute at the mesa"}
 
@@ -385,7 +385,7 @@ The dragon takes what the traders leave at the foot of its mesa, and lets their 
 
 - A mesa-top in the badlands whose rocks are glazed and fused, as if from great heat.
 - Bones of large animals, horses and men among them, heaped at the foot of a cliff, and ash.
-- Tribute left at the foot of a mesa: metal, worked stone, shining things, and the tracks of the people who left it going away fast.
+- Metal, worked stone and shining things set at the foot of a mesa, and the tracks of the people who left them going away fast.
 - A heat-shimmer over a box canyon at dawn, before the sun is high.
 - Caravan routes that go far round a stretch of the badlands for no reason the country explains.
 
