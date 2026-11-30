@@ -11,7 +11,7 @@ data:
   archetypes: [warrior]
   occupation: War-Chief of the Nine Fords
   lore: []
-  culture: aelwythanclt
+  culture: lonagarclt
   homes: [nethermootholw]
   affiliations: {}
   socialTies: {}

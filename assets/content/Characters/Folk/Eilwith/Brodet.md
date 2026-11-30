@@ -11,7 +11,7 @@ data:
   archetypes: [mage, woodsman]
   occupation: Healer and Witch
   lore: []
-  culture: aelwythanclt
+  culture: lonagarclt
   homes: [nethermootholw]
   affiliations: {}
   socialTies: {}

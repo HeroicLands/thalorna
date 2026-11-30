@@ -11,7 +11,7 @@ data:
   archetypes: [warrior, woodsman]
   occupation: Warrior
   lore: []
-  culture: aelwythanclt
+  culture: lonagarclt
   homes: [nethermootholw]
   affiliations: {}
   socialTies: {being-haldrekvane: patron}

@@ -11,7 +11,7 @@ data:
   archetypes: [cleric, healer]
   occupation: Shaman
   lore: []
-  culture: aelwythanclt
+  culture: lonagarclt
   homes: [nethermootholw]
   affiliations: {}
   socialTies: {}

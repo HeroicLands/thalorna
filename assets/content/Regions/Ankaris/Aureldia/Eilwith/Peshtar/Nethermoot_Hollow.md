@@ -8,10 +8,10 @@ tags: [forest, witch, haunted]
 data:
   demonym: null
   lore: []
-  parents: [eilwith]
+  parents: [nordmoor]
   population: {actual: null}
   packFolder: eilwith
-  culture: aelwythanclt
+  culture: lonagarclt
 ---
 
 ## Overview {#overview}
@@ -53,7 +53,7 @@ The hollow lies a hard three days' walk into the interior forest from the neares
 [[lore-grukaraelwyth|The Grukar of Eilwìth]]
 : the hunters of the same forest
 
-[[lore-aelwythanclt|Eilwìthan culture]]
+[[lore-lonagarclt|Lonagar culture]]
 : the trackstones and the old observance of the interior
 
 [[affiliation-selmoros|Faith of Sélmoros]]
