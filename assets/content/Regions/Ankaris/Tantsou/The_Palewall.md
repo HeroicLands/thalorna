@@ -82,7 +82,7 @@ Long ago the dead crept up to the wall under cover and made short breaches in it
 :::
 
 :::secret {title="Who keeps the northern sigils"}
-The Elder peoples among the wall's first builders carved the sigils of the northern portion, the Khazari who maintain the north keep them, and they hold.
+The Elder peoples among the wall's first builders, the survivors [[being-lanteppivolkn|Lanteppivo Ìlkenne]] led to the river, carved the sigils of the northern portion, the Khazari who maintain the north keep them, and they hold.
 :::
 
 ## History {#history}
