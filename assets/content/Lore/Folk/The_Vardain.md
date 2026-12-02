@@ -31,7 +31,7 @@ anything they did.
 The Vardain are not a curiosity of one island. They are the **last surviving instance of the oldest
 relationship between humans and any other people**.
 
-A [[lore-flkkhazar|Khazari]] hold grows nothing and will not be supplied from outside, so every hold has
+A [[lore-flkkhazar|Khazari]] hold grows nothing and will not be supplied by strangers, so every hold has
 always needed farmers at its gate. When the Deep Folk arrived around 5300 BF there were none anywhere—humanity was hunter-gatherers, who cannot provision anybody—and so, in the uplands around their first
 holds, the Khazari taught the nearest peoples to farm. Water-works, drainage, terracing, the granary.
 They were not making a civilization; they were making a larder.

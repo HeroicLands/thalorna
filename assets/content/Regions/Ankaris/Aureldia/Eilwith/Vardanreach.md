@@ -19,7 +19,7 @@ Vardanreach is what the Eilwìthans called the north of their island while [[lor
 
 ## What Vardanreach Was
 
-A Khazari hold grows nothing and will not be supplied from outside, so it has always needed farmers at its gate. Vardanreach was those farmers for Vorgald, and Vorgald fed off it for thousands of years; in return the Deep Folk gave the Vardain a friendship that was real, mutually useful and mutually respected.
+A Khazari hold grows nothing and will not be supplied by strangers, so it has always needed farmers at its gate. Vardanreach was those farmers for Vorgald, and Vorgald fed off it for thousands of years; in return the Deep Folk gave the Vardain a friendship that was real, mutually useful and mutually respected.
 
 ## What Became of It
 

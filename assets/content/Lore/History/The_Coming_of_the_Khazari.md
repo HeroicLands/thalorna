@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [lore-flkkhazar, place-ankrscntnnt, lore-vardain, lore-khazarturn]
       summary: >-
-        The Khazari reach Thalorna from Humadan, a realm they seldom speak of, two thousand years after the Senali and as seven clans fleeing with their god Lubát. They take to the mountains and begin cutting holds. A hold grows nothing and will not be supplied from outside, and the humans they find are hunter-gatherers who cannot provision anybody.
+        The Khazari reach Thalorna from Humadan, a realm they seldom speak of, two thousand years after the Senali and as seven clans fleeing with their god Lubát. They take to the mountains and begin cutting holds. A hold grows nothing and will not be supplied by strangers, and the humans they find are hunter-gatherers who cannot provision anybody.
       standing: single-source
       where:
         locus: [place-worldthlrn]

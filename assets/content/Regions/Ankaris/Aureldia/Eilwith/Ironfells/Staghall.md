@@ -31,6 +31,10 @@ The Order's road climbs a few miles deeper into Teilvari every summer, and the w
 
 The Order counts every sentry it loses as a Seilvri killing and hangs Seilvri for them. The Seilvri count every gatherer lost as the Order's work.
 
+:::secret {title="The hold's record"}
+[[place-vorgald|Vorgald]]'s archive records the hall among the outer halls its hunters cut, and the council knows a Grukar nest holds it. The hold has sent no company to clear it, and it has told the valleys nothing.
+:::
+
 ## Dangerous Neighbors {#dangerous-neighbors}
 
 The Order's patrols ride the road by day and hang anyone they find carrying food into the wood. The Seilvri bowmen hold the valley heads and take any stranger for the Order's scout.
