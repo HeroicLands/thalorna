@@ -12,6 +12,7 @@ data:
   population: {actual: 600, apparent: null}
   type: village
   market: subsistence
+  government: {ref: talgnugarhld, secret: true}
   culture: hvarnclt
   packFolder: vedyara
   notes: "A cliff above the tree line on the Tantsou side of the Eastern Reach, over a high valley farmed by a Hvarn-speaking people who keep apart from the long house and turn every stranger back below the cliff."
