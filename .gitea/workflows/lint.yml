@@ -21,8 +21,9 @@ permissions:
     contents: read
 
 concurrency:
-    group: ${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
-    cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+    # A newer push to a ref supersedes the older run; only the newest main commit needs a result.
+    group: ${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+    cancel-in-progress: true
 
 env:
     # https://github.com/HeroicLands/fonts/commit/e6bdd6b7a406e3f8bd0547b3fbf9f4fdb014303e
