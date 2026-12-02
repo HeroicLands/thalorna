@@ -7042,6 +7042,7 @@ data:
     - {tag: taruzeli, meaning: a Taruzeli name, language: skill-taruzelilng}
     - tag: other:<tongue>
       meaning: "a name in another tongue of the setting, as its speakers give it"
+    - {tag: other, meaning: a name in no tongue these pages name}
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
     - {name: Kadumuya Telmuni, tongue: taruzeli, built: [kadum-, -uya, telm-, -uni]}
