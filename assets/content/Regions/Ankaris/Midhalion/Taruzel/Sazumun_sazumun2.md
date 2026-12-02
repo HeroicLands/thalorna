@@ -10,7 +10,7 @@ data:
   lore: [humanflk]
   parents: [visizel]
   population: {actual: 9900}
-  type: town
+  type: city
   market: international
   routes: [{to: hitusel, bearing: N, mode: land, days: 1, terrain: [road, coast]}]
   packFolder: taruzel

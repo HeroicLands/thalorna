@@ -33,7 +33,7 @@ data:
           Magistrate of a ward, holding the only court most Orzarans will ever see: markets and licenses, weights and measures, building and sanitation, nuisance and petty disorder. Levies fines, shutters premises and condemns buildings, with the City Watch supplying the muscle behind the ruling.
     offices:
       Peltros: >-
-        Holds the bench for one quarter of the city. What may be traded where is his to enforce, and the district law he enforces is dense enough that almost any premises is in breach of something.
+        Holds the bench for one quarter of the city. The office has no single holder and the body no head: the peltroi hold it together, each in his own ward, and no one of them speaks for the rest. What may be traded where is his to enforce, and the district law he enforces is dense enough that almost any premises is in breach of something.
       Inspector: >-
         The peltros's hand in the street. An inspection is the instrument of the office, and a scheduled one is a negotiation.
       Keeper of the Weights: >-
