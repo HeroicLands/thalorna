@@ -58,17 +58,17 @@ languages:
 # it restricts no world, so the journals read under any system.
 systems:
     sohl:
-        manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.8/system.json
-        compatibility: { minimum: "0.8.8", verified: "0.8.8" }
+        manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.9/system.json
+        compatibility: { minimum: "0.8.9", verified: "0.8.9" }
 
 relationships:
     recommends:
         - id: sohl
           type: system
-          manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.8/system.json
+          manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.9/system.json
           compatibility:
-              minimum: "0.8.8"
-              verified: "0.8.8"
+              minimum: "0.8.9"
+              verified: "0.8.9"
           # Its Item packs are this repository's item catalogue: a Thalorna
           # being nests items addressed by shortcode, and almost all of those
           # belong to sohl. `package-build deps fetch` caches them, keyed by
