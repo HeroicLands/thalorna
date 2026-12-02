@@ -8,7 +8,10 @@ import * as helpers from "../trusted-preview-contracts/actions/internal-site-dep
 
 const repository = "HeroicLands/thalorna";
 const sha = "a".repeat(40);
+// Commit of the shared repository that the contract checkouts and `trusted-ref` use.
 const revision = "37b1fa7cb6eb63fe6e54531e66a4d0ca61094442";
+// Commit of the shared workflows that the preview jobs call.
+const shared = "e6ae1e7736d7e5857b15d3442b05b2312d0a18f9";
 const event = (action, changes) => ({
     action,
     changes,
@@ -464,7 +467,7 @@ test("the actual workflow pins trusted code, isolates build secrets and handles 
         const file = name === "build" ? "build" : "deploy";
         assert.equal(
             job.uses,
-            `HeroicLands/.github/.gitea/workflows/${file}-internal-preview.yml@${revision}`,
+            `HeroicLands/.github/.gitea/workflows/${file}-internal-preview.yml@${shared}`,
         );
         assert.equal(job.with["trusted-ref"], revision);
         assert.equal(job.with["source-sha"], "${{ needs.controller.outputs.source-sha }}");
