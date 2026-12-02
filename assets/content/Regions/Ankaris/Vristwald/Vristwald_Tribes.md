@@ -96,6 +96,10 @@ The [[place-vrystwald|Vristwald]]'s frontier with [[affiliation-provncmktr|Moktu
 
 The Vristwald Tribes use the [[lore-vylrncrncy|Vilérian Currency]] (Solden / Ardin / Bit) as their _de facto_ currency for transactions conducted in money—no native coin exists, and no chapters of [[affiliation-danvar|the Danvar]] operate in Vristwald. The Vilérian script system is **not** honored here: traveler's notes and other paper instruments must be exchanged for physical coin before crossing into the region. Practical commerce above coin-carryable amounts operates through [[lore-bartercnmy|barter]] (furs, sealskins, smoked meat, ale, iron tools) and through [[lore-kinhalcrdt|clan credit]] customs that have no relationship with the Vilérian banking system.
 
+## The Present {#present}
+
+The villages govern themselves, each by its three elders, and no village answers to another. A joint response happens only when danger presses several villages at once: their elders agree, acclaim a common War Chief and call a muster, and the muster ends with the danger. Between those times the market at [[place-waldburg|Waldburg]] runs on custom and mutual interest, goods move by barter and clan credit, and coin changes hands only in Vilérian money.
+
 ## See Also {#see-also}
 
 [[place-vrystwald|Vristwald]]

@@ -49,6 +49,10 @@ As Njorven's influence grows, some coastal clans begin to abandon the [[affiliat
 
 The cult's tellings of its god are the most confident anyone gathers and the least consistent. The skalds who collect them say every telling disagrees with the last on everything but one thing, and that thing is the cold.
 
+## What It Wants Now {#present}
+
+The cult is at work on the coast now. Some coastal clans have turned from the [[affiliation-thrunvald|Faith of Thrunvald]] and stopped asking for a fair wind. They work against [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]], and they press on the three things [[lore-njordurritlbinding|the Ritual of Binding]] needs: its hidden temple, its long working and an invoker who cannot defend themselves while they work it.
+
 ## See Also {#see-also}
 
 [[being-njorven|Njorven]]

@@ -55,6 +55,10 @@ Rival
 Holds
 : its half of the split oath-stave.
 
+## The Present Quarrel {#present}
+
+The Hrafanvar keep their half of the oath-stave and say that it binds, so the quarrel over the Málstead wergild is closed by their reckoning and open by the [[affiliation-grimvar|Grimvar]]'s. They do not fear [[miscgear-crwnwyrm|the Crown of the Wyrm]], and they say so wherever a Grimvar teller can hear it. Each of the two clans means to see its own candidate chosen when the ting next names a king of [[place-malagna|Malagna]].
+
 ## See Also {#see-also}
 
 [[affiliation-grimvar|Grimvar]]
