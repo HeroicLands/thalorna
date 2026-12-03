@@ -259,6 +259,33 @@ data:
     - {name: ailwari, tongue: peshtari, gloss: the oak wood}
     - {name: neswari, tongue: peshtari, gloss: the nut wood}
     - {name: brounri, tongue: peshtari, built: [broun], gloss: the rain wood}
+    - {name: tolasri, tongue: peshtari, built: [tolas], gloss: the households' wood}
+    - {name: soranri, tongue: peshtari, built: [soran], gloss: the good wood}
+    - {name: selanri, tongue: peshtari, built: [skelan], gloss: the snow wood}
+    - {name: laidri, tongue: peshtari, built: [laidhor], gloss: the fog wood}
+    - {name: dolwari, tongue: peshtari, built: [dolgar], gloss: the wood of the dead}
+    - {name: lornari, tongue: peshtari, built: [lorn], gloss: the ring wood}
+    - {name: bodelri, tongue: peshtari, built: [bodel], gloss: the children's wood}
+    - {name: oldari, tongue: peshtari, built: [oldag], gloss: the great wood}
+    - {name: olari, tongue: peshtari, built: [olag], gloss: the sun wood}
+    - {name: lodelri, tongue: peshtari, built: [lodel], gloss: the place of words}
+    - {name: alonri, tongue: peshtari, built: [aglon], gloss: the fire place}
+    - {name: barlari, tongue: peshtari, built: [bargal], gloss: the bargain wood}
+    - {name: oladri, tongue: peshtari, built: [kolad], gloss: the held wood}
+    - {name: nolwari, tongue: peshtari, built: [nokel], gloss: the night wood}
+    - {name: senwari, tongue: peshtari, built: [senak], gloss: the old ones' wood}
+    - {name: raivri, tongue: peshtari, gloss: the ridge wood}
+    - {name: lavri, tongue: peshtari, gloss: the ash wood}
+    - {name: rinwari, tongue: peshtari, gloss: the root wood}
+    - {name: silwari, tongue: peshtari, gloss: the fur wood}
+    - {name: aiwenri, tongue: peshtari, gloss: the spring wood}
+    - {name: vaswari, tongue: peshtari, gloss: the pass wood}
+    - {name: venlari, tongue: peshtari, gloss: the moved wood}
+    - {name: lirwari, tongue: peshtari, gloss: the stream-head wood}
+    - {name: sowenri, tongue: peshtari, gloss: the shelter wood}
+    - {name: ralwari, tongue: peshtari, gloss: the path wood}
+    - {name: avelri, tongue: peshtari, gloss: the hive wood}
+    - {name: lunwari, tongue: peshtari, gloss: the deer-path wood}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

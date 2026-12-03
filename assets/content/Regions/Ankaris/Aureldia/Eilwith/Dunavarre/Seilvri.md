@@ -152,6 +152,276 @@ data:
       population: {actual: 0}
       market: subsistence
       notes: "Rain wood. A clearing beside the Order's road in the southernmost valley, burned when the road reached it and left empty."
+    - settlement: Tolasri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Households' wood. A crowd of clearings at a valley head, where households driven up from the lower valleys have built close beside one another."
+    - settlement: Soranri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Good wood. Clearings in the deep wood near the heart of Teilvari, far enough from the Order's road that their gardens have not been burned."
+    - settlement: Selanri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 55}
+      market: subsistence
+      notes: "Snow wood. Clearings under the bare ridges along Seirasto's edge, where the snow lies longest and the gardens give least."
+    - settlement: Laidri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Fog wood. Clearings in a valley bottom where the rain off the sea hangs as fog, with pits dug across the paths below them."
+    - settlement: Dolwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Wood of the dead. Clearings around one of Teilvari's groves of the dead, where the name-keepers sit the rite of three nights."
+    - settlement: Lornari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Ring wood. Clearings set in a ring around a shared garden, closer together than the wood around them can feed."
+    - settlement: Bodelri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 60}
+      market: subsistence
+      notes: "Children's wood. Clearings the gathering gave to young households, full of small children learning the wood's paths."
+    - settlement: Oldari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Great wood. Clearings under old oak and ash in a broad valley head, with households from the burned clearings of the south among them."
+    - settlement: Olari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Sun wood. Clearings on an open slope above a valley stream, whose gardens catch more sun than most in the wood."
+    - settlement: Lodelri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 70}
+      market: subsistence
+      notes: "Place of words. Clearings around a name-keeper's household, where the children are taught the names of the woods and of the dead."
+    - settlement: Alonri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 70}
+      market: subsistence
+      notes: "Fire place. Clearings around a place where the gathering once sat, moved from it when the Order's road came near."
+    - settlement: Barlari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 45}
+      market: subsistence
+      notes: "Bargain wood. Clearings nearest the forest edge, whose households trade honey, wax and furs to the charcoal-burners and swineherds for iron and cloth."
+    - settlement: Oladri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 35}
+      market: subsistence
+      notes: "Held wood. Clearings at the southern edge that the bowmen took back last winter, rebuilt by a few households that went back to them."
+    - settlement: Nolwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 40}
+      market: subsistence
+      notes: "Night wood. Clearings in the valley north of the Order's road, close enough to its camps that their households keep their fires low after dark."
+    - settlement: Senwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Old ones' wood. Clearings on Teilvari's eastern side, toward the Hushwood, whose grandparents lie in the wood the Synod forbids them to enter."
+    - settlement: Raivri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 55}
+      market: subsistence
+      notes: "Ridge wood. Clearings on a ridge between two valleys, along the easy going, whose households know where the tripwires are strung."
+    - settlement: Lavri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Ash wood. Clearings in a stand of old ash halfway up a side valley, between the bowmen's ridges and the pits below."
+    - settlement: Rinwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Root wood. Clearings in a damp valley bottom, where the households dig roots against the hunger of the late winter."
+    - settlement: Silwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 60}
+      market: subsistence
+      notes: "Fur wood. Clearings of trapping households, whose furs go to the forest edge for iron and cloth."
+    - settlement: Aiwenri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Spring wood. Clearings around a spring at a valley head, where households from the burned clearings of the south came up to settle."
+    - settlement: Vaswari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Pass wood. Clearings below one of the passes into the deep wood, whose households feed the bowmen who hold it."
+    - settlement: Venlari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Moved wood. Clearings moved up out of the valley the Order's road took, and rebuilt at its head beside the households already there."
+    - settlement: Lirwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Stream-head wood. Clearings around the springs of a valley stream, below the ridges where the bowmen keep watch."
+    - settlement: Sowenri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Shelter wood. Clearings in a side valley whose households have taken in families from the burned clearings, more than its gardens can feed."
+    - settlement: Ralwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Path wood. Clearings of households known for their wood-guides, who lead the people away from the Order's road when it comes near."
+    - settlement: Avelri
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Hive wood. Clearings among hollowed-log hives, whose honey is their share at the spring gathering."
+    - settlement: Lunwari
+      polity: affiliation-saelvri
+      location: place-teilvari
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its households"
+      population: {actual: 80}
+      market: subsistence
+      notes: "Deer-path wood. Clearings high in the wood, where the households hunt the deer that the road and the burnings drive up from the valleys."
   economy: []
   lore: [humanflk]
   parents: []
