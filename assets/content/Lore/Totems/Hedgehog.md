@@ -28,8 +28,8 @@ Positive
 Negative
 : Overly defensive and may isolate themselves too much.
 
-Minor Trait ([[sohl-none-doctrauma-selfpro|Self-protective]])
+Minor Trait ([[thalorna-note-trauma-selfpro|Self-protective]])
 : Guards their inner world carefully, slow to let others in and quick to raise defenses at the first sign of intrusion.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : Profoundly withdrawn and emotionally detached, showing no desire for human connection and living entirely within their own inner world.

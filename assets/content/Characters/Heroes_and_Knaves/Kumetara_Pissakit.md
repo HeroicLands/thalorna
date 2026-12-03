@@ -104,12 +104,12 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 52}}
-    - {key: hcht, model: sohl-sohl-weapongear-hcht}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: hcht, model: thalorna-sohl-weapongear-hcht}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: leathersatchel
       name: Leather satchel for woodworking tools
       type: miscgear
@@ -130,10 +130,10 @@ sohl:
       name: Sharpening stone and honing tools
       type: miscgear
       system: {shortcode: sharpeningstone, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 3}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 3}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

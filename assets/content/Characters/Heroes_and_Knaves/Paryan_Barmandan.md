@@ -104,10 +104,10 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 64}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 30}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: jewelrymakingtools
       name: Jewelry-making tools (set)
       type: miscgear
@@ -120,7 +120,7 @@ sohl:
       name: Gems and semi-precious stones (various)
       type: miscgear
       system: {shortcode: gemsandsemiprecious, quantity: 5, weight: 1.5, value: 100, durability: 3}
-    - {key: metalwrktl, model: sohl-sohl-miscgear-metalwrktl}
+    - {key: metalwrktl, model: thalorna-sohl-miscgear-metalwrktl}
     - key: designsketches
       name: Design sketches (portfolio)
       type: miscgear
@@ -129,10 +129,10 @@ sohl:
       name: Parchment and charcoal (drawing supplies)
       type: miscgear
       system: {shortcode: parchmentandcharcoal, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

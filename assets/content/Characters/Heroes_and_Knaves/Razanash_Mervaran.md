@@ -102,12 +102,12 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 12}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 75}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltrobe, model: sohl-sohl-armorgear-ltrobe}
-    - {key: ltmntl, model: sohl-sohl-armorgear-ltmntl}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 75}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltrobe, model: thalorna-sohl-armorgear-ltrobe}
+    - {key: ltmntl, model: thalorna-sohl-armorgear-ltmntl}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
     - key: wovenritualbag
       name: Woven ritual bag with stones and bells
       type: miscgear
@@ -128,10 +128,10 @@ sohl:
       name: Silk head wraps
       type: miscgear
       system: {shortcode: silkheadwraps, quantity: 3, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: healingherbs
       name: Healing herbs
       type: miscgear

@@ -113,12 +113,12 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 24}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
     - key: smallsatchel
       name: Small satchel for research notes and manuscripts
       type: miscgear
@@ -143,8 +143,8 @@ sohl:
       name: Healing tinctures and remedies (personal stock)
       type: miscgear
       system: {shortcode: healingtinctures, weight: 0.8, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

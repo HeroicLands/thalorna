@@ -109,13 +109,13 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 13}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: potterswheel
       name: Potter's wheel (portable, artist-grade)
       type: miscgear
@@ -140,8 +140,8 @@ sohl:
       name: Clay samples (various sources)
       type: miscgear
       system: {shortcode: claysamples, weight: 1.2, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

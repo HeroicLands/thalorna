@@ -98,10 +98,10 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 64}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 70}}
-    - {key: hcht, model: sohl-sohl-weapongear-hcht}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
+    - {key: hcht, model: thalorna-sohl-weapongear-hcht}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
     - key: leathertoolapron
       name: Leather tool apron
       type: miscgear
@@ -118,9 +118,9 @@ sohl:
       name: Varnish and finishing compounds
       type: miscgear
       system: {shortcode: varnishandfinishing, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

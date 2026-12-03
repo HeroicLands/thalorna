@@ -65,9 +65,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 66}}
-    - {key: ccoat, model: sohl-sohl-armorgear-ccoat}
-    - {key: scribekit, model: sohl-sohl-miscgear-scribekit}
-    - {key: parchment, model: sohl-sohl-miscgear-parchment}
+    - {key: ccoat, model: thalorna-sohl-armorgear-ccoat}
+    - {key: scribekit, model: thalorna-sohl-miscgear-scribekit}
+    - {key: parchment, model: thalorna-sohl-miscgear-parchment}
   system:
     body:
       structure:

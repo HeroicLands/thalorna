@@ -99,13 +99,13 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 26}}
-    - {key: clb, model: sohl-sohl-weapongear-clb}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: clb, model: thalorna-sohl-weapongear-clb}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: canvasbagforcarrying
       name: Canvas bag for carrying supplies
       type: miscgear
@@ -122,8 +122,8 @@ sohl:
       name: Beeswax and tallow supplies
       type: miscgear
       system: {shortcode: beeswaxandtallow, weight: 2, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

@@ -111,13 +111,13 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 65}}
-    - {key: hcht, model: sohl-sohl-weapongear-hcht}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: hcht, model: thalorna-sohl-weapongear-hcht}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: woodworkingtools
       name: Woodworking tools (chisels, gouges, knives, planes)
       type: miscgear
@@ -142,11 +142,11 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 0.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 18}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 18}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

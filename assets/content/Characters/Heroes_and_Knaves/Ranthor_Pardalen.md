@@ -104,13 +104,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 65}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: ltshirt, model: sohl-sohl-armorgear-ltshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: bvcap, model: sohl-sohl-armorgear-bvcap}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 65}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: ltshirt, model: thalorna-sohl-armorgear-ltshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: bvcap, model: thalorna-sohl-armorgear-bvcap}
     - key: leatherritualsatchel
       name: Leather ritual satchel
       type: miscgear
@@ -131,11 +131,11 @@ sohl:
       name: Small carved fetish (personal spiritual item)
       type: miscgear
       system: {shortcode: smallcarvedfetish, weight: 0.2, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 5}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin, system: {quantity: 1}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin-2, model: sohl-sohl-containergear-wtrskin, system: {shortcode: wtrskin2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 5}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin, system: {quantity: 1}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin-2, model: thalorna-sohl-containergear-wtrskin, system: {shortcode: wtrskin2}}
   system:
     body:
       structure:

@@ -101,13 +101,13 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 12}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: sgbrch, model: sohl-sohl-armorgear-sgbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: sgbrch, model: thalorna-sohl-armorgear-sgbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: satchelwithbird
       name: Satchel with bird treats and seed
       type: miscgear
@@ -128,8 +128,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1.5, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

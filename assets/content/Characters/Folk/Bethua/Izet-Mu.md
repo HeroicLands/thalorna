@@ -67,10 +67,10 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-bethunlng, system: {masteryLevelBase: 82}}
     - {model: skill-helnkscrpt, system: {masteryLevelBase: 68}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: scribekit, model: sohl-sohl-miscgear-scribekit}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: scribekit, model: thalorna-sohl-miscgear-scribekit}
   system:
     body:
       structure:

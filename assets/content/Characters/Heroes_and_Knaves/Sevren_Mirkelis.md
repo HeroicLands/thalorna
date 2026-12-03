@@ -111,12 +111,12 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 15}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 64}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wrobe, model: sohl-sohl-armorgear-wrobe}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 64}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wrobe, model: thalorna-sohl-armorgear-wrobe}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: alchemicalsatchel
       name: Alchemical satchel with crucibles and vials
       type: miscgear
@@ -149,10 +149,10 @@ sohl:
       name: Oil lamp and stand
       type: miscgear
       system: {shortcode: oillampandst, weight: 0.8, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 28}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 28}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

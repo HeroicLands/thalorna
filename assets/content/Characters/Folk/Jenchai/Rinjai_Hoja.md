@@ -67,8 +67,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 28}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 76}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: scabbard, model: sohl-sohl-miscgear-scabbard}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: scabbard, model: thalorna-sohl-miscgear-scabbard}
   system:
     body:
       structure:

@@ -101,10 +101,10 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltmntl, model: sohl-sohl-armorgear-ltmntl}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltmntl, model: thalorna-sohl-armorgear-ltmntl}
     - key: perfumerytools
       name: Perfumery tools (pestles, mortars, blending rods)
       type: miscgear
@@ -125,9 +125,9 @@ sohl:
       name: Parchment for fragrance formulas
       type: miscgear
       system: {shortcode: parchment, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

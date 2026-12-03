@@ -28,8 +28,8 @@ Positive
 Negative
 : Opportunistic, secretive, and may avoid daytime interactions.
 
-Minor Trait ([[sohl-none-doctrauma-adapt|Adaptable]])
+Minor Trait ([[thalorna-note-trauma-adapt|Adaptable]])
 : Reads situations quickly and adjusts their approach to fit, comfortable shifting tactics when circumstances change around them.
 
-Major Disorder ([[sohl-none-doctrauma-antscl|Antisocial]])
+Major Disorder ([[thalorna-note-trauma-antscl|Antisocial]])
 : Exploits every opportunity without a shred of concern for those harmed, treating others as tools to be used and discarded.

@@ -67,14 +67,14 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 30}}
     - {model: skill-okharclng, system: {masteryLevelBase: 70}}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: lbw100, model: sohl-sohl-weapongear-lbw100}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 20}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: lbw100, model: thalorna-sohl-weapongear-lbw100}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 20}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

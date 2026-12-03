@@ -96,13 +96,13 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 14}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: ltshirt, model: sohl-sohl-armorgear-ltshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: ltshirt, model: thalorna-sohl-armorgear-ltshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: glassblowingpipe
       name: Glassblowing pipe
       type: miscgear
@@ -119,8 +119,8 @@ sohl:
       name: Cloth for polishing
       type: miscgear
       system: {shortcode: clothforpolishing, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

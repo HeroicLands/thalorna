@@ -71,11 +71,11 @@ sohl:
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: satchltmd, model: sohl-sohl-containergear-satchltmd}
-    - {key: ringgold, model: sohl-sohl-miscgear-ringgold}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: satchltmd, model: thalorna-sohl-containergear-satchltmd}
+    - {key: ringgold, model: thalorna-sohl-miscgear-ringgold}
   system:
     body:
       structure:

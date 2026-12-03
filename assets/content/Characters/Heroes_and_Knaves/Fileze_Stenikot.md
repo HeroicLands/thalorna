@@ -105,13 +105,13 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: mshirt, model: sohl-sohl-armorgear-mshirt}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: mshirt, model: thalorna-sohl-armorgear-mshirt}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
     - key: herbalremedies
       name: Herbal remedies and healing poultices
       type: miscgear
@@ -124,14 +124,14 @@ sohl:
       name: Whetstone for blade maintenance
       type: miscgear
       system: {shortcode: whetstoneforblade, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
     - key: personaleffects
       name: Personal effects (old letters, mementos)
       type: miscgear
       system: {shortcode: personaleffects, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

@@ -577,7 +577,7 @@ data:
       field: Kin, the person and the body
       gloss: Strength; the bodily power of a person.
       built: [sten-, -ira]
-    - form: kolira
+    - form: kelira
       class: n
       field: Everyday expression
       gloss: A sheath; the case a blade is carried in.
@@ -643,7 +643,7 @@ data:
       class: v
       field: Everyday expression
       gloss: To steal; take what belongs to another without leave.
-    - form: kadira
+    - form: kadelira
       class: n
       field: Everyday expression
       gloss: A cask; a wooden vessel of staves for wine or oil.
@@ -656,7 +656,7 @@ data:
       field: Everyday expression
       gloss: To answer for something; be held to account for it.
     - {form: tafarin, class: v, field: Everyday expression, gloss: To bury the dead.}
-    - form: tafira
+    - form: tafolira
       class: n
       field: Everyday expression
       gloss: A crypt; the vault where a House lays its dead.

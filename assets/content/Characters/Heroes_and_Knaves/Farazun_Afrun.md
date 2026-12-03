@@ -109,11 +109,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 52}}
-    - {key: clb, model: sohl-sohl-weapongear-clb}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: clb, model: thalorna-sohl-weapongear-clb}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: wagonrepairtools
       name: Wagon repair tools and spare parts
       type: miscgear
@@ -134,10 +134,10 @@ sohl:
       name: Whetstones and maintenance tools
       type: miscgear
       system: {shortcode: whetstones, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

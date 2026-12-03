@@ -100,11 +100,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 13}}
-    - {key: estc, model: sohl-sohl-weapongear-estc}
-    - {key: slkdress, model: sohl-sohl-armorgear-slkdress}
-    - {key: vglv, model: sohl-sohl-armorgear-vglv}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
+    - {key: estc, model: thalorna-sohl-weapongear-estc}
+    - {key: slkdress, model: thalorna-sohl-armorgear-slkdress}
+    - {key: vglv, model: thalorna-sohl-armorgear-vglv}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
     - key: silverflask
       name: Silver flask (fine work, engraved)
       type: miscgear
@@ -117,9 +117,9 @@ sohl:
       name: Velvet coin purse
       type: miscgear
       system: {shortcode: velvetcoinpurse, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 75}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 75}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

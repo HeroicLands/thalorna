@@ -28,8 +28,8 @@ Positive
 Negative
 : Secretive, solitary, and may avoid teamwork.
 
-Minor Trait ([[sohl-none-doctrauma-cunning|Cunning]])
+Minor Trait ([[thalorna-note-trauma-cunning|Cunning]])
 : Patient and observant, preferring to study a situation thoroughly before acting and always keeping their true intentions close.
 
-Major Disorder ([[sohl-none-doctrauma-antscl|Antisocial]])
+Major Disorder ([[thalorna-note-trauma-antscl|Antisocial]])
 : Cold and calculating in their solitude, patiently studying others for weaknesses to exploit when the moment serves them.

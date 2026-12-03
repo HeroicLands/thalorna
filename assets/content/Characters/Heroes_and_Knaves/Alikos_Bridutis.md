@@ -106,16 +106,16 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 24}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - key: medicaltext
       name: Medical text (comprehensive anatomy treatise)
       type: miscgear
       system: {shortcode: medicaltext, weight: 1, value: 20, durability: 4}
-    - {key: surgkit, model: sohl-sohl-miscgear-surgkit}
+    - {key: surgkit, model: thalorna-sohl-miscgear-surgkit}
     - key: herbalremedies
       name: Herbal remedies (assorted tinctures)
       type: miscgear
@@ -128,12 +128,12 @@ sohl:
       name: Healing poultices (prepared)
       type: miscgear
       system: {shortcode: healingpoultices, quantity: 4, value: 2, weight: 0.5, durability: 1}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: herbalreferenceguide
       name: Herbal reference guide (personal notes)
       type: miscgear
       system: {shortcode: herbalreferenceguide, weight: 0.5, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

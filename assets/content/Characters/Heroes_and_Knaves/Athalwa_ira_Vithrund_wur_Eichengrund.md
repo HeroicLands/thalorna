@@ -103,13 +103,13 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 13}}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltstunic, model: sohl-sohl-armorgear-ltstunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltmntl, model: sohl-sohl-armorgear-ltmntl}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltstunic, model: thalorna-sohl-armorgear-ltstunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltmntl, model: thalorna-sohl-armorgear-ltmntl}
     - key: tribalnecklace
       name: Tribal necklace (bone and silver, leadership insignia)
       type: miscgear
@@ -130,9 +130,9 @@ sohl:
       name: Leadership seal (carved bone)
       type: miscgear
       system: {shortcode: leadershipseal, value: 5, weight: 1, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

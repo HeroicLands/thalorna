@@ -105,11 +105,11 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 16}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 18}}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: slkstnc, model: sohl-sohl-armorgear-slkstnc}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: slkstnc, model: thalorna-sohl-armorgear-slkstnc}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: glassbottles
       name: Glass bottles (assorted sizes, decorated)
       type: miscgear
@@ -130,9 +130,9 @@ sohl:
       name: Perfumer's notebook (formula records)
       type: miscgear
       system: {shortcode: perfumersnotebook, weight: 0.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

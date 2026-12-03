@@ -103,13 +103,13 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 70}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: rhgntl, model: sohl-sohl-armorgear-rhgntl}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: rhgntl, model: thalorna-sohl-armorgear-rhgntl}
     - key: leathertoolbelt
       name: Leather tool belt
       type: miscgear
@@ -126,9 +126,9 @@ sohl:
       name: Iron and steel ingots (trade goods)
       type: miscgear
       system: {shortcode: ironandsteelingots, quantity: 3, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

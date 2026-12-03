@@ -73,13 +73,13 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 65}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: scalesweig, model: sohl-sohl-miscgear-scalesweig}
-    - {key: bookbase, model: sohl-sohl-miscgear-bookbase}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
+    - {key: bookbase, model: thalorna-sohl-miscgear-bookbase}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
   system:
     body:
       structure:

@@ -100,29 +100,29 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 13}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: mhbk, model: sohl-sohl-armorgear-mhbk}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: mcui, model: sohl-sohl-armorgear-mcui}
-    - {key: pl34hlm, model: sohl-sohl-armorgear-pl34hlm}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: mhbk, model: thalorna-sohl-armorgear-mhbk}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: mcui, model: thalorna-sohl-armorgear-mcui}
+    - {key: pl34hlm, model: thalorna-sohl-armorgear-pl34hlm}
     - key: whetstone
       name: Whetstone and sharpening tools
       type: miscgear
       system: {shortcode: whetstone, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: bedroll
       name: Bedroll (military style)
       type: miscgear
       system: {shortcode: bedroll, weight: 1, value: 100, durability: 3}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 4}}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 4}}
     - key: militaryinsigni
       name: Military insignia and documents
       type: miscgear
       system: {shortcode: militaryinsigni, value: 2, weight: 1, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

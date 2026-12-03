@@ -105,11 +105,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 13}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: ltbrcr, model: sohl-sohl-armorgear-ltbrcr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: ltbrcr, model: thalorna-sohl-armorgear-ltbrcr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: tanningsolutions
       name: Tanning solutions and chemical compounds
       type: miscgear
@@ -130,10 +130,10 @@ sohl:
       name: Design sketches and pattern references
       type: miscgear
       system: {shortcode: designsketches, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

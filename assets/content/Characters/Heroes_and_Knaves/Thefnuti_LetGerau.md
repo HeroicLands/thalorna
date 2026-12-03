@@ -112,12 +112,12 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 52}}
-    - {key: cdgl, model: sohl-sohl-weapongear-cdgl}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: cdgl, model: thalorna-sohl-weapongear-cdgl}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: leathertoolbelt
       name: Leather tool belt with pouches
       type: miscgear
@@ -142,9 +142,9 @@ sohl:
       name: Wax and finishing materials
       type: miscgear
       system: {shortcode: waxandfinishing, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

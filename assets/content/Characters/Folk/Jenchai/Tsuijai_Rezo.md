@@ -68,8 +68,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 54}}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: plbreast, model: sohl-sohl-armorgear-plbreast}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: plbreast, model: thalorna-sohl-armorgear-plbreast}
   system:
     body:
       structure:

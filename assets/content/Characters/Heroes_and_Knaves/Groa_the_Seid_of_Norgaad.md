@@ -108,14 +108,14 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 12}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 60}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 3}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 60}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 3}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: bonerunes
       name: Bone runes for divination (carved set)
       type: miscgear
@@ -140,8 +140,8 @@ sohl:
       name: Crow feathers (collected tokens)
       type: miscgear
       system: {shortcode: crowfeathers, quantity: 7, weight: 1, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

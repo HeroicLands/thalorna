@@ -111,13 +111,13 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 13}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: bosunswhistle
       name: Bosun’s whistle (brass)
       type: miscgear
@@ -138,15 +138,15 @@ sohl:
       name: Tar and rope repair kit
       type: miscgear
       system: {shortcode: tarandroperepairkit, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
     - key: flaskofrum
       name: Flask of rum (personal)
       type: miscgear
       system: {shortcode: flaskofrum, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 25}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 25}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: leatherbag
       name: Leather bag for personal items
       type: miscgear

@@ -74,14 +74,14 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 65}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 35}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd}
-    - {key: quiversmsh, model: sohl-sohl-containergear-quiversmsh}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd}
+    - {key: quiversmsh, model: thalorna-sohl-containergear-quiversmsh}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
   system:
     body:
       structure:

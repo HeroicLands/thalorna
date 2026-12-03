@@ -102,12 +102,12 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 70}}
-    - {key: bstdswd, model: sohl-sohl-weapongear-bstdswd}
-    - {key: mshirt, model: sohl-sohl-armorgear-mshirt}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: bstdswd, model: thalorna-sohl-weapongear-bstdswd}
+    - {key: mshirt, model: thalorna-sohl-armorgear-mshirt}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: leatherswordscabbard
       name: Leather sword scabbard (well-worn, serviceable)
       type: miscgear
@@ -124,10 +124,10 @@ sohl:
       name: Leather eye patch
       type: miscgear
       system: {shortcode: leathereyepatch, weight: 1, value: 100, durability: 3}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

@@ -97,13 +97,13 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: lnbrch, model: sohl-sohl-armorgear-lnbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: lnbrch, model: thalorna-sohl-armorgear-lnbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: rope
       name: Rope (coil)
       type: miscgear
@@ -116,14 +116,14 @@ sohl:
       name: Fishing gear and hooks
       type: miscgear
       system: {shortcode: fishinggearandhooks, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
     - key: fishingnet
       name: Fishing net (compact, rolled)
       type: miscgear
       system: {shortcode: fishingnet, weight: 1, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

@@ -76,11 +76,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 55}}
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 55}}
-    - {key: cbw100, model: sohl-sohl-weapongear-cbw100}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 20}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
+    - {key: cbw100, model: thalorna-sohl-weapongear-cbw100}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 20}}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
   system:
     body:
       structure:

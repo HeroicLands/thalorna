@@ -74,7 +74,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 56}}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-common, system: {masteryLevelBase: 26}}
   system:
     body:

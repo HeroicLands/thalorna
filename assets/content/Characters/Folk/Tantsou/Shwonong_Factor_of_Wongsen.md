@@ -65,9 +65,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 44}}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: pursesilk, model: sohl-sohl-containergear-pursesilk}
-    - {key: papercasel, model: sohl-sohl-containergear-papercasel}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: pursesilk, model: thalorna-sohl-containergear-pursesilk}
+    - {key: papercasel, model: thalorna-sohl-containergear-papercasel}
   system:
     body:
       structure:

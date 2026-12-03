@@ -69,14 +69,14 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 60}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - {key: letterofcredit, model: miscgear-letterofcredit}
-    - {key: scalesweig, model: sohl-sohl-miscgear-scalesweig}
-    - {key: waxtablet, model: sohl-sohl-miscgear-waxtablet}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: satchltmd, model: sohl-sohl-containergear-satchltmd}
+    - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
+    - {key: waxtablet, model: thalorna-sohl-miscgear-waxtablet}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: satchltmd, model: thalorna-sohl-containergear-satchltmd}
   system:
     body:
       structure:

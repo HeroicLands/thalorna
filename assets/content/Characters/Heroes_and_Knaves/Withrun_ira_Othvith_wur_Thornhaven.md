@@ -76,20 +76,20 @@ sohl:
     - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 55}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 60}}
     - {model: skill-varokhlng, system: {masteryLevelBase: 90}}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: kish, model: sohl-sohl-weapongear-kish}
-    - {key: cbw60, model: sohl-sohl-weapongear-cbw60}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: bvcap, model: sohl-sohl-armorgear-bvcap}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: kish, model: thalorna-sohl-weapongear-kish}
+    - {key: cbw60, model: thalorna-sohl-weapongear-cbw60}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: bvcap, model: thalorna-sohl-armorgear-bvcap}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: riverrope
       name: Coiled river rope and personal totem token
       type: miscgear

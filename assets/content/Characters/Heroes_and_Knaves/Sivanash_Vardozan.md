@@ -84,18 +84,18 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 25}}
     - {model: skill-vedyarlng, system: {masteryLevelBase: 60}}
     - {model: skill-qalzscrscrpt, system: {masteryLevelBase: 50}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
     - {key: letterofcredit, model: miscgear-letterofcredit}
-    - {key: scalesweig, model: sohl-sohl-miscgear-scalesweig}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

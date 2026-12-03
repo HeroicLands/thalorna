@@ -68,12 +68,12 @@ sohl:
     - {model: skill-bethunlng, system: {masteryLevelBase: 84}}
     - {model: skill-helnkscrpt, system: {masteryLevelBase: 66}}
     - {model: skill-khelathlng, system: {masteryLevelBase: 40}}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: scribekit, model: sohl-sohl-miscgear-scribekit}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: scribekit, model: thalorna-sohl-miscgear-scribekit}
     - {key: credittally, model: miscgear-credittally}
-    - {key: coinbalanc, model: sohl-sohl-miscgear-coinbalanc}
+    - {key: coinbalanc, model: thalorna-sohl-miscgear-coinbalanc}
   system:
     body:
       structure:

@@ -75,7 +75,7 @@ sohl:
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-mrcn, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 35}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
   system:
     body:
       structure:

@@ -1805,6 +1805,7 @@ data:
       gloss: to seek; to search for someone or something
       concept: search
       field: Doing and describing
+      native: [{text: 󱄞, enc: tanttengchouenc}]
     - form: geng
       class: n
       gloss: command; an instruction that someone is to obey
@@ -2251,6 +2252,7 @@ data:
       gloss: stone; rock, the hard mineral material
       concept: [stone, rock]
       field: Needs and common things
+      native: [{text: 󱄝, enc: tanttengchouenc}]
     - form: fin
       class: n
       gloss: grain; a small discrete particle or speck

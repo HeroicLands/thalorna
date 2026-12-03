@@ -28,8 +28,8 @@ Positive
 Negative
 : Skittish, elusive, and may avoid social interactions.
 
-Minor Trait ([[sohl-none-doctrauma-rspnsv|Responsive]])
+Minor Trait ([[thalorna-note-trauma-rspnsv|Responsive]])
 : Keenly attuned to changes in their surroundings, reacting swiftly to new developments and picking up on signals others miss.
 
-Major Disorder ([[sohl-none-doctrauma-anxiety|Anxiety]])
+Major Disorder ([[thalorna-note-trauma-anxiety|Anxiety]])
 : Lives in a state of constant, exhausting alertness, flinching at every shadow and fleeing from perceived threats that others cannot see, unable to hold steady in work or relationships.

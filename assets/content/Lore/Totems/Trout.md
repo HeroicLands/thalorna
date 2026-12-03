@@ -28,8 +28,8 @@ Positive
 Negative
 : Wary, easily stressed, and may struggle to relax.
 
-Minor Trait ([[sohl-none-doctrauma-inttv|Intuitive]])
+Minor Trait ([[thalorna-note-trauma-inttv|Intuitive]])
 : Notices things others overlook, reading people and situations with a sharp eye that sometimes tips into wariness.
 
-Major Disorder ([[sohl-none-doctrauma-anxiety|Anxiety]])
+Major Disorder ([[thalorna-note-trauma-anxiety|Anxiety]])
 : Perpetually wary and on edge, scanning for danger in every direction and unable to lower their guard even in safety.

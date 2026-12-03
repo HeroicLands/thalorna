@@ -109,12 +109,12 @@ sohl:
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 45}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: leatherweaponcase
       name: Leather weapon case (for primary blade)
       type: miscgear
@@ -139,9 +139,9 @@ sohl:
       name: Cloth for cleaning and maintenance
       type: miscgear
       system: {shortcode: clothforcleaning, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 10}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 10}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

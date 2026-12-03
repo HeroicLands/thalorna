@@ -60,10 +60,10 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 28}}
     - {model: skill-bethunlng, system: {masteryLevelBase: 70}}
-    - {key: ltunic, model: sohl-sohl-armorgear-ltunic}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: ltunic, model: thalorna-sohl-armorgear-ltunic}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

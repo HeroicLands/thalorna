@@ -99,12 +99,12 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 52}}
-    - {key: waxe, model: sohl-sohl-weapongear-waxe}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: waxe, model: thalorna-sohl-weapongear-waxe}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: saw
       name: Saw (crosscut, well-maintained)
       type: miscgear
@@ -125,10 +125,10 @@ sohl:
       name: Chalk for timber marking
       type: miscgear
       system: {shortcode: chalkfortimber, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

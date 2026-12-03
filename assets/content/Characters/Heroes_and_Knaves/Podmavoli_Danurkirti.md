@@ -103,10 +103,10 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 24}}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: charcoalpencils
       name: Charcoal pencils and drawing sticks
       type: miscgear
@@ -127,10 +127,10 @@ sohl:
       name: Ink and quills
       type: miscgear
       system: {shortcode: inkandquills, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

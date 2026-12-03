@@ -28,8 +28,8 @@ Positive
 Negative
 : Secretive, withdrawn, and overly suspicious.
 
-Minor Trait ([[sohl-none-doctrauma-vigilant|Vigilant]])
+Minor Trait ([[thalorna-note-trauma-vigilant|Vigilant]])
 : Keeps a careful eye on their surroundings, sometimes reading too much into small changes and staying on guard when others have relaxed.
 
-Major Disorder ([[sohl-none-doctrauma-anxiety|Anxiety]])
+Major Disorder ([[thalorna-note-trauma-anxiety|Anxiety]])
 : Overwhelmed by dread at the thought of being seen or noticed, retreating from all social contact and living in fearful seclusion.

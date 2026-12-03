@@ -101,13 +101,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 24}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: sgbrch, model: sohl-sohl-armorgear-sgbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: sgbrch, model: thalorna-sohl-armorgear-sgbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: lockpicksandthiefs
       name: Lockpicks and thief's tools
       type: miscgear
@@ -128,7 +128,7 @@ sohl:
       name: Rope and grappling hook
       type: miscgear
       system: {shortcode: ropeandgrapplinghook, weight: 0.5, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

@@ -28,8 +28,8 @@ Positive
 Negative
 : Overly dependent on companionship and may avoid conflict even when necessary.
 
-Minor Trait ([[sohl-none-doctrauma-agree|Agreeable]])
+Minor Trait ([[thalorna-note-trauma-agree|Agreeable]])
 : Warm and accommodating, preferring harmony over conflict and readily deferring to others to keep the peace.
 
-Major Disorder ([[sohl-none-doctrauma-cdpndnt|Codependent]])
+Major Disorder ([[thalorna-note-trauma-cdpndnt|Codependent]])
 : Utterly dependent on others for comfort and guidance, unable to make even simple decisions alone and falling apart when separated from companions.

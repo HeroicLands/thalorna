@@ -82,14 +82,14 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-pfmy, system: {masteryLevelBase: 27}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 27}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 27}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 44}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 52}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 4}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 52}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 4}}
   system:
     body:
       structure:

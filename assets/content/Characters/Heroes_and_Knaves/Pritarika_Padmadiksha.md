@@ -110,13 +110,13 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 36}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: vbrch, model: sohl-sohl-armorgear-vbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: slkmntl, model: sohl-sohl-armorgear-slkmntl}
-    - {key: ehat, model: sohl-sohl-armorgear-ehat}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: vbrch, model: thalorna-sohl-armorgear-vbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: slkmntl, model: thalorna-sohl-armorgear-slkmntl}
+    - {key: ehat, model: thalorna-sohl-armorgear-ehat}
     - key: leatherwritingcase
       name: Leather writing case with parchment and ink
       type: miscgear
@@ -137,9 +137,9 @@ sohl:
       name: Carved wooden prayer beads (Mahajaya)
       type: miscgear
       system: {shortcode: carvedwoodenprayer, weight: 1.5, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 50}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 50}}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

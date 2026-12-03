@@ -92,14 +92,14 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 65}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: ltshirt, model: sohl-sohl-armorgear-ltshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: ltshirt, model: thalorna-sohl-armorgear-ltshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: largecanvasbag
       name: Large canvas bag for tools
       type: miscgear
@@ -120,8 +120,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

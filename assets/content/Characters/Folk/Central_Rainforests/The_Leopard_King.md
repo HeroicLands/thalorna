@@ -68,7 +68,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 50}}
     - {model: skill-ekpelulng, system: {masteryLevelBase: 84}}
-    - {key: pelts, model: sohl-sohl-armorgear-ltcloak}
+    - {key: pelts, model: thalorna-sohl-armorgear-ltcloak}
     - key: clawnecklace
       name: Necklace of leopard claws
       type: miscgear

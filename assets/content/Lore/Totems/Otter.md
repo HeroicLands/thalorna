@@ -28,8 +28,8 @@ Positive
 Negative
 : May be overly playful and less focused on serious tasks.
 
-Minor Trait ([[sohl-none-doctrauma-playful|Playful]])
+Minor Trait ([[thalorna-note-trauma-playful|Playful]])
 : Lighthearted and full of energy, always looking for fun and sometimes struggling to take serious matters as seriously as others would like.
 
-Major Disorder ([[sohl-none-doctrauma-implsv|Impulsive]])
+Major Disorder ([[thalorna-note-trauma-implsv|Impulsive]])
 : Incapable of stillness or focus, driven by boundless restless energy that makes sustained effort or quiet reflection impossible.

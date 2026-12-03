@@ -6708,15 +6708,15 @@ data:
       "field": "Law, oath and the Confederation"
       "gloss": "pressed with marks; printed"
       "built": ["helar-", "-an"]
-    - "form": "qullan-"
+    - "form": "qullash-"
       "class": "stem"
       "field": "Law, oath and the Confederation"
       "gloss": "to rule many lands from one seat"
-    - "form": "qullanu"
+    - "form": "qullashu"
       "class": "n"
       "field": "Law, oath and the Confederation"
       "gloss": "an empire; a realm ruled from one seat"
-      "built": ["qullan-", "-u"]
+      "built": ["qullash-", "-u"]
     - "form": "qaduru qatt"
       "class": "n"
       "field": "Everyday speech"
@@ -6829,11 +6829,11 @@ data:
       "field": "Everyday speech"
       "gloss": "a burial; the laying of the dead in the tomb"
       "built": ["padir-", "-ush"]
-    - "form": "qullanun"
+    - "form": "qullashun"
       "class": "n"
       "field": "Law, oath and the Confederation"
       "gloss": "a capital; the seat an empire is ruled from"
-      "built": ["qullan-", "-un"]
+      "built": ["qullash-", "-un"]
     - "form": "geniram tu gadirush"
       "class": "v"
       "field": "Law, oath and the Confederation"

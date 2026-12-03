@@ -78,7 +78,7 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 12}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 75}}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 75}}
   system:
     body:
       structure:

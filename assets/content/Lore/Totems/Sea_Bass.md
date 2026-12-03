@@ -28,8 +28,8 @@ Positive
 Negative
 : Secretive, mistrustful, and opportunistic at the expense of others.
 
-Minor Trait ([[sohl-none-doctrauma-reticent|Reticent]])
+Minor Trait ([[thalorna-note-trauma-reticent|Reticent]])
 : Keeps their own counsel, revealing little and preferring to watch and wait rather than show their hand too soon.
 
-Major Disorder ([[sohl-none-doctrauma-obsssv|Obsessive]])
+Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
 : A patient and calculating predator who stalks opportunities to manipulate and exploit others, devoid of empathy and driven solely by a hunger for control and gain.

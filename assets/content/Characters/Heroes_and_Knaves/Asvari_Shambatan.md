@@ -91,21 +91,21 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 25}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 35}}
     - {key: shkhlynswd, model: weapongear-shkhlynswd}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd}
-    - {key: quiversmsh, model: sohl-sohl-containergear-quiversmsh}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: hvyblkt, model: sohl-sohl-miscgear-hvyblkt}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd}
+    - {key: quiversmsh, model: thalorna-sohl-containergear-quiversmsh}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: hvyblkt, model: thalorna-sohl-miscgear-hvyblkt}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
     - {key: pledgecord, model: miscgear-pledgecord}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

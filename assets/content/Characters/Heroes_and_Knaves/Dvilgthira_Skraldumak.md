@@ -102,10 +102,10 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 70}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ldress, model: sohl-sohl-armorgear-ldress}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ldress, model: thalorna-sohl-armorgear-ldress}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: wickerbasket
       name: Wicker basket for carrying household items
       type: miscgear
@@ -126,8 +126,8 @@ sohl:
       name: Herbal remedies and healing salves
       type: miscgear
       system: {shortcode: herbalremedies, weight: 0.5, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 1}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 1}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

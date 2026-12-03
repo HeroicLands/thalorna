@@ -104,10 +104,10 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 65}}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: hsclk, model: sohl-sohl-armorgear-hsclk}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: hsclk, model: thalorna-sohl-armorgear-hsclk}
     - key: woodencarvingtools
       name: Wooden carving tools (knife, chisel, burins)
       type: miscgear
@@ -132,12 +132,12 @@ sohl:
       name: Paintbrushes and fine tools
       type: miscgear
       system: {shortcode: paintbrushesandfine, quantity: 8, weight: 2, value: 50, durability: 4}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: burlapsack
       name: Burlap sack
       type: miscgear
       system: {shortcode: burlapsack, weight: 1.5, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

@@ -63,8 +63,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 84}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 52}}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ccap, model: sohl-sohl-armorgear-ccap}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ccap, model: thalorna-sohl-armorgear-ccap}
   system:
     body:
       structure:

@@ -65,8 +65,8 @@ sohl:
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 82}}
-    - {key: clb, model: sohl-sohl-weapongear-clb}
-    - {key: crobe, model: sohl-sohl-armorgear-crobe}
+    - {key: clb, model: thalorna-sohl-weapongear-clb}
+    - {key: crobe, model: thalorna-sohl-armorgear-crobe}
   system:
     body:
       structure:

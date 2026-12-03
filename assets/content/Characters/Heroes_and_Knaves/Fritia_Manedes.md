@@ -93,11 +93,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 70}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: lute
       name: Lute (fine instrument)
       type: miscgear
@@ -114,11 +114,11 @@ sohl:
       name: Leather case for lute
       type: miscgear
       system: {shortcode: leathercaseforlute, weight: 1, value: 100, durability: 3}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

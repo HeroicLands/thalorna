@@ -92,12 +92,12 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 44}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 55}}
-    - {key: stk, model: sohl-sohl-weapongear-stk}
-    - {key: wvest, model: sohl-sohl-armorgear-wvest}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: stk, model: thalorna-sohl-weapongear-stk}
+    - {key: wvest, model: thalorna-sohl-armorgear-wvest}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: thatchingtools
       name: Thatching tools (set)
       type: miscgear
@@ -114,8 +114,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

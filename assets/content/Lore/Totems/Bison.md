@@ -28,8 +28,8 @@ Positive
 Negative
 : Overprotective, inflexible, and resistant to change.
 
-Minor Trait ([[sohl-none-doctrauma-reliable|Reliable]])
+Minor Trait ([[thalorna-note-trauma-reliable|Reliable]])
 : Steadfast and dependable to a fault, always there when needed but sometimes slow to accept that others can manage on their own.
 
-Major Disorder ([[sohl-none-doctrauma-stoic|Stoic]])
+Major Disorder ([[thalorna-note-trauma-stoic|Stoic]])
 : Becomes emotionally rigid and smotheringly overprotective, refusing all change and controlling their surroundings with an iron grip in a desperate attempt to feel safe and stable.

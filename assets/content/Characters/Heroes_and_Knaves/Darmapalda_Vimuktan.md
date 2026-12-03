@@ -98,26 +98,26 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 15}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
     - key: firstaidkit
       name: First aid kit with bandages and salves
       type: miscgear
       system: {shortcode: firstaidkit, weight: 1, value: 100, durability: 3}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 3}}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 3}}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: ropeandgrapplinggear
       name: Rope and grappling gear
       type: miscgear
       system: {shortcode: ropeandgrapplinggear, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

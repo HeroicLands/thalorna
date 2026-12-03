@@ -87,23 +87,23 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 20}}
     - {model: skill-vedyarlng, system: {masteryLevelBase: 40}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: slng, model: sohl-sohl-weapongear-slng}
-    - {key: sston, model: sohl-sohl-projectilegear-sston, system: {quantity: 10}}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: slng, model: thalorna-sohl-weapongear-slng}
+    - {key: sston, model: thalorna-sohl-projectilegear-sston, system: {quantity: 10}}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
     - {key: guidecord, model: miscgear-guidecord}
-    - {key: rope12hemp, model: sohl-sohl-miscgear-rope12hemp}
-    - {key: hvyblkt, model: sohl-sohl-miscgear-hvyblkt}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: rope12hemp, model: thalorna-sohl-miscgear-rope12hemp}
+    - {key: hvyblkt, model: thalorna-sohl-miscgear-hvyblkt}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

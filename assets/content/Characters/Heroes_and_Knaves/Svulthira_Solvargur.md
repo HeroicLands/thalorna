@@ -106,15 +106,15 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 56}}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 24}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 24}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: trapmakingmaterials
       name: Trap-making materials (wire, springs, snares)
       type: miscgear
@@ -131,8 +131,8 @@ sohl:
       name: Fletching kit for arrow maintenance
       type: miscgear
       system: {shortcode: fletchingkitforarrow, weight: 3, value: 100, durability: 4}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: quiver
       name: Quiver (leather)
       type: containergear

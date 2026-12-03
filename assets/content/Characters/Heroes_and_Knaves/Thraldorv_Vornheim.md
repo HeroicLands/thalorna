@@ -92,16 +92,16 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {key: cdgl, model: sohl-sohl-weapongear-cdgl}
-    - {key: shkn, model: sohl-sohl-weapongear-shkn}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: mshirt, model: sohl-sohl-armorgear-mshirt}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 4}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: cdgl, model: thalorna-sohl-weapongear-cdgl}
+    - {key: shkn, model: thalorna-sohl-weapongear-shkn}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: mshirt, model: thalorna-sohl-armorgear-mshirt}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 4}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: healerspoulticekit
       name: Healer's poultice kit
       type: miscgear
@@ -110,8 +110,8 @@ sohl:
       name: Whetstone for weapons
       type: miscgear
       system: {shortcode: whetstoneforweapons, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

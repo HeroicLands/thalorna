@@ -28,8 +28,8 @@ Positive
 Negative
 : Aloof, resistant to change, and overly cautious.
 
-Minor Trait ([[sohl-none-doctrauma-patient|Patient]])
+Minor Trait ([[thalorna-note-trauma-patient|Patient]])
 : Content to wait and watch, unhurried in their decisions and preferring the familiar over the unknown.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : Deeply inhibited and resistant to anything new, withdrawing from unfamiliar people and situations with stubborn, fearful resolve.

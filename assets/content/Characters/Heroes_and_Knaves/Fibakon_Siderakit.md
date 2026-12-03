@@ -101,10 +101,10 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 28}}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - key: leatherbriefcase
       name: Leather briefcase for trade documents
       type: miscgear
@@ -121,12 +121,12 @@ sohl:
       name: Personal merchant ledger
       type: miscgear
       system: {shortcode: personalmerchant, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: inkandwritingquills
       name: Ink and writing quills
       type: miscgear
       system: {shortcode: inkandwritingquills, weight: 1, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

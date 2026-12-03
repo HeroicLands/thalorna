@@ -107,11 +107,11 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 8}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 56}}
-    - {key: pvest, model: sohl-sohl-armorgear-pvest}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 56}}
+    - {key: pvest, model: thalorna-sohl-armorgear-pvest}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: laboratorynotes
       name: Laboratory notes and formulae (extensive)
       type: miscgear
@@ -132,10 +132,10 @@ sohl:
       name: Crucibles and distillation vessels (small)
       type: miscgear
       system: {shortcode: crucibles, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 5}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 5}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

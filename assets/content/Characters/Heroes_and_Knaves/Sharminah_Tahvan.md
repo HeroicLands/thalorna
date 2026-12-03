@@ -102,15 +102,15 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 16}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-mysticalability-summ, system: {masteryLevelBase: 28}}
-    - {key: wfl, model: sohl-sohl-weapongear-wfl}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: scui, model: sohl-sohl-armorgear-scui}
-    - {key: sleg, model: sohl-sohl-armorgear-sleg}
-    - {key: sgntl, model: sohl-sohl-armorgear-sgntl}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-summ, system: {masteryLevelBase: 28}}
+    - {key: wfl, model: thalorna-sohl-weapongear-wfl}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: scui, model: thalorna-sohl-armorgear-scui}
+    - {key: sleg, model: thalorna-sohl-armorgear-sleg}
+    - {key: sgntl, model: thalorna-sohl-armorgear-sgntl}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: satchelforritual
       name: Satchel for ritual tools and sacred texts
       type: miscgear
@@ -127,10 +127,10 @@ sohl:
       name: Prayer beads of the Sacred Flame
       type: miscgear
       system: {shortcode: prayerbeads, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

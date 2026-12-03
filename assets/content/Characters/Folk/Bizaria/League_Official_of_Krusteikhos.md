@@ -77,13 +77,13 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 20}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: scribekit, model: sohl-sohl-miscgear-scribekit}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: scribekit, model: thalorna-sohl-miscgear-scribekit}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
   system:
     body:
       structure:

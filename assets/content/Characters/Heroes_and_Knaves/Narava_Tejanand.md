@@ -101,11 +101,11 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 28}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: glassblowingpipe
       name: Glassblowing pipe
       type: miscgear
@@ -122,12 +122,12 @@ sohl:
       name: Heat-resistant leather gloves
       type: miscgear
       system: {shortcode: heatresistantleather, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: sketchmaterials
       name: Sketch materials (charcoal, parchment)
       type: miscgear
       system: {shortcode: sketchmaterials, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

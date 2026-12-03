@@ -100,10 +100,10 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 48}}
-    - {key: wdress, model: sohl-sohl-armorgear-wdress}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
+    - {key: wdress, model: thalorna-sohl-armorgear-wdress}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
     - key: householdkeys
       name: Household keys (iron, extensive set)
       type: miscgear
@@ -128,10 +128,10 @@ sohl:
       name: Wax seal (household mark)
       type: miscgear
       system: {shortcode: waxseal, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

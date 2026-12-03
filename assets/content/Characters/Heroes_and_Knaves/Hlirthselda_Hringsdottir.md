@@ -100,15 +100,15 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 70}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: lbw100, model: sohl-sohl-weapongear-lbw100}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: mshirt, model: sohl-sohl-armorgear-mshirt}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: mhbgn, model: sohl-sohl-armorgear-mhbgn}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 30}}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: lbw100, model: thalorna-sohl-weapongear-lbw100}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: mshirt, model: thalorna-sohl-armorgear-mshirt}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: mhbgn, model: thalorna-sohl-armorgear-mhbgn}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 30}}
     - key: quiver
       name: Quiver (leather)
       type: miscgear
@@ -118,8 +118,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 0.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 5}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 5}}
     - key: rope
       name: Rope (hemp)
       type: miscgear
@@ -128,9 +128,9 @@ sohl:
       name: Fishing line and hooks
       type: miscgear
       system: {shortcode: fishinglineandhooks, weight: 0.3, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 20}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 20}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

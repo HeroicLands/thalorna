@@ -93,12 +93,12 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 39}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt, system: {quantity: 2}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt, system: {quantity: 2}}
     - key: shearingtools
       name: Shearing tools (set)
       type: miscgear
@@ -107,11 +107,11 @@ sohl:
       name: Cured meats
       type: miscgear
       system: {shortcode: curedmeats, quantity: 4, weight: 1, value: 100, durability: 3}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

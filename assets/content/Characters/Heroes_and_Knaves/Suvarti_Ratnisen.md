@@ -101,11 +101,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 65}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: woodencratefortoy
       name: Wooden crate for toy supplies and materials
       type: miscgear
@@ -131,9 +131,9 @@ sohl:
       name: Ceramic paints and glazes
       type: miscgear
       system: {shortcode: ceramicpaints, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

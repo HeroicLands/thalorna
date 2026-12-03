@@ -114,11 +114,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 26}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltshirt, model: sohl-sohl-armorgear-ltshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltshirt, model: thalorna-sohl-armorgear-ltshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
     - key: beltpouchwithvials
       name: Belt pouch with vials and phials
       type: miscgear
@@ -143,10 +143,10 @@ sohl:
       name: Alchemist's measuring scale
       type: miscgear
       system: {shortcode: alchemistsmeasuring, weight: 1.5, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

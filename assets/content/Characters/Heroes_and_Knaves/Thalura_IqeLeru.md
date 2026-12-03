@@ -113,12 +113,12 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-ritual, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 40}}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 25}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: slkglv, model: sohl-sohl-armorgear-slkglv}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: slkglv, model: thalorna-sohl-armorgear-slkglv}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - key: goldenscalesqearet
       name: Golden scales of Qe'aret (ritual artifact)
       type: miscgear
@@ -147,13 +147,13 @@ sohl:
       name: Gold pectoral collar of office
       type: miscgear
       system: {shortcode: goldpectoralcollar, value: 60, weight: 1, durability: 3}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
     - key: incensefortempleuse
       name: Incense for temple use
       type: miscgear
       system: {shortcode: incensefortempleuse, weight: 0.5, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

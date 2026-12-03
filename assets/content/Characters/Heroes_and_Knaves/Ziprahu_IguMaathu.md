@@ -103,11 +103,11 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 70}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: locksmithtools
       name: Locksmith tools (picks, tension wrenches, feeler gauges)
       type: miscgear
@@ -124,10 +124,10 @@ sohl:
       name: Measuring calipers and rulers
       type: miscgear
       system: {shortcode: measuringcalipers, weight: 0.3, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

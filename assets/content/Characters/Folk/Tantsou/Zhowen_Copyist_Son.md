@@ -66,12 +66,12 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 70}}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: scribekit, model: sohl-sohl-miscgear-scribekit}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: parchment, model: sohl-sohl-miscgear-parchment}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: scribekit, model: thalorna-sohl-miscgear-scribekit}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: parchment, model: thalorna-sohl-miscgear-parchment}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
   system:
     body:
       structure:

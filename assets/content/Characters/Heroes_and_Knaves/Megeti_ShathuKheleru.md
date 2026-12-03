@@ -106,11 +106,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 14}}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: cmntl, model: sohl-sohl-armorgear-cmntl}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: cmntl, model: thalorna-sohl-armorgear-cmntl}
     - key: leatherdocumentcase
       name: Leather document case (professional quality)
       type: miscgear
@@ -135,9 +135,9 @@ sohl:
       name: Letter opener (metal, functional)
       type: miscgear
       system: {shortcode: letteropener, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

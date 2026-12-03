@@ -63,9 +63,9 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 24}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 50}}
-    - {key: lcoat, model: sohl-sohl-armorgear-lcoat}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: pursesilk, model: sohl-sohl-containergear-pursesilk}
+    - {key: lcoat, model: thalorna-sohl-armorgear-lcoat}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: pursesilk, model: thalorna-sohl-containergear-pursesilk}
   system:
     body:
       structure:

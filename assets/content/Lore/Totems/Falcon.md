@@ -28,8 +28,8 @@ Positive
 Negative
 : Can be overly intense and may not tolerate distractions or setbacks well.
 
-Minor Trait ([[sohl-none-doctrauma-precise|Precise]])
+Minor Trait ([[thalorna-note-trauma-precise|Precise]])
 : Takes care with details and holds their work to high standards, sometimes spending longer than necessary to get things just right.
 
-Major Disorder ([[sohl-none-doctrauma-obsssv|Obsessive]])
+Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
 : Driven by merciless perfectionism, endlessly reworking and controlling every detail until nothing and no one can meet their impossible standards.

@@ -103,12 +103,12 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 12}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wstnc, model: sohl-sohl-armorgear-wstnc}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wstnc, model: thalorna-sohl-armorgear-wstnc}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - key: leathersewingkit
       name: Leather sewing kit with needles and thread
       type: miscgear
@@ -125,9 +125,9 @@ sohl:
       name: Charcoal sticks for pattern marking
       type: miscgear
       system: {shortcode: charcoalsticks, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

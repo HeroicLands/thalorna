@@ -28,8 +28,8 @@ Positive
 Negative
 : Undisciplined, irresponsible, and resistant to structure.
 
-Minor Trait ([[sohl-none-doctrauma-advs|Adventurous]])
+Minor Trait ([[thalorna-note-trauma-advs|Adventurous]])
 : Drawn to the open road and new experiences, chafing under too many rules and happiest when free to set their own course.
 
-Major Disorder ([[sohl-none-doctrauma-aggr|Aggressive]])
+Major Disorder ([[thalorna-note-trauma-aggr|Aggressive]])
 : Rebels against all rules and expectations with reckless abandon, acting out destructively and refusing to answer to anyone.

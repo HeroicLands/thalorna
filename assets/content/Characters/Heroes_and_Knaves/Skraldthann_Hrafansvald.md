@@ -111,11 +111,11 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 75}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: pcoat, model: sohl-sohl-armorgear-pcoat}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: pcoat, model: thalorna-sohl-armorgear-pcoat}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: velvetlinedgarment
       name: Velvet-lined garment bag for carrying fine clothes
       type: miscgear
@@ -140,9 +140,9 @@ sohl:
       name: Measuring tools and tailoring patterns
       type: miscgear
       system: {shortcode: measuringtools, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

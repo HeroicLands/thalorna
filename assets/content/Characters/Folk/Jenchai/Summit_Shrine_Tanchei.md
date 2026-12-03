@@ -66,8 +66,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 18}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 84}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 72}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: boxwood, model: sohl-sohl-containergear-boxwood}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: boxwood, model: thalorna-sohl-containergear-boxwood}
   system:
     body:
       structure:

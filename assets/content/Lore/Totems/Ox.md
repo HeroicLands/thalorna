@@ -28,8 +28,8 @@ Positive
 Negative
 : Predictable, resistant to change, and may be overly burdensome.
 
-Minor Trait ([[sohl-none-doctrauma-rslnt|Resilient]])
+Minor Trait ([[thalorna-note-trauma-rslnt|Resilient]])
 : Endures hardship without complaint, drawing strength from familiar patterns and steady, dependable effort day after day.
 
-Major Disorder ([[sohl-none-doctrauma-cdpndnt|Codependent]])
+Major Disorder ([[thalorna-note-trauma-cdpndnt|Codependent]])
 : Slavishly bound to familiar routines and structures, unable to function or make choices when their expected patterns are disrupted.

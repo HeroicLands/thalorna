@@ -100,16 +100,16 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: knsh, model: sohl-sohl-weapongear-knsh}
-    - {key: mhbk, model: sohl-sohl-armorgear-mhbk}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: mcui, model: sohl-sohl-armorgear-mcui}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: knsh, model: thalorna-sohl-weapongear-knsh}
+    - {key: mhbk, model: thalorna-sohl-armorgear-mhbk}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: mcui, model: thalorna-sohl-armorgear-mcui}
     - key: whetstone
       name: Whetstone and sharpening tools
       type: miscgear
       system: {shortcode: whetstone, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: bedroll
       name: Bedroll (military standard)
       type: miscgear
@@ -122,10 +122,10 @@ sohl:
       name: Letters from home (family)
       type: miscgear
       system: {shortcode: lettersfromhome, weight: 0.1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 4}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 4}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

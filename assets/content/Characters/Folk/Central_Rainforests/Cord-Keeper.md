@@ -59,8 +59,8 @@ sohl:
     - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 34}}
     - {model: skill-ekpelulng, system: {masteryLevelBase: 84}}
-    - {key: hsskirt, model: sohl-sohl-armorgear-hsskirt}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
+    - {key: hsskirt, model: thalorna-sohl-armorgear-hsskirt}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
   system:
     body:
       structure:

@@ -103,10 +103,10 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 48}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: hsdress, model: sohl-sohl-armorgear-hsdress}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: hsdress, model: thalorna-sohl-armorgear-hsdress}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
     - key: innkeepersledger
       name: Innkeeper's ledger and records
       type: miscgear
@@ -123,13 +123,13 @@ sohl:
       name: Provisions (dried herbs, spices)
       type: miscgear
       system: {shortcode: provisions, quantity: 3, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: parchmentandwriting
       name: Parchment and writing supplies
       type: miscgear
       system: {shortcode: parchmentandwriting, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 10}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 10}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

@@ -28,8 +28,8 @@ Positive
 Negative
 : Stubborn, resistant to guidance, and inflexible.
 
-Minor Trait ([[sohl-none-doctrauma-stubborn|Stubborn]])
+Minor Trait ([[thalorna-note-trauma-stubborn|Stubborn]])
 : Quietly tenacious, holding to their chosen course with steady patience even when others have long since given up or moved on.
 
-Major Disorder ([[sohl-none-doctrauma-stubborn|Stubborn]])
+Major Disorder ([[thalorna-note-trauma-stubborn|Stubborn]])
 : Outwardly patient and calm, but under any pressure their stubbornness hardens into an immovable wall, refusing all compromise or change with a quiet, implacable obstinacy.

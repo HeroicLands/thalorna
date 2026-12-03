@@ -64,9 +64,9 @@ sohl:
     - {model: skill-bethunlng, system: {masteryLevelBase: 80}}
     - {model: skill-helnkscrpt, system: {masteryLevelBase: 66}}
     - {model: skill-khelathlng, system: {masteryLevelBase: 38}}
-    - {key: ltunic, model: sohl-sohl-armorgear-ltunic}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: scribekit, model: sohl-sohl-miscgear-scribekit}
+    - {key: ltunic, model: thalorna-sohl-armorgear-ltunic}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: scribekit, model: thalorna-sohl-miscgear-scribekit}
     - {key: credittally, model: miscgear-credittally}
   system:
     body:

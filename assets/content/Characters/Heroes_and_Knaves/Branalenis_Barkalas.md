@@ -105,11 +105,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 13}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: sgshirt, model: sohl-sohl-armorgear-sgshirt}
-    - {key: sgbrch, model: sohl-sohl-armorgear-sgbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: sgclk, model: sohl-sohl-armorgear-sgclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: sgshirt, model: thalorna-sohl-armorgear-sgshirt}
+    - {key: sgbrch, model: thalorna-sohl-armorgear-sgbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: sgclk, model: thalorna-sohl-armorgear-sgclk}
     - key: sailorsrope
       name: Sailor’s rope (braided, coiled)
       type: miscgear
@@ -126,14 +126,14 @@ sohl:
       name: Net (small, for fishing)
       type: miscgear
       system: {shortcode: net, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: personaljournal
       name: Personal journal (sailing records)
       type: miscgear
       system: {shortcode: personaljournal, weight: 0.3, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

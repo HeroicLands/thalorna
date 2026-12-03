@@ -117,12 +117,12 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 52}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsskirt, model: sohl-sohl-armorgear-hsskirt}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: lapn, model: sohl-sohl-armorgear-lapn}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsskirt, model: thalorna-sohl-armorgear-hsskirt}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: lapn, model: thalorna-sohl-armorgear-lapn}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: ringofironhousehold
       name: Ring of iron household keys
       type: miscgear
@@ -147,14 +147,14 @@ sohl:
       name: Cloth for cleaning and maintenance
       type: miscgear
       system: {shortcode: clothforcleaning, quantity: 6, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: waxcandles
       name: Wax candles (household stock sample)
       type: miscgear
       system: {shortcode: waxcandles, quantity: 4, weight: 1.5, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 10}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 10}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - key: cleaningsupplies
       name: Cleaning supplies
       type: miscgear

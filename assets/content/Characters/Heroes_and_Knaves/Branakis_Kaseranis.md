@@ -106,11 +106,11 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhkboot, model: sohl-sohl-armorgear-rhkboot}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhkboot, model: thalorna-sohl-armorgear-rhkboot}
     - key: kilnmaintenancetools
       name: Kiln maintenance tools (shovel, rake, poker)
       type: miscgear
@@ -131,10 +131,10 @@ sohl:
       name: Wooden markers and measuring tools
       type: miscgear
       system: {shortcode: woodenmarkers, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

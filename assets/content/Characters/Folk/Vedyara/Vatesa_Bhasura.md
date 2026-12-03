@@ -76,11 +76,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 10}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 55}}
     - {model: skill-kamavrata, system: {masteryLevelBase: 65}}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: incense, model: sohl-sohl-miscgear-incense}
-    - {key: flutewoode, model: sohl-sohl-miscgear-flutewoode}
-    - {key: candlestal, model: sohl-sohl-miscgear-candlestal}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: incense, model: thalorna-sohl-miscgear-incense}
+    - {key: flutewoode, model: thalorna-sohl-miscgear-flutewoode}
+    - {key: candlestal, model: thalorna-sohl-miscgear-candlestal}
   system:
     body:
       structure:

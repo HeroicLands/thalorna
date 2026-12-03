@@ -99,11 +99,11 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: hcht, model: sohl-sohl-weapongear-hcht}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: rhgntl, model: sohl-sohl-armorgear-rhgntl}
+    - {key: hcht, model: thalorna-sohl-weapongear-hcht}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: rhgntl, model: thalorna-sohl-armorgear-rhgntl}
     - key: thatchingknife
       name: Thatching knife and combs
       type: miscgear
@@ -120,9 +120,9 @@ sohl:
       name: Bundles of straw and reeds
       type: miscgear
       system: {shortcode: bundlesofstraw, quantity: 3, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

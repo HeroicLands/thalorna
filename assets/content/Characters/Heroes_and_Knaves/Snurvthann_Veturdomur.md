@@ -98,14 +98,14 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: hcht, model: sohl-sohl-weapongear-hcht}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
-    - {key: hsclk, model: sohl-sohl-armorgear-hsclk}
+    - {key: hcht, model: thalorna-sohl-weapongear-hcht}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
+    - {key: hsclk, model: thalorna-sohl-armorgear-hsclk}
     - key: thatchingtools
       name: Thatching tools (knife, pricker, needle set)
       type: miscgear
@@ -118,14 +118,14 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 0.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
     - key: flaskofmead
       name: Flask of mead
       type: miscgear
       system: {shortcode: flaskofmead, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: ladder
       name: Ladder
       type: miscgear

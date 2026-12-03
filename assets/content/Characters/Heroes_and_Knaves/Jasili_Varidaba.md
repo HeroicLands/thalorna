@@ -82,17 +82,17 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 40}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 35}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: clb, model: sohl-sohl-weapongear-clb}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: clb, model: thalorna-sohl-weapongear-clb}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: monsooncloak, model: miscgear-monsooncloak}
-    - {key: scalesweig, model: sohl-sohl-miscgear-scalesweig}
-    - {key: waxtablet, model: sohl-sohl-miscgear-waxtablet}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
+    - {key: waxtablet, model: thalorna-sohl-miscgear-waxtablet}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
   system:
     body:
       structure:

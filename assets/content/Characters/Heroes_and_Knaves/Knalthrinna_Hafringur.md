@@ -107,13 +107,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 26}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcboot, model: sohl-sohl-armorgear-wcboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcboot, model: thalorna-sohl-armorgear-wcboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: canvasdelivery
       name: Canvas delivery manifest satchel
       type: miscgear
@@ -134,9 +134,9 @@ sohl:
       name: Whetstone for blade maintenance
       type: miscgear
       system: {shortcode: whetstoneforblade, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

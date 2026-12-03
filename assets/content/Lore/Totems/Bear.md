@@ -28,8 +28,8 @@ Positive
 Negative
 : Reclusive, avoidant, and emotionally distant.
 
-Minor Trait ([[sohl-none-doctrauma-intrvrtd|Introverted]])
+Minor Trait ([[thalorna-note-trauma-intrvrtd|Introverted]])
 : Quietly prefers their own company, needing solitude to recharge and often slipping away from gatherings without explanation.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : Withdraws completely from the company of others, overwhelmed by shyness and a deep reluctance to engage with the world.

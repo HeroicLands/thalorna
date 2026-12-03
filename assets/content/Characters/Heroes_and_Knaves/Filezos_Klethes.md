@@ -99,11 +99,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 14}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: msbyr, model: sohl-sohl-armorgear-msbyr}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: msbyr, model: thalorna-sohl-armorgear-msbyr}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: militarymanuals
       name: Military manuals and tactical references
       type: miscgear
@@ -112,8 +112,8 @@ sohl:
       name: Map case with campaign maps
       type: miscgear
       system: {shortcode: mapcasewithcampaign, weight: 1, value: 100, durability: 3}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: firestarting
       name: Fire-starting materials and oil vials
       type: miscgear
@@ -122,8 +122,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

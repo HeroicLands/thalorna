@@ -99,12 +99,12 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: haxe, model: sohl-sohl-weapongear-haxe}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: haxe, model: thalorna-sohl-weapongear-haxe}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: carpenterstoolbox
       name: Carpenter's toolbox (chisel set, hammer, handsaw, plane)
       type: miscgear
@@ -126,13 +126,13 @@ sohl:
       name: Work apron (heavy canvas)
       type: miscgear
       system: {shortcode: workapron, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: watersk
       name: Waterskin (leather)
       type: miscgear
       system: {shortcode: watersk, weight: 1.5, value: 100, durability: 3}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

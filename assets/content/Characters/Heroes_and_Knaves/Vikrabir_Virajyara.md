@@ -83,13 +83,13 @@ sohl:
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 25}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 55}}
     - {key: shkhlynswd, model: weapongear-shkhlynswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: ringgold, model: sohl-sohl-miscgear-ringgold}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: ringgold, model: thalorna-sohl-miscgear-ringgold}
     - {key: passtoken, model: miscgear-passtoken}
   system:
     body:

@@ -28,8 +28,8 @@ Positive
 Negative
 : Secretive, reclusive, and may avoid daytime engagement.
 
-Minor Trait ([[sohl-none-doctrauma-watchful|Watchful]])
+Minor Trait ([[thalorna-note-trauma-watchful|Watchful]])
 : Observes from the edges, taking in everything while revealing little, preferring to understand a situation fully before stepping into it.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : Retreats ever deeper into isolation, avoiding all companionship and becoming a ghost-like presence on the edges of the world.

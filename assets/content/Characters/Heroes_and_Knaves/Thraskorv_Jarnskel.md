@@ -104,11 +104,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 26}}
-    - {key: stk, model: sohl-sohl-weapongear-stk}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: hstunic-2, model: sohl-sohl-armorgear-hstunic, system: {shortcode: HsTunic2}}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: stk, model: thalorna-sohl-weapongear-stk}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: hstunic-2, model: thalorna-sohl-armorgear-hstunic, system: {shortcode: HsTunic2}}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: woodenshovel
       name: Wooden shovel (farming tool)
       type: miscgear
@@ -125,10 +125,10 @@ sohl:
       name: Woven sack for supplies
       type: miscgear
       system: {shortcode: wovensackforsupplies, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 2}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 2}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

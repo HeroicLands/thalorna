@@ -104,11 +104,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 22}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 60}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 60}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: leatherbound
       name: Leather-bound spellbook (personal grimoire)
       type: miscgear
@@ -129,9 +129,9 @@ sohl:
       name: Parchment (sheaf for notes and research)
       type: miscgear
       system: {shortcode: parchment, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

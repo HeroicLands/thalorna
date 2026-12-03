@@ -109,12 +109,12 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-pfmy, system: {masteryLevelBase: 70}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: smallpouchforritual
       name: Small pouch for ritual offerings
       type: miscgear
@@ -139,8 +139,8 @@ sohl:
       name: Bronze mirror for ritual reflection
       type: miscgear
       system: {shortcode: bronzemirr, weight: 1, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

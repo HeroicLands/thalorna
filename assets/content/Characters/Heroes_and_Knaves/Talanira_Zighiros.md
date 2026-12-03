@@ -99,12 +99,12 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 22}}
-    - {key: slkdress, model: sohl-sohl-armorgear-slkdress}
-    - {key: vglv, model: sohl-sohl-armorgear-vglv}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 150}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: slkdress, model: thalorna-sohl-armorgear-slkdress}
+    - {key: vglv, model: thalorna-sohl-armorgear-vglv}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 150}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 2}}
     - key: merchantsledger
       name: Merchant's ledger (personal business records)
       type: miscgear
@@ -121,8 +121,8 @@ sohl:
       name: Merchant family credentials
       type: miscgear
       system: {shortcode: merchantfamily, weight: 1, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

@@ -105,13 +105,13 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 10}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 36}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: slkmntl, model: sohl-sohl-armorgear-slkmntl}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: lcap, model: sohl-sohl-armorgear-lcap}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 48}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 36}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: slkmntl, model: thalorna-sohl-armorgear-slkmntl}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: lcap, model: thalorna-sohl-armorgear-lcap}
     - key: leatherboundastral
       name: Leather-bound astral charts journal
       type: miscgear
@@ -136,9 +136,9 @@ sohl:
       name: Carved bone dice for divination
       type: miscgear
       system: {shortcode: carvedbonedice, weight: 0.2, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 30}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 30}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

@@ -105,10 +105,10 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 22}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkdress, model: sohl-sohl-armorgear-slkdress}
-    - {key: ecloak, model: sohl-sohl-armorgear-ecloak}
-    - {key: vhat, model: sohl-sohl-armorgear-vhat}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkdress, model: thalorna-sohl-armorgear-slkdress}
+    - {key: ecloak, model: thalorna-sohl-armorgear-ecloak}
+    - {key: vhat, model: thalorna-sohl-armorgear-vhat}
     - key: embroideredsilkbag
       name: Embroidered silk bag (ornate, hand-sewn)
       type: miscgear
@@ -133,7 +133,7 @@ sohl:
       name: Scent bottles (perfumes and oils)
       type: miscgear
       system: {shortcode: scentbottles, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

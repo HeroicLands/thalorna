@@ -94,14 +94,14 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 13}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
     - key: ropecoil
       name: Rope coil (50 feet)
       type: miscgear
@@ -114,9 +114,9 @@ sohl:
       name: Navigation slate for star-reading
       type: miscgear
       system: {shortcode: navigationslate, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

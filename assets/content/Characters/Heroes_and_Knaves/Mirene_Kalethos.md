@@ -104,18 +104,18 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-mysticalability-summ, system: {masteryLevelBase: 30}}
+    - {model: thalorna-sohl-mysticalability-summ, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-ritual, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 20}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
     - key: hookedfightingnet
       name: Hooked fighting net
       type: weapongear
       system: {shortcode: hookedfightingnet, value: 15, weight: 1, durability: 3}
-    - {key: wrobe, model: sohl-sohl-armorgear-wrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: ltbrcr, model: sohl-sohl-armorgear-ltbrcr}
+    - {key: wrobe, model: thalorna-sohl-armorgear-wrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: ltbrcr, model: thalorna-sohl-armorgear-ltbrcr}
     - key: firedivination
       name: Fire divination implements (copper bowl, consecrated oils, ritual kindling)
       type: miscgear
@@ -128,10 +128,10 @@ sohl:
       name: Mendicant's cord and seal
       type: miscgear
       system: {shortcode: mendicantscord, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 15}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

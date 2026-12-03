@@ -120,14 +120,14 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 56}}
-    - {key: falcstra, model: sohl-sohl-weapongear-falcstra}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: cbw100, model: sohl-sohl-weapongear-cbw100}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 20}}
-    - {key: sslbyrn, model: sohl-sohl-armorgear-sslbyrn}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: twrsh, model: sohl-sohl-weapongear-twrsh}
+    - {key: falcstra, model: thalorna-sohl-weapongear-falcstra}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: cbw100, model: thalorna-sohl-weapongear-cbw100}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 20}}
+    - {key: sslbyrn, model: thalorna-sohl-armorgear-sslbyrn}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: twrsh, model: thalorna-sohl-weapongear-twrsh}
     - key: largecommandchest
       name: Large command chest for documents and seals
       type: miscgear
@@ -152,8 +152,8 @@ sohl:
       name: Bronze and gold ceremonial khopesh (court occasions)
       type: miscgear
       system: {shortcode: bronzeandgold, value: 25, weight: 1, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: quiver
       name: Quiver (leather, reinforced military grade)
       type: containergear

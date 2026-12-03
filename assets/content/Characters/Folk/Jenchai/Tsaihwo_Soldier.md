@@ -61,10 +61,10 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 28}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 74}}
-    - {key: pcoat, model: sohl-sohl-armorgear-pcoat}
-    - {key: phlm, model: sohl-sohl-armorgear-phlm}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
+    - {key: pcoat, model: thalorna-sohl-armorgear-pcoat}
+    - {key: phlm, model: thalorna-sohl-armorgear-phlm}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
   system:
     body:
       structure:

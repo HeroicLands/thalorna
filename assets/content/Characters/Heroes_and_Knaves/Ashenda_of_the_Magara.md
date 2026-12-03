@@ -112,10 +112,10 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
     - {key: tlwr, model: weapongear-tlwr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
     - key: spiritblade
       name: Spirit Blade (legendary curved sword with ethereal properties)
       type: miscgear
@@ -136,11 +136,11 @@ sohl:
       name: Meditation herbs and ritual supplies
       type: miscgear
       system: {shortcode: meditationherbs, weight: 1, value: 100, durability: 3}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

@@ -111,13 +111,13 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 26}}
-    - {key: lkni, model: sohl-sohl-weapongear-lkni}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
+    - {key: lkni, model: thalorna-sohl-weapongear-lkni}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
     - key: leathersatchel
       name: Leather satchel for trap components and tools
       type: miscgear
@@ -138,10 +138,10 @@ sohl:
       name: Flint and steel for fire
       type: miscgear
       system: {shortcode: flintandsteelforfire, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 3}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 3}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

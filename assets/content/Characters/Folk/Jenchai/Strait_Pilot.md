@@ -58,8 +58,8 @@ sohl:
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 54}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 70}}
-    - {key: ccoat, model: sohl-sohl-armorgear-ccoat}
-    - {key: rope12hemp, model: sohl-sohl-miscgear-rope12hemp}
+    - {key: ccoat, model: thalorna-sohl-armorgear-ccoat}
+    - {key: rope12hemp, model: thalorna-sohl-miscgear-rope12hemp}
   system:
     body:
       structure:

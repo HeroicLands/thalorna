@@ -102,14 +102,14 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 33}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcboot, model: sohl-sohl-armorgear-wcboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcboot, model: thalorna-sohl-armorgear-wcboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: leathercharcoalsacks
       name: Leather charcoal sacks (reinforced, qty 3)
       type: miscgear
@@ -126,8 +126,8 @@ sohl:
       name: Fire-starter flint and striker
       type: miscgear
       system: {shortcode: firestarterflint, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

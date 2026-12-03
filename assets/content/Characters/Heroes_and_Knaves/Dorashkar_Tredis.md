@@ -102,10 +102,10 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 48}}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: castironcookware
       name: Cast-iron cookware (multiple pots and pans)
       type: miscgear
@@ -126,10 +126,10 @@ sohl:
       name: Ceramic storage vessels
       type: miscgear
       system: {shortcode: ceramicstorage, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

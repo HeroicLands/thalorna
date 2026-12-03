@@ -108,12 +108,12 @@ sohl:
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 13}}
-    - {key: lkni, model: sohl-sohl-weapongear-lkni}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: lkni, model: thalorna-sohl-weapongear-lkni}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: leatherbookkeeping
       name: Leather bookkeeping ledger for inn
       type: miscgear
@@ -126,7 +126,7 @@ sohl:
       name: Measuring cups and scales
       type: miscgear
       system: {shortcode: measuringcups, weight: 0.8, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: samplebottles
       name: Sample bottles of various ales
       type: miscgear
@@ -135,9 +135,9 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 0.5, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 35}}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 35}}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: cookingtools
       name: Cooking tools
       type: miscgear

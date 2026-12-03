@@ -97,13 +97,13 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 10}}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: candlemakingmolds
       name: Candle-making molds and carving tools
       type: miscgear
@@ -116,8 +116,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

@@ -101,11 +101,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 28}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkdress, model: sohl-sohl-armorgear-slkdress}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
-    - {key: vhat, model: sohl-sohl-armorgear-vhat}
-    - {key: vglv, model: sohl-sohl-armorgear-vglv}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkdress, model: thalorna-sohl-armorgear-slkdress}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
+    - {key: vhat, model: thalorna-sohl-armorgear-vhat}
+    - {key: vglv, model: thalorna-sohl-armorgear-vglv}
     - key: silkpurse
       name: Silk purse (ornate, hand-embroidered)
       type: miscgear
@@ -130,7 +130,7 @@ sohl:
       name: Silk scarves (various colors)
       type: miscgear
       system: {shortcode: silkscarves, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

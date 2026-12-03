@@ -28,8 +28,8 @@ Positive
 Negative
 : Deceitful, manipulative, and may use cunning at the expense of others' trust.
 
-Minor Trait ([[sohl-none-doctrauma-rsrcfl|Resourceful]])
+Minor Trait ([[thalorna-note-trauma-rsrcfl|Resourceful]])
 : Finds a way through most problems with quick thinking and charm, comfortable bending the rules when a straight path isn't available.
 
-Major Disorder ([[sohl-none-doctrauma-antscl|Antisocial]])
+Major Disorder ([[thalorna-note-trauma-antscl|Antisocial]])
 : A habitual deceiver who manipulates everyone around them through lies and charm, viewing honesty as a weakness to be exploited.

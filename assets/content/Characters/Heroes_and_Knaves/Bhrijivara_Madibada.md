@@ -88,17 +88,17 @@ sohl:
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 25}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 75}}
     - {model: skill-triyangasampradeya, system: {masteryLevelBase: 60}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: ashmarkstamp, model: miscgear-ashmarkstamp}
     - {key: threshlamp, model: miscgear-threshlamp}
-    - {key: incense, model: sohl-sohl-miscgear-incense}
-    - {key: booktrvl, model: sohl-sohl-miscgear-booktrvl}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: incense, model: thalorna-sohl-miscgear-incense}
+    - {key: booktrvl, model: thalorna-sohl-miscgear-booktrvl}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

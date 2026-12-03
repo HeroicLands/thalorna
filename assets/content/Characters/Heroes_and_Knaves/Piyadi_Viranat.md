@@ -82,16 +82,16 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 55}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 40}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - {key: pledgecord, model: miscgear-pledgecord}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
   system:
     body:
       structure:

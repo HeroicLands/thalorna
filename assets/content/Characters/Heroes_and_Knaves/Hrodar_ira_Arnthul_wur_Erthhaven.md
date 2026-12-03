@@ -74,16 +74,16 @@ sohl:
     - {model: sohl-sohl-skill-chrm, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 40}}
-    - {key: haxe, model: sohl-sohl-weapongear-haxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: psht, model: sohl-sohl-armorgear-psht}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: ltcowl, model: sohl-sohl-armorgear-ltcowl}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 9}}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 3}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: haxe, model: thalorna-sohl-weapongear-haxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: psht, model: thalorna-sohl-armorgear-psht}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: ltcowl, model: thalorna-sohl-armorgear-ltcowl}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 9}}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 3}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
   system:
     body:
       structure:

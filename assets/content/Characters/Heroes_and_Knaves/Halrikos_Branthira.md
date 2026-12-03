@@ -107,9 +107,9 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 10}}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltrsr, model: sohl-sohl-armorgear-ltrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltrsr, model: thalorna-sohl-armorgear-ltrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: officialleather
       name: Official leather satchel for documents
       type: miscgear
@@ -134,9 +134,9 @@ sohl:
       name: Reading spectacles with case
       type: miscgear
       system: {shortcode: readingspectacles, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 1}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 1}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

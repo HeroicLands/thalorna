@@ -67,12 +67,12 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 18}}
     - {model: skill-okharclng, system: {masteryLevelBase: 84}}
     - {model: skill-okhthztscrpt, system: {masteryLevelBase: 72}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

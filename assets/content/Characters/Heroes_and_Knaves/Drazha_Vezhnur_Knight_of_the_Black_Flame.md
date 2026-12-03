@@ -108,18 +108,18 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 64}}
-    - {key: bstdswd, model: sohl-sohl-weapongear-bstdswd}
-    - {key: shkn, model: sohl-sohl-weapongear-shkn}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: plbreast, model: sohl-sohl-armorgear-plbreast}
-    - {key: plgrvs, model: sohl-sohl-armorgear-plgrvs}
-    - {key: plvamb, model: sohl-sohl-armorgear-plvamb}
-    - {key: plspld, model: sohl-sohl-armorgear-plspld}
-    - {key: pl34hlm, model: sohl-sohl-armorgear-pl34hlm}
-    - {key: plkncp, model: sohl-sohl-armorgear-plkncp}
-    - {key: plcou, model: sohl-sohl-armorgear-plcou}
-    - {key: plrebr, model: sohl-sohl-armorgear-plrebr}
+    - {key: bstdswd, model: thalorna-sohl-weapongear-bstdswd}
+    - {key: shkn, model: thalorna-sohl-weapongear-shkn}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: plbreast, model: thalorna-sohl-armorgear-plbreast}
+    - {key: plgrvs, model: thalorna-sohl-armorgear-plgrvs}
+    - {key: plvamb, model: thalorna-sohl-armorgear-plvamb}
+    - {key: plspld, model: thalorna-sohl-armorgear-plspld}
+    - {key: pl34hlm, model: thalorna-sohl-armorgear-pl34hlm}
+    - {key: plkncp, model: thalorna-sohl-armorgear-plkncp}
+    - {key: plcou, model: thalorna-sohl-armorgear-plcou}
+    - {key: plrebr, model: thalorna-sohl-armorgear-plrebr}
     - key: knightssurcoat
       name: Knight's surcoat with Black Flame sigil
       type: miscgear
@@ -128,14 +128,14 @@ sohl:
       name: Leather riding gloves
       type: miscgear
       system: {shortcode: leatherridinggloves, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 3}}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 3}}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
     - key: whetstoneandoil
       name: Whetstone and oil for weapons
       type: miscgear
       system: {shortcode: whetstoneandoil, weight: 1, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

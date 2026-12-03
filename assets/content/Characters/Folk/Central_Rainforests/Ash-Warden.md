@@ -62,11 +62,11 @@ sohl:
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 44}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 40}}
     - {model: skill-ekpelulng, system: {masteryLevelBase: 60}}
-    - {key: hsskirt, model: sohl-sohl-armorgear-hsskirt}
-    - {key: clb, model: sohl-sohl-weapongear-clb}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 3}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: hsskirt, model: thalorna-sohl-armorgear-hsskirt}
+    - {key: clb, model: thalorna-sohl-weapongear-clb}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 3}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

@@ -90,13 +90,13 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 28}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltstunic, model: sohl-sohl-armorgear-ltstunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: bvmntl, model: sohl-sohl-armorgear-bvmntl}
-    - {key: bvcap, model: sohl-sohl-armorgear-bvcap}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltstunic, model: thalorna-sohl-armorgear-ltstunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: bvmntl, model: thalorna-sohl-armorgear-bvmntl}
+    - {key: bvcap, model: thalorna-sohl-armorgear-bvcap}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: tribalinsigni
       name: Tribal insignia pendant
       type: miscgear
@@ -105,11 +105,11 @@ sohl:
       name: War horn (bone and copper)
       type: miscgear
       system: {shortcode: warhorn, weight: 1, value: 100, durability: 3}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt, system: {quantity: 2}}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt, system: {quantity: 2}}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

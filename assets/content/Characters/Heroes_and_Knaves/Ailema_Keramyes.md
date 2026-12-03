@@ -109,11 +109,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 16}}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: slkstnc, model: sohl-sohl-armorgear-slkstnc}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: slkstnc, model: thalorna-sohl-armorgear-slkstnc}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: quillset
       name: Quill set (goose and reed)
       type: miscgear
@@ -138,12 +138,12 @@ sohl:
       name: Blotting sand
       type: miscgear
       system: {shortcode: blottings, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: rulerandstraightedge
       name: Ruler and straightedge (brass)
       type: miscgear
       system: {shortcode: rulerandstraightedge, weight: 1, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

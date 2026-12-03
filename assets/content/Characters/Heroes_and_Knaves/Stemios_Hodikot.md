@@ -97,11 +97,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 22}}
-    - {key: stk, model: sohl-sohl-weapongear-stk}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: stk, model: thalorna-sohl-weapongear-stk}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: cookingutensils
       name: Cooking utensils (set)
       type: miscgear
@@ -118,10 +118,10 @@ sohl:
       name: Brewing supplies (hops, grains, vessels)
       type: miscgear
       system: {shortcode: brewingsupplies, quantity: 3, weight: 1, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

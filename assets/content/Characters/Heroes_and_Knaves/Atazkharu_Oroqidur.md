@@ -116,13 +116,13 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
-    - {key: lbw100, model: sohl-sohl-weapongear-lbw100}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 20}}
+    - {key: lbw100, model: thalorna-sohl-weapongear-lbw100}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 20}}
     - key: quiver
       name: Quiver (leather, desert-crafted)
       type: miscgear
@@ -143,12 +143,12 @@ sohl:
       name: Desert rations (dried meat and dates)
       type: miscgear
       system: {shortcode: desertrations, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: spiritualamulet
       name: Spiritual amulet (bone and leather)
       type: miscgear
       system: {shortcode: spiritualamulet, weight: 1.5, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

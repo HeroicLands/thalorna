@@ -96,16 +96,16 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 56}}
-    - {key: stlmce, model: sohl-sohl-weapongear-stlmce}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: mshirt, model: sohl-sohl-armorgear-mshirt}
-    - {key: ltrsr, model: sohl-sohl-armorgear-ltrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 3}}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 3}}
+    - {key: stlmce, model: thalorna-sohl-weapongear-stlmce}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: mshirt, model: thalorna-sohl-armorgear-mshirt}
+    - {key: ltrsr, model: thalorna-sohl-armorgear-ltrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 3}}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 3}}
     - key: navigationtools
       name: Navigation tools (compass, maps)
       type: miscgear
@@ -114,8 +114,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

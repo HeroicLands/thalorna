@@ -66,11 +66,11 @@ sohl:
     - {model: skill-khelathlng, system: {masteryLevelBase: 84}}
     - {model: skill-khelthzscrpt, system: {masteryLevelBase: 74}}
     - {model: skill-qalzscrscrpt, system: {masteryLevelBase: 60}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

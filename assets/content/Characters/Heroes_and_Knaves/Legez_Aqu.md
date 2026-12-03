@@ -105,28 +105,28 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 44}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-ritual, system: {masteryLevelBase: 60}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: ltbrcr, model: sohl-sohl-armorgear-ltbrcr}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 3}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: ltbrcr, model: thalorna-sohl-armorgear-ltbrcr}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 3}}
     - key: concealedritual
       name: Concealed ritual implements of Qe'aret (bronze scales, tablet token, consecrated chalk)
       type: miscgear
       system: {shortcode: concealedritual, weight: 0.5, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 40}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: metalwrktl, model: sohl-sohl-miscgear-metalwrktl}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 40}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: metalwrktl, model: thalorna-sohl-miscgear-metalwrktl}
     - key: scrollsandnoteson
       name: Scrolls and notes on theological doctrine
       type: miscgear
       system: {shortcode: scrollsandnoteson, weight: 0.5, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

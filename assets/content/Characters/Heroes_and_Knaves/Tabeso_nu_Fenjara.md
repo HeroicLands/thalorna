@@ -106,17 +106,17 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 15}}
-    - {key: lbw150, model: sohl-sohl-weapongear-lbw150}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
+    - {key: lbw150, model: thalorna-sohl-weapongear-lbw150}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
     - key: quiver
       name: Quiver (leather, reinforced for heavy use)
       type: miscgear
       system: {shortcode: quiver, weight: 1.5, value: 100, durability: 3}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 30}}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 30}}
     - key: trackingtools
       name: Tracking tools and marking materials
       type: miscgear
@@ -134,11 +134,11 @@ sohl:
       name: Dried meat and travel provisions
       type: miscgear
       system: {shortcode: driedmeatandtravel, quantity: 3, weight: 1.5, value: 100, durability: 3}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

@@ -104,33 +104,33 @@ sohl:
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: ctrsr, model: sohl-sohl-armorgear-ctrsr}
-    - {key: cstnc, model: sohl-sohl-armorgear-cstnc}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: mbyr, model: sohl-sohl-armorgear-mbyr}
-    - {key: pcap, model: sohl-sohl-armorgear-pcap}
-    - {key: pcoat, model: sohl-sohl-armorgear-pcoat}
-    - {key: pl34hlm, model: sohl-sohl-armorgear-pl34hlm}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: map, model: sohl-sohl-miscgear-map, system: {quantity: 3}}
-    - {key: ringgold, model: sohl-sohl-miscgear-ringgold, name: "Family Signet Ring"}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: litebdrl, model: sohl-sohl-miscgear-litebdrl}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: ctrsr, model: thalorna-sohl-armorgear-ctrsr}
+    - {key: cstnc, model: thalorna-sohl-armorgear-cstnc}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: mbyr, model: thalorna-sohl-armorgear-mbyr}
+    - {key: pcap, model: thalorna-sohl-armorgear-pcap}
+    - {key: pcoat, model: thalorna-sohl-armorgear-pcoat}
+    - {key: pl34hlm, model: thalorna-sohl-armorgear-pl34hlm}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: map, model: thalorna-sohl-miscgear-map, system: {quantity: 3}}
+    - {key: ringgold, model: thalorna-sohl-miscgear-ringgold, name: "Family Signet Ring"}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: litebdrl, model: thalorna-sohl-miscgear-litebdrl}
     - key: batlstd
       name: "Battle standard"
       type: miscgear
       system: {shortcode: batlstd, value: 35, weight: 20}
-    - {key: quiverlgsh, model: sohl-sohl-containergear-quiverlgsh}
-    - {key: arwhbrd, model: sohl-sohl-projectilegear-arwhbrd, system: {quantity: 12}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bagleather15, model: sohl-sohl-containergear-bagleather15}
+    - {key: quiverlgsh, model: thalorna-sohl-containergear-quiverlgsh}
+    - {key: arwhbrd, model: thalorna-sohl-projectilegear-arwhbrd, system: {quantity: 12}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bagleather15, model: thalorna-sohl-containergear-bagleather15}
   system:
     body:
       structure:

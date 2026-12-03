@@ -101,11 +101,11 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 22}}
-    - {key: sgdress, model: sohl-sohl-armorgear-sgdress}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: surgkit, model: sohl-sohl-miscgear-surgkit}
+    - {key: sgdress, model: thalorna-sohl-armorgear-sgdress}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: surgkit, model: thalorna-sohl-miscgear-surgkit}
     - key: wovenbasketforherbs
       name: Woven basket for herbs
       type: miscgear
@@ -126,11 +126,11 @@ sohl:
       name: Apothecary's scales and weights
       type: miscgear
       system: {shortcode: apothecarysscales, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

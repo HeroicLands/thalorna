@@ -28,8 +28,8 @@ Positive
 Negative
 : May be too reliant on social approval and could struggle with independence.
 
-Minor Trait ([[sohl-none-doctrauma-sociable|Sociable]])
+Minor Trait ([[thalorna-note-trauma-sociable|Sociable]])
 : Thrives in the company of others, naturally gravitating toward groups and drawing energy from social interaction and approval.
 
-Major Disorder ([[sohl-none-doctrauma-nrcssstc|Narcissistic]])
+Major Disorder ([[thalorna-note-trauma-nrcssstc|Narcissistic]])
 : Craves constant attention and approval, becoming dramatic and emotionally unstable when ignored or overlooked.

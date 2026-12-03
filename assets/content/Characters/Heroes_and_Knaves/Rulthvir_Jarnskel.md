@@ -97,15 +97,15 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 13}}
-    - {key: lstf, model: sohl-sohl-weapongear-lstf}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 3}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: lstf, model: thalorna-sohl-weapongear-lstf}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 3}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: herdingropeandknots
       name: Herding rope and knots
       type: miscgear
@@ -118,8 +118,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

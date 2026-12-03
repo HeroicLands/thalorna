@@ -140,15 +140,12 @@ test("Veldikko refuses absent publication, clears stale output, and runs after a
     );
 });
 
-test("only superseded revisions of the same pull request are cancelled", () => {
+test("a newer push to the same pull request or ref cancels the older run", () => {
     assert.equal(
         workflow.concurrency.group,
-        "${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}",
+        "${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}",
     );
-    assert.equal(
-        workflow.concurrency["cancel-in-progress"],
-        "${{ github.event_name == 'pull_request' }}",
-    );
+    assert.equal(workflow.concurrency["cancel-in-progress"], true);
 });
 
 test("registry toolchain caches follow the lockfile and npm downloads restore only for installation", (t) => {

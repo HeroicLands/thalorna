@@ -67,11 +67,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 34}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 68}}
-    - {key: rtunic, model: sohl-sohl-armorgear-rtunic}
-    - {key: rtrsr, model: sohl-sohl-armorgear-rtrsr}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
+    - {key: rtunic, model: thalorna-sohl-armorgear-rtunic}
+    - {key: rtrsr, model: thalorna-sohl-armorgear-rtrsr}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
   system:
     body:
       structure:

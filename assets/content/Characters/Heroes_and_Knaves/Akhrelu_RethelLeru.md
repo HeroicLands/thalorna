@@ -109,12 +109,12 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 24}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhkboot, model: sohl-sohl-armorgear-rhkboot}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhkboot, model: thalorna-sohl-armorgear-rhkboot}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
     - key: trainingwhistle
       name: Training whistle (bone)
       type: miscgear
@@ -135,10 +135,10 @@ sohl:
       name: Healing salve for animal wounds
       type: miscgear
       system: {shortcode: healingsalve, value: 1, weight: 1, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

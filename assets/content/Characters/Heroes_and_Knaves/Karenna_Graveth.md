@@ -94,11 +94,11 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 42}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
     - key: leathersatchel
       name: Leather satchel for official documents
       type: miscgear
@@ -115,13 +115,13 @@ sohl:
       name: Silver writing pen
       type: miscgear
       system: {shortcode: silverwritingpen, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: inkbottle
       name: Ink bottle and parchment sheaf
       type: miscgear
       system: {shortcode: inkbottle, weight: 1, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

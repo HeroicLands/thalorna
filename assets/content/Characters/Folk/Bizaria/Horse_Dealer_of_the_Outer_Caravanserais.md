@@ -72,7 +72,7 @@ sohl:
     - {model: sohl-sohl-skill-mrcn, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 30}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
   system:
     body:
       structure:

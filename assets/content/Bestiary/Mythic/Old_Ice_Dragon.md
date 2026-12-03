@@ -56,7 +56,7 @@ sohl:
     - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 90}}
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 95}}
     - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 93}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 93}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 68}}
     - name: Bite
       type: skill

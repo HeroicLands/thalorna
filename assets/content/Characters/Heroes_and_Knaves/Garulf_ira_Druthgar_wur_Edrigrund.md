@@ -94,18 +94,18 @@ sohl:
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 59}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: falcn, model: sohl-sohl-weapongear-falcn}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: mvest, model: sohl-sohl-armorgear-mvest}
-    - {key: kvamb, model: sohl-sohl-armorgear-kvamb}
-    - {key: plhhelm, model: sohl-sohl-armorgear-plhhelm}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 16}}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: falcn, model: thalorna-sohl-weapongear-falcn}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: mvest, model: thalorna-sohl-armorgear-mvest}
+    - {key: kvamb, model: thalorna-sohl-armorgear-kvamb}
+    - {key: plhhelm, model: thalorna-sohl-armorgear-plhhelm}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 16}}
   system:
     body:
       structure:

@@ -101,11 +101,11 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 33}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 60}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhkboot, model: sohl-sohl-armorgear-rhkboot}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhkboot, model: thalorna-sohl-armorgear-rhkboot}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
     - key: leatherharnesses
       name: Leather harnesses and leads (assorted)
       type: miscgear
@@ -126,9 +126,9 @@ sohl:
       name: Training whistle and animal calls
       type: miscgear
       system: {shortcode: trainingwhistle, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

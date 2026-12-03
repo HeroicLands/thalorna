@@ -104,13 +104,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 28}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 3}}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 3}}
     - key: largecanvasbag
       name: Large canvas bag for personal items
       type: miscgear
@@ -131,8 +131,8 @@ sohl:
       name: Whetstone for cutlass
       type: miscgear
       system: {shortcode: whetstoneforcutlass, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

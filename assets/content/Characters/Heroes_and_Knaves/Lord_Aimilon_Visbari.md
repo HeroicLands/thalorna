@@ -95,14 +95,14 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 16}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: crobe, model: sohl-sohl-armorgear-crobe}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
-    - {key: cmntl, model: sohl-sohl-armorgear-cmntl}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 342}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: crobe, model: thalorna-sohl-armorgear-crobe}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
+    - {key: cmntl, model: thalorna-sohl-armorgear-cmntl}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 342}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
     - key: walkingstick
       name: Walking stick (blackthorn, well-worn)
       type: miscgear
@@ -115,7 +115,7 @@ sohl:
       name: Vilérian family seal ring
       type: miscgear
       system: {shortcode: vylarianfamilyseal, weight: 1, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

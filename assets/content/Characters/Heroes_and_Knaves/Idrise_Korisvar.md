@@ -101,16 +101,16 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltstunic, model: sohl-sohl-armorgear-ltstunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 4}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltstunic, model: thalorna-sohl-armorgear-ltstunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 4}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: firstaidkit
       name: First aid kit (salves, poultices, bandages)
       type: miscgear
@@ -123,8 +123,8 @@ sohl:
       name: Whetstone for blade maintenance
       type: miscgear
       system: {shortcode: whetstoneforblade, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

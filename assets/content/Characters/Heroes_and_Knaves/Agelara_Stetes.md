@@ -109,12 +109,12 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 24}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ldress, model: sohl-sohl-armorgear-ldress}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ldress, model: thalorna-sohl-armorgear-ldress}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: wickerbasket
       name: Wicker basket for supplies and deliveries
       type: miscgear
@@ -139,8 +139,8 @@ sohl:
       name: Wine tasting cups (glass, decorative)
       type: miscgear
       system: {shortcode: winetastingcups, weight: 0.2, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

@@ -107,12 +107,12 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 30}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: wrobe, model: sohl-sohl-armorgear-wrobe}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 30}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: wrobe, model: thalorna-sohl-armorgear-wrobe}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: leathersatchel
       name: Leather satchel with magical texts
       type: miscgear
@@ -137,9 +137,9 @@ sohl:
       name: Parchment (spell paper)
       type: miscgear
       system: {shortcode: parchment, quantity: 20, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 20}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 20}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - key: spellbook
       name: Spellbook
       type: miscgear

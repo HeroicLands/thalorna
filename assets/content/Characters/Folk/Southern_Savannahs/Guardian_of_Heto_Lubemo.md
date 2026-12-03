@@ -60,9 +60,9 @@ sohl:
     - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-nyalbnlng, system: {masteryLevelBase: 82}}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: feathers, model: sohl-sohl-miscgear-feathers}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: feathers, model: thalorna-sohl-miscgear-feathers}
   system:
     body:
       structure:

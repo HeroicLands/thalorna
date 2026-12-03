@@ -72,14 +72,14 @@ sohl:
     - {model: sohl-sohl-skill-guil, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-chrm, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 20}}
-    - {key: clb, model: sohl-sohl-weapongear-clb}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slng, model: sohl-sohl-weapongear-slng}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: sston, model: sohl-sohl-projectilegear-sston, system: {quantity: 2}}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 2}}
+    - {key: clb, model: thalorna-sohl-weapongear-clb}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slng, model: thalorna-sohl-weapongear-slng}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: sston, model: thalorna-sohl-projectilegear-sston, system: {quantity: 2}}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 2}}
     - {model: sohl-sohl-skill-spirit, initSkillMult: 3}
     - {model: sohl-sohl-skill-bflkbite, initSkillMult: 2}
     - {model: sohl-sohl-skill-bflkgrab, initSkillMult: 2}
@@ -89,7 +89,7 @@ sohl:
     - {model: sohl-sohl-skill-press, initSkillMult: 2}
     - {model: sohl-sohl-skill-bflkpunch, initSkillMult: 2}
     - {model: sohl-sohl-skill-trip, initSkillMult: 2}
-    - {model: sohl-sohl-mysticalability-sprt}
+    - {model: thalorna-sohl-mysticalability-sprt}
   system:
     body:
       structure:

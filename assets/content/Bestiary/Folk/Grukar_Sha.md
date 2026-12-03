@@ -49,7 +49,7 @@ sohl:
     - {model: sohl-sohl-attribute-cre, system: {scoreBase: 17}}
     - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 20}}

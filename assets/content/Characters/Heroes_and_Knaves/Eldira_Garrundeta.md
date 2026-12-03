@@ -107,12 +107,12 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 16}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 28}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: woodencrateforglass
       name: Wooden crate for glass supplies and tools
       type: miscgear
@@ -137,9 +137,9 @@ sohl:
       name: Furnace materials and fusing supplies
       type: miscgear
       system: {shortcode: furnacematerials, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

@@ -81,12 +81,12 @@ sohl:
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 60}}
     - {model: skill-triyangasampradeya, system: {masteryLevelBase: 60}}
     - {model: skill-rasikara, system: {masteryLevelBase: 65}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: ashmarkstamp, model: miscgear-ashmarkstamp}
-    - {key: incense, model: sohl-sohl-miscgear-incense}
-    - {key: candlestal, model: sohl-sohl-miscgear-candlestal}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: incense, model: thalorna-sohl-miscgear-incense}
+    - {key: candlestal, model: thalorna-sohl-miscgear-candlestal}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
   system:
     body:
       structure:

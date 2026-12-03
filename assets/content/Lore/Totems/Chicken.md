@@ -28,8 +28,8 @@ Positive
 Negative
 : Easily startled, anxious, and overly reliant on group dynamics.
 
-Minor Trait ([[sohl-none-doctrauma-cautious|Cautious]])
+Minor Trait ([[thalorna-note-trauma-cautious|Cautious]])
 : Thinks things through carefully before acting, sometimes hesitating longer than necessary while weighing every possible risk.
 
-Major Disorder ([[sohl-none-doctrauma-anxiety|Anxiety]])
+Major Disorder ([[thalorna-note-trauma-anxiety|Anxiety]])
 : Gripped by relentless, paralyzing worry over every conceivable danger, unable to find peace or rest.

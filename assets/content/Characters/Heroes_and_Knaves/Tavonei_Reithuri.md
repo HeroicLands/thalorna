@@ -92,16 +92,16 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 28}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: knsh, model: sohl-sohl-weapongear-knsh}
-    - {key: mhbk, model: sohl-sohl-armorgear-mhbk}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: mmtn, model: sohl-sohl-armorgear-mmtn}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 4}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin, system: {quantity: 2}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: knsh, model: thalorna-sohl-weapongear-knsh}
+    - {key: mhbk, model: thalorna-sohl-armorgear-mhbk}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: mmtn, model: thalorna-sohl-armorgear-mmtn}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 4}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: whetstone
       name: Whetstone
       type: miscgear
@@ -110,7 +110,7 @@ sohl:
       name: Physician's roll (bandages, herbs, salves)
       type: miscgear
       system: {shortcode: physiciansroll, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

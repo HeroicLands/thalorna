@@ -74,17 +74,17 @@ sohl:
     - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 30}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest, name: Concealed leather vest}
-    - {key: wdress, model: sohl-sohl-armorgear-wdress}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest, name: Concealed leather vest}
+    - {key: wdress, model: thalorna-sohl-armorgear-wdress}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - key: sealedletters
       name: Sealed letters of credit and forged passes
       type: miscgear
       system: {shortcode: sealedletters, weight: 0.5, value: 200, durability: 2}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 60}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 60}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

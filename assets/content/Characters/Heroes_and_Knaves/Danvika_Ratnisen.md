@@ -99,13 +99,13 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 12}}
-    - {key: falcn, model: sohl-sohl-weapongear-falcn}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: falcn, model: thalorna-sohl-weapongear-falcn}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: largecookingpot
       name: Large cooking pot (iron)
       type: miscgear
@@ -122,8 +122,8 @@ sohl:
       name: Whetstone for cleaver
       type: miscgear
       system: {shortcode: whetstoneforcleaver, weight: 1, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

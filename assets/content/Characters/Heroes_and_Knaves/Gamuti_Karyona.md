@@ -86,17 +86,17 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 35}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 40}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: hsdress, model: sohl-sohl-armorgear-hsdress}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: bucketleat, model: sohl-sohl-containergear-bucketleat}
-    - {key: rope12hemp, model: sohl-sohl-miscgear-rope12hemp, system: {quantity: 60}}
-    - {key: waxtablet, model: sohl-sohl-miscgear-waxtablet}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: hsdress, model: thalorna-sohl-armorgear-hsdress}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: bucketleat, model: thalorna-sohl-containergear-bucketleat}
+    - {key: rope12hemp, model: thalorna-sohl-miscgear-rope12hemp, system: {quantity: 60}}
+    - {key: waxtablet, model: thalorna-sohl-miscgear-waxtablet}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

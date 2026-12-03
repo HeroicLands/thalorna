@@ -66,8 +66,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 54}}
-    - {key: keys, model: sohl-sohl-miscgear-keys}
-    - {key: string, model: sohl-sohl-miscgear-string}
+    - {key: keys, model: thalorna-sohl-miscgear-keys}
+    - {key: string, model: thalorna-sohl-miscgear-string}
   system:
     body:
       structure:

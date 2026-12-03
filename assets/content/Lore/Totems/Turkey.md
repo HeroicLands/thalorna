@@ -28,8 +28,8 @@ Positive
 Negative
 : May be overly cautious and stubbornly prideful.
 
-Minor Trait ([[sohl-none-doctrauma-vigilant|Vigilant]])
+Minor Trait ([[thalorna-note-trauma-vigilant|Vigilant]])
 : Proud and watchful, keeping careful track of who does what and carrying a quiet suspicion of others' motives.
 
-Major Disorder ([[sohl-none-doctrauma-sspcs|Suspicious]])
+Major Disorder ([[thalorna-note-trauma-sspcs|Suspicious]])
 : Suspicious of everyone's motives and fiercely proud, interpreting innocent actions as threats and nursing grudges over imagined slights.

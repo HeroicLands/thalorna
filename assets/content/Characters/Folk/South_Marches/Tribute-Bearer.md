@@ -69,12 +69,12 @@ sohl:
     - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-okharclng, system: {masteryLevelBase: 78}}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

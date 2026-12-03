@@ -99,10 +99,10 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 11}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: inkandquills
       name: Ink and quills (fine quality)
       type: miscgear
@@ -123,12 +123,12 @@ sohl:
       name: Parchment (writing supplies)
       type: miscgear
       system: {shortcode: parchment, quantity: 6, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: whetstone
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

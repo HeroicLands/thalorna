@@ -304,7 +304,7 @@ thu ésarin huyir er athoi domin koum ésarin huyir er medhin domin, koum herin 
 akherin, prineth kheirin er thu kleitharin epir praghin, helin dorasarin hein pir thu,/
 poseth meos anerith er orkhin hoth thu statharin epir heom lithorin in eniauthin, athoi erethin pautharin,/
 koum ekhárin ashe arsira uf tharir frun sidhira, thu ekhárin hein nuneth,/
-koum uf helkarin hein afor kolira‼
+koum uf helkarin hein afor kelira‼
 
 Ashe stenira desmelir, koum athoth kadzarin hufarin.
 
@@ -365,8 +365,8 @@ Ashe stenira desmelir, koum athoth kadzarin hufarin.
 
 Heir uf érkharin prou ashe lorkhissa. Heir uf menarin asho lékhisir./
 Heir lámbarin ashe thorira er heir afor somir er heir koum thetharin hein enth podhelin er ashe anabira,/
-koum ekhárin athoth kadzarin enth iskhelin er heir in ashe kolira, koum desmatharin ashe kolira frun mikrir skoirin,/
-der plum anerith epir en-meret dunatharin meltharin, heir desmatharin ashe kolira./
+koum ekhárin athoth kadzarin enth iskhelin er heir in ashe kelira, koum desmatharin ashe kelira frun mikrir skoirin,/
+der plum anerith epir en-meret dunatharin meltharin, heir desmatharin ashe kelira./
 Koum heir érkharin kateth epir ashe anabira er en-meret prou merethin er limenir, uf frun hosthir,/
 koum ashoi anerith érkharin apeth afor heir hoseth heir érkharin, hoth hidhir érkharin apeth afor erethin,/
 koum érkharin paleth opith heir, koum heir ésarin enmes helin.
@@ -398,9 +398,9 @@ Heira ésarin in arithmas trel afor telthin. Egh dunatharin meltharin heira afor
 Koum Lothion meltharin aneth epir en-meret, koum érkharin kateth prou athoi makrir kathelin.
 
 [Athoth estralin in arithmas meos.]{.speaker}/
-«Mubaron,» heir rhéthasin, «er domin Tamides, tekhnelir er kadira, athoth hulithin er thu ésarin in plum kadira epir heom en-meret./
+«Mubaron,» heir rhéthasin, «er domin Tamides, tekhnelir er kadelira, athoth hulithin er thu ésarin in plum kadelira epir heom en-meret./
 Athoth amphelin uf érkharin ekor in helin heom hemerin. Hein érkharin ekor in helin aurith./
-Érkharin koum meltharin, rheth ashai kadirai er thu ésarin olasin, Mubaron‼»
+Érkharin koum meltharin, rheth ashai kadelirai er thu ésarin olasin, Mubaron‼»
 
 [Athoth estralin in arithmas drin.]{.speaker}/
 Koum Mubaron érkharin koum meltharin.
@@ -469,7 +469,7 @@ koum rhéthasin pir plum anerith meos praghin, moneth huyir er heon merethin er 
 koum plum anerith, heir ónomarin heir, nostharin prou athoi makrir kathelin eil athoi retherin eil thurin er heir,/
 koum okhlin epir athoi lithorin ghígnarin olighir perith heir hoth rhoira ghígnarin olighir enth frelin,/
 koum orthrin érkharin, koum heir uf pautharin, koum heir uf airatharin rhethin er heir,/
-koum heir medhin khronin thetharin kheirin er heir epir mikrir skoirin, hein desmatharin ashe kolira er heir.
+koum heir medhin khronin thetharin kheirin er heir epir mikrir skoirin, hein desmatharin ashe kelira er heir.
 
 Ashe stenira desmelir, koum athoth kadzarin hufarin.
 
@@ -497,7 +497,7 @@ Dorasarin pir egh kampis, Khankhor, koum érkharin koum kathelarin pef heira‼�
 Koum Khankhor dorasarin pir heir kampis.
 
 [Ashai hiorai.]{.speaker}/
-Dorashos thetharin hein dres zosthir er heir, pef ashe kolira, heir desmatharin hein, koum badhelin aneth epir en-meret frun hein,/
+Dorashos thetharin hein dres zosthir er heir, pef ashe kelira, heir desmatharin hein, koum badhelin aneth epir en-meret frun hein,/
 koum aneth epir ashe anabira, koum perol ashe lorkhissa, koum medhin ánthimor meltharin kampis hustereth./
 Asho katalgar ekhárin praghin, hein tukharin pir Khankhor. Heom sorathin uf ekhárin hein./
 Spados féranin praghin, féranin hein ésarin apaghelir pir anerith, der anerith uf aitharin hein./
@@ -507,7 +507,7 @@ Ashe stenira desmelir, koum athoth kadzarin hufarin.
 
 Ashoi erethir eretharin enth rhoira efeth. Plum erethin in limenir er Bethura érkharin in hidhir/
 enth rhoira efeth, in homelin, hoth meos rhethin kaleitharin plum helin,/
-koum homelin er naukir érkharin ekor afor sinira frun amphelin er hein koum krenethin er hein in ashai kadirai er Mubaron,/
+koum homelin er naukir érkharin ekor afor sinira frun amphelin er hein koum krenethin er hein in ashai kadelirai er Mubaron,/
 koum ashe lorkhissa enth kefalir er en-meret airatharin grerin er heira afor lithorin/
 koum huzarin hein, koum féranin hein opisthe prou theselin er heira, kenthelin aneth, koum asho estralin érkharin frun heira./
 Asho lékhisir, heira féranin pethin pir hein, medhin khronin hikarin, koum medhin khronin ésarin anaghelir./
@@ -534,8 +534,8 @@ Ashe stenira desmelir, koum athoth kadzarin hufarin.
 Heir geratharin epir en-meret, ashoi anerith er orkhin, enth kefalir er hein, in domin, ashe diadhira dorasarin hein pir heir,/
 koum ashoi tekir er merethin er limenir anabherin epir ashe anabira koum meltharin heir,/
 koum heir ónomarin helin, plum helin, koum ashai mathirai er helin, koum athoi domin er ashai mathirai er helin,/
-koum eith heir thanearin, athoi domin tafarin heir frun mothin er ashe diadhira, in tafira er ashe diadhira,/
-dheir heir uf ekhárin domin koum uf ekhárin tafira er authel, koum ashoi sarkhir er Sighelir Dikhar kathelarin frun heir,/
+koum eith heir thanearin, athoi domin tafarin heir frun mothin er ashe diadhira, in tafolira er ashe diadhira,/
+dheir heir uf ekhárin domin koum uf ekhárin tafolira er authel, koum ashoi sarkhir er Sighelir Dikhar kathelarin frun heir,/
 koum heir rhéthasin dhiamira er heir frun rhethin er authel, koum helin ekhárin hein, koum heom sorathin uf rhéthasin hein./
 Heom sorathin, fom ánthimor sorarin hein prineth plum enth kefalir er en-meret in eniauthin, heir thanearin,/
 huth ashoi Spadai, helin orkharin in heon ánthira, koum fom ánthimor sorarin hein huth plum homelin er Spadai huster heon,/
@@ -556,7 +556,7 @@ der enth orthrin, athoi erethin pautharin, thu dunatharin rhéthasin ashoi ónom
 Ashe stenira desmelir, koum athoth kadzarin hufarin.
 
 Nuneth kleitharin kheirin er thu epir praghin, helin dorasarin hein pir thu‼/
-Ekhárin hein hoth heir ekhárin hein, in kolira, koum desmatharin hein, koum enth iskhelin er thu, koum plum ánthimor meltharin hein‼/
+Ekhárin hein hoth heir ekhárin hein, in kelira, koum desmatharin hein, koum enth iskhelin er thu, koum plum ánthimor meltharin hein‼/
 Epistémarin ashoi ónomir‼ Mathelarin merethin er limenir‼ Mathelarin, er thir mathira ekhárin domin er retherin‼/
 Féranin praghin, féranin hein ésarin apaghelir pir anerith, der anerith uf aitharin hein‼/
 Ekhárin ashe arsira uf tharir frun somir er thu, koum erotharin ashai thásirai, der helin dorasarin lékhisir medhin khronin,/
@@ -567,7 +567,7 @@ Ashe stenira desmelir, koum athoth kadzarin hufarin./
 Ashe harmodhin.
 
 [Afor okhlin epir en-meret.]{.speaker}/
-Heir érkharin frun hein in kolira./
+Heir érkharin frun hein in kelira./
 Heir érkharin frun hein, hometh nair.
 :::
 

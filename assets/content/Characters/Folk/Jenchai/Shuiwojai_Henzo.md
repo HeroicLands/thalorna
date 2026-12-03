@@ -70,8 +70,8 @@ sohl:
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 80}}
-    - {key: slkcoat, model: sohl-sohl-armorgear-slkcoat}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
+    - {key: slkcoat, model: thalorna-sohl-armorgear-slkcoat}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
   system:
     body:
       structure:

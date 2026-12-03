@@ -94,22 +94,22 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 52}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: metalwrktl, model: sohl-sohl-miscgear-metalwrktl}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: metalwrktl, model: thalorna-sohl-miscgear-metalwrktl}
     - key: whetstone
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 5, durability: 0}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 20}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 20}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

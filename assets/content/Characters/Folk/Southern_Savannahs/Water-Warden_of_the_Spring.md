@@ -64,12 +64,12 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 30}}
     - {model: skill-nyalbnlng, system: {masteryLevelBase: 74}}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
   system:
     body:
       structure:

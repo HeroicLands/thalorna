@@ -71,7 +71,7 @@ sohl:
     - {model: sohl-sohl-skill-mrcn, system: {masteryLevelBase: 55}}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 30}}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-guil, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 50}}
@@ -81,9 +81,9 @@ sohl:
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 28}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic, name: Traveling clothes (worsted)}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic, name: Traveling clothes (worsted)}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - key: thepurplewarrant
       name: The Purple Warrant (the stolen original — crown purple-dyed vellum under the Naukrátissa's unforgeable seals)
       type: miscgear
@@ -92,11 +92,11 @@ sohl:
       name: Scribe's writing kit (reeds, inks, wax, seals)
       type: miscgear
       system: {shortcode: scribeswritingkit, weight: 2, value: 120, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 30}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 30}}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

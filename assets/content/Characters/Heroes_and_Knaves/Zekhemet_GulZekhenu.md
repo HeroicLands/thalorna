@@ -111,14 +111,14 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 12}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 20}}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 20}}
     - key: quiver
       name: Quiver (leather)
       type: miscgear
@@ -144,10 +144,10 @@ sohl:
       name: Rope (hemp, coiled)
       type: miscgear
       system: {shortcode: rope, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 22}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 22}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: cargomanifests
       name: Cargo manifests
       type: miscgear

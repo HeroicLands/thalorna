@@ -87,19 +87,19 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 30}}
-    - {key: clbimp, model: sohl-sohl-weapongear-clbimp}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
+    - {key: clbimp, model: thalorna-sohl-weapongear-clbimp}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
     - key: carvedwoodenphoenix
       name: Carved wooden phoenix charm
       type: miscgear
       system: {shortcode: carvedwoodenphoenix, weight: 1, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

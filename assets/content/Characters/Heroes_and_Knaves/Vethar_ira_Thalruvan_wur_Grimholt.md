@@ -73,16 +73,16 @@ sohl:
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 55}}
     - {model: skill-varokhlng, system: {masteryLevelBase: 90}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: bvcap, model: sohl-sohl-armorgear-bvcap}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: bvcap, model: thalorna-sohl-armorgear-bvcap}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: ritebowl
       name: Wooden bowl and personal totem tokens
       type: miscgear

@@ -80,13 +80,13 @@ sohl:
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 80}}
     - {model: skill-vyalendravada, system: {masteryLevelBase: 70}}
     - {model: skill-jnanasura, system: {masteryLevelBase: 70}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: booktrvl, model: sohl-sohl-miscgear-booktrvl}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: candlestal, model: sohl-sohl-miscgear-candlestal}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: booktrvl, model: thalorna-sohl-miscgear-booktrvl}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: candlestal, model: thalorna-sohl-miscgear-candlestal}
   system:
     body:
       structure:

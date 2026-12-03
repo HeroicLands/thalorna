@@ -97,13 +97,13 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 39}}
-    - {key: lkni, model: sohl-sohl-weapongear-lkni}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltstunic, model: sohl-sohl-armorgear-ltstunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltcloak, model: sohl-sohl-armorgear-ltcloak}
+    - {key: lkni, model: thalorna-sohl-weapongear-lkni}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltstunic, model: thalorna-sohl-armorgear-ltstunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltcloak, model: thalorna-sohl-armorgear-ltcloak}
     - key: snaresandhunting
       name: Snares and hunting traps
       type: miscgear
@@ -120,10 +120,10 @@ sohl:
       name: Rope and cord
       type: miscgear
       system: {shortcode: ropeandcord, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

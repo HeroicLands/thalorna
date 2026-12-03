@@ -92,13 +92,13 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 13}}
-    - {key: maul, model: sohl-sohl-weapongear-maul}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltrsr, model: sohl-sohl-armorgear-ltrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: mvest, model: sohl-sohl-armorgear-mvest}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 2}}
+    - {key: maul, model: thalorna-sohl-weapongear-maul}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltrsr, model: thalorna-sohl-armorgear-ltrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: mvest, model: thalorna-sohl-armorgear-mvest}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 2}}
     - key: ironkeyring
       name: Iron key ring
       type: miscgear
@@ -119,7 +119,7 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

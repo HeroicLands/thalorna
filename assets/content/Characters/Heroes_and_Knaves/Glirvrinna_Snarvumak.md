@@ -98,11 +98,11 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 65}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: lnbrch, model: sohl-sohl-armorgear-lnbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: lnbrch, model: thalorna-sohl-armorgear-lnbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: needleandthread
       name: Needle and thread (multiple types)
       type: miscgear
@@ -123,10 +123,10 @@ sohl:
       name: Measuring tape and shears
       type: miscgear
       system: {shortcode: measuringtape, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

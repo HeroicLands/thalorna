@@ -64,7 +64,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 22}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 78}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 44}}
-    - {key: plcui, model: sohl-sohl-armorgear-plcui}
+    - {key: plcui, model: thalorna-sohl-armorgear-plcui}
   system:
     body:
       structure:

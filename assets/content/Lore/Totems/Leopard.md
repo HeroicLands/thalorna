@@ -28,8 +28,8 @@ Positive
 Negative
 : Secretive, avoidant, and may struggle with trust and collaboration.
 
-Minor Trait ([[sohl-none-doctrauma-indpndnt|Independent]])
+Minor Trait ([[thalorna-note-trauma-indpndnt|Independent]])
 : Follows their own path with quiet confidence, comfortable walking alone and unbothered by the opinions of others.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : Increasingly eccentric and strange in their habits and thinking, drifting further from others into a world of peculiar beliefs and behaviors.

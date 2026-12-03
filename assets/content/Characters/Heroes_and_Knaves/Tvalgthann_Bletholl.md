@@ -100,13 +100,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 68}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 16}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: vtunic, model: sohl-sohl-armorgear-vtunic}
-    - {key: vbrch, model: sohl-sohl-armorgear-vbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: vcap, model: sohl-sohl-armorgear-vcap}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: vtunic, model: thalorna-sohl-armorgear-vtunic}
+    - {key: vbrch, model: thalorna-sohl-armorgear-vbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: vcap, model: thalorna-sohl-armorgear-vcap}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: satchelforjestprops
       name: Satchel for jest props
       type: miscgear
@@ -123,8 +123,8 @@ sohl:
       name: Collection of written jests and jokes
       type: miscgear
       system: {shortcode: collectionofwritten, weight: 0.3, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

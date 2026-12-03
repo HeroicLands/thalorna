@@ -96,13 +96,13 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 22}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: leatherpouch
       name: Leather pouch for administrative documents
       type: miscgear
@@ -119,7 +119,7 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

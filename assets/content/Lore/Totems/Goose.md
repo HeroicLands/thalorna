@@ -28,8 +28,8 @@ Positive
 Negative
 : Aggressive, overly territorial, and confrontational.
 
-Minor Trait ([[sohl-none-doctrauma-assrtv|Assertive]])
+Minor Trait ([[thalorna-note-trauma-assrtv|Assertive]])
 : Quick to defend what they consider theirs, vocal about boundaries and unafraid to challenge anyone who crosses them.
 
-Major Disorder ([[sohl-none-doctrauma-implsv|Impulsive]])
+Major Disorder ([[thalorna-note-trauma-implsv|Impulsive]])
 : Wildly volatile in their emotions and relationships, swinging between fierce loyalty and explosive hostility with alarming speed.

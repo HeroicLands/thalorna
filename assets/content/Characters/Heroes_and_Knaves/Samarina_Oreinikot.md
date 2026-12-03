@@ -113,13 +113,13 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 45}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: herdingcrook
       name: Herding crook (wooden, carved)
       type: miscgear
@@ -144,10 +144,10 @@ sohl:
       name: Flint and tinder
       type: miscgear
       system: {shortcode: flintandtinder, weight: 0.3, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 12}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 12}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: whistleforcallingher
       name: Whistle for calling her flock
       type: miscgear

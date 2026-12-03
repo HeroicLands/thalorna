@@ -84,17 +84,17 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-pfmy, system: {masteryLevelBase: 35}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 60}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: ldress, model: sohl-sohl-armorgear-ldress}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: ldress, model: thalorna-sohl-armorgear-ldress}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: monsooncloak, model: miscgear-monsooncloak}
-    - {key: scalesweig, model: sohl-sohl-miscgear-scalesweig}
-    - {key: waxtablet, model: sohl-sohl-miscgear-waxtablet}
+    - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
+    - {key: waxtablet, model: thalorna-sohl-miscgear-waxtablet}
     - {key: tomra, model: miscgear-tomra, system: {quantity: 40}}
-    - {key: satchltmd, model: sohl-sohl-containergear-satchltmd}
-    - {key: jarliddedm, model: sohl-sohl-containergear-jarliddedm}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: satchltmd, model: thalorna-sohl-containergear-satchltmd}
+    - {key: jarliddedm, model: thalorna-sohl-containergear-jarliddedm}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

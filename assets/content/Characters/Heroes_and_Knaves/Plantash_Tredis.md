@@ -99,12 +99,12 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 11}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: sgshirt, model: sohl-sohl-armorgear-sgshirt}
-    - {key: sgbrch, model: sohl-sohl-armorgear-sgbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: sgclk, model: sohl-sohl-armorgear-sgclk}
-    - {key: sgcap, model: sohl-sohl-armorgear-sgcap}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: sgshirt, model: thalorna-sohl-armorgear-sgshirt}
+    - {key: sgbrch, model: thalorna-sohl-armorgear-sgbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: sgclk, model: thalorna-sohl-armorgear-sgclk}
+    - {key: sgcap, model: thalorna-sohl-armorgear-sgcap}
     - key: sailorsrope
       name: Sailor’s rope (coiled)
       type: miscgear
@@ -121,10 +121,10 @@ sohl:
       name: Net (small)
       type: miscgear
       system: {shortcode: net, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

@@ -100,12 +100,12 @@ sohl:
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 13}}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 1}}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 1}}
     - key: leathersatchel
       name: Leather satchel for legal documents
       type: miscgear
@@ -122,7 +122,7 @@ sohl:
       name: Case notes and case files
       type: miscgear
       system: {shortcode: casenotesandcase, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

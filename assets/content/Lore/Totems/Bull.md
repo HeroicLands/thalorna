@@ -28,8 +28,8 @@ Positive
 Negative
 : Aggressive, volatile, and difficult to control.
 
-Minor Trait ([[sohl-none-doctrauma-decisive|Decisive]])
+Minor Trait ([[thalorna-note-trauma-decisive|Decisive]])
 : Acts quickly and with conviction, sometimes committing to a course of action before fully weighing the consequences.
 
-Major Disorder ([[sohl-none-doctrauma-angerchr|Chronic Anger]])
+Major Disorder ([[thalorna-note-trauma-angerchr|Chronic Anger]])
 : Erupts into sudden, violent rages with little warning, lashing out destructively before subsiding into uneasy calm.

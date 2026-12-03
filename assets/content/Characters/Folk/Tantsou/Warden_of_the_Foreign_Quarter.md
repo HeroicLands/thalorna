@@ -67,10 +67,10 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 30}}
-    - {key: crobe, model: sohl-sohl-armorgear-crobe}
-    - {key: plcui, model: sohl-sohl-armorgear-plcui}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
+    - {key: crobe, model: thalorna-sohl-armorgear-crobe}
+    - {key: plcui, model: thalorna-sohl-armorgear-plcui}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
   system:
     body:
       structure:

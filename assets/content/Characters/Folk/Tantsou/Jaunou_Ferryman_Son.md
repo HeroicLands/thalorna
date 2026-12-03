@@ -63,10 +63,10 @@ sohl:
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 38}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 44}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 72}}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: rope12hemp, model: sohl-sohl-miscgear-rope12hemp}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: rope12hemp, model: thalorna-sohl-miscgear-rope12hemp}
   system:
     body:
       structure:

@@ -63,8 +63,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 84}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 52}}
-    - {key: ccoat, model: sohl-sohl-armorgear-ccoat}
-    - {key: broochbronze, model: sohl-sohl-miscgear-broochbronze}
+    - {key: ccoat, model: thalorna-sohl-armorgear-ccoat}
+    - {key: broochbronze, model: thalorna-sohl-miscgear-broochbronze}
   system:
     body:
       structure:

@@ -66,8 +66,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 84}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 52}}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
   system:
     body:
       structure:

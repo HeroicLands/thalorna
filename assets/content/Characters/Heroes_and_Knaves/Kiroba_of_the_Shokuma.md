@@ -100,9 +100,9 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 30}}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: bonependant
       name: Bone pendant (carved, ritual significance)
       type: miscgear
@@ -119,10 +119,10 @@ sohl:
       name: Shamanic medicine pouch
       type: miscgear
       system: {shortcode: shamanicmedicine, weight: 1, value: 100, durability: 3}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

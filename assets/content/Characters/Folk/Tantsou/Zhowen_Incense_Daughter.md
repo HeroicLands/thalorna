@@ -67,12 +67,12 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 18}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 76}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 28}}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: incense, model: sohl-sohl-miscgear-incense}
-    - {key: scalesweig, model: sohl-sohl-miscgear-scalesweig}
-    - {key: keys, model: sohl-sohl-miscgear-keys}
-    - {key: pence, model: sohl-sohl-miscgear-pence}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: incense, model: thalorna-sohl-miscgear-incense}
+    - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
+    - {key: keys, model: thalorna-sohl-miscgear-keys}
+    - {key: pence, model: thalorna-sohl-miscgear-pence}
   system:
     body:
       structure:

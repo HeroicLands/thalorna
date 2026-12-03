@@ -103,11 +103,11 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 18}}
-    - {key: stk, model: sohl-sohl-weapongear-stk}
-    - {key: hsclk, model: sohl-sohl-armorgear-hsclk}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: stshoes, model: sohl-sohl-armorgear-stshoes}
+    - {key: stk, model: thalorna-sohl-weapongear-stk}
+    - {key: hsclk, model: thalorna-sohl-armorgear-hsclk}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: stshoes, model: thalorna-sohl-armorgear-stshoes}
     - key: wornshawl
       name: Worn shawl (layered for warmth)
       type: miscgear
@@ -132,8 +132,8 @@ sohl:
       name: String instrument (lute, well-maintained despite appearance)
       type: miscgear
       system: {shortcode: stringinstrument, value: 5, weight: 1, durability: 3}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

@@ -76,23 +76,23 @@ sohl:
     - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-guil, system: {masteryLevelBase: 44}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: shkn, model: sohl-sohl-weapongear-shkn}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 20}}
-    - {key: kbrst, model: sohl-sohl-armorgear-kbrst}
-    - {key: ltstunic, model: sohl-sohl-armorgear-ltstunic}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: shkn, model: thalorna-sohl-weapongear-shkn}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 20}}
+    - {key: kbrst, model: thalorna-sohl-armorgear-kbrst}
+    - {key: ltstunic, model: thalorna-sohl-armorgear-ltstunic}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
     - key: warhorse
       name: War-horse (desert-bred mare)
       type: miscgear
       system: {shortcode: warhorse, weight: 0, value: 2500, durability: 5}
-    - {key: hvybdrl, model: sohl-sohl-miscgear-hvybdrl}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 25}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin, system: {quantity: 2}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: hvybdrl, model: thalorna-sohl-miscgear-hvybdrl}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 25}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin, system: {quantity: 2}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

@@ -66,9 +66,9 @@ sohl:
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 80}}
-    - {key: ccoat, model: sohl-sohl-armorgear-ccoat}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: papercasel, model: sohl-sohl-containergear-papercasel}
+    - {key: ccoat, model: thalorna-sohl-armorgear-ccoat}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: papercasel, model: thalorna-sohl-containergear-papercasel}
   system:
     body:
       structure:

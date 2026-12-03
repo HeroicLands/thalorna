@@ -48,7 +48,7 @@ sohl:
     - {model: sohl-sohl-attribute-rea, system: {scoreBase: 19}}
     - {model: sohl-sohl-attribute-cre, system: {scoreBase: 15}}
     - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 95}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 95}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 95}}
 ---
 
 # Appearance {#appearance}

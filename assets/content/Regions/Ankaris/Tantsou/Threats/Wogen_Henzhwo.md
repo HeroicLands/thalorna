@@ -63,9 +63,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 40}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 60}}
-    - {key: sbyrn, model: sohl-sohl-armorgear-sbyrn}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: saddlewar, model: sohl-sohl-miscgear-saddlewar}
+    - {key: sbyrn, model: thalorna-sohl-armorgear-sbyrn}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: saddlewar, model: thalorna-sohl-miscgear-saddlewar}
   system:
     body:
       structure:

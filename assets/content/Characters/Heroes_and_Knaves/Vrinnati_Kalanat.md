@@ -87,21 +87,21 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 45}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 20}}
-    - {key: lnc, model: sohl-sohl-weapongear-lnc}
+    - {key: lnc, model: thalorna-sohl-weapongear-lnc}
     - {key: shkhlynswd, model: weapongear-shkhlynswd}
-    - {key: cbw60, model: sohl-sohl-weapongear-cbw60}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd}
-    - {key: quiversmsh, model: sohl-sohl-containergear-quiversmsh}
+    - {key: cbw60, model: thalorna-sohl-weapongear-cbw60}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd}
+    - {key: quiversmsh, model: thalorna-sohl-containergear-quiversmsh}
     - {key: rhnhdshld, model: weapongear-rhnhdshld}
-    - {key: mbyr, model: sohl-sohl-armorgear-mbyr}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: saddlewar, model: sohl-sohl-miscgear-saddlewar}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 3}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: mbyr, model: thalorna-sohl-armorgear-mbyr}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: saddlewar, model: thalorna-sohl-miscgear-saddlewar}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 3}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

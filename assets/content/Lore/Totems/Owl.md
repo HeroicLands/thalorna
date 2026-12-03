@@ -28,8 +28,8 @@ Positive
 Negative
 : Overly enigmatic, isolated, and may delay actions excessively waiting for the perfect moment.
 
-Minor Trait ([[sohl-none-doctrauma-engmtc|Enigmatic]])
+Minor Trait ([[thalorna-note-trauma-engmtc|Enigmatic]])
 : Quiet and hard to read, keeping their thoughts to themselves and offering insights only when they choose, on their own terms.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : So deeply withdrawn and emotionally distant that they seem to exist in a world apart, unreachable even by those closest to them.

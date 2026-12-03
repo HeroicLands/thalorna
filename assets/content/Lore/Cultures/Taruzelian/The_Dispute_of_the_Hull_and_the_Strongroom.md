@@ -276,7 +276,7 @@ merazam tamzir‼
 
 [tu kadumar]{.speaker}/
 nizum merazam tamzir. nizum merazam jakudu bash yez, nizu nazulam so tamzir./
-nizum merazam jakudu, qullanu hamulam ji bash, ki pashinu mi yez bash,/
+nizum merazam jakudu, qullashu hamulam ji bash, ki pashinu mi yez bash,/
 ki birum yutalam pashinu mi yez bash so taruzi, nizu kadulam nizir nidru, be hushadu merazan lamuran,/
 zam nizum qatam hushadu merazan lamuran, qel laziru zu birum yazimam geniram nizu./
 nizim nadiram, shirum yutalam pashinu mi gadirush, jakudu khidizan? tu mani shi?/

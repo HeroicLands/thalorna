@@ -74,9 +74,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 84}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 50}}
-    - {key: slkcoat, model: sohl-sohl-armorgear-slkcoat}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: string, model: sohl-sohl-miscgear-string}
+    - {key: slkcoat, model: thalorna-sohl-armorgear-slkcoat}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: string, model: thalorna-sohl-miscgear-string}
   system:
     body:
       structure:

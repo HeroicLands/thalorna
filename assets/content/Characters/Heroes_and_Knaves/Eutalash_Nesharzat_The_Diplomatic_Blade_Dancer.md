@@ -117,14 +117,14 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 42}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: vbrch, model: sohl-sohl-armorgear-vbrch}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: vcap, model: sohl-sohl-armorgear-vcap}
-    - {key: slkmntl, model: sohl-sohl-armorgear-slkmntl}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: vbrch, model: thalorna-sohl-armorgear-vbrch}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: vcap, model: thalorna-sohl-armorgear-vcap}
+    - {key: slkmntl, model: thalorna-sohl-armorgear-slkmntl}
     - key: leatherboundjournal
       name: Leather-bound journal of diplomatic notes
       type: miscgear
@@ -153,9 +153,9 @@ sohl:
       name: Letters of introduction from court
       type: miscgear
       system: {shortcode: letters, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 50}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 50}}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

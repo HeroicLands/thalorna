@@ -96,28 +96,28 @@ sohl:
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: knsh, model: sohl-sohl-weapongear-knsh}
-    - {key: plbreast, model: sohl-sohl-armorgear-plbreast}
-    - {key: plgrvs, model: sohl-sohl-armorgear-plgrvs}
-    - {key: plkncp, model: sohl-sohl-armorgear-plkncp}
-    - {key: plspld, model: sohl-sohl-armorgear-plspld}
-    - {key: plvamb, model: sohl-sohl-armorgear-plvamb}
-    - {key: pl34hlm, model: sohl-sohl-armorgear-pl34hlm}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: knsh, model: thalorna-sohl-weapongear-knsh}
+    - {key: plbreast, model: thalorna-sohl-armorgear-plbreast}
+    - {key: plgrvs, model: thalorna-sohl-armorgear-plgrvs}
+    - {key: plkncp, model: thalorna-sohl-armorgear-plkncp}
+    - {key: plspld, model: thalorna-sohl-armorgear-plspld}
+    - {key: plvamb, model: thalorna-sohl-armorgear-plvamb}
+    - {key: pl34hlm, model: thalorna-sohl-armorgear-pl34hlm}
     - key: healingpoultices
       name: Healing poultices (field dressings)
       type: miscgear
       system: {shortcode: healingpoultices, quantity: 6, value: 4, weight: 1, durability: 3}
-    - {key: hvybdrl, model: sohl-sohl-miscgear-hvybdrl}
-    - {key: hvyblkt, model: sohl-sohl-miscgear-hvyblkt}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: hvybdrl, model: thalorna-sohl-miscgear-hvybdrl}
+    - {key: hvyblkt, model: thalorna-sohl-miscgear-hvyblkt}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: personalseal
       name: Personal seal and insignia
       type: miscgear
       system: {shortcode: personalseal, value: 2, weight: 1, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

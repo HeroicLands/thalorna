@@ -104,11 +104,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkdress, model: sohl-sohl-armorgear-slkdress}
-    - {key: slkmntl, model: sohl-sohl-armorgear-slkmntl}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: ehat, model: sohl-sohl-armorgear-ehat}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkdress, model: thalorna-sohl-armorgear-slkdress}
+    - {key: slkmntl, model: thalorna-sohl-armorgear-slkmntl}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: ehat, model: thalorna-sohl-armorgear-ehat}
     - key: leatherboundjournal
       name: Leather-bound journal of political observations
       type: miscgear
@@ -133,9 +133,9 @@ sohl:
       name: Ink and quills
       type: miscgear
       system: {shortcode: inkandquills, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 40}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 40}}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

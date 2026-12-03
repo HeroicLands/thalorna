@@ -102,9 +102,9 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 65}}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: formalservants
       name: Formal servant's uniform (jacket and waistcoat)
       type: miscgear
@@ -125,13 +125,13 @@ sohl:
       name: Pocket watch
       type: miscgear
       system: {shortcode: pocketwatch, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 5}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 5}}
     - key: handkerchief
       name: Handkerchief (linen)
       type: miscgear
       system: {shortcode: handkerchief, weight: 1.5, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

@@ -63,10 +63,10 @@ sohl:
     - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 27}}
     - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 43}}
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 20}}
-    - {key: mhbgn, model: sohl-sohl-armorgear-mhbgn}
-    - {key: gtnc, model: sohl-sohl-armorgear-gtnc}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
+    - {key: mhbgn, model: thalorna-sohl-armorgear-mhbgn}
+    - {key: gtnc, model: thalorna-sohl-armorgear-gtnc}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
   system:
     body:
       structure:

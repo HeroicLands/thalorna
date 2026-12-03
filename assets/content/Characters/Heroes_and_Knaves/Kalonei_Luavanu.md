@@ -107,13 +107,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: hcht, model: sohl-sohl-weapongear-hcht}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: hcht, model: thalorna-sohl-weapongear-hcht}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: burlapsacks
       name: Burlap sacks (charcoal transport)
       type: miscgear
@@ -138,10 +138,10 @@ sohl:
       name: Cloth for filtering charcoal dust
       type: miscgear
       system: {shortcode: clothforfiltering, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

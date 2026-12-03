@@ -106,11 +106,11 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 39}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: leatherworkersknives
       name: Leather worker's knives and tools
       type: miscgear
@@ -135,9 +135,9 @@ sohl:
       name: Oil and conditioning compounds
       type: miscgear
       system: {shortcode: oilandconditioning, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

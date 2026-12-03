@@ -96,11 +96,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 65}}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: thatchingtools
       name: Thatching tools (set)
       type: miscgear
@@ -117,11 +117,11 @@ sohl:
       name: Sketches and design notes
       type: miscgear
       system: {shortcode: sketchesanddesign, weight: 1, value: 100, durability: 3}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

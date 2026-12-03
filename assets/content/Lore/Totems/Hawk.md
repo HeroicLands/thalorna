@@ -28,8 +28,8 @@ Positive
 Negative
 : May be impulsive and overly focused, potentially missing broader contexts.
 
-Minor Trait ([[sohl-none-doctrauma-focused|Focused]])
+Minor Trait ([[thalorna-note-trauma-focused|Focused]])
 : Locks onto a task with intense concentration, sometimes becoming so absorbed that everything else fades into the background.
 
-Major Disorder ([[sohl-none-doctrauma-obsssv|Obsessive]])
+Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
 : Locked into obsessive patterns of thought and behavior, unable to break free from compulsive rituals and fixations that consume their days.

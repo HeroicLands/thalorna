@@ -103,13 +103,13 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 24}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: leathermapcase
       name: Leather map case
       type: miscgear
@@ -126,7 +126,7 @@ sohl:
       name: Charcoal sticks (bundle)
       type: miscgear
       system: {shortcode: charcoalsticks, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: parchment, model: sohl-sohl-miscgear-parchment, system: {quantity: 10}}
+    - {key: parchment, model: thalorna-sohl-miscgear-parchment, system: {quantity: 10}}
     - key: inkwellandquills
       name: Inkwell and quills
       type: miscgear
@@ -135,8 +135,8 @@ sohl:
       name: Silver crescent-moon amulet (Lizelas cult token)
       type: miscgear
       system: {shortcode: silvercrescentmoon, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

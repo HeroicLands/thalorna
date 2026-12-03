@@ -66,10 +66,10 @@ sohl:
     - {model: skill-bethunlng, system: {masteryLevelBase: 40}}
     - {model: skill-khelathlng, system: {masteryLevelBase: 84}}
     - {model: skill-khelthzscrpt, system: {masteryLevelBase: 52}}
-    - {key: slkrobe, model: sohl-sohl-armorgear-slkrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: parchment, model: sohl-sohl-miscgear-parchment}
+    - {key: slkrobe, model: thalorna-sohl-armorgear-slkrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: parchment, model: thalorna-sohl-miscgear-parchment}
   system:
     body:
       structure:

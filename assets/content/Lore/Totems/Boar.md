@@ -28,8 +28,8 @@ Positive
 Negative
 : Stubborn, aggressive, and hard to reason with.
 
-Minor Trait ([[sohl-none-doctrauma-assrtv|Assertive]])
+Minor Trait ([[thalorna-note-trauma-assrtv|Assertive]])
 : Speaks their mind plainly and stands their ground, occasionally pushing back harder than the situation calls for.
 
-Major Disorder ([[sohl-none-doctrauma-stubborn|Stubborn]])
+Major Disorder ([[thalorna-note-trauma-stubborn|Stubborn]])
 : Chronically defiant and combative, refusing authority and picking fights over even trivial matters out of sheer obstinacy.

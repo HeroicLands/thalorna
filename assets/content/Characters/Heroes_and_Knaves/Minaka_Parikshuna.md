@@ -94,10 +94,10 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 14}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: sgbrch, model: sohl-sohl-armorgear-sgbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: sgbrch, model: thalorna-sohl-armorgear-sgbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: linenchefsapron
       name: Linen chef's apron
       type: miscgear
@@ -118,9 +118,9 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

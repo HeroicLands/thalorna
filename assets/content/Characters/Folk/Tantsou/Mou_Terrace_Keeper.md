@@ -64,9 +64,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 24}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 72}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 24}}
-    - {key: rtunic, model: sohl-sohl-armorgear-rtunic}
-    - {key: rtrsr, model: sohl-sohl-armorgear-rtrsr}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
+    - {key: rtunic, model: thalorna-sohl-armorgear-rtunic}
+    - {key: rtrsr, model: thalorna-sohl-armorgear-rtrsr}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
     - {key: terracemattock, model: miscgear-terracemattock}
   system:
     body:

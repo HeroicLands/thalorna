@@ -58,8 +58,8 @@ sohl:
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 54}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 70}}
-    - {key: shaub, model: sohl-sohl-armorgear-shaub}
-    - {key: crobe, model: sohl-sohl-armorgear-crobe}
+    - {key: shaub, model: thalorna-sohl-armorgear-shaub}
+    - {key: crobe, model: thalorna-sohl-armorgear-crobe}
   system:
     body:
       structure:

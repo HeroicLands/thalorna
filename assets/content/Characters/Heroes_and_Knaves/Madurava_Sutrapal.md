@@ -107,12 +107,12 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 13}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: ptnc, model: sohl-sohl-armorgear-ptnc}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: cmntl, model: sohl-sohl-armorgear-cmntl}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: ptnc, model: thalorna-sohl-armorgear-ptnc}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: cmntl, model: thalorna-sohl-armorgear-cmntl}
     - key: leathersatchel
       name: Leather satchel for scrolls (professional quality)
       type: miscgear
@@ -133,9 +133,9 @@ sohl:
       name: Family crest medallion (brass, suspended)
       type: miscgear
       system: {shortcode: familycrestmedallion, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

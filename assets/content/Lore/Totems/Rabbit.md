@@ -28,8 +28,8 @@ Positive
 Negative
 : Easily startled and anxious, may struggle with calm environments.
 
-Minor Trait ([[sohl-none-doctrauma-nervous|Nervous]])
+Minor Trait ([[thalorna-note-trauma-nervous|Nervous]])
 : A bit high-strung and easily startled, always alert to potential trouble and quick to seek safety at the first sign of danger.
 
-Major Disorder ([[sohl-none-doctrauma-anxiety|Anxiety]])
+Major Disorder ([[thalorna-note-trauma-anxiety|Anxiety]])
 : Trembles with constant anxiety, startling at the slightest disturbance and fleeing from situations others would find harmless.

@@ -107,11 +107,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-mysticalability-summ, system: {masteryLevelBase: 14}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: psht, model: sohl-sohl-armorgear-psht}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-summ, system: {masteryLevelBase: 14}}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: psht, model: thalorna-sohl-armorgear-psht}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: sacredrobesoffire
       name: Sacred robes of fire-resistant linen (ceremonial)
       type: miscgear
@@ -132,14 +132,14 @@ sohl:
       name: Ceremonial firestarter (blessed)
       type: miscgear
       system: {shortcode: ceremonial, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
     - key: fireblessed
       name: Fire-blessed ceremonial oil
       type: miscgear
       system: {shortcode: fireblessed, weight: 1.5, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

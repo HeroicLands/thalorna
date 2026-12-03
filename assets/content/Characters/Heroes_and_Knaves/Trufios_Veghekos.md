@@ -105,13 +105,13 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 70}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: ltshirt, model: sohl-sohl-armorgear-ltshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: ltshirt, model: thalorna-sohl-armorgear-ltshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: canvastoolbag
       name: Canvas tool bag with saws, chisels, planes
       type: miscgear
@@ -132,8 +132,8 @@ sohl:
       name: Timber grain samples (reference collection)
       type: miscgear
       system: {shortcode: timbergrainsamples, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

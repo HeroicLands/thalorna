@@ -77,12 +77,12 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 45}}
     - {model: skill-rasikara, system: {masteryLevelBase: 30}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: monsooncloak, model: miscgear-monsooncloak}
-    - {key: bookbase, model: sohl-sohl-miscgear-bookbase}
+    - {key: bookbase, model: thalorna-sohl-miscgear-bookbase}
     - {key: ashmarkstamp, model: miscgear-ashmarkstamp}
   system:
     body:

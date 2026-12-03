@@ -98,14 +98,14 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 22}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: cbw100, model: sohl-sohl-weapongear-cbw100}
-    - {key: mbyr, model: sohl-sohl-armorgear-mbyr}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 25}}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: cbw100, model: thalorna-sohl-weapongear-cbw100}
+    - {key: mbyr, model: thalorna-sohl-armorgear-mbyr}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 25}}
     - key: quiver
       name: Quiver (leather, tribal design)
       type: miscgear
@@ -127,11 +127,11 @@ sohl:
       name: Rope (hemp, braided)
       type: miscgear
       system: {shortcode: rope, quantity: 2, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 5}}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 40}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 5}}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 40}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

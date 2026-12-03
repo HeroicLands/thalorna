@@ -98,14 +98,14 @@ sohl:
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 13}}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: hsclk, model: sohl-sohl-armorgear-hsclk}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: hsclk, model: thalorna-sohl-armorgear-hsclk}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: leathertoolpouch
       name: Leather tool pouch
       type: miscgear
@@ -122,7 +122,7 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1.5, value: 100, durability: 3}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

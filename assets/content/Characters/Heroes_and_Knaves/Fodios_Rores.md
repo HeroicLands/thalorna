@@ -99,12 +99,12 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 48}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: gcoat, model: sohl-sohl-armorgear-gcoat}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: gcoat-2, model: sohl-sohl-armorgear-gcoat, system: {shortcode: GCoat2}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 48}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: gcoat, model: thalorna-sohl-armorgear-gcoat}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: gcoat-2, model: thalorna-sohl-armorgear-gcoat, system: {shortcode: GCoat2}}
     - key: herbalpoultices
       name: Herbal poultices (healing preparations)
       type: miscgear
@@ -125,9 +125,9 @@ sohl:
       name: Grimoire (personal magical notes)
       type: miscgear
       system: {shortcode: grimoire, weight: 1, value: 5, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

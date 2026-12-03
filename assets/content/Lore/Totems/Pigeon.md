@@ -28,8 +28,8 @@ Positive
 Negative
 : May be overly predictable and resistant to breaking habits or exploring new experiences.
 
-Minor Trait ([[sohl-none-doctrauma-loyal|Loyal]])
+Minor Trait ([[thalorna-note-trauma-loyal|Loyal]])
 : Devoted to their people and their commitments, finding deep comfort in familiar bonds and well-worn routines.
 
-Major Disorder ([[sohl-none-doctrauma-obsssv|Obsessive]])
+Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
 : Rigidly bound to their daily patterns and loyalties, becoming deeply distressed and disoriented by any deviation from the expected order.

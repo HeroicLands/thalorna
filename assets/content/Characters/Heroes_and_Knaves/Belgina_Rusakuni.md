@@ -86,12 +86,12 @@ sohl:
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 98}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 51}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 54}}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 21}}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 21}}
   system:
     body:
       structure:

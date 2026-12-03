@@ -104,15 +104,15 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 70}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
     - key: woodcutterssaw
       name: Woodcutter's saw (folding, high-quality steel)
       type: miscgear
@@ -133,8 +133,8 @@ sohl:
       name: Woodworking tools (chisels, wedges, measuring)
       type: miscgear
       system: {shortcode: woodworkingtools, weight: 2.5, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

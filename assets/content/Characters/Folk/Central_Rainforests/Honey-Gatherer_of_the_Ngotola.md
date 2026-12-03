@@ -62,10 +62,10 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 48}}
     - {model: skill-ekpelulng, system: {masteryLevelBase: 72}}
-    - {key: hsskirt, model: sohl-sohl-armorgear-hsskirt}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: hsskirt, model: thalorna-sohl-armorgear-hsskirt}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

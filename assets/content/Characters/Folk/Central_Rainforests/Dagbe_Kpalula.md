@@ -61,7 +61,7 @@ sohl:
     - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-ekpelulng, system: {masteryLevelBase: 86}}
-    - {key: graycloak, model: sohl-sohl-armorgear-hsclk}
+    - {key: graycloak, model: thalorna-sohl-armorgear-hsclk}
   system:
     body:
       structure:

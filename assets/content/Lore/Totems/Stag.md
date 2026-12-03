@@ -28,8 +28,8 @@ Positive
 Negative
 : Can be overly proud, competitive, and confrontational.
 
-Minor Trait ([[sohl-none-doctrauma-cnfdnt|Confident]])
+Minor Trait ([[thalorna-note-trauma-cnfdnt|Confident]])
 : Carries themselves with quiet dignity and self-assurance, standing tall in any company and expecting to be treated with respect.
 
-Major Disorder ([[sohl-none-doctrauma-nrcssstc|Narcissistic]])
+Major Disorder ([[thalorna-note-trauma-nrcssstc|Narcissistic]])
 : Fiercely proud and constantly on guard against any slight to their dignity, reacting with disproportionate aggression to perceived disrespect.

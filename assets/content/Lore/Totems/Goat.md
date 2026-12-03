@@ -28,8 +28,8 @@ Positive
 Negative
 : Can be overly stubborn and reckless in pursuing curiosity.
 
-Minor Trait ([[sohl-none-doctrauma-inqstv|Inquisitive]])
+Minor Trait ([[thalorna-note-trauma-inqstv|Inquisitive]])
 : Endlessly curious and eager to explore, sometimes wandering into trouble simply because something caught their interest.
 
-Major Disorder ([[sohl-none-doctrauma-implsv|Impulsive]])
+Major Disorder ([[thalorna-note-trauma-implsv|Impulsive]])
 : Restless and impulsive to a reckless degree, leaping from one thing to the next without thought for consequences or the chaos left behind.

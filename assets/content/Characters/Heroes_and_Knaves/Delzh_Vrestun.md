@@ -83,18 +83,18 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: skill-vedyarlng, system: {masteryLevelBase: 40}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: wdress, model: sohl-sohl-armorgear-wdress}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: bvcap, model: sohl-sohl-armorgear-bvcap}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: hvyblkt, model: sohl-sohl-miscgear-hvyblkt}
-    - {key: rope12hemp, model: sohl-sohl-miscgear-rope12hemp}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: wdress, model: thalorna-sohl-armorgear-wdress}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: bvcap, model: thalorna-sohl-armorgear-bvcap}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: hvyblkt, model: thalorna-sohl-miscgear-hvyblkt}
+    - {key: rope12hemp, model: thalorna-sohl-miscgear-rope12hemp}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

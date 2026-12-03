@@ -75,15 +75,15 @@ sohl:
     - {model: sohl-sohl-skill-guil, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-cmd, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-chrm, system: {masteryLevelBase: 12}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: psht, model: sohl-sohl-armorgear-psht}
-    - {key: rhcap, model: sohl-sohl-armorgear-rhcap}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 7}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: psht, model: thalorna-sohl-armorgear-psht}
+    - {key: rhcap, model: thalorna-sohl-armorgear-rhcap}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 7}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

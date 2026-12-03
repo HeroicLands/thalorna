@@ -77,12 +77,12 @@ sohl:
     - {model: sohl-sohl-skill-acro, system: {masteryLevelBase: 78}}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 81}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 112}}
-    - {model: sohl-sohl-mysticalability-runecft, system: {masteryLevelBase: 117}}
+    - {model: thalorna-sohl-mysticalability-runecft, system: {masteryLevelBase: 117}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 44}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 44}}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

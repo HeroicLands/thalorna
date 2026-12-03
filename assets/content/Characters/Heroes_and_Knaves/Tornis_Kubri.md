@@ -91,25 +91,25 @@ sohl:
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 15}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: taburi, model: sohl-sohl-weapongear-taburi}
-    - {key: wscoat, model: sohl-sohl-armorgear-wscoat}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wleg, model: sohl-sohl-armorgear-wleg}
-    - {key: pvest, model: sohl-sohl-armorgear-pvest}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: bagleather15, model: sohl-sohl-containergear-bagleather15}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: litebdrl, model: sohl-sohl-miscgear-litebdrl}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: quiversmsh, model: sohl-sohl-containergear-quiversmsh}
-    - {key: arwlbrd, model: sohl-sohl-projectilegear-arwlbrd, system: {quantity: 12}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: taburi, model: thalorna-sohl-weapongear-taburi}
+    - {key: wscoat, model: thalorna-sohl-armorgear-wscoat}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wleg, model: thalorna-sohl-armorgear-wleg}
+    - {key: pvest, model: thalorna-sohl-armorgear-pvest}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: bagleather15, model: thalorna-sohl-containergear-bagleather15}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: litebdrl, model: thalorna-sohl-miscgear-litebdrl}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: quiversmsh, model: thalorna-sohl-containergear-quiversmsh}
+    - {key: arwlbrd, model: thalorna-sohl-projectilegear-arwlbrd, system: {quantity: 12}}
   system:
     body:
       structure:

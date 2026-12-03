@@ -28,8 +28,8 @@ Positive
 Negative
 : Ruthless, overly aggressive, and may not consider others' feelings.
 
-Minor Trait ([[sohl-none-doctrauma-enrgtc|Energetic]])
+Minor Trait ([[thalorna-note-trauma-enrgtc|Energetic]])
 : Relentlessly focused on their goals, pushing forward with tireless determination and little tolerance for anything that slows them down.
 
-Major Disorder ([[sohl-none-doctrauma-antscl|Antisocial]])
+Major Disorder ([[thalorna-note-trauma-antscl|Antisocial]])
 : Relentlessly driven and utterly without empathy, cutting through the lives of others in single-minded pursuit of their goals.

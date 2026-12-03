@@ -109,11 +109,11 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 60}}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 60}}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: wickerbasket
       name: Wicker basket with fresh herbs
       type: miscgear
@@ -138,9 +138,9 @@ sohl:
       name: Ritual mourning mark (ear scar, spiritual significance)
       type: miscgear
       system: {shortcode: ritualmourningmark, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

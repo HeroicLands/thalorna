@@ -93,11 +93,11 @@ sohl:
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 13}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: sgskirt, model: sohl-sohl-armorgear-sgskirt}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: sgskirt, model: thalorna-sohl-armorgear-sgskirt}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
     - key: smallpouch
       name: Small pouch for personal items
       type: miscgear
@@ -118,8 +118,8 @@ sohl:
       name: Encrypted notes from the Adanshreni
       type: miscgear
       system: {shortcode: encryptednotesfrom, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

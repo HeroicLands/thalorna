@@ -100,11 +100,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 12}}
-    - {key: vshirt, model: sohl-sohl-armorgear-vshirt}
-    - {key: vbrch, model: sohl-sohl-armorgear-vbrch}
-    - {key: vcap, model: sohl-sohl-armorgear-vcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: slkclk, model: sohl-sohl-armorgear-slkclk}
+    - {key: vshirt, model: thalorna-sohl-armorgear-vshirt}
+    - {key: vbrch, model: thalorna-sohl-armorgear-vbrch}
+    - {key: vcap, model: thalorna-sohl-armorgear-vcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
     - key: leatherboundnotebook
       name: Leather-bound notebook (script drafts and notes)
       type: miscgear
@@ -125,9 +125,9 @@ sohl:
       name: Mask (theatrical, personal)
       type: miscgear
       system: {shortcode: mask, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

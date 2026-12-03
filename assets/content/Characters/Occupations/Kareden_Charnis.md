@@ -75,7 +75,7 @@ sohl:
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 20}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 75}}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 75}}
   system:
     body:
       structure:

@@ -28,8 +28,8 @@ Positive
 Negative
 : Predictable, resistant to change, and may lack initiative.
 
-Minor Trait ([[sohl-none-doctrauma-calm|Calm]])
+Minor Trait ([[thalorna-note-trauma-calm|Calm]])
 : Even-tempered and unhurried, content with routine and rarely stirred to action unless genuinely pressed.
 
-Major Disorder ([[sohl-none-doctrauma-dprssn|Depression]])
+Major Disorder ([[thalorna-note-trauma-dprssn|Depression]])
 : Sinks into deep listlessness and despair, losing all motivation and clinging to familiar routines as the world passes them by.

@@ -96,11 +96,11 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 70}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - key: lyreorharp
       name: Lyre or harp (fine instrument)
       type: miscgear
@@ -113,11 +113,11 @@ sohl:
       name: Healing herbs and poultices
       type: miscgear
       system: {shortcode: healingherbs, quantity: 3, weight: 0.5, value: 30, durability: 1}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

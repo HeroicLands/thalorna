@@ -94,12 +94,12 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 28}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: rhgntl, model: sohl-sohl-armorgear-rhgntl}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: rhgntl, model: thalorna-sohl-armorgear-rhgntl}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
     - key: metalcrafttools
       name: Metalcraft tools (chisels, files, engraving burins)
       type: miscgear
@@ -116,8 +116,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:
       structure:

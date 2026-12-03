@@ -96,14 +96,14 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 28}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: slkshirt, model: sohl-sohl-armorgear-slkshirt}
-    - {key: sgbrch, model: sohl-sohl-armorgear-sgbrch}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: sgclk, model: sohl-sohl-armorgear-sgclk}
-    - {key: vcap, model: sohl-sohl-armorgear-vcap}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: slkshirt, model: thalorna-sohl-armorgear-slkshirt}
+    - {key: sgbrch, model: thalorna-sohl-armorgear-sgbrch}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: sgclk, model: thalorna-sohl-armorgear-sgclk}
+    - {key: vcap, model: thalorna-sohl-armorgear-vcap}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: silkpouchformakeup
       name: Silk pouch for makeup and cosmetics
       type: miscgear
@@ -120,7 +120,7 @@ sohl:
       name: Mirror with ornate frame
       type: miscgear
       system: {shortcode: mirrorwithornate, weight: 0.5, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

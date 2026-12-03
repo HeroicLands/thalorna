@@ -85,15 +85,15 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 25}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 50}}
     - {key: shkhlynswd, model: weapongear-shkhlynswd}
-    - {key: lnc, model: sohl-sohl-weapongear-lnc}
+    - {key: lnc, model: thalorna-sohl-weapongear-lnc}
     - {key: rhnhdshld, model: weapongear-rhnhdshld}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
     - {key: chendra, model: miscgear-chendra, system: {quantity: 30}}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

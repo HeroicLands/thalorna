@@ -100,12 +100,12 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 70}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltrsr, model: sohl-sohl-armorgear-ltrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 70}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltrsr, model: thalorna-sohl-armorgear-ltrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: leathersatchel
       name: Leather satchel with alchemical vials
       type: miscgear
@@ -126,9 +126,9 @@ sohl:
       name: Mineral samples and reagents
       type: miscgear
       system: {shortcode: mineralsamples, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

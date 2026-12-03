@@ -107,12 +107,12 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 32}}
-    - {key: scmtr, model: sohl-sohl-weapongear-scmtr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: scmtr, model: thalorna-sohl-weapongear-scmtr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: navigatorslogbook
       name: Navigator's logbook (personal records)
       type: miscgear
@@ -137,10 +137,10 @@ sohl:
       name: Rope and line (navigation quality)
       type: miscgear
       system: {shortcode: ropeandline, weight: 1, value: 100, durability: 3}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

@@ -28,8 +28,8 @@ Positive
 Negative
 : Can be domineering and may struggle with letting others take charge.
 
-Minor Trait ([[sohl-none-doctrauma-assrtv|Assertive]])
+Minor Trait ([[thalorna-note-trauma-assrtv|Assertive]])
 : Naturally commanding, expecting to lead and carrying themselves with an authority that others instinctively defer to.
 
-Major Disorder ([[sohl-none-doctrauma-nrcssstc|Narcissistic]])
+Major Disorder ([[thalorna-note-trauma-nrcssstc|Narcissistic]])
 : Demands unwavering admiration and obedience, treating any challenge to their authority as a personal affront deserving of swift retribution.

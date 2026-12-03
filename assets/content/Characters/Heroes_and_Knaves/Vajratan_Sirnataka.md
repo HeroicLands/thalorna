@@ -87,18 +87,18 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 45}}
-    - {key: falcn, model: sohl-sohl-weapongear-falcn}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: falcn, model: thalorna-sohl-weapongear-falcn}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: monsooncloak, model: miscgear-monsooncloak}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: map, model: sohl-sohl-miscgear-map}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: map, model: thalorna-sohl-miscgear-map}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
   system:
     body:
       structure:

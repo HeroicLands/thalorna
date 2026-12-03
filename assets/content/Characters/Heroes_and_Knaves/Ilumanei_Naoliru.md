@@ -113,11 +113,11 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 15}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: leatherportfolio
       name: Leather portfolio with writing implements
       type: miscgear
@@ -146,10 +146,10 @@ sohl:
       name: Blotting sand and cloth
       type: miscgear
       system: {shortcode: blottingsandandcloth, weight: 0.3, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 20}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 20}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

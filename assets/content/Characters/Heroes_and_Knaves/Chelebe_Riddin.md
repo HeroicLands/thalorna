@@ -91,22 +91,22 @@ sohl:
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 88}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: cshirt, model: sohl-sohl-armorgear-cshirt}
-    - {key: cbrch, model: sohl-sohl-armorgear-cbrch}
-    - {key: cswd, model: sohl-sohl-armorgear-cswd}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: litebdrl, model: sohl-sohl-miscgear-litebdrl}
-    - {key: arwlbrd, model: sohl-sohl-projectilegear-arwlbrd, system: {quantity: 30}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: quiversmsh, model: sohl-sohl-containergear-quiversmsh}
-    - {key: bagleather15, model: sohl-sohl-containergear-bagleather15}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: iconwdsm, model: sohl-sohl-miscgear-iconwdsm}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 39}}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: cshirt, model: thalorna-sohl-armorgear-cshirt}
+    - {key: cbrch, model: thalorna-sohl-armorgear-cbrch}
+    - {key: cswd, model: thalorna-sohl-armorgear-cswd}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: litebdrl, model: thalorna-sohl-miscgear-litebdrl}
+    - {key: arwlbrd, model: thalorna-sohl-projectilegear-arwlbrd, system: {quantity: 30}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: quiversmsh, model: thalorna-sohl-containergear-quiversmsh}
+    - {key: bagleather15, model: thalorna-sohl-containergear-bagleather15}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: iconwdsm, model: thalorna-sohl-miscgear-iconwdsm}
   system:
     body:
       structure:

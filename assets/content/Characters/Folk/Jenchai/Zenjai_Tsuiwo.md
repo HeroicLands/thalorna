@@ -67,7 +67,7 @@ sohl:
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 80}}
-    - {key: shaub, model: sohl-sohl-armorgear-shaub}
+    - {key: shaub, model: thalorna-sohl-armorgear-shaub}
   system:
     body:
       structure:

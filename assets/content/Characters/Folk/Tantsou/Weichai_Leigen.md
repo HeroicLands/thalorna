@@ -65,9 +65,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 60}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: incense, model: sohl-sohl-miscgear-incense}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: incense, model: thalorna-sohl-miscgear-incense}
   system:
     body:
       structure:

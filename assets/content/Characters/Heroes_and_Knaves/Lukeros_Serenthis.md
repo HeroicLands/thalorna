@@ -79,18 +79,18 @@ sohl:
     - {model: sohl-sohl-skill-dnce, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 58}}
     - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 74}}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 74}}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 77}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 39}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
-    - {key: surgkit, model: sohl-sohl-miscgear-surgkit}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 233}}
-    - {key: gldcrwn, model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
+    - {key: surgkit, model: thalorna-sohl-miscgear-surgkit}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 233}}
+    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 3}}
   system:
     body:
       structure:

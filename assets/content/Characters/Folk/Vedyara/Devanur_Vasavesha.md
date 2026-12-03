@@ -73,10 +73,10 @@ sohl:
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 30}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 40}}
     - {key: shkhlynswd, model: weapongear-shkhlynswd}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: ringgold, model: sohl-sohl-miscgear-ringgold}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: ringgold, model: thalorna-sohl-miscgear-ringgold}
   system:
     body:
       structure:

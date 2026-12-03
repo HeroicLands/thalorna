@@ -28,8 +28,8 @@ Positive
 Negative
 : May be overly reliant on group decisions and struggle with independence.
 
-Minor Trait ([[sohl-none-doctrauma-tmrntd|Team-oriented]])
+Minor Trait ([[thalorna-note-trauma-tmrntd|Team-oriented]])
 : Works best alongside others, naturally collaborative and most comfortable when acting as part of a trusted group.
 
-Major Disorder ([[sohl-none-doctrauma-cdpndnt|Codependent]])
+Major Disorder ([[thalorna-note-trauma-cdpndnt|Codependent]])
 : Cannot function outside the pack, surrendering all personal judgment to the group and becoming paralyzed with indecision when forced to act alone.

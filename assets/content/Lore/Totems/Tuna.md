@@ -28,8 +28,8 @@ Positive
 Negative
 : May overexert themselves and be overly single-minded.
 
-Minor Trait ([[sohl-none-doctrauma-enrgtc|Energetic]])
+Minor Trait ([[thalorna-note-trauma-enrgtc|Energetic]])
 : Throws themselves wholeheartedly into their pursuits, maintaining a pace and intensity that others find difficult to match.
 
-Major Disorder ([[sohl-none-doctrauma-obsssv|Obsessive]])
+Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
 : Driven by an obsessive, all-consuming focus on their goals, unable to rest or relent even when exhaustion and reason demand it.

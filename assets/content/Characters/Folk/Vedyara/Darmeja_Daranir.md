@@ -78,14 +78,14 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 30}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 30}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: slktunic, model: sohl-sohl-armorgear-slktunic}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: slktunic, model: thalorna-sohl-armorgear-slktunic}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
     - {key: monsooncloak, model: miscgear-monsooncloak}
     - {key: letterofcredit, model: miscgear-letterofcredit}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
-    - {key: ringgold, model: sohl-sohl-miscgear-ringgold}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
+    - {key: ringgold, model: thalorna-sohl-miscgear-ringgold}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

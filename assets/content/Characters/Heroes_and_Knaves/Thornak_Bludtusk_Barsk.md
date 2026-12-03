@@ -113,14 +113,14 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 28}}
-    - {key: spr, model: sohl-sohl-weapongear-spr}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhshoe, model: sohl-sohl-armorgear-rhshoe}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: bvcap, model: sohl-sohl-armorgear-bvcap}
+    - {key: spr, model: thalorna-sohl-weapongear-spr}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhshoe, model: thalorna-sohl-armorgear-rhshoe}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: bvcap, model: thalorna-sohl-armorgear-bvcap}
     - key: furcloak
       name: Fur cloak (boar-hide, ritualistic)
       type: miscgear
@@ -137,10 +137,10 @@ sohl:
       name: Dried game meat and pemmican
       type: miscgear
       system: {shortcode: driedgamemeat, quantity: 3, weight: 1.5, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 4}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

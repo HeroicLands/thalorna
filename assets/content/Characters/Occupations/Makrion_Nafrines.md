@@ -81,8 +81,8 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 12}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 36}}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 48}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-common, system: {masteryLevelBase: 10}}
   system:
     body:

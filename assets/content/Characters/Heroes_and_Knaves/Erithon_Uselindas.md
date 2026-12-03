@@ -104,17 +104,17 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 17}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 15}}
-    - {key: lbw125, model: sohl-sohl-weapongear-lbw125}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
+    - {key: lbw125, model: thalorna-sohl-weapongear-lbw125}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
     - key: quiver
       name: Quiver (leather, well-maintained)
       type: miscgear
       system: {shortcode: quiver, weight: 1.5, value: 100, durability: 3}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 24}}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 24}}
     - key: sparebowstring
       name: Spare bowstring
       type: miscgear
@@ -123,12 +123,12 @@ sohl:
       name: Arrow straightener and maintenance tools
       type: miscgear
       system: {shortcode: arrowstraightener, weight: 2, value: 50, durability: 4}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

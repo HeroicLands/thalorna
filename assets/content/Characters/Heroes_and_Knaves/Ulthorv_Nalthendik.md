@@ -113,10 +113,10 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 52}}
-    - {key: stk, model: sohl-sohl-weapongear-stk}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: stk, model: thalorna-sohl-weapongear-stk}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: clothsackforcarrying
       name: Cloth sack for carrying mining tools
       type: miscgear
@@ -141,9 +141,9 @@ sohl:
       name: Chisel and hammer (mining implements)
       type: miscgear
       system: {shortcode: chiselandhammer, weight: 0.4, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

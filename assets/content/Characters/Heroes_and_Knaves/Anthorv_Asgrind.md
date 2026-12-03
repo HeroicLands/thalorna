@@ -108,11 +108,11 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 16}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 32}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ctunic, model: sohl-sohl-armorgear-ctunic}
-    - {key: ctrsr, model: sohl-sohl-armorgear-ctrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: ccoat, model: sohl-sohl-armorgear-ccoat}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ctunic, model: thalorna-sohl-armorgear-ctunic}
+    - {key: ctrsr, model: thalorna-sohl-armorgear-ctrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: ccoat, model: thalorna-sohl-armorgear-ccoat}
     - key: jestersbells
       name: Jester’s bells (sewn into cap and vest)
       type: miscgear
@@ -141,9 +141,9 @@ sohl:
       name: Theatrical makeup and paint
       type: miscgear
       system: {shortcode: theatricalmakeup, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 15}}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - key: jugglingballs
       name: Juggling balls
       type: miscgear

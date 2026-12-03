@@ -111,13 +111,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 12}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 36}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: sgshirt, model: sohl-sohl-armorgear-sgshirt}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: sgclk, model: sohl-sohl-armorgear-sgclk}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 48}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 36}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: sgshirt, model: thalorna-sohl-armorgear-sgshirt}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: sgclk, model: thalorna-sohl-armorgear-sgclk}
     - key: wornleathertravelbag
       name: Worn leather travel bag
       type: miscgear
@@ -142,10 +142,10 @@ sohl:
       name: Writing supplies and observation notes
       type: miscgear
       system: {shortcode: writingsupplies, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

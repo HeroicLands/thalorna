@@ -103,10 +103,10 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: inkandquills
       name: Ink and quills
       type: miscgear
@@ -127,10 +127,10 @@ sohl:
       name: Writing desk materials
       type: miscgear
       system: {shortcode: writingdeskmaterials, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

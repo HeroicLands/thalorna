@@ -108,10 +108,10 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 26}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: ltrsr, model: sohl-sohl-armorgear-ltrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: ltrsr, model: thalorna-sohl-armorgear-ltrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: ceremonialpriestly
       name: Ceremonial priestly robes (white with silver embroidery)
       type: miscgear
@@ -136,13 +136,13 @@ sohl:
       name: Red sash (symbol of priesthood)
       type: miscgear
       system: {shortcode: redsash, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - key: parchmentandwriting
       name: Parchment and writing supplies
       type: miscgear
       system: {shortcode: parchmentandwriting, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 5}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 5}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

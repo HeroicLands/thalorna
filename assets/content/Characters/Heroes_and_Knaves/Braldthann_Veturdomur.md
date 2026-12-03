@@ -107,13 +107,13 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: whmr, model: sohl-sohl-weapongear-whmr}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: wtunic, model: sohl-sohl-armorgear-wtunic}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
+    - {key: whmr, model: thalorna-sohl-weapongear-whmr}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: wtunic, model: thalorna-sohl-armorgear-wtunic}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
     - key: largewoodenchest
       name: Large wooden chest for tools and supplies
       type: miscgear
@@ -130,9 +130,9 @@ sohl:
       name: Waxed thread (spools)
       type: miscgear
       system: {shortcode: waxedthread, quantity: 3, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

@@ -96,12 +96,12 @@ sohl:
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - key: lute
       name: Lute (well-maintained traveler's instrument)
       type: miscgear
@@ -110,17 +110,17 @@ sohl:
       name: Traveling bedroll
       type: miscgear
       system: {shortcode: travelingbedroll, weight: 1, value: 100, durability: 3}
-    - {key: litebdrl, model: sohl-sohl-miscgear-litebdrl}
-    - {key: liteblkt, model: sohl-sohl-miscgear-liteblkt}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 3}}
+    - {key: litebdrl, model: thalorna-sohl-miscgear-litebdrl}
+    - {key: liteblkt, model: thalorna-sohl-miscgear-liteblkt}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 3}}
     - key: waxtablets
       name: Wax tablets for composing songs
       type: miscgear
       system: {shortcode: waxtablets, weight: 1, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

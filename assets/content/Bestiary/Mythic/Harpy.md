@@ -54,7 +54,7 @@ sohl:
     - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 21}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 21}}
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 44}}
     - name: Claw

@@ -110,12 +110,12 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-mysticalability-astr, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 64}}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {model: thalorna-sohl-mysticalability-astr, system: {masteryLevelBase: 64}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 64}}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: starcharts
       name: Star charts (personal collection, extensive)
       type: miscgear
@@ -140,10 +140,10 @@ sohl:
       name: Prophecy scrolls (copies of readings)
       type: miscgear
       system: {shortcode: prophecyscrolls, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

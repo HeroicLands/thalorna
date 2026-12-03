@@ -101,13 +101,13 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 15}}
-    - {key: lbw100, model: sohl-sohl-weapongear-lbw100}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: lttunic, model: sohl-sohl-armorgear-lttunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 40}}
+    - {key: lbw100, model: thalorna-sohl-weapongear-lbw100}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: lttunic, model: thalorna-sohl-armorgear-lttunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 40}}
     - key: leatherquiver
       name: Leather quiver (crafted, well-made)
       type: miscgear
@@ -120,10 +120,10 @@ sohl:
       name: Whetstone for blade maintenance
       type: miscgear
       system: {shortcode: whetstoneforblade, weight: 1.5, value: 100, durability: 3}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: torch, model: sohl-sohl-miscgear-torch}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
     body:
       structure:

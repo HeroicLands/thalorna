@@ -84,7 +84,7 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 8}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 56}}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-common, system: {masteryLevelBase: 15}}
   system:
     body:

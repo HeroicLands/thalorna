@@ -100,12 +100,12 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 42}}
-    - {key: pkaxe, model: sohl-sohl-weapongear-pkaxe}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhbrch, model: sohl-sohl-armorgear-rhbrch}
-    - {key: rhkboot, model: sohl-sohl-armorgear-rhkboot}
-    - {key: rhmntl, model: sohl-sohl-armorgear-rhmntl}
-    - {key: rhcap, model: sohl-sohl-armorgear-rhcap}
+    - {key: pkaxe, model: thalorna-sohl-weapongear-pkaxe}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhbrch, model: thalorna-sohl-armorgear-rhbrch}
+    - {key: rhkboot, model: thalorna-sohl-armorgear-rhkboot}
+    - {key: rhmntl, model: thalorna-sohl-armorgear-rhmntl}
+    - {key: rhcap, model: thalorna-sohl-armorgear-rhcap}
     - key: minerspickaxe
       name: Miner's pickaxe (spare)
       type: miscgear
@@ -122,10 +122,10 @@ sohl:
       name: Mining assessment tools (loupe, hardness tester)
       type: miscgear
       system: {shortcode: miningassessment, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns, system: {quantity: 2}}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 2}}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

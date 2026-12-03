@@ -112,14 +112,14 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 85}}
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 32}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rhtunic, model: sohl-sohl-armorgear-rhtunic}
-    - {key: rhlngvst, model: sohl-sohl-armorgear-rhlngvst}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: rhapr, model: sohl-sohl-armorgear-rhapr}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd, system: {quantity: 12}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rhtunic, model: thalorna-sohl-armorgear-rhtunic}
+    - {key: rhlngvst, model: thalorna-sohl-armorgear-rhlngvst}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: rhapr, model: thalorna-sohl-armorgear-rhapr}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd, system: {quantity: 12}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - key: potterstoolbag
       name: Potter's tool bag (chisels, modeling tools, wire cutters)
       type: miscgear
@@ -144,8 +144,8 @@ sohl:
       name: Ash samples from various kiln fires
       type: miscgear
       system: {shortcode: ashsamplesfrom, weight: 0.5, value: 100, durability: 3}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: quiver
       name: Quiver (leather)
       type: containergear

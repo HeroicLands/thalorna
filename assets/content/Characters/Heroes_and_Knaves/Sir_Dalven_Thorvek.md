@@ -112,18 +112,18 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: lnc, model: sohl-sohl-weapongear-lnc}
-    - {key: knsh, model: sohl-sohl-weapongear-knsh}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: plbreast, model: sohl-sohl-armorgear-plbreast}
-    - {key: plgrvs, model: sohl-sohl-armorgear-plgrvs}
-    - {key: plvamb, model: sohl-sohl-armorgear-plvamb}
-    - {key: plspld, model: sohl-sohl-armorgear-plspld}
-    - {key: plgthlm, model: sohl-sohl-armorgear-plgthlm}
-    - {key: plkncp, model: sohl-sohl-armorgear-plkncp}
-    - {key: plcou, model: sohl-sohl-armorgear-plcou}
-    - {key: plrebr, model: sohl-sohl-armorgear-plrebr}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: lnc, model: thalorna-sohl-weapongear-lnc}
+    - {key: knsh, model: thalorna-sohl-weapongear-knsh}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: plbreast, model: thalorna-sohl-armorgear-plbreast}
+    - {key: plgrvs, model: thalorna-sohl-armorgear-plgrvs}
+    - {key: plvamb, model: thalorna-sohl-armorgear-plvamb}
+    - {key: plspld, model: thalorna-sohl-armorgear-plspld}
+    - {key: plgthlm, model: thalorna-sohl-armorgear-plgthlm}
+    - {key: plkncp, model: thalorna-sohl-armorgear-plkncp}
+    - {key: plcou, model: thalorna-sohl-armorgear-plcou}
+    - {key: plrebr, model: thalorna-sohl-armorgear-plrebr}
     - key: knightsheraldic
       name: Knight's heraldic surcoat (quartered arms)
       type: miscgear
@@ -132,8 +132,8 @@ sohl:
       name: Silk cloak with knightly insignia
       type: miscgear
       system: {shortcode: silkcloak, weight: 1, value: 100, durability: 3}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 5}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 5}}
     - key: whetstoneforblade
       name: Whetstone for blade maintenance
       type: miscgear
@@ -142,8 +142,8 @@ sohl:
       name: Small holy icon (Brazemas)
       type: miscgear
       system: {shortcode: smallholyicon, weight: 1, value: 100, durability: 3}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

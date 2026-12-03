@@ -102,14 +102,14 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 52}}
-    - {key: haxe, model: sohl-sohl-weapongear-haxe}
-    - {key: stk, model: sohl-sohl-weapongear-stk}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wtrsr, model: sohl-sohl-armorgear-wtrsr}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: bvcloak, model: sohl-sohl-armorgear-bvcloak}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: haxe, model: thalorna-sohl-weapongear-haxe}
+    - {key: stk, model: thalorna-sohl-weapongear-stk}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wtrsr, model: thalorna-sohl-armorgear-wtrsr}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: bvcloak, model: thalorna-sohl-armorgear-bvcloak}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: woodenboxforscrolls
       name: Wooden box for scrolls
       type: miscgear
@@ -126,8 +126,8 @@ sohl:
       name: Lute or harp (musical instrument)
       type: miscgear
       system: {shortcode: luteorharp, weight: 2, value: 100, durability: 3}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

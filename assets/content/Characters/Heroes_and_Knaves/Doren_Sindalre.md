@@ -95,26 +95,26 @@ sohl:
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 30}}
-    - {key: baxe, model: sohl-sohl-weapongear-baxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: rndsh, model: sohl-sohl-weapongear-rndsh}
-    - {key: ctrsr, model: sohl-sohl-armorgear-ctrsr}
-    - {key: cswd, model: sohl-sohl-armorgear-cswd}
-    - {key: cstnc, model: sohl-sohl-armorgear-cstnc}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: sbyrn, model: sohl-sohl-armorgear-sbyrn}
-    - {key: pcap, model: sohl-sohl-armorgear-pcap}
-    - {key: pstnc, model: sohl-sohl-armorgear-pstnc}
-    - {key: plhhelm, model: sohl-sohl-armorgear-plhhelm}
-    - {key: bagleather15, model: sohl-sohl-containergear-bagleather15}
-    - {key: grindstone, model: sohl-sohl-miscgear-grindstone}
-    - {key: flaskmetal, model: sohl-sohl-containergear-flaskmetal}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: litebdrl, model: sohl-sohl-miscgear-litebdrl}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 30}}
+    - {key: baxe, model: thalorna-sohl-weapongear-baxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: rndsh, model: thalorna-sohl-weapongear-rndsh}
+    - {key: ctrsr, model: thalorna-sohl-armorgear-ctrsr}
+    - {key: cswd, model: thalorna-sohl-armorgear-cswd}
+    - {key: cstnc, model: thalorna-sohl-armorgear-cstnc}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: sbyrn, model: thalorna-sohl-armorgear-sbyrn}
+    - {key: pcap, model: thalorna-sohl-armorgear-pcap}
+    - {key: pstnc, model: thalorna-sohl-armorgear-pstnc}
+    - {key: plhhelm, model: thalorna-sohl-armorgear-plhhelm}
+    - {key: bagleather15, model: thalorna-sohl-containergear-bagleather15}
+    - {key: grindstone, model: thalorna-sohl-miscgear-grindstone}
+    - {key: flaskmetal, model: thalorna-sohl-containergear-flaskmetal}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: litebdrl, model: thalorna-sohl-miscgear-litebdrl}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

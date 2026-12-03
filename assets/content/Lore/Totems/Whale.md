@@ -28,8 +28,8 @@ Positive
 Negative
 : Can become overwhelmed by group dynamics and may struggle with solitary tasks.
 
-Minor Trait ([[sohl-none-doctrauma-snstv|Sensitive]])
+Minor Trait ([[thalorna-note-trauma-snstv|Sensitive]])
 : Deeply attuned to the emotions of those around them, easily moved by the moods of others and sometimes wounded by what others would shrug off.
 
-Major Disorder ([[sohl-none-doctrauma-avoidant|Avoidant]])
+Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
 : Exquisitely sensitive to the moods and judgments of others, withdrawing at the faintest hint of rejection into isolated melancholy.

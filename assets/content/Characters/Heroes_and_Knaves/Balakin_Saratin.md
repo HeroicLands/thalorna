@@ -86,19 +86,19 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 30}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: slng, model: sohl-sohl-weapongear-slng}
-    - {key: sston, model: sohl-sohl-projectilegear-sston}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: wclk, model: sohl-sohl-armorgear-wclk}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: slng, model: thalorna-sohl-weapongear-slng}
+    - {key: sston, model: thalorna-sohl-projectilegear-sston}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: wclk, model: thalorna-sohl-armorgear-wclk}
     - {key: bondtoken, model: miscgear-bondtoken}
-    - {key: flutewoode, model: sohl-sohl-miscgear-flutewoode}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: flutewoode, model: thalorna-sohl-miscgear-flutewoode}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

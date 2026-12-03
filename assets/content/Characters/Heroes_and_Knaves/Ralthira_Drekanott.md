@@ -97,10 +97,10 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 13}}
-    - {key: hsclk, model: sohl-sohl-armorgear-hsclk}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hsbrch, model: sohl-sohl-armorgear-hsbrch}
-    - {key: stshoes, model: sohl-sohl-armorgear-stshoes}
+    - {key: hsclk, model: thalorna-sohl-armorgear-hsclk}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hsbrch, model: thalorna-sohl-armorgear-hsbrch}
+    - {key: stshoes, model: thalorna-sohl-armorgear-stshoes}
     - key: wornlute
       name: Worn lute (well-maintained despite appearance)
       type: miscgear
@@ -121,9 +121,9 @@ sohl:
       name: Herbal throat remedies (for singing)
       type: miscgear
       system: {shortcode: herbalthroatremedies, quantity: 2, value: 1, weight: 1, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

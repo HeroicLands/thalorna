@@ -28,8 +28,8 @@ Positive
 Negative
 : Overly cautious, hoarding behaviors, and may struggle with trust.
 
-Minor Trait ([[sohl-none-doctrauma-cautious|Cautious]])
+Minor Trait ([[thalorna-note-trauma-cautious|Cautious]])
 : Careful with resources and always thinking ahead, setting things aside for a rainy day and reluctant to part with what they have gathered.
 
-Major Disorder ([[sohl-none-doctrauma-obsssv|Obsessive]])
+Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
 : Compulsively gathers and hoards possessions far beyond any practical need, unable to part with anything and growing anxious at the thought of loss.

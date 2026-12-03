@@ -96,11 +96,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 30}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr, system: {quantity: 2}}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltstunic, model: sohl-sohl-armorgear-ltstunic}
-    - {key: ltbrch, model: sohl-sohl-armorgear-ltbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr, system: {quantity: 2}}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltstunic, model: thalorna-sohl-armorgear-ltstunic}
+    - {key: ltbrch, model: thalorna-sohl-armorgear-ltbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: lockpicks
       name: Lockpicks and specialized tools
       type: miscgear
@@ -109,7 +109,7 @@ sohl:
       name: Poisons (assorted compounds)
       type: miscgear
       system: {shortcode: poisons, quantity: 4, value: 10, weight: 1, durability: 3}
-    - {key: grphook, model: sohl-sohl-miscgear-grphook}
+    - {key: grphook, model: thalorna-sohl-miscgear-grphook}
     - key: climbinggloves
       name: Climbing gloves (leather)
       type: miscgear
@@ -118,9 +118,9 @@ sohl:
       name: Garotte wire (concealed)
       type: miscgear
       system: {shortcode: garottewire, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

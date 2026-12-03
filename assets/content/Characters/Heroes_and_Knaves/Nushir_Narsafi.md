@@ -101,12 +101,12 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 12}}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: beeswaxandtallow
       name: Beeswax and tallow
       type: miscgear
@@ -127,8 +127,8 @@ sohl:
       name: Perfume oils (set of essences)
       type: miscgear
       system: {shortcode: perfumeoils, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: bglgcvs, model: sohl-sohl-containergear-bglgcvs}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
   system:
     body:
       structure:

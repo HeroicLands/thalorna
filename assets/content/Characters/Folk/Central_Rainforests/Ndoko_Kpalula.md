@@ -68,8 +68,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 56}}
     - {model: skill-ekpelulng, system: {masteryLevelBase: 76}}
-    - {key: redspear, model: sohl-sohl-weapongear-spr}
-    - {key: leopardcloak, model: sohl-sohl-armorgear-ltcloak}
+    - {key: redspear, model: thalorna-sohl-weapongear-spr}
+    - {key: leopardcloak, model: thalorna-sohl-armorgear-ltcloak}
   system:
     body:
       structure:

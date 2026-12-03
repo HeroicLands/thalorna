@@ -76,7 +76,7 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 65}}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 65}}
   system:
     body:
       structure:

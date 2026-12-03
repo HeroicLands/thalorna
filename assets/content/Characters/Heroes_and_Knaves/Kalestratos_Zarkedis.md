@@ -118,18 +118,18 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-mill, system: {masteryLevelBase: 13}}
-    - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 28}}
+    - {model: thalorna-sohl-mysticalability-tarot, system: {masteryLevelBase: 28}}
     - {key: eblt, model: mysticalability-eblt, system: {masteryLevelBase: 62}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 35}}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-ritual, system: {masteryLevelBase: 48}}
-    - {key: stf, model: sohl-sohl-weapongear-stf}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wcoat, model: sohl-sohl-armorgear-wcoat}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: ltbrcr, model: sohl-sohl-armorgear-ltbrcr}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 3}}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: stf, model: thalorna-sohl-weapongear-stf}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wcoat, model: thalorna-sohl-armorgear-wcoat}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: ltbrcr, model: thalorna-sohl-armorgear-ltbrcr}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 3}}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
     - key: pirethosfocus
       name: Pirethos focus (fire-opal set in bronze, worn at the throat)
       type: miscgear
@@ -150,9 +150,9 @@ sohl:
       name: Herbal cooking ingredients and spice kit
       type: miscgear
       system: {shortcode: herbalcooking, weight: 0.8, value: 100, durability: 3}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 30}}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 30}}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:
     body:
       structure:

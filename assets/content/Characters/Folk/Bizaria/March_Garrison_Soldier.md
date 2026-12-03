@@ -74,11 +74,11 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 10}}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
-    - {key: knsh, model: sohl-sohl-weapongear-knsh}
-    - {key: mhbk, model: sohl-sohl-armorgear-mhbk}
-    - {key: mleg, model: sohl-sohl-armorgear-mleg}
-    - {key: mcui, model: sohl-sohl-armorgear-mcui}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
+    - {key: knsh, model: thalorna-sohl-weapongear-knsh}
+    - {key: mhbk, model: thalorna-sohl-armorgear-mhbk}
+    - {key: mleg, model: thalorna-sohl-armorgear-mleg}
+    - {key: mcui, model: thalorna-sohl-armorgear-mcui}
   system:
     body:
       structure:

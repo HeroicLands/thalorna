@@ -50,7 +50,7 @@ sohl:
     - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 49}}
     - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 59}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 40}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 60}}
     - name: Talon

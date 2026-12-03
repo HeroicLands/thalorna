@@ -28,8 +28,8 @@ Positive
 Negative
 : Overly talkative, needs attention, and may not enjoy solitude.
 
-Minor Trait ([[sohl-none-doctrauma-dramatic|Dramatic]])
+Minor Trait ([[thalorna-note-trauma-dramatic|Dramatic]])
 : Open and animated in sharing their thoughts and feelings, naturally drawing the attention of those around them.
 
-Major Disorder ([[sohl-none-doctrauma-nrcssstc|Narcissistic]])
+Major Disorder ([[thalorna-note-trauma-nrcssstc|Narcissistic]])
 : Desperately performs for the approval of others, growing frantic and emotionally erratic when they feel overlooked or unappreciated.

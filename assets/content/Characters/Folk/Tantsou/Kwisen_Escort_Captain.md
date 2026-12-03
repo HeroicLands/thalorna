@@ -63,9 +63,9 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 22}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 44}}
-    - {key: plcui, model: sohl-sohl-armorgear-plcui}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: brdswd, model: sohl-sohl-weapongear-brdswd}
+    - {key: plcui, model: thalorna-sohl-armorgear-plcui}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: brdswd, model: thalorna-sohl-weapongear-brdswd}
   system:
     body:
       structure:

@@ -71,8 +71,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 84}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 66}}
-    - {key: crobe, model: sohl-sohl-armorgear-crobe}
-    - {key: necklacewood, model: sohl-sohl-miscgear-necklacewood}
+    - {key: crobe, model: thalorna-sohl-armorgear-crobe}
+    - {key: necklacewood, model: thalorna-sohl-miscgear-necklacewood}
   system:
     body:
       structure:

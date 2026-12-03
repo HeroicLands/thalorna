@@ -77,13 +77,13 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 55}}
-    - {key: lbw75, model: sohl-sohl-weapongear-lbw75}
-    - {key: arwstd, model: sohl-sohl-projectilegear-arwstd}
-    - {key: quiversmsh, model: sohl-sohl-containergear-quiversmsh}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: saddlewar, model: sohl-sohl-miscgear-saddlewar}
+    - {key: lbw75, model: thalorna-sohl-weapongear-lbw75}
+    - {key: arwstd, model: thalorna-sohl-projectilegear-arwstd}
+    - {key: quiversmsh, model: thalorna-sohl-containergear-quiversmsh}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: saddlewar, model: thalorna-sohl-miscgear-saddlewar}
   system:
     body:
       structure:

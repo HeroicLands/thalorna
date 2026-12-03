@@ -65,8 +65,8 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 28}}
     - {model: skill-jurthatlng, system: {masteryLevelBase: 70}}
-    - {key: hscoat, model: sohl-sohl-armorgear-hscoat}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
+    - {key: hscoat, model: thalorna-sohl-armorgear-hscoat}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
     - {key: credittally, model: miscgear-credittally}
   system:
     body:

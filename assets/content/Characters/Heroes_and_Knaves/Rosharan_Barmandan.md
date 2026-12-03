@@ -119,14 +119,14 @@ sohl:
     - {model: sohl-sohl-skill-masn, system: {masteryLevelBase: 14}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 56}}
-    - {key: haxe, model: sohl-sohl-weapongear-haxe}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wshirt, model: sohl-sohl-armorgear-wshirt}
-    - {key: wbrch, model: sohl-sohl-armorgear-wbrch}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: wcap, model: sohl-sohl-armorgear-wcap}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
+    - {key: haxe, model: thalorna-sohl-weapongear-haxe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wshirt, model: thalorna-sohl-armorgear-wshirt}
+    - {key: wbrch, model: thalorna-sohl-armorgear-wbrch}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: wcap, model: thalorna-sohl-armorgear-wcap}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
     - key: shipwrightstools
       name: Shipwright's tools (planes, saws, chisels, measuring)
       type: miscgear
@@ -155,10 +155,10 @@ sohl:
       name: Sealing wax and ink (for drafting)
       type: miscgear
       system: {shortcode: sealingwaxandink, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 25}}
-    - {key: bktlrg, model: sohl-sohl-containergear-bktlrg}
-    - {key: bpchlg, model: sohl-sohl-containergear-bpchlg}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 25}}
+    - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
+    - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:
     body:
       structure:

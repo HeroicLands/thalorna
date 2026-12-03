@@ -67,10 +67,10 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 18}}
     - {model: skill-tantsoulng, system: {masteryLevelBase: 80}}
     - {model: skill-tengchouscript, system: {masteryLevelBase: 36}}
-    - {key: lrobe, model: sohl-sohl-armorgear-lrobe}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
-    - {key: pursesilk, model: sohl-sohl-containergear-pursesilk}
-    - {key: ringgold, model: sohl-sohl-miscgear-ringgold}
+    - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
+    - {key: pursesilk, model: thalorna-sohl-containergear-pursesilk}
+    - {key: ringgold, model: thalorna-sohl-miscgear-ringgold}
   system:
     body:
       structure:

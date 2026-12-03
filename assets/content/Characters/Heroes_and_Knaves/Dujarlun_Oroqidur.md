@@ -97,11 +97,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-mysticalability-trnc, system: {masteryLevelBase: 60}}
-    - {key: hstunic, model: sohl-sohl-armorgear-hstunic}
-    - {key: hstrsr, model: sohl-sohl-armorgear-hstrsr}
-    - {key: ltsndls, model: sohl-sohl-armorgear-ltsndls}
-    - {key: hscap, model: sohl-sohl-armorgear-hscap}
+    - {model: thalorna-sohl-mysticalability-trnc, system: {masteryLevelBase: 60}}
+    - {key: hstunic, model: thalorna-sohl-armorgear-hstunic}
+    - {key: hstrsr, model: thalorna-sohl-armorgear-hstrsr}
+    - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
+    - {key: hscap, model: thalorna-sohl-armorgear-hscap}
     - key: herbalhealingkit
       name: Herbal healing kit
       type: miscgear
@@ -114,15 +114,15 @@ sohl:
       name: Divination materials (bones, shells, sand)
       type: miscgear
       system: {shortcode: divinationmaterials, weight: 1.5, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: frtns, model: sohl-sohl-miscgear-frtns}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin, system: {quantity: 2}}
-    - {key: torch, model: sohl-sohl-miscgear-torch, system: {quantity: 2}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: frtns, model: thalorna-sohl-miscgear-frtns}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin, system: {quantity: 2}}
+    - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
     - key: wovenprayercord
       name: Woven prayer cord
       type: miscgear
       system: {shortcode: wovenprayercord, weight: 1.5, value: 100, durability: 3}
-    - {key: bgsmcvs, model: sohl-sohl-containergear-bgsmcvs}
+    - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:
     body:
       structure:

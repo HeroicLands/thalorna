@@ -95,11 +95,11 @@ sohl:
     - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-musc, system: {masteryLevelBase: 15}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: ltapn, model: sohl-sohl-armorgear-ltapn}
-    - {key: lshirt, model: sohl-sohl-armorgear-lshirt}
-    - {key: sgtrsr, model: sohl-sohl-armorgear-sgtrsr}
-    - {key: ltshoe, model: sohl-sohl-armorgear-ltshoe}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: ltapn, model: thalorna-sohl-armorgear-ltapn}
+    - {key: lshirt, model: thalorna-sohl-armorgear-lshirt}
+    - {key: sgtrsr, model: thalorna-sohl-armorgear-sgtrsr}
+    - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - key: leathersatchel
       name: Leather satchel with herbal samples
       type: miscgear
@@ -121,9 +121,9 @@ sohl:
       name: Herbal manuscripts
       type: miscgear
       system: {shortcode: herbalmanuscripts, weight: 1, value: 100, durability: 3}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 2}}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:
       structure:

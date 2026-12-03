@@ -102,39 +102,39 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-mnrl, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-mysticalability-sprt, system: {masteryLevelBase: 42}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: pvest, model: sohl-sohl-armorgear-pvest}
-    - {key: cstnc, model: sohl-sohl-armorgear-cstnc}
-    - {key: cleg, model: sohl-sohl-armorgear-cleg}
+    - {model: thalorna-sohl-mysticalability-alch, system: {masteryLevelBase: 80}}
+    - {model: thalorna-sohl-mysticalability-sprt, system: {masteryLevelBase: 42}}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: pvest, model: thalorna-sohl-armorgear-pvest}
+    - {key: cstnc, model: thalorna-sohl-armorgear-cstnc}
+    - {key: cleg, model: thalorna-sohl-armorgear-cleg}
     - key: wskirt
-      model: sohl-sohl-armorgear-wskirt
+      model: thalorna-sohl-armorgear-wskirt
       name: Worsted split skirt
       system: {shortcode: wsplskirt}
-    - {key: ccap, model: sohl-sohl-armorgear-ccap}
-    - {key: whclk, model: sohl-sohl-armorgear-whclk}
-    - {key: ltkboot, model: sohl-sohl-armorgear-ltkboot}
-    - {key: bagleather15, model: sohl-sohl-containergear-bagleather15}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
-    - {key: surgkit, model: sohl-sohl-miscgear-surgkit}
-    - {key: sewkit, model: sohl-sohl-miscgear-sewkit}
-    - {key: booktrvl, model: sohl-sohl-miscgear-booktrvl}
-    - {key: bookbase, model: sohl-sohl-miscgear-bookbase}
-    - {key: herbkit, model: sohl-sohl-miscgear-herbkit}
-    - {key: backpk, model: sohl-sohl-containergear-backpk}
-    - {key: stdrtns, model: sohl-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: litebdrl, model: sohl-sohl-miscgear-litebdrl}
-    - {key: medsupil, model: sohl-sohl-miscgear-medsupil, system: {quantity: 32}}
+    - {key: ccap, model: thalorna-sohl-armorgear-ccap}
+    - {key: whclk, model: thalorna-sohl-armorgear-whclk}
+    - {key: ltkboot, model: thalorna-sohl-armorgear-ltkboot}
+    - {key: bagleather15, model: thalorna-sohl-containergear-bagleather15}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
+    - {key: surgkit, model: thalorna-sohl-miscgear-surgkit}
+    - {key: sewkit, model: thalorna-sohl-miscgear-sewkit}
+    - {key: booktrvl, model: thalorna-sohl-miscgear-booktrvl}
+    - {key: bookbase, model: thalorna-sohl-miscgear-bookbase}
+    - {key: herbkit, model: thalorna-sohl-miscgear-herbkit}
+    - {key: backpk, model: thalorna-sohl-containergear-backpk}
+    - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
+    - {key: litebdrl, model: thalorna-sohl-miscgear-litebdrl}
+    - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 32}}
     - {key: elxheal, model: concoctiongear-elxheal}
-    - {key: wtrskin, model: sohl-sohl-containergear-wtrskin}
-    - {key: candlestal, model: sohl-sohl-miscgear-candlestal, system: {quantity: 12}}
-    - {key: parchment, model: sohl-sohl-miscgear-parchment}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: kni, model: sohl-sohl-weapongear-kni}
-    - {key: waxsealing, model: sohl-sohl-miscgear-waxsealing}
-    - {key: sealsignat, model: sohl-sohl-miscgear-sealsignat}
+    - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
+    - {key: candlestal, model: thalorna-sohl-miscgear-candlestal, system: {quantity: 12}}
+    - {key: parchment, model: thalorna-sohl-miscgear-parchment}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: kni, model: thalorna-sohl-weapongear-kni}
+    - {key: waxsealing, model: thalorna-sohl-miscgear-waxsealing}
+    - {key: sealsignat, model: thalorna-sohl-miscgear-sealsignat}
   system:
     body:
       structure:

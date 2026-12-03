@@ -81,16 +81,16 @@ sohl:
     - {model: sohl-sohl-skill-chrm, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-cmd, system: {masteryLevelBase: 8}}
     - {model: sohl-sohl-skill-thtcs, system: {masteryLevelBase: 30}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr, name: Dagger 1, system: {shortcode: Dgr1}}
-    - {key: dgr-2, model: sohl-sohl-weapongear-dgr, name: Dagger 2, system: {shortcode: Dgr2}}
-    - {key: shrtswd, model: sohl-sohl-weapongear-shrtswd}
-    - {key: ltvest, model: sohl-sohl-armorgear-ltvest}
-    - {key: ltbrcr, model: sohl-sohl-armorgear-ltbrcr}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: ltcap, model: sohl-sohl-armorgear-ltcap}
-    - {key: bpchmd, model: sohl-sohl-containergear-bpchmd, system: {quantity: 2}}
-    - {key: pence, model: sohl-sohl-miscgear-pence, system: {quantity: 22}}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr, name: Dagger 1, system: {shortcode: Dgr1}}
+    - {key: dgr-2, model: thalorna-sohl-weapongear-dgr, name: Dagger 2, system: {shortcode: Dgr2}}
+    - {key: shrtswd, model: thalorna-sohl-weapongear-shrtswd}
+    - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
+    - {key: ltbrcr, model: thalorna-sohl-armorgear-ltbrcr}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: ltcap, model: thalorna-sohl-armorgear-ltcap}
+    - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd, system: {quantity: 2}}
+    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 22}}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
   system:
     body:
       structure:

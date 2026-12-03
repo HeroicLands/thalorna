@@ -83,18 +83,18 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 15}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 75}}
-    - {key: dgr, model: sohl-sohl-weapongear-dgr}
-    - {key: wdress, model: sohl-sohl-armorgear-wdress}
-    - {key: wmntl, model: sohl-sohl-armorgear-wmntl}
-    - {key: ltcboot, model: sohl-sohl-armorgear-ltcboot}
-    - {key: ltglove, model: sohl-sohl-armorgear-ltglove}
-    - {key: bookbase, model: sohl-sohl-miscgear-bookbase}
-    - {key: waxtablet, model: sohl-sohl-miscgear-waxtablet}
-    - {key: inkblk, model: sohl-sohl-miscgear-inkblk}
-    - {key: penquill, model: sohl-sohl-miscgear-penquill}
-    - {key: candlestal, model: sohl-sohl-miscgear-candlestal}
-    - {key: satchltmd, model: sohl-sohl-containergear-satchltmd}
-    - {key: tndrbx, model: sohl-sohl-miscgear-tndrbx}
+    - {key: dgr, model: thalorna-sohl-weapongear-dgr}
+    - {key: wdress, model: thalorna-sohl-armorgear-wdress}
+    - {key: wmntl, model: thalorna-sohl-armorgear-wmntl}
+    - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
+    - {key: ltglove, model: thalorna-sohl-armorgear-ltglove}
+    - {key: bookbase, model: thalorna-sohl-miscgear-bookbase}
+    - {key: waxtablet, model: thalorna-sohl-miscgear-waxtablet}
+    - {key: inkblk, model: thalorna-sohl-miscgear-inkblk}
+    - {key: penquill, model: thalorna-sohl-miscgear-penquill}
+    - {key: candlestal, model: thalorna-sohl-miscgear-candlestal}
+    - {key: satchltmd, model: thalorna-sohl-containergear-satchltmd}
+    - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
   system:
     body:
       structure:
