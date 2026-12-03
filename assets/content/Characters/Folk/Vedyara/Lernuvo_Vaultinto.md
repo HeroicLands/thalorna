@@ -93,6 +93,6 @@ None. Some hearths of the hollow want him to answer for speaking.
 2. **The renunciant's refusal.** The returned renunciant has refused to lead the crowd into the hollow, and some of them have begun to press him. Lernuvo wants him kept safe at the hostel.
 3. **Tracks in the hostel yard.** The doorkeeper has found the prints of long bare feet in the soft ground at the edge of the hostel yard, and asks a party to watch the yard by night.
 
-:::secret {title="The second time"}
+### The second time
+
 Lernuvo has gone down to the edge of the hostel yard by night and spoken to the renunciant a second time, asking him not to lead anyone in. The renunciant promised. The tracks at the edge of the yard are Lernuvo's, and if the hearths learn of the second speaking, the argument over the first is over, and not in his favor.
-:::

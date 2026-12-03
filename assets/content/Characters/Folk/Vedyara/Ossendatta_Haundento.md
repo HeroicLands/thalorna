@@ -95,6 +95,6 @@ None she would name. [[being-seltavommttnt|Seltavo Ommottinto]] opposes her on t
 2. **The kin at the hostel.** The kin of the lost gatherers mean to go up the stream themselves at the next new moon. Ossendatta wants them stopped before they reach the hollow where their kinsmen died.
 3. **The lamp at the margin.** A gatherer's child has carried home from the margin a small lamp that gives light without flame. Ossendatta wants it back on the ridge before the child's people take it down the river to sell.
 
-:::secret {title="The kin at the hostel"}
+### The kin at the hostel
+
 Ossendatta has gone down to the margin by night and stood at the edge of the hostel's clearing, listening to the kin of the lost band mourn five people when two of them are alive among the Hvarn. She has come to think Hìrretti is right, that the gatherers must be told something they cannot mistake, and she has not said so to the hearths. If she says it, the hearths agree, and Tilvaisto speaks to humans for the first time in her life.
-:::

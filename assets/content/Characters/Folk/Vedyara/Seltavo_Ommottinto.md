@@ -94,6 +94,6 @@ None he would name. [[being-ossendattahndn|Ossendatta Haundento]] and [[being-ei
 2. **The stream below the ridge.** Seltavo wants to know how many gatherers the keeper means to license next season, and whether any of them follow the stream.
 3. **A vine at the ridge's foot.** A licensed gatherer has found a glowvine in a hollow at the foot of the ridge, closer to the margin than any glowvine the gatherers remember. Seltavo wants to know whether it crept there along the roots over many seasons without the wardens seeing it, or was carried down from the deep hollow by something that brushed it.
 
-:::secret {title="The fuel in the hollow"}
+### The fuel in the hollow
+
 Seltavo has already carried dry wood into the rim of the deep hollow and laid it where the wind comes up the stream. He has not lit it, because the hearths have not agreed. If another band is licensed past the old line before they agree, he lights it, and stands before the hearths afterward to answer for the fire on the ridge.
-:::

@@ -90,6 +90,6 @@ None.
 2. **The pilgrim who is no pilgrim.** One of the forty at the hostel carries a surveyor's staff wrapped in his bedroll and walks the stream's bank at dusk, sighting along it toward the east. The doorkeeper asks a party to learn who sent him and what he is measuring.
 3. **The lost sitter.** A renunciant who sat at the stone for three years has not come down, and his brother at the hostel wants him found.
 
-:::secret {title="The surveyor and the lost sitter"}
+### The surveyor and the lost sitter
+
 The man with the surveyor's staff is the hired man of the ordained keeper of the last estate on the upper river, who claims unendowed ground up to the ridge the gatherers call [[place-standlights|the Standing Lights]] and wants the forest above his line walked and marked. He has come up with the pilgrims so that nobody asks why he is there, because the keeper wants to know whether any stream of the forest's western side climbs east toward the ridge, and so runs through ground he can claim. Huvettavo has watched him walk the stream's bank at dusk, sighting along his staff toward the east and writing down what he sees. By night Huvettavo also searches the lower hollow for the renunciant lost on the night Ellinela sang the hollow shut, at her asking, and he has told neither Lernuvo nor the hearths.
-:::

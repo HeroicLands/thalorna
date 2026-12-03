@@ -90,6 +90,6 @@ None.
 2. **Fever in the yard.** The crowd at the hostel is sleeping out in the rains' first weeks, and fever has begun among them. The doorkeeper has no physician and no stores to spare.
 3. **Two at the stone.** Two sitters at the stone have fallen sick this season, and one of them has a brother in the crowd at the hostel who wants him carried down.
 
-:::secret {title="What the leaves cannot do"}
+### What the leaves cannot do
+
 Nelpela left leaves for the renunciant now at the hostel for three nights before she judged he would die without more than leaves, and it was she who told Lernuvo Vaultinto so. She holds that Lernuvo spoke for her as much as for himself, and if the hearths ask Lernuvo to answer for speaking she means to stand beside him and say so. The two sitters at the stone now are as sick as he was.
-:::

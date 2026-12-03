@@ -95,6 +95,6 @@ The glowvines of the hollows.
 2. **The smell in the hollow.** Hìrretti wants anyone who goes up the stream told to turn back where the air smells of overripe fruit, and has no way to tell them.
 3. **Two strangers among the Hvarn.** A Hvarn hearth under the Eastern Reach is nursing two lowland gatherers it found at the edge of its grazing, who speak no Hvarn and cannot say how they got there. The hearth wants them taken home.
 
-:::secret {title="The arrow and the two at Nurvharn"}
+### The arrow and the two at Nurvharn
+
 The arrow in the lac-tree is Hìrretti's, set where the stream leaves the margin as a warning the hearths have not agreed to give. He has thought of walking to the Hvarn grazing to see the two gatherers home himself, and the hearths would count it a breach of the ridge's silence as plain as speaking. The two survivors are sheltered at a hearth of [[place-nurvhrn|Nurvharn]]'s summer grazing.
-:::

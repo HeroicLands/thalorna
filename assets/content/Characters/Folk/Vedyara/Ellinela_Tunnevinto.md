@@ -89,6 +89,6 @@ None she would name. [[being-rissettilssnt|Rìssetti Loussinto]] opposes her on 
 2. **The stream that divides.** A pilgrim who tried the stream alone came back saying it divided twice where there is only one stream, and both ways brought him down. His companions want a guide who can keep to it.
 3. **The song for the turning year.** A returned renunciant hums a tune he says he heard every year at the same season in the hollow, and a singer of the road has taken it up. Ellinela wants it out of human mouths.
 
-:::secret {title="The night the hollow closed"}
+### The night the hollow closed
+
 Ellinela has already sung the hollow shut once, for a single night, to show the hearths it can be done. A renunciant who had sat at the stone for three years woke that night to find no path down and no stone, wandered, and has not been found since. The hearths do not know, and Huvettavo Tìrkente is searching the lower hollow for him at her asking.
-:::

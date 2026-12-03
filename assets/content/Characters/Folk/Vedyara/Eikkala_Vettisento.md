@@ -89,6 +89,6 @@ None she would name. [[being-seltavommttnt|Seltavo Ommottinto]] wants a fire set
 2. **Sap that will not set.** The lac and resin taken past the old line this season does not harden as lac should. The buyers downriver want to know why before they pay.
 3. **A sapling carried off.** A licensed band dug a sapling from the margin to plant at the keeper's house. Eikkala wants it back in its own ground before it dies.
 
-:::secret {title="The roots of the deep hollow"}
+### The roots of the deep hollow
+
 The deep hollow lies over the roots of the oldest trees of the crest, and the glowvines there are rooted among them. Eikkala holds that a fire big enough to clear the hollow burns down into those roots and kills the trees that hold four of the enclave's hearths. She has told Ossendatta and nobody else, because telling the hearths ends the argument and she would rather Seltavo were persuaded than outvoted.
-:::

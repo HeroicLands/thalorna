@@ -95,6 +95,6 @@ None he would name. [[being-ellinelatnnvn|Ellinela Tunnevinto]] opposes him on t
 2. **Fruit out of season.** The returned renunciant has shown the hostel a fruit he says he found on the stone, of a kind that does not grow in the forest. Its doorkeeper wants to know what it is.
 3. **The doorkeeper's letter.** The doorkeeper of the hostel has written down the river asking leave to send the crowd on, and the answer has not come. He asks a party to carry a second letter to the temple that keeps the hostel.
 
-:::secret {title="The renunciant at the stream's foot"}
+### The renunciant at the stream's foot
+
 Rìssetti set the fruit on the stone for the renunciant at the hostel through all twelve of his years, and counts him the longest guest the hollow has kept in Rìssetti's own lifetime. He has not decided what the hearths owe Lernuvo Vaultinto for speaking to him, and privately he agrees with Nelpela that the speaking kept guest-right better than the silence would have. He has said so to nobody, because the Helsainno says aloud what the hearths agree, not what he thinks.
-:::

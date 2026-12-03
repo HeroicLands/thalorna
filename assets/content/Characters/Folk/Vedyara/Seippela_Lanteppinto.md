@@ -91,6 +91,6 @@ None.
 2. **The blue thread.** A gatherer found a thread of blue dye caught on a thorn beside a path that was not there the next morning, and keeps it as a charm. A party that asks about the ridge at the margin is shown it.
 3. **The keeper's guide.** The keeper of the last estate has hired a guide from the lowlands who claims he cannot be turned in any forest. He means to lead the next licensed band up to the ridge.
 
-:::secret {title="The full season"}
+### The full season
+
 Seippela let the first licensed band gather its lac for seven days before she turned it, so that it would go home with a full season and no cause to come back. The keeper of the last estate took the full season as proof that the ground past the old line is rich, and licensed more bands. Seippela knows her kindness is the reason the gatherers keep coming, and she has told nobody.
-:::
