@@ -8,7 +8,13 @@ data: {kind: miscgear, icon: swapbag, templatePriority: 0, packFolder: expeditio
 sohl:
   craft: {skill: hide, secondary: []}
   kbcat: expedition
-  system: {weightBase: 4.75, valueBase: 18, qualityBase: 0, durabilityBase: 8}
+  system:
+    weightBase: 4.75
+    valueBase: 18
+    qualityBase: 0
+    durabilityBase: 8
+    craftCost: 10
+    craftTime: 20
 ---
 
 A tubular leather case reinforced with ash staves and sewn seams, fitted with a shoulder strap or attachment rings. Bow cases are crafted by leatherworkers to protect a finished bow from weather, splinters, and damage during travel or storage. Archers and hunters carry their bows in these to keep them secure across weeks of hard riding, and to prevent the bowstave from warping in rain or dry air.

@@ -8,6 +8,8 @@ data: {kind: container, icon: swapbag, templatePriority: 0, packFolder: containe
 sohl:
   craft: {skill: txtl, secondary: []}
   system:
+    craftCost: 10
+    craftTime: 2
     weightBase: 0.6
     valueBase: 0.75
     qualityBase: 0

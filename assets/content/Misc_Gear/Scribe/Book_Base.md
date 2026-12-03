@@ -8,7 +8,13 @@ data: {kind: miscgear, icon: swapbag, templatePriority: 0, packFolder: scribe}
 sohl:
   craft: {skill: hide, secondary: []}
   kbcat: scribe
-  system: {weightBase: 1, valueBase: 10, qualityBase: 0, durabilityBase: 5}
+  system:
+    weightBase: 1
+    valueBase: 10
+    qualityBase: 0
+    durabilityBase: 5
+    craftCost: 5
+    craftTime: 40
 ---
 
 An unbound gathering of quires—stacked and sewn signatures—ready for the scribe's work. Oak boards form the covers, tooled in leather and clasped with bronze. This base awaits text, needing pages parchment, vellum, or paper added at the binder's stage. Monks and magistrates commission such blanks as vessels for record and deed.

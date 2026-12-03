@@ -11,6 +11,8 @@ sohl:
   armorType: Cloak
   detailMaterial: Padded
   system:
+    craftCost: 99
+    craftTime: 20
     weightBase: 2.8
     valueBase: 70
     durabilityBase: 10

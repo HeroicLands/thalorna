@@ -10,6 +10,8 @@ sohl:
   kbcat: whip
   weaponType: Flail
   system:
+    craftCost: 4
+    craftTime: 25
     weightBase: 2
     valueBase: 12
     durabilityBase: 9

@@ -7,7 +7,14 @@ tags: []
 data: {kind: container, icon: swapbag, templatePriority: 0, packFolder: containers}
 sohl:
   craft: {skill: hide, secondary: []}
-  system: {weightBase: 3, valueBase: 8, qualityBase: 0, durabilityBase: 8, maxCapacityBase: 1.5}
+  system:
+    weightBase: 3
+    valueBase: 8
+    qualityBase: 0
+    durabilityBase: 8
+    maxCapacityBase: 1.5
+    craftCost: 4
+    craftTime: 10
 ---
 
 A smaller leather and wooden quiver that can be worn slung across the shoulder or secured to the hip belt, offering quick access to arrows without the bulk of a full-sized tube. Practical for hunters and scouts who prioritize mobility and stealth over carrying large arrow supplies, it holds enough shafts for light skirmishing or a morning's hunt.

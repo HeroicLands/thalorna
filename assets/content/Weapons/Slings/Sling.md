@@ -10,6 +10,8 @@ sohl:
   kbcat: sling
   weaponType: Sling
   system:
+    craftCost: 0.5
+    craftTime: 5
     weightBase: 0.1
     valueBase: 6
     durabilityBase: 9

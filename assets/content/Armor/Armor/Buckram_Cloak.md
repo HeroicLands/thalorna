@@ -11,6 +11,8 @@ sohl:
   armorType: Cloak
   detailMaterial: Buckram
   system:
+    craftCost: 53
+    craftTime: 13
     weightBase: 1.7
     valueBase: 35
     durabilityBase: 10
