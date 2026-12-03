@@ -392,15 +392,20 @@ tooling change does not.
 
 A pull request whose title starts with `WIP:`, in any letter case, runs the
 light checks: formatting, markdown, localization, changesets and attribution.
-One readiness job reads the title, and four jobs follow its answer: the
-reference-people, outline and coverage guards and the utility tests
-(`guards`), the font lexicon guards (`fonts`), the content pack compile
-(`build`) and the aggregate content, prose and registry check (`lint`). The first three are skipped. The aggregate runs a
-short guard and fails, so the required check blocks the merge. Remove the prefix
+One readiness job reads the title and decides which long checks run. A pull
+request runs the fast jobs: readiness, formatting, markdown and localization.
+The long jobs are the reference-people, outline and coverage guards and the
+utility tests (`guards`), the content pack compile (`build`), and the font
+lexicon guards (`fonts`). A push to `main`, the nightly run and a manual run of
+the Lint workflow run all three. A pull request runs `fonts` only when it
+changes a font guard, an encoding or language note, the fonts package pin or
+the language configuration, so content validation reaches a pull request's
+notes after the merge. The aggregate content, prose and registry check (`lint`)
+treats a long job skipped because it was not required as passed, and on a push
+to `main`, a nightly run or a manual run requires all three to succeed. On a `WIP:` pull request the long jobs are skipped and the
+aggregate runs a short guard and fails, so the required check blocks the merge. Remove the prefix
 with `earl pr ready`; it starts fresh required checks before scheduling a merge.
-Changing the title by hand does not start those checks. Pushes to `main` and
-manual runs of the Lint workflow run every job, because the readiness job
-reports ready without a pull request title. Release tags run the site
+Changing the title by hand does not start those checks. Release tags run the site
 publication workflow and no Lint jobs. The preview controller runs separately
 for pull request lifecycle events; eligible labeled same-repository requests
 run preview build and publication jobs, and closure runs cleanup. After a PR is

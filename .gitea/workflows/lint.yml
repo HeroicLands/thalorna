@@ -1,8 +1,12 @@
 # Formatting, prose, and registry guards run beside the shared content run.
 # The build job fetches pinned dependencies, prepares the content index,
 # calendars and assets, then checks frontmatter and links and compiles packs
-# in one content session. Both required checks include content failures.
+# in one content session. On a push to main, the nightly run and a manual run,
+# the aggregate check includes content failures; a pull request skips the compile.
 #
+# A pull request runs the fast jobs, and the font guards when a file they read
+# changes. A push to main, the nightly run and a manual run also run the compile,
+# the utility tests and the font guards.
 # A pull request checks formatting on its changed files only.
 # Each job restores node_modules by Node version and package-lock.json hash;
 # npm ci runs on cache misses. build/ is gitignored, so content builds start cold.
@@ -15,6 +19,9 @@ on:
     # Post-merge signal too: nothing else checks `main` between releases.
     push:
         branches: [main]
+    # Nightly at 09:00 UTC, the whole-corpus run on main, beside the run on each push.
+    schedule:
+        - cron: "0 9 * * *"
     workflow_dispatch:
 
 permissions:
@@ -22,21 +29,26 @@ permissions:
 
 concurrency:
     # A newer push to a ref supersedes the older run; only the newest main commit needs a result.
+    # A nightly or manual run waits behind an earlier one of its kind and is never cancelled.
     group: ${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
-    cancel-in-progress: true
+    cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 env:
     # https://github.com/HeroicLands/fonts/commit/e6bdd6b7a406e3f8bd0547b3fbf9f4fdb014303e
     FONTS_REVISION: e6bdd6b7a406e3f8bd0547b3fbf9f4fdb014303e
 
 jobs:
-    # One decision on the pull request title for every long check. The heavy
-    # jobs and the aggregate read this job's output.
+    # One decision on the pull request title and on which long checks run. The
+    # long jobs and the aggregate read this job's outputs.
     gate:
         name: Pull request readiness
         runs-on: light
         outputs:
             ready: ${{ steps.ready.outputs.ready }}
+            # true on a push to main, a nightly run and a manual run, which run every long check.
+            full: ${{ steps.scope.outputs.full }}
+            # true when the font lexicon guards run: a full run, or a change to a file they read.
+            fonts: ${{ steps.scope.outputs.fonts }}
         steps:
             - name: Decide whether the pull request is ready
               id: ready
@@ -47,6 +59,67 @@ jobs:
                       [Ww][Ii][Pp]:*) echo "ready=false" >> "$GITHUB_OUTPUT" ;;
                       *) echo "ready=true" >> "$GITHUB_OUTPUT" ;;
                   esac
+
+            - name: Checkout code
+              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+              with:
+                  # The changed-file lists need the merge base and the pushed range.
+                  fetch-depth: 0
+
+            # A pull request runs the fast jobs; a full run (a push to main,
+            # nightly or manual) also runs the compile, the utility tests and the
+            # font guards, which a pull request runs when a file they read changes.
+            - name: Decide which long checks run
+              id: scope
+              env:
+                  EVENT: ${{ github.event_name }}
+                  BASE_REF: ${{ github.base_ref }}
+              run: |
+                  full=false
+                  case "$EVENT" in
+                      push | schedule | workflow_dispatch) full=true ;;
+                  esac
+                  fonts=$full
+                  if [ "$full" = false ]; then
+                      base=$(git merge-base "origin/$BASE_REF" HEAD 2> /dev/null) || base=
+                      head=HEAD
+                      if [ -n "$base" ] && git diff --name-status -z -M "$base" "$head" > "$RUNNER_TEMP/changed.list" 2> /dev/null; then
+                          # A note counts when its base or its head version is a language note or
+                          # an encoding document, so a deleted, renamed or retyped note counts.
+                          tokens=()
+                          while IFS= read -r -d '' token; do tokens+=("$token"); done < "$RUNNER_TEMP/changed.list"
+                          i=0
+                          while [ "$i" -lt "${#tokens[@]}" ] && [ "$fonts" = false ]; do
+                              case "${tokens[$i]}" in
+                                  R* | C*) paths=("${tokens[$((i + 1))]}" "${tokens[$((i + 2))]}"); i=$((i + 3)) ;;
+                                  *) paths=("${tokens[$((i + 1))]}"); i=$((i + 2)) ;;
+                              esac
+                              for file in "${paths[@]}"; do
+                                  # Font, lexicon and encoding inputs of the font guards: the guards and
+                                  # their helpers, the font package pin, the revision in this workflow,
+                                  # the language configuration, and every language or encoding note.
+                                  if printf '%s\n' "$file" | grep -qE '^(utils/(font-[^/]*|encoding-[^/]*|aelwythi-encoding\.mjs|aelwythi-note\.mjs|note-index\.mjs)|package\.json|package-lock\.json|package-build\.config\.yaml|\.gitea/workflows/lint\.yml)$'; then
+                                      fonts=true
+                                  else
+                                      case "$file" in
+                                          assets/content/*.md)
+                                              for rev in "$base" "$head"; do
+                                                  if git show "$rev:$file" 2> /dev/null | grep -qE '^subType: *"?language"?[[:space:]]*$|^[[:space:]]+mappings:'; then
+                                                      fonts=true
+                                                  fi
+                                              done
+                                              ;;
+                                      esac
+                                  fi
+                              done
+                          done
+                      else
+                          # A base git cannot resolve.
+                          fonts=true
+                      fi
+                  fi
+                  echo "full=$full" >> "$GITHUB_OUTPUT"
+                  echo "fonts=$fonts" >> "$GITHUB_OUTPUT"
 
     format:
         name: Formatting, markdown and localization
@@ -125,7 +198,7 @@ jobs:
     guards:
         name: Reference people and utility tests
         needs: gate
-        if: ${{ needs.gate.outputs.ready == 'true' }}
+        if: ${{ needs.gate.outputs.ready == 'true' && needs.gate.outputs.full == 'true' }}
         runs-on: lint
 
         steps:
@@ -203,7 +276,7 @@ jobs:
     fonts:
         name: Font lexicon guards
         needs: gate
-        if: ${{ needs.gate.outputs.ready == 'true' }}
+        if: ${{ needs.gate.outputs.ready == 'true' && needs.gate.outputs.fonts == 'true' }}
         runs-on: lint
 
         steps:
@@ -303,23 +376,37 @@ jobs:
               env:
                   READY: ${{ needs.gate.outputs.ready }}
               run: |
-                  if [ "$READY" = false ]; then
+                  if [ "$READY" != true ]; then
                       echo "WIP pull request: the long checks have not run. Remove WIP with earl pr ready." >&2
                       exit 1
                   fi
+            # A job skipped because the run did not need it passes; a failed or
+            # cancelled job fails. A full run needs the compile, the utility
+            # tests and the font guards to have succeeded.
             - name: Every check passed
               if: ${{ steps.ready.outcome == 'success' && success() }}
+              env:
+                  FULL: ${{ needs.gate.outputs.full }}
+                  GATE: ${{ needs.gate.result }}
+                  FORMAT: ${{ needs.format.result }}
+                  GUARDS: ${{ needs.guards.result }}
+                  FONTS: ${{ needs.fonts.result }}
+                  BUILD: ${{ needs.build.result }}
               run: |
-                  results='${{ join(needs.*.result, ' ') }}'
-                  echo "check results: $results"
-                  for r in $results; do
-                      [ "$r" = success ] || { echo "a check did not pass"; exit 1; }
+                  echo "check results: gate=$GATE format=$FORMAT guards=$GUARDS fonts=$FONTS build=$BUILD"
+                  [ "$GATE" = success ] && [ "$FORMAT" = success ] || { echo "a check did not pass"; exit 1; }
+                  for r in "$GUARDS" "$FONTS" "$BUILD"; do
+                      case "$r" in
+                          success) ;;
+                          skipped) [ "$FULL" != true ] || { echo "a full run needs every long check"; exit 1; } ;;
+                          *) echo "a check did not pass"; exit 1 ;;
+                      esac
                   done
 
     build:
         name: Content pack compile
         needs: gate
-        if: ${{ needs.gate.outputs.ready == 'true' }}
+        if: ${{ needs.gate.outputs.ready == 'true' && needs.gate.outputs.full == 'true' }}
         runs-on: build
 
         steps:

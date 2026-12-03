@@ -19,21 +19,157 @@ test("required statuses aggregate every independent check", () => {
     assert.deepEqual(workflow.jobs.lint.needs, ["gate", "format", "guards", "fonts", "build"]);
     assert.equal(workflow.jobs.lint.if, "${{ !cancelled() }}");
     const run = step("lint", "Every check passed").run;
-    for (const results of [
-        "success success success success success",
-        "success success success failure success",
-        "success success skipped success success",
-    ]) {
-        const checked = spawnSync("bash", [
-            "-e",
-            "-c",
-            run.replace("${{ join(needs.*.result, ' ') }}", results),
-        ]);
-        assert.equal(
-            checked.status,
-            results.split(" ").every((value) => value === "success") ? 0 : 1,
-        );
-    }
+    const aggregate = (full, gate, format, guards, fonts, build) =>
+        spawnSync("bash", ["-e", "-c", run], {
+            env: {
+                ...process.env,
+                FULL: full,
+                GATE: gate,
+                FORMAT: format,
+                GUARDS: guards,
+                FONTS: fonts,
+                BUILD: build,
+            },
+        }).status;
+    // A pull request treats a job skipped because it was not required as passed.
+    assert.equal(aggregate("false", "success", "success", "skipped", "skipped", "skipped"), 0);
+    assert.equal(aggregate("false", "success", "success", "skipped", "success", "skipped"), 0);
+    assert.equal(aggregate("false", "success", "success", "skipped", "failure", "skipped"), 1);
+    assert.equal(aggregate("false", "success", "success", "success", "success", "failure"), 1);
+    assert.equal(aggregate("false", "success", "success", "cancelled", "skipped", "skipped"), 1);
+    assert.equal(aggregate("false", "success", "failure", "skipped", "skipped", "skipped"), 1);
+    // A full run needs guards, build and fonts to have succeeded.
+    assert.equal(aggregate("true", "success", "success", "success", "success", "success"), 0);
+    for (const index of [0, 1, 2])
+        for (const result of ["skipped", "failure", "cancelled"]) {
+            const results = ["success", "success", "success"];
+            results[index] = result;
+            assert.equal(aggregate("true", "success", "success", ...results), 1);
+        }
+});
+
+test("the gate publishes the full and fonts decisions and the long jobs follow them", () => {
+    assert.deepEqual(Object.keys(workflow.on).sort(), [
+        "pull_request",
+        "push",
+        "schedule",
+        "workflow_dispatch",
+    ]);
+    assert.equal(workflow.on.schedule[0].cron, "0 9 * * *");
+    assert.equal(workflow.jobs.gate.outputs.full, "${{ steps.scope.outputs.full }}");
+    assert.equal(workflow.jobs.gate.outputs.fonts, "${{ steps.scope.outputs.fonts }}");
+    const ready = "needs.gate.outputs.ready == 'true'";
+    assert.equal(workflow.jobs.guards.if, `\${{ ${ready} && needs.gate.outputs.full == 'true' }}`);
+    assert.equal(workflow.jobs.build.if, `\${{ ${ready} && needs.gate.outputs.full == 'true' }}`);
+    assert.equal(workflow.jobs.fonts.if, `\${{ ${ready} && needs.gate.outputs.fonts == 'true' }}`);
+    assert.equal(workflow.jobs.format.needs, undefined);
+    assert.equal(workflow.jobs.format.if, undefined);
+});
+
+function gateScope(t, event, { files = {}, change } = {}) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "lint-scope-"));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const git = (...args) => spawnSync("git", args, { cwd: dir, encoding: "utf8" }).stdout.trim();
+    const write = (name, text) => {
+        fs.mkdirSync(path.dirname(path.join(dir, name)), { recursive: true });
+        fs.writeFileSync(path.join(dir, name), text);
+    };
+    git("init", "-q", "-b", "main");
+    git("config", "user.email", "ci@example.org");
+    git("config", "user.name", "ci");
+    for (const [name, text] of Object.entries(files)) write(name, text);
+    write("README.md", "base\n");
+    git("add", "-A");
+    git("commit", "-q", "-m", "base");
+    git("update-ref", "refs/remotes/origin/main", "HEAD");
+    git("checkout", "-q", "-b", "topic");
+    change?.({ write, git, dir });
+    git("add", "-A");
+    git("commit", "-q", "-m", "change", "--allow-empty");
+    const out = path.join(dir, "output");
+    fs.writeFileSync(out, "");
+    const run = step("gate", "Decide which long checks run").run;
+    const result = spawnSync("bash", ["-e", "-c", run], {
+        cwd: dir,
+        encoding: "utf8",
+        env: {
+            ...process.env,
+            EVENT: event,
+            BASE_REF: "main",
+            RUNNER_TEMP: dir,
+            GITHUB_OUTPUT: out,
+        },
+    });
+    assert.equal(result.status, 0, result.stderr);
+    return Object.fromEntries(
+        fs
+            .readFileSync(out, "utf8")
+            .split("\n")
+            .filter(Boolean)
+            .map((line) => line.split("=")),
+    );
+}
+
+const language = "---\ntype: skill\nsubType: language\nshortcode: x\n---\nbody\n";
+const encoding = "---\ntype: doc\nshortcode: e\ndata:\n  mappings: []\n  rules: []\n---\n";
+const plain = "---\ntype: person\nshortcode: p\n---\nbody\n";
+
+test("a push, a nightly run and a manual run run every long check", (t) => {
+    for (const event of ["push", "schedule", "workflow_dispatch"])
+        assert.deepEqual(gateScope(t, event), { full: "true", fonts: "true" }, event);
+});
+
+test("a pull request runs the font guards only when a file they read changes", (t) => {
+    const pull = (options) => gateScope(t, "pull_request", options);
+    assert.deepEqual(pull(), { full: "false", fonts: "false" });
+    assert.equal(
+        pull({ change: ({ write }) => write("assets/content/a/Person.md", plain) }).fonts,
+        "false",
+    );
+    for (const file of ["utils/font-lexicon-guard.py", "package-lock.json", "utils/note-index.mjs"])
+        assert.equal(pull({ change: ({ write }) => write(file, "x\n") }).fonts, "true", file);
+    assert.equal(
+        pull({ change: ({ write }) => write("assets/content/a/Language.md", language) }).fonts,
+        "true",
+    );
+    assert.equal(
+        pull({ change: ({ write }) => write("assets/content/a/Encoding.md", encoding) }).fonts,
+        "true",
+    );
+    assert.equal(pull().full, "false");
+});
+
+test("a deleted, renamed or retyped language or encoding note counts for the font guards", (t) => {
+    const files = {
+        "assets/content/a/Language.md": language,
+        "assets/content/a/Encoding.md": encoding,
+        "assets/content/a/Person.md": plain,
+    };
+    const pull = (change) => gateScope(t, "pull_request", { files, change }).fonts;
+    assert.equal(
+        pull(({ dir }) => fs.rmSync(path.join(dir, "assets/content/a/Language.md"))),
+        "true",
+    );
+    assert.equal(
+        pull(({ dir }) => fs.rmSync(path.join(dir, "assets/content/a/Encoding.md"))),
+        "true",
+    );
+    assert.equal(
+        pull(({ git }) => git("mv", "assets/content/a/Language.md", "assets/content/a/Renamed.md")),
+        "true",
+    );
+    assert.equal(
+        pull(({ write }) => write("assets/content/a/Language.md", plain)),
+        "true",
+    );
+    assert.equal(
+        pull(({ dir }) => fs.rmSync(path.join(dir, "assets/content/a/Person.md"))),
+        "false",
+    );
+    assert.equal(
+        pull(({ git }) => git("mv", "assets/content/a/Person.md", "assets/content/a/Moved.md")),
+        "false",
+    );
 });
 
 test("build retains standalone commands and shares one published index with Veldikko", () => {
@@ -140,12 +276,16 @@ test("Veldikko refuses absent publication, clears stale output, and runs after a
     );
 });
 
-test("a newer push to the same pull request or ref cancels the older run", () => {
+test("a newer push supersedes an older one and a nightly or manual run is never cancelled", () => {
+    const group = workflow.concurrency.group;
     assert.equal(
-        workflow.concurrency.group,
+        group,
         "${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}",
     );
-    assert.equal(workflow.concurrency["cancel-in-progress"], true);
+    assert.equal(
+        workflow.concurrency["cancel-in-progress"],
+        "${{ github.event_name == 'pull_request' || github.event_name == 'push' }}",
+    );
 });
 
 test("registry toolchain caches follow the lockfile and npm downloads restore only for installation", (t) => {

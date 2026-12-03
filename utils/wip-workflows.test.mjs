@@ -68,14 +68,20 @@ const readiness = { [spec.gate]: gateStep, requested: requestStep };
 // success().
 function condition(
     expression,
-    { title, results = {}, success = true, cancelled = false, steps = {} } = {},
+    { title, results = {}, success = true, cancelled = false, steps = {}, outputs = {} } = {},
 ) {
     const source = String(expression ?? "success()").replace(/^\$\{\{\s*|\s*\}\}$/g, "");
     if (!/\b(?:always|cancelled|success|failure)\(/.test(source) && !success) return false;
     const needs = Object.fromEntries(
         Object.entries(results).map(([id, result]) => [
             id,
-            { result, outputs: readiness[id] ? stepOutputs(readiness[id], title) : {} },
+            {
+                result,
+                outputs: {
+                    ...(readiness[id] ? stepOutputs(readiness[id], title) : {}),
+                    ...(id === spec.gate ? outputs : {}),
+                },
+            },
         ]),
     );
     return Function(
@@ -95,13 +101,14 @@ function condition(
         () => true,
     );
 }
-function enabled(job, title, results = {}, cancelled = false) {
+function enabled(job, title, results = {}, cancelled = false, outputs = {}) {
     const dependencies = [job.needs ?? []].flat();
     const all = Object.fromEntries(dependencies.map((id) => [id, results[id] ?? "success"]));
     return condition(job.if, {
         title,
         results: all,
         cancelled,
+        outputs,
         success: Object.values(all).every((result) => result === "success"),
     });
 }
@@ -153,7 +160,7 @@ test("a required merge gate runs and fails on WIP instead of satisfying branch p
             assert.equal(enabled(job, "WIP: work", results), true);
         }
         assert.equal(guard.env.READY, "${{ needs.gate.outputs.ready }}");
-        assert.equal(shell(guard.run), 0, "raw local replay");
+        assert.equal(shell(guard.run), 1, "an unset decision fails closed");
         assert.equal(shell(guard.run, { READY: "false" }), 1);
         assert.equal(shell(guard.run, { READY: "true" }), 0);
     }
@@ -179,15 +186,17 @@ test("every expensive job skips WIP while ready and non-PR work remains applicab
         heavy.some((entry) => entry.gate === "requested"),
         "reusable e2e is covered",
     );
+    // The lint gate also publishes the full-run and font-guard decisions.
+    const full = { full: "true", fonts: "true" };
     for (const { job, gate, output } of heavy) {
         assert.ok(job);
         assert.ok([job.needs ?? []].flat().includes(gate), job.name);
         assert.match(job.if, new RegExp(`needs\\.${gate}\\.outputs\\.${output} == 'true'`));
         assert.ok(!/startsWith/.test(job.if), job.name);
-        assert.equal(enabled(job, "Ready work"), true, job.name);
-        assert.equal(enabled(job, undefined), true, `${job.name}: no title`);
-        assert.equal(enabled(job, "WIP: work"), false, job.name);
-        assert.equal(enabled(job, "wip: work"), false, job.name);
+        assert.equal(enabled(job, "Ready work", {}, false, full), true, job.name);
+        assert.equal(enabled(job, undefined, {}, false, full), true, `${job.name}: no title`);
+        assert.equal(enabled(job, "WIP: work", {}, false, full), false, job.name);
+        assert.equal(enabled(job, "wip: work", {}, false, full), false, job.name);
     }
 });
 test("light checks, attribution and changeset review remain independent on WIP", () => {
