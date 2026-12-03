@@ -76,7 +76,7 @@ The Senali raised their enclaves as the Elder peoples raised the wall, and no im
 
 - **[[affiliation-tantsouempr|The Empire of Tantsou]]** leaves the forest to the enclave on the understanding that it stays loyal, and sends its soldiers north to fight beside the Elders without announcing why.
 - **[[affiliation-nclvnlpst|Enclave of Nelpesto]]** and **[[affiliation-nclvkkst|Enclave of Eikkasto]]**, the other enclaves of the line, keep their own counsel.
-- **[[affiliation-garngurazhld|Garn-guráz Hold]]** holds the north of the line against the same packs. The Senali do not speak to the Khazari.
+- **[[affiliation-garngurazhld|Garn-guráz Hold]]** holds the north of the line against the same packs. Cut off alike from their kindred across the wider world, the Senali and the Khazari of the line have a bond with each other, and both are tight-lipped about the tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
 
 ## See Also {#see-also}
 

@@ -71,6 +71,8 @@ The Elder peoples are inside the caste system and remain distinct from it, and t
 
 **The Elder view.** The Senali and Khazari deal carefully with humans, knowing they live in an empire that could turn on them if it felt threatened. They keep to themselves and take part in the empire's affairs only as far as they must.
 
+**The bond between them.** Elsewhere in the world the two peoples keep apart, but the Senali and Khazari of Tantsou, cut off alike from their kindred across the wider world, have a bond with each other. Enclaves and holds are close neighbors that speak and trade, and both peoples are tight-lipped about the old tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
+
 **Magic.** The Elder peoples keep their magic within their own lands, under an agreement that has never been written down, and the empire watches that it stays there. The Wandwo are always on guard for Senalian or Khazárian influence, because Elder magic is the one power in the empire their monopoly cannot reach.
 
 ## In War

@@ -104,7 +104,7 @@ The houses of the stronghold found its caves and count the hold's years from tha
 - **[[affiliation-tantsouempr|The Empire of Tantsou]]** recognizes the stronghold as Elder land and leaves it alone on condition that its people help defend the empire in war.
 - **[[affiliation-doulwenprv|Doulwen Province]]** holds the basins below the pass, where the caravans the gate admits are documented and taxed.
 - **[[affiliation-garngurazhld|Garn-guráz Hold]]** shares the wall's turns with the stronghold.
-- **The Senali** of the line's enclaves are neighbors on the same mountain line, and the Khazari do not speak to them.
+- **The Senali** of the line's enclaves are neighbors on the same mountain line, and close ones. Cut off alike from their kindred across the wider world, the two peoples have a bond with each other, and both are tight-lipped about the tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
 
 ## See Also {#see-also}
 

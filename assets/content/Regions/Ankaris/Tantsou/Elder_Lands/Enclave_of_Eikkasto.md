@@ -76,7 +76,7 @@ The Senali raised their enclaves as the Elder peoples raised the wall, and no im
 
 - **[[affiliation-tantsouempr|The Empire of Tantsou]]** leaves the forest to the enclave on the understanding that it stays loyal, and takes its sages' counsel.
 - **[[affiliation-nclvnlpst|Enclave of Nelpesto]]** and **[[affiliation-nclvrvkkst|Enclave of Orvakkasto]]**, the other enclaves of the line, keep their own counsel.
-- **[[affiliation-tanvdurakhhld|Tanv-durákh Hold]]** keeps the stronghold above the wood, and the Senali do not speak to the Khazari.
+- **[[affiliation-tanvdurakhhld|Tanv-durákh Hold]]** keeps the stronghold above the wood. Cut off alike from their kindred across the wider world, the Senali of the wood and the Khazari above it have a bond with each other, and both are tight-lipped about the tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
 
 ## See Also {#see-also}
 

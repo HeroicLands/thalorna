@@ -104,7 +104,7 @@ The houses of the stronghold found its caves and count the hold's years from tha
 - **[[affiliation-tantsouempr|The Empire of Tantsou]]** recognizes the stronghold as Elder land and leaves it to govern itself, on condition that its people help defend the empire in war. The stronghold keeps the compact and shares a fraction of what it knows.
 - **[[affiliation-tanvdurakhhld|Tanv-durákh Hold]]** sends its people to the wall by turns, as Garn-guráz does, and the two councils share the turns between them.
 - **[[affiliation-nalpnugarhld|Nalp-nugár Hold]]** keeps the hold at the sigil-carved stretch to the north.
-- **The Senali** of the three enclaves of the line hold the Chaizho beside the Khazari, in their own forests. The Khazari do not speak to them.
+- **The Senali** of the three enclaves of the line hold the Chaizho beside the Khazari, in their own forests. Cut off alike from their kindred across the wider world, the two peoples have a bond with each other, and both are tight-lipped about the tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
 
 ## See Also {#see-also}
 

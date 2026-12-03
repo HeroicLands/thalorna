@@ -76,7 +76,7 @@ The Senali raised their enclaves as the Elder peoples raised the wall, and no im
 
 - **[[affiliation-tantsouempr|The Empire of Tantsou]]** leaves the forest to the enclave on the understanding that it stays loyal, and receives its herbs, medicinal plants and, now and then, an enchanted thing.
 - **[[affiliation-nclvkkst|Enclave of Eikkasto]]** and **[[affiliation-nclvrvkkst|Enclave of Orvakkasto]]**, the other enclaves of the line, keep their own counsel.
-- **The Khazari** of the line's strongholds are neighbors on the same mountains, and the Senali do not speak to them.
+- **The Khazari** of the line's strongholds are neighbors on the same mountains, and close ones. Cut off alike from their kindred across the wider world, the two peoples have a bond with each other, and both are tight-lipped about the tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
 
 ## See Also {#see-also}
 

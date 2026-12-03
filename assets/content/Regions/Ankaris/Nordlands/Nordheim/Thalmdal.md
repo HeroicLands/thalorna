@@ -3,12 +3,9 @@ shortcode: haulonna
 name: {full: Thalmdal, en: [the Senali Haulonna]}
 type: place
 subType: site
-data:
-  demonym: null
-  lore: []
-  parents: [nordheim]
-  population: {actual: null}
-  packFolder: nordheim
+description: "A destroyed Senali enclave in the forested mountains of Nordheim's interior, which the Nightwight necromancer Hlusmil Svartrunar broke in the Age of Halls and holds as his stronghold, and whose blight the highland clans meet in failing hunts and poisoned streams."
+tags: [ruin, necropolis, haunted, forest]
+data: {demonym: null, lore: [], parents: [nordheim], population: {actual: 0}, packFolder: nordheim}
 ---
 
 Near the edge of Thalmdal the one rule is that when the birdsong stops and the air turns cold and stale in the middle of summer, a hunter turns back and does not argue with his feet. The valley the old songs say no hunter could find twice is now the one nobody can avoid, because its blight creeps a little further in every bad year.
@@ -31,7 +28,11 @@ Thalmdal is what the Nordmen call Haulonna, a hidden enclave of the [[lore-flkse
 
 The enclave was small by Senalian standards, a few hundred souls at its height, but it was ancient, founded in an age when the Senali were more numerous and the world less crowded. Its people kept a sanctuary of contemplation and natural magic and tended a deep bond with the living forest. The trees of Haulonna were said to be among the oldest in the north, and their roots were woven into the enclave's wards in a living architecture where craft and nature could not be told apart.
 
-## Destruction
+## Who Holds It {#who-holds-it}
+
+[[being-hlskmylsvrtrnr|Hlusmil Svartrunar]] holds it. He has made the corrupted enclave his stronghold, and nothing living keeps the valley with him.
+
+## Layers {#history}
 
 The fall of Haulonna, in [The Age of Halls]{.name data-type="lore/calendar"} when the north had hall-lords and no kings, is the best-known deed the songs of the [[doc-heroessgrd|Heroes of Asguard]] give to [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]], a Nightwight necromancer (a [[being-tereb|tereb]], in the learned word) who served [[lore-nahilddty|Nahild]]. The songs say the goddess tasked him with destroying the enclave, whether as a strike against the living world, a test of her servant's power, or for reasons known only to the divine.
 
@@ -41,31 +42,21 @@ The Senali fought. [Ansorutti Lonkunto]{.name data-type="being/npc"}, a guardian
 
 Haulonna died that night. The ancient trees blackened and twisted, the clear waters turned dark, and the spirits of the fallen Senali, scores of the Firstborn, were bound to the corrupted land by Hlusmil's runes and trapped in torment.
 
-## Current State
-
-What was a sanctuary of starlight and living wood is now a necropolis. The trees are dead but will not fall, and they stand as skeletal sentinels. The air is cold and stale in every season, and animals shun the place. Hlusmil has made the corrupted enclave his stronghold, drawing dark power from the imprisoned Senalian spirits and the twisted remnants of their wards.
-
-The corruption is not contained. It has crept outward since the Age of Halls, slowly and unevenly, tainting the surrounding forest and the water. Nordmen clans in the nearby highlands have noticed the blight in failing hunts, poisoned streams and livestock born wrong, though they do not know the cause. Travelers report stumbling into the valley's edges and fleeing from the wrongness they felt there.
-
-## The Senalian Response
-
-Among the Senali the fall of Haulonna is a wound that has not closed. An enclave was a place of ancient power and home to hundreds of the dwindling Firstborn, and its destruction has no precedent in the long memory of the Firstborn. That a human sorcerer accomplished it, even one said to be empowered by a goddess, adds humiliation to grief. The Senali measure time in centuries and their grudges run longer still, so the name Hlusmil Svartrunar is spoken in their remaining enclaves with a cold fury that will not fade for generations.
-
-Senalian agents, solitary, patient and implacable, have searched for a way to destroy Hlusmil and free the trapped spirits. The search is hard because his runes have so thoroughly perverted the enclave's own magic that a direct assault risks destroying the spirits it means to free. The Senali do not act in haste, and they do not forget.
-
-The spirit of Ansorutti Lonkunto is believed to endure within the necropolis, resisting Hlusmil's control and working to undermine the sorcerer from within. If the reports are true, the fallen guardian may hold the key to unraveling the corruption, but reaching him means entering the heart of Hlusmil's domain.
-
-## Significance
-
-The destruction showed that Senalian enclaves, long thought inviolable, can be found and broken. That has unsettled the Firstborn across [[place-worldthlrn|Thalorna]] in ways human scholars can barely perceive. It has also drawn other powers: the [[affiliation-ordoarcanis|Thordimalon]] is keenly interested in how Hlusmil pierced the wards, and certain factions within the Arcane Order would dearly love to acquire that knowledge, for defensive purposes, they claim.
-
-Among the Nordmen the spreading blight is a growing concern. The highland clans know the hidden valley from the songs, and the older velvur hold that the songs tell the truth about what happened to whatever it once sheltered. Several have gone to look and have not returned.
-
 ## What Is There Now {#present}
 
-The blight spreads a little further in each bad year. The valley holds no living inhabitants; its dead trees stand and will not fall, the air is cold and stale in every season, and animals shun it. [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]] holds the necropolis as his stronghold.
+What was a sanctuary of starlight and living wood is a necropolis. The valley holds no living inhabitants. Its dead trees will not fall and stand as skeletal sentinels, its waters run dark, the air is cold and stale in every season, and animals shun it.
 
-The highland clans meet the edge of it in failing hunts, poisoned streams and livestock born wrong, and a hunter whose birdsong stops turns back. The Senali have agents searching for a way to destroy Hlusmil without destroying the spirits bound there, the [[affiliation-ordoarcanis|Thordimalon]] takes keen interest in how he pierced the wards, and the older velvur of the highlands hold that the songs tell true. Several who went to look have not returned.
+The blight is not contained. It has crept outward since the Age of Halls, slowly and unevenly, and spreads a little further in each bad year. The highland clans meet the edge of it in failing hunts, poisoned streams and livestock born wrong, though they do not know the cause, and a hunter whose birdsong stops turns back. Travelers who stumble into the valley's edges flee from the wrongness they feel there. The older velvur of the highlands hold that the songs tell the truth about what happened to whatever the valley once sheltered. Several who went to look have not returned.
+
+:::secret {title="The long watch"}
+**The Senali.** Among the [[lore-flksenali|Senali]] the fall of Haulonna is a wound that has not closed. An enclave was a place of ancient power and home to hundreds of the dwindling Firstborn, and that a human sorcerer broke it, even one said to be empowered by a goddess, adds humiliation to grief. The Senali measure time in centuries and their grudges run longer still, and the name Hlusmil Svartrunar is spoken in their remaining enclaves with a cold fury. The destruction showed that a Senalian enclave can be found and broken, and that has unsettled the Firstborn across [[place-worldthlrn|Thalorna]] in ways human scholars can barely perceive. In the [[affiliation-nclvhllwwd|Enclave of Seirasto]] the hearths sing [[lore-lamenthaulonna|the Lament of Haulonna]] each time word comes down from the valley, and leave its closing line unsung while the dead are held.
+
+**The search.** Senalian agents, solitary, patient and implacable, search for a way to destroy Hlusmil and free the trapped spirits. The search is hard because his runes have so thoroughly perverted the enclave's own magic that a direct assault risks destroying the spirits it means to free. The Senali do not act in haste, and they do not forget.
+
+**The guardian.** Hlusmil draws dark power from the imprisoned Senalian spirits and the twisted remnants of their wards. The spirit of Ansorutti Lonkunto is believed to endure within the necropolis, resisting Hlusmil's control and working to undermine the sorcerer from within; the lament calls him the long-watcher and leaves him uncalled at his watch. If the reports are true, the fallen guardian may hold the key to unraveling the corruption, but reaching him means entering the heart of Hlusmil's domain.
+
+**The Thordimalon.** The [[affiliation-ordoarcanis|Thordimalon]] is keenly interested in how Hlusmil pierced the wards, and certain factions within the Arcane Order would dearly love to acquire that knowledge, for defensive purposes, they claim.
+:::
 
 ## See Also {#see-also}
 

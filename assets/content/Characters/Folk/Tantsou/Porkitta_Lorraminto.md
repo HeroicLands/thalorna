@@ -95,5 +95,5 @@ None. The hearths raised her.
 3. **The court party.** A lord at court has declared the northwest the Elders' affair. Porkitta wants to know whether he has the Emperor's ear.
 
 :::secret {title="What the fissures opened"}
-Porkitta has counted the packs on the far side of the torn half and found them moving toward the valleys of Garn-guráz and not toward her own wood. She has told no one, because the hearths and the Khazari do not speak, and she has no one to tell.
+Porkitta has counted the packs on the far side of the torn half and found them moving toward the valleys of [[place-garnguraz|Garn-guráz]] and not toward her own wood. She has told no one. The Orvakkanno says aloud only what the hearths agree, and she has not put the count to them: the hearths would send it to Garn-guráz at once, as one neighbor of the line warns another, and she will not put the hold to arms on a count she is not yet sure of.
 :::
