@@ -90,7 +90,7 @@ None.
 2. **The calendar.** A party back from [[place-ukuaraelwen|Úkua-Araelwen]] can set its own count of days beside the dates in Elowir's register. He wants the difference entered in the embassy's records in the party's own words ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
 
 :::secret {title="What the Game Master knows"}
-Elowir and Loris Taravel are lovers, against the moral teaching of the [[affiliation-ardavon|Faith of Árdavon]], and Elowir is deeply in love. He does not know that Loris is a Vilérian agent who uses his access to the correspondence and regards him as a pawn. Exposure would ruin them both. Elowir is afraid of it, and anyone who learns of it can blackmail him.
+Elowir and Loris Taravel are lovers, against the moral teaching of the [[affiliation-ardavon|Faith of Árdavon]], and Elowir is deeply in love. He does not know that Loris is a Vilérian agent who uses his access to the correspondence and regards him as a pawn. Exposure would ruin them both. The secret leaves Elowir open to blackmail.
 
 **Hook: the unsigned note.** An unsigned note left on Elowir's writing desk says that its writer knows where he goes at night. He asks the party to find the writer, and does not say why.
 :::

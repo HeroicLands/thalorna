@@ -90,7 +90,7 @@ None.
 2. **The fever at the inn.** A fever runs through the inn where the embassy lodges on the road, and Nelin wants the sick kept apart from the household. The innkeeper will not turn away paying guests, and Nelin asks the party to persuade him.
 
 :::secret {title="What the Game Master knows"}
-Nelin experiments with dangerous potions and elixirs of his own making, and he tries them on the people he treats, who do not know. His casebook records the trials. The research obsesses him, and anyone who offers him new matter for it can use him.
+Nelin experiments with dangerous potions and elixirs of his own making, and he tries them on the people he treats, who do not know. His casebook records the trials. The research obsesses him, and new matter for it is enough to buy him.
 
 **Hook: the tonic.** Nelin offers a party member a tonic to keep up the strength on the road. It is untried, and what it does is what he means to learn.
 :::

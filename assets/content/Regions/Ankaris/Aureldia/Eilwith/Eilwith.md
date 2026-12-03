@@ -171,8 +171,7 @@ their affairs with the entire seriousness of continental powers: the rivalry bet
 Aldorath and Dúnavarre is followed as great
 politics, the standing of the realms is weighed and argued, and a good Eilwìthan family knows its
 position in an order it has never occurred to them is local. A single Vilérian province holds ten times
-as many people as the whole island. Most Eilwìthans have no functional idea of this, and those who are
-told it tend to treat the figure as a traveler's exaggeration.
+as many people as the whole island. Most Eilwìthans have no functional idea of this.
 
 This is not a quirk of one realm. **Eilwìth is insular and parochial through and through**, and for a
 plain reason: almost nobody leaves. The mainland is a long and dangerous sail; what news arrives is
