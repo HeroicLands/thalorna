@@ -66,7 +66,7 @@ Nìkela serves [[being-nalduvorkas|Nalduvorkas]] because she has no choice. Her 
 
 #### The Dreadlord
 
-Nìkela commands a Host, with the captains and the lesser undead beneath it. A fragment of Naldumervel is set in a collar, and only a sentient undead can use a fragment. She can enter the Spirit World at will, as every Senalo can.
+Nìkela commands a Host, with the captains and the lesser undead beneath it. A shard of Naldumervel is set in a collar. A living holder can assert their will on others through it, and each use hastens the turning; only a sentient undead commands a Host with it. She can enter the Spirit World at will, as every Senalo can.
 
 ### Weaknesses
 

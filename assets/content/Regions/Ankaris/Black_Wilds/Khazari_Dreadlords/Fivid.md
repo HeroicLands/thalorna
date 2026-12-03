@@ -40,7 +40,7 @@ A traveler from the north gave the council a large artifact of unknown ore, whic
 
 Fivid is one of the eight original elders who survive as Dreadlords: five Senali and three Khazari. Four of the twelve lords have been destroyed and replaced by human champions of Tantsou. The Dreadlords are sentient, ancient and rivals of one another.
 
-A fragment of the black artifact is set in her bracelet. A fragment kept by a living person slowly kills the keeper in mind and body until the keeper wakes as a sentient undead, and only a sentient undead can use one. Fivid commands a Host through it. The Khazari have no word for a Host and name a body by its commander. **Removing the fragment from the bracelet ends her command.**
+A shard of the black artifact is set in her bracelet. A shard kept by a living person slowly kills the keeper in mind and body until the keeper wakes as a sentient undead. A living holder can assert their will on others through one, and each use hastens the turning; only a sentient undead commands a Host with it. Fivid commands a Host through it. The Khazari have no word for a Host and name a body by its commander. **Removing the shard from the bracelet ends her command.**
 
 Everything Fivid knew as the council's archivist passed to the Sovereign when she rose, and what any lost person has known since passes up from the dead to her in turn. What she holds of her own is the council's knowledge from before the Wall; what she knows of the Wall reached her from others who died after.
 

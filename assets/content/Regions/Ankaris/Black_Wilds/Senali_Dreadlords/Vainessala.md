@@ -66,7 +66,7 @@ Vainessala serves [[being-nalduvorkas|Nalduvorkas]] because she has no choice. H
 
 #### The Dreadlord
 
-Vainessala commands a Host, with the captains and the lesser undead beneath it. A fragment of Naldumervel is set in a bracelet, and only a sentient undead can use a fragment. She can enter the Spirit World at will, as every Senalo can.
+Vainessala commands a Host, with the captains and the lesser undead beneath it. A shard of Naldumervel is set in a bracelet. A living holder can assert their will on others through it, and each use hastens the turning; only a sentient undead commands a Host with it. She can enter the Spirit World at will, as every Senalo can.
 
 ### Weaknesses
 

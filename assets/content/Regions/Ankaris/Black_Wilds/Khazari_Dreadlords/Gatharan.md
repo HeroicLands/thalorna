@@ -40,7 +40,7 @@ A traveler from the north gave the council a large artifact of unknown ore, whic
 
 Gatharan is one of the eight original elders who survive as Dreadlords: five Senali and three Khazari. Four of the twelve lords have been destroyed and replaced by human champions of Tantsou. The Dreadlords are sentient, ancient and rivals of one another.
 
-A fragment of the black artifact is set in his ring. A fragment kept by a living person slowly kills the keeper in mind and body until the keeper wakes as a sentient undead, and only a sentient undead can use one. Gatharan commands a Host through it. The Khazari have no word for a Host and name a body by its commander. **Removing the fragment from the ring ends his command.**
+A shard of the black artifact is set in his ring. A shard kept by a living person slowly kills the keeper in mind and body until the keeper wakes as a sentient undead. A living holder can assert their will on others through one, and each use hastens the turning; only a sentient undead commands a Host with it. Gatharan commands a Host through it. The Khazari have no word for a Host and name a body by its commander. **Removing the shard from the ring ends his command.**
 
 Everything Gatharan knew as a councillor passed to the Sovereign when he rose, and what any lost person has known since passes up from the dead to him in turn. What he holds of his own is the council's knowledge from before the Wall; what he knows of the Wall reached him from others who died after.
 

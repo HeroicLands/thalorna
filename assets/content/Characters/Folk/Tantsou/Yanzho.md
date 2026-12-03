@@ -409,6 +409,10 @@ He keeps to the enclave and to the background, and he does not put himself forwa
 
 He wants the Mandate to stay with the throne he left, and the reign that follows his to hold.
 
+:::secret {title="The faction of the white"}
+Yanzho heads the faction of the white: he held the white prime through his reign and wants the reign after his to hold.
+:::
+
 ### Strengths
 
 He is of the first caste, and he knows the enclave, the Princes and the Speaker's door from the throne itself.

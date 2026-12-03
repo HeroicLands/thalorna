@@ -55,11 +55,11 @@ Before he became the Sovereign he was Sìlketti, the name he was born with. The 
 :::secret {title="The Prime fragment"}
 The Prime fragment of the black artifact, which the Senali call Naldumervel, the Khazari Dhamv-vulád and the court of Tantsou Hagau, is embedded in his brow. He is the only one with a fragment set into him; every other fragment sits in an item. The black artifact controls him, and nobody realizes it.
 
-A fragment in a living person's keeping slowly kills the person in mind and body until the person wakes as sentient undead, and only a sentient undead can use a fragment.
+A shard in a living person's keeping slowly kills the person in mind and body until the person wakes as sentient undead. That slow death is the turning. A living holder can assert their will on others through a shard, and each use hastens the turning; only a sentient undead commands a Host with one.
 :::
 
 :::secret {title="Where the artifacts came from"}
-The black artifact and the white artifact were once one object: two halves of one thing, split before the council's time. The white artifact nullifies the black on contact, and sealing the halves back together restores the one object. The traveler from the north who brought the black artifact to the council was its agent and was already in its grip when he came.
+The black artifact and the white artifact were once one object: two halves of one thing, split before the council's time. The white artifact nullifies the black on contact, and sealing the halves back together restores the one object. While the two halves are joined, every lord's shard and every white shard falls quiet, the dead under the black fall still, and the princes' long lives stop. The faction of the white wants the halves split again for that reason. The traveler from the north who brought the black artifact to the council was its agent and was already in its grip when he came.
 :::
 
 :::secret {title="Everything the dead knew"}

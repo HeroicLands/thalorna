@@ -58,7 +58,7 @@ Lanteppivo died before the oath between the Elder peoples and the high lord who 
 :::
 
 :::secret {title="The cave"}
-The black artifact and the white artifact were once one object: two halves of one thing, split before the council's time. The white artifact nullifies the black on contact, and sealing the halves back together restores the one object.
+The black artifact and the white artifact were once one object: two halves of one thing, split before the council's time. The white artifact nullifies the black on contact, and sealing the halves back together restores the one object. While the two halves are joined, every lord's shard and every white shard falls quiet, the dead under the black fall still, and the princes' long lives stop. The faction of the white wants the halves split again for that reason.
 
 The tale in full says where Lanteppivo found the white artifact, and it is what points the way to the abandoned cave.
 :::

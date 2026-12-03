@@ -66,7 +66,7 @@ Rummatti serves [[being-nalduvorkas|Nalduvorkas]] because he has no choice. His 
 
 #### The Dreadlord
 
-Rummatti commands a Host, with the captains and the lesser undead beneath it. A fragment of Naldumervel is set in a headband, and only a sentient undead can use a fragment. He can enter the Spirit World at will, as every Senalo can.
+Rummatti commands a Host, with the captains and the lesser undead beneath it. A shard of Naldumervel is set in a headband. A living holder can assert their will on others through it, and each use hastens the turning; only a sentient undead commands a Host with it. He can enter the Spirit World at will, as every Senalo can.
 
 ### Weaknesses
 
