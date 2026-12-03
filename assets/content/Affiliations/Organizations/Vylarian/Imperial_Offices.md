@@ -101,7 +101,7 @@ The seal is busy meanwhile. The Orzas has no cash, and he sells offices, titles 
 - **The desk for Taruzel.** The desk still drafts Taruzel's levy every year, and this year a Taruzelian envoy has asked for a copy. Whoever gives it to him hands the Confederation an insult it can use, and the usos wants to know who in the Offices is selling the desk's papers.
 - **The succession.** A new Orzas appoints a new Keeper of the Seal, and the houses that want Holimar's seal for one of their own freedmen are already courting the claimants.
 
-:::secret
+:::secret {title="What the Game Master knows"}
 **For the GM:** Holimar keeps a private index of every record the Offices have lost on his instruction in nineteen years, with the name of the house that asked and the price it paid. It is the reason no great house has tried to remove him, and it is kept outside the compound, where no successor can seal it away.
 :::
 

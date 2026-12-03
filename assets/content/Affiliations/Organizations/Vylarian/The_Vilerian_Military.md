@@ -114,7 +114,7 @@ sohl: {system: {commonSkills: []}}
 
 Say a discharged veteran, drinking in a Watch-house tavern in [[place-orzara|Orzara]], explains the army to a nephew who leaves for the recruiting station in the morning. "There are two armies in every legion, lad, and they share a mess hall. One bought its rank and one earned it. You will serve in the one that earned it, and your first lesson is whom to listen to: the officer who outranks you, or the centurion who knows."
 
-That is the Vilérian military in a sentence, and the rest of this note fills in the arrangement.
+That is the Vilérian military in a sentence.
 
 ## At a Glance
 

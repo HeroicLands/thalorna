@@ -104,7 +104,7 @@ The [[affiliation-ordoarcanis|Thordimalon]] keeps chapters in the major cities, 
 
 The temples and the counting-houses keep the old rolls, and the quays, the veterans' halls and the hill fires keep the rest. These works are heard most often, and their lines turn up in ordinary talk:
 
-- [[lore-seaowednothing|When the Sea Owed Nothing]] is read from Besikar's breakwater at the [Harbor Due]{.name data-type="lore/gathering"} each spring, when every house carries a stone down to the water and the First throws half a tally into the harbor mouth.
+- [[lore-seaowednothing|When the Sea Owed Nothing]] is read from Besikar's breakwater at [[lore-harbordue|The Harbor Due]] each spring, when every house carries a stone down to the water and the First throws half a tally into the harbor mouth.
 - [[lore-askedforayear|Of the One Who Asked for a Year]] is read at home on the nights of the [[lore-silentpassage|Festival of the Silent Passage]], the story of a great lender who tries to buy a year from death and is not even refused.
 - [[lore-honeyowed|The Honey Owed Under the Water]] is a captain's tale of a jar of honey bargained to a sea-thing for passage forever, and of the house that still pays it.
 - [[lore-hullstrongroom|The Dispute of the Hull and the Strongroom]] is the [[lore-goldenharvest|Festival of the Golden Harvest]] comedy in which a ship and a counting-house boast until the goddess's priestess makes them partners.

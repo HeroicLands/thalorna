@@ -79,7 +79,7 @@ House Mardovanes wants the next Orzas to owe it his bread, and it has a man of i
 - **The bride's father.** The heir of [[affiliation-ganothandis|House Ganothandis]] wants the field settled by the rite of the [[affiliation-selmoros|Faith of Sélmoros]] before his wedding. Nethoras hires a party to escort the priests out to the field and report to him, and he is plainly hoping the rite fails.
 - **The votes.** Nethoras sends a party round the [[place-heightsorz|Heights]] with gifts for _kurthoi_ whose votes on Azénales's temple might be bought, and one of them already owes the Varkalenis a favor.
 
-:::secret
+:::secret {title="What the Game Master knows"}
 **For the GM:** The house has sold the next three Olkassa harvests forward to the state granaries at a price no other field in Hilen could meet, because Olkassa's wheat comes in early and half again as heavy. If the field is settled and the quickening ends, the Mardovanes cannot fill the contract, and the house that feeds the capital cannot feed it. The master of Ganothandis knows of the sale and agreed to it. His heir does not.
 :::
 

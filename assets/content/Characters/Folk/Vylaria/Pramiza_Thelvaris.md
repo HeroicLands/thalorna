@@ -39,7 +39,7 @@ Pramiza Thelvaris is a 64-year-old woman who stands 5'9" tall and is of heavy bu
 
 Lady Pramiza Thelvaris is an immensely wealthy widow of [[place-orzara|Orzara]] and a patron of the arts. Her chosen cause is the playwright [[being-mkthsvnrds|Makithos Vanardis]], whose work divides the critics of the capital between those who call it overwrought pretension and those who call it peerless. She has championed him through all of it. She commissions his most ambitious productions, pays for them when nobody else will, and gives him the financial stability that his own temper would never give him.
 
-The companies of the [[place-magntheatredstr|Theatre District]] live on their patrons, and with the succession open a company's patron is a political fact as much as a purse. Pramiza is among the largest purses in the district.
+The companies of the [[place-magntheatredstr|Theater District]] live on their patrons, and with the succession open a company's patron is a political fact as much as a purse. Pramiza is among the largest purses in the district.
 
 ## Background
 

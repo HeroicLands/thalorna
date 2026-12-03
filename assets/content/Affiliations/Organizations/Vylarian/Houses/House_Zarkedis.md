@@ -70,7 +70,7 @@ The house wants its masks back in a cupboard it owns. It wants a seat again, in 
 - **The cupboard across the square.** Kalestratos hires a party to buy the Zarkedis masks from the house's new owner, who refuses to sell and will not say who he bought the house for.
 - **The ledger.** The creditors' sale was recorded at Soraks, and the page that names the buyer has been cut from the book. The clerk who cut it is still in the provincial administration.
 
-:::secret
+:::secret {title="What the Game Master knows"}
 **For the GM:** The buyer at the creditors' sale was a factor of House Thalurates, and the house in Soraks, its cupboard and its masks belong to that house. Ilthere Thalurates knows. She has not told Kalestratos, and she means the masks to be the price she names when she asks him for the loyalty she wants.
 :::
 

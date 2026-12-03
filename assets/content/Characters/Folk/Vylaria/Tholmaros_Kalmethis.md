@@ -30,7 +30,7 @@ Tholmaros Kalmethis is the current **Dukran**, the chief war-minister of the [[a
 
 The failing [[being-zrmlshlrkls|Orzas]] has adopted no successor, and the council must still settle commissions, hear disputes and give instructions to the army. The officer corps wants revenge for Taruzel, while the treasury cannot pay for the war it proposes. Tholmaros wants the council's orders honored through the accession and a new sovereign willing to confirm the arrangements the old one leaves.
 
-The Vallar examination remains a standing grievance. It was imposed under the historical Dukran [Zomeris Kaldremis]{.name data-type="being/npc"} after the Taruzelian war. Tholmaros now shares responsibility for setting it with the panel of serving Kamdor officers; the noble commission market remains unchanged.
+The Vallar examination remains a standing grievance. It was imposed under an earlier Dukran, [Zomeris Kaldremis]{.name data-type="being/npc"} after the Taruzelian war. Tholmaros now shares responsibility for setting it with the panel of serving Kamdor officers. Noble officers still buy their commissions.
 
 ## Meeting Him
 

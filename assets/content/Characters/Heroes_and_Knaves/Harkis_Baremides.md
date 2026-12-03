@@ -557,7 +557,7 @@ Merchant Prince [[being-kiramostalot|Kiramos]]
 
 ### Enemies
 
-Commander [[being-kholsamelint|Kolsame]] of the [City Watch]{.name data-type="affiliation"}
+Commander [[being-kholsamelint|Kolsame]] of [[affiliation-citywatchorz|The City Watch]]
 : The official responsible for investigating underground apothecary operations; she views Harkis as a personal obsession and has dedicated significant resources to apprehending him
 
 [The Violet Syndicate]{.name data-type="affiliation/criminal"}

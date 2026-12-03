@@ -78,7 +78,7 @@ House Varkalenis has a claimant and no money. [[being-dlmrsvrklns|Dalmeras Varka
 - **The temple's deed.** The cult's treasurer means to let the porch of a Varkalenis Orzas's temple to a ropemaker unless the house can show the endowment that keeps it. The original deed burned with the imperial archive ([[lore-archivefire|The Archive Fire]]), and the house needs a copy from a provincial chapterhouse of [[affiliation-imprlscrblgld|the Imperial Scribal Guild]] before the treasurer's term ends.
 - **The three cousins.** Each of the cousins hires a party to make the other two look unfit before Ankelas writes his will.
 
-:::secret
+:::secret {title="What the Game Master knows"}
 **For the GM:** The house is in debt to the edge of its stipends. Its head borrowed against them from a moneylender of [[affiliation-danvar|the Danvar]], the note has been sold on, and a factor of House Thalurates holds it. Ankelas does not know who holds it. The holder means to forgive it in exchange for the house's heir marrying a Thalurates daughter.
 :::
 

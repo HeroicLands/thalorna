@@ -73,7 +73,7 @@ The heir wants a field that is only a field. He wants it settled by the rite of 
 - **The rite.** Zetimas hires a party to bring a priest of Sélmoros out to Olkassa in the anniversary week, past the steward who keeps the gate, and to stay in the field-huts while the rite is said.
 - **The surveyors.** Two surveyors of the Thordimalon have been turned away at the estate's gate twice this year. The third time they come with a writ, and the steward asks a party to find out who signed it.
 
-:::secret
+:::secret {title="What the Game Master knows"}
 **For the GM:** The master of the house has agreed to the Mardovanes's forward sale of the next three Olkassa harvests, at a price only a quickened field could meet. If the rite settles the field, the house breaks its word to the house its heir is marrying, and Zetimas does not know the sale exists.
 :::
 

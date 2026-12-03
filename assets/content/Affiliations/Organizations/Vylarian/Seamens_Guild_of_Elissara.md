@@ -82,7 +82,7 @@ The city's charter is sealed anew by every Orzas, and the reigning one is dying.
 - **The barred anchor.** A man with a barred anchor on his arm has signed onto a ship in the basin under another name, with the bar burned out of his skin. The Marker knows the scar, and the captain who took the man wants nobody told.
 - **The navy's copies.** An officer of the fleet is in the city to collect a copy of the roll the guild has sold him, and Volkema Satheris wants the copy checked, name by name, before it leaves the Roll House.
 
-:::secret
+:::secret {title="What the Game Master knows"}
 **For the GM:** The copies of the roll the guild is selling to the fleet carry every hand's name, his voyages and the street he lodges in. The fleet's officers do not want them to hire men. They want them for the press: the first day the fleet is ordered to sea against Taruzel, its officers mean to take every marked man in Elissara from his lodging by name, and the anchor on his arm will tell them they have the right man.
 
 Volkema Satheris has guessed it. She has sold the copies anyway, because the guild needs the money and because she believes the fleet would take the men without them, and the copy she is checking for the officer has every called hand's lodging written wrong. The Marker knows. The old hands do not, and the _kelros_ would carry it to the Tevran of Elissara if he did.
