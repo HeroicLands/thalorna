@@ -4,7 +4,7 @@ name: {full: Lervobor, en: [The Meadow Pines, The Canoe Nests]}
 type: place
 subType: site
 description: "The Grukar nests on the slow rivers upstream of Zvek Bregad, in the pine woods above the river meadows of northwestern Velanthia, whose raiding canoes come down to the landing in summer."
-tags: [gm, site, river]
+tags: [site, river]
 data:
   pack: gm-journals
   demonym: null
@@ -13,8 +13,6 @@ data:
   population: {actual: null}
   packFolder: grukarholm
 ---
-
-> **GM-only note.** The wardens of the forts know only that the canoes come down from nests upstream. Where those nests stand, what they hunt and what their ground is worth are for the GM.
 
 ## Overview {#overview}
 
@@ -68,9 +66,13 @@ These nests crowd one another on rivers that do not feed them all. A nest that l
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - **The canoes at dusk.** The canoes come down to [[place-zvekbregad|Zvek Bregad]], the one man on the watch must reach the hill, and [[being-krvgrlrvkv|Karvogor Lervikov]] marches the garrison to the landing when the fire burns ([[scenario-rlftrvgr|The Relief of Torvogor]]).
 - **Logs under the water.** [[being-skgrdbrshv|Sokogor Dobrashov]] has a track at the marsh edge that stops at a bank with no crossing, and following it upstream leads to a nest.
 - **Lost stock.** [[being-brlndvshv|Brelana Duvashov]] hears at the bank villages that pens lose their stock with no canoe mark on the mud, and the nest that takes them is somewhere upstream.
+
+:::
 
 ## See Also {#see-also}
 

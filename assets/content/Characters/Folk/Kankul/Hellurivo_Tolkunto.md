@@ -4,7 +4,7 @@ name: {full: Hellurivo Tolkunto}
 type: being
 subType: npc
 description: "A lord of Lirnasto, the central Senali conclave of Kì'ìch'chik, gentle and without hurry, who carries a staff of grown wood that bears no mark of a blade."
-tags: [gm]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -66,7 +66,9 @@ He has a grower's patience: what he plants he tends for centuries, and he has ne
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 He is slow to act, and he lets a season pass over a trouble that an hour would have settled.
+:::
 
 ## Social
 
@@ -89,8 +91,12 @@ None he would name.
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The knotted cord.** A cord of knotted vine hangs across the end of a causeway where it stops short of the old trees, and the Ha'nalmah's patrol will not cut it down. Nobody in the town can read it, and the Ts'enmah asks a party to find someone who can.
 2. **A causeway taken back.** The vines at the forest's edge grow across a causeway in a single night and the Ha'nalmah of the nearest town stops laying stone. He asks a party to learn who in the old jungle has been offended and what is wanted.
+
+:::
 
 :::secret {title="The first stand"}
 Hellurivo has decided in private what the conclave has not: if fire is set in the old trees, he will go out alone to the first stand marked and stand in it, and let the realm decide whether to burn a Senalo with the trees. He has told no one, the lords least of all, because they would not let him.

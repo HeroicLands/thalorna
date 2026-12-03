@@ -3,8 +3,8 @@ shortcode: cordkeeper
 name: {full: Cord-Keeper}
 type: being
 subType: npc
-description: "An old woman of the Leopard King's Court who ties each name the King forgets into a cord, so that the Court remembers what he cannot."
-tags: [gm]
+description: "An old woman of the Leopard King's Court who keeps the knotted cords of the Court and waits on the King at the Throne Cave."
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -386,7 +386,9 @@ The Cord-Keeper is an old woman, frail and upright, in a bark-cloth wrap, with a
 
 The Cord-Keeper is an elder of the [[affiliation-kpalulatribe|Kpalula Tribe]] who keeps the knotted cords of [[place-lpdkngcrt|the Leopard King's Court]]. She waits on [[being-lpdkngldr|the Leopard King]] at [[place-thronecave|the Throne Cave]], where no guest is admitted, and comes down to the terraces seldom.
 
+:::secret {title="What the rite costs the King"}
 The Leopard King's rite of the leopard's shape costs him a name for every change. The Cord-Keeper ties each name he forgets into a cord so that the Court remembers what he cannot, and the cords hang in the high chamber of the Throne Cave. Without them he forgets who he is, and she would kill to protect him.
+:::
 
 ## Background
 
@@ -397,6 +399,8 @@ She is a Mbeli of the Court, an elder whose memory counts, and she has kept the 
 ### Personality
 
 Frail, fierce and loyal.
+
+:::secret {title="Motivation, strengths and weaknesses"}
 
 ### Motivation
 
@@ -409,6 +413,7 @@ She forgets nothing she has tied, and the Court's hunters give way to her on the
 ### Weaknesses
 
 She is old and slow, and she will not leave the King's side to save herself.
+:::
 
 ## Social
 
@@ -418,6 +423,10 @@ She answers to the King alone.
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]: the Cord-Keeper stands beside the King in the Throne Cave and begs strangers who reach it to leave.
 2. **A cord gone from the bundle.** One of her cords is missing, and she asks a stranger, not a hunter, to learn who in the Court took it.
 3. **The dusk walk.** A gift-bearer has watched her climb toward the cave each dusk with something in her arms, and wants a party to learn what she carries.
+
+:::

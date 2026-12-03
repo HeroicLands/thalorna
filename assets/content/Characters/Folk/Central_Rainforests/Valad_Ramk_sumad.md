@@ -4,7 +4,7 @@ name: {full: Valad Ramk-sumád}
 type: being
 subType: npc
 description: "Elder of the house of the raising of the course and Speaker at the Gate of Magar-thubád Hold, who hears the Pewaye of the gate and holds that the tie with them is the hold's first work."
-tags: [gm]
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -412,7 +412,9 @@ She knows the families of the gate, their gardens and their quarrels, and the el
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 She takes the gate's side in every quarrel at the council, and the other elders discount her word on the gate for it.
+:::
 
 ## Social
 
@@ -434,9 +436,13 @@ None. She finds [[being-tubaruntbrslth|Tubarun Tabar-suláth]] too sparing of ha
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The flooded gardens.** The river has risen into the lowest gardens twice, and the hold's engineers are raising the channel banks at the gate. Valad wants more hands on the banks before the next rise than the Master of Works has given them, from the hold or from anyone else she can find.
 2. **The gate's tally.** Valad keeps the gate's tally of what comes up from the gardens and what goes down to them, and she wants it carried up to the archive before the rains wash out the stair again.
 3. **A stranger in the gorge.** A traveler who comes up the river is met by the Pewaye, and the Pewaye bring the matter to Valad at the gate, never to the council.
+
+:::
 
 :::secret {title="The iron sent down"}
 For years Valad has sent down to the gate more iron than the council apportions to it, from her own house's share, because the gardens at the gate have grown and the council's count has not. The record shows the share of Ramk-sumád smaller each year, and no elder has asked why. The machete that the Pewaye trader sold downriver is one of the blades she sent down. Any reckoning of the gate's iron leads the council to her gifts and to the trader together.

@@ -3,8 +3,8 @@ shortcode: darakhtnvgrz
 name: {full: Darakh Tanv-guráz, en: [The Warden of the Watch]}
 type: being
 subType: npc
-description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols of the Eastern Reach and wants the slope the silver prospector means to climb brought down before the thaw."
-tags: [gm]
+description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols of the Eastern Reach and wants nobody on the slopes above the valley who has not been seen first."
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -397,7 +397,9 @@ Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/li
 
 Darakh is near the end of her second century, the youngest elder the council of the hold has seated, raised to it when her mother died on the col in a storm she had gone out into after a lost yak-train. She has spent more of her life above the snow line than in the rock, and the watchers of the cols are hers by choice as well as by office.
 
+:::secret {title="The watchers' season"}
 It was her watchers who saw the silver prospector on the valley track last summer before the Lunvharn did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
+:::
 
 ## Psyche
 
@@ -415,7 +417,9 @@ She knows every col, gully and slope of the Reach above the valley in every seas
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 She mistakes speed for safety, and she has no ear for stone, so she argues about a slope she cannot read.
+:::
 
 ## Social
 
@@ -429,7 +433,7 @@ None. The council raised her.
 
 ### Enemies
 
-The [[lore-grukarfolk|Grukar]], whom her house kills on sight wherever they are found. On the council, [[being-kavalannlpfrd|Kavalan Nalp-furád]] and [[being-hamaktlghnth|Hamak Talg-hunáth]] oppose her over the prospector.
+The [[lore-grukarfolk|Grukar]], whom her house kills on sight wherever they are found. On the council, [[being-kavalannlpfrd|Kavalan Nalp-furád]] and [[being-hamaktlghnth|Hamak Talg-hunáth]] oppose her over the slope.
 
 ### Affiliations
 
@@ -437,9 +441,13 @@ The [[lore-grukarfolk|Grukar]], whom her house kills on sight wherever they are 
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The second climb.** Darakh wants to know the day the prospector's party means to leave the Gorges, and how many ropes it carries.
 2. **The lost train.** The yak-train her mother went out after was never found, and Darakh still wants to know where on the col it went over.
 3. **A watcher missing.** One of her watchers has not come in from the northern col for nine days, and Darakh wants him found before the hold has to send a party into the snow.
+
+:::
 
 :::secret {title="The marked slope"}
 Darakh has walked the slope above the terraces and marked the stones where a fall would come down with the least cut. If the prospector's party climbs before the council decides, she will bring it down herself, without the council's leave, and stand at the council afterward to take whatever the record enters against her name, exile included.

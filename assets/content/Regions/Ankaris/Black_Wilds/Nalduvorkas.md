@@ -4,7 +4,7 @@ name: {full: Nalduvorkas, en: [The Dark Master], khaz: [Hadar dhamív], tant: [H
 type: being
 subType: npc
 description: "The ruler of the dead of the far north, spoken of by his title alone."
-tags: [draft, gm, undead]
+tags: [draft, undead]
 data:
   icon: icon-person
   templatePriority: null
@@ -36,8 +36,6 @@ A tall Senalo stands before you, and a dark fragment of ore is set into his brow
 
 # Dossier {#dossier}
 
-> **GM-only note.** The living know a title and a rumor. Who he is and what rules him are for the GM.
-
 Nalduvorkas is the ruler of the dead of the far north and is called by his title alone. The Senali call him Nalduvorkas, the dark master. The Khazari call him Hadar dhamív, which means the same. The court of Tantsou calls him Ha Chen, the dark king, a court term the people do not use. Each is the living peoples' word for what they understand of him. Nobody knows what the dead call him.
 
 He is one individual. His title is not an office and not a rank, and it stands in no list beside the Dreadlords, who are the commanders under him.
@@ -52,7 +50,7 @@ Nalduvorkas is the old head of the council of [[place-nuuvakoldi|Nuuvakoldi]]: a
 Before he became the Sovereign he was Sìlketti, the name he was born with. The survivors of Nuuvakoldi know it and do not use it for what he has become, and the Khazari keep it from the humans. A party that learns it learns that the ruler of the north is no stranger but the former head of the council.
 :::
 
-:::secret {title="The Prime fragment"}
+:::secret {title="In his brow"}
 The Prime fragment of the black artifact, which the Senali call Naldumervel, the Khazari Dhamv-vulád and the court of Tantsou Hagau, is embedded in his brow. He is the only one with a fragment set into him; every other fragment sits in an item. The black artifact controls him, and nobody realizes it.
 
 A shard in a living person's keeping slowly kills the person in mind and body until the person wakes as sentient undead. That slow death is the turning. A living holder can assert their will on others through a shard, and each use hastens the turning; only a sentient undead commands a Host with one.
@@ -132,7 +130,7 @@ What the Party Knew
 ## See Also
 
 [[place-nuuvakoldi|Nuuvakoldi]]
-: the city of the council, now his seat
+: the city of the far north
 
 [[place-tantsouwall|The Palewall]]
 : the wall he cannot pass

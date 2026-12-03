@@ -3,8 +3,8 @@ shortcode: mgrthbdhld
 name: {full: Magar-thubád Hold, khaz: [magar-thubád]}
 type: affiliation
 subType: polity
-description: "The Khazari hold of Magar-thubád in a limestone range above the Zerathian rainforest, governed by the council of its houses' elders and fed by the Pewaye community at its gate."
-tags: [gm]
+description: "The Khazari hold of Magar-thubád, governed by the council of its houses' elders and fed by the Pewaye community at its gate."
+tags: []
 data:
   pack: gm-items
   templatePriority: null
@@ -47,7 +47,7 @@ data:
   settlements:
     - settlement: Hukhank
       polity: affiliation-mgrthbdhld
-      location: place-nrthrnsprs
+      location: place-magarthubad
       type: village
       fortification: none
       stronghold: null
@@ -56,7 +56,7 @@ data:
       notes: "The Channel-Head. The garden village of the Pewaye of the gate, below the hold, where the channels the hold keeps meet and water the gardens."
     - settlement: Hubadar
       polity: affiliation-mgrthbdhld
-      location: place-nrthrnsprs
+      location: place-magarthubad
       type: village
       fortification: none
       stronghold: null
@@ -73,7 +73,13 @@ sohl: {system: {commonSkills: [khazarlng, ekpelulng]}}
 
 ## Overview {#overview}
 
-**Magar-thubád Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-magarthubad|Magar-thubád]], in a limestone range above [[place-cntrlrnfrsts|the Central Rainforests]] of [[place-xerathia|Zerathia]], and the [[lore-pewayeclt|Edge-people]] community of the Pewaye at its gate. About four hundred Khazari of nine houses live in the rock and about twelve hundred Pewaye garden, herd and fish below it. It holds no relationship with any realm, and no realm knows where it is. The hold has no town, so its urban share is zero.
+**Magar-thubád Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-magarthubad|Magar-thubád]] and the [[lore-pewayeclt|Edge-people]] community of the Pewaye at its gate.
+
+:::secret {title="Where it lies"}
+The hold lies in a limestone range above [[place-cntrlrnfrsts|the Central Rainforests]] of [[place-xerathia|Zerathia]].
+:::
+
+About four hundred Khazari of nine houses live in the rock and about twelve hundred Pewaye garden, herd and fish below it. It holds no relationship with any realm, and no realm knows where it is. The hold has no town, so its urban share is zero.
 
 ## How It Is Ruled {#how-it-is-ruled}
 
@@ -97,7 +103,12 @@ Master of Works
 
 ## Current Situation {#present}
 
+:::secret {title="The iron downriver"}
+
 - **The iron downriver.** A Pewaye trader of the gate sold a machete of the hold's iron at an [[affiliation-empireakhlth|Au'Khelathu]] trading post last season, and the post's factor is asking every river trader where the Pewaye of that river buy their iron. The community has not told the hold, and the council does not know.
+
+:::
+
 - **The rains.** The rains came heavy and late, the river has risen into the lowest gardens twice, and the council has sent the engineers down to raise the channel banks at the gate.
 
 ## The Tie
@@ -126,4 +137,4 @@ The hold has no treaty, embassy or correspondence with any realm. Its masters go
 : the account of the water-line
 
 [[lore-pewayeclt|The Pewaye]]
-: the margin people of the Zerathian forest
+: the people of the gate

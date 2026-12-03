@@ -4,7 +4,7 @@ name: {full: Sorvelitta Kersonto}
 type: being
 subType: npc
 description: "A lord of Hersellonku, the northern Senali conclave of Kì'ìch'chik, white-haired, barefoot on the moss and sparing of words."
-tags: [gm]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -67,7 +67,9 @@ Her patience outlasts any quarrel, and a hard matter brought to her is settled w
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 She does not hurry anything for anyone's season or deadline, and a matter that must be settled by a set day is settled late.
+:::
 
 ## Social
 
@@ -90,8 +92,12 @@ None she would name.
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **A word for the far ridges.** [[being-okwiahasterio|Okwiahasterio]], the speaker of the Pine People, wants the ridges asked whether a winter band of hunters may camp at the foot of them. He has no one to ask, and a party able to walk out onto the ridges and come down again on the far side is given the question.
 2. **Days late.** Two of a band's hunters come back from the pines nine days late, each swearing he was gone for one, and the third does not come back at all. The band's leader asks a party to find out what became of him and to learn by what right the far ridges keep a man.
+
+:::
 
 :::secret {title="The side the silence takes"}
 Sorvelitta has a view and has never said it aloud. She holds that the ridges are kept by the hearths for the wood and are not owned by them, and she lets the ommenda go on arguing because the day the argument ends, one side of the hearths will leave. She has not told Hapirivo Vessonto that she is on his side of it, and she has not told the lords on the other side that she is not on theirs.

@@ -644,6 +644,10 @@ tension or a hook that turns on a secret goes inside the secret block, so each
 layer's hooks point only at that layer's tensions. Before a note goes to review,
 read its public text against the secret blocks of every note it draws on.
 
+Disclosure titles, See Also captions and the frontmatter that places a note
+(`parents`, `location`, `homes`) are public text: they show on the page, in
+the derived lists and in site search whatever the secret blocks hide.
+
 **A scenario is the exception: it is wholly GM material**, and its truth is
 stated plainly.
 

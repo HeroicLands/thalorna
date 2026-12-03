@@ -4,7 +4,7 @@ name: {full: Nuuvakoldi, en: [The Starhall]}
 type: place
 subType: site
 description: "A city of the far north, named Nuuvakoldi in every tongue and held by the walking dead that soldiers on the Wall speak of."
-tags: [draft, gm, site, undead]
+tags: [draft, site, undead]
 data:
   pack: gm-journals
   demonym: null
@@ -13,8 +13,6 @@ data:
   population: {actual: null}
   packFolder: threats
 ---
-
-> **GM-only note.** The Wall's soldiers know that the dead are restless in the north. What holds the city, and how it came to hold it, is for the GM.
 
 ## Overview {#overview}
 
@@ -49,7 +47,7 @@ The city is the seat of the Sovereign and the dead of the city answer to him. Th
 ## See Also {#see-also}
 
 [[being-nalduvorkas|Nalduvorkas]]
-: the Sovereign, whose seat the city is
+: the ruler of the dead of the far north
 
 [[place-tantsouwall|The Palewall]]
 : the wall that stops the horde of the north

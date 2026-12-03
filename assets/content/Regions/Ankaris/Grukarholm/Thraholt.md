@@ -4,7 +4,7 @@ name: {full: Thraholt, en: [The Unyielding Copse]}
 type: place
 subType: site
 description: "The young Grukar nest budding at the edge of the Grimak thicket in Skathwald's marsh, a day's walk east of Mahnreth, where the Skathwald villages burned the last nest."
-tags: [gm, site, marsh, forest]
+tags: [site, marsh, forest]
 data:
   pack: gm-journals
   demonym: null
@@ -13,8 +13,6 @@ data:
   population: {actual: null}
   packFolder: grukarholm
 ---
-
-> **GM-only note.** Skathwald knows that a new tribe is budding at the edge of the Grimak thicket. How small it is, what it hunts and what its ground holds are for the GM.
 
 ## Overview {#overview}
 
@@ -68,8 +66,12 @@ A tribe that buds at the far edge of viable land starts small, and this one has 
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - **A count before the council.** Skathwald has not decided whether to muster, and [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]], a fur hunter of Mahnreth, can count the Uk at the copse for the elders who must agree.
 - **Beside the hollow.** The hooks of [[place-grimak|Grimak]], the voice in the thorn and the question of a second muster, play out with this nest at the thicket's edge.
+
+:::
 
 ## See Also {#see-also}
 

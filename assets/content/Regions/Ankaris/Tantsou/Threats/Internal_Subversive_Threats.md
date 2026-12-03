@@ -3,7 +3,7 @@ shortcode: intrnlsbvrsvthrts
 name: {full: Internal Subversive Threats}
 type: doc
 subType: concept
-tags: [gm]
+tags: []
 data: {pack: gm-journals, packFolder: threats}
 ---
 

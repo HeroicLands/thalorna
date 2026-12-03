@@ -3,7 +3,7 @@ shortcode: extrnlthrts
 name: {full: External Threats}
 type: doc
 subType: concept
-tags: [gm]
+tags: []
 data: {pack: gm-journals, packFolder: threats}
 ---
 

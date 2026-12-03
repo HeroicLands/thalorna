@@ -3,8 +3,8 @@ shortcode: hamaktlghnth
 name: {full: Hamak Talg-hunáth}
 type: being
 subType: npc
-description: "Elder of the house of the spanning of the snow and Master of Works of Talg-nugár Hold, who keeps the Lunvharn valley's channels and holds that a fall brought down on a sound slope is a forced cut."
-tags: [gm]
+description: "Elder of the house of the spanning of the snow and Master of Works of Talg-nugár Hold, who keeps the Lunvharn valley's channels and wants no cut entered against the hold that she could have prevented."
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -393,7 +393,9 @@ Hamak is an elder of the house of [Talg-hunáth]{.name data-type="affiliation/li
 
 Hamak is in her fourth century, with most of a Khazár life behind her. She learned the hammer late, after six years of listening, because her teachers would not let her strike while she still mistook a dull note for a seam. She spent her first working years on the spans of her house across the gullies of the col and came down to the valley's channels when the Master of Works before her lost his hands. In the autumn she sent the engineers down to raise the walls of the highest terraces after the late thaw split them, and walked the work herself.
 
+:::secret {title="The quarrel over the slope"}
 On the council she stands with [[being-kavalannlpfrd|Kavalan Nalp-furád]] against bringing down the slope above the terraces. A fall brought down on sound rock is a forced cut, and she will not have the hold entered in the record for it.
+:::
 
 ## Psyche
 
@@ -411,7 +413,9 @@ She hears a fault in a channel wall from twenty paces, and the engineers of the 
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 She keeps what she knows until she has proved it, and on the council that means she often speaks last and too late.
+:::
 
 ## Social
 
@@ -433,9 +437,13 @@ None she would name. On the council, [[being-darakhtnvgrz|Darakh Tanv-guráz]] o
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The split walls.** Hamak wants to know why the highest terrace walls split in a thaw that was late but not hard, and suspects the slope above them is moving.
 2. **The dressed silver.** Hamak wants the piece of dressed silver the prospector picked up, because whoever let it fall from a load was careless with the hold's work.
 3. **The ice bridge.** A span of her house across a gully of the col has begun to sag, and Hamak wants it sounded before the yak-trains cross it in the spring.
+
+:::
 
 :::secret {title="The forced cut in the lowest working"}
 The hold's lowest working follows the silver of the Gorges north under the slope above the terraces, and Hamak has sounded it from below: two seasons of the prospector's digging open into it. She has not told the council, because the working's last stretch was cut by her own grandmother across the grain, a forced cut that was entered and never mended. If the prospector breaks in, the first thing in the hold any outsider sees is her house's fault, and she means to mend it before the thaw without saying why.

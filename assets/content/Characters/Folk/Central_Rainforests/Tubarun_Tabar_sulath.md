@@ -4,7 +4,7 @@ name: {full: Tubarun Tabar-suláth}
 type: being
 subType: npc
 description: "Elder of the house of the pouring of the deep water and Master of Works of Magar-thubád Hold, who keeps the water-line, the cistern and the channels of the gardens at the gate."
-tags: [gm]
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -411,7 +411,9 @@ He knows the water-line by its sound, measure by measure, and he can read a chan
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 He keeps a doubt to himself until he has proved it, and the council hears his worst news last.
+:::
 
 ## Social
 
@@ -433,9 +435,13 @@ None. [[being-valadrmksmd|Valad Ramk-sumád]], the Speaker at the Gate, presses 
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The channel banks.** Tubarun's engineers are raising the channel banks at the gate, and the river is still rising. He needs more hands than his office has, and the Pewaye of the gate are already at work in their own gardens.
 2. **The sounding.** Tubarun wants the water-line above the bend sounded by a second hammer, and the readers of stone who could do it are out at another hold.
 3. **The lime kiln.** The banks at the gate need lime, the hold's kiln is cold for want of dry fuel after the rains, and Tubarun wants fuel brought up the gorge.
+
+:::
 
 :::secret {title="The seam above the bend"}
 Since the rains, the cistern has filled faster than the spring-head runs. Tubarun has sounded the water-line and found the bedding seam above the bend taking water from the rains, where the account of the cutting records it dry. The seam the line follows is opening. He has told no one, because he has not yet proved it, and because the line is the house of Khalv-gunáv's work and the hold's pride. A seam that opens under the roof of a line brings the roof down, and the line above the bend carries the whole of the hold's water.

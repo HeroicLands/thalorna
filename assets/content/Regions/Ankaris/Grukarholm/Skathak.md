@@ -4,7 +4,7 @@ name: {full: Skathak, en: [The Harm Thicket]}
 type: place
 subType: site
 description: "The Grukar nest at the far end of the Grimhreth cause-walk, in the western edge of Skathengrund, the Drowned Country."
-tags: [gm, site, marsh]
+tags: [site, marsh]
 data:
   pack: gm-journals
   demonym: null
@@ -13,8 +13,6 @@ data:
   population: {actual: null}
   packFolder: grukarholm
 ---
-
-> **GM-only note.** The Skathwald villages know that a nest stands at the end of the walk at [[place-grimhreth|Grimhreth]]. What it hunts, what holds it in and what lies on its island are for the GM.
 
 ## Overview {#overview}
 
@@ -72,9 +70,13 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - **Before the thaw.** [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] has a season's furs on the margin, and the walk closes within days of the ice going gray ([[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]).
 - **The step on the logs.** [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] hears a raiding party on the walk, and one horn from Hildholt brings the neighboring villages to its gate.
 - **The sound logs.** The Skathwald villages want the nest burned, and [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] knows which logs of the walk bear a footing, the one way in that does not wait for the ice.
+
+:::
 
 ## See Also {#see-also}
 

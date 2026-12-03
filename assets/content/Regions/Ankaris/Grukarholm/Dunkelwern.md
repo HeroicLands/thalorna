@@ -4,7 +4,7 @@ name: {full: Dunkelwern, en: [The Dark Lake]}
 type: place
 subType: site
 description: "The Grukar nest on a lake of black water deep in the western marsh of Skathengrund, the Drowned Country, east of Skathak, where the fur hunters of the margin see reed smoke rise."
-tags: [gm, site, marsh, lake]
+tags: [site, marsh, lake]
 data:
   pack: gm-journals
   demonym: null
@@ -13,8 +13,6 @@ data:
   population: {actual: null}
   packFolder: grukarholm
 ---
-
-> **GM-only note.** The fur hunters of the margin know that a nest stands on a dark lake in the marsh east of Grimhreth, and that smoke rises over it in some seasons. What it hunts, what presses on it and what lies on its shore are for the GM.
 
 ## Overview {#overview}
 
@@ -72,8 +70,12 @@ Two endings stand open, and the GM chooses. In a dry summer the tribe burns the 
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - **Smoke over the open water.** [[being-brlndvshv|Brelana Duvashov]] has seen smoke rising over the marsh east of Grimhreth three days running, and she wants a party to go in far enough to see which way the Black Road runs before she takes her boat along the stretch of margin nearest the smoke.
 - **The road nobody walks.** [[being-skgrdbrshv|Sokogor Dobrashov]] has followed the gray reeds of the Black Road in from the marsh edge and found no tracks on it, Grukar or any other: a way into the marsh that no nest watches, with the Mire somewhere along it.
+
+:::
 
 ## See Also {#see-also}
 

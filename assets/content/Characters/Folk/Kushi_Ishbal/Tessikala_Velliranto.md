@@ -4,7 +4,7 @@ name: {full: Tessikala Velliranto}
 type: being
 subType: npc
 description: "A lord of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, cool-eyed and patient, who wears a white heron's feather behind her ear and stands in water as readily as on a bank."
-tags: [gm]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -66,7 +66,9 @@ She keeps her word without counting the cost to herself. The swamp itself is her
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 She is slow to trust anyone raised outside the swamp, and slower to forgive one who lies to her.
+:::
 
 ## Social
 
@@ -89,8 +91,12 @@ The plume trade, though she has never named it.
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The price in his head.** A feather-trader of the north has set a price on white heron plumes and a rim hunter has gone into the deep swamp after them. The trader asks a party to find the hunter, who owes him for a season's credit, and bring back either the man or the plumes.
 2. **Days late.** A rim hunter comes out of the swamp days late and empty-handed and says that nothing happened to him. His wife wants a party to find out why he cannot say what he saw.
+
+:::
 
 :::secret {title="The kin she cannot judge"}
 Tessikala's own hearth is among those that hold the herons as kin, so she answers for the herons as one of them, and for that reason she cannot be the one to decide what is to be done to the plume trader. She has asked Ennumivo Sepullanto to judge it for her and has told the hearths she will decide at the next flight. She does not intend to decide it herself, and the hearths do not know.

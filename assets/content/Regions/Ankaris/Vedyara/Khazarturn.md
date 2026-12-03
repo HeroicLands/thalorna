@@ -4,18 +4,16 @@ name: {full: Khazartúrn, en: [The City of the Seven Towers]}
 type: place
 subType: settlement
 description: "The sealed city of the Khazari, cut into the cliff of a mountain valley around seven spurs finished as towers, intact, in good order and the tomb of the thirty thousand who died in it."
-tags: [gm, mountain, sacred]
+tags: [mountain, sacred]
 data:
   pack: gm-journals
   demonym: null
   lore: [flkkhazar]
-  parents: [sthrnwall]
+  parents: [ankrscntnnt]
   population: {actual: 0}
   packFolder: vedyara
   notes: "The sealed city of the Khazari, intact and the tomb of the thirty thousand who died in it."
 ---
-
-> **GM-only note.** Where Khazartúrn stands is the one thing every Khazari hold keeps from outsiders. No public note places it, and nothing in this note belongs in one.
 
 ## Overview {#overview}
 
@@ -31,21 +29,25 @@ The two first holds outside the city, [[place-zghrgunav|Zaghar-gunáv]] and [[pl
 
 ## What the Valley Shows
 
-From the valley floor the city is a cliff. The seven towers read as seven ribs of the rock, weathered as the rest of the face is weathered, and the skylights above the halls are granite set flush with the mountain, so that nothing marks a seam. The gate is walled and dressed to the face around it. The lake below lies still enough to give the ribs back twice, as the Senali songs say, and nothing in the valley tells a traveler that anyone ever lived there.
+From the valley floor the city is a cliff. The seven towers read as seven ribs of the rock, weathered as the rest of the face is weathered, and the skylights above the halls are granite set flush with the mountain, so that nothing marks a seam. The gate is walled and dressed to the face around it. Nothing in the valley tells a traveler that anyone ever lived there.
 
 ## Who Knows
 
+:::secret {title="What the holds do about finders"}
 Every Khazari hold knows where the city stands and keeps it from everyone outside the rock. Each keeps the account of the fall in its working archive and reads it in the deep at intervals, and none speaks of the city to an outsider: pressed, a Khazár declines to answer, and none has ever said it did not happen. The holds' doctrine is that the city is not to be disturbed, ever, and that anyone who finds it, speaks credibly of having found it, or gathers the means to open it is a problem the Deep Folk solve quietly and completely.
+:::
 
 The Senali saw the city while it lived, and their songs carry pieces of it at three and four removes into human hands. The Osket of the western and central crossings know nothing of it. No register of [[place-pssshrines|the Pass-Shrines]] and no Vedyari temple record names it.
 
 ## The Present {#present}
 
+:::secret {title="The pilgrim's account"}
 A pilgrim who went higher than the glacier-springs of the Wall in the open weeks of the last season came down nine days late and half frozen, and the ushtaka of the spring-temple who took him in wrote his account into the temple's register: a still lake under a cliff with seven ribs of rock standing out of it, and no track to it or from it. The ushtaka has copied the entry for the register of the Pass-Shrines, as an unusual ascent is copied. No Khazari hold has heard of it.
+:::
 
 ## History {#history}
 
-The seven clans reached Thalorna about 5300 BF ([[lore-khazararrv|The Coming of the Khazari]]) and raised Khazartúrn in 5123 BF. In its early centuries one clan held the leadership of the city, and the others contested farmland, the mines and the share of the gate. The council sent houses of two or three clans out to cut the first holds on the ridge north of the valley, and every hold since has been governed by its council so that no single house can lead it ([[lore-clansquarrel|The Quarrel of the Clans]]). Holds spread out from the city across the high places of the world through the centuries it stood.
+The seven clans reached Thalorna about 5300 BF ([[lore-khazararrv|The Coming of the Khazari]]) and raised Khazartúrn in 5123 BF. In its early centuries one clan held the leadership of the city, and the others contested farmland, the mines and the share of the gate. The council sent houses of two or three clans out to cut the first holds, and every hold since has been governed by its council so that no single house can lead it ([[lore-clansquarrel|The Quarrel of the Clans]]). Holds spread out from the city across the high places of the world through the centuries it stood.
 
 The Fall in 2427 BF killed everyone in the city. The relic was never recovered, and the Khazari have killed Grukar on sight and have not spoken to the Senali since ([[lore-fallkhazturn|The Fall of Khazartúrn]]). They sealed the city, and nobody has opened it.
 

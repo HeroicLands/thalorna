@@ -3,7 +3,7 @@ shortcode: trnnlgsrfrnc
 name: {full: Terran Analogs Reference}
 type: doc
 subType: reference
-tags: [draft, gm]
+tags: [draft]
 data: {pack: none}
 ---
 

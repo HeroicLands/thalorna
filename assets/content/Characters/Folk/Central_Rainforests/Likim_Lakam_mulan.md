@@ -4,7 +4,7 @@ name: {full: Likim Lakam-mulán}
 type: being
 subType: npc
 description: "Elder of the house of the lamp in the silence and Keeper of the Archive of Magar-thubád Hold, named for the keeper who wrote the account of the long tunnel, who reads the hold's records whole to the council."
-tags: [gm]
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -411,7 +411,9 @@ She knows where every entry in the archive stands, and the council does not deci
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 She trusts what is written over what she is told, and a matter that no one has entered does not exist for her until someone does.
+:::
 
 ## Social
 
@@ -433,9 +435,13 @@ None.
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
+
 1. **The copy of the account.** A master of the hold is going out to another hold, and Likim is copying the account of the water-line for him to carry. The copy names the hold and says nothing of where it stands.
 2. **The damp in the archive.** The rains have brought damp into the lowest room of the archive, and Likim wants its oldest records carried to a dry room higher in the rock before the ink lifts.
 3. **The apprentice's reading.** An apprentice of the hold has asked for the hammer, and Likim is to read the account of the water-line whole to her at the council, as the custom is.
+
+:::
 
 :::secret {title="The failing lamp"}
 Likim's sight is going in the lamplight. She reads the oldest hands of the record from memory now, and she has taken no apprentice who reads them. She has told no one, because a keeper who cannot read the record has no standing to read it to the council. When a case turns on an entry she has not learned by heart, the council hears what she remembers, and nobody at the table can check it.

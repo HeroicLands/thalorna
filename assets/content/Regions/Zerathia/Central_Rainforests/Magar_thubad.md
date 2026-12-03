@@ -3,23 +3,21 @@ shortcode: magarthubad
 name: {full: Magar-thubád, en: [The Following of the Grain]}
 type: place
 subType: settlement
-description: "A lived-in Khazari hold in a limestone range above the Zerathian rainforest, fed by the Pewaye of the forest margin at its gate, whose water-line is the long tunnel the holds tell apprentices about."
-tags: [gm, mountain]
+description: "A lived-in Khazari hold in a limestone range, fed by the Pewaye at its gate, whose water-line is the long tunnel the holds tell apprentices about."
+tags: [mountain]
 data:
   pack: gm-journals
   demonym: null
   lore: [flkkhazar]
-  parents: [nrthrnsprs]
+  parents: [xerathia]
   population: {actual: 400}
   type: village
   market: subsistence
   government: mgrthbdhld
   packFolder: centralrainforests
   culture: khazariclt
-  notes: "A lived-in Khazari hold in a limestone range above the Zerathian rainforest, fed by the Pewaye of the forest margin at its gate."
+  notes: "A lived-in Khazari hold in a limestone range, fed by the Pewaye at its gate."
 ---
-
-> **GM-only note.** The holds name Magar-thubád freely, and no record outside its own says where it is. Its place belongs in no public note.
 
 ## Overview {#overview}
 
@@ -35,7 +33,9 @@ From the forest margin the massif is a green wall under cloud, with white cliffs
 
 ## The Present {#present}
 
+:::secret {title="The iron downriver"}
 A Pewaye trader of the gate went downriver last season with the community's surplus and sold, among the usual goods, a machete of iron so fine that the factor at an [[affiliation-empireakhlth|Au'Khelathu]] trading post sent it north to his house rather than to the market. The factor is asking every river trader who comes to the post where the Pewaye of that river buy their iron. The trader has told him nothing, and the community has not told the hold.
+:::
 
 ## History {#history}
 
@@ -49,11 +49,13 @@ The hold's archive counts its years from the finding of its cave, and its record
 [[lore-longtunnel|The Long Tunnel]]
 : the account of the water-line
 
-[[place-brokenstair|The Broken Stair]]
-: the hold's closed hunting lodge
-
 [[lore-pewayeclt|The Pewaye]]
-: the margin people of the Zerathian forest
+: the people of the gate
 
 [[lore-flkkhazar|The Khazár Folk]]
 : the Deep Folk
+
+:::secret {title="More to see"}
+[[place-brokenstair|The Broken Stair]]
+: the hold's closed hunting lodge
+:::

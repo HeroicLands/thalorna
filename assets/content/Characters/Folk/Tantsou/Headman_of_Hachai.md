@@ -4,7 +4,7 @@ name: {full: Headman of Hachai}
 type: being
 subType: npc
 description: "The headman of Hachai, a millet and goat village in the Mwonou high country where no road reaches, who sets its rule himself."
-tags: [gm]
+tags: []
 data:
   pack: gm-actors
   icon: icon-person
@@ -425,7 +425,9 @@ The village obeys him, and the ridge hides it.
 
 ### Weaknesses
 
+:::secret {title="Weaknesses"}
 The village has one road to the lowlands, a boy sent down to the Weichai market, and whatever the boy says there reaches farther than the headman can see.
+:::
 
 ## Social
 
@@ -437,9 +439,9 @@ On the rolls of the [[affiliation-tantsouempr|Empire of Tantsou]] he is an outla
 
 ## Plot Hooks
 
-1. **The boy at the market.** The boy Hachai sends down to the Weichai market has not come back, and the headman wants a party to learn what became of him.
+:::secret {title="Plot hooks"}
 
-:::secret {title="What the headman fears"}
+1. **The boy at the market.** The boy Hachai sends down to the Weichai market has not come back, and the headman wants a party to learn what became of him.
 
 2. **The count.** Word comes up the pass that the register is to be checked against the land this year, and the headman wants to know which district's clerks will walk the high country, and when.
 3. **The magistrate's price.** A magistrate has learned of the village and named a price for his silence. The headman wants a party to learn whether the magistrate has told anyone else before he pays.

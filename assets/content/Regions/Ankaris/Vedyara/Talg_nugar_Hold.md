@@ -4,7 +4,7 @@ name: {full: Talg-nugár Hold, khaz: [talg-nugár], en: [The Watching of the Sno
 type: affiliation
 subType: polity
 description: "The Khazari hold in the cliff the Lunvharn call Hvolvern, on the Tantsou side of the Eastern Reach, governed by the council of its houses' elders and fed by the Lunvharn of the valley beneath it."
-tags: [gm]
+tags: []
 data:
   pack: gm-items
   templatePriority: null
@@ -96,7 +96,12 @@ Hearth-head of the Lunvharn
 
 ## Current Situation {#present}
 
+:::secret {title="This season"}
+
 - **The prospector.** A silver prospector of [[place-slvrgorges|the Silver Gorges]] came up the valley last summer and was walked back down from the upper fields. He is hiring porters to climb the slopes above the terraces at the thaw. Ourn has asked the Hvarn of [[place-nurvhrn|Nurvharn]] to sell him no rope, and the council of the hold is divided on what it does if he climbs. The Speaker wants him turned back by the valley as every stranger is. The Warden wants the slope brought down before the thaw. The Master of Works holds that a fall brought down on a sound slope is a forced cut, entered against the hold for as long as the slope stands.
+
+:::
+
 - **The winter.** The thaw came late last year, the barley on the highest terraces did not ripen, and the council has set the hold's draw on its stores below the count so that the valley's share comes up whole.
 
 :::secret {title="The seam under the slope"}
