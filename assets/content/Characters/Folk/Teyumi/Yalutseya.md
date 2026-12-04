@@ -4,7 +4,7 @@ name: {full: Yalutseya}
 type: being
 subType: npc
 description: The house head of the Grandmother House, who keeps the canyon's greatest storerooms and has said nothing in public about her brother's call for a Dry Search.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Her younger brother, [[being-waimahalu|Waimahalu]], is the rain chief. At the ca
 A party at the Grandmother House for the feast is fed from her storerooms, and a party that can tell her truly who is coming down the roads, and why, gives her something to say when she decides to speak.
 
 What she wants is the canyon feast ended without a Dry Search, and with every town fed.
+
+## Psyche
+
+### Personality
+
+Heavy, quiet and watchful; her silence in public is a statement.
+
+### Motivation
+
+She wants the canyon feast ended without a Dry Search, and with every town fed.
+
+### Strengths
+
+She decides who eats, and she has kept the storerooms of the Grandmother House for twenty years.
+
+### Weaknesses
+
+She has stopped agreeing with her brother, and she has said nothing in public, which leaves his search unanswered.
+
+## Social
+
+### Companions
+
+Her house's storekeepers and the kin of her house.
+
+### Patrons
+
+Her oath, which she swore in the doorway of the Door House.
+
+### Enemies
+
+[[being-waimahalu|Waimahalu]], her younger brother, who asks for the search.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Yalutseya is the house head of the Grandmother House.
 
 ## Plot Hooks
 

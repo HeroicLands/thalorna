@@ -4,7 +4,7 @@ name: {full: Teyukwa}
 type: being
 subType: npc
 description: A woman of the year-round camp at Turquoise Hill, who keeps the pits braced, knows which are safe, and says the quiet pits on the eastern hill only sound strange.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,42 @@ What she wants is the eastern pits left quiet, and no work party sent down them 
 She is thirty-eight, strong-armed and calm. A party that wants turquoise can dig for it at the camp if it works, and a party that wants to go down the eastern pits is told, firmly, that they are not safe.
 
 What she wants is every work party up out of the pits with as many hands as it took down.
+
+## Psyche
+
+### Personality
+
+Calm and strong-armed, direct with anyone who asks about the pits.
+
+### Motivation
+
+She wants every work party up out of the pits with as many hands as it took down.
+
+### Strengths
+
+She knows which pits are safe, and the camp's families listen to her.
+
+### Weaknesses
+
+She lets no one speak of the eastern hill, and a firm refusal sometimes sounds like a lie.
+
+## Social
+
+### Companions
+
+The camp's families and its work parties.
+
+### Patrons
+
+The Grandmother House, which fills the camp's storerooms.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Teyukwa is a pit keeper of Turquoise Hill, one of the families who live there all year.
 
 ## Plot Hooks
 

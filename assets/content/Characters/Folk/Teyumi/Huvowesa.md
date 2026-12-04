@@ -4,7 +4,7 @@ name: {full: Huvowesa}
 type: being
 subType: npc
 description: The oldest bear doctor in the Canyon of Houses, who would lead a Dry Search at the canyon feast and whose own mother was named in the last search he walked in.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The last Dry Search he took part in, as a boy carrying the meal, named his mothe
 He is seventy, stooped, and gentle with the sick. He has cured more people in the canyon than anyone living, and he has named only three of them as having had a sickness put into them by a neighbor, all three in his first years. The bear doctors are on both sides of the quarrel, and the younger ones look to him. A party with a sickness in the canyon is taken to him, and a party that asks him about his mother is answered, once, and not again.
 
 What he wants is to learn, before he looks through his crystal at the canyon, whether his mother's heart was dry.
+
+## Psyche
+
+### Personality
+
+Stooped, gentle with the sick and slow to name anyone.
+
+### Motivation
+
+He wants to learn, before he looks through his crystal at the canyon, whether his mother's heart was dry.
+
+### Strengths
+
+He has cured more people in the canyon than anyone living, and the younger bear doctors look to him.
+
+### Weaknesses
+
+He carries his mother's loss with him, and it may keep him from leading the search or from refusing it.
+
+## Social
+
+### Companions
+
+The younger bear doctors of the Bear chamber.
+
+### Patrons
+
+[[being-waimahalu|Waimahalu]], the rain chief, whose request for a search he has not answered.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Huvowesa is the oldest bear doctor of the Canyon of Houses and an initiate of the Bear chamber.
 
 ## Plot Hooks
 
