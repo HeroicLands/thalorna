@@ -13,7 +13,9 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tsalukul]
-  affiliations: {riverhouses: {rank: 4, office: Ts'omeshmah}, xelem: {rank: 6, office: Ts'omeshmah}}
+  affiliations:
+    riverhouses: {rank: 4, office: Ts'omeshmah}
+    xelem: {rank: 6, office: Ts'omeshmah}
   gender: male
   species: humanflk
   born: "667.019"
