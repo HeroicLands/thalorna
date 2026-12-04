@@ -37,3 +37,50 @@ Meshurai of Zargandur is a 38-year-old man who stands 5'10" tall and is of heavy
 # Dossier {#dossier}
 
 Meshurai of Zargandur holds the office of Captain of the Retinue of the [[affiliation-hsezargandur|House of Zargandur]]. He lives at the exile court in [[place-shebarakhend|Shebarakhend]]. The retinue is small by the Kingdom's order, and he keeps it drilled and quiet. He serves the heir who trains in the Kingdom's forces and answers for the retinue's discretion to the court.
+
+## Background
+
+Meshurai is the Captain of the Retinue of the [[affiliation-hsezargandur|House of Zargandur]], who commands the small protective retinue the Kingdom allows the court and answers for its discretion. He lives at the exile court in [[place-shebarakhend|Shebarakhend]]. Kingdom law forbids the exile retinues any military activity, so the retinue is small by order, and he keeps it drilled and quiet. He serves the heir who trains in the Kingdom's forces.
+
+## Psyche
+
+### Personality
+
+Meshurai is square and quiet, in the Kingdom's plain gray, with a swordsman's wrists and a soldier's patience.
+
+### Motivation
+
+He wants the retinue small, drilled and unnoticed, because the house's name is its only army.
+
+### Strengths
+
+Discretion
+: The court trusts him with the retinue.
+
+The Drill
+: He keeps his men sharp within the Kingdom's rule.
+
+### Weaknesses
+
+The Law
+: He cannot do what the heir would ask without breaking it.
+
+## Social
+
+### Patrons
+
+[[being-gureshayzarg|Gureshai of Zargandur]]
+: The heir who trains in the Kingdom's forces.
+
+### Affiliations
+
+[[affiliation-hsezargandur|House of Zargandur]]
+: Captain of the Retinue, rank 2.
+
+## Plot Hooks
+
+The Count of the Gates
+: Gureshai pays for a true count of the Zhoqarod at every gate of Zargandur. Meshurai asks the party to take it as private business, because a party caught counting is treated as spies.
+
+A Signet
+: The court pays a fortune for a prince's signet out of the trench at Relvanvesut. Meshurai asks the party to bring one and not to be seen carrying it.

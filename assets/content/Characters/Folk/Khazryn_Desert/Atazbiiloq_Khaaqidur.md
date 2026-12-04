@@ -37,3 +37,55 @@ Atazbiiloq Khaaqidur is a 61-year-old man who stands 5'7" tall and is of light b
 # Dossier {#dossier}
 
 Atazbiiloq Khaaqidur holds the office of Elder Kin among the [[affiliation-khqdrtrb|Khaaqidur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-idwkrrgn|Idvaqor]]. He sits at the dovaq's right in the smoke tent at Dujar and speaks before her. He was passed over for the office by his brother's youngest child and says he is glad of it.
+
+## Background
+
+Atazbiiloq is a brother of the last dovaq of the [[affiliation-khqdrtrb|Khaaqidur]]. The sky-gold passes to the youngest of a dovaq's children, so it went past him to his brother's youngest child, [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]], and an elder brother of a dovaq leads the riders and has no voice at the moot beyond a householder's. He sits at her right in the smoke tent at Dujar and speaks before her, which is the only counsel the tribe's custom gives him a place to offer.
+
+He has seen a city, which few in the tribe can say, and the collar of beaten gold he wears under his coat is the one piece of the tribe's gold that has been where other people live.
+
+## Psyche
+
+### Personality
+
+Atazbiiloq is dry, patient and amused by the young. He says he is glad to have been passed over, and he says it often enough that those who hear it are not sure.
+
+### Motivation
+
+He wants the young dovaq to keep the tribe whole while her elder brothers pull it toward the banner of the northern steppe, and to be remembered as the one who gave her good counsel.
+
+### Strengths
+
+The City
+: He has seen a city and knows what the tribe's gold buys and what it does not.
+
+The Right Hand
+: He is the one man who may speak before the dovaq in the smoke tent, and the moot hears him for it.
+
+### Weaknesses
+
+The Passed-Over
+: He says he is glad of his office and the gladness does not always sound like his own.
+
+Elder Kin
+: He has no voice at the moot beyond a householder's, so his counsel reaches the tribe only through her.
+
+## Social
+
+### Companions
+
+[[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]]
+: His brother's youngest child, the dovaq he counsels.
+
+### Affiliations
+
+[[affiliation-khqdrtrb|Khaaqidur]]
+: Elder Kin, rank 3.
+
+## Plot Hooks
+
+The Two Answers
+: The shaman has burned seed twice on whether the Khaaqidur ride under the northern banner and given two answers. Atazbiiloq asks the party to bring him word of what the gathering man's riders at Dujar have actually been promised, so that he can counsel the dovaq on what is true.
+
+The Gold Collar
+: A Budakur trader offers to buy the collar of beaten gold, and Atazbiiloq asks the party to find out who sent him and why the Budakur want a piece the tribe's laying-out ground will keep.

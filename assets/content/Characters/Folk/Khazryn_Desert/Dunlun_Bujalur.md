@@ -37,3 +37,60 @@ Dunlun Bujalur is a 40-year-old woman who stands 5'6" tall and is of medium buil
 # Dossier {#dossier}
 
 Dunlun Bujalur holds the office of Horse-Seller among the [[affiliation-bjlrtrb|Bujalur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-wlqtrrgn|Volketor]]. She knows every horse a Bujalur camp has sold the March and what the quartermaster paid for it. She has begun to wonder who sold the boys the horses with the March's brand on them.
+
+## Background
+
+Dunlun is the Horse-Seller of a [[affiliation-bjlrtrb|Bujalur]] camp, who sells the [[place-eastrnmrch|March]]'s garrison remounts at the horse fairs of the outer caravanserais. She knows every horse a Bujalur camp has sold the March and what the quartermaster paid for it. She has begun to wonder who sold the boys the horses with the March's brand on them.
+
+## Psyche
+
+### Personality
+
+Dunlun is calm, scarred about the hands by lead ropes, and polite in the flat way of a horse-dealer who has sold to the League for years.
+
+### Motivation
+
+She wants the camp's name clean with the League's quartermaster, because the tribe's winter grass and its truce depend on the March's trust.
+
+### Strengths
+
+The Book of Horses
+: She can say what the March paid for any remount.
+
+The League's Tongue
+: She speaks to the quartermaster in his own tongue.
+
+### Weaknesses
+
+The Brand
+: A horse with the March's brand in a Bujalur boy's hands is the first thing the Lord Commander's officers will count.
+
+## Social
+
+### Companions
+
+[[being-bujalqiimod|Bujalqiimod Bujalur]]
+: The dovaq, who holds the truce.
+
+### Patrons
+
+The March's quartermaster
+: Her largest buyer.
+
+### Enemies
+
+[[affiliation-grnrtrb|Gorenur]]
+: Who drive the March's herds east across the tribe's winter ground.
+
+### Affiliations
+
+[[affiliation-bjlrtrb|Bujalur]]
+: Horse-Seller, rank 3.
+
+## Plot Hooks
+
+The Branded Horse
+: A Bujalur boy sold a garrison officer a horse with a brand the March knows. Dunlun asks the party to find out where he got it before the officers' count reaches the camp.
+
+The Counted Camps
+: The Lord Commander's officers have begun counting the camps, the riders and the horses. Dunlun wants someone the March trusts beside the truce-rider when they come.

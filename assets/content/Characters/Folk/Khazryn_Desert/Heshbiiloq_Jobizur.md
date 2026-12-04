@@ -37,3 +37,53 @@ Heshbiiloq Jobizur is a 42-year-old man who stands 5'4" tall and is of heavy bui
 # Dossier {#dossier}
 
 Heshbiiloq Jobizur holds the office of War Captain among the [[affiliation-jbzrtrb|Jobizur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. The Jobizur seldom raid, and he keeps the warband for the borders of the northern grass and for the families that come in. The riders follow him because he does not spend them.
+
+## Background
+
+Heshbiiloq is the War Captain of the [[affiliation-jbzrtrb|Jobizur]], who seldom raid. He keeps the warband for the borders of the northern grass and for the families that come in. The riders follow him because the herds have been fat under his watch and because he does not spend them. He wears a bronze arm-ring from the dovaq.
+
+## Psyche
+
+### Personality
+
+Heshbiiloq is broad, calm and braided like a rider. He is slow to commit riders and fast to count them home.
+
+### Motivation
+
+He wants the borders held and no rider lost, because the tribe grows by receiving, and a tribe that spends riders cannot receive.
+
+### Strengths
+
+The Fat Herds
+: He has kept them so under his watch.
+
+The Scouts
+: His probes tell the Koserur who could strike without striking.
+
+### Weaknesses
+
+The Spared
+: His caution is read by the young as unwillingness.
+
+The Families Taken In
+: Every family that comes in is a family he must now guard.
+
+## Social
+
+### Patrons
+
+[[being-khilodlunbii|Khilodlun Biilokur]]
+: The dovaq who gave him the arm-ring.
+
+### Affiliations
+
+[[affiliation-jbzrtrb|Jobizur]]
+: War Captain, rank 4.
+
+## Plot Hooks
+
+The Border with the Koserur
+: His scouts have found Koserur herders on Jobizur grass. Heshbiiloq asks the party to learn whether they were driven or sent.
+
+The Savaghur Families
+: A camp of Savaghur has come to the northern border. He wants the party to carry the Jobizur terms of taking in before the camp reaches the grass.
