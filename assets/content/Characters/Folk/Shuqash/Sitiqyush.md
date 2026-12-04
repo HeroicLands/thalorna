@@ -74,7 +74,7 @@ She has the best voice in the house, and she keeps the calendar and the names of
 
 ### Weaknesses
 
-She has taken a share she cannot spend, and the Feast she serves rests on a practice she cannot undo alone.
+She gives every family more than the house pays her for, and she cannot refuse a grieving one.
 
 ## Social
 
@@ -84,7 +84,7 @@ The astronomer-priests of the house at Crossing Shore.
 
 ### Patrons
 
-[[being-tiyuplesh|Tiyuplesh]], the chief of the town, who divides the winter's shelf with her.
+[[being-tiyuplesh|Tiyuplesh]], the chief of the town, who keeps the ledge where she sings.
 
 ### Enemies
 

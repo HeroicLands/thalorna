@@ -74,7 +74,7 @@ He greets every mourning family himself, and the town's fishermen, divers and pr
 
 ### Weaknesses
 
-He holds that what the sea leaves on the shelf is the town's, and the secret is worth more to him than any one family's grief.
+He measures every kindness to a mourner in beads, and the town's custom matters more to him than any one family's grief.
 
 ## Social
 
@@ -84,11 +84,11 @@ The astronomer-priests of the house, [[being-sitiqyush|Sitiqyush]] among them.
 
 ### Patrons
 
-[[being-tiyupliq|Tiyupliq]], the Sky Elder, who knows of the practice and has not stopped it.
+[[being-tiyupliq|Tiyupliq]], the Sky Elder, whose priests sing the names of the dead at his ledge.
 
 ### Enemies
 
-Anyone who walks the headland at night in winter.
+No one declared.
 
 ### Affiliations
 

@@ -74,7 +74,7 @@ She knows which pits are safe, and the camp's families listen to her.
 
 ### Weaknesses
 
-She lets no one speak of the eastern hill, and a firm refusal sometimes sounds like a lie.
+She is blunt to the point of rudeness with any work party that argues about which pits are safe.
 
 ## Social
 
