@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [sorhupur, bharavaban, bharavarivr]
-  cast: [vlsi, dhndsa, styrva, bhrjvrmdbd]
+  cast: [vlsi, dhndsa, styrva, bhrjvrmdbd, tereb, damut]
   factions: [adanshreni, agmipantra]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, woodsman, cleric]}
@@ -34,7 +34,7 @@ Something is taking the dead out of the villages at the edge of the forest, and 
 
 **Player choices.**
 
-- _Gho dark._ A party without a flame of its own passes between the posts unoffered, if it moves slowly and keeps to the center.
+- _Go dark._ A party without a flame of its own passes between the posts unoffered, if it moves slowly and keeps to the center.
 - _Refuse the lamp._ A courteous refusal in the manner of the [[lore-vedyariclt|Vedyari]], hand to heart, turns a Standing aside. A hurried one does not.
 - _Snuff a lamp._ A flame put out frees the soul in it, and the Standing nearest turn together. It is mercy, and it is also an alarm.
 - _Fire of their own._ A Jvelita's ember closes the Standing's hold on whatever it touches, and costs the ember a day of its life.
