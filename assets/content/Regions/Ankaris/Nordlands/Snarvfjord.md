@@ -4,7 +4,7 @@ name: {full: Snarvfjord}
 type: place
 subType: settlement
 description: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
@@ -13,6 +13,8 @@ data:
   packFolder: nordlands
   notes: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
 ---
+
+## Overview {#overview}
 
 An envoy who has ridden three days to see the jarl at Snarvfjord is sent to put his case to the jarl's counselor first, because the jarl will ask him anyway. An envoy who tries to hurry the jarl past his counselor finds the hall suddenly in no hurry at all.
 
@@ -29,6 +31,11 @@ The name warns of the water: _snarv-_ is the hour before weather arrives, and th
 ## The Present {#present}
 
 The court at the head of the fjord decides slowly and on counsel. The jarl takes no major step on war or diplomacy before the counselor in Hnirmil's seat has been heard, so an envoy or petitioner is routed to that seat first and the hall moves only after. Boatmen read the sky before they leave the shore, because squalls come down the fjord fast.
+
+## Hooks {#hooks}
+
+- **The counselor first.** An envoy who tries to hurry the jarl past his counselor finds the hall in no hurry at all. A party that wants a decision on war or diplomacy courts whoever sits in Hnirmil's seat before it courts the jarl.
+- **Squalls.** Weather comes down the fjord fast, and the boatmen read the sky before anything else. A party leaving by water on the counselor's word leaves when the sky allows.
 
 ## See Also {#see-also}
 

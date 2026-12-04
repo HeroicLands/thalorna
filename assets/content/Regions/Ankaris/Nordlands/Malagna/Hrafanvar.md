@@ -4,7 +4,7 @@ name: {full: Hrafanvar}
 type: affiliation
 subType: polity
 description: "A polity of Malagna, under the crown at Gnarthborg."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -25,6 +25,9 @@ data:
           Belongs to Hrafanvar, a polity of Malagna under the crown at Gnarthborg.
     offices: {}
   seat: null
+  range: [malagna]
+  population: {actual: null}
+
   population: {actual: 70000}
   economy: []
   lore: []
@@ -34,9 +37,23 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
+## Overview {#overview}
+
 The Hrafanvar keep their half of a split oath-stave, and they say the stave still binds. They are one of the two great clans of [[place-malagna|Malagna]], under the crown at [[place-gnarthborg|Gnarthborg]], and the half they keep is the reason they say the quarrel with the [[affiliation-grimvar|Grimvar]] is settled.
 
-## What the Hrafanvar Say
+## How It Is Ruled {#how-it-is-ruled}
+
+The Hrafanvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan. When a priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]] to seek peace, both jarls marked the stave, one half for each clan.
+
+## The Present Quarrel {#present}
+
+The Hrafanvar keep their half of the oath-stave and say that it binds, so the quarrel over the Málstead wergild is closed by their reckoning and open by the [[affiliation-grimvar|Grimvar]]'s. They do not fear [[miscgear-crwnwyrm|the Crown of the Wyrm]], and they say so wherever a Grimvar teller can hear it. Each of the two clans means to see its own candidate chosen when the ting next names a king of [[place-malagna|Malagna]].
+
+## Holdings {#holdings}
+
+The Hrafanvar hold their half of the split oath-stave, and with it their claim that the settlement stands. They hold no part of [[miscgear-crwnwyrm|the Crown of the Wyrm]], which lies in the Grimvar howe at Braldheim.
+
+## Relations {#relations}
 
 Three generations ago a Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at Gnarthborg. The Hrafanvar offered wergild. The Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]] to seek peace, and both jarls marked the stave, one half for each clan. The Grimvar jarl's brother then burned his clan's half before the priest. The Hrafanvar answer that a half survives, and that a settlement a priest witnessed does not fail because one party burned its token.
 
@@ -55,9 +72,11 @@ Rival
 Holds
 : its half of the split oath-stave.
 
-## The Present Quarrel {#present}
+## Hooks {#hooks}
 
-The Hrafanvar keep their half of the oath-stave and say that it binds, so the quarrel over the Málstead wergild is closed by their reckoning and open by the [[affiliation-grimvar|Grimvar]]'s. They do not fear [[miscgear-crwnwyrm|the Crown of the Wyrm]], and they say so wherever a Grimvar teller can hear it. Each of the two clans means to see its own candidate chosen when the ting next names a king of [[place-malagna|Malagna]].
+- **The half-stave.** The Hrafanvar half is the proof of their claim, and the Grimvar say the other half is ash. A party hired to carry or guard the stave carries the quarrel with it.
+- **The king's candidate.** Each clan means to see its candidate chosen when the ting next names a king of Malagna. A party that serves the Hrafanvar in that contest is serving against the Grimvar at every hall on the road to Gnarthborg.
+- **The shipyard.** The killing that began the quarrel happened in a shipyard at Gnarthborg, between a Hrafanvar shipwright and a Grimvar boy. A party that works the yards finds both clans' men there, and the old killing is not forgotten at either end of the slip.
 
 ## History {#history}
 

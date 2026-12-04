@@ -4,7 +4,7 @@ name: {full: "The Pyre, the Ship and the Howe", en: [Nordheimn Funeral Rites]}
 type: lore
 subType: custom
 description: "How the Nordmen bury their dead—the pyre, the ship-burial and the howe, who is laid how, and the grave-ale an heir drinks before taking the high seat."
-tags: [asguardian, draft]
+tags: [asguardian]
 ---
 
 "You will see a hall cut a hole in its own wall this week," a gudja of [[affiliation-solrun|Solrún]] tells a newcomer who has come north in the season of a jarl's death, "and you will want to ask why. Ask me, not the widow." A death in a [[place-nrdlndsrgn|Nordlands hall]] starts a sequence of work that runs for seven nights and ends with a cup, and every part of it answers one of two questions: where the dead are going, and what they leave behind.
