@@ -12,7 +12,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      One district of the island governed by an assembly of delegates from its lineage villages and market towns, which settles a matter by agreement and commands no one; its Speaker presides, and the six Speakers meet as one body.
+      The district of the western and northern coasts, governed from Kalorakaan by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
     ranks:
       - level: 0
         title: Severed
@@ -355,12 +355,66 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Theivao (_theivao_, "the west") is one of the six districts of [[affiliation-kalihara|Kalihara]]. Its country is the west and north coasts outside the Ring, the harder coast, with the Western Saddle's outer slope, Thal-ari's slopes and the saddle road down to the sea. Its market towns are [[place-kalorakaan|Kalorakaan]], Ruvakaan, Liruvao, Kovaloa, Oravei and Simarei, and its assembly meets at [[place-kalorakaan|Kalorakaan]].
+Theivao (_theivao_, "the west") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the west and north coasts outside [[place-klhrring|the Ring]], the harder coast of the island: headland and estuary, reef and outer forest, with no port on it and nothing but open sea beyond. Inland it climbs the outer slope of [[place-klhrwstsddl|the Western Saddle]] and the slopes where [[place-thalari|Thal-ari]] stands facing the sea, and the saddle road comes down through it to the shore.
 
-## The Assembly {#the-assembly}
+The district is its villages: the lineage villages of the reefs, the headlands, the estuaries and the saddle, six market towns, and the hamlets and farms around every town. Its assembly meets at the great hearth of [[place-kalorakaan|Kalorakaan]], kept lit through every Wet-Turn. The sanctuary of Thal-ari stands inside its country and outside the district; its custodians serve the faith and tend the current-stones of the coasts.
 
-Every lineage village of the district sends one delegate to the assembly, every market town sends two, and the hamlets around each market town send one between them. A custodian of the district's works sits with the assembly and is heard first on any matter that touches a work, without a part in the agreement. The assembly meets at Dry-Turn and at Wet-Turn, and a matter that touches the villages of one town only is heard in that town. A matter is settled when no delegate still speaks against it; otherwise it returns to the villages and comes back at the next turning.
+## The Assembly {#how-it-is-ruled}
 
-## The Tail {#the-tail}
+Every lineage village of Theivao sends one delegate to the assembly, every market town sends two, and the hamlets around each town send one between them. A custodian sits for the district's works as the Voice of the Works, heard first on any matter that touches a work and without a part in the agreement; the works and their procedures are the faith's, and no district decides one. The assembly meets at [[lore-walksreckon|Dry-Turn]] and at Wet-Turn in Kalorakaan. A matter that touches the villages of one town only is heard in that town, and the commonest on this coast is the count of wood taken from the outer forest, heard at [Oravei]{.name data-type="place/settlement"}.
 
-The district's territorial total stands about 310,000 people above its named towns and villages: the unnamed hamlets and farms around its market towns, which the district counts without naming.
+The assembly decides by agreement and not by count. A matter is settled when no delegate still speaks against it; otherwise it goes back to the villages and returns at the next turning, and nothing is decided over a lineage's standing objection. It decides what the lineages share: the roads and steps between villages, the market days and measures of its towns, the common granaries, the sharing of labor after a storm or a failed Wet-Turn, and disputes between lineages over boundaries and water. It commands no one. An agreement binds the lineages whose delegates agreed to it, and the Keeper of the Agreements holds every one word for word and recites it when it is questioned.
+
+The Speaker of the District presides, carries the assembly's agreements to the other districts and speaks for Theivao at the Meeting of Speakers. The office passes each year to the next market town in a fixed round, and that town's delegates name the Speaker from among the assembly at Dry-Turn, never the same delegate two years running. Each market town's delegates also name its Market-Warden for the year. The district treats with no foreigner and sends no envoy; those belong to [[affiliation-councilisland|the Council of the Island]] and the Speaker for the Island.
+
+## Current Situation {#present}
+
+The wind-stone of the saddle still works, one of the stones the failing has not reached, and the [Theinuvael]{.name data-type="affiliation/lineage"} walk it with its custodians as they always have. The trouble on this coast comes from the sea. The current-stones that the custodians of Thal-ari tend have run intermittently for a generation, and a channel that held for a year sets differently in the next. The reef divers of [Liruvao]{.name data-type="place/settlement"} and the fishers of [Ruvakaan]{.name data-type="place/settlement"} bring the shifting water to the assembly as a matter of fishing grounds, and the assembly settles the grounds by agreement each turning, because the water does not hold them for a year.
+
+The watch on the open western sea is kept from the headlands at [Kovaloa]{.name data-type="place/settlement"}. The watch reports to the assembly at every turning what it has seen on the water.
+
+## The Market Towns {#holdings}
+
+Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+
+[[place-kalorakaan|Kalorakaan]]
+: on the west coast where the Western Saddle road comes down to the sea, with the great hearth at which the assembly meets; the market of [Theinuvael]{.name data-type="place/settlement"} and the saddle villages
+
+[Ruvakaan]{.name data-type="place/settlement"}
+: the fishing and reef market of the north coast
+
+[Liruvao]{.name data-type="place/settlement"}
+: a north-coast estuary town of reed-cutters and reef divers
+
+[Kovaloa]{.name data-type="place/settlement"}
+: on the western headlands, the stone-dressers' town, where the watch on the open western sea is kept
+
+[Oravei]{.name data-type="place/settlement"}
+: the timber and charcoal market of the north-west, where wood is taken from the outer forest by count
+
+[Simarei]{.name data-type="place/settlement"}
+: below Thal-ari on the western slopes, the market of the saddle lineages and the town of the sanctuary's lay households
+
+Most of Theivao's people live in hamlets and farms no list names. The district counts them without naming them: its territorial total stands about 310,000 people above its named towns and villages.
+
+## History {#history}
+
+Theivao's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. The oldest set the count of wood each village may take from the outer forest, and the Keeper recites them at Oravei every Dry-Turn before the cutting begins. The hearth at Kalorakaan has been kept lit through every Wet-Turn the Keeper can name, and the households of the town keep it by turns.
+
+## Relations {#relations}
+
+Theivao is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Western Saddle joins it to [[affiliation-luorei|Luorei]]: the Theinuvael bring a traveler to the crest, and a forest lineage of Luorei takes him on from the forest's edge. The custodians of Thal-ari are its nearest neighbors, and their lay households trade at Simarei.
+
+## See Also {#see-also}
+
+[[affiliation-kalihara|Kalihara]]
+: the polity, the districts and how they cooperate
+
+[[place-kalorakaan|Kalorakaan]]
+: the district's seat
+
+[[place-klhrwstsddl|The Western Saddle]]
+: the pass whose outer slope the district holds
+
+[[place-thalari|Thal-ari]]
+: the sanctuary on its slopes

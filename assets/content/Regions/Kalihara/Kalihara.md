@@ -12,7 +12,7 @@ data:
   governance:
     model: council
     summary: >-
-      One island under a Council seated by lineage and by charge over the structures, with a Speaker who alone answers abroad; the lineages hold the land, and the ports run under a structure of their own.
+      One island under a Council seated by lineage and by charge over the structures, with a Speaker who alone answers abroad; the lineages hold the land and send delegates to the assemblies of six districts, Luanoa, Thuari, Theivao, Morakaan, Kulanoa and Luorei, which settle by agreement what the lineages share; and the ports run under a structure of their own.
     ranks:
       - level: 0
         title: Severed
@@ -142,6 +142,14 @@ The Ithakan carry great influence and are not rulers in any conventional sense. 
 
 The result is a society that has avoided the cycles of expansion, civil war and collapse that mark most civilizations on Thalorna. Kalihara has never had an empire, never fought a war of conquest, and never suffered the dynastic upheavals that reshape continental nations every few centuries. Whether the stability comes from the councils, from the commitment to Thári-vaan, from the island's isolation, or from all three together is a question Kaliharan scholars presumably debate among themselves, and not with outsiders.
 
+## The Districts {#districts}
+
+Beneath the Council the interior is organized around its villages. The lineage villages lie in six districts, the regional councils of the island's layered order: [[affiliation-luanoa|Luanoa]] on the east coast, [[affiliation-thuari|Thuari]] on the south coast and the Southern Stair, and [[affiliation-theivao|Theivao]] on the west and north coasts; and inside the Ring [[affiliation-morakaan|Morakaan]] on the northern terraces, [[affiliation-kulanoa|Kulanoa]] on the southern terraces and the lake's southern shore, and [[affiliation-luorei|Luorei]] in the Deep Forest. Each district has six market towns, larger than any village and held by their own households, where the lineages trade, keep their market days and measures, and meet. The seats are [[place-manoroa|Manoroa]], [[place-siravao|Siravao]], [[place-kalorakaan|Kalorakaan]], [[place-ithorianu|Ithorinu]], [[place-koathevoi|Koathevoi]] and [[place-narukaan|Narukaan]]. Most Kaliharans live in villages, hamlets and farms that no list names, and each district counts its unnamed hamlets without naming them.
+
+A district is governed by an assembly, not by a ruler. Every lineage village sends one delegate, every market town two, and the hamlets around each town one between them, and a custodian sits for the district's works, heard first on any matter that touches one and without a part in the agreement. The assembly meets at Dry-Turn and at Wet-Turn and decides by agreement, not by count: a matter is settled when no delegate still speaks against it, and nothing is decided over a lineage's standing objection. It decides what the lineages share, the roads between villages, the market days and measures of the towns, the common granaries, the sharing of labor after a storm or a failed Wet-Turn, and disputes over boundaries and water, and it commands no one; an agreement binds the lineages whose delegates agreed. A Speaker presides for a year, named by the delegates of each town of the district in turn. No district treats with a foreigner, and the ports send no delegates.
+
+The districts cooperate the way their assemblies decide. Once a year, at Stillwater, the six Speakers meet at Ithorinu, where the island's record of Council decisions is kept, in the Meeting of Speakers. It hears what crosses district lines: the roads over the Ring, the lake's level and the outflow through [[place-klhrkthrgap|the Kuethori Gap]], grain carried from a district whose terraces held to one whose terraces failed, and a lineage whose ground lies in two districts. It decides by agreement too, and what it agrees binds only the districts whose Speakers agreed. The Elders who sit on the Council sit for lineages that also send delegates, so a matter reaches the Council through its Elders and never as a district's demand.
+
 ## Current Situation {#present}
 
 Kalihara is at peace, as it has always been, and its works are failing. Tending-stones have gone white in lineage villages across the island, three of the wind-stones on the crest of [[place-klhrring|the Ring]] are dead, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomethei]]. The failing reaches the Council from every side, and each matter comes down to one question: whether a procedure kept exactly for eighty centuries may be changed, or given up, while the work it keeps still does something.
@@ -190,6 +198,9 @@ The custodians' record places the teachers on the island before 10,000 BF and gi
 
 [[lore-itharisul|Precursor Stone]]
 : the private custodial account of the material and the teachers
+
+[[affiliation-luanoa|Luanoa]], [[affiliation-thuari|Thuari]], [[affiliation-theivao|Theivao]], [[affiliation-morakaan|Morakaan]], [[affiliation-kulanoa|Kulanoa]] and [[affiliation-luorei|Luorei]]
+: the six districts and their assemblies
 
 [[place-ilovanu|Ilovanu]]
 : the principal port and the Council's seat

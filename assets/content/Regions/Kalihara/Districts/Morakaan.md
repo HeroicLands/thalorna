@@ -12,7 +12,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      One district of the island governed by an assembly of delegates from its lineage villages and market towns, which settles a matter by agreement and commands no one; its Speaker presides, and the six Speakers meet as one body.
+      The district of the northern terraces and the Cloud Pass, governed from Ithorinu by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and hosts the other five Speakers at Stillwater.
     ranks:
       - level: 0
         title: Severed
@@ -525,12 +525,69 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Morakaan (_morakaan_, "the keeping of the terraces") is one of the six districts of [[affiliation-kalihara|Kalihara]]. Its country is the northern reach of the Eastern Terraces along the eastern shore of the Bowl Lake, the upper valleys under the Cloud Pass, Mirthaan's valleys, the inner face of the eastern Ring, and the households of the Massif. Its market towns are [[place-ithorianu|Ithorinu]], Silumanu, Mavuranu, Korunei, Murilao and Sarinoa, and its assembly meets at [[place-ithorianu|Ithorinu]].
+Morakaan (_morakaan_, "the keeping of the terraces") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the northern reach of [[place-klhrestrrc|the Eastern Terraces]] along the eastern shore of [[place-klhrlake|the Bowl Lake]], the upper valleys under [[place-klhrcldpss|the Cloud Pass]], the valleys of [[place-mirthaan|Mirthaan]], the inner face of the eastern Ring, and the households of [[place-klhrmassif|the Massif]] out in the lake. It is terrace country, wall above wall from the shore to the crest, worked by the same lineages for thirty generations or more.
 
-## The Assembly {#the-assembly}
+The district is its villages: the lineage villages of the terraces, the pass, the Ring's inner face and the eastern shore, six market towns, and the hamlets and farms around every town. Its assembly meets at [[place-ithorianu|Ithorinu]], where the Elders keep their inland houses and the island's record of Council decisions is kept, and once a year the six Speakers of the island meet there as well. The sanctuaries of Mirthaan and [[place-veshvaan|Veshvaan]] stand inside its country and outside the district; their custodians serve the faith.
 
-Every lineage village of the district sends one delegate to the assembly, every market town sends two, and the hamlets around each market town send one between them. A custodian of the district's works sits with the assembly and is heard first on any matter that touches a work, without a part in the agreement. The assembly meets at Dry-Turn and at Wet-Turn, and a matter that touches the villages of one town only is heard in that town. A matter is settled when no delegate still speaks against it; otherwise it returns to the villages and comes back at the next turning.
+## The Assembly {#how-it-is-ruled}
 
-## The Tail {#the-tail}
+Every lineage village of Morakaan sends one delegate to the assembly, every market town sends two, and the hamlets around each town send one between them. A custodian sits for the district's works as the Voice of the Works, heard first on any matter that touches a work and without a part in the agreement; the works and their procedures are the faith's, and no district decides one. The assembly meets at [[lore-walksreckon|Dry-Turn]] and at Wet-Turn in Ithorinu, and with the assembly of Kulanoa it is the largest of the six, because the terraces hold more lineage villages than any other country of the island. A matter that touches the villages of one town only is heard in that town, and most of the terrace matters are heard so: a wall between two lineages' terraces, a share of a valley's water.
 
-The district's territorial total stands about 460,000 people above its named towns and villages: the unnamed hamlets and farms around its market towns, which the district counts without naming.
+The assembly decides by agreement and not by count. A matter is settled when no delegate still speaks against it; otherwise it goes back to the villages and returns at the next turning, and nothing is decided over a lineage's standing objection. It decides what the lineages share: the roads and steps between villages, the market days and measures of its towns, the common granaries, the sharing of labor after a storm or a failed Wet-Turn, and disputes between lineages over boundaries and water. It commands no one. An agreement binds the lineages whose delegates agreed to it, and the Keeper of the Agreements holds every one word for word and recites it when it is questioned.
+
+The Speaker of the District presides, carries the assembly's agreements to the other districts and speaks for Morakaan at the Meeting of Speakers. The office passes each year to the next market town in a fixed round, and that town's delegates name the Speaker from among the assembly at Dry-Turn, never the same delegate two years running. Each market town's delegates also name its Market-Warden for the year. The district treats with no foreigner and sends no envoy; those belong to [[affiliation-councilisland|the Council of the Island]] and the Speaker for the Island.
+
+## Current Situation {#present}
+
+The terraces under the Cloud Pass have had a dry Wet-Turn, and the rain at Ithorinu comes less evenly than the oldest accounts of its record describe. The wind-stone at the crest of the pass is one of the two on the Ring that work badly, and [[affiliation-lineageavoluthei|the Avoluthei]], who hold the pass, say it is well and lay the failing at the door of the ports. Their delegate holds the same in the assembly. The terrace villages under the pass asked the assembly to open the common granaries of [Silumanu]{.name data-type="place/settlement"} to them until the next Wet-Turn, and the assembly agreed; the Avoluthei agreed with the rest, while holding that their stone is well.
+
+At [Mavuranu]{.name data-type="place/settlement"}, in Mirthaan's valley, the households keep the return of the rains at Wet-Turn, and in the dry year they kept it as always, on the day the rain was owed. A dry Wet-Turn in one district is a matter for its neighbors too, and Morakaan's Speaker has asked the Meeting of Speakers what grain the other districts' terraces can spare if the next Wet-Turn fails as well.
+
+## The Market Towns {#holdings}
+
+Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+
+[[place-ithorianu|Ithorinu]]
+: on the northern reach of the eastern lake shore, with the Elders' inland houses and the island's record of Council decisions; the seat of the assembly and the meeting place of the Speakers
+
+[Silumanu]{.name data-type="place/settlement"}
+: where the Cloud Pass road comes down into the terraces, the market at which the pass lineages hand their loads to the terrace villages; the market of [[place-avoluthei|Avoluthei]]
+
+[Mavuranu]{.name data-type="place/settlement"}
+: in Mirthaan's valley, the town where the return of the rains is kept at Wet-Turn
+
+[Korunei]{.name data-type="place/settlement"}
+: on the inner face of the eastern Ring, the spice-drying town of the windward walls
+
+[Murilao]{.name data-type="place/settlement"}
+: the eastern lake-shore fishing and reed market, and the landing for the boats to the Massif
+
+[Sarinoa]{.name data-type="place/settlement"}
+: a terrace town where the households learn the tending songs of their lineages' stones
+
+Most of Morakaan's people live in hamlets and farms no list names. The district counts them without naming them: its territorial total stands about 460,000 people above its named towns and villages.
+
+## History {#history}
+
+Morakaan's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. Most of the oldest concern terrace walls and valley water, and the Keeper of Morakaan recites at Ithorinu, beside the hall where the island's record of Council decisions is kept, so that a delegate can hear both records in a morning. The Meeting of Speakers has met at Ithorinu at every Stillwater the record names.
+
+## Relations {#relations}
+
+Morakaan is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Many of those Elders keep their inland houses at Ithorinu, so the Council's business and the district's pass through the same town. Once a year, at Stillwater, the Meeting of Speakers sits there. The Cloud Pass road joins the district to [[affiliation-luanoa|Luanoa]] on the coast, and the terraces run on south into [[affiliation-kulanoa|Kulanoa]], whose granaries at [[place-koathevoi|Koathevoi]] are a day along the shore.
+
+## See Also {#see-also}
+
+[[affiliation-kalihara|Kalihara]]
+: the polity, the districts and how they cooperate
+
+[[place-ithorianu|Ithorinu]]
+: the district's seat and the meeting place of the Speakers
+
+[[place-klhrestrrc|The Eastern Terraces]] and [[place-klhrcldpss|the Cloud Pass]]
+: the terraces and the road the district holds
+
+[[affiliation-lineageavoluthei|The Lineage Avoluthei]] and [[place-avoluthei|Avoluthei]]
+: the holders of the pass and their village
+
+[[place-mirthaan|Mirthaan]] and [[place-veshvaan|Veshvaan]]
+: the sanctuaries inside its country
