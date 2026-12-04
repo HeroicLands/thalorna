@@ -55,7 +55,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 820}
       market: local
       notes: "Hill Bloom. A village of terraced olive groves and vineyards in the Theradon interior."
@@ -65,7 +64,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 670}
       market: local
       notes: "Reaping Hill. A village of barley and wheat terraces whose harvest goes to the market of Theradon."
@@ -75,7 +73,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 590}
       market: local
       notes: "New Hill. A village of grain terraces on a hill of the Theradon interior."
@@ -85,7 +82,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 470}
       market: local
       notes: "Silver Spring. A palisaded village by a spring near Nafrithos, whose men work the lead and silver galleries."
@@ -95,7 +91,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 360}
       market: local
       notes: "Sand Place. A palisaded village in the gorges near Tumaron, which washes tin from the gravels."

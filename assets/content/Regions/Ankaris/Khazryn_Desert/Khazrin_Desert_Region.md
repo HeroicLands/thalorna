@@ -16,6 +16,7 @@ data:
     - {to: tantsouregin, bearing: E}
     - {to: byzariargn, bearing: W}
     - {to: amradadrgn, bearing: SW}
+    - {to: heladrgn, bearing: W}
   routes:
     - {to: meghadvar, bearing: S, mode: land, days: 30}
     - {to: gudesroad, bearing: S, mode: land, days: 45}

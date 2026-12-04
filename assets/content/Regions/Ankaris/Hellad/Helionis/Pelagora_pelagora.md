@@ -55,7 +55,6 @@ data:
       type: village
       fortification: walled
       stronghold: null
-      holder: affiliation-pelagora
       population: {actual: 900}
       market: local
       notes: "Sea Wall. A walled harbor village of the Pelagoran coast, named for the mole that shelters its anchorage."
@@ -65,7 +64,6 @@ data:
       type: village
       fortification: minimal
       stronghold: null
-      holder: affiliation-pelagora
       population: {actual: 780}
       market: local
       notes: "Olive Shore. A harbor village whose quays load the oil of the coastal groves for the Taruzelian ports."
@@ -75,7 +73,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-pelagora
       population: {actual: 720}
       market: local
       notes: "Olive Plain. A village among the olive groves of the coastal belt behind the harbors."
@@ -85,7 +82,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-pelagora
       population: {actual: 650}
       market: local
       notes: "Sea Place. A fishing village that draws its boats up on a beach of the Pelagoran coast."
@@ -95,7 +91,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-pelagora
       population: {actual: 480}
       market: local
       notes: "New Place. A grain village of the Pelagoran hinterland."
@@ -105,7 +100,6 @@ data:
       type: hamlet
       fortification: none
       stronghold: null
-      holder: affiliation-pelagora
       population: {actual: 60}
       market: subsistence
       notes: "Wind Hill. A hamlet of shepherds on the bare hills above the Pelagoran coast."
@@ -125,6 +119,8 @@ sohl: {system: {commonSkills: [helonclng]}}
 ## Overview
 
 "Every man at an oar in this fleet voted for the voyage," says a boatswain on a Pelagoran trierarch's galley, "so nobody gets to complain about the rowing." Pelagora is the naval power of [[place-helionis|Helionis]]: it holds the most important harbors, controls the sea lanes of the eastern [[place-vylarianse|Vilérian Sea]], and keeps the largest fleet in the region. About 160,000 people live under its assembly, and 6,500 of them in the town of [[place-pelagora2|Pelagora]], whose harbor ranks among the finest natural anchorages in the central sea.
+
+The town holds only about 4 percent of the people because the hills behind its harbor cannot feed it. Its bread comes from the coastal villages and from overseas, and the fleet carries it in. The other 153,500 or so live in the countryside: five villages of 480 to 900 people along the coast and its hinterland, a hamlet of shepherds, and the farms and olive groves between them that are not listed as settlements. The harbor town is a port and a fleet base, not the center of a farming population.
 
 Patron deity
 : [[lore-ardavondty|Árdavon]], god of order and justice

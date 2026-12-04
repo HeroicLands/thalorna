@@ -9,7 +9,11 @@ data:
   demonym: Helládian
   lore: [humanflk]
   parents: [midhalnrgn]
-  borders: [{to: velanthrgn, bearing: N}, {to: vylariargn, bearing: W}]
+  borders:
+    - {to: velanthrgn, bearing: N}
+    - {to: vylariargn, bearing: W}
+    - {to: amradadrgn, bearing: S}
+    - {to: khzryndsrtrgn, bearing: E}
   population: {actual: 2400000}
   packFolder: hellad
 

@@ -55,7 +55,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 950}
       market: local
       notes: "Sowing Plain. A grain village on the valley floor of Thirenae."
@@ -65,7 +64,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 880}
       market: local
       notes: "Vintage Place. A village of vineyards in the valleys of Thirenae, which sells its wine in the town's market."
@@ -75,7 +73,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 610}
       market: local
       notes: "Spring Hill. A village of olive and grain terraces around a spring in the hills of Thirenae."
@@ -85,7 +82,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 540}
       market: local
       notes: "Stone Place. A palisaded village of barley terraces and goats beside Ghalirea, whose men work the copper galleries."
@@ -95,7 +91,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 430}
       market: local
       notes: "Fire Place. A palisaded village of charcoal-burners on the beech and oak slopes near Khasidon, whose charcoal feeds the iron furnaces."
@@ -105,7 +100,6 @@ data:
       type: hamlet
       fortification: minimal
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 40}
       market: subsistence
       notes: "Storm Hill. A hamlet of goatherds on the scree above the caravan road to Ussarea."

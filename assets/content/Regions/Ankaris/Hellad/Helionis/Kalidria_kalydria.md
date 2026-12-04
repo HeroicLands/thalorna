@@ -55,7 +55,6 @@ data:
       type: village
       fortification: minimal
       stronghold: null
-      holder: affiliation-kalydria
       population: {actual: 900}
       market: local
       notes: "Shore Place. A harbor village of Kalidria, where the audiences who cross the Vilérian Sea for the theater festivals come ashore."
@@ -65,7 +64,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-kalydria
       population: {actual: 760}
       market: local
       notes: "Green Place. A village of vineyards and gardens in the valleys of Kalidria."
@@ -75,7 +73,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-kalydria
       population: {actual: 540}
       market: local
       notes: "Olive Hill. A village of olive terraces in the hills of Kalidria."
@@ -85,7 +82,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-kalydria
       population: {actual: 420}
       market: local
       notes: "Mountain Spring. A palisaded village around a mountain spring near Jalimea, whose people dig the pigment earths."
@@ -95,7 +91,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-kalydria
       population: {actual: 380}
       market: local
       notes: "Wood Place. A palisaded village on the wooded slopes near Zarakia, which sells charcoal and timber to the caravan town."

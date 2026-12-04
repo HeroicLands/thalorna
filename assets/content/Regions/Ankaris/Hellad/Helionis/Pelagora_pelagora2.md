@@ -4,7 +4,7 @@ name: {full: Pelagora}
 type: place
 subType: settlement
 description: "The naval town of Helionis, a loud democracy of shipwrights and citizen-sailors built around one of the finest harbors on the central sea."
-tags: [town, naval]
+tags: [town, naval, port]
 data:
   demonym: null
   lore: []
