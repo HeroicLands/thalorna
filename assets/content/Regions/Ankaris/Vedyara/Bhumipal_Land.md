@@ -38,6 +38,10 @@ Salt is the land's own product, raked from pans along the coast and carried inla
 
 The land grows millet, dates, and barley where a well will reach, and it imports grain in any year the rains fail on the plain behind it. A herder here counts a bad year by what he must sell to eat.
 
+## Current Situation {#present}
+
+The land is thin in people and crowded at its wells. [[place-marchroad|The march road]] is the spine of it and every settlement of consequence stands on it or a day off it. The three towns of the road hold most of what is not herding, and the rest of the land lives at the wells in hamlets of a few families that answer to the **Samonta** whose fort the well stands under. Salt raked along the coast is its own product and goes inland and west by the wagonload, and the carrying trade employs more households than any other work. In any year the rains fail on the plain behind it, the land imports grain, and a herder counts a bad year by what he must sell to eat. The march companies winter in the ruin of [[place-ludrapur|Ludrapur]], and the Svapnasari-sameja keeps its monasteries in the cold, dry foothills. The line between the last Vedyari well and the first Dunhari one is two days across the sand and is not marked on the ground.
+
 ## Settlements {#settlements}
 
 ```sql

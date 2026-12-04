@@ -30,6 +30,10 @@ That does not make the hall a pleasant place at night. The hill people keep away
 - **Priests of the [[place-bharavarivr|Bharava circuit]]** on their way up to a turn at the Sangra-fort, who stop to light a lamp at the bricked door and go on.
 - **Descendants of Tirnugram's lineages**, scattered through the neighboring janpodas, who come on the anniversary and say the names of their families at the gate.
 
+## What Is There Now {#present}
+
+The hall stands roofless, a temple hall of dressed stone longer than most janpoda halls, with its doors bricked to the lintel in the Melka's plainer and redder brick. The bronze bell, a _tirnu_, hangs green in the gate on its iron bar, and nobody rings it. The hill villages that took the janpoda's land have let the fields round the hall go back to scrub. The hall is not a _shorukshetra_ (blood-field), but the hill people keep away from it after dark, because a building where a whole assembly died in one fire is a sad and heavy place, and because of the bell. It stands on the way up to [[place-sangrafort|the Sangra-fort]].
+
 ## Hooks {#hooks}
 
 - **The petition.** A descendant of Tirnugram's lineages is preparing a petition to the next Melka, at [[place-sangema|Sangema]], asking that Tirnugram be recognized as newly formed. Recognition would undo a four-century division of its land, and the janpodas that hold the land want the petitioner discredited before the assembly meets.

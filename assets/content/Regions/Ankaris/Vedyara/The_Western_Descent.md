@@ -29,6 +29,10 @@ The foothills are uplands with a desert under them, which is an unusual combinat
 
 The [[affiliation-khzrncnfdrtn|Khazrin]] hold the Descent to be their ancestral country and trace lineage-origins to named peaks above it, most of which no living member of the house concerned has seen. Their own name for it, **Dranavár**, is close enough to [[place-drenavrspn|the Drenavar Spine]] half a world away that travelers' tales confuse the two with some regularity.
 
+## Converging Interests {#present}
+
+No pass is needed here, and a caravan crosses with a drover who has been that way before and no guide. Salt, horses and hides come east on [[place-marchroad|the march road]], and cotton, worked metal and grain go west. In a lean season the [[affiliation-dunhartrbs|Dunhara tribes]] come east too, in numbers, which is why a kingdom holds the march and no janpoda does. The [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps its monasteries at a handful of edge-towns along the road, high enough for the cold and dry enough for the quiet, and contests nobody's authority over public religion on a frontier where the public religion changes every fifty miles. The [[affiliation-khzrncnfdrtn|Khazrin]] hold the Descent to be their ancestral country and trace lineage-origins to named peaks above it that most of them have not seen.
+
 ## See Also {#see-also}
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]]

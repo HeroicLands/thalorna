@@ -60,6 +60,10 @@ South of the city the road drops through the terraced valleys that feed it—ric
 
 It is an easy road and a well-kept one, and it is the reason Suryagarha is a city rather than a fort. The crown's writ runs along it and along the pass-road above, and not much beyond either. Out in the side valleys the clan-chieftains govern, and a **Samonta** who has held a crossing against a winter raid comes to the city when it suits him and is received at the citadel with the honor due a senior ushtaka of the temples.
 
+## Politics {#present}
+
+The [Martial Council]{.name data-type="affiliation/governmental"} and the [Priestly Court]{.name data-type="affiliation/governmental"} sit together only in the open season, because the senior chieftains of the far valleys cannot reach the city in winter. Questions the Priestly Court would rather settle alone get raised in the months when it can, and a Maharava who wants a thing done without the chieftains has a window for it, which both councils know. They have been disagreeing about who is to be acclaimed next for a long time. The crown's writ runs along the terrace road and the pass-road and not much beyond either, and a **Samonta** who has held a crossing against a winter raid comes to the city when it suits him and is received at the citadel with the honor due a senior ushtaka. At the customs-house the pass-token is cheap and its date is not, and the delay between applying and receiving one is at the clerk's discretion. The house's tally and the register of [[place-pssshrines|the Pass-Shrines]] do not always agree, and a clerk whose ledger is set beside a shrine's register and found short does not get a second posting. The house does not weigh the Gorges' ore, which goes out under leases the clans make directly with [[affiliation-mrchntclctvvdyr|the Merchant Collective]]. The caravanserai is the busiest place in the northern highlands for two months and empty and let out as winter pasture for ten, and the Tantsou quarter keeps its own script, account-books and year and sells the news from the far side of the wall.
+
 ## See Also {#see-also}
 
 - [[affiliation-shikhalaya|Shikhalaya]]—the kingdom seated here

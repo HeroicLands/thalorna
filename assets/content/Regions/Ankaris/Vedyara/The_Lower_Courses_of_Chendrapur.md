@@ -27,6 +27,10 @@ The temples hold that the older city was the god's before it was the crown's, wh
 
 Nothing in the lower courses has harmed anyone. The cutters who work above them treat them as a floor.
 
+## What Is There Now {#present}
+
+In the dry months the river drops along the quarter-mile stair and the lowest steps show a different stone, heavier and plainer than anything above it, laid without mortar in blocks two men could not lift. No record in Chendrapur says whose it is. The temples hold that the older city was the god's before it was the crown's, which is why the temples are older than the crown. Masons from the country around [[place-bowfort|the Bow-Fort]] who have seen the stair say the work reminds them of the Bow-Fort's foundation courses, and the Chandrapuri cutters say it reminds them of nothing; nobody has set the two side by side. Nothing in the lower courses has harmed anyone, and the cutters who work above them treat them as a floor. The oldest court of the Moon House stands on them.
+
 ## Hooks {#hooks}
 
 - **The room below.** A House digging a new strongroom has broken into a chamber of the older city, stone-roofed and dry, and wants it kept quiet. The crown claims everything below the quarters as the tenth district's, and if the crown hears of the room before the House has emptied it, the House loses whatever is in it.

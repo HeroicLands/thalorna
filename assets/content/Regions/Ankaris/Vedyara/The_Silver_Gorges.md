@@ -30,6 +30,10 @@ Where the gorge road leaves the workings the clans keep a toll-gate of their own
 
 The Gorges' forges are the best in the highlands and among the strangest in [[place-vedyarargn|Vedyara]]. The clans take commissions no temple would put its name to, work to drawings brought by people who do not give their names, and have a reputation—unproven, persistent, and not discouraged by the clans—for having made things that were never meant to be alive and are.
 
+## Converging Interests {#present}
+
+The smithing clans keep a toll-gate of their own where the gorge road leaves the workings, with their own weights and tally. A caravan going up to [[place-tamradvar|Tamradvar]] pays there and again at [[place-suryagarha|Suryagarha]], and a merchant who complains is told, accurately, that he is paying two different people for two different things. The ore goes out on leases made directly with [[affiliation-mrchntclctvvdyr|the Merchant Collective]], at prices the customs-house at Suryagarha sees only afterward. The crown collects on the road and not on the rock. The forges are the best in the highlands, and the clans take commissions no temple would put its name to, working to drawings brought by people who do not give their names. They have a reputation for having made things that were never meant to be alive and are; it is unproven and persistent, and the clans do not discourage it.
+
 ## See Also {#see-also}
 
 - [[place-estrnreach|The Eastern Reach]] · [[place-tamradvar|Tamradvar]] · [[place-shikhalayaland|Shikhalaya]]

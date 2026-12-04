@@ -35,6 +35,10 @@ A register-writer will turn the book round for anyone who asks and can read it. 
 
 A caravan takes the blessing at the summit before it begins the descent, and pays what it chooses. The shrine may also refuse it. A refusal is rare, is never explained, and is not appealable; a caravan that goes down unblessed will find [[affiliation-osketguides|the Osket]] unwilling to take it, and no lowland court has ever found a way to compel either.
 
+## What Is There Now {#present}
+
+Five shrines stand at the summits of the crossing roads, and none stands on [[place-gudesroad|the Guides' Road]]. Each is a walled court, a hall, a store of fuel and grain, a cistern and quarters for eight to twenty people, built low into the rock on the lee side of the col, and they are occupied through the winter. The hereditary **Ritrija** ushtakas who keep them are born to the altitude and marry within the line. A great deal of what they do has no warrant in any text a lowland academy would accept, and the lowland hierarchy does not press the point, since these are the only priests willing to do the job. Every shrine keeps the crossing-register of who came over, with how many beasts, in whose employ and on what day. A register-writer will turn the book round for anyone who can read it and will not copy a page, send one down or speak of the older volumes. A caravan takes the blessing at the summit and pays what it chooses. A refusal is rare, never explained and not appealable, and a caravan that goes down unblessed finds [[affiliation-osketguides|the Osket]] unwilling to take it.
+
 ## See Also {#see-also}
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]] · [[place-gudesroad|the Guides' Road]]

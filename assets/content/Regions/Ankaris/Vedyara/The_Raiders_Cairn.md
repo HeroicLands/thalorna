@@ -21,6 +21,10 @@ The cairn began as the stones piled on the raiders' bodies, because the king wou
 
 The raiders were burned by nobody. They were a few dozen, and their kingdom took no interest in them. The gorge is a cold place and a quiet one, and the tribute escort does not camp in it, but it is a grave and not a field.
 
+## What Is There Now {#present}
+
+The cairn is a shoulder-high mound of river stone the length of a cart, in a cold, quiet gorge. Each spring the tribute party that rides up from Bharyastan to fetch the year's gold stops at the crossing, and each rider adds a stone going up and none coming down, because custom says the gold does not stop at the place. The tribute escort does not camp in the gorge. It is a grave and not a field.
+
 ## Hooks {#hooks}
 
 - **The marked stone.** A stone from the cairn has turned up in a [[affiliation-mrchntclctvvdyr|Merchant Collective counting-house]] at [[place-chendrapur2|Chendrapur]], with a weight mark cut on its underside in the old style of the weighing-station. Someone is tracing the raid's gold, which the record says was all returned to the grain.

@@ -29,6 +29,10 @@ Pilgrims climbing to the source stop on the top terrace for the view, which runs
 - **Correspondents of [Shemapal Rajapali]{.name data-type="being/npc"}** and other scholars of the kingdom, who want the stone the first kings were hallowed on and have not found it.
 - **The upper-river villages**, whose goats graze it and whose elders tell the legend.
 
+## What Is There Now {#present}
+
+Five terraces faced in dry stone climb the southern face of the hill, planted with nothing but grass and a few old trees, and goats keep the grass short. The top terrace carries a ring of dressed stone about forty paces across, with a gap on the river side that may have been a gate, and in the middle a shallow rectangular hollow edged in stone that the villages call the altar's place. Nothing stands in it. Pilgrims climbing to the source stop on the top terrace for the view, which runs a day down the valley. [[place-rajavalilib|The Rajavali Library]] does not record the place, and Rajepur's scholars say that it is legend and not record when they are asked.
+
 ## Hooks {#hooks}
 
 - **The buyer.** The hill has been bought, quietly, through two intermediaries, by a family of the upper river. The Memory-Keeper's recitation names in each generation the collateral heir of the Mahanodi line, the one who would have reigned, and that heir's family is alive and holds land upriver. The kingdoms that call Shemapal a radical would find a living Mahanodi heir more useful than a dead precedent, and so would Shemapal.

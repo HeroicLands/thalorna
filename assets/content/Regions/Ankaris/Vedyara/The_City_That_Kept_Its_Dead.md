@@ -52,6 +52,10 @@ The orthodox hold that the unburned dead are Kalavrata's affair and that no prie
 
 From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station on the river's south bank cuts a season's path inland to a gathering ground, three days on foot through closed canopy. The causeway starts where the path ends, and nothing marks the place but the stone under the moss. The path is closed in the rains. A guide from the gathering peoples is needed, and a guide who walks out to a plains town with a wrist anyone asks to see is an **Outcaste** the moment it is asked.
 
+## What Is There Now {#present}
+
+The forest has closed over the city so that the gathering peoples walk past its causeway without seeing stone. A causeway of dressed stone, buckled by roots and roofed by vines, runs from the last gathering ground between stone lamp-posts. Every post holds a bronze bowl and every bowl a flame that rain does not drown and wind does not bend, and nothing burns in them that a person can find. On the terraces beyond stand the Hall of Seats, a roofless assembly floor, a tank of black water with a lotus-stair, the Gate of Lamps and the Hearth. The seats of the Hall are occupied by brown, dry, cord-wrapped figures with their hands in their laps and their faces toward the dais. The gathering peoples call the place the hearth-town and say little else, and an estate-keeper asked about it says the roll names no such place. A lamp of the city's bronze, chased with gold, brings a price from a receiver that no honest bowl does, and the [[affiliation-agmipantra|Agmi-pantra]] counts the city among the grounds it means to burn. Monkeys will not cross the causeway and birds roost on the terraces and keep no nests there.
+
 ## Hooks {#hooks}
 
 - **The overdue cell.** A receiver of the shrena shows a bronze lamp with a flame in it and asks where the cell that carried it out has gone.

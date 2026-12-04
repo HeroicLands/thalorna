@@ -33,6 +33,10 @@ The drowning is the one move anyone dates. The Mahanodi has moved three other ti
 
 Those are the **oxbow towns**: river-towns stranded in the floodplain, their landing stairs going down to grass. A dead channel runs past each of them as a long crescent of marsh and reed-bed, wet in the rains and cracked in the dry season, and the stone steps where boats once tied up end in pasture. Most were abandoned within a generation. A few kept their people, and the best known of those is [[place-rushaghat|Rushaghat]], the dust landing, whose ghat-steps lead down to a field.
 
+## What Is There Now {#present}
+
+The river runs over the masonry in the reach below [[place-rajepur|Rajepur]], deep, and fast in the wet season. Nothing has been raised from it, and the fishermen treat the site as a hazard and not an opportunity. The extent of what lies down there is guessed from where the nets catch, because the chronicle carries no plan of the town. A fisherman of the reach gives a newcomer one rule for these waters: do not set a net twice in the same place. The sabhra governed the town the river drowned and not a king, and the kingly name has stuck because the buildings that make the hazard are the royal ones. Towns the other river moves left on dry ground stand as oxbow towns, with landing stairs that go down to grass; a few kept their people, and the best known is [[place-rushaghat|Rushaghat]].
+
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]]—the river that moved

@@ -32,6 +32,10 @@ East and inland: horses, hides, wool, dates and the salt of the coast pans. West
 
 Four centuries ago a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Banners]], came down the Western Descent and turned onto this road. It overran the whole of the northwestern march and went on west across the desert, and it reached the Kingdom's walls from the wrong side. Every fort on the road was built after that and with that in mind. The march kingdom that met it died on [[place-lantustal|Lantustal]], a day and a half west of Ashvapada, and the road bends south round that field and is chained there at sunset.
 
+## Converging Interests {#present}
+
+The road is the oldest trade route Vedyara has and the one that moves in bulk: grain and salt by the wagon, for eight months of the year. It is priced by the stage between water, and escort is sold by the stage. A caravan that will not pay for escort across the last stage usually pays a sheikh instead, and the two cost within a little of each other. East and inland go horses, hides, wool, dates and coast-pan salt; west and outward go cotton, grain, worked metal, sugar and the goods of the river country. Pilgrims travel both ways under [[affiliation-bhumipal|Bhumipal]]'s treaty with the Kingdom and pay nothing. Every fort on the road was built with a steppe host in mind, and the road bends south round [[place-lantustal|Lantustal]] and is chained there at sunset.
+
 ## See Also {#see-also}
 
 [[place-bhumipalland|Bhumipal]]

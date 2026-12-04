@@ -31,6 +31,10 @@ The work takes the better part of two years and is the standing occupation of th
 
 Pilgrims come in the eleven intervening years as well, in ones and twenties rather than in delegations, and the bathing place at the confluence is held sacred whether the confederation is sitting or not. The grazing is let to the villages of the reach, on the understanding that the herds come off the plain in the year before a Melka and that nothing is built.
 
+## What Is There Now {#present}
+
+Nobody lives on the plain. Between assemblies it carries one temple, [[place-sangema|Sangema]], a landing and a great deal of grass, and the temple's standing occupation is surveying the ground afresh for the next assembly, work that takes the better part of two years. "You do not inherit the Melka ground," a priest of Sangema tells a newcomer to the survey; "you measure it again." The grazing is let to the villages of the reach on the understanding that the herds come off the plain in the year before an assembly and that nothing is built. Pilgrims come in the intervening years in ones and twenties, and the bathing place at the confluence is held sacred whether the confederation is sitting or not. At the assembly a quarter of a million people stand on the ground, and the four circuits camp apart, each on the reach nearest its own water.
+
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]

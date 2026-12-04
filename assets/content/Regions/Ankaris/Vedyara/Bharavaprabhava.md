@@ -25,6 +25,10 @@ The spring rises under a hanging glacier that drops ice into the upper basin eve
 
 The temple here is small, is staffed in rotation by houses that send two priests each for a season at a time, and keeps no record of who comes. That is deliberate: the eastern pilgrimage is the one a person makes when he does not wish it known where he has gone.
 
+## What Is There Now {#present}
+
+The temple is small and is staffed in rotation by houses that send two priests each for a season at a time. It keeps no record of who comes, because the eastern pilgrimage is the one a person makes when he does not wish it known where he has gone. The path is cut along the eastern wall of the basin and not across the floor, below a hanging glacier that drops ice into the basin every few years, and it adds two days to the ascent. The chain of hostels down the river is endowed, staffed and provisioned by the temple-domains of the forest country, and it is the largest piece of organized charity in [[place-vedyarargn|Vedyara]].
+
 ## See Also {#see-also}
 
 - [[place-bharavarivr|The Bharava]] · [[place-estrnreach|the Eastern Reach]] · [[place-slvrgorges|the Silver Gorges]]

@@ -51,6 +51,10 @@ katru lampu, pachgroha ro jalpu,/
 
 Once a year, at the [Day of the Dissolution]{.name data-type="lore/gathering"}, the recitation is given in the temple precinct and not here. The Rajapuri position is that the cellars are not a monument and are not to be treated as one.
 
+## What Is There Now {#present}
+
+The cellars stand open to the sky at the north end of [[place-rajepur|Rajepur]], with nothing above the foundation courses. Children play in them and nobody builds on the ground. The outline of the audience hall, the kitchens and the guard barrack can be walked in an afternoon, and the **Memory-Keeper**'s recitation names rooms a listener can then stand in. At the [Day of the Dissolution]{.name data-type="lore/gathering"} the recitation is given in the temple precinct and not here: the Rajapuri position is that the cellars are not a monument and are not to be treated as one.
+
 ## See Also {#see-also}
 
 - [[place-rajepur|Rajepur]] · [[place-rajepurjnpd|Rajepur Janpoda]]

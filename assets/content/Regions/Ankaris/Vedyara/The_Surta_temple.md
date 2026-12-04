@@ -41,6 +41,10 @@ The spring beneath the slab had never frozen in the temple's record until two wi
 
 The temple's senior priest is one of the three who sit as [The Council of Three]{.name data-type="affiliation/governmental"}, with the priests of the Melka temple and the great [[affiliation-mahajaya|Mahajaya]] temple in the south. A joint pronouncement of the three carries nearly everywhere in the [[affiliation-janpdsvdyr|Mahva-Sangra]]. It works as an executive committee, and the priests deny that it is one.
 
+## The Present {#present}
+
+Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] keep the temple, and four stay through the closed months so that someone sees the sun clear the peak on the morning the year turns. About thirty thousand pilgrims a year reach the shelf in the open months, perhaps a tenth of them carried the last stage. The temple lodges them in four long sheds paid for by the offerings of the lowland temples, and the priests read nobody's station at the gate: the god is looking at the mountain and not at the queue. The high priests sight the turn against the parapet marks and announce it to every court and temple that keeps [[lore-mdstncnt|the Madustan count]], while the reckoners at [[place-chendrapur2|Chendrapur]] compute a different day, and the temple does not argue the point in public. The slab at [[place-himashila|Himashila]] is washed at the turn of every season. The senior priest sits on [The Council of Three]{.name data-type="affiliation/governmental"}.
+
 ## See Also {#see-also}
 
 [[place-chandrprbh|Chandraprabhava]]

@@ -20,6 +20,10 @@ Rajepur Janpoda, the land held by the [[affiliation-rajeprjnpd|Rajepur Janpoda]]
 
 What a stranger notices first is how far the houses stand from the river. The Mahanodi moves, and the villages keep a mile back from it, on old levees and raised mounds, with the fields between. [[place-nadipada|Nadipada]], the fishing village, is the one that lives on the bank.
 
+## Current Situation {#present}
+
+The villages keep a mile back from the river on old levees and raised mounds with the fields between, and [[place-nadipada|Nadipada]], the fishing village, is the one that lives on the bank. The cultivator villages grow rice, cotton and pulse: [[place-vrihistal|Vrihistal]] is the largest of the rice villages, and [[place-mashakshetra|Mashakshetra]] on the higher ground grows the pulse that carries the janpoda through a failed rice year. Mahanodi sugar, cut and boiled at [[place-gudagram|Gudagram]], is one of Rajepur's principal exports. Floodplain farming, the sugar, the manuscript trade out of the scriptoria of [[place-lipigram|Lipigram]] and the temple, and the pilgrim economy of the [[affiliation-vyalendra|Vyalendra]] temple leave the janpoda a comfortable surplus most years, and the pilgrims of the spring festival are fed from it while [[place-pushpaban|Pushpaban]] garlands the temple for them. [[place-khandapur|Khandapur]] holds the head of the irrigation works and the water is divided there at planting.
+
 ## Settlements {#settlements}
 
 ```sql

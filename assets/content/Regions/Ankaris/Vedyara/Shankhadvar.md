@@ -29,6 +29,10 @@ Four centuries ago a Tantsou-backed adventurer came through this door with a few
 
 The upper road is a shelf cut in rock above a gorge that no one has ever measured, in a place where the wind changes without warning. The [[affiliation-hvarnguides|Hvarn]] hearth that is assigned it for the season is small, is related by marriage to half the garrison, and has never lost a party—a record it declines to explain and which the fort's commanders have long since stopped asking about.
 
+## Converging Interests {#present}
+
+Commerce does not use the door: two or three parties a year go over, and in a bad year none. The [[place-sangrafort|Sangra-fort]] on the col is the only standing garrison the confederation maintains, and the janpodas of the Bharava circuit man it in rotation. [[affiliation-shikhalaya|Shikhalaya]] reads the fort as a rival's outpost inside a frontier it considers its own to watch and says so at every [Mahva-Melka]{.name data-type="lore/gathering"}. The [[affiliation-hvarnguides|Hvarn]] hearth assigned the crossing for the season is small and related by marriage to half the garrison, and it has never lost a party, a record it declines to explain. Beyond it the road takes two months to reach anywhere in [[place-tantsouregin|Tantsou]] worth reaching.
+
 ## Hooks {#hooks}
 
 - **The record nobody explains.** The [[affiliation-hvarnguides|Hvarn]] hearth that draws the conch-door has never lost a party. The [[place-sangrafort|Sangra-fort]]'s commander, in the first of his three years, asks the party to cross with it and learn how, which his predecessors stopped asking long ago.

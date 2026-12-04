@@ -50,6 +50,10 @@ Above all of them stand the temples of the [[affiliation-vrnkpnthn|Varnuka]], wh
 
 A stone stair a quarter-mile long runs the whole of the city's river face, and the city's public life happens on it. The boats come up to it from [[place-chandrmukha|the Moon-Mouth]] on the tide. Pilgrims wash on it. Accessions are proclaimed from the head of it. In the dry months the water drops far enough to expose the oldest courses, which are of a heavier and plainer stonework than anything above them and belong to a city the present one was built on top of. [[place-lowercourses|The Lower Courses of Chendrapur]] show under the cellars of the oldest quarters as well.
 
+## Politics {#present}
+
+The nine quarters belong to the [Nine Houses]{.name data-type="affiliation"} and a tenth district, the waterfront and market ground, is the crown's, along with the customs, the assay and the mint. Neither half can do without the other: the Houses cannot clear a cargo and the crown cannot cut a stone. A quarter is where a house has always been, its charter names its trade and its street, and a dispute within a quarter goes to its **Kulena**. The temples of the [[affiliation-vrnkpnthn|Varnuka]] stand above them, confirm the crown and have twice refused to. Rough stone comes in from every workable ground in [[place-vedyarargn|Vedyara]] and beyond, and the finest cutting is done within the walls and nowhere else. A house that holds one stage of the sequence of assay, sawing, cutting, polishing and setting does no other. The temples bless a stone before it is cut, and a cutter who begins without the blessing is not employed again. The river stair carries the city's public life, with boats coming up from [[place-chandrmukha|the Moon-Mouth]] on the tide, pilgrims washing and accessions proclaimed from its head.
+
 ## See Also {#see-also}
 
 [[affiliation-chendrapur|Chendrapur]]

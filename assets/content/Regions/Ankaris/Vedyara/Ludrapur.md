@@ -27,6 +27,10 @@ The march companies winter in it. The wall still turns the wind, the cisterns un
 
 The dead of Ludrapur were the townspeople, killed in their streets, and the town burned over them. The companies treat it as a ruin and not as a _shorukshetra_ (blood-field), and the ruin has given them no reason to think otherwise. They do not sleep in the palace hollow all the same.
 
+## What Is There Now {#present}
+
+Nobody lives in the town. The wall-circuit stands almost whole, with the burn-marks black on the inner faces of the gates, and inside it the streets are mounds of fallen brick with each house still readable in the grass. The march companies winter here: the wall turns the wind, the cisterns under the palace platform hold the rains, and a company can water a hundred horses inside the gates. Each company keeps its own quarter, marked by the colors painted on the gateposts, and quarrels between companies are settled in the court of the empty temple, where nothing holy is left to offend. The temple is the best preserved building in the town and has no image. The companies treat Ludrapur as a ruin and not as a _shorukshetra_ (blood-field), and they do not sleep in the palace hollow.
+
 ## Hooks {#hooks}
 
 - **The treasury.** [Marupal]{.name data-type="affiliation/polity"}'s treasury was never found. It was not in the palace when the host burned it, and the steppe did not carry it off, because the orghunoq's camps in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] had no march gold in them. A company sergeant has found a stair going down under the palace platform, below the cisterns.

@@ -32,6 +32,10 @@ The money that arrives by this route is not spent here. It buys winter grain, sa
 
 Tsokhar keeps a watch on its approaches through the open months, which no other village on the wall does. The Osket describe this as a precaution against weather.
 
+## The Present {#present}
+
+The village has a weekly market in the open season, a smith, and nothing else a lowlander would call a trade. It lives off its yaks and horses, since the [[affiliation-osketguides|Osket]] share of two caravans a year does not keep a village. Its lineages hold the sixth road, which is not spoken of in the village, and most years at least one person who has come a very long way and will not say from where visits it. The money that arrives by that route is not spent here: it buys winter grain, salt and iron carried up out of the marches by drovers who are paid in coin and asked nothing, and nobody has made anything of how much iron a poor village buys. Tsokhar keeps a watch on its approaches through the open months, which no other village on the wall does, and the Osket describe it as a precaution against weather.
+
 ## See Also {#see-also}
 
 - [[place-meghadvar|Meghadvar]] · [[place-gudesroad|the Guides' Road]] · [[affiliation-osketguides|the Osket]]

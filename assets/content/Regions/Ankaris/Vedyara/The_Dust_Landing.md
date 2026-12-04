@@ -37,6 +37,10 @@ Below the stairs the old channel runs off in both directions as a long crescent 
 
 The village is quiet, prosperous and welcoming, and it asks visitors the same question first: "Did you come up from the water?" A traveler who did is given the stranger's place on the top step and the best of the evening.
 
+## The Present {#present}
+
+The ghats are the finest stonework in the village and the best kept, and the village uses them every day: the lowest platforms are threshing floors where the millet is beaten out on the stone, the middle courses are the market on the fourth day of the week, and the top step is where the sabhra's delegate reads out what the janpoda has decided. A cultivator here plows a riverbed. The boat-shreni of nineteen households keeps its hall, register and seat in the village assembly and has no boats, and once a year it carries a boat down the steps, sets it on the field, and the priest blesses it as though it floated. Funerals go down to the lowest step and a pot of water fetched from the Mahanodi that morning is poured on the stone. A line cut in the temple wall marks the highest water the town has seen, and every year in the rains somebody walks down to see whether the river is coming back. The village is quiet, prosperous and welcoming, and it asks visitors first: "Did you come up from the water?"
+
 ## Hooks {#hooks}
 
 - **The channel fills.** This year the dead channel has filled to the third step and is still rising, and the river has not done that in living memory. If the Mahanodi is moving back, Rushaghat becomes a river-town again and the village downstream of it loses its water. The boat-shreni wants someone to go upriver and find where the bank is failing before the sabhra hears of it from the downstream village.

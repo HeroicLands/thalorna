@@ -27,6 +27,10 @@ What the temple does, year in and year out, is measure. Every day of the open se
 
 The series is nine hundred years long. It is the best single record of the wall's melt anybody has. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has twice offered to buy a copy, and the temple has twice declined without giving a reason, which the Collective has correctly read as the price going up.
 
+## What Is There Now {#present}
+
+Fewer pilgrims reach this source than any of the other three, because the last two days are a stair cut in rock and nobody can be carried up it. [[place-vyalsrctmp|The source-temple]] is [[affiliation-vyalendra|Vyalendra]]'s, and its priests are shapers and builders and no kind of scholar. Every day of the open season a priest reads the outflow against a graduated post set in the rock, and the readings go down to the reckoners in the lowlands with the last caravan of the year. The series is the best single record of the wall's melt anybody has. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has twice offered to buy a copy and been refused without a reason, which it reads as the price going up.
+
 ## See Also {#see-also}
 
 - [[place-vyalsrctmp|The Vyalendra Source-Temple]]—the building on the shelf

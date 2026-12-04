@@ -33,6 +33,10 @@ The [[affiliation-rasikara|Rasikara]] shrine stands outside the walls on the dow
 
 Its priests are of the janpoda and are not of the Mahajaya temple. The two establishments deal with each other at arm's length and have done so for a very long time.
 
+## The Present {#present}
+
+More than half the town works for the academies. Sixty or seventy lodging-houses take aspirants, graded by what a family can pay, and the town keeps bowyers, fletchers, string-makers, leather-workers and armorers, with provisioners and carters who feed several hundred resident students and their servants. The town is fullest in the month before the spring equinox, when aspirants from every part of [[place-vedyarargn|Vedyara]] and from three kingdoms beyond it climb to [[place-bowfort|the bow-fort]]. A quarter of the aspirants are sent home inside the year, and the town takes their fees either way. The [[affiliation-rasikara|Rasikara]] shrine stands outside the walls downstream, where the dead of the town and the nearer villages are burned, and its priests deal with those of the Mahajaya temple at arm's length.
+
 ## See Also {#see-also}
 
 [[affiliation-dnrktjnpd|Danurkot Janpoda]]

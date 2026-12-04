@@ -28,6 +28,10 @@ The wells are the crown's and the water is sold, which is the practice of the ma
 
 Salt and dried fish come up from the coast, grain and cotton from the plain, and all of it stops here to be watered and loaded for the crossing. Horses, hides and wool come the other way and go on to [[place-ashvapada|Ashvapada]].
 
+## The Present {#present}
+
+The four wells are the crown's and the water is sold, which is the practice of the march and not of the sand. A [[affiliation-dunhartrbs|Dunhari]] party arriving thirsty is watered first and charged afterward, by an arrangement nobody has written down and everybody keeps. The commander of the crown's post decides whether a caravan may go on, and he is obeyed, because a party that has gone on against his word is not looked for. West of the wells a caravan is on the sand for two days before it reaches a Dunhari well. Salt and dried fish come up from the coast and grain and cotton from the plain, and all of it stops to be watered and loaded for the crossing, while horses, hides and wool go on to [[place-ashvapada|Ashvapada]]. The tower of the Svapnasari-sameja stands above the village on the rock shelf.
+
 ## See Also {#see-also}
 
 - [[place-svapnastambha|Svapnastambha]]—the Sameja's tower above the wells

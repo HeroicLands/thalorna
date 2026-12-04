@@ -25,6 +25,10 @@ Below the highlands the river runs through forest held by temple-domains and by 
 
 The pilgrim road runs the whole length of the river, sea to ice, and the hostels that make the walk possible are endowed out of exactly those forest products. A great many people whose devotion would not survive the cost of the journey make it anyway, on other people's charity, and that fact is itself part of the observance.
 
+## Converging Interests {#present}
+
+The pilgrim road runs the whole length of the river, from sea to ice, and hostels endowed out of forest products make the walk possible. A great many people whose devotion would not survive the cost of the journey make it on other people's charity, and that is part of the observance. The highland janpoda that sits on the richest of the gold is wealthy by any standard and philosophically embarrassed about it, and buyers who come up for the gold find the embarrassment admirable or exasperating according to how much they came to buy. Below the highlands the forest is held by temple-domains and no janpoda, so no assembly sits and no sabhra meets there. The peoples who gather the forest products are described in the lowland records only in the aggregate.
+
 ## See Also {#see-also}
 
 - [[place-bhrvprbhav|Bharavaprabhava]] · [[place-estrnreach|the Eastern Reach]] · [[place-vedyarargn|Vedyara Region]]

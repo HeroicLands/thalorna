@@ -44,6 +44,10 @@ A ship's crew works outside the order of stations, and this is the one settled e
 
 What the deck gives, it gives only afloat. A sailor who takes his pay and stays ashore is what he was before he signed.
 
+## Current Situation {#present}
+
+The sea carries the greater part of the subcontinent's sea trade and is closed to shipping for four months of the year. The rains close the coast, no hull that can be got up a river stays outside, and every cargo is loaded, carried and sold inside the open season. A ship that misses the window winters where it lies at the owner's expense. The bars at the river mouths shift with every monsoon, so a master who has not worked a mouth within the year takes a local pilot over it or waits for one. Tantsou [[doc-vesseljunks|junks]] work down from the southern ports of [[place-tantsouregin|Tantsou]], Jenchai hulls come less often from further east, and Vedyari coasting ships work from mouth to mouth in sight of land while the long eastern passage falls to the deep-water merchant hulls of [[place-chandrmukha|Chendramukhva]]. A captain who speaks the northern dialect of [[skill-vedyarlng|Vedyari]] finds the southern waterfronts hard going. A ship's crew works outside the order of stations, the one settled exception in Vedyara: nobody aboard asks to see a wrist, and a sailor who takes his pay and stays ashore is what he was before he signed.
+
 ## See Also {#see-also}
 
 [[place-vedyarargn|Vedyara Region]]

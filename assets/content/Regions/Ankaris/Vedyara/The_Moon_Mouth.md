@@ -49,6 +49,10 @@ The town keeps the coast's habit of ignoring station, and keeps it more thorough
 
 What the town does not have is any way for a man to stay. A deck is a place to be, not a place to belong. A runaway who reaches Chendramukhva is safe until the season ends and is safe afterward only if he sails.
 
+## The Present {#present}
+
+Everything is handled twice, since a deep-water hull cannot cross the bar and a river craft cannot cross the open water, and the handling is the town's whole life. [[affiliation-nshrnchmk|The pilots' shrena]] surveys the bar's channel after every monsoon, and its charts are not sold. A master who comes in without a pilot pays the same fee and takes the same risk, and most take the pilot. When the rains come the roadstead is untenable and every hull that can leave has left. The war-galleys of [[affiliation-chendrapur|Chendrapur]] are built and laid up in crown yards on the east side of the channel, the one considerable thing in the land that does not belong to a House, while the merchant houses build their hulls on the west side in yards they own. The Khelathi factors keep a street of their own, walled and gated, with their own well and weights. [[lore-tantsouclt|Tantsou]] [[doc-vesseljunks|junks]] lie outside the bar rather than take a pilot, which the pilots regard as an insult. The [[affiliation-ordoarcanis|Thordimalon]] keeps one licensed factor here, licensed to trade and carry letters and not to teach, examine or hold a working, and the Council renews his license yearly in a ceremony designed to make the yearly part conspicuous. A crew signs on at the quay and nobody asks to see a wrist. A runaway is safe until the season ends and afterward only if he sails.
+
 ## See Also {#see-also}
 
 [[affiliation-chendrapur|Chendrapur]]

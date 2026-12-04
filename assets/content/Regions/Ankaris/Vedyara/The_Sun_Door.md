@@ -36,6 +36,10 @@ A crossing needs a pass-token from the customs-house. The token is cheap, the in
 
 The north-eastern branch has carried a Tantsou community down into Suryagarha for centuries—merchants, a way-station's worth of clerks, and every few decades an imperial envoy who arrives, is received with great courtesy, and goes away again. Neither side has ever seriously tried to rule the other, and both quote that fact rather more often than a fact requires quoting.
 
+## Converging Interests {#present}
+
+Three caravans in four that cross the wall in any year cross here. The kingdom of [[affiliation-shikhalaya|Shikhalaya]] holds the throat with the fortress across the road, weighs every bale on entry and again on exit, and draws its largest revenue and its largest litigation from the difference. A pass-token is cheap and the inspection is not, and the delay between applying and receiving one decides who crosses early in the season and who waits a year. [[affiliation-osketguides|The Osket]] guide the crossing under Shikhalayan clan-wardens who hold the warden-right by inheritance. A warden names the fee, the lineage names the season, and a warden who overrules a lineage on a question of weather does it exactly once. A Tantsou community of merchants and clerks lives down in [[place-suryagarha|Suryagarha]], an imperial envoy comes every few decades and is received with great courtesy, and neither side has tried to rule the other.
+
 ## Hooks {#hooks}
 
 - **The frame in the ice.** The thaw has brought a pack-frame with a [[affiliation-mrchntclctvvdyr|Merchant Collective]] seal down out of the ice on the col, off the caravan that lost eleven people the season [[being-asvrshmbtn|Asvari Shambatan]] overruled a guide-mother. [[being-ubrn|Ubren]], who carried on that rope, asks the party to bring the frame down to [[place-suryagarha|Suryagarha]] before the Collective's factor reaches it, and to set what is on it beside the manifest the customs-house holds.

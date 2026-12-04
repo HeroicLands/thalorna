@@ -37,6 +37,10 @@ Two winters ago the spring iced over, and stayed iced for nine days, which had n
 
 The slab was unchanged throughout—gray, warm, giving—and is unchanged now. There is nothing to show and nothing to point at, and the temple has entered nothing in the record, on the ground that nine days of weather is not an entry. The reckoners of the [[affiliation-ganokashalda|Ganoka-shalda]] want it entered ([[lore-nineice|the Nine Days of Ice]]).
 
+## What Is There Now {#present}
+
+The slab is gray, faintly warm, and gives a little under a thumb and comes back, and it is unchanged by anything the ice or the temple does to it. Below it the spring runs through the winter. The [[affiliation-triyangasampradeya|Triyanga priests]] wash it at the turn of every season and hold it the god's footstool; [[affiliation-osketguides|the Osket]] hold it the mountain's own and step round it without touching. No rite touches the spring and nobody has produced an account of how a slab keeps water running under a glacier. The rock shelf around it is cut over with pilgrims' names and the temple's dated dedications, and every one stops at the slab's edge. A fair number of pilgrims will not touch it twice. The temple has entered nothing about [[lore-nineice|the Nine Days of Ice]], on the ground that nine days of weather is not an entry, and the reckoners of the [[affiliation-ganokashalda|Ganoka-shalda]] want it entered.
+
 ## See Also {#see-also}
 
 - [[place-chandrprbh|Chandraprabhava]] · [[place-suryashkhr|Suryashikhar]] · [[place-chandrmahi|the Chandramahi]]

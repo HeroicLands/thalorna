@@ -52,6 +52,10 @@ The gap, left open too often in one place, stops closing. The ground at the Land
 
 A road runs upriver from Naughat along the north bank, a mile of packed earth between rice-ground and reeds. Carts of the dead come down it at dawn. The Landing can also be reached by river, and the keeper keeps a landing-boat. At night the road is empty.
 
+## What Is There Now {#present}
+
+Twelve stone slabs stand in a row at the foot of the stair, each with a drain behind it for the river to take the ash, and a roofed gallery above shelters the mourners. The shrine of [[affiliation-kalavrata|Kalavrata]] at its head holds a black conch on a pedestal and a bowl of blank-filed copper coins. [Kholu]{.name data-type="being/npc"}, the hereditary keeper of the ground, tends the pyres, sounds the conch, hands the coin to the household and returns the ash in an urn, and the household sits in the gallery until it is done. A household within a day's cart brings its dead here. The river villages say, quietly and at funerals, that something is wrong: the families go home with urns that are too light, a slab is clean by morning, the conch is sounded late or not at all, and the dead stand in the shallows at night looking at the steps. A widow in white attends every large funeral and nobody knows her family. Factors of [[affiliation-twilighths|the Twilight House]] attend the funerals of the rich as mourners.
+
 ## Hooks {#hooks}
 
 - **The light urn.** A Danhija household buried an urn that rattled. The widow has been told to say nothing, and wants someone to ask the ash.

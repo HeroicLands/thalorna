@@ -31,6 +31,10 @@ The roll is also the standing argument. Which circuit a border janpoda belongs t
 
 Sangema's senior priest is one of the three whose informal consultations are called [The Council of Three]{.name data-type="affiliation/governmental"}, with the senior priests of [[place-surtatempl|the Surta temple]] at the source of [[place-chandrmahi|the Chandramahi]] and of [[place-bhrnytemple|the Mahajaya Temple at Bharanya]], the great temple at [[place-bharanya|Bharanya]]. A joint pronouncement of the three on a matter before the confederation carries near-universal weight. It works as an executive committee, and the priests deny that it is one.
 
+## The Present {#present}
+
+[Mahaprasoda of the Sarveda]{.name data-type="being/npc"}, about seventy, is the Sabhapavi of the Melka. He presided over the most recent [Mahva-Melka]{.name data-type="lore/gathering"} and is reckoned the most respected priestly authority in the inland part of the [[place-vedyarargn|Vedyara Region]]. The next Mahva-Melka is his last as convening priest, and the succession is under negotiation. Between assemblies he holds no authority at all, but the temple keeps the roll of the janpodas, and everyone who quotes the reckoning of about six thousand temple-republics quotes Sangema. Which circuit a border janpoda belongs to goes to litigation heard here, in one case for two hundred and ten years. The senior priest sits on [The Council of Three]{.name data-type="affiliation/governmental"}, whose joint pronouncement carries near-universal weight and which the priests deny is an executive committee.
+
 ## See Also {#see-also}
 
 - [[place-melkaground|The Melka Ground]] · [[place-mahanodi|the Mahanodi]]

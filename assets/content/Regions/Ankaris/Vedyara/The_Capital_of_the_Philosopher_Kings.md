@@ -37,6 +37,10 @@ Stone is not scarce on the plateau and timber is, so there was never anything in
 
 That reign standardized Classical [[skill-vedyarlng|Vedyari]] and produced the commentaries, the legal codes and the epics an educated Vedyari still studies, and every court and temple from the passes to the southern sea dates its year from it. The inscriptions in the ruin are in the standardized hand, which is what a scholar goes there to see: the language every literate person in the region writes, cut at the moment it stopped changing, on a wall with a cow tied to it.
 
+## What Is There Now {#present}
+
+The city stands roofless on open pasture, its walls at the height of a man over most of the circuit and its street grid legible from the ridge above. Nobody keeps it, charges for it or prevents anything, and no road leads there. A visitor hires a drover and rides, four days from the nearest sabhra town. The tanks still hold and are the only part with an owner: under the plateau's law a well is heritable, divisible and pledgeable and the ground around it is not, so in the court of [[affiliation-gomarga|Gomarga]] the city is a set of watering places belonging to two drover lineages. Both water stock inside the circuit through the dry months, and one holds its share by a pledge it produces. The [[affiliation-agmipantra|Agmi-pantra]]'s priests, who camp anywhere on the road, will not camp inside its walls. The inscriptions are in the standardized hand of Classical [[skill-vedyarlng|Vedyari]], and scholars go there to see them cut on a wall with a cow tied to it.
+
 ## See Also {#see-also}
 
 [[place-vandyabhumi|Vandyabhumi]]

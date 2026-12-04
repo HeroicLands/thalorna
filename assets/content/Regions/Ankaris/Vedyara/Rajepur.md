@@ -33,6 +33,10 @@ Rajepur keeps four scriptoria, three of them the temple's, and the manuscript tr
 
 There is no garrison and no armory. The janpoda has kept no soldiers since the dissolution, and the town watch is twelve men who lock the granary at night.
 
+## The Present {#present}
+
+Eighteen hundred people live inside a street-plan laid out for several times that many, and the empty ground shows in every quarter. The temple is the town. Its outer courts hold the four-story granary that is the common store, [[place-rajavalilib|the Rajavali Library]], the school that takes the children of every constituent village and the pilgrim hostel, and the sabhra meets in the great hall. Four scriptoria, three of them the temple's, make the manuscript trade the town's steadiest income. The town only ships the janpoda's sugar, which is cut and boiled at [[place-gudagram|Gudagram]]. There is no garrison and no armory: the town watch is twelve men who lock the granary at night. On the [Day of the Dissolution]{.name data-type="lore/gathering"} no business is done and no labor performed, and the whole town is in the precinct hearing the decree read. At the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"} the town takes about eight times its own number and the janpoda spends a tenth of the year's surplus feeding them.
+
 ## See Also {#see-also}
 
 [[affiliation-rajeprjnpd|Rajepur Janpoda]]

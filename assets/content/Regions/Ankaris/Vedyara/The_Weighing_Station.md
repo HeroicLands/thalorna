@@ -29,6 +29,10 @@ A family's wage is fixed and its yield is not, so the weighing is also where a b
 
 The scale itself is the temple's and is touched by [[affiliation-mahajaya|Mahajaya]]'s rite once a year. Suvargeri holds that a weight sworn on that scale is not arguable, and the factors of [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]], who may not set foot in the yard, have never found a way to test the claim.
 
+## The Present {#present}
+
+The previous moon's gold is weighed in the open at each new moon, before whichever sabhra representatives have come down for it, and the weights are read out and entered. Any Suvargeri may attend and nobody at the door asks his business: two or three hundred come at the height of the working season and a dozen in midwinter. A panning family that comes up light three months running is asked about it in the open, at the rail, by whoever cares to ask. The scale is the temple's and is touched by [[affiliation-mahajaya|Mahajaya]]'s rite once a year. The factors of [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]], who may not set foot in the yard, have never found a way to test Suvargeri's claim that a weight sworn on it is not arguable.
+
 ## See Also {#see-also}
 
 - [[place-middlesuvtmpl|The Temple of Middle Suvargeri]] · [[place-goldmountain|the Gold Mountain]]

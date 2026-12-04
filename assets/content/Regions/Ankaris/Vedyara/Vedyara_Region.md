@@ -97,6 +97,10 @@ Vedyara is overwhelmingly human, and nearly all of it is [[lore-vedyariclt|Vedya
 
 The [[being-vdyrnrhn|Vedyaran rhinoceros]] keeps to the marshes and tall grass of the floodplains. [[being-vdyrnelphnt|Vedyaran elephants]] serve as temple mounts and war beasts.
 
+## Current Situation {#present}
+
+No ruler speaks for Vedyara. Most of its people live in janpodas, small temple-republics governed by a sabhra in the hall of the central temple, and their confederation, [[affiliation-janpdsvdyr|the Janpodas of Vedyara]], convenes once in twelve years and does not govern. Beside them stand the kingdoms and the two city-states, [[affiliation-chendrapur|Chendrapur]] and [[affiliation-vyalendra2|Vyalendra]], most of them larger than any single janpoda. Two calendars run side by side, because the temple astronomers who sight the year and the reckoners who compute it differ by a day. Most courts keep the temple's, and the treasurers keep both. Five polities share [[lore-vdyrnbnkng|Vedyaran Banking]] through the [[affiliation-assmblycmpct|Assembly of the Compact]], and the Merchant Collective's letters of credit move money between all of them. The six crossings of the wall are the only recognized way over it, and above the last Pass-Shrine the roads belong to the guide-peoples, whose refusals ignore a caravan's papers. The monsoon closes the eastern sea to shipping for four months of the year. The guide-peoples above the wall and the gathering peoples of the Bharava forest stand outside the order of stations that governs the rest of the subcontinent.
+
 ## See Also {#see-also}
 
 [[place-ankrscntnnt|Ankaris Continent]]

@@ -29,6 +29,10 @@ The dead were few by the standard of the river wars, and both sides carried thei
 - **Returning graduates**, each autumn.
 - **Bharyastani horse** on exercise, who ride the gorge to keep the road known.
 
+## What Is There Now {#present}
+
+A waist-high cairn of broken arrows, lichen-grown at the bottom, stands where the gorge opens, and beside it a roofed stone niche of [[affiliation-mahajaya|Mahajaya]] with a lamp-ledge. The nearest village keeps the lamp lit. Every autumn the Danurkot graduates who pass this way coming home for the [Festival of the Returning]{.name data-type="lore/gathering"} break one arrow over their knee and leave it on the cairn, and those who served in the river country come round by the gorge on purpose. Each spring the tribute escort from Bharyastan passes on its way to the gold, and Bharyastani horse on exercise ride the gorge to keep the road known, and water at the stream below the shrine by day or night without a second thought. The place is a battlefield and not a _shorukshetra_ (blood-field).
+
 ## Hooks {#hooks}
 
 - **The struck roll.** The academies struck from their rolls the names of the graduates who stayed in Daunapur's service. One of those names belongs to a family now prominent in a patron kingdom, and the family wants it restored before a marriage. The academy masters want evidence of what that graduate did at Sharamukha, and the only witness left is the cairn.

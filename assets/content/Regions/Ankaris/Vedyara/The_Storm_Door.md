@@ -32,6 +32,10 @@ The road is [[affiliation-osketguides|Osket ground]] from the last terraces to t
 
 A caravan-master who argues with a refusal at Meghadvar is not overruled. He is simply not taken, and there is no second guide to go to.
 
+## Converging Interests {#present}
+
+Nobody holds the throat: the road has no fortress, no customs-house and no toll. A shrine-tower of the [[affiliation-svapnasarisameja|Svapnasari-sameja]] at the summit says the blessing over a caravan and takes what is offered. The monsoon, piling against [[place-meghashkhr|Meghashikhar]], shuts the lower road from below, so two caravans a year is a good season and three is remembered. What crosses is the cargo that cannot wait, at prices that reflect it, while the great houses send their bulk east by [[place-suryadvar|Suryadvar]]. The western Osket lineages who guide it are the poorest of their people and live by their herds with the trade as an addition. A caravan master who argues with a refusal at [[place-tsokhar|Tsokhar]] is not overruled, only not taken, and there is no second guide to go to.
+
 ## Hooks {#hooks}
 
 - **Not taken.** A caravan master whose cargo must reach the Khazrin this year has been refused at [[place-tsokhar|Tsokhar]], and on the storm-door there is no second guide. He asks the party to go up to the guide village and learn why the lineage refused him, and what would change its answer before the cloud comes back onto the peak.

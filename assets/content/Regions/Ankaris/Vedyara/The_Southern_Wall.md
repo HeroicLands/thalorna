@@ -34,6 +34,10 @@ Above the last of [[place-pssshrines|the Pass-Shrines]] no rule of station reach
 [[place-khazarturn|Khazartúrn]] stands in a high valley behind the summit line of the Wall, and its two sealed ridge holds, [[place-zghrgunav|Zaghar-gunáv]] and [[place-farzsumad|Farz-sumád]], stand two days north of it.
 :::
 
+## Converging Interests {#present}
+
+Four crossings pierce the Wall and everything else is wall: [[place-meghadvar|Meghadvar]] in the west, [[place-gudesroad|the Guides' Road]], [[place-suryadvar|Suryadvar]] and [[place-tamradvar|Tamradvar]] in the east. Hundreds of thousands walk to the shrine-terraces on the lower slopes in the favorable months and a very small number go higher, to the springs themselves, where the temples stand. Half the population of the subcontinent drinks off this face of the range, and a warm spring puts the rivers up three weeks early and drowns the seed of whoever planted by the old reckoning; the quarrel between the temple astronomers who set the year and the reckoners who compute it is at bottom an argument about this snow. Above the last of [[place-pssshrines|the Pass-Shrines]] no rule of station reaches. [[affiliation-osketguides|The Osket]] who live there are not in the tarona and not outside it as an **Outcaste** is, and orthodox Vedyari jurists leave the matter undisturbed.
+
 ## See Also {#see-also}
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-estrnreach|the Eastern Reach]] · [[place-wstrndscnt|the Western Descent]]
