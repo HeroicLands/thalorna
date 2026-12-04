@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [grukarfolk]
   parents: [skathengrund, grkrhlmrgn]
-  population: {actual: null}
+  population: {actual: 450}
   packFolder: grukarholm
 ---
 

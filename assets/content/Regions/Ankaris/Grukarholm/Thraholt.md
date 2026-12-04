@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [grukarfolk, grimakburning]
   parents: [skathwald, grkrhlmrgn]
-  population: {actual: null}
+  population: {actual: 40}
   packFolder: grukarholm
 ---
 
