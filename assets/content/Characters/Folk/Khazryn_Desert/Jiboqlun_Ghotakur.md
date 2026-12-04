@@ -1,6 +1,6 @@
 ---
 shortcode: jiboqlunght
-name: { full: Jiboqlun Ghotakur }
+name: {full: Jiboqlun Ghotakur}
 type: being
 subType: npc
 description: "The valley-mother of a Ghotakur winter camp, a small, quick woman past sixty who holds the valley and its herds while the men are north at the wall."
@@ -13,8 +13,8 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: { ghtkrtrb: { rank: 3, office: Valley-Mother } }
-  socialTies: { being-savaghjilaq: nemesis }
+  affiliations: {ghtkrtrb: {rank: 3, office: Valley-Mother}}
+  socialTies: {being-savaghjilaq: nemesis}
   gender: female
   species: humanflk
   born: "657.300"
