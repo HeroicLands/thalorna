@@ -83,7 +83,7 @@ The Council does not name the [[affiliation-keepershouse|Keeper's House]] among 
 
 ## Relations
 
-The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproaches|the Wardens of the Approaches]] answer to its councils and carry its decisions to the sea-lanes and the quays. [[affiliation-housefactors|The House of Factors]] runs the port's trade under its leave and sends its views through the Councilor of the ports; the Council and the House want different things from the approaches, and the quay's trade goes on regardless. A few Elders and custodians belong to the Sílhari Circle, which argues in the Council's corridors and has no seat of its own.
+The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproaches|the Wardens of the Approaches]] answer to its councils and carry its decisions to the sea-lanes and the quays. [[affiliation-housefactors|The House of Factors]] runs the port's trade under its leave and sends its views through the Councilor of the ports; the Council and the House want different things from the approaches, and the quay's trade goes on regardless. The lineages whose Elders sit in the Council also send delegates to the assemblies of the six districts, which settle what the lineages share and never what outsiders are told; a district's matter reaches the Council through the Elders and never as the district's demand, and the six Speakers meet once a year at Ithorinu, not at Ilovanu. A few Elders and custodians belong to the Sílhari Circle, which argues in the Council's corridors and has no seat of its own.
 
 :::secret {title="The Council's Silence"}
 
