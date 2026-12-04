@@ -4,7 +4,7 @@ name: {full: Middle Sarveda Janpoda}
 type: affiliation
 subType: polity
 description: "The janpoda of the Sarveda circuit, to which the copying town of Dirmapur belongs."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

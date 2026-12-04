@@ -4,7 +4,7 @@ name: {full: The Forty Days}
 type: lore
 subType: literature
 description: "The chronicle entries for the dissolution of the Kingdom of Mahanodi, set beside the glosses of the Memory-Keeper's commentary—the dead king, the petition to the Vyalendra priest, the forty-day sabhra and its decree."
-tags: [draft]
+tags: []
 data:
   culture: vedyariclt
   form: chronicle

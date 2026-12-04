@@ -4,7 +4,7 @@ name: {full: Lower Mahanodi Janpoda}
 type: affiliation
 subType: polity
 description: "The janpoda of the lower Mahanodi circuit, to which the pilgrim town of Bharanya belongs."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
