@@ -17,11 +17,21 @@ data:
   notes: "The horse village above the bow-fort, where the Academy of the Swift Hand keeps its mounts."
 ---
 
+## Overview {#overview}
+
 Two hundred and forty horses stand at **Ashvatir** (600) in an ordinary year, on four miles of water-meadow above the town, and the village's whole work is grazing, breaking and keeping them. It keeps the horses of [[place-swifthand|the Academy of the Swift Hand]].
 
 The academy breeds none of them. They are bought as three-year-olds out of the mountain kingdoms, brought down in the autumn, and sold on after six or seven years to anyone who wants a steady horse that has been shot over. A Danurkot-schooled horse fetches half again what it cost.
 
 The headman is a graduate of the academy and a **Karmija**, a cultivator by birth, which in [[affiliation-dnrktjnpd|Danurkot]] is neither remarkable nor quite ordinary.
+
+## Who Leads It {#who-leads}
+
+[[being-kasuvarhalar|Kasuvar Halaran]], the headman, took the post when his predecessor's sight failed. He is the only man in the village who can sit a horse the academy has just bought, and the households trust his count of the herd more than the academy's tally-clerk's.
+
+## The Present {#present}
+
+The Swift Hand wants more horses than the meadow can carry, and has asked the village to take the overflow onto the hill pasture that Gokshetra grazes. Gokshetra refuses, and the two headmen do not speak at the market.
 
 ## See Also {#see-also}
 
@@ -30,3 +40,6 @@ The headman is a graduate of the academy and a **Karmija**, a cultivator by birt
 
 [[affiliation-dnrktjnpd|Danurkot Janpoda]]
 : the temple-republic that holds it
+
+[[being-kasuvarhalar|Kasuvar Halaran]]
+: the head of the village
