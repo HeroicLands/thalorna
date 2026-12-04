@@ -6741,6 +6741,33 @@ data:
       - "térgadandi"
       - "tírindi"
   sounds:
+    letters:
+      - a
+      - e
+      - i
+      - o
+      - u
+      - ai
+      - au
+      - ei
+      - oi
+      - aa
+      - d
+      - h
+      - l
+      - m
+      - n
+      - p
+      - s
+      - t
+      - g
+      - k
+      - th
+      - dh
+      - kh
+      - gh
+      - ng
+      - r
     edges:
       - {edge: openCluster, sounds: [tr, dr, kr, gr, thr, khr, ghr]}
       - {edge: closeConsonant, sounds: [k, l, n, r, s, ks, lm, nd, th, rth]}
@@ -7568,7 +7595,7 @@ An Élavendri speaker cannot understand Áelendi without study. The phonetic dif
 
 ## Script & Literacy
 
-The settlers who came over the pass had only the [[skill-thrvrdhscrpt|Thurarth]] runes, the old rune-row of the highlands—the western, lenited branch of the same Proto-Pelwar graven work that gives the [[lore-nordheimnclt|Nordheimn]] their [[skill-thuravarkscript|Thuravark Runic Script]] and the [[affiliation-vylarinmpr|Vilérian Empire]] its [[skill-thrvrknscrpt|Tharavarkon Script]]. Thurarth is for carving, and they had nothing to write with in the ordinary way. Monuments, old magic and poetry are still cut in it, and its cuttings hold separate staves for _kh_, _gh_ and _dh_, which [[skill-elvndrlng|Élavendri]] has lost, so a lowland scholar reading an old inscription is spelling sounds his own mouth no longer makes.
+The settlers who came over the pass had only the [[skill-thrvrdhscrpt|Thurarth]] runes, the old rune-row of the highlands—the western, lenited branch of the same Proto-Pelwar graven work that gives the [[lore-nordheimnclt|Nordheimn]] their [[skill-thuravarkscript|Thuravark Runic Script]] and the [[affiliation-vylarinmpr|Vilérian Empire]] its [[skill-thrvrknscrpt|Tharavarkon Script]]. Thurarth is for carving, and they had nothing to write with in the ordinary way. Monuments, old magic and poetry are still cut in it, and its cuttings hold separate staves for _kh_, _gh_ and _dh_, which [[skill-elvndrlng|Élavendri]] has lost, so a lowland scholar reading an old inscription is spelling sounds his own mouth no longer makes. The [[doc-aelethurarthenc|Áelendi Thurarth Encoding]] writes Áelendi in these staves.
 
 What is written rather than cut is written in the [[skill-clthndscrpt|Veldikko]], the Senali starlight-hand, which the Áelendan took from their neighbors rather than received from any ancestor. Writing Áelendi in the Veldikko is not writing [[skill-senalilng|Senali]]: the script came across and the tongue did not. Áelendi is Pelwar in descent, takes its loanwords from Senali without sharing its grammar, and is the language of every page set down in the hand. Anything old enough to be ancient in the region is therefore Áelendi, written in the Veldikko, and carved work is in Thurarth. The [[lore-flksenali|Senali]] enclaves are near, old, and on terms with the highlands they keep with nobody else, and the hand came across the way everything else between them has. Why the Senali opened it to these neighbors and not to others is the same question their whole closeness raises, and it has never been answered by either side.
 

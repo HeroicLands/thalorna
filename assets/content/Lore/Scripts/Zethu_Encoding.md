@@ -12,7 +12,7 @@ data:
   accepts: []
 ---
 
-This encoding writes the glyphs of khelathi-zethu-glyphs by their font codes inside `⟦` and `⟧`. Word spaces remain spaces and occupy blank cells in vertical scrolls. The order of the glyphs and composition controls is the order written.
+This encoding writes the glyphs of khelathi-zethu-glyphs by their font codes inside `⟦` and `⟧`. Word spaces remain spaces and occupy blank cells in vertical scrolls. The order of the glyphs and composition controls is the order written. The encoding writes each sound as a literal code point, and so round-trips exactly by construction.
 
 ```text
 ::: {enc=zxxzethuenc}
