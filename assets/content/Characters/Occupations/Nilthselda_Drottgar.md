@@ -4,7 +4,7 @@ name: {full: Nilthselda Drottgar}
 type: being
 subType: npc
 description: "The apothecary of Raltholm, who treats the hersvald's men and the poor alike and often gives her remedies away."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

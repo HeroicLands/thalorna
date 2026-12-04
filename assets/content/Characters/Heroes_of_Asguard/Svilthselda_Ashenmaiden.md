@@ -3,6 +3,7 @@ shortcode: svlthsldashnmdn
 name: {full: Svilthselda Ashenmaiden, given: Svilthselda, en: [Ashenmaiden]}
 type: being
 subType: character
+description: "A priest and warrior of Svartbrandur who leads a band into a volcano for the Ember of Eternity."
 tags: [paragon, heroes-of-asguard, clergy]
 data:
   icon: icon-person

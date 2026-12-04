@@ -4,7 +4,7 @@ name: {full: Gnirthann Veturdomur}
 type: being
 subType: npc
 description: "The senior evening and night watch commander of the Knalthstead harbor, fair with the merchant captains who trade there and the trainer of its younger guards."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

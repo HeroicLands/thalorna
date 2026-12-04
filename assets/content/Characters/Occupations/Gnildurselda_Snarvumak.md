@@ -4,7 +4,7 @@ name: {full: Gnildurselda Snarvumak, en: [Lysandra Aetherwind]}
 type: being
 subType: npc
 description: "A noblewoman of the Snarvumak clan of Nalthmark and independent scholar of ancient Nordheimn inscriptions and Old Eilwìthan, affiliated with the Academy's Helionis chapterhouse."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

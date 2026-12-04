@@ -3,6 +3,7 @@ shortcode: tvlgrvrfrgd
 name: {full: Tvilgorv the Reforged, given: Tvilgorv, en: [the Reforged]}
 type: being
 subType: character
+description: "A champion remade in Mótefnir's laboratory who struggles to keep his humanity against the monstrous power he was given."
 tags: [demigod, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

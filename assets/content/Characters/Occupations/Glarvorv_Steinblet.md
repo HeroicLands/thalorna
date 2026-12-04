@@ -4,7 +4,7 @@ name: {full: Glarvorv Steinblet}
 type: being
 subType: npc
 description: "A perfumer of Dvalgheim who turns resins into bold scents that couriers carry along the inland road."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

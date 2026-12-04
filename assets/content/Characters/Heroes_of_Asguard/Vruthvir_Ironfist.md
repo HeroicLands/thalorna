@@ -3,6 +3,7 @@ shortcode: vrthvrirnfst
 name: {full: Vruthvir Ironfist, given: Vruthvir, en: [Ironfist]}
 type: being
 subType: character
+description: "A blacksmith and warrior who forges a fire-imbued warhammer against the stone giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

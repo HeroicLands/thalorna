@@ -3,6 +3,7 @@ shortcode: mrvsldenchntrs
 name: {full: Murvselda the Enchantress, given: Murvselda, en: [the Enchantress]}
 type: being
 subType: character
+description: "A courtier and counselor whose charm and wit save her homeland from a cruel advisor."
 tags: [paragon, heroes-of-asguard, administration]
 data:
   icon: icon-person

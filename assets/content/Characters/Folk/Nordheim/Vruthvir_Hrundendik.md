@@ -4,7 +4,7 @@ name: {full: Vruthvir Hrundendik, en: [Hersvald Vruthvir Hrundendik, Hersvald Vr
 type: being
 subType: npc
 description: The hersvald who commands the hill fort at Skraldborg, named in Gnurthselda Hafringur.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -38,8 +38,12 @@ data:
 
 # Appearance {#appearance}
 
-Vruthvir Hrundendik is a 64-year-old man who stands 5'9" tall with a light build. He has tanned skin, smooth complexion, black hair, and hazel eyes.
+Vruthvir Hrundendik is a 64-year-old man of light build who stands 5'9" tall and weighs 142 pounds. His skin is tanned and smooth, and his straight black hair falls to his shoulders. Hazel eyes look out from a long face with an aquiline nose, straight brows and a wide mouth.
 
 # Dossier {#dossier}
 
-Vruthvir Hrundendik is the hersvald who commands the hill fort at [[place-skraldborg|Skraldborg]]. He is in his sixties and increasingly aware that his time is ending, and has come to rely on [[being-gnrthsldhfrngr|Gnurthselda]] as his personal guard and occasional scout. Vruthvir Hrundendik is named in Gnurthselda Hafringur.
+Vruthvir Hrundendik is the [[lore-hersvaldrnk|hersvald]] who commands the hill fort at [[place-skraldborg|Skraldborg]] on the [[place-nordheim|Nordheim]] coast. His charge is narrow: the height and the cove beneath it, the watch fires laid and the horn-blower sober. The fort is the coast's standing alarm, and he holds it jealously.
+
+He is in his sixties and increasingly aware that his time is ending. He has come to rely on [[being-gnrthsldhfrngr|Gnurthselda Hafringur]] as his personal guard and occasional scout. He laughed at her as a girl who claimed warrior status and set her to mucking stalls, and twenty-five years later she is the only person at his court he trusts completely. His will arranges a small pension and a permanent place in the fortress for her, though he cannot guarantee that his successor honors it.
+
+In the cove below the fort, [[being-glrvyndhrfnsvld|Glirvinda Hrafansvald]] repairs hulls out of sight of the open water.

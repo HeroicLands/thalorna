@@ -4,7 +4,7 @@ name: {full: Kruldorv Drottgar}
 type: being
 subType: npc
 description: "An enslaved farmer of the Nalthmark frontier farms, born into slavery, strong and enduring, who has not accepted his overseers' authority."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

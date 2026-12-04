@@ -4,7 +4,7 @@ name: {full: Knarvir Jarnskel}
 type: being
 subType: npc
 description: "A widely traveled merchant of Thraldfjord who keeps the village's small rite of the current, a minor scholar of Nordheimn antiquities fluent in foreign tongues and loosely attached to the Academy."
-tags: [draft, guilded]
+tags: [guilded]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Glirvinda Hrafansvald}
 type: being
 subType: npc
 description: "A Skraldborg shipwright who keeps her yard in the cove below the hill fort and builds ships to new designs."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

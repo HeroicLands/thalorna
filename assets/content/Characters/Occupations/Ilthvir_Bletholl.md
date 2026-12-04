@@ -4,7 +4,7 @@ name: {full: Ilthvir Bletholl}
 type: being
 subType: npc
 description: "A yeoman archer of Raltholm, one of the bundi who owe the fort-watch, who scouts and shoots for the local lord."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

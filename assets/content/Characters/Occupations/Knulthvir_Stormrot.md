@@ -4,7 +4,7 @@ name: {full: Knulthvir Stormrót}
 type: being
 subType: npc
 description: "A noble-born litigant of Thraldfjord and member of the Litigants' Guild, who argues contract disputes and property law."
-tags: [draft, administration]
+tags: [administration]
 data:
   icon: icon-person
   templatePriority: null

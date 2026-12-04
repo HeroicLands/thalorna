@@ -4,7 +4,7 @@ name: {full: Hlaskinda, en: [Jarl Hlaskinda]}
 type: being
 subType: npc
 description: Jarl of Hvulgdal, a farming dale of the Nordlands, known as a wise ruler, named in Bruldorv Greenshield and Hvulgdal.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -38,8 +38,12 @@ data:
 
 # Appearance {#appearance}
 
-Hlaskinda is a 55-year-old woman who stands 5'9" tall with a medium build. She has tanned skin, scarred complexion, blonde hair, and hazel eyes.
+Hlaskinda is a 55-year-old woman of medium build who stands 5'9" tall and weighs 158 pounds. Her skin is tanned and scarred, and her wavy blonde hair falls to her shoulders. Hazel eyes look out from beneath heavy brows in a broad face with a straight nose and a thin mouth.
 
 # Dossier {#dossier}
 
-Hlaskinda is the jarl of [[place-hvulgdal|Hvulgdal]], a farming dale of the [[place-nrdlndsrgn|Nordlands]], known as a wise ruler. She has given [[being-brldrvgrnshld|Bruldorv]] authority over the management of her lands' harvests. Hlaskinda is named in Bruldorv Greenshield and Hvulgdal.
+Hlaskinda is the [[lore-jarlrnk|jarl]] of [[place-hvulgdal|Hvulgdal]], a farming dale of the [[place-nrdlndsrgn|Nordlands]], and she is known as a wise ruler. In a north where most land is rock, fell or fjord, a dale that grows grain reliably is wealth of the kind a jarl guards closely, and in a good year Hvulgdal feeds more than its own people.
+
+The clearest proof of her wisdom is whom she listens to. She values the counsel of [[being-brldrvgrnshld|Bruldorv Greenshield]] on everything that grows, and she has given him authority over the management of her lands' harvests: when the fields are sown, what is stored against the winter, and what goes to market. A farmer of the dale with a quarrel over seed-corn or a share of the threshing takes it to Bruldorv before her, and the dale accepts his word.
+
+Her halls stand on the slopes above the fields. She governs the dale from there by leaving the farming year to the man who understands it and keeping for herself the questions only a jarl answers.

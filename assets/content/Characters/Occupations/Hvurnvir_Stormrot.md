@@ -4,7 +4,7 @@ name: {full: Hvurnvir Stormrót}
 type: being
 subType: npc
 description: "An aging fisher of Nalthmark who fishes the cold water below the settlement and teaches the younger fishers what he knows of the sea."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Flirninda Stormrót}
 type: being
 subType: npc
 description: "A ratter of Knalthstead who works independently with traps and a trained cat named Whiskers."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

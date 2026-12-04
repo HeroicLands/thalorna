@@ -3,6 +3,7 @@ shortcode: rlthrvrnskld
 name: {full: Rilthorv Runaskald, given: Rilthorv, nord: [runaskald]}
 type: being
 subType: character
+description: "A wandering skald and runemaster who lifts a blight from Flurnheim with his voice and a single rune."
 tags: [paragon, heroes-of-asguard, mages]
 data:
   icon: icon-person
