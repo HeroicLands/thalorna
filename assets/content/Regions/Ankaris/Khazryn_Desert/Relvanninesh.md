@@ -58,9 +58,9 @@ The household sits at table as it has for ninety years, and travelers still come
 - **The straight road.** A Teghumod caravan master loses three days to the bend round the hill on every crossing and wants to know whether it still needs keeping. The tribe's old factors will not tell him what the column of the fifth year found.
 - **The kin who will not speak.** The House of Ashkarad at Amradad is kin to the line and will not discuss it. A rival house on the [Council of the Princes]{.name data-type="affiliation/governmental"} wants to know why, and pays a party to sit at the table and come back with an answer.
 
-:::secret {title="The east wing and the ledgers"}
+:::secret {title="The midwinter silver"}
 
-- **The midwinter silver.** The ledgers under the cistern record the silver sent each midwinter to the House of Ashkarad at Amradad, whose head, [Nimeshai of Ashkarad]{.name data-type="being/npc"}, quietly funds Tellumi agitation in the held cities. A Teghumod factor who could show where the house's silver comes from would hold the exile house by its purse.
+- **The midwinter silver.** The ledgers under the cistern record the silver sent each midwinter to the House of Ashkarad at Amradad, whose head, [[being-nimeshayashk|Nimeshai of Ashkarad]], quietly funds Tellumi agitation in the held cities. A Teghumod factor who could show where the house's silver comes from would hold the exile house by its purse.
 
 :::
 

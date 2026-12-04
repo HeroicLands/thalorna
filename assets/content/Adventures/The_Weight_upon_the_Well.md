@@ -8,14 +8,14 @@ tags: [gm, dread, hosikor]
 data:
   parents: []
   locations: [qelodwatri, hskrrgn]
-  cast: [numaqlun, budaqtoliz, gorenghakhiq, qelodud, bnscrpn]
+  cast: [numaqlun, budaqtoliz, gorenghakhiq, qelodud, bnscrpn, hullgripper]
   factions: []
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
-A dust storm strips the party from its caravan in the [Long Dry]{.name data-type="place/feature"}, and their guide brings them by the stars to the one water he knows: [[place-qelodwatri|Kelodvotri]], an owned spring of twelve palms whose well lies under a stone wrapped in chains. Its owners are two exhausted riders who forbid anyone to go near the well, and their water-warden went down the shaft three days ago and has not come up. Something lives in the cistern under the palms, and every sign the party meets says it is hunting. It is not. It is the true owner of the water, and it is collecting the debt that every tribe of the sand range collects from a trespasser: one person held until the debt is paid, a beast for each skin of water drawn, and the stranger's rope laid by the stone as proof.
+A dust storm strips the party from its caravan in the [[place-longdry|Long Dry]], and their guide brings them by the stars to the one water he knows: [[place-qelodwatri|Kelodvotri]], an owned spring of twelve palms whose well lies under a stone wrapped in chains. Its owners are two exhausted riders who forbid anyone to go near the well, and their water-warden went down the shaft three days ago and has not come up. Something lives in the cistern under the palms, and every sign the party meets says it is hunting. It is not. It is the true owner of the water, and it is collecting the debt that every tribe of the sand range collects from a trespasser: one person held until the debt is paid, a beast for each skin of water drawn, and the stranger's rope laid by the stone as proof.
 
 ## Overview {#overview}
 
@@ -231,7 +231,7 @@ Under the south ledge, half in the water, is the air pocket. In it, tied to ston
 
 **NPCs and threats.**
 
-- The Bodekud hangs beneath the ledges with its arms spread over the pool. Its body is never fully seen: a pale bulk under the stone, wet, larger than a camel, from which the arms come. It does not hurry. It holds one person at a time, draws him under the ledge and ties him in the air pocket, and lets him go when the debt is paid. It leaves alone anyone who has poured water from the pool back into it before drawing, while that person stays at the pool. Dry heat makes it go still, and fire on its arms makes it pull them under. It does not climb the passage into the dry air and does not follow anyone up the shaft into daylight.
+- The Bodekud hangs beneath the ledges with its arms spread over the pool. Its body is never fully seen: a pale bulk under the stone, wet, larger than a camel, from which the arms come. Use [[being-hullgripper|Qaturum]] for its arms and its grip; its keeping of the custom, its dread of dry heat and its life in a cistern are its own. It does not hurry. It holds one person at a time, draws him under the ledge and ties him in the air pocket, and lets him go when the debt is paid. It leaves alone anyone who has poured water from the pool back into it before drawing, while that person stays at the pool. Dry heat makes it go still, and fire on its arms makes it pull them under. It does not climb the passage into the dry air and does not follow anyone up the shaft into daylight.
 - Numaqlun, if she came, goes to the air pocket for her husband and cannot be stopped from it.
 
 > [!TIP]

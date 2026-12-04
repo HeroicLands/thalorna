@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [hskrrgn, gwtkrrgn]
-  cast: [tijodorquns, khilodlunbii, savaghjilaq, jiboqlunght]
+  cast: [tijodorquns, khilodlunbii, savaghjilaq, jiboqlunght, ghotaqtolizghtkr, voghaltolizghtkr]
   factions: [ghtkrtrb, svghrtrb, jbzrtrb]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -93,7 +93,7 @@ Read or paraphrase:
 
 **NPCs and threats.**
 
-- **Jiboqlun Ghotakur**, the valley-mother, a woman past sixty, small and quick, who was a girl in this valley in a winter the Savaghur came. She tells the party which way the Savaghur come and where to put the boys.
+- **Jiboqlun Ghotakur**, the valley-mother, a woman past sixty, small and quick, who drove a Savaghur camp out of this valley into the snow in the ice winter. She tells the party which way the Savaghur come and where to put the boys.
 - **Her granddaughter**, twenty, who shoots better than anyone left in the valley, and whose mother died in the ice winter's cold.
 - **The boys and old men** of the camp.
 

@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [velkunvartun, vahurdash]
-  cast: [khorsadvahur, hagele, murelul, dulmenul]
+  cast: [khorsadvahur, hagele, murelul, dulmenul, gntcmlsp, damut]
   factions: []
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -68,7 +68,7 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 
 **Situation.** The record-house stair begins at the breach in the north wall, which the settlers have barred and walled. Below it the old city runs in barrel-vaulted rooms, some dry, some half filled with sand, with floors of baked brick that give way underfoot. The way to the record-house is a long gallery with a floor in three states: sound, hollow and treacherous. In the third room the party finds the keepers.
 
-**NPCs and threats.** **Giant camel spiders** hunt the vaults by feel and vibration, and the pale ones that live nearest the stair are the biggest. The keepers are a line of twenty-two dead, seated on benches along the walls of the record-house with tablets in their laps. They do not decay and they do not move while the party is looking. They are the Gate-dead's mouth. In the dark, in the corner of the eye, a keeper's jaw works. The tablets in their laps are warm.
+**NPCs and threats.** **Giant camel spiders** ([[being-gntcmlsp|Giant Camel Spider]]) hunt the vaults by feel and vibration, and the pale ones that live nearest the stair are the biggest. The keepers are a line of twenty-two dead, seated on benches along the walls of the record-house with tablets in their laps. They do not decay and they do not move while the party is looking. They are the Gate-dead's mouth. Use [[being-damut|Damut]] for the keepers when they walk: their warm tablets and their stillness under a watching eye are their particular signs. In the dark, in the corner of the eye, a keeper's jaw works. The tablets in their laps are warm.
 
 **Player choices.** Force: burn out the spiders with oil and fire, which also lights the room and shows the keepers plainly. Stealth: go barefoot along the sound brick and keep the lamp down. Guile: carry a tablet out of the first dry room and test the keepers' reaction. Parley: sit with the keepers and read to them, aloud and in the old hand, the first name on the nearest tablet.
 
@@ -84,11 +84,11 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 
 **Situation.** At full dark the knock sounds, three and three, and the voice speaks. The party may open the door, answer through it, wait on the wall or go out by the breach. If the keepers have been named, the Gate-dead is weaker, and the voice at the door is the boy's. If they have not, it is the old man's, and the keepers rise from the record-house and file through the cellars toward the stair beneath the gate-court.
 
-**NPCs and threats.** The Gate-dead has two shapes. In the open it is a man of great size, wrapped in the dust of five centuries, who fights with the butt of a spear and the courtesy of a champion, giving ground and taking none. In the doorway it is merely a voice. Behind it, in the gate-court, the keepers walk when they are unnamed. A rival house's agent, if the party has crossed him, waits at the back of the court with a lantern and the intention of seeing the party fail.
+**NPCs and threats.** The Gate-dead has two shapes. In the open it is a man of great size, wrapped in the dust of five centuries, who fights with the butt of a spear and the courtesy of a champion, giving ground and taking none. In the doorway it is merely a voice. Use [[being-damut|Damut]] for its shape in the open; the oath is what takes up each blow that breaks it. Behind it, in the gate-court, the keepers walk when they are unnamed. A rival house's agent, if the party has crossed him, waits at the back of the court with a lantern and the intention of seeing the party fail.
 
-**Player choices.** Force: fight the Gate-dead in the court; arms alone do not end it, because each blow that breaks its shape is taken up again by the oath. Stealth: slip behind it and read the keepers' names from the cellar mouth. Guile: speak the boy's words from the wall, _I keep an oath too, stand off_, and the Gate-dead stops. Parley: answer as the one who has the right, saying _Revunai, Return_ and the name on the shield, and take the oath back.
+**Player choices.** Force: fight the Gate-dead in the court; arms alone do not end it, because each blow that breaks its shape is taken up again by the oath. Stealth: slip behind it and read the keepers' names from the cellar mouth. Guile: speak the boy's words from the wall, _I keep an oath too, stand off_, and the Gate-dead stops. Parley: answer as the one who has the right, holding the shield and saying the name on its rim, _Revunai_, Return, and take the oath back.
 
-**Clues and rewards.** The shield from under the bench is in the party's hands or it is not. A party that holds it and speaks the boy's name ends the knocking for good. A party that reads every keeper's name and then speaks the Gate-dead's last word, _enough_, ends it with the keepers at peace. The fire of a Delkoshekh, if one is present, also burns it, though the oath survives the flame and returns in a season.
+**Clues and rewards.** The shield from under the bench is in the party's hands or it is not. A party that holds it and speaks the boy's name ends the knocking for good. A party that reads every keeper's name and then speaks the last word the champion says over his son in the song, _Enough_, ends it with the keepers at peace. The fire of a Delkoshekh, if one is present, also burns it, though the oath survives the flame and returns in a season.
 
 **Consequences.** If the party fails to end it, the Gate-dead enters and walks a household north, and the settlement is a month closer to emptying. If the party ends it, the dead of the record-house are received and the floors of the cellars hold.
 
