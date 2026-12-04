@@ -439,29 +439,41 @@ Vidyakala is a slight woman of 55, 5' 0", with brown skin, greying brown hair an
 
 # Dossier {#dossier}
 
-## The Mistress of Instruction
+## Background
 
-Vidyakala holds the office of **Mistress of Instruction** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Keeper of the curriculum—the poetry, the instruments, the reckoning, the reading of a room.
+### The Mistress of Instruction
+
+Vidyakala holds the office of **Mistress of Instruction** in [[affiliation-twilighths|the Twilight House]]: the keeper of the curriculum, the poetry, the instruments, the reckoning and the reading of a room. A Companion of the House is educated for years before she is sent to a client's table.
+
+### The Present
+
+She is fifty-five and wears a gray silk gown at [[place-sandyagrha|the House of the Long Evening]], where the Mistress of the Long Evening is dying and the succession is contested. Every candidate wants the next Companions taught to lean toward her.
 
 ## Psyche
 
 ### Personality
 
-Vidyakala is exacting, graceful and fond of a good student.
+Vidyakala is exacting, graceful and fond of a good student. She corrects a student's posture with a finger and a student's verse with a pause.
 
 ### Motivation
 
-Vidyakala wants the curriculum's poetry, instruments, reckoning and room-reading taught to every Companion.
+She wants the curriculum's poetry, instruments, reckoning and room-reading taught to every Companion. A Companion who cannot read a room is a hole in the House's net.
 
 ### Strengths
 
 The Curriculum
 : She teaches poetry that sounds like gossip and gossip that sounds like poetry.
 
+The Room-Reader
+: She can tell in a doorway who in a room is lying.
+
 ### Weaknesses
 
 The Perfectionist
 : She cannot praise a student who has not mastered the reading of a room.
+
+The Candidates' Pressure
+: She is courted by all three candidates and cannot please them all.
 
 ## Social
 
@@ -477,3 +489,9 @@ The Perfectionist
 
 The Missing Student
 : Vidyakala asks the party to find a promising student who has left the House.
+
+The Candidate's Lessons
+: One candidate for the Mistress's place has asked her to change the curriculum. She asks the party to learn which candidate and what she hopes to gain.
+
+The Client's Complaint
+: A client of the House has complained that a Companion read the room too well. She asks a party to speak to the client without naming the Companion.

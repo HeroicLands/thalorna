@@ -401,36 +401,48 @@ Vandyaraj is a heavily built man of 23, 5' 9", with dark brown skin, dark brown 
 
 # Dossier {#dossier}
 
-## The Yuvarava
+## Background
 
-Vandyaraj holds the office of **Yuvarava** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: The designated heir, given one droveway to hold as his apprenticeship and judged on how quiet he keeps it.
+### The Heir on the Droveway
+
+Vandyaraj holds the office of **Yuvarava** in [[affiliation-gomarga|the Kingdom of the Cattle-Road]]: the designated heir, given one droveway to hold as his apprenticeship and judged on how quiet he keeps it. The kingdom is the crown of the arid central plateau, holding the wells and the droveways that cross it.
+
+### The Present
+
+He is twenty-three and wears a herd-boy's jacket at [[place-vandyabhumi|the Barren Country]]. A Margapala's drover has watched a dead droveway for twenty nights and found where his beasts went into the dark. The herd lineages are the kingdom's leverage and its risk, and a Maharava who loses the confidence of four or five of them faces an empty circuit.
 
 ## Psyche
 
 ### Personality
 
-Vandyaraj is steady, silent and watchful.
+Vandyaraj is steady, silent and watchful. He sits through a lineage's speech and says one thing at the end.
 
 ### Motivation
 
-Vandyaraj wants his droveway kept quiet through the season and the herd lineages saying so.
+He wants his droveway kept quiet through the season and the herd lineages saying so. The lineages' confidence is the heir's only credential.
 
 ### Strengths
 
 The Quiet Droveway
 : His droveway has had no raid and no quarrel for two seasons.
 
+The Watching Eye
+: He notices what a drover does not report.
+
 ### Weaknesses
 
 The Unspoken
 : He cannot make a speech and the lineages want one.
+
+The Dead Droveway
+: He does not know what the drover found on the dead droveway and fears it.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-gomarga|The Kingdom of the Cattle-Road]]
-: Yuvarava.
+: Yuvarava, the designated heir.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Unspoken
 
 The Dead Droveway
 : Vandyaraj asks the party to help his drover find where the beasts went into the dark on the dead droveway.
+
+A Speech for the Lineages
+: The lineages want a speech and he cannot make one. He asks the party to teach him what to say at the winter wells.
+
+The Empty Well
+: The lineage that filled the Empty Well wants to clear it. He asks a party to carry the lineage's petition to the moving court and bring back the crown's answer.

@@ -405,44 +405,58 @@ Taralik is a middle-sized woman of 34, 5' 5", with medium skin, dark brown hair 
 
 # Dossier {#dossier}
 
-## The Pilot
+## Background
 
-Taralik is a Pilot of [[affiliation-nshrnchmk|The Pilots' Shrena of Chendramukhva]].
+Taralik is a Pilot of [[affiliation-nshrnchmk|the Pilots' Shrena of Chendramukhva]], the guild of pilots who survey the shifting bar at the mouth of the Chandramahi and take every deep-water hull across it. She is thirty-four, middle-sized, with amber eyes and a pilot's short coat. She brings the deep-water hulls over the bar from a narrow boat at the head of the queue, and she is a Karmija of [[affiliation-chendrapur|Chendrapur]].
+
+The first sailing is given by the hour, and the master who is first over the bar sells first, so a place near the head of the queue is worth more than the fee. She wants that place, and the shrena's council gives it by seniority and by Nauvik's reading of the year.
 
 ## Psyche
 
 ### Personality
 
-Taralik is cheerful, fearless and fond of a hard crossing.
+Taralik is cheerful, fearless and fond of a hard crossing. She waves a master onto the bar and sings while the hull comes over.
 
 ### Motivation
 
-Taralik wants a place near the head of the queue on the first sailing of the season.
+She wants a place near the head of the queue on the first sailing of the season. A pilot at the head of the queue sells her skill first.
 
 ### Strengths
 
 The Crossing
 : She has taken more hulls over the bar than any other pilot of her years.
 
+The Narrow Boat
+: Her boat can reach a hull in a roadstead where a heavier boat cannot.
+
 ### Weaknesses
 
 The Queue
 : She cannot bear to wait for a master who is late to the roadstead.
+
+The Hard Crossing
+: She takes a risk with a hull that a more cautious pilot would refuse, and the council has noticed.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-nshrnchmk|The Pilots' Shrena of Chendramukhva]]
-: Pilot.
+: Pilot of the shrena.
 
 [[affiliation-chendrapur|Chendrapur]]
-: Karmija.
+: Karmija of the city.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Upasoka.
+: Upasoka, a lay devotee.
 
 ## Plot Hooks
 
 The Unpiloted Junk
 : Taralik asks the party to row out to a junk that lies outside the bar and carry a message to its captain.
+
+The Head of the Queue
+: The hour of the first sailing depends on whose year the Maharava declares. She asks a party to learn the declaration before the council gives out the places.
+
+The Late Master
+: A master has missed the first sailing. She asks the party to carry his appeal to [[being-nauvikchandr|Nauvik Chandramal]] and to say nothing of her.

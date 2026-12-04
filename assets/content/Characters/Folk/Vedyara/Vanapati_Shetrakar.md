@@ -423,36 +423,48 @@ Vanapati is a heavily built man of 59, 5' 9", with golden skin, gray hair and gr
 
 # Dossier {#dossier}
 
-## The Shetrapalda
+## Background
 
-Vanapati holds the office of **Shetrapalda** in [[affiliation-bhrvdvbhon|The Forest Estates]]. Its own account of the office: The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute.
+### The Season's Keeper
+
+Vanapati holds the office of **Shetrapalda** in [[affiliation-bhrvdvbhon|the Forest Estates]]: the keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute. The estates hold six hundred miles of forest for the gods and pay for the pilgrim road out of resin, lac and hardwood.
+
+### The Present
+
+He is fifty-nine and carries a staff of ash wood marked with the estate's seals near [[place-bharavaban|the Bharava Forest]]. A chapter of the Agmi-pantra means to cross his estate in the dry season, and a man who marked a tree in an old stand of hardwood forty years ago wants it.
 
 ## Psyche
 
 ### Personality
 
-Vanapati is patient, careful and gently authoritative.
+Vanapati is patient, careful and gently authoritative. He listens to a petition and then gives a date.
 
 ### Motivation
 
-Vanapati wants the estate's felling and tapping seasons opened and closed on the day the temple orders.
+He wants the estate's felling and tapping seasons opened and closed on the day the temple orders. A season opened early is a forest robbed.
 
 ### Strengths
 
 The Season's Keeper
 : He issues the estate's licenses and renders its tribute without a shortfall.
 
+The Ash Staff
+: The seals on it are known on every road.
+
 ### Weaknesses
 
 The God's Portion
 : He treats the forest as the god's, and so treats a trespasser as a thief.
+
+The Refused Stand
+: He has refused every license for an old stand of hardwood and cannot bring himself to grant one.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhrvdvbhon|The Forest Estates]]
-: Shetrapalda.
+: Shetrapalda, the keeper of an estate.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -461,3 +473,9 @@ The God's Portion
 
 The Unlicensed Gatherers
 : Vanapati asks the party to find who has been felling hardwoods in the estate without a license.
+
+One Tree
+: A man marked one tree in an old stand forty years ago for the last thing he means to make. Vanapati asks the party to learn what the tree is for.
+
+A Road the God Has Opened
+: A chapter of the Agmi-pantra means to cross the estate. He asks the party to meet the chapter on the pilgrim road and turn it back.

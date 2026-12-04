@@ -405,29 +405,41 @@ Tarakesh is a slight man of 67, 5' 8", with medium skin, gray hair and brown eye
 
 # Dossier {#dossier}
 
-## The Keeper of the Tables
+## Background
 
-Tarakesh holds the office of **Keeper of the Tables** in [[affiliation-ganokashalda|The Reckoners' College]]. Its own account of the office: Holds the ephemeris, the tide-tables and the assay constants, and answers for every figure published under the college's name.
+### The Ephemeris
+
+Tarakesh holds the office of **Keeper of the Tables** in [[affiliation-ganokashalda|the Reckoners' College]]: the holder of the ephemeris, the tide-tables and the assay constants, answerable for every figure published under the college's name. The college is the reckoners' college at Chendrapur, and its figures stand for as long as they name their method.
+
+### The Present
+
+He is sixty-seven, wears the college's gray and carries a bound ephemeris in a leather satchel. The quarrel over the year is the college's standing business, and every sailing season puts it to work: the first sailing is given by the college's computed year or by the Surta temple's sighting, and the two can stand a day apart.
 
 ## Psyche
 
 ### Personality
 
-Tarakesh is dry, humorless and proud of a correct figure.
+Tarakesh is dry, humorless and proud of a correct figure. He corrects a figure in a conversation and does not notice that he has done it.
 
 ### Motivation
 
-Tarakesh wants every figure published under the college's name correct to the last digit.
+He wants every figure published under the college's name correct to the last digit. A wrong figure in a published table is a trust broken.
 
 ### Strengths
 
 The Ephemeris
 : He answers for every figure the college has published.
 
+The Method
+: He names the method for every figure and reproduces it on request.
+
 ### Weaknesses
 
 The Withdrawn Figure
 : He cannot bear to see a published table corrected.
+
+The Sighted Day
+: He refuses to concede that the Surta temple's sighting may be as good as the computed year.
 
 ## Social
 
@@ -443,3 +455,9 @@ The Withdrawn Figure
 
 The Tide-Tables
 : Tarakesh asks the party to take a revised table to a harbor and compare it with the water.
+
+The Day Apart
+: The first sailing at the Moon-Mouth is given by the hour, and the hour depends on whose year the Maharava declares. He asks a party to carry the computed year to the Purohata and bring back the sighting.
+
+The Disputed Constant
+: An assay constant has been challenged by a panning family. He asks the party to carry the constants to Suvargeri and stand witness at a weighing.

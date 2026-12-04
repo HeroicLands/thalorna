@@ -423,36 +423,44 @@ Vanapalan is a slight man of 46, 5' 9", with medium skin, dark brown hair and da
 
 # Dossier {#dossier}
 
-## The Vanapalda
+## Background
 
-Vanapalan holds the office of **Vanapalda** in [[affiliation-bhrvdvbhon|The Forest Estates]]. Its own account of the office: The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license.
+Vanapalan is the Vanapalda of the [[affiliation-bhrvdvbhon|Forest Estates]]: the warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. He is forty-six, slight, in a ranger's green coat, and walks the estate's bounds with a marking-axe near [[place-bharavaban|the Bharava Forest]]. A Vanapalda walks the bounds and asks to see the license; nobody in the estates has authority to do more than that.
+
+A Shetrapalda of one estate refuses every license for an old stand of hardwood, and a chapter of the Agmi-pantra means to cross the estates in the dry season to burn the City That Kept Its Dead. The forest has no army to turn it back, and he is the one who asks to see the license.
 
 ## Psyche
 
 ### Personality
 
-Vanapalan is blunt, quiet and fond of trees.
+Vanapalan is blunt, quiet and fond of trees. He reads a license before he reads the carrier's face.
 
 ### Motivation
 
-Vanapalan wants every tree marked for felling and every gatherer turned back who lacks a license.
+He wants every tree marked for felling and every gatherer turned back who lacks a license. A bound unwalked is a bound lost.
 
 ### Strengths
 
 The Bounds
 : He knows every marked tree and every boundary-stone of the estate.
 
+The Mark
+: His mark is respected by every gatherer.
+
 ### Weaknesses
 
 The Marking-Axe
 : He has little patience for a pilgrim who strays.
+
+The Lone Warden
+: He has no authority beyond asking and no force, so a refusal ends the matter.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhrvdvbhon|The Forest Estates]]
-: Vanapalda.
+: Vanapalda, the warden of the bounds.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -461,3 +469,9 @@ The Marking-Axe
 
 The Stray Pilgrim
 : Vanapalan asks the party to find a pilgrim who left the road and has not been seen.
+
+The Chapter's Road
+: A chapter of the Agmi-pantra means to cross the estates in the dry season. He asks the party to meet it on the pilgrim road and ask for its license.
+
+The Felled Stand
+: Hardwoods have been felled in a stand that has had no license. He asks a party to follow the carts from the stand.

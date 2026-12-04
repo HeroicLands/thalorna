@@ -422,36 +422,48 @@ Vardhavan is a middle-sized man of 63, 5' 9", with medium skin, white hair and d
 
 # Dossier {#dossier}
 
-## The Warrant-holder
+## Background
 
-Vardhavan holds the office of **Warrant-holder** in [[affiliation-thresholdkeepers|The Threshold-keepers]]. Its own account of the office: Holds a polity's standing warrant and decides which deaths are asked at; answerable to that polity's court for every consultation done under it.
+### The Warrant-holder
+
+Vardhavan holds the office of **Warrant-holder** in [[affiliation-thresholdkeepers|the Threshold-keepers]]: the holder of a polity's standing warrant, who decides which deaths are asked at and is answerable to that polity's court for every consultation done under it. He holds Vyalendra's.
+
+### The Present
+
+He is sixty-three and wears a gray robe with a small brass lamp hung at the belt, speaking softly in rooms where people are dying at [[place-vyalendra3|the City of Ten Thousand Looms]]. A merchant house of Chendrapur is trying to have the warrants read to cover a question they refuse, and each consultation answers to the court that warranted it and is entered in the Keeper of the Register's record.
 
 ## Psyche
 
 ### Personality
 
-Vardhavan is grave, scrupulous and unmoved by pleading.
+Vardhavan is grave, scrupulous and unmoved by pleading. He declines a request in the same voice he uses at a deathbed.
 
 ### Motivation
 
-Vardhavan wants every consultation done under the warrant answered for to the court that issued it.
+He wants every consultation done under the warrant answered for to the court that issued it. A consultation outside the warrant is necromancy by another name.
 
 ### Strengths
 
 The Standing Warrant
 : He has never been refused a warrant by a court that knew him.
 
+The Quiet Room
+: A dying household accepts his presence without protest.
+
 ### Weaknesses
 
 The Careful Hand
 : He refuses a consultation that falls outside the warrant, even for a friend.
+
+The Merchant's Pressure
+: He is cold to a merchant house's request and has made an enemy.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-thresholdkeepers|The Threshold-keepers]]
-: Warrant-holder.
+: Warrant-holder, holding Vyalendra's standing warrant.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Careful Hand
 
 The Refused Warrant
 : Vardhavan asks the party to carry a refusal to a household that has asked for a consultation the warrant does not cover.
+
+The Trade Question
+: A merchant house wants the warrant read to cover trade. He asks the party to learn which house presses it and whom it has approached.
+
+The Chaya-vreta
+: The question put at a killing is the only instrument in Vedyara that reaches past the Chaya-vreta's unremembered face. He asks a party to escort him to a deathbed where a killing is suspected.

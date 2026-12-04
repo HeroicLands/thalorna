@@ -401,36 +401,48 @@ Vahanvir is a heavily built man of 45, 5' 6", with golden skin, dark brown hair 
 
 # Dossier {#dossier}
 
-## The Dutsa
+## Background
 
-Vahanvir holds the office of **Dutsa** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
+### The River Envoy
+
+Vahanvir holds the office of **Dutsa** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]: the envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. The janpoda is the lower Mahanodi circuit, to which the pilgrim town of [[place-bharanya|Bharanya]] belongs.
+
+### The Present
+
+He is forty-five and wears an envoy's dust-colored coat with a brass seal on a cord, and has the temple's boatmen carry him downriver. The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times, and the sabhra means him to carry the case to a patron court.
 
 ## Psyche
 
 ### Personality
 
-Vahanvir is courteous, shrewd and fond of the river road.
+Vahanvir is courteous, shrewd and fond of the river road. He uses a boat as a place to think.
 
 ### Motivation
 
-Vahanvir wants the sabhra's word carried to the Melka and to the neighboring halls without delay.
+He wants the sabhra's word carried to the Melka and to the neighboring halls without delay. A word that arrives late is a word that must be repeated.
 
 ### Strengths
 
 The River Road
 : He knows every landing, ferry and temple hall between Bharanya and the Melka ground.
 
+The Courteous Envoy
+: A court receives him warmly and tells him more than it intends.
+
 ### Weaknesses
 
 The Boat's Pace
 : He will not hurry for any court.
+
+The Temple's Boatmen
+: He travels at the temple's pleasure and cannot refuse the temple's boat.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]
-: Dutsa.
+: Dutsa, the sabhra's envoy.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Boat's Pace
 
 The Landing's Case
 : Vahanvir asks the party to carry the sabhra's case about the landing to a patron court and to wait for the answer.
+
+The Next Sabhapavi
+: Each janpoda's Dutsa watches which candidate Bharanya favors. He asks a party to carry his message to the third priest and bring back the answer.
+
+The Melka Roll
+: The roll is read at the next Melka. He asks the party to escort him with the sabhra's copy to the Melka ground.

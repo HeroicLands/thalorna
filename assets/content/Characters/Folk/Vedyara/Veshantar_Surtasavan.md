@@ -422,36 +422,48 @@ Veshantar is a heavily built man of 66, 5' 9", with brown skin, gray hair and ha
 
 # Dossier {#dossier}
 
-## The Purohata
+## Background
 
-Veshantar holds the office of **Purohata** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: Royal chaplain, who performs the rites on which the king's legitimacy rests.
+### The Chaplain
+
+Veshantar holds the office of **Purohata** in [[affiliation-chendrapur|Chendrapur]]: the royal chaplain, who performs the rites on which the king's legitimacy rests. He holds the Surta temple's sighting, which can fall a day after the reckoners' computed year.
+
+### The Present
+
+He is sixty-six and keeps a small brass sighting-tube in a pocket sewn inside the sleeve. The Ganoka follows the year the reckoners compute, and he holds the temple's sighting, so the hour of the season's first sailing depends on which of them the Maharava declares. The pilots' queue forms behind his answer.
 
 ## Psyche
 
 ### Personality
 
-Veshantar is austere, courteous and faithful to the sighted year.
+Veshantar is austere, courteous and faithful to the sighted year. He answers a pilot's request with the date the sky gave.
 
 ### Motivation
 
-Veshantar wants the first sailing's hour fixed by the temple's sighting and not by the reckoners' table.
+He wants the first sailing's hour fixed by the temple's sighting and not by the reckoners' table. A computed year is a year the sky has not confirmed.
 
 ### Strengths
 
 The Sighting
 : Every one of his announcements of the new year has fallen exactly on the first visible day.
 
+The Tube
+: His sighting is checked and rechecked on the shelf.
+
 ### Weaknesses
 
 The Temple's Stubbornness
 : He will not move the day for the Maharava, the Nine or the pilots.
+
+The Late Year
+: His sighting costs the pilots a day, and they say so.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-chendrapur|Chendrapur]]
-: Purohata.
+: Purohata, the royal chaplain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Temple's Stubbornness
 
 The Hour of the Sailing
 : Veshantar asks the party to climb to the Surta temple at dawn and watch the sighting, so that two witnesses outside the temple can swear to it.
+
+The Day Apart
+: The Ganoka's year and the temple's sighting can stand a day apart. He asks a party to carry the temple's sighting to the Maharava before the college's figure reaches the court.
+
+The Unconfirmed Fleet
+: The temples have neither confirmed nor refused the Nau-senapavi in three years. He asks the party to learn which of the Nine presses him.

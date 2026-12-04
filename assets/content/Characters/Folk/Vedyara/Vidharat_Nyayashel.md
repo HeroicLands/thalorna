@@ -401,36 +401,48 @@ Vidharat is a slight man of 52, 5' 4", with golden skin, greying black hair and 
 
 # Dossier {#dossier}
 
-## The Dandanayeka
+## Background
 
-Vidharat holds the office of **Dandanayeka** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Magistrate and keeper of the king's justice within a district.
+### The Open Court
+
+Vidharat holds the office of **Dandanayeka** in [[affiliation-bhumipal|Bhumipal]]: the magistrate and keeper of the king's justice within a district. The Samontas hold the herding country by descent and by the forts their grandfathers built, and the king's justice reaches the road and the wells.
+
+### The Present
+
+He is fifty-two and wears a magistrate's red cord, sitting on a low stool in the open court at [[place-sandyapur|Sandyapur]], as the custom of the district requires. The crown's standing is a matter of arrears, and a Samonta's loyalty lasts as long as the court's pay. A dispute at a well is a dispute about the wells' ownership.
 
 ## Psyche
 
 ### Personality
 
-Vidharat is fair, slow and fond of a precedent.
+Vidharat is fair, slow and fond of a precedent. He asks for the old grant before he asks for the evidence.
 
 ### Motivation
 
-Vidharat wants a judgment of the king's court that both parties leave without wanting to appeal.
+He wants a judgment of the king's court that both parties leave without wanting to appeal. An appeal is a Samonta's answer to a verdict he does not respect.
 
 ### Strengths
 
 The Even Hand
 : Both the herders and the caravan masters take their quarrels to him before they take them to the Samontas.
 
+The Old Books
+: He can cite a precedent from the old books in the chair.
+
 ### Weaknesses
 
 The Precedent
 : He will not decide a case the old books have not decided.
+
+The Low Stool
+: His open court is exposed, and a Samonta's retainers can crowd it.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhumipal|Bhumipal]]
-: Dandanayeka.
+: Dandanayeka, a magistrate of the king's justice.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Precedent
 
 The Well Dispute
 : A Samonta and a caravan master both claim the water at a well on the march road, and the Dandanayeka asks the party to find the original grant.
+
+The Unpaid Retainer
+: A company's retainers have sat in his court and demanded the judgment. He asks the party to stand at the court's edge and keep the benches.
+
+The Written Grant
+: A grant copied for the caravan master differs from the one in the books. He asks a party to learn who copied it.

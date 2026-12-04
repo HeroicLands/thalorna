@@ -31,6 +31,52 @@ Tarvasen Ghatiyar is a rope-armed man of forty-three with a ferryman's steady cr
 
 # Dossier {#dossier}
 
-Tarvasen has worked the crossing since boyhood and is the ferry-master of both flat boats. He knows to the day when the ford will open. He is firm about the toll and generous about the pilgrim, and he keeps a count of every crossing in a book the reckoner has never found wrong.
+## Background
 
-Tarvasen lives at [[place-taranaghat|Taranaghat]], in the [[place-danurkotjnpd|Danurkot Janpoda]].
+Tarvasen has worked the crossing at [[place-taranaghat|Taranaghat]] since boyhood and is the ferry-master of both flat boats. He is forty-three, rope-armed, with a ferryman's steady crouch and a coil of cord always over one shoulder, and he reads the river's color before he greets a visitor. He knows to the day when the ford will open. He runs the ferries, keeps the count and signs the toll receipts, and he decides whether a loaded cart can try the ford in the last week of the rains. He is firm about the toll and generous about the pilgrim.
+
+A carter has crossed against the ferry-master's word and lost a cart and two oxen at the ford. His house claims the village should have stopped him and has taken the matter to the sabhra. Tarvasen's book says he was told three times.
+
+## Psyche
+
+### Personality
+
+Tarvasen is firm and watchful. He tells a carter the river's color and does not repeat it.
+
+### Motivation
+
+He wants the book accepted as it stands. The book is the village's whole account of its ford, and a book doubted is a ford unmanaged.
+
+### Strengths
+
+The Count
+: He keeps a count of every crossing in a book the reckoner has never found wrong.
+
+The Ford's Day
+: He knows to the day when the ford will open.
+
+### Weaknesses
+
+The Firm Toll
+: He will not waive the toll for a carter in a hurry.
+
+The Loss
+: He cannot forget the two oxen, though he is not at fault.
+
+## Social
+
+### Affiliations
+
+[[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]
+: Tarvasen signs the toll receipts for the sabhra of the Bow-Fort Janpoda.
+
+## Plot Hooks
+
+The Carter's Claim
+: Tarvasen asks the party to take his book to the sabhra and stand witness that he said it three times.
+
+The Rains' Last Week
+: The ford is risky in the last week of the rains. He asks the party to cross a test load and read the river with him.
+
+The Pilgrim's Fee
+: A band of pilgrims has no money for the toll. Tarvasen asks a party to carry them across and bring the toll's price to the temple.
