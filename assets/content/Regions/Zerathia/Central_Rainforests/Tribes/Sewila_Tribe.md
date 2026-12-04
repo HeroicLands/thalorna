@@ -42,6 +42,27 @@ data:
   seat: kubisewi
   population: {actual: 180}
   territorial_population: {actual: 180}
+  settlements:
+    - settlement: Gbasa Salu
+      polity: affiliation-sewilatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Sewila band"
+      population: {actual: 50}
+      market: subsistence
+      notes: "Dark Water. The camp of a Sewila band beside dark water in the forest around the court, with no fire within sight of the pool."
+    - settlement: Sewi Kiro
+      polity: affiliation-sewilatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Sewila band"
+      population: {actual: 50}
+      market: subsistence
+      notes: "The Serpent Trail. The camp of a Sewila band on the trail the bands take back to the pool at every new moon."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []

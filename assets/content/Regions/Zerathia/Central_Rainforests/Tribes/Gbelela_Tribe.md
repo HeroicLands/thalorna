@@ -42,6 +42,27 @@ data:
   seat: kubigbele
   population: {actual: 210}
   territorial_population: {actual: 210}
+  settlements:
+    - settlement: Salu Yesan
+      polity: affiliation-gbelelatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Gbelela band"
+      population: {actual: 60}
+      market: subsistence
+      notes: "Green Water. The camp of a Gbelela band beside a green pool in the forest around the tree, where the band gathers dye plants and medicinal plants."
+    - settlement: Sini Gbele
+      polity: affiliation-gbelelatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Gbelela band"
+      population: {actual: 60}
+      market: subsistence
+      notes: "The Young Tree. The camp of a Gbelela band among the saplings at the edge of the stand around the tree, where no tree is felled."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []

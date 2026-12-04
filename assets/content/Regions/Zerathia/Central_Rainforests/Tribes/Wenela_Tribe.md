@@ -42,6 +42,37 @@ data:
   seat: wenelacamp
   population: {actual: 220}
   territorial_population: {actual: 220}
+  settlements:
+    - settlement: Wene Kolu
+      polity: affiliation-wenelatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Wenela band"
+      population: {actual: 40}
+      market: subsistence
+      notes: "The Mist Shelter. Where a Wenela band camps in the mist country, where the canopy holds the morning mist until noon."
+    - settlement: Wene Tolon
+      polity: affiliation-wenelatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Wenela band"
+      population: {actual: 40}
+      market: subsistence
+      notes: "The High Mist. Where a Wenela band camps on higher ground in the mist forest and hunts with nets."
+    - settlement: Meli Yeso
+      polity: affiliation-wenelatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Wenela band"
+      population: {actual: 50}
+      market: subsistence
+      notes: "The Sweet Forest. Where a Wenela band camps in the season of nuts and fruit, and gathers mushrooms and grubs."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []

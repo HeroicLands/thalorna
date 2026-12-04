@@ -42,6 +42,57 @@ data:
   seat: ngotolacamp
   population: {actual: 340}
   territorial_population: {actual: 340}
+  settlements:
+    - settlement: Ngoto Kiro
+      polity: affiliation-ngotolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Ngotola band"
+      population: {actual: 40}
+      market: subsistence
+      notes: "The Elephant Trail. Where a Ngotola band camps while it follows the trail of the forest elephant."
+    - settlement: Meli Gbele
+      polity: affiliation-ngotolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Ngotola band"
+      population: {actual: 50}
+      market: subsistence
+      notes: "The Honey Tree. Where a Ngotola band camps at a stand of flowering honey trees away from the gathering clearing."
+    - settlement: Sogo Kolu
+      polity: affiliation-ngotolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Ngotola band"
+      population: {actual: 40}
+      market: subsistence
+      notes: "The Song Shelter. Where the Ngotola song band camps while it sings the forest awake at night."
+    - settlement: Moro Yeso
+      polity: affiliation-ngotolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Ngotola band"
+      population: {actual: 40}
+      market: subsistence
+      notes: "The Deep Forest. Where a Ngotola band camps in the deep interior between the two great rivers, far from any landing."
+    - settlement: Ngoto Mbala
+      polity: affiliation-ngotolatribe
+      location: place-cntrlrnfrsts
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "A Ngotola band"
+      population: {actual: 50}
+      market: subsistence
+      notes: "The Elephant Swamp. Where a Ngotola band camps beside flooded ground to which the forest elephants come."
   economy: [lore-bartercnmy]
   lore: [humanflk]
   parents: []

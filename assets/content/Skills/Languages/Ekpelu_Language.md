@@ -5766,6 +5766,7 @@ data:
     - {name: Ekpelu Language, tongue: translation}
     - {name: Ekpelu Lexicon, tongue: translation}
     - {name: The Forest Peoples, tongue: translation}
+    - {name: Gbasa Salu, tongue: ekpelu, built: [gbasa, salu]}
     - {name: The Gbelela, tongue: translation}
     - {name: Gbelela, tongue: ekpelu, built: [gbele, -la]}
     - {name: Gbelela Tribe, tongue: translation}
@@ -5816,11 +5817,16 @@ data:
     - {name: Maker of the Ewudi, tongue: translation}
     - {name: Mbeko Sewila, tongue: ekpelu, built: [mbeko, sewi, -la]}
     - {name: Mbeli, tongue: ekpelu, built: [mbeli]}
+    - {name: Meli Gbele, tongue: ekpelu, built: [meli, gbele]}
+    - {name: Meli Yeso, tongue: ekpelu, built: [meli, yeso]}
+    - {name: Moro Yeso, tongue: ekpelu, built: [moro, yeso]}
     - {name: The Morola, tongue: translation}
     - {name: Morola, tongue: ekpelu, built: [moro, -la]}
     - {name: Morola Landing, tongue: translation}
     - {name: Morola Tribe, tongue: translation}
     - {name: Ndoko Kpalula, tongue: ekpelu, built: [ndoko, kpalu, -la]}
+    - {name: Ngoto Kiro, tongue: ekpelu, built: [ngoto, kiro]}
+    - {name: Ngoto Mbala, tongue: ekpelu, built: [ngoto, mbala]}
     - {name: The Ngotola, tongue: translation}
     - {name: Ngotola, tongue: ekpelu, built: [ngoto, -la]}
     - {name: Ngotola Camp, tongue: translation}
@@ -5836,17 +5842,23 @@ data:
     - {name: Salu Dagbe, tongue: ekpelu, built: [salu, dagbe]}
     - {name: Salu Moro, tongue: ekpelu, built: [salu, moro]}
     - {name: Salu Selan, tongue: ekpelu, built: [salu, selan]}
+    - {name: Salu Yesan, tongue: ekpelu, built: [salu, yesan]}
     - {name: Sepo Balola, tongue: ekpelu}
     - {name: The Serpent Court, tongue: translation}
+    - {name: Sewi Kiro, tongue: ekpelu, built: [sewi, kiro]}
     - {name: The Sewila, tongue: translation}
     - {name: Sewila, tongue: ekpelu, built: [sewi, -la]}
     - {name: Sewila Tribe, tongue: translation}
+    - {name: Sini Gbele, tongue: ekpelu, built: [sini, gbele]}
     - {name: Sini Luwala, tongue: ekpelu, built: [sini, luwa, -la]}
+    - {name: Sogo Kolu, tongue: ekpelu, built: [sogo, kolu]}
     - {name: Speaker, tongue: translation}
     - {name: Tolu, tongue: ekpelu, built: [tolu]}
     - {name: The Tree Court, tongue: translation}
     - {name: Warden of the Forbidden Reach, tongue: translation}
     - {name: Weir-Master, tongue: translation}
+    - {name: Wene Kolu, tongue: ekpelu, built: [wene, kolu]}
+    - {name: Wene Tolon, tongue: ekpelu, built: [wene, tolon]}
     - {name: The Wenela, tongue: translation}
     - {name: Wenela, tongue: ekpelu, built: [wene, -la]}
     - {name: Wenela Camp, tongue: translation}
