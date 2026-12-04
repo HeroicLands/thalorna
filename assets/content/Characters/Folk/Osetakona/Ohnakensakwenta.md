@@ -4,7 +4,7 @@ name: {full: Ohnakensakwenta}
 type: being
 subType: npc
 description: The blind old rememberer of First Sugar, who knows the Founding better than any rememberer at the Kettle and sends the others home corrected.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

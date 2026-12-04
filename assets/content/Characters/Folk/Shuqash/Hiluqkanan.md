@@ -4,7 +4,7 @@ name: {full: Hiluqkanan}
 type: being
 subType: npc
 description: The chief of Tikoq Hipai who sends the Northern Strand to the Cedar People every spring, a great-grandson of the chief who made it, who praises the town's redeemer and never pays toward his voyages.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

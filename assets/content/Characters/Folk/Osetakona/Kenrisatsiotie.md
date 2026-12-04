@@ -4,7 +4,7 @@ name: {full: Kenrisatsiotie}
 type: being
 subType: npc
 description: The clan mother of the copper smiths of Hammerstone, who has not told her speaker which answer she wants him to give the great council about the copper going south.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

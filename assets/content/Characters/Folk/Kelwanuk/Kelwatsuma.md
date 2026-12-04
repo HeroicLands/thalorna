@@ -4,7 +4,7 @@ name: {full: Kelwatsuma}
 type: being
 subType: npc
 description: The master canoe builder of the Thunderbird House at Gwemlasis, a commoner who has built more war canoes than any man living and has no seat at any feast.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

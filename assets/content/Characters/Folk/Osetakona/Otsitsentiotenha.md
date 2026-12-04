@@ -4,7 +4,7 @@ name: {full: Otsitsentiotenha}
 type: being
 subType: npc
 description: The Sturgeon clan mother of New Clearing, who refuses to consent to a mourning war for the village the One Fire burned.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

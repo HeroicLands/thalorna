@@ -4,7 +4,7 @@ name: {full: Osipisa}
 type: being
 subType: npc
 description: The lake keeper of the Loon Lake, who keeps its weirs and its stories and fed a starving family of strangers the bands would have driven away.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

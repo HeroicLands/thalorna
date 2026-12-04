@@ -4,7 +4,7 @@ name: {full: K'ushi Q'aptel}
 type: being
 subType: npc
 description: Captain of the Storm Fleet, a quiet, heavy-shouldered priest who reads cords better than any Keeper of the Levy the temple has had.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

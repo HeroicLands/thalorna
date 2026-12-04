@@ -4,7 +4,7 @@ name: {full: Atoniatienha}
 type: being
 subType: npc
 description: The young men's war leader of the Dawn Place, who has agreed to wait one more year before taking a canoe along the coast after the men from the water.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

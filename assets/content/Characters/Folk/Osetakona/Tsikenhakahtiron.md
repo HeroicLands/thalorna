@@ -4,7 +4,7 @@ name: {full: Tsikenhakahtiron}
 type: being
 subType: npc
 description: The speaker of Hammerstone on the Grove's great council, a copper smith of the Otter clan who refuses to stop the copper trade south.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

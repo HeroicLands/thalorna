@@ -4,7 +4,7 @@ name: {full: Kwayukapala}
 type: being
 subType: npc
 description: The Eagle House noble who leads its midsummer canoes north past the glaciers to trade at the Ice-Edge People's Trading Shore.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

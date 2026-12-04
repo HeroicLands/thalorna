@@ -4,7 +4,7 @@ name: {full: Ish'bal Ne'ok K'ushi}
 type: being
 subType: npc
 description: Royal lady and ruler of the Island of Swallows, a square, weathered woman who still goes out with its war canoes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

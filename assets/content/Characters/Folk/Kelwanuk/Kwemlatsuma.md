@@ -4,7 +4,7 @@ name: {full: Kwemlatsuma}
 type: being
 subType: npc
 description: The master carver of the Raven House at Tsilkasis, a commoner whose house posts and crest poles stand before half the noble houses of the northern fjords.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

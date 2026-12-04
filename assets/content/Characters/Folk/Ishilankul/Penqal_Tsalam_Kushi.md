@@ -4,7 +4,7 @@ name: {full: P'enqal Ts'alam K'ushi}
 type: being
 subType: npc
 description: Eldest of the merchant guild's elders at Tsa'mash, who owns more cacao groves than anyone alive.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

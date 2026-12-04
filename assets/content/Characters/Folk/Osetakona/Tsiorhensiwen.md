@@ -4,7 +4,7 @@ name: {full: Tsiorhensiwen}
 type: being
 subType: npc
 description: The Loon clan mother of Tsiorhenten, who refused a mourning war after raiders from the sea and moved her village inland.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

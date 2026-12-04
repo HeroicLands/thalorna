@@ -4,7 +4,7 @@ name: {full: Tsul Ishkul}
 type: being
 subType: npc
 description: Garrison lord of Q'aptel'ul Ne'ok, a heavy, unhurried man who can say from memory how many cloaks are in each of its storehouses.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

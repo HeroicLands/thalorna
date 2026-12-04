@@ -4,7 +4,7 @@ name: {full: Gunistalwa}
 type: being
 subType: npc
 description: The Keeper of the Masks of Malkisis, a commoner who rules the winter dance house and sang a slave boy back from the Hungry Power.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

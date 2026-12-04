@@ -4,7 +4,7 @@ name: {full: Tuklaskapala}
 type: being
 subType: npc
 description: A nephew of the Eagle House's chief and its Seat Holder, who walks each summer to the Red Stone Compact's council to hold the Cedar People's seat.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

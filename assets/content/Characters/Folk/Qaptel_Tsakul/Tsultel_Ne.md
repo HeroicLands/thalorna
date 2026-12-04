@@ -4,7 +4,7 @@ name: {full: Ts'ultel Ne'}
 type: being
 subType: npc
 description: High priest of the fortress-temple of Shelem Ch'alish, who rules the gate of the south and has never been through it himself.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Nelush Ishtem}
 type: being
 subType: npc
 description: High priest of the lake temples of Ishkul Ch'alish, an old priest of the sun famous for his memory and for never raising his voice.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

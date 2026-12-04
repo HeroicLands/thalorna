@@ -4,7 +4,7 @@ name: {full: Osetarahion}
 type: being
 subType: npc
 description: The clan mother of First Sugar who has offered her village, beside the First Grove, as the new seat of the great council.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

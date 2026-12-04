@@ -4,7 +4,7 @@ name: {full: Ishkul Ne'ok Ts'ultel}
 type: being
 subType: npc
 description: Sun Lord of Ne'ok Ba'ate, a tall, quick-tempered man with a merchant's head for numbers who resents his realm's tribute.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

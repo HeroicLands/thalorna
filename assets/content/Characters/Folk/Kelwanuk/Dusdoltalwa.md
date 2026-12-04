@@ -4,7 +4,7 @@ name: {full: Dusdoltalwa}
 type: being
 subType: npc
 description: The chief of the Thunderbird House at Gwemlasis, who sells war canoes to any house that pays and is selling the most of them to the Bear House.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

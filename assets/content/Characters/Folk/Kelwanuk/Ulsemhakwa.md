@@ -4,7 +4,7 @@ name: {full: Ulsemhakwa}
 type: being
 subType: npc
 description: The chief of the Wolf House at Mukwasis, who owns the Grease Trail and agreed to send the Bear House's captive over it because the Bear House is rich.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Kitoskapo}
 type: being
 subType: npc
 description: The trail-breaker of the Beaver band, who has never lost one of his people to hunger and gave half his ground for a winter to a starving band from beyond the treeline.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
