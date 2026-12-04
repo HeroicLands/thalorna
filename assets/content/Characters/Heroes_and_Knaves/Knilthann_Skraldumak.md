@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [tvalgard]
-  affiliations: {kingdmtrgd: {rank: 4}, odvar: {rank: 1}}
+  affiliations: {skaldscrcl: {rank: 3, office: Hirvskáld}, kingdmtrgd: {rank: 4, office: Skald}, odvar: {rank: 1}}
   gender: male
   species: humanflk
   born: 677.138
@@ -454,6 +454,10 @@ Knilthann stands 5'10" tall with a medium build. He has light fair skin, dark bl
 # Dossier {#dossier}
 
 **The Wandering Years**
+
+He holds the Circle's standing as Hirvskáld, a court skald in formal service to a king.
+
+Knilthann is court skald of the [[affiliation-kingdmtrgd|Kingdom of Targud]], whose verse is the realm's memory and whose standing belongs to the [[affiliation-skaldscrcl|Skalds' Circle]].
 
 Knilthann was born into the [Skraldumak clan]{.name data-type="affiliation/lineage"} during an age when the old ways still held dominion over the hearts of the northern peoples. His father, a respected warrior-poet, recognized early the boy's gift for memorization and the peculiar cadence of his voice—a voice that could carry across mead-halls and mountainous valleys alike. At seven years, Knilthann was apprenticed to the Stóraldstjori [Hvarnmil Skalfendik]{.name data-type="being/npc"}, a famed storyteller whose repertoire encompassed the entire history of the [[affiliation-kingdmtrgd|Kingdom of Targud]] and the exploits of its greatest heroes. For thirty years, he learned the words of the ancient sagas and their spirit—the pauses that make hearts quicken, the inflections that bring tears to hardened warriors' eyes, the rhythms that echo in memory long after the final verse.
 

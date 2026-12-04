@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [marvstead]
-  affiliations: {}
+  affiliations: {kngdmvthgrd: {rank: 5, office: Hersvald}}
   gender: male
   species: humanflk
   born: "667.63"
@@ -43,6 +43,8 @@ Thruldmil is a 52-year-old man of medium build who stands 5'11" tall and weighs 
 # Dossier {#dossier}
 
 Thruldmil is the [[lore-hersvaldrnk|hersvald]] of the district of [[place-marvstead|Marvstead]] in [[affiliation-kngdmvthgrd|Vithgard]]. He holds it from a hall at the center of the town, where he collects the dues that ivory and whale-oil owe the crown before either leaves for a southern market, and he holds the standing by the district's continued consent.
+
+Thruldmil answers for the Marvstead district as Hersvald of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], leading its men to the muster and speaking for them at the ting.
 
 He is the primary patron of the jester [[being-tvlgthnblthl|Tvalgthann Bletholl]] and employs him for hall entertainment. The work serves a second purpose: Tvalgthann's jokes and performances carry subtle political messages, and a hersvald who can say a thing through a jester need not say it himself.
 

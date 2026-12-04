@@ -54,6 +54,8 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
@@ -121,7 +123,7 @@ The crown has stayed in one clan since the acclamations: the [Knalthidrok]{.name
 - [Bruldmil]{.name data-type="being/npc"}, about 503 to 519, king of [[lore-threewinters|the Three Winters]], who swore the door-seat oath at the sitting of 518.
 - [Thraskmil]{.name data-type="being/npc"}, 519 to 549, who sent the hulls south ([[lore-southrnfleets|The Southern Fleets]]).
 - [Vruthorv]{.name data-type="being/npc"}, about 650 to 689, who sent three kingdoms' fleets to [[place-eilwith|Eilwìth]] ([[lore-stormveldtkn|The Taking of Stormveld]]).
-- [Hvarnorv]{.name data-type="being/npc"}, king since 689.
+- [[being-hvrnrvknlthdrk|Hvarnorv Knalthidrok]], king since 689.
 
 Hvarnorv is old. He has grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the sixty-third sitting, and each knows which seats those are.
 
@@ -161,7 +163,7 @@ Nordheim strikes no coin. Where a deal is made in money, the money is [[lore-vyl
 
 ## Current Situation {#present}
 
-The succession is the kingdom's open question. [Hvarnorv]{.name data-type="being/npc"} is old, has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the next sitting on [[place-domsey|Domsei]], and each knows which seats those are.
+The succession is the kingdom's open question. Hvarnorv is old, has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the next sitting on [[place-domsey|Domsei]], and each knows which seats those are.
 
 The edges of the kingdom press as well. Inland, the blight from [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds. To the south, [[place-hrindstead|Hrindstead]] stands in an oak grove the [[lore-varokhiclt|Varokh]] claim as their own, and the forests of [[place-vrystwald|Vristwald]] remain ground where Nordheim's settlers and the Varokh tribes compete. [[affiliation-kingdomlgn|Malagna]] stays the rival for leadership of the Nordmen, and the landvordur ride the dues circuit through halls that weigh each season whether the king is still worth what they pay.
 

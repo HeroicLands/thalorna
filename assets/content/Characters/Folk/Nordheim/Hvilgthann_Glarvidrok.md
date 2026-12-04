@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [glarvey]
-  affiliations: {}
+  affiliations: {kingdomlgn: {rank: 5, office: Hersvald}}
   gender: male
   species: humanflk
   born: "669.186"
@@ -43,6 +43,8 @@ Hvilgthann Glarvidrok is a 50-year-old man of medium build who stands 5'8" tall 
 # Dossier {#dossier}
 
 Hvilgthann Glarvidrok is the [[lore-hersvaldrnk|hersvald]] of [[place-glarvey|Glarvei]], an island holding of [[place-malagna|Malagna]]. He holds the island and the steadings around it for the king and leads its men to the muster. He is a careful steward of what he can afford, and his roofs are his pride.
+
+Hvilgthann answers for Glarvei as Hersvald of the [[affiliation-kingdomlgn|Kingdom of Malagna]], leading its men to the muster and speaking for them at the ting.
 
 For the past decade he has engaged [[being-hrndrndrknt|Hrandrinna Drekanótt]], a master thatcher of [[place-hvalgvik|Hvalgvík]], for all the thatching on his holdings. He values the quality of her work and her willingness to work within what he can pay, and he counts her among his most reliable people. She crosses to the island each season.
 

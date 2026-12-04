@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [dvarnvik]
-  affiliations: {kngdmvthgrd: {rank: 4}, motefnir: {rank: 1}}
+  affiliations: {kngdmvthgrd: {rank: 4, office: Hirvman}, motefnir: {rank: 1}}
   gender: male
   species: humanflk
   born: 685.182
@@ -438,6 +438,8 @@ Thraldorv stands 6'2" tall with a heavy build. He has tanned weathered skin, dar
 # Dossier {#dossier}
 
 ## Background
+
+Thraldorv is a Hirvman of the king's household, a sworn man fed at the king's table and bound to his person.
 
 ### The Warrior's Birth
 
