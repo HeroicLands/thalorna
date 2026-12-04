@@ -90,9 +90,9 @@ No Vedyari record says when the Senali came to the forest below the Eastern Reac
 - **The [[lore-flkkhazar|Khazari]]** keep a hold somewhere above the tree line. The enclave has no dealings with it, and the Senali do not speak to the Khazari.
 - **[[affiliation-nclvhlsst|Helsaisto]]**, the other enclave of the forest, keeps its own counsel, and the two take no part in each other's affairs.
 
-:::secret {title="The hold beyond the ridge"}
+### The hold beyond the ridge
+
 The hold is [[affiliation-talgnugarhld|Talg-nugár Hold]], above the tree line on the far side of the Reach.
-:::
 
 ## Hooks {#hooks}
 
