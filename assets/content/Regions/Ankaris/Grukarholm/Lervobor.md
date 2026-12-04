@@ -46,7 +46,7 @@ The [[being-ncrtcmr|Necrotic Mire]] moves through the marsh the rivers rise in, 
 :::secret {title="What hems the nests in"}
 The game is thin. The nests crowd the same rivers, each hunts the meadows to its league's edge, and the fur hunters take what fur the nests would eat. The nests fight one another for the reaches: a nest that loses its stretch of river loses its hunting, and a nest that gains one grows.
 
-The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whose answer could break the tribe, and a settlement under a paid fort is such a neighbor. A nest that keeps taking stock from beneath Torvogor's hill has either a lean range or a Hushk pushing for the raid, and its Ahk tolerates the risk only while the meadows fail to feed the tribe. The hidden walk that runs along the bank from above the landing to the fields below the fort belongs to one such nest ([[scenario-rlftrvgr|The Relief of Torvogor]]).
+The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whose answer could break the tribe, and a settlement under a paid fort is such a neighbor. A nest that keeps taking stock from beneath Torvogor's hill has either a lean range or a Hushk pushing for the raid, and its Ahk tolerates the risk only while the meadows fail to feed the tribe. The hidden walk that runs along the bank from above the landing to the fields below the fort belongs to one such nest ([[scenario-rlftrvgr|The Relief of Torvogor]]{.show}).
 :::
 
 ## What a Party Finds {#what-a-party-finds}
@@ -67,7 +67,7 @@ These nests crowd one another on rivers that do not feed them all. A nest that l
 
 :::secret {title="Hooks"}
 
-- **The canoes at dusk.** The canoes come down to [[place-zvekbregad|Zvek Bregad]], the one man on the watch must reach the hill, and [[being-krvgrlrvkv|Karvogor Lervikov]] marches the garrison to the landing when the fire burns ([[scenario-rlftrvgr|The Relief of Torvogor]]).
+- **The canoes at dusk.** The canoes come down to [[place-zvekbregad|Zvek Bregad]], the one man on the watch must reach the hill, and [[being-krvgrlrvkv|Karvogor Lervikov]] marches the garrison to the landing when the fire burns ([[scenario-rlftrvgr|The Relief of Torvogor]]{.show}).
 - **Logs under the water.** [[being-skgrdbrshv|Sokogor Dobrashov]] has a track at the marsh edge that stops at a bank with no crossing, and following it upstream leads to a nest.
 - **Lost stock.** [[being-brlndvshv|Brelana Duvashov]] hears at the bank villages that pens lose their stock with no canoe mark on the mud, and the nest that takes them is somewhere upstream.
 
