@@ -424,6 +424,10 @@ An Arghakara of [[affiliation-adanshreni|the Adanshreni]] sets the price of good
 
 He wants the cell found, and he wants the lamp's source known before the guild's buyers hear of it.
 
+## Background
+
+Satyarava was apprenticed to the Adanshreni's valuers as a boy and has priced goods on the march road for twenty years. He is the man the road-keepers send for when a thing has no price, and he has not yet written a figure in his ledger that he could not defend.
+
 ## Psyche
 
 ### Personality
@@ -465,3 +469,6 @@ The Chinnasutra cell
 
 The Bronze Lamp
 : Satyarava hires a party to find the cell, retrieve whatever else it carried, and learn where the lamp came from.
+
+The Missing Price
+: The guild's buyers have heard of the lamp and want it. Satyarava asks a party to keep it from them until he has been able to value it without a lie.

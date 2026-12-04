@@ -449,6 +449,10 @@ Ourn is a middle-sized man of 66, 5' 8", with tanned skin, gray hair and hazel e
 
 Ourn holds the office of **Hearth-head of the Valley** in [[affiliation-talgnugarhld|Talg-nugár Hold]]. Its own account of the office: Chosen by the valley's hearths. Speaks for the valley at the gate, and answers to the Speaker at the Gate.
 
+## Background
+
+Ourn was born in the valley and has farmed its terraces all his life. The hearths chose him Hearth-head when his predecessor's voice failed, and he has stood at the gate of [[place-hvolvern|Hvolvern]] to speak for them to every stranger since. He is the eldest of the Lunvharn hearth-heads and has outlasted two Speakers at the Gate.
+
 ## Psyche
 
 ### Personality
@@ -480,3 +484,9 @@ The Closed Door
 
 The Silver Prospector
 : Ourn asks the party to turn back a prospector who is hiring porters to climb the slopes above the terraces.
+
+The Cave Houses
+: Ourn asks a party to settle a quarrel between two hearths over a cave house that the winter rains have left standing empty.
+
+The Rope Seller
+: A trader in the valley offers cheap rope to anyone who will carry it up the cliff. Ourn wants the party to learn who sent him, and to say so at the gate.

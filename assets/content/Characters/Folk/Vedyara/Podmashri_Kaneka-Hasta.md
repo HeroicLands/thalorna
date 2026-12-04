@@ -426,6 +426,12 @@ Podmashri is a middle-sized woman of 55, 5' 1", with tanned skin, greying black 
 
 Podmashri holds the office of **Sabhapavi** in [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]. Its own account of the office: The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed.
 
+## Background
+
+**The temple.** Podmashri took the gray at the central temple of [[place-suvargeri|Middle Suvargeri]] and rose through its offices without a patron. She became Sabhapavi by being the priest the other two temples consulted first.
+
+**The gold.** She has convened the sabhra often enough to know that the gold's allocation will come to it. She has begun to prepare each priesthood's answer in private so that none is surprised.
+
 ## Psyche
 
 ### Personality
@@ -460,3 +466,9 @@ The Weight of the Gold
 
 The Three Temples
 : Podmashri asks the party to carry a draft agreement between the three priesthoods and to bring back each priest's marks on it.
+
+The Collar
+: The plain gold collar is returned to the temple each night. Podmashri asks a party to see that it is back in its case before the sabhra convenes.
+
+The Allocation
+: A draft of the gold's allocation reaches a party before it reaches the sabhra. Podmashri wants to know who copied it.

@@ -426,6 +426,10 @@ Sebokan is a middle-sized man of 24, 5' 4", with dark brown skin, dark brown hai
 
 Sebokan holds the office of **Seboka** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: "Servant"—acolytes and assistants, who train at least five years in all three forms before requesting ordination to one.
 
+## Background
+
+Sebokan entered the temple at [[place-vyalendra3|Vyalendra]] as a boy and has served as Seboka since his sixteenth year. He is the temple's quickest learner of the three forms and its most impatient. He counts the years remaining before he can request ordination.
+
 ## Psyche
 
 ### Personality
@@ -460,3 +464,6 @@ The Eagerness
 
 The Acolyte's Errand
 : Sebokan asks the party to carry the temple's request for a relic to a distant shrine.
+
+The Disputed Rite
+: Sebokan asks a party to settle an argument with an older priest about which form a rite belongs to. Both are right in part.

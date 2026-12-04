@@ -430,6 +430,12 @@ Mahaprasoda holds the office of **Sabhapavi of the Melka** in [[affiliation-janp
 
 Mahaprasoda holds the office of **The Council of Three** in [[affiliation-janpdsvdyr|Janpodas of Vedyara]]. Its own account of the office: The senior priests of the three great pilgrim-temples of central Vedyara, whose joint pronouncements carry across every janpoda and who insist they are not an executive.
 
+## Background
+
+**The novice.** Mahaprasoda entered the temple at Sangema as a boy and learned the roll of the janpodas before he learned his letters. He rose to Sabhapavi of the Melka by being the priest whose count nobody had ever caught in error.
+
+**The convening.** He has convened the twelve-yearly gathering once and is in the last years of his keeping. He is helped up the temple steps by two novices who are told not to hold his arm, and he has begun to ask who among the candidates will keep the roll as honestly as he did.
+
 ## Psyche
 
 ### Personality
@@ -464,3 +470,9 @@ The Last Melka
 
 The Succession
 : The Sabhapavi asks the party to carry a private letter to each candidate's sponsor and to report what each says to the messenger.
+
+The Roll Disputed
+: A janpoda protests that its place on the roll is wrong. Mahaprasoda asks a party to check the village records before the council meets, and to be careful whom they tell.
+
+The Last Melka
+: Mahaprasoda wants a witness at his final convening who has no stake in the succession. He asks a party to attend it and to say afterward what they saw.

@@ -428,6 +428,10 @@ Triyavarta is a slight woman of 58, 5' 5", with tanned skin, gray hair and hazel
 
 Triyavarta holds the office of **Keeper of the Three Rites** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: Charged with the temple's observance of all three forms in their proper proportion, which is what the Tradition exists to maintain.
 
+## Background
+
+Triyavarta entered the Tradition as a girl and served as Seboka at [[place-chendrapur2|Chendrapur]] before she took the Keeper's calendar. She has kept the proportion of the three forms for three decades and has refused every call to favor one.
+
 ## Psyche
 
 ### Personality
@@ -462,3 +466,6 @@ The Correction
 
 The Missing Rite
 : Triyavarta asks the party to find a rite's book that has gone from the temple's treasury.
+
+The Lopsided Season
+: A festival season falls heavily on one form, and a wealthy patron asks for more of it. Triyavarta asks a party to carry her refusal to the patron's house.

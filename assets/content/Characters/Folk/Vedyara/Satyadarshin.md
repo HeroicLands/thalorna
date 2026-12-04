@@ -427,6 +427,10 @@ A witness under warrant puts a question to the dead or to the dying and writes d
 
 He will not put a question on a blood-field, whatever the warrant says.
 
+## Background
+
+Satyadarshin trained as a witness under an older man who kept the cord for forty years and died without once being doubted by a court. He took the cord at thirty and has carried warrants on every river in the janpoda. He turns the knotted silk with his thumb when a question troubles him.
+
 ## Psyche
 
 ### Personality
@@ -468,3 +472,6 @@ The family whose inheritance he is sent to settle
 
 The Unasked Question
 : Satyadarshin asks a party to find who has been selling the hour between the conch and the fire, so that he can ask his question on clean ground.
+
+The Wrong Ground
+: A family with a claim on the inheritance offers a party coin to persuade Satyadarshin to put his question at [[place-dahanaghat|Dahanaghat]] anyway. He asks them to say no and to tell the family why.
