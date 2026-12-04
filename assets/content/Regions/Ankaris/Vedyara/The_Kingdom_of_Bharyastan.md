@@ -93,6 +93,20 @@ The Maharava rules with a martial council of the eight valley **Samontas** and a
 
 Succession is hereditary and is confirmed by the council, as it is in the larger kingdoms. The kingdom has changed hands by acclamation twice in four hundred years and by inheritance every other time. One of the two followed [[lore-hghlndwar|the Highland War]], when the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]].
 
+## Current Situation {#present}
+
+The treaty is renewed at every succession, and the next succession is near. The Maharava is old, and his heir, the **Yuvarava**, has never ridden the tribute road. The martial council has passed over an heir once before for staying home, so the Yuvarava means to ride this spring's escort and be seen come back with its respect.
+
+The tribute is in question. Sunarsha Bhimarna has said at a fire that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur; Suvargeri's convening priest wants to know whether he has written to any of them. The escort that carries the gold up each spring split at a washed-out ford two springs ago, and a mule and its load went missing from the Suvargeri bank. That loss is argued before each renewal. The Assembly of the Compact raises the gold's passage outside the Gold Constitution's reach and does not raise it twice in a decade.
+
+The eight Samontas hold the kingdom's weight, and the ones with estates on the plain below the highland are the men both courts send for.
+
+## History {#history}
+
+The kingdom's founding event is the last gold raid. About 80 BF raiders from a neighboring hill kingdom took a month's gold off Suvargeri's weighing-station and carried it down toward the gorges, along the road that runs past Bharyastan. Its king, Dursabira, had four hundred horse and a district that grew barley and walnuts. He rode the raiders down in a gorge, killed most of them, and brought the gold back to the weighing-station, where it weighed to the grain. At the next new moon he and Suvargeri's sabhra swore the treaty both sides still keep ([[lore-lastgldrd|the Last Gold Raid]]).
+
+About 415 the treaty was called again when the mountain kingdom of Daunapur marched on Suvargeri. Bharyastan's four hundred horse rode with the Danurkot graduates to the gorge-mouth of Sharamukha and stopped the host ([[lore-hghlndwar|the Highland War]]). The palace was fortified that year, and an heir who had not ridden to Sharamukha was passed over by the council at the next succession, one of the kingdom's two acclamations in four hundred years.
+
 ## Relations
 
 Suvargeri is the whole of the kingdom's foreign relations and rather more than half of its revenue. Beyond it, Bharyastan deals with the river janpodas as a neighbor and with [[affiliation-chendrapur|Chendrapur]] as a customer for the little iron and the walnut timber it sells. It holds no seat at the great pilgrimage assembly and does not ask for one.
