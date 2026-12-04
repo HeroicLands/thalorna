@@ -41,12 +41,6 @@ His young riders have a third road. The riders of a dovaq gathering the steppe u
 
 In the valley, [[being-jiboqlunght|Jiboqlun Ghotakur]], the valley-mother, sees a Savaghur camp at her valley mouth the week her men left, as it was in the ice winter. She has boys, old men, a few women who can shoot, and the memory of the last time.
 
-[[being-savaghjilaqsvghr|Savaghjilaq Savaghur]], head of the Savaghur camp, lost half his beasts in the ice winter and more this summer. His own valley is open to the north wind and will not carry what he has left through another hard winter. He has brought the camp to the mouth of the Ghotakur valley to ask for shelter as guests. He cannot ask: while blood is owed between two kindreds, a man of one does not eat in the tent of the other, and guest-right begins with salt. The only roads out of a feud are a payment of horses or a marriage, and he has no horses.
-
-His young riders have a third road. The riders of a dovaq gathering the steppe under his banner have offered the Savaghur herds to replace the dead ones if the tribe swears, and the young men say a camp that took the Ghotakur valley would bring the man something worth the herds. They are waiting for the first snow and for Savaghjilaq to fail.
-
-In the valley, [[being-jiboqlunghtkr|Jiboqlun Ghotakur]], the valley-mother, sees a Savaghur camp at her valley mouth the week her men left, as it was in the ice winter. She has boys, old men, a few women who can shoot, and the memory of the last time.
-
 North at the wall, a long stretch that fell last winter has fallen further, and [[being-ghotaqtolizghtkr|Ghotaqtoliz Ghotakur]], the dovaq, has sent a man back to the valleys for every boy who can carry a stone.
 
 > [!IMPORTANT]

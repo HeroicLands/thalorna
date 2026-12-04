@@ -63,7 +63,7 @@ Every householder sits at the Khilodur moot, which chooses the dovaq as every So
 
 No other tribe gives the Khilodur a daughter, so they marry within themselves, and the elders keep the count of every line so that no marriage joins close kin. A Khilodur who marries out leaves the tribe, and none has come back.
 
-The dovaq is [[being-iqodlunkhldr|Iqodlun Khilodur]], "white", a woman in her thirties, the youngest dovaq on the central sands.
+The dovaq is [[being-iqodlunkhil|Iqodlun Khilodur]], "white", a woman in her thirties, the youngest dovaq on the central sands.
 
 ## The Builders' Kin
 

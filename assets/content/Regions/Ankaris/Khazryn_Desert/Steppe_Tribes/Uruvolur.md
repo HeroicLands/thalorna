@@ -79,7 +79,7 @@ In the summer heat each band sits at its own water and nobody sees it. In spring
 
 Guiding is the Uruvolur's trade. A band sells its knowledge for horses, silver or a standing arrangement with a caravan house, and a guide who has lost a caravan to thirst loses his name among the bands. An Uruvolur guide keeps the whole bargain: the caravan arrives, or he stays with it until it cannot. They are the most trusted people on the road, and they charge more than anyone else for it, often a weight of silver a camel-load for the Long Dry alone.
 
-A guide sells more than the way. The bands are the first to know when the dunes open a street of [[place-wilud|Vulud]], and [[being-uruvolunrwls|Uruvolun]], a guide who has sold such news before, is known at Qiiso for selling it twice. One road they never sell: a band guides across the empty ground south of [[place-jilaq|Jilaq]] and refuses the ground north of its wall at any price.
+A guide sells more than the way. The bands are the first to know when the dunes open a street of [[place-wilud|Vulud]], and [[being-uruvolun|Uruvolun]], a guide who has sold such news before, is known at Qiiso for selling it twice. One road they never sell: a band guides across the empty ground south of [[place-jilaq|Jilaq]] and refuses the ground north of its wall at any price.
 
 ## Current Situation {#present}
 
