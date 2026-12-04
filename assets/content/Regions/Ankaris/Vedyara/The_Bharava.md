@@ -30,3 +30,4 @@ The pilgrim road runs the whole length of the river, sea to ice, and the hostels
 - [[place-bhrvprbhav|Bharavaprabhava]] · [[place-estrnreach|the Eastern Reach]] · [[place-vedyarargn|Vedyara Region]]
 - [[place-chandrmahi|The Chandramahi]] · [[place-sarvedarivr|the Sarveda]] · [[place-mahanodi|the Mahanodi]]
 - [[place-bharavamukha|Bharavamukha]]
+- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}—a scenario set here

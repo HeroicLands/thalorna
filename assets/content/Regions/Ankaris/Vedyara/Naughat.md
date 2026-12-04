@@ -25,8 +25,8 @@ The landing is held by the temple of [[affiliation-mahajaya|Mahajaya]] at the to
 
 ## See Also {#see-also}
 
-[[scenario-ashthatwouldnottake|Between the Conch and the Flame]]
+[[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show}
 : a scenario set here
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

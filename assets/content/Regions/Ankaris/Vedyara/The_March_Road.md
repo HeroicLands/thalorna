@@ -54,3 +54,6 @@ Four centuries ago a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Ban
 
 [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}
 : a scenario set here
+
+[[scenario-sweetwellmadu|A Cup Before Questions]]{.show}
+: a scenario set here

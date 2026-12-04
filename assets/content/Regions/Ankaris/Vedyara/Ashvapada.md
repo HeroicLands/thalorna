@@ -39,3 +39,4 @@ The [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps a house above the t
 - [[place-bhumipalland|Bhumipal]]—the land
 - [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]—a scenario set here
 - [[scenario-roadroundwall|The Road Round the Wall]]—a scenario set here
+- [[scenario-sweetwellmadu|A Cup Before Questions]]{.show}—a scenario set here

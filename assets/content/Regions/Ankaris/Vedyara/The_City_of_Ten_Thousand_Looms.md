@@ -69,5 +69,5 @@ The watch is two thousand men and is commanded by a graduate of the [[affiliatio
 [[affiliation-dnrktjnpd|Danurkot Janpoda]]
 : where the watch commander is found
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

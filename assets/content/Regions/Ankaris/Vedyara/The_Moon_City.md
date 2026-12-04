@@ -72,8 +72,8 @@ A stone stair a quarter-mile long runs the whole of the city's river face, and t
 
 [[place-waitinghouse|The Waiting House]]
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here
