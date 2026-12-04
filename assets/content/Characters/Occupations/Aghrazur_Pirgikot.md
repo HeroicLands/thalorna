@@ -374,7 +374,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ághrazur Pirgikot is striking in his proportions—6'5" tall with a massive, heavily muscled frame that makes him the largest man in most rooms he enters. His dark brown hair is thick and curling, worn to his collar in the [[lore-byzarianclt|Bizarian]] style, and his brown eyes are unexpectedly gentle in a face built for war. A sprawling serpent tattoo in dark ink covers his right shoulder and upper arm, the mark of the [Black Serpent Company]{.name data-type="affiliation/venture"}. His features are broad and heavy-boned, with a wide nose and a strong chin softened by a neatly trimmed black beard. He wears a polished mail hauberk over a padded coat, kurbul greaves, and a broadsword that looks almost proportional in his enormous grip.
+Ághrazur Pirgikot is striking in his proportions—6'5" tall with a massive, heavily muscled frame that makes him the largest man in most rooms he enters. His dark brown hair is thick and curling, worn to his collar in the [[lore-byzarianclt|Bizarian]] style, and his brown eyes are unexpectedly gentle in a face built for war. A sprawling serpent tattoo in dark ink covers his right shoulder and upper arm, the mark of the Black Serpent Company. His features are broad and heavy-boned, with a wide nose and a strong chin softened by a neatly trimmed black beard. He wears a polished mail hauberk over a padded coat, kurbul greaves, and a broadsword that looks almost proportional in his enormous grip.
 
 # Dossier {#dossier}
 

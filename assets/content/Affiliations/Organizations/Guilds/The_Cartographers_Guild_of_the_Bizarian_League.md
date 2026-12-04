@@ -60,7 +60,7 @@ Region
 : [[place-byzariargn|Bizaria]], with chapterhouses in every League city
 
 Charter
-: originally granted by the [[affiliation-byzarianlg|Bizarian League]] Council; rolled up into the [[affiliation-tevran|Tevran Maldor]] three centuries ago, when Bizaria was an imperial province; both charters remain operative—the League charter as the guild's municipal foundation, the Tevran charter as its supra-realm standing
+: originally granted by the [[affiliation-byzarianlg|Bizarian League]] Council; rolled up into the [[affiliation-tevran|Tevran Maldor]] three centuries ago, during the period of direct imperial administration in Bizaria; both charters remain operative—the League charter as the guild's municipal foundation, the Tevran charter as its supra-realm standing
 
 Tevran Maldor status
 : full member; the Grand Cartographer holds the Cartographers' seat on the **Council of the Tevran** at [[place-orzara|Orzara]]
@@ -77,7 +77,7 @@ The guild has three grades, and the road through them takes a minimum of fifteen
 
 At the apex sits the [Council of Masters]{.name data-type="affiliation/governmental"}, presently nine seats, governing examination standards, commission disputes and the guild's relations with the League's civilian and military authorities. Its chair, the Grand Cartographer, is presently [Olara Marenies]{.name data-type="being/npc"}, an elderly woman whose late husband was a consul and whose own work is mostly administrative now. She is widely respected, modestly capable and politically isolated.
 
-The guild keeps the [Cartographic Archive]{.name data-type="place/site"} in Bizaria, the central repository of every map sealed by a guild master since the charter was granted. The Archive is the guild's true treasure and its greatest vulnerability: anyone with the means to copy from it controls the League's geographic intelligence.
+The guild keeps the [[place-crtgrphcarch|Cartographic Archive]] in Bizaria, the central repository of every map sealed by a guild master since the charter was granted. The Archive is the guild's true treasure and its greatest vulnerability: anyone with the means to copy from it controls the League's geographic intelligence.
 
 ## Notable Members
 
@@ -129,4 +129,4 @@ Behind the public hooks: the spy network that sells these maps is almost certain
 - _The Archive Theft._ Several classical maps have disappeared from the Cartographic Archive, and others have been copied. The leadership must investigate quietly, before the League's investigators hear of it and take the Archive out of the guild's hands.
 - _The Master's Trial._ Master Damáklios Bridutis is brought before the Council of Masters on charges of selling guild work to foreign agents. The Council is divided: some want to make an example of him, some want a quiet expulsion to avoid scandal, and some want the trial dropped for want of proof.
 - _The Apprentice's Discovery._ A first-year apprentice, tasked with cataloging old surveys, notices that three "independent" maps of the same coast are in fact tracings of one common source. The original is signed by a master long dead, and the discovery calls three generations of sealed work into question.
-- _The Reform Vote._ The Council debates new protocols requiring all sealed maps to be reviewed by a second master before delivery. Masters who sell their own copies of sealed work object, and the vote will be very close.
+- _The Reform Vote._ The Council debates new protocols requiring all sealed maps to be reviewed by a second master before delivery. Several masters object, and the vote will be very close.

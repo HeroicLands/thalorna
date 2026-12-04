@@ -418,7 +418,7 @@ Physically strong, dependable, good at teamwork.
 
 ## Social
 
-Gharidos is affiliated with the local [Longshoremen's Union]{.name data-type="affiliation"}.
+Gharidos is affiliated with the local longshoremen's guild.
 
 As a Helionite longshoreman, Gharidos occupies a recognized social niche within Helionis society.
 

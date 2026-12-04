@@ -538,7 +538,7 @@ Hammer-Priest [[being-pazhurenagef|Pazhurena Gefirikot]]
 Captain [[being-kekhasinrekh|Kekhasin Rekhazur]]
 : A rival corsair from Bokhenon's pirate days, now commanding his own fleet and seeking to end his former comrade before divine luck can claim vengeance for all Kekhasin has lost.
 
-[House of Maríanos]{.name data-type="affiliation/lineage"}
+House of Maríanos
 : An aristocratic family whose merchant fleet Bokhenon systematically destroyed during his years as the Scarlet Reaver's captain; the surviving heirs have sworn blood oaths to see him burned.
 
 ### Affiliations

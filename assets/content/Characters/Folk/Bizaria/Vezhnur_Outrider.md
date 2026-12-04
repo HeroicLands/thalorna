@@ -400,7 +400,7 @@ A Vezhnur Outrider is a lean hill-rider in a weather-stained coat, with a short 
 
 # Dossier {#dossier}
 
-**Rider of the [Vezhnur holds]{.name data-type="place/region"}. Scouts ahead of clan parties and hired caravans on the pass road above [[place-vezhrelion|Vezhrelion]].**
+**Rider of the [[place-vezhnrholds|Vezhnur Holds]]. Scouts ahead of clan parties and hired caravans on the pass road above [[place-vezhrelion|Vezhrelion]].**
 
 A Vezhnur Outrider is a young warrior of the clan-country in the high passes above [[place-orashion2|Órashion]], where no city's charter runs and the [[affiliation-byzarianlg|Bizarian League]] tolerates the clans as its eastern shield. The clans descend from a cohort settled in the passes ([[lore-heladvezhnur|The Vezhnur Settlement]]). He rides a day ahead of a clan party or a caravan hired at [[place-vezhrelion|Vezhrelion]], reads the road, the springs and the other riders on it, and comes back with the news. The holds fight the desert raiders in country the garrison cannot hold, and the outriders are the first of them to see a raiding band.
 

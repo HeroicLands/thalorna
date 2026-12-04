@@ -516,7 +516,7 @@ Emotional Reticence
 Captain Krozerazur
 : The merchant captain who trained him in youth and remains his closest contact in the trade, regularly requesting Plantash for important commissions and vouching for his reliability to other vessel owners.
 
-[Merchant House Tredis]{.name data-type="affiliation/venture"}
+Merchant House Tredis
 : A trading concern that occasionally employs him for high-value cargo transport, respecting the family name connection and the competence he represents.
 
 The Harbor Master of [[place-thessalon|Thessalon]]
@@ -527,12 +527,12 @@ The Harbor Master of [[place-thessalon|Thessalon]]
 Pirate Captain [Vorios]{.name data-type="being/npc"}
 : A former rival from years past who commands a small corsair band preying on League merchant vessels. Vorios views Plantash as the one who got away from his crew, and harbors resentment over a failed recruitment attempt.
 
-[The Shipwright's Consortium]{.name data-type="affiliation"}
+Shipwrights and timber workers
 : A loosely organized group of established timber workers and shipwrights who view independent specialists like Plantash as undercutting their guild-negotiated wages.
 
 ### Affiliations
 
-[Bizarian Seafarers' Loose Network]{.name data-type="affiliation"}
+Merchant sailors and shipworkers
 : Not a formal guild, but an informal association of merchant sailors and shipworkers who share information about reliable captains, dangerous routes, and available work.
 
 ## Plot Hooks

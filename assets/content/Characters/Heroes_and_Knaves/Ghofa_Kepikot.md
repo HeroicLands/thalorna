@@ -509,7 +509,7 @@ Ghofa is driven by a refusal to see animals treated as goods or ornaments. She s
 
 ### Patrons
 
-[House Ambarzát]{.name data-type="affiliation/lineage"}
+House Ambarzát
 : A prominent merchant-prince family of the Bizarian League who employ her regularly to train and maintain their falconry birds; **Lady [[being-kiladehranam|Kiladehran Ambarzát]]** has become something of a mentor figure
 
 Master Badvárion

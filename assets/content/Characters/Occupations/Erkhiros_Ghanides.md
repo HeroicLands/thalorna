@@ -418,7 +418,7 @@ Experienced navigator, skilled in repairs, good with people.
 
 ## Social
 
-Érkhiros is affiliated with the [Teamsters' Guild]{.name data-type="affiliation/guild"}.
+Érkhiros is affiliated with the teamsters' guild.
 
 As a Helionite teamster, Érkhiros occupies a recognized social niche within Helionis society.
 

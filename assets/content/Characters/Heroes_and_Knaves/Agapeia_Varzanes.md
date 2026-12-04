@@ -455,7 +455,7 @@ Agápeia stands 6'1" tall with a medium build. She has golden-toned skin, dark h
 
 ### The Mines of Bizur
 
-Agápeia was born in the mining towns of the [[affiliation-byzarianlg|Bizarian League]], where her clan—the [Varzanes]{.name data-type="affiliation/lineage"}—had worked the mineral-rich depths for generations. Her parents, both experienced miners themselves, taught her the fundamental truths of their world: respect the earth, read the stone, listen to the mountain. Unlike many miners who view their work as mere labor, the Varzanes held to the old ways of reverence for [[lore-lizelasdty|Lizelas]] in her aspect as the fertile generator of all material abundance. Agápeia's mother, [Ista Varzanes]{.name data-type="being/npc"}, was herself known for her ability to sense mineral deposits and to extract precious stones with minimal waste—a gift that seemed almost intuitive. Her father, [Korla]{.name data-type="being/npc"}, brought a more methodical approach, understanding the engineering principles that prevented cave-ins and got more stone out for less labor.
+Agápeia was born in the mining towns of the [[affiliation-byzarianlg|Bizarian League]], where her clan—the Varzanes—had worked the mineral-rich depths for generations. Her parents, both experienced miners themselves, taught her the fundamental truths of their world: respect the earth, read the stone, listen to the mountain. Unlike many miners who view their work as mere labor, the Varzanes held to the old ways of reverence for [[lore-lizelasdty|Lizelas]] in her aspect as the fertile generator of all material abundance. Agápeia's mother, [Ista Varzanes]{.name data-type="being/npc"}, was herself known for her ability to sense mineral deposits and to extract precious stones with minimal waste—a gift that seemed almost intuitive. Her father, [Korla]{.name data-type="being/npc"}, brought a more methodical approach, understanding the engineering principles that prevented cave-ins and got more stone out for less labor.
 
 ### Coming of Age in Darkness
 
@@ -541,7 +541,7 @@ The guild masters of [[affiliation-orashion|Órashion]]
 Independent prospectors
 : Agápeia keeps company with the other prospectors who work outside the major operations, trading news of deposits and warnings of bad ground, though she leads none of them.
 
-The [Temple of Lizelas]{.name data-type="affiliation"}
+The [[affiliation-lizelas|Faith of Lizelas]]
 : She maintains active spiritual affiliation and participates in seasonal celebrations and rituals, and occasionally guides temple-sanctioned expeditions into the sacred mineral sites.
 
 ## Plot Hooks

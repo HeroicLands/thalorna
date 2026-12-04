@@ -421,7 +421,7 @@ She has a strong understanding of foreign trade, and is persuasive and well-conn
 
 ## Social
 
-Dorasia belongs to the local [Merchant's Guild]{.name data-type="affiliation/guild"}.
+Dorasia belongs to the local merchants' guild.
 
 ## Companions
 

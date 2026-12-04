@@ -421,7 +421,7 @@ Highly skilled in drawing and mapmaking, excellent attention to detail.
 
 ## Social
 
-Zádimeros is affiliated with the [Cartographers' Guild]{.name data-type="affiliation/guild"}.
+Zádimeros is affiliated with the cartographers' guild.
 
 As a Helionite cartographer/artist, Zádimeros occupies a recognized social niche within Helionis society.
 

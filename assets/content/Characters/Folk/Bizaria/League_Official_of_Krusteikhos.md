@@ -409,7 +409,7 @@ A League Official of Krusteikhos is a neat man in a good dark coat, with ink on 
 
 **Official in the service of the council of the [[affiliation-byzarianlg|Bizarian League]], at [[place-khryshteikhos2|Krusteikhos]]. Answers to the council.**
 
-The League council meets in the Merchant Hall of Krusteikhos, and its business is narrow: the pay of the forts, the common tolls, the joint fleet and army, the marches, and quarrels between city-states. When a matter on its table needs facts from far off, the council sends an official to find them. He hears whoever comes to him, writes what each witness says, reads it back aloud, and has it sealed before two freemen of the League. He rides home with what is sealed and nothing else.
+The League council meets in the [[place-merchanthall|Merchant Hall of Krusteikhos]], and its business is narrow: the pay of the forts, the common tolls, the joint fleet and army, the marches, and quarrels between city-states. When a matter on its table needs facts from far off, the council sends an official to find them. He hears whoever comes to him, writes what each witness says, reads it back aloud, and has it sealed before two freemen of the League. He rides home with what is sealed and nothing else.
 
 ## Background
 

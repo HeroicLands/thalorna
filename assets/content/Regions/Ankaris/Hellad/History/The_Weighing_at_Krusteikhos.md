@@ -50,7 +50,7 @@ data:
         - how heavy the standard was, which the Hall's record states and the Tolvan's does not
 ---
 
-The highest civic honor in any of the five cities is to be named Warden of the Weights, and the first Warden is named for The Weighing at Krusteikhos, an afternoon in the [Merchant Hall]{.name data-type="place/structure"}.
+The highest civic honor in any of the five cities is to be named Warden of the Weights, and the first Warden is named for The Weighing at Krusteikhos, an afternoon in the [[place-merchanthall|Merchant Hall of Krusteikhos]].
 
 ## The Standard
 

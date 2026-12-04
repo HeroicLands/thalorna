@@ -43,7 +43,7 @@ The relationship with [[affiliation-karvashion|Karvashion]] is close and unequal
 
 ## Peoples {#peoples}
 
-The March's people are herders and villagers of upland Bizarian stock, conservative, clan-minded and worshippers of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the eastern rite, with a scattering of Dunhari-descended families along the caravan road who keep [[affiliation-ashanpnthn|Ashaian shrines]] and the honor code of the desert. Dunhari caravans pass through under the League's truce and camp at the caravanserais; Amradi drovers come up from Shorvakhend to buy sheep. The upland speaks [[skill-byzarnlng|Bizarian]] with its own accent and regards the coastal towns and cities as rich, soft and far away.
+The March's people are herders and villagers of upland Bizarian stock, conservative, clan-minded and worshippers of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the [[affiliation-eastrnrite|Eastern Rite]], with a scattering of Dunhari-descended families along the caravan road who keep [[affiliation-ashanpnthn|Ashaian shrines]] and the honor code of the desert. Dunhari caravans pass through under the League's truce and camp at the caravanserais; Amradi drovers come up from Shorvakhend to buy sheep. The upland speaks [[skill-byzarnlng|Bizarian]] with its own accent and regards the coastal towns and cities as rich, soft and far away.
 
 ## Economy
 

@@ -422,7 +422,7 @@ Expertise in luxury fabrics, knowledge of fashion trends.
 
 ## Social
 
-Sáferus is affiliated with the [City Tailors' Guild]{.name data-type="affiliation/guild"} and upper-class social circles.
+Sáferus is affiliated with the tailors' guild and upper-class social circles.
 
 As a Helionite clothier, Sáferus occupies a recognized social niche within Helionis society.
 

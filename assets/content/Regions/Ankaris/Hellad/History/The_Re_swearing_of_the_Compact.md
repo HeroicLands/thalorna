@@ -71,7 +71,7 @@ data:
         - whether the text read aloud at each session is the old copy, or a copy corrected since the council last read the original
 ---
 
-The chair of the [[affiliation-byzarianlg|League council]] opens each session by reading [[lore-heladcompact|the Compact]] aloud, and the clerks of the [Merchant Hall]{.name data-type="place/structure"} know the old text well enough to hear a clause go by that is not in it. The custom dates from the afternoon the Compact was sworn a second time.
+The chair of the [[affiliation-byzarianlg|League council]] opens each session by reading [[lore-heladcompact|the Compact]] aloud, and the clerks of the [[place-merchanthall|Merchant Hall of Krusteikhos]] know the old text well enough to hear a clause go by that is not in it. The custom dates from the afternoon the Compact was sworn a second time.
 
 ## The Garrisons
 

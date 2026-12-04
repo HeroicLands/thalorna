@@ -422,7 +422,7 @@ Authoritative, experienced, respected for his deep understanding of heraldic tra
 
 ## Social
 
-Ghígnaros is affiliated with the [City Heralds' Guild]{.name data-type="affiliation/guild"}.
+Ghígnaros is affiliated with the heralds' guild.
 
 As a Helionite herald, Ghígnaros occupies a recognized social niche within Helionis society.
 

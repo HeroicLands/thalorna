@@ -31,7 +31,7 @@ The two Kostaroses are taken for one another, and a traveler who asks the way to
 
 ## Who Comes from Kostaros
 
-- [[being-fylzstnkt|Fileze Stenikot]] is a mercenary whom the [Village Council of Marshfeld]{.name data-type="affiliation/governmental"} hires every year against bandits and raiders.
+- [[being-fylzstnkt|Fileze Stenikot]] is a mercenary whom the [[affiliation-vllgcnclmrshfld|Village Council of Marshfeld]] hires every year against bandits and raiders.
 - [[being-nmshrprklvs|Nomasáhr Paraklavos]] is a litigant in the League's commercial courts.
 - [[being-agapevrzns|Agápeia Varzanes]] is a miner.
 

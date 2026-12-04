@@ -529,7 +529,7 @@ Vulnerability to Schemes
 
 ### Patrons
 
-[House Markedon]{.name data-type="affiliation/lineage"}
+House Markedon
 : A wealthy merchant dynasty that has employed Sedikon as a private weapons master for fifteen years. Their eldest son, [Fruves Markedon]{.name data-type="being/npc"}, now commands a company of the town's guard, a position Sedikon helped him prepare for.
 
 Captain of the Watch [[being-ruzhvelanakh|Ruzhvelana Korikot]]

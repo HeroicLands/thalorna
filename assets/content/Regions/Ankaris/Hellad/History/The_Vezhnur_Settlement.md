@@ -72,10 +72,10 @@ The cohort married into the pass villages. Its sons were raised to arms and its 
 
 ## What the Settlement Left
 
-- **The [Vezhnur holds]{.name data-type="place/region"}** and their warlords.
+- **The [[place-vezhnrholds|Vezhnur Holds]]** and their warlords.
 - **The Black Flame** practiced openly there and nowhere else in [[place-byzariargn|Bizaria]].
 - **The [Servants of Vezhnurikos]{.name data-type="affiliation/order"}**, the military order that raids down into the [[place-hekardesert|Hek'ar margin]].
-- **The eastern rite's absence.** No priest of the rite has ever reached the holds.
+- **The absence of the [[affiliation-eastrnrite|Eastern Rite]].** No priest of the rite has ever reached the holds.
 
 ## See Also {#see-also}
 

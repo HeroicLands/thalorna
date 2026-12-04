@@ -25,7 +25,7 @@ The host's dead are fixed on water. A skin filled at dusk on the field is empty 
 
 ## The Jar and the Clans
 
-The jar at the field's edge is a custom of the nearest fort and not an office, set down by every garrison since the first. The steppe clans who winter under the [[affiliation-byzarianlg|League's truce]] will not camp within sight of the field. The monks of the eastern rite at [[place-argyrteikhos2|Argirteikhos]] have tried the settlement rite of [[affiliation-selmoros|Sélmoros]] twice and failed, and they say why: the dead are not theirs to place, and the rite the steppe dead needed was never said over them.
+The jar at the field's edge is a custom of the nearest fort and not an office, set down by every garrison since the first. The steppe clans who winter under the [[affiliation-byzarianlg|League's truce]] will not camp within sight of the field. The monks of the [[affiliation-eastrnrite|Eastern Rite]] at [[place-argyrteikhos2|Argirteikhos]] have tried the settlement rite of [[affiliation-selmoros|Sélmoros]] twice and failed, and they say why: the dead are not theirs to place, and the rite the steppe dead needed was never said over them.
 
 ## Who Goes
 

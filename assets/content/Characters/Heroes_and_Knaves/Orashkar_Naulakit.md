@@ -458,7 +458,7 @@ For the past three decades, Órashkar has built a reputation as the Bizarian Lea
 
 ### Current Station
 
-Now in his twilight years, Órashkar remains active but increasingly conscious of his diminishing stamina. He has begun mentoring younger teamsters in the [Teamsters' Guild]{.name data-type="affiliation/guild"}, sharing his vast accumulated knowledge while still taking on selective contracts from his most established patrons—merchants who have trusted him for decades and refuse to hire anyone but Órashkar for their most critical shipments. The walking stick he carries is both practical necessity and badge of earned authority; carved from hardwood and polished to a gleam, it is as much a symbol of his station as a functional aid.
+Now in his twilight years, Órashkar remains active but increasingly conscious of his diminishing stamina. He has begun mentoring younger teamsters in the teamsters' guild, sharing his vast accumulated knowledge while still taking on selective contracts from his most established patrons—merchants who have trusted him for decades and refuse to hire anyone but Órashkar for their most critical shipments. The walking stick he carries is both practical necessity and badge of earned authority; carved from hardwood and polished to a gleam, it is as much a symbol of his station as a functional aid.
 
 ## Psyche
 
@@ -466,7 +466,7 @@ Now in his twilight years, Órashkar remains active but increasingly conscious o
 
 Órashkar possesses the weathered wisdom of someone who has solved a thousand problems and learned to anticipate a thousand more. He is measured in speech, preferring to listen and observe before offering his thoughts, yet when he speaks it is with the authority of long experience. His humor runs dry and practical, seasoned with the kind of hard-won irony that comes from decades of weathering misfortune and triumph alike. Despite his advancing age, he maintains a sharp eye for human nature and an almost paternal patience with younger folk, though he has little tolerance for foolishness or dishonesty. His deep commitment to the [[affiliation-ardavon|Faith of Árdavon]], devoted to [[lore-ardavondty|Árdavon]], god of order and boundaries, manifests in his careful organization and his belief in doing things in their proper order—be they the maintenance schedules for wagon wheels or the proper hierarchy of respect among traveling companions.
 
-He is a creature of ritual and habit, finding comfort in routine and excellence, yet paradoxically adapts with impressive flexibility when circumstances demand improvisation. Those who know him well understand that beneath his gruff exterior beats a kind heart; he has quietly arranged aid for struggling teamsters and their families, and his regular patronage of the [Cooks Guild]{.name data-type="affiliation/guild"} has made him a beloved figure among those who provision the traveling merchants.
+He is a creature of ritual and habit, finding comfort in routine and excellence, yet paradoxically adapts with impressive flexibility when circumstances demand improvisation. Those who know him well understand that beneath his gruff exterior beats a kind heart; he has quietly arranged aid for struggling teamsters and their families, and his regular patronage of the cooks' guild has made him a beloved figure among those who provision the traveling merchants.
 
 ### Motivation
 
@@ -513,7 +513,7 @@ Vulnerability to Manipulation
 
 ### Patrons
 
-Merchant [House Valdris]{.name data-type="affiliation/venture"}
+Merchant House Valdris
 : One of the Bizarian League's most prominent trading families; they have exclusively employed Órashkar for their most valuable shipments for over twenty years and would accept no substitute.
 
 Master Cook [Ilenna]{.name data-type="being/npc"}
@@ -538,7 +538,7 @@ Merchant [Castellan Thorne]{.name data-type="being/npc"}
 Teamsters' Guild
 : A senior member whose counsel is regularly sought on matters of standards, training, and guild governance; he maintains a small workshop where junior teamsters are trained in proper maintenance and care of draft animals.
 
-[The Order of Árdavon]{.name data-type="affiliation"}
+The [[affiliation-ardavon|Faith of Árdavon]]
 : A lay organization devoted to maintaining proper order and boundaries in commerce; Órashkar is a regular participant in their ritual observances and has served on their advisory council.
 
 ## Plot Hooks

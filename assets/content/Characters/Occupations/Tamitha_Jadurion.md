@@ -422,7 +422,7 @@ A first-rate bricklayer, tireless, exact in every detail.
 
 ## Social
 
-Tamitha holds her seal from the [Masons' Guild of Pelagora]{.name data-type="affiliation/guild"}, which examined her and passed her and has not yet given her a public work in her own name.
+Tamitha holds her seal from the masons' guild of [[affiliation-pelagora|Pelagora]], which examined her and passed her and has not yet given her a public work in her own name.
 
 ## Companions
 

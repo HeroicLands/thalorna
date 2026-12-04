@@ -109,7 +109,7 @@ The garrison's work is deterrence. It keeps the mountain routes open for trade a
 
 ## The Monasteries
 
-The monasteries of the eastern rite are especially influential here, and they are the town's chroniclers and healers and its go-betweens with the peoples beyond the passes. One monk of Argirteikhos describes the arrangement to a visitor from the coast: "The garrison keeps the pass. We keep the record of what crosses it, and we are the ones the other side will speak to." The monastic tradition of chronicling here is the most serious in the region, and its ascetic discipline shapes the town's whole austere character.
+The monasteries of the [[affiliation-eastrnrite|Eastern Rite]] are especially influential here, and they are the town's chroniclers and healers and its go-betweens with the peoples beyond the passes. One monk of Argirteikhos describes the arrangement to a visitor from the coast: "The garrison keeps the pass. We keep the record of what crosses it, and we are the ones the other side will speak to." The monastic tradition of chronicling here is the most serious in the region, and its ascetic discipline shapes the town's whole austere character.
 
 ## Standing
 

@@ -18,7 +18,7 @@ data:
 
 Hellád is the country of [[place-midhalnrgn|Midhalión]] that lies east of the [[place-vylariargn|Viléria Region]], between the [[place-velanthrgn|Velanthia Region]] to the north and the [[affiliation-kngdmmrdd|Kingdom of Amradad]] to the south, and it touches the sea only along a short coast at its south-western corner, opposite the islands of [[place-taruzelrgn|Taruzel]]: a mountainous country of uplands, narrow valleys and passes where the Aureldian west meets the roads to the [[place-khzryndsrtrgn|Khazrin]] and, far beyond them, [[place-tantsouregin|Tantsou]]. About 2.4 million people live there, and few of them would call themselves of Hellád first. A Helionite gives the name of his city-state; a Bizarian gives his trade and his master. Hellád is the name for the whole, and the whole is a country of city-states: fractious, argumentative and proud. Where [[place-aureldirgn|Aureldia]] is the civilization of kings and cathedrals and Tantsou the civilization of empire and classification, Hellád is the civilization of the city. An outsider remembers it for its philosophers in the west and, in the east, for the caravan towns that hand the goods of the far east to the western sea.
 
-Two cultures divide the region, and they are cousins who disagree about nearly everything. [[place-helionis|Helionis]] in the west, 1.2 million people in seven city-states, is the intellectual heartland of the Aureldian world. [[place-byzariargn|Bizaria]] in the east, 1.2 million people, belongs to the [[affiliation-byzarianlg|Bizarian League]], a confederation of five city-states that controls the overland approaches to the desert and the eastern sea. In both lands the mountainous interior is held by the city-states, whose lords rule its towns and villages, with two exceptions in Bizaria: the League's three marches on the borders, and the Vezhnur holds in the high passes, a clan-country under its own warlords.
+Two cultures divide the region, and they are cousins who disagree about nearly everything. [[place-helionis|Helionis]] in the west, 1.2 million people in seven city-states, is the intellectual heartland of the Aureldian world. [[place-byzariargn|Bizaria]] in the east, 1.2 million people, belongs to the [[affiliation-byzarianlg|Bizarian League]], a confederation of five city-states that controls the overland approaches to the desert and the eastern sea. In both lands the mountainous interior is held by the city-states, whose lords rule its towns and villages, with two exceptions in Bizaria: the League's three marches on the borders, and the [[place-vezhnrholds|Vezhnur Holds]] in the high passes, a clan-country under its own warlords.
 
 ## The Lay of the Land
 
@@ -40,7 +40,7 @@ The [[lore-byzarianclt|Bizarian]] people of the eastern confederation are commer
 
 The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are the formal religions of the whole region. Its theology has been worked out further in Helionis than anywhere else: the great Helionite temples host philosophical debates as readily as liturgies, and the canonical interpretations that the western kingdoms treat as authoritative were written by Helionite religious scholars.
 
-Bizaria keeps the same gods in its own eastern rite, and its cities and towns are more mixed in faith. Aureldian worship dominates civic life, but substantial minorities follow the traditions of the [[affiliation-ashanpnthn|Ashaian Pantheon]] and even the [[affiliation-vrnkpnthn|Varnuka gods]], served by small temples and itinerant holy men. Bizarian tolerance is famous by Ankarian standards, and its reason is practical: forbidding a faith would cost a city more in trade than it could ever recover in orthodoxy.
+Bizaria keeps the same gods in its own [[affiliation-eastrnrite|Eastern Rite]], and its cities and towns are more mixed in faith. Aureldian worship dominates civic life, but substantial minorities follow the traditions of the [[affiliation-ashanpnthn|Ashaian Pantheon]] and even the [[affiliation-vrnkpnthn|Varnuka gods]], served by small temples and itinerant holy men. Bizarian tolerance is famous by Ankarian standards, and its reason is practical: forbidding a faith would cost a city more in trade than it could ever recover in orthodoxy.
 
 ## Who Holds Power
 
@@ -91,6 +91,9 @@ In both lands the mining towns of the mountains buy their grain and send down th
 
 [[lore-helioniteclt|Helionite]], [[lore-byzarianclt|Bizarian]]
 : the two cultures
+
+[[lore-heladhist|The History of Hellád]]
+: the region's history, told in the seven ages
 
 [[lore-helladcal|The Hellád Calendar]]
 : the older reckoning of the cities, counted in seven ages

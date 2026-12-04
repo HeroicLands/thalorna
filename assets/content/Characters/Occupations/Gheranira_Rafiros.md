@@ -422,7 +422,7 @@ She is gentle and compassionate, and skilled in funerary rites and herbal preser
 
 ## Social
 
-Ghéranira belongs to the [Morticians' Guild]{.name data-type="affiliation/guild"}.
+Ghéranira belongs to the morticians' guild.
 
 ## Companions
 

@@ -523,7 +523,7 @@ Vulnerability to Civilization
 
 ### Patrons
 
-[The Merchant House of Pelios]{.name data-type="affiliation/lineage"}
+The Merchant House of Pelios
 : A family of fur traders who have purchased Vusukes' pelts for two decades. [Kuhánikos Pelios]{.name data-type="being/npc"}, the patriarch, trusts his judgment implicitly and often seeks his advice on which furs will command premium prices.
 
 Farmer [Meidánikos Fikazur]{.name data-type="being/npc"}
@@ -534,17 +534,17 @@ Master Leatherworker [Sipehrikos Vanazur]{.name data-type="being/npc"}
 
 ### Enemies
 
-[The Poacher Cartel]{.name data-type="affiliation/criminal"} led by [Shabrikos the Scarred]{.name data-type="being/npc"}
+Commercial poachers led by [Shabrikos the Scarred]{.name data-type="being/npc"}
 : A network of commercial hunters who strip forests bare and sell inferior pelts under false names. Vusukes has actively worked against them, sometimes preventing their hunts and always warning villages of their approach.
 
-[The Logging Consortium of the Bizarian League]{.name data-type="affiliation/venture"}
+The logging merchants
 : Merchants who push for ever-deeper cutting into forests Vusukes considers sacred. He has not acted against them openly but harbors deep resentment.
 
 ### Affiliations
 
 Vusukes operates entirely independently and mistrusts formal organizations, but he is loosely connected to:
 
-[The Hunters' Fraternity]{.name data-type="affiliation"}
+Fellow hunters and trappers
 : An informal network of skilled hunters and trappers who share information and occasionally band together against threats to game populations.
 
 ## Plot Hooks

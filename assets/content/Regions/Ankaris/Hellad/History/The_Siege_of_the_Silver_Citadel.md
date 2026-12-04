@@ -55,7 +55,7 @@ data:
         - how the city was fed through two winters, and which of the mine tunnels carried the grain
 ---
 
-The children of [[place-argyrteikhos2|Argirteikhos]] play on a mountainside below the walls, on a ramp and two level camps left by The Siege of the Silver Citadel that the garrison calls **the [Vilérian Steps]{.name data-type="place/site"}**, and they call it what their parents do.
+The children of [[place-argyrteikhos2|Argirteikhos]] play on a mountainside below the walls, on a ramp and two level camps left by The Siege of the Silver Citadel that the garrison calls **the [[place-vilerianstps|Vilérian Steps]]**, and they call it what their parents do.
 
 ## The Siege
 
@@ -77,3 +77,4 @@ The Citadel surrendered on terms. The city kept its walls and its own garrison, 
 - [[lore-heladeastwar|The Eastern War]]—the war this siege belongs to
 - [[affiliation-argyrteikhos|Argirteikhos]] · [[place-argyrteikhos2|the town of Argirteikhos]]
 - [[place-eastrnmrch|Eastern March]]
+- [[place-vilerianstps|Vilérian Steps]]—the ramp and the two camps

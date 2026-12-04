@@ -421,7 +421,7 @@ Vast experience, skilled in traditional techniques, good teacher.
 
 ## Social
 
-Khánnaon is affiliated with the [Timberwrights' Guild]{.name data-type="affiliation/guild"}.
+Khánnaon is affiliated with the timberwrights' guild.
 
 As a Helionite timberwright, Khánnaon occupies a recognized social niche within Helionis society.
 

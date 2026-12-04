@@ -425,7 +425,7 @@ He is a strong military leader, a clear-headed planner, and a respected authorit
 
 ## Social
 
-Sotharion sits on the local [Nobility Council]{.name data-type="affiliation/governmental"}.
+Sotharion sits on the council of the patron families of [[affiliation-kostaros2|Kostaros]].
 
 ## Companions
 

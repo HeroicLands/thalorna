@@ -6,7 +6,7 @@ subType: adventure
 description: "At dawn on the opening day of the Games the herald chosen to speak the season's truce words is found dead at the heralds' altar, every city-state at the Sanctuary suspects another, and the bench of arbiters must name the guilty before the Games close."
 tags: [draft]
 data:
-  parents: []
+  parents: [ssnhrldsltr]
   locations: [gamessanct]
   cast: [dumarsrfrs]
   factions: [ctysttshlns, athenikos, korinthea, kostaros2]
@@ -255,6 +255,9 @@ Read or paraphrase:
 - **If the Games ended unsworn.** The delegations go home armed, the truce for the meeting is not proclaimed, the disputed tablet stays uninspected, and the next season opens with every city-state unsure that a herald is safe on its field.
 
 ## See Also {#see-also}
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]
+: the campaign frame this adventure opens, through the year that follows the Games
 
 [[place-gamessanct|The Sanctuary of the Games]]
 : the stadium, the heralds' altar and the portico of oath-tablets

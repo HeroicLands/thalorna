@@ -423,7 +423,7 @@ Skilled at extraction techniques, agile, strong leadership qualities.
 
 ## Social
 
-Métrantha is affiliated with the local [Miners' Union]{.name data-type="affiliation"}.
+Métrantha is affiliated with the local miners' guild.
 
 As a Helionite miner, Métrantha occupies a recognized social niche within Helionis society.
 

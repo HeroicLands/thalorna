@@ -421,7 +421,7 @@ Creative problem solver, skilled in demolition, agile.
 
 ## Social
 
-Mirthana is affiliated with the local [Engineers' Guild]{.name data-type="affiliation/guild"}.
+Mirthana is affiliated with the local engineers' guild.
 
 As a Helionite man-at-arms (sapper), Mirthana occupies a recognized social niche within Helionis society.
 
