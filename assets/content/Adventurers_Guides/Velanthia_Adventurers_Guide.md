@@ -4,7 +4,7 @@ name: {full: Velanthia Adventurer's Guide}
 type: doc
 subType: settingguide
 description: A player and GM introduction to Velanthia, the grain-and-river land between the Nordlands forests and the steppe, where three river-princes, three Hosts and a network of granary monasteries live on one another's deliveries, and to Grukarholm, the marsh country where the Grukar nests lie and the paid forts watch.
-tags: [draft]
+tags: []
 data: {packFolder: adventurersguides, culture: velanthclt}
 ---
 
