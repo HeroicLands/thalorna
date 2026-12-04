@@ -1,6 +1,6 @@
 ---
 shortcode: hrafanvar
-name: { full: Hrafanvar }
+name: {full: Hrafanvar}
 type: affiliation
 subType: polity
 description: "A polity of Malagna, under the crown at Gnarthborg."
@@ -26,13 +26,13 @@ data:
     offices: {}
   seat: null
   range: [malagna]
-  population: { actual: 70000 }
+  population: {actual: 70000}
   economy: []
   lore: []
   parents: [kingdomlgn]
   relations: {}
   packFolder: malagna
-sohl: { system: { commonSkills: [] } }
+sohl: {system: {commonSkills: []}}
 ---
 
 ## Overview {#overview}
@@ -50,6 +50,10 @@ The Hrafanvar keep their half of the oath-stave and say that it binds, so the qu
 ## Holdings {#holdings}
 
 The Hrafanvar hold their half of the split oath-stave, and with it their claim that the settlement stands. They hold no part of [[miscgear-crwnwyrm|the Crown of the Wyrm]], which lies in the Grimvar howe at Braldheim.
+
+## History {#history}
+
+Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalfvatan|Skalfvatan]] in 466, and the clan's quarrel with its rival dates from about 645, in the reign of King Gnaldrorv. A Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at [[place-gnarthborg|Gnarthborg]]. The Hrafanvar offered wergild, the Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]], both jarls marked a split oath-stave, and the Grimvar jarl's brother then burned his clan's half before the priest. King Gnaldrorv would not choose between the two clans, and neither has forgotten that. [[lore-mlgnahstry|Histories and Legends of Malagna]] gives both accounts.
 
 ## Relations {#relations}
 
@@ -75,10 +79,6 @@ Holds
 - **The half-stave.** The Hrafanvar half is the proof of their claim, and the Grimvar say the other half is ash. A party hired to carry or guard the stave carries the quarrel with it.
 - **The king's candidate.** Each clan means to see its candidate chosen when the ting next names a king of Malagna. A party that serves the Hrafanvar in that contest is serving against the Grimvar at every hall on the road to Gnarthborg.
 - **The shipyard.** The killing that began the quarrel happened in a shipyard at Gnarthborg, between a Hrafanvar shipwright and a Grimvar boy. A party that works the yards finds both clans' men there, and the old killing is not forgotten at either end of the slip.
-
-## History {#history}
-
-Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalfvatan|Skalfvatan]] in 466, and the clan's quarrel with its rival dates from about 645, in the reign of King Gnaldrorv. A Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at [[place-gnarthborg|Gnarthborg]]. The Hrafanvar offered wergild, the Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]], both jarls marked a split oath-stave, and the Grimvar jarl's brother then burned his clan's half before the priest. King Gnaldrorv would not choose between the two clans, and neither has forgotten that. [[lore-mlgnahstry|Histories and Legends of Malagna]] gives both accounts.
 
 ## See Also {#see-also}
 

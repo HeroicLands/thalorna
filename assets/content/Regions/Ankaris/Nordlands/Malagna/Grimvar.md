@@ -1,6 +1,6 @@
 ---
 shortcode: grimvar
-name: { full: Grimvar }
+name: {full: Grimvar}
 type: affiliation
 subType: polity
 description: "A polity of Malagna, under the crown at Gnarthborg."
@@ -26,13 +26,13 @@ data:
     offices: {}
   seat: null
   range: [malagna]
-  population: { actual: 80000 }
+  population: {actual: 80000}
   economy: []
   lore: []
   parents: [kingdomlgn]
   relations: {}
   packFolder: malagna
-sohl: { system: { commonSkills: [] } }
+sohl: {system: {commonSkills: []}}
 ---
 
 ## Overview {#overview}
@@ -50,6 +50,10 @@ The Grimvar hold that the Málstead wergild is unsettled, because a burned half 
 ## Holdings {#holdings}
 
 The Grimvar keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at [[place-braldheim|Braldheim]]. Their tellers say a _landormur_ lies beneath it and warms the chamber.
+
+## History {#history}
+
+Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalfvatan|Skalfvatan]] in 466, and the clan's quarrel with its rival dates from about 645, in the reign of King Gnaldrorv. A Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at [[place-gnarthborg|Gnarthborg]]. The Hrafanvar offered wergild, the Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]], both jarls marked a split oath-stave, and the Grimvar jarl's brother then burned his clan's half before the priest. King Gnaldrorv would not choose between the two clans, and neither has forgotten that. [[lore-mlgnahstry|Histories and Legends of Malagna]] gives both accounts.
 
 ## Relations {#relations}
 
@@ -75,10 +79,6 @@ Keeps
 - **The guardian.** The Grimvar tellers say one man who went down into the howe thought the Crown looked back at him. A party hired to see the Crown asks the Grimvar for leave and for a guide, and is told what the guardian is.
 - **The burned half.** The Grimvar hold that a burned half binds no one. A party hired to settle the wergild argues the point against the Hrafanvar, who still hold their half.
 - **The king's candidate.** Each clan means to see its candidate chosen when the ting next names a king of Malagna. A party that serves the Grimvar in that contest is serving against the Hrafanvar.
-
-## History {#history}
-
-Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalfvatan|Skalfvatan]] in 466, and the clan's quarrel with its rival dates from about 645, in the reign of King Gnaldrorv. A Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at [[place-gnarthborg|Gnarthborg]]. The Hrafanvar offered wergild, the Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]], both jarls marked a split oath-stave, and the Grimvar jarl's brother then burned his clan's half before the priest. King Gnaldrorv would not choose between the two clans, and neither has forgotten that. [[lore-mlgnahstry|Histories and Legends of Malagna]] gives both accounts.
 
 ## See Also {#see-also}
 
