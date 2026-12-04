@@ -3,8 +3,8 @@ shortcode: madukupa
 name: {full: The Sweet Well, vedy: [madukupa]}
 type: place
 subType: site
-description: "A Samonta's hill-fort in the foothills of the march, built over the one well for forty miles that has never failed, and kept full by a bargain with something at the bottom of the shaft."
-tags: [fortress, hill, haunted, held]
+description: "A Samonta's hill-fort in the foothills of the march, built over the one well for forty miles that has never failed."
+tags: [fortress, hill, held]
 data:
   culture: vedyariclt
   demonym: null
@@ -26,10 +26,12 @@ The caravans speak of Madukupa as the kind well, because the Samonta takes no to
 - The water makes a sleeper dream of a stair, and the dream is the same dream for everyone.
 - A bonded servant at the fort is bought rather than born to it, and the bond-markets at the end of the dry season know the household as a buyer.
 
+Travelers give several accounts of why the water never fails, and none is proved. The shepherds hold that the shaft meets an underground river out of the high snows. The caravan-masters say the Samonta's line paid some priest long ago for a blessing on the stone. The Svapnasari-sameja monks in the foothills say only that the water is not as a spring's water is, and decline to say more.
+
 ## What It Is
 
 :::secret {title="What is at the bottom"}
-The Samonta's grandfather cut the well down through the limestone into a seam of cold air and found something at the bottom of it. It is old, made of water and sleep, and wants what the fort has. It is a thing of [[lore-theshadow|the Shadow]], come up through the stone from outside creation and wearing the well's water as a body. The grandfather swore an oath to it, a _kortu_, which the line has kept since. The well gives water, and in the dry season the fort sends down one who will not be missed.
+The Samonta's grandfather cut the well down through the limestone into a seam of cold air and found something at the bottom of it. It is old, made of water and sleep, and wants what the fort has. It is a thing of [[lore-theshadow|the Shadow]], come up through the stone from outside creation and wearing the well's water as a body. The grandfather swore an oath to it, a _kortu_, which the line has kept since. The well gives water, and in the dry season the fort sends down one who will not be missed. The servants who have vanished, the dream of the stair and the extra water in the nearest wells are all the same bargain.
 
 The household has taught itself that this is a kind of tithe, as a temple takes a portion of a harvest. The Samonta's father taught it to the servants as a rite. Jayabira does not believe it, and he cannot find the way to stop.
 :::
@@ -69,6 +71,5 @@ The Samonta, [[being-jybrchrbhvshn|Jayabira Chorbhavishana]]{.show}, is the thir
 
 - [[place-bhumipalland|Bhumipal Land]]—the march it stands in
 - [[affiliation-bhumipal|Bhumipal]]—the kingdom whose Maharava the Samonta serves
-- [[lore-theshadow|The Shadow]]—the chaos from which the thing below came
 - [[place-marchroad|The march road]] · [[place-ashvapada|Ashvapada]]
 - [[scenario-sweetwellmadu|A Cup Before Questions]]{.show}—a scenario set here

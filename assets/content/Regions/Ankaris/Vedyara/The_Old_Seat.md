@@ -39,8 +39,12 @@ Five terraces faced in dry stone climb the southern face of the hill, planted wi
 
 ## Hooks {#hooks}
 
-- **The buyer.** The hill has been bought, quietly, through two intermediaries, by a family of the upper river. The Memory-Keeper's recitation names in each generation the collateral heir of the Mahanodi line, the one who would have reigned, and that heir's family is alive and holds land upriver. The kingdoms that call Shemapal a radical would find a living Mahanodi heir more useful than a dead precedent, and so would Shemapal.
+- **The buyer.** The hill has been bought, quietly, through two intermediaries, by a family of the upper river. Nobody in the villages will say which.
 - **The stone face-down.** A pilgrim party sheltering on the terraces from a storm finds a cut altar-stone lying face-down under the turf of the second terrace, older in its working than [[place-sandstonealtr|the sandstone altar]] at Rajepur. Turning it over is a day's work for ten men, and the village does not want it turned.
+
+:::secret {title="Who bought the hill"}
+The Memory-Keeper's recitation names in each generation the collateral heir of the Mahanodi line, the one who would have reigned, and that heir's family is alive and holds land upriver. It is the buyer. The kingdoms that call Shemapal a radical would find a living Mahanodi heir more useful than a dead precedent, and so would Shemapal.
+:::
 
 ## See Also {#see-also}
 

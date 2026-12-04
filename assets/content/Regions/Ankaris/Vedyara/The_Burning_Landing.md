@@ -29,7 +29,7 @@ The river villages say that something is wrong at the Landing. They say it quiet
 
 ## What It Is
 
-Between the sounding of the conch and the lighting of the pyre there is a gap, and the Vedyari know it. It is the space in which the way a soul has just gone is still open behind it. [[affiliation-thresholdkeepers|Threshold-keepers]] work in that gap by warrant. At Dahanaghat, someone else does.
+Between the sounding of the conch and the lighting of the pyre there is a gap, and the Vedyari know it. It is the space in which the way a soul has just gone is still open behind it. [[affiliation-thresholdkeepers|Threshold-keepers]] work in that gap by warrant, and nobody at the Landing will say who else has been seen at the stair in the hours before dawn.
 
 :::secret {title="Who uses the gap"}
 A fallen Ritrija, [[being-dkunta|Dakunata]], uses the gap. He has learned that a body not burned within the day, with its coin withheld and the conch held back, stays in the gap, and that what stays can be asked a good deal more than one question. He pays [[being-khlu|Kholu]] to set certain bodies aside, and Kholu, who is in debt to a lender with no name, does. The bodies go down a stair under the cenotaph beyond the gallery, where a cell of the [Chinnasutra]{.name data-type="affiliation/criminal"}, the craft-lines [[affiliation-adanshreni|the Adanshreni]] cut away, keeps its takings. Its sentries are the unburned dead.
@@ -41,7 +41,7 @@ The gap, left open too often in one place, stops closing. The ground at the Land
 
 - **Households** of the janpoda, with their dead and their small coin.
 - **A Threshold-keeper**, now and then, under warrant from a court, to put the one question.
-- **The [[affiliation-agmipantra|Agmi-pantra]]**, who have been asked to purge the ground and have not been told why.
+- **The [[affiliation-agmipantra|Agmi-pantra]]**, who have been asked to purge the ground.
 - **Factors of [[affiliation-twilighths|the Twilight House]]**, who attend the funerals of the rich as mourners and buy the news of the gallery.
 
 ## Reaching It
@@ -61,15 +61,14 @@ The hereditary keeper of the ground is [Kholu]{.name data-type="being/npc"}, a h
 ## Hooks {#hooks}
 
 - **The light urn.** A Danhija household buried an urn that rattled. The widow has been told to say nothing, and wants someone to ask the ash.
-- **The cell.** The Sabhra of the shrena wants a Chinnasutra cell removed and cannot be seen to, and the cell has chosen the one place nobody searches.
+- **The search.** The Sabhra of the shrena wants the Landing searched and cannot be seen to ask, and the pyre-keeper's family watches whoever does.
 - **The ember.** A Jvelita has been asked to purge the Landing and arrives to find the pyre-keeper's family watching him from the gallery.
 
 [[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
-- [[lore-bloodfield|Blood-fields]]—what ground the unburned dead make
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-thresholdkeepers|the Threshold-keepers]]—the passage, and the gap before the pyre
-- [[affiliation-adanshreni|The Adanshreni]] · [[affiliation-twilighths|the Twilight House]]
+- [[affiliation-twilighths|The Twilight House]]
 - [[place-naughat|Naughat]] · [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]
 - [[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show}—a scenario set here

@@ -14,7 +14,7 @@ data:
   packFolder: vedyara
 ---
 
-**Sorhupur**, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them. What kept them there was not the sect's devotion, and the city has been the worse for it since before anyone kept a count.
+**Sorhupur**, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them, and the forest says nothing of what came after.
 
 ## What the Forest Says
 
@@ -48,7 +48,7 @@ From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station
 
 ## Layers {#history}
 
-The city was a temple-city of a sect that refused its dead the passage, and the forest took it after the sect's rites turned the dead against the living. The orthodox and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the sect's teaching since the [[lore-agmipartng|first parting]], and the city has been the oldest case in the argument.
+The city was a temple-city of a sect that refused its dead the passage, and the forest took it afterward. The orthodox and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the sect's teaching since the [[lore-agmipartng|first parting]], and the city has been the oldest case in the argument.
 
 ## What Is There {#present}
 
@@ -70,6 +70,5 @@ The seats of the Hall are occupied. Brown, dry, cord-wrapped figures sit in thei
 
 - [[place-bharavaban|Bharavaban]]—the forest country it lies in
 - [[affiliation-bhrvdvbhon|The Bharava-Devabhona]]—the estates that strike it from the survey
-- [[lore-bloodfield|Blood-fields]]—what ground the unburned dead make
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-agmipantra|Agmi-pantra]]
 - [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}—a scenario set here
