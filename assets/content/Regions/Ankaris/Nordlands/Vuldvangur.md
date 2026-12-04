@@ -25,15 +25,11 @@ The saga of [[being-mrvrnhrvstblsd|Mirvrinna Harvest-Blessed]] tells why people 
 
 The keepers of the stones hold Vuldvangur. They live by the belief that [[lore-frodvindty|Frodvin]] blessed the earth here, they count [[being-mrvrnhrvstblsd|Mirvrinna Harvest-Blessed]] among their own, and in a dry year they keep the rites at the place where she prayed.
 
-## What Is There Now {#present}
-
 ## Layers {#history}
 
 The standing stones are ancient, and the faithful of [[affiliation-frodvin|Frodvin]] hold that he blessed the earth here. The layer that draws people now is the saga of [[being-mrvrnhrvstblsd|Mirvrinna Harvest-Blessed]], who walked to the stones when the rains failed after years of plenty and offered the last of her village's grain; the rain fell and the harvest that followed was the largest anyone remembered. The keepers have kept the rites at the place where she prayed.
 
-## The Present {#present}
-
-The standing stones stand in an open field, and the keepers live there by the belief that Frodvin blessed the earth. In a dry year the keepers keep the rites at the place where Mirvrinna Harvest-Blessed prayed, and farmers whose fields have failed come to the stones.
+## What Is There Now {#present}
 
 ## What a Party Finds {#what-a-party-finds}
 

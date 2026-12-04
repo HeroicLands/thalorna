@@ -26,6 +26,10 @@ A hidden hov of [[affiliation-nahild|Nahild]] stands under the ice at the lake's
 
 The members are not all fanatics. The burned east produces a steady supply of the desperate. A bundi who lost his farm and his family to the [[lore-grukarfolk|Grukar]], who found no room at the fortress and no kin in the town, can be taken in by the hov, and the hov asks nothing at first but labor and silence.
 
+## Layers {#history}
+
+No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling, and the hidden hov of Nahild under the ice is kept by the Nalok, who work to widen the Eye's reach. The burned east that came after 604 sends a steady supply of the desperate to its door: bundi who lost their farms and families to the Grukar ([[lore-burningeast|The Burning of the East]]) and found no room at the fortress.
+
 ## What Is There Now {#present}
 
 The black grows. In a hard winter it spreads outward from the center by a hand's breadth, the ice over it holds no footprint, and the bodies of those who die on it rise again as the [[lore-undead|undead]] the Nordmen call Ginnborn. The hunters of [[place-targud|Targud]] will not cross it and say the old trails go around.
@@ -56,16 +60,6 @@ From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge 
 - **The shards.** Nalok cut the black ice into shards of glass and carry them to a howe whose grave-ale was never drunk. A party that finds a shard in a prow-post follows it back up the river.
 
 From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge road. From Draskborg to the lake is another day up the river, on the frozen channel in winter and on the burned bank in summer. The ice at the shore is safe. The black is not.
-
-## Layers {#history}
-
-No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling, and the hidden hov of Nahild under the ice is kept by the Nalok, who work to widen the Eye's reach. The burned east that came after 604 sends a steady supply of the desperate to its door: bundi who lost their farms and families to the Grukar ([[lore-burningeast|The Burning of the East]]) and found no room at the fortress.
-
-## What Is There Now {#present}
-
-The black grows. In a hard winter it spreads outward from the center by a hand's breadth, the ice over it holds no footprint, and the bodies of those who die on it rise again as the [[lore-undead|undead]] the Nordmen call Ginnborn. The hunters of [[place-targud|Targud]] will not cross it and say the old trails go around.
-
-The kingdom does not act on it. The wardens of [[place-driskborg|Draskborg]] see the dark patch in the north on clear nights and are told to look away, the beacon is set toward the river, and refugees who reach the fortress with tales of the lake are fed and not believed. The gudar of the [[affiliation-asguardian|Asguardian Pantheon]] know that something in the north is wrong and that the proscribed faith is behind it. The kingdoms ban the clergy of [[affiliation-nahild|Nahild]] and cannot find them.
 
 ## See Also {#see-also}
 

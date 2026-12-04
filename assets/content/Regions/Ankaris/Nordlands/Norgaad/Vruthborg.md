@@ -26,6 +26,10 @@ Vruthborg was the odel of [Brildorv Braldendik]{.name data-type="being/npc"}, a 
 
 Herders on the last summer pasture say a guest went up the pass road that winter, a stranger on foot, and did not come down again. Nobody below the spur can say who he was. The household has not been seen since that winter, and the jarl has not come down to the ting.
 
+## Layers {#history}
+
+Vruthborg stands on its spur over the mouths of its own mines, and its iron and silver go to the king's smiths at [[place-asgarthul|Asgarthul]] as a tally. It was the odel of [Brildorv Braldendik]{.name data-type="being/npc"}, a jarl of the interior who held the workings and the pass from the king and was a smith before he was a jarl. The forge-cough took his breath in his last winters, and in the winter a guest went up the pass road the household was last seen. The tally has not come down since, and the district's officer has not gone up to ask why.
+
 ## What Is There Now {#present}
 
 From the pass road, Vruthborg looks like a hold in good order, because its chimney smokes through the worst of the winter. Close to, the gate is unbarred and warm under the hand in snow that freezes a man's breath, a hammer strikes slowly in the foundry and the household's drengir stand rimed with ice on the wall-walk and in the courtyard, every one facing the foundry.
@@ -68,16 +72,6 @@ By the pass road through the Flarnfjall, a day's climb above the last summer pas
 - **The warm gate.** Travelers say whoever climbs to the warm gate does not come down. A party that goes up has the pass road behind it only until the snow closes it.
 
 By the pass road through the Flarnfjall, a day's climb above the last summer pasture, and then by a switchback track up the spur to the gatehouse. The workings under the fortress run through the mountain, and an old haulage tunnel carries ore down from them to a sledge-road on the far side of the pass, below the snow line. Late in the year, snow closes the pass road behind a party that goes up.
-
-## Layers {#history}
-
-Vruthborg stands on its spur over the mouths of its own mines, and its iron and silver go to the king's smiths at [[place-asgarthul|Asgarthul]] as a tally. It was the odel of [Brildorv Braldendik]{.name data-type="being/npc"}, a jarl of the interior who held the workings and the pass from the king and was a smith before he was a jarl. The forge-cough took his breath in his last winters, and in the winter a guest went up the pass road the household was last seen. The tally has not come down since, and the district's officer has not gone up to ask why.
-
-## The Present {#present}
-
-From the pass road, Vruthborg looks like a hold in good order, because its chimney smokes through the worst of the winter. Close to, the gate is unbarred and warm under the hand in snow that freezes a man's breath, a hammer strikes slowly in the foundry and the household's drengir stand rimed with ice on the wall-walk and in the courtyard, every one facing the foundry.
-
-The valley has its own telling. The district calls the jarl Brildorv the Ashen Jarl, and says the smoke is his household still burning. The district's officer has not gone up to ask why the tally has not come down, the miners of [[place-skulfheim|Skulfheim]] say the Vruthborg workings knock back every time, and travelers on the pass road pass under the spur quickly. The north credits any stranger who teaches a dying man a way not to die to the [[affiliation-nghtwghtcncl|Nightwight Council]].
 
 ## See Also {#see-also}
 

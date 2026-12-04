@@ -26,6 +26,10 @@ Thraldholl is held by [Svilthmil]{.name data-type="being/npc"}, a jarl whose coa
 
 He found a teacher. The Helspawn lord [Thilmorv]{.name data-type="being/creature"}, a [[being-tereb|nightwight]] of the [[affiliation-nghtwghtcncl|Nightwight Council]] whom the coast calls the Reeve of Quiet, came to him in the dark of a winter and showed him that the sea gives back what it has taken to a man who learns its names. Svilthmil learned. He draws on [[lore-theshadow|the Shadow]] now, and it is taking him from the inside: he no longer eats at the high seat, his skin is cold and the color of tallow, and the lamps burn low when he passes. The drowned of the coast answer his calls. He holds the crew of his sons' ship at the oars, and he has taken others.
 
+## Layers {#history}
+
+The cape is the first layer: the crews of [[place-vrathavan|Vrathavan]] raise stones on it for their drowned and drink the grave-ale for the lost there. The cave beneath is the second, held by the jarl [Svilthmil]{.name data-type="being/npc"}, whose stead failed in a bad run of winters and whose three sons were drowned together off the cape. He raised their stones and held the ale, and when it did not end his grief the Helspawn lord [Thilmorv]{.name data-type="being/creature"} of the Nightwight Council showed him that the sea gives back what it has taken to a man who learns its names.
+
 ## What Is There Now {#present}
 
 The ship at Thraldholl is manned every night of the tide. The lamps burn rendered oil that living servants bring down the one dry stair, the oars rise and fall without moving the hull, and the jarl [Svilthmil]{.name data-type="being/npc"} sits the hall as its host. He draws on [[lore-theshadow|the Shadow]], and it shows: he does not eat at the high seat, his skin is the color of tallow and the lamps burn low when he passes.
@@ -56,16 +60,6 @@ By boat on the low ebb, past the headland stones, through a mouth that clears th
 - **The skiff.** A fisher sees the cave mouth open on the lowest ebb and a skiff with two rowers go in. A party that follows the skiff at the ebb has the hour of the tide to look and leave.
 
 By boat on the low ebb, past the headland stones, through a mouth that clears the water only in the hour of the lowest tide. On foot, a gully behind the stones drops to a ledge above the mouth, and from the ledge a person can climb down to the entrance at the ebb. At the flood the sea fills the vault to the roof.
-
-## Layers {#history}
-
-The cape is the first layer: the crews of [[place-vrathavan|Vrathavan]] raise stones on it for their drowned and drink the grave-ale for the lost there. The cave beneath is the second, held by the jarl [Svilthmil]{.name data-type="being/npc"}, whose stead failed in a bad run of winters and whose three sons were drowned together off the cape. He raised their stones and held the ale, and when it did not end his grief the Helspawn lord [Thilmorv]{.name data-type="being/creature"} of the Nightwight Council showed him that the sea gives back what it has taken to a man who learns its names.
-
-## The Present {#present}
-
-The ship at Thraldholl is manned every night of the tide. The lamps burn rendered oil that living servants bring down the one dry stair, the oars rise and fall without moving the hull, and the jarl [Svilthmil]{.name data-type="being/npc"} sits the hall as its host. He draws on [[lore-theshadow|the Shadow]], and it shows: he does not eat at the high seat, his skin is the color of tallow and the lamps burn low when he passes.
-
-Ashore, the cape works on the people of [[place-vrathavan|Vrathavan]]. Crews call it bad ground and stay off it after dark, kin deface the stones that carry their dead's names, and the bereaved ask the shield-maiden of [[place-shieldhall|the Shield-Hall]] what became of the drowned. She cannot spare the warriors for a cave she cannot reach on foot. A fisher who works the cape sees the cave mouth open at the lowest ebb and a skiff with two rowers go in.
 
 ## See Also {#see-also}
 

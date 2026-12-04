@@ -1,6 +1,6 @@
 ---
 shortcode: hrafanvar
-name: {full: Hrafanvar}
+name: { full: Hrafanvar }
 type: affiliation
 subType: polity
 description: "A polity of Malagna, under the crown at Gnarthborg."
@@ -26,15 +26,15 @@ data:
     offices: {}
   seat: null
   range: [malagna]
-  population: {actual: null}
+  population: { actual: null }
 
-  population: {actual: 70000}
+  population: { actual: 70000 }
   economy: []
   lore: []
   parents: [kingdomlgn]
   relations: {}
   packFolder: malagna
-sohl: {system: {commonSkills: []}}
+sohl: { system: { commonSkills: [] } }
 ---
 
 ## Overview {#overview}
