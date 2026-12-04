@@ -42,3 +42,6 @@ The town is built around its court, and its business is the cases the district t
 
 [[affiliation-eidgar|Faith of Eidgar]]
 : the faith of law and sworn oaths
+
+[[being-vlgthrnlwrctr|Vilgthrun Lawreciter]]
+: the Court's law-reciter

@@ -40,3 +40,6 @@ A man has been killed during a gathering-feast, and the Council of the Hall conv
 
 [[lore-vthgdhstry|Histories and Legends of Vithgard]]
 : the tale of the ride
+
+[[being-skrldbrdkpr|Skarlda Boardkeeper]]
+: keeper of the long board by the Hall

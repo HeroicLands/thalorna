@@ -37,3 +37,6 @@ Flurnheim is farming country, and its year turns on the harvest. The verses of O
 
 [[affiliation-odvar|Faith of Odvar]]
 : the god whose verses he sang
+
+[[being-thrndvlfrrwhnd|Thrandvil Furrowhand]]
+: a farmer who leads the harvest singing

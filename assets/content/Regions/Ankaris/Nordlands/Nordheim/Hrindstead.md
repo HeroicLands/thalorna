@@ -45,3 +45,6 @@ Anyone coming down the [[place-nalthmark|Nalthmark]] road arrives in the middle 
 
 [[lore-nalthmrktkng|The Nalthmark Land-Taking]]
 : Nordheim's account of the taking, dated
+
+[[being-hrdmlpstbrr|Hrodmil Postbearer]]
+: a settler of the grove

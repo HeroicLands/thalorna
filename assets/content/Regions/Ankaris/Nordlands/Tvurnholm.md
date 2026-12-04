@@ -37,3 +37,6 @@ Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region the city stands in
+
+[[being-brnvldgtwtch|Brenvald Gatewatch]]
+: the gate-guard

@@ -42,3 +42,6 @@ The upper road toward the [[place-shtrdpks|Shattered Peaks]] is part of the plac
 
 [[place-norgaad|Norgaad]]
 : the land the mines lie in
+
+[[being-drgvrtmbrknck|Drogvar Timberknock]]
+: the miners' old hand

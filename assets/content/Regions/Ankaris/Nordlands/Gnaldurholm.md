@@ -39,3 +39,6 @@ Gnaldurholm lives by the contest among its three powers. The Gilded Cage trades 
 
 [[being-dvrnmyldcvr|Dvirnmil the Deceiver]]
 : the Underworld Guild's favored hand
+
+[[being-grlnyrwhrfhnd|Grelnira Wharfhand]]
+: the ferrywoman

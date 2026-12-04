@@ -58,3 +58,6 @@ The Hofgudi of Logstead binds the oaths that rulings rest on, and the knights of
 
 [[lore-eidgardty|Eidgar]]
 : the god whose hov keeps the oaths
+
+[[being-lgvldhrthtndr|Logvelda Hearthtender]]
+: keeper of the hov's hearth

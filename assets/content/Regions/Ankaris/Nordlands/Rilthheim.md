@@ -33,3 +33,6 @@ The settlement gathers around the Skalds' Hall, where skalds and loremasters mee
 
 [[affiliation-skaldscrcl|Skalds' Circle]]
 : the north's sworn fellowship of skalds
+
+[[being-thrlvyrlngbnch|Thrulvira Longbench]]
+: a loremaster of the Hall

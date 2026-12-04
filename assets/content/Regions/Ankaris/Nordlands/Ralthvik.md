@@ -31,3 +31,6 @@ The boats of Ralthvík go out in every season the sea allows, and the village li
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region along whose coast it lies
+
+[[being-hvrnmndklwrght|Hvarnmund Keelwright]]
+: keeper of the widow's keel

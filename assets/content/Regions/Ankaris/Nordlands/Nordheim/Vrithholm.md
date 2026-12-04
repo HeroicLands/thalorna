@@ -36,3 +36,6 @@ The standoff centers on [[being-krldmylvtrdmr|Kralmil Veturdomur]] of [[place-ra
 
 [[being-krldmylvtrdmr|Kralmil Veturdomur]]
 : a woodcutter who refuses them
+
+[[being-vldrnslvrcnt|Veldrun Silvercount]]
+: the wharf bookkeeper
