@@ -56,7 +56,7 @@ The landing is the cremation stair of the river towns above [[place-naughat|Naug
 
 Twelve stone slabs, each a _dahanashila_ for a single pyre, stand in a row along the foot of the stair, with a drain behind each for the river to take the ash. Above them a roofed gallery shelters the mourners, and at its head stands the shrine of [[affiliation-kalavrata|Kalavrata]], a plain stone room with a black conch on a pedestal and a bowl of blank-filed copper coins beside it. The gallery has a bench for the pyre-keeper's family and a long table for the weighing of urns.
 
-The hereditary keeper of the ground is [Kholu]{.name data-type="being/npc"}, a heavy, soft-spoken man of the third generation of his house, who tends the pyres, sounds the conch, hands the coin to the household and gives the ash back in an urn. His family's work is old and respected. The household of the dead sits in the gallery until it is done, then goes home with the urn.
+The hereditary keeper of the ground is [[being-khlu|Kholu]], a heavy, soft-spoken man of the third generation of his house, who tends the pyres, sounds the conch, hands the coin to the household and gives the ash back in an urn. His family's work is old and respected. The household of the dead sits in the gallery until it is done, then goes home with the urn.
 
 ## Hooks {#hooks}
 
