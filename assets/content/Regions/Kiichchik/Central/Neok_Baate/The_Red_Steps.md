@@ -19,6 +19,10 @@ On the eastern slopes of [[place-neokbaatergn|Ne'ok Ba'ate]], where the rains co
 
 It is a binding temple of [[affiliation-puqilchaqun|P'uqil Ch'akun]]: walls far thicker than they need be, a sanctum anchored into the bedrock of the slope, and an interior that was once packed with offerings to keep the storm-serpent sated. The serpent-keepers lodged duplicate codices in its sealed chamber, as they do in every such temple, so that something of the count would survive the end of the age. When the city that kept it lost the road to it, the temple was shut, and the rainforest took the road.
 
+## History {#history}
+
+The builder-priests of P'iqal Kul'qat raised the temple to the serpent-keepers' specifications, as they raise every binding temple, and the specifications included things the serpent-keepers would not explain. The stair was plastered red when it was new, and the plaster still holds in runs between the roots. The temple's interior was packed with offerings to keep the storm-serpent sated. The serpent-keepers of Ne' Ts'umul know that the temple holds duplicate codices and a seal-stone of their branch, and that the seal-stone has not been presented for inspection at the turning of the moon-count.
+
 ## The Building
 
 The builder-priests of [[affiliation-piqalkulqat|P'iqal Kul'qat]] raised the temple to the serpent-keepers' specifications, as they raise every binding temple, and the specifications included things the serpent-keepers would not explain. Three of them are still there.

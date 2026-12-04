@@ -29,6 +29,10 @@ The cities of the plateau are garrison-like. The priesthood claims large portion
 
 Messages from [[affiliation-ixilankul|Ish'ilankul]] that reach [[place-kankul2|K'ankul]] in two days take five or six to reach K'ushi Ish'bal's outpost cities, and beyond [[place-qptlulneok|Q'aptel'ul Ne'ok]] the [[affiliation-chumishlan|Ch'um Ish'lan]] falls silent. Those who go south from here do so with offerings and prayers heavy on their lips. The sacred lake of [[place-ixkulchalix|Ishkul Ch'alish]], said to be the eye of the world, is the realm's spiritual heart: the priesthood controls its waters entirely, and only those properly blessed may venture onto it.
 
+## History {#history}
+
+The cities of the plateau are garrison-like. The priesthood claims large portions of the herds and grain harvests as tribute or tithe, and little wealth leaves the realm. The city outfits the expeditions that go on into the southern wastes, and beyond Q'aptel'ul Ne'ok the Ch'um Ish'lan falls silent.
+
 ## Politics {#present}
 
 The priesthood claims large portions of the herds and the grain harvests as tribute or tithe. Little wealth leaves the realm, and most of it sits in temple treasuries or is consumed in ritual. The city lives by provisioning the expeditions that stage at [[place-qptlulneok|Q'aptel'ul Ne'ok]] and by exporting fine wool north. The priesthood controls the waters of the sacred lake of [[place-ixkulchalix|Ishkul Ch'alish]] entirely, and only those properly blessed venture onto it.

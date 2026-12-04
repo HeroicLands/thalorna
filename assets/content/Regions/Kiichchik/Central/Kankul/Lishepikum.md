@@ -41,6 +41,10 @@ When the builders raised the platform the third time, they buried the drains of 
 
 A Ts'enmah rules Lishep'ikum by descent, with Kulmah over the lesser seats in the scrub around it and Ha'nalmah over its towns. His court reckoner keeps the city's stone tables, and every new calculation is announced as the Ts'enmah's own. Lishep'ikum and [[place-nechakalkul|Ne' Ch'akalkul]] are rivals in the reckoning of the sky, and each sends a reckoner to copy the other's newest tables every year.
 
+## History {#history}
+
+The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old, so the lowest temples of the city lie inside it with their roofs still on. The tops of two old pyramids come up through the present platform as low mounds in its plazas, where the priests keep shrines. The third raising buried the drains of the second, and the eastern facing sweats after a storm.
+
 ## See Also {#see-also}
 
 [[place-nechakalkul|Ne' Ch'akalkul]]

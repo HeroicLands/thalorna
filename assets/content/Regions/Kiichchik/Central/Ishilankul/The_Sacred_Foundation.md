@@ -19,6 +19,10 @@ data:
 
 The pilgrims smell the precinct before they reach its gate. A faint warm breath, damp and sharp like struck flint, drifts down the streets of [[place-kultaqan|Kul'taq'an]] on still mornings, and the crowd moving toward the center of the city goes quiet when it meets it. Ts'omal Ch'alish, the Sacred Foundation, is the walled precinct at the heart of Kul'taq'an in [[affiliation-ixilankul|Ish'ilankul]], built around an ancient volcanic vent from which warm, mineral-laden vapor still rises. It is the holiest site on the [[place-kiichchik|Kì'ìch'chik Continent]] and the supreme destination of its pilgrims. The priesthood teaches that the vapor is the living breath of [[lore-piqalkulqatdty|P'iqal Kul'qat]], the creator, who first breathed the world into existence here at the dawn of the [First Age]{.name data-type="lore/cosmology"}.
 
+## History {#history}
+
+The faith teaches that the vent is the place where [[lore-piqalkulqatdty|P'iqal Kul'qat]] first breathed the world into being at the dawn of the First Age, and that its warm vapor is the creator's breath still rising. After each Living Flame the Presiding Ch'alish Tq'an chosen as Q'emul Tq'an lays the coal of his own city's new fire on the hearth of the precinct, and the others lay theirs on top of it. The last to do so did it at the flame of 670 AF ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+
 ## Inside the Wall
 
 The precinct wall is plastered white and painted along its top with a band of red, and it is broken by four gates, one to each of the city's quarters. Inside lies a paved court large enough to hold a city's whole levy, with the [[place-tsultelchalish|Ts'ultel Ch'alish]], the Sacred Mountain, rising in nine tiers at its center over the vent. The court around it holds the temples of the Ten, each on its own platform and each kept by its own branch of the priesthood; the house of the Q'emul Tq'an, a long, low palace of plain stone set against the western wall; and, at the foot of the great stair, the hearth of the precinct, on which the coals of every city's new fire are laid after each [[lore-itsaniclndr#round|Living Flame]].

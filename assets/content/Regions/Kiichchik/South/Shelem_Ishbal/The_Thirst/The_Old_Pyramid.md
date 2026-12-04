@@ -17,6 +17,10 @@ data:
 
 The Old Pyramid, Kul'qat Sh'amik, stands on a gravel plain between two bare ranges in the south of [[place-thethirst|the Thirst]], a week's walk from the nearest spring the returners' cords record. From a day away it looks like one more pale hill. Closer, it is a pyramid of four low tiers of yellow sandstone, so worn that its corners have fallen into slopes of rubble and its faces are scoured into honeycomb by the wind. Of the temple on its top only two door-jambs stand. In a waste full of old things, the returners call this one the old one.
 
+## History {#history}
+
+The pyramid is laid of small blocks that a man can lift, in courses with a mortar that has turned to sand, and the passage and chamber are painted from floor to ceiling with columns of small seated figures, birds and boats. The names a reader can spell out are Khelathi names still given in Au'Khelathu, and the forms of the signs are older than any the schools of Khelunu teach. Three bodies of the continent hold an account of the walls, and none has read a sign. The Star House holds the writing native to this land, the Severers hold the columns a working painted outside the Ten, and the death-walkers of Ts'uqil Ish'bal hold the sitters dead strangers called home by their kin. Nothing in the pyramid confirms any of the three.
+
 ## The Pyramid
 
 The blocks of the tiers are small, no bigger than a man can lift, and laid in courses with a mortar that has turned to sand and run out of the joints. Every block that has kept its place is cracked, and the cracks are full of blown grit. The stair that climbed the east face is a ramp of loose stone. Nothing is carved on the outside, or nothing the wind has left.

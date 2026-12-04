@@ -20,6 +20,10 @@ The eastern stair of the westernmost pyramid of [[place-nechakalkul|Ne' Ch'akalk
 
 The Step is one piece, with no seam, no joint and no crack. Its top swells and hollows in long true runs, like the back of a great shell, and there is no straight edge anywhere on it. It is a smooth, even gray, unlike the pale limestone around it, and cool to the hand at noon. It gives a little under a palm and comes back. Nothing is written on it.
 
+## History {#history}
+
+The Smooth Step is the one step in the city that no mason laid. The eastern stair of the westernmost pyramid begins on it instead of on the plaza. The court reckoners hold that it was laid down for the bright star to be watched from, and no reckoner of the city has taken the dawn sight from any other place. The present court reckoner has stood on it at the dawn of the star's season for thirty years.
+
 ## The Reckoners' Place
 
 The court reckoners of the city take the dawn sight of the bright star [K'inish'ilan]{.name data-type="place/celestial"} standing on the crown of the Smooth Step. From there the star clears the horizon above a carved post on the far side of the field of pools, and the reckoner calls the moment to a scribe on the stair behind her. The present court reckoner, [[being-neishqemul|Ne' Ish Q'emul]], has stood there on every dawn of the star's season for thirty years.

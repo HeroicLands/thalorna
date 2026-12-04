@@ -17,6 +17,10 @@ data:
 
 The Pale City, Kulal Ch'upul, lies deep in [[place-sickforest|the Sick Forest]] of [[place-xelemixbalrgn|Shelem Ish'bal Region]], on a low rise where the great fungi thin out and the trees stand back. It is a city of stone: broad plazas, raised causeways running between them, terraced platforms, and at its center a stepped pyramid of six tiers with a temple on top. Every stone of it is wrapped in white. A thick, soft growth of fungus covers the whole city like felt, smoothing every edge, so that the pyramid looks like a hill of snow and the causeways like paths through snow running off into the green.
 
+## History {#history}
+
+The city is plazas, raised causeways and terraced platforms of carved stone, with a stepped pyramid of six tiers at its center. Where the fungus has torn, the walls show rows of figures with tall feathered backs, coiled shapes and blocks of inscription. Nobody names who raised it. The temple on the top of the pyramid is the one room with no felt in it, and the felt stops at its doorway.
+
 ## The City
 
 Under the white, the stone is carved. Where the felt has torn, or been cut away, the walls show rows of figures with tall feathered backs, coiled shapes, and blocks of interlocking squares. The felt grows over the carving so closely that its shapes show through it, softened, the way a body shows under a sheet, and on a still day the whole city looks carved of something pale and soft.

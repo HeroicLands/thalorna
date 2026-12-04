@@ -41,6 +41,10 @@ Ts'alukul is a council town. It is governed by a council of the heads of its mer
 The runners of the relay station are paid by the merchant families. A master merchant who learns that a cord about prices or a buyer's need has come in from the north pays the station's keeper to hold the downstream runner for half a day, and in that half day his own canoes are on the water. The keeper shares the fee with two of his runners. No cord is opened, and the keeper calls the delay a rest for a tired runner. The Road's law forbids any delay to a runner, and the priests of the dispatch at [[place-kultaqan|Kul'taq'an]] do not know that it happens.
 :::
 
+## History {#history}
+
+The town stands where four tributaries of the Misty River come together, on mounds and banks raised between the channels, and its people go from one quarter to the next by canoe. The people of the town will not harm the river dolphins, and the priests read omens in the way a dolphin turns. A council of merchant families and priests renews the town's trade agreements each year.
+
 ## See Also {#see-also}
 
 [[place-hanaltzuma|Ha'nal Ts'uma]]

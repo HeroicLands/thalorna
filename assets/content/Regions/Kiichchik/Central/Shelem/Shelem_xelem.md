@@ -134,6 +134,10 @@ The priesthood in Shelem is notably less hierarchical and less centralized than 
 
 Most crucially, Shelem is the source of stability and prestige goods through which northern Ts'enmah establish and maintain their authority. A Ts'enmah who commands a steady supply of jaguar hides and quetzal feathers can dress his warriors for the rites, honor his priests, and demonstrate his power to rival city-states. Thus, maintaining good trading relationships with Shelem's merchant families and river settlements is essential to political survival in Ish'ilankul and K'ankul. The merchant families of Shelem have leveraged this dependence skillfully, maintaining their autonomy and prosperity through careful diplomacy and the judicious cultivation of competing interests among the northern powers.
 
+## History {#history}
+
+The peoples of the river country have lived here since before the rise of the Itsani faith, and the realm has only partly taken them in. Northern Ts'enmah draw their prestige from the realm's jaguar hides and quetzal feathers, and the river towns have never been ruled as the pyramid-cities of the heartland are.
+
 ## Current Situation {#present}
 
 Shelem's councils renegotiate their allegiance each year, and the year is open. Each river town's council of merchant families and priests chooses its speaker when the town renews its trade agreements and gifts with the north, and a family's seat rests on its canoes and its trade. The northern Ts'enmah need Shelem's jaguar hides and quetzal feathers to dress their warriors and honor their priests, so the families set Ish'ilankul against K'ankul at every renewal and keep their prosperity by it. The few towns ruled by a Ts'enmah are bound to the lowland pattern, and the council towns around them are not. The peoples of the interior keep their own leaders and owe the council towns nothing, and shamans and herbalists there hold an authority that rivals the Itsani priests. The Speaking Road reaches only the major river routes, and the priesthood's informational monopoly thins beyond them.

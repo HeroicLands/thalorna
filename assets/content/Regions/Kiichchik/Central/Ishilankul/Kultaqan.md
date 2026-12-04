@@ -53,6 +53,10 @@ Kul'taq'an has its own Ts'enmah, chosen from its royal line by the four P'eshalm
 
 The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-itsaniclndr#round|Living Flame]] falls at the winter solstice of 722. When the fire has been drawn, the Presiding Ch'alish Tq'an of every city come to Kul'taq'an, each carrying a coal of his own city's new fire in a covered jar, and choose the Q'emul Tq'an for the next fifty-two years. The **Keeper of the Conclave** is already sending to every city the cords reach, to learn whose hierarch will come and in what order they will speak. The Steward is raising new hostels on the lower slopes, and the wards are called out by turns to carry stone for them. Envoys of a dozen cities have taken houses near the plaza for the two years ahead, and in the evenings they visit one another.
 
+## History {#history}
+
+The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], where the faith teaches that the creator first breathed the world into being at the dawn of the First Age. Each Living Flame brings the Presiding Ch'alish Tq'an of every city here with a coal of their own city's new fire. The Q'emul Tq'an who sits now was chosen here at the flame of 670 AF for the fifty-two years of the round, and the choice comes again in 722 ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+
 ## See Also {#see-also}
 
 [[place-tzomalchalix|Ts'omal Ch'alish]]

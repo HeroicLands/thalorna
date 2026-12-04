@@ -19,6 +19,10 @@ Below the eastern wall of [[place-tzalamtzltl|Ts'alam Ts'ultel]] the mountain fa
 
 It is a disc two paces across that rises out of the shrine floor. It is not set into the floor. The gray runs on under the flagstones as part of one body, and the disc is the part of it that shows: a shallow dome with no seam and no rim, smooth and even gray, with no vein or figure in it. It is cool to the hand in the warmest month and gives a little under a palm, and comes back.
 
+## History {#history}
+
+Nothing else touches the disc. It has never been marked by the mallet, cracked by frost or moved, and two generations of the families have tried to lift it out to see what lies beneath. It does not come up. The shrine's walls are scratched with the names of those who struck it and the counts of their harvests. The fortress's cords cover four centuries, and every terraced slope within a day's walk of the pass has slid at least once in them. The eastern slope below the shrine never has.
+
 ## The Note
 
 At every planting the eldest of the terrace families climbs to the shrine at dawn and strikes the disc once with a wooden mallet. It gives one flat note with no echo, a sound more felt in the chest than heard, and the families plant that day. The note has always been the same. For the last two plantings it has not: it is duller, shorter and harder to feel, though the disc looks and feels exactly as it always has.

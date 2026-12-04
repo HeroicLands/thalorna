@@ -145,6 +145,10 @@ Three troubles press on the Grass People at once. Last winter the One Fire burne
 
 Meat, fat, robes and hides go from the bands to the villages and on to the other nations; corn, beans, squash, sunflower cakes and the tobacco the village old men grow for every pipe on the plains go back. The bands trade with the Turquoise People for cotton cloth, turquoise and pottery, and through them reach the occasional southern good, a macaw feather or a copper bell, which a war leader wears and then gives away. Over the western mountains the bands trade robes to the Cedar People's summer traders for shell and dried salmon. Southern steel almost never reaches the plains.
 
+## History {#history}
+
+Nobody on the plains is born to an office, and the bands have always risen by having a name. Last winter a war party of the One Fire burned a third of the lodges of the Forks in answer to the Coyote band's raids on its western towns ([[lore-forksburnng|The Burning of the Forks]]). Three years ago, when a southern war party was seen at the edge of the desert, the Turquoise People sent their pipe to the Grass People as to every nation.
+
 ## See Also {#see-also}
 
 [[lore-tenlayaclt|Tenlaya]]

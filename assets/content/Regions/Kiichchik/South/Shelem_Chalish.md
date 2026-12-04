@@ -21,6 +21,10 @@ data:
 
 The night before a party leaves, a death-walker sits with each of its members in a stone cell under the gate, and recites to the living what is recited to the dead: every chamber of [[place-chaltzumaq|Ch'al Ts'umaq]] in the order the soul will meet it, and every deception in the order it will be offered. Past the gate there is no road shrine and no priest to do it later. Shelem Ch'alish, the Holy Bird, is the last fortress-temple on the [[place-kiichchik|Kì'ìch'chik Continent]] and the gate through which every party bound for the wastes of [[place-xelemixbalrgn|Shelem Ish'bal Region]] goes out. About 900 people live in it, and in a good season as many again pass through, each of them waiting, paying and praying.
 
+## History {#history}
+
+The gate's k'otsel is the oldest record the fortress keeps. Every party that leaves has its knot, and every member who comes back through the south gate has a second knot beside it. In the southern cities a lord who bears a tq'anil stands ahead of others at every rite, and a returner is commonly raised to high office or kept at the edge of things, and seldom anywhere between. The Ninth Post stood on the shelf before the fortress.
+
 ## The Gate
 
 Shelem Ch'alish stands on a shelf of high ground at the southern edge of the [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]], with the mineral flats of the threshold behind it and the waste in front. Its walls close a single long court. At the north end is the gate a party comes in by, at the south end the gate it goes out by, and between them the pyramid-temple, the wells, the storehouses and the cells where travelers sleep. Watchtowers stand on the south wall, and from them the southern sky shows its colors: a sickly yellow by day, a bruised purple when a storm stands on the horizon, and on some nights a light that comes from no moon.

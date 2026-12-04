@@ -17,6 +17,10 @@ data:
 
 The Playing House, Ts'ulam Ch'alish, is a ballcourt in [[place-thethirst|the Thirst]], larger than the great court of any city in [[place-kiichchik|Kì'ìch'chik Continent]]. Two long walls of red stone face each other across a sunken alley of packed earth, each wall sloping to a high bench, with a stone ring set high in the middle of each. The court stands alone on a gravel plain with nothing built near it, and no sand lies in the alley, though the wind blows across it every afternoon. Nobody sweeps it.
 
+## History {#history}
+
+The court is larger than the great court of any city in Kì'ìch'chik Continent, and it is swept clean though nobody keeps it. The game played in it is the game of the cities' own courts, with a heavy ball of black rubber kept off the ground with the hips. Nobody names who raised it. A challenger states his stake aloud before the first throw.
+
 ## The Players
 
 At dusk the players come out onto the court. The returners' accounts describe them alike: tall, a head taller than a tall man, in the padded belts and hip-guards of the game, their faces painted or masked so that no one has seen them plainly. They do not speak a word of any tongue. They wait at the far end of the alley until someone steps down onto the earth at the near end, and then they play.

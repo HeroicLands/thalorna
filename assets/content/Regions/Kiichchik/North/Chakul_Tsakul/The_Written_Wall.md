@@ -17,6 +17,10 @@ data:
 
 The Written Wall, Sh'ulak P'ilam, is the southern cliff of a lone mesa in the western badlands of [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]. From a day away it looks like any red cliff with a pale band across it. Closer, the band is writing: the whole face of the cliff, a quarter of a mile long and taller than a temple, is cut with signs in straight rows from the scree at its foot to the rim. A stair cut into the rock climbs the cliff at its eastern end, and on the mesa top stands a roofless hall of fallen slabs.
 
+## History {#history}
+
+The whole face of the cliff, a quarter of a mile long, is cut with signs in straight rows from the scree to the rim, each in its own square hollow a hand deep, with a deeper groove between every few dozen. A stair cut into the rock climbs the eastern end, and a roofless hall of fallen slabs stands on the mesa top. No scribe can read the signs, and the scribes and priests of the south pay well for careful copies of them.
+
 ## The Signs
 
 Each sign sits in its own square hollow cut a hand deep into the rock, and the hollows stand in rows as even as a scribe's ruled lines, with a deeper groove between every few dozen. The signs are made of short straight cuts and small round drillings, some no more than a few strokes, some crowded, and many of them come again and again along a row. No sign is a picture. The scribes of the south who have copied them say they are not glyphs of any kind they know, and that they cannot tell where a word begins or which way a row is read.

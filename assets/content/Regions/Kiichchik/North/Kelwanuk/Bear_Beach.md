@@ -48,6 +48,10 @@ Tsamalkalu knows what Yaldukita has not admitted. There are more beads on the Sh
 
 The houses stand in a double row on the sandspit, the only village on the coast that needs two rows, with the Bear House's great house at the end, its crest pole topped by a bear holding a copper. Behind the spit lie marshes and a lagoon full of wildfowl, and the river beyond is a mile wide. The village has no headland refuge; it has the river, and in danger its people take to the canoes and go upstream.
 
+## History {#history}
+
+Twenty years ago Bear Beach was a minor village of a minor house. [Yaldukita]{.name data-type="being/npc"}, Gives Wealth, is the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House has answered, and his Keeper of the Count, Tsamalkalu, has kept the Bear House's count for thirty years. The house receives the Northern Strand of beads each spring for the whole coast.
+
 ## See Also {#see-also}
 
 [[place-yumisrgn|Outer Beaches]]

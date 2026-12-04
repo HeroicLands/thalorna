@@ -41,6 +41,10 @@ Ne' Ish has found that the day-tables [[affiliation-ishilanshulum|the Star House
 
 A Ts'enmah rules Ne' Ch'akalkul by descent and names his heir in a public rite while the heir is still a child. Kulmah hold the lesser seats in the jungle around the city, and the court reckoner and the keeper of the stones are both kin of the royal house. Like every city of K'ankul, Ne' Ch'akalkul competes with its neighbors in discoveries rather than in war, and its Ts'enmah measures his reign by the calculations he has announced.
 
+## History {#history}
+
+The court reckoners have watched [K'inish'ilan]{.name data-type="place/celestial"} from the city's westernmost pyramid for so long that their count of its cycle is the most exact on the continent, wrong by less than two days in a hundred years. The present court reckoner, Ne' Ish Q'emul, has spent thirty years on the westernmost steps. The pools of the sacred field pass by inheritance in the priestly families that keep them.
+
 ## See Also {#see-also}
 
 [[place-smoothstep|The Smooth Step]]

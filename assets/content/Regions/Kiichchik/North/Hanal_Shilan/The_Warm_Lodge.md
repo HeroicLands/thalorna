@@ -20,6 +20,10 @@ Below the bluff of [[place-hanalxilan2|Ha'nal Shi'lan]], where the two rivers me
 
 Its south side stands open in a smooth oval, taller than a man, whose edge runs into the wall with no post, no lintel and no sill. Every child on the two rivers can describe that oval. There is no door to it and nothing to close: no leaf, no hinge, no bar. Nobody living has seen the oval other than open, and nobody on either river knows whether it can close.
 
+## History {#history}
+
+The Warm Lodge is a low gray dome on the riverbank, smooth and even like river-stone with every vein taken out of it. No flood has moved it. The Market Council holds its winter sittings inside, when the river is frozen and the town's quarrels have had a season to grow. Two old women who have slept nearest the wall for a decade have measured the oval against a notched stick, and it is a hand's breadth narrower than it was three winters ago.
+
 ## What It Is Like
 
 Outside, the Warm Lodge is a smooth, even gray, like river-stone with every vein and grain taken out of it, and it gives a little under a palm, like soft-tanned hide, and comes back. No flood has moved it, no ice has scarred it, and the town's children have never managed to scratch their names on it, though the bank around it is crowded with names cut into every boulder.

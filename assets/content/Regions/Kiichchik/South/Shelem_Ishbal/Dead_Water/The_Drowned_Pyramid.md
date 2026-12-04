@@ -17,6 +17,10 @@ data:
 
 The Drowned Pyramid, Ch'al Ne', stands in the reed beds of [[place-deadwater|the Dead Water]], weeks into [[place-xelemixbalrgn|Shelem Ish'bal Region]], where three slow channels meet in a broad pool. It is round, not square: a stack of stone rings, each narrower than the one below, like a great stepped cone. Four rings show above the water, and the brown water hides how many more go down. On the topmost ring stands a round temple of stone with a pointed roof of stone slabs, and it is the only dry roof for days in any direction.
 
+## History {#history}
+
+Each ring is a step as tall as a man, built of blocks bigger than any raft in the Dead Water could carry, and the face of every ring is carved with faces. The lower rings stand under the brown water and the top ring is dry. Nobody names who raised it. The temple on the top is a single round room whose floor is a disc of polished dark stone.
+
 ## The Rings
 
 Each ring is a step as tall as a man, built of blocks bigger than any raft in the Dead Water could carry. The face of every ring is carved with faces, one beside the next all the way round, wide-mouthed and staring, with their eyes cut deep. When the water clears on a still day, the faces of the drowned rings show beneath it, row below row, green with slime, until the brown takes them. A narrow stair climbs the rings on the side that faces the meeting of the channels, and runs down into the water as well as up.

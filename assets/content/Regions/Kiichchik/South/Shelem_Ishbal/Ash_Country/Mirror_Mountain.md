@@ -17,6 +17,10 @@ data:
 
 Mirror Mountain, Ha'kin Ts'ultel, is a low hill in [[place-ashcountry|the Ash Country]] covered in standing slabs of obsidian and mica, each taller than a pyramid's tier and polished on both faces like a mirror. They stand close together in no order, leaning a little, so that the ways between them twist and close, and from a distance the hill flashes in the sun like water. It lies a week south of [[place-ashstair|the Ash Stair]], and for a warrior of the southern cities it is the third and greatest of the oaths most men will swear.
 
+## History {#history}
+
+Nobody names who set up the slabs. The returners' accounts at the gate speak of voices on the hill that answer to the names of men who went in seasons ago, and the black glass a returner wears at the throat marks a warrior who has seen his death.
+
 ## Walking the Mirrors
 
 A traveler who walks in among the slabs sees himself in every face, and then, the returners say, sees himself dying. In one slab he drowns, in the next he burns, in the next he falls to a blade in the hand of a man he has not yet met, and every slab shows another death, in another place, at another age. The returners say they are all true: every death a man might die is there, and he walks among them until he chooses one.

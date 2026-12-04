@@ -43,6 +43,10 @@ The wool from the temple herds is spun and woven in the weavers' courts, and the
 
 The lake's southern shore is closed. Its reeds have died back over a long reach, the water there tastes bitter, and the priests have forbidden pilgrims to bathe on it or to take water from it. Boats do not land there. The water priestesses send a boat to the edge of the bitter reach at each turning of the moon's count, and the priestess in its bow tastes the water and reports to the Ch'alish Tq'an. What she reports is not told to the pilgrims.
 
+## History {#history}
+
+The great pyramid was set on the shore to catch the first light of the sun as it comes off the lake. In the realm of K'ushi Ish'bal the priesthood's word prevails over the Ts'enmah's wherever the two differ, and at Ishkul Ch'alish there is nothing else. The temples of the plateau take the largest share of its herds and harvests, and most of that share comes here. The lake's southern shore is closed: its reeds have died back over a long reach and the water tastes bitter.
+
 ## Politics {#present}
 
 The Ch'alish Tq'an of the lake temples rules the city and names its two half-lords from among the temple's servants, and has them put out of office when he chooses. The priesthood's word prevails over the Ts'enmah's wherever they differ. The southern shore is closed: the reeds have died back, the water tastes bitter, and pilgrims are forbidden to bathe or take water there. A boat goes to the edge of the bitter reach at each turning of the moon's count, and the priestess in its bow reports to the Ch'alish Tq'an. What she says is not told to the pilgrims.

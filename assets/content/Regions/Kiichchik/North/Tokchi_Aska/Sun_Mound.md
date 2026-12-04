@@ -45,6 +45,10 @@ Two Shell Chiefs have already sent canoes down the gulf coast, farther than any 
 
 :::
 
+## History {#history}
+
+The Great Sun Tamoska the Gatherer founded the town five Great Suns ago on a site no earlier Sun had used, and the great mound was raised in his lifetime by the towns that had just taken his coal. The mound is never finished: the work crews of the clans carry earth up its ramp every morning of the dry season to raise the summit.
+
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]
