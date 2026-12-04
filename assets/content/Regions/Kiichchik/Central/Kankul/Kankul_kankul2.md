@@ -52,6 +52,10 @@ K'ankul trades in knowledge. Its scribes and mathematicians are paid extraordina
 The Ts'enmah knows that the court of Ish'ilankul wants K'ankul's partnership reduced to plain tribute before the conclave of 722. He has asked the First of the Star House, privately, to let it be known that the tables for the new round may be late if K'ankul is pressed, and the First has refused, because the house's honesty is its whole value. The Master of the Cords, who knots the tables and hands them to the runners, is the Ts'enmah's sister's son. He has said nothing to the First, and he has told his uncle that a cord can be knotted slowly.
 :::
 
+## Politics {#present}
+
+[[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], a former court reckoner, is the Ts'enmah. The Star House is not his, and he feeds its reckoners, guards its tower and takes the credit for its tables. The city's rivals in the reckoning are [[place-nechakalkul|Ne' Ch'akalkul]] and its neighbors, and the contest is one of discoveries and buildings rather than armies. K'ankul stands in the Ish'ilankul court's sights as a partner of the faith that some there would reduce to plain tribute.
+
 ## See Also {#see-also}
 
 [[affiliation-kankul|K'ankul]]

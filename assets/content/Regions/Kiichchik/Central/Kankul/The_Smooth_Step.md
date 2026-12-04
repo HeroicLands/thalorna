@@ -30,6 +30,10 @@ The stone of the city is laid to the Step's shape because there was no choice. T
 
 The court reckoners hold that the Smooth Step is the star's own threshold, laid down for K'inish'ilan to be watched from, and that a sight taken on it cannot err. No reckoner of the city takes the star's dawn sight from anywhere else, and none would let a stranger take one there. The city's other priests honor the Step as part of the pyramid and leave it to the reckoners.
 
+## What Is There Now {#present}
+
+The court reckoners of the city take the dawn sight of the star on the crown of the Step and from nowhere else, and none lets a stranger take one there. The Step is gray, seamless and cool at noon, and it gives a little under a palm and comes back. [[affiliation-ishilanshulum|The Star House]]'s Warden of the Sighting Stones has sent a sighter to check it, and no peg will go into it. The court reckoner will not let the sighter stand on it.
+
 ## Hooks {#hooks}
 
 - **The Warden's peg.** [[affiliation-ishilanshulum|The Star House]]'s Warden of the Sighting Stones checks every observing platform of the realm true at each solstice, by setting a bronze peg and sighting along it. He has sent a sighter to check the Smooth Step. No peg will go into it, the court reckoner will not let the sighter stand on it, and the Warden wants a party to carry his complaint to the Ts'enmah and come back with permission.

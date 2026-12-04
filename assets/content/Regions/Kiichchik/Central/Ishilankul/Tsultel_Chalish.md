@@ -47,6 +47,10 @@ At the foot of the stair, in the court, stands the hearth of the precinct. After
 The Ts'ultel Ch'alish is a casing. The builder-priests' register counts four older pyramids inside it, each built over the one before, and the innermost is a shrine of three small tiers raised directly over the mouth of the vent, with the shaft for the breath running up through all five. A passage from the third tier of the outer casing, closed by a slab cut with the builder's glyph, leads to the stair of the second pyramid, and from there a crawlway reaches the innermost shrine's summit. The builders open the slab once in every round, on the day after the Living Flame, to inspect the shaft, and they let no one else through it.
 :::
 
+## Current Situation {#present}
+
+The breath rises from the summit as a thin white column, and the priests read it as they read the sky: a straight column favors the rite held under it, and a plume bending south is a bad sign, so the Presiding Ch'alish Tq'an of Kul'taq'an postpones any rite he can. Only the Q'emul Tq'an, the Ch'alish Tq'an of the great temples and the most senior Ch'alishbal climb the stair. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] replaster one tier each dry season. After each Living Flame the Presiding Ch'alish Tq'an chosen as Q'emul Tq'an lays his city's new coal on the hearth at the foot of the stair, and the others lay theirs on top.
+
 ## See Also {#see-also}
 
 [[place-tzomalchalix|Ts'omal Ch'alish]]

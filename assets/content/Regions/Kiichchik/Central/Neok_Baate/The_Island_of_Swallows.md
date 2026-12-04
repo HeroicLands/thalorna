@@ -45,6 +45,10 @@ The island's quarrel is with Ts'okilkul. The two ports compete for every K'ankul
 The war canoes carry more than escorts. Sealed gourds come out to the island from the Ts'enmah of Ne'ok Ba'ate by his own messengers, and the Ish'kanmah's canoes carry them on, unopened, to his envoys and his allies along the coast, outside the Speaking Road. She reads none of them, and she knows what they are. In return the Ts'enmah has promised to ask nothing of her canoes in the new round that she does not offer. The priestesses of the spring have noticed that the war canoes go out to sea on nights when there is nothing to escort.
 :::
 
+## The Present {#present}
+
+[[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] rules the island as Ish'kanmah, and the war canoes answer to her alone. The island's quarrel is with Ts'okilkul: two of its merchant canoes have broken on the reef off that port in the past two years, and its canoe-masters say the reef has moved. Women still come from the heartland to bathe in the spring, and the water priestesses keep it.
+
 ## See Also {#see-also}
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]

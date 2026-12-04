@@ -41,6 +41,10 @@ The great festivals of the calendar fill Kul'taq'an to the horizon, and the Livi
 The estates of the Sacred Foundation cannot feed the pilgrims of 722. The Steward has known it since he counted the hostels he needs. He has bought the maize he lacks from the trading houses of [[place-tsamash|Tsa'mash]], on credit, to be paid from the offerings the pilgrims bring, and the knotted cords that record the debt are held by [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], eldest of the merchant guild's elders there. If the pilgrims bring less than he expects, the holiest precinct on the continent owes its maize to a merchant of Tsa'mash. The Q'emul Tq'an has not been told.
 :::
 
+## What Is There Now {#present}
+
+The precinct is the seat of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], and the Q'emul Tq'an lives within its walls. The Steward of the Sacred Foundation keeps the estates, the hostels and the storehouses, owes nothing to the city's Ts'enmah, and feeds every pilgrim for three days. The Living Flame falls at the winter solstice of 722, and the Steward is raising new hostels on the lower slopes for the hundreds of thousands of pilgrims expected. Only the Q'emul Tq'an, the Ch'alish Tq'an of the great temples and the most senior Ch'alishbal climb the Sacred Mountain.
+
 ## See Also {#see-also}
 
 [[place-kultaqan|Kul'taq'an]]

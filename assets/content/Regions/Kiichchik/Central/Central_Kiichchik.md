@@ -24,7 +24,7 @@ No one sovereign rules the four. Each is a group of competing city-states under 
 
 The land changes with the realm. Ish'ilankul is volcanic highland with terraced valleys; K'ankul is limestone lowland of sacred pools, jungle and coral coast; Ne'ok Ba'ate is a narrow volcanic isthmus with two very different coasts; Shelem is river-bound jungle, cloud forest and flat-topped mountains that rise above the canopy. What moves between them is trade: cacao, jade, cotton, tropical hardwoods and exotic feathers, obsidian for the temples' blades and mirrors, and iron and steel from the southern forges, carried on the white roads and by coastal canoe.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The four realms quarrel over who stands first among them, and the quarrel comes to a head once in every round of fifty-two years. When the round turns, the Presiding Ch'alish Tq'an of every city carries a coal of his city's new fire to [[place-kultaqan|Kul'taq'an]], and together they choose the Q'emul Tq'an, the head of [[affiliation-itsanihierarchy|The Itsani Hierarchy]]. The high priests of Ish'ilankul's cities have been chosen at every conclave, and Ish'ilankul's Sun Lords treat the Q'emul Tq'an as their own. The other three realms answer with what the plateau cannot do without. K'ankul computes the day-tables that every city works by, Ne'ok Ba'ate holds the one road south, and Shelem holds the feathers that every Sun Lord needs to dress his warriors for the rites. The round is near its turning, and each realm is spending what it holds to change the choice or to keep it.
 

@@ -69,6 +69,10 @@ The register is wrong. The guardian never failed. With the Storm's Eye lying in 
 
 By the eastern trail from the highland valleys toward the coast, which climbs the volcano's shoulder above the river gorge. The trail passes below the temple and does not go to it; the red of the stair through the trees is the only sign. From the river a processional stair climbs to the platform from a sheltered landing, overgrown and still sound.
 
+## Current Situation {#present}
+
+The temple is shut and forgotten. The eastern trail passes below it, and the red of the stair through the trees is the only sign of it. The Warden of the Ruins at [[place-netsumul|Ne' Ts'umul]] keeps its register, which records the guardian as failed. The serpent-keepers of Ne' Ts'umul know that the temple holds duplicate codices and the Storm's Eye, and that the seal-stone has not been presented for inspection since the temple was shut. The hunters of the valley do not walk on old paving anywhere on the slope.
+
 ## See Also {#see-also}
 
 [[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]
