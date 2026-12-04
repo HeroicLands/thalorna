@@ -17,6 +17,10 @@ data:
 
 The Walking Groves, Shik'tel Shilan (the groves that walk), are the kindest places in [[place-thethirst|the Thirst]]. Each is a ring of broad, hollow-trunked trees around a spring of clear water, with grass under them and shade enough for a whole party, and a traveler comes on one in the middle of the gravel with nothing to warn him of it. No grove is where the last party found it. The returners' cords give the place of every spring in the Thirst, and every account says the same of the groves: they are somewhere else.
 
+## History {#history}
+
+The groves are the kindest places in the Thirst, and they are not where they were. Each is a ring of broad hollow-trunked trees around a clear spring, kept by small keepers who greet those who greet them. The keepers' directions are the only ones in the waste that hold.
+
 ## The Keepers
 
 Every grove has its keepers. They are small, the height of a child, made of something like bark and something like moss, and they live in the hollow trunks and come out to look at whoever arrives. They speak in a voice like dry leaves, in the priests' tongue and sometimes in others. The returners' advice is plain: greet the keepers before drinking, leave something at the foot of the largest tree, and do not cut the wood.

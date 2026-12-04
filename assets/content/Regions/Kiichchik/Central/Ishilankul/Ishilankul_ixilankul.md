@@ -134,6 +134,10 @@ The [[affiliation-itzanpnthn|Itsani priesthood]] maintains strict hierarchical c
 
 Ish'ilankul is also the hub of the [[affiliation-chumishlan|Ch'um Ish'lan]], the great relay network of Ch'umbal runners that binds Kì'ìch'chik civilization together. The Ch'um Ish'lan is administered entirely by the Itsani priesthood—not by any Ts'enmah or temporal authority. The Ch'umbal are ordained as minor religious functionaries, sworn to the service of [[lore-tzenultqandty|Ts'en'ul Tq'an]], god of order, and no secular lord may command, delay, or interfere with a runner on the Speaking Road. [[place-kultaqan|Kul'taq'an]] houses the central dispatch, where k'otsel (knotted cord records) are decoded, copied, and redistributed by priestly scribes, and where the most sensitive intelligence from distant provinces is received and interpreted by the Ch'alish Tq'an's inner circle. No Ts'enmah—not even the most powerful Sun Lord in Ish'ilankul—receives intelligence from the Speaking Road except through the priesthood's hands. The density of Ch'um Ish'lan way-stations within Ish'ilankul is unmatched anywhere in the realm—a message can cross the entire plateau region in a single day, giving the Ch'alish Tq'an awareness of events almost as they unfold. This monopoly on long-distance communication is perhaps the priesthood's most potent instrument of power, for no rebellion can be coordinated and no alliance formed without the knowledge of the priests who read the knotted cords.
 
+## History {#history}
+
+The hierarchy that gives Ish'ilankul its standing sits at the Sacred Foundation, and its head is chosen again at every Living Flame by the Presiding Ch'alish Tq'an of the cities. The last choice was made at the flame of 670 AF, and the next falls at the winter solstice of 722 ([[lore-lvngflmrnds|The Rounds of the Living Flame]]). No dynasty of the plateau has ever united the continent under temporal rule, and the city-states of the realm have always contended for the favor of the great temples instead.
+
 ## See Also {#see-also}
 
 [[affiliation-kankul|K'ankul]]

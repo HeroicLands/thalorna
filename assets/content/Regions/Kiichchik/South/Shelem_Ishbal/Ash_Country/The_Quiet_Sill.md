@@ -19,6 +19,10 @@ Four days below [[place-ashstair|the Ash Stair]], past [[place-boilingground|the
 
 The gray is one body without a seam or a crack, swelling and hollowing in long, true, shallow runs, like a riverbed with the water gone from it. It is the only clean thing in the Ash Country. Ash will not lie on it. It falls on the Sill as it falls everywhere, and by the next breath of wind it has slid off the edges, so that the gray is bare when the drifts on either side are deeper than a man.
 
+## History {#history}
+
+Nobody names who laid the Sill. The returners' accounts tell every party to find it, and every party that can find it walks on it, because it is the only sure footing in the ash. The death-walkers of Ts'uqil Ish'bal add a warning about it to their recitation the night before a party leaves the gate.
+
 ## Walking It
 
 The returners' accounts tell every party to find the Sill, and every party that can find it walks on it. It is the only sure footing in the ash: no crust over a boiling pool, no sinkhole, no drift to bury a sleeper. It is faintly warm through a boot. A party that sheltered on it through an ash-storm came through unburied, standing in a mile-long trench of clean gray between two walls of drift.

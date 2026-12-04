@@ -119,6 +119,10 @@ The Ice-Edge People deal with outsiders as little as they can.
 
 The Ice-Edge People fight with sinew-backed bows, spears and knives of stone and copper, and in the old wars they wore armor (_salaq_) of bone and ivory plates. They have fought no war between peoples in living memory. Feuds between families still end in killings, and a killing still ends in a name or in blood. Their danger to the compact is not war. It is the East People, who outhunt every people they meet with skin boats, dogs and the toggling harpoon, and whose advance pushes Those Who Give Way into the hunting country at the edge of the [[affiliation-osetakona|Maple People]].
 
+## History {#history}
+
+The villages remember the hungry winter eighteen years ago when the fish failed at Weir Place, where the oldest woman has given the drink of water to every seal brought in for fifty years. The Ice-Edge People fought the old wars in armor of bone and ivory plates, and Trading Shore alone still keeps it in use. Every few years the war canoes of the Cedar People come north for slaves, and the village keeps its watch.
+
 ## See Also {#see-also}
 
 [[lore-tikupilaritclt|Tikupilarit]]

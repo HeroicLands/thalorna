@@ -132,6 +132,10 @@ The sacred lake belongs to the priesthood alone. Small ceremonial boats and pilg
 
 The passes and highland routes between the plateau's towns are disputed among their lords from time to time, and the priesthood's ruling usually settles the matter. The garrison towns are held by lords of the Sun's kin, named by the Ts'enmah, and settled by whole kin groups sent up from the valleys of the north, who keep their own dress and their own shrines on the plateau.
 
+## History {#history}
+
+The realm is the southern frontier of Kì'ìch'chik civilization, a cold plateau between the valleys of Ish'bal Tsa'ku and the poisoned threshold of Q'aptel Tsa'kul. The priesthood claims large portions of its herds and grain as tribute or tithe, and the sacred lake belongs to the priesthood alone. Messages from Ish'ilankul that reach K'ankul in two days take five or six to reach its outposts.
+
 ## See Also {#see-also}
 
 [[place-kuxiixbalrgn|K'ushi Ish'bal Region]]

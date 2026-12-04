@@ -45,6 +45,10 @@ The next [[lore-itsaniclndr#round|Living Flame]] falls in two winters, and every
 The ward has taken more orders than the black glass of the lower quarry face can fill. Its masters are finishing some of the mirrors from the gray glass of the upper face, which looks the same when rough and takes a lesser polish. A mirror of gray glass throws a weaker spot of sunlight, and it takes much longer to light tinder at dawn than a black one. A Master of the Living Flame who tests his mirror against the noon sun before he accepts it can see the difference. The grinders know which cities' mirrors are gray, and are delivering those to the farthest cities first.
 :::
 
+## History {#history}
+
+The ridge above the city has been quarried for generations, and its face is cut back in steps where the quarrymen followed the glass into the hill. The taking field below, where the captive-warriors of the plateau are made, is the other half of the city's trade. The flame of 722 is already filling the mirror-grinders' yards with the largest orders the ward has had ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+
 ## See Also {#see-also}
 
 [[affiliation-tsumulob|The Blood-Workers]]

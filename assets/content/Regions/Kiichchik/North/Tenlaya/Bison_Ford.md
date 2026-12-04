@@ -46,6 +46,10 @@ Downstream at [[place-henushewan|Henu Shewan]], the Forks, the lodge owners have
 
 The village trades on to the east and the southwest: robes and hides to the Maple People and the One Fire, and to the Turquoise People for cotton cloth, pottery and turquoise. Now and then a southern good comes up the trails from the Turquoise People, a macaw feather or a copper bell, and a war leader who gets one wears it until he gives it away.
 
+## History {#history}
+
+The bundle lodge at the center of the village keeps the oldest bundle on the river, and its keeper, Kohanipo, has kept the bundle and the Corn Pipe for thirty winters. The lodges belong to the women who raised them. Each autumn the hunting bands come in off the grass to wait for the Corn Pipe and trade meat and robes for corn, and the bargaining is the same every year.
+
 ## See Also {#see-also}
 
 [[affiliation-tenlaya|Tenlaya]]

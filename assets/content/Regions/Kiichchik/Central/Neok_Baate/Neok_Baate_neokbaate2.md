@@ -40,6 +40,10 @@ Messages from Ish'ilankul reach the city in two to three days by the [[affiliati
 Ishkul Ne'ok sends his most private letters by canoe. A painted fold of bark paper, sealed in a gourd, goes down the eastern road to the coast with one of his own household and out by sea to [[place-tzililnetzik|the Island of Swallows]] (Ts'ilil Ne'ts'ik), where the war canoes of the island carry it on to his envoys and his allies. A letter by canoe takes four times as long as a cord on the Road, and no priest of the dispatch ever reads it. His letters this season go to the Ts'enmah of Q'o Kul'qat and of Ne' Ts'umul. They propose that the cities of the isthmus agree among themselves, before the conclave of 722, on what they will send to Ish'ilankul in the new round, and that each send it on its own day by its own envoy, as Q'o Kul'qat sends its jade.
 :::
 
+## History {#history}
+
+The city grew where the one road over the volcanic spine crosses its saddle, and every load that crosses the isthmus by land is set down in its great plaza at least once. The Ts'enmah's line passes from father or brother, and the heir is named in a public rite while still a child. The cities of the isthmus are already weighing what each will send to Ish'ilankul in the round that opens at the flame of 722 ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+
 ## See Also {#see-also}
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]

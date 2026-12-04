@@ -17,6 +17,10 @@ data:
 
 The Ash Stair, Pu'talal K'aipuk (the stair of ash), is the first day in [[place-xelemixbalrgn|Shelem Ish'bal Region]]. Below the place where the guides of [[place-xelemchalix|Shelem Ch'alish]] turn back, the high ground of the threshold breaks off in a long slope of gray ash terraces, each a few spans deep and a few hundred paces wide, falling a full day's walk to the floor of [[place-ashcountry|the Ash Country]]. From the top a party sees the whole of its first week laid out below it: the plain, the cones, the steam of [[place-boilingground|the Boiling Ground]], and the mountains standing pale to the west.
 
+## History {#history}
+
+The Stair has been the first day of the waste for every party the gate has knotted. The dead who stand in the ash on its lower terraces are travelers who stopped to wait out a storm and were buried standing, and nobody digs them out. The wind uncovers new ones every season and buries others.
+
 ## The Descent
 
 The terraces are soft. Each one gives a little under the foot and slides a little toward the next, and a party that tries to hurry starts a slide that carries the ash, and the party, down three or four terraces at once. The returners' advice is to go down slowly, in a single line, with each traveler stepping into the prints of the one ahead. A party that leaves the gate at first light reaches the foot of the Stair at dusk, if the wind holds.

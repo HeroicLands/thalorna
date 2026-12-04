@@ -21,6 +21,10 @@ data:
 
 A llama-train coming up to the pass halts at a stone gate in the mist, and nothing goes through it until every bale has been opened, named and knotted on a cord. Ts'alam Ts'ultel, Spring Mountain, is the fortress of the highest pass through the mountain range that runs the length of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]: about 1,100 people in a city cut into the living rock, commanding the road between the western valleys and the eastern ones. Every load that crosses the mountains passes it, and every load pays.
 
+## History {#history}
+
+The spring that names the place rises inside the mountain and fills the cisterns, and the fortress can hold out for years on what it keeps underground. It is cut into living rock above the clouds. The valleys serve their turn on its walls, and every load that crosses the mountains is declared, counted and tolled at its gate. The fortress holds the realm's two halves, each with its own lord.
+
 ## The Fortress
 
 The upper city sits on the saddle of the pass and is seen for a day's march in clear weather, which is rare: the pass is cool and wet, and cloud stands in it most mornings. The upper city is the smaller part. Behind it the fortress runs back into the mountain in galleries and chambers cut from the rock, level below level, where the storehouses, the armories and the great cisterns lie. The spring that names the place rises inside the mountain and fills the cisterns, and the fortress can hold out for years on what it keeps underground.

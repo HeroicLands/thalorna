@@ -17,6 +17,10 @@ data:
 
 The Sleeping Pyramid, Kul'qat Ishan, lies in the sand seas of northern [[place-chakultzklrgn|Ch'akul Tsa'kul Region]], under a dune. Most years nothing of it shows but a small square shrine of white stone sitting on a dune crest, with a doorway on each side, like a hut someone built on the sand. In some years the dune moves off it, and a pyramid of five smooth tiers stands in a hollow of the sand, plastered white and banded with red, with the shrine on its top. No two years show the same part of it.
 
+## History {#history}
+
+The pyramid is five smooth tiers of steep plastered sides, painted white and banded with red, with a stair on its north face and a small square shrine on top. The dunes bury it and uncover it, and no two years show the same part of it. A winter of hard west winds strips it to its third tier or lower, and the first spring storm from the east begins to bury it again. Painted jars stand along the walls of its cleared rooms, some of them full of dust that was once grain. Nobody names the people who built it.
+
 ## The Pyramid
 
 When the sand is off it, the pyramid is a broad, low building, wider than it is tall, with steep plastered sides and a stair on its north face. Each tier has a row of doorways along its foot, square and low, opening into rooms. The plaster is whole wherever the sand has kept it and gone wherever the wind has reached it, and where it is whole it is painted: bands of red and black, and between them processions of figures in long cloaks walking toward the stair, carrying bowls, birds and bundles. The sand has polished the faces of the figures away.

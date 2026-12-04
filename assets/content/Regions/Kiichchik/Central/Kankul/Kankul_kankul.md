@@ -134,6 +134,10 @@ The pool-centered spirituality of K'ankul has produced a distinct tradition with
 
 K'ankul keeps an understanding with the [[lore-flksenali|Senali Folk]] of [[place-lirnasto|Lirnasto]], the conclave in the high jungle of the platform's interior: the realm's people stay out of that jungle and do not disturb those who live there. Every Ts'enmah holds to it, and the Ha'nalmah of the towns along the forest's edge turn back hunters, rubber-tappers and gatherers where the old trees begin. The realm's books do not say when or how the understanding was made, and the Senali take no other part in the realm's affairs.
 
+## History {#history}
+
+The understanding with the Senali Folk of Lirnasto is the one act of that people that the realm's books record, and the books do not say when or how it was made. The Senali kept the high jungle before any realm of the platform was founded, and every Ts'enmah since has held to the understanding. The astronomer-priests of the realm carve their tables in stone and carry the count of the Fifth Age forward for the others ([[lore-fifthagecnt|The Count of the Ages]]).
+
 ## See Also {#see-also}
 
 [[affiliation-nclvlrnst|Enclave of Lirnasto]]

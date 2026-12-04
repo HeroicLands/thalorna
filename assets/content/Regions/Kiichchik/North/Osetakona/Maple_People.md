@@ -178,6 +178,10 @@ The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to
 
 The Grove's lake country is where the north's copper comes from. It lies in the ground pure on the shores of the [Copper Lake]{.name data-type="place/feature"}, and the Copper People's smiths hammer it cold into blades, awls and sheets that the other nations want. Canoes carry it with furs, maple sugar and dried fish along the waterways to Ha'nal Shi'lan and beyond. Southern goods reach the Grove last and fewest, by way of the Turquoise People and the One Fire.
 
+## History {#history}
+
+The Grove holds eight nations, and a ninth, the Island People, was broken and taken in seven generations ago. The rememberers open every great council by reciting the Founding and the agreements since, holding up the memory belts as they reach each one. Every ten to twenty years the soil and firewood near a village give out, and the village moves, lays its dead together at the Feast of Bones and builds again. The Grove has seen the men from the water twice in twenty-one years ([[lore-mplshrstrngrs|The Strangers on the Maple Coast]]).
+
 ## See Also {#see-also}
 
 [[lore-osetakonaclt|Osetakona]]

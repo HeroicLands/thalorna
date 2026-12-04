@@ -200,6 +200,10 @@ The One Fire has no money. Wealth is maize in a granary, copper on a Sun, shell 
 
 The heartland's craftsmen work copper brought from the Maple People's lake country, in trade through Ha'nal Shi'lan and in plunder, into plates, gorgets and blades. Their shell comes up the river from the coast. Southern goods reach the One Fire across the desert through the [[affiliation-teyumi|Turquoise People]], a little cacao and a few macaw feathers and copper bells at a high price, and its Suns prize them above anything made at home and resent the price. Some coastal captains claim to have traded with people far down the gulf coast who had southern goods, and the Great Sun's court would like to know whether the voyage can be made both ways.
 
+## History {#history}
+
+The One Fire has gathered into a kingdom and scattered again more than once. At the end of the Second Gathering the Great Sun Lapali was buried with a hundred and eight, among them fifty-three young women sent up the river as tribute from the coast. The shell towns stopped paying, the eastern towns lit their fires from a rival, and within a generation the Second Gathering had scattered. The nation argues over the funerals and has always argued.
+
 ## See Also {#see-also}
 
 [[lore-tokchiliclt|Tokchili]]

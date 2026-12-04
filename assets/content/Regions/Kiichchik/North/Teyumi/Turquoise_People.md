@@ -148,6 +148,10 @@ Drought is the Turquoise People's great fear. A town's fields, its canals and th
 
 The dry years are already pressing the towns against one another. Hungry families from the Cave Mesas are walking south to be fed at the Door House, the canal towns are quarreling over water turns, and a southern trader has wintered at the Canal House without ever going on to Kwatuhosa, and the Keeper of the South Road has sent a runner to ask why.
 
+## History {#history}
+
+The towns lived on the mesa tops beside their fields a generation ago, and now most live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation. The dry years are already pressing the towns against one another.
+
 ## See Also {#see-also}
 
 [[lore-teyumiclt|Teyumi]]

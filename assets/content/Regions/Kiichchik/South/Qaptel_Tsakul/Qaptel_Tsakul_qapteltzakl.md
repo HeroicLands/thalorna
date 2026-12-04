@@ -86,6 +86,10 @@ The few passes through the region are held in the priesthood's name, but there i
 
 Passage is the realm's trade. The Q'aptelmah sets a fee for every party that passes south, the cord-keepers knot each party and its fee into the _k'otsel_, and the keepers of the storehouses sell each one its food, its cloths and its amulets. The priesthood profits immensely from this transit trade, and the fees are the realm's tribute.
 
+## History {#history}
+
+The realm is the last priestly order before the forsaken wastes, and its two fortress-temples are its only settlements. The Q'aptelmah sets a fee for every party that passes south, and the cord-keepers knot each party and its fee into the k'otsel. Most who come are bound for the wastes by oath or doom.
+
 ## See Also {#see-also}
 
 [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]]

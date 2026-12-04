@@ -17,6 +17,10 @@ data:
 
 The Green Spring, Ts'alam Ha'nak, lies in the western mesas of [[place-chakultzklrgn|Ch'akul Tsa'kul Region]], a round sink in the bare rock a hundred paces across and as deep as a tall tree. From the rim it is the only green thing for days in any direction: the tops of palms, the dark leaves of fig trees, and grass. A traveler who has walked a week on carried water looks down into it and sees shade, birds and a pool so clear that the stones on its bottom show.
 
+## History {#history}
+
+The walls of the sink are lined with cut stone laid in nine terraces from the rim to the floor, and a stair winds down them with its treads worn into hollows. Slabs carved with rows of seated figures in tall headdresses lie fallen under the grass of the lowest terraces, worn almost smooth, with their hands raised toward the pool. Nobody names the people who cut the sink. The traders who cross the western mesas have always camped on the rocks above.
+
 ## The Sink
 
 The walls of the sink are lined with cut stone, laid in terraces like the seats of a great round court, nine of them from the rim to the floor. A stair cut into the stone winds down the wall from terrace to terrace, its treads worn into hollows in the middle. Each terrace has a row of square niches along its back wall, blackened at the top by old smoke, and the lowest terraces are grown over with grass and fern.

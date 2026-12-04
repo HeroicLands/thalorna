@@ -130,6 +130,10 @@ This fragmentation is both weakness and strength. Ne'ok Ba'ate cannot field the 
 
 Yet Ne'ok Ba'ate's merchants remain acutely aware of their vulnerability. The great cities of Ish'ilankul have on occasion been tempted to seize control of Ne'ok Ba'ate's trade by military force, and only diplomatic skill and strategic marriage alliances have allowed Ne'ok Ba'ate's Ts'enmah to maintain autonomy. The delicate balance between Ne'ok Ba'ate's useful independence and Ish'ilankul's hegemonic ambitions defines much of the political tension of the region.
 
+## History {#history}
+
+The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. The great cities of Ish'ilankul have on occasion been tempted to seize its trade by force, and the merchants of the isthmus have held them off by diplomatic skill and strategic marriage.
+
 ## See Also {#see-also}
 
 [[affiliation-ixilankul|Ish'ilankul]]

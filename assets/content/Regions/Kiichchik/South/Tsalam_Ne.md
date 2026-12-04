@@ -43,6 +43,10 @@ The shrines of the coast belong to the road priests of [[lore-xilanixlandty|Shil
 
 Merchants from [[place-nepaxel|Ne' P'ashel]] send goods down the river for the port to carry along the coast, and the port sends salt, fish and shell back up. Mobility through wealth is commoner in Ts'alam Ne' than anywhere else in the south: a fisherman's son who owns three trading canoes can build a house in the upper city, and many have. The priesthood still takes its levy from every cargo, and the temple crews of the war canoes keep a close watch on what comes in.
 
+## History {#history}
+
+A white shrine stands on every headland of the coast north and south of the port, each in sight of the next, and the ships sail from one to the next and never out of sight of one. The port is ruled for the Ts'enmah by a lord of the sea, the Ne'kalmah, who keeps the city's fleet and pays its tribute to the capital in metal, cacao and feathers. The shore shrines belong to the road priests of Shilan Ish'lan.
+
 ## See Also {#see-also}
 
 [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]

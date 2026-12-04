@@ -48,6 +48,10 @@ Kwemulkita frees slaves because Kalunukwas told him to, privately, five winters 
 
 The houses face the surf behind a bank of driftwood logs that breaks the winter waves. Behind them, in the edge of the forest, stand the grave houses of the Orca House's dead and a mortuary pole carved with an orca, on which the first Kwemulkita lies in his box. On the headland to the south is the refuge, walled with logs. The winter dance house stands apart from the others at the forest edge, and in the dark months the Keeper of the Masks of Malkisis, [[being-gunistalwa|Gunistalwa]], a commoner, rules it; the [[lore-nakpulalas|Meeting]], the faith of the coast, tells of the boy he brought back last winter.
 
+## History {#history}
+
+Between two black rocks at the north end of the beach, nobody draws up a canoe and children are told not to play. That is where the twenty died at the [Killing Feast]{.name data-type="lore/history"}, in the time of the chief whose name the fifth Kwemulkita holds. The first Kalunukwas, Keeper of the Count of the Orca House, refused to count the twenty, and her ruling that a dead man is given to nobody is the law of every feast on the coast. The seventh Kalunukwas holds forty years of the coast's gifts and debts. The fifth Kwemulkita has freed a slave before the guests at each of his last three feasts.
+
 ## See Also {#see-also}
 
 [[place-yumisrgn|Outer Beaches]]

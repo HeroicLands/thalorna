@@ -136,6 +136,10 @@ The Cedar People are the coast's best customers and its worst danger. Their trad
 
 The Turquoise People court the coast for its beads and its shell. Their traders, who come over the mountains in summer, press the chiefs to join the [[affiliation-redstncmpct|Red Stone Compact]], because pipe kin of the compact owe each other safe passage and the Cedar People sit in it. The chiefs have not joined. The compact would ask them for warriors against the south, and the Northern Strand costs them less than warriors. The Cedar People, who would lose both the Strand and the slaves, say nothing about it in the Turquoise People's hearing.
 
+## History {#history}
+
+The Canoe Kin are descended from [Shiyawkal]{.name data-type="being/npc"}, who sewed the first plank canoe. The coast has more beads than it had a generation ago, and each strand buys a little less. The Sky Elder, Tiyupliq, has held the post of the astronomer-priests for nineteen winters. The Cedar People are the coast's best customers and its worst danger: their trading canoes come south every autumn, and their war canoes come in the summer.
+
 ## See Also {#see-also}
 
 [[lore-shuqashclt|Shuqash]]

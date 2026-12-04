@@ -42,6 +42,10 @@ The village's rememberer is [[being-ohnakensakwenta|Ohnakensakwenta]], Remembers
 
 The Rapids People are the Grove's second nation, and they are tired of being second. The great council has sat in the Falls People's villages for most of eleven generations, and the Kettle is about to move again. The Dawn People want it moved to the sea, the Falls People want it to stay among their own villages, and the clan mother [[being-osetarahion|Osetarahion]] of First Sugar has offered her village, which stands between the two, beside the First Grove where the Grove began. She has sent sugar from the First Grove to every clan mother of the Falls People with the offer. None has answered, and the Rapids People know that a Falls clan mother who does not answer has not said no.
 
+## History {#history}
+
+First Sugar has moved six times in eleven generations, and it has never moved out of sight of the stand of maples where, the rememberers say, [Siwenkatiro]{.name data-type="being/npc"}, Sweet Words, set down his kettle of the Falls People's sugar before the Rapids People's clan mothers and the oldest trees were tapped that spring. The great council has sat in the Falls People's villages for most of eleven generations, and the Rapids People want the next Kettle.
+
 ## See Also {#see-also}
 
 [[place-kahsiotargn|Falls Country]]
