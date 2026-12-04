@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [yaahosa]
-  affiliations: {teyumi: {rank: 3}}
+  affiliations: {teyumi: {rank: 3, office: hosamota}}
   gender: female
   species: humanflk
   born: "659.80"

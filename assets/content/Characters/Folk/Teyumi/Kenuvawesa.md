@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [kenuvahosa]
-  affiliations: {teyumi: {rank: 3}}
+  affiliations: {teyumi: {rank: 3, office: kenuvamota}}
   gender: male
   species: humanflk
   born: "669.150"

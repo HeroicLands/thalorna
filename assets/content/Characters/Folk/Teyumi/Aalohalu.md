@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [kwatuhosa]
-  affiliations: {teyumi: {rank: 3}}
+  affiliations: {teyumi: {rank: 3, office: kwatuyo}}
   gender: male
   species: humanflk
   born: "674.280"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [imlakkagaq]
-  affiliations: {tikupilarit: {rank: 3}}
+  affiliations: {tikupilarit: {rank: 3, office: kalviaqtiq}}
   gender: male
   species: humanflk
   born: "674.290"
