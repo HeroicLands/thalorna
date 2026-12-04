@@ -12,7 +12,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      One district of the island governed by an assembly of delegates from its lineage villages and market towns, which settles a matter by agreement and commands no one; its Speaker presides, and the six Speakers meet as one body.
+      The southern district of the island, from the Kuethori Gap to the Southern Stair, governed from Siravao by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
     ranks:
       - level: 0
         title: Severed
@@ -355,12 +355,72 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Thuari (_thuari_, "the swift (river's) country") is one of the six districts of [[affiliation-kalihara|Kalihara]]. Its country is the south-east and south coasts, the Kuethori Gap and its river below the Still-Water Sill, the Southern Stair from the valley behind Vashurán to the crest, and the outer face of the southern Ring. Its market towns are [[place-siravao|Siravao]], Runavao, Thurinoa, Rimavao, Lorumari and Ovanari, and its assembly meets at [[place-siravao|Siravao]].
+Thuari (_thuari_, "the swift country", for its river) is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the south-east and south coasts outside [[place-klhrring|the Ring]], [[place-klhrkthrgap|the Kuethori Gap]] and its river below [[place-stillwatersill|the Still-Water Sill]], [[place-klhrsthstr|the Southern Stair]] from the valley behind [[place-vashuran|Vashurán]] up to the crest, and the outer face of the southern Ring. It is steep country, river gorge and lagoon coast and terrace walls stepped up a ridge, and its people carry more on their backs than any other district's.
 
-## The Assembly {#the-assembly}
+The district is its villages: the lineage villages of the gorge, the stair, the crest paths and the lagoons, six market towns, and the hamlets and farms around every town. Its assembly meets on the terraced court of [[place-siravao|Siravao]]. Vashurán stands inside its country and outside the district, as the ports do, and so does [[place-kuomethei|Kuomethei]] on the southern crest, where the custodians of dark works serve the Council and the faith.
 
-Every lineage village of the district sends one delegate to the assembly, every market town sends two, and the hamlets around each market town send one between them. A custodian of the district's works sits with the assembly and is heard first on any matter that touches a work, without a part in the agreement. The assembly meets at Dry-Turn and at Wet-Turn, and a matter that touches the villages of one town only is heard in that town. A matter is settled when no delegate still speaks against it; otherwise it returns to the villages and comes back at the next turning.
+## The Assembly {#how-it-is-ruled}
 
-## The Tail {#the-tail}
+Every lineage village of Thuari sends one delegate to the assembly, every market town sends two, and the hamlets around each town send one between them. A custodian sits for the district's works as the Voice of the Works, heard first on any matter that touches a work and without a part in the agreement; the works and their procedures are the faith's, and no district decides one. The assembly meets at [[lore-walksreckon|Dry-Turn]] and at Wet-Turn in Siravao. A matter that touches the villages of one town only is heard in that town: a ferry dispute at [Runavao]{.name data-type="place/settlement"}, a quarrel over a crest path at [Lorumari]{.name data-type="place/settlement"}.
 
-The district's territorial total stands about 370,000 people above its named towns and villages: the unnamed hamlets and farms around its market towns, which the district counts without naming.
+The assembly decides by agreement and not by count. A matter is settled when no delegate still speaks against it; otherwise it goes back to the villages and returns at the next turning, and nothing is decided over a lineage's standing objection. It decides what the lineages share: the roads and steps between villages, the market days and measures of its towns, the common granaries, the sharing of labor after a storm or a failed Wet-Turn, and disputes between lineages over boundaries and water. It commands no one. An agreement binds the lineages whose delegates agreed to it, and the Keeper of the Agreements holds every one word for word and recites it when it is questioned.
+
+The Speaker of the District presides, carries the assembly's agreements to the other districts and speaks for Thuari at the Meeting of Speakers. The office passes each year to the next market town in a fixed round, and that town's delegates name the Speaker from among the assembly at Dry-Turn, never the same delegate two years running. Each market town's delegates also name its Market-Warden for the year. The district treats with no foreigner and sends no envoy; those belong to [[affiliation-councilisland|the Council of the Island]] and the Speaker for the Island.
+
+## Current Situation {#present}
+
+The failing of the wind-stones shows plainest over Thuari. West of the head of the stair one stone on the southern crest stands bone-white and dead, another works badly, and storms come over the crest whole and come ashore harder on the south coast. The storm-watchers of [Thurinoa]{.name data-type="place/settlement"} keep a tally of them, and the tally grows. The [Kuomanei]{.name data-type="affiliation/lineage"}, who keep the crest paths of the south, have lost terrace walls in Deepwater that stood a hundred years. The assembly has agreed that every town of the district sends labor up the crest after Deepwater until the walls stand again, and the [Avothani]{.name data-type="affiliation/lineage"} rebuild the stair in the same weeks, as their households always have.
+
+[[affiliation-lineagekuethori|The Kuethori]] hold the sill at the head of the Gap, and the lake behind it stands three hands above their marks. The assembly can share labor and grain; it has no say over a work, and the Kuethori argue among themselves whether a live work can be given up. The lake's rise is a matter of two districts, because the drowned terraces lie in [[affiliation-kulanoa|Kulanoa]], and Thuari's Speaker carries it to the Meeting of Speakers.
+
+## The Market Towns {#holdings}
+
+Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+
+[[place-siravao|Siravao]]
+: in the valley behind Vashurán at the foot of the Southern Stair, where the stair lineages bring their loads down to market; the seat of the assembly
+
+[Runavao]{.name data-type="place/settlement"}
+: the ford and ferry town on the Kuethori river below the gorge, market of the Gap lineages and the ledge path; the market of [[place-kuethori|Kuethori]]
+
+[Thurinoa]{.name data-type="place/settlement"}
+: on the south coast west of Vashurán, where storms come ashore hardest and the storm-watchers keep their tally
+
+[Rimavao]{.name data-type="place/settlement"}
+: the salt and fish market of the south-coast lagoons
+
+[Lorumari]{.name data-type="place/settlement"}
+: high on the stair's outer face below the crest, the basket and spice-bark market that supplies the crest lineages and Kuomethei; the market of [Avothani]{.name data-type="place/settlement"}
+
+[Ovanari]{.name data-type="place/settlement"}
+: at the western end of the south coast, the herb market and the south's house of healers
+
+Most of Thuari's people live in hamlets and farms no list names. The district counts them without naming them: its territorial total stands about 370,000 people above its named towns and villages.
+
+## History {#history}
+
+Thuari's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. Many of the oldest concern the stair. The Keeper recites the shares of labor the towns have sent up the walls after Deepwater since before the oldest Speaker anyone can name, and the ferry tolls of the Kuethori river that the assembly fixed at Runavao. The storm-watchers' tally at Thurinoa begins with the death of the wind-stone west of the stair.
+
+## Relations {#relations}
+
+Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Southern Stair joins it to [[affiliation-kulanoa|Kulanoa]], whose market at the Bowl head of the stair takes the loads its porters carry over, and the lake behind the Gap ties the two districts' business together. The east coast joins it to [[affiliation-luanoa|Luanoa]]. Vashurán and Kuomethei are neighbors that keep their own counsel.
+
+## See Also {#see-also}
+
+[[affiliation-kalihara|Kalihara]]
+: the polity, the districts and how they cooperate
+
+[[place-siravao|Siravao]]
+: the district's seat
+
+[[place-klhrsthstr|The Southern Stair]] and [[place-klhrkthrgap|the Kuethori Gap]]
+: the road and the gorge the district holds
+
+[[affiliation-lineagekuethori|The Lineage Kuethori]] and [[place-kuethori|Kuethori]]
+: the holders of the Gap and their village
+
+[[place-vashuran|Vashurán]] and [[place-kuomethei|Kuomethei]]
+: the port and the custodial seat inside its country
+
+[[place-windstones|The Wind Stones]]
+: the works on the crest whose failing the district lives under

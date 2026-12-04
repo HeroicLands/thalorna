@@ -12,7 +12,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      One district of the island governed by an assembly of delegates from its lineage villages and market towns, which settles a matter by agreement and commands no one; its Speaker presides, and the six Speakers meet as one body.
+      The district of the Deep Forest and the northern and western lake shores, governed from Narukaan by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
     ranks:
       - level: 0
         title: Severed
@@ -445,12 +445,66 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Luorei (_luorei_, "the canopy") is one of the six districts of [[affiliation-kalihara|Kalihara]]. Its country is the western and northern Bowl: the Deep Forest, the northern and western lake shores, and the inner face of the northern and western Ring. Its market towns are [[place-narukaan|Narukaan]], Nalusari, Ilorei, Valoranu, Suvanei and Ulinoa, and its assembly meets at [[place-narukaan|Narukaan]].
+Luorei (_luorei_, "the canopy") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the western and northern Bowl: [[place-klhrdpfrst|the Deep Forest]], unbroken from the shore to the Ring, the northern and western shores of [[place-klhrlake|the Bowl Lake]], and the inner face of the northern and western Ring with its spring valleys. It is forest country, where the lineages take what the Whole can spare and keep what they take in their accounts, and where the paths from one reach to the next belong to the lineages that hold them.
 
-## The Assembly {#the-assembly}
+The district is its villages: the lineage villages of the forest, the lake shores and the spring valleys, six market towns, and the hamlets and farms around every town. Its assembly meets at [[place-narukaan|Narukaan]], on the northern lake shore beside the oldest stand of the [Kuathivel]{.name data-type="affiliation/lineage"}.
 
-Every lineage village of the district sends one delegate to the assembly, every market town sends two, and the hamlets around each market town send one between them. A custodian of the district's works sits with the assembly and is heard first on any matter that touches a work, without a part in the agreement. The assembly meets at Dry-Turn and at Wet-Turn, and a matter that touches the villages of one town only is heard in that town. A matter is settled when no delegate still speaks against it; otherwise it returns to the villages and comes back at the next turning.
+## The Assembly {#how-it-is-ruled}
 
-## The Tail {#the-tail}
+Every lineage village of Luorei sends one delegate to the assembly, every market town sends two, and the hamlets around each town send one between them. A custodian sits for the district's works as the Voice of the Works, heard first on any matter that touches a work and without a part in the agreement; the works and their procedures are the faith's, and no district decides one. The assembly meets at [[lore-walksreckon|Dry-Turn]] and at Wet-Turn in Narukaan. A matter that touches the villages of one town only is heard in that town, and in the forest that is most often the count of what a clearing may take, heard at [Suvanei]{.name data-type="place/settlement"}.
 
-The district's territorial total stands about 350,000 people above its named towns and villages: the unnamed hamlets and farms around its market towns, which the district counts without naming.
+The assembly decides by agreement and not by count. A matter is settled when no delegate still speaks against it; otherwise it goes back to the villages and returns at the next turning, and nothing is decided over a lineage's standing objection. It decides what the lineages share: the roads and steps between villages, the market days and measures of its towns, the common granaries, the sharing of labor after a storm or a failed Wet-Turn, and disputes between lineages over boundaries and water. It commands no one. An agreement binds the lineages whose delegates agreed to it, and the Keeper of the Agreements holds every one word for word and recites it when it is questioned. The forest paths are not among them: each lineage gives or withholds its own.
+
+The Speaker of the District presides, carries the assembly's agreements to the other districts and speaks for Luorei at the Meeting of Speakers. The office passes each year to the next market town in a fixed round, and that town's delegates name the Speaker from among the assembly at Dry-Turn, never the same delegate two years running. Each market town's delegates also name its Market-Warden for the year. The district treats with no foreigner and sends no envoy; those belong to [[affiliation-councilisland|the Council of the Island]] and the Speaker for the Island.
+
+## Current Situation {#present}
+
+The failing has reached the forest's edge. At [[place-narivothei|Narivothei]], in the spring valleys where the forest climbs the foot of the Ring, the spring-stone has gone bone-white and hard and the spring runs brown after rain. The lineages round the village reckon it poorer, and it has lost its standing. Narivothei still sends its delegate to Narukaan, and the assembly hears the delegate with courtesy. The assembly can send the village labor and grain, and has agreed to; it cannot send a custodian, which is what the Elder's petition to the Council asked, and the Council has sent none.
+
+The road from [[place-klhrwstsddl|the Western Saddle]] ends at the forest's edge at [Ilorei]{.name data-type="place/settlement"}, and every traveler who comes down it needs a forest lineage to go on. The guides of Ilorei and [Nalusari]{.name data-type="place/settlement"} are the forest lineages' own, and what a guide's lineage agrees to is its own affair and not the assembly's.
+
+## The Market Towns {#holdings}
+
+Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+
+[[place-narukaan|Narukaan]]
+: on the northern lake shore beside the Kuathivel's oldest stand, the hunters' market; the seat of the assembly, and the market of [Kuathivel]{.name data-type="place/settlement"} and [Maethukoa]{.name data-type="place/settlement"}
+
+[Nalusari]{.name data-type="place/settlement"}
+: on the western lake shore where the forest paths from the Saddle come down to the water; the guides' town
+
+[Ilorei]{.name data-type="place/settlement"}
+: at the forest's edge where the Western Saddle road ends, the door into the Deep Forest, where no traveler goes on without its guides
+
+[Valoranu]{.name data-type="place/settlement"}
+: in the spring valleys of the northern inner Ring; the market of Narivothei
+
+[Suvanei]{.name data-type="place/settlement"}
+: a clearing town of the Deep Forest that trades fruit, spice bark and timber taken by count
+
+[Ulinoa]{.name data-type="place/settlement"}
+: the reed-cutters' market of the north-western lake shore
+
+Most of Luorei's people live in hamlets and farms no list names. The district counts them without naming them: its territorial total stands about 350,000 people above its named towns and villages.
+
+## History {#history}
+
+Luorei's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. The oldest set the count of timber and fruit each clearing may take from the forest, and the Keeper recites them at Suvanei before the dry season's cutting begins. The agreement that leaves the paths to the lineages that hold them is recited first at every turning, before any other business.
+
+## Relations {#relations}
+
+Luorei is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Western Saddle joins it to [[affiliation-theivao|Theivao]]: the [Theinuvael]{.name data-type="affiliation/lineage"} of that district bring a traveler to the crest, and a forest lineage of Luorei takes him on. Across the lake lie the terraces of [[affiliation-morakaan|Morakaan]] and [[affiliation-kulanoa|Kulanoa]], reached by boat.
+
+## See Also {#see-also}
+
+[[affiliation-kalihara|Kalihara]]
+: the polity, the districts and how they cooperate
+
+[[place-narukaan|Narukaan]]
+: the district's seat
+
+[[place-klhrdpfrst|The Deep Forest]] and [[place-klhrlake|the Bowl Lake]]
+: the forest and the shores the district holds
+
+[[place-narivothei|Narivothei]]
+: its lineage village whose stone has gone white
