@@ -145,12 +145,13 @@ The arcs run in the road's order or out of it, and each moves the choosing wheth
 
 - The caravans sail, and the Balinuni's ferries carry the ones whose masters owe nothing in Kudumel first. The cheap goods keep coming over the north beaches, and the Gate's takings fall again.
 - The tolls at the held cities' gates rise once more, and Sunhema Karvemun's spring market comes with her house's debts unpaid.
-- The quarrymen sell the night they promised Muresha to a buyer from Kaldar. Whatever the chamber held goes east to the University or into an Ozhmarod fire.
+- The quarrymen sell a night in the chamber to a buyer from Kaldar. Whatever the chamber held goes east to the University or into an Ozhmarod fire.
 - Kenbeshai's feast day comes with Sharminah Tahvan asking to preach at it.
 - The Council of the Twelve opens its session with no count of the union's banners. The Rezhuls argue the Zhudek without the Toqel's reading, and the man's riders go on from camp to camp and oasis to oasis with the same offer.
 
 ## The Secret {#the-secret}
 
+:::secret {title="The Secret"}
 **Two tribes and a prince have been asked.** A rider of the man gathering the steppe has come three times to Mernagord, offering guest-right on the road for its salt caravans and protection for its gardens in return for a tithe of salt and an open gate. Hemvanai has sent him back each time with a gift and no answer, and has told nobody, not even his daughter. The same man's riders have offered Ghotazkharu Koserur his captives home if the Koserur swear before the autumn market, and offered Khilodlun Biilokur first place among his tribes and a marriage for her daughter. Ghotazkharu has told nobody. Khilodlun refused, and sent her son east with the rider to learn the man's terms, and her son has not come back. None of the three has told the others. This frame does not say whether the man unites the steppe, what any of them answers, or where his camp lies. The Game Master decides, and may let the party's actions decide.
 
 **The keeper on the belt road.** Last winter the Toqel sent a Burqalod keeper in pilgrim's gray to Narvuna of Kethramír's school in the Kingdom with an unsigned letter asking one question about the Promise. Narvuna has written eleven answers and burned them all. If she gives one, the keeper carries it back east through the held cities, on the belt road among the spring caravans, and Aqeshat's followers know a keeper went west and watch the road for him to return. A caravan bound for Kethramír is good cover for a man in pilgrim's gray. The Toqel means to give the Council the answer he reaches as his last reading, before it acclaims a Zhudek against the steppe or refuses to.
@@ -158,6 +159,7 @@ The arcs run in the road's order or out of it, and each moves the choosing wheth
 **The chamber is a library.** A Tellumi quarryman sent Muresha a tablet from its threshold in a script she reads and a hand she does not know, and she has paid twice to keep it bricked until a man of her own can stand inside. The quarrymen have sold the same night to a buyer from Kaldar. The Ozhmarod hold the cliff and would burn whatever in it honors another god; the Tozhirod keep the tribes' archive and would want it; the Teghumod would sell it to whoever pays most. This frame does not say who opens it first, or what the Council answers when it learns of it.
 
 **The courts and the beaches.** The goods that come over to Nishurel's north beaches by night are caravan goods from the Amradi shore, and two members of Kudumel's council take a share of every landing. This frame does not say whose court's goods they are. The quarrel between the Teghumod and the Tellumi courts stays open for the Game Master to settle or leave.
+:::
 
 ## The Hooks It Gathers {#hooks}
 
