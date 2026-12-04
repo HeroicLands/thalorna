@@ -13,7 +13,9 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {ishilanshulum: {rank: 6, office: Keeper of Errors}}
+  affiliations:
+    ishilanshulum: {rank: 6, office: Keeper of Errors}
+    ixilanchalix: {rank: 6, office: Keeper of the First Codex}
   gender: female
   species: humanflk
   born: "661.030"
@@ -86,6 +88,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-ishilanshulum|The Star House]]**: Keeper of Errors.
+- **[[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]**: Keeper of the First Codex, who holds the record of every correction made toward the goddess's original.
 
 ## Plot Hooks
 

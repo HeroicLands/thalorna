@@ -13,7 +13,9 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {ishilanshulum: {rank: 5, office: Warden of the Sighting Stones}}
+  affiliations:
+    ishilanshulum: {rank: 5, office: Warden of the Sighting Stones}
+    ixilanchalix: {rank: 5, office: Master of the Monoliths}
   gender: male
   species: humanflk
   born: "679.005"
@@ -86,6 +88,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-ishilanshulum|The Star House]]**: Warden of the Sighting Stones.
+- **[[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]**: Master of the Monoliths, who maintains the aligned sighting stones.
 
 ## Plot Hooks
 

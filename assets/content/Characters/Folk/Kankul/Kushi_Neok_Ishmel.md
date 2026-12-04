@@ -16,6 +16,7 @@ data:
   affiliations:
     ishilanshulum: {rank: 7, office: First of the Star House}
     itsanihierarchy: {rank: 7, office: First of the Star House}
+    ixilanchalix: {rank: 7, office: Ish'tq'an}
   gender: female
   species: humanflk
   born: "666.300"
@@ -89,6 +90,7 @@ She regards anyone who asks to see the house's arithmetic outside K'ankul as an 
 
 - **[[affiliation-ishilanshulum|The Star House]]**: its First.
 - **[[affiliation-itsanihierarchy|The Itsani Hierarchy]]**: one of the heads of its bodies.
+- **[[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]**: its Ish'tq'an, the senior priest of the observatory.
 
 ## Plot Hooks
 

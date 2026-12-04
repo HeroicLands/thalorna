@@ -13,7 +13,10 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {ishilanshulum: {rank: 6, office: Keeper of the Great Tables}}
+  affiliations:
+    ishilanshulum: {rank: 6, office: Keeper of the Great Tables}
+    itzanpnthn: {rank: 6, office: Reckoner of Conjunctions}
+    ixilanchalix: {rank: 6, office: Reckoner of Conjunctions}
   gender: male
   species: humanflk
   born: "657.140"
@@ -87,6 +90,8 @@ None.
 ### Affiliations
 
 - **[[affiliation-ishilanshulum|The Star House]]**: Keeper of the Great Tables.
+- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: Reckoner of Conjunctions, who issues the auspicious and forbidden days.
+- **[[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]**: Reckoner of Conjunctions of the faith's branch.
 
 ## Plot Hooks
 
