@@ -32,13 +32,13 @@ Eskaram is a gaunt man of thirty-eight with weathered tawny skin and gray eyes. 
 
 # Dossier {#dossier}
 
-Eskaram leads the kinless riders who raid the last stage of the March Road. He watches the handover well from a distance with his band and strikes the Kamruz horse lines when every eye is on the contest.
+Eskaram leads the kinless riders who raid the last stage of the March Road.
 
 ## Background
 
 **The kinless.** His band is made of riders whose clans were broken or put them out, and none of them can water a horse at a tribe's well by right. He took the leadership because he was the only one who could count the road.
 
-**The raids.** The band strikes where the lance is weakest and sells what it takes at a camp south of the Mirror Sea.
+**The raids.** The band strikes where the lance is weakest and sells what it takes where no tribe asks where it came from.
 
 ## Psyche
 
@@ -67,8 +67,11 @@ The kinless. He belongs to no clan.
 ## Plot Hooks
 
 1. **The claim.** He will treat with a party that carries the garrison's pay or a tribe's adoption, and with nobody else.
-2. **The strike.** On the night of the contest he strikes the Kamruz horse lines, and a party that watches the lines can warn Farzahan's riders or let the band take half the train.
 
 :::secret {title="Whose camp"}
-The camp is [[being-khavarivarak|Khavari Varakan]]'s. The band pays her a tithe in water and market ground and spares the Varakan trains.
+The band sells its plunder at a camp south of the Mirror Sea, and the camp is [[being-khavarivarak|Khavari Varakan]]'s. The band pays her a tithe in water and market ground and spares the Varakan trains.
+
+While the camps quarrel at the handover well, Eskaram watches it from a distance with his band and strikes the Kamruz horse lines when every eye is on the contest.
+
+**Hook: the strike.** On the night of the contest he strikes the Kamruz horse lines, and a party that watches the lines can warn Farzahan's riders or let the band take half the train.
 :::
