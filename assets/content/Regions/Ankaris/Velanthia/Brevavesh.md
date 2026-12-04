@@ -9,8 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
-  routes:
-    - {to: velriverroad, bearing: SE, mode: land, days: 5, terrain: [forest, road]}
+  routes: [{to: velriverroad, bearing: SE, mode: land, days: 5, terrain: [forest, road]}]
   population: {actual: 3000}
   government: prncdmbrvvsh
   type: town
