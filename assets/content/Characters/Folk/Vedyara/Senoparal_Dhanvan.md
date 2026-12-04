@@ -429,36 +429,48 @@ Senoparal is a heavily built man of 50, 5' 9", with tawny skin, gray hair and gr
 
 # Dossier {#dossier}
 
-## The Senoni
+## Background
 
-Senoparal holds the office of **Senoni** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+### The Wall Levy
+
+Senoparal holds the office of **Senoni** in [[affiliation-dnrktjnpd|the Janpoda of the Bow-Fort]]: the captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. The janpoda is famed across Vedyara for its archery academies, and the militia is the part of its defense that is not a graduate.
+
+### The Present
+
+He is fifty and carries a bow, drilling the villages' levies at the foot of the wall. Two of the three patron kingdoms are arming against each other and academy graduates serve in both hosts, so the militia is the one force the sabhra can call on that owes nothing to a kingdom.
 
 ## Psyche
 
 ### Personality
 
-Senoparal is hard, fair and sparing of praise.
+Senoparal is hard, fair and sparing of praise. He corrects a draw in silence and is satisfied by a nod.
 
 ### Motivation
 
-Senoparal wants the militia raised at the sabhra's call and the wall manned through the closed months.
+He wants the militia raised at the sabhra's call and the wall manned through the closed months. A wall unmanned in the closed months is a wall for others to climb.
 
 ### Strengths
 
 The Wall Levy
 : He has taught three generations of villagers to draw a bow.
 
+The Quiet Eye
+: He can say from a stranger's stance which academy trained him.
+
 ### Weaknesses
 
 The Hard Teacher
 : He gives no praise and the levies notice.
+
+The Patrons' Graduates
+: He distrusts the academies' graduates as soldiers of the patrons and offends them.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]
-: Senoni.
+: Senoni, the militia's captain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -467,3 +479,9 @@ The Hard Teacher
 
 The Closed Months
 : Senoparal asks the party to help man the wall during the closed months.
+
+Both Hosts
+: The four masters have not agreed on war, and graduates serve in both hosts. Senoparal asks the party to carry the sabhra's word to the graduates in the militia and to watch for any who leave.
+
+The Hidden String
+: The Hidden String has refused a patron kingdom's contract. He asks a party to learn whether the kingdom has sent its own recruiters to the villages.

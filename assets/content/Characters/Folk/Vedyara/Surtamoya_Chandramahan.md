@@ -422,36 +422,48 @@ Surtamoya is a middle-sized woman of 63, 5' 7", with golden skin, gray hair and 
 
 # Dossier {#dossier}
 
-## The The Council of Three
+## Background
 
-Surtamoya holds the office of **The Council of Three** in [[affiliation-janpdsvdyr|Janpodas of Vedyara]]. Its own account of the office: The senior priests of the three great pilgrim-temples of central Vedyara, whose joint pronouncements carry across every janpoda and who insist they are not an executive.
+### The Third Voice
+
+Surtamoya holds the office of **The Council of Three** in [[affiliation-janpdsvdyr|Janpodas of Vedyara]]: one of the senior priests of the three great pilgrim-temples of central Vedyara, whose joint pronouncements carry across every janpoda and who insist they are not an executive. She is the senior priest of the Surta temple at the source of the Chandramahi, on a shelf that pilgrims reach in the open months.
+
+### The Present
+
+She is sixty-three, wears a high-collared priest's robe of heavy wool and a lamp-black ash-mark that never quite washes off. Four of her priests stay through the closed months so that someone sees the sun clear the peak on the morning the year turns. The Surta temple's sighting is a day later than the reckoners' computed year, and the quarrel over which governs the first sailing at Chendrapur begins at her temple.
 
 ## Psyche
 
 ### Personality
 
-Surtamoya is austere, devout and fond of silence.
+Surtamoya is austere, devout and fond of silence. She answers a question after a pause long enough to be taken for refusal.
 
 ### Motivation
 
-Surtamoya wants the Council of Three's pronouncements kept brief and clearly worded.
+She wants the Council of Three's pronouncements kept brief and clearly worded. A long pronouncement is a pronouncement that gets interpreted.
 
 ### Strengths
 
 The Third Voice
 : She speaks last in the Council of Three, and the other two wait for it.
 
+The Sighting
+: Her temple's sighting is the sighting the plains trust.
+
 ### Weaknesses
 
 The Cold Temple
 : She thinks of the plains as a place others go to be tempted.
+
+The Late Sighting
+: Her sighting falls a day behind the reckoners', and she will not move it.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-janpdsvdyr|Janpodas of Vedyara]]
-: The Council of Three.
+: The Council of Three, as the senior priest of the Surta temple.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Cold Temple
 
 The Source Pilgrimage
 : Surtamoya asks the party to escort a party of pilgrims to the Surta temple before the snow closes the road.
+
+The Sighted Year
+: The Purohata of Chendrapur wants the sighting watched by two witnesses outside the temple. She asks a party to climb the shelf at dawn and report what they saw.
+
+The Next Sabhapavi
+: The Council of Three carries near-universal weight when it speaks jointly, and each janpoda watches which candidate the Surta temple and Bharanya favor. She asks a party to carry her preference, unsigned, to the third senior priest.

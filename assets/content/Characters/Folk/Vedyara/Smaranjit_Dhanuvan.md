@@ -405,36 +405,48 @@ Smaranjit is a middle-sized man of 59, 5' 4", with brown skin, greying black hai
 
 # Dossier {#dossier}
 
-## The Smiritibhara
+## Background
 
-Smaranjit holds the office of **Smiritibhara** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+### The Charters' Keeper
+
+Smaranjit holds the office of **Smiritibhara** in [[affiliation-dnrktjnpd|the Janpoda of the Bow-Fort]]: the Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents and recites them when the sabhra asks. The janpoda is governed by a sabhra with an unusually strong Sentija presence and is famed for its four academies, each with a charter.
+
+### The Present
+
+He is fifty-nine and carries the janpoda's precedents and the academies' charters in a long tube. The four Danuracharyas answer together on any question of war and have not agreed, and the patron kingdoms are arming against each other. He wants every vote to rest on the charters.
 
 ## Psyche
 
 ### Personality
 
-Smaranjit is exacting, mild and fond of a charter.
+Smaranjit is exacting, mild and fond of a charter. He asks for the clause before he asks for the argument.
 
 ### Motivation
 
-Smaranjit wants the academies' charters and the janpoda's precedents consulted before every vote.
+He wants the academies' charters and the janpoda's precedents consulted before every vote. A vote without a charter is a vote that can be undone.
 
 ### Strengths
 
 The Charters
 : He can say which academy's charter covers any question the sabhra can raise.
 
+The Mild Voice
+: A hot sabhra quiets when he rises with the tube.
+
 ### Weaknesses
 
 The Charter's Man
 : He treats a precedent as scripture.
+
+The Mislaid Founding
+: He cannot bear that one academy's original charter has been mislaid since a fire.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]
-: Smiritibhara.
+: Smiritibhara, the Memory-Keeper.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Charter's Man
 
 The Lost Charter
 : Smaranjit asks the party to find the original charter of one of the four academies, mislaid since a fire.
+
+The Graduate's Field
+: A Karmija graduate holds land inside the janpoda as every graduate may and has bought a field across the border in a patron kingdom whose court will not register it. He asks a party to put the graduate's case, with the charter's text, before the kingdom's Dandanayeka.
+
+The Masters' Vote
+: The four masters have not agreed on war. Smaranjit asks the party to carry the precedent for a joint word to each of them.

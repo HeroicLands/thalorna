@@ -401,36 +401,48 @@ Sivanath is a middle-sized man of 60, 5' 9", with golden skin, greying black hai
 
 # Dossier {#dossier}
 
-## The Montrin
+## Background
 
-Sivanath holds the office of **Montrin** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Minister of the crown, one of the small council through which the kingdom is actually run.
+### The Minister
+
+Sivanath holds the office of **Montrin** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the minister of the crown, one of the small council through which the kingdom is actually run. The kingdom's standing is the gold treaty, which sends its horse to [[place-suvargeri|Suvargeri]] for an annual weight of gold and is renewed at every succession.
+
+### The Present
+
+He is sixty and reads a document in the saddle without losing the road. The next succession is near, the Maharava is old and his heir has never ridden the tribute road. The tribute is in question, and every word of the old treaty is a position.
 
 ## Psyche
 
 ### Personality
 
-Sivanath is quiet, bookish and cautious in his promises.
+Sivanath is quiet, bookish and cautious in his promises. He reads a clause aloud twice before he agrees to it.
 
 ### Motivation
 
-Sivanath wants the treaty's wording kept exact through every renewal.
+He wants the treaty's wording kept exact through every renewal. A clause that shifts in a renewal is a clause that costs the kingdom.
 
 ### Strengths
 
 The Treaty Text
 : He knows every clause of the gold treaty and the year each was amended.
 
+The Reading Rider
+: He drafts a reply in the saddle and has it ready at the next fort.
+
 ### Weaknesses
 
 The Cautious Word
 : He will not commit the crown to any wording he has not read three times.
+
+The Rising Tribute
+: A Samonta has said at a fire that the tribute must rise, and Sivanath does not know how to answer a threat that was never put in writing.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
-: Montrin.
+: Montrin, a minister of the crown.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Cautious Word
 
 The Renewal
 : Sivanath asks the party to carry the draft renewal to the janpoda's convening priest at Suvargeri and to bring back a copy with the priest's remarks.
+
+Said at a Fire
+: A Samonta has said that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur. He asks a party to learn whether the Samonta has written to any of them.
+
+The Heir's Ride
+: The Yuvarava means to ride this spring's escort and be seen come back with its respect. Sivanath asks the party to ride beside him and keep a written account for the martial council.

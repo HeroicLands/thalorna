@@ -429,36 +429,48 @@ Senarakin is a middle-sized man of 44, 5' 10", with tawny skin, dark brown hair 
 
 # Dossier {#dossier}
 
-## The Senoni
+## Background
 
-Senarakin holds the office of **Senoni** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]. Its own account of the office: Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+### The Strongroom's Captain
+
+Senarakin holds the office of **Senoni** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]: the captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. At [[place-dirmapur|Dirmapur]] the militia's main charge is the copyists' shrena's strongroom, where the commissions of temples, courts and academies are kept before they are delivered.
+
+### The Present
+
+He is forty-four and keeps the strongroom's keys on a cord. The shrena's quarrel is over illumination, and a younger master's commission from a court will take two years, so a text worth a great deal lies in the room for a long time.
 
 ## Psyche
 
 ### Personality
 
-Senarakin is stolid, quiet and loyal.
+Senarakin is stolid, quiet and loyal. He guards a door as if it were a person and has been known to apologize to it.
 
 ### Motivation
 
-Senarakin wants the militia raised at the sabhra's call and the shrena's strongroom guarded in the meantime.
+He wants the militia raised at the sabhra's call and the shrena's strongroom guarded in the meantime. Nothing leaves the room without his leave.
 
 ### Strengths
 
 The Strongroom
 : Nobody has entered the copyists' strongroom without his leave.
 
+The Loyal Watch
+: His men would take a blow for the shrena's masters, and the masters know it.
+
 ### Weaknesses
 
 The Narrow Watch
 : He guards the strongroom so closely that the rest of the janpoda goes unwatched.
+
+The Locked Door
+: He cannot bring himself to open the room to a lawful inspection.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]
-: Senoni.
+: Senoni, the militia's captain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -467,3 +479,9 @@ The Narrow Watch
 
 The Night Watch
 : Senarakin asks the party to guard the shrena's strongroom through a feast-night when the militia is at the temple.
+
+The Commission
+: A court wants a look at its illuminated text before it is finished. Senarakin asks a party to learn who has bribed the shrena's porter.
+
+The Quarrel's Heat
+: The older masters and the younger have begun to threaten each other. He asks the party to stand between them on a day the sabhra meets.

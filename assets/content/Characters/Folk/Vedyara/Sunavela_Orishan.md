@@ -401,36 +401,48 @@ Sunavela is a slight woman of 58, 5' 3", with golden skin, greying black hair an
 
 # Dossier {#dossier}
 
-## The Rojni
+## Background
 
-Sunavela holds the office of **Rojni** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: The chief queen, holding her own revenues, household and voice at court.
+### The Queen's Household
+
+Sunavela holds the office of **Rojni** in [[affiliation-bhumipal|Bhumipal]]: the chief queen, holding her own revenues, household and voice at court. The royal house fills a few places that the Maharava's kinsmen hold in place of a station, and the Rojni's household is among them.
+
+### The Present
+
+She is fifty-eight and keeps one of the court's two keys to the queen's storerooms at her belt. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. Her household is the one part of the court that pays its debts on the day they fall due.
 
 ## Psyche
 
 ### Personality
 
-Sunavela is patient, dry and exact about who owes what to whom.
+Sunavela is patient, dry and exact about who owes what to whom. She lends to a servant and never to the crown.
 
 ### Motivation
 
-Sunavela wants her own revenues kept apart from the crown's arrears.
+She wants her own revenues kept apart from the crown's arrears. Her revenues are the household's, and a household that pays the crown's debts is a household that stops being a queen's.
 
 ### Strengths
 
 The Queen's Purse
 : Her household is the one part of the court that pays its debts on the day they fall due.
 
+The Exact Memory
+: She can recite who borrowed what from the court and when.
+
 ### Weaknesses
 
 The Separate Ledger
 : She will not lend to the crown, and the crown has stopped asking in public.
+
+The Court's Resentment
+: The Samontas and the captains remember who would not lend.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhumipal|Bhumipal]]
-: Rojni.
+: Rojni, the chief queen.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Separate Ledger
 
 The Loan Refused
 : A company captain asks the party to carry a petition to the Rojni for a loan against the next escort season, knowing she has refused three.
+
+The Storeroom Key
+: The court's second key to the storerooms has gone missing. She asks the party to learn who has it and not to tell the Koshadyoksha.
+
+The Late Pay
+: One company has gone two seasons without full pay. She asks a party to carry her private word to the captain and see what he will say.

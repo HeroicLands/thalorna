@@ -401,36 +401,48 @@ Sumeran is a middle-sized man of 50, 5' 11", with medium skin, greying brown hai
 
 # Dossier {#dossier}
 
-## The Kulena
+## Background
 
-Sumeran holds the office of **Kulena** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept.
+### The Charter Chest
+
+Sumeran holds the office of **Kulena** in [[affiliation-chendrapur|Chendrapur]]: the head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept. A Kulena's seat descends within his house, and the crown confirms each succession.
+
+### The Present
+
+He is fifty, wears the house's color at the collar and is followed everywhere by a clerk with the charter chest. Two refusals stand unexplained: the temples have refused a claimant to the crown twice, and the crown has refused a House's succession twice. Each refusal sends the other eight houses looking for the Maharava's reasons.
 
 ## Psyche
 
 ### Personality
 
-Sumeran is shrewd, hospitable and slow to take offense.
+Sumeran is shrewd, hospitable and slow to take offense. He puts a guest at ease and asks him for a favor the next day.
 
 ### Motivation
 
-Sumeran wants the house's charter confirmed for another generation and its seat at court secure.
+He wants the house's charter confirmed for another generation and its seat at court secure. A charter unconfirmed is a house in doubt.
 
 ### Strengths
 
 The Charter Chest
 : He can name every clause of the house's charter and the year it was confirmed.
 
+The Open Table
+: His guests include the other eight houses' stewards, and he hears what they do not mean to say.
+
 ### Weaknesses
 
 The Long Dispute
 : He has not spoken to the head of the neighboring house in six years, and the whole court knows.
+
+The Heir's Petition
+: He fears the crown will refuse his house's succession as it refused another's, and the fear makes him hesitate to petition.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-chendrapur|Chendrapur]]
-: Kulena.
+: Kulena, head of one of the Nine Houses.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Long Dispute
 
 The House Succession
 : Sumeran asks the party to carry his heir's petition to the Maharava and to find who else has petitioned against it.
+
+Where the Money Went
+: A factor of one of the Nine Houses has died in his counting-room with a season's receipts unaccounted for. Sumeran asks a party to find a Threshold-keeper who puts the question as one of inheritance before the pyre is lit.
+
+The Fleet's Candidate
+: The Nine press three candidates for the Nau-senapavi's post. He asks the party to learn which his neighbor backs.

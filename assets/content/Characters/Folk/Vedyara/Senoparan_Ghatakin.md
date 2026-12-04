@@ -429,36 +429,48 @@ Senoparan is a slight man of 48, 5' 5", with dark brown skin, dark brown hair an
 
 # Dossier {#dossier}
 
-## The Senoni
+## Background
 
-Senoparan holds the office of **Senoni** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]. Its own account of the office: Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+### The River Militia
+
+Senoparan holds the office of **Senoni** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]: the captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. The janpoda is the lower Mahanodi circuit, to which the pilgrim town of [[place-bharanya|Bharanya]] belongs, and the river sets its year.
+
+### The Present
+
+He is forty-eight and carries a short spear; the militia knows him by the sound of his whistle. In the flood season the causeways of Bharanya go under and the town is four islands for a month, so his duty is the pilgrims' safety on the mounds and the granary's door.
 
 ## Psyche
 
 ### Personality
 
-Senoparan is stolid, fair and fond of a drill-ground.
+Senoparan is stolid, fair and fond of a drill-ground. He whistles a pace before he speaks.
 
 ### Motivation
 
-Senoparan wants the militia raised from the villages at the sabhra's call and sent home when the need ends.
+He wants the militia raised from the villages at the sabhra's call and sent home when the need ends. A flood-year militia kept past the harvest loses the crop.
 
 ### Strengths
 
 The Village Muster
 : He can raise the militia of every village in the reach in a day.
 
+The Whistle
+: His whistle carries over water and the militia's boats answer it.
+
 ### Weaknesses
 
 The Mud Soldier
 : He has no patience for a campaign that lasts past the harvest.
+
+The Pilgrims' Crowd
+: He is better at a drill-ground than in a press of worshippers.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]
-: Senoni.
+: Senoni, the militia's captain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -467,3 +479,9 @@ The Mud Soldier
 
 The Flood Watch
 : Senoparan asks the party to help with a night patrol of the causeways, watching for looters during the flood.
+
+The Read Loss
+: At the second flood-rite the priests read out what the water took, and a village that thinks its loss was read short has no remedy. He asks a party to survey a village's flooded fields before the reading.
+
+The Landing
+: The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times. He asks the party to escort the temple's surveyors and the sabhra's reckoner on the same day.
