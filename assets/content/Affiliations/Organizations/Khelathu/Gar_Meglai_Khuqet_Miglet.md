@@ -32,12 +32,15 @@ data:
         title: Commander
         description: >-
           Answers for the frontier command and the road it holds open.
-    offices: {}
+    offices:
+      Overseer of the March: >-
+        Commander of the frontier command and of the road it holds, seated at the largest fort and answering to the Gar-Au's military officers at the capital and to no Halzi'a. Held at the rank of Commander.
   seat: null
+  range: [khuqetmiglet]
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---
@@ -54,7 +57,7 @@ The command is a body of soldiers posted far from the comforts of the capital, h
 
 ## Relations
 
-The march is a country the empire holds only for the road, and the command holds the march: [[place-khuqetmiglet|Khuqet-Miglet]] lies outside every selat, with no Halzi'a and no levy. A commander answers for the road and for the forts and wells along it, to a capital that thinks of the place chiefly as the way east. The wells are the command's real property, most of them dug or deepened by garrisons, and some are claimed by a Dunhari clan as firmly as a garrison claims its own.
+The march is a country the empire holds only for the road, and the command holds the march: [[place-khuqetmiglet|Khuqet-Miglet]] lies outside every selat, with no Halzi'a and no levy. Its commander, the Overseer of the March, keeps the command's seat at the largest fort, at the wells where the road turns toward the Dunhara, and answers for the road and for the forts and wells along it to the Gar-Au's military officers at the capital, who think of the place chiefly as the way east. The wells are the command's real property, most of them dug or deepened by garrisons, and some are claimed by a Dunhari clan as firmly as a garrison claims its own.
 
 ## Commerce and Currency
 

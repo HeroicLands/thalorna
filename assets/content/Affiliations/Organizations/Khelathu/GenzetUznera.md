@@ -29,7 +29,7 @@ data:
   population: {actual: 0}
   economy: []
   lore: [uzneradty]
-  parents: []
+  parents: [lutuznera]
   relations: {}
   packFolder: regkhaff
 ---

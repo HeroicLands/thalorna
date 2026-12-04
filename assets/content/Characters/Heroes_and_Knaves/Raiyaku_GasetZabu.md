@@ -14,7 +14,7 @@ data:
   lore: []
   culture: khelathiclt
   homes: [galezkara]
-  affiliations: {empireakhlth: {rank: 4}, uznera: {rank: 1}}
+  affiliations: {empireakhlth: {rank: 4}, uznera: {rank: 1}, genzetzabu: {rank: 1}}
   socialTies:
     affiliation-genzetuznera: patron
     affiliation-linzuwaretgl: rival

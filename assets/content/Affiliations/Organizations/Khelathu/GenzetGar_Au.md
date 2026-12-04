@@ -33,17 +33,19 @@ data:
         description: >-
           The divine sovereign, whose ear the factions of the court contend for.
     offices:
+      Gar-Au: >-
+        The divine sovereign at the center of the household and council, whose favor the court distributes. Held at the rank of Gar-Au.
       Zemelu: >-
         A companion of the Gar-Au, holding favor and access rather than territory. Held by a Zabu.
       Zabet: >-
         A woman of rank at court. Held by a Zabu.
       Judicial and Religious Advisor: >-
         Attends the court to advise on law and the gods, with a residence in the palace complex.
-  seat: null
+  seat: yathtelgu
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---

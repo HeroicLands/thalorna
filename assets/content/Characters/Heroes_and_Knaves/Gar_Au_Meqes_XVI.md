@@ -13,7 +13,10 @@ data:
   lore: []
   culture: khelathiclt
   homes: [galezkara]
-  affiliations: {empireakhlth: {rank: 5, office: Gar-Au}, zumeku: {rank: 3}}
+  affiliations:
+    empireakhlth: {rank: 5, office: Gar-Au}
+    zumeku: {rank: 3}
+    genzetgarau: {rank: 3, office: Gar-Au}
   gender: female
   species: humanflk
   born: "673.350"

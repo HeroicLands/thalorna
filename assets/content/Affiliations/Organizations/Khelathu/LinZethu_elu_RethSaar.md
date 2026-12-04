@@ -30,10 +30,11 @@ data:
           A priest of Reth'Sa'ar training the pupils in the schools.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [rethsaardty]
-  parents: []
+  parents: [rethsaar]
   relations: {}
   packFolder: regkhaff
 ---

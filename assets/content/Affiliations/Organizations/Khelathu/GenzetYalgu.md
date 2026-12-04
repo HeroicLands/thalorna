@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The Court of the Nine Moons, a body of the imperial court that conducts its business out of the Gar-Au's hearing and trades influence, information and favor among its members.
+      The Court of the Nine Moons, a body of the imperial court that conducts its business out of the Gar-Au's hearing and trades influence, information and favor among its members. It has no single head.
     ranks:
       - level: 0
         title: Unnamed
@@ -25,11 +25,11 @@ data:
         description: >-
           Seated in the court's hidden body, trading influence and favor out of the Gar-Au's hearing.
     offices: {}
-  seat: null
+  seat: galezkara
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---

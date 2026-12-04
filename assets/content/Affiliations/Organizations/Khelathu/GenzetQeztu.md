@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The empire's senior commanders in session, retired officers among them. Standing in the council runs on reputation as much as current rank.
+      The empire's senior commanders in session, retired officers among them. It has no single head, and standing in the council runs on reputation as much as current rank.
     ranks:
       - level: 0
         title: Unseated
@@ -29,7 +29,7 @@ data:
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---

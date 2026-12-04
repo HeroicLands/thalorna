@@ -29,7 +29,7 @@ data:
   population: {actual: 0}
   economy: []
   lore: [gewaatisdty]
-  parents: []
+  parents: [lutgewaatis]
   relations: {}
   packFolder: regkhaff
 ---

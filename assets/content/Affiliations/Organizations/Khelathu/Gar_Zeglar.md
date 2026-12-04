@@ -27,11 +27,11 @@ data:
     offices:
       Zeglar: >-
         Chief minister and supreme judge, who heads the ministry and runs the civil administration of the empire.
-  seat: null
+  seat: garmedjatozo
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---

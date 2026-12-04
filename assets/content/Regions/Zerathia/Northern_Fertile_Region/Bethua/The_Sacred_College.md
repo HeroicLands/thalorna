@@ -40,6 +40,11 @@ data:
         title: Metrissa
         description: >-
           The sovereign, supreme priestess of Lusinia and First of the College.
+    offices:
+      First of the College: >-
+        The Metrissa's place at the head of the College, which she holds as supreme priestess of Lusinia. Held at the rank of Metrissa.
+      Keeper of the Sacred College: >-
+        Holds the College's rolls, its instruction and its elections.
   seat: bethura
   population: {actual: null}
   economy: []

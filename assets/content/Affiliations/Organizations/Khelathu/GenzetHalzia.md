@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The Halzi'a of the selats in session, where each province bargains with the imperial center over taxation and levies and with its neighbors over water, roads and boundaries.
+      The Halzi'a of the selats in session, where each province bargains with the imperial center over taxation and levies and with its neighbors over water, roads and boundaries. It has no single head: each governor speaks for his own province.
     ranks:
       - level: 0
         title: Unseated
@@ -29,7 +29,7 @@ data:
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---

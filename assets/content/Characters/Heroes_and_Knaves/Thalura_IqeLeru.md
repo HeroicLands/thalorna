@@ -14,7 +14,10 @@ data:
   lore: []
   culture: khelathiclt
   homes: [galezkara]
-  affiliations: {empireakhlth: {rank: 2}, qearet: {rank: 4}}
+  affiliations:
+    empireakhlth: {rank: 2}
+    qearet: {rank: 4}
+    genzetgarau: {rank: 1, office: Judicial and Religious Advisor}
   gender: female
   species: humanflk
   born: 680.276

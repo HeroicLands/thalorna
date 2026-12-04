@@ -18,6 +18,10 @@ data:
     selatgarqezt: {rank: 3, office: Halzi'a}
     empireakhlth: {rank: 3}
     uznera: {rank: 1}
+    genzetpalu: {rank: 1, office: Halzi'a}
+    genzethalzia: {rank: 1}
+    genzetqeztu: {rank: 1}
+    genzetzabu: {rank: 1}
   gender: male
   species: humanflk
   born: 672.111

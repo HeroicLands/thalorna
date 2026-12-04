@@ -15,8 +15,9 @@ data:
   homes: [bethura]
   affiliations:
     mtrrchybth: {rank: 8, office: Metrissa}
-    sacredcollege: {rank: 5}
-    courtveil: {rank: 3}
+    sacredcollege: {rank: 5, office: First of the College}
+    courtveil: {rank: 3, office: Metrissa}
+    councilhouses: {rank: 2, office: First of the Houses}
   gender: female
   species: humanflk
   born: "668.30"
