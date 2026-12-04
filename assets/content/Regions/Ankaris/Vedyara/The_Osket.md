@@ -93,6 +93,20 @@ The lineages of [[place-suryadvar|Suryadvar]] are rich by any standard, keep Osk
 
 The Osket keep a crossing nobody blesses, nobody taxes and nobody else can find. What it is worth, who has paid for it and what happens to a lineage that sells it are matters they settle among themselves, and the two occasions on which a lineage did sell it are remembered by the Osket in detail and by everyone else as rumor.
 
+## The Cols Now {#present}
+
+The lineages stand where they have always stood: each sovereign on its own crossing, the **Guide-mother** saying whether the road is open and the **Road-holder** answering for every party that goes over it. The **Speaker of the Cols** is chosen for a meeting and holds nothing afterward, so no body above the lineages speaks for the Osket against the lowlands.
+
+Pressure comes from below the shrines. The tarona does not reach above the last Pass-Shrine, and Vedyari jurists have written around that position for eight centuries; when a court at [[place-suryagarha|Suryagarha]] summons a guide-mother to answer for a party lost on her road, there is no ruling that settles whether the summons binds her. The lineages of [[place-suryadvar|Suryadvar]] are rich and keep [[place-oskhelt|Oskhelt]] provisioned through the closed months from a common store, and they lend at interest to caravan-masters who have miscalculated. A debt left unpaid below the shrines is collected by a search made in the months when no Osket goes down. The western lineages take two caravans a year and live off their herds.
+
+The sixth road, the crossing nobody blesses or taxes, remains the lineages' own. A lineage that sold it is remembered in detail.
+
+## History {#history}
+
+The Osket keep no founding charter either. They are older than the kingdom across Suryadvar. About 60 AF the clans of the northern highlands and the line of the Pass-Shrines chartered a king to stand at the throat of that pass ([[lore-passcharter|the Charter of the Pass-Road]]), and the lineages of Suryadvar have held their road beside his citadel since. The crown holds the road's customs; the lineages hold the crossing above it, and no warden of the crown has overruled a guide-mother twice.
+
+Vedyari jurists have written around the Osket position for eight centuries, and it has never been tested in a court. The two occasions on which a lineage sold the sixth road are remembered by the Osket in detail and by everyone else as rumor.
+
 ## Hooks {#hooks}
 
 - **The man who was shown the road.** [[being-nshng|Nushang]], guide-mother of the hearth of Shomber at [[place-tsokhar|Tsokhar]], wants a lowlander dead before the window opens. She cannot go below the last Pass-Shrine in the closed months, and she asks the party to find him in the town he went down to, from a name that is not his and a face she can describe.
