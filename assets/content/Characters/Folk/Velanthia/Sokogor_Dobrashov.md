@@ -93,4 +93,4 @@ He answers to his ataman and not to the warden, and he cannot follow a track ont
 
 ## Plot Hooks
 
-1. **A track that stops.** A track at the marsh edge ends at a bank with no crossing, and Sokogor wants a party to follow it to the cause-walk he cannot see.
+1. **A track that stops.** A track at the marsh edge ends at a bank with no crossing, and Sokogor wants a party to follow it to wherever it goes.

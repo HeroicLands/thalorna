@@ -51,7 +51,10 @@ The town grew where the carts of the lowland villages met the river, and a weigh
 
 - The prince's keeper asks for a witness to the count of the monastic barn, and the granary-keeper wants a witness who writes down only what the keeper is shown.
 - A village of the grain belt reaches the guest barn before its harvest is in, and the monks want a party to see the sacks go out of the side door quietly.
-- A carter is paid to deliver grain to the river that the ledgers of neither barn record.
+
+:::secret {title="Further hooks"}
+A carter is paid to deliver grain to the river that the ledgers of neither barn record.
+:::
 
 ## See Also {#see-also}
 

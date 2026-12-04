@@ -78,7 +78,7 @@ He is cheerful, round-voiced and generous with ale, and he remembers the name of
 
 ### Motivation
 
-He wants a house of his own on the quays, and every grade of pelt is a step toward the price.
+He wants a house of his own on the quays, and he saves toward its price from every season's buying.
 
 ### Strengths
 
