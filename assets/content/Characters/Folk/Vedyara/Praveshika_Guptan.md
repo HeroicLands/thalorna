@@ -401,36 +401,48 @@ Praveshika is a heavily built woman of 47, 5' 6", with tanned skin, black hair a
 
 # Dossier {#dossier}
 
-## The Handler
+## Background
 
-Praveshika holds the office of **Handler** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Debriefer of a Companion after each engagement, and the first judge of what a night's talk is worth.
+### The Handler
+
+Praveshika holds the office of **Handler** in [[affiliation-twilighths|the Twilight House]]: the debriefer of a Companion after each engagement and the first judge of what a night's talk is worth. The House is a Vedyaran courtesan establishment doubling as the subcontinent's premier intelligence network.
+
+### The Present
+
+She is forty-seven and wears gray silk. She debriefs each Companion in a small room with one chair at [[place-sandyagrha|the House of the Long Evening]], where the Mistress of the Long Evening is dying and three candidates contest the succession, each holding a different part of what the House knows about the last king.
 
 ## Psyche
 
 ### Personality
 
-Praveshika is soft, attentive and unreadable.
+Praveshika is soft, attentive and unreadable. She listens with her hands folded and answers a question with another.
 
 ### Motivation
 
-Praveshika wants each night's talk weighed and its worth judged before it reaches the Ledger.
+She wants each night's talk weighed and its worth judged before it reaches the Ledger. A false entry in the Ledger is the worst thing the House can do to itself.
 
 ### Strengths
 
 The Debrief
 : She can tell a lie from a night's talk in three questions.
 
+The Quiet Room
+: A Companion tells her what she tells nobody else, and the House knows it.
+
 ### Weaknesses
 
 The Cold Ear
-: She listens to everything and gives nothing back.
+: She listens to everything and gives nothing back, and her Companions sometimes wish for a kind word.
+
+The Succession
+: She cannot be seen to favor a candidate, and the silence is noticed by all three.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-twilighths|The Twilight House]]
-: Handler.
+: Handler, the first judge of what a night's talk is worth.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Cold Ear
 
 The Debrief Errand
 : Praveshika asks the party to find a Companion who has not come back from an engagement.
+
+The Succession's Part
+: Each candidate for the Mistress's place holds a part of what the House knows about the last king. Praveshika asks a party to learn which candidate holds the part that was never written down.
+
+The Client's Inquiry
+: The Merchant Collective has opened inquiries into members who hold arrangements with the House beyond its standing rules. She asks the party to learn which of the Collective's officers is pressing them.

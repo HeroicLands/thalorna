@@ -423,38 +423,56 @@ Zhorin is a heavily built man of 64, 5' 10", with tanned skin, gray hair and bla
 
 # Dossier {#dossier}
 
-## The Winter-speaker
+## Background
 
-Zhorin holds the office of **Winter-speaker** in [[affiliation-hvarnguides|The Hvarn]]. Its own account of the office: Presiding officer of the council that sits at Nurvharn through the closed months.
+### The Winter-speaker
+
+Zhorin holds the office of **Winter-speaker** in [[affiliation-hvarnguides|the Hvarn]]: the presiding officer of the council that sits at [[place-nurvhrn|Nurvharn]] through the closed months. The Hvarn are the guide-people of the Eastern Reach, keeping the two eastern crossings and supplying the one fort on the wall.
+
+### The Present
+
+He is sixty-four and wears a hearth-head's heavy wool, sitting in the council's circle through the closed months. The long house holds the whole Hvarn people until the thaw, and the winter council does the whole of the people's public business: the coming season's crossings and the debts between hearths.
 
 ## Psyche
 
 ### Personality
 
-Zhorin is slow, fair and unhurried.
+Zhorin is slow, fair and unhurried. He lets each hearth finish before he speaks.
 
 ### Motivation
 
-Zhorin wants the crossings shared out fairly through the closed months and the debts between hearths settled.
+He wants the crossings shared out fairly through the closed months and the debts between hearths settled. A debt carried into the spring is a debt that kills a crossing.
 
 ### Strengths
 
 The Winter Council
 : He has held the winter council together for nine winters.
 
+The Circle
+: He can sit longer in the council than any other hearth-head.
+
 ### Weaknesses
 
 The Slow Word
 : He gives a decision so late that travelers cannot wait.
+
+The Hearths' Debts
+: He cannot settle a debt between hearths without seeming to favor one.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-hvarnguides|The Hvarn]]
-: Winter-speaker.
+: Winter-speaker, presiding over the council.
 
 ## Plot Hooks
 
 The Closed Months
 : Zhorin asks the party to carry a message over the pass to a hearth cut off by snow.
+
+The Prospector's Fee
+: A silver prospector of the Silver Gorges wants hardy hands for the climb above the terraces and pays well for anyone who can rope a cliff. Zhorin asks a party to learn which hearth has been offered the fee before the council sits.
+
+The Debts
+: Two hearths owe each other a season's crossings. He asks the party to witness a settlement the council has agreed.

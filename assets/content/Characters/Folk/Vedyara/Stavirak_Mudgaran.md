@@ -419,36 +419,48 @@ Stavirak is a middle-sized man of 70, 5' 7", with dark brown skin, gray hair and
 
 # Dossier {#dossier}
 
-## The Stovira
+## Background
 
-Stavirak holds the office of **Stovira** in [[affiliation-adanshreni|The Adanshreni]]. Its own account of the office: An elder of the Sabhra, the shrena's court and its only law.
+### The Elder
+
+Stavirak holds the office of **Stovira** in [[affiliation-adanshreni|the Adanshreni]]: an elder of the Sabhra, the shrena's court and its only law. The shrena is a chartered thieves' craft-shreni that survives dynasties because it is a shrena with hereditary lines and not a syndicate.
+
+### The Present
+
+He is seventy and wears the plain gray of an elder, and sits at the head of the Sabhra's table at every sitting at [[place-chendrapur2|the Moon City]]. The Chinnasutra is the matter that occupies every charter at once, and the Sabhra wants the cells removed and pays outsiders to remove them, because it cannot be seen anywhere near them.
 
 ## Psyche
 
 ### Personality
 
-Stavirak is slow, humorous and the shrena's longest memory.
+Stavirak is slow, humorous and the shrena's longest memory. He tells a story that has a judgment in it.
 
 ### Motivation
 
-Stavirak wants the Sabhra's judgments recorded so that no later elder can alter them.
+He wants the Sabhra's judgments recorded so that no later elder can alter them. A judgment that can be altered is a judgment that is for sale.
 
 ### Strengths
 
 The Sabhra's Law
 : He knows the Sabhra's only law better than anyone living.
 
+The Long Memory
+: He can say which elder judged which case and how the argument went.
+
 ### Weaknesses
 
 The Old Quarrel
 : He has not forgiven a rival elder for a judgment of thirty years ago.
+
+The Written Record
+: He insists on a record in a trade that has lived by silence.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-adanshreni|The Adanshreni]]
-: Stovira.
+: Stovira, an elder of the Sabhra.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -457,3 +469,9 @@ The Old Quarrel
 
 The Sabhra's Case
 : Stavirak asks the party to serve as witnesses at a sitting of the Sabhra and to carry its judgment to the parties.
+
+The Chinnasutra
+: The Sabhra pays outsiders to remove the Chinnasutra cells. He asks a party to learn which cell has taken from a house in mourning and carry the Sabhra's warning to it.
+
+The Rival Elder
+: The rival elder's judgment of thirty years ago has been quoted against Stavirak. He asks the party to find the original record.

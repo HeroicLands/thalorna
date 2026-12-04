@@ -419,36 +419,48 @@ Vyaravel is a heavily built man of 64, 5' 8", with dark brown skin, white hair a
 
 # Dossier {#dossier}
 
-## The Shroshtin
+## Background
 
-Vyaravel holds the office of **Shroshtin** in [[affiliation-adanshreni|The Adanshreni]]. Its own account of the office: Chief of the shrena under a single polity's charter, who negotiates its renewal and whose authority stops at that polity's border.
+### The Chief Under a Charter
+
+Vyaravel holds the office of **Shroshtin** in [[affiliation-adanshreni|the Adanshreni]]: the chief of the shrena under a single polity's charter, who negotiates its renewal and whose authority stops at that polity's border. The shrena holds a charter from each of the forty polities seated at the great assembly in their own right.
+
+### The Present
+
+He is sixty-four and wears dark cotton and a silver chain, receiving guests at [[place-chendrapur2|the Moon City]] with a low table between them and a lamp in the middle. Most of the work in any year is the work of renewal, and a charter is kept clean by what the shrena hands to the magistrates and by what it is never seen to do.
 
 ## Psyche
 
 ### Personality
 
-Vyaravel is courteous, unhurried and adept at a renewal.
+Vyaravel is courteous, unhurried and adept at a renewal. He pours a guest's tea before he opens the subject.
 
 ### Motivation
 
-Vyaravel wants the shrena's charter renewed under Chendrapur on terms that do not stop at the border.
+He wants the shrena's charter renewed under Chendrapur on terms that do not stop at the border. A charter that stops at the border is a charter that his successors must renegotiate.
 
 ### Strengths
 
 The Charter
 : He has renewed the shrena's charter under three Maharavas.
 
+The Low Table
+: A magistrate at his table hears what the shrena will do and what it will not.
+
 ### Weaknesses
 
 The Border
 : His authority ends at the polity's border, and he has never forgotten it.
+
+The Chinnasutra
+: He cannot control the cells that take from houses in mourning and cannot say so.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-adanshreni|The Adanshreni]]
-: Shroshtin.
+: Shroshtin under the charter of Chendrapur.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -457,3 +469,9 @@ The Border
 
 The Renewal
 : Vyaravel asks the party to carry the draft renewal to the Moon City and to bring back the Maharava's marks on it.
+
+A Suspended Charter
+: A killing by a Chinnasutra cell has been read as a shrena killing, and charters have been suspended for it. He asks a party to find the cell before the Maharava's court meets.
+
+The Warrant
+: A merchant house wants the Threshold-keepers' warrant read to cover trade. He asks the party to learn whether the house is also asking the shrena for a service.

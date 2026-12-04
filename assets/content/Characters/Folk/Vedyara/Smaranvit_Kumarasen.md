@@ -405,36 +405,48 @@ Smaranvit is a slight man of 57, 5' 11", with golden skin, greying black hair an
 
 # Dossier {#dossier}
 
-## The Smiritibhara
+## Background
 
-Smaranvit holds the office of **Smiritibhara** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]. Its own account of the office: The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+### The Boundary Roll
+
+Smaranvit holds the office of **Smiritibhara** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]: the Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents and recites them when the sabhra asks. The lower Mahanodi circuit's year is set by the river, and the boundaries of its villages are never quite where the last flood left them.
+
+### The Present
+
+He is fifty-seven and carries the janpoda's boundary-roll in a leather tube at his back. The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times, and a boundary stone gone from a village's edge since the last flood is a quarrel waiting to be raised.
 
 ## Psyche
 
 ### Personality
 
-Smaranvit is absent-minded and exact on a boundary.
+Smaranvit is absent-minded and exact on a boundary. He forgets a name and remembers the clause that mentions it.
 
 ### Motivation
 
-Smaranvit wants the janpoda's genealogies and boundary stones kept true to the roll.
+He wants the janpoda's genealogies and boundary stones kept true to the roll. A stone that moves is a village that is robbed.
 
 ### Strengths
 
 The Boundary Roll
 : He can recite the boundary of every village in the reach from memory.
 
+The Hundred Years
+: He knows how each boundary was drawn and by whose word.
+
 ### Weaknesses
 
 The Dusty Memory
 : He remembers a hundred years back and cannot recall what he ate this morning.
+
+The Flood-Year Argument
+: He cannot accept that a flood has changed a boundary.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]
-: Smiritibhara.
+: Smiritibhara, the Memory-Keeper.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Dusty Memory
 
 The Moved Stone
 : Smaranvit asks the party to find a boundary stone that has gone from a village's edge since the last flood.
+
+The Read Loss
+: At the second flood-rite the priests read out what the water took, and a village that thinks its loss was read short has no remedy. He asks a party to carry the village's boundary roll to the temple before the reading.
+
+The Landing's Ground
+: The temple wants the landing rebuilt in one place and the janpoda in another. He asks a party to walk the rival sites with him and record where the roll places the old bank.

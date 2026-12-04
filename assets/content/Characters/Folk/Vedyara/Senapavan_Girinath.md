@@ -429,36 +429,48 @@ Senapavan is a heavily built man of 47, 5' 6", with medium skin, dark brown hair
 
 # Dossier {#dossier}
 
-## The Senoni
+## Background
 
-Senapavan holds the office of **Senoni** in [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]. Its own account of the office: Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+### The Village Captain
+
+Senapavan holds the office of **Senoni** in [[affiliation-rajeprjnpd|the Janpoda of the King's-Town]]: the captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. He came to the post from a farm and has never lost the habit of counting the days a man is away from his fields.
+
+### The Present
+
+He is forty-seven and leads the militia in the temple's courtyard on the feast-days. Rajepur has no army, and its security rests on Chendrapur's protection and the disapproval of any aggressor by the confederation's great gathering. The pilgrim crowds fill the hostel at the spring festival, and the watch is the militia's largest regular duty.
 
 ## Psyche
 
 ### Personality
 
-Senapavan is level, correct and impatient of show.
+Senapavan is level, correct and impatient of show. He wears a plain jerkin among the temple's finery and does not seem to notice.
 
 ### Motivation
 
-Senapavan wants the militia raised from the villages at the sabhra's call and dismissed on the day the need ends.
+He wants the militia raised from the villages at the sabhra's call and dismissed on the day the need ends. A militia kept past its need is a standing army, and the janpoda has argued its whole existence against one.
 
 ### Strengths
 
 The Village Spears
 : His militia has never been called out for longer than a month.
 
+The Plain Order
+: The villages answer his call because he sends the men home on the day he promised.
+
 ### Weaknesses
 
 The Level Eye
 : He sees a danger only after it has a name.
+
+The Small Force
+: He has no practice at anything larger than a feast-day watch, so he is unready for a real threat.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]
-: Senoni.
+: Senoni, the militia's captain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -467,3 +479,9 @@ The Level Eye
 
 The Feast Watch
 : Senapavan asks the party to join the watch at the spring festival, when the pilgrim crowds fill the hostel.
+
+The Anniversary Session
+: A session the whole janpoda must attend falls on the anniversary of the Unburned Ford, and the upper-river villages send no delegate to it. He asks a party to ride upriver with an escort and bring a delegate to the sabhra.
+
+The Envoy's Escort
+: A kingdom's envoy has asked for the dry room of the library and brought armed servants. Senapavan asks the party to watch the envoy's household and report to him alone.

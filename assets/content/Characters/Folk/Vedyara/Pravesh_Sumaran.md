@@ -401,36 +401,48 @@ Pravesh is a middle-sized man of 57, 5' 10", with brown skin, greying black hair
 
 # Dossier {#dossier}
 
-## The Koshadyoksha
+## Background
 
-Pravesh holds the office of **Koshadyoksha** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Superintendent of the treasury, answerable for revenue, stores and the mint.
+### The Treasury
+
+Pravesh holds the office of **Koshadyoksha** in [[affiliation-shikhalaya|Shikhalaya]]: the superintendent of the treasury, answerable for revenue, stores and the mint. The crown still sells the date on the pass-token, and the customs-house at [[place-suryagarha|Suryagarha]] is the kingdom's chief revenue.
+
+### The Present
+
+He is fifty-seven and wears a clerk's gray coat and stamps the pass-token receipts with the customs-house's seal. The Martial Council and the Priestly Court do not agree who is to be acclaimed after the present Maharava, and each side counts the customs-house's revenue as its own.
 
 ## Psyche
 
 ### Personality
 
-Pravesh is cautious, thorough and proud of the customs-house's receipts.
+Pravesh is cautious, thorough and proud of the customs-house's receipts. He writes before he speaks.
 
 ### Motivation
 
-Pravesh wants the customs-house's revenue counted twice and found equal both times.
+He wants the customs-house's revenue counted twice and found equal both times. A difference in the count is a charge that either council will take for its purpose.
 
 ### Strengths
 
 The Double Count
 : He counts the season's revenue twice before reading it, and the second count has never differed.
 
+The Pass-Token
+: He can say to the hour who crossed and under which token.
+
 ### Weaknesses
 
 The Fear of Loss
-: He will not lend, advance or forgive a debt.
+: He will not lend, advance or forgive a debt, so he is no help to a caravan master in difficulty.
+
+The Council's Eye
+: Both councils watch the count, and he fears that any figure he gives will be read as taking a side.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-shikhalaya|Shikhalaya]]
-: Koshadyoksha.
+: Koshadyoksha, answerable for the crown's treasury.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Fear of Loss
 
 The Stolen Token
 : Pravesh asks the party to find where a book of blank pass-tokens went from the customs-house.
+
+The Four Letters
+: The Collective's foreman at the Silver Gorges has warned in writing, four times, that the new faces below the water-line are unsafe. Pravesh asks a party to carry the lease's accounts to the smithing clans and bring back their signature.
+
+The Early Crossing
+: A caravan that crossed early has claimed the date on its token was sold. Pravesh asks the party to learn who sold it.

@@ -401,36 +401,48 @@ Taruvan is a middle-sized man of 19, 5' 9", with tanned skin, dark brown hair an
 
 # Dossier {#dossier}
 
-## The Yuvarava
+## Background
 
-Taruvan holds the office of **Yuvarava** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: The designated heir, commonly given a province to govern as his apprenticeship.
+### The Heir
+
+Taruvan holds the office of **Yuvarava** in [[affiliation-bhumipal|Bhumipal]]: the designated heir, commonly given a province to govern as his apprenticeship. The Maharava's kinsmen hold no station of their own, and the places the royal house fills are few.
+
+### The Present
+
+He is nineteen and rides in a borrowed captain's coat; he talks too quickly when a company's pay is mentioned. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. The younger captains like him and say so, which the older ones have noticed.
 
 ## Psyche
 
 ### Personality
 
-Taruvan is eager and open, and quick to be hurt by a doubt.
+Taruvan is eager and open, and quick to be hurt by a doubt. He looks at a speaker's face and answers what the face asks.
 
 ### Motivation
 
-Taruvan wants a province of his own to govern without his father's counselors at his shoulder.
+He wants a province of his own to govern without the old counselors at his shoulder. A province governed alone is the proof the Martial Council wants.
 
 ### Strengths
 
 The Companies' Favorite
 : The younger captains like him and say so, which the older ones have noticed.
 
+The Honest Ear
+: A man who talks with him leaves believing he has been heard.
+
 ### Weaknesses
 
 The Open Face
 : He cannot hide what he thinks at a council, and the Samontas read him as they would a ledger.
+
+The Pay
+: He talks too quickly about a company's pay, and every captain hears the arrears.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhumipal|Bhumipal]]
-: Yuvarava.
+: Yuvarava, the designated heir.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Open Face
 
 The Apprenticeship
 : Taruvan asks the party to escort him to the province the Martial Council has chosen for his apprenticeship, and to say nothing of the road's condition on the way.
+
+The Unpaid Company
+: One company has gone two seasons without its full pay. He asks a party to carry his private word to the captain and see what the captain says.
+
+The Sheikhs' Fire
+: The Dunhara sheikhs trade in fat seasons and raid in lean ones. He asks the party to ride with him to a sheikh's fire and speak for the Maharava.

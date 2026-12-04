@@ -401,36 +401,48 @@ Parivel is a middle-sized man of 44, 5' 6", with golden skin, black hair and bro
 
 # Dossier {#dossier}
 
-## The Dutsa
+## Background
 
-Parivel holds the office of **Dutsa** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Envoy to a foreign court, whose person is protected by custom on both sides of the frontier.
+### The Envoy of the March
+
+Parivel holds the office of **Dutsa** in [[affiliation-bhumipal|Bhumipal]]: the envoy to a foreign court, whose person is protected by custom on both sides of the frontier. The kingdom exists for one road, the northwestern march of Vedyara, and its treaty with Amradad is the paper the road stands on.
+
+### The Present
+
+He is forty-four and travels in a dust-colored coat with the envoy's brass seal on a cord. The treaty with Amradad is in force and is not the danger; the danger is the Dunhara tribes, who signed nothing, and a lean season sends their sheikhs to the road.
 
 ## Psyche
 
 ### Personality
 
-Parivel is pleasant, careful and hard to offend.
+Parivel is pleasant, careful and hard to offend. He agrees readily and promises nothing, which leaves his counterparts more hopeful than his words warrant.
 
 ### Motivation
 
-Parivel wants the treaty with the kingdom of Amradad renewed and the Dunhara sheikhs kept at the table.
+He wants the treaty with the kingdom of Amradad renewed and the Dunhara sheikhs kept at the table. A sheikh who is at the table is a sheikh who is not on the road.
 
 ### Strengths
 
 The Envoy's Person
 : Custom on both sides of the frontier protects him, and he has never given anyone cause to test it.
 
+The Many Courts
+: He is fluent in the manners of Amradad's court and the sheikhs' fires, and moves between them without friction.
+
 ### Weaknesses
 
-The Many Courts
-: He has been away so often that the court at Sandyapur talks about its own affairs without him.
+The Absent Envoy
+: He has been away so often that the court at [[place-sandyapur|Sandyapur]] talks about its own affairs without him.
+
+The Unsigned
+: He cannot bind the sheikhs to anything, and he knows that every word of his is a courtesy.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhumipal|Bhumipal]]
-: Dutsa.
+: Dutsa, the crown's envoy to foreign courts and to the sheikhs.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Many Courts
 
 The Sheikhs' Table
 : Parivel asks the party to ride with him to a meeting of the Dunhara sheikhs and to keep the Maharava's escort out of sight.
+
+The Renewal
+: The treaty with Amradad is due for renewal and the Montrin wants a clause amended. Parivel asks the party to carry the draft to the court of Amradad and bring back its reading.
+
+The Arrears
+: One company has gone two seasons without its full pay, and a sheikh has offered it a place at his fire. Parivel asks a party to find out which captain has been approached.

@@ -405,36 +405,48 @@ Nakshavit is a middle-sized man of 49, 5' 8", with tanned skin, dark brown hair 
 
 # Dossier {#dossier}
 
-## The Ganoka
+## Background
 
-Nakshavit holds the office of **Ganoka** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
+### The Reckoner of the Bar
+
+Nakshavit holds the office of **Ganoka** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. The Ganoka is the reckoner of a janpoda: he fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. At [[place-naughat|Naughat]] the work has a second half, because the port works for eight months and closes for four, and the day the bar closes is a figure the Ganoka commits to before the rains settle it.
+
+### The Present
+
+He is forty-nine and reads the bar from the landing before every meeting, with a pilot's tide-slate at his hip. The anchorage dues are the sabhra's largest revenue, and every master who pays them on arrival argues about them afterward, so his reckonings are quoted against him in the landing-house more often than in the temple.
 
 ## Psyche
 
 ### Personality
 
-Nakshavit is laconic, attentive and fond of tides.
+Nakshavit is laconic, attentive and fond of tides. He gives a figure and stops talking, and the reasoning has to be asked for more than once.
 
 ### Motivation
 
-Nakshavit wants the bar's closing computed well enough that no ship is trapped by the rains.
+He wants the bar's closing computed well enough that no ship is trapped by the rains. Each season a ship caught inside the bar is a loss he counts against his own tables.
 
 ### Strengths
 
 The Bar
-: His reading of the rains has kept ships out of the bar for five seasons.
+: His reading of the rains has kept ships out of the bar for five seasons, and the pilots of the landing check their own judgment against his.
+
+The Calendar
+: He fixes the ritual days and the water-shares without a village contesting the arithmetic.
 
 ### Weaknesses
 
 The Silent Reckoner
-: He gives a result and refuses to explain it.
+: He gives a result and refuses to explain it, which leaves a master or a headman with a figure to accept or quarrel with and nothing to argue from.
+
+The Dues
+: He will not shade a closing date to spare a master the dues, however good the case.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]
-: Ganoka.
+: Ganoka, the reckoner whose closing date the dues are argued from.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -442,4 +454,13 @@ The Silent Reckoner
 ## Plot Hooks
 
 The Closed Bar
-: Nakshavit asks the party to row out to a ship trapped inside the bar and carry the cargo overland.
+: Nakshavit asks the party to row out to a ship trapped inside the bar and carry the cargo overland before the rains take the track.
+
+The Disputed Closing
+: A master who paid the dues on arrival says the bar closed to him a week before Nakshavit's date and wants the dues set against the loss. Nakshavit asks a party to sound the channel and bring back what the water says.
+
+The Lost Agreement
+: The sabhra's convening priest has not found the agreement that divides the landing between the temple and the sabhra. Nakshavit's tables are the only record of what the dues have been, and he asks the party to carry them to the temple's records and compare them with the figures there.
+
+The Water-Share
+: A village headman of the circuit demands the reasoning behind a reduced share of the water. Nakshavit will not give it, and asks a party to take the headman's measure of the channel and see whether the figure holds.

@@ -405,36 +405,48 @@ Smaranvana is a slight man of 62, 5' 4", with tanned skin, gray hair and hazel e
 
 # Dossier {#dossier}
 
-## The Smiritibhara
+## Background
 
-Smaranvana holds the office of **Smiritibhara** in [[affiliation-bhrvdvbhon|The Forest Estates]]. Its own account of the office: The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask.
+### The Walker of the Bounds
+
+Smaranvana holds the office of **Smiritibhara** in [[affiliation-bhrvdvbhon|the Forest Estates]]: the Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask. The Forest Estates are the one Vedyari arrangement with no assembly in it, and the Smiritibhara is the nearest it has to a court.
+
+### The Present
+
+He is sixty-two and travels between estates with a boundary-roll in a hollow staff. Price is the one matter on which the mother-temples act together, and a keeper who refuses every license for an old stand of hardwood against a man who marked a tree in it forty years ago has given him a boundary to recite.
 
 ## Psyche
 
 ### Personality
 
-Smaranvana is gentle, rambling and trusted by both sides.
+Smaranvana is gentle, rambling and trusted by both sides. He walks a bound to find the words for it.
 
 ### Motivation
 
-Smaranvana wants every disputed boundary recited from the roll and accepted by the keepers.
+He wants every disputed boundary recited from the roll and accepted by the keepers. A boundary that is argued is a boundary that is moved.
 
 ### Strengths
 
 The Boundary Recital
 : Two keepers who disagree accept what he recites.
 
+The Hollow Staff
+: He carries the roll where a thief would not look.
+
 ### Weaknesses
 
 The Forest Memory
 : He cannot find a boundary without walking it.
+
+The Rambling Voice
+: He cannot recite a short boundary briefly, so the clause that matters is easy to miss.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhrvdvbhon|The Forest Estates]]
-: Smiritibhara.
+: Smiritibhara, the Memory-Keeper of the estates.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Forest Memory
 
 The Disputed Bound
 : Smaranvana asks the party to walk a disputed boundary with two keepers and witness the recital.
+
+One Tree
+: A man marked one tree in an old stand of hardwood forty years ago, and the keeper has refused every license for the stand. Smaranvana asks the party to learn whether the tree's mark is on the roll.
+
+The Agmi-pantra's Road
+: A chapter of the Agmi-pantra means to cross an estate in the dry season. He asks a party to carry the bounds of the estate to the keeper and say which road is the pilgrim road.

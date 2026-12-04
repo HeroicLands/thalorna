@@ -422,36 +422,48 @@ Sarvamoya is a middle-sized woman of 62, 5' 1", with dark brown skin, gray hair 
 
 # Dossier {#dossier}
 
-## The Sabhapavi
+## Background
 
-Sarvamoya holds the office of **Sabhapavi** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]. Its own account of the office: The senior priest of the Vyalendra temple at Dirmapur, who convenes the sabhra, puts its questions and declares what it has agreed.
+### The Brush and the Staff
+
+Sarvamoya holds the office of **Sabhapavi** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]: the senior priest of the Vyalendra temple at [[place-dirmapur|Dirmapur]], who convenes the sabhra, puts its questions and declares what it has agreed. She trained as a copyist before she took the temple's gray robe, and the orpiment still stains her cuffs.
+
+### The Present
+
+She is sixty-two. The janpoda's work is the copyists' shrena at Dirmapur, and its quarrel is over style: a court has commissioned an illuminated text from a younger master and will wait two years for it, while the older masters, led by [[being-lipivanpatr|Lipivan Patrasen]], hold that a hand drawing attention to itself has failed at the work. She convenes the sabhra and refuses to let the quarrel split it.
 
 ## Psyche
 
 ### Personality
 
-Sarvamoya is gentle, firm and fond of a fine hand.
+Sarvamoya is gentle, firm and fond of a fine hand. She lets both camps finish a sentence and then restates what each said in a way that both can accept.
 
 ### Motivation
 
-Sarvamoya wants the sabhra's quarrel over the style of the copyists settled without a split.
+She wants the sabhra's quarrel over the style of the copyists settled without a split. A split sabhra loses the shrena's standing with every court that commissions from it.
 
 ### Strengths
 
 The Convener
 : She convenes the sabhra with a patience that leaves both camps feeling heard.
 
+The Copyist's Eye
+: She can read a hand and say who taught its owner.
+
 ### Weaknesses
 
 The Old Hand
 : She cannot decide between the old masters and the young.
+
+The Brush
+: She holds a brush more often than a staff, and a pressing political matter waits while she finishes a page.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]
-: Sabhapavi.
+: Sabhapavi, the senior priest of the temple at Dirmapur.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Old Hand
 
 The Illuminated Text
 : Sarvamoya asks the party to bring the orpiment and lac the young master needs from Naughat.
+
+The Two Camps
+: The older masters have threatened to withdraw from the sabhra. She asks the party to carry her proposal to the senior examiner and to bring back his answer unaltered.
+
+The Court's Commission
+: The court that commissioned the illuminated text will wait two years for it. She asks a party to learn whether the court has a rival bidder.

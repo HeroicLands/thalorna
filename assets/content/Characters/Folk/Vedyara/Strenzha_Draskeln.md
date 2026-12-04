@@ -423,38 +423,52 @@ Strenzha is a heavily built woman of 52, 5' 3", with brown skin, greying black h
 
 # Dossier {#dossier}
 
-## The Storm-Reader
+## Background
 
-Strenzha holds the office of **Storm-Reader** in [[affiliation-hvarnguides|The Hvarn]]. Its own account of the office: Reader of the eastern weather, whose refusal ends a day's travel.
+Strenzha is the Storm-Reader of the [[affiliation-hvarnguides|Hvarn]]: the reader of the eastern weather, whose refusal ends a day's travel. The Hvarn are the guide-people of the Eastern Reach, fewer, poorer and better connected than the Osket, keeping the two eastern crossings and supplying the one fort on the wall. She learned the reading from the woman who held the lookout stone before her.
+
+She is fifty-two and climbs to the lookout stone at dawn before anyone else is awake. The Hvarn people lives in the long house at [[place-nurvhrn|Nurvharn]] through the closed months, and her reading decides which days a hearth may send a guide up.
 
 ## Psyche
 
 ### Personality
 
-Strenzha is blunt, weather-wise and stubborn.
+Strenzha is blunt, weather-wise and stubborn. She says the worst she sees and lets the listener decide whether to believe it.
 
 ### Motivation
 
-Strenzha wants the weather read each dawn and a day's travel refused when it cannot be survived.
+She wants the weather read each dawn and a day's travel refused when it cannot be survived. A party that dies on a day she cleared is a reading she failed.
 
 ### Strengths
 
 The Refusal
 : Her refusal has saved more parties than any other guide's.
 
+The Lookout Stone
+: She is on the stone before any other watcher.
+
 ### Weaknesses
 
 The Dread
 : She reads the worst and says it.
+
+The Impatient Master
+: She cannot explain a refusal to a caravan master who is paying by the day.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-hvarnguides|The Hvarn]]
-: Storm-Reader.
+: Storm-Reader, whose refusal ends a day's travel.
 
 ## Plot Hooks
 
 The Refused Day
 : Strenzha asks the party to wait out the weather she has refused, and to explain it to the caravan master.
+
+The Prospector's Climb
+: A silver prospector of the Silver Gorges wants hardy hands for the climb above the terraces at the thaw. Strenzha asks the party to carry her forecast of the thaw to the hearths he has approached and say what the cliff will do.
+
+The Winter Council
+: The winter council sits after midwinter and shares out the coming season's crossings. She asks the party to carry her reading of the season to the hearths that cannot reach Nurvharn.

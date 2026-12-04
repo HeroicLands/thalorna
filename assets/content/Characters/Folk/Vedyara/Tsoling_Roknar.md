@@ -423,29 +423,41 @@ Tsoling is a middle-sized man of 61, 5' 5", with brown skin, greying black hair 
 
 # Dossier {#dossier}
 
-## The Speaker of the Cols
+## Background
 
-Tsoling holds the office of **Speaker of the Cols** in [[affiliation-osketguides|The Osket]]. Its own account of the office: Convener of the meeting at the cols, holder of its peace, and empowered to settle nothing.
+### The Convener
+
+Tsoling holds the office of **Speaker of the Cols** in [[affiliation-osketguides|the Osket]]: the convener of the meeting at the cols, holder of its peace and empowered to settle nothing. The Osket are the guide-people of the western and central crossings, hereditary lineages who hold the roads over the wall and answer to no authority below the cols.
+
+### The Present
+
+He is sixty-one and wears a heavy goat-hair cloak, standing at the head of the meeting holding nothing and settling nothing. He lives at [[place-oskhelt|Oskhelt]]. He has held the meeting at the cols in peace for seven years, and the quarrels among the lineages over the sixth road and the fees come to him to be heard.
 
 ## Psyche
 
 ### Personality
 
-Tsoling is patient, tactful and accustomed to being ignored.
+Tsoling is patient, tactful and accustomed to being ignored. He speaks last and says only what each lineage will accept.
 
 ### Motivation
 
-Tsoling wants the meeting at the cols held in peace and no lineage insulted.
+He wants the meeting at the cols held in peace and no lineage insulted. A meeting that ends in an insult ends in a feud.
 
 ### Strengths
 
 The Peace of the Cols
 : He has held the meeting at the cols in peace for seven years.
 
+The Tactful Tongue
+: He restates an insult as a misunderstanding.
+
 ### Weaknesses
 
 The Empty Authority
 : He can settle nothing and everyone knows it.
+
+The Ignored Voice
+: A lineage that has decided ignores him.
 
 ## Social
 
@@ -458,3 +470,9 @@ The Empty Authority
 
 The Meeting at the Cols
 : Tsoling asks the party to carry a lineage's message to the meeting and to stay till the end.
+
+The Sixth Road
+: The Osket keep one road nobody else knows. A lowlander has offered a lineage a great deal for it, and Tsoling asks a party to learn who made the offer.
+
+The Insult
+: A guide of one lineage has been insulted by another at the market. He asks the party to carry an apology that he has written but that neither lineage will sign.

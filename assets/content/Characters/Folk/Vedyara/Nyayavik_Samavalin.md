@@ -419,36 +419,48 @@ Nyayavik is a slight woman of 57, 5' 2", with brown skin, gray hair and black ey
 
 # Dossier {#dossier}
 
-## The Disputes Committee
+## Background
 
-Nyayavik holds the office of **Disputes Committee** in [[affiliation-assmblycmpct|Assembly of the Compact]]. Its own account of the office: Arbiter of the quarrels between members that the parties would rather not carry into a ruler's court.
+### The Private Table
+
+Nyayavik chairs the Disputes Committee of the [[affiliation-assmblycmpct|Assembly of the Compact]], the twice-yearly assembly of delegates through which five Vedyaran polities hold the Merchant Collective's banking system in common. The committee arbitrates quarrels between members that the parties would rather not carry into a ruler's court.
+
+### The Present
+
+She is fifty-seven and sits at a low table in [[place-vyalendra3|the City of Ten Thousand Looms]] with the parties on either side and a bell at her hand. A quarrel that reaches a ruler's court is a quarrel the Compact has failed to hold, and she is the one who answers for that failure.
 
 ## Psyche
 
 ### Personality
 
-Nyayavik is patient, shrewd and unmoved by an outburst.
+Nyayavik is patient, shrewd and unmoved by an outburst. She lets a quarrel run to its end and rings the bell only when both parties are tired of their own voices.
 
 ### Motivation
 
-Nyayavik wants the members' quarrels settled in private so that none reaches a ruler's court.
+She wants the members' quarrels settled in private so that none reaches a ruler's court. A public quarrel is a bargaining chip for the polity's ruler, and the Compact is in the business of denying him one.
 
 ### Strengths
 
 The Low Table
-: She has settled a hundred disputes between members without a court.
+: She has settled a hundred disputes between members without a court, and each settlement is a precedent she can cite.
+
+The Bell
+: She has a gift for knowing when a party is ready to concede, and she ends a session at that moment.
 
 ### Weaknesses
 
 The Closed Hearing
-: She refuses to let outsiders see a hearing.
+: She refuses to let outsiders see a hearing, so favor cannot be tested from outside the room.
+
+The Compact's Interest
+: She is steadier in a quarrel between members than in one between a member and a ruler, and the latter sometimes goes unsettled.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-assmblycmpct|Assembly of the Compact]]
-: Disputes Committee.
+: Chair of the Disputes Committee, answerable to the assembly's delegates.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -457,3 +469,9 @@ The Closed Hearing
 
 The Private Quarrel
 : Nyayavik asks the party to carry a settlement to two members and see it signed.
+
+The Ruler's Court
+: A member has threatened to take a quarrel to a ruler's court. Nyayavik asks the party to learn who has encouraged him before the next session of the assembly.
+
+The Gold Passage
+: The Assembly raises the gold's passage outside the Gold Constitution's reach and does not raise it twice in a decade. Nyayavik asks a party to learn what the Roads Committee and the Disputes Committee would each concede before the question is raised.

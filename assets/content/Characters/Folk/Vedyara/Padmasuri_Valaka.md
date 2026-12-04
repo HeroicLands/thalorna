@@ -401,36 +401,48 @@ Padmasuri is a middle-sized woman of 65, 5' 1", with tanned skin, white hair and
 
 # Dossier {#dossier}
 
-## The Rojni
+## Background
 
-Padmasuri holds the office of **Rojni** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The chief queen, holding her own revenues, household and voice at court.
+### The Chief Queen
+
+Padmasuri holds the office of **Rojni** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the chief queen, holding her own revenues, household and voice at court. The kingdom is small, and the Rojni's hall is where the escort is fed and the stores are counted before it rides.
+
+### The Present
+
+She is sixty-five and keeps the hall's keys at her belt. The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her son is the Yuvarava, and she watches every muster as a mother and as the Rojni.
 
 ## Psyche
 
 ### Personality
 
-Padmasuri is kind, firm and fond of horses.
+Padmasuri is kind, firm and fond of horses. She is liberal with a guest's plate and parsimonious with the household's secrets.
 
 ### Motivation
 
-Padmasuri wants the household's stores intact through every spring's escort.
+She wants the household's stores intact through every spring's escort. The escort that carries the gold up each spring is the kingdom's yearly proof of itself.
 
 ### Strengths
 
 The Keeper of the Hall
-: Her household feeds four hundred horsemen without complaint.
+: Her household feeds four hundred horsemen without complaint, and the Samontas know the hall's door is always open to their riders.
+
+The Queen's Voice
+: She speaks at court on her own revenues, and the Samontas must answer her.
 
 ### Weaknesses
 
 The Heir's Mother
-: She protects her son from the martial council's judgment more than she should.
+: She protects her son from the martial council's judgment more than she should, and the council knows it.
+
+The Washed-Out Ford
+: She cannot hear the loss at the ford two springs ago named without a sharpness that reveals how much she fears the loss will be set against her son.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
-: Rojni.
+: Rojni, whose household feeds the escort.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Heir's Mother
 
 The Missing Mule
 : The Rojni asks the party to find the mule and load lost at the washed-out ford two springs ago.
+
+The Heir's Ride
+: The Yuvarava has never ridden the tribute road. Padmasuri asks the party to ride this spring's escort at his side and see him returned with the escort's respect.
+
+The Stores
+: The hall's stores are short of grain before the muster. She asks the party to buy a season's grain from the plain without letting the martial council learn the price.

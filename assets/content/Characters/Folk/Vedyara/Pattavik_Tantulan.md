@@ -419,36 +419,48 @@ Pattavik is a heavily built man of 61, 5' 5", with dark brown skin, greying blac
 
 # Dossier {#dossier}
 
-## The Loom-Master
+## Background
 
-Pattavik holds the office of **Loom-Master** in [[affiliation-vyalendra2|Vyalendra City-State]]. Its own account of the office: A master of one of the chartered weaving shrenis, holding his craft-line's seat on the Council and the dye-books and pattern-books of his line.
+### The Loom-Master
+
+Pattavik holds the office of **Loom-Master** in [[affiliation-vyalendra2|Vyalendra City-State]]: the master of one of the chartered weaving shrenis, holding his craft-line's seat on the Council and the dye-books and pattern-books of his line. The city is the City of Ten Thousand Looms, and a master's line is its dye and its pattern.
+
+### The Present
+
+He is sixty-one, heavily built, and wears a master's blue shawl with a ring of pattern-keys on a chain. The Loom-Council governs without a king, and what it governs is a trade it cannot ship, so every sailing season the Dutsa and the Koshadyoksha argue out a new hire with Chendrapur.
 
 ## Psyche
 
 ### Personality
 
-Pattavik is proud, careful and secretive about a dye.
+Pattavik is proud, careful and secretive about a dye. He talks about cloth at length and about its making not at all.
 
 ### Motivation
 
-Pattavik wants the dye-books and pattern-books of his line kept in his own hand and passed on whole.
+He wants the dye-books and pattern-books of his line kept in his own hand and passed on whole. The line's red is the line's standing in the Council.
 
 ### Strengths
 
 The Dye-Book
-: His line's red is the most sought-after on the coast.
+: His line's red is the most sought-after on the coast, and its proof of origin commands a premium.
+
+The Council Seat
+: He holds his craft-line's seat on the Loom-Council and speaks for the line's interest in every vote.
 
 ### Weaknesses
 
 The Secret Line
-: He will not show the pattern-books to anyone outside the line.
+: He will not show the pattern-books to anyone outside the line, so no guarantee of the line's work is given.
+
+The Hire
+: He wants the Council to settle the hire with Chendrapur on the line's terms, and he is slow to compromise on the sailing season.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-vyalendra2|Vyalendra City-State]]
-: Loom-Master.
+: Loom-Master, with a seat in the Loom-Council.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -457,3 +469,9 @@ The Secret Line
 
 The Red Dye
 : Pattavik asks the party to find who has been stealing his line's pattern-book pages.
+
+The Deep-Water Hull
+: A half-built hull at the yards of Nilatir would carry cloth to the Khelathi ports without Chendrapur's galleys. Pattavik asks the party to learn who is pressing the shipwright's mastership and who is blocking it.
+
+The Cloth-Court
+: A rival line has brought a charge of copying before the cloth-court. Pattavik asks a party to find the weaver who sold the pattern.

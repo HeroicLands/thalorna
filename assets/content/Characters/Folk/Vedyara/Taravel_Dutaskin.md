@@ -401,36 +401,48 @@ Taravel is a middle-sized woman of 43, 5' 6", with tawny skin, dark brown hair a
 
 # Dossier {#dossier}
 
-## The Dutsa
+## Background
 
-Taravel holds the office of **Dutsa** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Envoy to a foreign court, whose person is protected by custom on both sides of the passes.
+### The Pass Envoy
+
+Taravel holds the office of **Dutsa** in [[affiliation-shikhalaya|Shikhalaya]]: the envoy to a foreign court, whose person is protected by custom on both sides of the passes. The kingdom is the highland kingdom of the northern Vedyari passes, austere, martial and jealous of the caravan routes that carry Vedyara over the wall to the steppe and the east.
+
+### The Present
+
+She is forty-three and carries the envoy's seal in a sealed tin against the weather. The crown still sells the date on the pass-token, and above the last shrine the guide-lineages of the Osket and the Hvarn keep their roads. A warden who overrules a guide-mother does so once.
 
 ## Psyche
 
 ### Personality
 
-Taravel is bright, cold-weather hardy and brief.
+Taravel is bright, cold-weather hardy and brief. She answers a court in a sentence and a guide in two.
 
 ### Motivation
 
-Taravel wants a reliable word from the pass carried to every court that depends on it.
+She wants a reliable word from the pass carried to every court that depends on it. A court that waits for a word it cannot trust acts on a rumor.
 
 ### Strengths
 
 The Pass Envoy
 : She has crossed the high pass more times than any living envoy and keeps the road's gossip in order.
 
+The Tin Seal
+: The envoy's seal arrives intact through any weather.
+
 ### Weaknesses
 
 The Short Answer
 : She answers courts in one sentence, and some take it for rudeness.
+
+The High Pass
+: She has spent so long above the last shrine that the lowland courts find her strange.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-shikhalaya|Shikhalaya]]
-: Dutsa.
+: Dutsa, the crown's envoy to foreign courts.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Short Answer
 
 The Guides' Embassy
 : Taravel asks the party to go with her to the Osket and Hvarn guide-lineages above the last shrine and to hold the horses.
+
+The Pass-Token
+: A caravan crossing early profits and one crossing late waits a year. She asks a party to carry a letter to the steppe court explaining a delay.
+
+The Sangra-Fort
+: The Janpodas' garrison at the Sangra-fort is raised at every gathering and not acted on. She asks the party to carry the crown's reproach to the garrison and bring back its answer.

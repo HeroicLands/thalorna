@@ -401,36 +401,48 @@ Rajatesh is a heavily built man of 56, 5' 5", with golden skin, greying brown ha
 
 # Dossier {#dossier}
 
-## The Koshadyoksha
+## Background
 
-Rajatesh holds the office of **Koshadyoksha** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Superintendent of the treasury, answerable for revenue, stores and the mint.
+### The Tribute Account
+
+Rajatesh holds the office of **Koshadyoksha** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the superintendent of the treasury, answerable for revenue, stores and the mint. The kingdom's chief charge is the gold treaty, which sends its horse to Suvargeri for an annual weight of gold, and the tribute account is the treasury's whole substance.
+
+### The Present
+
+He is fifty-six and keeps the account in a locked box at his feet in [[place-bharyastan2|Bharyastan]]. The escort that carries the gold up each spring split at a washed-out ford two springs ago, and a mule and its load went missing from the Suvargeri bank. The loss is argued before each renewal, and the count that Rajatesh read at one end has not matched the count read at the other.
 
 ## Psyche
 
 ### Personality
 
-Rajatesh is precise, uneasy and fond of arithmetic.
+Rajatesh is precise, uneasy and fond of arithmetic. He checks a sum twice and apologizes for it.
 
 ### Motivation
 
-Rajatesh wants the tribute counted into the escort's boxes and the same count read out at the other end.
+He wants the tribute counted into the escort's boxes and the same count read out at the other end. A count that differs between the two ends is a charge against him.
 
 ### Strengths
 
 The Tribute Count
 : He can reckon a load of gold by the sag of the mule's back.
 
+The Sealed Account
+: The account is safe in his keeping, and neither the martial council nor the court has found a hole in it.
+
 ### Weaknesses
 
 The Locked Box
 : He will not let another hand count the tribute, and the martial council notices.
+
+The Missing Mule
+: He cannot hear the washed-out ford named without checking his figures, and the check shows in his face.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
-: Koshadyoksha.
+: Koshadyoksha, answerable for the tribute and the treasury.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Locked Box
 
 The Missing Count
 : Rajatesh asks the party to find the difference between the count at Bharyastan and the count at Suvargeri.
+
+The Mule in the Stream
+: The mule and its load that went missing from the Suvargeri bank are argued before each renewal. He asks a party to ride this spring's escort and learn who moved them.
+
+The Rising Tribute
+: A Samonta has said at a fire that the tribute must rise or the treaty lapse. Rajatesh asks the party to learn whether the Samonta has written to the buyers of the kingdom's horse before the treaty is renewed.

@@ -403,36 +403,48 @@ Sandhyashri is a middle-sized woman of 52, 5' 2", with brown skin, gray hair and
 
 # Dossier {#dossier}
 
-## The Mistress of a Satellite House
+## Background
 
-Sandhyashri holds the office of **Mistress of a Satellite House** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Holder of one of the houses in the other major Vedyaran cities.
+### The Satellite House
+
+Sandhyashri holds the office of **Mistress of a Satellite House** in [[affiliation-twilighths|the Twilight House]]: the holder of one of the houses in the other major Vedyaran cities. Hers is the house in the Moon City, [[place-chendrapur2|the Moon City]], and it sells the House's knowledge to the city's merchants and houses.
+
+### The Present
+
+She is fifty-two and receives clients in a room lit by one lamp. The Mistress of the Long Evening is dying, and three candidates contest the succession at [[place-sandyagrha|the House of the Long Evening]]. She is one of them, and she says so more often than she should.
 
 ## Psyche
 
 ### Personality
 
-Sandhyashri is warm, canny and fond of a story.
+Sandhyashri is warm, canny and fond of a story. She tells a client the story that suits him and keeps the true one for the Ledger.
 
 ### Motivation
 
-Sandhyashri wants the satellite house's shares of the House's knowledge sold to the right buyers.
+She wants the satellite house's shares of the House's knowledge sold to the right buyers. A share sold to the wrong buyer is a share given away.
 
 ### Strengths
 
 The Satellite
 : Her house is the most profitable of the House's satellites.
 
+The Lamp-Lit Room
+: A client in her room says more than he intends.
+
 ### Weaknesses
 
 The Rival Candidate
 : She wants the Long Evening and says so too often.
+
+The Chendrapur Clients
+: Her clients are the very houses of Chendrapur that the Collective is inquiring after, and the inquiry reaches her door.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-twilighths|The Twilight House]]
-: Mistress of a Satellite House.
+: Mistress of a Satellite House, and a candidate for the Long Evening.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -441,3 +453,9 @@ The Rival Candidate
 
 The Satellite's Ledger
 : Sandhyashri asks the party to carry a ledger to the House and bring back an accounting.
+
+The Council of the Veil
+: The Council of the Veil chooses the next Mistress. Sandhyashri asks the party to learn which of its members each candidate has approached.
+
+The Collective's Inquiry
+: The Merchant Collective has opened inquiries into members who hold arrangements with the House beyond its standing rules. She asks a party to carry a letter to a client who is under inquiry.

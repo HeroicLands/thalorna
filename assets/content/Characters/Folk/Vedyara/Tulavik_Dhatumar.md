@@ -405,36 +405,48 @@ Tulavik is a middle-sized man of 51, 5' 7", with tawny skin, greying black hair 
 
 # Dossier {#dossier}
 
-## The Reckoner of the Weighing
+## Background
 
-Tulavik holds the office of **Reckoner of the Weighing** in [[affiliation-ganokashalda|The Reckoners' College]]. Its own account of the office: Attends the gold-weighing at Suvargeri, checks the beam and the weights against the college's constants, and signs the assay.
+### The Beam
+
+Tulavik holds the office of **Reckoner of the Weighing** in [[affiliation-ganokashalda|the Reckoners' College]]: the reckoner who attends the gold-weighing at [[place-suvargeri|Suvargeri]], checks the beam and the weights against the college's constants and signs the assay.
+
+### The Present
+
+He is fifty-one, wears the college's gray and attends the gold-weighing with a case of brass weights. The gold is read aloud at the rail every new moon, and last moon's gold reads lighter than the panning families' own count when checked against the assay constants. He signs the assay, so the lightness is a charge on him.
 
 ## Psyche
 
 ### Personality
 
-Tulavik is quiet, exact and uninterested in the gold's value.
+Tulavik is quiet, exact and uninterested in the gold's value. He weighs the gold and does not say what it is worth.
 
 ### Motivation
 
-Tulavik wants the beam and the weights checked against the college's constants and the assay signed true.
+He wants the beam and the weights checked against the college's constants and the assay signed true. A signed assay is the college's name at the rail.
 
 ### Strengths
 
 The Beam
 : He can find a hair's weight of error in a beam by the feel of it.
 
+The Brass Weights
+: His weights are checked against the college's constants every season.
+
 ### Weaknesses
 
 The Incorruptible
 : He has made enemies among the panning families.
+
+The Light Moon
+: He cannot explain the lightness and will not guess.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-ganokashalda|The Reckoners' College]]
-: Reckoner of the Weighing.
+: Reckoner of the Weighing, who signs the assay.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Incorruptible
 
 The Light Weight
 : Tulavik asks the party to bring a set of weights from the college to Suvargeri and stand witness at the check.
+
+A Light Moon
+: Last moon's gold reads lighter than the panning families' own count. He asks the party to bring an examiner up from Chendrapur before the new moon.
+
+The Gold to the Coast
+: A buyer at the edge of the territory is selling more gold to the coast than the distribution share explains. He asks the party to learn whether the buyer's scales match the station's.

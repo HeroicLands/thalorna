@@ -405,44 +405,62 @@ Nauvik is a middle-sized man of 56, 5' 10", with golden skin, greying brown hair
 
 # Dossier {#dossier}
 
-## The Master Pilot
+## Background
 
-Nauvik is a Master Pilot of [[affiliation-nshrnchmk|The Pilots' Shrena of Chendramukhva]].
+### The Sounding Years
+
+Nauvik is a Master Pilot of [[affiliation-nshrnchmk|the Pilots' Shrena of Chendramukhva]], which surveys the shifting bar at the mouth of the Chandramahi and takes every deep-water hull across it. He came to the shrena as a boy at the lead-line and learned the bar by sounding it after every monsoon.
+
+### The Present
+
+He has done the sounding for thirty years and redraws the chart from memory. The council refuses the [[affiliation-mrchntclctvvdyr|Merchant Collective of Vedyara]]'s factors the chart when the season opens, and the quarrel comes round with every season. He is fifty-six and walks to the head of the queue at [[place-chandrmukha|the Moon-Mouth]] wearing a pilot's short blue coat with a lead-line wound round his forearm.
 
 ## Psyche
 
 ### Personality
 
-Nauvik is blunt, watchful and proud of the bar.
+Nauvik is blunt, watchful and proud of the bar. He speaks of it as one speaks of a difficult relative, with grievance and affection mixed.
 
 ### Motivation
 
-Nauvik wants this season's chart of the bar kept out of the factors' hands.
+He wants this season's chart of the bar kept out of the factors' hands. The shrena's charts are the only reason a master pays the pilot's fee and takes his word at the roadstead.
 
 ### Strengths
 
 The Chart of the Bar
 : He has sounded the channel after every monsoon for thirty years and redraws the chart from memory.
 
+The Standing at the Head
+: The younger pilots defer to his reading of when to cross.
+
 ### Weaknesses
 
 The Council's Man
 : He refuses the Collective's factors even when the refusal costs the shrena a good season.
+
+The Late Master
+: He will not take a hull across for a master who has insulted the shrena, whatever it costs the queue.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-nshrnchmk|The Pilots' Shrena of Chendramukhva]]
-: Master Pilot.
+: Master Pilot, who sits on the council that decides who sees the chart.
 
 [[affiliation-chendrapur|Chendrapur]]
-: Danhija.
+: Danhija of the city, which holds the bar's customs and the fleet that guards it.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Upasoka.
+: Upasoka, a lay devotee.
 
 ## Plot Hooks
 
 The Sold Chart
 : Nauvik asks the party to find the seller of this season's chart before the council learns whose hand it came from.
+
+The Hour of the First Sailing
+: The first sailing depends on whose year the Maharava declares, the reckoners' or the temple's sighting. Nauvik asks the party to learn which has the Maharava's ear before the queue forms.
+
+The Unpiloted Junk
+: A Tantsou junk lies in the roadstead without a pilot and the junk-master takes the pilots' offer as an insult. Nauvik asks a party to row out and speak to its captain with a chart he will not give up.

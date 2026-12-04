@@ -422,41 +422,51 @@ Subirya is a slight man of 72, 5' 5", with dark brown skin, white hair and black
 
 # Dossier {#dossier}
 
-## The High Speaker of the Collective
+## Background
 
-Subirya holds the office of **High Speaker of the Collective** in [[affiliation-mrchntclctvvdyr|The Merchant Collective of Vedyara]]. Its own account of the office: Elected by the kulena from among themselves for a seven-year term, presiding over the Assembly of the Compact.
+### The Elected Head
 
-Subirya holds the office of **High Speaker** in [[affiliation-assmblycmpct|Assembly of the Compact]]. Its own account of the office: Presiding officer of the Assembly and head of the Collective, elected by the kulena from among themselves for a seven-year term, who puts its questions and rules on its procedure.
+Subirya holds the office of **High Speaker of the Collective** in [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] and the office of **High Speaker** in [[affiliation-assmblycmpct|Assembly of the Compact]]. The kulena elect the High Speaker from among themselves for a seven-year term, and he presides over the Assembly of the Compact, puts its questions and rules on its procedure.
+
+### The Present
+
+He is seventy-two and sits in the Assembly at [[place-suryagarha|Suryagarha]] with a small silver bell at his elbow. The Collective is the dominant Vedyaran commercial federation, with mining holdings it works by lease where it cannot hold the rock, and the Assembly renews and amends the standing agreement that holds its banking system in common.
 
 ## Psyche
 
 ### Personality
 
-Subirya is cautious, courteous and fond of procedure.
+Subirya is cautious, courteous and fond of procedure. He rings the bell to restore order and to mark a ruling.
 
 ### Motivation
 
-Subirya wants the questions that divide the members reached by a vote only after the procedural rulings are made.
+He wants the questions that divide the members reached by a vote only after the procedural rulings are made. A vote taken before the ruling is a vote that can be challenged.
 
 ### Strengths
 
 The Procedure
 : His procedural rulings have settled five years of the Assembly's quarrels.
 
+The Silver Bell
+: The Assembly stops when he rings it.
+
 ### Weaknesses
 
 The Slow Hand
 : He will not allow a question to a vote before it has been ruled on three times.
+
+The Elder
+: He is seventy-two and knows that another High Speaker will be elected after him, and he is reluctant to settle a question the next one will inherit.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-mrchntclctvvdyr|The Merchant Collective of Vedyara]]
-: High Speaker of the Collective.
+: High Speaker of the Collective, elected from among the kulena.
 
 [[affiliation-assmblycmpct|Assembly of the Compact]]
-: High Speaker.
+: High Speaker, presiding over the Assembly of the Compact.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -465,3 +475,9 @@ The Slow Hand
 
 The Mining Holdings
 : Subirya asks the party to carry a private letter on the Collective's mining holdings to the Silver Gorges and bring back the answer.
+
+The Sixth Seat
+: The Assembly would like a sixth seat and the gold behind it, and Suvargeri stays outside the Compact by its own constitution. He asks a party to learn what the Twenty-Eight would take for a seat.
+
+The Four Letters
+: The Collective's foreman at the Silver Gorges has warned in writing, four times, that the new faces below the water-line are unsafe. Subirya asks the party to bring him the foreman's original letters before the lease falls due.

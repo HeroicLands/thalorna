@@ -422,36 +422,48 @@ Vrishabhar is a slight man of 70, 5' 5", with dark brown skin, gray hair and gra
 
 # Dossier {#dossier}
 
-## The Purohata
+## Background
 
-Vrishabhar holds the office of **Purohata** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Royal chaplain, who performs the rites on which the king's legitimacy rests.
+### The Chaplain of the Escort
+
+Vrishabhar holds the office of **Purohata** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the royal chaplain, who performs the rites on which the king's legitimacy rests. He blesses the tribute escort at the gate each spring, as the kingdom's priest has done since the treaty.
+
+### The Present
+
+He is seventy, wears a priest's gray cotton at [[place-bharyastan2|Bharyastan]] and has the horsemen's trust. The tribute is renewed at every succession, the Maharava is old, and his heir has never ridden the tribute road. Every spring the blessing is the kingdom's yearly sign that the treaty stands.
 
 ## Psyche
 
 ### Personality
 
-Vrishabhar is gentle, devout and slow to anger.
+Vrishabhar is gentle, devout and slow to anger. He blesses a horse as readily as a man.
 
 ### Motivation
 
-Vrishabhar wants the tribute escort sent out in a good hour with every rite performed.
+He wants the tribute escort sent out in a good hour with every rite performed. An escort sent in a bad hour is a mule lost at the ford.
 
 ### Strengths
 
 The Escort's Blessing
 : The horsemen take his blessing as seriously as their armor.
 
+The Good Hour
+: He names the hour from the stars and the horsemen obey it.
+
 ### Weaknesses
 
 The Priest's Loyalty
 : He will not speak against the Maharava, even in a council that asks.
+
+The Washed-Out Ford
+: He blessed the escort that split at the ford, and he has never forgiven himself for the hour.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
-: Purohata.
+: Purohata, the royal chaplain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Priest's Loyalty
 
 The Spring Rite
 : Vrishabhar asks the party to carry a consecrated lamp up to the first ford to be lit before the escort crosses.
+
+The Heir's Ride
+: The heir means to ride this spring's escort. He asks a party to ride behind the heir and carry the blessing to the farthest fort.
+
+The Council's Question
+: The martial council has asked whether the escort should go at a different hour. He asks a party to carry his written answer to the council's meeting.

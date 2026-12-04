@@ -401,36 +401,52 @@ Ranavar is a heavily built man of 34, 5' 9", with brown skin, dark brown hair an
 
 # Dossier {#dossier}
 
-## The Maharava
+## Background
 
-Ranavar holds the office of **Maharava** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
+### The Succession
+
+Ranavar holds the office of **Maharava** in [[affiliation-bhumipal|Bhumipal]]: the great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform. The kingdom exists for one road, and the Martial Council confirms the line of Maharavas and sits before and after each caravan season.
+
+### The Arrears
+
+He is thirty-four and wears the old gold collar over a plain riding coat; the court's polish has never taken on him. He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for. A Maharava of the march who cannot pay the companies is not deposed. He is simply not obeyed at the wells, which comes to the same thing within a season.
+
+### The Present
+
+One company, Umarti Daritan's, has gone two seasons without its full pay, and a lean season is coming. The Dunhara tribes signed nothing, and a lean season sends their sheikhs to the road. He makes few promises and keeps each one, which the captains of the march road have begun to count in his favor.
 
 ## Psyche
 
 ### Personality
 
-Ranavar is guarded and courteous, a man who weighs every promise before he gives it.
+Ranavar is guarded and courteous. He weighs every promise before he gives it and gives it once.
 
 ### Motivation
 
-Ranavar wants the companies paid in full before the lean season closes the march road.
+He wants the companies paid in full before the lean season closes the march road. If the road stays open the crown has revenue; if it closes, the crown has a debt.
 
 ### Strengths
 
 The Kept Word
-: He makes few promises and keeps every one, which the captains of the march road have begun to count in his favor.
+: He makes few promises and keeps every one, and the captains of the march road have begun to count it in his favor.
+
+The Plain Rider
+: He rides the road himself and is known at the wells by the company captains.
 
 ### Weaknesses
 
 The Arrears
 : He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for.
 
+The Unpolished
+: The Priestly Court finds him wanting in ceremony, and the Samontas read the want as weakness.
+
 ## Social
 
 ### Affiliations
 
 [[affiliation-bhumipal|Bhumipal]]
-: Maharava.
+: Maharava, whose writ runs on the road and at the wells.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +455,12 @@ The Arrears
 
 The Unpaid Season
 : Ranavar needs a party to ride the march road with the escort money and report which captains would take half now and the rest at the thaw.
+
+The Sheikhs' Offer
+: A sheikh of the Dunhara tribes has offered the unpaid company a place at his fire. Ranavar asks the party to learn whether the captain has accepted.
+
+The Dream-Tower
+: The Montrin and the monastery quarrel over who may read the sleepers' record at Svapnastambha. Ranavar asks a party to carry his written word to the tower's commander before the next reading.
+
+The Collar's Gold
+: The late king's gold, lapis and half-fee for an unfinished collar sit in the Moon City. Ranavar asks the party to recover them before the Koshadyoksha's men learn of them.

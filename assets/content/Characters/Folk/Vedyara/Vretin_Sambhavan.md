@@ -445,38 +445,52 @@ Vretin is a heavily built man of 39, 5' 9", with tanned skin, dark brown hair an
 
 # Dossier {#dossier}
 
-## The Vreta-Holder
+## Background
 
-Vretin holds the office of **Vreta-Holder** in [[affiliation-vrnkpnthn|Varnuka Pantheon]]. Its own account of the office: Under, or having completed, a named Ordeal for Favor of a particular god.
+Vretin is a Vreta-Holder, a pilgrim under a named Ordeal of the Varnuka Pantheon, and walks the pilgrim road barefoot in a patched gray robe with a staff and nothing else. He is thirty-nine, heavily built and tanned. The Ordeal for the god's favor is a vow with terms, and he has kept its terms through two hard winters. He is bound to complete it on the day appointed.
+
+He has reached [[place-naughat|Naughat]] on the last stages of the road, and the rains close the bar for four months. The pilgrim does not turn aside, and the road has ceased to be a road he chose.
 
 ## Psyche
 
 ### Personality
 
-Vretin is quiet, stubborn and honest.
+Vretin is quiet, stubborn and honest. He answers a question with the terms of his Ordeal.
 
 ### Motivation
 
-Vretin wants the Ordeal for the god's favor completed on the day appointed.
+He wants the Ordeal for the god's favor completed on the day appointed. A vow broken is a god's favor lost.
 
 ### Strengths
 
 The Ordeal
 : He has kept the Ordeal's terms through two hard winters.
 
+The Road
+: He reads a pilgrim road without a map.
+
 ### Weaknesses
 
 The Weight of the Vow
 : He cannot turn aside from the road, even to help.
+
+The Honest Word
+: He will not lie to spare a stranger's feelings.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Vreta-Holder.
+: Vreta-Holder, a pilgrim under a named Ordeal.
 
 ## Plot Hooks
 
 The Ordeal's Road
 : Vretin asks the party to walk the last stage of the Ordeal with him and stand witness at its end.
+
+The Closed Bar
+: The rains have closed the bar. He asks the party to carry a message to the temple to be read at the pilgrims' hostel.
+
+The Unfinished Stage
+: A bridge on the last stage has washed away. He asks a party to find a crossing that does not break the Ordeal's terms.

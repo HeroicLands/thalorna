@@ -448,29 +448,41 @@ Vaidavel is a middle-sized woman of 54, 5' 6", with tanned skin, gray hair and d
 
 # Dossier {#dossier}
 
-## The House Physician
+## Background
 
-Vaidavel holds the office of **House Physician** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Keeper of the Companions' health, and of a great deal that is never written down.
+### The Physician
+
+Vaidavel holds the office of **House Physician** in [[affiliation-twilighths|the Twilight House]]: the keeper of the Companions' health and of a great deal that is never written down. She has served the House for twenty years and knows the curative and the sedative from every herb a Companion might be given.
+
+### The Present
+
+She is fifty-four, wears a gray physician's apron over silk and carries a small chest of herbs and oils at [[place-sandyagrha|the House of the Long Evening]]. The Mistress of the Long Evening is dying, and Vaidavel is the one person who knows how ill the Mistress is.
 
 ## Psyche
 
 ### Personality
 
-Vaidavel is kind, discreet and fond of the Companions.
+Vaidavel is kind, discreet and fond of the Companions. She hears too much and sleeps badly.
 
 ### Motivation
 
-Vaidavel wants the Companions' health kept and what they say in sleep never written down.
+She wants the Companions' health kept and what they say in sleep never written down. A word spoken in sleep is the House's loss if it reaches the Ledger.
 
 ### Strengths
 
 The House Medicine
 : She has kept the Companions in health for twenty years.
 
+The Quiet Chest
+: She can treat a Companion without any servant learning the cause.
+
 ### Weaknesses
 
 The Sleep-Talk
 : She hears too much and sleeps badly.
+
+The Mistress's Illness
+: She cannot save the Mistress, and the three candidates know it.
 
 ## Social
 
@@ -486,3 +498,9 @@ The Sleep-Talk
 
 The Mistress's Illness
 : Vaidavel asks the party to find a rare herb for the Mistress's illness, and to tell nobody what it is for.
+
+The Companion's Fever
+: A Companion has come back from an engagement with a fever she will not explain. Vaidavel asks a party to learn where the Companion was.
+
+The Sleep-Talk Ledger
+: Someone has been writing down what the Companions say in sleep. She asks the party to learn who copied the pages.

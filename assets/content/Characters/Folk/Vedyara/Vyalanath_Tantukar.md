@@ -401,29 +401,41 @@ Vyalanath is a middle-sized man of 57, 5' 8", with tanned skin, greying brown ha
 
 # Dossier {#dossier}
 
-## The Speaker of the Loom-Council
+## Background
 
-Vyalanath holds the office of **Speaker of the Loom-Council** in [[affiliation-vyalendra2|Vyalendra City-State]]. Its own account of the office: The master who puts the Council's questions and declares what it has agreed, for a term and never for life.
+### The Speaker
+
+Vyalanath holds the office of **Speaker of the Loom-Council** in [[affiliation-vyalendra2|Vyalendra City-State]]: the master who puts the Council's questions and declares what it has agreed, for a term and never for life. The city is governed without a king, and the Council acts only with the Triyacharya's sanction, and has learned to ask beforehand.
+
+### The Present
+
+He is fifty-seven and wears a master's blue-and-gold shawl at [[place-vyalendra3|the City of Ten Thousand Looms]]. Vyalendra has the cargo and no deep-water hulls, so every sailing season the Council argues a new hire with Chendrapur and neither city has held terms for more than a year.
 
 ## Psyche
 
 ### Personality
 
-Vyalanath is fair, precise and fond of a good pattern.
+Vyalanath is fair, precise and fond of a good pattern. He restates a master's complaint as a pattern and asks which thread is loose.
 
 ### Motivation
 
-Vyalanath wants the Council's questions put plainly and every agreement written down.
+He wants the Council's questions put plainly and every agreement written down. A written agreement outlasts the term of the Speaker who made it.
 
 ### Strengths
 
 The Speaker's Term
 : He has been elected twice and keeps the Council to its business.
 
+The Plain Question
+: His questions are answered with a plain yes or no.
+
 ### Weaknesses
 
 The Term's End
 : He cannot make a decision that outlasts his term.
+
+The Hire
+: He fears the hire with Chendrapur will be the last agreement of his term.
 
 ## Social
 
@@ -439,3 +451,9 @@ The Term's End
 
 The Shipwright's Mastership
 : Vyalanath asks the party to carry the Council's answer to a shipwright at Nilatir who seeks a mastership.
+
+The Hire
+: The hire with Chendrapur is settled late each sailing season. He asks a party to carry the Council's offer to the Moon City and bring back the terms.
+
+The Watch's Salute
+: The Sentija of the loom households refuse the Commander of the Watch the salute. He asks a party to carry the Council's reasons to the Commander without repeating them to anyone.

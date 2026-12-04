@@ -405,36 +405,48 @@ Smritikar is a slight man of 60, 5' 6", with dark brown skin, gray hair and ambe
 
 # Dossier {#dossier}
 
-## The Smiritibhara
+## Background
 
-Smritikar holds the office of **Smiritibhara** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+### The Tide Roll
+
+Smritikar holds the office of **Smiritibhara** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]: the Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents and recites them when the sabhra asks. At [[place-naughat|Naughat]] he also holds the tide records, the account of every past dispute over the anchorage.
+
+### The Present
+
+He is sixty, with salt at the hem of his gray coat, and carries the janpoda's boundary and tide records in an oilcloth bag. The anchorage dues are the sabhra's largest revenue and the temple has asked for a larger share. The agreement that divides them is lost, and his tide roll is the nearest thing to a record of how the dues have been paid.
 
 ## Psyche
 
 ### Personality
 
-Smritikar is gentle, rambling and good with a tide-table.
+Smritikar is gentle, rambling and good with a tide-table. He cannot answer a question without telling the history of the question.
 
 ### Motivation
 
-Smritikar wants the landing's boundary and the tide records kept dry through the rains.
+He wants the landing's boundary and the tide records kept dry through the rains. A tide roll lost to the damp is a dispute lost.
 
 ### Strengths
 
 The Tide Roll
 : He knows every past dispute over the anchorage and who won it.
 
+The Dry Bag
+: He has kept the oldest rolls through every rainy season.
+
 ### Weaknesses
 
 The Rambler
 : He cannot give a short answer.
+
+The Oilcloth
+: He will not unwrap the records for a ship's master who wants only a number.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]
-: Smiritibhara.
+: Smiritibhara, the Memory-Keeper.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Rambler
 
 The Tide-Table
 : Smritikar asks the party to carry the old tide-roll to a ship's master who disputes the dues.
+
+The Lost Agreement
+: The agreement that divides the landing between the temple and the sabhra has not been found. He asks a party to compare the dues in his roll with the temple's accounts and name the year they diverge.
+
+The Wet Season
+: The rains have found the records' cupboard. He asks the party to help move the rolls to a dry room before the next squall.

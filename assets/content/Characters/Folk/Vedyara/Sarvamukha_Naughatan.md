@@ -422,36 +422,48 @@ Sarvamukha is a slight man of 64, 5' 10", with medium skin, gray hair and black 
 
 # Dossier {#dossier}
 
-## The Sabhapavi
+## Background
 
-Sarvamukha holds the office of **Sabhapavi** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: The senior priest of the Mahajaya temple at Naughat, who convenes the sabhra, puts its questions and declares what it has agreed.
+### The Landing's Priest
+
+Sarvamukha holds the office of **Sabhapavi** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]: the senior priest of the Mahajaya temple at [[place-naughat|Naughat]], who convenes the sabhra, puts its questions and declares what it has agreed. The temple holds the landing with the sabhra and shares the anchorage dues.
+
+### The Present
+
+He is sixty-four and keeps the temple's records in a locked cupboard in the landing-house. The anchorage dues are the sabhra's largest revenue, and the temple has asked for a larger share. The agreement that divides them lies among the temple's records, and he has not found it.
 
 ## Psyche
 
 ### Personality
 
-Sarvamukha is tolerant, wry and tired of the rains.
+Sarvamukha is tolerant, wry and tired of the rains. He says "not yet" in place of "I cannot find it".
 
 ### Motivation
 
-Sarvamukha wants the agreement that divides the landing between temple and sabhra found and read aloud.
+He wants the agreement that divides the landing between temple and sabhra found and read aloud. Until it is, every dispute over the dues is a dispute over what the agreement says.
 
 ### Strengths
 
 The Convening Priest
 : He convenes the sabhra with a patient ear for the anchorage dues.
 
+The Locked Cupboard
+: He knows what the temple's records contain and where they stand.
+
 ### Weaknesses
 
 The Lost Agreement
 : He has not found the agreement that divides the landing and refuses to say so aloud.
+
+The Tired Priest
+: The rains wear on him, and in the closed months he lets the sabhra decide without him.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]
-: Sabhapavi.
+: Sabhapavi, the senior priest of the temple at Naughat.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Lost Agreement
 
 The Landing Agreement
 : The Sabhapavi asks the party to search the temple's records at Naughat for the agreement that divides the landing.
+
+The Larger Share
+: The temple has asked for a larger share of the dues. Sarvamukha asks a party to carry the sabhra's refusal, in his words, to the temple's stewards.
+
+The Ship Inside the Bar
+: A ship was left inside the bar when the rains closed it. Sarvamukha asks the party to find a master who will pay the dues in coin.

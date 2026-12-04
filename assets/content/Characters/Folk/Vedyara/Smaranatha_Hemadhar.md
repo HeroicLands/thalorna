@@ -405,36 +405,48 @@ Smaranatha is a middle-sized man of 61, 5' 6", with golden skin, greying brown h
 
 # Dossier {#dossier}
 
-## The Smiritibhara
+## Background
 
-Smaranatha holds the office of **Smiritibhara** in [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]. Its own account of the office: The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+### The Memory-Keeper of the Mountain
+
+Smaranatha holds the office of **Smiritibhara** in [[affiliation-suvrgrjnpd|the Janpoda of the Gold Mountain]]: the Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents and recites them when the sabhra asks. The janpoda is the federated villages around the gold-bearing mountain, and the sabhra's roll of the twenty-eight panning families is the ground of every quarrel about the gold.
+
+### The Present
+
+He is sixty-one and carries the sabhra's roll of the twenty-eight families in a scholar's gray coat. A family head means to name his daughter to the family's seat among the Twenty-Eight while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it.
 
 ## Psyche
 
 ### Personality
 
-Smaranatha is careful, gentle and fond of a long genealogy.
+Smaranatha is careful, gentle and fond of a long genealogy. He recites a descent slowly and stops at the family a listener hoped to hear about.
 
 ### Motivation
 
-Smaranatha wants the twenty-eight families' genealogies and the temple's boundary records kept clean.
+He wants the twenty-eight families' genealogies and the temple's boundary records kept clean. A genealogy that bends to a seat is a genealogy that ends the roll.
 
 ### Strengths
 
 The Twenty-Eight Lines
 : He knows the descent of every panning family and its disputes.
 
+The Careful Record
+: Every entry is made in his own hand and dated.
+
 ### Weaknesses
 
 The Slow Scribe
 : He writes a record so carefully that it often misses the day.
+
+The Roll's Silence
+: He will not say what is not in the roll, so he supplies no precedent that the roll does not hold.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]
-: Smiritibhara.
+: Smiritibhara, the Memory-Keeper.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Slow Scribe
 
 The Disputed Line
 : Smaranatha asks the party to find a lost witness to a family's descent, for a succession now before the sabhra.
+
+The Padmadiksha Seat
+: [[being-jayarshapadm|Jayarsha Padmadiksha]] means to name his daughter to the family's seat while he is alive to defend it. Smaranatha asks the party to learn what the nephew has promised to which of the other twenty-seven.
+
+The Boundary Record
+: A temple boundary has been moved on paper. He asks the party to walk it with him and compare the stones with the roll.

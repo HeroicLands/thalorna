@@ -419,36 +419,48 @@ Pathavik is a middle-sized man of 53, 5' 7", with tanned skin, gray hair and bro
 
 # Dossier {#dossier}
 
-## The Roads Committee
+## Background
 
-Pathavik holds the office of **Roads Committee** in [[affiliation-assmblycmpct|Assembly of the Compact]]. Its own account of the office: Maintainer of the caravan infrastructure the Compact holds in common, and arbiter of the road-tax disputes between its seats.
+### The Road-Book
+
+Pathavik chairs the Roads Committee of the [[affiliation-assmblycmpct|Assembly of the Compact]], the maintainer of the caravan infrastructure the Compact holds in common and the arbiter of the road-tax disputes between its seats. He rose from the caravan trade, where he learned to judge a road by its axles.
+
+### The Present
+
+He is fifty-three, lives at [[place-chandrmukha|the Moon-Mouth]] and carries a road-book of the Compact's roads and wells. Two members dispute the tax on a stretch of road, and he is the one who must decide whose stretch it is.
 
 ## Psyche
 
 ### Personality
 
-Pathavik is practical, gruff and fond of a good axle.
+Pathavik is practical, gruff and fond of a good axle. He talks to a cart before he talks to its owner.
 
 ### Motivation
 
-Pathavik wants the caravan roads and the wells the Compact holds in common maintained and the tax disputes settled.
+He wants the caravan roads and the wells the Compact holds in common maintained and the tax disputes settled. A road that is argued over is a road that decays.
 
 ### Strengths
 
 The Road-Book
-: He knows the state of every road the Compact maintains.
+: He knows the state of every road the Compact maintains and the date of its last repair.
+
+The Plain Dealer
+: A caravan master takes his word as readily as a magistrate's.
 
 ### Weaknesses
 
 The Axle
-: He cannot resist inspecting a cart.
+: He cannot resist inspecting a cart, and a slow inspection insults a master in a hurry.
+
+The Unlettered Law
+: He settles a tax by the state of the road and not by the clause, so his rulings are weak in law.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-assmblycmpct|Assembly of the Compact]]
-: Roads Committee.
+: Chair of the Roads Committee.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -457,3 +469,9 @@ The Axle
 
 The Road-Tax Dispute
 : Pathavik asks the party to inspect a stretch of road where two members dispute the tax.
+
+The Wells of the Compact
+: A well on the common roads has gone dry. Pathavik asks a party to learn whether the cause is the season or a diversion by a member who profits from the delay.
+
+The Stolen Road-Book
+: A copy of the road-book has appeared in a factor's hands. Pathavik asks the party to learn who copied it.

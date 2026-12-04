@@ -429,36 +429,48 @@ Senapavan is a middle-sized man of 46, 5' 5", with tawny skin, dark brown hair a
 
 # Dossier {#dossier}
 
-## The Senoni
+## Background
 
-Senapavan holds the office of **Senoni** in [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]. Its own account of the office: Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+### The Cairn
+
+Senapavan holds the office of **Senoni** in [[affiliation-suvrgrjnpd|the Janpoda of the Gold Mountain]]: the captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. He keeps the janpoda's watch on the gold road from the raiders' cairn, and he has seen what a raid does to the road's carters.
+
+### The Present
+
+He is forty-six. The gold is read aloud at the rail every new moon, and the janpoda is wealthy by janpoda standards, so the road is always watched. He wants the road kept in his own sight and does not delegate the cairn.
 
 ## Psyche
 
 ### Personality
 
-Senapavan is grim, fair and unforgiving to raiders.
+Senapavan is grim, fair and unforgiving to raiders. He recites the cairn's rules to a stranger on the first night.
 
 ### Motivation
 
-Senapavan wants the gold road watched and the raiders' cairn kept clean.
+He wants the gold road watched and the raiders' cairn kept clean. A cairn kept clean is a cairn that warns.
 
 ### Strengths
 
 The Gold Road
 : His watch has not lost a load of gold to raiders in years.
 
+The Cairn Watch
+: He knows every approach to the cairn by the sound the stones make at night.
+
 ### Weaknesses
 
 The Grudge
 : He cannot forget the last gold raid.
+
+The Hard Hand
+: He treats a hungry traveler on the gold road as a raider until proved otherwise.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]
-: Senoni.
+: Senoni, the militia's captain.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -467,3 +479,9 @@ The Grudge
 
 The Cairn Watch
 : Senapavan asks the party to take the night watch at the raiders' cairn and report any movement.
+
+More Than Twelve Ounces
+: A buyer at the edge of the territory is selling more gold to the coast than the distribution share explains. He asks the party to follow the carts on the gold road and learn where they unload.
+
+The Light Moon
+: Last moon's gold read lighter than the panning families' own count. He asks the party to guard the next load from the pans to the weighing-station and report any stop.

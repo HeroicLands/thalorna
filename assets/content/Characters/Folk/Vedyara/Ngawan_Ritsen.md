@@ -423,38 +423,52 @@ Ngawan is a slight woman of 53, 5' 6", with medium skin, gray hair and brown eye
 
 # Dossier {#dossier}
 
-## The Cord-keeper
+## Background
 
-Ngawan holds the office of **Cord-keeper** in [[affiliation-osketguides|The Osket]]. Its own account of the office: Keeper of the lineage's knotted route-record, which is read by nobody outside the blood.
+Ngawan is the Cord-keeper of an Osket lineage, a holder of the knotted route-record that the lineage has kept for the road over the wall. The Osket are hereditary guide-lineages who hold the roads over the wall and keep the one road nobody else knows; they answer to no authority below the cols. She was given the cords by the woman who kept them before her, and she has since knotted into them every season's changes, every washed-out ledge and every fee owed.
+
+She is fifty-three and lives at [[place-oskhelt|Oskhelt]], where a lowlander arranges a crossing and is never granted one. Nobody outside the blood has read the cords, and she keeps them at her belt.
 
 ## Psyche
 
 ### Personality
 
-Ngawan is quiet, exact and private.
+Ngawan is quiet, exact and private. She watches a stranger's hands more than his face and does not volunteer what a knot means.
 
 ### Motivation
 
-Ngawan wants the lineage's knotted route-record kept whole and read by nobody outside the blood.
+She wants the lineage's knotted route-record kept whole and read by nobody outside the blood. The cords are the lineage's standing with every caravan master, and one cord missing is a road lost.
 
 ### Strengths
 
 The Route-Cord
-: She holds the knots of a road no outsider has been shown.
+: She holds the knots of a road no outsider has been shown, and the lineage's guides consult her before they set out.
+
+The Exact Memory
+: She knows by touch which cord belongs to which ledge, and can tell a forged cord from a true one.
 
 ### Weaknesses
 
 The Closed Cord
-: She will not tell a stranger what a knot means.
+: She will not tell a stranger what a knot means, even when the stranger's life depends on the answer.
+
+The Single Copy
+: The record exists in one set of cords, and a fire, a fall or a theft would end the lineage's road.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-osketguides|The Osket]]
-: Cord-keeper.
+: Cord-keeper of her lineage, which answers to no authority below the cols.
 
 ## Plot Hooks
 
 The Cord's Loss
 : Ngawan asks the party to find a length of cord taken from the lineage's record.
+
+The Stranger's Fee
+: A caravan master wants the route's full length read to him before he pays the fee. Ngawan asks a party to stand between them and see that the master's word is kept without a knot being shown.
+
+The Meeting at the Cols
+: The lineages meet at the cols, and Ngawan is asked to read a stretch of the route aloud to the other lineages. She asks the party to guard the cords on the way up.

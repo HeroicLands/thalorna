@@ -401,36 +401,48 @@ Nyayadhar is a middle-sized man of 53, 5' 10", with tawny skin, greying brown ha
 
 # Dossier {#dossier}
 
-## The Dandanayeka
+## Background
 
-Nyayadhar holds the office of **Dandanayeka** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Magistrate and keeper of the king's justice within a district.
+### The Verandah Court
+
+Nyayadhar holds the office of **Dandanayeka** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the magistrate and keeper of the king's justice within a district. The kingdom is eight valleys with a fort above each, and the justice of the district is done on his own verandah before the day's heat.
+
+### The Present
+
+He is fifty-three and writes down every judgment. The horse of the kingdom are mustered in [[place-bharyastan2|Bharyastan]] twice a year and quartered there through the winter, so a quarrel between two Samontas over a stallion or a pasture reaches his verandah in the same season it starts.
 
 ## Psyche
 
 ### Personality
 
-Nyayadhar is fair, brisk and unmoved by a good speech.
+Nyayadhar is fair, brisk and unmoved by a good speech. He interrupts a litigant at the second repetition and thanks him for the correction.
 
 ### Motivation
 
-Nyayadhar wants the district's quarrels settled on the verandah before they reach a Samonta.
+He wants the district's quarrels settled on the verandah before they reach a Samonta. A quarrel a Samonta judges becomes a quarrel between households.
 
 ### Strengths
 
 The Quick Hearing
-: He hears four cases before noon and writes every judgment down.
+: He hears four cases before noon and writes every judgment down, so a judgment can be quoted back to the party who lost it.
+
+The Honest Hand
+: Neither the Samontas nor the herders accuse him of leaning, because the written judgments show no leaning.
 
 ### Weaknesses
 
 The Short Patience
-: He cuts off a witness at the second repetition.
+: He cuts off a witness at the second repetition, though the true thing is often said only on the third.
+
+The Written Word
+: He gives weight to what is written, so a man who cannot write stands at a disadvantage in his court.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
-: Dandanayeka.
+: Dandanayeka, a magistrate of the king's justice in his district.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Short Patience
 
 The Horse Theft
 : Nyayadhar asks the party to find a stolen stallion from the plain below Suvargeri, which two Samontas each claim.
+
+The Written Judgment
+: A herder who cannot read says a judgment was written against him that the Dandanayeka did not give. Nyayadhar asks a party to find whose hand copied it.
+
+The Spring Muster
+: Quarrels multiply in the weeks of the muster. He asks the party to sit with him as witnesses so that a judgment given on the verandah is accepted by both camps.

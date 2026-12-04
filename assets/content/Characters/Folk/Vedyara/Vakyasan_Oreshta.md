@@ -405,29 +405,41 @@ Vakyasan is a slight woman of 49, 5' 2", with medium skin, black hair and brown 
 
 # Dossier {#dossier}
 
-## The Framer of the Question
+## Background
 
-Vakyasan holds the office of **Framer of the Question** in [[affiliation-thresholdkeepers|The Threshold-keepers]]. Its own account of the office: Puts the court's dispute into the one sentence a dying breath can answer, and is not the keeper who asks it.
+### The Framer
+
+Vakyasan holds the office of **Framer of the Question** in [[affiliation-thresholdkeepers|the Threshold-keepers]]: she puts the court's dispute into the one sentence a dying breath can answer, and is not the keeper who asks it. The Threshold-keepers are the licensed practice of putting one question to the newly dead before the pyre, held to be a rite at the threshold and not necromancy, and warranted for inheritance and for murder and nothing else.
+
+### The Present
+
+She is forty-nine and wears a gray robe, with a scribe's pen behind the ear and a slate held open on the arm. A merchant house of [[place-chendrapur2|the Moon City]] is trying to have the warrants read to cover a question they refuse, so every dispute she frames is also a question about the warrant.
 
 ## Psyche
 
 ### Personality
 
-Vakyasan is patient, exact and uneasy with ambiguity.
+Vakyasan is patient, exact and uneasy with ambiguity. She rewrites a question five times and keeps none of the drafts.
 
 ### Motivation
 
-Vakyasan wants the court's dispute put into the one sentence a dying breath can answer.
+She wants the court's dispute put into the one sentence a dying breath can answer. A question that cannot be answered in a breath is a question the warrant does not cover.
 
 ### Strengths
 
 The One Sentence
 : She can frame any dispute into a sentence that fits a breath.
 
+The Slate
+: She writes it on the slate and the court reads it as the court's own.
+
 ### Weaknesses
 
 The Narrow Question
 : She refuses a question that cannot be asked clean.
+
+The Merchant House
+: She cannot hear a house ask for a trade question without refusing it flatly.
 
 ## Social
 
@@ -443,3 +455,9 @@ The Narrow Question
 
 The Question for the Court
 : Vakyasan asks the party to hear a dispute and propose what the single question should be.
+
+The Trade Warrant
+: A merchant house of Chendrapur wants the warrant read to cover trade. She asks the party to learn which house presses it and whom it has approached.
+
+The Wrong Question
+: A framed question has been altered in the Register. She asks a party to find the clerk who altered it.
