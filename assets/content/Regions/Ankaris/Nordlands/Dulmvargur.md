@@ -4,7 +4,7 @@ name: {full: Dulmvargur, en: [The Grave-Hound]}
 type: lore
 subType: theology
 description: "The hound chained at the landing of Nulthei, Eidgar's long-chained adversary, which breaks loose at Aldarlok and dies with him."
-tags: [asguardian, draft]
+tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 

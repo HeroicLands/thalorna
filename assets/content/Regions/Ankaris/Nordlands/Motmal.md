@@ -4,7 +4,7 @@ name: {full: Motmál, en: [The Mould's Speech]}
 type: lore
 subType: literature
 description: "The speech-poem of Mótefnir's great hov in Vithgard, in which Odvar comes to the strand to breathe the fit into the two clay figures, trades question for answer with the Maker, and names them."
-tags: [draft, nordlands]
+tags: [nordlands]
 data:
   packFolder: nordlands
   culture: nordheimnclt
