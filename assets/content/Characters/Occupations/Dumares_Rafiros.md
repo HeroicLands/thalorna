@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [korinthea2]
-  affiliations: {korinthea: {rank: 4}, ardavon: {rank: 4}}
+  affiliations: {korinthea: {rank: 6, office: High Judge of the Temple}, ardavon: {rank: 4}}
   gender: male
   species: humanflk
   born: 684.164

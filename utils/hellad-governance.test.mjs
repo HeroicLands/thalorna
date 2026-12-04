@@ -73,19 +73,13 @@ const ALLOWED = {
     ],
     noHead: [
         "argyrteikhos",
-        "athenikos",
         "byzarianlg",
         "ctysttshlns",
-        "kalydria",
         "karvashion",
         "khryshteikhos",
         "korinthea",
-        "kostaros2",
         "nesthiros",
         "orashion",
-        "pelagora",
-        "theradon",
-        "thyrenae",
     ],
 };
 

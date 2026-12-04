@@ -122,11 +122,14 @@ Patron deity
 Government
 : oligarchy of wealthy patron families
 
+Arsir
+: [[being-aghrnsrmks|Ághranes Ramikos]]
+
 ## Who Decides
 
 Kalidria's government is its patron families, and they compete by spending: each wants to fund the most lavish production, the most magnificent temple and the most celebrated festival. A Kalidrian chorus-master, drilling a chorus in the weeks before a festival, says it as a working rule: "The patron pays for the masks and the dinner afterward, and then he sits in the front row to find out what his money bought." The people who hold power in the town are the people who pay for what the town comes to see.
 
-The families rule inside the forms every Helionite city-state keeps: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir.
+The families rule inside the forms every Helionite city-state keeps: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. This year's arsir is [[being-aghrnsrmks|Ághranes Ramikos]], a son of one of the patron families, who means his year to be remembered for its festival.
 
 ## The Academy of the Silver Veil
 

@@ -122,9 +122,12 @@ Government
 Seat
 : the town of [[place-theradon2|Theradon]]
 
+Arsir
+: [[being-nmdrsafrs|Namidrós Afiros]]
+
 ## Who Decides
 
-The constitution is oligarchic, and it works inside the forms the seven city-states share: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. What sets Theradon apart is who it admits to the work. The wealthiest and most educated citizens run the city-state, and they treat government as a branch of philosophy.
+The constitution is oligarchic, and it works inside the forms the seven city-states share: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. What sets Theradon apart is who it admits to the work. The wealthiest and most educated citizens run the city-state, and they treat government as a branch of philosophy. This year's arsir is one of them, [[being-nmdrsafrs|Namidrós Afiros]], a philosopher of the colonnades who has the roads of three hinterland towns in his keeping.
 
 The result is real intellectual achievement beside real arrogance. A student from abroad who has been called a barbarian in Theradon describes it this way: "They call everyone beyond the last olive terrace a barbarian, and they say it so kindly that you cannot even be offended properly." The citizens' disdain for the "barbarous" lands beyond [[place-helionis|Helionis]] is barely concealed, yet their philosophers have taken the hard questions of justice, knowledge and the good life seriously, and their work is argued over throughout the civilized world.
 

@@ -132,11 +132,14 @@ Patron deity
 Government
 : democratic assembly of free citizens
 
+Strátimor
+: [[being-thblsyssrs|Thábilos Yássiros]]
+
 ## Who Decides
 
 Pelagora is a democracy in the Helionite tradition, and the assembly is its government. Free citizens meet there to vote on war, trade and law, and each is expected to serve in the fleet or the militia, so every voter carries a personal stake in the decision he votes for. The assembly is no quiet room: a speaker who reads its mood well rises fast, and falls as fast when the mood turns. The same arrangement gives Pelagora citizens who fight hard because the city-state is partly theirs.
 
-The assembly elects the strátimor, who commands the city-state's forces by land and sea, and the year takes its arsir's name as in every Helionite city-state. Neither office overrides the assembly. Freedmen and metics trade in Pelagora's markets and vote on nothing.
+The assembly elects the strátimor, who commands the city-state's forces by land and sea, and the year takes its arsir's name as in every Helionite city-state. Neither office overrides the assembly. The assembly has re-elected [[being-thblsyssrs|Thábilos Yássiros]] strátimor at every election since he first stood, and he holds the command on its favor alone. Freedmen and metics trade in Pelagora's markets and vote on nothing.
 
 ## The Fleet and the Sea
 
