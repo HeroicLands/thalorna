@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]
-  affiliations: {vyalendra2: {rank: 4}, vrnkpnthn: {rank: 1}}
+  affiliations: {vyalendra2: {rank: 4, office: Commander of the Watch}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "672.140"

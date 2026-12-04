@@ -13,7 +13,7 @@ data:
   lore: []
   culture: hvarnclt
   homes: [nurvhrn]
-  affiliations: {hvarnguides: {rank: 6}}
+  affiliations: {hvarnguides: {rank: 6, office: [Hearth-head, Turn-keeper]}}
   gender: female
   species: humanflk
   born: "679.302"

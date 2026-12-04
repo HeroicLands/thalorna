@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [haritagram]
-  affiliations: {}
+  affiliations: {suvrgrjnpd: {rank: 3, office: The Twenty-Eight}}
   gender: female
   species: humanflk
   born: "678.050"

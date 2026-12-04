@@ -13,7 +13,10 @@ data:
   lore: []
   culture: vedyariclt
   homes: [bharavaban]
-  affiliations: {bhrvdvbhon: {rank: 7}, vrnkpnthn: {rank: 3}, triyangasampradeya: {rank: 3}}
+  affiliations:
+    bhrvdvbhon: {rank: 7, office: Devapavi}
+    vrnkpnthn: {rank: 3}
+    triyangasampradeya: {rank: 3, office: Achorya}
   gender: male
   species: humanflk
   born: "655.10"

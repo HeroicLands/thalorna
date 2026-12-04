@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [madukupa]
-  affiliations: {bhumipal: {rank: 5}, vrnkpnthn: {rank: 1}}
+  affiliations: {bhumipal: {rank: 5, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "672.140"

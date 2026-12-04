@@ -13,7 +13,10 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]
-  affiliations: {vyalendra2: {rank: 2}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    vyalendra2: {rank: 2}
+    vrnkpnthn: {rank: 1}
+    twilighths: {rank: 3, office: Factor to the Shrena}
   gender: female
   species: humanflk
   born: "685.18"

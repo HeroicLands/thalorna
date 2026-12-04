@@ -13,7 +13,11 @@ data:
   lore: []
   culture: vedyariclt
   homes: [slvrgorges]
-  affiliations: {mrchntclctvvdyr: {rank: 2}, chendrapur: {rank: 3}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    mrchntclctvvdyr: {rank: 2}
+    chendrapur: {rank: 3}
+    vrnkpnthn: {rank: 1}
+    assmblycmpct: {rank: 1, office: Standards Committee}
   gender: female
   species: humanflk
   born: "675.310"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: hvarnclt
   homes: [nurvhrn]
-  affiliations: {hvarnguides: {rank: 5}}
+  affiliations: {hvarnguides: {rank: 5, office: Reach-guide}}
   gender: male
   species: humanflk
   born: "692.41"

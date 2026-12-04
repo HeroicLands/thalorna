@@ -13,7 +13,10 @@ data:
   lore: []
   culture: vedyariclt
   homes: [naughat]
-  affiliations: {srvdmthjnpd: {rank: 3}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    srvdmthjnpd: {rank: 3}
+    vrnkpnthn: {rank: 1}
+    thresholdkeepers: {rank: 2, office: Witness of Record}
   gender: male
   species: humanflk
   born: "680.80"

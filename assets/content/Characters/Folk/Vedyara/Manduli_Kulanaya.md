@@ -15,8 +15,8 @@ data:
   homes: [rajepur]
   affiliations:
     rajeprjnpd: {rank: 5}
-    vrnkpnthn: {rank: 3}
-    triyangasampradeya: {rank: 3}
+    vrnkpnthn: {rank: 3, office: Achorya}
+    triyangasampradeya: {rank: 3, office: Achorya of a Form}
     rasikara: {rank: 2}
   gender: female
   species: humanflk

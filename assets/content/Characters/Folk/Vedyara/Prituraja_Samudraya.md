@@ -13,7 +13,11 @@ data:
   lore: []
   culture: vedyariclt
   homes: [nilatir]
-  affiliations: {vyalendra2: {rank: 3}, mrchntclctvvdyr: {rank: 2}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    vyalendra2: {rank: 3}
+    mrchntclctvvdyr: {rank: 2}
+    vrnkpnthn: {rank: 1}
+    assmblycmpct: {rank: 1, office: Foreign Trade Committee}
   gender: male
   species: humanflk
   born: "670.200"

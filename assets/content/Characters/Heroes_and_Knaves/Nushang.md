@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osketclt
   homes: [tsokhar]
-  affiliations: {osketguides: {rank: 6}}
+  affiliations: {osketguides: {rank: 6, office: Guide-mother}}
   gender: female
   species: humanflk
   born: "664.12"

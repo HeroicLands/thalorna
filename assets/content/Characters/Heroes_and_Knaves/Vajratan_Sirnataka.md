@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]
-  affiliations: {chendrapur: {rank: 0}}
+  affiliations: {chendrapur: {rank: 0, office: Nau-senapavi}}
   gender: male
   species: humanflk
   born: "670.31"

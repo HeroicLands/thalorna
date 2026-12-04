@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [ashvapada]
-  affiliations: {adanshreni: {rank: 4}, vrnkpnthn: {rank: 1}}
+  affiliations: {adanshreni: {rank: 4, office: Arghakara}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "675.300"

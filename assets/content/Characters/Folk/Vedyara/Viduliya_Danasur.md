@@ -14,7 +14,7 @@ data:
   culture: vedyariclt
   homes: [suryagarha]
   affiliations:
-    shikhalaya: {rank: 5}
+    shikhalaya: {rank: 5, office: Rajagorva}
     vrnkpnthn: {rank: 3}
     vyalendravada: {rank: 4}
     jnanasura: {rank: 2}

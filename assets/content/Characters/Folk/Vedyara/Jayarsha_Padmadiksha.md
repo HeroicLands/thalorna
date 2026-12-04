@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [suvargeri]
-  affiliations: {suvrgrjnpd: {rank: 3}, vrnkpnthn: {rank: 1}}
+  affiliations: {suvrgrjnpd: {rank: 3, office: The Twenty-Eight}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "645.60"
