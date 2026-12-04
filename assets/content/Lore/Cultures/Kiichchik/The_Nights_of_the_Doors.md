@@ -4,7 +4,7 @@ name: {full: The Nights of the Doors, kiichek: [p'uqal kil shots'emal]}
 type: lore
 subType: literature
 description: "Five household tales a K'ankul potter's grandmother tells through the five nights at the year's end, while the family sits up to keep the hearth alive: the street that lent its wood, the boy who let the fire die, the dead grandmother at the door, the midwife who beat the sun-priest, and her own night of the last Living Flame."
-tags: [draft, kiichchik]
+tags: [kiichchik]
 data:
   packFolder: settinglore
   form: door-night tales

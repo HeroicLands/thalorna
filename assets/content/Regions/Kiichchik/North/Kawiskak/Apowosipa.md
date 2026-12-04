@@ -61,3 +61,6 @@ The strangers are the lake's question this winter. The lodge-shaker of the Loon 
 
 [[lore-ostinak|Givers]]
 : the faith: the shaking lodge, the hot fat and the ice in the heart
+
+[[scenario-fatbeforelake|The Fat Before the Lake]]{.show}
+: a scenario set here

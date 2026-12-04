@@ -71,5 +71,5 @@ The coast trades with itself first. Beads, fish, seal meat, shell and tar move b
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
 : a scenario set here

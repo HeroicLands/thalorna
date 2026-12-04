@@ -125,5 +125,5 @@ The bands hold their own winter ground and come down to a summer lake when the i
 [[lore-ostinak|Givers]]
 : the faith: the animals that give themselves, the shaking lodge and the ice in the heart
 
-[[scenario-fatbeforelake|The Fat Before the Lake]]
+[[scenario-fatbeforelake|The Fat Before the Lake]]{.show}
 : a scenario set here

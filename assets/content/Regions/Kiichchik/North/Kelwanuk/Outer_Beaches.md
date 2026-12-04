@@ -63,5 +63,5 @@ The Outer Beaches are where the slavery argument of the coast is loudest. The Or
 [[place-yatsalargn|Outer Islands]]
 : the great islands across the strait
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

@@ -62,5 +62,5 @@ First Sugar has moved six times in eleven generations, and it has never moved ou
 [[lore-osetakonaclt|Osetakona]]
 : the culture, and the story of the first sugar
 
-[[scenario-coppersouth|Copper Going South]]
+[[scenario-coppersouth|Copper Going South]]{.show}
 : a scenario set here

@@ -53,5 +53,5 @@ People are in them. A band of the Dry, expelled from their towns in the last two
 [[place-yaahosa|Yaahosa]]
 : the Grandmother House, which names the digging turns
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

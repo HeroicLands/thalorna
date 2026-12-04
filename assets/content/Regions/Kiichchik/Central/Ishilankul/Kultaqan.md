@@ -76,5 +76,5 @@ The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], w
 [[place-ixilankulrgn|Ish'ilankul Region]]
 : the plateau and its cities
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

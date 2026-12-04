@@ -78,5 +78,5 @@ The gate is working. [[being-tsultelne|Ts'ultel Ne']] rules the court, and the Q
 [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]
 : the death-walkers who recite for the departing
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

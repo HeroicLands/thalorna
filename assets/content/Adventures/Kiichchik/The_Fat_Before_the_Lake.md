@@ -4,20 +4,20 @@ name: {full: The Fat Before the Lake}
 type: scenario
 subType: adventure
 description: "A starving family from beyond the treeline has wintered at Loon Lake on the lake keeper's stores, the Loon band's lodge-shaker wants them given the hot fat before the whole summer gathering, the lake keeper says that names them starving spirits without a hearing, and nobody has asked the strangers anything."
-tags: []
+tags: [gm]
 data:
   parents: []
-  locations: [kawiskakrgn]
+  locations: [apowosipa, kawiskakrgn]
   cast: [osipisa, yahkinisa, kitoskapo]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [woodsman, scholar, cleric, commoner]}
   packFolder: adventures
 ---
 
 ## Overview {#overview}
 
-Summer has come to the [Apowosipa]{.name data-type="place/feature"}, the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], and the family bands of the [[lore-kawiskakclt|Spruce People]] are coming in from their winter grounds to fish its weirs and settle the year's quarrels. Last winter a family of the [Barren-Ground People]{.name data-type="lore/culture"} came south through the trees to the frozen lake, starving. A lodge-shaker of another band said they were _mohkisk_, the starving spirit in human bodies, and some of the young men wanted to drive them back onto the barrens. The lake keeper fed them from her own stores instead. They are still at the lake.
+Summer has come to the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], and the family bands of the [[lore-kawiskakclt|Spruce People]] are coming in from their winter grounds to fish its weirs and settle the year's quarrels. Last winter a family of the [Barren-Ground People]{.name data-type="lore/culture"} came south through the trees to the frozen lake, starving. A lodge-shaker of another band said they were _mohkisk_, the starving spirit in human bodies, and some of the young men wanted to drive them back onto the barrens. The lake keeper fed them from her own stores instead. They are still at the lake.
 
 Now the whole lake is gathering, and the lodge-shaker of the Loon band has a proposal: give the strangers the hot fat before everyone, so that all can see whether there is ice in them. The lake keeper has refused. The party arrives with the bands.
 

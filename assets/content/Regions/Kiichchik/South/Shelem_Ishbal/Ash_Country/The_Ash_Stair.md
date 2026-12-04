@@ -50,7 +50,7 @@ The terraces are soft and slide, and an ash-storm can rise in the time it takes 
 [[place-boilingground|The Boiling Ground]]
 : the next landmark, two days south
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
 
 # The Truth of the Ash Stair {#truth .secret}

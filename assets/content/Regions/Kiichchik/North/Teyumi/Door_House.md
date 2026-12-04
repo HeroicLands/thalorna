@@ -52,5 +52,5 @@ The Grandmother House has given it twice. Its rain chief, [[being-waimahalu|Waim
 [[lore-lumaponu|Rain Road]]
 : the faith of the chambers, and the Dry Search
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

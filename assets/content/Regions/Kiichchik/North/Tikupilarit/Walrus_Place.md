@@ -51,5 +51,5 @@ Whale Point has not sent its bladders to Kavrumiq's ice hole since the Bladder F
 [[place-tikumanikrgn|Ice Coast]]
 : the coast, the ice edge and the islands
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

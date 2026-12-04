@@ -73,5 +73,5 @@ The bands trade with the villages above all, at an autumn trading that is part m
 [[place-tansheyawa|Tanshe Yawa]]
 : the largest of the river villages, where the herds ford the river
 
-[[scenario-pitsatforks|The Pits at the Forks]]
+[[scenario-pitsatforks|The Pits at the Forks]]{.show}
 : a scenario set here

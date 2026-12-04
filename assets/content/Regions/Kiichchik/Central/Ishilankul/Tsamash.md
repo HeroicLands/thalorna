@@ -58,5 +58,5 @@ The city takes its name from the rock in the middle of its market plaza, and the
 [[place-ixilankulrgn|Ish'ilankul Region]]
 : the plateau and its cities
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

@@ -68,5 +68,5 @@ Between two black rocks at the north end of the beach, nobody draws up a canoe a
 [[lore-nakpulalas|Meeting]]
 : the faith, and the Wild One of Malkisis
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

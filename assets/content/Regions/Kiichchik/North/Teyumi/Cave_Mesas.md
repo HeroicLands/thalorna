@@ -55,5 +55,5 @@ Three short summers have left the mesa-top towns short of corn, and most towns n
 [[affiliation-tenlaya|Tenlaya]]
 : the Grass People, who come to the eastern mesas to trade
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

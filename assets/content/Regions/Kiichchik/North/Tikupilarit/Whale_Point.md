@@ -45,5 +45,5 @@ The descendants of the two children [Kilnaqivi]{.name data-type="being/npc"}, St
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and the ice edge
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

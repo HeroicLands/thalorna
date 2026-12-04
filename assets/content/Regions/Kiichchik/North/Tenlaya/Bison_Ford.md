@@ -69,5 +69,5 @@ The bundle lodge at the center of the village keeps the oldest bundle on the riv
 [[place-tenlayargn|Tenlaya Region]]
 : the grasslands
 
-[[scenario-pitsatforks|The Pits at the Forks]]
+[[scenario-pitsatforks|The Pits at the Forks]]{.show}
 : a scenario set here

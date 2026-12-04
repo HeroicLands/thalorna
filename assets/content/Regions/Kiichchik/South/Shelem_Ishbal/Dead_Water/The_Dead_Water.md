@@ -62,5 +62,5 @@ The Dead Water quarrels over what is carried out of it. The water of the Sweet W
 [[place-longwinter|The Long Winter]]
 : the frozen south
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

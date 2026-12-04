@@ -65,3 +65,6 @@ The precinct is the seat of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]
 
 [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]]
 : the creator's faith
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
+: a scenario set here

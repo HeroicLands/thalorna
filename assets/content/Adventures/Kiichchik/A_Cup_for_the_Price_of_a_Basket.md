@@ -4,14 +4,14 @@ name: {full: A Cup for the Price of a Basket}
 type: scenario
 subType: adventure
 description: "A valley girl has died of a dream drink too strong, the Sky Elder wants the grandmothers' cup forbidden, the headman of the Oak Valleys will forbid it the year a priest gives the drink to a valley child for the price of a basket, and the quarrel comes to the Holding of the Sun at Kulaiwil."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [kulaywil, tulishwil, tulishlumuqrgn, hipalhalaq, shuqhalaqrgn]
   cast: [tiyupliq, ayullesh, ayulkal, shuqkanan, sitiqyush, tiyuplesh, hiluqyush]
   factions: [shuqash]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [healer, courtier, trader, commoner]}
   packFolder: adventures
 ---
 

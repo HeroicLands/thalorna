@@ -68,5 +68,5 @@ Twenty years ago Bear Beach was a minor village of a minor house. [Yaldukita]{.n
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People and the order of seats
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

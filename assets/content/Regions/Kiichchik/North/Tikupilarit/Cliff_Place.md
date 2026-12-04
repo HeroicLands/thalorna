@@ -45,5 +45,5 @@ Napamiq lives by one animal and buys the rest. The island has little besides wal
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and its islands
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

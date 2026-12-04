@@ -4,14 +4,14 @@ name: {full: Bladders for the Ice Hole}
 type: scenario
 subType: adventure
 description: "Whale Point has sent no bladders to Walrus Place's ice hole since Walrus Place's speaker called an old killing a gift taken and not answered, the strongest shaman on the Ice Coast will tell what the whales said only before both villages together, and neither village will be the one to ask."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [kavrumiq, imlakkagaq, napamiq, tikumanikrgn]
   cast: [kavrukali, tikumalu, pinaqaklu, nalaqmalu, tikukuvla, kilnaqaklu, nagaqkali, nalvaqkuvla]
   factions: [tikupilarit]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [courtier, scholar, mariner, woodsman]}
   packFolder: adventures
 ---
 

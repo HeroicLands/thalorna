@@ -55,6 +55,9 @@ The court reckoners of the city take the dawn sight of the star on the crown of 
 [[place-kankulrgn|K'ankul Region]]
 : the limestone lowlands
 
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
+: a scenario set here
+
 # The Truth of the Smooth Step {#truth .secret}
 
 The Smooth Step was on the plain before the city. The lowest course of the pyramid is laid to its curve, and nothing in the city is older than that course.

@@ -62,5 +62,5 @@ Each autumn the roads fill with pilgrims, and for the days of the feast the cany
 [[lore-lumaponu|Rain Road]]
 : the faith whose rites the canyon keeps
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

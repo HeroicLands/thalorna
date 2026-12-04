@@ -65,5 +65,5 @@ The city grew where the one road over the volcanic spine crosses its saddle, and
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the four realms of the heartland
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
