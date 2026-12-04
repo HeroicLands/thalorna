@@ -7,7 +7,7 @@ description: A landlocked concentration of Grukar nests amid dense mixed forest,
 tags: [region]
 data:
   demonym: null
-  lore: [grukarfolk, grukarclt, grimakburning, burningeast]
+  lore: [grukarfolk, grukarclt, hstrygrkrhlm, grimakburning, burningeast]
   borders:
     - {to: vrystwald, bearing: W}
     - {to: skathwald, bearing: W}
@@ -110,7 +110,7 @@ Raids come as small parties along the rivers and the cause-walks, and the villag
 
 ## History {#history}
 
-The country's history is told through two of its worst disasters. About 532 AF a nest woke in a marsh thicket in Skathwald and took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]). From 604 to 614 a tribe from the marsh country burned the east of Targud ([[lore-burningeast|The Burning of the East]]).
+The country's history is told through two of its worst disasters. About 532 AF a nest woke in a marsh thicket in Skathwald and took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]). From 604 to 614 a tribe from the marsh country burned the east of Targud ([[lore-burningeast|The Burning of the East]]). [[lore-hstrygrkrhlm|The History of Grukarholm]] gathers the two.
 
 ## Relations with Neighboring Regions
 
