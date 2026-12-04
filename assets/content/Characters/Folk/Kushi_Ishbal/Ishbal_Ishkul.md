@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [kuxiixbal2]
-  affiliations: {kuxiixbal: {rank: 3}}
+  affiliations: {kuxiixbal: {rank: 3, office: Ts'opilbal}}
   gender: male
   species: humanflk
   born: "670.020"
@@ -80,7 +80,7 @@ A rival outfitter who sells a party less than it needs for the road.
 
 ### Affiliations
 
-- **[[affiliation-kuxiixbal|K'ushi Ish'bal]]**: He is a provisioner of its seat, and the realm's priesthood claims the first share of his stores.
+- **[[affiliation-kuxiixbal|K'ushi Ish'bal]]**: He is a provisioner of its seat, and the realm's priesthood claims the first share of his stores. He is its Ts'opilbal, keeper of the rows of storehouses above each town.
 
 ## Plot Hooks
 
