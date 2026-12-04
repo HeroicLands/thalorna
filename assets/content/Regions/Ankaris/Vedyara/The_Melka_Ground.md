@@ -31,6 +31,10 @@ The work takes the better part of two years and is the standing occupation of th
 
 Pilgrims come in the eleven intervening years as well, in ones and twenties rather than in delegations, and the bathing place at the confluence is held sacred whether the confederation is sitting or not. The grazing is let to the villages of the reach, on the understanding that the herds come off the plain in the year before a Melka and that nothing is built.
 
+## Layers {#history}
+
+The ground has been the seat of the confederation's twelve-yearly assembly for as long as the janpodas have sworn compacts in common, and the temple of Sangema keeps the plain between assemblies. The Melka of 320 AF swore the Third Compact and, in the same ten days, mourned the janpoda of Tirnugram on the roll ([[lore-thirdcmpct|the Third Compact]], [[lore-silenthall|the Silenced Hall]]). The Mahanodi has changed its course four times within written record, so no survey of the ground is inherited: the temple lays the lanes, camping grounds and bathing places afresh before each assembly from the last assembly's survey and whatever the last flood left.
+
 ## What Is There Now {#present}
 
 Nobody lives on the plain. Between assemblies it carries one temple, [[place-sangema|Sangema]], a landing and a great deal of grass, and the temple's standing occupation is surveying the ground afresh for the next assembly, work that takes the better part of two years. "You do not inherit the Melka ground," a priest of Sangema tells a newcomer to the survey; "you measure it again." The grazing is let to the villages of the reach on the understanding that the herds come off the plain in the year before an assembly and that nothing is built. Pilgrims come in the intervening years in ones and twenties, and the bathing place at the confluence is held sacred whether the confederation is sitting or not. At the assembly a quarter of a million people stand on the ground, and the four circuits camp apart, each on the reach nearest its own water.

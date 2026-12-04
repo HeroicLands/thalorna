@@ -29,6 +29,10 @@ Pilgrims climbing to the source stop on the top terrace for the view, which runs
 - **Correspondents of [Shemapal Rajapali]{.name data-type="being/npc"}** and other scholars of the kingdom, who want the stone the first kings were hallowed on and have not found it.
 - **The upper-river villages**, whose goats graze it and whose elders tell the legend.
 
+## Layers {#history}
+
+The hill is legend and not record. The upper-river villages say the first kings of [[lore-mhndkngdm|Mahanodi]] sat here before they moved to Rajepur in 480 BF, and the kingdom's chronicle, which begins its count at Rajepur, does not say where the kings sat before then. [[lore-foundingage|The Founding Age]] records the same gap: the line took the upper river about 640 BF, and its library never recorded its first seat. The terraces and the ring of dressed stone are undated, and the Rajapuri scholars say plainly that they have found no evidence either way. The hollow in the ring is where the villagers say an altar stood, and the sandstone altar cut at Rajepur is the only altar of the kings that is attested.
+
 ## What Is There Now {#present}
 
 Five terraces faced in dry stone climb the southern face of the hill, planted with nothing but grass and a few old trees, and goats keep the grass short. The top terrace carries a ring of dressed stone about forty paces across, with a gap on the river side that may have been a gate, and in the middle a shallow rectangular hollow edged in stone that the villages call the altar's place. Nothing stands in it. Pilgrims climbing to the source stop on the top terrace for the view, which runs a day down the valley. [[place-rajavalilib|The Rajavali Library]] does not record the place, and Rajepur's scholars say that it is legend and not record when they are asked.

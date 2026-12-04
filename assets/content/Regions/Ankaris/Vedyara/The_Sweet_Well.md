@@ -51,6 +51,10 @@ The household has taught itself that this is a kind of tithe, as a temple takes 
 
 A track leaves the march road at the wells above [[place-ashvapada|Ashvapada]] and climbs north into the foothills, a day by horse. There is no other water on it. A traveler who reaches the fort at dusk is received as the custom has it: fed before he is questioned, lodged before he is told the rules, and given the cup.
 
+## Layers {#history}
+
+The fort is the foothill hold of a Samonta's line of the march, and the line has held it for three generations. The Samonta's grandfather cut the well down through the limestone into a seam of cold air and found something at the bottom of it, and the oath he swore to it, a kortu, is the bargain the line has kept since; the household has taught itself that the arrangement is a kind of tithe and the Samonta's father taught it to the servants as a rite. Jayabira, the third of the line, does not believe it and has not found the way to stop. The track from the march road to the fort and the well's reputation among the caravans are as old as the first drought it outlasted, and none of that is dated.
+
 ## What Is There Now {#present}
 
 The fort is a plain curtain of dressed stone with a gatehouse, a tower and a single courtyard that is mostly the well. The curb is a ring of white stone worn smooth, with a worn stair descending in the shaft's wall wide enough for two, and cold air rises from it in the hottest months. The well has never run low, and the caravan-masters who water at it call the water faintly sweet. The Samonta, [Jayabira Chorbhavishana]{.name data-type="being/npc"}, a big man with a soldier's courtesy and a face that has stopped sleeping, takes no toll and offers a guest his cup at the gate, and a traveler is fed before he is questioned. His household is large, well fed and quiet, and every servant wears a bond-token on a cord and none is old. A village of herders' families on the lee side of the rise answers to the Samonta. The caravans speak of Madukupa as the kind well, and travelers say the water makes a sleeper dream of a stair.

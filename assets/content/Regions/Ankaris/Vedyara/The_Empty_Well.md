@@ -25,6 +25,10 @@ The plateau says "he filled the well" of a man who broke his word, and this is t
 
 Drovers will not water near it, and the droveway that passed it has a new course two days to the south. The dead well-villages are not a _shorukshetra_ (blood-field); nobody died here in any number. The drovers keep away from them at night all the same, because empty villages on the plateau are where anything that hunts the herds goes to ground.
 
+## Layers {#history}
+
+The well belongs to the plateau's law of wells, which is called a hundred generations old: the crown of Gomarga holds the wells and the droveways, and a lineage keeps the well it keeps. About 265 AF the king took three lineages' wells into his own hand to pay for a war ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 440 AF a raid out of the river country took this lineage's wells and the king did not ride to them, and the lineage filled the well with stones so the raiders could not use it, then walked its herds off the circuit ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). For a century, to about 540, the moving court arrived at wells with nobody at them. The droveway that passed here has a new course two days to the south, and the plateau says "he filled the well" of a man who broke his word.
+
 ## What Is There Now {#present}
 
 The well-head is a ring of cut stone wide enough for four troughs, with the troughs still standing and the stone channels that fed them dry and cracked, and the shaft is stopped with fieldstone to within a man's height of the lip. A droveway runs past it, east and west, that nobody drives any more, and along it stand the emptied well-villages with their mud walls, fallen roofs and grown-over threshing floors. Drovers will not water near the well, and the droveway that passed it has a new course two days to the south. The plateau says "he filled the well" of a man who broke his word, and this is that well. The dead villages are not a _shorukshetra_ (blood-field), but the drovers keep away from them at night, because an empty village on the plateau is where anything that hunts the herds goes to ground.

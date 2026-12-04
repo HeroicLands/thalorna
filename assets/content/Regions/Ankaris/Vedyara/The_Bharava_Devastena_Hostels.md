@@ -37,6 +37,10 @@ The upkeep comes out of the temple share of the gold, one-half of everything the
 
 What it buys Suvargeri is reputation, which the janpoda is careful never to say out loud. Twenty-three houses on the great roads keep a small, rich, awkwardly placed temple-republic in good standing with every priesthood in Vedyara.
 
+## Layers {#history}
+
+The network descends from the gold temples of the [[lore-hghlndfndn|Highland Foundations]], whose half-share of the mountain's yield has paid for the hostels since about 780 BF. The arrangement has never been put to a vote of the sabhra, and no founding of the individual houses is dated: they were added along the pilgrim roads as the temple-domains of the forest country grew, until there were twenty-three. The lower houses on the Bharava are endowed by the [[affiliation-bhrvdvbhon|Bharava-Devabhona]], the forest gift that began at [[place-bharavaban|Bharavaban]] in the same age.
+
 ## What Is There Now {#present}
 
 Twenty-three houses stand on the great pilgrimage roads, a day's walk apart on the busiest stretches and three days apart in the forest country. Each is a walled yard with a well, a kitchen, a covered hall and a shrine, and the largest take two hundred people and the smallest twenty. Nothing is charged and nothing is asked. The doorkeeper's judgment of who is a priest or an ascetic is not appealable, and the houses turn away perhaps one man in twenty, who is not turned away at the next. Half of everything the gold mountain yields is the temple share, divided in thirds among the three great temples and spent on their fabric, staff, schools and the hostels, and the arrangement has never been put to a vote of the sabhra. The lower houses along [[place-bharavarivr|the Bharava]] are endowed by the temple-domains of the forest country. The hostels keep a small, rich, awkwardly placed temple-republic in good standing with every priesthood in Vedyara, which Suvargeri does not say aloud.
