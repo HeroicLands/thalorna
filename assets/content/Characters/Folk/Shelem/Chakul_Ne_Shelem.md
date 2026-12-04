@@ -4,7 +4,7 @@ name: {full: Ch'akul Ne' Shelem}
 type: being
 subType: npc
 description: Head of the family with the most dugouts on the river and this year's speaker of Ts'alukul.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

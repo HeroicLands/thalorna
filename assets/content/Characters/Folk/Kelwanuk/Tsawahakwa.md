@@ -4,7 +4,7 @@ name: {full: Tsawahakwa}
 type: being
 subType: npc
 description: A war canoe captain of the Bear House at Lamekis, who takes captives in the oak valleys behind the Shell-Bead coast for his chief to sell on the beach.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Ne' Ish Q'emul}
 type: being
 subType: npc
 description: Court reckoner of Ne' Ch'akalkul, whose count of the bright star's cycle is the most exact on the continent.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

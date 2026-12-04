@@ -4,7 +4,7 @@ name: {full: Dimasnilkwa}
 type: being
 subType: npc
 description: The healer of the Wolf House at Mukwasis, taught by the Thunderbird, who goes to the Village of the Dead for any house that sends a canoe and charges every chief the same.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

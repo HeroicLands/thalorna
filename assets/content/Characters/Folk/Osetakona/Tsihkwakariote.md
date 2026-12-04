@@ -4,7 +4,7 @@ name: {full: Tsihkwakariote}
 type: being
 subType: npc
 description: The rememberer of the Loon clan at the Dawn Place, who keeps the Dawn People's memory belts and recites them at the great council.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

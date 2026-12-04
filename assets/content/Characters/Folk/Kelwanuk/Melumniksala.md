@@ -4,7 +4,7 @@ name: {full: Melumniksala}
 type: being
 subType: npc
 description: The leader of the Wolf House's grease carriers, who has walked the Grease Trail over the mountains twenty-two times and carried a captive girl over it this summer.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

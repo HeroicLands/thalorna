@@ -4,7 +4,7 @@ name: {full: Shelem Ishtem Tsul}
 type: being
 subType: npc
 description: First of the Wall-Sworn, a small, bow-legged man who has guided more expeditions to the gate than any brother living.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

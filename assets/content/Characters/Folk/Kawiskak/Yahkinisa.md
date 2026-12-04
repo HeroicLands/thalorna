@@ -4,7 +4,7 @@ name: {full: Yahkinisa}
 type: being
 subType: npc
 description: The lodge-shaker of the Loon band, who wants the starving strangers at Loon Lake given the hot fat before the whole lake, to see whether there is ice in them.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

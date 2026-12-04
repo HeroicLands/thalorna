@@ -4,7 +4,7 @@ name: {full: Ish'mel Ts'uma Ch'upul}
 type: being
 subType: npc
 description: A Warden of the Sealed Chambers of the serpent-keepers of Ne' Ts'umul, sent to bring back the Storm's Eye from the Red Steps.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

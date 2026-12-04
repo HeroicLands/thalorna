@@ -4,7 +4,7 @@ name: {full: P'enqal Q'aptel}
 type: being
 subType: npc
 description: Lord of the upper half of the pass-fortress of Ts'alam Ts'ultel, a gray, exacting man who walks both walls twice a day.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

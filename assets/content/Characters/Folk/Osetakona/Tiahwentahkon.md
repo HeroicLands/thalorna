@@ -4,7 +4,7 @@ name: {full: Tiahwentahkon}
 type: being
 subType: npc
 description: The war leader of New Clearing, who brought back two of the three captives the One Fire took and wants a mourning war for the fourteen dead.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

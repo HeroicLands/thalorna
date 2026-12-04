@@ -4,7 +4,7 @@ name: {full: Kaniestrakerens}
 type: being
 subType: npc
 description: An old clan mother of the Elk clan at Birches, who adopted a captive boy of the Grass People and named him her clan's speaker.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -46,7 +46,7 @@ Kaniestrakerens, Birch Hears, is an Elk clan mother of [[place-kaniestraten|Birc
 
 Years ago a mourning war brought home a boy of nine from the [[affiliation-tenlaya|Grass People]], and Kaniestrakerens adopted him in place of a son of hers who had drowned. Six years ago she named him her clan's speaker. He is [[being-skahniotiaro|Skahniotiaro]], who speaks both tongues, has twice carried a compact pipe out across the grass to his birth people and twice brought home a truce. In the Grove an adopted captive is kin in full, and watched until his clan trusts him; she trusted him first, and the village followed her.
 
-She is seventy-five, nearly deaf, and sharper than most people half her age. A clan mother can take back a speaker's title, and she is the only person in Birches who could take back his. A party that wants the Birch People's help on the grass, or wants a word carried to the Grass People's camps, can ask her son, and it will find that his mother has already heard about them.
+She is seventy-five, nearly deaf, and sharper than most people half her age. A clan mother can take back a speaker's title, and she is the only person in Birches who could take back his. A party that wants the Birch People's help on the grass, or wants a word carried to the Grass People's camps, can ask her son, and his mother has already heard about them.
 
 What she wants is to see her son's truce with the grass outlive her.
 

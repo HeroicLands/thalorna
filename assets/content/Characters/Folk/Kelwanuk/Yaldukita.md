@@ -4,7 +4,7 @@ name: {full: Yaldukita}
 type: being
 subType: npc
 description: The chief of the Bear House at Lamekis, whose captives and Northern Strand have paid for two feasts the Eagle House has not answered.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Kwentsatiatoren}
 type: being
 subType: npc
 description: The eldest healer at the Kettle, who has worn a Face for fifty years and is said to read a dream from its first three words.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

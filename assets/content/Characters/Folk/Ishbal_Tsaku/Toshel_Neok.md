@@ -4,7 +4,7 @@ name: {full: Toshel Ne'ok}
 type: being
 subType: npc
 description: Head of the largest of the six steel kin groups of Ne' Ki'ahkul, who speaks for all six.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

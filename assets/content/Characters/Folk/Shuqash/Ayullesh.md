@@ -4,7 +4,7 @@ name: {full: Ayullesh}
 type: being
 subType: npc
 description: The headman of Tulishwil in the Oak Valleys, who speaks for the valley villages at the Acorn Gathering and will not forbid the grandmothers' dream cup while the priests charge for theirs.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Ch'akul Ish}
 type: being
 subType: npc
 description: Lord of the sea of Ts'alam Ne', a tall, cheerful man who keeps the city's fleet and its cords himself.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

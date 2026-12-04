@@ -3,8 +3,8 @@ shortcode: lukwahakwa
 name: {full: Lukwahakwa}
 type: being
 subType: npc
-description: The ninth Lukwahakwa, chief of the Eagle House at Tsilkasis, who holds the first seat on the Cedar People's coast and has not yet answered the Bear House's feasts.
-tags: [generated, draft]
+description: The ninth Lukwahakwa, chief of the Eagle House at Tsilkasis, who holds the first seat on the Cedar People's coast and has not answered the Bear House's feasts.
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -46,7 +46,7 @@ Lukwahakwa, Copper Lifted, is the ninth chief of the [[affiliation-eaglehouse|Ea
 
 The first to hold his name gave the [Killing Feast]{.name data-type="lore/history"} on this beach, and the people of Tsilkasis do not speak of it to guests. The house has sat first on the coast for four generations of chiefs since.
 
-The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not yet given. If he cannot answer, the next feast of the coast seats the Bear House first. Tuklaskapala has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
+The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not given. If he cannot answer, the next feast of the coast seats the Bear House first. Tuklaskapala has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
 
 What he wants is a feast great enough to answer the Bear House, so that the first seat stays with the Eagle House.
 

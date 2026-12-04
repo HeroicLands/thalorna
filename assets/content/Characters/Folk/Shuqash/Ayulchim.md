@@ -4,7 +4,7 @@ name: {full: Ayulchim}
 type: being
 subType: npc
 description: The counter of Shuqwil on Bead Island, whose full-length strands are the measure the Bead Coast trusts.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

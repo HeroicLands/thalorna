@@ -4,7 +4,7 @@ name: {full: Tsamalkalu}
 type: being
 subType: npc
 description: The Keeper of the Count of the Bear House at Lamekis, who has kept the house's count for thirty years and has never been wrong in public.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

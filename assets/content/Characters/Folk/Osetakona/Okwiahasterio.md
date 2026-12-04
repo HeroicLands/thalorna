@@ -4,7 +4,7 @@ name: {full: Okwiahasterio}
 type: being
 subType: npc
 description: The speaker of the Pine People who has let a band's spirit-doctor build his shaking lodge outside the village palisade, and goes to hear him.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

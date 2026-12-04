@@ -4,7 +4,7 @@ name: {full: Ayulkal}
 type: being
 subType: npc
 description: A grandmother of a valley village above Tulishwil, who has given the dream drink to thirty children and lost one to it this autumn, and is grinding the root again.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

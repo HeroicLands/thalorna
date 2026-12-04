@@ -4,7 +4,7 @@ name: {full: P'enqal Ne'ok}
 type: being
 subType: npc
 description: Elder of the Patterned Cloaks at Ishtal'hun, who has walked a treaty field as Marshal more often than anyone alive.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

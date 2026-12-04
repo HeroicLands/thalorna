@@ -4,7 +4,7 @@ name: {full: Hiluqyush}
 type: being
 subType: npc
 description: A basket maker of Tulishwil who keeps the valley's watch fires ready from spring to autumn and leads the villages into the hills when war canoes come up from the bay.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

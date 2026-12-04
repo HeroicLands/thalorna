@@ -4,7 +4,7 @@ name: {full: Taroskwakerens}
 type: being
 subType: npc
 description: A Crane man of the Falls People with Island blood, one of the three saplings at the Kettle, raised to the great council for carrying a pipe through the Grass People's country in a war year.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Ts'ultel Ishkul K'ushi}
 type: being
 subType: npc
 description: Sun Lord of K'ankul, a thin, nearsighted former court reckoner who still checks his own reckoner's figures.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

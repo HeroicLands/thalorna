@@ -4,7 +4,7 @@ name: {full: Kalunukwas}
 type: being
 subType: npc
 description: The Keeper of the Count of the Orca House at Malkisis, the seventh of her name, who holds forty years of the coast's gifts and debts in memory.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
