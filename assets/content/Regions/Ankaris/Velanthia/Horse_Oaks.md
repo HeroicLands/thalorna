@@ -3,8 +3,8 @@ shortcode: hrsoks
 name: {full: Horse Oaks}
 type: place
 subType: site
-description: "A grove of old oaks on a river bluff above the port, carved with sun-wheels and river-horses older than the Aureldian faith, where the villages cut the first sheaf and where the port's mill-wrights want timber."
-tags: [draft, sacred, woodland, velanthia]
+description: "A grove of old oaks on a river bluff above the port, carved with sun-wheels and river-horses older than any shrine of the Aureldian Pantheon, where the villages cut the first sheaf and where the port's mill-wrights want timber."
+tags: [sacred, woodland, velanthia]
 data:
   demonym: null
   lore: [humanflk, lizelasdty]
@@ -21,7 +21,7 @@ Nobody lives in the grove. The villages along the bluff keep it, and the people 
 
 ## Who Holds It {#who-holds-it}
 
-The grove belongs to the villages of the bluff in common, and no prince has granted it or taxed it. A headman of the nearest village keeps the paths and the fence, and a priest of the [[affiliation-lizelas|Faith of Lizelas]] comes up from the river to bless the first sheaf. The priesthood has long since stopped trying to remove the older marks and sets a small wooden image of the goddess at the foot of the largest oak each harvest.
+The grove belongs to the villages of the bluff in common, and no prince has granted it or taxed it. A headman of the nearest village keeps the paths and the fence, and a priest of the [[affiliation-lizelas|Faith of Lizelas]] comes up from the river to bless the first sheaf. The priesthood leaves the older marks alone and sets a small wooden image of the goddess at the foot of the largest oak each harvest.
 
 ## Layers {#history}
 
@@ -43,6 +43,7 @@ A trodden ring beneath the largest oak, a wooden image of Lizelas wrapped agains
 
 - **The mill-wright's price.** The prince's mill-wrights need a go-between the headman will hear, since the bluff will sell windfall and nothing standing.
 - **The first sheaf.** The late rain has put off the cutting, and the headman wants the mill-wrights kept off the bluff until the sheaf is laid.
+- **The song at the quays.** A harper of Brelavesh has heard that the prince means to have the oaks whether the bluff sells or not, and she wants to know whether it is true before she sings it.
 
 ## See Also {#see-also}
 
@@ -57,3 +58,6 @@ A trodden ring beneath the largest oak, a wooden image of Lizelas wrapped agains
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-frstshfhrsks|The First Sheaf at Horse Oaks]]{.show}
+: a scenario: the port's mill-wrights want the oldest oaks, and the bluff will sell only what has fallen

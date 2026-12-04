@@ -4,7 +4,7 @@ name: {full: Coin for the Ford}
 type: scenario
 subType: adventure
 description: "A village under Sedrovod Fort has raised the ransom for the man a war-band took from its watch, and at the ford of Yaravesh the war-band's go-between asks a warden's price for him."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [sdrvdfrt, brvvsh]
@@ -21,7 +21,7 @@ data:
     - ldrfrybnd
   factions: [prncdmbrvvsh, vrystwldtrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, trader, courtier, woodsman]}
   packFolder: adventures
 ---
 

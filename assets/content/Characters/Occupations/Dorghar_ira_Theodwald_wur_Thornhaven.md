@@ -4,7 +4,7 @@ name: {full: Dorghár ira Theodwald wur Thornhaven}
 type: being
 subType: npc
 description: "A huscarl of Thornhaven's war-band who guards its households and follows the War Chief for a muster."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
@@ -396,9 +396,11 @@ Dorghár ira Theodwald wur Thornhaven is a 26-year-old man who stands 6'1" tall 
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Dorghár came into the world of the huscarl through a combination of circumstance and aptitude.
+Dorghár is a huscarl of [[place-thornhaven|Thornhaven]], born in [[place-vrystwald|Vristwald]] to a freeman family of [[lore-varokhiclt|Varokhi]] heritage. He took up the shield at sixteen, when the War Chief needed spears at the lake shore and Dorghár was the largest of the young men who came forward.
 
-Dorghár is known for his intimidating presence and fearlessness in battle. He guards [[place-thornhaven|Thornhaven]] with its war-band and has built a reputation as a reliable protector. He trains younger fighters beside the people who have fought with him for years. While he thrives in battle, he struggles to express his emotions outside it.
+Dorghár is known for his intimidating presence and fearlessness in battle. He guards Thornhaven with its war-band and has built a reputation as a reliable protector. He trains younger fighters beside the people who have fought with him for years. While he thrives in battle, he struggles to express his emotions outside it.
+
+He asks one question of every bargain the War Chief makes with outsiders: who gives the orders when the two sides disagree. A fort held by two peoples, such as the half-burned fort at [Theodburg]{.name data-type="place/structure"} on the Thornwald crossing, is to him a fort with two commanders, and he does not stand a watch on one until somebody answers him.
 
 ## Psyche
 
@@ -426,7 +428,7 @@ Thornhaven’s households provide his food and gear when he serves their defense
 
 ### Enemies
 
-Few; generally well-respected.
+He has no feud of his own. The Velanthian wardens of the forest posts remember his face from the crossing, and he remembers theirs.
 
 ## Plot Hooks
 
@@ -435,6 +437,9 @@ The Velanthian Agent at the Gate
 
 Trained Beside the Band
 : Dorghár trains younger fighters beside the people who have fought with him for years, and the War Chief asks which of them are ready for the next muster. He struggles to say what he feels and asks a party to watch the drill and tell him whether his own aggression has marked the young fighters.
+
+Who Commands the Gate
+: The heir of Brevavesh offers Thornhaven a share in a fort at the crossing, and the War Chief likes the toll. Dorghár asks a party that has ridden with the heir which of the prince's men would give him orders, and whether any of them has stood a night against the Grukar.
 
 The Loud Loyalty
 : The Other Chief asserts Thornhaven's loyalty to the [[affiliation-vrystwldtrbs|Vristwald tribes]] loudly. Dorghár is sent to escort visitors from other villages, and he asks a party to tell him what they make of a village that insists so often.

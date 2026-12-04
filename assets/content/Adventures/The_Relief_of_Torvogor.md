@@ -4,14 +4,14 @@ name: {full: The Relief of Torvogor}
 type: scenario
 subType: adventure
 description: "The quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes, and a Host scout has found a track at the marsh edge that stops at a bank with no crossing."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [trvgrfrt, zvekbregad]
   cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch]
   factions: [prncdmbrvvsh, hsttrvl]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, skirmisher, healer, trader]}
   packFolder: adventures
 ---
 
@@ -40,10 +40,10 @@ The party enters as the escort of the silver, as passengers on Brelana's boat on
 
 ## Hooks {#hooks}
 
-- **The mercenary or soldier: the quarter's silver.** Ovrik wants Torvogor's share carried up the river road and paid at the fort before the wardens sell another night.
-- **The thief or the scout: logs under the water.** Sokogor wants a party to follow a track at the marsh edge to the cause-walk he cannot see.
-- **The leader: the healer's cart.** Brevana wants a party beside her cart when the bell rings, because a raid leaves more wounded than one woman can bring up to the fort before dark.
-- **The wanderer: what the villages say.** Brelana has heard at the villages along the bank that stock goes from pens near the water with no canoe mark on the mud, and she wants someone to tell the warden what the forts do not hear.
+- **The warrior: the quarter's silver.** Ovrik wants Torvogor's share carried up the river road and paid at the fort before the wardens sell another night.
+- **The skirmisher: logs under the water.** Sokogor wants a party to follow a track at the marsh edge to the cause-walk he cannot see.
+- **The healer: the cart at the bell.** Brevana wants a party beside her cart when the bell rings, because a raid leaves more wounded than one woman can bring up to the fort before dark.
+- **The trader: what the villages say.** Brelana has heard at the villages along the bank that stock goes from pens near the water with no canoe mark on the mud, and she wants someone to tell the warden what the forts do not hear.
 
 ## The Opening {#opening}
 

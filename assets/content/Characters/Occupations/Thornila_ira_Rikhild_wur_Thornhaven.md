@@ -4,7 +4,7 @@ name: {full: Thornila ira Rikhild wur Thornhaven}
 type: being
 subType: npc
 description: "A priestess of Árdavon at Thornhaven who organizes help for the vulnerable at the landing and serves the few followers of the faith on the Velanthian frontier."
-tags: [draft, clergy]
+tags: [clergy]
 data:
   icon: icon-person
   templatePriority: null
@@ -452,6 +452,9 @@ A Relief That Did Harm
 
 A Feud Over a Foreign Faith
 : A feud with Velanthian kin makes the faith Thornila serves suspect in Thornhaven. She can mediate, leave, or insist on staying, while the village's Shaman keeps the fox totem and its rites.
+
+The Fort She Argues For
+: Thornila argues louder than anyone for a war-band at the half-burned fort on the Thornwald crossing, because a garrison there stands between the Grukar and the clearings. Her Velanthian kin make the village ask whose fort she means, and she wants a party that has seen the crossing to say what it protects.
 
 A Shrine's Offer of a Settled Post
 : A Velanthian shrine offers Thornila a settled post. Taking it means leaving the few Thornhaven households who rely on her.

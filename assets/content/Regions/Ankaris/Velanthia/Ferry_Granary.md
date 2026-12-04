@@ -4,7 +4,7 @@ name: {full: Ferry Granary}
 type: place
 subType: site
 description: "A granary monastery of Lizelas on the river crossing of the grain road, a day's ride below the pass market, where wagon trains shelter, borrow and wait for the harvest pay."
-tags: [draft, temple, ford, velanthia]
+tags: [temple, ford, velanthia]
 data:
   demonym: null
   lore: [lizelasdty]
@@ -25,7 +25,7 @@ The house began as a ferryman's shed and a shrine of Lizelas on the bank where t
 
 ## Current Situation {#present}
 
-Two men want something from the house that it will not give on its own word. The prince's keeper at Zhitavesh, [[being-dvkrdvdch|Duvek Radovodich]], wants a count of the barn, because the late rain makes a short harvest likely and the prince cannot supply the frontier forts and pay his Hosts from what he can see. [[being-svdnvlktch|Sovidan Volketich]] of the [[affiliation-hstsvrt|Sevret Host]] wants grain advanced against the pay due at harvest, so that his riders can eat while they escort the last wagon trains. The starbrat will give the keeper no count and the ataman no loan on his word alone, and has sent to the abbess of the great granary at Zhitavesh, [[being-rdrbskvnch|Radora Boskvanich]], who mediates between the princes and the Hosts and will hear both men.
+Two men want something from the house that it will not give on its own word. The prince's keeper at Zhitavesh, [[being-dvkrdvdch|Duvek Radovodich]], wants a count of the barn, because the late rain makes a short harvest likely and the prince cannot supply the frontier forts and pay his Hosts from what he can see. [[being-svdnvlktch|Sovidan Volketich]] of the [[affiliation-hstsvrt|Sevret Host]] wants grain advanced against the pay due at harvest, so that his riders can eat while they escort the last wagon trains. The house's head, the [[being-strbrtfrrygrnry|Starbrat of the Ferry Granary]], gives the keeper no count and the ataman no loan on his word alone, and has sent to the abbess of the great granary at Zhitavesh, [[being-rdrbskvnch|Radora Boskvanich]], who mediates between the princes and the Hosts and will hear both men.
 
 ## Who Rules It {#who-rules-it}
 
@@ -65,8 +65,8 @@ The barn is nearly empty. The house lent most of its reserve to the [[affiliatio
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]
+[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]{.show}
 : a scenario: the last wagon trains of a short harvest, over a pass where the Host's riders are owed their pay
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt

@@ -4,7 +4,7 @@ name: {full: The Last Train over Karvogora}
 type: scenario
 subType: adventure
 description: "The last wagon trains of a short harvest load at Tveskavesh for the passes of Karvogora, the Sevret Host's harvest pay has not come, and the riders at the upper pass have begun to collect their own toll."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [tvskvsh, frrygrnry, tvsknv, krvgr]
@@ -25,7 +25,7 @@ data:
     - mrdrmnngcntry
   factions: [hstsvrt, prncdmzhtvsh, grnrymnstrs, mrchnthsrvr, blackflame]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, trader, courtier, cleric, scholar]}
   packFolder: adventures
 ---
 
