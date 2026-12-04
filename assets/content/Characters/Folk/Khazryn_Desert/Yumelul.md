@@ -3,7 +3,7 @@ shortcode: yumelul
 name: {full: Yumelul}
 type: being
 subType: npc
-description: "The lost Expositor of the Tower of Silence on the bench north of Ashkarad, a gentle, exact man whose name the priests of Azravan no longer say."
+description: "The lost Expositor of the Tower of Silence on the bench north of Ashkarad, a gentle, exact man whose name the priests of Azravan do not say."
 tags: []
 data:
   icon: icon-person
@@ -83,7 +83,7 @@ He cannot imagine that he has made a mistake in the rite, and so he cannot look 
 3. **The register.** Nerire wants the tower's register of the dead brought down from the bench, because the families of the city have no other record of who lies there.
 
 :::secret {title="The bound dead"}
-Yumelul never left the tower. In the fifth year of the Breaking, facing a field of unreceived dead and a spirit realm full of hunters, he did the one thing the rite forbids and bound the dead to their bodies so the hunters could not take them. He has kept them bound since, and he is himself neither a corpse nor alive. The binding is the opening [[lore-theshadow|the Shadow]] needs, and what he began in grief has become a collection he cannot stop and will not admit to: on the dark of the moon the dead walk to the roads to bring him more.
+Yumelul never left the tower. In the fifth year of the Breaking, facing a field of unreceived dead and a spirit realm full of hunters, he did the one thing the rite forbids and bound the dead to their bodies so the hunters could not take them. He has kept them bound since, and he is himself neither a corpse nor alive. The binding is the opening [[lore-theshadow|the Shadow]] needs, and what he began in grief has become a collection he cannot stop and will not admit to: for some years now the dead have walked to the roads on the dark of the moon to bring him more, one at a time.
 
 The craft councils of Ashkarad entrusted him with the original shaft-deeds of the city's water in the fifth year of the war, and they lie behind the third panel of the tower's chamber of records, where the Atarzád tax assessors have never seen them: [[scenario-emptytowerdead|The Bearers of the Dark Moon]]{.show}.
 

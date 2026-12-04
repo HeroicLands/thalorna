@@ -3,7 +3,7 @@ shortcode: nerire
 name: {full: Nerire}
 type: being
 subType: npc
-description: "A Delkoshekh of Azravan, the last living student of the Expositor's master, who believes she can end the tower's binding and cannot go to it alone."
+description: "A Delkoshekh of Azravan, the last living student of the Expositor's master, who believes she can end the tower's trouble and cannot go to it alone."
 tags: []
 data:
   icon: icon-person

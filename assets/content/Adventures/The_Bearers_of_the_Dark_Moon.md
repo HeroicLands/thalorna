@@ -19,7 +19,7 @@ A priest who refused to let a hundred dead go keeps them on a stone platform whe
 
 ## Overview {#overview}
 
-In the fifth year of [The Breaking]{.name data-type="lore/history"}, when the [[affiliation-tribestrzd|Atarzád]] took [[place-ashkarad|Ashkarad]], the Expositor [[being-yumelul|Yumelul]] of the Tower of Silence ([[place-talbemsirvel|Tashbemsirvesh]]) on the bench north of the city faced a field of unreceived dead of the [[lore-khazrynclt|Tellumi]] and a spirit realm full of hunters. He did the one thing the rite of [[affiliation-azravan|Azravan]] forbids. He bound the dead to their bodies so the hunters could not take them, and he has kept them bound for nearly a hundred years. The binding is the opening [[lore-theshadow|the Shadow]] needs. What he started in grief has become a corruption he cannot stop and will not admit to: the dead walk on the dark of the moon to bring him more, and the Shadow in him has turned his protection into a collection.
+In the fifth year of [The Breaking]{.name data-type="lore/history"}, when the [[affiliation-tribestrzd|Atarzád]] took [[place-ashkarad|Ashkarad]], the Expositor [[being-yumelul|Yumelul]] of the Tower of Silence ([[place-talbemsirvel|Tashbemsirvesh]]) on the bench north of the city faced a field of unreceived dead of the [[lore-khazrynclt|Tellumi]] and a spirit realm full of hunters. He did the one thing the rite of [[affiliation-azravan|Azravan]] forbids. He bound the dead to their bodies so the hunters could not take them, and he has kept them bound for nearly a hundred years. The binding is the opening [[lore-theshadow|the Shadow]] needs. What he started in grief has become a corruption he cannot stop and will not admit to: for some years now the dead have walked on the dark of the moon to bring him more, one at a time, and the Shadow in him has turned his protection into a collection.
 
 Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's water, which the craft councils entrusted to Yumelul in the fifth year of the war, and which the Atarzád tax assessors have never seen.
 
@@ -50,7 +50,7 @@ Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's wate
 
 **Purpose.** Show the dead and let them speak, giving the party the history and the stakes.
 
-**Situation.** The platform is a circle of pale stone forty paces across, with the dead laid in rows to the rim. They are dry and perfect. One of them, an old woman in a fine indigo shroud, opens her eyes when the party reaches her row and speaks in a voice like paper. She says her name, [Birvale]{.name data-type="being/creature"}, and asks that it be read. She says the others are listening. She does not say what is wrong.
+**Situation.** The platform is a circle of pale stone forty paces across, with the dead laid in rows to the rim. They are dry and perfect. One of them, an old woman in a fine indigo shroud, opens her eyes when the party reaches her row and speaks in a voice like paper. She says her name, [Birvale]{.name data-type="being/npc"}, and asks that it be read. She says the others are listening. She does not say what is wrong.
 
 **NPCs and threats.** The dead are not hostile by day. They are aware, in the way of a sleeper who half hears a conversation. If the party handles them roughly, strips them of their grave-goods or moves a body from its place, the whole platform turns its heads. If Nerire is with the party, the dead beg her. Birvale tells the party that the Expositor has done this for love and that he does not know any more what it costs.
 
