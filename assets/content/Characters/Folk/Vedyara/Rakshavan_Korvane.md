@@ -429,36 +429,48 @@ Rakshavan is a heavily built man of 51, 5' 5", with tanned skin, gray hair and d
 
 # Dossier {#dossier}
 
-## The Senapavi
+## Background
 
-Rakshavan holds the office of **Senapavi** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Commander of the host, holding the martial council's confidence as well as the king's.
+### The Commander of the Host
+
+Rakshavan holds the office of **Senapavi** in [[affiliation-shikhalaya|Shikhalaya]]: the commander of the host, holding the martial council's confidence as well as the king's. He rose through the Martial Council's ranks and learned the far chieftains' levies by walking the walls at dawn with each in turn.
+
+### The Present
+
+He is fifty-one and wears the Martial Council's green sash over a worn buff coat. The Council and the Priestly Court do not agree who is to be acclaimed after the present Maharava, and each argues from the reign of Jvalasundi. He wants the near and far chieftains held in one host until the acclamation is done, because a host that splits is a king chosen by the part that remains.
 
 ## Psyche
 
 ### Personality
 
-Rakshavan is stern, fair and slow to speak.
+Rakshavan is stern, fair and slow to speak. He walks the walls at dawn and listens to what the sentries do not say.
 
 ### Motivation
 
-Rakshavan wants the near and far chieftains held in one host until the acclamation is done.
+He wants the near and far chieftains held in one host until the acclamation is done. Each of the two councils would have the host for its own.
 
 ### Strengths
 
 The Host Held
 : The far chieftains' levies march when he calls them, which no other commander can say.
 
+The Walls at Dawn
+: He knows the garrison by name and can tell a short watch from the sound of the sentries' feet.
+
 ### Weaknesses
 
 The Council's Creature
-: He cannot imagine the crown without the Martial Council's leave.
+: He cannot imagine the crown without the Martial Council's leave, and the Priestly Court reads him as the Council's.
+
+The Slow Word
+: He does not argue a decision, and persuasion is left to others.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-shikhalaya|Shikhalaya]]
-: Senapavi.
+: Senapavi, the commander of the host.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -467,3 +479,9 @@ The Council's Creature
 
 The Far Levies
 : Rakshavan asks the party to ride with a summons to the far valleys, and to report how many men each chieftain really has.
+
+The Acclamation's Hour
+: The Ganoka's hour for the heir's acclamation falls in the closed season by the computed year and a day into the open season by the sighted one. He asks a party to carry both reckonings to the host's camp before either council has them.
+
+The Silver Gorges
+: The smithing clans lease silver and lapis from the Silver Gorges directly to the Merchant Collective. Rakshavan asks the party to learn whether a company of the clans' guards is armed beyond the lease.

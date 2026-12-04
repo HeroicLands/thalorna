@@ -401,36 +401,48 @@ Sabhavit is a slight man of 51, 5' 5", with dark brown skin, greying brown hair 
 
 # Dossier {#dossier}
 
-## The Circuit-Speaker
+## Background
 
-Sabhavit holds the office of **Circuit-Speaker** in [[affiliation-janpdsvdyr|Janpodas of Vedyara]]. Its own account of the office: The voice of one river-circuit's janpodas at the Melka, chosen by the circuit for the gathering and holding nothing between gatherings.
+### The Circuit's Voice
+
+Sabhavit holds the office of **Circuit-Speaker** in [[affiliation-janpdsvdyr|Janpodas of Vedyara]]: the voice of one river-circuit's janpodas at the Melka, chosen by the circuit for the gathering and holding nothing between gatherings. He speaks for the Sarveda circuit, to which the copying town of [[place-dirmapur|Dirmapur]] belongs.
+
+### The Present
+
+He is fifty-one and carries the circuit's copy of the last Melka's roll in a silk wrap. The confederation is between gatherings, and what it holds is a roll and a succession: the next Mahva-Melka is the last that Mahaprasoda of the Sarveda presides over, and the choice of his successor is under negotiation before the gathering opens.
 
 ## Psyche
 
 ### Personality
 
-Sabhavit is soft-spoken, exact and careful of a janpoda's pride.
+Sabhavit is soft-spoken, exact and careful of a janpoda's pride. He rehearses a sentence until no janpoda can take offense at it.
 
 ### Motivation
 
-Sabhavit wants the circuit's voice heard at the Melka ground on the first of the thirty days.
+He wants the circuit's voice heard at the Melka ground on the first of the thirty days. A circuit not heard on the first day is heard on none.
 
 ### Strengths
 
 The Circuit's Voice
 : He speaks for every janpoda of the Sarveda without saying a word that one of them would disown.
 
+The Roll
+: He knows what the roll says about each of the circuit's quarrels, and the clerks of Sangema know him.
+
 ### Weaknesses
 
 The Gathering's Man
 : Between gatherings he holds nothing, and it shows in how he behaves.
+
+The Careful Word
+: He avoids a plain statement so his speeches are vague.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-janpdsvdyr|Janpodas of Vedyara]]
-: Circuit-Speaker.
+: Circuit-Speaker of the Sarveda circuit.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Gathering's Man
 
 The Roll's Escort
 : Sabhavit asks the party to escort him and the circuit's copy of the last Melka's roll to the Melka ground.
+
+The Next Sabhapavi
+: Each janpoda's Dutsa watches which candidate the Surta temple and Bharanya favor. Sabhavit asks the party to learn the favored candidate before the thirty days begin.
+
+The Border Circuit
+: A border janpoda's circuit has been in litigation for generations over which river its fields drink. He asks a party to find an old survey in the copyists' strongroom at Dirmapur.

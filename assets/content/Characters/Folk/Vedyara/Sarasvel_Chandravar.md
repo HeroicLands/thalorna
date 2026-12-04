@@ -401,36 +401,48 @@ Sarasvel is a middle-sized man of 24, 5' 8", with dark brown skin, dark brown ha
 
 # Dossier {#dossier}
 
-## The Yuvarava
+## Background
 
-Sarasvel holds the office of **Yuvarava** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship.
+### The Heir at the Harbor
+
+Sarasvel holds the office of **Yuvarava** in [[affiliation-chendrapur|Chendrapur]]: the designated heir, commonly given the customs of the river mouth to govern as his apprenticeship. The city is the preeminent center of gemcraft and jewelry in Vedyara, and the Nine Houses press on its edges.
+
+### The Present
+
+He is twenty-four and wears a river captain's short coat; he spends more time at the harbor wall than the court likes. The bargain between crown and Nine holds, and both sides press on its edges. The fleet is a sore point, and the Nau-senapavi's post stands unconfirmed.
 
 ## Psyche
 
 ### Personality
 
-Sarasvel is restless, curious and fond of the water.
+Sarasvel is restless, curious and fond of the water. He asks a customs-man for the story of every cargo.
 
 ### Motivation
 
-Sarasvel wants the customs of the river mouth run so well that the Nine cannot find fault.
+He wants the customs of the river mouth run so well that the Nine cannot find fault. A well-run harbor is the best argument for his succession.
 
 ### Strengths
 
 The Harbor Hand
 : He knows the river-mouth customs-men by name, and they like him.
 
+The Fresh Eye
+: He spots a cargo's irregularity before the senior officer does.
+
 ### Weaknesses
 
 The Wrong Company
 : He prefers the harbor to the court, and the Nine Houses have started to say so.
+
+The Eager Heir
+: He believes too quickly what a customs-man tells him.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-chendrapur|Chendrapur]]
-: Yuvarava.
+: Yuvarava, whose apprenticeship is the customs of the river mouth.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -439,3 +451,9 @@ The Wrong Company
 
 The Customs Quarrel
 : The Yuvarava asks the party to row out to a ship the customs-men have held, and to learn what the master carries.
+
+The Fleet's Post
+: The post of Nau-senapavi stands unconfirmed, and the Nine Houses press three candidates of their own. Sarasvel asks a party to learn which of the Nine is lobbying the temples.
+
+The Nine's Report
+: A House has put in writing that the Yuvarava neglects the court. He asks the party to carry his answer to the Maharava.

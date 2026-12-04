@@ -405,36 +405,48 @@ Ramavahan is a slight man of 58, 5' 6", with golden skin, greying black hair and
 
 # Dossier {#dossier}
 
-## The Smiritibhara
+## Background
 
-Ramavahan holds the office of **Smiritibhara** in [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]. Its own account of the office: The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+### The Memory-Keeper
+
+Ramavahan holds the office of **Smiritibhara** in [[affiliation-rajeprjnpd|the Janpoda of the King's-Town]]: the Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents and recites them when the sabhra asks. The sabhra's standing is its argument that a government can end, and he opens every formal session with the recitation of the Kings of Mahanodi.
+
+### The Present
+
+He is fifty-eight and opens each session in a low voice. He is the author of the most respected modern commentary on the dissolution, and the scholar Shemapal Rajapali, resident at Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model. An envoy of one kingdom has asked for the Cold Chamber of the Rajavali Library, which holds Shemapal's letters on its correspondence shelf, and Ramavahan cannot refuse him.
 
 ## Psyche
 
 ### Personality
 
-Ramavahan is quiet, scholarly and precise about a sentence.
+Ramavahan is quiet, scholarly and precise about a sentence. He amends a colleague's grammar in the middle of a debate.
 
 ### Motivation
 
-Ramavahan wants the Recitation of the Kings of Mahanodi kept true and the commentary on the dissolution read.
+He wants the Recitation of the Kings of Mahanodi kept true and the commentary on the dissolution read. A recitation that bends to a visitor's convenience is a record that has stopped being one.
 
 ### Strengths
 
 The Memory-Keeper
 : He is the author of the most respected modern commentary on the dissolution.
 
+The Recitation
+: He recites the kings in order from memory, and the sabhra accepts his version without a text.
+
 ### Weaknesses
 
 The Letters
 : He has spent more years on letters about further dissolutions than on the sabhra's own business.
+
+The Obliged Host
+: He cannot refuse an envoy the use of the Cold Chamber, and he does not know how to refuse it politely.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]
-: Smiritibhara.
+: Smiritibhara, the sabhra's Memory-Keeper.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Letters
 
 The Cold Chamber
 : Ramavahan asks the party to carry a box of his letters to the Cold Chamber and see it shelved where the damp cannot reach it.
+
+The Envoy's Archive
+: A kingdom's envoy wants the dry room for his own archive. Ramavahan asks a party to learn what is in the envoy's archive and whom it serves.
+
+The Ford's Anniversary
+: The upper-river villages send no delegate to any sabhra that sits on the anniversary of the Unburned Ford, and a session the whole janpoda must attend falls on that day this year. He asks the party to carry the sabhra's proposal upriver and bring back the villages' answer.
