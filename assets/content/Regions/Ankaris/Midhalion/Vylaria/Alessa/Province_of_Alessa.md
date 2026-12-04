@@ -311,6 +311,8 @@ Alessa is the empire at its most cultivated and its most political: paved roads,
 
 What is scarce is food, which arrives from the [[affiliation-provnchyln|Province of Hilen]] and the [[affiliation-provincvld|Province of Salkalon]], and privacy. What is abundant is law, rumor, money and witnesses.
 
+The province's own cities and market towns hold only about 2.6 percent of its seven million people. That share leaves out Orzara, the imperial capital, which is counted separately and whose 900,000 people are not part of it. The empire's urban share is about 6 percent only with Orzara counted. The rest of Alessa lives in villages and villa-estates, where almost everyone works the grain valleys, olive terraces and vineyards that feed the towns.
+
 ## Current Situation {#present}
 
 The province waits on two deaths. The _therkos_, [[being-kldrmslthzs|Kaldremas Elthezis]], is old and has kept to his villa at [[place-vennara|Vennara]] since the spring, and his freedman secretary, Nethoren, reads his sealed acts from the steps of the Governor's House at [[place-alyssar|Alessar]]. The old Orzas, [[being-zrmlshlrkls|Zarmelas Helarkales]], has adopted nobody, and in Alessa, where every officer has a cousin in the capital, the succession is the province's own politics.

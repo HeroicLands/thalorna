@@ -10,7 +10,7 @@ data: {demonym: null, lore: [], parents: [besikar2], population: {actual: 0}, pa
 
 ## Overview {#overview}
 
-Below the wall of the naval yards on the northern arm of the Grand Harbor of [[place-besikar2|Besikar]] lies a stone dock with its gates shut and the water pumped out, and in it, propped upright on timber shores, stands a Vilérian warship. She is the Tamzir Monument, taken at the [Battle of Tamzir Shoals]{.name data-type="lore/history"} ([[place-tamzirshoals|Tamzir Shoals]]) and towed to Besikar after the war. The dock workers call her the Prize. Every ship entering the harbor passes within a cable of her stern, the Vilérian traders among them.
+Below the wall of the naval yards on the northern arm of the Grand Harbor of [[place-besikar2|Besikar]] lies a stone dock with its gates shut and the water pumped out, and in it, propped upright on timber shores, stands a Vilérian warship. She is the Tamzir Monument, taken at [[lore-tamzirbattle|The Battle of Tamzir Shoals]] ([[place-tamzirshoals|Tamzir Shoals]]) and towed to Besikar after the war. The dock workers call her the Prize. Every ship entering the harbor passes within a cable of her stern, the Vilérian traders among them.
 
 ## What Is There
 

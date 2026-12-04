@@ -257,6 +257,8 @@ The loss of Taruzel hit Salkalon hardest. Before the war of independence, its po
 
 Salkalon is the empire's seafront: a long worked coast of harbors, shipyards, curing-sheds and fishing fleets, backed by an inland belt of farm estates that feed the ports. The coast lives by the sea, with the navy at [[place-castamar|Kastamar]], trade at Delalara and fish everywhere between. The interior around [[place-terravia|Therkara]] is quiet estate-country, closer in temper to [[place-hylen|Hilen]].
 
+Delalara, Kastamar and the coastal towns hold only about 2.3 percent of the province's five million people. The empire's urban share is about 6 percent with Orzara counted, and Salkalon stays well under it because most of its people live in the fishing villages along the coast and in the estates of the inland belt.
+
 Power is divided three ways among the merchant houses of Delalara, the naval command at Kastamar, and the imperial customs that tax it all. Since Taruzel's secession broke Vilérian sea-supremacy, all three are anxious and at odds, and the constant friction is between merchants who want Taruzelian trade and admirals who want Taruzelian blood.
 
 The province has been raided from the north once. In 523 a crew out of [[lore-southrnfleets|the Southern Fleets]] brought a captured galley through the western strait to the bay of [[place-braldvik|Bralvik]], lost it to a Kastamar squadron whose fire burned the village's boats with it, and went to the imperial oars the next spring; the town still carries their name for it and still bills the admiralty for the boats.

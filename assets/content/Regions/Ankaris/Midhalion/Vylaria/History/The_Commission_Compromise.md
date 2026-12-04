@@ -61,7 +61,7 @@ About 710 the two sides settled.
 - **Vallar.** A candidate raised from the commoner track must pass an examination set jointly by the Dukran and a panel of serving Magnars. The examination is rigorous, and the rate of elevation fell.
 - **Noble commissions.** They remained purchasable on the earlier basis, and no examination is required for any noble rank.
 
-[The Lethunu]{.name data-type="affiliation"} regard the compromise as a partial victory. The Conservative Faction regards it as the price of preserving the rest. The career centurions regard it as a calculated insult, because the only path the reform tightened is the one their own track has always used to cross into the officers.
+[[affiliation-lethunu2|The Lethunu]] regard the compromise as a partial victory. The Conservative Faction regards it as the price of preserving the rest. The career centurions regard it as a calculated insult, because the only path the reform tightened is the one their own track has always used to cross into the officers.
 
 The Orzas's position is that the matter is "under continuing review." It stays there until the next major war exposes the system or the balance at court changes.
 

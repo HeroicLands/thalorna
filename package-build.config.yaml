@@ -255,8 +255,8 @@ pdf:
                 contents:
                     - filter: type = 'lore' AND data.culture = 'thalorna-note-lore-elavendriclt'
         - id: taruzel
-          title: Tarûzel
-          abbreviation: "Tarûz."
+          title: Taruzel
+          abbreviation: "Taruz."
           subtitle: A Gazetteer of Thalorna
           contents:
               - sectionName: Introduction

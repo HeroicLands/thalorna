@@ -4,13 +4,13 @@ name: {full: Bazunel}
 type: place
 subType: settlement
 description: "The cultural heart of Taruzel on Tashilar's southern shore: a harbor of painted houses and open-air theaters, the Design Yards on its western arm, astronomers on its roofs, and a council that will not hand a fugitive back to the guilds he fled."
-tags: [city-state, city]
+tags: [city-state, metropolis]
 data:
   demonym: Bazunelian
   lore: [humanflk]
   parents: [tashilar]
   population: {actual: 150000}
-  type: city
+  type: metropolis
   market: international
   packFolder: taruzel
   government: bazunel
@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-The houses of the [[place-paintedharbor|Painted Harbor]] are ochre, blue and red, one color to a house from the waterline to the roof, and a ship coming up from the south sees them before she can make out a single window. Behind them Bazunel climbs a low slope of flat roofs, cisterns and stepped streets to a ridge of vineyards. It is a city of 150,000 on the southern shore of [[place-tashilar|Tashilar]], the seat of the city-state of [[affiliation-bazunel|Bazunel]] and the cultural heart of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]: smaller and less wealthy than [[place-besikar2|Besikar]], less martial than [[place-yamuzel2|Yamuzel]] and less cosmopolitan than [[place-qudumel2|Kudumel]], and ahead of all three in its theaters, its astronomers and the lines of its ships.
+The houses of the [[place-paintedharbor|Painted Harbor]] are ochre, blue and red, one color to a house from the waterline to the roof, and a ship coming up from the south sees them before she can make out a single window. Behind them Bazunel climbs a low slope of flat roofs, cisterns and stepped streets to a ridge of vineyards. It is a city of 150,000 on the southern shore of [[place-tashilar|Tashilar]], the seat of the city-state of [[affiliation-bazunel|Bazunel]] and the cultural heart of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]: smaller and less wealthy than [[place-besikar2|Besikar]], less martial than [[place-yamuzel2|Yamuzel]] and less cosmopolitan than [[place-qudumel2|Kudumel]], and ahead of all three in its theaters, its astronomers and the lines of its ships. The port, the shipyards of the Design Yards and the trade of the Painted Harbor give a dry coast the means to feed and employ a metropolis.
 
 The name is the sail's: _bazun-_, to spread cloth to the wind, with _-el_, the ground of it. Bazunel is also the city where people go when the guilds of another city have closed their doors on them. Artists, free-thinkers, debtors with a grievance and the occasional fugitive come here because the council will not send them back, and a good share of the city's talent arrived that way.
 
@@ -56,7 +56,7 @@ The theaters play from late spring to the first autumn gales. A company is paid 
 
 ## Who Lives Here
 
-Shipwrights, draughtsmen and timber merchants work the western arm. Astronomers, navigators, cartographers and physicians live in the upper town, and so do the old families. Actors, painters, musicians and scene-builders live wherever the theaters are, which is mostly the harbor. Merchant houses hold the quays, and the Rusakuni, whose head [[being-brshrskn|Abarash Rusakuni]] sits for the shipwrights on the council and is the theaters' most generous patron, stand above the rest. In season the Khelathi captains and their crews are the largest foreign company in the city, and they lodge aboard.
+Shipwrights, draftsmen and timber merchants work the western arm. Astronomers, navigators, cartographers and physicians live in the upper town, and so do the old families. Actors, painters, musicians and scene-builders live wherever the theaters are, which is mostly the harbor. Merchant houses hold the quays, and the Rusakuni, whose head [[being-brshrskn|Abarash Rusakuni]] sits for the shipwrights on the council and is the theaters' most generous patron, stand above the rest. In season the Khelathi captains and their crews are the largest foreign company in the city, and they lodge aboard.
 
 Two residents show the city's temper. [[being-ytlshpshtm|Yutalush Pushutum]], a healer-priest of the [[affiliation-lizelas|Faith of Lizelas]], keeps a clinic below the temple and treats whoever comes through its door, the poor of Zatturel and the council's own men alike. [[being-tarrukeshkar|Tarruk Eshkarum]], one of the council's magistrates, regards that even hand as a refusal to take a side, and says so from the bench.
 

@@ -4,7 +4,7 @@ name: {full: The Guard Camp, vyl: [Thaurzurgalis]}
 type: place
 subType: settlement
 description: "The Thaurzurgalis, fortified barracks of the Sorvan—the imperial guard—set on the palace hill within Arvon; the armed heart from which the throne enforces its grip on its own capital, and the one fortress inside the Inner Wall."
-tags: [settlement, vylaria, imperial, orzara, military, fortress]
+tags: [settlement, town, vylaria, imperial, orzara, military, fortress]
 data:
   demonym: null
   lore: []

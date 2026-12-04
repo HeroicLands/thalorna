@@ -119,7 +119,7 @@ The empire in [[place-vylariargn|Viléria]] is officially correct and privately 
 
 ## People to Meet
 
-Every side on the coast courts [[being-zbzmjkdn|Zabuzum Jakuduni]], captain of [[affiliation-thetamzir|the Tamzir]] and a hero of the Shoals. In the veterans' halls a party meets [[being-rzznpddn|Razzina Padduni]] of Yamuzel and [[being-zlmrzzn|Zilmar Ezzinu]] of Besikar; on the water, the Free Captain [[being-nzzntrshn|Nazzuna Tarshuni]]; and in Besikar the banker [[being-trmnqzkn|Tirmana Qizikuni]], the Kubasum, [[being-yshdyjkdn|Yushuduya Jakuduni]], and this year's Arch-Consul, [[being-dnshkmn|Danashu Kumuni]]. At Yamuzel the admiral [[being-dlzrtndn|Delzuru Tanaduni]] wants a toll on the narrows. A chandler in Sharimun, a gladiator who won his freedom in its arena and a glassmaker whose birds stand in guild halls have their own business in the islands. These Taruzelians offer places to begin:
+Every side on the coast courts [[being-zbzmjkdn|Zabuzum Jakuduni]], captain of [[affiliation-thetamzir|the Tamzir]] and a hero of the Shoals. In the veterans' halls a party meets [[being-rzznpddn|Razzina Padduni]] of Yamuzel and [[being-zlmrzzn|Zilmar Ezzinu]] of Besikar; on the water, the Free Captain [[being-nzzntrshn|Nazzuna Tarshuni]]; and in Besikar the banker [[being-trmnqzkn|Tirmana Qizikuni]], the Kubasum [[being-yshdyjkdn|Yushuduya Jakuduni]] and this year's Arch-Consul, [[being-dnshkmn|Danashu Kumuni]]. At Yamuzel the admiral [[being-dlzrtndn|Delzuru Tanaduni]] wants a toll on the narrows. A chandler in Sharimun, a gladiator who won his freedom in its arena and a glassmaker whose birds stand in guild halls have their own business in the islands. These Taruzelians offer places to begin:
 
 ```sql
 SELECT address.slug AS _ref,

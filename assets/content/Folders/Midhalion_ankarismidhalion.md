@@ -1,6 +1,6 @@
 ---
 shortcode: ankarismidhalion
-name: {full: "Midhalion"}
+name: {full: "Midhalión"}
 type: folder
 data: {parent: heroesandknavesankaris, color: "#4682B4"}
 ---

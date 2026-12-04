@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Pinnhald is a logging town of about three thousand on the forested slopes of [[place-moktur|Moktur]], where timber is felled and floated down the mountain rivers toward the lowland yards and the shipwrights of [[place-salkhalon|Salkalon]]. A raftsman tying off at the town landing tells you who to ask for when you arrive: the headmen, and after them the timber-lords who hold the cutting-rights.
+Pinnhald is a logging town of about three thousand on the forested slopes of [[place-moktur|Moktur]], where timber is felled and floated down the mountain rivers toward the lowland yards and the shipwrights of [[place-salkhalon|Salkalon]]. A raftsman tying off at the town landing names who to ask for on arrival: the headmen, and after them the timber-lords who hold the cutting-rights.
 
 The people are half-[[lore-varokhiclt|Varokh]]. They speak the border patois and keep customs the southern priests frown on. The imperial chancery counts Pinnhald Vilérian, but the town answers first to its own headmen and to the timber-lords.
 
@@ -77,7 +77,7 @@ The [Landing House]{.name data-type="place/structure"} by the river takes raftsm
 
 # The Truth of Pinnhald {#truth .secret}
 
-The timber-lords are cutting beyond the line. The slopes above Pinnhald are cut out, as anyone who climbs them can see, and the mast timber the shipwrights pay for now comes from a stand of old pines a day beyond the highest camp, across the border into the forest. The stand is a protected grove of a [[lore-varokhiclt|Varokh]] village on the far side, a place no one takes from without its Shaman's consent. The crews that cut there go up in winter, when the village keeps to its hearths, and the oxen bring the logs down on the snow before the thaw shows the stumps.
+The timber-lords are cutting beyond the line. The slopes above Pinnhald are cut out, and the mast timber the shipwrights pay for now comes from a stand of old pines a day beyond the highest camp, across the border into the forest. The stand is a protected grove of a [[lore-varokhiclt|Varokh]] village on the far side, a place no one takes from without its Shaman's consent. The crews that cut there go up in winter, when the village keeps to its hearths, and the oxen bring the logs down on the snow before the thaw shows the stumps.
 
 The timber-lords pay for it, and Sundrith agreed to it. Two winters ago the province's buyers told the timber-lords that Pinnhald's rafts would be refused unless they carried mast timber again, and the town had no other trade. Sundrith chose the crews for the grove from the men who would keep quiet. The crew that felled the straight tree inside the town's own stand had refused to go to the grove, and the tree was marked for them by the headmen as a reason to put them out.
 

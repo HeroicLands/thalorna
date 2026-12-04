@@ -201,7 +201,7 @@ The [[affiliation-tribestrzd|Atarzád]] of the Khazrin count an old obligation t
 : the naval stronghold on the narrows at the heart of the archipelago; home of the Corsair League and of the war's veterans.
 
 [[affiliation-qudumel|Kudumel]]
-: the eastern gateway on the island nearest the mainland, where sea trade meets the caravan goods ferried across the strait; the most cosmopolitan city, where the [[affiliation-ashanpnthn|Ashaian]] faith is dominant.
+: the eastern gateway on the island nearest the mainland, where sea trade meets the caravan goods ferried across the strait; the most cosmopolitan town, where the [[affiliation-ashanpnthn|Ashaian]] faith is dominant.
 
 [[affiliation-bazunel|Bazunel]]
 : the cultural heart, famous for its ship design and its academies, with a more balanced politics than its sisters.

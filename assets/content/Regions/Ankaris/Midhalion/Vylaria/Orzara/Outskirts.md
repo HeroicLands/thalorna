@@ -64,7 +64,7 @@ It is dirtier, wilder and more lawless out here than within, and it swells and s
 
 ## History {#history}
 
-The city outgrew its bounds long ago. The thrima walked at the founding fixed where Orzara ends in law, the Clearance was kept swept outside it, and the district law that keeps the forges and the foul trades out of the city put them out here, beyond the line. The Steel Guild walled its foundry-town in the Smoke around the secret of [Vilérian Steel]{.name data-type="miscgear"}. The outskirts have swollen in lean years and shrunk in good ones, and the lean-tos on the Clearance have come and gone with them.
+The city outgrew its bounds long ago. The thrima walked at the founding fixed where Orzara ends in law, the Clearance was kept swept outside it, and the district law that keeps the forges and the foul trades out of the city put them out here, beyond the line. The Steel Guild walled its foundry-town in the Smoke around the secret of Vilérian Steel. The outskirts have swollen in lean years and shrunk in good ones, and the lean-tos on the Clearance have come and gone with them.
 
 ## What the Outskirts Fear {#present}
 

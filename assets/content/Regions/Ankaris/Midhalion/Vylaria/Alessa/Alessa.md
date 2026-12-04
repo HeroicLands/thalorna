@@ -67,10 +67,10 @@ Alessa is the most densely settled of the provinces. A carter can leave one town
 [[place-velysara|Velisara]] (about 20,000)
 : a secondary provincial city of columned forums and faded imperial grandeur.
 
-**Towns.**
-
 [[place-delara|Delara]] (about 12,000)
-: a market town on a great road into the capital.
+: a market city on a great road into the capital.
+
+**Towns.**
 
 [[place-corvinus|Korvenara]] (about 9,000)
 : a garrison town anchoring the province's interior.

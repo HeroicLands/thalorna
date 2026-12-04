@@ -40,7 +40,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The agent wears a ring with a sigil cut into it and says a phrase that sounds like small talk, and if you know the answering phrase, you are doing business with the Merchantry of the Veil. It is the least understood and most whispered-about of the great guilds of the [[place-taruzelrgn|Taruzel Region]]. Officially it is a trade association of dealers in luxury goods: silks, spices, rare alchemical ingredients, exotic animals and fine art. Unofficially it deals in something worth more, which is information, and where the information trade meets the goods trade it will move cargo the other guilds will not touch.
+The agent wears a ring with a sigil cut into it and says a phrase that sounds like small talk; the right answering phrase begins business with the Merchantry of the Veil. It is the least understood and most whispered-about of the great guilds of the [[place-taruzelrgn|Taruzel Region]]. Officially it is a trade association of dealers in luxury goods: silks, spices, rare alchemical ingredients, exotic animals and fine art. Unofficially it deals in something worth more, which is information, and where the information trade meets the goods trade it will move cargo the other guilds will not touch.
 
 Kind
 : trade guild in luxury goods, information brokerage and smuggling

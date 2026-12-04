@@ -400,7 +400,7 @@ Piranes Zeralmakor is a 38-year-old man who stands 5'9" tall and is of moderate 
 
 # Dossier {#dossier}
 
-Piranes Zeralmakor is a mapmaker and draughtsman of [[place-polthara|Polthara]], the market town of the [[place-hylen|Hilen]] estate country, and a man of the propertied order whose family keeps a house in the town. He draws the estates of the district: their fields, vineyards, woods, roads and boundary-stones, surveyed on foot with a chain and a sighting-board and drawn fair on vellum.
+Piranes Zeralmakor is a mapmaker and draftsman of [[place-polthara|Polthara]], the market town of the [[place-hylen|Hilen]] estate country, and a man of the propertied order whose family keeps a house in the town. He draws the estates of the district: their fields, vineyards, woods, roads and boundary-stones, surveyed on foot with a chain and a sighting-board and drawn fair on vellum.
 
 His work has two buyers. The stewards of the great houses commission plain plans of their masters' land, for leases, for boundary quarrels and for the courts of the province, where a sealed plan stands beside a register copy as evidence of what an estate holds. The collectors of the capital buy the other kind: the same estates drawn with their houses in elevation, their vines in rows and their woods in single trees, bordered with the arms of the house. The second kind pays for the first.
 
