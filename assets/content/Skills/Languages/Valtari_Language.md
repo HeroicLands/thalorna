@@ -5489,7 +5489,10 @@ data:
       - "Funatari"
       - "Paramisuri"
       - "Zekorari"
-  sounds: {edges: [{edge: closeConsonant, sounds: [n, l, r]}], clusters: {max: 2}}
+  sounds:
+    letters: [a, e, i, o, u, ai, au, oi, b, d, f, l, m, n, p, s, t, v, w, z, g, k, sh, y, r]
+    edges: [{edge: closeConsonant, sounds: [n, l, r]}]
+    clusters: {max: 2}
   scope: {addresses: [skill-valtarlng]}
   tongues:
     - {tag: valtari, meaning: a Valtari name, language: skill-valtarlng}
@@ -5917,7 +5920,7 @@ Valtari is **rarely written**. When it is, speakers employ:
 : Used in northern ports and Helonik trading centers
 
 [[skill-semrnscrpt|Semaron Script]] letters
-: Used in Vilérian and Aureldian harbors, and by any factor with an imperial education
+: Used in Vilérian and Aureldian harbors, and by any factor with an imperial education. The [[doc-valtsemaronenc|Valtari Semaron Encoding]] writes Valtari in these letters
 
 Improvisational symbols
 : Abbreviated marks and hastily invented notation for quick transaction records
