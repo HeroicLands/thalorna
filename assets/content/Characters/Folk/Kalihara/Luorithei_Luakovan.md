@@ -13,7 +13,10 @@ data:
   lore: []
   culture: kaliharanclt
   homes: [mirthaan]
-  affiliations: {tharivaan: {rank: 5, office: Convener of the Councils}, kalihara: {rank: 3}}
+  affiliations:
+    tharivaan: {rank: 5, office: Convener of the Councils}
+    morakaan: {rank: 1, office: Voice of the Works}
+    kalihara: {rank: 3}
   socialTies:
     being-reivanokoamn: friend
     being-ithavaokoath: acquaintance
@@ -92,6 +95,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-tharivaan|Thári-vaan]]**: Luorithei is a silkan and holds the office of Convener of the Councils.
+- **[[affiliation-morakaan|Morakaan]]**: she sits with the assembly as its Voice of the Works.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan.
 
 ## Plot Hooks
