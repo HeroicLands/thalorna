@@ -65,8 +65,4 @@ Mirjoltoliz, whose name means "herd-spear", is dovaq of the [[affiliation-mrjlrt
 
 He wants no feud and no banner. A feud costs riders and a banner costs the tribe's name, and he is old enough to have watched both. He suspects [[being-orqazjilaq|Orqazjilaq Mirjolur]], head of the younger horde, of wanting both, and he watches the western rim of [[place-ewod|Evod]] more closely than he says.
 
-Mirjoltoliz Mirjolur is a 72-year-old man who stands 5'8" tall and is of heavy build, with white hair and gray eyes. He is heavy and slow, with a staff of horn that he plants before he speaks.
-
-# Dossier {#dossier}
-
 Mirjoltoliz Mirjolur is the dovaq of the [[affiliation-mrjlrtrb|Mirjolur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. He will not swear to the gathering man, and he said so at Voyer. Where the hordes do not agree he speaks for his own, and the other two go their own way.

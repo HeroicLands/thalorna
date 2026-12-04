@@ -69,8 +69,4 @@ His family holds a feud with the [[affiliation-ghtkrtrb|Ghotakur]] over the vall
 He has brought the camp to the mouth of a Ghotakur valley the week the men went north to the wall, to ask for shelter as guests. While blood is owed between the kindreds, a man of one does not eat in the tent of the other, and he cannot ask. His young riders, meanwhile, have heard the gathering man's offer of herds and are waiting for the first snow and for him to fail.
 :::
 
-Savaghjilaq Savaghur is a 50-year-old man who stands 5'7" tall and is of medium build, with gray hair and brown eyes. He is heavy and grave, with a face that looks ashamed of the winter, and the knuckles of both hands split with frost.
-
-# Dossier {#dossier}
-
 Savaghjilaq Savaghur holds the office of Camp Head among the [[affiliation-svghrtrb|Savaghur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. A camp head who lost his herd in the winter has lost his seat by the summer, and he knows it. He speaks for the camp heads who want the herds, and he rides to the moot at Bovi each thaw.
