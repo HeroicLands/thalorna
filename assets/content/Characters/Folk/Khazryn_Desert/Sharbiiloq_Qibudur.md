@@ -37,3 +37,45 @@ Sharbiiloq Qibudur is a 52-year-old man who stands 5'11" tall and is of heavy bu
 # Dossier {#dossier}
 
 Sharbiiloq Qibudur holds the office of Shaman among the [[affiliation-qbdrtrb|Qibudur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. He blesses the foals each spring and reads the weather for the grass. He told the dovaq the wells would hold in the year of the drought, and the dovaq has since asked him for little else.
+
+## Background
+
+He blesses each year's foals at the laying-out ground each spring and reads the weather for the grass. He keeps the storm rites. He told the dovaq the wells would hold in the year of the drought, and the dovaq has since asked him for little else.
+
+## Psyche
+
+### Personality
+
+He is quiet, observant and sure of his own sky. He is the only man the dovaq consults before the traders.
+
+### Motivation
+
+He wants every foal blessed and every dry year foreseen.
+
+### Strengths
+
+His forecast of the drought held, and the Qibudur wells did not fail. The tribe credits the horses' good year to him.
+
+### Weaknesses
+
+A drought that reaches [Bulach]{.name data-type="place/site"} is the thing the tribe fears most, and the shaman who foretold the last one is the man asked about the next.
+
+## Social
+
+### Patrons
+
+- [[being-kodutolizqbdr|Kodutoliz Qibudur]]: The dovaq, who consults him before the elders.
+
+### Companions
+
+- [[being-zhavtolizqbdr|Zhavtoliz Qibudur]]: An Elder of a Qibudur lineage, whose memory of the stallion lines settles disputes.
+
+### Affiliations
+
+- **[[affiliation-qbdrtrb|Qibudur]]**: Shaman.
+
+## Plot Hooks
+
+1. **The next dry year.** A dry spring has the traders asking him what the year holds, and he wants a stranger's opinion on what he sees.
+2. **The foals.** A mare has foaled twice early and the camp wants to know if it is a sign.
+3. **A safe night.** A caravan master asks him to name a safe night for the crossing, and he will not name one without seeing the sky for himself.
