@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy of a scattered western coast, with the ting at Logstead and the king's court at Thrunborg.
     ranks:
       - level: 0
         title: Niding
@@ -60,7 +60,7 @@ data:
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
       Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
-      Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
+      Lawspeaker: Keeper of the law in memory, who recites it at the ting at Logstead and declares what it is.
       Hirvstjori: The king's marshal, commander of his household men and master of the muster.
       Buvordur: >-
         Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.
@@ -72,7 +72,7 @@ data:
         Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi.
       Landvordur: The king's reeve in a district, collecting his dues and holding his courts.
       Skipstjori: Master of a ship, commanding her crew at sea and answering for her in the levy.
-      Harbor-reeve: Keeper of a haven, collecting its tolls and adjudicating disputes on its wharves.
+      Harbor-reeve: Keeper of a drift-ice haven, collecting its tolls and adjudicating disputes on the wharves where the whalers land.
   seat: thrunborg
   population: {actual: 300000}
   territorial_population: {actual: 300000}

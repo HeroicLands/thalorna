@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy in which the shipyards of Gnarthborg weigh as much as the levy, and the law reaches the farms through Málstead.
     ranks:
       - level: 0
         title: Niding
@@ -70,9 +70,9 @@ data:
         Court poet, whose verse is the realm's memory and whose praise or scorn makes reputations; the standing behind the post belongs to the Skalds' Circle.
       Hirvman: >-
         Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi.
-      Landvordur: The king's reeve in a district, collecting his dues and holding his courts.
-      Skipstjori: Master of a ship, commanding her crew at sea and answering for her in the levy.
-      Harbor-reeve: Keeper of a haven, collecting its tolls and adjudicating disputes on its wharves.
+      Landvordur: The king's reeve in a district, collecting his dues and holding his courts, at Málstead's marked stone among them.
+      Skipstjori: Master of a ship from the Gnarthborg yards, commanding her crew at sea and answering for her in the levy.
+      Harbor-reeve: Keeper of a haven, collecting its tolls and brokering disputes with foreign factors on its wharves.
   seat: gnarthborg
   population: {actual: 340000}
   territorial_population: {actual: 340000}

@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy under the strongest ting in the north, whose Lawspeaker can call the Great Moot at Asgarthul.
     ranks:
       - level: 0
         title: Niding
@@ -60,7 +60,7 @@ data:
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
       Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
-      Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
+      Lawspeaker: Keeper of the law in memory, who recites it at the assembly, declares what it is and can call the Great Moot at Asgarthul.
       Hirvstjori: The king's marshal, commander of his household men and master of the muster.
       Buvordur: >-
         Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.

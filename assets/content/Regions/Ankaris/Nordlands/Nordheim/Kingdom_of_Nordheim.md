@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy whose king holds his hall at Knalthstead and convenes the septennial ting on Domsei.
     ranks:
       - level: 0
         title: Niding
@@ -61,7 +61,7 @@ data:
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
       Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
       Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
-      Hirvstjori: The king's marshal, commander of his household men and master of the muster.
+      Hirvstjori: The king's marshal at Knalthstead, commander of his household men and master of the muster that sails for Domsei.
       Buvordur: >-
         Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.
       Hringvordur: Keeper of the rings the king gives, his tribute and the silver of his hall.
