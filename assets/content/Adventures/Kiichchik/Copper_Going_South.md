@@ -50,7 +50,7 @@ This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], do
 
 **The gravest answer.** A nation that will neither keep an agreement nor sweeten its breach can have its pot let go cold: no sugar at the Sap Feast, no runner received, no speaker fed at the Kettle. The River People's speakers have begun to say the words in private. The council has never let a pot go cold over a trade.
 
-**The third captive.** The third captive taken from New Clearing, a girl of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter, and a household of the One Fire's northern landing has taken her in as a daughter. She has sent word north that she is well and means to stay. Otsitsentiotenha has told no one, because a mourning war would be fought against the town where the girl lives.
+**The third captive.** The third captive taken from New Clearing, a girl of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter, and a household of traders on the copper landing at [[place-hokpahosa|Two Rivers]], the One Fire's northern landing, has taken her in as a daughter. She has sent word north that she is well and means to stay. Otsitsentiotenha has told no one, because a mourning war would be fought against the town where the girl lives.
 
 **Raiding under the pipe.** The One Fire's war parties from [[place-hokpahosa|Two Rivers]] go up the River People's valleys while their pipe kinship still runs, on the orders of the Falcon Chief, who wants a war before the Great Sun dies. Its Mound Chief, [[being-liyahi|Liyahi]], buys Hammerstone's copper at his landing and has worked out that a war would close it. He has not decided which of his masters to betray.
 
@@ -117,7 +117,7 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 **Player choices.** Ask Otsitsentiotenha why she refuses the war, offer to go south to the One Fire's northern landing, or carry Tiahwentahkon's threat to her.
 
-**A pair of moccasins.** A party that offers to travel south is asked by Otsitsentiotenha to carry a small thing, a pair of moccasins, to a household she names only once the party has agreed. A party that delivers them meets the girl and hears from her that she will not come home. What the party says at the Kettle afterward is its own choice, and every choice costs the clan mother something.
+**A pair of moccasins.** A party that offers to travel south is asked by Otsitsentiotenha to carry a small thing, a pair of moccasins, to a household she names only once the party has agreed: the trading household on the copper landing at Two Rivers that took the girl in. A party that delivers them meets the girl and hears from her that she will not come home. What the party says at the Kettle afterward is its own choice, and every choice costs the clan mother something.
 
 **Consequences.** A party that presses Otsitsentiotenha in public is answered that the village came too far south, and nothing more.
 

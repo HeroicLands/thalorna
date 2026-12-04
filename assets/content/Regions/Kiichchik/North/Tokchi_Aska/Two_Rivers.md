@@ -40,7 +40,11 @@ The Mound Chief, [[being-liyahi|Liyahi]], is a Noble of about forty who has smok
 
 ## The Present {#present}
 
-Hokpa Hosa lives on trade with a people it is at war with, and its households argue about which matters more. The traders on the landing want the valleys quiet. The young men want war names, and the only place to earn them in the north is up the eastern river. The Keepers' house on the mound wants captives for the next Sun's funeral, and says so to nobody outside it.
+Hokpa Hosa lives on trade with a people it is at war with, and its households argue about which matters more. The traders on the landing want the valleys quiet. The young men want war names, and the only place to earn them in the north is up the eastern river.
+
+:::secret {title="The Keepers' house"}
+The Keepers' house on the mound wants captives for the next Sun's funeral, and says so to nobody outside it.
+:::
 
 :::secret {title="Raiding under the pipe"}
 

@@ -74,7 +74,7 @@ He has smoked the red pipe with more of the Maple People than any man of the hea
 
 ### Weaknesses
 
-He sees no contradiction in sending delegates to the Red Stone Compact and war parties against the Maple People, and he serves two masters.
+He sees no contradiction in sending delegates to the Red Stone Compact and war parties against the Maple People, and the Maple People he smokes with know whose war parties come up their valleys.
 
 ## Social
 
