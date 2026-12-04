@@ -25,7 +25,7 @@ data:
           Belongs to Hrafanvar, a polity of Malagna under the crown at Gnarthborg.
     offices: {}
   seat: null
-  population: {actual: null}
+  population: {actual: 70000}
   economy: []
   lore: []
   parents: [kingdomlgn]

@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: 0}
+  population: {actual: 600}
   packFolder: nordlands
   notes: "The Nordlands settlement where the Nordmen buy thralls."
 ---
