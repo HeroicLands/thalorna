@@ -86,6 +86,10 @@ The few passes through the region are held in the priesthood's name, but there i
 
 Passage is the realm's trade. The Q'aptelmah sets a fee for every party that passes south, the cord-keepers knot each party and its fee into the _k'otsel_, and the keepers of the storehouses sell each one its food, its cloths and its amulets. The priesthood profits immensely from this transit trade, and the fees are the realm's tribute.
 
+## Current Situation {#present}
+
+The realm lives on its fee. The Q'aptelmah sets the price of passage south at the seat, the cord-keepers knot each party and its fee into the _k'otsel_, and the storehouse keepers sell the food, the cloths and the amulets. The priests rule the few settlements as a Sun Lord's officers would, and no Ts'enmah stands over them to take the fees as tribute or to dispute them, so the Presiding Ch'alish Tq'an of the seat decides what the south costs. The realm's kin groups give their labor to the deep wells and the walls, and the fortress-temples draw water and sweet ground from the little country below them. At [[place-xelemchalix|Shelem Ch'alish]] the gate stands as the last fortress-temple on the continent, and every party that goes south goes out by it. A party that crosses the threshold without stopping at the fortresses has no guide, no blessing and no water. The [[affiliation-wallsworn|Wall-Sworn]] of [[affiliation-kuxiixbal|K'ushi Ish'bal]] guide the expeditions across the flats to the gate.
+
 ## See Also {#see-also}
 
 [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]]
