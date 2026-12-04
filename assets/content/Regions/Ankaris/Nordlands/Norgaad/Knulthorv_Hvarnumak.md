@@ -1,29 +1,19 @@
 ---
 shortcode: knlthrvhvrnmk
-name:
-  full: Knulthorv Hvarnumak
-  en:
-    - the Harbor-reeve
+name: {full: Knulthorv Hvarnumak, en: [the Harbor-reeve]}
 type: being
 subType: npc
-description: The harbor-reeve of Vrathavan, keeper of its fortified haven, who collects the tolls and settles disputes on the wharves.
-tags:
-  - nordlands
+description: The harbor-reeve of Vrathavan, keeper of its fortified haven, who collects its tolls and settles disputes on its wharves.
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - trader
-    - courtier
+  archetypes: [trader, courtier]
   occupation: Harbor-reeve
   lore: []
   culture: nordheimnclt
-  homes:
-    - vrathavan
-  affiliations:
-    kingdmnrgd:
-      rank: 4
-      office: Harbor-reeve
+  homes: [vrathavan]
+  affiliations: {kingdmnrgd: {rank: 4, office: Harbor-reeve}}
   gender: male
   species: humanflk
   height: 5' 8"
@@ -33,8 +23,7 @@ data:
     eye_color: brown
     hair_color: greying_brown
     skin_color: tanned
-    complexion:
-      - ruddy
+    complexion: [ruddy]
     hair_style: short
     face_shape: round
     extra_features: []
@@ -51,25 +40,25 @@ Knulthorv Hvarnumak is Harbor-reeve of [[place-vrathavan|Vrathavan]] in the [[af
 
 ## Background
 
-Knulthorv served as a tally-man on the wharves before the old reeve died. The haven's walls make it a place where ships shelter, and he keeps its tolls fair and its quarrels short.
+Knulthorv served as a tally-man on the wharves until the old reeve died. The haven's walls make it a place where ships shelter in bad weather, and he keeps its tolls fair and its quarrels short.
 
 ## Psyche
 
 ### Personality
 
-He is good-natured and firm.
+He is good-natured and firm, a man who laughs easily and does not change his ruling for it.
 
 ### Motivation
 
-He wants the haven safe and the tolls honest.
+He wants the haven safe and the tolls honest, so that captains of every kingdom choose to shelter there.
 
 ### Strengths
 
-He knows every ship that has sheltered there.
+He knows every ship that has sheltered at Vrathavan and every master who has argued a toll.
 
 ### Weaknesses
 
-He drinks with the crews and sometimes hears more than he should.
+He drinks with the crews and hears more than he should.
 
 ## Social
 
@@ -79,6 +68,6 @@ He drinks with the crews and sometimes hears more than he should.
 
 ## Plot Hooks
 
-1. **The sheltering ship.** A ship asks for shelter and refuses inspection.
-2. **The toll quarrel.** A captain of Nordheim refuses the toll.
-3. **The wharf killing.** A body is found at the wharf's end.
+1. **The ship that would not be inspected.** A ship asks for shelter and refuses inspection. Knulthorv has no grounds to bar her and every reason to.
+2. **The captain who would not pay.** A captain of Nordheim refuses the toll, citing a grant from his king.
+3. **The body on the wharf.** A body is found at the end of a wharf with a purse still on it.

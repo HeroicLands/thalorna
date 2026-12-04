@@ -1,29 +1,19 @@
 ---
 shortcode: thrldvrsklfndk
-name:
-  full: Thruldvir Skalfendik
-  en:
-    - the Speaker of the Compact
+name: {full: Thruldvir Skalfendik, en: [the Speaker of the Compact]}
 type: being
 subType: npc
 description: The Speaker of the Compact at Hringstead, elected by the Council of the Hall for a term to hold the mercenary Compact's day-to-day administration.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - trader
-    - warrior
+  archetypes: [trader, warrior]
   occupation: Speaker of the Compact
   lore: []
   culture: nordheimnclt
-  homes:
-    - hringstead
-  affiliations:
-    malldbndlg:
-      rank: 3
-      office: Speaker of the Compact
+  homes: [hringstead]
+  affiliations: {malldbndlg: {rank: 3, office: Speaker of the Compact}}
   gender: male
   species: humanflk
   height: 5' 10"
@@ -33,13 +23,10 @@ data:
     eye_color: brown
     hair_color: greying_brown
     skin_color: tanned
-    complexion:
-      - weathered
-      - scarred
+    complexion: [weathered, scarred]
     hair_style: short
     face_shape: square
-    extra_features:
-      - a bandlagshringur on his right arm
+    extra_features: [a bandlagshringur on his right arm]
   packFolder: nordlands
 ---
 
@@ -71,7 +58,7 @@ He knows every captain and company on the roll, and the kingdoms deal with him b
 
 ### Weaknesses
 
-He answers to a Council of nine, and a Council divided can undo his term.
+He answers to a Council of nine. A divided Council can undo his term.
 
 ## Social
 

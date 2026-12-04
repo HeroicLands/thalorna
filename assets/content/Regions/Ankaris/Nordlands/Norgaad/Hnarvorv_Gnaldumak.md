@@ -1,29 +1,19 @@
 ---
 shortcode: hnrvrvgnldmk
-name:
-  full: Hnarvorv Gnaldumak
-  en:
-    - the Jarl of Asgarthul
+name: {full: Hnarvorv Gnaldumak, en: [the Jarl of Asgarthul]}
 type: being
 subType: npc
 description: The jarl of the Asgarthul hall, who holds the heartland by the king's grant, a patron of craft whose hospitality draws the north's alliances.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
-    - warrior
+  archetypes: [courtier, warrior]
   occupation: Jarl
   lore: []
   culture: nordheimnclt
-  homes:
-    - asgarthul
-  affiliations:
-    kingdmnrgd:
-      rank: 6
-      office: Jarl
+  homes: [asgarthul]
+  affiliations: {kingdmnrgd: {rank: 6, office: Jarl}}
   gender: male
   species: humanflk
   height: 6' 0"
@@ -33,8 +23,7 @@ data:
     eye_color: blue
     hair_color: dark_blonde
     skin_color: fair
-    complexion:
-      - ruddy
+    complexion: [ruddy]
     hair_style: shoulder_length
     face_shape: broad
     extra_features: []
@@ -65,7 +54,7 @@ He wants Asgarthul remembered as the place where the north met. A feast that fai
 
 ### Strengths
 
-He is a master host, and a guest at his table finds a quarrel half-settled before the first toast.
+He is a master host, and a quarrel at his table is half-settled before the first toast.
 
 ### Weaknesses
 

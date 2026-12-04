@@ -1,34 +1,22 @@
 ---
 shortcode: hvlgnddvrnmk
-name:
-  full: Hvalginda Dvurnumak
-  en:
-    - the court skald
+name: {full: Hvalginda Dvurnumak, en: [the court skald]}
 type: being
 subType: npc
 description: The court skald of Malagna, a Grimvar-born skald who recites the Málstead wergild's account at the king's table and has never been caught bending it.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - entertainer
-    - scholar
+  archetypes: [entertainer, scholar]
   occupation: Court skald
   lore: []
   culture: nordheimnclt
-  homes:
-    - braldheim
+  homes: [braldheim]
   affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Skald
-    grimvar:
-      rank: 1
-    skaldscrcl:
-      rank: 3
-      office: Hirvskáld
+    kingdomlgn: {rank: 4, office: Skald}
+    grimvar: {rank: 1}
+    skaldscrcl: {rank: 3, office: Hirvskáld}
   gender: female
   species: humanflk
   height: 5' 7"
@@ -38,12 +26,10 @@ data:
     eye_color: green
     hair_color: dark_blonde
     skin_color: fair
-    complexion:
-      - freckled
+    complexion: [freckled]
     hair_style: braided
     face_shape: heart
-    extra_features:
-      - a forged skaldhringur on her right wrist
+    extra_features: [a forged skaldhringur on her right wrist]
   packFolder: malagna
 ---
 

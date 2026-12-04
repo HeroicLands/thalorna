@@ -1,28 +1,19 @@
 ---
 shortcode: krldsldvrthndk
-name:
-  full: Krildselda Vrathendik
-  en:
-    - Queen Krildselda
+name: {full: Krildselda Vrathendik, en: [Queen Krildselda]}
 type: being
 subType: npc
 description: The queen of Vithgard, mistress of the king's hall at Thrunborg, who keeps its stores through the long dark when every hersvald comes within the walls.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
+  archetypes: [courtier]
   occupation: Queen
   lore: []
   culture: nordheimnclt
-  homes:
-    - thrunborg
-  affiliations:
-    kngdmvthgrd:
-      rank: 5
-      office: Queen
+  homes: [thrunborg]
+  affiliations: {kngdmvthgrd: {rank: 5, office: Queen}}
   gender: female
   species: humanflk
   height: 5' 8"
@@ -32,8 +23,7 @@ data:
     eye_color: blue
     hair_color: light_brown
     skin_color: pale
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: braided
     face_shape: oval
     extra_features: []

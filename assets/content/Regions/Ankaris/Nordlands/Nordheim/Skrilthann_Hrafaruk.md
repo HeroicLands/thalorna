@@ -1,29 +1,19 @@
 ---
 shortcode: skrlthnnhrfrk
-name:
-  full: Skrilthann Hrafaruk
-  en:
-    - the Hirvstjori
+name: {full: Skrilthann Hrafaruk, en: [the Hirvstjori]}
 type: being
 subType: npc
 description: The king's marshal at Knalthstead, who masters the muster and commands the household men, a scarred veteran who trusts a roll more than a promise.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - courtier
+  archetypes: [warrior, courtier]
   occupation: Hirvstjori
   lore: []
   culture: nordheimnclt
-  homes:
-    - knalthstead
-  affiliations:
-    kngdmnrdhm:
-      rank: 5
-      office: Hirvstjori
+  homes: [knalthstead]
+  affiliations: {kngdmnrdhm: {rank: 5, office: Hirvstjori}}
   gender: male
   species: humanflk
   height: 5' 10"
@@ -33,12 +23,10 @@ data:
     eye_color: grey
     hair_color: greying_black
     skin_color: tanned
-    complexion:
-      - scarred
+    complexion: [scarred]
     hair_style: cropped
     face_shape: square
-    extra_features:
-      - a scar across the bridge of the nose
+    extra_features: [a scar across the bridge of the nose]
   packFolder: nordheim
 ---
 
@@ -58,7 +46,7 @@ Skrilthann rose through the household troop as a hirvman and a standard-guard, a
 
 ### Personality
 
-He is gruff, orderly and fair, and a recruit who lies to him is dismissed the same day.
+He is gruff, orderly and fair. A recruit who lies to him is dismissed the same day.
 
 ### Motivation
 

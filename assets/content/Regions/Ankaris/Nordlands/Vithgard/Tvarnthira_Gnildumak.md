@@ -1,32 +1,19 @@
 ---
 shortcode: tvrnthrgnldmk
-name:
-  full: Tvarnthira Gnildumak
-  en:
-    - the court skald
+name: {full: Tvarnthira Gnildumak, en: [the court skald]}
 type: being
 subType: npc
 description: The court skald of Vithgard, whose verse keeps the king's line and the burning at Askholm and who recites in the long dark.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - entertainer
-    - scholar
+  archetypes: [entertainer, scholar]
   occupation: Court skald
   lore: []
   culture: nordheimnclt
-  homes:
-    - thrunborg
-  affiliations:
-    kngdmvthgrd:
-      rank: 4
-      office: Skald
-    skaldscrcl:
-      rank: 3
-      office: Hirvskáld
+  homes: [thrunborg]
+  affiliations: {kngdmvthgrd: {rank: 4, office: Skald}, skaldscrcl: {rank: 3, office: Hirvskáld}}
   gender: female
   species: humanflk
   height: 5' 6"
@@ -36,12 +23,10 @@ data:
     eye_color: grey
     hair_color: dark_blonde
     skin_color: pale
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: braided
     face_shape: heart
-    extra_features:
-      - a forged skaldhringur on her left wrist
+    extra_features: [a forged skaldhringur on her left wrist]
   packFolder: vithgard
 ---
 
@@ -51,31 +36,35 @@ Tvarnthira is a slight, pale woman with dark blonde hair in a braid and a forged
 
 # Dossier {#dossier}
 
-Tvarnthira Gnildumak is court skald to the king of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] and a sworn skald of the [[affiliation-skaldscrcl|Skalds' Circle]]. She recites at [[place-thrunborg|Thrunborg]] through the long dark.
+Tvarnthira Gnildumak is court skald to the king of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] and a sworn skald of the [[affiliation-skaldscrcl|Skalds' Circle]]. She recites at [[place-thrunborg|Thrunborg]] through the long dark, when every hersvald is within the walls to hear.
 
 ## Background
 
-Tvarnthira presented a geldra on the burning at Askholm and was sworn. She recites it exactly.
+Tvarnthira presented a geldra on the burning at [[place-askholm|Askholm]] and the Skaldating accepted it. She keeps the kingdom's recital of the burning and of the Sworn Hand's ruling that followed, and she recites both without softening either.
 
 ## Psyche
 
 ### Personality
 
-She is solemn and bright.
+She is solemn in a hall and bright outside it.
 
 ### Motivation
 
-She wants the recital to be true.
+She wants the recital kept true. A burning forgotten is a burning repeated.
 
 ### Strengths
 
-Her recital is exact.
+Her recital is exact, and the Sworn Hand trusts it.
 
 ### Weaknesses
 
-She is unable to forget the fire.
+She cannot let a sorcery charge pass without recalling the eleven, and the court finds it tiresome.
 
 ## Social
+
+### Patrons
+
+The king and the Sworn Hand.
 
 ### Affiliations
 
@@ -84,6 +73,6 @@ She is unable to forget the fire.
 
 ## Plot Hooks
 
-1. **The Askholm verses.** A verse of the recital is disputed.
-2. **The seer in the hall.** A seer interrupts the recital with a prophecy.
-3. **The skald's choice.** Both brothers ask her to recite their claim.
+1. **The line of the verse.** A hersvald disputes a line of the recital of Askholm. Tvarnthira asks the party to find a second skald of the Circle who remembers the same line.
+2. **The seer's interruption.** A seer interrupts the recital with a prophecy that names the king's half-brother.
+3. **The brothers' commission.** Both brothers ask her to recite their claim, and each wants it first.

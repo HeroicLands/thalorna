@@ -1,28 +1,19 @@
 ---
 shortcode: lthmltvrndrk
-name:
-  full: Ilthmil Tvurnidrok
-  en:
-    - King Ilthmil
+name: {full: Ilthmil Tvurnidrok, en: [King Ilthmil]}
 type: being
 subType: npc
 description: The king of Norgaad, of the Tvurnidrok at Asgarthul, who holds the crown over a quarrel of right his elder brother's line has not let rest.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
+  archetypes: [courtier]
   occupation: King
   lore: []
   culture: nordheimnclt
-  homes:
-    - asgarthul
-  affiliations:
-    kingdmnrgd:
-      rank: 7
-      office: King
+  homes: [asgarthul]
+  affiliations: {kingdmnrgd: {rank: 7, office: King}}
   gender: male
   species: humanflk
   height: 5' 10"
@@ -32,12 +23,10 @@ data:
     eye_color: brown
     hair_color: greying_black
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: tied_back
     face_shape: square
-    extra_features:
-      - an arm-ring too broad for his wrist
+    extra_features: [an arm-ring too broad for his wrist]
   packFolder: norgaad
 ---
 
@@ -69,7 +58,7 @@ He is a patient mediator whom both Nordheim and Malagna will listen to. The Grea
 
 ### Weaknesses
 
-His claim is a standing question, and any rival who speaks of Ilthorv can make him defensive. He does not leave the realm easily because the claim travels with the absence.
+His claim is a standing question, and the mention of Ilthorv makes him defensive. He does not leave the realm easily because the claim travels with the absence.
 
 ## Social
 

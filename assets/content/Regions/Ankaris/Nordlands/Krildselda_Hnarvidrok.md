@@ -1,29 +1,19 @@
 ---
 shortcode: krldsldhnrvdrk
-name:
-  full: Krildselda Hnarvidrok
-  en:
-    - the Gray Captain
+name: {full: Krildselda Hnarvidrok, en: [the Gray Captain]}
 type: being
 subType: npc
 description: A retired captain of the Compact who holds one of the three seats the Council of the Hall reserves for the grákappar.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - scholar
+  archetypes: [warrior, scholar]
   occupation: Retired captain
   lore: []
   culture: nordheimnclt
-  homes:
-    - hringstead
-  affiliations:
-    malldbndlg:
-      rank: 3
-      office: Council of the Hall
+  homes: [hringstead]
+  affiliations: {malldbndlg: {rank: 3, office: Council of the Hall}}
   gender: female
   species: humanflk
   height: 5' 9"
@@ -33,13 +23,10 @@ data:
     eye_color: grey
     hair_color: grey
     skin_color: tanned
-    complexion:
-      - weathered
-      - scarred
+    complexion: [weathered, scarred]
     hair_style: braided
     face_shape: angular
-    extra_features:
-      - a missing ear-tip
+    extra_features: [a missing ear-tip]
   packFolder: nordlands
 ---
 

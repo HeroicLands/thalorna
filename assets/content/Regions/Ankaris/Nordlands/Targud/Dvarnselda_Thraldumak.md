@@ -1,29 +1,19 @@
 ---
 shortcode: dvrnsldthrldmk
-name:
-  full: Dvarnselda Thraldumak
-  en:
-    - Queen Dvarnselda
+name: {full: Dvarnselda Thraldumak, en: [Queen Dvarnselda]}
 type: being
 subType: npc
 description: The queen of Targud, mistress of the hall at Tvalgard, who keeps its stores through the seasons of the wall and tends the garrison's wounded.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
-    - healer
+  archetypes: [courtier, healer]
   occupation: Queen
   lore: []
   culture: nordheimnclt
-  homes:
-    - tvalgard
-  affiliations:
-    kingdmtrgd:
-      rank: 5
-      office: Queen
+  homes: [tvalgard]
+  affiliations: {kingdmtrgd: {rank: 5, office: Queen}}
   gender: female
   species: humanflk
   height: 5' 6"
@@ -33,8 +23,7 @@ data:
     eye_color: grey
     hair_color: greying_black
     skin_color: pale
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: braided
     face_shape: long
     extra_features: []

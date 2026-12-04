@@ -14,7 +14,10 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [flarnbrekka]
-  affiliations: {skaldscrcl: {rank: 3, office: Hirvskáld}, kingdmnrgd: {rank: 4, office: Skald}, svartbrandur: {rank: 1}}
+  affiliations:
+    skaldscrcl: {rank: 3, office: Hirvskáld}
+    kingdmnrgd: {rank: 4, office: Skald}
+    svartbrandur: {rank: 1}
   gender: male
   species: humanflk
   born: "690.36"

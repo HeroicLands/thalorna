@@ -1,29 +1,19 @@
 ---
 shortcode: thrldrvsklfndk
-name:
-  full: Thraldorv Skalfendik
-  en:
-    - Jarl Thraldorv
+name: {full: Thraldorv Skalfendik, en: [Jarl Thraldorv]}
 type: being
 subType: npc
 description: A jarl of Nordheim who holds the Raltholm province by the king's grant, a heavy, unhurried man whose levies are the realm's largest after the king's own.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - courtier
+  archetypes: [warrior, courtier]
   occupation: Jarl
   lore: []
   culture: nordheimnclt
-  homes:
-    - raltholm
-  affiliations:
-    kngdmnrdhm:
-      rank: 6
-      office: Jarl
+  homes: [raltholm]
+  affiliations: {kngdmnrdhm: {rank: 6, office: Jarl}}
   gender: male
   species: humanflk
   height: 6' 2"
@@ -33,8 +23,7 @@ data:
     eye_color: brown
     hair_color: dark_brown
     skin_color: tanned
-    complexion:
-      - ruddy
+    complexion: [ruddy]
     hair_style: short
     face_shape: broad
     extra_features: []
@@ -57,7 +46,7 @@ Thraldorv's father held the province before him, and the king confirmed the gran
 
 ### Personality
 
-He is patient, blunt and slow to anger, and a man who has seen him angry avoids it a second time.
+He is patient, blunt and slow to anger. His anger, when it comes, is not forgotten.
 
 ### Motivation
 

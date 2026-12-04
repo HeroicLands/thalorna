@@ -1,29 +1,19 @@
 ---
 shortcode: gnrthndbrldmk
-name:
-  full: Gnarthinda Brildumak
-  en:
-    - the Skipstjori
+name: {full: Gnarthinda Brildumak, en: [the Skipstjori]}
 type: being
 subType: npc
 description: A ship's master of Thraskvík who commands her longship and crew at sea and answers for her in the king's levy.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - mariner
-    - warrior
+  archetypes: [mariner, warrior]
   occupation: Ship's master
   lore: []
   culture: nordheimnclt
-  homes:
-    - thraskvik
-  affiliations:
-    kingdmnrgd:
-      rank: 4
-      office: Skipstjori
+  homes: [thraskvik]
+  affiliations: {kingdmnrgd: {rank: 4, office: Skipstjori}}
   gender: female
   species: humanflk
   height: 5' 9"
@@ -33,8 +23,7 @@ data:
     eye_color: blue
     hair_color: blonde
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: braided
     face_shape: angular
     extra_features: []
@@ -43,7 +32,7 @@ data:
 
 # Appearance {#appearance}
 
-Gnarthinda is a tall, lean woman with tanned, weathered skin and blonde hair braided tight against the wind.
+Gnarthinda is a tall, lean woman with tanned, weathered skin and blonde hair braided tight against the wind. Her hands are scarred from rope.
 
 # Dossier {#dossier}
 
@@ -51,25 +40,25 @@ Gnarthinda Brildumak is Skipstjori of a longship of [[place-thraskvik|Thraskvík
 
 ## Background
 
-Gnarthinda grew up among the shipwright families of Thraskvík and went to sea at an early age. She took command when her father drowned. Her longship is one of those built in the town's yards.
+Gnarthinda grew up among the shipwright families of Thraskvík and went to sea young. She took command when her father drowned, and the longship she sails is a product of the town's yards. When the king calls the levy, her hull is one of those that answers.
 
 ## Psyche
 
 ### Personality
 
-She is bold, practical and short with those who do not share her work.
+She is bold, practical and impatient with delay.
 
 ### Motivation
 
-She wants to keep the ship and the yards busy.
+She wants her ship and the town's yards kept busy, and her crew paid.
 
 ### Strengths
 
-She is a skilled sailor and trusted by her crew.
+She is a capable sailor and a good captain, and her crew follow her into weather other masters refuse.
 
 ### Weaknesses
 
-She is impatient with the king's levy and the delays of the court.
+She resents the king's levy for the cost it puts on her season, and she says so more than is wise.
 
 ## Social
 
@@ -79,6 +68,6 @@ She is impatient with the king's levy and the delays of the court.
 
 ## Plot Hooks
 
-1. **The new keel.** The yards lay a keel and Gnarthinda wants it guarded.
-2. **The levy's summons.** The king calls the longships to the coast.
-3. **The stranger's passage.** A passenger pays well and refuses to give a name.
+1. **The new keel.** The yards lay a keel for a longship that the king has not ordered. Gnarthinda wants it guarded and wants to know who is paying.
+2. **The levy's summons.** The king calls the longships to the coast in the middle of the trade season. Gnarthinda asks the party to carry her case for exemption.
+3. **The nameless passenger.** A passenger pays well and refuses to give a name or a destination.

@@ -1,29 +1,19 @@
 ---
 shortcode: glrvthrhnlthndk
-name:
-  full: Glarvthira Hnilthendik
-  en:
-    - the Lawspeaker
+name: {full: Glarvthira Hnilthendik, en: [the Lawspeaker]}
 type: being
 subType: npc
 description: The Lawspeaker of Norgaad, who recites the law at Asgarthul and whose voice can call the Great Moot, a precise woman the five kingdoms' envoys consult.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - scholar
-    - courtier
+  archetypes: [scholar, courtier]
   occupation: Lawspeaker
   lore: []
   culture: nordheimnclt
-  homes:
-    - asgarthul
-  affiliations:
-    kingdmnrgd:
-      rank: 5
-      office: Lawspeaker
+  homes: [asgarthul]
+  affiliations: {kingdmnrgd: {rank: 5, office: Lawspeaker}}
   gender: female
   species: humanflk
   height: 5' 7"
@@ -33,8 +23,7 @@ data:
     eye_color: grey
     hair_color: grey
     skin_color: pale
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: tied_back
     face_shape: long
     extra_features: []

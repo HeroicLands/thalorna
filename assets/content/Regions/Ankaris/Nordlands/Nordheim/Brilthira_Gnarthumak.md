@@ -1,28 +1,19 @@
 ---
 shortcode: brlthrgnrthmk
-name:
-  full: Brilthira Gnarthumak
-  en:
-    - the Lawspeaker
+name: {full: Brilthira Gnarthumak, en: [the Lawspeaker]}
 type: being
 subType: npc
 description: The Lawspeaker of Nordheim, who keeps the law in memory and recites it at the ting at Knalthstead, a lean woman who forgets nothing she has once heard declared.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - scholar
+  archetypes: [scholar]
   occupation: Lawspeaker
   lore: []
   culture: nordheimnclt
-  homes:
-    - knalthstead
-  affiliations:
-    kngdmnrdhm:
-      rank: 5
-      office: Lawspeaker
+  homes: [knalthstead]
+  affiliations: {kngdmnrdhm: {rank: 5, office: Lawspeaker}}
   gender: female
   species: humanflk
   height: 5' 6"
@@ -32,8 +23,7 @@ data:
     eye_color: blue
     hair_color: grey
     skin_color: pale
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: tied_back
     face_shape: angular
     extra_features: []

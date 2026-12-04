@@ -1,29 +1,19 @@
 ---
 shortcode: svlthvrknrvmk
-name:
-  full: Svalthvir Knarvumak
-  en:
-    - the Harbor-reeve
+name: {full: Svalthvir Knarvumak, en: [the Harbor-reeve]}
 type: being
 subType: npc
 description: The harbor-reeve of Hvalgvík, keeper of its haven, who collects its tolls and judges disputes on its wharves.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - trader
-    - courtier
+  archetypes: [trader, courtier]
   occupation: Harbor-reeve
   lore: []
   culture: nordheimnclt
-  homes:
-    - hvalgvik
-  affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Harbor-reeve
+  homes: [hvalgvik]
+  affiliations: {kingdomlgn: {rank: 4, office: Harbor-reeve}}
   gender: male
   species: humanflk
   height: 5' 10"
@@ -33,12 +23,10 @@ data:
     eye_color: blue
     hair_color: white
     skin_color: tanned
-    complexion:
-      - ruddy
+    complexion: [ruddy]
     hair_style: short
     face_shape: broad
-    extra_features:
-      - a limp from an old mooring-line injury
+    extra_features: [a limp from an old mooring-line injury]
   packFolder: malagna
 ---
 

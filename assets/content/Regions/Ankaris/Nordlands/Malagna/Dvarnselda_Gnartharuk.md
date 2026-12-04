@@ -1,28 +1,19 @@
 ---
 shortcode: dvrnsldgnrthrk
-name:
-  full: Dvarnselda Gnartharuk
-  en:
-    - the Lawspeaker
+name: {full: Dvarnselda Gnartharuk, en: [the Lawspeaker]}
 type: being
 subType: npc
 description: The Lawspeaker of Malagna, who keeps the law in memory, recites it at the ting at Gnarthborg and sends circuit speakers to the marked stone at Málstead.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - scholar
+  archetypes: [scholar]
   occupation: Lawspeaker
   lore: []
   culture: nordheimnclt
-  homes:
-    - gnarthborg
-  affiliations:
-    kingdomlgn:
-      rank: 5
-      office: Lawspeaker
+  homes: [gnarthborg]
+  affiliations: {kingdomlgn: {rank: 5, office: Lawspeaker}}
   gender: female
   species: humanflk
   height: 5' 5"
@@ -32,8 +23,7 @@ data:
     eye_color: grey
     hair_color: white
     skin_color: fair
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: pinned_up
     face_shape: oval
     extra_features: []

@@ -1,29 +1,19 @@
 ---
 shortcode: krldrvthlmrk
-name:
-  full: Krildorv Thulmaruk
-  en:
-    - the Hringvordur
+name: {full: Krildorv Thulmaruk, en: [the Hringvordur]}
 type: being
 subType: npc
 description: The Hringvordur of Malagna, keeper of the rings the king gives and the silver of his hall at Gnarthborg, a trader's son who counts every arm-ring twice.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - trader
-    - courtier
+  archetypes: [trader, courtier]
   occupation: Keeper of the king's rings
   lore: []
   culture: nordheimnclt
-  homes:
-    - gnarthborg
-  affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Hringvordur
+  homes: [gnarthborg]
+  affiliations: {kingdomlgn: {rank: 4, office: Hringvordur}}
   gender: male
   species: humanflk
   height: 5' 6"
@@ -33,8 +23,7 @@ data:
     eye_color: hazel
     hair_color: grey
     skin_color: pale
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: short
     face_shape: oval
     extra_features: []
@@ -69,7 +58,7 @@ He can weigh any ring by hand and tell which hall gave it. He has the king's tru
 
 ### Weaknesses
 
-He is cautious to the point of paralysis, and a king's gift delayed is a king's gift withdrawn.
+He is cautious to the point of paralysis. A king's gift delayed is a king's gift withdrawn.
 
 ## Social
 

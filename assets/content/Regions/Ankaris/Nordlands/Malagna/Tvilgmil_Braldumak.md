@@ -1,29 +1,19 @@
 ---
 shortcode: tvlgmlbrldmk
-name:
-  full: Tvilgmil Braldumak
-  en:
-    - the Buvordur
+name: {full: Tvilgmil Braldumak, en: [the Buvordur]}
 type: being
 subType: npc
 description: The Buvordur of the royal estate near Braldheim, a quiet steward who answers for its yield and keeps the king's rights beside a howe the Grimvar guard.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - trader
-    - courtier
+  archetypes: [trader, courtier]
   occupation: Steward of a royal estate
   lore: []
   culture: nordheimnclt
-  homes:
-    - braldheim
-  affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Buvordur
+  homes: [braldheim]
+  affiliations: {kingdomlgn: {rank: 4, office: Buvordur}}
   gender: male
   species: humanflk
   height: 5' 8"
@@ -33,8 +23,7 @@ data:
     eye_color: brown
     hair_color: light_brown
     skin_color: fair
-    complexion:
-      - freckled
+    complexion: [freckled]
     hair_style: short
     face_shape: round
     extra_features: []
@@ -69,7 +58,7 @@ He knows the estate's yield to the sack and its tenants' customs to the word.
 
 ### Weaknesses
 
-He avoids confrontation until it cannot be avoided, and a bold jarl's reeve can take advantage of that.
+He avoids confrontation until it cannot be avoided, which gives a bold jarl's reeve room to advance.
 
 ## Social
 

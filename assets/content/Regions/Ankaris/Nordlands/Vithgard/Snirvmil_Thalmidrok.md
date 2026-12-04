@@ -1,29 +1,19 @@
 ---
 shortcode: snrvmlthlmdrk
-name:
-  full: Snirvmil Thalmidrok
-  en:
-    - King Snirvmil
+name: {full: Snirvmil Thalmidrok, en: [King Snirvmil]}
 type: being
 subType: npc
 description: The king of Vithgard, elder son of King Tvarnthann, who holds the crown at Thrunborg under the truce sworn at Logstead and watches his half-brother's hall at Hrandstead.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
-    - warrior
+  archetypes: [courtier, warrior]
   occupation: King
   lore: []
   culture: nordheimnclt
-  homes:
-    - thrunborg
-  affiliations:
-    kngdmvthgrd:
-      rank: 7
-      office: King
+  homes: [thrunborg]
+  affiliations: {kngdmvthgrd: {rank: 7, office: King}}
   gender: male
   species: humanflk
   height: 6' 0"
@@ -33,13 +23,10 @@ data:
     eye_color: grey
     hair_color: brown
     skin_color: pale
-    complexion:
-      - weathered
-      - scarred
+    complexion: [weathered, scarred]
     hair_style: braided
     face_shape: long
-    extra_features:
-      - a heavy arm-ring of whale ivory and iron
+    extra_features: [a heavy arm-ring of whale ivory and iron]
   packFolder: vithgard
 ---
 
@@ -81,7 +68,7 @@ The ting that acclaimed him, and the Sworn Hand whose ruling binds every ting in
 
 ### Enemies
 
-His half-brother's friends among the Bjarnaett, and any seer who foretells the succession.
+His half-brother's friends among the Bjarnaett. Any seer who foretells the succession is also an enemy.
 
 ### Affiliations
 

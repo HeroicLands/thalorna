@@ -1,29 +1,19 @@
 ---
 shortcode: glrvrvthlmdrk
-name:
-  full: Glirvorv Thalmidrok
-  en:
-    - Jarl Glirvorv
+name: {full: Glirvorv Thalmidrok, en: [Jarl Glirvorv]}
 type: being
 subType: npc
 description: The jarl of Hrandstead for his life, half-brother of King Snirvmil, who holds his own ting and has no voice in the succession.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - courtier
+  archetypes: [warrior, courtier]
   occupation: Jarl
   lore: []
   culture: nordheimnclt
-  homes:
-    - hrandstead
-  affiliations:
-    kngdmvthgrd:
-      rank: 6
-      office: Jarl
+  homes: [hrandstead]
+  affiliations: {kngdmvthgrd: {rank: 6, office: Jarl}}
   gender: male
   species: humanflk
   height: 5' 11"
@@ -33,8 +23,7 @@ data:
     eye_color: brown
     hair_color: black
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: tied_back
     face_shape: angular
     extra_features: []
@@ -87,6 +76,6 @@ His half-brother's most loyal hersvaldar, who see him as a rival.
 
 ## Plot Hooks
 
-1. **The contract read back.** A stall's contract is disputed at Hrandstead, and the jarl must decide a case whose outcome will be read at Thrunborg.
+1. **The contract read back.** A stall's contract is disputed at Hrandstead. The jarl must decide a case whose outcome is read at Thrunborg.
 2. **The truce's silence.** A Hrandstead clerk begins drafting a document about what happens when the jarl dies.
 3. **The envoy.** An envoy from Thrunborg arrives with a message of friendship that does not read like one.

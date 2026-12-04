@@ -1,31 +1,19 @@
 ---
 shortcode: sklthrvvrthdrk
-name:
-  full: Skalthorv Vruthidrok
-  en:
-    - Jarl Skalthorv
+name: {full: Skalthorv Vruthidrok, en: [Jarl Skalthorv]}
 type: being
 subType: npc
 description: A Hrafanvar jarl of Malagna who holds the Málstead province by the king's grant and keeps the marked stone where the kingdom's disputes are heard.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - courtier
+  archetypes: [warrior, courtier]
   occupation: Jarl
   lore: []
   culture: nordheimnclt
-  homes:
-    - malstead
-  affiliations:
-    kingdomlgn:
-      rank: 6
-      office: Jarl
-    hrafanvar:
-      rank: 1
+  homes: [malstead]
+  affiliations: {kingdomlgn: {rank: 6, office: Jarl}, hrafanvar: {rank: 1}}
   gender: male
   species: humanflk
   height: 6' 1"
@@ -35,12 +23,10 @@ data:
     eye_color: brown
     hair_color: black
     skin_color: tanned
-    complexion:
-      - ruddy
+    complexion: [ruddy]
     hair_style: knotted
     face_shape: square
-    extra_features:
-      - a silver ring through the left ear
+    extra_features: [a silver ring through the left ear]
   packFolder: malagna
 ---
 
@@ -50,7 +36,7 @@ Jarl Skalthorv is a broad, ruddy man with black hair knotted at the nape and a s
 
 # Dossier {#dossier}
 
-Skalthorv Vruthidrok is jarl of the Málstead province in the [[affiliation-kingdomlgn|Kingdom of Malagna]], by the king's grant, and a member of the [[affiliation-hrafanvar|Hrafanvar]]. The marked stone at [[place-malstead|Málstead]], where the farms bring their disputes, lies in his province.
+Skalthorv Vruthidrok is jarl of the Málstead province in the [[affiliation-kingdomlgn|Kingdom of Malagna]], by the king's grant. He belongs to the [[affiliation-hrafanvar|Hrafanvar]]. The marked stone at [[place-malstead|Málstead]], where the farms bring their disputes, lies in his province.
 
 ## Background
 
@@ -78,7 +64,7 @@ His pride makes him quick to read a slight into a peace offering. A Grimvar who 
 
 ### Enemies
 
-The Grimvar's most vocal speaker at the ting, and any priest who proposes to walk the road between Braldheim and Málstead again.
+The Grimvar's most vocal speaker at the ting. Any priest who proposes to walk the road between Braldheim and Málstead again is also unwelcome.
 
 ### Affiliations
 

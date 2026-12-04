@@ -1,28 +1,19 @@
 ---
 shortcode: gnldndhnrvmk
-name:
-  full: Gnildinda Hnarvumak
-  en:
-    - the Lawspeaker
+name: {full: Gnildinda Hnarvumak, en: [the Lawspeaker]}
 type: being
 subType: npc
 description: The Lawspeaker of Vithgard, who recites the law at Thrunborg and holds the Sworn Hand's ruling that binds every ting in the kingdom.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - scholar
+  archetypes: [scholar]
   occupation: Lawspeaker
   lore: []
   culture: nordheimnclt
-  homes:
-    - thrunborg
-  affiliations:
-    kngdmvthgrd:
-      rank: 5
-      office: Lawspeaker
+  homes: [thrunborg]
+  affiliations: {kngdmvthgrd: {rank: 5, office: Lawspeaker}}
   gender: female
   species: humanflk
   height: 5' 6"
@@ -32,8 +23,7 @@ data:
     eye_color: grey
     hair_color: white
     skin_color: pale
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: pinned_up
     face_shape: long
     extra_features: []

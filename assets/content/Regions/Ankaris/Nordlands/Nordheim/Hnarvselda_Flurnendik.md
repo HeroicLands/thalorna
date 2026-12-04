@@ -1,29 +1,19 @@
 ---
 shortcode: hnrvsldflrnndk
-name:
-  full: Hnarvselda Flurnendik
-  en:
-    - the Buvordur
+name: {full: Hnarvselda Flurnendik, en: [the Buvordur]}
 type: being
 subType: npc
 description: The Buvordur of Kraldstead, steward of a royal estate answerable for its yield and for the king's rights within it, a careful, exacting woman who seats the hall's honored old at Veturnetur.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - trader
-    - courtier
+  archetypes: [trader, courtier]
   occupation: Steward of a royal estate
   lore: []
   culture: nordheimnclt
-  homes:
-    - kraldstead
-  affiliations:
-    kngdmnrdhm:
-      rank: 4
-      office: Buvordur
+  homes: [kraldstead]
+  affiliations: {kngdmnrdhm: {rank: 4, office: Buvordur}}
   gender: female
   species: humanflk
   height: 5' 5"
@@ -33,8 +23,7 @@ data:
     eye_color: brown
     hair_color: dark_brown
     skin_color: fair
-    complexion:
-      - freckled
+    complexion: [freckled]
     hair_style: pinned_up
     face_shape: round
     extra_features: []
@@ -57,7 +46,7 @@ Hnarvselda is the daughter of a bundi who held odel land beside the estate. She 
 
 ### Personality
 
-She is exact, practical and short with idle talk, and a tenant who is honest with her gets the benefit of every doubt.
+She is exact, practical and short with idle talk. A tenant who is honest with her gets the benefit of every doubt.
 
 ### Motivation
 
@@ -69,7 +58,7 @@ She can judge a field's yield by walking it, and she knows each tenant's name, k
 
 ### Weaknesses
 
-She is protective of the estate's rights to the point of quarrel, and a jarl's reeve who crosses its boundary meets her in court.
+She is protective of the estate's rights to the point of quarrel. A jarl's reeve who crosses its boundary meets her in court.
 
 ## Social
 

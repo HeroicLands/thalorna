@@ -1,28 +1,19 @@
 ---
 shortcode: gnrthmlsklfrk
-name:
-  full: Gnirthmil Skalfaruk
-  en:
-    - the Merkberi
+name: {full: Gnirthmil Skalfaruk, en: [the Merkberi]}
 type: being
 subType: npc
 description: The Merkberi of Malagna, bearer of the king's standard in battle, a post of the highest honor and the shortest life, held by a veteran who has outlasted his predecessors.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
+  archetypes: [warrior]
   occupation: Standard-bearer
   lore: []
   culture: nordheimnclt
-  homes:
-    - gnarthborg
-  affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Merkberi
+  homes: [gnarthborg]
+  affiliations: {kingdomlgn: {rank: 4, office: Merkberi}}
   gender: male
   species: humanflk
   height: 6' 3"
@@ -32,12 +23,10 @@ data:
     eye_color: blue
     hair_color: red
     skin_color: fair
-    complexion:
-      - scarred
+    complexion: [scarred]
     hair_style: braided
     face_shape: broad
-    extra_features:
-      - a missing finger on the left hand
+    extra_features: [a missing finger on the left hand]
   packFolder: malagna
 ---
 
@@ -79,6 +68,6 @@ He is reckless in a way that makes the marshal anxious, and he cares nothing for
 
 ## Plot Hooks
 
-1. **The standard's cloth.** The cloth of the standard is torn in a raid, and a clan claims the right to mend it. Gnirthmil wants the party to arrange a mending that insults neither.
+1. **The standard's cloth.** The cloth of the standard is torn in a raid. A clan claims the right to mend it. Gnirthmil wants the party to arrange a mending that insults neither.
 2. **The oath at the stone.** A jarl asks Gnirthmil to swear his standard to his clan's cause. He refuses, and the jarl will not let it rest.
 3. **The apprentice.** He is teaching a youth to carry the standard. The youth belongs to the Grimvar, and the Hrafanvar object.

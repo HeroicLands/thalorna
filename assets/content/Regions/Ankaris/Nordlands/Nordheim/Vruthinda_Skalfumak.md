@@ -1,32 +1,19 @@
 ---
 shortcode: vrthndsklfmk
-name:
-  full: Vruthinda Skalfumak
-  en:
-    - the court skald
+name: {full: Vruthinda Skalfumak, en: [the court skald]}
 type: being
 subType: npc
 description: The court skald of Nordheim, whose verse is the realm's memory and whose praise or scorn makes reputations at the king's table.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - entertainer
-    - scholar
+  archetypes: [entertainer, scholar]
   occupation: Court skald
   lore: []
   culture: nordheimnclt
-  homes:
-    - knalthstead
-  affiliations:
-    kngdmnrdhm:
-      rank: 4
-      office: Skald
-    skaldscrcl:
-      rank: 3
-      office: Hirvskáld
+  homes: [knalthstead]
+  affiliations: {kngdmnrdhm: {rank: 4, office: Skald}, skaldscrcl: {rank: 3, office: Hirvskáld}}
   gender: female
   species: humanflk
   height: 5' 8"
@@ -36,12 +23,10 @@ data:
     eye_color: hazel
     hair_color: auburn
     skin_color: fair
-    complexion:
-      - smooth
+    complexion: [smooth]
     hair_style: braided
     face_shape: heart
-    extra_features:
-      - a forged skaldhringur on her left wrist
+    extra_features: [a forged skaldhringur on her left wrist]
   packFolder: nordheim
 ---
 

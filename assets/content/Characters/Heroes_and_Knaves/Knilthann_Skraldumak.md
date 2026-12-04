@@ -13,7 +13,10 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [tvalgard]
-  affiliations: {skaldscrcl: {rank: 3, office: Hirvskáld}, kingdmtrgd: {rank: 4, office: Skald}, odvar: {rank: 1}}
+  affiliations:
+    skaldscrcl: {rank: 3, office: Hirvskáld}
+    kingdmtrgd: {rank: 4, office: Skald}
+    odvar: {rank: 1}
   gender: male
   species: humanflk
   born: 677.138

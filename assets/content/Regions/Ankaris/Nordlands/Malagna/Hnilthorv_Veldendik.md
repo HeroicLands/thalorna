@@ -1,29 +1,19 @@
 ---
 shortcode: hnlthrvvldndk
-name:
-  full: Hnilthorv Veldendik
-  en:
-    - the Landvordur
+name: {full: Hnilthorv Veldendik, en: [the Landvordur]}
 type: being
 subType: npc
 description: The king's reeve in the Málstead district, who collects his dues and holds his courts beside the marked stone.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
-    - scholar
+  archetypes: [courtier, scholar]
   occupation: King's reeve
   lore: []
   culture: nordheimnclt
-  homes:
-    - malstead
-  affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Landvordur
+  homes: [malstead]
+  affiliations: {kingdomlgn: {rank: 4, office: Landvordur}}
   gender: male
   species: humanflk
   height: 5' 9"
@@ -33,8 +23,7 @@ data:
     eye_color: brown
     hair_color: greying_brown
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: short
     face_shape: square
     extra_features: []

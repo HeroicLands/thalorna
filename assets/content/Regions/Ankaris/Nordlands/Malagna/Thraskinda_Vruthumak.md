@@ -1,28 +1,19 @@
 ---
 shortcode: thrskndvrthmk
-name:
-  full: Thraskinda Vruthumak
-  en:
-    - Queen Thraskinda
+name: {full: Thraskinda Vruthumak, en: [Queen Thraskinda]}
 type: being
 subType: npc
 description: The queen of Malagna, a yard-master's daughter who keeps the hall at Gnarthborg and holds neither clan's side in the Málstead quarrel.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
+  archetypes: [courtier]
   occupation: Queen
   lore: []
   culture: nordheimnclt
-  homes:
-    - gnarthborg
-  affiliations:
-    kingdomlgn:
-      rank: 5
-      office: Queen
+  homes: [gnarthborg]
+  affiliations: {kingdomlgn: {rank: 5, office: Queen}}
   gender: female
   species: humanflk
   height: 5' 9"
@@ -32,12 +23,10 @@ data:
     eye_color: blue
     hair_color: greying_brown
     skin_color: pale
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: braided
     face_shape: long
-    extra_features:
-      - hands roughened by rope and tar
+    extra_features: [hands roughened by rope and tar]
   packFolder: malagna
 ---
 

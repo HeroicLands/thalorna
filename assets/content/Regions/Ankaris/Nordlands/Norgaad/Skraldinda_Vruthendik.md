@@ -1,28 +1,19 @@
 ---
 shortcode: skrldndvrthndk
-name:
-  full: Skraldinda Vruthendik
-  en:
-    - Queen Skraldinda
+name: {full: Skraldinda Vruthendik, en: [Queen Skraldinda]}
 type: being
 subType: npc
 description: The queen of Norgaad, mistress of the hall at Asgarthul, who sees the fair-ground's embroiderers and the kingdom's craftspeople at her own table.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
+  archetypes: [courtier]
   occupation: Queen
   lore: []
   culture: nordheimnclt
-  homes:
-    - asgarthul
-  affiliations:
-    kingdmnrgd:
-      rank: 5
-      office: Queen
+  homes: [asgarthul]
+  affiliations: {kingdmnrgd: {rank: 5, office: Queen}}
   gender: female
   species: humanflk
   height: 5' 6"
@@ -32,12 +23,10 @@ data:
     eye_color: green
     hair_color: red
     skin_color: fair
-    complexion:
-      - freckled
+    complexion: [freckled]
     hair_style: braided
     face_shape: oval
-    extra_features:
-      - fine embroidery at her cuffs
+    extra_features: [fine embroidery at her cuffs]
   packFolder: norgaad
 ---
 
@@ -69,7 +58,7 @@ She keeps the hall's guest-list in her head and her ledgers in good order.
 
 ### Weaknesses
 
-Her patronage ties the household to the fair-ground's craftspeople, and a craftsman out of favor can find himself out of work.
+Her patronage ties the household to the fair-ground's craftspeople. A craftsman out of favor can find himself out of work.
 
 ## Social
 

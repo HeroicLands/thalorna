@@ -1,26 +1,19 @@
 ---
 shortcode: hvlgsldbrldndk
-name:
-  full: Hvilgselda Brildendik
+name: {full: Hvilgselda Brildendik}
 type: being
 subType: npc
 description: The queen of Nordheim, keeper of the hall's keys and stores at Knalthstead, who runs the household that feeds the king's hirv and the guests of the ting.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
+  archetypes: [courtier]
   occupation: Queen
   lore: []
   culture: nordheimnclt
-  homes:
-    - knalthstead
-  affiliations:
-    kngdmnrdhm:
-      rank: 5
-      office: Queen
+  homes: [knalthstead]
+  affiliations: {kngdmnrdhm: {rank: 5, office: Queen}}
   gender: female
   species: humanflk
   height: 5' 7"
@@ -30,12 +23,10 @@ data:
     eye_color: green
     hair_color: greying_brown
     skin_color: fair
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: braided
     face_shape: square
-    extra_features:
-      - a ring of iron keys at her belt
+    extra_features: [a ring of iron keys at her belt]
   packFolder: nordheim
 ---
 

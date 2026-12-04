@@ -1,28 +1,19 @@
 ---
 shortcode: hlrthvrglrvndk
-name:
-  full: Hlurthvir Glarvendik
-  en:
-    - the Hirvstjori
+name: {full: Hlurthvir Glarvendik, en: [the Hirvstjori]}
 type: being
 subType: npc
 description: The king's marshal at Gnarthborg, who masters the muster and commands the household men, a methodical officer of the yards' guard.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
+  archetypes: [warrior]
   occupation: Hirvstjori
   lore: []
   culture: nordheimnclt
-  homes:
-    - gnarthborg
-  affiliations:
-    kingdomlgn:
-      rank: 5
-      office: Hirvstjori
+  homes: [gnarthborg]
+  affiliations: {kingdomlgn: {rank: 5, office: Hirvstjori}}
   gender: male
   species: humanflk
   height: 5' 11"
@@ -32,8 +23,7 @@ data:
     eye_color: grey
     hair_color: dark_brown
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: cropped
     face_shape: angular
     extra_features: []

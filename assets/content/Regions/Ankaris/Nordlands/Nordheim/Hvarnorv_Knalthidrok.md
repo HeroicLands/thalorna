@@ -1,28 +1,19 @@
 ---
 shortcode: hvrnrvknlthdrk
-name:
-  full: Hvarnorv Knalthidrok
-  en:
-    - King Hvarnorv
+name: {full: Hvarnorv Knalthidrok, en: [King Hvarnorv]}
 type: being
 subType: npc
 description: The aged king of Nordheim, acclaimed from the Knalthidrok clan, who holds the realm on the assembly's consent and has named no heir between his two grown grandsons.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - courtier
+  archetypes: [courtier]
   occupation: King
   lore: []
   culture: nordheimnclt
-  homes:
-    - knalthstead
-  affiliations:
-    kngdmnrdhm:
-      rank: 7
-      office: King
+  homes: [knalthstead]
+  affiliations: {kngdmnrdhm: {rank: 7, office: King}}
   gender: male
   species: humanflk
   height: 5' 11"
@@ -32,12 +23,10 @@ data:
     eye_color: grey
     hair_color: white
     skin_color: pale
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: long
     face_shape: long
-    extra_features:
-      - a heavy arm-ring worn high on the forearm
+    extra_features: [a heavy arm-ring worn high on the forearm]
   packFolder: nordheim
 ---
 

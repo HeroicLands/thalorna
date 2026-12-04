@@ -1,29 +1,19 @@
 ---
 shortcode: hlskrvvrthdrk
-name:
-  full: Hlaskorv Vrathidrok
-  en:
-    - the Hersvald of Tvarnmark
+name: {full: Hlaskorv Vrathidrok, en: [the Hersvald of Tvarnmark]}
 type: being
 subType: npc
 description: The hersvald of the district around Tvarnmark, who answers for it, leads its men to the muster and speaks for them at the ting.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - trader
+  archetypes: [warrior, trader]
   occupation: Hersvald
   lore: []
   culture: nordheimnclt
-  homes:
-    - tvarnmark
-  affiliations:
-    kingdmnrgd:
-      rank: 5
-      office: Hersvald
+  homes: [tvarnmark]
+  affiliations: {kingdmnrgd: {rank: 5, office: Hersvald}}
   gender: male
   species: humanflk
   height: 5' 9"
@@ -33,8 +23,7 @@ data:
     eye_color: grey
     hair_color: brown
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: short
     face_shape: square
     extra_features: []

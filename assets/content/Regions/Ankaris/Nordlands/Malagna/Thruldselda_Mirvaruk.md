@@ -1,29 +1,19 @@
 ---
 shortcode: thrldsldmrvrk
-name:
-  full: Thruldselda Mirvaruk
-  en:
-    - the Skipstjori
+name: {full: Thruldselda Mirvaruk, en: [the Skipstjori]}
 type: being
 subType: npc
 description: A ship's master of Gnarthborg who commands her hull and crew at sea and answers for her in the king's levy, a captain who sails the western trade.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - mariner
-    - warrior
+  archetypes: [mariner, warrior]
   occupation: Ship's master
   lore: []
   culture: nordheimnclt
-  homes:
-    - gnarthborg
-  affiliations:
-    kingdomlgn:
-      rank: 4
-      office: Skipstjori
+  homes: [gnarthborg]
+  affiliations: {kingdomlgn: {rank: 4, office: Skipstjori}}
   gender: female
   species: humanflk
   height: 5' 8"
@@ -33,8 +23,7 @@ data:
     eye_color: grey
     hair_color: brown
     skin_color: tanned
-    complexion:
-      - weathered
+    complexion: [weathered]
     hair_style: braided
     face_shape: angular
     extra_features: []
@@ -69,7 +58,7 @@ She reads a sea and a market equally well, and her crew will follow her into a g
 
 ### Weaknesses
 
-She is in debt to the yards, and a creditor of either clan could press her.
+Her debts to the yards give the creditors of either clan a hold on her.
 
 ## Social
 

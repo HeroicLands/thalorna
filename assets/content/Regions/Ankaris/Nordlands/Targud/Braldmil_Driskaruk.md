@@ -1,29 +1,19 @@
 ---
 shortcode: brldmldrskrk
-name:
-  full: Braldmil Driskaruk
-  en:
-    - King Braldmil II
+name: {full: Braldmil Driskaruk, en: [King Braldmil II]}
 type: being
 subType: npc
 description: The king of Targud, second of his name in the Driskaruk, who holds the crown on the eastern wall at Tvalgard and takes counsel from his jester that he denies in public.
-tags:
-  - nordlands
+tags: [nordlands]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes:
-    - warrior
-    - courtier
+  archetypes: [warrior, courtier]
   occupation: King
   lore: []
   culture: nordheimnclt
-  homes:
-    - tvalgard
-  affiliations:
-    kingdmtrgd:
-      rank: 7
-      office: King
+  homes: [tvalgard]
+  affiliations: {kingdmtrgd: {rank: 7, office: King}}
   gender: male
   species: humanflk
   height: 5' 11"
@@ -33,13 +23,10 @@ data:
     eye_color: grey
     hair_color: black
     skin_color: pale
-    complexion:
-      - weathered
-      - scarred
+    complexion: [weathered, scarred]
     hair_style: cropped
     face_shape: angular
-    extra_features:
-      - a Grukar-claw scar down the left forearm
+    extra_features: [a Grukar-claw scar down the left forearm]
   packFolder: targud
 ---
 
