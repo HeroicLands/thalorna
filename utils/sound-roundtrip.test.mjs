@@ -332,6 +332,77 @@ test("literal and logographic records are separate exclusions", () => {
     );
 });
 
+/** Check a Taruzeli encoding on Semaron's font, stating `data.script` only when given one. */
+function borrowedFont(declared) {
+    const example = fixture({ a: "A", e: "E" }, ["a"]);
+    const taruzeli = note("skill", "taruzelilng", example.record.data, "language");
+    const merazan = note("skill", "merazanscrpt", {}, "script");
+    const unclassified = note("skill", "kotslcrdscrpt", {}, "script");
+    const doc = note("doc", "tarumerazanenc", {
+        ...example.doc.data,
+        ...(declared === undefined ? {} : { script: declared }),
+    });
+    const context = {
+        ...example.ctx,
+        languageRecords: new Map([["test", taruzeli]]),
+        encodings: new Map([["doc-tarumerazanenc", [...example.ctx.encodings.values()][0]]]),
+    };
+    return checkSoundRoundtrips({
+        config,
+        records: [guide, script, taruzeli, merazan, unclassified, doc],
+        context,
+        cases: [],
+    });
+}
+const merazanPair = (result) =>
+    result.coverage.find(
+        (row) => row.language === "skill-taruzelilng" && row.script === "skill-merazanscrpt",
+    );
+
+test("a declared script credits an encoding written on a borrowed font", () => {
+    for (const script of ["merazanscrpt", "skill-merazanscrpt"]) {
+        const result = borrowedFont(script);
+        assert.equal(merazanPair(result).covered, true);
+        assert.equal(result.counts.length, 1);
+        assert.equal(result.counts[0].noteAddress, "doc-tarumerazanenc");
+        assert.ok(!result.findings.some((f) => f.message.includes("classified script")));
+        assert.ok(
+            !result.findings.some((f) =>
+                f.message.includes("skill-taruzelilng / skill-merazanscrpt"),
+            ),
+        );
+    }
+});
+
+test("without a declared script the font's only script is credited", () => {
+    const result = borrowedFont(undefined);
+    assert.equal(merazanPair(result).covered, false);
+    assert.equal(result.counts.length, 1);
+    assert.ok(
+        result.findings.some((f) =>
+            f.message.includes(
+                "Missing encoding association skill-taruzelilng / skill-merazanscrpt",
+            ),
+        ),
+    );
+});
+
+test("a declared script that names no classified script note is a finding", () => {
+    for (const [script, message] of [
+        ["nosuchscrpt", 'Script "nosuchscrpt" names no script note'],
+        ["", 'Script "" names no script note'],
+        ["kotslcrdscrpt", "Script skill-kotslcrdscrpt is neither a classified sound"],
+    ]) {
+        const result = borrowedFont(script);
+        assert.equal(result.counts.length, 0);
+        assert.equal(merazanPair(result).covered, false);
+        const finding = result.findings.find((f) => f.message.startsWith(message));
+        assert.ok(finding, message);
+        assert.equal(finding.file, "tarumerazanenc.md");
+        assert.ok(finding.line, "the finding is located on data.script");
+    }
+});
+
 test("invalid arguments fail and the manual workflow keeps failures", () => {
     assert.equal(main(["--unknown"]), 2);
     const workflow = fs.readFileSync(".gitea/workflows/sound-roundtrip.yml", "utf8");

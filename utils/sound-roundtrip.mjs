@@ -238,6 +238,68 @@ export function collectRoundtripCases({ config, records }) {
     return { cases, findings, zeroAffixes };
 }
 
+/**
+ * The script an encoding note writes, as a script note's address.
+ *
+ * `data.script` names the script by its shortcode or its `skill-` address, so a
+ * script that borrows another script's font carries its own encodings. Without
+ * it, the script is the only one whose `data.script.fonts` lists the encoding's
+ * font. Either way the script must be a classified sound or logographic script;
+ * otherwise a finding is added and the result is `undefined`.
+ *
+ * @param {object} record - The encoding note.
+ * @param {Map<string, object[]>} fonts - Each font slug and the script notes that list it.
+ * @param {Map<string, object>} scriptRecords - Each script note by its address.
+ * @param {object[]} findings - Receives a finding when no script is attributed.
+ * @returns {string|undefined} The script's address.
+ */
+function encodingScript(record, fonts, scriptRecords, findings) {
+    const declared = record.data?.script;
+    if (declared !== undefined) {
+        const key =
+            typeof declared === "string" && declared.length ?
+                declared.startsWith("skill-") ?
+                    declared
+                :   `skill-${declared}`
+            :   undefined;
+        if (!key || !scriptRecords.has(key)) {
+            findings.push(
+                location(
+                    record,
+                    ["data", "script"],
+                    `Script ${JSON.stringify(declared)} names no script note`,
+                ),
+            );
+            return undefined;
+        }
+        if (!SOUND.has(key) && !LOGOGRAPH.has(key)) {
+            findings.push(
+                location(
+                    record,
+                    ["data", "script"],
+                    `Script ${key} is neither a classified sound nor a logographic script`,
+                ),
+            );
+            return undefined;
+        }
+        return key;
+    }
+    const font = record.data?.font;
+    const matches = fonts.get(font) ?? [];
+    const only = matches.length === 1 ? address(matches[0]) : undefined;
+    if (!only || (!SOUND.has(only) && !LOGOGRAPH.has(only))) {
+        findings.push(
+            location(
+                record,
+                ["data", "font"],
+                `Font ${font} has no unique classified script relationship`,
+            ),
+        );
+        return undefined;
+    }
+    return only;
+}
+
 /** Check each selected font against every occurrence, retaining direct decoder output. */
 export function checkSoundRoundtrips({ config, records, context, cases }) {
     const ctx = context ?? runContext(config, records);
@@ -273,23 +335,16 @@ export function checkSoundRoundtrips({ config, records, context, cases }) {
             r.type === "doc" &&
             (Object.hasOwn(r.data ?? {}, "mappings") || Object.hasOwn(r.data ?? {}, "rules")),
     );
+    const scriptRecords = new Map(scripts.map((record) => [address(record), record]));
     const excluded = [],
         counts = [],
-        covered = new Set();
+        covered = new Set(),
+        attributed = new Map();
     for (const record of encodings) {
         const { font, language } = record.data ?? {};
-        const matches = fonts.get(font) ?? [];
-        if (matches.length !== 1 || ![...SOUND, ...LOGOGRAPH].includes(address(matches[0]))) {
-            findings.push(
-                location(
-                    record,
-                    ["data", "font"],
-                    `Font ${font} has no unique classified script relationship`,
-                ),
-            );
-            continue;
-        }
-        const script = address(matches[0]);
+        const script = encodingScript(record, fonts, scriptRecords, findings);
+        if (!script) continue;
+        attributed.set(record, script);
         if (language === "zxx" || LOGOGRAPH.has(script)) {
             excluded.push({
                 noteAddress: address(record),
@@ -401,15 +456,13 @@ export function checkSoundRoundtrips({ config, records, context, cases }) {
     for (const [document, language, script, font] of REQUIRED_ENCODINGS) {
         const record = byAddress.get(document);
         const actualLanguage = record && ctx.languageRecords.get(record.data?.language);
-        const relation = fonts.get(font) ?? [];
         const present = Boolean(
             record &&
             encodings.includes(record) &&
             record.data?.font === font &&
             actualLanguage &&
             address(actualLanguage) === language &&
-            relation.length === 1 &&
-            address(relation[0]) === script,
+            attributed.get(record) === script,
         );
         coverage.push({ document, language, script, font, covered: present });
         if (!present)
