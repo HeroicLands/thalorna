@@ -405,36 +405,48 @@ Pareshvi is a slight woman of 55, 5' 3", with brown skin, greying brown hair and
 
 # Dossier {#dossier}
 
-## The Reckoner of the Hall
+## Background
 
-Pareshvi holds the office of **Reckoner of the Hall** in [[affiliation-ganokashalda|The Reckoners' College]]. Its own account of the office: Sets the examination questions and sits the boards; the one office that may withdraw a published figure.
+### The Examination Table
+
+Pareshvi holds the office of **Reckoner of the Hall** in [[affiliation-ganokashalda|the Reckoners' College]], the reckoners' college at Chendrapur, which computes the calendar, the eclipse, the tide and the Weighing in a notation nobody reads without the syllabary. The Reckoner of the Hall sets the examination questions and sits the boards; it is the one office that may withdraw a published figure.
+
+### The Present
+
+She is fifty-five and sits at the examination table with a board of three on either side. The quarrel over the year is the college's standing business and every sailing season puts it to work, so a graduate's competence is public in a way it is in few other trades.
 
 ## Psyche
 
 ### Personality
 
-Pareshvi is stern, fair and incorruptible.
+Pareshvi is stern, fair and incorruptible. She greets a family's gift with a receipt and a refusal.
 
 ### Motivation
 
-Pareshvi wants the examination questions set fresh each year and the boards sat without favor.
+She wants the examination questions set fresh each year and the boards sat without favor. A question that leaks teaches the students to buy their rank.
 
 ### Strengths
 
 The Examination
-: Her questions have never been leaked.
+: Her questions have never been leaked, and a degree of the college is accepted across Vedyara.
+
+The Withdrawing Power
+: She may withdraw a published figure, and no one in the college has dared to ask her to use it for convenience.
 
 ### Weaknesses
 
 The Strict Hand
-: She fails more students than any reckoner in the college.
+: She fails more students than any reckoner in the college, and the households that paid for the training do not forgive her.
+
+The Rigid Board
+: She will not recognize learning from outside the college's notation, so a self-taught scholar fails on principle.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-ganokashalda|The Reckoners' College]]
-: Reckoner of the Hall.
+: Reckoner of the Hall, the college's examiner.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -443,3 +455,9 @@ The Strict Hand
 
 The Leaked Question
 : Pareshvi asks the party to find how a question of this year's examination reached a household.
+
+The Withdrawn Figure
+: A published table has been found in error, and the Keeper of the Tables will not hear of withdrawing it. Pareshvi asks the party to bring a witness from the Chendramukhva pilots who has tested the figure against the water.
+
+The Failed Candidate
+: A family has threatened a student's failure into a feud. Pareshvi asks a party to escort the student home from the examination hall.

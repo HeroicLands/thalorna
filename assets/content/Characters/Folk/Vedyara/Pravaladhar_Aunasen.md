@@ -422,36 +422,48 @@ Pravaladhar is a heavily built man of 54, 5' 4", with dark brown skin, greying b
 
 # Dossier {#dossier}
 
-## The Purohata
+## Background
 
-Pravaladhar holds the office of **Purohata** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: Royal chaplain, who performs the rites the crown's legitimacy rests on and names the day the herds move.
+### The Chaplain of the Droveways
+
+Pravaladhar holds the office of **Purohata** in [[affiliation-gomarga|the Kingdom of the Cattle-Road]]: the royal chaplain, who performs the rites the crown's legitimacy rests on and names the day the herds move. The kingdom is the crown of the arid central plateau, holding the wells and the droveways that cross it, and the crown's standing depends on the wells' guarantee.
+
+### The Present
+
+He is fifty-four and travels with the crown in a hide-covered cart, naming the day the herds move from the dawn star. The lineage that filled the Empty Well means to clear it and has asked the moving court whether it is a new well or the old one still owed the guarantee, and the court answers petitions only as the circuit brings it to them.
 
 ## Psyche
 
 ### Personality
 
-Pravaladhar is quiet, patient and superstitious about water.
+Pravaladhar is quiet, patient and superstitious about water. He will not drink from a well he has not blessed.
 
 ### Motivation
 
-Pravaladhar wants the herds moved on the day the stars allow and the rite said at the first well.
+He wants the herds moved on the day the stars allow and the rite said at the first well. A herd moved on a false dawn is a rite spoiled.
 
 ### Strengths
 
 The Day-Namer
 : The herd lineages obey the day he names without question.
 
+The First Well
+: He has said the rite at the first well of every droveway, and his presence at a well marks the crown's standing with the lineage.
+
 ### Weaknesses
 
 The Water Rite
-: He will not let a herd move on a day that has a false dawn.
+: He will not let a herd move on a day that has a false dawn, even when a drought presses.
+
+The Crown's Priest
+: He answers every petition as the crown's chaplain, so a plain answer is not to be had from him.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-gomarga|The Kingdom of the Cattle-Road]]
-: Purohata.
+: Purohata, the royal chaplain of the moving court.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -460,3 +472,9 @@ The Water Rite
 
 The Wrong Dawn
 : Pravaladhar asks the party to ride to a well where the day's star was seen twice and learn which sighting was true.
+
+The Empty Well
+: The lineage that filled the Empty Well wants the crown's answer in writing before the stones come out. Pravaladhar asks the party to carry the question to the moving court.
+
+The Herd's Day
+: Two lineages have begun to move on different days. Pravaladhar asks a party to find out who named the second day.

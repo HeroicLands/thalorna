@@ -423,38 +423,52 @@ Pemba is a middle-sized man of 49, 5' 5", with brown skin, dark brown hair and b
 
 # Dossier {#dossier}
 
-## The Snow-watcher
+## Background
 
-Pemba holds the office of **Snow-watcher** in [[affiliation-osketguides|The Osket]]. Its own account of the office: Reader of the summit at first light, whose word moves a caravan or halts it.
+Pemba is the Snow-watcher of the [[affiliation-osketguides|Osket]]: the reader of the summit at first light, whose word moves a caravan or halts it. He learned the reading from the man who held the lookout before him, and has stood at the lookout stone before dawn through every season of the road since.
+
+He is forty-nine and lives at [[place-oskhelt|Oskhelt]], where for two months of the year the village is a market and caravan-masters come up to negotiate. The lowlander arranges a crossing here instead of being granted one, and the Snow-watcher's reading is the price of the arrangement.
 
 ## Psyche
 
 ### Personality
 
-Pemba is silent, patient and sure.
+Pemba is silent, patient and sure. He lifts a hand to the wind and speaks only when he has finished.
 
 ### Motivation
 
-Pemba wants the summit read each dawn and the caravan moved or halted on the reading.
+He wants the summit read each dawn and the caravan moved or halted on the reading. He does not weigh a master's hurry against it.
 
 ### Strengths
 
 The Dawn Reading
-: His word moves a caravan or halts it, and has never been wrong.
+: His word moves a caravan or halts it, and it has never been wrong.
+
+The Wind Sense
+: He knows by the feel of the air on his hand what the pass will do by noon.
 
 ### Weaknesses
 
 The Hard Reading
-: He will halt a caravan for a day's delay without apology.
+: He will halt a caravan for a day's delay without apology, and masters who lose money by it do not forgive him.
+
+The Unexplained Halt
+: He cannot put a reading into words that a lowlander accepts.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-osketguides|The Osket]]
-: Snow-watcher.
+: Snow-watcher, whose reading rules the day's crossing.
 
 ## Plot Hooks
 
 The Halted Caravan
 : Pemba asks the party to explain a halt to an impatient caravan master.
+
+The False Dawn
+: A guide of another lineage has contradicted Pemba's reading and led a small party out. Pemba asks the party to go after them before the summit closes.
+
+The Wrong Wind
+: The wind at the lookout has run against the season for three mornings. Pemba asks a party to climb to the upper shelf with him and see what the summit is doing.

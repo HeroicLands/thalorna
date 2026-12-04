@@ -415,36 +415,48 @@ Naktavel is a middle-sized woman of 60, 5' 1", with dark brown skin, greying bla
 
 # Dossier {#dossier}
 
-## The Keeper of a Line
+## Background
 
-Naktavel holds the office of **Keeper of a Line** in [[affiliation-chayavreta|The Chaya-vreta]]. Its own account of the office: Teaches the vow to one or two students and holds the line's account of itself; the nearest thing the Chaya-vreta has to an office.
+### The Taught Vow
+
+Naktavel holds the office of **Keeper of a Line** in [[affiliation-chayavreta|the Chaya-vreta]], the nearest thing the Chaya-vreta has to an office. A Keeper teaches the vow to one student or two and holds her line's account of itself. She was taught as a girl by a Keeper she never names, and she has not set foot in the same house twice in her trade.
+
+### The Present
+
+She is sixty and lives in [[place-chendrapur2|the Moon City]], where a face people forget within the hour is a working tool. The Council of the Dream condemns the vow and nobody pursues it, and the lines go on teaching one student or two apiece. She is near the age at which a Keeper is expected to choose who will hold the account after her.
 
 ## Psyche
 
 ### Personality
 
-Naktavel is patient, soft-spoken and disciplined.
+Naktavel is patient, soft-spoken and disciplined. She answers a question with another question and lets a visitor leave believing the conversation was about the weather.
 
 ### Motivation
 
-Naktavel wants the line's account of itself held and one or two students taught the vow.
+She wants the line's account of itself held and one or two students taught the vow. The line's account is all she owns, and she means to hand it on whole.
 
 ### Strengths
 
 The Line's Account
-: She holds the line's account of itself and never repeats it.
+: She holds the line's account of itself and never repeats it, so there is no second copy to be stolen or tortured out of anyone.
+
+The Forgettable Face
+: She is middling in height, dress and manner, so every description taken afterward fits someone else.
 
 ### Weaknesses
 
 The Teacher's Caution
-: She refuses to take a student she cannot watch.
+: She refuses to take a student she cannot watch, A line that cannot find a student ends with its Keeper.
+
+The Isolation
+: She has no one to speak to about the work, and kindness from a stranger unsettles her more than she shows.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-chayavreta|The Chaya-vreta]]
-: Keeper of a Line.
+: Keeper of a Line, which makes her a holder of the vow and a teacher of it.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -453,3 +465,9 @@ The Teacher's Caution
 
 The Student
 : Naktavel asks the party to carry a message to a student of the line in another city and to say nothing of it afterward.
+
+The Warrant's Question
+: A merchant house of Chendrapur is trying to have the Threshold-keepers' warrant read to cover trade. The lines of the vow watch that question, and Naktavel asks a party to learn which house presses it and who in the Triyacharyas' council hears it.
+
+The Unwatched Student
+: A young person from the harbor quarter has asked three Keepers for the vow. Naktavel has refused and asks the party to find where the young person goes next, since a student she cannot watch may find a teacher who does not refuse.

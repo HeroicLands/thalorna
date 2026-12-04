@@ -419,36 +419,48 @@ Nyasavik is a middle-sized man of 55, 5' 4", with brown skin, greying brown hair
 
 # Dossier {#dossier}
 
-## The Nyasapala
+## Background
 
-Nyasavik holds the office of **Nyasapala** in [[affiliation-adanshreni|The Adanshreni]]. Its own account of the office: Keeper of the deposit—treasurer of the shrena's funds and of the surety pool from which underwritten losses are paid.
+### The Keeper of the Deposit
+
+Nyasavik holds the office of **Nyasapala** in [[affiliation-adanshreni|the Adanshreni]]: the keeper of the deposit, treasurer of the shrena's funds and of the surety pool from which underwritten losses are paid. The shrena is a chartered thieves' craft-shreni that earns more from underwriting theft than from committing it, and the pool is the thing that makes the underwriting believed.
+
+### The Present
+
+He is fifty-five, lives in [[place-chendrapur2|the Moon City]] and keeps the shrena's keys on a chain that never leaves his neck. The Chinnasutra is the matter that occupies every charter at once, and every killing a cell makes in a taking is read as the shrena's. Each such killing is a charge on the pool, because a suspended charter is a loss he must pay.
 
 ## Psyche
 
 ### Personality
 
-Nyasavik is anxious, tidy and exact about a surety.
+Nyasavik is anxious, tidy and exact about a surety. He asks for a receipt for a favor and writes one for a gift.
 
 ### Motivation
 
-Nyasavik wants the surety pool full and every underwritten loss paid on the day it is proved.
+He wants the surety pool full and every underwritten loss paid on the day it is proved. A loss paid late teaches a client that the shrena is a gang and not a shrena.
 
 ### Strengths
 
 The Surety Pool
-: He has paid every underwritten loss on the day it was proved.
+: He has paid every underwritten loss on the day it was proved, and the pool's reputation is his.
+
+The Strongroom
+: He knows to the coin what the shrena can bear and refuses a commission that would exhaust it.
 
 ### Weaknesses
 
 The Chain of Keys
-: He will not sleep away from the strongroom.
+: He will not sleep away from the strongroom, which ties him to Chendrapur and to a single bed.
+
+The Late Claim
+: A claim presented after its proof date makes him unreasonable, so an honest claimant and a forger meet the same face.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-adanshreni|The Adanshreni]]
-: Nyasapala.
+: Nyasapala, the treasurer whose pool holds the charters in good standing.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -456,4 +468,10 @@ The Chain of Keys
 ## Plot Hooks
 
 The Underwritten Loss
-: Nyasavik asks the party to verify a claimed loss on a caravan that went missing on the Cattle-Road.
+: Nyasavik asks the party to verify a claimed loss on a caravan that went missing on the Cattle-Road before he pays from the pool.
+
+The Suspended Charter
+: A killing by a Chinnasutra cell has put one charter under suspension, and the pool is drawn against it. Nyasavik asks the party to learn which cell it was before the Sabhra meets.
+
+The Missing Key
+: A key of the strongroom's second ring is missing from the chain. Nyasavik will not say so aloud and asks a party to find it without a word reaching the shrena.

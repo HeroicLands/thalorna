@@ -415,36 +415,44 @@ Pracchan is a middle-sized woman of 31, 5' 5", with brown skin, black hair and b
 
 # Dossier {#dossier}
 
-## The Preparer
+## Background
 
-Pracchan holds the office of **Preparer** in [[affiliation-chayavreta|The Chaya-vreta]]. Its own account of the office: Works the misdirection in advance of someone else's business and is gone before it happens; the rank of the trade most lines will admit to.
+Pracchan holds the office of **Preparer** in [[affiliation-chayavreta|the Chaya-vreta]]: she works the misdirection in advance of someone else's business and is gone before it happens. It is the rank of the trade most lines will admit to. She learned it at [[place-nilatir|Nilatir]], where the street works at night as well as by day for eleven weeks of the year and a stranger in dock-worker's clothes is unremarked.
+
+She is thirty-one and works a trade in the harbor as cover for the work. The shadow-brotherhoods hire preparers by the job, and the lines that refuse them go on refusing.
 
 ## Psyche
 
 ### Personality
 
-Pracchan is quick, light-footed and bored by a straight road.
+Pracchan is quick, light-footed and bored by a straight road. She talks about the job as if it were a game, and she never names the client.
 
 ### Motivation
 
-Pracchan wants another's business prepared so the misdirection is ready and the preparer gone before it begins.
+She wants another's business prepared so the misdirection is ready and the preparer gone before it begins. A job that is traced to her is a job she has failed.
 
 ### Strengths
 
 The Misdirection
 : She lays out a misdirection that is never traced to the line.
 
+The Harbor Cover
+: Her trade in the harbor gives her an alibi for any hour and a reason to be near any cargo.
+
 ### Weaknesses
 
 The Quiet Work
-: She cannot bear to be seen being clever.
+: She cannot bear to be seen being clever, so a job done well cannot be praised.
+
+The Hired Hand
+: She works by the job and owes no loyalty, so a client who pays more can turn her.
 
 ## Social
 
 ### Affiliations
 
 [[affiliation-chayavreta|The Chaya-vreta]]
-: Preparer.
+: Preparer, the rank of the trade the lines will admit to.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -453,3 +461,9 @@ The Quiet Work
 
 The Dock Job
 : Pracchan asks the party to take a cargo off a ship while a crowd is looking elsewhere.
+
+The Shed at the Head of the Street
+: The Koshadyoksha's shed at the head of the street opens every bale and counts every seal. She asks a party to prepare the shed for a night when the count is wrong.
+
+The Line's Refusal
+: A Keeper has refused a client Pracchan has accepted, and the line is watching her. She asks the party to take a message to the Keeper that she cannot send herself.
