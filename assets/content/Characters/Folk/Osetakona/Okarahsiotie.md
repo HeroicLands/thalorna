@@ -90,4 +90,3 @@ None.
 
 1. **The sap that did not run.** One stand of the First Grove's maples gave no sap this spring, and Okarahsiotie wants to know whether someone has cut or girdled the trees.
 2. **The new seat.** Okarahsiotie asks a party to carry her own word, not her clan mother's, to the Keeper of the Kettle before the council decides where it sits.
-

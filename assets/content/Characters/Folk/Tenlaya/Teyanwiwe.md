@@ -91,4 +91,3 @@ None.
 
 1. **The tracks going south.** Teyanwiwe has seen a great herd's trail going south toward the [[affiliation-tokchiaska|One Fire]]'s western towns, and wants companions to follow it where a band cannot go.
 2. **Another scout.** Someone has been scouting the drive camp at Thunder Cliff, and Teyanwiwe wants to know which nation sent him.
-

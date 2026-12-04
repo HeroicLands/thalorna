@@ -92,4 +92,3 @@ He says more at a feast than his chief has decided, and the other Speakers have 
 
 1. **The invitation.** Kwalistalwa wants a party of strangers to carry the Bear House's last invitation to [[place-tsilkasis|Eagle Beach]], because the Eagle House cannot refuse a guest's gift without shame and cannot turn away strangers it has not quarreled with.
 2. **The seat.** A northern chief has refused the seat Kwalistalwa offered him at the third feast, and Kwalistalwa wants to know who told him that seat was an insult.
-

@@ -93,4 +93,3 @@ Any man outside the brotherhood who builds a plank canoe.
 
 1. **The canoe up the coast.** A plank canoe nobody in the brotherhood built has been seen beached at a northern town, and Hiluqnush wants it found, and its builder named, before the [First Crossing]{.name data-type="lore/gathering"}.
 2. **A buyer.** Hiluqnush has a finished canoe and no buyer he trusts, and a party that wants one has to persuade him that it does not mean to take it apart.
-

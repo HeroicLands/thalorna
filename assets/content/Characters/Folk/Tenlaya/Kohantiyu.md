@@ -91,4 +91,3 @@ None.
 
 1. **The old robe.** The Cairn band's previous robe, with the first winters on it, was traded to the [[affiliation-teyumi|Turquoise People]] in a starving year, and Kohantiyu wants it bought back.
 2. **A winter in dispute.** Two bands claim the same coup from the same winter, and Kohantiyu asks a party to find a third robe that painted it.
-

@@ -92,4 +92,3 @@ None. The families who want to go south say he trusts the copper trade too far.
 
 1. **The southern ground.** Mahkwasin wants someone to walk the streams south of the lake and learn whether the bands there would let the Copper band winter beside them without a quarrel.
 2. **Word from the north.** Mahkwasin asks a party going north with Tapiskostin to send word back to the lake before the snow, so that he knows where to take the band.
-

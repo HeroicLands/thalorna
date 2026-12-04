@@ -92,4 +92,3 @@ None.
 
 1. **Hired watchmen.** Atenhsiaron wants capable strangers to stand with his watchmen through the autumn, when the trading is largest, and pays them from the landing fees.
 2. **The weapons store.** A One Fire factor's knife went missing from the watchmen's keeping, and Atenhsiaron needs it found before the factor's people call it an insult.
-

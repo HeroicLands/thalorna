@@ -92,4 +92,3 @@ None. The young men whose bows he breaks hold it against him for a season.
 
 1. **The early hunter.** Somebody has been stalking the herd in the basin by night, and Yewansawi wants him caught before he starts the herd and spoils the drive for every band.
 2. **The two keepers.** Yewansawi asks a party to carry the Cliff band's robes to Mahintayu's lodge without his society being seen to carry them.
-

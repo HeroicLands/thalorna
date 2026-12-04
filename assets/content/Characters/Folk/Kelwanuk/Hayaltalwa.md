@@ -93,4 +93,3 @@ He has promised a feast that only the Keeper of the Count knows the house can af
 
 1. **The walk to the compact.** Hayaltalwa needs companions for the walk over the mountains to the compact's council, and he wants them to say nothing there of the coast's quarrel.
 2. **The answer.** Hayaltalwa asks a party to find out, before the Bear House's third feast, what Yaldukita means to give away at it.
-

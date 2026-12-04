@@ -101,4 +101,3 @@ None.
 1. **The missing copper.** Gwayakalu asks a party to find a copper the Eagle House is owed by a northern house that has not paid in eleven years, because that copper closes the gap.
 
 :::
-

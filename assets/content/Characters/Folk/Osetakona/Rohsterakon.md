@@ -92,4 +92,3 @@ None. Every side suspects him of favoring another.
 
 1. **The quiet speaker.** A speaker has stayed silent at the repeat at two councils running, and Rohsterakon wants to know, privately, why.
 2. **A fire kept.** Someone tried to put out the council fire on the night before the last great council, and Rohsterakon wants the person found without accusing any nation.
-

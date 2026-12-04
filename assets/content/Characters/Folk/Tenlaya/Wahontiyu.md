@@ -90,4 +90,3 @@ None.
 
 1. **The cough.** Wahontiyu wants to know whether the hunters who carry the cough all drank at the same spring on the western grass.
 2. **A root from the south.** Wahontiyu asks a party to buy a root the [[affiliation-teyumi|Turquoise People]] sell, which she has heard eases a cough that will not break.
-

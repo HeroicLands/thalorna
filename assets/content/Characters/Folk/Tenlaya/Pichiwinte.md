@@ -92,4 +92,3 @@ None.
 
 1. **A word in his mouth.** A band leader has offered Pichiwinte robes to call the council's decision on the cache pits a day early, and Pichiwinte wants to know what the band means to do with the day.
 2. **The last lodges.** Pichiwinte asks a younger voice to walk the far end of the village with him at dawn, and to repeat him exactly.
-

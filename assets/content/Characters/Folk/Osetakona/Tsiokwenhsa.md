@@ -91,4 +91,3 @@ None.
 
 1. **The old quarrel.** A man of the One Fire has arrived in her quarter whom a Maple family says led the party that burned their village, and Tsiokwenhsa wants to know whether it is true before the family acts.
 2. **A gift from upriver.** An envoy of one nation has given her quarter food for the winter, and Tsiokwenhsa wants to know what he expects in return.
-

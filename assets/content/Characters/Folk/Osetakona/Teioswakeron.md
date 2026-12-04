@@ -91,4 +91,3 @@ None.
 
 1. **The long road south.** Teioswakeron needs companions on the trail to Two Rivers in a war year, and the council pays them in sugar and copper.
 2. **A message changed.** A One Fire chief has answered a word Teioswakeron never carried, and he wants to learn who spoke in the council's name before him.
-

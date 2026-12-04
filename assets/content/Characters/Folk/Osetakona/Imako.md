@@ -91,4 +91,3 @@ None.
 
 1. **A false weight.** Somebody has been trading with copper plates beaten thin over lead, and Imako wants the source found before anyone blames his scale.
 2. **An offer.** An envoy of the One Fire has offered to pay Imako a Coal Bearer's portion from the Great Sun's granary, and Imako wants it refused in a way that offends nobody.
-

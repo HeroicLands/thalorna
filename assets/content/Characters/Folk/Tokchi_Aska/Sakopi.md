@@ -100,4 +100,3 @@ He cannot refuse a large wager.
 1. **The storehouse.** Sakopi wants the heir's wagers moved out of his storehouse before the funeral, by people the Keepers of the Fire do not know.
 
 :::
-

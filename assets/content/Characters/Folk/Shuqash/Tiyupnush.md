@@ -93,4 +93,3 @@ None.
 
 1. **The son-in-law.** Tiyupnush wants someone to go north with the Cedar man to his own people's beach and learn whether his house still claims him, before he swears on the Paddle.
 2. **The story of the Paddle.** A trader from the south has offered a great price for the Paddle of Shiyawkal, and Tiyupnush wants to know who sent him.
-

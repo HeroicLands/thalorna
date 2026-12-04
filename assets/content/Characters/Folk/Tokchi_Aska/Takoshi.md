@@ -92,4 +92,3 @@ None.
 
 1. **The eastern road.** Takoshi carries a word to the hill towns of the Other Fire, where the eldest of the Eastern Mothers, [[being-tinkapi|Tinkapi]], hears quarrels first, and travelers going his way are welcome to walk under his protection.
 2. **A lost word.** Takoshi was sent with a word he cannot remember past its first half, and he asks a party to help him find out what it was before he reaches the town.
-
