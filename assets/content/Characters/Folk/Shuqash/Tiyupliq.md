@@ -13,7 +13,7 @@ data:
   lore: []
   culture: shuqashclt
   homes: [kulaywil]
-  affiliations: {shuqash: {rank: 2}}
+  affiliations: {shuqash: {rank: 2, office: "tiyup tahai"}}
   gender: female
   species: humanflk
   born: "659.20"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osetakonaclt
   homes: [tsiorhenten]
-  affiliations: {osetakona: {rank: 3}}
+  affiliations: {osetakona: {rank: 3}, redstncmpct: {rank: 2, office: Rememberer}}
   gender: female
   species: humanflk
   born: "649.300"
