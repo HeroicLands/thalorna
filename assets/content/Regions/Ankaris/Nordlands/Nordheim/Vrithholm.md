@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nordheim]
-  population: {actual: null}
+  population: {actual: 150}
   government: kngdmnrdhm
   packFolder: nordheim
   notes: "A Nordheim islet trading post where agents of a foreign merchant consortium buy timber and press for industrial-scale felling."
@@ -36,3 +36,6 @@ The standoff centers on [[being-krldmylvtrdmr|Kralmil Veturdomur]] of [[place-ra
 
 [[being-krldmylvtrdmr|Kralmil Veturdomur]]
 : a woodcutter who refuses them
+
+[[being-vldrnslvrcnt|Veldrun Silvercount]]
+: the wharf bookkeeper

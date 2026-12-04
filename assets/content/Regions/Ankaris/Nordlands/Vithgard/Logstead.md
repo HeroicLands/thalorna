@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [vithgard]
-  population: {actual: null}
+  population: {actual: 700}
   government: kngdmvthgrd
   packFolder: vithgard
   notes: "The law-stead of Vithgard, where the kingdom's ting sits, Eidgar's hov keeps its oaths, and the Order of the Sworn Hand keeps its mother-hall."
@@ -58,3 +58,6 @@ The Hofgudi of Logstead binds the oaths that rulings rest on, and the knights of
 
 [[lore-eidgardty|Eidgar]]
 : the god whose hov keeps the oaths
+
+[[being-lgvldhrthtndr|Logvelda Hearthtender]]
+: keeper of the hov's hearth

@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 200}
   packFolder: nordlands
   notes: "A Nordlands fishing village saved from sea raiders by Skalforv Thunderstrike, whose richest fisherwoman keeps him supplied with a ship and crew."
 ---
@@ -31,3 +31,6 @@ The boats of Ralthvík go out in every season the sea allows, and the village li
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region along whose coast it lies
+
+[[being-hvrnmndklwrght|Hvarnmund Keelwright]]
+: keeper of the widow's keel

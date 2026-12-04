@@ -25,7 +25,7 @@ data:
           Belongs to Grimvar, a polity of Malagna under the crown at Gnarthborg.
     offices: {}
   seat: null
-  population: {actual: null}
+  population: {actual: 80000}
   economy: []
   lore: []
   parents: [kingdomlgn]

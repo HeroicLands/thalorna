@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nordheim]
-  population: {actual: 0}
+  population: {actual: 150}
   packFolder: nordheim
   notes: "A Nordheim settlement down the Nalthmark road, raised on old hall-posts in an oak grove the Varokhi Eichthúl clan claims as its own."
 ---
@@ -45,3 +45,6 @@ Anyone coming down the [[place-nalthmark|Nalthmark]] road arrives in the middle 
 
 [[lore-nalthmrktkng|The Nalthmark Land-Taking]]
 : Nordheim's account of the taking, dated
+
+[[being-hrdmlpstbrr|Hrodmil Postbearer]]
+: a settler of the grove

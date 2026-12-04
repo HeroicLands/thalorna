@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: 0}
+  population: {actual: 600}
   packFolder: nordlands
   notes: "The Nordlands settlement where the Nordmen buy thralls."
 ---
@@ -35,3 +35,6 @@ Kruldheim is a market for people. A household that wants a thrall comes here or 
 
 [[place-nalthmark|Nalthmark]]
 : the frontier settlement whose road is the other place the Nordmen buy people
+
+[[being-knrvldtllymn|Knurvald Tallyman]]
+: a factor of the market

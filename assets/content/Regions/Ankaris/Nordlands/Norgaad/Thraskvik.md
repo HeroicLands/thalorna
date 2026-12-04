@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [norgaad]
-  population: {actual: null}
+  population: {actual: 900}
   government: kingdmnrgd
   packFolder: norgaad
   notes: "A port town of Norgaad and one of its most vital coastal towns, home to shipwright families who build the kingdom's longships."

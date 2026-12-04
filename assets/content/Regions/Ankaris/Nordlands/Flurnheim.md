@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: 0}
+  population: {actual: 500}
   packFolder: nordlands
   notes: "A northern realm once beset by a blight no healer could cure, lifted by Rilthorv Runaskald's rune and Odvar's verses."
 ---
@@ -37,3 +37,6 @@ Flurnheim is farming country, and its year turns on the harvest. The verses of O
 
 [[affiliation-odvar|Faith of Odvar]]
 : the god whose verses he sang
+
+[[being-thrndvlfrrwhnd|Thrandvil Furrowhand]]
+: a farmer who leads the harvest singing

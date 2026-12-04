@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 600}
   packFolder: nordlands
   notes: "A Nordlands town whose Court of Justice is the oldest seat of law in the northern territories, where Knalthann Lawgiver earned his name."
 ---
@@ -42,3 +42,6 @@ The town is built around its court, and its business is the cases the district t
 
 [[affiliation-eidgar|Faith of Eidgar]]
 : the faith of law and sworn oaths
+
+[[being-vlgthrnlwrctr|Vilgthrun Lawreciter]]
+: the Court's law-reciter

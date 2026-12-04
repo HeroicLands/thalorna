@@ -47,3 +47,6 @@ As the seat of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], it is where No
 
 [[affiliation-asguardian|Asguardian Pantheon]]
 : the gods of the north
+
+[[being-hldvrstrthrd|Hildvera Starthread]]
+: an embroiderer of the town

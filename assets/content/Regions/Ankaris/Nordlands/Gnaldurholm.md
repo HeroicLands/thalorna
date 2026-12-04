@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 1800}
   packFolder: nordlands
   notes: "A Nordlands port city of influential money and organized crime, home to the Gilded Cage salon and its enemies on the Morality Council."
 ---
@@ -39,3 +39,6 @@ Gnaldurholm lives by the contest among its three powers. The Gilded Cage trades 
 
 [[being-dvrnmyldcvr|Dvirnmil the Deceiver]]
 : the Underworld Guild's favored hand
+
+[[being-grlnyrwhrfhnd|Grelnira Wharfhand]]
+: the ferrywoman

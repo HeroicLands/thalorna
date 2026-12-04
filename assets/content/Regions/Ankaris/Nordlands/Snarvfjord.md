@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 250}
   packFolder: nordlands
   notes: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
 ---

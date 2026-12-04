@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 1200}
   packFolder: nordlands
   notes: "A Nordlands city of strict laws and rigid order, brought to riot by Skulfmil Fire-Tongue, whose ruling council has put the largest bounty in northern history on his head."
 ---
@@ -37,3 +37,6 @@ Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region the city stands in
+
+[[being-brnvldgtwtch|Brenvald Gatewatch]]
+: the gate-guard
