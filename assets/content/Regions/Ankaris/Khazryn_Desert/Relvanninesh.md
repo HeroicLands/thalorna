@@ -27,19 +27,19 @@ The [Nimeshun]{.name data-type="affiliation/lineage"} were a cadet line of the c
 
 ## The Household
 
-Twelve people live in the palace, and they have lived there for ninety years. They are the last prince, [Garmelul]{.name data-type="being/npc"}, his wife, his daughter [Yelhule]{.name data-type="being/npc"}, his brother, his steward, a physician, a lamp-maker and five servants. They sit at a long table in the great hall in the clothes they wore when the [[affiliation-tribestrzd|Atarzád]] came, and they have not aged a day. Their skin is clear and cold, with the faint green translucence of the glass the house worked. They breathe. They eat what they are given. They are polite, curious and very hungry for news.
+Twelve people live in the palace, and they have lived there for nearly a hundred years. They are the last prince, [[being-garmelul|Garmelul]], his wife, his daughter [[being-yelhule|Yelhule]], his brother, his steward, a physician, a lamp-maker and five servants. They sit at a long table in the great hall in the clothes they wore when the [[affiliation-tribestrzd|Atarzád]] came, and they have not aged a day. Their skin is clear and cold, with the faint green translucence of the glass the house worked. They breathe. They eat what they are given. They are polite, curious and very hungry for news.
 
 A traveler who enters the gate is welcomed by the steward, given water to wash and a seat at the table, and asked nothing, as the law of the guest requires. The Tellumi rule of hospitality is absolute, and the house keeps it with an exactness no other house has ever managed.
 
 ## What the Tribes Say
 
 - **The edge-tribes.** The Sovidur who graze the failed ground say the house was taken by a bargain, that the sand under it is awake and that a stranger who stays three nights does not leave with the years he came with. They bury animals that wander near.
-- The [Teghumod]{.name data-type="affiliation"}. The merchant tribe that took Ashkarad has a caravan road that bends three days around the hill. The tribe's old factors tell of a Teghumod column that rode up in the fifth year, rode away again at once, burned the wells and said nothing of what it found.
+- **The Teghumod.** The merchant tribe that took Ashkarad has a caravan road that bends three days around the hill. The tribe's old factors tell of a Teghumod column that rode up in the fifth year, rode away again at once, burned the wells and said nothing of what it found.
 - **The craft quarter.** The families of Ashkarad whose grandfathers made glass for the house say the princes were good lords and bad at bargains. A woman in the quarter keeps a silvered mirror from the palace, and it shows nothing of the room it hangs in.
 - **The exile house.** The [House of Ashkarad]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] is kin to the line, and does not discuss it.
 
 :::secret {title="The east wing and the ledgers"}
-The reflections in the east wing show every guest who has slept there, some nine hundred in ninety years, and the ledgers shelved in a vault under the cistern list them by name and the years each gave. The same ledgers record silver sent each midwinter to the House of Ashkarad at Amradad.
+The reflections in the east wing show every guest who has slept there, some nine hundred in nearly a hundred years, and the ledgers shelved in a vault under the cistern list them by name and the years each gave. The same ledgers record silver sent each midwinter to the House of Ashkarad at Amradad.
 :::
 
 :::secret {title="The bargain"}
@@ -51,7 +51,7 @@ Something lives under the sands, and the Tellumi who know of it call it the [Ten
 
 ## The Table Is Laid {#present}
 
-The household sits at table as it has for ninety years, and travelers still come up the line of glass rods: strings blown off the [Teghumod]{.name data-type="affiliation"} road, the curious from Ashkarad's craft quarter, now and then a scholar. The steward welcomes each of them, and the prince asks each for news. This year there is a great deal of it: a dovaq gathering the northern tribes, a prophet the Atarzád council has not answered, an oasis at Shirvan drying from its edges. The Teghumod still bend their road three days round the hill, the edge-tribes still bury what strays near it, and the exile house still does not discuss it.
+The household sits at table as it has for nearly a hundred years, and travelers still come up the line of glass rods: strings blown off the [Teghumod]{.name data-type="affiliation"} road, the curious from Ashkarad's craft quarter, now and then a scholar. The steward welcomes each of them, and the prince asks each for news. This year there is a great deal of it: a dovaq gathering the northern tribes, a prophet the Atarzád council has not answered, an oasis at Shirvan drying from its edges. The Teghumod still bend their road three days round the hill, the edge-tribes still bury what strays near it, and the exile house still does not discuss it.
 
 ## Hooks {#hooks}
 
