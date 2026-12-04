@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {neokbaate: {rank: 5}}
+  affiliations: {neokbaate: {rank: 5, office: Kulumbal}}
   gender: male
   species: humanflk
   born: "672.050"
@@ -80,7 +80,7 @@ A carver of another city who has learned the chisels' secret from one of his own
 
 ### Affiliations
 
-- **[[affiliation-neokbaate|Ne'ok Ba'ate]]**: He serves its greatest city-state through its carvers' ward.
+- **[[affiliation-neokbaate|Ne'ok Ba'ate]]**: He serves its greatest city-state through its carvers' ward and is its Kulumbal, the keeper of the stones, who chooses what each new stone records of the Ts'enmah's reign.
 
 ## Plot Hooks
 
