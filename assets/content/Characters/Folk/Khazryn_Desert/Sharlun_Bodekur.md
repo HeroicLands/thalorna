@@ -37,3 +37,49 @@ Sharlun Bodekur is a 27-year-old woman who stands 5'2" tall and is of light buil
 # Dossier {#dossier}
 
 Sharlun Bodekur holds the office of Well-Cutter among the [[affiliation-bodekrtrb|Bodekur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. She rides her clan's water once a year and recuts the mark wherever it has been cut over. She has been to Jibun twice, and the Guredur well-cutter has been there before her both times.
+
+## Background
+
+She is a young rider who rides her clan's water once a year and recuts the clan's mark wherever another tribe has cut over it. She has been to Jibun twice, and both times the Guredur well-cutter had been there before her. She counts the strange riders she has seen at the well with him.
+
+## Psyche
+
+### Personality
+
+She is restless, proud and stubborn. She rides alone by choice and does not like to be waited on.
+
+### Motivation
+
+She wants the Bodekur mark to stand on every well of her clan's water and on Jibun above all.
+
+### Strengths
+
+She knows the sands and the wells of her clan, and she rides faster than the older cutters.
+
+### Weaknesses
+
+She is young, and she recuts a mark before she weighs what the recutting costs.
+
+## Social
+
+### Companions
+
+None.
+
+### Patrons
+
+None.
+
+### Enemies
+
+- [[affiliation-grdrtrb|Guredur]]: the camel tribe whose well-cutter cuts over her mark at Jibun.
+
+### Affiliations
+
+- **[[affiliation-bodekrtrb|Bodekur]]**: Well-Cutter of a clan.
+
+## Plot Hooks
+
+1. **The third cutting.** She means to recut the clan's mark at Jibun this autumn. [[being-bodeklunbodekr|Bodeklun]] wants a witness from outside the steppe there, and the young cutter wants one who will say what the Guredur cut.
+2. **The riders at the well.** She has seen riders at Jibun who are not Guredur, and she wants someone to find out whose riders they are before the Guredur cutter is back.
+3. **The wells' marks.** A mark on a well of her clan has been cut over by a tribe she cannot name. She wants a stranger who can read the cut to tell her whose knife it was.
