@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [trvgrfrt, zvekbregad]
-  cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch]
+  cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch, grkrhshk, grukaruk]
   factions: [prncdmbrvvsh, hsttrvl]
   follows: []
   party: {size: standard, archetypes: [warrior, skirmisher, healer, trader]}
@@ -79,7 +79,7 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **Player choices.** Wade along the bank feeling for footing, cut a pole and probe, follow the prints back into the reeds, or go back to the fort with what Sokogor has found.
 
-**Clues and rewards.** A pole finds logs a hand's depth under the brown water, laid end to end along the bank toward the fort. Among the bank prints are broad, splay-toed ones in an orderly file, and one set of huge clawed prints deeper than an ox's. Sokogor reads them as a raiding party that has walked this way and back without coming near the fort, and says that a party that comes by water does not need a path under it unless it means to come where nobody watches.
+**Clues and rewards.** A pole finds logs a hand's depth under the brown water, laid end to end along the bank toward the fort. Among the bank prints are broad, splay-toed ones in an orderly file, and one set of huge clawed prints deeper than an ox's, a Hushk's. Sokogor reads them as a raiding party that has walked this way and back without coming near the fort, and says that a party that comes by water does not need a path under it unless it means to come where nobody watches.
 
 **Consequences.** The party knows that a path runs along the bank from above the landing toward the village.
 
@@ -95,7 +95,7 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **Player choices.** Run with the boy, send him and stay to watch, count the canoes and the Grukar beside them, or go down the bank toward the hidden logs.
 
-**Clues and rewards.** There are far more canoes than there are Grukar beside them. A party that knows about the hidden walk can see that the raiders the canoes carried have already gone along the bank. A party with Brelana's boat can carry the word down the river faster than the boy can run.
+**Clues and rewards.** There are far more canoes than there are Grukar beside them. A party that knows about the hidden walk can see that the raiders the canoes carried have already gone along the bank. A party with Brelana's boat can carry the word to the hill faster than the boy can run.
 
 **Consequences.** The word reaches the hill early, late, or carrying the truth about the empty canoes.
 

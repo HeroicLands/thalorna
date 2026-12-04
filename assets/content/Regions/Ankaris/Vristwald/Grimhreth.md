@@ -39,9 +39,13 @@ The Skathwald villages spend on their walls and stand their watches whether or n
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - A fur hunter must be across the walk before the thaw closes it, and no village on the margin has a stopping place to give him.
 - A Skathwald village pulls the logs out of the walk, and the nest that keeps it lays them again.
 - The Skathwald villages want the nest at the end of the walk burned, as they burned the nest at Grimak, and the walk is the one way to it that does not wait for the ice.
+
+:::
 
 ## See Also {#see-also}
 

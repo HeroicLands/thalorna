@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [hildholt, grimhreth, skathengrund, skathak]
-  cast: [skthrkrvndvth, wlfrnrfrdrnd, ncrtcmr]
+  cast: [skthrkrvndvth, wlfrnrfrdrnd, ncrtcmr, grukaruk]
   factions: [vrystwldtrbs]
   follows: []
   party: {size: standard, archetypes: [warrior, skirmisher, woodsman]}
@@ -27,7 +27,7 @@ The work is recovery from very dangerous ground: a season's furs, and what is le
 
 **The dry logs.** Skathrik has watched the nest's logs at Grimhreth for three seasons and knows which are rotten and which are sound. He sells the crossing times to hunters of the Velanthian side for a pelt. Until this winter the nest that keeps the walk has never once failed to lay the logs again as they sink.
 
-**The step on the logs.** A hunter of the Velanthian side bought a crossing time from Skathrik in the autumn, and three nights ago he went out on the walk at that hour to reach the margin before the thaw. That is the step Wulfrún heard: one man, going in. He has not come back.
+**The step on the logs.** A hunter of the Velanthian side bought a crossing time from Skathrik in the autumn, and three nights ago he went out on the walk in the last hour before dawn, when the ice is hardest, to reach the margin before the thaw. That is the step Wulfrún heard: one man, going in, in that hour. He has not come back.
 
 **The Mire's crossing.** Before the freeze the [[being-ncrtcmr|Necrotic Mire]] crossed the walk far out, where it meets the deep marsh, and left a stretch of its logs black, soft and rotted through. The nests do not use a cause-walk the Mire has crossed until a season has passed, so the nest that keeps Grimhreth has neither walked it nor laid a log on it since. Skathrik went in on the winter ice, which bore him over the rotten stretch under the snow, and he has not seen it. His crossing times, and the one he sold, are good for a walk the nest keeps, and this winter the nest is not keeping it. The Mire lies up where creatures must cross and learns where they cross, and it waits in the deep water beside the rotten stretch.
 
@@ -78,7 +78,7 @@ The palisade of Hildholt in the last hour of the night, three nights after the s
 
 **Player choices.** Take his terms, bargain for a bigger share, tell him about the line of boots, or ask why a man who hunts alone wants carriers.
 
-**Clues and rewards.** Told about the boots, he goes still and asks what hour Wulfrún heard the step. Given the hour, he says only that the walk is sound and that he knows it log by log. A party that watches him sees that he knew the walker would cross and when. He does not say that he sold the time, and he walks faster after that.
+**Clues and rewards.** Told about the boots, he goes still and asks what hour Wulfrún heard the step. Given the hour, the last before dawn, he says only that the walk is sound and that he knows it log by log. A party that watches him sees that he knew the walker would cross and when. He does not say that he sold the time, and he walks faster after that.
 
 **Consequences.** The party goes out with Skathrik, or follows him at a distance, or stays behind with what it has learned.
 

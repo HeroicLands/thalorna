@@ -31,7 +31,7 @@ How long a nest has stood at the end of the walk is not known in Skathwald. The 
 
 ## What Is There Now {#present}
 
-The nest holds its walk and the marsh beyond it, and the villages of Skathwald hold the forest edge. At [[place-hildholt|Hildholt]] [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] watches the walk for parties coming out. [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] runs his trapline along the margin and knows which of the nest's logs are sound. The villages want the nest burned, as they burned the nest at [[place-grimak|Grimak]], and burning it needs a muster willing to go out along the walk itself.
+The nest holds its walk and the marsh beyond it, and the villages of Skathwald hold the forest edge. At [[place-hildholt|Hildholt]] [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] watches the walk for parties coming out. [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] runs his trapline along the margin. The villages want the nest burned, as they burned the nest at [[place-grimak|Grimak]], and burning it needs a muster willing to go out along the walk itself.
 
 :::secret {title="The hunting range"}
 The nest hunts about a league out from its island, wherever the marsh lets it go: along its own walk toward the forest edge, along the canoe-ways of the open water to the east, and over the whole of it on the winter ice. The Ahk paces the hunt. In a lean season the hunters spare the beaver lodges and the marten runs, and so the fur-bearers inside the nest's league are thicker than anywhere on the margin. How long a league takes on the logs and the canoe-ways is for the GM to set.
@@ -41,7 +41,7 @@ Raiding is another matter. A raiding party goes as far as the walk and the fores
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
-The [[being-ncrtcmr|Necrotic Mire]] moves through Skathengrund, and the nests keep off its track. A walk it crosses stays closed to them for a season, and a crossing on Grimhreth cuts the nest off from the forest edge until that season has passed.
+The [[being-ncrtcmr|Necrotic Mire]] moves through Skathengrund, and the nests keep off its track. A walk it crosses stays closed to them for a season.
 
 The fur hunters of the margin take beaver and marten from the slow water under the forest edge, and in some seasons they find their snares emptied and cut.
 
@@ -50,7 +50,7 @@ Deeper in the marsh to the east lie other nests.
 The villages of Skathwald pull the logs out of the walk when they can and stand their watches when they cannot.
 
 :::secret {title="What hems the nest in"}
-The nest's league is shrinking. The Mire's track closes the walk for a season at a time, the hunters on the margin strip the near water, and the nests to the east hold the open marsh beyond the island; their hunting ground meets this one's, and their hunters fight wherever the two ranges cross. What is left is the island, the far end of the walk and the ground the nest's hunters can reach over the ice. When the walk closes, the hunters go out onto the fur hunters' traplines, where a person is food like any other.
+The nest's league is shrinking. The Mire's track closes the walk for a season at a time and cuts the nest off from the forest edge until the season has passed, the hunters on the margin strip the near water, and the nests to the east hold the open marsh beyond the island; their hunting ground meets this one's, and their hunters fight wherever the two ranges cross. What is left is the island, the far end of the walk and the ground the nest's hunters can reach over the ice. When the walk closes, the hunters go out onto the fur hunters' traplines, where a person is food like any other.
 :::
 
 ## What a Party Finds {#what-a-party-finds}
@@ -72,7 +72,7 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 :::secret {title="Hooks"}
 
 - **Before the thaw.** [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] has a season's furs on the margin, and the walk closes within days of the ice going gray ([[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}).
-- **The step on the logs.** [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] hears a raiding party on the walk, and one horn from Hildholt brings the neighboring villages to its gate.
+- **The step on the logs.** [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] hears a single walker on the walk, and one horn from Hildholt brings the neighboring villages to its gate.
 - **The sound logs.** The Skathwald villages want the nest burned, and [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] knows which logs of the walk bear a footing, the one way in that does not wait for the ice.
 
 :::
@@ -101,4 +101,4 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 : the country of the nests
 
 [[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
-: a scenario: a fur hunter needs carriers across the walk before the thaw, and the nest's hunters are on his line
+: a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw
