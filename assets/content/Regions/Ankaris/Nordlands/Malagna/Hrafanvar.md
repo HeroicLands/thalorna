@@ -26,8 +26,6 @@ data:
     offices: {}
   seat: null
   range: [malagna]
-  population: { actual: null }
-
   population: { actual: 70000 }
   economy: []
   lore: []
