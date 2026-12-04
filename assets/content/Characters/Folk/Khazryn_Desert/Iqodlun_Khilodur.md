@@ -1,12 +1,12 @@
 ---
 shortcode: iqodlunkhil
-name: {full: Iqodlun Khilodur}
+name: { full: Iqodlun Khilodur }
 type: being
 subType: npc
 description: "The dovaq of the Khilodur, a woman in her thirties, the youngest dovaq on the central sands, who wants her tribe out of the Mirjolur's quarrel and into the union."
 
 shortcode: iqodlunkhldr
-name: {full: Iqodlun Khilodur}
+name: { full: Iqodlun Khilodur }
 type: being
 subType: npc
 description: "Dovaq of the Khilodur, a fair-haired woman in her thirties and the youngest dovaq on the central sands."
@@ -22,8 +22,8 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {khldrtrb: {rank: 4, office: Dovaq}}
-  socialTies: {being-orqazjilaq: rival}
+  affiliations: { khldrtrb: { rank: 4, office: Dovaq } }
+  socialTies: { being-orqazjilaq: rival }
   gender: female
   species: humanflk
   born: "686.150"

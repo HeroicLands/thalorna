@@ -1,12 +1,12 @@
 ---
 shortcode: mirjoltoliz
-name: {full: Mirjoltoliz Mirjolur}
+name: { full: Mirjoltoliz Mirjolur }
 type: being
 subType: npc
 description: "The dovaq of the Mirjolur, a man past seventy who has held the elder horde for thirty years and wants neither a feud nor a banner."
 
 shortcode: mirjoltolizmrjlr
-name: {full: Mirjoltoliz Mirjolur}
+name: { full: Mirjoltoliz Mirjolur }
 type: being
 subType: npc
 description: "Dovaq of the Mirjolur, a man past seventy who has held the elder horde for thirty years and speaks for all three hordes at Voyer."
@@ -22,8 +22,8 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {mrjlrtrb: {rank: 4, office: Dovaq}}
-  socialTies: {being-orqazjilaq: rival}
+  affiliations: { mrjlrtrb: { rank: 4, office: Dovaq } }
+  socialTies: { being-orqazjilaq: rival }
   gender: male
   species: humanflk
   born: "646.050"

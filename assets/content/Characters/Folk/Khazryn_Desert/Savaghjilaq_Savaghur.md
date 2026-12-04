@@ -1,12 +1,12 @@
 ---
 shortcode: savaghjilaq
-name: {full: Savaghjilaq Savaghur}
+name: { full: Savaghjilaq Savaghur }
 type: being
 subType: npc
 description: "Head of a broken Savaghur winter camp, a grave, heavy man of about fifty who lost half his beasts in the ice winter."
 
 shortcode: savaghjilaqsvghr
-name: {full: Savaghjilaq Savaghur}
+name: { full: Savaghjilaq Savaghur }
 type: being
 subType: npc
 description: "Head of a Savaghur winter camp, a heavy grave man who lost half his beasts to the ice and wants the herds the gathering man offers."
@@ -22,8 +22,8 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {svghrtrb: {rank: 3, office: Camp Head}}
-  socialTies: {being-jiboqlunght: nemesis}
+  affiliations: { svghrtrb: { rank: 3, office: Camp Head } }
+  socialTies: { being-jiboqlunght: nemesis }
   gender: male
   species: humanflk
   born: "669.080"

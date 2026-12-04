@@ -1,12 +1,12 @@
 ---
 shortcode: orqazjilaq
-name: {full: Orqazjilaq Mirjolur}
+name: { full: Orqazjilaq Mirjolur }
 type: being
 subType: npc
 description: "Head of the Mirjolur's younger horde, a blunt man of forty-five who holds the western salt cuttings of Evod and wants the rest of the rim."
 
 shortcode: orqazjilaqmrjlr
-name: {full: Orqazjilaq Mirjolur}
+name: { full: Orqazjilaq Mirjolur }
 type: being
 subType: npc
 description: "Head of the younger Mirjolur horde, who holds the western salt cuttings and wants the rest of the rim."
@@ -21,8 +21,8 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {mrjlrtrb: {rank: 3, office: Horde Head}}
-  socialTies: {being-mirjoltoliz: rival, being-orqazdovaq: dependent}
+  affiliations: { mrjlrtrb: { rank: 3, office: Horde Head } }
+  socialTies: { being-mirjoltoliz: rival, being-orqazdovaq: dependent }
   gender: male
   species: humanflk
   born: "674.101"
