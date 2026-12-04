@@ -33,3 +33,6 @@ Radavesh is a palisaded landing town of about four thousand people on the river,
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-shrtblrdvsh|A Short Bale at Radavesh]]{.show}
+: a scenario: a boatwoman wants to know why the port paid more for the same pelts

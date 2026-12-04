@@ -36,3 +36,6 @@ Volkavesh is a palisaded muster town of about three and a half thousand people o
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]]{.show}
+: a scenario: a caravan reaches the gate with a letter excusing its toll

@@ -39,3 +39,6 @@ Semukarov is a village of about four hundred fishers and barley farmers at a ben
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-twcllctrssmkrv|Two Collectors at Semukarov]]{.show}
+: a scenario: the Host's rider and the river-warden collect on the same day

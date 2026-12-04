@@ -167,11 +167,16 @@ The land supplies its own claims on a party:
 - The villages of the bluff want the mill-wrights kept away from the Horse Oaks until the first sheaf is laid.
 - A river-prince's heir wants the half-burned fort at [Theodburg]{.name data-type="place/structure"} back with Varokh war-bands in it, and has begun to ask which village would send them.
 
-Three adventures begin in the season of the late rain and can be run alone or in any order:
+These adventures begin in the season of the late rain and can be run alone or in any order:
 
 - [[scenario-cnfrfrd|Coin for the Ford]]{.show}: a village under a paid fort has raised the ransom for the man a war-band took from its watch, and the broker who carries it to the ford at Yaravesh is asked a price the village did not expect.
 - [[scenario-gthsthdbrg|The Gatehouse at Theodburg]]{.show}: the heir of Brevavesh wants the shared fort held again by his men and a forest war-band together, and asks at Thornhaven, whose Other Chief no prince's agent has asked to witness a bargain in a century.
 - [[scenario-lsttrnkrvgr|The Last Train over Karvogora]]{.show}: the last wagon trains of a short harvest load for the passes, and the riders who patrol them are owed their harvest pay.
+- [[scenario-frstshfhrsks|The First Sheaf at Horse Oaks]]{.show}: the port's mill-wrights want the oldest oaks of a sacred grove, and the villages of the bluff sell only what has fallen.
+- [[scenario-twcllctrssmkrv|Two Collectors at Semukarov]]{.show}: a rider of the Khorad Host and the Soqritur's river-warden reach a river village on the same day, each to collect.
+- [[scenario-cntdbrvsh|The Count at Dobravesh]]{.show}: the lowland prince's keeper wants the monastic barn counted, and a hungry village reaches the guest barn the same week.
+- [[scenario-shrtblrdvsh|A Short Bale at Radavesh]]{.show}: a Vristwald boatwoman wants to know why the port paid her partner more for the same pelts than the buyer at the fur sheds paid her.
+- [[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]]{.show}: a caravan reaches the Tarvál Host's toll gate with a letter under the prince's seal excusing its toll.
 
 A campaign among all of it runs on [[scenario-hrvstpy|The Harvest Pay]]{.show}, the season from the late rain to the snow on the passes, when every prince must find his Hosts' pay and every Host weighs what its prince's promise is worth.
 

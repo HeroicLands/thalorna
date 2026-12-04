@@ -36,3 +36,6 @@ Krodashov is a palisaded muster town of about two and a half thousand people on 
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-twcllctrssmkrv|Two Collectors at Semukarov]]{.show}
+: a scenario: a river village answers two collectors, and a message reaches the ataman's hall

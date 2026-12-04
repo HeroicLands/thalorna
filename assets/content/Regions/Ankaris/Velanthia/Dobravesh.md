@@ -33,3 +33,6 @@ Dobravesh is a walled town of about five thousand people in the lowland grain be
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-cntdbrvsh|The Count at Dobravesh]]{.show}
+: a scenario: the prince's keeper wants the monastic barn counted in a short year
