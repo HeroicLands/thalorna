@@ -147,6 +147,7 @@ finished:
         aureldia,
         kalipsa-aelwyth,
         hellad,
+        grukarholm,
     ]
 
 # Each entry selects notes by `type`, `subType` and tags (`anyTag`: at least one;
