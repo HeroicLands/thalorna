@@ -46,7 +46,7 @@ Garmelul is the last prince of the cadet house of [Nimeshun]{.name data-type="af
 
 **The house of silver.** He was raised a prince of a line of glass-makers, and learned to fuse dune sand into the clear lenses the whole belt bought before he learned to ride.
 
-**The fifth year.** In the fifth year of [The Breaking]{.name data-type="lore/history"}, when the [[affiliation-tribestrzd|Atarzád]] took Ashkarad, he faced the loss of the oasis, the palace and the line itself. The household has sat at table in the clothes of that year ever since.
+**The fifth year.** In the fifth year of [[lore-turembrkng|The Breaking]], when the [[affiliation-tribestrzd|Atarzád]] took Ashkarad, he faced the loss of the oasis, the palace and the line itself. The household has sat at table in the clothes of that year ever since.
 
 **Now.** He asks every guest for news, and this year there is a great deal of it.
 

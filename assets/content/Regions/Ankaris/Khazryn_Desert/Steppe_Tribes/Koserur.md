@@ -81,7 +81,7 @@ That arrangement is failing. A drought dried the seasonal water two years ago, t
 
 ## The Dovaq and the Warband {#present}
 
-The dovaq is [Ghotazkharu Koserur]{.name data-type="being/npc"}, an old man who has held the tribe together by patience and has little taste for a hard stroke. The warband, [[affiliation-tghsvrnksrr|the Tigh'Savaran]], is the other half of the tribe's strength, and its captain, [[being-orqazkenodksrr|Orqazkenod Koserur]], holds the dovaq's leave to act as he sees fit for one season. The tribe has two ways left to survive: to win the captives back by force, or to buy the Jobizur's protection with its independence. The dovaq is leaning toward the second and the warband toward the first.
+The dovaq is [[being-ghotazkharu|Ghotazkharu Koserur]], an old man who has held the tribe together by patience and has little taste for a hard stroke. The warband, [[affiliation-tghsvrnksrr|the Tigh'Savaran]], is the other half of the tribe's strength, and its captain, [[being-orqazkenodksrr|Orqazkenod Koserur]], holds the dovaq's leave to act as he sees fit for one season. The tribe has two ways left to survive: to win the captives back by force, or to buy the Jobizur's protection with its independence. The dovaq is leaning toward the second and the warband toward the first.
 
 ## Caravans
 

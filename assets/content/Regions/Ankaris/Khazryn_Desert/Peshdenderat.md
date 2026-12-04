@@ -45,7 +45,7 @@ The oasis is drying, slowly, from the edges in. The outer channels have lost a h
 - **The Ozhmarod fire-wardens.** The garrison believes the quarter is poisoning its own water to blame the Flame. They search the lower town for the hidden Shekhul and find his students.
 - **The quarter's gate-keepers.** The water-master who holds the key to the courtyard gate keeps a ledger of channel-hours, and when the oasis runs short she cuts the hours of some households before others. She does not say which households, or why.
 - **The pilgrims.** Visitors to the cliff shrines are told the lower galleries are flooded and closed. They are not, and the guides who say so keep the stair.
-- **The exile house.** The [House of Shirvan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] pays a courier for the quarter's news and has begun to ask how the quarter knows so much.
+- **The exile house.** The [[affiliation-hseshirvan|House of Shirvan]] in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] pays a courier for the quarter's news and has begun to ask how the quarter knows so much.
 
 ## The Water Falling {#present}
 

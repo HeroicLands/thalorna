@@ -26,7 +26,7 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 ## Hooks {#hooks}
 
 - **The thief.** A broker in the yards of [[place-kethramir|Kethramír]] will pay well for any one of the clay tablets in the record-house cellars, no questions asked as to which. He does not say which house he fronts for. The cellars are under the settlement, and the settlement does not like strangers who dig.
-- **The mercenary or common soldier.** The [House of Vahurdash]{.name data-type="affiliation/lineage"} keeps a token guard and cannot man its gate. [[being-khorsadvahur|Khorsád-Vahur]] hires hard men for the dusk watch at a daily wage in barter-weights of dates and iron, and does not say what the watch is for until the first night.
+- **The mercenary or common soldier.** The [[affiliation-hsevahurdash|House of Vahurdash]] keeps a token guard and cannot man its gate. [[being-khorsadvahur|Khorsád-Vahur]] hires hard men for the dusk watch at a daily wage in barter-weights of dates and iron, and does not say what the watch is for until the first night.
 - **The leader.** A caravan chief of the quarter of the [[lore-khazrynclt|Tellumi]] in Kethramír has a string due at the rim in four days. She cannot afford to let it stand outside the wall at dusk. She asks a trusted captain to go ahead and make the road safe.
 - **The lone wanderer.** The party arrives alone and benighted, and the Tellumi law of the guest says the gate must open. The warden has to choose between the law and the knocking, and the wanderer is the cause of the choice.
 
@@ -102,7 +102,7 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 
 **NPCs and threats.** Murelul, Khorsád-Vahur and Dulmenul converge on the archive within the hour. Each wants the tablets and each wants them differently. The genealogies show that the House of Vahurdash descends from the household of [Bernirai]{.name data-type="being/npc"} and [Minesha]{.name data-type="being/npc"} and not from the princes, a better ancestry than most and not a princely one.
 
-**Player choices.** Force: carry off what can be carried. Stealth: copy the genealogies and leave the tablets. Guile: sell the truth to Dulmenul's house, or to the House of Vahurdash, or both. Parley: bring the tablets to the [Council of the Princes]{.name data-type="affiliation/governmental"} openly and let the seven houses read them.
+**Player choices.** Force: carry off what can be carried. Stealth: copy the genealogies and leave the tablets. Guile: sell the truth to Dulmenul's house, or to the House of Vahurdash, or both. Parley: bring the tablets to the [[affiliation-cnclprinces|Council of the Princes]] openly and let the seven houses read them.
 
 **Clues and rewards.** A few tablets of debt, sound and legible, fetch a good price in the yards of Kethramír: a handful of silver by weight each. The shield of Revunai, with the name on its rim, is a relic the Tellumi will weep over. The word on the prince's tablet reads two ways. The Tellumi who have seen it read it as the prince's debt to the woman at his gate, settled by the boy's half-skin of water. The [[affiliation-tribestrzd|Atarzád scholars]] who have heard of it read it as the city's debt to the prince, settled by the sand.
 

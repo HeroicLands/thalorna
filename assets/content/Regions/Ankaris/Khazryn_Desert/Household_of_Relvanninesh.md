@@ -45,7 +45,7 @@ data:
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
-The **Household of Relvanninesh** governs [[place-relvanninel|Relvanninesh]], the palace of [Nimeshun]{.name data-type="affiliation/lineage"}, three days north-west of [[place-ashkarad|Ashkarad]]. Nimeshun is a cadet line of the craft house of Ashkarad, one of the princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], and its household still counts itself the dependent of the senior house, the [House of Ashkarad]{.name data-type="affiliation/lineage"}, in exile at [[affiliation-kngdmmrdd|Amradad]].
+The **Household of Relvanninesh** governs [[place-relvanninel|Relvanninesh]], the palace of [Nimeshun]{.name data-type="affiliation/lineage"}, three days north-west of [[place-ashkarad|Ashkarad]]. Nimeshun is a cadet line of the craft house of Ashkarad, one of the princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], and its household still counts itself the dependent of the senior house, the [[affiliation-hseashkarad|House of Ashkarad]], in exile at [[affiliation-kngdmmrdd|Amradad]].
 
 ## Who Sits at the Table
 
@@ -65,7 +65,7 @@ The household is governed above all by the Tellumi law of the guest, and keeps i
 
 ## History {#history}
 
-Nimeshun is a cadet line of the craft house of Ashkarad, whose princes held a small oasis of their own and grew rich on silvered glass. When the Atarzád took Ashkarad in the fifth year of [The Breaking]{.name data-type="lore/history"}, about 623 AF, the household of twelve was in the palace, and it has sat there since.
+Nimeshun is a cadet line of the craft house of Ashkarad, whose princes held a small oasis of their own and grew rich on silvered glass. When the Atarzád took Ashkarad in the fifth year of [[lore-turembrkng|The Breaking]], about 623 AF, the household of twelve was in the palace, and it has sat there since.
 
 ## Meeting It
 

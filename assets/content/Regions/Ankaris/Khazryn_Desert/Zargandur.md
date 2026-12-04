@@ -37,7 +37,7 @@ Nights in the city are lit. The Tellumi quarter keeps lamps burning at every doo
 
 ## Under the Atarzád {#present}
 
-The Tellumi quarter is a poor district in the shadow of the walls. [The Breaking]{.name data-type="lore/history"} took the city's princes and officers, and the people left are craftsmen, smiths who work under Zhoqarod overseers, and the families of men who died in the siege. The old war-house, the [House of Zargandur]{.name data-type="affiliation/lineage"}, survives in exile, and its heir, [Gureshai of Zargandur]{.name data-type="being/npc"}, trains in Amradad for a return he has set no date for. In the quarter, young men take a particular look when a Zhoqarod patrol passes, and the patrols know the look.
+The Tellumi quarter is a poor district in the shadow of the walls. [[lore-turembrkng|The Breaking]] took the city's princes and officers, and the people left are craftsmen, smiths who work under Zhoqarod overseers, and the families of men who died in the siege. The old war-house, the [[affiliation-hsezargandur|House of Zargandur]], survives in exile, and its heir, [[being-gureshayzarg|Gureshai of Zargandur]], trains in Amradad for a return he has set no date for. In the quarter, young men take a particular look when a Zhoqarod patrol passes, and the patrols know the look.
 
 The Zhoqarod rule by garrison. They post watchers at the gates, the weirs and the three bridges, and a Tellumi caught carrying a blade after dark is beaten and fined. A prefect of the tribe sits in the old palace and hears complaints on feast days. The Atarzád choose their **Zhudek** from Zhoqarod more often than from any other tribe, and the city is proud of that.
 

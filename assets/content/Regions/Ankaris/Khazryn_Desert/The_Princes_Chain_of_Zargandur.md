@@ -20,7 +20,7 @@ The chain of office of the princes of [[affiliation-hsezargandur|the House of Za
 
 ## Who Holds It {#who-holds-it}
 
-The dead do. The chain went into the trench with the household and the gold of the palace shrines, and the [Zhoqarod]{.name data-type="affiliation/polity"} who filled the trench took none of it. A band of grave-robbers under the Sovidur rider [Hosikqenod]{.name data-type="being/npc"} has cut into the trench for a season and has not found it. Since they cut in, the thing that stands up in the wash on a dark night wears a prince's chain across its chest and a cracked gold mask where its face should be.
+The dead do. The chain went into the trench with the household and the gold of the palace shrines, and the [Zhoqarod]{.name data-type="affiliation/polity"} who filled the trench took none of it. A band of grave-robbers under the Sovidur rider [[being-hosikqenod|Hosikqenod]] has cut into the trench for a season and has not found it. Since they cut in, the thing that stands up in the wash on a dark night wears a prince's chain across its chest and a cracked gold mask where its face should be.
 
 ## Its Story {#its-story}
 

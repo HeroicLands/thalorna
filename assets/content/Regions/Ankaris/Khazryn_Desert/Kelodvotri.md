@@ -54,13 +54,13 @@ This season the stone over Kelodvotri is new, and it is chained. The Kuuyoyur ca
 
 :::secret {title="This season"}
 
-- **Four skins owed.** The [Bodekud]{.name data-type="being/creature"} holds the Kuuyoyur to six skins drawn without leave, has taken two camels for them and is owed four. The first person who has drunk the drawn water and comes among the palms after dark is the one it holds, and [Numaqlun]{.name data-type="being/npc"} and [Budaqtoliz]{.name data-type="being/npc"} have stayed clear of it only by keeping to the cleft.
+- **Four skins owed.** The [Bodekud]{.name data-type="being/creature"} holds the Kuuyoyur to six skins drawn without leave, has taken two camels for them and is owed four. The first person who has drunk the drawn water and comes among the palms after dark is the one it holds, and [[being-numaqlun|Numaqlun]] and [[being-budaqtoliz|Budaqtoliz]] have stayed clear of it only by keeping to the cleft.
 
 :::
 
 ## Reaching It
 
-Kelodvotri is marked on no map and lies off every caravan track. A string blown off the road by a dust storm in the [Long Dry]{.name data-type="place/feature"}, west of [[place-qisomrktcmp|Qiiso]], can reach it by the stars if its guide knows the mesa. The next water is three days off across open sand.
+Kelodvotri is marked on no map and lies off every caravan track. A string blown off the road by a dust storm in the [[place-longdry|Long Dry]], west of [[place-qisomrktcmp|Qiiso]], can reach it by the stars if its guide knows the mesa. The next water is three days off across open sand.
 
 ## See Also {#see-also}
 
@@ -113,7 +113,7 @@ It keeps what it takes. The beasts it collects stand alive in an air pocket bene
 - A tether, a lead or a cord drawn back across the sand toward water, steadily, with nothing visible at the far end.
 - A beast or a man taken without a sound, and later found under the water or in the air pocket, bound with his own rope to a stone.
 
-**This season.** At the end of this dry season the warden [Voghalkenod]{.name data-type="being/npc"}, his wife [Numaqlun]{.name data-type="being/npc"} and her nephew [Budaqtoliz]{.name data-type="being/npc"} came to the well with three camels, and on the first evening they drew six skins on their own rope, as the tribe has done since the stone went on, and poured nothing back. The next morning Voghalkenod went down the shaft on that rope to clear the sump. The Bodekud held him. He fought it with his knife, and the custom answers a fight with blood: it drowned him and weighted him under the water beneath the south ledge, and his knife, dark with its blood, lies on the ledge above him. When it surged up the shaft after the rope, the old lid cracked across its middle and the crack ran on through the south ledge. The two riders laid a fresh stone over the shaft and chained it, and they have watched from the cleft since. The Bodekud has taken two of their camels, one skin each, and four skins stand owed. It has held nobody since the warden, because the riders keep to the cleft and have not gone near the palms after dark; the first person who has drunk the drawn water and comes among the palms after dark is the one it holds.
+**This season.** At the end of this dry season the warden [Voghalkenod]{.name data-type="being/npc"}, his wife Numaqlun and her nephew Budaqtoliz came to the well with three camels, and on the first evening they drew six skins on their own rope, as the tribe has done since the stone went on, and poured nothing back. The next morning Voghalkenod went down the shaft on that rope to clear the sump. The Bodekud held him. He fought it with his knife, and the custom answers a fight with blood: it drowned him and weighted him under the water beneath the south ledge, and his knife, dark with its blood, lies on the ledge above him. When it surged up the shaft after the rope, the old lid cracked across its middle and the crack ran on through the south ledge. The two riders laid a fresh stone over the shaft and chained it, and they have watched from the cleft since. The Bodekud has taken two of their camels, one skin each, and four skins stand owed. It has held nobody since the warden, because the riders keep to the cleft and have not gone near the palms after dark; the first person who has drunk the drawn water and comes among the palms after dark is the one it holds.
 
 > [!TIP]
 > Present the Bodekud as an owner, never as a hunter, even while the party takes it for one. It is unhurried and exact: it takes no beast it is not owed, it passes over any beast that drank nothing drawn, and it keeps what it takes alive. Describe each act plainly and let the pattern accumulate.

@@ -63,7 +63,7 @@ The **Uruvolur**, "the water people," are no single tribe: the name covers every
 
 ## Where the Bands Are
 
-The bands live in the sand seas on both sides of [[lore-celestialroad|the Celestial Road]], from the edge of the [Long Dry]{.name data-type="place/feature"} east of [[place-yemokwell|Yemok]] to the last dunes before [[place-sowidwell|Sovid]], and in the empty ground round the dead cities. No band holds grass. Their waters lie in the dune hollows and under the black mesas, far from the road's named wells, and the nearest grass tribes on the rim of the sands know roughly how many bands live beyond them and nothing of where.
+The bands live in the sand seas on both sides of [[lore-celestialroad|the Celestial Road]], from the edge of the [[place-longdry|Long Dry]] east of [[place-yemokwell|Yemok]] to the last dunes before [[place-sowidwell|Sovid]], and in the empty ground round the dead cities. No band holds grass. Their waters lie in the dune hollows and under the black mesas, far from the road's named wells, and the nearest grass tribes on the rim of the sands know roughly how many bands live beyond them and nothing of where.
 
 A band names itself by its water and gives that name to no stranger, so a caravan master knows a band by its guide. The best known is the [[affiliation-rqdrtrb|Oroqidur]], the largest of them, who keep a hidden oasis and count themselves a tribe.
 

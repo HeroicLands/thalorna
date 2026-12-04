@@ -46,7 +46,7 @@ Yumelul was the Expositor of the Tower of Silence on the bench north of [[place-
 
 **The rite.** He was raised to the tower as a boy and learned the rite from an Expositor whose last living student is [[being-nerire|Nerire]]. He carried the city's dead up the outer stair for most of his life and kept every register of them himself.
 
-**The Breaking.** In the fifth year of [The Breaking]{.name data-type="lore/history"} the [[affiliation-tribestrzd|Atarzád]] took Ashkarad, and the tower's rite stopped. Nobody in the city has had word of him since.
+**The Breaking.** In the fifth year of [[lore-turembrkng|The Breaking]] the [[affiliation-tribestrzd|Atarzád]] took Ashkarad, and the tower's rite stopped. Nobody in the city has had word of him since.
 
 ## Psyche
 

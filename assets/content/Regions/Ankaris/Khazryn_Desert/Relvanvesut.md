@@ -56,7 +56,7 @@ The Atarzád fire-priests of the garrison say that only fire puts these dead dow
 
 - **The Tellumi quarter.** Some say the lamps lit at every door until dawn are for the household in the wash, though no one in the quarter will say so to an outsider.
 - **The Zhoqarod.** The garrison has been ordered to keep away from the wash. The order came from the prefect in the old palace and carries no reason.
-- The [House of Zargandur]{.name data-type="affiliation/lineage"}. [Gureshai of Zargandur]{.name data-type="being/npc"}, in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]], wants a signet from the trench to prove who died in the palace and where. He would pay for a seal and for a count of the dead.
+- The [[affiliation-hsezargandur|House of Zargandur]]. [[being-gureshayzarg|Gureshai of Zargandur]], in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]], wants a signet from the trench to prove who died in the palace and where. He would pay for a seal and for a count of the dead.
 - **The Zhoqarod fire-priests.** A Delkoshekh on picket duty above the wash knows what lies in its lowest layer, and the garrison's priests keep it from the prefect.
 - **The raiders.** The band's chief believes the Zhoqarod poisoned the grave. He is wrong, and he does not say so aloud because it keeps the others digging.
 
