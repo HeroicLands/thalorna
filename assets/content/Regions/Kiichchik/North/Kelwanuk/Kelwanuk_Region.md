@@ -79,5 +79,5 @@ The coast holds three countries, and the argument over slavery and war canoes ru
 [[place-yatsalargn|Outer Islands]]
 : the great islands across the strait
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

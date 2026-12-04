@@ -56,5 +56,5 @@ Tulishwil keeps its wealth in granaries and its safety in a watch fire. A boy of
 [[place-kulaywil|Kulaiwil]]
 : Canoe Place, over the pass on the coast
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
 : a scenario set here

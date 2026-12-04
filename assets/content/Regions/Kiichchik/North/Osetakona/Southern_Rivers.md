@@ -60,5 +60,5 @@ The River People accuse the One Fire of raiding their valleys under cover of pip
 [[place-kahnionrgn|Western Lakes]]
 : the copper country whose trade the River People want stopped
 
-[[scenario-coppersouth|Copper Going South]]
+[[scenario-coppersouth|Copper Going South]]{.show}
 : a scenario set here

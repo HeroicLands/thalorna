@@ -83,5 +83,5 @@ The One Fire contests [[place-hanalxilanrgn|Ha'nal Shi'lan]] with the Maple Peop
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

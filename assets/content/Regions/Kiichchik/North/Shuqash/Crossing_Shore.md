@@ -51,5 +51,5 @@ Hipal Halaq lives on the Feast of Strands. Families from every town come to the 
 [[place-shuqhalaqrgn|Bead Coast]]
 : the coast, the channel and the islands
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
 : a scenario set here

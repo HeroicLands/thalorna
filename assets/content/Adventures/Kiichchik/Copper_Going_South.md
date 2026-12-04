@@ -4,7 +4,7 @@ name: {full: Copper Going South}
 type: scenario
 subType: adventure
 description: "The Grove's great council sits at the Kettle for the last time before it moves, the River People ask a fourth time for the copper trade with the One Fire to be stopped, and Hammerstone's speaker does not know which answer his own clan mother wants him to give."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:
@@ -28,7 +28,7 @@ data:
     - liyahi
   factions: [osetakona, tokchiaska, redstncmpct]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [woodsman, warrior, trader, scholar]}
   packFolder: adventures
 ---
 

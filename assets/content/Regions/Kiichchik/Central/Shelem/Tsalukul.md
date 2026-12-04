@@ -58,5 +58,5 @@ The town stands where four tributaries of the Misty River come together, on moun
 [[place-xelemrgn|Shelem Region]]
 : the river-bound jungle
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

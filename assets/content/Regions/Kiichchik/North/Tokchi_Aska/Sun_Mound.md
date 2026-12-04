@@ -71,5 +71,5 @@ The Great Sun Tamoska the Gatherer founded the town five Great Suns ago on a sit
 [[place-hanalxilanrgn|Ha'nal Shi'lan]]
 : the frontier the One Fire contests to the northeast
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

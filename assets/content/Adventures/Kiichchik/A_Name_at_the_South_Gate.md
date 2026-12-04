@@ -4,7 +4,7 @@ name: {full: A Name at the South Gate}
 type: scenario
 subType: adventure
 description: "At Shelem Ch'alish, the last gate before the waste, a party waiting for an opened day is caught among the bodies that send people south: the Severers who read every band's ledger, the Blood-Workers who work on the days they can, the returners who sell what the gate keeps, and a woman of the Blood-Denied camp who came back and has no gate-name."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:
@@ -18,9 +18,16 @@ data:
     - longwinter
     - ashstair
   cast: [tsultelne, shlmishtmtsl, tsulishkul]
-  factions: [qapteltzakl, tsumulob, shaqalob, wallsworn, tzuqilixbal, itsanihierarchy]
+  factions:
+    - qapteltzakl
+    - tsumulob
+    - shaqalob
+    - wallsworn
+    - tzuqilixbal
+    - itsanihierarchy
+    - ishilanshulum
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, cleric, woodsman, trader]}
   packFolder: adventures
 ---
 

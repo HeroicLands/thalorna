@@ -61,5 +61,5 @@ The court reckoners have watched [K'inish'ilan]{.name data-type="place/celestial
 [[place-kankulrgn|K'ankul Region]]
 : the limestone lowlands and their sacred pools
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
