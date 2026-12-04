@@ -110,6 +110,8 @@ Unique among the Itsani gods, Ish'ilan Ch'alish is sometimes understood to know 
 
 Because the branch trains the only people on the continent who can reliably compute, its members are found far outside the observatories. Temple treasuries, royal surveys, the laying-out of the white roads and the assessment of tribute all pass through astronomer-scribes seconded from Ish'ilan Ch'alish's service, and they remain the goddess's priests while doing it. City-states compete to retain them; a Ts'enmah who mistreats a seconded astronomer finds his successor slow to arrive.
 
+The branch keeps one house of its own. [[affiliation-ishilanshulum|The Star House]] at K'ankul computes the day-tables for every city the cords reach, and the astronomers of the branch train in its arithmetic before they are given an observatory.
+
 ## Relations
 
 With [[affiliation-tzenultqan|Ts'en'ul Tq'an]] the branch is indispensable and resented in equal measure. The solstice hours and the fifty-two-year realignment come from the observatories, yet the solar priesthood claims to guard the knowledge of the age's ending which the goddess is held actually to possess. Predictions have been ordered suppressed, and the astronomers have made sure it was known they were overruled.

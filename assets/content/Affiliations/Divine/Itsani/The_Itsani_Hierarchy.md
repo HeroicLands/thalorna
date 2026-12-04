@@ -122,6 +122,8 @@ Across the branches stand three bodies that belong to the hierarchy as a whole, 
 | [[affiliation-shaqalob\|The Severers]]              | _Forbids_: tries every closed-day working and pronounces the Blood-Denied sentence           | Every city                                                                 | The Q'emul Tq'an, through the First Severer |
 | [[affiliation-tzumaqkalanil\|The Ts'umaq K'alanil]] | _Has broken_: works on no day the tables open, and what it works takes                       | None                                                                       | No one                                      |
 
+One order carries the hierarchy's word rather than its workings. The [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, is the road priests' relay on the white roads: a fast closed net of the sun's ordained runners for the hierarchy's own letters, and a slow open post that carries anyone's messages from shrine to shrine for a fee.
+
 ## Two Accounts of the South
 
 Every city hears the orthodox teaching of the [Fourth Age]{.name data-type="lore/cosmology"}'s end. The Fourth Age was lost to wind, and its sun, the jaguar that walks the night, was thrown down in the south. [[place-xelemixbalrgn|Shelem Ish'bal Region]], the Land of the Dead Jaguar, is named for it, and the priests teach that the waste is the fallen sun's body, still cooling.
