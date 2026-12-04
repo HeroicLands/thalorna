@@ -63,6 +63,7 @@ data:
       Dutsa: >-
         The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber.
   seat: null
+  range: [bharavaban]
   population: {actual: 2400000}
   territorial_population: {actual: 2400000}
   economy: [lore-vdyrnbnkng, affiliation-mrchntclctvvdyr]

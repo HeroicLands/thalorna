@@ -65,6 +65,19 @@ Its smiths are better than the country around them. The iron-smelting at [[place
 
 The janpoda sells gold, iron and ironwork, fine jewelry, mountain produce, and the considerable manuscripts of the Suvargeri Mahajaya tradition. About half the year's gold is sold or traded into the wider Vedyari economy, and that is the cash the common-share expenditures are met from. It buys textiles, books, gemstones, salt, and the luxuries its households can afford within the cap.
 
+## Places in the Janpoda
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Place",
+       subType      AS "Kind",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND list_contains(data.parents, 'thalorna-note-place-suvargerijnpd')
+ORDER BY name.full COLLATE NOCASE
+```
+
 ## See Also {#see-also}
 
 [[affiliation-suvrgrjnpd|Suvargeri Janpoda]]

@@ -72,6 +72,30 @@ Ankaris is the commercial heart of Thalorna. Its three great trade systems—the
 
 Across the Vilérian Sea, Ankaris is connected to [[place-xerathia|Zerathia]]: the Midhalión region is genuinely shared between the two, and the Zerathian empires are in continuous diplomatic and commercial contact with the northern shore. To the west, Ankaris's western ports have irregular contact with [[place-klhrcntnnt|Kalihara]], an island some four hundred and fifty to seven hundred miles out and about a week's sail in fair weather, through its tightly regulated coastal trading settlements. Further west still, [[place-kiichchik|Kì'ìch'chik]] is known to Ankarian scholars largely through secondhand account; direct contact is rare and commercially negligible. The southern continents of [[place-arnscntnnt|Aurionis]] and Iseron are more legend than destination for all but a handful of Ankarian expeditions.
 
+## Settlements and Sites
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Settlement",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND subType = 'settlement'
+  AND list_contains(data.parents, 'thalorna-note-place-ankrscntnnt')
+ORDER BY name.full COLLATE NOCASE
+```
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Site",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND subType = 'site'
+  AND list_contains(data.parents, 'thalorna-note-place-ankrscntnnt')
+ORDER BY name.full COLLATE NOCASE
+```
+
 ## See Also
 
 [[place-worldthlrn|The World of Thalorna]]

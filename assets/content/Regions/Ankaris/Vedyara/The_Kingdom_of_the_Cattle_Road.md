@@ -65,6 +65,7 @@ data:
       Dutsa: >-
         Envoy to a river court or a janpoda sabhra, and in practice the kingdom's cattle-broker as well.
   seat: null
+  range: [vandyabhumi]
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}
   settlements:

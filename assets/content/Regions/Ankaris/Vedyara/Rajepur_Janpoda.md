@@ -59,6 +59,19 @@ The cultivator villages grow the standard Vedyari mix of rice, cotton and pulse.
 
 Floodplain farming, the sugar, the manuscript trade out of the scriptoria of [[place-lipigram|Lipigram]] and the temple, and the pilgrim economy of the [[affiliation-vyalendra|Vyalendra]] temple together leave the janpoda a comfortable surplus most years. The pilgrims of the spring festival are fed from that surplus, and [[place-pushpaban|Pushpaban]] garlands the temple for them.
 
+## Places in the Janpoda
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Place",
+       subType      AS "Kind",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND list_contains(data.parents, 'thalorna-note-place-rajepurjnpd')
+ORDER BY name.full COLLATE NOCASE
+```
+
 ## See Also {#see-also}
 
 [[affiliation-rajeprjnpd|Rajepur Janpoda]]

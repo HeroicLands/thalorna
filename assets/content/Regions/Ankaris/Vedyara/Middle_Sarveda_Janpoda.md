@@ -61,6 +61,7 @@ data:
       Senoni: >-
         Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
   seat: null
+  range: [dirmapur]
   population: {actual: null}
   territorial_population: {actual: 4200}
   economy: []
