@@ -67,8 +67,9 @@ From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge 
 - **A man with no room.** A bundi who lost his farm and family to the Grukar and found no room at the fortress is walking north up the river. A party that meets one on the burned bank decides what to say to him.
 
 :::secret {title="Further hooks"}
+
 - **The shards.** Nalok cut the black ice into shards of glass and carry them to a howe whose grave-ale was never drunk. A party that finds a shard in a prow-post follows it back up the river.
-:::
+  :::
 
 ## See Also {#see-also}
 
@@ -83,9 +84,6 @@ From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge 
 
 [[lore-theshadow|The Shadow]]
 : what the Eye pours into the world
-
-[[affiliation-nalok|Nalok]]
-: the order of the Void
 
 [[lore-burningeast|The Burning of the East]]
 : the war that made the ground

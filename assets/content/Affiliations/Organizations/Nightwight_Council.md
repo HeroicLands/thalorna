@@ -53,7 +53,11 @@ The Council is a cabal of Helspawn lords, and its seats are held by [[being-tere
 
 ## How a Party Meets It {#how-a-party-meets-it}
 
-A party meets the Council through what it sends. The coast knows the Helspawn lord Thilmorv as the Reeve of Quiet, a nightwight who teaches a bereaved jarl to take back the drowned. The north credits any stranger who teaches a dying man a way not to die to the Council, and the district at [[place-vruthborg|Vruthborg]] says the guest who went up the pass was one of its own.
+A party meets the Council through what it sends. The north credits any stranger who teaches a dying man a way not to die to the Council, and the district at [[place-vruthborg|Vruthborg]] says the guest who went up the pass was one of its own.
+
+:::secret {title="The Reeve of Quiet"}
+The Helspawn lord Thilmorv, whom the coast calls the Reeve of Quiet, is the nightwight who teaches the jarl of [[place-thraldholl|Thraldholl]] to take back the drowned. He carries a ledger of hazel tally-sticks that names the Council's debtors, and he comes on the longest night of [[lore-jol|Jel]] to collect what each owes.
+:::
 
 ## Relations
 
@@ -63,9 +67,13 @@ Hvirnorv's ambition has drawn the suspicion of the other Nightwight lords, who f
 
 ## Hooks {#hooks}
 
-- **The Reeve of Quiet.** A party that follows the drowned of the coast to the sea-cave finds that the jarl's teacher is a lord of the Council.
 - **A struggle among the lords.** The other lords fear Hvirnorv means to usurp Nahild's authority. A party that offers one lord the proof, or the means to be rid of him, enters a power struggle that could be exploited or could make matters far worse.
 - **The cast-out lord.** A lord put out of the seats and of Nahild's service is sheltered by none of the others. A party that finds one is offered a great deal to hide him.
+
+:::secret {title="Further hooks"}
+
+- **The Reeve of Quiet.** A party that follows the drowned of the coast to the sea-cave finds that the jarl's teacher is a lord of the Council.
+  :::
 
 ## See Also {#see-also}
 

@@ -97,8 +97,5 @@ From the farms below Horgsvangur the pass road climbs for two days. In summer th
 [[affiliation-ravenguard|Raven Guard]]
 : the garrison sworn to the north's holy places
 
-[[affiliation-nalok|Nalok]]
-: the order of the Void
-
 [[scenario-gravealeunthmyl|The Cup for the Empty Chair]]
 : a scenario set here

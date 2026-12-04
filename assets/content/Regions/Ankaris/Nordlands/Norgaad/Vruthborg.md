@@ -22,13 +22,13 @@ Nobody has come down from Vruthborg in a long time. The chimney still smokes.
 
 ## The Jarl {#who-holds-it}
 
-Vruthborg was the odel of [Brildorv Braldendik]{.name data-type="being/npc"}, a jarl of the interior who held the workings and the pass from the king and paid his tally of iron and silver to the king's smiths at [[place-asgarthul|Asgarthul]]. He was a smith before he was a jarl, and he never stopped going down to the foundry. In his last winters the forge-cough took his breath, and he had no heir of his body. His odel would pass by the ting to a kinsman he despised, and his forge to whoever the king sent.
+Vruthborg was the odel of [[being-brldrvbrldndk|Brildorv Braldendik]], a jarl of the interior who held the workings and the pass from the king and paid his tally of iron and silver to the king's smiths at [[place-asgarthul|Asgarthul]]. He was a smith before he was a jarl, and he never stopped going down to the foundry. In his last winters the forge-cough took his breath, and he had no heir of his body. His odel would pass by the ting to a kinsman he despised, and his forge to whoever the king sent.
 
 Herders on the last summer pasture say a guest went up the pass road that winter, a stranger on foot, and did not come down again. Nobody below the spur can say who he was. The household has not been seen since that winter, and the jarl has not come down to the ting.
 
 ## Layers {#history}
 
-Vruthborg stands on its spur over the mouths of its own mines, and its iron and silver go to the king's smiths at [[place-asgarthul|Asgarthul]] as a tally. It was the odel of [Brildorv Braldendik]{.name data-type="being/npc"}, a jarl of the interior who held the workings and the pass from the king and was a smith before he was a jarl. The forge-cough took his breath in his last winters, and in the winter a guest went up the pass road the household was last seen. The tally has not come down since, and the district's officer has not gone up to ask why.
+Vruthborg stands on its spur over the mouths of its own mines, and its iron and silver go to the king's smiths at [[place-asgarthul|Asgarthul]] as a tally. It was the odel of Brildorv, a jarl of the interior who held the workings and the pass from the king and was a smith before he was a jarl. The forge-cough took his breath in his last winters, and in the winter a guest went up the pass road the household was last seen. The tally has not come down since, and the district's officer has not gone up to ask why.
 
 ## What Is There Now {#present}
 
@@ -70,8 +70,6 @@ By the pass road through the Flarnfjall, a day's climb above the last summer pas
 - **The unsent tally.** Vruthborg's tally has not come down since the winter its household was last seen, and the district's officer has not gone up to ask why. A party hired to weigh the ore at the mining camps is asked to go as far as the spur.
 - **The answering timber.** The miners of Skulfheim say the Vruthborg workings knock back every time. A party that wants to enter by the old haulage tunnel on the far side of the pass knocks first.
 - **The warm gate.** Travelers say whoever climbs to the warm gate does not come down. A party that goes up has the pass road behind it only until the snow closes it.
-
-By the pass road through the Flarnfjall, a day's climb above the last summer pasture, and then by a switchback track up the spur to the gatehouse. The workings under the fortress run through the mountain, and an old haulage tunnel carries ore down from them to a sledge-road on the far side of the pass, below the snow line. Late in the year, snow closes the pass road behind a party that goes up.
 
 ## See Also {#see-also}
 
@@ -116,7 +114,7 @@ By the pass road through the Flarnfjall, a day's climb above the last summer pas
 - **The frozen watch,** twenty drengir, stands in the courtyard and on the wall-walk at its morning posts.
 - **The barracks dead,** miners and servants, lie in their bunks where they burned, except those already called.
 - **The stokers** work the furnace and leave their stations for nothing but a traveler to carry down.
-- **[Krildinda]{.name data-type="being/npc"},** a miner, is alive. She was at work in the deep galleries that night, where the cold keeps the heat out, and came up at morning to find the floors hot and the household dead. She has lived in the old workings since, coming up for the gatehouse stores between strokes, and she believes what the valley says of the jarl. Her name is on the roll.
+- **[[being-krldndvrthdrk|Krildinda Vruthidrok]],** a miner, is alive. She was at work in the deep galleries that night, where the cold keeps the heat out, and came up at morning to find the floors hot and the household dead. She has lived in the old workings since, coming up for the gatehouse stores between strokes, and she believes what the valley says of the jarl. Her name is on the roll.
 - **A traveler,** the last the watch took off the pass, is chained in the binding chamber, alive, praying.
 
 **Stopping the strokes.** The jarl stops striking for a while whenever his belief is broken: a dead body of his household carried to the furnace doors where he can see it, a living voice answering its name to the roll, the last stave read back to him with what became of each name on it. Each of these stops the strokes, and with them the heat, for a time; then the binding drives his arm again. A jarl who has been told answers as himself, and asks what became of the guest.
