@@ -551,7 +551,7 @@ High Blazewarden [Hadrik]{.name data-type="being/npc"}
 Hadrik secretly hopes that Drazha’s quest for the Eye of Velok will either elevate him to new heights or end in his destruction, eliminating him as a potential threat.
 :::
 
-[Zirael Aimapyrós]{.name data-type="being/npc"}
+[Zirael Aimapirós]{.name data-type="being/npc"}
 : A high-ranking priestess of the Black Flame and a member of the Blazing Oath, Zirael is a sexual partner and one of Drazha’s closest allies. She provides spiritual guidance and leads the dark rituals that invoke Ústaron’s favor before battle. Zirael is fiercely loyal to Drazha, though she has her own ambitions within the church.
 
 ### Enemies

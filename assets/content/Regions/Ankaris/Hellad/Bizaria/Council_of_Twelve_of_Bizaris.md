@@ -3,7 +3,7 @@ shortcode: cncltwlvbzrs
 name: {full: Council of Twelve of Bizaris}
 type: affiliation
 subType: polity
-description: "The council of the heads of the twelve greatest guilds, which governs Bizaris and makes it the only city-state of the Bizarian League with formal guild governance."
+description: "The council of the heads of the twelve greatest guilds, which governs the League town of Bizaris through its guilds."
 data:
   templatePriority: null
   demonym: null
@@ -22,7 +22,12 @@ data:
         title: Guild Member
         description: >-
           Belongs to one of the guilds whose heads sit on the Council of Twelve.
-    offices: {}
+      - level: 2
+        title: Guild Head
+        description: >-
+          Heads one of the twelve greatest guilds of Bizaris, and by that sits on the Council of Twelve.
+    offices:
+      "Councilor of the Twelve": "One of the twelve seats of the council, held by a Guild Head; the twelve govern the town together, with no single head, and negotiate precedence and resources among their guilds."
   seat: byzaris
   population: {actual: null}
   territorial_population: {actual: 5000}
@@ -34,7 +39,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Council of Twelve of Bizaris** is made up of the heads of the twelve greatest guilds of [[place-byzaris|Bizaris]]. It makes Bizaris the only city-state of the [[affiliation-byzarianlg|Bizarian League]] with formal guild governance. The arrangement gives the town stability and endless subtle negotiation, as artisan interests jockey for precedence and resources, and in League politics Bizaris keeps a careful neutrality.
+The **Council of Twelve of Bizaris** is made up of the heads of the twelve greatest guilds of [[place-byzaris|Bizaris]], who govern the town together with no single head over them. It governs the lesser town of Bizaris, which answers to the [[affiliation-byzarianlg|Bizarian League]] without being one of its five city-states. The arrangement gives the town stability and endless subtle negotiation, as artisan interests jockey for precedence and resources, and in League politics Bizaris keeps a careful neutrality.
 
 ## History {#history}
 

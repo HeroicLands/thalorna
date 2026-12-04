@@ -23,7 +23,9 @@ data:
         title: Resident
         description: >-
           Lives in Thessalon under its board.
-    offices: {}
+    offices:
+      Harbormaster: "Bureaucrat who runs the harbor day to day for the board, held by a Resident; decides which ships are fit to sail, which need repair and who gets the work of repairing them."
+      "Member of the Board": "Member of the board that governs the harbor, held by a Resident."
   seat: thessalon
   population: {actual: null}
   territorial_population: {actual: 1500}

@@ -16,50 +16,46 @@ data:
       - level: 0
         title: Struck from the Roll
         description: >-
-          Expelled from the city's register: no charter, no protection, no standing in its courts, and every contract void.
+          Expelled from Órashion's register and from his guild, with no standing in its courts and every contract void.
       - level: 1
         title: Unfree
-        description: Bound in service or debt-bondage, holding neither property nor the right to contract.
+        description: >-
+          Bound in service or debt, holding no property and no right to contract.
       - level: 2
         title: Resident
         description: >-
-          Dwelling and laboring in the city under its protection, without its freedom or a vote in it.
+          Labors at the forges, the workshops or the mines under the city-state's protection, without its freedom or a vote.
       - level: 3
-        title: Freeman of the City
-        description: Enrolled in the city's register, entitled to trade in its markets and plead in its courts.
-      - level: 4
-        title: Guild Master
+        title: Freeman of Órashion
         description: >-
-          Head of a chartered trade, speaking for it before the Council and answerable for its members' conduct.
+          Enrolled in the city-state's register, trading in its markets and pleading in its courts.
+      - level: 4
+        title: Guildsman
+        description: >-
+          A craftsman enrolled in a chartered guild, which gives him the political voice that workers in the other League city-states lack.
       - level: 5
         title: House Factor
         description: >-
-          Managing the affairs of one of the great houses—its warehouses, its ships, its correspondents abroad.
+          Runs a great house's warehouses, wagons and trade.
       - level: 6
         title: House Head
-        description: Master of a merchant house, its capital and its name, and an elector of the Council.
+        description: >-
+          Masters a merchant house and its name, and helps elect the merchant-princes who sit on the council.
       - level: 7
-        title: Councilor
-        description: Sitting on the Council that governs the city, by weight of the house behind him.
+        title: Guild Master
+        description: >-
+          Head of a chartered trade, who controls the quality and quantity of what it makes and sits on the guild council with as much authority as a merchant-prince.
       - level: 8
-        title: First of the Council
-        description: Presiding over the Council for a term, and holding the city's seal while he does.
+        title: Councilor
+        description: >-
+          Sits on the council that the guild masters and the merchant-princes share.
     offices:
-      First of the Council: >-
-        Presiding officer of the governing council, elected by it for a fixed term and holding the city's seal.
-      Councilor: Member of the governing council, seated by the standing of the house he heads.
-      Chancellor: Keeper of the city's charters, treaties and correspondence.
-      Treasurer: >-
-        Keeper of the city's revenue—its customs, its tolls, and the loans it raises against them.
-      Harbormaster: Warden of the port, its pilots, its wharves and the dues levied on every hull that enters.
-      Master of the Mint: Keeper of the coin struck in the city's name and of the standard it is struck to.
-      Consul Abroad: The city's resident agent in a foreign port, holding its seal for trade disputes there.
-      Captain of the Watch: Commander of the city's guard and of the militia its guilds are bound to raise.
-      Warden of the Weights: >-
-        Inspector of measures, coin and quality in the markets—the office that makes the city's word good.
-      Guild Master: Head of a chartered trade, speaking for it before the Council.
-      Arbitrator: >-
-        Professional settler of disputes between houses under the commercial custom, whose rulings the Council enforces.
+      "First of the Council": "Presiding officer of the council, held by a Councilor; elected by the council for a fixed term and holding the city-state's seal."
+      Councilor: "Member of the council, held by a Councilor, whether he sits as a guild master or as a merchant-prince."
+      "Guild Master": "Speaker for a chartered trade before the council, held by a Guild Master; answers for his members' conduct and sits at the council table with the same authority as a merchant-prince."
+      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality in the markets and the forge yards."
+      "Master of the Mint": "Keeper of the coin Órashion strikes in its own name and of the standard it is struck to."
+      "Captain of the Watch": "Commander of the city-state's guard and of the militia the guilds are bound to raise."
   seat: orashion2
   population: {actual: 210000}
   territorial_population: {actual: 210000}
@@ -105,11 +101,11 @@ sohl: {system: {commonSkills: [byzarnlng]}}
 
 A guild council and the merchant-princes share the government. The guilds control the quality and quantity of production, so a buyer who wants a blade, a cast or a commission negotiates with a guild before any merchant-prince. That makes Órashion a working-class city-state whose politics run more egalitarian than the oligarchies of [[affiliation-khryshteikhos|Krusteikhos]] and [[affiliation-nesthiros|Nesthiros]], or at least more contentious. An ore-wagon driver on the mountain road says it from his own seat: "I know whose seal is on my load before I know its weight."
 
-The council elects a First of the Council for a fixed term, who holds the city-state's seal. In Órashion the Guild Master, who speaks before the council for a chartered trade and answers for his members' conduct, sits at that table with the same authority as a merchant-prince.
+The council elects a First of the Council for a fixed term, who holds the city-state's seal; [[being-branarazhevr|Branara Zhevranzát]], a guild master of the forges, holds the office. In Órashion the Guild Master, who speaks before the council for a chartered trade and answers for his members' conduct, sits at that table with the same authority as a merchant-prince.
 
 ## Standing
 
-Standing runs from the register outward. The freeman is enrolled in the city-state's register, trades in its markets and pleads in its courts. Above him the guild master heads a chartered trade; a house factor runs a great house's warehouses and ships; the house head, councillor and First of the Council govern. Below the freeman the resident labors under the city-state's protection without its freedom, and the unfree are bound in service or debt. The guild system gives ordinary craftsmen a political voice that workers in the other League city-states lack.
+Standing runs from the register outward. The freeman is enrolled in the city-state's register, trades in its markets and pleads in its courts. Above him the guildsman is a craftsman enrolled in a chartered guild, and the guild system gives him a political voice that workers in the other League city-states lack. A house factor runs a great house's warehouses and trade, and a house head masters the house and helps elect the merchant-princes who sit on the council. The guild master heads a chartered trade and sits on the guild council with as much authority as a merchant-prince. The councilors, guild masters and merchant-princes alike, elect the First of the Council, who presides over them. Below the freeman the resident labors under the city-state's protection without its freedom, and the unfree are bound in service or debt.
 
 ## Relations
 

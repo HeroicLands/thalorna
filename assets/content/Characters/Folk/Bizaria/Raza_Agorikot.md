@@ -13,7 +13,7 @@ data:
   lore: []
   culture: byzarianclt
   homes: [marshfeld]
-  affiliations: {}
+  affiliations: {vllgcnclmrshfld: {rank: 1, office: Elder Magistrate}}
   gender: female
   species: humanflk
   born: "655.50"

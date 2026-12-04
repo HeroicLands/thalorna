@@ -98,7 +98,7 @@ When the Republic conquered the cities, the Senate took that college out of the 
 
 That unease has a working rule. Several city-states have arrangements that let a Helionite philosopher study arcane theory and debate magical philosophy without joining the Order, so long as he does not practice. "Read what you like and argue what you like," an Order clerk tells students. "Our interest begins the day you do it." The line between theory and practice is blurred, and both sides use the blur. Unlicensed practitioners are more common in Helionis than the Order would like, and its inquisitors of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) tread more carefully here than anywhere else.
 
-:::secret
+:::secret {title="Why the Order was needed"}
 **For the GM:** The College's account leaves out what Helionites are quieter about. In the war of 335–312 BF the cities' mages became mage-warlords their own cities could not control, and their sorceries poisoned the land and killed on a scale no army could match; Helionite mages made the Order necessary. The Republic broke them with the [Dragon Riders]{.name data-type="affiliation"}, and how it secured the dragons is told in [[lore-dragondead|the Dragon Dead at Theradon]] and [[lore-thebargain|the Bargain]]. Old battlefields and the ruins of the mage-warlords' seats still lie in the hills.
 :::
 
@@ -157,7 +157,7 @@ Three adventures begin here, one at the Sanctuary of the Games, one in Kostaros 
 - [[scenario-mptyhldkstrs|The Empty Hold]]: the last grain ship of the sailing year is three weeks late to Kostaros, and the assembly votes in ten days on taking the grain contract from the house whose ship it is.
 - [[scenario-scndwtnsthrn|The Second Witness]]: a codex vanishes from the Library of Thirenae the night before a student's find in it can be witnessed, and in seven days the Epistémion's common assembly hears the loss and the Order's petition to close the library's presses of arcane theory.
 
-:::secret
+:::secret {title="The sharpest tool"}
 **For the GM:** The sharpest tool Helionis offers is that every decision is public and every city-state is sovereign. A party that wins an argument in one agorin has made an enemy who will be in the next one, and a decree that binds one city-state means nothing over the pass. The shared festivals bring rival city-states to one sacred site, where taking part is a duty to the gods, and that duty is the one thing the party can count on both sides to honor.
 :::
 

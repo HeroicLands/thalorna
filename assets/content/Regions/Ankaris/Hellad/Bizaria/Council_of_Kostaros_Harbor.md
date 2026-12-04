@@ -13,7 +13,7 @@ data:
   governance:
     model: council
     summary: >-
-      The governing council of the harbor town of Kostaros, a daughter-port of the Helionite city-state of the same name.
+      The governing council of the harbor town of Kostaros, a daughter-port of the Helionite city-state of the same name, which governs as a body.
     ranks:
       - level: 0
         title: Struck from the Roll
@@ -23,7 +23,8 @@ data:
         title: Resident
         description: >-
           Lives in the harbor town of Kostaros under its council.
-    offices: {}
+    offices:
+      Councilor: "Member of the council, held by a Resident; the councilors govern the harbor town together, with no single head, and charge anchorage dues to the ships that lie in the harbor."
   seat: kostaros
   population: {actual: null}
   territorial_population: {actual: 6000}
@@ -35,7 +36,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Council of Kostaros Harbor** governs [[place-kostaros|Kostaros]], one of the lesser harbors on the coast of the [[place-byzariargn|Bizaria coast]] and the daughter-port of the Helionite city-state [[affiliation-kostaros2|Kostaros]].
+The **Council of Kostaros Harbor** governs [[place-kostaros|Kostaros]], one of the lesser harbors on the coast of the [[place-byzariargn|Bizaria coast]] and the daughter-port of the Helionite city-state [[affiliation-kostaros2|Kostaros]]. Its councilors govern the town together, with no single head, and charge anchorage dues to the ships that lie in the harbor.
 
 ## History {#history}
 

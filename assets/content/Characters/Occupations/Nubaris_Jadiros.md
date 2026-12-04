@@ -3,6 +3,7 @@ shortcode: nubarsjdrs
 name: {full: Nubaris Jadiros}
 type: being
 subType: npc
+description: "A noblewoman of a minor house in Theradon whom the greater houses send for when a quarrel must be settled quietly."
 tags: [draft, administration]
 data:
   icon: icon-person
@@ -440,7 +441,7 @@ A Secret of Her Own
 : Something Nubaris has kept from everyone—the true state of the Jadiros debts, and who holds them—has reached a rival.
 
 The Envoy
-: A [[lore-vylarianclt|Vilérian]] envoy wants to know which houses of the assembly would welcome a firmer imperial hand, and has heard that Nubaris knows every house's mind. He has offered a great deal, and the assembly would call the sale treason.
+: A [[lore-vylarianclt|Vilérian]] envoy wants to know which houses of the assembly would welcome a firmer imperial hand, and has heard that Nubaris knows every house's mind. He has offered a great deal, and the assembly treats the sale as treason.
 
 The Feud
 : Two of the oldest houses in Theradon have quarreled past the point of mediation, and each has told Nubaris that neutrality will be taken as enmity.

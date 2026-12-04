@@ -56,7 +56,7 @@ The [[place-northrnmrch|Northern March]] is the quietest. It guards the grain ro
 
 ## Who Holds Power
 
-Each city-state keeps its own council, its own coin standard, its own courts and its own guard, and its councillors sit by the weight of the houses behind them. The council elects a First of the Council for a fixed term, and he holds the city-state's seal while he presides. Within that pattern each city-state weighs power its own way. [[affiliation-khryshteikhos|Krusteikhos]] is ruled by merchant-princes whose families have held their seats for generations. [[affiliation-nesthiros|Nesthiros]] shares government with its admiralty. [[affiliation-karvashion|Karvashion's]] caravansary masters sit beside its merchant-princes, and [[affiliation-orashion|Órashion's]] guild masters sit with equal authority. [[affiliation-argyrteikhos|Argirteikhos]] is governed by a military governor alongside its council.
+Each city-state keeps its own council, its own coin standard, its own courts and its own guard, and its councilors sit by the weight of the houses behind them. The council elects a First of the Council for a fixed term, and he holds the city-state's seal while he presides. Within that pattern each city-state weighs power its own way. [[affiliation-khryshteikhos|Krusteikhos]] is ruled by merchant-princes whose families have held their seats for generations. [[affiliation-nesthiros|Nesthiros]] shares government with its admiralty. [[affiliation-karvashion|Karvashion's]] caravansary masters sit beside its merchant-princes, and [[affiliation-orashion|Órashion's]] guild masters sit with equal authority. [[affiliation-argyrteikhos|Argirteikhos]] is governed by a military governor alongside its council.
 
 The League council meets in the [[place-merchanthall|Merchant Hall of Krusteikhos]], a vast, ornate building that is parliament and exchange at once, and its business is narrow: the pay of the forts, the common tolls, the joint fleet and army, the three marches, and quarrels between city-states. The passes, the tariffs and the muster stay with imperial officers. Krusteikhos dominates it by money, Nesthiros by ships, and Argirteikhos's military governor by the plain fact that the League's prosperity rests on his garrison. Krusteikhos has the gold, a Nesthirian says, but Nesthiros has the ships.
 
@@ -75,7 +75,7 @@ ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 
 A hired hand meets a city through its Harbormaster, who keeps the port and the dues on every hull, and its Warden of the Weights, who inspects measures, coin and quality in the markets. The Warden's inspections make the city's word good, and to be named to the office is the highest civic honor in any League city-state.
 
-Standing runs from the register outward. A freeman is enrolled in it and may trade in the city's markets and plead in its courts; a resident lives under the city's protection without either. Above the freeman stand the guild master, the house factor who runs a great house's trade abroad, the house head and the councillor. Below everyone is the man struck from the roll, whose contracts are void and whom no court will hear.
+Standing runs from the register outward. A freeman is enrolled in it and may trade in the city's markets and plead in its courts; a resident lives under the city's protection without either. Above the freeman stand the guild master, the house factor who runs a great house's trade abroad, the house head and the councilor. Below everyone is the man struck from the roll, whose contracts are void and whom no court will hear.
 
 The League's foreign policy is neutrality. The [[affiliation-vylarinmpr|Vilérian Empire]] holds it in law and keeps the passes, the tariffs and the muster through its own officers, the guilds of [[affiliation-cnfdrtntrzlnstts|Taruzel]]—the islands off the League's coast, and its great rival at sea—would dominate its trade, and the powers east of the desert find it useful and unreliable. It survives by being indispensable to all of them, and its merchants chafe at the imperial claim. Its wars are border wars, fought by conscripts under the march lords and by mercenary companies hired when the frontier turns dangerous.
 
@@ -158,11 +158,11 @@ Three adventures begin here, one at the end of winter on the frontier, one on th
 - [[scenario-vldrscrvn|The Valdris Caravan]]: three weeks after a shipment of House Valdris vanished in Ravenswood, the old teamster whose route it was rides the road again, and the house must say what took its load before an arbitrator in ten days.
 - [[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]: an old herdswoman sits at the gate of the Iron Wolves' compound outside Veridon naming the people of Trianthion, a League official from Krusteikhos sits eight days in the company village to hear her, and the company decides what he is allowed to hear.
 
-:::secret
+:::secret {title="What the letter leaves out"}
 **For the GM:** What House Krisakit's letter does not mention: twenty-six years ago a local lord hired [[affiliation-irnwlvscmpny|the Iron Wolves Company]] to take the village of [[place-trianthion|Trianthion]], and by nightfall every adult there was dead. The company collected its rate and the lord paid without comment. The Iron Wolves keep their compound outside [[place-veridon|Veridon]], they are the work the League prefers not to admit buying, and a survivor who testified in public would force the League to act. The company's most famous deserter, [[being-ghymrhrptrks|Ghimaráhr Rores]], is still being hunted.
 :::
 
-:::secret
+:::secret {title="The road's revenue"}
 **For the GM:** Karvashion's caravansary masters pay the Southern March for its road in tolls and in gifts to Lord Vaskan; Vaskan depends on Karvashion for grain, coin and a market for the March's wool, and both sides would rather the League council did not look closely at how the road's revenue is divided. A party hired to audit the road, or to carry its gifts, stands between the richest caravan town and the lord who holds its only southern road.
 :::
 

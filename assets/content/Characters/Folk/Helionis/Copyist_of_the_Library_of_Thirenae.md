@@ -451,7 +451,7 @@ She has no family in Thirenae, and she is too proud to ask anyone for help or fo
 :::secret {title="Where she was schooled"}
 Some of the library's copyists left the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] before their license. The [[affiliation-velvethand|Velvet Hand]] recruits from such women as readily as from the Academy's graduates, with small sums and the promise of a place, and a copyist who keeps the desk and writes the binder's slips can take a codex out of the library without being searched for it. Whether this copyist left the Academy, whether the Hand is courting her and what she has already done for it are the Game Master's choice for the table.
 
-**Hook: the slip.** A volume on the binder's list carries a press-mark the catalogue does not hold, and the slip is in a copyist's hand. A student who reads at her desk is accused of keeping a codex, and the copyist is the only one who saw her return it.
+**Hook: the slip.** A volume on the binder's list carries a press-mark the catalog does not hold, and the slip is in a copyist's hand. A student who reads at her desk is accused of keeping a codex, and the copyist is the only one who saw her return it.
 
 **Hook: the way out.** A copyist the Hand is courting gives up what she has done to anyone who offers her a way out of Thirenae that the Hand cannot follow.
 :::

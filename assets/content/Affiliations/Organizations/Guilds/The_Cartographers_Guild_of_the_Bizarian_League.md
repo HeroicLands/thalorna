@@ -124,9 +124,20 @@ Fruzukáz's motives are not pure: he hopes to inherit Damáklios's commissions a
 Behind the public hooks: the spy network that sells these maps is almost certainly inside the Archive's building, and the investigation must not alert it. Some Council members are themselves compromised and want the Master's Trial to disappear. The reform would cripple the espionage trade, and several Council seats would lose substantial private income from it. [[affiliation-blackledgr|The Black Ledger]] is the guild's shadow: most Ledger members are guild-trained and many use guild credentials as cover. The Council pretends the Ledger does not exist, and the city guard pretends the Council does not know.
 :::
 
-## Plot Hooks
+## Plot Hooks {#hooks}
 
 - _The Archive Theft._ Several classical maps have disappeared from the Cartographic Archive, and others have been copied. The leadership must investigate quietly, before the League's investigators hear of it and take the Archive out of the guild's hands.
 - _The Master's Trial._ Master Damáklios Bridutis is brought before the Council of Masters on charges of selling guild work to foreign agents. The Council is divided: some want to make an example of him, some want a quiet expulsion to avoid scandal, and some want the trial dropped for want of proof.
 - _The Apprentice's Discovery._ A first-year apprentice, tasked with cataloging old surveys, notices that three "independent" maps of the same coast are in fact tracings of one common source. The original is signed by a master long dead, and the discovery calls three generations of sealed work into question.
 - _The Reform Vote._ The Council debates new protocols requiring all sealed maps to be reviewed by a second master before delivery. Several masters object, and the vote will be very close.
+
+## See Also {#see-also}
+
+[[affiliation-byzarianlg|Bizarian League]]
+: Grants the guild's municipal charter.
+
+[[affiliation-tevran|Tevran Maldor]]
+: Holds the imperial charter and seats the Grand Cartographer on its council.
+
+[[place-byzariargn|Bizaria]]
+: The land whose military and commercial mapmaking the guild holds.
