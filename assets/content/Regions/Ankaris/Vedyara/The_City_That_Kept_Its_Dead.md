@@ -16,18 +16,6 @@ data:
 
 **Sorhupur**, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them. What kept them there was not the sect's devotion, and the city has been the worse for it since before anyone kept a count.
 
-## Layers {#history}
-
-The city was a temple-city of a sect that refused its dead the passage, and the forest took it after the sect's rites turned the dead against the living. The orthodox and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the sect's teaching since the [[lore-agmipartng|first parting]], and the city has been the oldest case in the argument.
-
-## What Is There {#present}
-
-A causeway of dressed stone runs straight into the forest from the last gathering ground, buckled by roots and roofed by vines, and lined on both sides with stone lamp-posts at the height of a standing man. On the terraces beyond it stand the city's ring of halls: the [Hall of Seats]{.name data-type="place/site"}, a roofless assembly floor with rows on rows of stone chairs; a **Tank** of black water with a lotus-stair; the [Gate of Lamps]{.name data-type="place/structure"}, a pillared porch where the causeway ends; and at the center the [Hearth]{.name data-type="place/structure"}, a low dome with one door.
-
-The lamps are the first thing a visitor meets. Every post along the causeway holds a bronze bowl, and every bowl holds a flame that has not gone out in all the years the forest has stood over it. Rain does not drown them. A wind that bends the trees leaves them upright. Nothing is burning in them that a person can find.
-
-The seats of the Hall are occupied. Brown, dry, cord-wrapped figures sit in their rows with their hands in their laps, their faces turned toward the dais, and the cloth that wraps them is the silk of a city that fell before the nearest janpoda had a name.
-
 ## What the Forest Says
 
 The gathering peoples have a word for it that means _the hearth-town_, and they say little else. The estates around it keep no survey of the district, and an estate-keeper asked about the interior says that the roll names no such place. Both are saying what the rest of the forest says.
@@ -60,11 +48,15 @@ From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station
 
 ## Layers {#history}
 
-Sorhupur was a city of the Sorhu-vreta, the ancestors' vow, and it fell before the nearest janpoda had a name; the silk wrapping the seated dead in the Hall is the silk of that city. Its sect refused its dead the passage and kept them seated and lit, and the holding went on until it opened a way in for [[lore-theshadow|the Shadow]]. The orthodox temples and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the unburned dead since the sect's [[lore-agmipartng|first parting]], and the city is the oldest case in that argument. The forest closed over it so completely that the gathering peoples walk past the causeway without seeing stone, and the estates of the [[affiliation-bhrvdvbhon|Bharava-Devabhona]] keep no survey of the interior and strike it from their roll.
+The city was a temple-city of a sect that refused its dead the passage, and the forest took it after the sect's rites turned the dead against the living. The orthodox and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the sect's teaching since the [[lore-agmipartng|first parting]], and the city has been the oldest case in the argument.
 
-## What Is There Now {#present}
+## What Is There {#present}
 
-The forest has closed over the city so that the gathering peoples walk past its causeway without seeing stone. A causeway of dressed stone, buckled by roots and roofed by vines, runs from the last gathering ground between stone lamp-posts. Every post holds a bronze bowl and every bowl a flame that rain does not drown and wind does not bend, and nothing burns in them that a person can find. On the terraces beyond stand the Hall of Seats, a roofless assembly floor, a tank of black water with a lotus-stair, the Gate of Lamps and the Hearth. The seats of the Hall are occupied by brown, dry, cord-wrapped figures with their hands in their laps and their faces toward the dais. The gathering peoples call the place the hearth-town and say little else, and an estate-keeper asked about it says the roll names no such place. A lamp of the city's bronze, chased with gold, brings a price from a receiver that no honest bowl does, and the [[affiliation-agmipantra|Agmi-pantra]] counts the city among the grounds it means to burn. Monkeys will not cross the causeway and birds roost on the terraces and keep no nests there.
+A causeway of dressed stone runs straight into the forest from the last gathering ground, buckled by roots and roofed by vines, and lined on both sides with stone lamp-posts at the height of a standing man. On the terraces beyond it stand the city's ring of halls: the [Hall of Seats]{.name data-type="place/site"}, a roofless assembly floor with rows on rows of stone chairs; a **Tank** of black water with a lotus-stair; the [Gate of Lamps]{.name data-type="place/structure"}, a pillared porch where the causeway ends; and at the center the [Hearth]{.name data-type="place/structure"}, a low dome with one door.
+
+The lamps are the first thing a visitor meets. Every post along the causeway holds a bronze bowl, and every bowl holds a flame that has not gone out in all the years the forest has stood over it. Rain does not drown them. A wind that bends the trees leaves them upright. Nothing is burning in them that a person can find.
+
+The seats of the Hall are occupied. Brown, dry, cord-wrapped figures sit in their rows with their hands in their laps, their faces turned toward the dais, and the cloth that wraps them is the silk of a city that fell before the nearest janpoda had a name.
 
 ## Hooks {#hooks}
 
