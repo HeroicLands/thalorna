@@ -37,3 +37,49 @@ Sharlun Naqkhakur is a 41-year-old woman who stands 5'2" tall and is of heavy bu
 # Dossier {#dossier}
 
 Sharlun Naqkhakur holds the office of Guide among the [[affiliation-nqkhkrtrb|Naqkhakur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-wlqtrrgn|Volketor]]. She knows the road from the clay pans to Qiiso and the places on it where a grain string can be held up. She takes only the grain strings of the tribe and refuses the caravans of the hard tribes.
+
+## Background
+
+She guides the tribe's grain strings east from Jonkhiq along the road to the market-camps, and she knows the places between the clay pans and Qiiso where a string can be held up. She takes the grain strings of the tribe and refuses the caravans of the hard tribes. The Chuyelur raid the same road, and she counts the places they could strike.
+
+## Psyche
+
+### Personality
+
+She is brisk, careful and wary. She counts the string twice before she leaves the pans.
+
+### Motivation
+
+She wants the tribe's grain to reach Qiiso whole.
+
+### Strengths
+
+She knows every place on the road where a string can be held up, and the factors trust her count.
+
+### Weaknesses
+
+She turns away the hard tribes' caravans, and they do not forget that she did.
+
+## Social
+
+### Companions
+
+- [[being-vilaqlunnqkhkr|Vilaqlun Naqkhakur]]: the dovaq, whose barley she means to take east.
+
+### Patrons
+
+None.
+
+### Enemies
+
+- [[affiliation-chylrtrb|Chuyelur]]: the raiders of the tribe's flocks and brides, and the likeliest to hold up a string.
+
+### Affiliations
+
+- **[[affiliation-nqkhkrtrb|Naqkhakur]]**: Guide of the grain strings.
+
+## Plot Hooks
+
+1. **The barley road.** [[being-vilaqlunnqkhkr|Vilaqlun]] wants her barley to reach the gathering man's riders before a Chuyelur warband reaches it. The guide wants an escort who is nobody's kin.
+2. **The held-up string.** A grain string has been held up at a place on the road she had not counted as dangerous. She wants someone to find out who held it.
+3. **The hard tribe's offer.** A caravan of a hard tribe has offered her three times the usual price. She wants a stranger to tell her what it carries before she refuses it.
