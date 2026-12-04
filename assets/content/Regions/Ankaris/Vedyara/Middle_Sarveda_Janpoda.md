@@ -73,6 +73,14 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 
 The **Middle Sarveda Janpoda** is the janpoda of the [[place-sarvedarivr|Sarveda circuit]] to which [[place-dirmapur|Dirmapur]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}.
 
+## Current Situation {#present}
+
+The janpoda's work is the copyists' shrena at Dirmapur, and its quarrel is over style. A court has commissioned an illuminated text from a younger master and will wait two years for it, while the older masters hold that a hand drawing attention to itself has failed at the work. The janpoda's sabhra means to send its candidate for Circuit-Speaker to the Melka Ground for the first of the thirty days with the janpoda's copy of the last Melka's roll, because Mahaprasoda of the Sarveda presides over the next Mahva-Melka for the last time.
+
+## History {#history}
+
+The town of Dirmapur sits in the Sarveda circuit and holds no seat of its own at the Mahva-Melka. Its shrena of copyists works at a rate other cities pay: [[being-kalyanikakal|Kalyanika Kalira]] has asked for her index of the rolls of the Moon City to be copied there.
+
 ## Hooks {#hooks}
 
 - **Four times the rate.** A court has commissioned an illuminated text from a younger master at [[place-dirmapur|Dirmapur]] and will wait two years for it. The older masters of the shrena hold that a hand drawing attention to itself has failed at the work, and the young master asks the party to bring the orpiment and lac for it up the river from [[place-naughat|Naughat]].
