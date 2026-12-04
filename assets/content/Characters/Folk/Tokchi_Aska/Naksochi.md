@@ -106,6 +106,6 @@ The Keepers of the Fire, and his mother the Sun Mother.
 
 :::secret {title="The Falcon Chief's war"}
 
-Naksochi wants a war before the Great Sun dies, west against the plains or north into Ha'nal Shi'lan, to win the Sun Mother's choice and to give the Keepers captives for the funeral. A party that rides with him helps stock that funeral.
+Naksochi wants a war before the Great Sun dies, west against the plains or north into Ha'nal Shi'lan, to win the Sun Mother's choice and to give the Keepers captives for the funeral. A party that marches with him helps stock that funeral.
 
 :::

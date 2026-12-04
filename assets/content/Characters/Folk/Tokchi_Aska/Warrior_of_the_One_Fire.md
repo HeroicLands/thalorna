@@ -81,5 +81,5 @@ He goes where the Falcon Chief sends him, and the plains are wide.
 
 ## Plot Hooks
 
-1. **The war west.** A party that joins Naksochi's war against the plains rides with these warriors, as played in [[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}.
-2. **The war party up the river.** The One Fire's war party that burned the Forks fought as these men fight, and a party that rides east to bring back the thirty-one, in [[scenario-pitsatforks|The Pits at the Forks]]{.show}, meets them in their own towns.
+1. **The war west.** A party that joins Naksochi's war against the plains marches with these warriors, as played in [[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}.
+2. **The war party up the river.** The One Fire's war party that burned the Forks fought as these men fight, and a party that goes east to bring back the thirty-one, in [[scenario-pitsatforks|The Pits at the Forks]]{.show}, meets them in their own towns.

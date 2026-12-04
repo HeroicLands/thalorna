@@ -50,7 +50,7 @@ Ikinko is an old warrior, sixty-two, with a limp from an arrow and a long memory
 
 Naksochi wants a war west against the plains before the Great Sun dies, and Ikinko is quietly resisting it by warning the band leaders he trades with.
 
-A party that rides with the plains bands, or speaks their tongue, is the kind of messenger he needs and cannot be seen to use.
+A party that travels with the plains bands, or speaks their tongue, is the kind of messenger he needs and cannot be seen to use.
 
 :::
 
@@ -102,6 +102,6 @@ None is named; he and the Falcon Chief are civil in the falcon house.
 
 :::secret {title="The Falcon Chief's war"}
 
-Ikinko is quietly warning the band leaders he trades with that Naksochi wants a war west. A party that rides with the bands or speaks their tongue is the messenger he needs and cannot be seen to use.
+Ikinko is quietly warning the band leaders he trades with that Naksochi wants a war west. A party that travels with the bands or speaks their tongue is the messenger he needs and cannot be seen to use.
 
 :::

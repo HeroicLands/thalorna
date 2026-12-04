@@ -46,7 +46,7 @@ Kanwewiwe, Coyote Fights, is the war leader (_yashenka_) of the Coyote band (Kan
 
 The autumn before last he raided two of the One Fire's western towns and brought home robes, copper and a dozen captives. The One Fire's war party struck back at what does not move. It burned eighteen lodges of the river village of [[place-henushewan|The Forks]] and carried off thirty-one people, while the Coyote band was a hundred miles away on the winter grass. The lodge owners of the Forks have said they will shut their cache pits against his band this autumn unless it brings back the thirty-one first.
 
-He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Forks' demand in public and has not laughed at it in private. A party that wants to ride east to the One Fire's towns, or wants the Coyote band's help in a fight, finds him delighted. A party that asks him to go and fetch the thirty-one is asking him to raid the One Fire again, which he has been waiting to be asked.
+He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Forks' demand in public and has not laughed at it in private. A party that wants to go east to the One Fire's towns, or wants the Coyote band's help in a fight, finds him delighted. A party that asks him to go and fetch the thirty-one is asking him to raid the One Fire again, which he has been waiting to be asked.
 
 What he wants is his mother's brother's death at the Red Quarry paid for by the One Fire.
 
@@ -88,6 +88,6 @@ The One Fire's nobles, and the lodge owners of the Forks who would shut their pi
 
 ## Plot Hooks
 
-1. **East to the One Fire.** A party that wants to ride east to the One Fire's towns finds Kanwewiwe delighted to ride with it.
+1. **East to the One Fire.** A party that wants to go east to the One Fire's towns finds Kanwewiwe delighted to go with it.
 2. **The thirty-one.** A party that asks Kanwewiwe to fetch the people the Forks lost is asking him to raid the One Fire again, which he has been waiting to be asked.
 3. **The robe with the hole.** Kanwewiwe's band keeps the robe his mother's brother wore when a One Fire noble killed him at the Red Quarry. Kanwewiwe asks the party to learn the noble's name.

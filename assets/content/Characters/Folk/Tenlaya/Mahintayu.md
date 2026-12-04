@@ -88,4 +88,4 @@ The bundle keepers of the west, who share her teaching.
 
 1. **A robe for every animal.** Mahintayu asks the party to go to the bands that drove at Thunder Cliff last autumn and bring back their robes.
 2. **The silent stone.** The band's bison stone has not sung for three summers. Mahintayu asks the party, as strangers, whether its own country has stones that sing.
-3. **Where the herd went.** Mahintayu says the herd went back under the earth. She asks the party to ride west and see what the bundle keepers of the west say of it.
+3. **Where the herd went.** Mahintayu says the herd went back under the earth. She asks the party to go west and see what the bundle keepers of the west say of it.

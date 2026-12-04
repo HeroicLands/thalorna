@@ -90,4 +90,4 @@ None is named.
 
 1. **A guide who keeps his word.** A party on the eastern grass that needs a guide, a hunter or a fighter who keeps his word can do no better than Keshunwinte.
 2. **Wealth with nowhere to keep it.** A party that offers Keshunwinte wealth for a service finds he has nowhere to keep it, and gives it away before the party has left the camp.
-3. **The valley below the cliff.** Keshunwinte asks the party to ride with him to find where the herd has gone, because the bands below Thunder Cliff are running short of meat.
+3. **The valley below the cliff.** Keshunwinte asks the party to walk with him to find where the herd has gone, because the bands below Thunder Cliff are running short of meat.

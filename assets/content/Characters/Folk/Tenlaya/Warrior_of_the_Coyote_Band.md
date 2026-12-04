@@ -3,7 +3,7 @@ shortcode: cytbndwrrr
 name: {full: Warrior of the Coyote Band}
 type: being
 subType: npc
-description: "A society warrior of the Coyote band of the Long Grass, who paints a coyote on his shield, rides out under Kanwewiwe against the One Fire and counts coups for his name."
+description: "A society warrior of the Coyote band of the Long Grass, who paints a coyote on his shield, goes out under Kanwewiwe against the One Fire and counts coups for his name."
 tags: []
 data:
   icon: icon-person
@@ -51,7 +51,7 @@ A warrior of the Coyote band is a _yewanka_, admitted to a warrior society of th
 
 **The band.** He grows up in the painted lodges of the Coyote band, the greatest raiding band of the Grass People, following the herds over the grass and wintering where the band winters.
 
-**The raids.** He rode with Kanwewiwe against the [[affiliation-tokchiaska|One Fire]]'s western towns the autumn before last, and he was a hundred miles away on the winter grass when the One Fire's war party burned the Forks.
+**The raids.** He went with Kanwewiwe against the [[affiliation-tokchiaska|One Fire]]'s western towns the autumn before last, and he was a hundred miles away on the winter grass when the One Fire's war party burned the Forks.
 
 **Now.** The lodge owners of [[place-henushewan|the Forks]] have said they will shut their cache pits against his band unless it brings back the thirty-one the One Fire carried off, and his war leader is laughing at the demand.
 
@@ -67,7 +67,7 @@ He wants coups, a name and his band's honor kept.
 
 ### Strengths
 
-He rides and walks far, shoots well from cover and knows the grass.
+He walks far and fast, shoots well from cover and knows the grass.
 
 ### Weaknesses
 
@@ -81,5 +81,5 @@ He follows the war leader into the next raid without counting who pays for it.
 
 ## Plot Hooks
 
-1. **The raid east.** A party that rides east with Kanwewiwe to bring back the thirty-one rides among these warriors, as played in [[scenario-pitsatforks|The Pits at the Forks]]{.show}.
+1. **The raid east.** A party that goes east with Kanwewiwe to bring back the thirty-one travels among these warriors, as played in [[scenario-pitsatforks|The Pits at the Forks]]{.show}.
 2. **At the pits.** At the autumn trading the Coyote warriors stand round the closed cache pits of the Forks, and a party that steps between them and the pits meets them face to face.

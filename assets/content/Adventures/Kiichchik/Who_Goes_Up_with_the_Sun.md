@@ -59,7 +59,7 @@ The Sun Mother, [[being-shimaya|Shimaya]], has not named his heir. Her son, the 
 
 - **The messenger.** Otoki asks the party to carry the coast's tribute up the river to Sun Mound, with a message for the Sun Mother that he will not tell the party.
 - **The physician.** A household of the Suns hires the knower [[being-kachima|Kachima]] of [[place-ishochi|Ash]] to say what will happen to those who go with the Great Sun, and she brings the party as her bearers.
-- **The guide.** Ikinko asks the party, as strangers who can ride with the plains bands, to carry a word west that he cannot be seen to send.
+- **The guide.** Ikinko asks the party, as strangers who can travel with the plains bands, to carry a word west that he cannot be seen to send.
 - **The guest.** Sohiyo meets the party on the river and invites it to Sun Mound as his guests, because a Sun with friends from far away is worth watching.
 
 ## The Opening {#opening}
@@ -111,13 +111,13 @@ The great plaza below Sun Mound at dusk. Smoke rises from the summit where the f
 
 **Situation.** The double-walled town on the western bank where the falcon dancers train and the trading ground lies below the outer wall.
 
-**NPCs.** Naksochi, hard and popular. Ikinko, old, limping, civil to the Falcon Chief in the falcon house. Use [[being-onefirewrrr|Warrior of the One Fire]] for the warriors who muster to Naksochi, and [[being-cytbndwrrr|Warrior of the Coyote Band]] for the plains bands' warriors a party meets if it rides west.
+**NPCs.** Naksochi, hard and popular. Ikinko, old, limping, civil to the Falcon Chief in the falcon house. Use [[being-onefirewrrr|Warrior of the One Fire]] for the warriors who muster to Naksochi, and [[being-cytbndwrrr|Warrior of the Coyote Band]] for the plains bands' warriors a party meets if it goes west.
 
-**Player choices.** Ride west to the plains bands for Ikinko, join Naksochi's muster, or tell either man what the other is doing.
+**Player choices.** Go west to the plains bands for Ikinko, join Naksochi's muster, or tell either man what the other is doing.
 
 **Clues and rewards.** Naksochi says plainly that a war with captives would end the quarrel, because the following would need no volunteer of the coast. Ikinko says the autumn trade has kept the western towns fed for longer than any war.
 
-**Consequences.** A party that warns the bands keeps the plains at peace for a season and makes the Falcon Chief its enemy if he learns of it. A party that rides with Naksochi brings captives home, and the Shell Chiefs hear of it before the party reaches the river.
+**Consequences.** A party that warns the bands keeps the plains at peace for a season and makes the Falcon Chief its enemy if he learns of it. A party that marches with Naksochi brings captives home, and the Shell Chiefs hear of it before the party reaches the river.
 
 **If bypassed.** Naksochi's war goes west in the spring, and Ikinko's warnings bring the bands out of its way.
 
