@@ -80,7 +80,7 @@ The party reaches the gate at dusk on the last day of the old year. Read or para
 
 **Player choices.** Listen, join, warn him, take him away or tell the watch.
 
-**Clues and rewards.** The tale is the one the song tells, with a verse the song does not. Hlurthorv says a sheet came to him in a barrel-stave and shows it if he trusts the party. It is a count in a careful hand.
+**Clues and rewards.** The tale is the one the song tells, with a verse the song does not: the council that set the bounty asks where its silver sleeps, and the answer is a key with no chest under it. Hlurthorv says a sheet came to him in a barrel-stave and shows it if he trusts the party. It is a count in a careful hand: each drawing from the bounty chest, set against the council that made it and what the silver was spent on, the wall, the harbor chain and the market hall, with no sum ever put back, ending in a line that reads _nothing remains_.
 
 **Consequences.** A party that takes the journeyman has a witness and a hunted man. A party that leaves him leaves the marshal's watch his lamp.
 

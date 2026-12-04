@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [knalthstead]
-  cast: [hvalgmylsval, anthyndathra, gnrthnvtrdmr, knrvthnhfrngr, hrndmylsnrvrkh]
+  cast: [hvalgmylsval, anthyndathra, gnrthnvtrdmr, knrvthnhfrngr, hrndmylsnrvrkh, holdcrewman]
   factions: [kngdmnrdhm]
   follows: []
   party: {size: standard, archetypes: [mariner, skirmisher, warrior, trader]}
@@ -62,7 +62,7 @@ The party reaches the quay at the end of the day's loading. Read or paraphrase:
 
 **Situation.** The quay at the end of the day, with the caulking sheds and the salting houses behind and the ship's gangway down. Barrels roll on a plank under the foreman's eye.
 
-**NPCs and threats.** [[being-knrvthnhfrngr|Knurvthann Hafringur]], who does not meet a stranger's eye. The foreman, who counts barrels and the party. A deckhand of the ship who sits on the hatch.
+**NPCs and threats.** [[being-knrvthnhfrngr|Knurvthann Hafringur]], who does not meet a stranger's eye. The foreman, who counts barrels and the party. A [[being-holdcrewman|deckhand of the ship]]{.show} who sits on the hatch.
 
 **Player choices.** Ask Knurvthann, watch the barrels, climb aboard, test a stave or talk to the deckhand.
 
@@ -110,7 +110,7 @@ The party reaches the quay at the end of the day's loading. Read or paraphrase:
 
 **Situation.** At night the ship's cargo goes ashore into a salting house at the head of the third berth, where the false deck is unloaded and the captives are held for the carter.
 
-**NPCs and threats.** [[being-hvalgmylsval|Hvalgmil Svaltharuk]] and a crew, in a salting house with one door and a drain. The captives, who are cold, frightened and bound.
+**NPCs and threats.** [[being-hvalgmylsval|Hvalgmil Svaltharuk]] and six of his [[being-holdcrewman|hold crewmen]]{.show}, in a salting house with one door and a drain. The captives, who are cold, frightened and bound.
 
 **Player choices.** Strike at the house, wait for the carter, bring the watch, raise the quay or open the hatch quietly.
 

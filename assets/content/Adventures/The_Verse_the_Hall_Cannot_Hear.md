@@ -118,7 +118,7 @@ The party arrives at the Hall as the first snow dusts the long bench. Read or pa
 
 **Consequences.** Knilthann reads the verse and says nothing for a long time. He will recite it before the assembly if he is asked and will answer to the jarl for it.
 
-**If bypassed.** The older text is recited from memory by Rilthorv, who has known it for thirty years and kept the rule.
+**If bypassed.** Gnaldorv burns the shelf that night, and the older text survives only in Rilthorv's memory. He has known it for thirty years and kept the rule, and he recites it before the assembly only if someone raises the dispute and asks him to.
 
 ### Scene Five: The Geldra
 
@@ -138,13 +138,13 @@ The party arrives at the Hall as the first snow dusts the long bench. Read or pa
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The apprentice recites against the standard, and the assembly finds her recital false. Her ring is broken at the next Skaldating, the saga of Hrafnvir's death is never entered and the Circle's repertoire keeps its gap. Vrithorv's commission fills the feast-nights, and the jarl's grandfather is remembered as the standard has him.
+The apprentice recites against the standard, and the assembly finds her recital false. Her ring is broken on the stone, the saga of Hrafnvir's death is never entered and the Circle's repertoire keeps its gap. Vrithorv's commission fills the feast-nights, and the jarl's grandfather is remembered as the standard has him.
 
 ## Aftermath {#aftermath}
 
 - **If the verse was recited and Gnaldorv named.** The jarl answers to the ting for his huscarl, the Hall's repertoire is restored and Knilthann's name is entered on the shelf as the man who read the older text aloud.
 - **If the verse was recited without proof of the killing.** The Hall holds its saga and the apprentice holds her ring. Gnaldorv rides home, and the jarl's province hears the verse from every skald who passes.
-- **If the archive was burned.** The older text is lost, Rilthorv keeps the verse in his head and the Circle holds a dispute that cannot be settled.
+- **If the archive was burned and Rilthorv was not asked.** The older text is lost, Rilthorv keeps the verse in his head and the Circle holds a dispute that cannot be settled.
 - **If the party failed.** Thulmselda leaves Rilthheim with no ring and her master's saga, and sings it at hearths that do not ask who taught her.
 
 ## See Also {#see-also}

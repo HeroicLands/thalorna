@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [dvilgvatan, driskborg]
-  cast: [thlmthrbrldmk, brldvrsnrvdrk]
+  cast: [thlmthrbrldmk, brldvrsnrvdrk, shoalofferer, damut]
   factions: [nalok]
   follows: []
   party: {size: standard, archetypes: [warrior, infiltrator, cleric, woodsman]}
@@ -60,7 +60,7 @@ The party reaches the last burned farm at dusk. Read or paraphrase:
 
 **Situation.** The gray ice at the shore is safe. Past a ring of bone-cairns it turns black, and the black is cold in a way the weather does not explain. Stars are few in the sky over it. A track of pale ice leads toward the center, marked by cairns of knucklebones.
 
-**NPCs and threats.** The ice is the guardian. It takes the heat out of a person who walks on the black, a little at a time, so that the cold arrives as a kind of peace. The **Ginnborn** stand on the ice at intervals, their limbs ice, their faces still those of the people they were. They do not hunt. They stand until a living thing comes within reach and then they move, fast.
+**NPCs and threats.** The ice is the guardian. It takes the heat out of a person who walks on the black, a little at a time, so that the cold arrives as a kind of peace. The **Ginnborn**, [[being-damut|Damut]] of the black ice, stand on the ice at intervals, their limbs ice, their faces still those of the people they were. They do not hunt. They stand until a living thing comes within reach and then they move, fast.
 
 **Player choices.** Force: cut a path across the black on a sledge, which is fast and cold. Stealth: follow the bone-cairn track at night, where the Ginnborn stand with their backs to the shore. Guile: tie a rope to the shore and cross in turns, so that no one is alone on the ice. Parley: speak to a Ginnborn by the name it had, which sometimes slows it.
 
@@ -74,7 +74,7 @@ The party reaches the last burned farm at dusk. Read or paraphrase:
 
 **Purpose.** Meet the people who serve the hov, and see why they do.
 
-**Situation.** On a stone shoal at the lake's edge stands a camp of low turf huts. A dozen people live there: bundi and thralls from the burned east, a few Draskborg runaways, a hunter with a frostbitten hand. They carry out the hov's work in a dull, sad silence and share a kettle. They are **Her Offerers**, and the hidden hov has asked nothing of them yet but labor.
+**Situation.** On a stone shoal at the lake's edge stands a camp of low turf huts. A dozen people live there: bundi and thralls from the burned east, a few Draskborg runaways, a hunter with a frostbitten hand. They carry out the hov's work in a dull, sad silence and share a kettle. They are **Her Offerers**, [[being-shoalofferer|shoal offerers]]{.show}, and the hidden hov has asked nothing of them yet but labor.
 
 **NPCs and threats.** [[being-brldvrsnrvdrk|Braldvir Snarvidrok]], the camp's elder, is a bundi who lost his farm and sons to the [[lore-grukarfolk|Grukar]] and was turned away from the fortress for want of room. He is polite, tired, and unafraid. He does not know what the hov does with the shards. The Drottmadur who runs the camp, [Hrundinda]{.name data-type="being/npc"}, is a lean woman who watches the party and does not speak. The hunter has the beginnings of the black in his hand.
 
@@ -114,7 +114,7 @@ The party reaches the last burned farm at dusk. Read or paraphrase:
 
 **Clues and rewards.** The altar is the block the leak feeds. Without the altar, the dark has nothing to gather around and thins, but it does not close. The Ginnborn are ice to the bone, and a burning brand makes them give ground. The shards of the bone case are Nalok's seed for other howes.
 
-**Consequences.** A party that breaks the altar frees the hov from its master but not the lake from the Eye. A party that kills Thulmthira leaves the Ginnborn masterless, and masterless Ginnborn walk. A party that persuades her loses her to the lake, because she will not leave the dark.
+**Consequences.** A party that breaks the altar frees the hov from its master but not the lake from the Eye. A party that kills Thulmthira leaves the Ginnborn masterless, and masterless Ginnborn walk. A party that persuades her stops the rite: she lays down the chisel and walks out of the lake, and the Ginnborn stand where she last lifted her hand until the thaw takes the ice from under them.
 
 **If bypassed.** A party that takes the shards and leaves sees the hov's lamps go out behind it, and the black spreads a hand's breadth in a night.
 
@@ -132,7 +132,7 @@ The party reaches the last burned farm at dusk. Read or paraphrase:
 
 **Consequences.** The shards in the howes are Nalok's work, and the lake is the Eye's. Closing the hov does not close the seep, and a ring of Draskborg's wardens must be set to watch the north.
 
-**If bypassed.** A party that flees without the cache hears of the tally-sticks from the hirvman, when a patrol finds the hov open and empty.
+**If bypassed.** A party that flees without the cache leaves the tally-sticks behind the altar. It hears of them from the hirvman within the month, when a runaway offerer brings one stick to Draskborg to sell, and the rest stay in the cache for whoever goes back down.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 

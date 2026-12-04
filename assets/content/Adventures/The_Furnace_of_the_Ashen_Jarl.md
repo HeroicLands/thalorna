@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [vruthborg]
-  cast: [brldrvbrldndk, krldndvrthdrk]
+  cast: [brldrvbrldndk, krldndvrthdrk, damut]
   factions: [nghtwghtcncl]
   follows: []
   party: {size: standard, archetypes: [warrior, artisan, infiltrator, scholar]}
@@ -19,7 +19,7 @@ Caught by snow in a high pass of [[place-norgaad|Norgaad]], the party climbs to 
 
 ## Overview {#overview}
 
-[[place-vruthborg|Vruthborg]] was the odel of Jarl [[being-brldrvbrldndk|Brildorv Braldendik]], a smith-jarl of the [[place-flarnfjall|Flarnfjall]] dying of the forge-cough with no heir to take his forge. A guest no record describes came up the pass and taught him a binding: a sealed chamber of runed iron under the furnace, an anvil in the heart of the fire, and one great firing to be struck until the iron took it. The firing went through the flues under the hall and the barracks, and the household died in their beds. They are _helthrall_ now, [[lore-undead|Helspawn]] of the driven kind, and they move only when the heat runs through the fortress. Each stroke of the jarl's hammer sends it.
+[[place-vruthborg|Vruthborg]] was the odel of Jarl [[being-brldrvbrldndk|Brildorv Braldendik]], a smith-jarl of the [[place-flarnfjall|Flarnfjall]] dying of the forge-cough with no heir to take his forge. A guest no record describes came up the pass and taught him a binding: a sealed chamber of runed iron under the furnace, an anvil in the heart of the fire, and one great firing to be struck until the iron took it. The firing went through the flues under the hall and the barracks, and the household died in their beds. They are _helthrall_ now, [[being-damut|Damut]], [[lore-undead|Helspawn]] of the driven kind, and they move only when the heat runs through the fortress. Each stroke of the jarl's hammer sends it.
 
 The party arrives believing what the valley believes, and everything in the first two scenes agrees: a dead household, a furnace fed with people, a jarl still at work in the fire. The fortress has a way out under it, in the cold of the old workings, and a way to break the binding, in the miners' rule of fire, then water.
 
@@ -111,7 +111,7 @@ The storm has been building since noon. Read or paraphrase:
 **Clues and rewards.** The watch moves only with the heat. The scream comes after every stroke and is too regular to be a person, until the fourth or fifth time, when it breaks into a word: a name, a man's name, called the way a name is called across a yard. At the next stroke it is another name. The gatehouse stores keep the party alive for as long as the walls do.
 
 > [!TIP]
-> Give the first name in full and let the party wonder whose it is. A party that writes the names down has the roll before it has the stave.
+> Give the first name in full and let the party wonder whose it is. The roll opens with Knurvmil, the jarl's smith, and runs through the drengir of the watch, the stokers, the miners and the servants in the order of the last stave; Krildinda's name comes late, among the miners of the night shift. A party that writes the names down has the roll before it has the stave.
 
 **Consequences.** A party that cuts down a soldier of the watch learns that a body cut through still moves while the heat lasts. A party that counts the strokes has the rhythm it needs for the rest of the fortress.
 

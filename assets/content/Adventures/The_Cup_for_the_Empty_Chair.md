@@ -3,12 +3,12 @@ shortcode: gravealeunthmyl
 name: {full: The Cup for the Empty Chair}
 type: scenario
 subType: adventure
-description: "A dead king sits in his chair beneath a fell above the pass road, his grave-ale undrunk, and by night his hall wakes."
+description: "A dead hall-lord sits in his chair beneath a fell above the pass road, his grave-ale undrunk, and by night his hall wakes."
 tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [unthmylsfell]
-  cast: [knrvthnskflmk, hrmrnhrnsdtr, hrndndskflfdrk]
+  cast: [knrvthnskflmk, hrmrnhrnsdtr, hrndndskflfdrk, damut, tereb]
   factions: [nalok, ravenguard]
   follows: []
   party: {size: standard, archetypes: [warrior, mage, cleric, infiltrator]}
@@ -50,7 +50,7 @@ The party reaches the last stead below the fell at dusk. Read or paraphrase:
 > The road narrows and a line of waist-high cairns runs up the slope beside it. At each cairn a figure stands in gray rime with its eyes shut. A herder's boy at the stead's gate does not look up the hill. "They ask who holds the pass," he says. "Say something true."
 
 > [!TIP]
-> Let the party count the cairns before anyone speaks. The count is the first clue to how many dead there are.
+> Let the party count the cairns before anyone speaks. There are nineteen, one for each man of the war-band who fell in the pass, and nineteen of the dead sit at the benches in Scene Three. The count is the first clue to how many dead there are.
 
 ## Scenes {#scenes}
 
@@ -60,7 +60,7 @@ The party reaches the last stead below the fell at dusk. Read or paraphrase:
 
 **Situation.** Half a day below the fell the road narrows, and a line of waist-high cairns follows it up the slope. At dusk the cairns have men standing at them. They are gray with rime, their eyes are shut, and they wear mail of a make that nobody now remembers. A traveler who passes one hears a question in the old speech of the halls: _who holds the pass?_ The answer decides what happens next.
 
-**NPCs and threats.** The war-band of Unthmil, the **Eidnár**, the oath-corpses. They are stiff, courteous and entirely without mercy toward a lie. The old men of the herders say a traveler who answers with an oath of his own is let through, and a traveler who gives an answer the dead cannot take is held at the cairn until morning and not seen again at the next stead. The Eidnár do not chase. They stand where they stood and wait.
+**NPCs and threats.** The war-band of Unthmil, the **Eidnár**, the oath-corpses, nineteen [[being-damut|Damut]] of the hrúmverdir kind. They are stiff, courteous and entirely without mercy toward a lie. The old men of the herders say a traveler who answers with an oath of his own is let through, and a traveler who gives an answer the dead cannot take is held at the cairn until morning and not seen again at the next stead. The Eidnár do not chase. They stand where they stood and wait.
 
 **Player choices.** Force: cut a way through the line, which wakes the whole war-band and every cairn above. Stealth: climb the scree beside the road in the dark, where the dead do not look. Guile: answer with a false oath sworn on a true spear, which the Eidnár accept until they feel the lie in it. Parley: say that the pass is held by the dead man who holds it and that the party comes to relieve him, which is the answer they have waited for.
 
@@ -108,7 +108,7 @@ The party reaches the last stead below the fell at dusk. Read or paraphrase:
 
 **Situation.** At the stern, in the carved high seat, sits Unthmil, a tall gray man rimed to the beard, with a broken sword across his knees. Beside the seat stands Knirvthann with a bowl of black glass shards in his hands. He has come to bind the hall-lord. A rune-circle is scratched around the seat and lit with lamps burning grave-fat. When the party arrives, Knirvthann is in the middle of the rite.
 
-**NPCs and threats.** Unthmil is the oath-bound lord of the pass, courteous to the last, and capable of killing a person who offers him an insult. Knirvthann is a Drottmadur of Nalok, a middle-aged man with soot-black fingernails and the quiet voice of a clerk, who serves the hidden hov at Dvilgvatan. He is not a fighter. He believes that the dead of this howe are owed rest and that Nahild will give it to them, and he is half right and wholly sure. The war-band wakes at his word.
+**NPCs and threats.** Unthmil is the oath-bound lord of the pass, courteous to the last, and capable of killing a person who offers him an insult. He is something nearer a nágengir than the folk word allows, and fights as one of the [[being-tereb|Tereb]]. Knirvthann is a Drottmadur of Nalok, a middle-aged man with soot-black fingernails and the quiet voice of a clerk, who serves the hidden hov at Dvilgvatan. He is not a fighter. He believes that the dead of this howe are owed rest and that Nahild will give it to them, and he is half right and wholly sure. The war-band wakes at his word.
 
 **Player choices.** Force: kill Knirvthann before he finishes. The rite leaves Unthmil a nágengir if it completes and a broken corpse if it is interrupted by violence. Stealth: slip the shard from the prow-post while the Drottmadur's back is turned, which frees the hall-lord to rest and has the war-band on the party. Guile: persuade Knirvthann that his Dróttstjori will take his work for her own, which turns his fear against his orders. Parley: stand at the foot of the high seat, drink the grave-ale, and swear the hall-lord's oath. The party's odel-claimant, or any volunteer who is willing to answer for the dead man's debts, takes the horn.
 
@@ -132,7 +132,7 @@ The party reaches the last stead below the fell at dusk. Read or paraphrase:
 
 **Consequences.** The shards are in other howes, and each of them holds a dead man whose cup was never drunk. A party that follows the tally will find that the Nalok work is wider than this fell.
 
-**If bypassed.** A party that leaves the stern at once hears of the tally from Hrumrún within a season, when a herder finds a bone case on the fell and brings it to her.
+**If bypassed.** A party that leaves the stern at once leaves the tally with Knirvthann. If he is dead or taken, a herder finds his satchel on the fell within a season and brings it to Hrumrún, and the party hears of the tally from her. If he lives, he carries it to his Dróttstjori, as the Aftermath sets out.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 

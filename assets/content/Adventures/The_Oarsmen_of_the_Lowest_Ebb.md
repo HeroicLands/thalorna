@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [thraldholl]
-  cast: [svlthmylgnrthdrk]
+  cast: [svlthmylgnrthdrk, tereb, damut]
   factions: [nghtwghtcncl]
   follows: []
   party: {size: standard, archetypes: [mariner, warrior, cleric, skirmisher]}
@@ -25,7 +25,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The jarl.** [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]] is a father who could not put down his drowned sons. He has not eaten at his own table in three winters. A nightwight lord of the [[affiliation-nghtwghtcncl|Nightwight Council]], Thilmorv, the Reeve of Quiet, taught him the names of the sea in exchange for a hall of the dead.
+**The jarl.** [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]] is a father who could not put down his drowned sons, Skalfvir, Thrandorv and Gnirmil, whose names are cut on the three tallest stones at the head of the cape. He has not eaten at his own table in three winters. A nightwight lord of the [[affiliation-nghtwghtcncl|Nightwight Council]], Thilmorv, the Reeve of Quiet, taught him the names of the sea in exchange for a hall of the dead.
 
 **The handles.** The names cut on the stones of the cape are how the jarl calls the drowned. A person's name spoken truthfully at the right oar frees the drowned from the call. This is why kin have begun to deface the stones, and why the defaced stones have gone quiet.
 
@@ -60,7 +60,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Situation.** The cape is a ridge of black rock crowned with a hundred carved stones. At the lowest ebb a mouth clears the water below the cliff, and a skiff pulls out from it with two rowers. On the cape the stones stand in rows with a name at each foot, and a few have been defaced by kin. The mouth stays open for an hour.
 
-**NPCs and threats.** The two rowers are **hafnár**, the drowned dead, with their eyes open and the water running out of them when they turn their heads. They row and do not speak. The ebb is the other guardian: after the hour the vault fills to the roof, and the sea does not care for anyone inside it.
+**NPCs and threats.** The two rowers are **hafnár**, the drowned dead, [[being-damut|Damut]] of the sea, with their eyes open and the water running out of them when they turn their heads. They row and do not speak. The ebb is the other guardian: after the hour the vault fills to the roof, and the sea does not care for anyone inside it.
 
 **Player choices.** Force: kill the rowers at the mouth and take their skiff, which alerts the cave. Stealth: climb down the gully behind the stones to the ledge above the mouth, and drop in at the ebb. Guile: wait with a lamp in the doorway of a boat and make the rowers think the party are their own dead. Parley: read a name off the nearest stone and say it to the rower. The hafnár answer to names.
 
@@ -112,7 +112,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Player choices.** Force: attack the Reeve in the lamp-light, where the cloak of his life frays and his Helspawn nature shows. Stealth: cut the tally-sticks and burn the ledger while he talks. Guile: offer Thilmorv something he wants more than the cave, a sacrifice or a secret. Parley: stand before the jarl and speak the names of his three sons, and ask him to let them go.
 
-**Clues and rewards.** The jarl's sons sit at the first oars. If the party speaks their names truthfully, the drowned stop rowing, and the jarl has to choose between his sons and his bargain. The ledger records the Council's other debtors.
+**Clues and rewards.** The jarl's sons, Skalfvir, Thrandorv and Gnirmil, sit at the first oars. If the party speaks their names truthfully, the drowned stop rowing, and the jarl has to choose between his sons and his bargain. The ledger records the Council's other debtors.
 
 **Consequences.** A party that frees the sons breaks the jarl's craft, and the Reeve leaves with nothing but a ledger and a grudge. A party that kills the jarl leaves the drowned bound to Thilmorv. A party that destroys the ledger destroys the proof of the bargain.
 
