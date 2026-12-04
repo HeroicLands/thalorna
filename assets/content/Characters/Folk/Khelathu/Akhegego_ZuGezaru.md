@@ -4,7 +4,7 @@ name: {full: Akhegego Zu'Gezaru}
 type: being
 subType: npc
 description: "The Halzi'a of the Great Land, the old burial-ground of the first dynasties."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

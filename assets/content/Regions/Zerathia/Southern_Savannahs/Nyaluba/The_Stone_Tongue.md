@@ -4,7 +4,7 @@ name: {full: The Stone Tongue}
 type: lore
 subType: literature
 description: "How Lusheya nu Kolembozi came out of an Old Heto speaking the Stone Tongue, given twice: as the griots recite the Lubemo record, and as it is told at the fire."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   packFolder: politiesnyaluba
   culture: nyalubaclt

@@ -4,7 +4,7 @@ name: {full: Legirtari, khel: [legi]}
 type: being
 subType: npc
 description: "A high priestess and patron, whose relationship with the artisan she funds is the subject of rumors neither of them troubles to deny"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

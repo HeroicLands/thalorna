@@ -4,7 +4,7 @@ name: {full: The Hymn of the First Terms, biza: [Kumetin Arkhidin]}
 type: lore
 subType: literature
 description: "The hymn the monasteries of the eastern rite sing through the night before the Feast of Thresholds: the Unagreed before the world, the Twelve stating its terms, the eleven seals and the place the Wild Beast left empty, the takers made to be the second seal, the world's own term counted three times, and the renewal at every turning of the year, with the cantor's name sealed down the margin."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore

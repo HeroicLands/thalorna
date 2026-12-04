@@ -4,7 +4,7 @@ name: {full: Qeztu}
 type: lore
 subType: deity
 description: "The Khelathi war-god of the border selatu, strongest where the empire's writ runs thin, with his great temple at Balehen."
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

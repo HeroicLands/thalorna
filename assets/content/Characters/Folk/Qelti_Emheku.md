@@ -4,7 +4,7 @@ name: {full: Qelti Emheku}
 type: being
 subType: npc
 description: "A wealthy merchant lord whose interests reach into several trades, and the Halzi'a of the garden coast."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

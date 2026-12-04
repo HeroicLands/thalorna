@@ -4,7 +4,7 @@ name: {full: The Season at the Heralds' Altar}
 type: scenario
 subType: campaign
 description: "A campaign frame for one year in Helionis, from the Games in the festival month to the closing of the sea lanes, when the herald chosen to speak the truce words dies on the altar steps, Athenikos and Korinthea are the principal rivals and Kostaros competes without a seat on the bench."
-tags: [draft]
+tags: []
 data:
   parents: []
   locations:

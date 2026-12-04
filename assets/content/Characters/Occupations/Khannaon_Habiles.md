@@ -4,7 +4,7 @@ name: {full: Khánnaon Habiles}
 type: being
 subType: npc
 description: "A Helionite timberwright of Thirenae with three decades of work in beams for houses, bridges and ships, who tells stories as well as he joins wood."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

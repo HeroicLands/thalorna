@@ -4,7 +4,7 @@ name: {full: Lin'Lemu elu Galezkara, en: [The Servants' Mutual Aid Society]}
 type: affiliation
 subType: guild
 description: A body of the serving class of Galezkara, pooling what its members can spare against sickness, dismissal and burial
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

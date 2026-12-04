@@ -4,7 +4,7 @@ name: {full: Talira Basiron}
 type: being
 subType: npc
 description: "A freeman alchemist of Thirenae, trusted for herbal remedies and discretion, who keeps a shop called The Argonaut."
-tags: [draft, mages]
+tags: [mages]
 data:
   icon: icon-person
   templatePriority: null

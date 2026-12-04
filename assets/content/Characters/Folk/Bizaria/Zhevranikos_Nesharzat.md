@@ -4,7 +4,7 @@ name: {full: Zhevranikos Nesharzát, en: [Herald Zhevranikos Nesharzát]}
 type: being
 subType: npc
 description: A younger, reform-minded herald who has begun to introduce informal elements into ceremonial conduct, named in Sakozes Bulides.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Zobagulu Meku'Girahu}
 type: being
 subType: npc
 description: "The Halzi'a of the eastern marsh, who judges between the crocodile temples and the river-beast hunters."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

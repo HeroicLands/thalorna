@@ -4,7 +4,7 @@ name: {full: Kheladen Itha'Letu}
 type: being
 subType: npc
 description: "The Halzi'a of the smith-towns of Lut-Getha-Zalu, a scholar-collector who funds craftsmen of the first rank."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

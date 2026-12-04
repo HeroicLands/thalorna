@@ -4,7 +4,7 @@ name: {full: Genzet'Gar-Au, en: [The Gar-Au's Court]}
 type: affiliation
 subType: governmental
 description: The household and council of the Gar-Au, where appointment is made, favor is distributed, and the empire's factions contend in person
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

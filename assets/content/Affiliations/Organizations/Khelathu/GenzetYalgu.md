@@ -4,7 +4,7 @@ name: {full: Genzet'Yalgu, en: [The Court of the Nine Moons]}
 type: affiliation
 subType: governmental
 description: A body of the court whose business is conducted out of the Gar-Au's hearing, and whose intrigues reach further than the capital
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Gezedafu Balene'Reku}
 type: being
 subType: npc
 description: "The Halzi'a of the western delta port, whose factors run the trade road to Bethua."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

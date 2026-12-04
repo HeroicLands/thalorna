@@ -4,7 +4,7 @@ name: {full: Amqelzinet Zu'Gathau}
 type: being
 subType: npc
 description: "The Halzi'a of the healing-temples and birth-shrines of the mother-goddess."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

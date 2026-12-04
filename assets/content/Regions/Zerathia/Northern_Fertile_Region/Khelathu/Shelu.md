@@ -4,7 +4,7 @@ name: {full: Shelu, en: [The Harvest]}
 type: lore
 subType: custom
 description: "The season of low water: four months of harvest, of building, and of the campaigns the dry roads allow"
-tags: [generated, draft]
+tags: [generated]
 data: {packFolder: regkhcult, culture: khelathiclt}
 ---
 

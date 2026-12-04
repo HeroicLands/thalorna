@@ -4,7 +4,7 @@ name: {full: Gbelela Tribe, en: [The Gbelela]}
 type: affiliation
 subType: polity
 description: "A court-keeper tribe whose spirit-court is one great tree, with hardwood stands around it that buyers at the river landings want."
-tags: [tribe, kubindo, court-keepers, draft]
+tags: [tribe, kubindo, court-keepers]
 data:
   templatePriority: null
   culture: kubindoclt

@@ -4,7 +4,7 @@ name: {full: Igu Reth'El'Qetu}
 type: being
 subType: npc
 description: "The Halzi'a of the shrine-islands, a pilgrimage selat with the fewest soldiers and the lightest tax in the delta."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Krozerazur Pazhurzát, en: [Captain Krozerazur Pazhurzát]}
 type: being
 subType: npc
 description: A gruff merchant vessel commander who apprenticed Plantash Tredis at twelve and remains his closest professional contact.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

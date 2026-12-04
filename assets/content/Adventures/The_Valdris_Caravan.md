@@ -4,7 +4,7 @@ name: {full: The Valdris Caravan}
 type: scenario
 subType: adventure
 description: "Three weeks after a shipment of Merchant House Valdris vanished in Ravenswood without wreckage, bodies or a sign of struggle, the old teamster whose route it was rides the road again, and the house must say what took its load before an arbitrator in ten days."
-tags: [draft]
+tags: []
 data:
   parents: []
   locations: [ravenswood]

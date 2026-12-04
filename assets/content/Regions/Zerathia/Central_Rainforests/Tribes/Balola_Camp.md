@@ -4,7 +4,7 @@ name: {full: Balola Camp}
 type: place
 subType: settlement
 description: "The long-held camp on the southern forest edge where the Sengala traders bring iron, cloth and salt across the grass."
-tags: [camp, rainforest, draft]
+tags: [camp, rainforest]
 data:
   demonym: null
   lore: []

@@ -4,7 +4,7 @@ name: {full: Lin'Melnu-Qenuwa elu Galezkara, en: [The Gilded Smiths' Consortium]
 type: affiliation
 subType: guild
 description: The goldsmiths of Galezkara, whose work passes into the temples and the tombs and whose standards are guarded jealously
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

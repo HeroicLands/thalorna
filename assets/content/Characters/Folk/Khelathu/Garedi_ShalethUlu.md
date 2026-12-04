@@ -4,7 +4,7 @@ name: {full: Garedi Shaleth'Ulu}
 type: being
 subType: npc
 description: "The Halzi'a of the quarries and temple-workshops that cut the empire's monuments."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

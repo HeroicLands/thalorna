@@ -4,7 +4,7 @@ name: {full: Athunopu Meku'Qeru}
 type: being
 subType: npc
 description: "The Halzi'a of the sun-temple wheatlands of Iqeru, who pays the throne from his own rolls and leaves the temple's stores alone."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

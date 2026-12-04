@@ -4,7 +4,7 @@ name: {full: Kirola Camp}
 type: place
 subType: settlement
 description: "The long-held camp on the northern forest edge where the Kirola keep their line of grave-posts and meet the Okharik herders at the dry-season pasture."
-tags: [camp, rainforest, draft]
+tags: [camp, rainforest]
 data:
   demonym: null
   lore: []

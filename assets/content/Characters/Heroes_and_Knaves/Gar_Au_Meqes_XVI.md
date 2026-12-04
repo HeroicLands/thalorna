@@ -4,7 +4,7 @@ name: {full: Meqes XVI, en: [Gar-Au Meqes XVI, The Gar-Au]}
 type: being
 subType: npc
 description: "The reigning Gar-Au in her twelfth year, who keeps the fiction of her divinity while the river comes in low and her nephew stands near the succession."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

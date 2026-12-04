@@ -4,7 +4,7 @@ name: {full: Zelegezu, khel: [zele]}
 type: being
 subType: npc
 description: "The Halzi'a of the old assize-courts of Khelenet-Zu, a calculating noble of middling talent who compensates with calculation."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

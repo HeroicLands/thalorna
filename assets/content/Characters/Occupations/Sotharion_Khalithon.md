@@ -4,7 +4,7 @@ name: {full: Sotharion Khalithon}
 type: being
 subType: npc
 description: "A Helionite lord and tenant-in-chief of Mirtelos, known for his skill in war and the loyalty of his vassals, who sits on the local nobility council."
-tags: [draft, administration]
+tags: [administration]
 data:
   icon: icon-person
   templatePriority: null

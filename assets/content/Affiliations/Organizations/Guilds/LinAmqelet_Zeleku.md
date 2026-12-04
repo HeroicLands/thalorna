@@ -4,7 +4,7 @@ name: {full: Lin'Amqelet-Zeleku}
 type: affiliation
 subType: guild
 description: A company gathered around a celebrated astrologer, remembered less for its trade than for the prophecy its founder read in the stars
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

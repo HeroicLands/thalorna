@@ -4,7 +4,7 @@ name: {full: Zebeku'Zut, en: [Merchant Alliance, Khelathi Merchant Alliance]}
 type: affiliation
 subType: guild
 description: "Khelathi informal but influential network of the empire's major trading houses"
-tags: [organization, khelathu, xerathia, draft]
+tags: [organization, khelathu, xerathia]
 data:
   culture: khelathiclt
   packFolder: regkhaff

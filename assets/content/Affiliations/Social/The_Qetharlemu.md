@@ -4,7 +4,7 @@ name: {full: The Qethar'lemu, en: [Religious Fundamentalists]}
 type: affiliation
 subType: fellowship
 description: Priests of the stricter observances who hold that the old forms are the only forms, and who treat any accommodation of scholarship or novelty as an injury to the gods
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

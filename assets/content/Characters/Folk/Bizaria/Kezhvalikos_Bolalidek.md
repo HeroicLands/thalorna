@@ -4,7 +4,7 @@ name: {full: Kezhvalikos Bolalidek, en: [Merchant-Lord Kezhvalikos Bolalidek]}
 type: being
 subType: npc
 description: A worldly trader and collector of fine things who has become a regular guest and social ally of Agélara Stetes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

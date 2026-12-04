@@ -4,7 +4,7 @@ name: {full: Adhélimis Ghotones, en: [Patriarch Adhélimis Ghotones]}
 type: being
 subType: npc
 description: An ancient priest of the Temple of Árdavon in Korinthea and keeper of the tradition of its honorary Patriarchate, who relies heavily on Dumares Rafiros.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

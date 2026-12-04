@@ -4,7 +4,7 @@ name: {full: The Silent Clearing, en: [The Hush, The Dead Circle]}
 type: place
 subType: site
 description: "A perfect circle in the deep forest where nothing grows and no bird calls: a wound where the Shadow touched the world, from which the forest's undead come."
-tags: [draft, haunted, shadow, undead]
+tags: [haunted, shadow, undead]
 data:
   demonym: null
   lore: [humanflk]

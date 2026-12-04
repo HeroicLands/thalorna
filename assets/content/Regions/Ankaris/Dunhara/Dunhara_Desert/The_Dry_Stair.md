@@ -4,7 +4,7 @@ name: {full: The Dry Stair, en: [The Keeper's Vault], dunh: [mezhvadez]}
 type: place
 subType: site
 description: "A tomb-vault of a people older than the tribes, buried under a dune sea and opened by the wind at long intervals, where the keeper of a lost king's household lies among her dead."
-tags: [tomb, ruin, haunted, buried, draft]
+tags: [tomb, ruin, haunted, buried]
 data:
   culture: dunhariclt
   demonym: null

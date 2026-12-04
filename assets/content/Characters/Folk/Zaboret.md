@@ -4,7 +4,7 @@ name: {full: Zaboret}
 type: being
 subType: npc
 description: "Mother to a timber-merchant, who taught her daughter the language of trees before she taught her to read"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

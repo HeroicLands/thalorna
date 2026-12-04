@@ -4,7 +4,7 @@ name: {full: The Shadow of the Forest, okha: [Zhimbalu Ombing]}
 type: lore
 subType: spirit
 description: "Zohira of the hunt and of the guardian predators—the spirit a candidate meets in the Spirit Hunt, and the one that decides whether they return."
-tags: [draft, nkaruthar]
+tags: [nkaruthar]
 data: {packFolder: lorespiritsokharic, culture: okharinclt}
 ---
 

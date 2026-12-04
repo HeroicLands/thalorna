@@ -4,7 +4,7 @@ name: {full: Ahurdaen}
 type: lore
 subType: deity
 description: "The Keeper of Harmony in the Ashaian pantheon, holding order against the falsehood that erodes it."
-tags: [draft]
+tags: []
 data: {packFolder: deitiesashalan, culture: dunhariclt}
 ---
 

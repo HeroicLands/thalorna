@@ -4,7 +4,7 @@ name: {full: Amithara Bisanis, en: [Marendos Amithara Bisanis]}
 type: being
 subType: npc
 description: A marendos, or master, of the Arcane Order.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

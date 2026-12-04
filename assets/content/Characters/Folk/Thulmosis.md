@@ -4,7 +4,7 @@ name: {full: Thulmosis}
 type: being
 subType: npc
 description: "The Halzi'a of a small devout selat of healing-shrines and herb-gardens, of a more traditional turn than his peers and untroubled by the comparison."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

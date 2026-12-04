@@ -4,7 +4,7 @@ name: {full: Harbor Board of Thessalon}
 type: affiliation
 subType: polity
 description: "The governing board of the harbor of Thessalon in Bizaria, whose harbormaster runs it day to day."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

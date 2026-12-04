@@ -4,7 +4,7 @@ name: {full: Minraqi Zu'Lemetu}
 type: being
 subType: npc
 description: "The Halzi'a of the river-island fortress at the second cataract, who tolls every barge that passes."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

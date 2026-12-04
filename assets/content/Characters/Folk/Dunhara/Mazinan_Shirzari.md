@@ -4,7 +4,7 @@ name: {full: Mazinan Shirzari, en: [Inquisitor Mazinan]}
 type: being
 subType: npc
 description: "A Delkoshekh of Law at the Great Fire-Temple, styled Inquisitor, who reads the village astrology of Fakhrad Tamaran as a heresy and is building a case against it."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: The Qethar'palu, en: [The Faction of Conservative Traditionalists]}
 type: affiliation
 subType: fellowship
 description: Those on the councils who hold that the old arrangements need no revision, and who have the numbers to make revision slow
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

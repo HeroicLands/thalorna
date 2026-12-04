@@ -4,7 +4,7 @@ name: {full: Wahrethu Meikhathi}
 type: being
 subType: npc
 description: "The Meikhathi clan's most respected tracker, keeper of sacred hunting grounds, and father to a daughter who outshot him by thirteen"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

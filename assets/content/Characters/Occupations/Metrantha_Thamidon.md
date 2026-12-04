@@ -4,7 +4,7 @@ name: {full: Métrantha Thamidon}
 type: being
 subType: npc
 description: "A Helionite miner of Athenikos who leads teams of miners, advocates for better conditions and takes quality stones from the rock."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

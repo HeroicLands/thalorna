@@ -4,7 +4,7 @@ name: {full: Lin'Qethar, en: [The Traditionalist Consortium]}
 type: affiliation
 subType: fellowship
 description: Older masters and guild conservatives who hold that a craft's sanctity lies in its established methods, and who treat innovation as an attack on the order of things
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Ahmuze Qelt'Leru}
 type: being
 subType: npc
 description: "The Halzi'a of the far western desert march, who knows the trade-tracks as a caravan master does."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

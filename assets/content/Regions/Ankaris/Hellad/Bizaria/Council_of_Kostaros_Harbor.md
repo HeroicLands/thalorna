@@ -4,7 +4,7 @@ name: {full: Council of Kostaros Harbor}
 type: affiliation
 subType: polity
 description: "The governing council of the daughter-port of Kostaros on the coast of Bizaria."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

@@ -4,7 +4,7 @@ name: {full: Anlaghi Gar'Raku}
 type: being
 subType: npc
 description: "A young Wazu attached to the great hunt, learning the rites that attend the taking of sacred beasts"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

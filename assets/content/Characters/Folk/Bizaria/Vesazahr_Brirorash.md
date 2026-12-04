@@ -4,7 +4,7 @@ name: {full: Vesazáhr Brirorash, en: [Swordmaster Vesazáhr Brirorash, Swordmas
 type: being
 subType: npc
 description: An ambitious rival twenty years Sedikon Manedes's junior.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

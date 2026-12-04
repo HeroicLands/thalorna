@@ -4,7 +4,7 @@ name: {full: Mazhrelion Ghotidek, en: [Ser Mazhrelion Ghotidek]}
 type: being
 subType: npc
 description: A lieutenant who served under Ághrazur Pirgikot in the Black Serpent Company and survived its dissolution.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

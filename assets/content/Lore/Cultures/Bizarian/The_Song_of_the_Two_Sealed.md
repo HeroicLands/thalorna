@@ -4,7 +4,7 @@ name: {full: The Song of the Two-Sealed, en: [The Wrestling at the Third Spring]
 type: lore
 subType: literature
 description: "The last song of the borderers' epic of Kezvunash, a spring-fort captain's grandson with a father in the winter camps, sealed into the fort's roll and marked in the camp's way: the Collector who rode up the pass road with one seal on his paper, the quarrel no arbitrator could hear, three days on the threshing-floor of the third spring, and the terms on which the Two-Sealed let himself be thrown."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore

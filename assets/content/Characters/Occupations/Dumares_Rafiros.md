@@ -4,7 +4,7 @@ name: {full: Dumares Rafiros}
 type: being
 subType: npc
 description: "A high-born priest and one of the chief judges of the Temple of Árdavon in Korinthea, famed duelist, tournament champion and founder of the Refuge of Árdavon, with a reputation for eloquence and inexorable judgment."
-tags: [draft, clergy]
+tags: [clergy]
 data:
   icon: icon-person
   templatePriority: null

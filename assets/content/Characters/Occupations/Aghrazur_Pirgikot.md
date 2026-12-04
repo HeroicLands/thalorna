@@ -4,7 +4,7 @@ name: {full: Ághrazur Pirgikot}
 type: being
 subType: npc
 description: "A Bizarian caravan escort of enormous size and long field service, who sells his sword to merchants crossing the Bizarian lands and works free of any army."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

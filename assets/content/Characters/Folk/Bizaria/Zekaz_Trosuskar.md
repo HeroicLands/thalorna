@@ -4,7 +4,7 @@ name: {full: Zekáz Trosuskar, en: [Sir Zekáz Trosuskar]}
 type: being
 subType: npc
 description: Once a fellow knight of the Blazing Oath, who turned traitor and now leads a faction within a rival Black Flame, named in Drazha Vezhnur, Knight of the Black Flame.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

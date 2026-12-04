@@ -4,7 +4,7 @@ name: {full: Thugulu Anlagh'Khelesu}
 type: being
 subType: npc
 description: "The Halzi'a of the jackal-cult selat, who answers to the embalmers for the desert-edge tombs."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

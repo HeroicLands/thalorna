@@ -4,7 +4,7 @@ name: {full: Gar-Shelu}
 type: place
 subType: settlement
 description: "An orchard community of the Gau-Legiru garden strip, of about 460 people, whose fruit and oil go out through the selat's little harbors"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

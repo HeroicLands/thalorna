@@ -4,7 +4,7 @@ name: {full: Qeket Qelt'Agetu}
 type: being
 subType: npc
 description: "An elder noblewoman whose memory of who owes what to whom is longer than the records, and better organized"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

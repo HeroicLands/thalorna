@@ -4,7 +4,7 @@ name: {full: Zipugos Gefirikot, en: [Lord Zipugos]}
 type: being
 subType: npc
 description: An aging administrator who conducts much of his business from a corner table, named in Stemios Hodikot.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

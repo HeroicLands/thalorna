@@ -4,7 +4,7 @@ name: {full: Yath-Mulu}
 type: place
 subType: settlement
 description: "A small community of the Khelzuret east bank, serving the pilgrim traffic and working the strip of land the river leaves it"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

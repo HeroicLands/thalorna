@@ -4,7 +4,7 @@ name: {full: The Woman at the Wolves' Gate}
 type: scenario
 subType: adventure
 description: "An old herdswoman sits at the gate of the Iron Wolves' compound outside Veridon naming the people of Trianthion, a League official from Krusteikhos sits eight days in the company village to hear her, and the company decides what the official is allowed to hear."
-tags: [draft]
+tags: []
 data:
   parents: []
   locations: [veridon, trianthion, kostaros]

@@ -4,7 +4,7 @@ name: {full: Maqi Tha'Ulgau}
 type: being
 subType: npc
 description: "The Halzi'a of the western grazing margin and head of house Tha'Ulgau, who breeds the horses that draw the empire's chariots."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

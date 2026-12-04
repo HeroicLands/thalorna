@@ -4,7 +4,7 @@ name: {full: The Braid of the Daughters}
 type: lore
 subType: literature
 description: "The Ruwozi griot's recital of the six women who have carried the title Nyoli Ruwozi, from the woman of the swearing to the one who convenes the Lubemo now, recited at Heto Lubemo when she takes the convener's place: what each one held, what each said last, and the knot in the braid that the griot does not untie."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   culture: nyalubaclt
   packFolder: settinglore

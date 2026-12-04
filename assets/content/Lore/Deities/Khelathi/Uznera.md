@@ -3,7 +3,7 @@ shortcode: uzneradty
 name: {full: Uzn'era}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

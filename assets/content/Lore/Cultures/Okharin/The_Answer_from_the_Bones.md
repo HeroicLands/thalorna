@@ -4,7 +4,7 @@ name: {full: The Answer from the Bones, okha: [zhepulu ntayi ngorun zhepom]}
 type: lore
 subType: literature
 description: "A Shókuma household telling for the Night of Ashes: a woman put out of the Flame for a downriver god, the Bone-Reader's reading of her and the temple's refusal of her, her brother's journey to the Oracle of Bones with one question, the one-word answer he brought home, and why the household feeds her at the river cairn and not at the hearth."
-tags: [draft, okharis]
+tags: [okharis]
 data:
   packFolder: settinglore
   culture: okharinclt

@@ -4,7 +4,7 @@ name: {full: Lin'Zuwaret elu Igelu, en: [The Merchant Consortium of the Docks]}
 type: affiliation
 subType: venture
 description: The traders of the Galezkara waterfront, who handle what comes off the barges and set much of what it will cost
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Frolázira Fabidek, en: [Guild Master Frolázira Fabidek, Guild Mas
 type: being
 subType: npc
 description: The current head of the Timberwrights' Guild, named in Morzáhr Zilakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Gasher Zu'Gezaru}
 type: being
 subType: npc
 description: "The Captain of the Necropolis Guard, who commands the guard of Zu-Gezer and the royal dead across the river."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

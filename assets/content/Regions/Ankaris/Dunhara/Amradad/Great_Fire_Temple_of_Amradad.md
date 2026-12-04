@@ -4,7 +4,7 @@ name: {full: Great Fire-Temple of Amradad, en: [Great Fire-Temple]}
 type: place
 subType: structure
 description: "The fire-temple of Ahurdaen in the precinct below the palace of Shebarakhend, whose flame is never let out: seat of the High Shekhul, formal head of the Ashaian priesthood, and the place where the Council of the Princes opens every year."
-tags: [temple, religion, observatory, draft]
+tags: [temple, religion, observatory]
 data:
   culture: dunhariclt
   demonym: null

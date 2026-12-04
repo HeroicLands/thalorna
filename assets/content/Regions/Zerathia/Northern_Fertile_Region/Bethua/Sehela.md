@@ -4,7 +4,7 @@ name: {full: Sehela}
 type: place
 subType: settlement
 description: "A small grain-village of Bethua's dry southern interior, kept alive by one of the longest lines of the engineer-priestesses' tunnel-wells and held by House Khalithon."
-tags: [village, draft]
+tags: [village]
 data:
   demonym: null
   lore: []

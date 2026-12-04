@@ -4,7 +4,7 @@ name: {full: Gharidos Murades}
 type: being
 subType: npc
 description: "A Helionite longshoreman of Korinthea who has worked the docks for a decade and takes the heaviest loads."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Belzurela Krisakit, en: [Governor Belzurela Krisakit]}
 type: being
 subType: npc
 description: The chair of the Council of Twelve of Bizaris, who values Sakozes Bulides's knowledge of ceremonial matters.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

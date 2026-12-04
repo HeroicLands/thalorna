@@ -4,7 +4,7 @@ name: {full: Tamitha Jadurion}
 type: being
 subType: npc
 description: "A mason of Pelagora who lays brick and stone on the harbor works and public buildings and is judged by her wall."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

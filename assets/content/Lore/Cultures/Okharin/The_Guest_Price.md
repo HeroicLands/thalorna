@@ -4,7 +4,7 @@ name: {full: The Guest-Price, okha: [zhepulu zharing mbeneling]}
 type: lore
 subType: literature
 description: "The Tálumeng telling of the Khelathi embassy that crossed the eastern grazing with an army behind it: the soured milk at the fold edge, the cattle given in public and written down as tribute, the city's thanks, and the milk the Mbárazi go on giving at the fold gate."
-tags: [draft, okharis]
+tags: [okharis]
 data:
   packFolder: settinglore
   culture: okharinclt

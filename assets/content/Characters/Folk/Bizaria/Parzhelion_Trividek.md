@@ -4,7 +4,7 @@ name: {full: Parzhelion Trividek}
 type: being
 subType: npc
 description: A first-sergeant said to be a Trianthion veteran who was a lieutenant there, and said to keep a standing inquiry for a man who walked out after it, named in The Iron Wolves Company and Trianthion.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

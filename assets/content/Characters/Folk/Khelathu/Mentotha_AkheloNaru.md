@@ -4,7 +4,7 @@ name: {full: Mentotha Akhelo'Naru}
 type: being
 subType: npc
 description: "The Halzi'a of the smallest upper selat, a gorge where the valley pinches almost shut."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

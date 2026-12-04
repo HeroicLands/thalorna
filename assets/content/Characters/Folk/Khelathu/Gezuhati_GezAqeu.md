@@ -4,7 +4,7 @@ name: {full: Gezuhati Gez'Aqeu}
 type: being
 subType: npc
 description: "The Halzi'a of the papyrus marshes, who sells the best sheets to the temple scribes at his own price."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

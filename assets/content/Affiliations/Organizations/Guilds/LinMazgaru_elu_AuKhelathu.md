@@ -4,7 +4,7 @@ name: {full: Lin'Mazgaru elu Au'Khelathu, en: [The Quantity Merchants]}
 type: affiliation
 subType: guild
 description: Dealers who buy and sell on volume alone, and who regard a supplier's refusal to ship inferior stock as an affront to profit
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

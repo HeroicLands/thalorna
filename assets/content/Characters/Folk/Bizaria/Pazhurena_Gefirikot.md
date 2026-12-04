@@ -4,7 +4,7 @@ name: {full: Pazhurena Gefirikot, en: [Hammer-Priest Pazhurena Gefirikot]}
 type: being
 subType: npc
 description: Hammer-Priest who leads the temple of The Sacred Forge in Krisamar, where Bokhenon Hodikot serves.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

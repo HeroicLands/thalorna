@@ -4,7 +4,7 @@ name: {full: The Life of Kitvarion of the Gate}
 type: lore
 subType: literature
 description: "The Life the monks of Argirteikhos read on the day of their gate-stander: a muleteer's son who counted the trains, the ledger he kept at the east gate, the true count of the grain through the Two Winters, the names of the second winter's dead written into a book the house keeps sealed, the clause he read aloud at the foot of the Vilérian Steps, and the garrison that bought his keeping."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore

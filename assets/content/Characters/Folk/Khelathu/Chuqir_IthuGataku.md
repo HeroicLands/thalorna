@@ -4,7 +4,7 @@ name: {full: Chuqir Ithu'Gataku}
 type: being
 subType: npc
 description: "The Overseer of the March, the crown's commander of the forts and wells on the northern desert road, whose posting is short and whose ambitions lie in the valley."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

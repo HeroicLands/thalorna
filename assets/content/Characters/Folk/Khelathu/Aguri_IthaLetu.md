@@ -4,7 +4,7 @@ name: {full: Aguri Itha'Letu}
 type: being
 subType: npc
 description: "The Halzi'a of the Green Waters, a marshy floodbasin of flax and waterfowl."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

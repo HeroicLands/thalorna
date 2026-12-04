@@ -4,7 +4,7 @@ name: {full: Mbeko Sewila}
 type: being
 subType: npc
 description: "The kelendo of the serpent court, an old Kubindo man who knows the whole of its manners and has no voice in the tribe beyond an elder's."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

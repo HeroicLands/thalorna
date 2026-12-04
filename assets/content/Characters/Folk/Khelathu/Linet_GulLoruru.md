@@ -4,7 +4,7 @@ name: {full: Linet Gul'Loruru, en: [Merchant Prince Linet]}
 type: being
 subType: npc
 description: A wealthy spice trader from the eastern provinces and member of the Zebeku'Zut, named in Thalura Iqe'Leru.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

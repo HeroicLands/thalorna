@@ -4,7 +4,7 @@ name: {full: Tákoro Zanethar, en: [Tákoro, The Keeper of the Three Flames]}
 type: being
 subType: npc
 description: "King of Okharis, who cannot call the Host, answer an embassy or set the tribute while the Oracle gives no answer."
-tags: [administration, draft]
+tags: [administration]
 data:
   templatePriority: null
   archetypes: [courtier, cleric]

@@ -4,7 +4,7 @@ name: {full: Council of Selímara}
 type: affiliation
 subType: polity
 description: "The governing council of the market town of Selímara on the inland roads of Bizaria."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

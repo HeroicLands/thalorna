@@ -4,7 +4,7 @@ name: {full: Akhrelu Zeku'Maku}
 type: being
 subType: npc
 description: "The Halzi'a of the delta apex, who keeps the old shrines and reads the river's division as the first sign of the flood."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Luwa Bolu, en: [The Old River]}
 type: place
 subType: feature
 description: "The great river of the northern forest, which rises beside the Leopard King's valley, runs through the river-keepers' reach and the gorge-folk's landings, and leaves the forest at its northern edge."
-tags: [river, rainforest, draft]
+tags: [river, rainforest]
 data:
   demonym: null
   lore: []

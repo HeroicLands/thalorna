@@ -4,7 +4,7 @@ name: {full: Meranlaghu Shethes'Ralu}
 type: being
 subType: npc
 description: "The Halzi'a of a half-empty temple-city that is still lived in."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

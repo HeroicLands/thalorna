@@ -4,7 +4,7 @@ name: {full: Gishur Mathu'Gehru, en: [Prince Gishur]}
 type: being
 subType: npc
 description: A young warrior of extraordinary charisma and diplomatic skill, brought by a foreign ambassador seeking a truce, named in Sharminah Tahvan.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

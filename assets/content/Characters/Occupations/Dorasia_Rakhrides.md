@@ -4,7 +4,7 @@ name: {full: Dorasia Rakhrides}
 type: being
 subType: npc
 description: "A noble spice merchant of Kalidria who imports exotic goods for the cooks and eating-houses of the town."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: The Third Petition}
 type: scenario
 subType: adventure
 description: "The chieftain of a beaten clan brings a widow to the Stone of Ranaz to ask the Warrior's Circle to act against Shadezan Kamruz, who drew on Dunhari while an outside enemy walked the desert, at the season-turn when the Circle needs him to lead it."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [parzavad, stoneofranaz]

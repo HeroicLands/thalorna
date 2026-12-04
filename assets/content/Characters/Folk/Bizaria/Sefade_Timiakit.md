@@ -4,7 +4,7 @@ name: {full: Sefade Timiakit, en: [Lady Sefade Timiakit]}
 type: being
 subType: npc
 description: A young woman of equal standing to whom Fodios Timiakit was betrothed.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

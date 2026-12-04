@@ -4,7 +4,7 @@ name: {full: Lut-Nelgir elu Au'Khelathu, en: [The Temples of Au'Khelathu]}
 type: affiliation
 subType: faithtradition
 description: "The great temple-estates taken together: granaries, workshops and tenant-villages, and religious, economic and political institutions that rival the Gar-Au's palace in power"
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

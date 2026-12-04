@@ -4,7 +4,7 @@ name: {full: The Five Defects, en: [The Telling at the Road's Edge]}
 type: lore
 subType: literature
 description: "The telling the clerks of the Merchant Hall give each year's new apprentices: the springs walled against the steppe host, five envoys at the plateau's edge who would not speak first, write alike or seal first, the commander of the springs who made each declare what his city lacked, the four bindings of the Compact, the Republic paid instead of fought, and the declaration the apprentices learn by heart."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore

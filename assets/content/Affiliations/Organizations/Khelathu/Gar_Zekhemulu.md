@@ -4,7 +4,7 @@ name: {full: Gar-Zekhemulu, en: [House Zekhemulu]}
 type: affiliation
 subType: lineage
 description: A noble household of the capital, large enough to need a steward of its own and old enough to expect one of quality
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

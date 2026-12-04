@@ -4,7 +4,7 @@ name: {full: The Lament of Dervun, dunh: [qorvend re dervun]}
 type: lore
 subType: literature
 description: "The lament Dervun of the Shivash raised over her brother Nemver, killed by the Sobukan at a feud and paid for in camels, which the women of the Shivash raise every year at the Festival of the Departed: his deeds told one by one for the crossing, the night ride into the deep sand, the camels of the settlement counted and not refused, and a refrain the women answer."
-tags: [draft, dunhara]
+tags: [dunhara]
 data:
   culture: dunhariclt
   packFolder: settinglore

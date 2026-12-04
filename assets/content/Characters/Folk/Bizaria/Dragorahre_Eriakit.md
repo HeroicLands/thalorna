@@ -4,7 +4,7 @@ name: {full: Dragorahre Eriakit, en: [High Priestess Dragorahre Eriakit]}
 type: being
 subType: npc
 description: A priestess of the same order as Sakozes Bulides's mother.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

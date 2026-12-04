@@ -4,7 +4,7 @@ name: {full: Genzet'Qeztu, en: [The Military Council]}
 type: affiliation
 subType: governmental
 description: The senior commanders of the empire in session, where a retired general's counsel still carries weight with those he trained
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

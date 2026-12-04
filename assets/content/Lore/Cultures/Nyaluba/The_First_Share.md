@@ -4,7 +4,7 @@ name: {full: The First Share}
 type: lore
 subType: literature
 description: "A Sengala trader's fire story of how the guides came out of the Great Brightness by root or by flight, how the first person asked a guide for anything, the first share given back and the first share held back, and the hunger that taught the people the difference between dying and being called."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   culture: nyalubaclt
   packFolder: settinglore

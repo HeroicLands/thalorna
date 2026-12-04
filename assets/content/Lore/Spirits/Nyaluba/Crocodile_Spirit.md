@@ -4,7 +4,7 @@ name: {full: Crocodile Spirit, en: [The Crocodile Guide, Crocodile of the Kolemb
 type: lore
 subType: spirit
 description: "The crocodile-guide of the Kolembozi as a being—old, exacting, and reckoned kin even when it kills."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 

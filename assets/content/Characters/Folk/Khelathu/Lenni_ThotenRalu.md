@@ -4,7 +4,7 @@ name: {full: Lenni Thoten'Ralu, en: [Merchant-Lord Lenni Thoten'Ralu, Merchant-L
 type: being
 subType: npc
 description: "The Halzi'a of the southern gold-road, a merchant-lord whose logging and mining in the borderlands have destroyed significant forest."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Hasembe Tribe, en: [The Hasembe]}
 type: affiliation
 subType: polity
 description: The eastern herding tribe of the South Marches, which holds the wells along the road toward the Khelathi frontier and sells the riders and the water that caravans need.
-tags: [tribe, marcher, south-marches, draft]
+tags: [tribe, marcher, south-marches]
 data:
   templatePriority: null
   demonym: Hasembe

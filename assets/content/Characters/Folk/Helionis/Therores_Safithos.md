@@ -4,7 +4,7 @@ name: {full: Thérores Safithos, en: [Arsir Thérores Safithos]}
 type: being
 subType: npc
 description: Arsir of the Council of Korinthea, the primary political support of Dumares Rafiros.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

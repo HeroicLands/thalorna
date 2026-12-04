@@ -4,7 +4,7 @@ name: {full: Krusidade Plavidek, en: [Captain Krusidade Plavidek]}
 type: being
 subType: npc
 description: Captain of the Citadel garrison, a gruff military officer who has relied on Stemios Hodikot for word of smuggling.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

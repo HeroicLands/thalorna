@@ -4,7 +4,7 @@ name: {full: The Head of the Roll, en: [The Roll of the First Seal]}
 type: lore
 subType: literature
 description: "The account the Archivist reads in the Council of Houses when a Dómissa takes her House's seal: the ships from Pelagora, the cistern the women dug while the men built the harbor, the Dry Year, Ánevimia's seal on the cistern lid and the first roll of those who drank, every man written under the woman who answered for him, the night the harbor-master's crews came to the cistern with oars and heard their names read, the ship that sailed with the men the roll does not hold, the dream of water under the hill, the passed-over daughter who waited, and the five lines every House reads itself down from."
-tags: [draft, bethua]
+tags: [bethua]
 data:
   culture: bethuanclt
   packFolder: settinglore

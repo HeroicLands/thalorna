@@ -4,7 +4,7 @@ name: {full: The First Occasion}
 type: lore
 subType: literature
 description: "The opening of the Khelathi temple chronicle: the mound lifting from the waters, the order the gods establish, and the first Gar-Au taking the valley under a single crown."
-tags: [draft]
+tags: []
 data:
   packFolder: regkhhist
   culture: khelathiclt

@@ -4,7 +4,7 @@ name: {full: Hasembe Camp}
 type: place
 subType: settlement
 description: "The well-camp on the Marches Road where the Hasembe hire out their riders and sell water to caravans."
-tags: [camp, well, south-marches, draft]
+tags: [camp, well, south-marches]
 data:
   demonym: null
   lore: []

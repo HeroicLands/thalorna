@@ -4,7 +4,7 @@ name: {full: Linhur}
 type: lore
 subType: deity
 description: "The Khelathi patron of the hunt who watches the hunter's conduct, paired with Linkur in every rite of the hunters' guild."
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

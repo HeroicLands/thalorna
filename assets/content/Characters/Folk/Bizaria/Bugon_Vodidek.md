@@ -4,7 +4,7 @@ name: {full: Bugon Vodidek}
 type: being
 subType: npc
 description: The deceased uncle of Stemios Hodikot, proprietor of the celebrated inn called the Starlight Crown.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

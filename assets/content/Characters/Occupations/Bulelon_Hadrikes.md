@@ -4,7 +4,7 @@ name: {full: Bulelon Hadrikes}
 type: being
 subType: npc
 description: "A scholar of Theradon who lectures at the Epistémion chapterhouse on the Vilérian conquest and digs for what the record left out."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

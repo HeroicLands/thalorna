@@ -4,7 +4,7 @@ name: {full: Edge-people, ekpe: [Pewaye]}
 type: lore
 subType: culture
 description: "The edge-people of the central Zerathian forest: tribes of the margins, north and south, who hold the line between the forest and the world outside it."
-tags: [draft]
+tags: []
 data:
   lang: ekpe
   appearanceProfile:

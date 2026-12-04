@@ -4,7 +4,7 @@ name: {full: The Unwritten Vault}
 type: scenario
 subType: adventure
 description: "In a rock-cut tomb that no temple roll mentions, the dead rise at dusk to haul stone, and none of them was ever spoken over."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [clublstvlt]

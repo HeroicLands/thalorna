@@ -4,7 +4,7 @@ name: {full: Mazhrelena Olkadakit, en: [Lady Merchant Mazhrelena Olkadakit]}
 type: being
 subType: npc
 description: A wealthy merchant widow who provides supplies to the garrison, named in Árshazur Gavios.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

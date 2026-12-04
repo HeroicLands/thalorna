@@ -4,7 +4,7 @@ name: {full: Bench of Vazhmavad, en: [The Weighing-Bench]}
 type: affiliation
 subType: polity
 description: "The judging poets of the weighing-place, whose benches once weighed the tribes' disputes and whose oasis is now held by the poet Melkhur."
-tags: [draft]
+tags: []
 data:
   culture: dunhariclt
   templatePriority: null

@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: "The commander of the garrison at Gharzadez, called Fortress Commander by his men, a veteran of sixty-one who holds the barred fort on the March Road and relies on Delanash Ferudan above every other officer."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Máravion Sarinos, en: [Captain Máravion Sarinos]}
 type: being
 subType: npc
 description: A younger officer commanding one of the merchant navy vessels that operate under the Helionite military, named in Habidon Ghanides.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

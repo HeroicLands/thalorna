@@ -4,7 +4,7 @@ name: {full: Gar-Meglai Khuqet-Miglet, en: [Imperial Garrison at Khuqet-Miglet]}
 type: affiliation
 subType: governmental
 description: The frontier command on the northern desert road, holding the forts and the wells against the tribes
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

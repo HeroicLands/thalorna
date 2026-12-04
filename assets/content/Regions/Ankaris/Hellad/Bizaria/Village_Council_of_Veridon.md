@@ -4,7 +4,7 @@ name: {full: Village Council of Veridon}
 type: affiliation
 subType: polity
 description: "The governing council of the company village of Veridon in the Bizarian hinterland."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

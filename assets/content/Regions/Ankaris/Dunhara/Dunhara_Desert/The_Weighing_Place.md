@@ -4,7 +4,7 @@ name: {full: The Weighing-Place, en: [The Oasis of the Unrecited], dunh: [vazhma
 type: place
 subType: site
 description: "The palm oasis of the tribes' judging poets, held by a poet-sorcerer who takes names and recitations, and whose raiders do not remember their own."
-tags: [oasis, sorcery, raiders, draft]
+tags: [oasis, sorcery, raiders]
 data:
   culture: dunhariclt
   demonym: null

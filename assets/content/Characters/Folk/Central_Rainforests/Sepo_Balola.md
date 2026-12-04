@@ -4,7 +4,7 @@ name: {full: Sepo Balola}
 type: being
 subType: npc
 description: "Leader of the Balola, an edge-person at the Sengala's door into the forest whose iron is late this season."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

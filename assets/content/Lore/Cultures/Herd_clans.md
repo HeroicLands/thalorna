@@ -4,7 +4,7 @@ name: {full: Herd-clans}
 type: lore
 subType: culture
 description: "The herd-clans of the Southern Savannahs: stateless pastoralists, hunters and gatherers who follow the great herds and measure wealth in cattle."
-tags: [draft]
+tags: []
 data:
   lang: nyal
   appearanceProfile:

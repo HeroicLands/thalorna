@@ -4,7 +4,7 @@ name: {full: Kobolu Lihola}
 type: being
 subType: npc
 description: "The Lihola's trade-keeper, who holds the hereditary friendships that carry the forest's honey and ivory down to the gorge and brings back metal."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

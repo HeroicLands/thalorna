@@ -4,7 +4,7 @@ name: {full: Karvashikos Margarakit, en: [Lord Karvashikos Margarakit]}
 type: being
 subType: npc
 description: Patriarch of a house that has commissioned multiple high-speed merchant vessels and naval support ships, named in Trufios Veghekos.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

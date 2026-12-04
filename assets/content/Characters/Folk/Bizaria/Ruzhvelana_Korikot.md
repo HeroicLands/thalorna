@@ -4,7 +4,7 @@ name: {full: Ruzhvelana Korikot, en: [Captain of the Watch Ruzhvelana Korikot]}
 type: being
 subType: npc
 description: Captain of the Watch of Krisamar, commanding the town's guard, named in Sedikon Manedes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

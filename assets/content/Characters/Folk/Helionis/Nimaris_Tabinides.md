@@ -4,7 +4,7 @@ name: {full: Nimaris Tabinides, en: [Lady Nimaris]}
 type: being
 subType: npc
 description: A lady whose retinue Tabisa Marinades serves.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

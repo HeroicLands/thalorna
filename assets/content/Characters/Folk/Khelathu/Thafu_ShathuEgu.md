@@ -4,7 +4,7 @@ name: {full: Thafu Shathu'Egu}
 type: being
 subType: npc
 description: "The Halzi'a of the sea-margin salt-pans, who sets his pan-gangs' work by the tide."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

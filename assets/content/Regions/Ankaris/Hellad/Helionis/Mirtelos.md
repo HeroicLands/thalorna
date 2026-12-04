@@ -4,7 +4,7 @@ name: {full: Mirtelos}
 type: place
 subType: settlement
 description: "A coastal Helionite city of about 20,000 people on the Kostaros District shore, fed by the grain ships that call at its quays."
-tags: [city, coastal, draft]
+tags: [city, coastal]
 data:
   demonym: null
   lore: [humanflk]

@@ -4,7 +4,7 @@ name: {full: The Oracle of Bones, en: [The Reader in the Yanda Zohiring]}
 type: lore
 subType: spirit
 description: "Zohira of death and prophecy, seated somewhere in the Yanda Zohiring—sought by shamans who need an answer nothing else will give, and not always found."
-tags: [draft, nkaruthar]
+tags: [nkaruthar]
 data: {packFolder: lorespiritsokharic, culture: okharinclt}
 ---
 

@@ -4,7 +4,7 @@ name: {full: Hands That Never Stop Turning}
 type: scenario
 subType: adventure
 description: "In a temple drowned beneath the forest, withered hands turn bronze prayer-wheels without rest, and the water around them keeps rising."
-tags: [gm, draft, central-rainforests]
+tags: [gm, central-rainforests]
 data:
   parents: []
   locations: [drwndzgrt]

@@ -4,7 +4,7 @@ name: {full: Lem'Thuba'i, en: [The Order of Thuba'i]}
 type: affiliation
 subType: order
 description: The priesthood serving Thuba'i, keeping the flood-records and the rites by which the year's prosperity is asked for
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Khelassepu, khel: [khela]}
 type: being
 subType: npc
 description: "Senior Accountant and Principal Auditor, whose right hand did the work that exposed a great deal and whose position shielded her while it was done"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

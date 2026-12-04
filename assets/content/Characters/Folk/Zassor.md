@@ -4,7 +4,7 @@ name: {full: Zassor}
 type: being
 subType: npc
 description: "A merchant who commissions ceremonial work at high visibility and high cost, which suits both him and the craftsman he commissions"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

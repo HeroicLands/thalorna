@@ -4,7 +4,7 @@ name: {full: Rísakos Ibarithos}
 type: being
 subType: npc
 description: "An apothecary of Korinthea who keeps a small shop on the outskirts, serving the desperate and the morally dubious, and knows toxins and antidotes."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

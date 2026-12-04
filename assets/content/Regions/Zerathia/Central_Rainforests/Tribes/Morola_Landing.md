@@ -4,7 +4,7 @@ name: {full: Morola Landing}
 type: place
 subType: settlement
 description: "The bench above the first rapid where the Morola set canoes ashore, weigh the cargo and carry it around the white water for a share."
-tags: [camp, rainforest, draft]
+tags: [camp, rainforest]
 data:
   demonym: null
   lore: []

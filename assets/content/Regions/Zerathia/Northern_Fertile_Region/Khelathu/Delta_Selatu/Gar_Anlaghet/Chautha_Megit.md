@@ -4,7 +4,7 @@ name: {full: Chautha-Megit}
 type: place
 subType: settlement
 description: "A fishing-and-ferry community of the marsh-channels around Gar-Anlaghet, living by its boats, its nets, and the custom of the great port"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

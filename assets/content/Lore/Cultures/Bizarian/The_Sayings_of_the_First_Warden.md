@@ -4,7 +4,7 @@ name: {full: The Sayings of the First Warden, en: [The Warden's Instruction]}
 type: lore
 subType: literature
 description: "The instruction the counting-houses of the League copy out for every apprentice, said to be what Dokharash Harmodakit, the first Warden of the Weights, told his son on the morning he was indentured: sayings on weights, terms, the defect declared, the guest, the master, the road, the arbitrator, the dead and the gods, in the order the copies keep, with the clauses that cannot be his left in."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore

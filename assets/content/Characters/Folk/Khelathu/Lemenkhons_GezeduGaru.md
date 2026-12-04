@@ -4,7 +4,7 @@ name: {full: Lemenkhons Gezedu'Garu}
 type: being
 subType: npc
 description: "The Zeglar, chief minister and supreme judge, who runs the civil administration of the empire and the capital from the bureaus of Gar-Medjatozo."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

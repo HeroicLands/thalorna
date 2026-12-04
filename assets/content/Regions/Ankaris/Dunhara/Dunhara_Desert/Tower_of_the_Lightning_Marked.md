@@ -4,7 +4,7 @@ name: {full: Tower of the Lightning-Marked, en: [The Glass Tower], dunh: [qeshva
 type: place
 subType: site
 description: "A storm-blasted spire on the Pale Floor where the Storm Cults of Bazhrámish call down lightning, and where Vahrun Marzuvan, the self-styled Master of the Tower, is said to have walked into the storm and never come out."
-tags: [tower, storm, salt-flat, haunted, draft]
+tags: [tower, storm, salt-flat, haunted]
 data:
   culture: dunhariclt
   demonym: null

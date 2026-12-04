@@ -4,7 +4,7 @@ name: {full: The Leopard King, en: [Leopard King]}
 type: being
 subType: npc
 description: "The sorcerer-leader of the Kpalula, said to walk the forest as a great spotted cat by night, whom his neighbors fear and feed."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

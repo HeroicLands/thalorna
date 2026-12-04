@@ -4,7 +4,7 @@ name: {full: The Praise of Dorashos}
 type: lore
 subType: literature
 description: "The praise the Hiorai of Lusinia sing at the head of the Bethura quay when a cadre of Spadai is sworn: the year the granaries stood sealed and the oars stopped, the Spear-Sisters waiting at the top of the quay, Dorashos going down into the harbor-quarter with his blade sheathed and naming the men in front of him one by one by their mothers' Houses, the last man and what he held, the gangs rowing on the next tide, the granaries opened, the bench given to him and not owned, and the two lines the quarter calls back from the crowd."
-tags: [draft, bethua]
+tags: [bethua]
 data:
   culture: bethuanclt
   packFolder: settinglore

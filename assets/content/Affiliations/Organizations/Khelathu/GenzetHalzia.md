@@ -4,7 +4,7 @@ name: {full: Genzet'Halzi'a, en: [The Provincial Governors' Council]}
 type: affiliation
 subType: governmental
 description: The Halzi'a of the selats in session, where the provinces bargain with the center and with each other
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

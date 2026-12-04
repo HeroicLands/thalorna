@@ -4,7 +4,7 @@ name: {full: The Dinner of the Silent Passage, en: [The Return of Ghignis]}
 type: lore
 subType: literature
 description: "A dialogue of the Thirenaean schools, set at an ethics teacher's table on a night of the Silent Passage when the temples are shut to the living: a Pelagoran ship-master who fought in the War of the Harbors, a companion of the Silver Veil, and the teacher's likely story of a levyman carried home among the dead who sat up on his bier and told of the steps before the black gate, where every dead man speaks his life aloud and the ranks of the Sour Plain stand waiting beyond the stone."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore

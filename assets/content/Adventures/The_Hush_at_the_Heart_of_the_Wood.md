@@ -4,7 +4,7 @@ name: {full: The Hush at the Heart of the Wood}
 type: scenario
 subType: adventure
 description: "Deep in the forest lies a circle where nothing grows and no bird calls, and at dusk the forest's dead walk out of its silence."
-tags: [gm, draft, central-rainforests]
+tags: [gm, central-rainforests]
 data:
   parents: []
   locations: [slntclrng]

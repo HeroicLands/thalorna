@@ -4,7 +4,7 @@ name: {full: Lekhur}
 type: being
 subType: npc
 description: "A perfumer who attacked a rival in the open and has been living on the consequences since"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

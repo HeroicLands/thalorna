@@ -4,7 +4,7 @@ name: {full: Mirthana Kervanion}
 type: being
 subType: npc
 description: "A sapper of Korinthea, trained in tunnel construction and demolition, who aspires to become a master sapper and design fortifications."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

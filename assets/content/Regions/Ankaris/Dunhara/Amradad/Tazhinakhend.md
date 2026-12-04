@@ -4,7 +4,7 @@ name: {full: Tazhinakhend}
 type: place
 subType: settlement
 description: "A walled market town of about 6,000 on an Amradi caravan road, where the grain of the longest wadi is threshed, stored and sent to the court's granaries."
-tags: [town, draft]
+tags: [town]
 data:
   demonym: null
   lore: []

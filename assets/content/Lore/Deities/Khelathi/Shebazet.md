@@ -4,7 +4,7 @@ name: {full: Shebazet}
 type: lore
 subType: deity
 description: "The Cobra-Goddess of the delta's papyrus marshes, whose reed-beds supply the material the empire's records are written on."
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

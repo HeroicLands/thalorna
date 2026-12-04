@@ -4,7 +4,7 @@ name: {full: Zhambelikos Kitvarzát, en: [Captain Zhambelikos Kitvarzát]}
 type: being
 subType: npc
 description: Captain of a rival company, a competitor from a neighboring military unit chosen for a prestigious campaign over Árshazur Gavios's.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

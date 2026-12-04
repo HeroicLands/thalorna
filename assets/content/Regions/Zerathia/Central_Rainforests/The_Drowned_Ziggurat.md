@@ -4,7 +4,7 @@ name: {full: The Drowned Ziggurat, en: [The Wheel Temple, The Serpent's Stair]}
 type: place
 subType: site
 description: "A stepped temple swallowed by river and roots in the deep forest, the seat of a dead serpent-cult whose priests' mummified hands still turn its prayer-wheels."
-tags: [draft, ruin, temple, haunted, river]
+tags: [ruin, temple, haunted, river]
 data:
   demonym: null
   lore: [humanflk]

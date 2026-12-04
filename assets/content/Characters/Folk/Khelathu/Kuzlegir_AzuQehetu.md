@@ -4,7 +4,7 @@ name: {full: Kuzlegir Azu'Qehetu}
 type: being
 subType: npc
 description: "The Halzi'a of the forward forts beyond the first cataract, the empire's hardest postings."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

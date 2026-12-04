@@ -4,7 +4,7 @@ name: {full: Sewila Tribe, en: [The Sewila]}
 type: affiliation
 subType: polity
 description: "A court-keeper tribe whose spirit-court is a pool held by a serpent, a few days from the Dark River and the story every Kubindo child learns."
-tags: [tribe, kubindo, court-keepers, draft]
+tags: [tribe, kubindo, court-keepers]
 data:
   templatePriority: null
   culture: kubindoclt

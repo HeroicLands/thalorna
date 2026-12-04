@@ -4,7 +4,7 @@ name: {full: Sáferus Gholaris}
 type: being
 subType: npc
 description: "A master clothier of Pelagora who has served the town's nobility for decades with luxurious garments and the latest fashions of the other city-states."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

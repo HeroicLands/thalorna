@@ -4,7 +4,7 @@ name: {full: Karvogora, en: [The Southern Range], helo: [Borethin Órasin]}
 type: place
 subType: feature
 description: "The mountain line that closes Velanthia's southern rim and divides it from Helionis and the Northern March: its several passes are crossed by grain wagons going south and by ore and marauders coming north."
-tags: [draft, mountain, border]
+tags: [mountain, border]
 data:
   culture: velanthclt
   demonym: null

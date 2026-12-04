@@ -4,7 +4,7 @@ name: {full: Shuvar Shavan, dunh: [shuvar]}
 type: being
 subType: npc
 description: "The late woodcrafter of the craft quarter of Shebarakhend, father of Darzash Shavan, who taught her that every timber holds a form to be found and who died when she was eighteen."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

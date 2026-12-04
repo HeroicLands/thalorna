@@ -4,7 +4,7 @@ name: {full: Ravenswood}
 type: place
 subType: feature
 description: "An oak-and-holly wood astride Bizaria's eastern trade routes, through which the main wagon road east runs, home ground of the Ravenswood Brigands, who demand tribute from the caravans that pass, and hunted after dark by a spirit that kills only brigands."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []

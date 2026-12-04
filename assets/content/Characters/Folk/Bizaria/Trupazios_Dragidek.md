@@ -4,7 +4,7 @@ name: {full: Trupazios Dragidek, en: [Hammer-Priest Trupazios Dragidek]}
 type: being
 subType: npc
 description: A conservative Hammer-Priest of The Sacred Forge who views Bazia Lokios's changes to ritual as heretical.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

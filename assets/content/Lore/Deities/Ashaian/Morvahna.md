@@ -4,7 +4,7 @@ name: {full: Mórvahna}
 type: lore
 subType: deity
 description: "The Silent Keeper of the Ashaian pantheon, holding decay and the slow undoing of everything made."
-tags: [draft]
+tags: []
 data: {packFolder: deitiesashalan, culture: dunhariclt}
 ---
 

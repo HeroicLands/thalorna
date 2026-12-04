@@ -4,7 +4,7 @@ name: {full: Kelilazul Frizipáhr, en: [Master Cartographer Kelilazul Frizipáhr
 type: being
 subType: npc
 description: The deceased master cartographer who mentored Damáklios and demanded precision to the point of obsession, named in Damáklios Bridutis and The Cartographers' Guild of the Bizarian League.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

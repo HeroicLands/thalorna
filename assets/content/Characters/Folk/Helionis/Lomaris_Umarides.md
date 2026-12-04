@@ -4,7 +4,7 @@ name: {full: Lomaris Umarides, en: [Lady Lomaris]}
 type: being
 subType: npc
 description: A lady whose retinue Rakhimea Khalithon serves.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

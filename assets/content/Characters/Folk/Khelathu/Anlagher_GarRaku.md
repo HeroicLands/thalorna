@@ -4,7 +4,7 @@ name: {full: Anlagher Gar'Raku}
 type: being
 subType: npc
 description: "The Commander of the Marches, a soldier of the border who calls the ten garrisons together and carries their pay."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

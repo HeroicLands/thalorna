@@ -4,7 +4,7 @@ name: {full: Linnuseret Gaset'Zabu}
 type: being
 subType: npc
 description: "The Halzi'a of a workmanlike mortuary selat of cavern-tombs and natron."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

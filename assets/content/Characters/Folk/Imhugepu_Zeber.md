@@ -4,7 +4,7 @@ name: {full: Imhugepu Zeber, khel: [imhu]}
 type: being
 subType: npc
 description: "Ritualist and warrior of the Zeghet'Nelgu, keeper of the old rites"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

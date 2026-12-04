@@ -4,7 +4,7 @@ name: {full: Themerit Shaluku}
 type: being
 subType: npc
 description: "An aging widow and powerful patron, who sees in her protégée the ambitious mind she once possessed"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

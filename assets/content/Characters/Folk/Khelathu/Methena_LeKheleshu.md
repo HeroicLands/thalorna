@@ -4,7 +4,7 @@ name: {full: Methena Le'Kheleshu}
 type: being
 subType: npc
 description: "The Keeper of Lut-Zethu, who holds the Imperial Library at Khelunu for the scribes' guild and grants or refuses every reader's permission."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

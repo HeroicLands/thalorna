@@ -4,7 +4,7 @@ name: {full: Genzet'Zabu, en: [The Local Nobility Council]}
 type: affiliation
 subType: governmental
 description: The titled families of a district sitting together, where traditionalist and military thinking generally carries the room
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

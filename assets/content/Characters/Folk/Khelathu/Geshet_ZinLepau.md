@@ -4,7 +4,7 @@ name: {full: Geshet Zin'Lepau}
 type: being
 subType: npc
 description: "The Captain of the Meglai, a Zabu who commands the standing city guard of Galezkara and keeps the grain quays and the dole lines in order."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

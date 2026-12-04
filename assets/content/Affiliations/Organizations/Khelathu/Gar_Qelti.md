@@ -4,7 +4,7 @@ name: {full: Gar-Qelti, en: [House Qelti]}
 type: affiliation
 subType: lineage
 description: A wealthy merchant house with trading interests across the empire, patron to timber-merchants and craftspeople, and quick to lend its name to a venture it expects to profit by
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

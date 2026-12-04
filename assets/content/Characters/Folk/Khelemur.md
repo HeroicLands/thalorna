@@ -4,7 +4,7 @@ name: {full: Khelemur}
 type: being
 subType: npc
 description: "A master playwright of Galezkara whose company trains the performers the court later claims to have discovered"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

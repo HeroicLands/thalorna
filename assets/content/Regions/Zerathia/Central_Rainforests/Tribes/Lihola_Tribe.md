@@ -4,7 +4,7 @@ name: {full: Lihola Tribe, en: [The Lihola]}
 type: affiliation
 subType: polity
 description: "A river-keeper tribe of the upper Old River, whose trade-keepers carry the forest's honey, ivory and hides down to the gorge landings and bring metal and cloth back up."
-tags: [tribe, luwando, river-keepers, draft]
+tags: [tribe, luwando, river-keepers]
 data:
   templatePriority: null
   culture: luwandoclt

@@ -4,7 +4,7 @@ name: {full: Aravdán the Stargazer}
 type: being
 subType: npc
 description: "The High Shekhul of Ahurdaen at the Great Fire-Temple of Amradad, an astronomer of continental reputation who convenes the Council of the Princes and counts for as much at court as a minister of the throne."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

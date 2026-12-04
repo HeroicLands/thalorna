@@ -4,7 +4,7 @@ name: {full: Zarapis Let'Rethetu}
 type: being
 subType: npc
 description: "The Halzi'a of the flax fields, whose linen-weaving towns clothe the empire."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

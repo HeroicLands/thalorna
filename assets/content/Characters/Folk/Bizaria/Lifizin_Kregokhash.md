@@ -4,7 +4,7 @@ name: {full: Lifizin Kregokhash, en: [Brother Lifizin Kregokhash]}
 type: being
 subType: npc
 description: A monk keeper of a monastery of the Eastern Rite who acknowledges that Mivios Zapemes's work serves a purpose.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

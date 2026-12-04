@@ -4,7 +4,7 @@ name: {full: Khelama Sa'Muku, en: [Lord Magistrate Khelama]}
 type: being
 subType: npc
 description: The city's principal judicial authority, who respects Thotkar Let'Gerau deeply.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

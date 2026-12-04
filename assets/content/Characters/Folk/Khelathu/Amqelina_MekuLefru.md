@@ -4,7 +4,7 @@ name: {full: Amqelina Meku'Lefru, khel: [amqe]}
 type: being
 subType: npc
 description: "The Thaz'Lekhau of Lut-Uzn'era, High Priestess of the temple of Uzn'era, who presides over its council and advises the Gar-Au on fertility, childbirth and health."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

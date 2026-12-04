@@ -4,7 +4,7 @@ name: {full: Kiladehran Ambarzát, en: [Lady Kiladehran Ambarzát]}
 type: being
 subType: npc
 description: A lady of House Genumáhr who has become something of a mentor to Ghofa Kepikot.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

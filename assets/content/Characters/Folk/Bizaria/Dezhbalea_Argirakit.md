@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: A wealthy collector of fine maps and geographical art, named in Bazebos Porfirakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

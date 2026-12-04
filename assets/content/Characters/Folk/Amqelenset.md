@@ -4,7 +4,7 @@ name: {full: Amqelenset, khel: [amqe]}
 type: being
 subType: npc
 description: "A powerful nobleman and architect, whose commissions shape the capital and whose favor is not lightly given"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Theqas}
 type: being
 subType: npc
 description: "An advocate of a smith's work, who has bought successive blades and become one of the loudest voices for the standards behind them"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

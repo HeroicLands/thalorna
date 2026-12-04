@@ -4,7 +4,7 @@ name: {full: Lut-Qe'aret, en: [The Temple of Qe'aret]}
 type: affiliation
 subType: faithtradition
 description: The house of Qe'aret, whose order is the order of the world
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   icon: qearet

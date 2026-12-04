@@ -4,7 +4,7 @@ name: {full: Pale Floor}
 type: place
 subType: feature
 description: "A dry lake of white salt wider than a day's ride in the far south of the Dunhara Desert, crossed by caravans that pay the Lightning-Marked a toll in salt for the safe day, with the Tower of the Lightning-Marked at its middle."
-tags: [salt-flat, storm, draft]
+tags: [salt-flat, storm]
 data:
   culture: dunhariclt
   demonym: null

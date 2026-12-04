@@ -4,7 +4,7 @@ name: {full: The Song of the Burnt Ground, okha: [zhebolu zhimbalin khutheling]}
 type: lore
 subType: literature
 description: "The Ashborn war-hymn of Vuthraka, called by a leader and answered by the line: the red fire invoked, the ash laid on the arms, and the stand of Otham's company on burned ground among the Tálumeng herds, with the edge he would not cross and the names of the seven who did not come home."
-tags: [draft, okharis]
+tags: [okharis]
 data:
   packFolder: settinglore
   culture: okharinclt

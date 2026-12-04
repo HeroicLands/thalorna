@@ -4,7 +4,7 @@ name: {full: Ankethet Wal'Enraku}
 type: being
 subType: npc
 description: "The Halzi'a of the great southern march, a hard soldier who rules the cataract frontier by the garrison at his back."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Wenela Tribe, en: [The Wenela]}
 type: affiliation
 subType: polity
 description: "A canopy-forager tribe of the misty eastern interior whose song band has sung the forest awake every night for a moon."
-tags: [tribe, yesoma, canopy-foragers, draft]
+tags: [tribe, yesoma, canopy-foragers]
 data:
   templatePriority: null
   culture: yesomaclt

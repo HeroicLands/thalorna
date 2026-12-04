@@ -4,7 +4,7 @@ name: {full: Yesera Parivan, en: [Lady Yesera Parivan, Lady Yesera]}
 type: being
 subType: npc
 description: An officer of the court who charts the Kingdom's coast for the Shebarader from Valmakhend, styled Lady, and funds the experimental hulls of Rosharan Barmandan.
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

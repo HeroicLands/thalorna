@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: A lord commander and military leader who has commissioned numerous military maps and occasionally funds expeditions, named in Bazebos Porfirakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

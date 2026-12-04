@@ -4,7 +4,7 @@ name: {full: Lin'Shelun elu Thuba'i, en: [The Artistic Collective of Thuba'i]}
 type: affiliation
 subType: guild
 description: A body of performers and artists under the patronage of Thuba'i, whose temple funds the work and takes a share of the acclaim
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

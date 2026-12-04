@@ -4,7 +4,7 @@ name: {full: Yath-Thawu}
 type: place
 subType: settlement
 description: "A basin village of Anlagh-Zetun, of the dense farm-country that makes the selat one of the empire's granaries"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

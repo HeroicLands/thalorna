@@ -4,7 +4,7 @@ name: {full: The Ember on the Road, okha: [zhepulu nkarking mbathel yenor]}
 type: lore
 subType: literature
 description: "The Magara telling of a girl sent to Zarhanis at the Rekindling to bring the new fire home to her lineage's grazing camp: the ford, the storm, the dying ember, the fire she took from the camp of a lineage her own was at feud with, and the valley her lineage yielded at the moot to pay for it."
-tags: [draft, okharis]
+tags: [okharis]
 data:
   packFolder: settinglore
   culture: okharinclt

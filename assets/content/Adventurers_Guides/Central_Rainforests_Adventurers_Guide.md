@@ -4,7 +4,7 @@ name: {full: Central Rainforests Adventurer's Guide}
 type: doc
 subType: settingguide
 description: A short player and GM introduction to the Central Rainforests, the two rivers, ten of its tribes, with nothing above any of them, the Leopard King's gifts and the ways a campaign begins there.
-tags: [draft]
+tags: []
 data: {packFolder: adventurersguides, culture: bikoclt}
 ---
 

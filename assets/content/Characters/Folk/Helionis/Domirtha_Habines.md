@@ -4,7 +4,7 @@ name: {full: Dómirtha Habines, en: [Admiral Dómirtha Habines]}
 type: being
 subType: npc
 description: The senior naval commander overseeing Habidon Ghanides's current detachment, an officer of long service.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

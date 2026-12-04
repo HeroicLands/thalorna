@@ -4,7 +4,7 @@ name: {full: The Second Witness}
 type: scenario
 subType: adventure
 description: "A student of the College of Ethics finds an old dialogue in the Library of Thirenae that draws the figure of the Six Ways as a figure of duties, the codex vanishes the night before the find can be witnessed, and in seven days the Epistémion's common assembly hears the loss and the Order's petition to close the library's presses of arcane theory."
-tags: [draft]
+tags: []
 data:
   parents: []
   locations: [thyrenae2, thyrnelbrry]

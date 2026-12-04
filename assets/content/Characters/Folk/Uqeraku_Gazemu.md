@@ -4,7 +4,7 @@ name: {full: Uqeraku Gazemu, khel: [uqe]}
 type: being
 subType: npc
 description: "A wealthy master of many works, whose commissions employ half a trade and whose standards keep the other half out"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

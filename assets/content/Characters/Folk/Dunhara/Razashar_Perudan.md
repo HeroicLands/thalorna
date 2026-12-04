@@ -4,7 +4,7 @@ name: {full: Razashar Perudan, en: [Captain Razashar]}
 type: being
 subType: npc
 description: "A young Dunhari captain of the garrison at Gharzadez, who admires the soldiering of Delanash Ferudan and holds that desert warriors should answer to their own tradition."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

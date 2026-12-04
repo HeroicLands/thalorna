@@ -4,7 +4,7 @@ name: {full: Balira Sa'Gathau}
 type: being
 subType: npc
 description: "The Halzi'a of the calendar-keepers, who defers to the astronomers on when the river should rise."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

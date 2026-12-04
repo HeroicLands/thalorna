@@ -4,7 +4,7 @@ name: {full: Marshfeld}
 type: place
 subType: settlement
 description: "An agrarian Bizarian village governed by its Village Council, which hires the mercenary Fileze Stenikot every year against bandits and raiders."
-tags: [village, draft]
+tags: [village]
 data:
   demonym: null
   lore: []

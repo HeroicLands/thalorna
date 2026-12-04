@@ -4,7 +4,7 @@ name: {full: Ghígnaros Makithon}
 type: being
 subType: npc
 description: "A herald of Thirenae from a minor noble family, with thirty years of service crying notices for the council and the town's nobility."
-tags: [draft, administration]
+tags: [administration]
 data:
   icon: icon-person
   templatePriority: null

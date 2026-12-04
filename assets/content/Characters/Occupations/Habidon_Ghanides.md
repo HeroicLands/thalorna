@@ -4,7 +4,7 @@ name: {full: Habidon Ghanides}
 type: being
 subType: npc
 description: "A giant Helionite marine of Athenikos, the oldest in his detachment, who has refused every promotion to officer."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

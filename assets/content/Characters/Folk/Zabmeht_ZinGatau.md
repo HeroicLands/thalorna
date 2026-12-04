@@ -4,7 +4,7 @@ name: {full: Zabmeht Zin'Gatau}
 type: being
 subType: npc
 description: "A metalworker of the flooding-season clans, father to a smith, whose trade passed to his third son"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

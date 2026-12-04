@@ -4,7 +4,7 @@ name: {full: Lefta Zu'Meqetu, en: [Caravan Master Lefta the Keen-Eyed, Caravan M
 type: being
 subType: npc
 description: A weathered caravan master who hired Linta Zu'Zereketu as a porter at thirteen and remains a friend and occasional employer; also named in Meshaqa the Wise.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

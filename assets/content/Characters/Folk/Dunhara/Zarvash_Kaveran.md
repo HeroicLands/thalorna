@@ -4,7 +4,7 @@ name: {full: Zarvash Kaveran, en: [Tribal Elder Zarvash Kaveran, Tribal Elder Za
 type: being
 subType: npc
 description: "A pure-blood Dunhari elder of the tribes that water at Delmavad, who holds that the garrison at Gharzadez promotes by merit in place of blood and says so to every tribe that will hear him."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

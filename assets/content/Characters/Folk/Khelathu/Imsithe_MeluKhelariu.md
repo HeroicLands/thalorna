@@ -4,7 +4,7 @@ name: {full: Imsithe Melu'Khelariu}
 type: being
 subType: npc
 description: "The Halzi'a of the date-palm plantations and sweet wine-presses, who taxes every grower alike."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

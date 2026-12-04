@@ -4,7 +4,7 @@ name: {full: Lihola Camp}
 type: place
 subType: settlement
 description: "The riverbank camp at the head of the Lihola reach, where the tribe's bands meet at the landing and the elders sit the naming night."
-tags: [camp, rainforest, draft]
+tags: [camp, rainforest]
 data:
   demonym: null
   lore: []

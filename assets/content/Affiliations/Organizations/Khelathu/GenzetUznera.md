@@ -4,7 +4,7 @@ name: {full: Genzet'Uzn'era, en: [The Temple Council of Uzn'era]}
 type: affiliation
 subType: governmental
 description: The council governing the holdings and the observances of Uzn'era's temple
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

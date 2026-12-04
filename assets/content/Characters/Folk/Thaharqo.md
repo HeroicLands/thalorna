@@ -4,7 +4,7 @@ name: {full: Thaharqo}
 type: being
 subType: npc
 description: "Keeper of the Imperial forge, whose library of technique is as valuable as the forge itself and considerably harder to reach"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

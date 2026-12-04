@@ -4,7 +4,7 @@ name: {full: Zhevranela Aktikot, en: [Priestess Zhevranela Aktikot]}
 type: being
 subType: npc
 description: A priestess and healer who seeks Dorashkar Tredis's help in identifying what properties in his cooking are therapeutic.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

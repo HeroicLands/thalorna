@@ -4,7 +4,7 @@ name: {full: The Turns at the Spring}
 type: scenario
 subType: adventure
 description: "A blind griot of the Long Pact must hear the Ékunda elders' answer at their spring before the Great Lubemo sits, and a Ruwozi household and a Kolembozi household come to water there in the same dry week, on separate days, with a killing between their clans."
-tags: [draft]
+tags: []
 data:
   parents: []
   locations: [lombesavlg, ekundavlg, hetolubemo]

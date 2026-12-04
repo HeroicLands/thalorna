@@ -4,7 +4,7 @@ name: {full: Gethor Iqe'Leru}
 type: being
 subType: npc
 description: "A Legha'lutu and husband to the Thaz'Lekhau of Qe'aret, in a marriage the temple brokered and both parties have made work"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

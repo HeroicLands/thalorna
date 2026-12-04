@@ -4,7 +4,7 @@ name: {full: Akhrethu Azari}
 type: being
 subType: npc
 description: "A hunter of the Zeghet'Nelgu, skilled and a little too sure of it"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

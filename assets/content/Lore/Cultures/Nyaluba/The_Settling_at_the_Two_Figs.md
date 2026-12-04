@@ -4,7 +4,7 @@ name: {full: The Settling at the Two Figs}
 type: lore
 subType: literature
 description: "A Kolembozi fire story of a girl taken at a crossing, the crocodile her father speaks of by name and lineage, the settling made between the two lines before the Guardian and the griot, the brother who would not say the word, and the flood night the fire tells and the record does not."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   culture: nyalubaclt
   packFolder: settinglore

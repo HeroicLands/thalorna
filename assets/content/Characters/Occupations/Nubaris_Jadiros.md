@@ -4,7 +4,7 @@ name: {full: Nubaris Jadiros}
 type: being
 subType: npc
 description: "A noblewoman of a minor house in Theradon whom the greater houses send for when a quarrel must be settled quietly."
-tags: [draft, administration]
+tags: [administration]
 data:
   icon: icon-person
   templatePriority: null

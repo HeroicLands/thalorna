@@ -4,7 +4,7 @@ name: {full: The Reading at the Weighing}
 type: lore
 subType: literature
 description: "The Khelathi temple litany spoken around a dead person's account at a Reading, setting the household's reading beside the one the gods make at the Weighing."
-tags: [draft]
+tags: []
 data:
   packFolder: regkhcult
   culture: khelathiclt

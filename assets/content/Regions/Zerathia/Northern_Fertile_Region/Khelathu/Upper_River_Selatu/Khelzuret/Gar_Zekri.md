@@ -4,7 +4,7 @@ name: {full: Gar-Zekri}
 type: place
 subType: settlement
 description: "A pilgrim-and-farm village of Khelzuret, strung along the east bank and the pilgrim-road"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

@@ -4,7 +4,7 @@ name: {full: Inulu-Ledju}
 type: place
 subType: site
 description: "The white-stone quarry of Zu-Zel-Iaqtet, cutting the block that faces the empire's great works"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

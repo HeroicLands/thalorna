@@ -4,7 +4,7 @@ name: {full: Ngotola Tribe, en: [The Ngotola]}
 type: affiliation
 subType: polity
 description: "A canopy-forager tribe of the deep interior whose bands follow the elephant trails and gather each honey season at one fire."
-tags: [tribe, yesoma, canopy-foragers, draft]
+tags: [tribe, yesoma, canopy-foragers]
 data:
   templatePriority: null
   culture: yesomaclt

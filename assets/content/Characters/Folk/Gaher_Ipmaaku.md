@@ -4,7 +4,7 @@ name: {full: Gaher Ipmaaku}
 type: being
 subType: npc
 description: "Father to a locksmith, of no particular distinction or wealth, who gave his son a trade and little else"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

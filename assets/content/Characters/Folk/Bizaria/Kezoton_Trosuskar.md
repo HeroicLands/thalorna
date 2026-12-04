@@ -4,7 +4,7 @@ name: {full: Kezoton Trosuskar, en: [Holmarendos Kezoton Trosuskar]}
 type: being
 subType: npc
 description: Holmarendos (prelate) of the Zefaris Zulen and the elderly senior master of the Epistémion in Bizaris, named in Dókhehran Fefes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

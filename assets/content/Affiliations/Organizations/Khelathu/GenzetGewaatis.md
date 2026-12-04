@@ -4,7 +4,7 @@ name: {full: Genzet'Gewa'atis}
 type: affiliation
 subType: governmental
 description: The council of the temple of Gewa'atis, which governs the god's holdings and the voyages made under his protection
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

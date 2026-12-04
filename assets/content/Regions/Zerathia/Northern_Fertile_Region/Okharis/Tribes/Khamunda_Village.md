@@ -4,7 +4,7 @@ name: {full: Khamunda Village}
 type: place
 subType: settlement
 description: "Village of the Khamunda tribe, one of the settled communities of Okharis."
-tags: [village, draft]
+tags: [village]
 data:
   demonym: null
   lore: []

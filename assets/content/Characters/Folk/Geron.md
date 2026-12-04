@@ -4,7 +4,7 @@ name: {full: Geron}
 type: being
 subType: npc
 description: "An alchemist hostile to independent practitioners, and to women practicing outside male supervision in particular"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

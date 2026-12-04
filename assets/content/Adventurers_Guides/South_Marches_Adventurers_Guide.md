@@ -4,7 +4,7 @@ name: {full: South Marches Adventurer's Guide}
 type: doc
 subType: settingguide
 description: A short player and GM introduction to the South Marches, the marcher clans, free companies, wells and road south of Bethua, and the ways a campaign begins there.
-tags: [draft]
+tags: []
 data: {packFolder: adventurersguides, culture: okharinclt}
 ---
 

@@ -4,7 +4,7 @@ name: {full: Lin'Zaglu elu Au'Khelathu, en: [The Toymakers' Guild of Au'Khelathu
 type: affiliation
 subType: guild
 description: The chartered guild of the makers of figures and mechanisms
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

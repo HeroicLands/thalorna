@@ -4,7 +4,7 @@ name: {full: Korinthea}
 type: place
 subType: settlement
 description: "A Helionite town of law and honor, where the Temple of Árdavon works as the town's court beside a council of patron families."
-tags: [city-state, town, draft]
+tags: [city-state, town]
 data:
   demonym: null
   lore: []

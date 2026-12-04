@@ -4,7 +4,7 @@ name: {full: Village Council of Marshfeld}
 type: affiliation
 subType: polity
 description: "The governing council of the farming village of Marshfeld in Bizaria."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

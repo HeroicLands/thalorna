@@ -4,7 +4,7 @@ name: {full: Anlagh-Thawu}
 type: place
 subType: settlement
 description: "A hinterland village of the Capital Selat, one of the ring that feeds Galezkara"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

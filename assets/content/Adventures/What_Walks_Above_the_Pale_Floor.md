@@ -4,7 +4,7 @@ name: {full: What Walks Above the Pale Floor}
 type: scenario
 subType: adventure
 description: "Lightning finds a salt-flat tower every night, a voice in the storm calls the desert's people onto the white, and Vahrun Marzuvan, the self-styled Master of the Tower, is said never to have died."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [twrlghtnmrkd, palefloor, kinlesswatch, dunhardsrtrgn]

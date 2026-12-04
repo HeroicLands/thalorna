@@ -4,7 +4,7 @@ name: {full: Zahura Anlaghet'Zaru, en: [Lord Commander Zahura]}
 type: being
 subType: npc
 description: "The Halzi'a of Anlagh-Zetun, a soldier-lord of house Anlaghet'Zaru, involved in the scandal of Thamiyra Geza'Uzu and openly resentful of her continued elevation."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

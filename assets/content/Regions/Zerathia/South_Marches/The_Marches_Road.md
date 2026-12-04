@@ -4,7 +4,7 @@ name: {full: The Marches Road}
 type: place
 subType: route
 description: "The one road across the South Marches worth the name, a track from the Bethuan frontier along the forage belts and the wells toward the Khelathi frontier, taken by caravans when the coast is closed to them."
-tags: [road, steppe, frontier, south-marches, draft]
+tags: [road, steppe, frontier, south-marches]
 data:
   demonym: null
   lore: []

@@ -4,7 +4,7 @@ name: {full: The Measures of the Terraces, en: [The Measures]}
 type: lore
 subType: literature
 description: "The highland poet Órasis's poem to his brother: the Unmeasured before the world, the Twelve's first assembly and the eleven stones cast for measure, the stone the Wild Beast threw that is falling still, the threads of mortals spun last and given a length and a voice, and then the year of the olive terrace, the wall, the press and the sailing season, ending on a question about the world's end that the poet declines to answer."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore

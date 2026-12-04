@@ -4,7 +4,7 @@ name: {full: Nevarina Habiles}
 type: being
 subType: npc
 description: "A young widow of Theradon who keeps herself and her two children by selling her company."
-tags: [draft, underworld]
+tags: [underworld]
 data:
   icon: icon-person
   templatePriority: null

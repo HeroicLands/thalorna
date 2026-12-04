@@ -4,7 +4,7 @@ name: {full: Lut-Regit}
 type: place
 subType: settlement
 description: "A village of the country around Galezkara, rendering grain and labor to the capital and taking the city's custom in return"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

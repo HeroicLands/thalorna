@@ -4,7 +4,7 @@ name: {full: A Stair of Veiled Women}
 type: scenario
 subType: adventure
 description: "The wind has bared a stair of veiled women carved in pale stone, leading down to a vault whose king's name is chiseled from every wall."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [mezhvadez, dunhardsrtrgn]

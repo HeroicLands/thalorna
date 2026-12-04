@@ -4,7 +4,7 @@ name: {full: Genreku Let'Lerau}
 type: being
 subType: npc
 description: "The Halzi'a of the eastern mining march, a soldier first, who sits at Balku with his Steward over the mines and smelter-towns."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

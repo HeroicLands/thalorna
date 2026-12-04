@@ -4,7 +4,7 @@ name: {full: Athenikos}
 type: place
 subType: settlement
 description: "A Helionite town in which each year is named for its Arsir and the assembly of citizens stays sovereign over the wealthy families who hold it."
-tags: [city-state, town, draft]
+tags: [city-state, town]
 data:
   demonym: null
   lore: []

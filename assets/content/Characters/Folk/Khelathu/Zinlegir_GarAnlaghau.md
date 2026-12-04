@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: A zealous church inquisitor who views the independent practice of Zanut Geza'Uzu with hostility.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

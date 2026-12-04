@@ -4,7 +4,7 @@ name: {full: Lut-Gewa'atis, en: [The Temple of Gewa'atis]}
 type: affiliation
 subType: faithtradition
 description: The house of Gewa'atis, patron of voyages, whose sacred vaults are built by the empire's finest locksmiths and opened by very few
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   icon: gewaatis

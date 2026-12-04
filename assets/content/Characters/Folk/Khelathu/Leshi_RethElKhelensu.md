@@ -4,7 +4,7 @@ name: {full: Leshi Reth'El'Khelensu}
 type: being
 subType: npc
 description: "The Halzi'a of the great mortuary selat, who stands between the temple and the tomb-workers' guilds."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Luwala Tribe, en: [The Luwala]}
 type: affiliation
 subType: polity
 description: "A river-keeper tribe of the Dark River, the last camp below the drowned plain, whose elders hold the water above them forbidden."
-tags: [tribe, luwando, river-keepers, draft]
+tags: [tribe, luwando, river-keepers]
 data:
   templatePriority: null
   culture: luwandoclt

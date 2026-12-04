@@ -4,7 +4,7 @@ name: {full: Court-keepers, ekpe: [Kubindo]}
 type: lore
 subType: culture
 description: "The court-keepers of the central Zerathian forest: foraging tribes each bound to one spirit-place, whose manners an elder keeps."
-tags: [draft]
+tags: []
 data:
   lang: ekpe
   appearanceProfile:

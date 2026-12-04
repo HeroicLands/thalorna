@@ -4,7 +4,7 @@ name: {full: The Unseen King of the Spotted Court}
 type: scenario
 subType: adventure
 description: "The tribes around a forest tribe bring gifts to its sorcerer-leader, who is said to take a leopard's shape, though the bearers have not seen him in two seasons."
-tags: [gm, draft, central-rainforests]
+tags: [gm, central-rainforests]
 data:
   parents: []
   locations: [lpdkngcrt]

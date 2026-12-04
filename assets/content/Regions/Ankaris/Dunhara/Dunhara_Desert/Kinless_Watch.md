@@ -4,7 +4,7 @@ name: {full: Kinless Watch}
 type: place
 subType: structure
 description: "A fort on a rock at the western edge of the Pale Floor, paid and supplied by the Kingdom of Amradad and garrisoned by Kinless, men cast out by their tribes, who owe no one water and do not speak of what they see on the flat at night."
-tags: [fortress, garrison, draft]
+tags: [fortress, garrison]
 data:
   culture: dunhariclt
   demonym: null
