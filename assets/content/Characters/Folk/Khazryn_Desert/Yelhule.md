@@ -38,6 +38,48 @@ Yelhule is a girl of seventeen years' appearance who stands 5'4" tall and is sli
 
 # Dossier {#dossier}
 
+**Daughter of the last prince of the cadet house of Nimeshun.**
+
 Yelhule is the daughter of the prince [[being-garmelul|Garmelul]], seated beside him at the long table of [[place-relvanninel|Relvanninesh]] with her mother and her uncle. She has been seventeen for as long as she can remember, and she wears a key of green glass on a cord against her skin.
 
-She is curious, quiet and watched. Of everyone at the table she is the one who can say aloud what the bargain is, in a voice so small that a spoon dropped on a plate covers it.
+## Background
+
+**The daughter.** She was the youngest of the household when the palace was taken, a girl who had just begun to learn the house's craft of silvering glass.
+
+**The table.** She has sat at the long table in the clothes of that year ever since, and has watched every guest who sat down at it.
+
+**Now.** She watches the door, and the guests, and her father.
+
+## Psyche
+
+### Personality
+
+She is curious, quiet and watched, and she speaks in a voice so small that a spoon dropped on a plate covers it.
+
+### Motivation
+
+She wants someone to say no to the house.
+
+### Strengths
+
+Of everyone at the table she is the one who can say aloud what the bargain is, and she knows every name of the household.
+
+### Weaknesses
+
+She is afraid of her father's eyes, and she has never once acted against him.
+
+## Social
+
+### Others
+
+- [[being-garmelul|Garmelul]]: Her father, the last prince, who watches her from the end of every corridor.
+
+### Affiliations
+
+- **[[affiliation-hshldrlvnnsh|Household of Relvanninesh]]**: daughter of the prince.
+
+## Plot Hooks
+
+1. **The whisper.** At the long table she whispers to a party in a moment when the others are looking away: [[scenario-glassprincetbl|Twelve at the Glass Table]]{.show}.
+2. **The key.** She wears a key of green glass against her skin, and a guest who asks what it opens is answered with a look at her father.
+3. **The way out.** She is the one person in the house who might help a guest who wants to leave, and she is afraid to.

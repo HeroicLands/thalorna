@@ -38,9 +38,52 @@ Garmelul is a tall man of fifty years' appearance who stands 6'1" tall, with a g
 
 # Dossier {#dossier}
 
-Garmelul is the last prince of the cadet house of Nimeshun, and sits at the head of the long table in the great hall of [[place-relvanninel|Relvanninesh]], the palace beyond [[place-ashkarad|Ashkarad]] that the [[affiliation-hshldrlvnnsh|Household of Relvanninesh]] keeps. His wife, his daughter [[being-yelhule|Yelhule]], his brother, his steward, a physician, a lamp-maker and five servants sit with him. They have not aged.
+**The last prince of the cadet house of Nimeshun.**
 
-He is gracious and sad. He cannot say what the bargain is, because it is part of the bargain, and the law of the guest binds the household: it has never turned away a guest and cannot.
+Garmelul is the last prince of the cadet house of [Nimeshun]{.name data-type="affiliation/lineage"}, and sits at the head of the long table in the great hall of [[place-relvanninel|Relvanninesh]], the palace beyond [[place-ashkarad|Ashkarad]] that the [[affiliation-hshldrlvnnsh|Household of Relvanninesh]] keeps. His wife, his daughter [[being-yelhule|Yelhule]], his brother, his steward, a physician, a lamp-maker and five servants sit with him. They have not aged.
+
+## Background
+
+**The house of silver.** He was raised a prince of a line of glass-makers, and learned to fuse dune sand into the clear lenses the whole belt bought before he learned to ride.
+
+**The fifth year.** In the fifth year of [The Breaking]{.name data-type="lore/history"}, when the [[affiliation-tribestrzd|Atarzád]] took Ashkarad, he faced the loss of the oasis, the palace and the line itself. The household has sat at table in the clothes of that year ever since.
+
+**Now.** He asks every guest for news, and this year there is a great deal of it.
+
+## Psyche
+
+### Personality
+
+He is gracious and sad, and his voice rings like a struck bell.
+
+### Motivation
+
+He wants his line kept alive, and he wants, more than he can say, to rest.
+
+### Strengths
+
+The household obeys him without question, and the law of the guest binds every guest who accepts the steward's water.
+
+### Weaknesses
+
+He cannot say what the bargain is, because it is part of the bargain, and the law of the guest binds the household: it has never turned away a guest and cannot.
+
+## Social
+
+### Others
+
+- [[being-yelhule|Yelhule]]: His daughter, who can say what he cannot.
+- [[being-nimeshayashk|Nimeshai of Ashkarad]]: Head of the House of Ashkarad in exile, kin to his line.
+
+### Affiliations
+
+- **[[affiliation-hshldrlvnnsh|Household of Relvanninesh]]**: last prince of the house.
+
+## Plot Hooks
+
+1. **The table is laid.** He asks a party to dine and to bring him news of the belt: [[scenario-glassprincetbl|Twelve at the Glass Table]]{.show}.
+2. **The lens.** A glass-seller of Ashkarad wants a lens from the palace, and Garmelul trades gladly with any guest who asks.
+3. **The lamp-maker's name.** A woman of Ashkarad's craft quarter wants her great-grandmother's name brought back from the palace, and Garmelul knows the name.
 
 :::secret {title="The bargain"}
 In the fifth year of the Breaking he went down to the vein of black glass in the cistern under the palace and spoke, and it answered. The house keeps its twelve alive and ageless, and the Tenant takes years from every guest who shares the house's bread. He is brave about defending it, because the bargain is the only thing keeping his line alive.
