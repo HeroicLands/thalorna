@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [dahanaghat, naughat]
-  cast: [khlu, styddrshn, nusha, dkunta, rivercutthroat]
+  cast: [khlu, styddrshn, nusha, dkunta, rivercutthroat, damut]
   factions: [adanshreni, agmipantra, twilighths, srvdmthjnpd]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, cleric]}
@@ -52,7 +52,7 @@ At [[place-dahanaghat|Dahanaghat]] the urns come home too light and the dead sta
 
 **Situation.** The next day. The gallery is quiet, and the keeper's family eats at the long table. On the table stands the great pair of scales, and beside them the keeper's ledger and a basket of the coins recovered from the ash. A Keeper of the Register of [[affiliation-thresholdkeepers|the Threshold-keepers]], [[being-styddrshn|Satyadarshin]], is in the shrine, with two witnesses and a court's warrant.
 
-**NPCs and threats.** Kholu is helpful and afraid. His wife and sons have the instincts of a family who think their house is being looked at. Satyadarshin, a lean man in gray with a witness-cord round his wrist, has come under warrant for an inheritance question. He refuses to put it, because the gap before the Landing's pyres has been open too long and nothing he asks would be answerable. He will say so to anyone who sits with him. The **widow in white** is back, sitting at the end of the bench with a cloth over her wrist.
+**NPCs and threats.** Kholu is helpful and afraid. His wife and sons have the instincts of a family who think their house is being looked at. Satyadarshin, a lean man in gray with a witness-cord round his wrist, has come under warrant from the sabhra at [[place-naughat|Naughat]] for an inheritance question in the household of [Dhanapati Ratnapala]{.name data-type="being/npc"}, a trading house whose head is dying and has not come home. He refuses to put it, because the gap before the Landing's pyres has been open too long and nothing he asks would be answerable. He will say so to anyone who sits with him. The **widow in white** is back, sitting at the end of the bench with a cloth over her wrist.
 
 **Player choices.**
 
@@ -105,6 +105,10 @@ At [[place-dahanaghat|Dahanaghat]] the urns come home too light and the dead sta
 - _The one question._ Satyadarshin, if he is with the party, can put the warranted question. It is the only lawful question the dying man can be asked, and it is the one that exposes the Lamp-Seller.
 - _Bargain._ The Factor offers money and the Twilight House's silence. The Lamp-Seller offers the Waiting's release if his work is left unfinished.
 - _Burn the vault._ A Jvelita's ember in the clay kills the lamp, the gap and the work, and probably the Waiting.
+
+**The warranted question.** Satyadarshin stands at the foot of the bed with two witnesses, the party serving if his own are not there, and speaks the warrant's sentence once: _"Dhanapati Ratnapala, to whom do you leave the keys of your house?"_ The old man answers in his own voice: _"To my eldest son. I have told the man with the lamp where every key lies, and what every cargo was worth, and who owes us. He asks me every night. Let me go."_ Satyadarshin has the witnesses write it down as spoken.
+
+The answer settles nothing about the inheritance, and Satyadarshin says so. What it settles is the holding. A soul at the threshold is asked one question and answers in a breath, and here a soul that has been held for nights says it has been asked the forbidden questions of trade by the man who keeps the lamp. Dakunata is the only person in the vault who keeps a lamp, and the Factor's slate holds the same questions in the same order. A witness's record is accepted by every court on the river, so the answer names the Lamp-Seller before the law, and the Twilight House with him. Dakunata knows it the moment the witnesses start writing, and from then on he fights to destroy the record rather than to hold the room.
 
 **Clues and rewards.** The Factor's slate has the questions asked and the answers given, in the House's careful hand. Dakunata keeps a register of the soul-gaps he has opened, with the names of the clients who bought them. Ratnapala's last word, if he is allowed to speak it, is his own wish for his household.
 

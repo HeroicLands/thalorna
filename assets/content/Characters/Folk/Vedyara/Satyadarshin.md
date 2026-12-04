@@ -427,6 +427,10 @@ A witness under warrant puts a question to the dead or to the dying and writes d
 
 He will not put a question on a blood-field, whatever the warrant says.
 
+:::secret {title="The warrant"}
+The warrant names the household of [Dhanapati Ratnapala]{.name data-type="being/npc"}, a trading house of [[place-naughat|Naughat]], whose dying head the Lamp-Seller, [[being-dkunta|Dakunata]], keeps at the threshold in a vault below the landing and questions about trade. Put to Ratnapala there before two witnesses, the warranted question of who inherits the keys of his house draws the answer that he has told the man with the lamp everything, night after night. Satyadarshin records it as evidence of the holding rather than of the inheritance, and the record names the Lamp-Seller before every court on the river.
+:::
+
 ## Background
 
 Satyadarshin trained as a witness under an older man who kept the cord for forty years and died without once being doubted by a court. He took the cord at thirty and has carried warrants on every river in the janpoda. He turns the knotted silk with his thumb when a question troubles him.
