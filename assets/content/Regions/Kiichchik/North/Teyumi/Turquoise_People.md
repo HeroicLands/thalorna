@@ -57,6 +57,7 @@ data:
       ponuyo: >-
         Runner: a young townsperson or initiate who carries word along the straight roads, word for word, and whom every town must feed and let pass.
   seat: null
+  range: [teyumirgn, hosaoyalargn, wahaulahuvorgn]
   population: {actual: 150000}
   territorial_population: {actual: 150000}
   settlements:
