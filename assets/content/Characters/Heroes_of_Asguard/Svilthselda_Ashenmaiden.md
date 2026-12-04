@@ -15,7 +15,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, svartbrandur: {rank: 3}}
   gender: female
   species: humanflk
-  born: "691.130"
+  born: unknown
   height: 5' 1"
   weight: 115 lbs
   frame: light

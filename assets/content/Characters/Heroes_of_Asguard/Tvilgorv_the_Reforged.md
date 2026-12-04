@@ -14,7 +14,7 @@ data:
   homes: [nrdlndsrgn]
   gender: male
   species: humanflk
-  born: 686.344
+  born: unknown
   height: 5' 9"
   weight: 172 lbs
   frame: medium

@@ -15,7 +15,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 1}}
   gender: male
   species: humanflk
-  born: 677.68
+  born: unknown
   height: 6'
   weight: 192 lbs
   frame: heavy

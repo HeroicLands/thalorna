@@ -15,7 +15,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 3}}
   gender: female
   species: humanflk
-  born: 686.256
+  born: unknown
   height: 5' 9"
   weight: 196 lbs
   frame: massive

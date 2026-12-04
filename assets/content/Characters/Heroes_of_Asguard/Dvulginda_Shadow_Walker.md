@@ -15,7 +15,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, velgrimur: {rank: 1}}
   gender: female
   species: humanflk
-  born: "692.80"
+  born: unknown
   height: 5' 2"
   weight: 132 lbs
   frame: light
