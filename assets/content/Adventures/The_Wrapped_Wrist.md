@@ -4,7 +4,7 @@ name: {full: The Wrapped Wrist}
 type: scenario
 subType: adventure
 description: "A campaign frame for those who hide a station in Vedyara and those sent after them, from an Outcaste courier walking south to the sea with a mine's figures in her head to a runaway weaver hidden in a bale."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [slvrgorges, suryagarha, chandrmukha, nilatir, vyalendra3, chendrapur2, danurkot]
@@ -20,7 +20,7 @@ data:
     - nagaritgaj
   factions: [mrchntclctvvdyr, chendrapur, vyalendra2, agmipantra, thresholdkeepers, twilighths]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, mariner, trader, cleric]}
   packFolder: adventures
 ---
 
