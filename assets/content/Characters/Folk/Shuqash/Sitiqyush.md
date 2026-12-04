@@ -13,7 +13,7 @@ data:
   lore: []
   culture: shuqashclt
   homes: [hipalhalaq]
-  affiliations: {shuqash: {rank: 2}}
+  affiliations: {shuqash: {rank: 2, office: altiyup}}
   gender: female
   species: humanflk
   born: "675.12"
