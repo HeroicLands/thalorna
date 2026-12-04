@@ -24,7 +24,11 @@ Unthmil was a hall-lord in [The Age of Halls]{.name data-type="lore/calendar"}, 
 
 The dead are [[lore-undead|undead]]: the war-band are hrúmverdir of the oldest kind, the _eidnár_ or oath-corpses, men bound to an oath past the death that should have released them, and the man in the high seat is something nearer a [[lore-nagengir|nágengir]] than the folk word allows. Every undead carries [[lore-theshadow|the Shadow]], and the Shadow needs a way in. The undrunk grave-ale is the way. A dead man who is owed his reckoning and never receives it is held between the howe and the halls, and the black glass in the prow-post gives the Shadow something to grip.
 
-The glass is not from the fell. The gudi of Horgsvangur know it by its look, the gray-black of the ice at [[place-dvilgvatan|Dvilgvatan]], and know what kind of hand sets it. The [[affiliation-nalok|Nalok]] work in secret to widen the reach of [[lore-ginnauga|Ginnauga]], the Eye of the Void, and a howe whose dead lack their ale is ground they can reach.
+The glass is not from the fell. The gudi of Horgsvangur know it by its look, the gray-black of the ice at [[place-dvilgvatan|Dvilgvatan]].
+
+:::secret {title="Whose hand set the glass"}
+The [[affiliation-nalok|Nalok]] work in secret to widen the reach of [[lore-ginnauga|Ginnauga]], the Eye of the Void, and a howe whose dead lack their ale is ground they can reach. A Drottmadur of the order climbed the fell in the autumn and set the shard.
+:::
 
 ## Layers {#history}
 
@@ -59,7 +63,7 @@ From the farms below Horgsvangur the pass road climbs for two days. In summer th
 ## Who Knows of It
 
 - **The herders of the upper steads** keep the door-seat share and will not climb the fell after dark. They do not call the hall-lord a danger. They call him a guest who has not left.
-- **The velvur of Horgsvangur** know the howe is wrong and have not moved against it. A wake on the fell is possible at Veturnetur and the leave for one is seldom given. A seeress who knows the fell is [Hrumrún]{.name data-type="being/npc"}, who sits in the high seat of the altar-field's women and gives leave for a wake to the few she judges can bear what the dead ask.
+- **The velvur of Horgsvangur** know the howe is wrong and have not moved against it. A wake on the fell is possible at Veturnetur and the leave for one is seldom given. A seeress who knows the fell is [[being-hrmrnhrnsdtr|Hrumrún Hrandisdottir]], who sits in the high seat of the altar-field's women and gives leave for a wake to the few she judges can bear what the dead ask.
 - **The [[affiliation-ravenguard|Raven Guard]]** of [[place-odholm|Odholm]] count the howe among the holy places the north must defend, and they cannot spare the warriors to do it.
 - **Traders on the pass road** pay a silver ring to the herders for guides who know which cairns to pass at noon.
 
@@ -67,10 +71,8 @@ From the farms below Horgsvangur the pass road climbs for two days. In summer th
 
 - **The door-seat share.** At Veturnetur the herders set a share of the slaughter-meat in the nearest hall's door-seat and find it gone by morning. A party that spends the night in that hall watches the seat.
 - **Leave for a wake.** Hrumrún gives leave for a wake on the fell to the few she judges can bear what the dead ask. A party that wants to ask the hall-lord his question has to win her leave first.
-- **The black glass.** The glass in the prow-post is the gray-black of the ice at Dvilgvatan, and the gudi of Horgsvangur know what kind of hand sets it. A party sent to learn who climbed the fell follows the glass north.
+- **The black glass.** The glass in the prow-post is the gray-black of the ice at Dvilgvatan. A party sent to learn who climbed the fell follows the glass north.
 - **The noon guides.** Traders pay the herders a silver ring for guides who know which cairns to pass at noon. A party that cannot pay finds its own way up the toll-stones.
-
-From the farms below Horgsvangur the pass road climbs for two days. In summer the way is merely steep. In winter the road is ice, and the cairns are the only marks of it. The fell is visible from the second day and is a bare brown hump with a black post at one end. The toll-stones begin half a day below it.
 
 ## See Also {#see-also}
 
@@ -96,7 +98,7 @@ From the farms below Horgsvangur the pass road climbs for two days. In summer th
 : the garrison sworn to the north's holy places
 
 [[affiliation-nalok|Nalok]]
-: the hidden order that sets the glass
+: the order of the Void
 
 [[scenario-gravealeunthmyl|The Cup for the Empty Chair]]
 : a scenario set here

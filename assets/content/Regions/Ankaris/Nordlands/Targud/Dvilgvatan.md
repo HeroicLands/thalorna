@@ -3,7 +3,7 @@ shortcode: dvilgvatan
 name: {full: Dvilgvatan, en: [The Void-Water, The Lake That Looks Back]}
 type: place
 subType: site
-description: "A lake of black ice on the burned ground north of Draskborg, where the Eye of the Void's corruption seeps into the world and a hidden hov of Nahild stands frozen under the surface."
+description: "A lake of black ice on the burned ground north of Draskborg, where the Eye of the Void's corruption seeps into the world and the dead who freeze on it stand up again."
 tags: [lake, haunted, shrine]
 data:
   culture: nordheimnclt
@@ -16,19 +16,27 @@ data:
 
 ## Overview {#overview}
 
-North of [[place-driskborg|Draskborg]], up the river and past the last of the burned farms, the ground drops to a lake that does not thaw. The name is sleep taken standing, on watch, _dvilg-_, with the generic for a lake, and it describes what the lake keeps. [[affiliation-nalok|Nalok]] call it the Void-Water. The ice at its shore is the gray of any northern lake. Toward the middle it darkens to a black that takes the light and gives none back, and at the center, on a still night, the black has a depth in it that the eye cannot find the bottom of.
+North of [[place-driskborg|Draskborg]], up the river and past the last of the burned farms, the ground drops to a lake that does not thaw. The name is sleep taken standing, on watch, _dvilg-_, with the generic for a lake, and it describes what the lake keeps. The ice at its shore is the gray of any northern lake. Toward the middle it darkens to a black that takes the light and gives none back, and at the center, on a still night, the black has a depth in it that the eye cannot find the bottom of.
 
 Hunters of [[place-targud|Targud]] say the lake looks back. A person who crosses the black ice and glances down sees a face in it. It is the face of someone they have lost, and the face is looking up.
 
-## The Hov Beneath {#who-holds-it}
+## Who Holds It {#who-holds-it}
 
+No lord, temple or stead claims the lake. The hunters who know it say something under the ice keeps it, and leave the question there.
+
+:::secret {title="The hov beneath"}
 A hidden hov of [[affiliation-nahild|Nahild]] stands under the ice at the lake's center. Its roof-ridge lies a man's height below the surface, its walls are ship-timber and black glass, and a stair cut through the ice leads down to a door. The hov is kept by Nalok, the Order of the Void, whose purpose is to widen the Eye's reach over whatever ground the members can reach. They cut the black ice into shards of glass and carry them out to places that can hold them: a howe whose grave-ale was never drunk, a field where the dead lie unreceived.
 
 The members are not all fanatics. The burned east produces a steady supply of the desperate. A bundi who lost his farm and his family to the [[lore-grukarfolk|Grukar]], who found no room at the fortress and no kin in the town, can be taken in by the hov, and the hov asks nothing at first but labor and silence.
+:::
 
 ## Layers {#history}
 
-No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling, and the hidden hov of Nahild under the ice is kept by the Nalok, who work to widen the Eye's reach. The burned east that came after 604 sends a steady supply of the desperate to its door: bundi who lost their farms and families to the Grukar ([[lore-burningeast|The Burning of the East]]) and found no room at the fortress.
+No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling. The burned east that came after 604 ([[lore-burningeast|The Burning of the East]]) sends the desperate north past the fortress, bundi who lost their farms and families to the Grukar and found no room at Draskborg.
+
+:::secret {title="Who keeps the lake"}
+The hidden hov of Nahild under the ice is kept by [[affiliation-nalok|Nalok]], who call the lake the Void-Water and work to widen the Eye's reach. The refugees of the burned east are its steadiest recruits.
+:::
 
 ## What Is There Now {#present}
 
@@ -56,10 +64,11 @@ From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge 
 ## Hooks {#hooks}
 
 - **The face in the ice.** Hunters say the lake looks back, and a person who glances down on the black ice sees the face of someone lost. A party that has to cross the lake has the shore ice, which is safe, and the black, which is not.
-- **A man with no room.** A bundi who lost his farm and family to the Grukar and found no room at the fortress is the hov's kind of recruit. A party that meets one on the burned bank decides what to say to him.
-- **The shards.** Nalok cut the black ice into shards of glass and carry them to a howe whose grave-ale was never drunk. A party that finds a shard in a prow-post follows it back up the river.
+- **A man with no room.** A bundi who lost his farm and family to the Grukar and found no room at the fortress is walking north up the river. A party that meets one on the burned bank decides what to say to him.
 
-From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge road. From Draskborg to the lake is another day up the river, on the frozen channel in winter and on the burned bank in summer. The ice at the shore is safe. The black is not.
+:::secret {title="Further hooks"}
+- **The shards.** Nalok cut the black ice into shards of glass and carry them to a howe whose grave-ale was never drunk. A party that finds a shard in a prow-post follows it back up the river.
+:::
 
 ## See Also {#see-also}
 
@@ -76,7 +85,7 @@ From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge 
 : what the Eye pours into the world
 
 [[affiliation-nalok|Nalok]]
-: the order that keeps the hov
+: the order of the Void
 
 [[lore-burningeast|The Burning of the East]]
 : the war that made the ground
