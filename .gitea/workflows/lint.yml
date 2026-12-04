@@ -263,7 +263,7 @@ jobs:
               if: ${{ !cancelled() }}
               run: npm run lint:coverage
 
-            # Kalihara's names, settled facts and mechanism-free vocabulary.
+            # Kalihara's names and mechanism-free vocabulary.
             - name: Check Kalihara guards
               if: ${{ !cancelled() }}
               run: npm run lint:kalihara

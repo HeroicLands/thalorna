@@ -5,7 +5,7 @@
 
 /**
  * The shared reader of the Kalihara guards (`kalihara-names.mjs`,
- * `kalihara-contradictions.mjs`, `kalihara-mechanism.mjs`).
+ * `kalihara-mechanism.mjs`).
  *
  * A note belongs to Kalihara when its declared frontmatter says so: a
  * Kalihara tag, the Kaliharan culture, a Kalihara pack folder, a place whose
