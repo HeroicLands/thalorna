@@ -7,6 +7,7 @@ description: "How the steppe tribes count years: from the last orghunoq to rise,
 tags: [reference, calendar]
 data:
   culture: sowidesclt
+  parents: [place-khzryndsrtrgn]
   epoch: "-190.1"
   months:
     - {name: Volket, abbreviation: Vol, days: 91}

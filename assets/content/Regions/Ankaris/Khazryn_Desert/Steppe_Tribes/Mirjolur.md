@@ -41,7 +41,8 @@ data:
         A judge of the quarrels between the hordes, chosen for the force of his words, whose judgment the three moots hear and take.
       Salt-Master: Head of the younger horde's cuttings on the western rim of Evod.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 45000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

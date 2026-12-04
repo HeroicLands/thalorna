@@ -49,6 +49,12 @@ The last Tellumi rising began in the Shirvan district about 706. A Zhudek acclai
 
 ## See Also {#see-also}
 
+[[miscgear-shirvantab|The First Tablet of Shirvan]]
+: the clay tablet the house of Shirvan shows to nobody
+
+[[miscgear-shirvanlamp|The Lineage Lamp of Shirvan]]
+: the lamp the temple's Shekhul carries up the mountain
+
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the Confederation whose seat Shirvan is
 

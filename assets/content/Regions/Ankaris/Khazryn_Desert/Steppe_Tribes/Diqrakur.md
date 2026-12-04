@@ -41,7 +41,8 @@ data:
       War Captain: Leader of the warband, held by whoever the riders follow.
       Escort: Rider sent with a caravan bound for the Tellumel or Amradad that has bought the tribe's escort.
   seat: null
-  population: {actual: null}
+  range: [dkrqrrgn]
+  population: {actual: 20000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

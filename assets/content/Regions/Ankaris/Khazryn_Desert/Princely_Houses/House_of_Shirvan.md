@@ -42,7 +42,8 @@ data:
       Steward of the Exile Court: >-
         Held by a Kinsman of the House. Runs the court's household, revenues and clients in Amradad.
   seat: null
-  population: {actual: null}
+  range: [oasishirvn]
+  population: {actual: 800}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]

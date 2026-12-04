@@ -66,6 +66,7 @@ data:
       Agent in the Lost Cities: >-
         Held by one Of the Tablets. Lives in a held city as a merchant, a clerk or a water-master, and tells the exile houses how matters stand there.
   seat: null
+  range: [swoasisbelt]
   population: {actual: 800000}
   territorial_population: {actual: 800000}
   settlements:

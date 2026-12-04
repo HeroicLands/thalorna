@@ -41,7 +41,8 @@ data:
       Shaman: Keeper of the smoke tent, who burns the seed and speaks what the smoke gives.
       Cup-Holder: A rider who drinks at the moot from an enemy's skull.
   seat: null
-  population: {actual: null}
+  range: [idwkrrgn]
+  population: {actual: 35000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

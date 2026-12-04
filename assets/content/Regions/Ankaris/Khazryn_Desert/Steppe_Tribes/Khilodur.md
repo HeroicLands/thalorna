@@ -39,7 +39,8 @@ data:
       Elder: Senior of a lineage, keeper of the count of the lines.
       Salt-Guide: Rider who takes the salt strings from the rim to Qiiso.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 3000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

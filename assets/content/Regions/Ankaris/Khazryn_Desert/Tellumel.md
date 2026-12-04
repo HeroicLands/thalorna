@@ -139,6 +139,9 @@ In the free oases the economy is the oasis economy it has always been: dates, pa
 
 ## See Also {#see-also}
 
+[[lore-khzrnclndr|The Tellumi Calendar]]
+: the year that opens at the spring equinox
+
 [[affiliation-tribestrzd|Tribes of Atarzád]]
 : Hold the four great cities
 

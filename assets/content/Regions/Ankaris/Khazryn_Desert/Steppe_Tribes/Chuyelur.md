@@ -38,7 +38,8 @@ data:
       Elder: Senior of a lineage, seated at the moot.
       War Captain: Leader of a raid, held by whoever the riders follow.
   seat: null
-  population: {actual: null}
+  range: [wlqtrrgn]
+  population: {actual: 9000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

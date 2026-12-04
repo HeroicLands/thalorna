@@ -7,6 +7,7 @@ description: "The ancient Tellumi calendar: twelve thirty-day months and a five-
 tags: [reference, calendar]
 data:
   culture: khazrynclt
+  parents: [place-swoasisbelt]
   epoch: "-1500.1"
   months:
     - {name: First, days: 30}

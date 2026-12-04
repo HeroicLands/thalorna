@@ -41,7 +41,8 @@ data:
       War Captain: Leader of the warband, held by whoever the riders follow.
       Guide: Holder of the tribe's stretch of road and its wells, sent with a caravan that has bought passage.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 22000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

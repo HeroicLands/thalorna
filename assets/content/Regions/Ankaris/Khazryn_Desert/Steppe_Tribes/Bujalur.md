@@ -40,7 +40,8 @@ data:
         A rider who goes to the outer caravanserais each autumn to swear the tribe's camps in under the League's truce, and who answers there for any broken.
       Horse-Seller: The camp's seller at the caravanserai horse fairs.
   seat: null
-  population: {actual: null}
+  range: [wlqtrrgn]
+  population: {actual: 12000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

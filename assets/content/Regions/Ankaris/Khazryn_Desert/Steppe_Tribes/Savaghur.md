@@ -39,7 +39,8 @@ data:
       Shaman: Keeper of the storm rites and the weather-reading, who says when the camps scatter and when they gather.
       War Captain: Leader of a raid, held by whoever the riders follow.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 15000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

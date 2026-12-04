@@ -47,6 +47,12 @@ The temple quarter is the prize: courses of carved stone, columns with their let
 
 ## See Also {#see-also}
 
+[[miscgear-sunhemtab|The Last Tablet of Sunhemai]]
+: the tablet the record-house is said to hold
+
+[[miscgear-revunayshld|The Shield of Revunai]]
+: the gate-watchman's shield of the song
+
 [[place-vahurdash|Vahurdash]]
 : the settlement reclaimed among the ruins
 

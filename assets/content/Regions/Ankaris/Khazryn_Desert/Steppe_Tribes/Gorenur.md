@@ -42,7 +42,8 @@ data:
       Weaver: >-
         The woman who keeps a line's mark and weaves it into every felt and carpet of the line, so that a Gorenur tent is known by its door-felt.
   seat: null
-  population: {actual: null}
+  range: [wlqtrrgn]
+  population: {actual: 16000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
