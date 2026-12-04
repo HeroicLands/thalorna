@@ -47,4 +47,4 @@ Four crossings pierce the Wall and everything else is wall: [[place-meghadvar|Me
 - [[place-oskhelt|Oskhelt]]
 - [[place-shunydvar|The Empty Door]]
 - [[place-tsokhar|Tsokhar]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

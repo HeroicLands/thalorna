@@ -59,5 +59,5 @@ Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] kee
 [[affiliation-triyangasampradeya|Triyanga-sampradeya]]
 : the sect that keeps it
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

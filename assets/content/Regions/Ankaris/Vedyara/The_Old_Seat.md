@@ -47,4 +47,4 @@ Five terraces faced in dry stone climb the southern face of the hill, planted wi
 - [[lore-mhndkngdm|The Kingdom of Mahanodi]]—the kings who may have sat here
 - [[lore-foundingage|The Founding Age]]—the age of the old seat
 - [[place-mahaprbhva|Mahaprabhava]] · [[place-sandstonealtr|the sandstone altar]]
-- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]—a scenario set here
+- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here

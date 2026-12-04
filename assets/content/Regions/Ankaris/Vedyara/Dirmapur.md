@@ -43,5 +43,5 @@ The Scribes' Shrena takes commissions from temples, courts and academies the len
 [[place-sarvedarivr|The Sarveda]]
 : the river of the copying country
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

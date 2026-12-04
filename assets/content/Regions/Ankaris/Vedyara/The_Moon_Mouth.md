@@ -70,8 +70,8 @@ Everything is handled twice, since a deep-water hull cannot cross the bar and a 
 [[place-meghrsmdra|The Meghra-samedra]]
 : the sea outside the bar
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

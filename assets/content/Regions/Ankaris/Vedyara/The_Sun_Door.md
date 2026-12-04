@@ -50,4 +50,4 @@ Three caravans in four that cross the wall in any year cross here. The kingdom o
 
 - [[place-suryagarha|Suryagarha]] · [[place-suryashkhr|Suryashikhar]] · [[place-sthrnwall|the Southern Wall]]
 - [[affiliation-shikhalaya|Shikhalaya]] · [[affiliation-osketguides|the Osket]] · [[place-pssshrines|the Pass-Shrines]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

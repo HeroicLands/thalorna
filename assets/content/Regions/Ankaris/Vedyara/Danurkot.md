@@ -49,5 +49,5 @@ More than half the town works for the academies. Sixty or seventy lodging-houses
 [[place-danurkotjnpd|Danurkot Janpoda]]
 : the land
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

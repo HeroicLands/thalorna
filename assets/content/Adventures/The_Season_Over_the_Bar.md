@@ -4,14 +4,14 @@ name: {full: The Season Over the Bar}
 type: scenario
 subType: adventure
 description: "A campaign frame for one sailing season out of Chendramukhva and Nilatir, with the galley hire unsettled, the fleet's commander unconfirmed, a deep-water hull half built and the long passage priced in Khelathi hands."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [chandrmukha, nilatir, chendrapur2, naughat, meghrsmdra, surtasamdra, surtaislnds]
   cast: [vjrtnsrntk, priturajasam, senpvvkrmd, darmejadar, garunyataray, samuratrat, jslvrdb]
   factions: [chendrapur, vyalendra2, nshrnchmk, mrchntclctvvdyr, empireakhlth, srvdmthjnpd]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [mariner, trader, courtier, warrior]}
   packFolder: adventures
 ---
 

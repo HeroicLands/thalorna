@@ -40,4 +40,4 @@ The village has a weekly market in the open season, a smith, and nothing else a 
 
 - [[place-meghadvar|Meghadvar]] · [[place-gudesroad|the Guides' Road]] · [[affiliation-osketguides|the Osket]]
 - [[place-oskhelt|Oskhelt]] · [[place-wstrndscnt|the Western Descent]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

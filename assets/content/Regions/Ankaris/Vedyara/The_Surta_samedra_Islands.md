@@ -63,5 +63,5 @@ The query names the settlements of the chain. A merchant colony is a quarter of 
 [[skill-vedyarlng|Vedyari]]
 : the language and its Eastern Outlier dialect
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

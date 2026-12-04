@@ -4,14 +4,14 @@ name: {full: The Train Between Two Sheikhs}
 type: scenario
 subType: adventure
 description: "A grain train of wagons for the fort at Gharzadez sits at the handover well a day out in the desert, its last escort gone home, while the riders of Shadezan Kamruz and of Khavari the Sorcerer each refuse to let the other take it in, and the kinless circle the camp at night."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [gharzadez, mirrorsea, delmavad, marchroad]
   cast: [khavarivarak, shadznkmrz, bashvarddarv, razasharperu, delnshfrdn, zarvashkaver]
   factions: [kngdmmrdd, dunhartrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, trader, courtier, skirmisher]}
   packFolder: adventures
 ---
 

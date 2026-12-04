@@ -45,5 +45,5 @@ Eighteen hundred people live inside a street-plan laid out for several times tha
 [[place-rajepurjnpd|Rajepur Janpoda]]
 : the land
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

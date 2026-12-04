@@ -80,8 +80,8 @@ The nine quarters belong to the [Nine Houses]{.name data-type="affiliation"} and
 
 [[place-waitinghouse|The Waiting House]]
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

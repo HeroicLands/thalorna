@@ -46,4 +46,4 @@ Nobody holds the throat: the road has no fortress, no customs-house and no toll.
 
 - [[place-sthrnwall|The Southern Wall]] · [[place-meghashkhr|Meghashikhar]] · [[place-gudesroad|the Guides' Road]]
 - [[affiliation-osketguides|The Osket]] · [[affiliation-svapnasarisameja|Svapnasari-sameja]] · [[place-pssshrines|the Pass-Shrines]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

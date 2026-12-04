@@ -49,4 +49,4 @@ The hall stands roofless, a temple hall of dressed stone longer than most janpod
 - [[lore-silenthall|The Silenced Hall]]—the burning
 - [[lore-conchdoor|The Conch-Door Incursion]]—the adventurer, unnamed
 - [[place-sangrafort|The Sangra-fort]] · [[place-sangema|Sangema]]
-- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]—a scenario set here
+- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here

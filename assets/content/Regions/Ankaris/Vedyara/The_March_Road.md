@@ -58,3 +58,6 @@ The road is the oldest trade route Vedyara has and the one that moves in bulk: g
 
 [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}
 : a scenario set here
+
+[[scenario-sweetwellmadu|A Cup Before Questions]]{.show}
+: a scenario set here

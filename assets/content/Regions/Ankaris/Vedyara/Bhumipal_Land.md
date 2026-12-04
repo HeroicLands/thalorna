@@ -96,5 +96,5 @@ The three towns of the road hold most of what is not herding. The rest of the la
 
 [[place-svapnastambha|Svapnastambha]]
 
-[[scenario-sweetwellmadu|A Cup Before Questions]]
+[[scenario-sweetwellmadu|A Cup Before Questions]]{.show}
 : a scenario set here

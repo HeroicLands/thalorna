@@ -57,5 +57,5 @@ The coast takes the heaviest fall of rain in [[place-worldthlrn|Thalorna]], and 
 [[place-sandvsmdr|The Sandva-samedra]]
 : the western sea
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

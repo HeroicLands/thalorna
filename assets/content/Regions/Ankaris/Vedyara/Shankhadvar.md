@@ -43,4 +43,4 @@ Commerce does not use the door: two or three parties a year go over, and in a ba
 
 - [[place-kalashkhr|Kalashikhar]] · [[place-sangrafort|the Sangra-fort]] · [[place-estrnreach|the Eastern Reach]]
 - [[affiliation-hvarnguides|The Hvarn]] · [[affiliation-janpdsvdyr|Janpodas of Vedyara]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

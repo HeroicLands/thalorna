@@ -46,4 +46,4 @@ The road is on no register at [[place-suryagarha|Suryagarha]], and the [[affilia
 
 - [[place-meghadvar|Meghadvar]] · [[place-suryadvar|Suryadvar]] · [[place-shunydvar|Shunyadvar]]
 - [[affiliation-osketguides|The Osket]] · [[place-sthrnwall|the Southern Wall]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

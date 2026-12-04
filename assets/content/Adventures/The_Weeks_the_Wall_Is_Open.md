@@ -4,7 +4,7 @@ name: {full: The Weeks the Wall Is Open}
 type: scenario
 subType: adventure
 description: "A campaign frame for one open season on the Southern Wall, when Shikhalaya's king seeks his son's acclamation, an Osket guide-mother wants a man dead before the thaw, and the priests' one fort stands half manned."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations:
@@ -30,7 +30,7 @@ data:
     - viduliyadan
   factions: [shikhalaya, osketguides, hvarnguides, janpdsvdyr, mrchntclctvvdyr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, woodsman, trader, scholar]}
   packFolder: adventures
 ---
 

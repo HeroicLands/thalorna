@@ -43,3 +43,4 @@ For ten months the town is stock-pens, smiths and rope-walks with a wall round a
 - [[place-bhumipalland|Bhumipal]]—the land
 - [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]—a scenario set here
 - [[scenario-roadroundwall|The Road Round the Wall]]—a scenario set here
+- [[scenario-sweetwellmadu|A Cup Before Questions]]{.show}—a scenario set here

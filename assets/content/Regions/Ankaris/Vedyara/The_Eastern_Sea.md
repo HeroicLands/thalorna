@@ -68,5 +68,5 @@ The sea carries the greater part of the subcontinent's sea trade and is closed t
 [[place-easternstrt|The Eastern Strait]]
 : the strait between Tantsou and the archipelago
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

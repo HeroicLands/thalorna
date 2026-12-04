@@ -75,5 +75,5 @@ The [Martial Council]{.name data-type="affiliation/governmental"} and the [Pries
 - [[place-suryadvar|Suryadvar]]—the pass the city stands across
 - [[place-pssshrines|The Pass-Shrines]] · [[affiliation-osketguides|the Osket]] · [[place-slvrgorges|the Silver Gorges]]
 - [[place-oskhelt|Oskhelt]]—the Osket village four days above the city
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]—a scenario set here
-- [[scenario-wrappedwrist|The Wrapped Wrist]]—a scenario set here
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}—a scenario set here
+- [[scenario-wrappedwrist|The Wrapped Wrist]]{.show}—a scenario set here

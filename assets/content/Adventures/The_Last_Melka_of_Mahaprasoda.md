@@ -4,7 +4,7 @@ name: {full: The Last Melka of Mahaprasoda}
 type: scenario
 subType: adventure
 description: "A campaign frame for the years before a Mahva-Melka, when the old convening priest presides for the last time and his succession, a kingdom's dissolution and the gold outside the Compact are all settled before anyone reaches the ground."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations:
@@ -27,7 +27,7 @@ data:
     - ganokashalda
     - triyangasampradeya
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [courtier, scholar, cleric, warrior]}
   packFolder: adventures
 ---
 

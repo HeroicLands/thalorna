@@ -48,4 +48,4 @@ The smithing clans of the Gorges take their toll at their own gate by their own 
 
 - [[place-slvrgorges|The Silver Gorges]] · [[place-estrnreach|the Eastern Reach]] · [[affiliation-osketguides|the Osket]]
 - [[affiliation-shikhalaya|Shikhalaya]] · [[affiliation-mrchntclctvvdyr|Merchant Collective of Vedyara]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

@@ -4,14 +4,14 @@ name: {full: A Lamp Offered by Dry Hands}
 type: scenario
 subType: adventure
 description: "A causeway of steady lamps runs into a forest city at dusk, and the courteous dead who tend them hold out a flame to every traveler."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
-  locations: [sorhupur, bharavaban]
-  cast: []
-  factions: []
+  locations: [sorhupur, bharavaban, bharavarivr]
+  cast: [vlsi, dhndsa, styrva, bhrjvrmdbd]
+  factions: [adanshreni, agmipantra]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, woodsman, cleric]}
   packFolder: adventures
 ---
 
@@ -19,10 +19,10 @@ Something is taking the dead out of the villages at the edge of the forest, and 
 
 ## Hooks {#hooks}
 
-- **The thief.** An Arghakara of [[affiliation-adanshreni|the Adanshreni]], a careful man named [Satyarava]{.name data-type="being/npc"}, lays a bronze lamp on the table. It burns without oil. A cell of the [Chinnasutra]{.name data-type="affiliation/criminal"} carried it out of the forest and has not come back, and the shrena wants to know whether more of the same lies where it came from. He cannot be seen asking.
-- **The mercenary or soldier.** An ordained keeper of a lac estate on [[place-bharavarivr|the Bharava]] is paying double to guard a felling crew. The crew has cut into a road of dressed stone where his survey shows nothing, and three of the crew have walked off at night to visit their mothers, who are dead.
-- **The leader.** A woman of the gathering peoples named [Valsi]{.name data-type="being/npc"} asks the chief of a company or a household to bring her people's dead home. Last season's dead were not in their graves when the rains ended, and her grandmother says where they went.
-- **The wanderer.** A Jvelita of the [[affiliation-agmipantra|Agmi-pantra]], [Dahanadasa]{.name data-type="being/npc"}, whose ember-vessel burns low whenever he turns toward the forest, asks a traveler to walk the interior with him. He does not say what he thinks is there.
+- **The thief.** An Arghakara of [[affiliation-adanshreni|the Adanshreni]], a careful man named [[being-styrva|Satyarava]], lays a bronze lamp on the table. It burns without oil. A cell of the [Chinnasutra]{.name data-type="affiliation/criminal"} carried it out of the forest and has not come back, and the shrena wants to know whether more of the same lies where it came from. He cannot be seen asking.
+- **The mercenary or soldier.** An ordained keeper of a lac estate, confirmed by [[being-bhrjvrmdbd|Bhrijivara Madibada]], on [[place-bharavarivr|the Bharava]] is paying double to guard a felling crew. The crew has cut into a road of dressed stone where his survey shows nothing, and three of the crew have walked off at night to visit their mothers, who are dead.
+- **The leader.** A woman of the gathering peoples named [[being-vlsi|Valsi]] asks the chief of a company or a household to bring her people's dead home. Last season's dead were not in their graves when the rains ended, and her grandmother says where they went.
+- **The wanderer.** A Jvelita of the [[affiliation-agmipantra|Agmi-pantra]], [[being-dhndsa|Dahanadasa]], whose ember-vessel burns low whenever he turns toward the forest, asks a traveler to walk the interior with him. He does not say what he thinks is there.
 
 ## Scene One: The Causeway of Lamps
 

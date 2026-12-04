@@ -29,8 +29,8 @@ The port works for eight months and closes for four. When the rains come the bar
 
 ## See Also {#see-also}
 
-[[scenario-ashthatwouldnottake|Between the Conch and the Flame]]
+[[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show}
 : a scenario set here
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

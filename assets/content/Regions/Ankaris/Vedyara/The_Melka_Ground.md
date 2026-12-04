@@ -44,4 +44,4 @@ Nobody lives on the plain. Between assemblies it carries one temple, [[place-san
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]
 - [[place-sangema|Sangema]]—the temple on the ground
 - [[affiliation-janpdsvdyr|Janpodas of Vedyara]]—the confederation that meets here
-- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]—a scenario set here
+- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here

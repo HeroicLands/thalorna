@@ -45,5 +45,5 @@ The seat of government moves from part to part with the year's rotation of the s
 [[place-suvargerijnpd|Suvargeri Janpoda]]
 : the land
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

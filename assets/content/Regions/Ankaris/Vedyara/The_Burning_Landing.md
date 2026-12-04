@@ -4,7 +4,7 @@ name: {full: The Burning Landing, vedy: [dahanaghat]}
 type: place
 subType: site
 description: "The cremation stair on the Sarveda above Naughat, where the pyres have stopped finishing and the dead that were never burned stand in the shallows at night."
-tags: [river, sacred, haunted, draft]
+tags: [river, sacred, haunted]
 data:
   culture: vedyariclt
   demonym: null
@@ -17,7 +17,11 @@ data:
 
 **Dahanaghat**, the burning landing, is a broad stone stair on the north bank of [[place-sarvedarivr|the Sarveda]], a mile above [[place-naughat|Naughat]] where the river bends, and it is where the dead of the [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]] are carried to be burned. A household that lives within a day's cart of it brings its dead here. Beside the stair stands the janpoda's temple of the passage, and the river carries away what the pyres leave.
 
-## What Is There
+## Layers {#history}
+
+The landing is the cremation stair of the river towns above [[place-naughat|Naughat]], and the households of the janpoda have burned their dead on it for as long as the towns have kept the count. Over the last three years the pyres have stopped finishing, and the dead that were never burned have begun to stand in the shallows at night.
+
+## What Is There {#present}
 
 Twelve stone slabs, each a _dahanashila_ for a single pyre, stand in a row along the foot of the stair, with a drain behind each for the river to take the ash. Above them a roofed gallery shelters the mourners, and at its head stands the shrine of [[affiliation-kalavrata|Kalavrata]], a plain stone room with a black conch on a pedestal and a bowl of blank-filed copper coins beside it. The gallery has a bench for the pyre-keeper's family and a long table for the weighing of urns.
 
@@ -37,9 +41,11 @@ The river villages say that something is wrong at the Landing. They say it quiet
 
 Between the sounding of the conch and the lighting of the pyre there is a gap, and the Vedyari know it. It is the space in which the way a soul has just gone is still open behind it. [[affiliation-thresholdkeepers|Threshold-keepers]] work in that gap by warrant. At Dahanaghat, someone else does.
 
-A fallen Ritrija, [Dakunata]{.name data-type="being/npc"}, uses the gap. He has learned that a body not burned within the day, with its coin withheld and the conch held back, stays in the gap, and that what stays can be asked a good deal more than one question. He pays Kholu to set certain bodies aside, and Kholu, who is in debt to a lender with no name, does. The bodies go down a stair under the cenotaph beyond the gallery, where a cell of the [Chinnasutra]{.name data-type="affiliation/criminal"}, the craft-lines [[affiliation-adanshreni|the Adanshreni]] cut away, keeps its takings. Its sentries are the unburned dead.
+:::secret {title="Who uses the gap"}
+A fallen Ritrija, [[being-dkunta|Dakunata]], uses the gap. He has learned that a body not burned within the day, with its coin withheld and the conch held back, stays in the gap, and that what stays can be asked a good deal more than one question. He pays [[being-khlu|Kholu]] to set certain bodies aside, and Kholu, who is in debt to a lender with no name, does. The bodies go down a stair under the cenotaph beyond the gallery, where a cell of the [Chinnasutra]{.name data-type="affiliation/criminal"}, the craft-lines [[affiliation-adanshreni|the Adanshreni]] cut away, keeps its takings. Its sentries are the unburned dead.
 
 The gap, left open too often in one place, stops closing. The ground at the Landing is becoming a [[lore-bloodfield|_shorukshetra_]]. [[lore-theshadow|The Shadow]] has found a place where the way behind the souls is wide.
+:::
 
 ## Who Comes
 
@@ -66,7 +72,7 @@ Twelve stone slabs stand in a row at the foot of the stair, each with a drain be
 - **The cell.** The Sabhra of the shrena wants a Chinnasutra cell removed and cannot be seen to, and the cell has chosen the one place nobody searches.
 - **The ember.** A Jvelita has been asked to purge the Landing and arrives to find the pyre-keeper's family watching him from the gallery.
 
-[[scenario-ashthatwouldnottake|Between the Conch and the Flame]] gives these as a five-scene adventure.
+[[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -74,4 +80,4 @@ Twelve stone slabs stand in a row at the foot of the stair, each with a drain be
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-thresholdkeepers|the Threshold-keepers]]—the passage, and the gap before the pyre
 - [[affiliation-adanshreni|The Adanshreni]] · [[affiliation-twilighths|the Twilight House]]
 - [[place-naughat|Naughat]] · [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]
-- [[scenario-ashthatwouldnottake|Between the Conch and the Flame]]—a scenario set here
+- [[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show}—a scenario set here

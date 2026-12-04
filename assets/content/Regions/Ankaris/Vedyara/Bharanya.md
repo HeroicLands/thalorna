@@ -42,4 +42,4 @@ The town is a pilgrim trade. Lodging-houses line both causeways, and the town ke
 
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]
 - [[place-bhrnytemple|The Mahajaya Temple at Bharanya]]—the temple the town serves
-- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]—a scenario set here
+- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here

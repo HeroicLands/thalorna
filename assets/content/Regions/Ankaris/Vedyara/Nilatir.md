@@ -56,8 +56,8 @@ Nothing is woven or grown here worth the naming: the town exists to put cloth on
 [[affiliation-chendrapur|Chendrapur]]
 : whose galleys carry the bales
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here
