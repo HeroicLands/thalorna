@@ -8,6 +8,7 @@ tags: [forest, inland]
 data:
   demonym: null
   lore: []
+  borders: [{to: klhrestrrc, bearing: SE}, {to: klhrlake, bearing: SE}]
   parents: [klhrbowl]
   population: {actual: null}
   packFolder: kalihara
@@ -29,6 +30,12 @@ Inside the forest nothing is seen beyond the next trunks, and the light on the f
 ## The Cost of Crossing
 
 No road crosses the Deep Forest. The forest lineages keep paths through their own reaches and lead a traveler from one reach to the next, and a stranger off those paths is lost within a day. The crossing from [[place-klhrwstsddl|the Western Saddle]] to the lakeshore takes three or four days on foot. In [[lore-walksreckon|Deepwater]] the streams flood the lower forest and the paths along them go under water.
+
+## Converging Interests {#present}
+
+The failing has reached the forest's edge. At [[place-narivothei|Narivothei]], where the forest climbs the foot of the Ring, the spring-stone has gone bone-white and hard, the spring runs brown after rain, and the lineages round the village reckon it poorer. Its Elder petitioned the Council and has had no custodian in answer. The paths to the village belong to the forest lineages, and a stranger needs a lineage's word to walk them.
+
+The forest lineages hold their reaches as they always have, take what the Whole can spare and keep what they take in their accounts, and the paths from one reach to the next are theirs to give or withhold. Every traveler who comes down from [[place-klhrwstsddl|the Western Saddle]] needs them to go on, because the road ends at the forest's edge.
 
 ## See Also {#see-also}
 

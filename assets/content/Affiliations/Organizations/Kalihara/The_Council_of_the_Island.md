@@ -73,11 +73,23 @@ What the Council tells outsiders is settled in the same room. A harbor-warden at
 
 ## The Council Now {#present}
 
-The Council hears the island's failing from every side. The current-stones the pilots rely on have run intermittently for a generation, and the Warden of the Approaches tells it that the approaches hold while foreign masters begin to make landfall on the eastern coast without a pilot. [[affiliation-silharicircle|The Sílhari Circle]] holds that the procedures no longer keep the works, and its Elders say so in the Council, where they are heard with courtesy and answered with silence. The Council does not name the [[affiliation-keepershouse|Keeper's House]] among its bodies.
+The Council hears the island's failing from every side. The current-stones the pilots rely on have run intermittently for a generation, and the Warden of the Approaches tells it that the approaches hold while foreign masters begin to make landfall on the eastern coast without a pilot. [[affiliation-silharicircle|The Sílhari Circle]] holds that the procedures no longer keep the works, and its Elders say so in the Council, where they are heard with courtesy and answered with silence.
+
+:::secret {title="The Council's Bodies"}
+
+The Council does not name the [[affiliation-keepershouse|Keeper's House]] among its bodies.
+
+:::
 
 ## Relations
 
-The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproaches|the Wardens of the Approaches]] answer to its councils and carry its decisions to the sea-lanes and the quays. [[affiliation-housefactors|The House of Factors]] runs the port's trade under its leave and sends its views through the Councilor of the ports; the Council and the House want different things from the approaches, and the quay's trade goes on regardless. A few Elders and custodians belong to the Sílhari Circle, which argues in the Council's corridors and has no seat of its own. The Council does not name the Keeper's House among its bodies.
+The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproaches|the Wardens of the Approaches]] answer to its councils and carry its decisions to the sea-lanes and the quays. [[affiliation-housefactors|The House of Factors]] runs the port's trade under its leave and sends its views through the Councilor of the ports; the Council and the House want different things from the approaches, and the quay's trade goes on regardless. A few Elders and custodians belong to the Sílhari Circle, which argues in the Council's corridors and has no seat of its own.
+
+:::secret {title="The Council's Silence"}
+
+The Council does not name the Keeper's House among its bodies.
+
+:::
 
 ## See Also {#see-also}
 

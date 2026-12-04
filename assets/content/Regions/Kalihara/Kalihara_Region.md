@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-The Kalihara Region is the inhabited country of the island of [[place-klhrcntnnt|Kalihara]], which is to say very nearly the whole of it. Every other great landmass of [[place-worldthlrn|Thalorna]] is a mosaic of regions and rival powers; Kalihara carries one continuous civilization, one people, one language family and one philosophical tradition, so the island and its region are the same country under two names. The distinction is the one Kaliharans draw themselves: the region is the land as it is lived in and governed by [[affiliation-kalihara|Kalihara]], the one polity of its lineages and its ports, and the island is the landmass and the ocean approaches that guard it.
+The Kalihara Region is a closed country that lives by inherited works it cannot explain, sells the world its spice and colored stones through four ports, and watches the works begin to fail. It is the inhabited country of the island of [[place-klhrcntnnt|Kalihara]], which is to say very nearly the whole of it. Every other great landmass of [[place-worldthlrn|Thalorna]] is a mosaic of regions and rival powers; Kalihara carries one continuous civilization, one people, one language family and one philosophical tradition, so the island and its region are the same country under two names. The distinction is the one Kaliharans draw themselves: the region is the land as it is lived in and governed by [[affiliation-kalihara|Kalihara]], the one polity of its lineages and its ports, and the island is the landmass and the ocean approaches that guard it.
 
 Three million people live here, and a foreigner has met perhaps thirty thousand of them, because the ports are as far as a foreigner almost ever goes. What an outsider remembers Kalihara for is the spice and gem trade of [[place-ilovanu|Ilovanu]] and the pilot who comes aboard to thread the approaches. The interior holds the terraces, the custodians and the inherited works, none of which a foreigner has seen.
 
@@ -41,6 +41,16 @@ The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps
 ## Politics and Power
 
 The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thári-vaan carry great influence and do not rule. There is no rival power on the island and never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
+
+## Current Situation {#present}
+
+The region is quiet on its face, and the quarrels in it are all about the works. Each place's own note tells its part in full.
+
+- **The coast and the ports.** The current-stones have run intermittently for a generation, and foreign masters have begun to make landfall on the eastern coast without a pilot. The pilots of [[place-vaelukoa|Vaelukoa]] recut their tally-cords more often than they did, and the Warden of the Approaches tells the Council that the approaches hold. At [[place-ilovanu|Ilovanu]] the House of Factors wants more hulls, and [[place-nalurithan|Nalurithan]]'s merchant houses still hold that the gem trade is theirs.
+- **The Ring.** Three of the wind-stones on the crest are dead and two more work badly. Storms come over the southern crest whole, the terraces under [[place-klhrcldpss|the Cloud Pass]] have had a dry Wet-Turn, and the Avoluthei, who hold the pass, blame the ports and keep their gate shut a little longer each year.
+- **The Bowl.** The lake stands three hands above the Kuethori's marks and has drowned the lowest terraces of [[place-koathevoi|Koathevoi]]. The work at the head of [[place-klhrkthrgap|the Kuethori Gap]] is gray and gives under the hand, and the Kuethori argue whether a live work can be given up.
+- **The lineage villages.** At [[place-narivothei|Narivothei]] and [[place-reithovani|Reithovani]] the stones have gone white. Narivothei has lost its standing and waits on a petition the Council has not answered, and Reithovani has gone silent.
+- **The custodians.** The [[affiliation-silharicircle|Sílhari Circle]] holds that the procedures do not keep the works and that their principles must be sought abroad. The rest of the custodianship holds to the procedures as they were handed down, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomethei]].
 
 ## See Also {#see-also}
 
@@ -65,6 +75,9 @@ The region is held by Kalihara, one polity of lineages and ports under [[affilia
 [[place-reithovani|Reithovani]]
 
 [[place-vaelukoa|Vaelukoa]]
+
+[[scenario-apprchshold|The Approaches Hold]]
+: the campaign frame that reaches here
 
 [[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|the Ankarian Trade at the Ports]]
 : the island's history with the elder peoples and the merchants of the continent

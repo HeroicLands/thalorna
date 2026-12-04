@@ -33,7 +33,7 @@ The [[affiliation-tharivaan#the-ithakan|Ithakan]] are the custodians, trained fr
 
 ## Ways In
 
-A party arrives as crew, guards or factors on a spice ship, and the work is at the boundary: a cargo held for a harbor-warden's inquiry, a foreign merchant who tried to buy a guide inland, or goods from the interior that should not be on a quay at all. The [[scenario-klhrdvntrs|Kalihara Adventures]] gather seeds for a campaign.
+A party arrives as crew, guards or factors on a spice ship, and the work is at the boundary: a cargo held for a harbor-warden's inquiry, a foreign merchant who tried to buy a guide inland, or goods from the interior that should not be on a quay at all. The [[scenario-klhrdvntrs|Kalihara Adventures]]{.show} is a single adventure at that boundary and the opening of a longer campaign frame.
 
 :::secret
 **For the GM:** In their private account, the Kaliharans call their teachers Ithari and hold that they received their civilization from them. They tend inherited gray works through procedures whose principles they do not understand. Responses once reliable are intermittent, a few works have stopped, and a few have gone bone-white and hard. The senior custodians know how far the failure has gone and keep it secret. They fear for the island, but their fear does not establish that the works govern its storms, harvests or sea approaches.

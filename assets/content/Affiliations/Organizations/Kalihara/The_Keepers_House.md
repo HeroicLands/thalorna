@@ -55,11 +55,17 @@ The House has nothing to tend, and its members are the one body of custodians th
 
 ## What the House Wants {#present}
 
-The Council has never named the House, and the House does not ask to be named. It wants something to tend, and it wants the office that holds the count recognized as an office.
+The House wants something to tend.
+
+:::secret {title="The Keeper's Office"}
+
+The office of the Keeper of the Failing Works is of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it or named the House, does not admit the House among its bodies, and gives it no seat. The House does not ask to be named, and it wants the office that holds the count recognized as an office.
+
+:::
 
 ## Relations
 
-The House belongs to the custodianship and keeps its ranks. [[affiliation-councilisland|The Council of the Island]] does not admit it among its bodies, and the House holds no seat in it. Its custodians have lost the most to the failing, and [[affiliation-silharicircle|the Sílhari circle]] argues that the principles behind the works must be found.
+The House belongs to the custodianship and keeps its ranks. Its custodians have lost the most to the failing, and [[affiliation-silharicircle|the Sílhari circle]] argues that the principles behind the works must be found.
 
 ## See Also {#see-also}
 

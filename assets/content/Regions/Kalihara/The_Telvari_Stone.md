@@ -56,3 +56,9 @@ Telvari is reached by sea, and the stone is a walk across the islet from the tow
 
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
+
+[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+: a scenario set here
+
+[[scenario-apprchshold|The Approaches Hold]]
+: the campaign frame that reaches here

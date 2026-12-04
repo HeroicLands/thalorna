@@ -8,6 +8,7 @@ tags: [sanctuary, sacred, inland]
 data:
   demonym: null
   lore: []
+  routes: [{to: avoluthei, bearing: E, mode: land, days: 1, terrain: [mountains]}]
   parents: [klhrbowl]
   population: {actual: 400}
   market: local
@@ -34,6 +35,12 @@ Mirthaan looks down its valley to the west: terrace below terrace to the shore o
 ## The Cost of Reaching It
 
 Mirthaan is a day's walk down from the crest of the Cloud Pass, and a day along the terrace paths from the lakeshore. The way to it is open to any Kaliharan of the interior on lawful business, and the terrace households watch it closely. No foreigner has visited Mirthaan.
+
+## The Present {#present}
+
+Every work Mirthaan's custodians tend is in dispute. Three of [[place-windstones|the wind-stones]] on the crest are dead and two more work badly, among them the stone of the Cloud Pass, which the Avoluthei who walk it with the custodians say is well, and say often; the terraces beneath it have had a dry [Wet-Turn]{.name data-type="lore/calendar"}. At the head of the Kuethori Gap the custodians tend [[place-stillwatersill|the Still-Water Sill]] every morning with the lake three hands above the Kuethori's marks, and they do not speak the Rite of Last Tending over a work that is still gray and giving.
+
+The quarrels come to the sanctuary from both sides. The Kuethori argue whether a live work can be given up, and the Master of the Terraces, whom Mirthaan's custodians serve, has counted the drowned terraces of [[place-koathevoi|Koathevoi]] and does not agree with the Elder of the Koathevoi on the cause. The custodians hold the procedure and the Council holds the decision, so Mirthaan keeps the tending exactly while the lineages argue over what it is still worth.
 
 ## See Also {#see-also}
 

@@ -8,6 +8,10 @@ tags: [farmland, lakeside, inland]
 data:
   demonym: null
   lore: []
+  borders: [{to: klhrlake, bearing: W}, {to: klhrdpfrst, bearing: NW}]
+  routes:
+    - {to: avoluthei, bearing: E, mode: land, days: 1, terrain: [mountains]}
+    - {to: kuethori, bearing: SW, mode: land, days: 1, terrain: [track]}
   parents: [klhrbowl]
   population: {actual: null}
   packFolder: kalihara
@@ -31,6 +35,12 @@ From any terrace the view runs west, across the water to [[place-klhrmassif|the 
 ## The Cost of Crossing
 
 The terraces are the easiest country in the interior to cross, a day or two along the shore by the paths on the terrace walls. They are also the most watched: every terrace belongs to a household, and a stranger on its wall is noticed and asked his lineage before he has gone a mile. In [[lore-walksreckon|Deepwater]] the paths stay open but the walls run with water, and nobody travels who does not have to.
+
+## Converging Interests {#present}
+
+The terraces are losing ground at both ends. Along the eastern shore the lake has risen over the lowest walls of [[place-koathevoi|Koathevoi]], and the oldest granary, lowest of the halls, is damp at the base. Under the Cloud Pass the terraces have had a dry [Wet-Turn]{.name data-type="lore/calendar"}, and at [[place-ithorianu|Ithorinu]] the rain comes less evenly than the oldest accounts of its record describe.
+
+Each party holds its own reason. The Master of the Terraces has counted the drowned terraces and the Elder of the Koathevoi has counted them again, and the two counts do not agree on the cause. The Kuethori, whose work at the head of the gap is held to keep the lake to its level, argue whether a live work can be given up. The Avoluthei, above the terraces, say the wind-stone of their pass is well and blame the ports. The custodians of Mirthaan tend the works of the terraces by the procedures as they were handed down.
 
 ## See Also {#see-also}
 

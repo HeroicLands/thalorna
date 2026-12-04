@@ -8,6 +8,7 @@ tags: [village, coastal, reef, fishing]
 data:
   demonym: null
   lore: []
+  routes: [{to: nalurithan, bearing: S, mode: land, days: 1, terrain: [coast]}]
   parents: [kaliharargn]
   population: {actual: 700}
   market: local

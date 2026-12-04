@@ -8,6 +8,9 @@ tags: [pass, mountain, inland]
 data:
   demonym: null
   lore: []
+  routes:
+    - {to: thalari, bearing: W, mode: land, days: 1, terrain: [mountains]}
+    - {to: klhrlake, bearing: E, mode: land, days: 3, terrain: [forest]}
   parents: [klhrring]
   population: {actual: null}
   packFolder: kalihara
@@ -28,7 +31,13 @@ Westward the outer slopes drop to the coast and the open ocean beyond it, with t
 
 ## The Cost of Crossing
 
-The saddle is the gentlest of the three passes in grade and the wettest. The climb from the coast takes a long day and the outer slopes are steep the whole way; the mist soaks a traveler to the skin by mid-morning, and the turf of the saddle is bog in the wet months. A traveler who reaches the crest needs the Theinuvael to get there and a forest lineage to go on, since no road crosses the Deep Forest. In [[lore-walksreckon|Deepwater]] the road is closed.
+The saddle is the gentlest of the three passes in grade and the wettest. The climb from the coast takes a long day and the outer slopes are steep the whole way; the mist soaks a traveler to the skin by mid-morning, and the turf of the saddle is bog in the wet months. A traveler who reaches the crest needs the Theinuvael to get there and a forest lineage to go on, since no road crosses the Deep Forest; the forest paths from the saddle reach the lakeshore in three or four days. In [[lore-walksreckon|Deepwater]] the road is closed.
+
+## Converging Interests {#present}
+
+The wind-stone of the saddle still works, one of the stones along the crest that the failing has not reached, and the Theinuvael walk it with its custodians as they always have. The trouble on this road comes up from the sea. The custodians of Thal-ari, who use the road more than anyone, tend the current-stones of the coasts, and those stones have run intermittently for a generation; a channel that held for a year sets differently in the next. The stones look as they always have, and the custodians tend them by the procedures as they were handed down.
+
+The saddle joins two holdings that do not overlap. The Theinuvael bring a traveler to the crest, and a forest lineage must take him on from the forest's edge, so anyone crossing from the west answers to both.
 
 ## See Also {#see-also}
 

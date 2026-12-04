@@ -26,11 +26,15 @@ The lake stands three hands above the Kuethori's marks, and the lowest terraces 
 
 ## What Is Seen from It
 
-From the head of the gap the lake lies behind, open and still, with [[place-klhrmassif|the Massif]] standing in it. Ahead the gorge walls close in, wet and hung with fern, and through the far end of the gap a slot of sea and sky shows. From the coast the gap is the one notch in the Ring where the crest comes down to the water.
+From the head of the gap the lake lies behind, open and still, with [[place-klhrmassif|the Massif]] standing in it. Ahead the gorge walls close in, wet and hung with fern, and through the far end of the gap a slot of sea and sky shows. From the coast the gap is the one notch in the Ring where the crest comes down to the water, with Vashurán at the river's mouth below it.
 
 ## The Cost of Crossing
 
-No boat passes the gorge; the river runs too fast over too much rock. The road is a ledge cut along the gorge wall above the water, a day's walk from end to end, and nobody uses it without a Kuethori on it. In Deepwater the river fills the gorge and the lower ledge goes under, and the gap is closed until the water drops.
+No boat passes the gorge; the river runs too fast over too much rock. The road is a ledge cut along the gorge wall above the water, a day's walk from end to end, from [[place-kuethori|Kuethori]] at the head to the port of [[place-vashuran|Vashurán]] at the foot, and nobody uses it without a Kuethori on it. In Deepwater the river fills the gorge and the lower ledge goes under, and the gap is closed until the water drops.
+
+## Converging Interests {#present}
+
+Everyone with a stake in the lake has one in the gap. The Kuethori hold the work at its head and stand to lose the most by the failing, and they argue whether a live work can be given up and whether the lineage should be the first to say so. Their Elder will treat with anyone who can say what the lake will do. The custodians of Mirthaan tend [[place-stillwatersill|the Still-Water Sill]] every morning and do not speak the Rite of Last Tending over a work that is not dark. The Master of the Terraces and the Elder of the Koathevoi, whose lowest terraces the lake has taken, have each counted the loss and do not agree on its cause.
 
 ## See Also {#see-also}
 
@@ -47,5 +51,9 @@ No boat passes the gorge; the river runs too fast over too much rock. The road i
 : the passes over the Ring
 
 [[place-kuethori|Kuethori]]
+: the village at the head of the gap
+
+[[place-vashuran|Vashurán]]
+: the port at its foot
 
 [[place-stillwatersill|The Still-Water Sill]]

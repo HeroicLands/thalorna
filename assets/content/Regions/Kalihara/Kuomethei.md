@@ -8,6 +8,7 @@ tags: [village, mountain, inland]
 data:
   demonym: null
   lore: []
+  routes: [{to: klhrsthstr, bearing: W, mode: land, days: 1, terrain: [mountains]}]
   parents: [klhrring]
   population: {actual: 400}
   market: local
@@ -25,7 +26,13 @@ Kuomethei stands high on the southern crest of [[place-klhrring|the Ring]], belo
 
 ## The Holding {#the-holding}
 
-The custodians who tend the wind-stones along the crest, and the pass lineages who walk them, winter at Kuomethei, since the high paths are closed in [[lore-walksreckon|Deepwater]] and the village sits in reach of the whole southern crest. The custodians of the dark works live here too, in an office [[affiliation-councilisland|the Council]] does not name, with no work left to tend. The village is the lineage's, and the custodians are its guests.
+The custodians who tend the wind-stones along the crest, and the pass lineages who walk them, winter at Kuomethei, since the high paths are closed in [[lore-walksreckon|Deepwater]] and the village sits in reach of the whole southern crest. The custodians of the dark works live here too and keep the count of the white works, with no work left to tend. The village is the lineage's, and the custodians are its guests.
+
+:::secret {title="The Office Without a Name"}
+
+The custodians of the dark works hold an office that [[affiliation-councilisland|the Council]] does not name.
+
+:::
 
 Above the houses a grove stands over a smooth swelling out of the hillside, an inherited work about the height of a kneeling woman, cold in the hottest month. The lineage tends it as a grove-stone for as long as it has held the slope. The grove fruits no better than any other, and in the Deepwater rains of four centuries every hillside round Kuomethei has come down at least once, and this one has stayed.
 
@@ -39,7 +46,7 @@ North, down the inner face, the southern shore of [[place-klhrlake|the Bowl Lake
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
-The village lies a day's climb from the head of [[place-klhrsthstr|the Southern Stair]] along the crest paths, which belong to the lineage Kuomanei and are walked with one of its households. In Deepwater the paths are closed and the village is cut off until the rains end.
+The village lies a day's climb east of the head of [[place-klhrsthstr|the Southern Stair]] along the crest paths, between the stair and [[place-klhrkthrgap|the Kuethori Gap]], which belong to the lineage Kuomanei and are walked with one of its households. In Deepwater the paths are closed and the village is cut off until the rains end.
 
 ## See Also {#see-also}
 
@@ -54,3 +61,6 @@ The village lies a day's climb from the head of [[place-klhrsthstr|the Southern 
 
 [[place-mirthaan|Mirthaan]]
 : the sanctuary that trains the wind-stone custodians
+
+[[scenario-apprchshold|The Approaches Hold]]
+: the campaign frame that reaches here

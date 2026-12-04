@@ -8,6 +8,7 @@ tags: [village, coastal, fishing]
 data:
   demonym: null
   lore: []
+  routes: [{to: ilovanu, bearing: N, mode: land, days: 1, terrain: [coast]}]
   parents: [kaliharargn]
   population: {actual: 300}
   market: local
@@ -49,3 +50,9 @@ Reithovani lies along the coast path south of Ilovanu, half a day's walk through
 
 [[place-kaliharargn|Kalihara Region]]
 : the island's country
+
+[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+: a scenario set here
+
+[[scenario-apprchshold|The Approaches Hold]]
+: the campaign frame that reaches here

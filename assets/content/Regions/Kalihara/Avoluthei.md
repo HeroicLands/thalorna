@@ -8,6 +8,10 @@ tags: [village, pass, mountain, inland]
 data:
   demonym: null
   lore: []
+  routes:
+    - {to: klhrestrrc, bearing: W, mode: land, days: 1, terrain: [mountains]}
+    - {to: mirthaan, bearing: W, mode: land, days: 1, terrain: [mountains]}
+    - {to: ilovanu, bearing: E, mode: land, days: 2, terrain: [mountains, jungle]}
   parents: [klhrcldpss]
   population: {actual: 600}
   market: local
@@ -37,7 +41,7 @@ Cloud, most days. On a clear morning [[place-klhrbowl|the Bowl]] opens to the we
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
-The village is two days' climb from the last coastal valley and a day's descent from the terraces. The road is closed in [Deepwater]{.name data-type="lore/calendar"}, and the households stay indoors until the rains end.
+The village is two days' climb from the valleys behind [[place-ilovanu|Ilovanu]], where the road leaves the coast, and a day's descent from the terraces. The road is closed in [Deepwater]{.name data-type="lore/calendar"}, and the households stay indoors until the rains end.
 
 ## See Also {#see-also}
 
@@ -52,3 +56,6 @@ The village is two days' climb from the last coastal valley and a day's descent 
 
 [[place-ilovanu|Ilovanu]]
 : the port below the outer face
+
+[[scenario-apprchshold|The Approaches Hold]]
+: the campaign frame that reaches here
