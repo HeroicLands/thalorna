@@ -429,7 +429,11 @@ Kavrapal is a stout, cheerful man of forty-four, 5'9", with dark brown skin, bla
 
 Kavrapal served in the Maharava's host as a Sentija and came to [[place-madukupa|Madukupa]] when his captain's old age ended the company's campaign. He keeps the gate from noon to the closing of the hall, and every guest who comes in at sunset meets him first. A guest is fed before he is questioned, and Kavrapal makes the offer with the cup in one hand and a joke in the other.
 
-He drinks from the jar himself before and after every guest. He has seen the walkers cross the courtyard on the nights the household sends one down, and he has persuaded himself, with the priest's help, that it is a rite his betters understand.
+He drinks from the jar himself before and after every guest.
+
+:::secret {title="What he has seen"}
+He has seen the walkers cross the courtyard on the nights the household sends one down, and he has persuaded himself, with the priest's help, that it is a rite his betters understand.
+:::
 
 ## Background
 
@@ -456,7 +460,11 @@ The Old Host
 ### Weaknesses
 
 The Jar
-: He drinks the sweet water every day, and sleeps too deeply to be woken by an alarm.
+: He drinks from the household's jar every day, as he offers it to every guest.
+
+:::secret {title="What the water does to him"}
+The sweet water has a hold on him, and he sleeps too deeply to be woken by an alarm.
+:::
 
 ### Affiliations
 
