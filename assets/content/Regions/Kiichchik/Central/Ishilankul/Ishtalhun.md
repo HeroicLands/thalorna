@@ -4,7 +4,7 @@ name: {full: "Ishtal'hun"}
 type: place
 subType: settlement
 description: "The Place of Obsidian Blood: a city of Ish'ilankul under a ridge of volcanic glass, which makes the plateau's blades and mirrors, trains its captive-warriors, and holds the training ground of the Blood-Workers."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -33,7 +33,7 @@ Below the city, on a level terrace beside the river, lies a walled field of beat
 
 The field also belongs to [[affiliation-tsumulob|the Blood-Workers]], the warrior-priests who carry the workings of the faith onto the battlefield. Their Takers learn there the set forms of the field workings and the taking of captives alive, and the **Master of Ishtal'hun**, who holds the training ground, judges when a Blood-Sworn is ready to march. A warrior from any city who has taken a captive cleanly may come to Ishtal'hun after the war month and ask him to be tested.
 
-## Who Governs
+## Politics {#present}
 
 Ishtal'hun is ruled as every city of the plateau is: by a Ts'enmah chosen from its royal line by the four P'eshalmah and confirmed by its Presiding Ch'alish Tq'an, with a Ch'ikalmah beside him. Its levy is the best trained on the plateau, and its Ts'enmah lends his captains to other Sun Lords for their campaigns, which earns him gifts and favors in every court. The Master of Ishtal'hun is a priest and holds no city office. He takes no orders from the Ts'enmah about the taking field, and the Ts'enmah knows better than to give any.
 
@@ -44,6 +44,10 @@ The next [[lore-itsaniclndr#round|Living Flame]] falls in two winters, and every
 :::secret {title="The gray glass"}
 The ward has taken more orders than the black glass of the lower quarry face can fill. Its masters are finishing some of the mirrors from the gray glass of the upper face, which looks the same when rough and takes a lesser polish. A mirror of gray glass throws a weaker spot of sunlight, and it takes much longer to light tinder at dawn than a black one. A Master of the Living Flame who tests his mirror against the noon sun before he accepts it can see the difference. The grinders know which cities' mirrors are gray, and are delivering those to the farthest cities first.
 :::
+
+## History {#history}
+
+The face of the ridge above the city is cut back in steps where generations of quarrymen have followed the glass into the hill, and the mirror-grinders' ward has made the great mirrors with which the Masters of the Living Flame draw the new fire, so that every city the white roads reach has a mirror of Ishtal'hun. The taking field is where the captive-warriors of the plateau are made, and a warrior from any city who has taken a captive cleanly may come after the war month and ask the Master of Ishtal'hun to test him.
 
 ## See Also {#see-also}
 

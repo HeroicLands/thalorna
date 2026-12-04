@@ -4,7 +4,7 @@ name: {full: "Ne' Ts'umul"}
 type: place
 subType: settlement
 description: "Red Water: the city above the great river of Ne'ok Ba'ate, whose astronomical monuments rival K'ankul's, whose fire temple carries the stair text of the Late Fire, and whose builder-priests keep the register of the realm's shut temples."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -41,9 +41,13 @@ Ne' Ts'umul is the seat of the **Warden of the Ruins**, a builder-priest of [[af
 Most of the entries in the register were last written by a builder who looked into a sealed chamber, saw a still guardian and recorded it as dead. No one has looked again since. Each Warden has copied the last entry forward, and the register now calls dead every guardian of a temple nobody has visited for a round or more. [[place-kulqattzumul|The Red Steps]] (Kul'qat Ts'umul) is one of them, and it is not the only one.
 :::
 
-## Who Governs
+## Politics {#present}
 
 A Ts'enmah rules Ne' Ts'umul by descent from his father or his brother, with Kulmah over its lesser seats and Ha'nalmah over the towns along the river. The city sends regular tribute to [[affiliation-ixilankul|Ish'ilankul]], and its Ts'enmah keeps an envoy at the court there who is answered as if he were the Ts'enmah himself. The city's Presiding Ch'alish Tq'an is the strongest priest in the realm, and the Ts'enmah of Ne' Ts'umul rarely does anything the priesthood would refuse.
+
+## History {#history}
+
+Ne' Ts'umul keeps the record of its reigns in stone: each of its red sandstone slabs is carved on all four faces with the figure of a Ts'enmah and the count of his reign, and the lines of slabs across the great plaza and along the bluff are sightlines for the risings the court reckoners tabulate. The stair of the fire temple carries The Late Fire, twelve risers recording the Living Flame at which the sun did not reach the mirrors until the afternoon, and the river quarter tells its own story of that Living Flame. The serpent-keepers built binding temples in the forests and on the volcano slopes and later shut them, and the Warden of the Ruins keeps their register.
 
 ## See Also {#see-also}
 
