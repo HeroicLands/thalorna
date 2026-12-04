@@ -87,7 +87,7 @@ Once the reveal lands, the treasure is the danger, and the greed that brought th
 - **The thief.** A Tantsou collector paid Uruvolun for the news of the street and is a day behind. Four years ago his men were the first into this house and came home with seals and weights, and he has paid the party to go ahead of him and bring out the seals before anyone else does. He tells the party his men worked a whole day in the house and the stone figure never moved.
 - **The mercenary or common soldier.** A [[lore-byzarianclt|Bizarian]] factor bought the same news, and his own crew went in ahead. Four years ago he paid for this street and reached it a day too late, and this time he sent his crew the hour he paid. He hires the party to follow, find out why his crew has not come back, and bring out what they found.
 - **The leader.** The party's company needs money, and Uruvolun sells it the news cheap because she has already sold it twice. She guides whoever arrives first, and the party is first of the paying buyers, but not the first into the street.
-- **The lone wanderer.** One of the rival crew is the wanderer's kin, or owes the wanderer money, and went in two days ago without saying goodbye.
+- **The lone wanderer.** One of the rival crew is the wanderer's kin, or owes the wanderer money, and went in a day ahead of the party without saying goodbye.
 
 > [!NOTE]
 > Uruvolun tells the tale of this street at the fire at Qiiso, in [[lore-roadnights|The Nights of the Road]]: the street sold twice, the counting-house door at its end, the Tantsou's men carrying out seals and weights. A party that has heard the tale knows the house was opened four years ago and that nobody died of it.
