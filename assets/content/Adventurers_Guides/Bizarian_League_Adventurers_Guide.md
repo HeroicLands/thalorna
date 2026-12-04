@@ -154,7 +154,7 @@ Campaigns here start well from a contract. A house hires the party to escort a c
 
 Three adventures begin here, one at the end of winter on the frontier, one on the eastern road, and one in a company village of the hinterland:
 
-- [[scenario-trcecmpsmrch|The Truce Camps of the March]]: the Lord Commander of the Eastern March counts the steppe camps wintering under the League's truce, the first storm of spring takes the March's herd through their ground, and the League must decide before the thaw whether its winter guests ride with a rising union.
+- [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}: the Lord Commander of the Eastern March counts the steppe camps wintering under the League's truce, the first storm of spring takes the March's herd through their ground, and the League must decide before the thaw whether its winter guests ride with a rising union.
 - [[scenario-vldrscrvn|The Valdris Caravan]]: three weeks after a shipment of House Valdris vanished in Ravenswood, the old teamster whose route it was rides the road again, and the house must say what took its load before an arbitrator in ten days.
 - [[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]: an old herdswoman sits at the gate of the Iron Wolves' compound outside Veridon naming the people of Trianthion, a League official from Krusteikhos sits eight days in the company village to hear her, and the company decides what he is allowed to hear.
 

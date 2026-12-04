@@ -83,7 +83,7 @@ The Mirjolur count themselves from three brothers who divided their father's her
 
 ## Hooks {#hooks}
 
-- The younger horde is sure the Khilodur killed its rider and wants outsiders to carry its demand for blood to the Khilodur well, since none of its own can go there and come back: [[scenario-sltnthmth|Salt in the Mouth]].
+- The younger horde is sure the Khilodur killed its rider and wants outsiders to carry its demand for blood to the Khilodur well, since none of its own can go there and come back: [[scenario-sltnthmth|Salt in the Mouth]]{.show}.
 - Mirjoltoliz wants to know what the younger horde found on the rim before the gathering man does, and he does not want his own riders seen asking.
 
 ## See Also {#see-also}
@@ -100,5 +100,5 @@ The Mirjolur count themselves from three brothers who divided their father's her
 [[place-hskrrgn|Ghoshiqor]]
 : the sands and grass the tribe herds
 
-[[scenario-sltnthmth|Salt in the Mouth]]
+[[scenario-sltnthmth|Salt in the Mouth]]{.show}
 : the dead rider on the western rim, and the stair under the crust

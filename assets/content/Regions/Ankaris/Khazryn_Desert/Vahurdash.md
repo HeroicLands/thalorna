@@ -59,3 +59,6 @@ The town holds on two wells and one channel, and in a dry year the channel stops
 
 [[place-mehrnagord|Mernagord]] and [[place-ushtraber|Ushtra-ber]]
 : the other two cities still under Tellumi princes
+
+[[scenario-knockvelkun|The Voice at the Barred Gate]]{.show}
+: a scenario at the gate the settlement bars each night

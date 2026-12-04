@@ -86,7 +86,7 @@ The Khilodur hold that they have cut salt on the southern rim since before the f
 ## Hooks {#hooks}
 
 - Iqodlun wants an outsider to carry the Khilodur's offer to the gathering man, because she doubts the man's camp lets a Khilodur rider speak.
-- A Mirjolur rider has been found dead on the western rim with salt in his mouth, and the Mirjolur say only the Khilodur kill that way. The Khilodur say nobody does: [[scenario-sltnthmth|Salt in the Mouth]].
+- A Mirjolur rider has been found dead on the western rim with salt in his mouth, and the Mirjolur say only the Khilodur kill that way. The Khilodur say nobody does: [[scenario-sltnthmth|Salt in the Mouth]]{.show}.
 
 ## See Also {#see-also}
 

@@ -76,3 +76,6 @@ The last Tellumi rising began in the Shirvan district about 706. A Zhudek acclai
 
 [[scenario-sprngbfrbnnr|The Spring Before the Banner]]
 : a scenario set here
+
+[[scenario-drywellshirvn|The Well That Reads]]{.show}
+: a scenario at the dry well under the cliff

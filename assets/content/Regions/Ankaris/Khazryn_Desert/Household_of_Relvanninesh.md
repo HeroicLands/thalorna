@@ -4,7 +4,7 @@ name: {full: Household of Relvanninesh, en: [The Princes' Household]}
 type: affiliation
 subType: polity
 description: "The household of the last prince of the cadet house of Nimeshun, which governs its palace beyond Ashkarad from the high table and keeps the Tellumi law of the guest to the letter."
-tags: [draft]
+tags: []
 data:
   culture: khazrynclt
   templatePriority: null

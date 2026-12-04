@@ -4,16 +4,18 @@ name: {full: The Watchman beneath Vulud}
 type: scenario
 subType: adventure
 description: "A sandstorm drives the party into a counting-house of the drowned tower city, where a stone watchman has already met the last treasure hunters and is closing the house for the night."
-tags: [dread, hosikor]
+tags: [gm, dread, hosikor]
 data:
   parents: []
-  locations: [bolidqiso, wilud]
-  cast: []
+  locations: [bolidqiso, wilud, hskrrgn]
+  cast: [uruvolun, kesukenod, bnscrpn]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
+
+The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street of [[place-wilud|Vulud]] that [[being-uruvolun|Uruvolun]] sold twice four years ago, and at its end the counting-house tower of the league of [[lore-towercities|the Tower Cities]] whose door the [[lore-tantsouclt|Tantsou]] collector's men forced then, the first to enter it in some nine hundred years. [[affiliation-rwlstrb|An Uruvol guide]] brings the party to it a day behind a rival crew. A sandstorm drives the party inside, where it finds the rival crew's work half done, one of them crushed flat with nothing on top of him, and a stone watchman at the foot of the stair that is never quite where the party left it. The watchman is not hunting the party. It keeps the house's goods, and it comes for whatever the party carries.
 
 The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street of [[place-wilud|Vulud]] that [[being-uruvolunrwls|Uruvolun]] sold twice four years ago, and at its end the counting-house tower of the league of [[lore-towercities|the Tower Cities]] whose door the [[lore-tantsouclt|Tantsou]] collector's men forced then, the first to enter it in some nine hundred years. [[affiliation-rwlstrb|An Uruvol guide]] brings the party to it a day behind a rival crew. A sandstorm drives the party inside, where it finds the rival crew's work half done, one of them crushed flat with nothing on top of him, and a stone watchman at the foot of the stair that is never quite where the party left it. The watchman is not hunting the party. It keeps the house's goods, and it comes for whatever the party carries.
 
@@ -64,7 +66,7 @@ The reveal belongs in Scene Three, when the house closes and the watchman moves 
 - **A party that has pocketed weights or glass.** It walks past the nearest of the party, past Uruvolun in its path, to the one with the weights. Uruvolun steps aside and it does not look at her.
 - **A party that has taken nothing.** It walks past them all to the dead hunter, lifts him with his pack and carries both through to the great balance.
 - **A party that laid the decoy.** It walks past them to the counting-floor pan where it put the decoy's weights, gathers them, and then goes for the dead hunter.
-- **A party freeing [Kesukenod]{.name data-type="being/npc"}.** The blocks go home on the service door, the watchman turns from the niche without a glance at the people round it, and goes to whoever carries anything.
+- **A party freeing [[being-kesukenod|Kesukenod]].** The blocks go home on the service door, the watchman turns from the niche without a glance at the people round it, and goes to whoever carries anything.
 
 > [!TIP]
 > Land the reveal on its walk. Describe it coming straight at the party, and then describe it going past them: past the first, past Uruvolun, past the second, to the pack. Say nothing about why. The players who turn to look at their own packs have found it.

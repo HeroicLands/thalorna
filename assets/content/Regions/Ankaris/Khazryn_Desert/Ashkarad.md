@@ -71,3 +71,9 @@ Ashkarad is the second of the seven cities in order of founding, after [[place-o
 
 [[scenario-sprngbfrbnnr|The Spring Before the Banner]]
 : a scenario set here
+
+[[scenario-emptytowerdead|The Bearers of the Dark Moon]]{.show}
+: a scenario at the Tower of Silence on the bench north of the city
+
+[[scenario-glassprincetbl|Twelve at the Glass Table]]{.show}
+: a scenario at the palace of fused glass beyond the city

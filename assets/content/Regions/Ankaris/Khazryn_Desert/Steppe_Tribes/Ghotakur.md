@@ -89,7 +89,7 @@ The Ghotakur hold that their fathers kept the wall before the first banner, and 
 
 ## Hooks {#hooks}
 
-- Ghotaqtoliz wants outsiders to hold a valley camp through the first weeks of the cold, because every man the valley can spare is going north: [[scenario-vllysfrstfrst|The Valleys at First Frost]].
+- Ghotaqtoliz wants outsiders to hold a valley camp through the first weeks of the cold, because every man the valley can spare is going north: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 - A wall-sworn man has come home at midwinter, a month before any other, and will not say what made him leave the wall.
 
 ## See Also {#see-also}
@@ -106,5 +106,5 @@ The Ghotakur hold that their fathers kept the wall before the first banner, and 
 [[place-hskrrgn|Ghoshiqor]]
 : the central range, whose northern grass the tribe grazes
 
-[[scenario-vllysfrstfrst|The Valleys at First Frost]]
+[[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}
 : the first frost, the men's departure and the Savaghur camp at the valley mouth

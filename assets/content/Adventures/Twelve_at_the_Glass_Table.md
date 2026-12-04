@@ -4,14 +4,14 @@ name: {full: Twelve at the Glass Table}
 type: scenario
 subType: adventure
 description: "In a palace of fused glass that has not weathered in ninety years, twelve unaging hosts set a table for every guest and cannot turn one away."
-tags: []
+tags: [gm]
 data:
   parents: []
-  locations: [relvanninel]
-  cast: []
+  locations: [relvanninel, ashkarad]
+  cast: [garmelul, yelhule, nimeshayashk]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -50,9 +50,9 @@ The adventure runs over a day and two nights. The party arrives in the glare of 
 
 **Purpose.** Roleplay a banquet with the dead, and let the party learn the bargain.
 
-**Situation.** The great hall is a vault of clear glass lit by a ceiling that gathers every beam of light and throws it down in white shafts on the long table. The table runs the length of the hall, laid with plates of green glass and a feast that does not cool: roast birds, flat bread, dates in honey, a wine so clear it seems to be water. The smell is of hot bread and nothing else. At its head sits [Garmelul]{.name data-type="being/npc"}, a tall man of fifty with a glassy complexion and a voice like a struck bell. The household turns to the party as one, with the soft sound of twelve chairs. They ask for news: of the [[affiliation-tribestrzd|Atarzád]], of the caravans, of Ashkarad, of the price of glass. Each of them asks one question and listens to the answer with a fixed, hungry attention.
+**Situation.** The great hall is a vault of clear glass lit by a ceiling that gathers every beam of light and throws it down in white shafts on the long table. The table runs the length of the hall, laid with plates of green glass and a feast that does not cool: roast birds, flat bread, dates in honey, a wine so clear it seems to be water. The smell is of hot bread and nothing else. At its head sits [[being-garmelul|Garmelul]], a tall man of fifty with a glassy complexion and a voice like a struck bell. The household turns to the party as one, with the soft sound of twelve chairs. They ask for news: of the [[affiliation-tribestrzd|Atarzád]], of the caravans, of Ashkarad, of the price of glass. Each of them asks one question and listens to the answer with a fixed, hungry attention.
 
-**NPCs and threats.** Garmelul is gracious and sad. He cannot say what the bargain is, because it is part of the bargain. He drinks nothing and watches the party's cups. His daughter [Yelhule]{.name data-type="being/npc"}, a girl of seventeen whose skin has the gloss of a held breath, can say it. She whispers it to the party in a moment when the others are looking away, in a voice so small that a spoon dropped on the plate hides it. His brother is cruel in the way of a man who has sat still for ninety years: he asks pointed questions, laughs when the party hesitates and stares at the party's throats. The physician checks the party's pulses with her cold fingers and nods at what she finds. The lamp-maker, an old woman at the foot of the table who cannot be old, keeps her hands folded and says nothing, and watches the door as though someone she knows might come through it.
+**NPCs and threats.** Garmelul is gracious and sad. He cannot say what the bargain is, because it is part of the bargain. He drinks nothing and watches the party's cups. His daughter [[being-yelhule|Yelhule]], a girl of seventeen whose skin has the gloss of a held breath, can say it. She whispers it to the party in a moment when the others are looking away, in a voice so small that a spoon dropped on the plate hides it. His brother is cruel in the way of a man who has sat still for ninety years: he asks pointed questions, laughs when the party hesitates and stares at the party's throats. The physician checks the party's pulses with her cold fingers and nods at what she finds. The lamp-maker, an old woman at the foot of the table who cannot be old, keeps her hands folded and says nothing, and watches the door as though someone she knows might come through it.
 
 **Player choices.** Force: attack the table; the glass cuts the party and the household does not resist, which is worse. A plate shattered across a palm bleeds into the feast and the feast does not stain. Stealth: eat nothing and slip away at midnight, leaving a place laid for the one who goes. Guile: eat, drink and bargain for the lens, the mirror or the story; the household trades gladly and takes a year for each item. Parley: answer the household's questions and learn what they want, which is for someone to say no. A party that tells them plainly how the city fared under the Atarzád is paid in a silence that goes on too long.
 
@@ -104,7 +104,7 @@ The adventure runs over a day and two nights. The party arrives in the glare of 
 
 **Player choices.** Force: carry off the cases, and the lenses with them, before the patrol closes the road. Stealth: copy the entries, leaving the ledgers where they lie, so that the exile house does not know they have been read. Guile: use the ledger to blackmail the exile house, which pays well for silence and holds a grudge. Parley: take the account to the [Council of the Princes]{.name data-type="affiliation/governmental"} openly and let the seven houses decide what to do with a kinsman.
 
-**Clues and rewards.** The house's last lenses, clear as water, are worth a great deal to a glass-seller: a few weights of silver each. The mirror in the vault shows nothing of the room. The ledgers show that the silver sent to Amradad went to the [House of Ashkarad]{.name data-type="affiliation/lineage"}, whose head, [Nimeshai]{.name data-type="being/npc"}, is a kinsman. Whether he knew where it came from is the party's to decide. The most recent entry is a man who came in the spring and is still in the house: the line for the years taken stands blank, and the steward has left it open.
+**Clues and rewards.** The house's last lenses, clear as water, are worth a great deal to a glass-seller: a few weights of silver each. The mirror in the vault shows nothing of the room. The ledgers show that the silver sent to Amradad went to the [House of Ashkarad]{.name data-type="affiliation/lineage"}, whose head, [[being-nimeshayashk|Nimeshai of Ashkarad]], is a kinsman. Whether he knew where it came from is the party's to decide. The most recent entry is a man who came in the spring and is still in the house: the line for the years taken stands blank, and the steward has left it open.
 
 **Consequences.** If the house is ended, the exile house's income falls by the share that came from the palace, and Nimeshai learns who did it. If it is not, the silver continues, and every guest who comes is a coin. A party that is seen carrying the ledgers by the Teghumod patrol is a party the Teghumod will remember.
 

@@ -79,5 +79,5 @@ The margin has the shortest memory and the longest dealings with the settled lan
 [[lore-celestialroad|The Celestial Road]]
 : the caravan road to Tantsou
 
-[[scenario-trcecmpsmrch|The Truce Camps of the March]]
+[[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}
 : a scenario set here

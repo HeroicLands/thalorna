@@ -69,7 +69,7 @@ The fur trade to [[place-qisomrktcmp|Qiiso]] is the forest's one tie with the ro
 [[lore-varokhiclt|Varokhi]]
 : the forest tribes to the northwest
 
-[[scenario-vllysfrstfrst|The Valleys at First Frost]]
+[[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}
 : the forest-edge valleys when the wall-keepers go north
 
 [[place-nrthnhlds|Old Holds of the Northern Taiga]]

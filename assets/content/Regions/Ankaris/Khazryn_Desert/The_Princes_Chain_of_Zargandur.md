@@ -41,7 +41,7 @@ The chain does nothing a goldsmith could not make. Its worth is the name on its 
 
 ## Hooks {#hooks}
 
-- Hosikqenod hires guards and diggers at a share of the gold and tells each new hand that the Zhoqarod poisoned the grave ([[scenario-trenchprinces|Masks in the Dry Wash]]).
+- Hosikqenod hires guards and diggers at a share of the gold and tells each new hand that the Zhoqarod poisoned the grave ([[scenario-trenchprinces|Masks in the Dry Wash]]{.show}).
 - The broker in the quarter pays for any seal out of the wash, no questions, and lets a party understand that the chain is the piece he truly wants.
 - A Zhoqarod Delkoshekh on picket above the wash lends a party a fire-pot and a lamp kindled at the temple altar, on terms, and asks for nothing gold in return.
 
@@ -59,7 +59,7 @@ The name cut on the face of the tag is the prince's who rode out of the north ga
 [[affiliation-hsezargandur|House of Zargandur]]
 : the house whose princes wore it
 
-[[scenario-trenchprinces|Masks in the Dry Wash]]
+[[scenario-trenchprinces|Masks in the Dry Wash]]{.show}
 : the night the dead come up for it
 
 [[lore-zargandfall|The Fall of Zargandur]]

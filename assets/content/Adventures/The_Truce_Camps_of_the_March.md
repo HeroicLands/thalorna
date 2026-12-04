@@ -4,7 +4,7 @@ name: {full: The Truce Camps of the March}
 type: scenario
 subType: adventure
 description: "At the end of winter the Lord Commander of Bizaria's Eastern March counts the Bujalur camps wintering under the League's truce, the Gorenur raid the March's herd through their ground in the first storm of spring, and the League must decide whether its winter guests ride with a rising union."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [eastrnmrch, wlqtrrgn, hekardesert]
@@ -25,7 +25,7 @@ data:
     - hrsdlrcrvns
   factions: [bjlrtrb, grnrtrb, byzarianlg]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
