@@ -54,6 +54,8 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
@@ -110,7 +112,7 @@ Targud's kings come from the [Driskaruk]{.name data-type="affiliation/lineage"},
 - [Braldmil I]{.name data-type="being/npc"}, about 630 to 658, raised [[place-driskborg|Draskborg]] and the beacon line on the burned ground.
 - [Skruldmil III]{.name data-type="being/npc"}, about 686 to 700.
 - [Thraldvir]{.name data-type="being/npc"}, about 700 to 707, whose reign was the shortest in the line.
-- [Braldmil II]{.name data-type="being/npc"}, king since 707.
+- [[being-brldmldrskrk|Braldmil Driskaruk]], king since 707.
 
 Three kings in a generation is a hard run for a kingdom with three seats on Domsei, and the court at Tvalgard has learned to watch the men who stand closest to the present king. Braldmil II takes advice from his jester and denies it in public.
 
@@ -134,7 +136,7 @@ Targud strikes no coin. Where a deal is made in money, the money is [[lore-vylrn
 
 Targud is a kingdom on the wall. Raids from the Grukar come with the seasons, the frontier forts are manned by warriors on rotating duty mustered through [[place-tvalgard|Tvalgard]], and every free farmer takes his turn and goes home to land his neighbors have minded. Nobody in the kingdom reaches middle age without having stood the wall.
 
-The crown has changed hands often of late, a hard run for a kingdom with three seats on [[place-domsey|Domsei]]. [Braldmil II]{.name data-type="being/npc"} holds it now, and the court at Tvalgard watches the men who stand closest to him. He takes advice from his jester and denies it in public.
+The crown has changed hands often of late, a hard run for a kingdom with three seats on [[place-domsey|Domsei]]. Braldmil II holds it now, and the court at Tvalgard watches the men who stand closest to him. He takes advice from his jester and denies it in public.
 
 The watch holds knowledge of the Grukar that comes from patrols and survivors, and a border lord has no peace to buy from a nest or ransom to pay for a person taken in a raid. With the other four kingdoms Targud deals as an equal at the table on Domsei, and the one enemy it keeps is the one on its own border.
 
