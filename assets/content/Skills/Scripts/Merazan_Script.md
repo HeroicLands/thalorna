@@ -19,7 +19,7 @@ sohl:
 
 The Merazan, the ledger-hand, is the writing of [[place-taruzelrgn|Taruzel]] and the working script of the western counting-houses—twenty-four letters, all of them consonants, written left to right. They are the signs of [[skill-qalzscrscrpt|Qalezu]], carried west by the merchants who dealt with the Khelathi bureaus, and the Taruzeli addition is the vowels, supplied by the reader out of context or added above and below the line as circumflex, macron and acute. [[skill-okhthztscrpt|Okhatha-zethu Script]] is the other variety of the same signs.
 
-It is a script, not a tongue: a character needs **both** the Merazan and the relevant [[sohl-none-docskill-lang|Language]]. It carries [[skill-taruzelilng|Taruzeli]] natively, [[skill-valtarlng|Valtari]] in the southern ports, and, in the hands of a factor working far from home, whatever else needs recording.
+It is a script, not a tongue: a character needs **both** the Merazan and the relevant [[sohl-none-docskill-lang|Language]]. It carries [[skill-taruzelilng|Taruzeli]] natively, [[skill-valtarlng|Valtari]] in the southern ports, and, in the hands of a factor working far from home, whatever else needs recording. The [[doc-tarumerazanenc|Taruzeli Merazan Encoding]] writes Taruzeli in its signs, unpointed.
 
 ## Pointing
 
