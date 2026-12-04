@@ -3,7 +3,7 @@ shortcode: peldenderal
 name: {full: Peshdenderat, en: [The Dry Well of Shirvan, The Dry Well]}
 type: place
 subType: site
-description: "A stone-lipped well in a gallery of the Vurinkarvem cliff below Shirvan whose shaft drops far past the depth at which water ever stood, from which a voice answers questions for blood, under an oasis that is drying from its edges in."
+description: "A stone-lipped well in a gallery of the Vurinkarvem cliff below Shirvan whose shaft drops far past the depth at which water ever stood, from which a voice answers questions for blood, under an oasis that is drying from its edges."
 tags: [haunted, well]
 data:
   demonym: null

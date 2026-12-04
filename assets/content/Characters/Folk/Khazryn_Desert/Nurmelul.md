@@ -3,7 +3,7 @@ shortcode: nurmelul
 name: {full: Nurmelul}
 type: being
 subType: npc
-description: "The hidden Shekhul of the old rite at Peshdenderat, a lean gray man of sixty who teaches in a back room of the lower town."
+description: "The hidden Shekhul of the old rite at Shirvan, a lean gray man of sixty who teaches in a back room of the lower town."
 tags: []
 data:
   icon: icon-person
@@ -12,7 +12,7 @@ data:
   occupation: "Shekhul"
   lore: []
   culture: khazrynclt
-  homes: [peldenderal]
+  homes: [oasishirvn]
   affiliations: {zurathra: {rank: 4, office: Shekhul}, khzrncnfdrtn: {rank: 1}}
   socialTies: {being-qeshumor: nemesis}
   gender: male
@@ -38,9 +38,9 @@ Nurmelul is a lean man of 60 who stands 5'11" tall, with tawny skin, short gray 
 
 # Dossier {#dossier}
 
-**The hidden Shekhul of the old rite at [[place-peldenderal|Peshdenderat]].**
+**The hidden Shekhul of the old rite at [[place-oasishirvn|Shirvan]].**
 
-Nurmelul is the Shekhul of the old rite among the [[lore-khazrynclt|Tellumi]] of Peshdenderat, an office the Atarzád fire-priests have hunted for ninety years and the quarter keeps hidden. He holds the old observances in a back room of the lower town and teaches the young in secret. The office has passed through three hands in that time, and he is the third.
+Nurmelul is the Shekhul of the old rite among the [[lore-khazrynclt|Tellumi]] of Shirvan, an office the Atarzád fire-priests have hunted for ninety years and the quarter keeps hidden. He holds the old observances in a back room of the lower town and teaches the young in secret. The office has passed through three hands in that time, and he is the third.
 
 ## Background
 
@@ -81,7 +81,7 @@ He is pale and tired, and he trusts the quarter's silence completely. A silence 
 ### Affiliations
 
 - **[[affiliation-zurathra|Faith of Zúrathra]]**: Shekhul of the old rite, in hiding.
-- **[[affiliation-khzrncnfdrtn|Tellumi Confederation]]**: of the Tellumi quarter of Peshdenderat.
+- **[[affiliation-khzrncnfdrtn|Tellumi Confederation]]**: of the Tellumi quarter of Shirvan.
 
 ## Plot Hooks
 

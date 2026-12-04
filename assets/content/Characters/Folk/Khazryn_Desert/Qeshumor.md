@@ -3,7 +3,7 @@ shortcode: qeshumor
 name: {full: Qeshumor}
 type: being
 subType: npc
-description: "A tall Ozhmarod fire-warden at Peshdenderat who hunts the hidden priest and carries an unlit lamp in memory of an oath."
+description: "A tall Ozhmarod fire-warden at Shirvan who hunts the hidden priest and carries an unlit lamp in memory of an oath."
 tags: []
 data:
   icon: icon-person
@@ -12,7 +12,7 @@ data:
   occupation: "Fire-Warden"
   lore: []
   culture: atrzdclt
-  homes: [peldenderal]
+  homes: [oasishirvn]
   affiliations: {tribestrzd: {rank: 2, office: Fire-Warden}}
   socialTies: {being-nurmelul: nemesis}
   gender: male
@@ -38,9 +38,9 @@ Qeshumor is a tall man of 43 who stands 6'2" tall and is of medium build, with o
 
 # Dossier {#dossier}
 
-**A fire-warden of the Ozhmarod at [[place-peldenderal|Peshdenderat]].**
+**A fire-warden of the Ozhmarod at [[place-oasishirvn|Shirvan]].**
 
-Qeshumor is a fire-warden of the Ozhmarod, the [[affiliation-tribestrzd|Atarzád]] polity that holds Peshdenderat. He is hard, honest and worn, with a long memory of what the city's wells have cost. He carries an unlit lamp as a reminder of an oath.
+Qeshumor is a fire-warden of the Ozhmarod, the [[affiliation-tribestrzd|Atarzád]] polity that holds Shirvan. He is hard, honest and worn, with a long memory of what the city's wells have cost. He carries an unlit lamp as a reminder of an oath.
 
 ## Background
 
@@ -76,7 +76,7 @@ He sleeps lightly and alone, and the high priestess's order ties his hands.
 
 ### Affiliations
 
-- **[[affiliation-tribestrzd|Tribes of Atarzád]]**: fire-warden of the Ozhmarod temple at Peshdenderat.
+- **[[affiliation-tribestrzd|Tribes of Atarzád]]**: fire-warden of the Ozhmarod temple at Shirvan.
 
 ## Plot Hooks
 

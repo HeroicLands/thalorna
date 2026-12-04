@@ -3,7 +3,7 @@ shortcode: yelune
 name: {full: Yelune}
 type: being
 subType: npc
-description: "A water-master of the Tellumi quarter of Peshdenderat in her fifties, who keeps the key to the old stair."
+description: "A water-master of the Tellumi quarter of Shirvan in her fifties, who keeps the key to the old stair."
 tags: []
 data:
   icon: icon-person
@@ -12,7 +12,7 @@ data:
   occupation: "Water-Master"
   lore: []
   culture: khazrynclt
-  homes: [peldenderal]
+  homes: [oasishirvn]
   affiliations: {khzrncnfdrtn: {rank: 1}}
   gender: female
   species: humanflk
@@ -37,9 +37,9 @@ Yelune is a woman in her fifties who stands 5'5" tall and is of medium build, wi
 
 # Dossier {#dossier}
 
-**Water-master of the [[lore-khazrynclt|Tellumi]] quarter of [[place-peldenderal|Peshdenderat]] and keeper of the old stair.**
+**Water-master of the [[lore-khazrynclt|Tellumi]] quarter of [[place-oasishirvn|Shirvan]] and keeper of the old stair.**
 
-Yelune is a water-master of the Tellumi quarter of Peshdenderat, with a cousin on the payroll of the fire-wardens. She keeps the gate of the old stair into the cliff and its ledger of channel-hours.
+Yelune is a water-master of the Tellumi quarter of Shirvan, with a cousin on the payroll of the fire-wardens. She keeps the gate of the old stair into the cliff and its ledger of channel-hours.
 
 ## Background
 
@@ -75,7 +75,7 @@ She cannot lie to a man she likes, and her cousin on the Ozhmarod payroll hears 
 
 ### Affiliations
 
-- **[[affiliation-khzrncnfdrtn|Tellumi Confederation]]**: water-master of the Tellumi quarter of Peshdenderat.
+- **[[affiliation-khzrncnfdrtn|Tellumi Confederation]]**: water-master of the Tellumi quarter of Shirvan.
 
 ## Plot Hooks
 
