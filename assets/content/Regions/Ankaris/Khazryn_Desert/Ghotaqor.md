@@ -41,6 +41,14 @@ The cold is the first. The wolves and the great forest cats are the second, and 
 
 The hunters speak of places they avoid: a ridge where the stone has been cut into walls and passages no band of theirs made, a hollow in the forest where the snow does not lie. Some travelers call the walls halls of the [[lore-khazariclt|Khazari]]. The bands say only that the cut stone was there before them and that no one comes back from the passages the same.
 
+## History {#history}
+
+The forest has no written past and almost no dated one. The cut stone is older than every band that lives among it, and the bands say only that it was there before them. Some travelers call the walls halls of the [[lore-khazariclt|Khazari]]; the hunters make no such claim.
+
+The [[affiliation-ghtkrtrb|Ghotakur]], who winter in the valleys along the forest's southern rim, hold that their fathers kept the wall in the north before the first banner of the steppe rose, about 190 BF ([[lore-frstorqwnq|The First Orghunoq]]). They do not say who built it, and they mend it each winter as it falls.
+
+The fur trade to [[place-qisomrktcmp|Qiiso]] is the forest's one tie with the road.
+
 ## Hooks {#hooks}
 
 - A scholar in Velanthia pays well for a map of the cut ridge, and the only person who has seen it is a deer hunter's widow who will guide no one.
