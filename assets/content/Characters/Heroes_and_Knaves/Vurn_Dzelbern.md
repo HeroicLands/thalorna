@@ -3,6 +3,7 @@ shortcode: vrndzlbrn
 name: {full: Vurn Dzelbern}
 type: being
 subType: npc
+description: "Hvarn reach-guide of Nurvharn, named for a dead guide of the Rhonzhel hearth and bound to know the place where she was found."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person

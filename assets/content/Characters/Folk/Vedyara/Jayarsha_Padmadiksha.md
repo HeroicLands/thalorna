@@ -3,6 +3,7 @@ shortcode: jayarshapadm
 name: {full: Jayarsha Padmadiksha, en: [Jayarsha of the Padmadiksha]}
 type: being
 subType: npc
+description: "Head of the Padmadiksha, one of the twenty-eight panning-families of the Janpoda of the Gold Mountain, who sits at the quarterly table of the Twenty-Eight."
 tags: [administration]
 data:
   icon: icon-person

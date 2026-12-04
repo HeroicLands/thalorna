@@ -3,6 +3,7 @@ shortcode: ubrn
 name: {full: Ubren}
 type: being
 subType: npc
+description: "Carrier and pass-guide of Suryadvar from the Osket hearth of Randug, who takes caravans over the greatest pass and carries a sling."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
