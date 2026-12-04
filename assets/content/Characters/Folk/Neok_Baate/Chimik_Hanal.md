@@ -50,6 +50,10 @@ His branch sent him with [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]] to [[plac
 Ch'imik is dead before a party reaches the Red Steps. He lies face down by the gate at the top of the first flight of the red stair, where the guardian lay on him. His cuirass is scarcely dented, and under it he is crushed flat, the bones broken small inside unbroken skin.
 :::
 
+## Background
+
+He grew up on the waterfront of Ne' Ts'umul, gave his blood at the age the faith requires, and took service in the serpent-keepers' household for the pay and the travel. He has walked beside its Wardens to three of the shut temples of the isthmus, and he likes the trail better than the city.
+
 ## Psyche
 
 ### Personality

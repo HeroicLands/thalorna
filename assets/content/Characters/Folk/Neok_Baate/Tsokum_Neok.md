@@ -50,6 +50,10 @@ His branch sent him with [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]] to [[plac
 When a party reaches the Red Steps, Ts'okum sits halfway up the red stair with his arm broken and a fever coming on. He fell on the stair as he ran from the guardian, and it went past him and lay on Ch'imik at the gate. He bars the stair, threatens, then bargains, and he lets a party up when he sees the line of ferns bending along the buried paving. His "it went past me" is the truth, and it is the guardian following the Storm's Eye, not choosing its victims.
 :::
 
+## Background
+
+He is the son of a guard of the same household and took his father's spear when the old man's eyes failed. He has kept the door of more shut chambers than he can name, and he has never asked what lay inside one.
+
 ## Psyche
 
 ### Personality
@@ -66,7 +70,7 @@ He is a strong spearman who knows the binding temples' outer rooms from the hous
 
 ### Weaknesses
 
-A broken arm and a fever, and a habit of taking the Warden's word over his own eyes.
+He takes the Warden's word over his own eyes.
 
 ## Social
 
@@ -90,4 +94,9 @@ None is named.
 
 1. **The guard on the stair.** A party sheltering from the rain under the Red Steps finds a wounded guard halfway up the red stair, who tells it to go back down. The meeting is played in [[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]{.show}.
 2. **Carried home.** A party that brings Ts'okum down the eastern trail alive earns the gratitude of the serpent-keepers' household at Ne' Ts'umul, and his own, which is worth a spear on a later road.
-3. **What went past him.** Ts'okum tells anyone who will listen that something came up the stair and went past him. The serpent-keepers would rather he told nobody.
+
+:::secret {title="What went past him"}
+
+Ts'okum tells anyone who will listen that something came up the stair and went past him. The serpent-keepers would rather he told nobody.
+
+:::

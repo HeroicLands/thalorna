@@ -3,7 +3,7 @@ shortcode: chalkuliq
 name: {full: "Ch'al Kul'iq", en: [The Strength Beneath]}
 type: being
 subType: creature
-description: "A single made guardian set by the serpent-keepers over the sealed chamber of the Red Steps, which keeps to the builders' stone, lies upon what it takes and crushes it inside unbroken skin."
+description: "A single made guardian set by the serpent-keepers over the sealed chamber of the Red Steps, which lies upon what it takes and crushes it inside unbroken skin."
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
@@ -40,13 +40,21 @@ It is heard before anything else: the long scrape of stone dragged on stone, fro
 
 ## In the Land
 
+It is known only at the Red Steps, and only from the builders' register and the temple's carvings.
+
+:::secret {title="Where it goes"}
+
 It keeps to the stone the builders laid at the Red Steps: the platform, the sanctuary, the barrier stair, the culvert that runs beneath the sanctuary to the chamber, and the paved processional way that runs from the foot of the stair down to the river landing. It has never been seen off that stone.
+
+:::
 
 ## Key Behaviors
 
-The builders' entry describes what it does. It is heavy enough to crack a stair it crosses. It can pass through a gap a hand high, and it takes what it catches into passages no person could follow it through. It is drawn to blood spilled on stone.
+The builders' entry describes what it does. It is heavy enough to crack a stair it crosses. It can pass through a gap a hand high, and it takes what it catches into passages no person could follow it through.
 
 :::secret {title="Behind the behavior"}
+It is drawn to blood spilled on stone.
+
 The register is wrong. The guardian never failed: with the [[miscgear-stormseye|Storm's Eye]] lying in its box and no offerings coming down the shaft, it lay still in the chamber for so long that the builders who last looked in took the stillness for death. It wakes when the Eye is moved, and it is hungry.
 
 The Eye is its lure. It follows the Eye wherever it is carried on the builders' stone, at its own pace, and goes for whoever holds it; when it reaches the Eye it lies upon it, and upon its holder, and stays. Blood on stone draws it weakly and slowly, the Eye at once and every time. It feels a tread on stone, and a still body on stone is hard for it to find. It has wits of its own, and it does not cross the shaft lid twice in the same way. Once it has fed it draws back below and lies still for a long while.
@@ -88,7 +96,7 @@ A heavy, low, plated body of gray hide, wider than a doorway, that passes throug
 
 ## Plot Hooks
 
-1. **The register.** The Warden of the Ruins at Ne' Ts'umul records the guardian of the Red Steps as failed. A party that brings back word otherwise is owed a builder's fee.
+1. **The register.** The Warden of the Ruins at Ne' Ts'umul keeps the builders' register of the Red Steps, and pays a builder's fee to a party that brings back a true account of any shut temple's guardian.
 2. **The paving.** The hunters of the valley will not say why they keep off the old paving. A party that asks them hears the rule, and nothing else.
 
 ## See Also

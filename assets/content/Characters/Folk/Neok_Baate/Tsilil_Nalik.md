@@ -50,6 +50,10 @@ His branch sent him with [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]] to [[plac
 When a party reaches the Red Steps, Ts'ilil is wedged in a niche between two pillars in the sanctuary and will not come out. He gives three sentences: the Warden went down for the Storm's Eye, because the register said the guardian was dead; it came up the stair behind her; the porters dropped the wall. He saw the Storm's Eye in her hand when she came up the stair, and she has told him to say nothing of it. Coaxed out and fed, or frightened by the lean of the lamp flames, he says it: she had it in her hand, the round green one.
 :::
 
+## Background
+
+He came to the serpent-keepers' house at Ne' Ts'umul as a small child and has grown up in its courts, fetching water, trimming lamps and running errands for whichever priest calls him. The journey to the Red Steps is the farthest he has been from the city.
+
 ## Psyche
 
 ### Personality
@@ -66,7 +70,7 @@ He notices things and remembers exactly what was said.
 
 ### Weaknesses
 
-He does what the Warden tells him, and he has been told to be silent.
+He does what the Warden tells him, and he is too frightened of strangers to ask for help.
 
 ## Social
 
@@ -89,4 +93,10 @@ None is named.
 ## Plot Hooks
 
 1. **The boy in the niche.** A party in the sanctuary of the Red Steps finds a boy wedged between two pillars, who answers almost nothing. The meeting is played in [[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]{.show}.
-2. **A witness.** Whatever the Warden presents at the next inspection of the seals, Ts'ilil was there when she came up the stair, and a branch that doubts her account would like to hear him.
+2. **Home again.** A party that brings Ts'ilil down the eastern trail to Ne' Ts'umul is thanked by the serpent-keepers' house, and the boy asks it, very quietly, whether it is coming back.
+
+:::secret {title="A witness"}
+
+Whatever the Warden presents at the next inspection of the seals, Ts'ilil was there when she came up the stair, and a branch that doubts her account would like to hear him.
+
+:::
