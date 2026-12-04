@@ -15,7 +15,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      Nobody gives orders. The families decide by talking at the evening fire until they agree, and a family that will not agree joins another band. The trail-breaker chooses where the band moves and where it sets its nets, and the band follows him for as long as his choices feed it.
+      Nobody gives orders. The families decide by talking at the evening fire until they agree, and a family that will not agree joins another band. The trail-breaker chooses where the band winters and when it walks to the treeline, and leaves the copper trade to the man who knows it best; the band follows him for as long as his choices feed it.
     ranks:
       - level: 0
         title: Left
@@ -32,10 +32,10 @@ data:
       - level: 3
         title: Old One
         description: >-
-          An old man or woman who eats from the first share of every kill, reads the shoulder blade, and whose word the fire waits for.
+          An old man or woman who eats from the first share of every kill, reads the shoulder blade, remembers the rule that opens the trade with food, and whose word the fire waits for.
     offices:
       Trail-breaker: >-
-        The one the band follows: chooses where and when it moves and where it sets its nets, and leads only as long as those choices feed it.
+        The one the band follows: chooses where it winters and when it goes north to the treeline, leaves the copper trade to the one who has always made it, and leads only as long as the band is fed.
   range: [tapiskosipa]
   population: {actual: 24}
   economy: []
