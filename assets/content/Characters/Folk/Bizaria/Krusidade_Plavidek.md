@@ -12,7 +12,7 @@ data:
   occupation: Captain of the Citadel garrison
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [argyrteikhos2]
   affiliations: {}
   gender: female
   species: humanflk

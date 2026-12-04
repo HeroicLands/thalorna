@@ -12,7 +12,7 @@ data:
   occupation: Priestess and Healer
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [nesthiros2]
   affiliations: {}
   gender: female
   species: humanflk

@@ -12,7 +12,7 @@ data:
   occupation: Captain of a rival company
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [nesthiros2]
   affiliations: {}
   gender: male
   species: humanflk

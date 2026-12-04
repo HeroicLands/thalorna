@@ -12,7 +12,7 @@ data:
   occupation: Merchant-Lord
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: male
   species: humanflk

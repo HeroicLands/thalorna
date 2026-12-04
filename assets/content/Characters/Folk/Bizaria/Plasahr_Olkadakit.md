@@ -12,7 +12,7 @@ data:
   occupation: Merchant-Broker
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [thalassos]
   affiliations: {}
   gender: male
   species: humanflk

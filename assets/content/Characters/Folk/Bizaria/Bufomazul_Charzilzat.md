@@ -12,7 +12,7 @@ data:
   occupation: Nobleman
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: male
   species: humanflk

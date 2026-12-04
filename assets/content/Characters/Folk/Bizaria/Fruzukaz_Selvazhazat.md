@@ -12,7 +12,7 @@ data:
   occupation: Cartographer
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [orashion2]
   affiliations: {}
   gender: male
   species: humanflk

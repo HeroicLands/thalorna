@@ -12,7 +12,7 @@ data:
   occupation: Arsir
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

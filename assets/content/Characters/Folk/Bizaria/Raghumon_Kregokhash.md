@@ -12,7 +12,7 @@ data:
   occupation: Marendos of the Zulen Fisera
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: male
   species: humanflk

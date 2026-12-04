@@ -14,7 +14,7 @@ data:
   occupation: Sekeros Marendos
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

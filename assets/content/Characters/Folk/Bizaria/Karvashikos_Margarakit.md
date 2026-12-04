@@ -12,7 +12,7 @@ data:
   occupation: Patriarch of House Margarakit
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

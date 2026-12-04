@@ -12,7 +12,7 @@ data:
   occupation: Merchant-princess
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [argyrteikhos2]
   affiliations: {}
   gender: female
   species: humanflk

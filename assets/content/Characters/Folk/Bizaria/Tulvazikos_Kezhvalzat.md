@@ -12,7 +12,7 @@ data:
   occupation: Merchant Prince
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [nesthiros2]
   affiliations: {}
   gender: male
   species: humanflk

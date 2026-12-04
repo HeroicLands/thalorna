@@ -12,7 +12,7 @@ data:
   occupation: Merchant Prince
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [eichengrnd]
   affiliations: {}
   gender: male
   species: humanflk

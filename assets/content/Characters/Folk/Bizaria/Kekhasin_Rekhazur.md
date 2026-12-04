@@ -12,7 +12,7 @@ data:
   occupation: Corsair Captain
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

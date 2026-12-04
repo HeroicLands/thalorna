@@ -12,7 +12,7 @@ data:
   occupation: Merchant Navy Captain
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [athenikos2]
   affiliations: {}
   gender: male
   species: humanflk

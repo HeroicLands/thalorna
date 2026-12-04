@@ -12,7 +12,7 @@ data:
   occupation: Trafficking Syndicate Captain
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

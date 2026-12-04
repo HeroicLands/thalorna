@@ -12,7 +12,7 @@ data:
   occupation: Lieutenant
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzariargn]
   affiliations: {}
   gender: male
   species: humanflk

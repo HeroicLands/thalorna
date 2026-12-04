@@ -14,7 +14,7 @@ data:
   occupation: Merchant Captain and Crime Boss
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: female
   species: humanflk

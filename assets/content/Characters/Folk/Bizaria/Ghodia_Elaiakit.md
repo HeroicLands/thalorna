@@ -12,7 +12,7 @@ data:
   occupation: Patron of the Arts
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: female
   species: humanflk

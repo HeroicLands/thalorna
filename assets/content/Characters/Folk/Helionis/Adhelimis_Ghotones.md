@@ -12,7 +12,7 @@ data:
   occupation: Priest
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [korinthea2]
   affiliations: {}
   gender: male
   species: humanflk

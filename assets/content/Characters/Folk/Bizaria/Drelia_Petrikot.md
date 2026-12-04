@@ -12,7 +12,7 @@ data:
   occupation: Vigilante Captain
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: female
   species: humanflk

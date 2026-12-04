@@ -12,7 +12,7 @@ data:
   occupation: Advocate
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

@@ -12,7 +12,7 @@ data:
   occupation: Mining Baron
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

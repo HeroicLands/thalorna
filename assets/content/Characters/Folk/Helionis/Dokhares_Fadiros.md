@@ -12,7 +12,7 @@ data:
   occupation: Merchant Lord
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [athenikos2]
   affiliations: {}
   gender: male
   species: humanflk

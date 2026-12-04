@@ -12,7 +12,7 @@ data:
   occupation: Guild Master
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [selimara]
   affiliations: {}
   gender: female
   species: humanflk

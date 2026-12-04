@@ -12,7 +12,7 @@ data:
   occupation: Marendos of the Thordimalon
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [thyrenae2]
   affiliations: {}
   gender: female
   species: humanflk

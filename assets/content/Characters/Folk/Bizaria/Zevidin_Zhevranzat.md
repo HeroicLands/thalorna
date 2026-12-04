@@ -12,7 +12,7 @@ data:
   occupation: Marendos of the Hidalis Zulen
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

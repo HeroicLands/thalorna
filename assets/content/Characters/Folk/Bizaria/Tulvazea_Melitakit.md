@@ -12,7 +12,7 @@ data:
   occupation: Noblewoman
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: female
   species: humanflk

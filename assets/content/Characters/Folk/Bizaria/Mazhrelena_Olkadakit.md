@@ -12,7 +12,7 @@ data:
   occupation: Merchant
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [nesthiros2]
   affiliations: {}
   gender: female
   species: humanflk

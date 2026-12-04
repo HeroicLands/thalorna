@@ -12,7 +12,7 @@ data:
   occupation: High Priestess of Lizelas
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: female
   species: humanflk

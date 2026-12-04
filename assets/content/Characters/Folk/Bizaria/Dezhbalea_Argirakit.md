@@ -14,7 +14,7 @@ data:
   occupation: Investress
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: female
   species: humanflk

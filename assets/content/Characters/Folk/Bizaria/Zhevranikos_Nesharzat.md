@@ -12,7 +12,7 @@ data:
   occupation: Herald
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: male
   species: humanflk

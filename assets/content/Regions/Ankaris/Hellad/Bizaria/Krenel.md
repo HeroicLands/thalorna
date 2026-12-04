@@ -31,7 +31,7 @@ Water is the product. The spring waters the caravans for a fee, and its overflow
 
 ## Who Rules and Keeps Order {#who-rules}
 
-[[affiliation-karvashion|Karvashion]] holds the town, and its caravansary masters appoint the spring-warden, who sets the water fee and settles disputes over the troughs. The Lord of the Southern March rides in for the market, and a League detachment stationed at the town's caravanserai-fort guards the road. The warden and the lord keep a courteous distance.
+[[affiliation-karvashion|Karvashion]] holds the town, and its caravansary masters appoint the spring-warden, who sets the water fee and settles disputes over the troughs. The village councils of the Southern March send their herders in for the market, and a League detachment stationed at the town's caravanserai-fort guards the road. The warden and the councils keep a courteous distance.
 
 ## The Present {#present}
 

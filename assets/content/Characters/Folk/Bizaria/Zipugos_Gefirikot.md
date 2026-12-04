@@ -12,7 +12,7 @@ data:
   occupation: Quartermaster of the Silver Citadel
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [argyrteikhos2]
   affiliations: {}
   gender: male
   species: humanflk

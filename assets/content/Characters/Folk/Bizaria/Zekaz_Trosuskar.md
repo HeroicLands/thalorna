@@ -12,7 +12,7 @@ data:
   occupation: Black Flame Knight
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [orashion2]
   affiliations: {}
   gender: male
   species: humanflk

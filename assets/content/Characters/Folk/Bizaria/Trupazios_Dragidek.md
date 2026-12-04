@@ -12,7 +12,7 @@ data:
   occupation: Hammer-Priest
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [orashion2]
   affiliations: {sacredforge: {rank: 3}}
   gender: male
   species: humanflk

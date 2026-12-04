@@ -12,7 +12,7 @@ data:
   occupation: Noblewoman
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [athenikos2]
   affiliations: {}
   gender: female
   species: humanflk

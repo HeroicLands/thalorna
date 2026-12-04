@@ -12,7 +12,7 @@ data:
   occupation: Merchant-Prince
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

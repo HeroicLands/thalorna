@@ -12,7 +12,7 @@ data:
   occupation: Swordmaster
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

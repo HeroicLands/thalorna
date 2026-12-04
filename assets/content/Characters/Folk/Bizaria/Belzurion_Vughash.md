@@ -12,7 +12,7 @@ data:
   occupation: Frontier Noble
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: male
   species: humanflk
