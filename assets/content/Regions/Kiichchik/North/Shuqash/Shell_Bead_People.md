@@ -47,6 +47,7 @@ data:
       tiyup tahai: >-
         Sky Elder: the eldest astronomer-priest, who sits at Kulaiwil, keeps the Measure and hears the quarrels between towns and between chiefs and priests at the Holding of the Sun.
   seat: null
+  range: [shuqhalaqrgn, tulishlumuqrgn]
   population: {actual: 350000}
   territorial_population: {actual: 350000}
   settlements:

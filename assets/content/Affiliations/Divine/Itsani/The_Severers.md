@@ -65,6 +65,7 @@ data:
       Warden of the Severed: >-
         Holds those of the order's own who are under sentence until the sentence is carried out.
   seat: null
+  range: [kankul2, ishtalhun]
   population: {actual: null}
   economy: []
   lore: [chumtsena]
@@ -130,3 +131,9 @@ With [[affiliation-tsumulob|the Blood-Workers]] the order is a rival. The **Exam
 Toward [[affiliation-pikob|the Owl Keepers]] (Pik'ob) the order is wary. A grove is a place where the owl keepers have undertaken to speak nothing, and a place where nothing is spoken is also a place where nobody is watching for what is. Pik'ob who vanish into the jungle are the Severers' business, and the order asks after each one.
 
 [[affiliation-pikultzumaq|The Owl of the Serpent]] (Pik'ul Ts'umaq) is its nemesis beside the Awakeners. The order counts every Keeper of the Door it finds as Blood-Denied, and every place where the boundary has been opened is sealed and recorded.
+
+## What It Wants Now {#present}
+
+The order's quarrel is with the Blood-Workers and the bands they send beyond the cords. A band that stands past the last knotted table works on its best reckoning, and the **Examiner of Ledgers** reads each returning ledger for a day the Star House would have closed. Every ledger that shows one is a case the order must try, and the Blood-Workers answer that the order tries them from a chair in K'ankul. The Severers want the Star House to say, in writing, how far its tables can be trusted from the cords, because until it does they have no measure for a day that no table covers.
+
+The serpent-keepers bring the order cells of Awakeners faster than its Inspectors can establish their days, and the **Warden of the Severed** holds more of the order's own than its cells have room for. Both are waiting on the Q'emul Tq'an to rule whether an Inspector may pronounce without a Witness from a second branch, which would double the number of cases the order can close in a season.

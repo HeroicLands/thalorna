@@ -108,6 +108,8 @@ The temples of P'uqil Ch'akun's binding aspect are built to withstand destructio
 
 The two branches recruit from opposite ends of Kì'ì'chek society and do not mix easily. The ne'tq'an take farmers' and fishermen's children, people who have grown up reading weather because their families ate by it. The Ts'umaq'ob take from the scribal and noble houses, because their work is calculation, secrecy and the handling of powerful men. Both answer to the same Ch'alish Tq'an, and both consider the other to be serving half a god.
 
+The faith keeps one fleet. The [[affiliation-stormfleet|Storm Fleet]] is the war-canoe order of the storm god's temple at Ts'alam Ne', crewed by priests and by the faithful paying off vowed debts. Its Captain, a Ch'alish of the branch, escorts the temples' cargoes from shrine to shrine along the coast and answers for the priesthood's levy on the sea.
+
 ## Relations
 
 The rain-callers and the priests of [[affiliation-kanixhakan|K'anish Ha'kan]] are, in ordinary years, a single working partnership: the water comes from one and the seed from the other, and the two branches jointly bless the [Chuqtik]{.name data-type="lore/custom"} planting. In a drought the partnership frays fast, since the agricultural priests must tell the city its stores are failing precisely when the water-priests must tell it the god has not yet answered, and neither wishes to be the branch that spoke first.

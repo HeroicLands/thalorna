@@ -15,7 +15,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      Nobody gives orders. The families decide by talking at the evening fire until they agree, and a family that will not agree joins another band. The trail-breaker chooses where the band moves and where it sets its nets, and the band follows him for as long as his choices feed it.
+      Nobody gives orders. The families decide by talking at the evening fire until they agree, and a family that will not agree joins another band. The trail-breaker moves the band as little as he can, and the fire decides who may fish beside it at the sturgeon falls; the trader who deals with the Grass bands speaks for the band's goods but not for its ground.
     ranks:
       - level: 0
         title: Left
@@ -32,10 +32,10 @@ data:
       - level: 3
         title: Old One
         description: >-
-          An old man or woman who eats from the first share of every kill, reads the shoulder blade, and whose word the fire waits for.
+          An old man or woman who eats from the first share of every kill, reads the shoulder blade, keeps the rule of the falls, and whose word the fire waits for.
     offices:
       Trail-breaker: >-
-        The one the band follows: chooses where and when it moves and where it sets its nets, and leads only as long as those choices feed it.
+        The one the band follows: moves it seldom, chooses the winter ground above the lake and the day the band goes up the river to the falls, and leads only as long as those choices keep the band fed.
   range: [okiskosipa]
   population: {actual: 28}
   economy: []
