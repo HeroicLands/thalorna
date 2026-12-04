@@ -16,9 +16,9 @@ Ch'akul Tsa'kul, the Thirsty Land, is a hot, deadly desert between the five nati
 
 The desert holds no settlement and no staffed oasis. Ancient ruins lie scattered across it: the Green Spring, the Black Pyramid, the Written Wall, the Sleeping Pyramid and the Salt House. Nobody names the people who raised them, and the few traders and pilgrims who cross each year pass them by or pay for the passage.
 
-## Posts and Oases
+## What Is There Now {#present}
 
-No staffed oasis, trading post, or seasonal settlement operates in the desert. A few isolated water sources do not sustain a community or stopping place. Travelers who attempt to cross must carry their own water and supplies; surviving the passage is possible but dangerous.
+The desert is empty but for the few who cross it each year. No staffed oasis, trading post, or seasonal settlement operates in the desert. A few isolated water sources do not sustain a community or stopping place. Travelers who attempt to cross must carry their own water and supplies; surviving the passage is possible but dangerous.
 
 ## Guides and Ruins
 
