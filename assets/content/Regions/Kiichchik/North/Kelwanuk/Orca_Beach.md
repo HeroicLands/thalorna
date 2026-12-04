@@ -4,7 +4,7 @@ name: {full: Orca Beach, kelw: [malkisis]}
 type: place
 subType: settlement
 description: "Orca Beach: the whaling village of the Orca House on the outer coast, where twenty slaves were killed at a feast, where the count that ended the killing is still kept, and where slaves are now freed as gifts."
-tags: [city, draft]
+tags: [city]
 data:
   culture: kelwanukclt
   demonym: null
@@ -32,7 +32,7 @@ Malkisis hunts whales. In spring, when the whales pass north close inshore, eigh
 
 The Orca House keeps the count. Its Keeper of the Count is [[being-kalunukwas|Kalunukwas]], the seventh to hold the name, who holds forty years of the coast's gifts and debts in her memory. The first Kalunukwas refused to count the twenty killed at the Killing Feast, and her ruling that a dead man is given to nobody is the law of every feast on the coast. Houses in dispute over an old debt send for her, pay her in blankets, and accept what she says, though many of them would rather not.
 
-## The Freed
+## Politics {#present}
 
 The chief of the Orca House, the fifth [[being-kwemulkita|Kwemulkita]], holds the name of the chief who killed the twenty. At his last three feasts he has freed a slave before the guests: led a man or a woman out of the back of the house to the front, given them a blanket and a small name, and told the guests that the person was a gift. Kalunukwas counts each one aloud as a gift given. The guests have to decide whether to accept it, and the Eagle House's guests have twice walked out before the blankets, which means they do not.
 
@@ -47,6 +47,10 @@ Kwemulkita frees slaves because Kalunukwas told him to, privately, five winters 
 ## The Village
 
 The houses face the surf behind a bank of driftwood logs that breaks the winter waves. Behind them, in the edge of the forest, stand the grave houses of the Orca House's dead and a mortuary pole carved with an orca, on which the first Kwemulkita lies in his box. On the headland to the south is the refuge, walled with logs. The winter dance house stands apart from the others at the forest edge, and in the dark months the Keeper of the Masks of Malkisis, [[being-gunistalwa|Gunistalwa]], a commoner, rules it; the [[lore-nakpulalas|Meeting]], the faith of the coast, tells of the boy he brought back last winter.
+
+## History {#history}
+
+Malkisis says its first chief was an orca who walked out of the sea and took off its fin. The chief who held the name Kwemulkita at the Killing Feast killed twenty on the beach, at the stretch of sand between the two black rocks, and the first Kalunukwas refused to count them as a gift: a dead man is given to nobody. Her ruling is the law of every feast on the coast, and the Orca House has kept the count since. The fifth Kwemulkita holds the name of the chief who killed the twenty.
 
 ## See Also {#see-also}
 

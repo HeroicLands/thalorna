@@ -4,7 +4,7 @@ name: {full: Falling Water, tenl: [hiye spito]}
 type: place
 subType: settlement
 description: "Falling Water: the salmon falls of the Root Fields and their summer camp, where the western bands take fish from platforms over the water and trade with the Cedar People's summer traders, who have brought a captive to sell."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tenlayaclt
   demonym: null
@@ -40,7 +40,7 @@ The falls are the great market of the west. The western bands bring dried salmon
 
 The western bands' head at the falls is [[being-tashusawi|Tashusawi]], Wind Runs, the oldest man of the falls band, who owns the platform where the first fish is taken. He settles quarrels over platforms and keeps the peace of the trading, and his word holds because his band owns the best rocks on the river.
 
-## The Captive
+## The Present {#present}
 
 This summer the Cedar People's traders have brought a captive with them to sell: a girl of about twelve from the [[affiliation-shuqash|Shell-Bead People]] of the southern coast, taken in a raid and kept as a slave in a Cedar house. They want twenty robes for her. The Grass People take captives in war and adopt them as kin, but they do not buy and sell people, and a slave is a thing they have heard of and never seen.
 

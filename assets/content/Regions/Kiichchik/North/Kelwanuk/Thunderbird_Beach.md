@@ -4,7 +4,7 @@ name: {full: Thunderbird Beach, kelw: [gwemlasis]}
 type: place
 subType: settlement
 description: "Thunderbird Beach: the island village of the Thunderbird House, where the coast's war canoes are cut from the oldest cedars, and whose chief sells them to whichever house he wants to see sit first."
-tags: [town, draft]
+tags: [town]
 data:
   culture: kelwanukclt
   demonym: null
@@ -30,7 +30,7 @@ A war canoe (_yakwis_) of Gwemlasis begins as a standing cedar in the island for
 
 The master builder of the Thunderbird House is [[being-kelwatsuma|Kelwatsuma]], Carves the Cedar, a commoner who has built more war canoes than any man living. He works for his chief, and the price of every canoe goes into the chief's boxes. Kelwatsuma has no seat at any feast, and every war canoe that took a captive in the last twenty years was his work. He says he builds canoes, and that what the buyers put in them is the buyers' affair.
 
-## The House That Sat First
+## The Present {#present}
 
 The Thunderbird is a crest of the first houses, and the Thunderbird House says that it sat first on the coast for longer than anyone can count, until the Eagle House climbed past it four generations of chiefs ago. Its people say the Eagle House climbed on canoes the Thunderbird House sold it. They say it without bitterness, because the Thunderbird House does not think it has finished.
 

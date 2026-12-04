@@ -4,7 +4,7 @@ name: {full: Door House, teyu: [hepuhosa]}
 type: place
 subType: settlement
 description: "The Door House: the great house of the Canyon of Houses with a door cut through its outer wall, where the house heads swear their oath and the hungry of the north are coming to be fed."
-tags: [village, draft]
+tags: [village]
 data:
   culture: teyumiclt
   demonym: null
@@ -32,7 +32,7 @@ The doorway has no door in it. When the signal fires call a southern war party, 
 
 Many house heads come to the Door House to swear their oath, standing in the doorway with their backs to the storerooms and their faces to the canyon, and say that their storerooms open before their chambers close. A house head may swear in her own plaza, and those of the far towns usually do. Those of the canyon, and those who want the oath remembered, walk here.
 
-## The Hungry Coming In
+## The Failing or the Quarrel {#present}
 
 The house head is [[being-teyuhesi|Teyuhesi]] of the Corn clan, a woman of forty of Hepuluma's line. Three short summers have sent families down the roads from the [[place-wahaulahuvorgn|Cave Mesas]] and the dry towns of the west, and they come to the Door House because it is the door they have heard of. Teyuhesi feeds them, as the oath says she must. Her storerooms are half empty in the autumn, and she has begun sending her own kinsmen to the Grandmother House to ask for corn.
 

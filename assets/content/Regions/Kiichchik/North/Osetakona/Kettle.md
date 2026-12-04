@@ -4,7 +4,7 @@ name: {full: Kettle, oset: [ostakaten]}
 type: place
 subType: settlement
 description: "The Kettle: the palisaded longhouse village by the Great Falls where the Grove's great council sits, and which is about to move."
-tags: [town, draft]
+tags: [town]
 data:
   culture: osetakonaclt
   demonym: null
@@ -34,7 +34,7 @@ When the great council sits, after the sugaring each spring, the speakers of the
 
 The Falls People feed the whole council for as long as it sits, from the village's stores and from gifts the other nations bring. A long council empties the Kettle's storerooms, and the Falls People say so, which is one of the reasons councils end.
 
-## The Move
+## The Present {#present}
 
 The Kettle's fields are thinning and its firewood is a long carry, and the clan mothers have spent this spring walking the forest for the next site. When they have chosen it, the men cut and burn the clearing, and before the village moves it holds its Feast of Bones: twelve years of the Kettle's dead, among them two speakers of the great council, laid together in one pit with the best furs and copper the village owns. Speakers from every nation come to a Kettle's Feast of Bones, and the great council moves with the village.
 

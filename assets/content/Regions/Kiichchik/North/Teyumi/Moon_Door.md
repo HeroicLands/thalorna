@@ -4,7 +4,7 @@ name: {full: Moon Door, teyu: [yaluhepu]}
 type: place
 subType: settlement
 description: "The Moon Door: a small great house on a high ridge of the Cave Mesas, between two stone pillars through which the moon rises at the Far Rising, with a signal fire that can be seen from the Canyon of Houses."
-tags: [village, draft]
+tags: [village]
 data:
   culture: teyumiclt
   demonym: null
@@ -29,6 +29,8 @@ Two pillars of red rock stand on the end of a long ridge above the [[place-wahau
 The moon's rising wanders along the eastern horizon over the years, as the sun's does over a year, and at the far end of its wandering it rises farther north than at any other time. From the roof of the Moon Door that rising falls between the pillars. The towns call the year it happens the [Far Rising]{.name data-type="lore/gathering"}, and every town adds a story or a wing to a great house in that year.
 
 The watcher here is a moon watcher, an initiate who does for the moon what a sun watcher (_waimayo_) does for the sun, and the house's elders keep the count of moons since the last Far Rising in a song that adds a verse each winter. The moon has been rising closer to the gap every year. The watcher says it will rise inside it in two winters, or three.
+
+## The Failing or the Quarrel {#present}
 
 That makes the Moon Door a house with an argument at its door. The Far Rising means building, and building means feeding the builders through a season. After three short summers, some rain chiefs say that a town that builds at the Far Rising will be answered with rain. Some house heads say there is not enough corn in the north to feed the builders, and that the Far Rising can be honored with a song.
 

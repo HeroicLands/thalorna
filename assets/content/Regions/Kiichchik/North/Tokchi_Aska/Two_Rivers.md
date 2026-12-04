@@ -4,7 +4,7 @@ name: {full: Two Rivers, tokc: [hokpa hosa]}
 type: place
 subType: settlement
 description: "Two Rivers, the One Fire's northern gate, where the river from Ha'nal Shi'lan meets the great river, the copper of the north is bought, and the delegates to the Red Quarry set out."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tokchiliclt
   demonym: null
@@ -38,7 +38,7 @@ The town's mound stands at the bluff's edge, high enough to see both rivers for 
 
 The Mound Chief, [[being-liyahi|Liyahi]], is a Noble of about forty who has smoked the red pipe with more Maple People than any man of the heartland. He collects the town's maize and earth, judges its clans, leads its warriors and keeps the peace of the landing. Every summer he sees off the One Fire's delegates to the [[affiliation-redstncmpct|Red Stone Compact]], who go up the great river from his landing toward the [Red Quarry]{.name data-type="place/site"}, and every autumn he sends war parties up the eastern valleys against the Maple People's new villages. He sees no contradiction in either.
 
-## What the Town Argues About
+## The Present {#present}
 
 Hokpa Hosa lives on trade with a people it is at war with, and its households argue about which matters more. The traders on the landing want the valleys quiet. The young men want war names, and the only place to earn them in the north is up the eastern river. The Keepers' house on the mound wants captives for the next Sun's funeral, and says so to nobody outside it.
 
