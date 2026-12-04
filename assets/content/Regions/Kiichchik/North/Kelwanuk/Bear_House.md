@@ -87,6 +87,10 @@ The coast is divided about the house. The northern houses say that beads paid to
 - **War canoes.** The house buys its war canoes from the Thunderbird House of [[place-gwemlasis|Thunderbird Beach]], and a party that can carry word or wealth between the two beaches is welcome at both.
 - **The river.** In danger the people of Lamekis take to their canoes and go up the South River, and they know it a mile wide and far inland.
 
+## Quarrels and Debts {#present}
+
+The house gives the feast the coast must answer. It receives the Northern Strand for the whole coast and gives it away at its feasts, a strand to each guest in the order of seats, and every house that takes one owes the Bear House a greater gift and has agreed to leave the Shell-Bead towns alone. The northern houses say that beads paid to keep raiders away are a price, not wealth, and that a gift made of another people's fear is no gift. [[being-kalunukwas|Kalunukwas]] of the Orca House has said she will count what is given at the feast and nothing about where it came from. The house has given two feasts in four years that the [[affiliation-eaglehouse|Eagle House]] has not answered and gives a third this winter, and the Eagle House, which has answered every earlier challenge, has not answered this one. The house's war canoes go up the rivers of the great bay into the oak valleys, where nobody pays, and its beach sells the captives. The Shell-Bead towns buy them back, and [[being-sitiqnush|Sitiqnush]] of the [[affiliation-canoekin|Canoe Kin]] comes north three times a year to do it, pays exactly and never argues.
+
 ## See Also {#see-also}
 
 [[place-lamekis|Lamekis]]
