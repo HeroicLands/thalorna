@@ -4,7 +4,7 @@ name: {full: Gulranah Gazvan, given: Gulranah, clan: Gazvan}
 type: being
 subType: character
 description: "A solitary charcoaler of Amradad whose kilns supply smiths, fire-temples and the herbalists who burn charcoal in the fertility rites of Zúrathra."
-tags: [heroes-and-knaves, guilded, common-folk]
+tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -471,7 +471,7 @@ Now twenty-nine winters old, Gulranah operates her kilns with renown throughout 
 
 ### Personality
 
-Gulranah is a woman of few words, her communication earned rather than lavish. In the presence of her craft, she becomes almost meditative—absorbed in the work with an intensity that borders on spiritual communion. Away from the kilns, she grows tense, restless, as though her purpose drains with each hour spent idle. She harbors no contempt for others, merely a difficulty in maintaining the social choreography most humans navigate instinctively. Her guild colleagues respect her technical mastery, but few claim true friendship with her.
+Gulranah is a woman of few words, her communication earned rather than lavish. In the presence of her craft, she becomes almost meditative—absorbed in the work with an intensity that borders on spiritual communion. Away from the kilns, she grows tense, restless, as though her purpose drains with each hour spent idle. She harbors no contempt for others, merely a difficulty in maintaining the social choreography most humans navigate instinctively. The charcoal masters respect her technical mastery, but few claim true friendship with her.
 
 Beneath the distance lies an integrity. Gulranah's word is law; she will not compromise quality for profit, nor will she compromise safety for speed. This moral steadfastness has made her enemies among those who would exploit her talent for shortcuts. Conversely, it has garnered loyalty from those who value substance over convenience. When she does engage in conversation, her observations are sharp and often uncomfortably perceptive, as though her years of reading fire and ash have taught her to read souls as well.
 
@@ -553,7 +553,7 @@ Zalmor's Share
 The Temple's Braziers
 : The [[place-grtfiretmpl|Great Fire-Temple]] buys charcoal for its braziers, hauled on donkeys from the scrub hills, and its steward wants a smokeless grade for the observatory. Gulranah asks a party to guard the first load on the road and to bring back what the Delkoshekh of Astronomy thinks of it.
 
-The Alchemical Order
+The Burned Kiln
 : The gray-market traders again ask Gulranah for a specialized charcoal she will not make, and a kiln of hers burned in the night. She asks a party to learn who is behind the fire before she decides whether to refuse.
 
 Rozhvan's Rumor

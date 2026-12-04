@@ -4,7 +4,7 @@ name: {full: A Stair of Veiled Women}
 type: scenario
 subType: adventure
 description: "The wind has bared a stair of veiled women carved in pale stone, leading down to a vault whose king's name is chiseled from every wall."
-tags: [draft]
+tags: [gm, draft]
 data:
   parents: []
   locations: [mezhvadez, dunhardsrtrgn]
@@ -15,7 +15,25 @@ data:
   packFolder: adventures
 ---
 
-The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez is a vault the [[lore-dunhariclt|Dunhari]] do not claim, built by a people whose king's name is chiseled from every wall, and the woman who kept his household lies at its center. The party must reach her, learn what she keeps, and carry out what they can.
+## Overview {#overview}
+
+The wind has uncovered [[place-mezhvadez|the Dry Stair]], Mezhvadez: wind-polished steps that run down into a dune between rows of veiled women carved in pale stone. The vault at the foot of the stair is one the [[lore-dunhariclt|Dunhari]] do not claim. Its builders were a people whose king's name is chiseled from every wall, and the woman who kept his household lies at its center. The dune sea buries the stair and uncovers it at long intervals, and between openings it is a name and nothing else. While it is open, a few guides go down and grave-goods come up to the markets of the Amradi road.
+
+The party must reach the keeper, learn what she keeps, and carry out what they can before the next wind closes the stair.
+
+The party enters as thieves sent for the king's signet, as guards on a caravan whose clients carry a map, as Dunhari sent to learn what walks from the stair toward the southern pastures, or at the asking of a desert mystic who hears a voice beneath the sand.
+
+## What Is Really Happening {#what-is-really-happening}
+
+### The truth beneath the stair
+
+**The bargain.** The king whose name is struck bargained with a thing outside creation for time. The thing asked for his household, one by one, and the keeper agreed to be the last. She sealed him in so that the bargain would not outlive him.
+
+**The door.** Behind the keeper's dais stands a door of black stone with no handle. It is the way [[lore-theshadow|the Shadow]] comes to collect, and the keeper's will is what holds it shut. She is bound to the Shadow as the dead of the vault are, and she was bound willingly, to hold the door her king's bargain opened and that nothing else could close. The dust-sworn of the alcoves are kept moving by the same hold.
+
+**The signet.** The king's signet lies in the keeper's hand, and the seal is the door's lock. Taking it wakes her, enraged. Killing her opens the door. Leaving her keeps it shut. If the door opens, the [Hollow King]{.name data-type="being/creature"} steps through: the king whose name is struck, worn not as a man but as a place the Shadow wears. The signet is a lure and a ruin, and whoever carries it out of the vault is followed.
+
+**The buyers.** [[being-ghzrnmzhn|Ghezrun Mazhen]], the _tagemader_ of [[place-tahrodan|Tahrodan]], pays well for the signet and does not know about the debt that goes with it.
 
 ## Hooks {#hooks}
 
@@ -24,7 +42,15 @@ The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez i
 - **The leader.** A bahvar of [[affiliation-wrrscrcldnhrtrbs|the Warrior's Circle]] hears that something has been walking from the Dry Stair toward the southern pastures. The Circle gathers against an enemy none of the tribes could face alone, and the leader must see whether this is one.
 - **The wanderer.** A desert mystic returning from a vigil speaks of a voice beneath the sand, calling in the speech of her mother. He asks the party to make it stop.
 
-## Scene One: The Sealed Gate
+## The Opening {#opening}
+
+The flank of a dune in the morning, with the wind still moving sand off the top step. The stair runs down into shadow between the carved women, their faces veiled in stone. A lean guide sits on his heels beside the caravan's camels at the top and does not look at the steps.
+
+> "I have been down once," says the guide. "I will hold your camels."
+
+## Scenes {#scenes}
+
+### Scene One: The Sealed Gate
 
 **Purpose.** The entrance and the guardians: show the vault as old, foreign and watched.
 
@@ -45,7 +71,7 @@ The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez i
 
 **If bypassed.** A party that finds the old air-flue and drops through it into the second chamber misses the sealed gate and the veils, but arrives into the middle of the second scene.
 
-## Scene Two: The Hall of Questions
+### Scene Two: The Hall of Questions
 
 **Purpose.** A puzzle and roleplay encounter in the vault's inner court.
 
@@ -61,13 +87,15 @@ The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez i
 - _Listen to the moths._ A voice may tell the truth by accident, and a clever party can learn from what the moths want to hide.
 - _Force._ Smashing the basin starts a collapse.
 
+#### What the pillars tell
+
 **Clues and rewards.** The band on the pillars tells of a king who made a bargain to hold death at arm's length, and of the keeper who sealed him in so that the bargain would not outlive him. The moths' false voices say the keeper still walks.
 
 **Consequences.** The wrong jar costs the party the hall. A party that listens too closely to the moths comes away with a mouthful of a dead friend's laughter.
 
 **If bypassed.** A party that dispatches the moths with fire reaches the far passage without understanding the basin, and meets the dust-sworn awake.
 
-## Scene Three: The Alcoves of the Household
+### Scene Three: The Alcoves of the Household
 
 **Purpose.** A trick and setback: the vault turns the party's greed against it.
 
@@ -88,13 +116,13 @@ The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez i
 
 **If bypassed.** A party that crosses the alcoves by the roof gallery avoids the dust-sworn and meets the keeper unprepared.
 
-## Scene Four: The Keeper
+### Scene Four: The Keeper
 
 **Purpose.** The climax: the keeper at the door she was set to guard.
 
 **Situation.** The innermost chamber holds a dais, a stone bed, and a woman lying on it with her hands crossed on her chest. She is whole and brown and dry as a cut date. Behind her, set in the wall, is a door of black stone with no handle. It is cold to look at, and the air in front of it does not move.
 
-**NPCs and threats.** The **Keeper** wakes when the party arrives. She is tall, with a face of great composure, wrapped in the veils of her office and hung with keys of a dozen metals. She is bound to [[lore-theshadow|the Shadow]] as the dead of the vault are, and she was bound willingly, to hold a door that her king's bargain had opened and that nothing else could close. She is courteous and implacable. She wants nothing taken from the chamber and nothing let through. She fights with the door's cold: a touch that stills the hand, a word that sets the lungs to dust. She does not hunt. She is not wrong.
+**NPCs and threats.** The **Keeper** wakes when the party arrives. She is tall, with a face of great composure, wrapped in the veils of her office and hung with keys of a dozen metals. She is courteous and implacable. She wants nothing taken from the chamber and nothing let through. She fights with the door's cold: a touch that stills the hand, a word that sets the lungs to dust. She does not hunt. She is not wrong.
 
 **Player choices.**
 
@@ -103,19 +131,23 @@ The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez i
 - _Steal._ The signet lies in her hand, and taking it wakes the cold.
 - _Open the door._ A key is missing, and the only way to find it is to ask.
 
-**Clues and rewards.** The king bargained with a thing outside creation for time. The thing asked for the household, one by one. The keeper agreed to be the last. The door is the way the Shadow comes to collect, and the keeper's will is what holds it. The signet in her hand is the king's seal, and the seal is the door's lock.
+#### What the Keeper holds
+
+**Clues and rewards.** The Keeper is bound to the Shadow as the dead of the vault are, and she was bound willingly. The king bargained with a thing outside creation for time. The thing asked for the household, one by one. The keeper agreed to be the last. The door is the way the Shadow comes to collect, and the keeper's will is what holds it. The signet in her hand is the king's seal, and the seal is the door's lock.
 
 **Consequences.** Kill her and the door opens. Take the signet and she wakes, enraged. Leave her and the door stays shut.
 
 **If bypassed.** A party that comes by the air-flue arrives behind the dais, and the Keeper speaks first.
 
-## Scene Five: What the Door Keeps
+### Scene Five: What the Door Keeps
 
-**Purpose.** The twist and reward.
+**Purpose.** The reward and the decision.
 
 **Situation.** Whatever the party chooses in the chamber, the stair above them shudders. The dune is closing. The way out is a race against sand.
 
-**NPCs and threats.** If the door has been opened, the [Hollow King]{.name data-type="being/creature"} steps through: a tall figure in an unmarked robe with no face, only the suggestion of where a face should be. He is the king whose name is struck, not as a man, but as a place the Shadow wears. He asks the party for a name and a debt, and he is polite. If the door has been left shut, the Keeper herself speaks the last words of her office and the vault collapses gently over her, closing itself.
+#### What the door allows
+
+**NPCs and threats.** If the door has been opened, the Hollow King steps through: a tall figure in an unmarked robe with no face, only the suggestion of where a face should be. He is the king whose name is struck, not as a man, but as a place the Shadow wears. He asks the party for a name and a debt, and he is polite. If the door has been left shut, the Keeper herself speaks the last words of her office and the vault collapses gently over her, closing itself.
 
 **Player choices.**
 
@@ -124,22 +156,32 @@ The wind has uncovered [[place-mezhvadez|Mezhvadez]], the Dry Stair. Mezhvadez i
 - _Bargain._ The Hollow King can be bargained with. The bargain is a debt that follows the bearer's line.
 - _Carry the Keeper out._ She asks to be laid in the open desert, with a fire kindled where she is set down, as the Dunhari do. This is the first time in an age that anyone has offered.
 
-**Clues and rewards.** The Keeper's reward, if she is given a Dunhari burial, is a gift of the keys: a ring of green bronze that will open any lock made by the household's smiths, and a name for the vault's builders that a poet will carry. The signet is a lure and a ruin.
+**Clues and rewards.** The Keeper's reward, if she is given a Dunhari burial, is a gift of the keys: a ring of green bronze that opens any lock made by the household's smiths, and a name for the vault's builders that a poet will carry. The signet is a lure and a ruin.
 
-**Consequences.** What leaves Mezhvadez in the party's packs is a debt, a seal, a blessing or a warning, depending on what they did below.
+**Consequences.** What leaves the Dry Stair in the party's packs is a debt, a seal, a blessing or a warning, depending on what they did below.
 
 **If bypassed.** The vault closes. The Dry Stair is gone with the next wind.
 
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+Others go down while the stair is open. The caravan-master's foreign clients follow their map to the dune with whatever guard they can hire, grave-goods from the alcoves reach the buyers of [[place-qarvelakhend|Qarvelakhend]], and whatever has been walking from the Dry Stair toward the southern pastures keeps walking. With the next wind the dune closes over the stair, and it is a name again.
+
+### Where the signet goes
+
+Ghezrun's thief reaches the keeper and takes the signet from her hand. She wakes, enraged, and the door behind her is left without its lock. Whoever carries the signet out is followed, and if it reaches Tahrodan, Ghezrun has the proof he wanted and a debt he does not know about.
+
 ## Aftermath {#aftermath}
 
-- **The door sealed.** The southern pastures are quiet and the poets add a stanza to the recitation. A _tagemader_ in [[place-qarvelakhend|Qarvelakhend]] stops paying anyone to dig.
+### How it ends
+
+- **The door sealed.** The southern pastures are quiet and the poets add a stanza to the recitation. A _tagemader_ in Qarvelakhend stops paying anyone to dig.
 - **The Keeper laid to rest in the open.** Zirvash and the guides say her fire was seen across the dune sea. The tribes' account of what came before the Dunhara gets a new line.
 - **The door opened.** The Hollow King walks the southern pastures and the dead begin to stand. The Warrior's Circle meets in an extra gathering.
 - **The signet in Amradad.** Ghezrun has the proof he wanted and a debt he does not know about.
 
 ## See Also {#see-also}
 
-[[place-mezhvadez|Mezhvadez]]
+[[place-mezhvadez|The Dry Stair]]
 : the vault and what the tribes say of it
 
 [[lore-theshadow|The Shadow]]

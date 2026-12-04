@@ -14,6 +14,8 @@ data:
   packFolder: dunharadesert
 ---
 
+## Overview {#overview}
+
 Far south of the last chain of wells, where a dry lake has left a floor of white salt wider than a day's ride, one dark thing stands up out of the glare. The Tower of the Lightning-Marked is a spire of black stone, taller than any fire-temple in the cities of [[place-amradadrgn|Amradad]], split along one side and glazed over most of its height with a gray-green glass that the lightning has made of the sand. The tribes call the place Qeshvadez, the seat of lightning.
 
 ## What Stands There
@@ -61,7 +63,7 @@ From the Amradi shore the route runs south through the oasis towns and then by t
 - **The watch.** A soldier is posted to the Kinless Watch, where nobody owes him water and the nights are loud.
 - **The Promise.** A leader of the Circle is asked whether the Old Promise holds against a Dunhari whom the elders say went into the storm and never died.
 
-[[scenario-irncrwnstrm|What Walks Above the Pale Floor]] gives these as a five-scene adventure.
+[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -92,5 +94,5 @@ From the Amradi shore the route runs south through the oasis towns and then by t
 [[lore-vahrundenun|The Denunciation of Vahrun Marzuvan]]
 : the Council's ruling against the self-styled master
 
-[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]
-: a scenario: nightly lightning on a salt-flat tower and the Master of the Tower calling the desert onto the white
+[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
+: a scenario: nightly lightning on a salt-flat tower and a voice in the storm calling the desert onto the white

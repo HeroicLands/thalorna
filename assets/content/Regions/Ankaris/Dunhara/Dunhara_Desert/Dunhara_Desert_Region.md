@@ -60,6 +60,9 @@ No one rules the open desert. Perhaps a dozen great confederations and many smal
 [[place-kinlesswatch|Kinless Watch]]
 : the Kingdom's fort of outcasts on the Floor's western edge
 
+[[place-mirrorsea|The Mirror Sea]]
+: the salt sea on the desert's edge, where the March Road enters the Kingdom
+
 [[place-mezhvadez|Mezhvadez]]
 : a vault buried under the dunes
 
@@ -97,11 +100,11 @@ Thirst is the first danger and the commonest killer, and the guides exist becaus
 [[place-amradadrgn|Amradad Region]]
 : the Kingdom's country north-west of the desert
 
-[[scenario-kprdrystr|A Stair of Veiled Women]]
+[[scenario-kprdrystr|A Stair of Veiled Women]]{.show}
 : a scenario: a stair of veiled women, and a vault whose king's name is chiseled away
 
-[[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]
+[[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]{.show}
 : a scenario: silent riders who ask each captive's name on the southern circuit
 
-[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]
-: a scenario: nightly lightning on a salt-flat tower and the Master of the Tower calling the desert onto the white
+[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
+: a scenario: nightly lightning on a salt-flat tower and a voice in the storm calling the desert onto the white

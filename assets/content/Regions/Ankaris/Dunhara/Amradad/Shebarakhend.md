@@ -12,6 +12,7 @@ data:
   population: {actual: 15000}
   market: regional
   type: city
+  fortification: walled
   packFolder: amradad
   government: kngdmmrdd
   notes: "The oasis city of the Shebarader's court and seat of the Kingdom of Amradad—gardens, libraries, fire-temples and the astrologers of the great houses."

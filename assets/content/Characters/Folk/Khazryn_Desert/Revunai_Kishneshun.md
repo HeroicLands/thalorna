@@ -93,5 +93,5 @@ Among the tablets Revunai sold to the Kaldar scholar in his first year was a tre
 
 The House of Shirvan does not know it survived. If it learns, it will want the tablet, the name of the man who sold it, and an apology Revunai has no intention of making.
 
-**Hook: the dealer's letter.** A dealer of the western ports writes to Revunai offering to sell him back a Tellumi treaty tablet from Shirvan, at ten times what he sold it for. Revunai hires a party to authenticate it, and to make sure Muresha of Shirvan does not hear of the sale.
+**Hook: the dealer's letter.** A dealer of the western ports writes to Revunai offering to sell him back a Tellumi treaty tablet from Shirvan, at ten times what he sold it for. Revunai hires a party to authenticate it, and to make sure [[being-mureshashirv|Muresha of Shirvan]] does not hear of the sale.
 :::

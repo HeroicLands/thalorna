@@ -15,6 +15,8 @@ data:
   packFolder: dunharadesert
 ---
 
+## Overview {#overview}
+
 Vazhmavad is the weighing-place, an oasis of date palms on a gravel shelf where the poets of a third tribe sit when two tribes bring their recitations in dispute and a judgment must be made. The Dunhari keep their law in memory, and where two memories disagree the decision has to be made by someone qualified to judge which is sound. This is where they sit.
 
 ## The Weighing
@@ -62,7 +64,7 @@ The oasis lies on the southern circuit, a few days beyond the long wells. Its lo
 - **A debt unwritten.** A merchant finds the kin-credit that carried half his trade has vanished from every memory but his own.
 - **The Circle.** [[affiliation-wrrscrcldnhrtrbs|The Circle]] has no mandate: the [Old Promise]{.name data-type="lore/custom"} bars a blade against a Dunhari while an outside enemy walks the land, and the Unrecited are Dunhari with their names removed.
 
-[[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]] gives these as a five-scene adventure.
+[[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -81,5 +83,5 @@ The oasis lies on the southern circuit, a few days beyond the long wells. Its lo
 [[affiliation-bnchvzhmvd|Bench of Vazhmavad]]
 : the judging poets who sit at the oasis
 
-[[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]
+[[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]{.show}
 : a scenario: silent riders who ask each captive's name on the southern circuit

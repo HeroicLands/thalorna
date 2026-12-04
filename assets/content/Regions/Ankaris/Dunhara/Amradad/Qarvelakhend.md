@@ -12,6 +12,7 @@ data:
   population: {actual: 8000}
   market: regional
   type: town
+  fortification: walled
   government: kngdmmrdd
   packFolder: amradad
   notes: "A walled town of about 8,000 on the edge of the open desert, where the Kingdom of Amradad buys the tribes' herds, keeps its southern host, and grave-goods from the desert change hands."
@@ -36,6 +37,10 @@ A _tagemader_ holds the town, its walls and its revenue. A _ghedvader_ commands 
 ## The Present {#present}
 
 The herd treaties hold at the pens and fray at the wells. Some tribes owe the town blood for past raids and are owed it in turn, and a tribe with an open blood-debt sells its herds through another tribe's hands or not at all. The tagemader pays guides and thieves to dig at the Dry Stair for reasons he keeps to himself, the priests of the town's fire-temple preach against the grave-goods trade, and the merchants buy anyway.
+
+:::secret {title="What the tagemader digs for"}
+The tagemader digs for the king's signet, and he wants it for the Shebarader, not for himself. A seal that proves a line older than the Shebarader's is a danger to the throne in any hand, and he means to lay it before the Shebarader to be broken or locked away, then ask the reward such a service earns: a governorship richer than a town that cannot feed its own host. He knows that the governor of [[place-tahrodan|Tahrodan]] is buying the same seal, and he does not know why. He keeps his reason from the court until the seal is in his hand, so that no other officer carries the service to the Shebarader first. The grave-goods his guides bring up beside the seal pay their wages, and that is the trade the priests preach against.
+:::
 
 ## Hooks {#hooks}
 

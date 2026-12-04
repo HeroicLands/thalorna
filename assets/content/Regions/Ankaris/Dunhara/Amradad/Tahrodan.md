@@ -11,6 +11,8 @@ data:
   parents: [amradadrgn]
   population: {actual: 20000}
   type: city
+  fortification: fortress
+  stronghold: fort
   market: regional
   packFolder: amradad
   government: kngdmmrdd

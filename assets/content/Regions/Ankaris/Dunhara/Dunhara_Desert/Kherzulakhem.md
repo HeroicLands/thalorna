@@ -12,6 +12,7 @@ data:
   population: {actual: 400}
   market: local
   type: encampment
+  fortification: none
   government: kherzlkhmcmp
   packFolder: dunharadesert
   notes: "A hunters' camp at a small oasis near the Khazrin frontier, where trackers from both deserts water, trade hides and keep the Laws of the Well."
@@ -27,7 +28,7 @@ It is the camp [[being-atenhershr|Atazkharu]], the Silent Jackal, calls home bet
 
 ## The Present {#present}
 
-A [[lore-sowidesclt|Sovidur]] storm-shaman who preaches the steppe's storm-worship in Dunhari camps watered at Kherzulakhem in the spring and left a following among the young trackers. The northern chieftains want him handed over to answer before the [[affiliation-strmcltsbzhrms|Storm Cults]] at the Stone of Ranaz the next time he comes in. The Laws of the Well forbid any hand raised against a man at the water, and the hunters of both deserts, who need the basin more than they need either faith's quarrel, mean to keep them.
+A [[lore-sowidesclt|Sovidur]] storm-shaman who preaches the steppe's storm-worship in Dunhari camps watered at Kherzulakhem in the spring and left a following among the young trackers. The northern chieftains want him handed over to answer before the [[affiliation-strmcltsbzhrms|Storm Cults]] at the [[place-stoneofranaz|Stone of Ranaz]] the next time he comes in. The Laws of the Well forbid any hand raised against a man at the water, and the hunters of both deserts, who need the basin more than they need either faith's quarrel, mean to keep them.
 
 ## See Also {#see-also}
 
@@ -42,3 +43,6 @@ A [[lore-sowidesclt|Sovidur]] storm-shaman who preaches the steppe's storm-worsh
 
 [[affiliation-kherzlkhmcmp|Kherzulakhem Camp]]
 : the gathering of hunters and trackers at the oasis
+
+[[being-tizhasnamrun|Tizhas Namirun]]
+: the reciter of the northern circuit who tells at the evening fires in the hunting season

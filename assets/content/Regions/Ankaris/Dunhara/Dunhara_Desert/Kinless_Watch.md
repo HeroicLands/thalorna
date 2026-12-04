@@ -57,5 +57,5 @@ Meanwhile the Floor is crowded. Thieves bound for the tower after [[miscgear-crw
 [[affiliation-dunhartrbs|Dunhara Tribes]]
 : the Kinless and the other ranks of the desert
 
-[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]
-: a scenario: nightly lightning on a salt-flat tower and the Master of the Tower calling the desert onto the white
+[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
+: a scenario: nightly lightning on a salt-flat tower and a voice in the storm calling the desert onto the white

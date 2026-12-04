@@ -21,6 +21,7 @@ data:
     - {to: gudesroad, bearing: S, mode: land, days: 45}
     - {to: suryadvar, bearing: S, mode: land, days: 30}
     - {to: tamradvar, bearing: S, mode: land, days: 30}
+    - {to: amradadrgn, bearing: SW, mode: land, days: 10, terrain: [desert, road]}
   population: {actual: 3000000}
   packFolder: khazryndesert
   government: null

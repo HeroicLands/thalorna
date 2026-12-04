@@ -22,6 +22,7 @@ data:
     - {to: southrnmrch, bearing: N, mode: land, days: 10, terrain: [hills, road]}
     - {to: eastrnmrch, bearing: N, mode: land, days: 20, terrain: [hills, road]}
     - {to: dunhardsrtrgn, bearing: SE, mode: land, days: 20, terrain: [desert, road]}
+    - {to: khzryndsrtrgn, bearing: NE, mode: land, days: 10, terrain: [desert, road]}
   population: {actual: 2000000}
   packFolder: amradad
   government: kngdmmrdd
@@ -95,7 +96,7 @@ Two quarrels run through the country, and both are the Kingdom's to manage. In S
 
 ## Roads and Trade {#roads-and-trade}
 
-The caravan roads from Bizaria, from [[place-vedyarargn|Vedyara]] by [[place-marchroad|the March Road]] and from the [[place-khzryndsrtrgn|Khazrin]] meet at Tahrodan, pay their toll there and go down to Valmakhend and the ferries. The Khazrin road comes in from the east through [[place-threeseas|the Three Seas]] by way of [[place-velgavad|Velgavad]], the March Road by way of [[place-nozhavad|Nozhavad]], and the drove and caravan road from the Southern March by way of [[place-shorvakhend|Shorvakhend]]. The tolls are the Kingdom's great revenue, and much of the toll silver is spent at once on grain: the wagons of the March Road bring Vedyaran grain and salt, and Amradi drovers go north into the [[place-southrnmrch|Southern March]] to buy sheep. The wadi villages feed the towns they stand nearest, the oases give the cities their fruit and fodder, and the two cities eat more grain than their own ground grows.
+The caravan roads from Bizaria, from [[place-vedyarargn|Vedyara]] by [[place-marchroad|the March Road]] and from the [[place-khzryndsrtrgn|Khazrin]] meet at Tahrodan, pay their toll there and go down to Valmakhend and the ferries. The Khazrin road comes in from the east through [[place-threeseas|the Three Seas]] by way of [[place-velgavad|Velgavad]], the March Road by way of [[place-nozhavad|Nozhavad]], and the drove and caravan road from the Southern March by way of [[place-shorvakhend|Shorvakhend]]. The road between Amradad and the Khazrin desert is about twelve days long. The tolls are the Kingdom's great revenue, and much of the toll silver is spent at once on grain: the wagons of the March Road bring Vedyaran grain and salt, and Amradi drovers go north into the [[place-southrnmrch|Southern March]] to buy sheep. The wadi villages feed the towns they stand nearest, the oases give the cities their fruit and fodder, and the two cities eat more grain than their own ground grows.
 
 What Amradad sends out is less than what passes through it. Dates, oil, wool and the Tellumi houses' books, instruments and date wine cross the strait; grain, iron and worked goods go out to the tribes in exchange for herds and escorts.
 

@@ -38,5 +38,5 @@ The kinless of the desert raid the outer gardens at night and take what the herd
 [[place-gharzadez|Gharzadez]]
 : the fort the town feeds
 
-[[scenario-trnbtwnshks|The Train Between Two Sheikhs]]
+[[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}
 : a scenario: a grain train stranded at the handover well while two chieftains dispute the last stage

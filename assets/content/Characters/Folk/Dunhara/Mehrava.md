@@ -44,7 +44,7 @@ Mehrava is a 55-year-old woman who stands 5'8" tall and is of light build. She i
 
 Mehrava is the _ruzhogar_, the senior elder, of [The Lightning-Marked]{.name data-type="affiliation"}, the smallest and most prestigious of the five lineages of [[affiliation-strmcltsbzhrms|the Storm Cults of Bazhrámish]]. The cults regard the lineage as touched by the god in vision or by lightning, and she leads it by an authority that is personal and not inherited. The accuracy of what she reads in the sky is the source of it, and also of the friction: when her reading stands against the readings of the larger lineages, the cults have two readings and one season. She will not soften a reading to keep the peace among the lineages.
 
-She sits in the Council of Elders at the [[place-stoneofranaz|Stone of Ranaz]] at the season-turns. The Council is deadlocked this year because the Wind-Readers, led by [Razashar]{.name data-type="being/npc"}, and the Lightning-Marked each withhold assent from the other's proposals, so no ruling passes, including the summons of the Sovidur storm-shaman that the northern chieftains want. Between the season-turns she lives at the lineage's salt-toll tent on the northern edge of the [[place-palefloor|Pale Floor]], and the toll is what keeps the lineage on the Floor at all. On the nights of the great storms she sits in the hall of the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] where the lineages sit, and climbs no higher.
+She sits in the Council of Elders at the [[place-stoneofranaz|Stone of Ranaz]] at the season-turns. The Council is deadlocked this year because the Wind-Readers, led by [Razashar Teshvaran]{.name data-type="being/npc"}, and the Lightning-Marked each withhold assent from the other's proposals, so no ruling passes, including the summons of the Sovidur storm-shaman that the northern chieftains want. Between the season-turns she lives at the lineage's salt-toll tent on the northern edge of the [[place-palefloor|Pale Floor]], and the toll is what keeps the lineage on the Floor at all. On the nights of the great storms she sits in the hall of the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] where the lineages sit, and climbs no higher.
 
 Of [[being-vhrnmrzvn|Vahrun Marzuvan]] she says that he never died, and she declines to say more to outsiders. What she reads in the sky above the Floor she does not tell them either.
 
@@ -86,7 +86,7 @@ The lineage, whose authority she holds, and the caravans that pay the toll and d
 
 ### Enemies
 
-The senior elder of the Wind-Readers, whose lineage is the largest and who presides at most Council sittings. Anyone who would take the iron crown from the tower.
+Razashar Teshvaran, the senior elder of the Wind-Readers, whose lineage is the largest and who presides at most Council sittings. Anyone who would take the iron crown from the tower.
 
 ### Affiliations
 
@@ -94,7 +94,7 @@ The senior elder of the Wind-Readers, whose lineage is the largest and who presi
 
 ## Plot Hooks
 
-1. **The marked stone.** A party that tells Mehrava what it intends and tells her the truth can win the marked stone of her lineage, a flat pebble scored with a fork ([[scenario-irncrwnstrm|What Walks Above the Pale Floor]]).
+1. **The marked stone.** A party that tells Mehrava what it intends and tells her the truth can win the marked stone of her lineage, a flat pebble scored with a fork ([[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}).
 2. **The deadlock at the Stone.** Petitioners with the two Old Promise cases camp at the Stone of Ranaz ahead of the next season-turn, and the Council cannot rule on either. A chieftain wants a party to carry an offer to Mehrava that the Wind-Readers will accept from no one else.
 3. **The day named.** A caravan-master wants the party to witness the toll tent's reading of the sky, because he has been told the day she names is the day the storm takes the caravan that pays.
 

@@ -31,7 +31,7 @@ data:
       Chieftain: >-
         Head of the tribe and keeper of its council, whom other sheikhs trust to hear their quarrels at the oasis camp.
   seat: oasistvrzvd
-  population: {actual: null}
+  population: {actual: 600}
   territorial_population: {actual: 600}
   economy: []
   lore: [humanflk]
@@ -42,6 +42,8 @@ sohl: {system: {commonSkills: [dunharlng]}}
 ---
 
 The Tribe of Tevrazavad holds the [[place-oasistvrzvd|Oasis of Tevrazavad]] by right of usage and camps there through the hottest months. Its chieftain [[being-trvshshrdr|Torvash Shiradar]] persuaded it to govern itself through a council, and its camp is a place other sheikhs send their quarrels to be heard.
+
+The six hundred counted are the tribe gathered at the spring at midsummer.
 
 ## History {#history}
 

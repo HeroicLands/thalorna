@@ -12,6 +12,7 @@ data:
   population: {actual: 4500}
   market: regional
   type: town
+  fortification: walled
   routes:
     - {to: qudumel2, bearing: W, mode: ship, days: 1, terrain: [open-sea]}
     - {to: pashinar, bearing: W, mode: ship, days: 1, terrain: [open-sea]}

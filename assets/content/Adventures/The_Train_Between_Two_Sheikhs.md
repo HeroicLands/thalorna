@@ -4,7 +4,7 @@ name: {full: The Train Between Two Sheikhs}
 type: scenario
 subType: adventure
 description: "A grain train of wagons for the fort at Gharzadez sits at the handover well a day out in the desert, its last escort gone home, while the riders of Shadezan Kamruz and of Khavari the Sorcerer each refuse to let the other take it in, and the kinless circle the camp at night."
-tags: [draft]
+tags: [gm, draft]
 data:
   parents: []
   locations: [gharzadez, mirrorsea, delmavad, marchroad]
@@ -42,7 +42,7 @@ The party enters as hired guards for the train, as the garrison's messengers to 
 
 ## Hooks {#hooks}
 
-- **The caravan-master's train.** [Tirashan Zandun]{.name data-type="being/npc"}, an Amradi caravan-master of Tahrodan, has thirty wagons of grain and salt at the handover well, with their teams, and no escort he is allowed to hire. He pays a party to ride out and bring the train in by any road.
+- **The caravan-master's train.** [Tirashan Zandun]{.name data-type="being/npc"}, an Amradi caravan-master of [[place-tahrodan|Tahrodan]], has thirty wagons of grain and salt at the handover well, with their teams, and no escort he is allowed to hire. He pays a party to ride out and bring the train in by any road.
 - **The shared escort.** Bashvard Darvani wants a party to carry the Kingdom's offer of a shared escort to both camps and to bring back what each would take.
 - **Shadezan's offer.** Shadezan Kamruz sends a party to Khavari's camp with an offer: the last stage for his riders, and a share of every fee for hers.
 - **The face on the road.** Delanash Ferudan asks a party to learn what the kinless say of her, because the story that guards the road is the one her enemies use against her.

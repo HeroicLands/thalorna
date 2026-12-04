@@ -28,7 +28,7 @@ The salt lies in a crust a hand thick over gray mud, cracked into plates that ri
 
 The Floor belongs to no tribe. [The Lightning-Marked]{.name data-type="affiliation"}, the lineage of the [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]] held to have been touched by the god, keep a toll tent at its northern edge. Their apprentices, the _hamelogar_, read the sky for each caravan and name the day it is safe to go, and take one load in twenty of the salt the caravans cut from the flat as they cross. The tribes count the toll a hospitality gift in the old sense, the same as a sheikh's; the merchants of the walled cities count it extortion and pay it all the same. The salt goes north with the caravans to the oasis markets and comes back as dates, grain, cloth and the water the apprentices drink.
 
-The Kingdom of Amradad keeps the Kinless Watch on the western edge, and the herders at the edges graze what the salt allows and drive their goats a long way north to the last wells to water them.
+The [[affiliation-kngdmmrdd|Kingdom of Amradad]] keeps the Kinless Watch on the western edge, and the herders at the edges graze what the salt allows and drive their goats a long way north to the last wells to water them.
 
 ## Dangers {#dangers}
 
@@ -64,5 +64,5 @@ Thieves are crossing as well. A fence in [[place-qarvelakhend|Qarvelakhend]] pay
 [[place-dunhardsrtrgn|Dunhara Desert Region]]
 : the country around the Floor
 
-[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]
-: a scenario: nightly lightning on a salt-flat tower and the Master of the Tower calling the desert onto the white
+[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
+: a scenario: nightly lightning on a salt-flat tower and a voice in the storm calling the desert onto the white

@@ -192,7 +192,7 @@ The tribes trade almost entirely through [[lore-bartercnmy|the Barter Economy]] 
 : the faith of fire and light
 
 [[affiliation-trbtvrzvd|Tribe of Tevrazavad]]
-: the tribe that holds the Oasis of Tevrazavad and governs itself through a council
+: the tribe that holds the [[place-oasistvrzvd|Oasis of Tevrazavad]] and governs itself through a council
 
 [[lore-amradfndng|The Founding of Amradad]]
 : the confederation that settled

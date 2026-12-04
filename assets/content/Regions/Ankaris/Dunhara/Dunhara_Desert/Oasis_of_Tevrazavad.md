@@ -12,6 +12,7 @@ data:
   population: {actual: 600}
   market: local
   type: village
+  fortification: none
   government: trbtvrzvd
   packFolder: dunharadesert
   notes: "A small oasis whose spring has never failed, the summer seat of the chieftain Torvash Shiradar's tribe."
@@ -39,3 +40,6 @@ More quarrels come to the spring this season than the tribe's council can hear. 
 
 [[affiliation-trbtvrzvd|Tribe of Tevrazavad]]
 : the tribe that holds the oasis
+
+[[being-tevuranpadvn|Tevuran Padvan]]
+: the healer who nurses the sick of any tribe at the spring

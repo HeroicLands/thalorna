@@ -57,3 +57,6 @@ The masters want something the exile courts will not give. The court of the [[af
 
 [[affiliation-kngdmmrdd|Kingdom of Amradad]]
 : the realm whose officers the academies educate
+
+[[being-bazudartahrd|Bazudar Tahridan]]
+: a copyist who carries books and letters between the academies and the Tellumi quarter

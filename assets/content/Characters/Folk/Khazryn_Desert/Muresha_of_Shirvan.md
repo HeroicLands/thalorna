@@ -97,7 +97,7 @@ She has no army and no money beyond the court's revenues and the copies she sell
 - **[[affiliation-hseshirvan|House of Shirvan]]**: heir-in-exile and head of the house, and its own Keeper of the Case.
 - **[[affiliation-cnclprinces|Council of the Princes]]**: a seated prince, and First of the Seven.
 - **[[affiliation-khzrncnfdrtn|Tellumi Confederation]]**: prince of a house in exile.
-- **[[affiliation-ahurdaen|Faith of Ahurdaen]]**: one of the faithful, who keeps the weekly observance at the Great Fire-Temple of Amradad.
+- **[[affiliation-ahurdaen|Faith of Ahurdaen]]**: one of the faithful, who keeps the weekly observance at the [[place-grtfiretmpl|Great Fire-Temple of Amradad]].
 
 ## Plot Hooks
 
