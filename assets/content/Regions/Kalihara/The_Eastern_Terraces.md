@@ -30,7 +30,7 @@ From any terrace the view runs west, across the water to [[place-klhrmassif|the 
 
 ## The Cost of Crossing
 
-The terraces are the easiest country in the interior to cross, a day or two along the shore by the paths on the terrace walls. They are also the most watched: every terrace belongs to a household, and a stranger on its wall is noticed and asked his lineage before he has gone a mile. In [Deepwater]{.name data-type="lore/calendar"} the paths stay open but the walls run with water, and nobody travels who does not have to.
+The terraces are the easiest country in the interior to cross, a day or two along the shore by the paths on the terrace walls. They are also the most watched: every terrace belongs to a household, and a stranger on its wall is noticed and asked his lineage before he has gone a mile. In [[lore-walksreckon|Deepwater]] the paths stay open but the walls run with water, and nobody travels who does not have to.
 
 ## See Also {#see-also}
 

@@ -28,7 +28,7 @@ Westward the outer slopes drop to the coast and the open ocean beyond it, with t
 
 ## The Cost of Crossing
 
-The saddle is the gentlest of the three passes in grade and the wettest. The climb from the coast takes a long day and the outer slopes are steep the whole way; the mist soaks a traveler to the skin by mid-morning, and the turf of the saddle is bog in the wet months. A traveler who reaches the crest needs the Theinuvael to get there and a forest lineage to go on, since no road crosses the Deep Forest. In [Deepwater]{.name data-type="lore/calendar"} the road is closed.
+The saddle is the gentlest of the three passes in grade and the wettest. The climb from the coast takes a long day and the outer slopes are steep the whole way; the mist soaks a traveler to the skin by mid-morning, and the turf of the saddle is bog in the wet months. A traveler who reaches the crest needs the Theinuvael to get there and a forest lineage to go on, since no road crosses the Deep Forest. In [[lore-walksreckon|Deepwater]] the road is closed.
 
 ## See Also {#see-also}
 

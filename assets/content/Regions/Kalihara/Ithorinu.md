@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-Ithorinu is the largest town of the interior. It stands on the eastern shore of [[place-klhrlake|the Bowl Lake]], where the river valleys of [[place-klhrestrrc|the Eastern Terraces]] come down to the water, and the Kaliharans call it _ithorianu_ (rain song) for the sound the [Wet-Turn]{.name data-type="lore/calendar"} makes on its roofs of laid bark. [[affiliation-councilisland|The Council]] of [[affiliation-kalihara|Kalihara]] sits at [[place-ilovanu|Ilovanu]], on the coast; Ithorinu is where the Elders of the lineages keep the houses they live in while the Council's business holds them, and where the island's record of what the Council has decided is kept.
+Ithorinu is the largest town of the interior. It stands on the eastern shore of [[place-klhrlake|the Bowl Lake]], where the river valleys of [[place-klhrestrrc|the Eastern Terraces]] come down to the water, and the Kaliharans call it _ithorianu_ (rain song) for the sound the [[lore-walksreckon|Wet-Turn]] makes on its roofs of laid bark. [[affiliation-councilisland|The Council]] of [[affiliation-kalihara|Kalihara]] sits at [[place-ilovanu|Ilovanu]], on the coast; Ithorinu is where the Elders of the lineages keep the houses they live in while the Council's business holds them, and where the island's record of what the Council has decided is kept.
 
 ## The Holding
 

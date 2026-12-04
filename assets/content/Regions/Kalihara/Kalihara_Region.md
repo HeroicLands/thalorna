@@ -65,3 +65,6 @@ The region is held by Kalihara, one polity of lineages and ports under [[affilia
 [[place-reithovani|Reithovani]]
 
 [[place-vaelukoa|Vaelukoa]]
+
+[[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|the Ankarian Trade at the Ports]]
+: the island's history with the elder peoples and the merchants of the continent

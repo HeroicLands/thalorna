@@ -267,7 +267,7 @@ Ask the factor what the Kaliharans worship and he answers, correctly, that they 
 
 The Kaliharans hold the connectedness of things to be observed fact and not doctrine, confirmed by several thousand years of attention to one island: the canopy and the reef, the volcanic soil and the monsoon, the household and the birds in its gardens, the [[being-dsksft|Dusk Swift]] flocks among them, each part's health answering to every other's. The posture that follows is a reverence without worship, a respect for the world as it is with an obligation attached. Kaliharans do not pray; they observe. They do not make offerings; they tend.
 
-The nearest thing to a priesthood is a custodianship. The [Ithakan]{.name data-type="affiliation/order"} ("Keepers of What Was Left") are men and women trained from childhood in the relationships of the island's ecology, its seasonal cycles, its agricultural practice, and the maintenance of the ancient structures they inherited, and they form the spiritual and institutional heart of Kaliharan society. Maintenance here means tending and procedure and nothing else: the substance of a structure cannot be worked on, so there has never been anything for a custodian to mend, replace or shore up. Over eighty centuries the understanding of what the procedures are for has drifted. The inherited sequences have taken on layers of ritual meaning, and the Ithakan now perform them as liturgy, to the letter, in the settled conviction that the island's health depends on it, and with the original purpose forgotten or transformed into ceremony.
+The nearest thing to a priesthood is a custodianship. The [[affiliation-tharivaan#the-ithakan|Ithakan]] ("Keepers of What Was Left") are men and women trained from childhood in the relationships of the island's ecology, its seasonal cycles, its agricultural practice, and the maintenance of the ancient structures they inherited, and they form the spiritual and institutional heart of Kaliharan society. Maintenance here means tending and procedure and nothing else: the substance of a structure cannot be worked on, so there has never been anything for a custodian to mend, replace or shore up. Over eighty centuries the understanding of what the procedures are for has drifted. The inherited sequences have taken on layers of ritual meaning, and the Ithakan now perform them as liturgy, to the letter, in the settled conviction that the island's health depends on it, and with the original purpose forgotten or transformed into ceremony.
 
 ## The Ancient Structures {#the-ancient-structures}
 
@@ -357,7 +357,7 @@ Kalihara stands outside the continental monetary systems. Internal commerce runs
 : the port council of Ilovanu
 
 [[affiliation-keepershouse|The Keeper's House]]
-: the custodians of dark works at Kuomethei
+: the custodians of dark works at [[place-kuomethei|Kuomethei]]
 
 [[affiliation-silharicircle|The Sílhari Circle]]
 : the custodians who hold that kaan-vaar has failed

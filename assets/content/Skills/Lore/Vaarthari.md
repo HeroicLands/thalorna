@@ -22,7 +22,7 @@ Vaarthari—"holding what came before"—is the Kaliharans' discipline of deep m
 
 Vaarthari is taught, never picked up. A child begins with short accounts said aloud with an elder, a few lines at a time, until the lines can be said without a thought. The accounts grow with the child. The training teaches the settling itself: how to slow the breath, quiet the mind and let the account arise whole instead of being searched for. A learner is tested by reciting before people who already know the account, and one slip is heard at once. Years of this make a competent holder, and decades make the keepers' recall of the longest histories.
 
-The discipline is open to any Kaliharan who is taught, and the household and lineage elders teach it. The [Ithakan]{.name data-type="affiliation/order"} keepers and the holders of record carry it furthest, since the longest accounts are theirs.
+The discipline is open to any Kaliharan who is taught, and the household and lineage elders teach it. The [[affiliation-tharivaan#the-ithakan|Ithakan]] keepers and the holders of record carry it furthest, since the longest accounts are theirs.
 
 ## Levels of mastery
 

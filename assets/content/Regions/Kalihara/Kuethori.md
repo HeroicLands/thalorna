@@ -34,7 +34,7 @@ The lake lies behind the village, open and still, with [[place-klhrmassif|the Ma
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
-The village is a day along the southern shore from the terrace country, and no road goes down the gorge but the ledge, which nobody uses without a Kuethori on it. In [Deepwater]{.name data-type="lore/calendar"} the lower ledge goes under and the gap is closed.
+The village is a day along the southern shore from the terrace country, and no road goes down the gorge but the ledge, which nobody uses without a Kuethori on it. In [[lore-walksreckon|Deepwater]] the lower ledge goes under and the gap is closed.
 
 ## See Also {#see-also}
 

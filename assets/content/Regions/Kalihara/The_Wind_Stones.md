@@ -20,7 +20,7 @@ The wind-stones are twelve inherited works along the crest of [[place-klhrring|t
 
 ## What They Do
 
-Storms that come in from the sea break on the crest where the wind-stones stand and reach the Bowl as rain. The rain falls on the terraces. Most of the food the interior eats grows on those terraces, along the eastern and southern shores of [[place-klhrlake|the Bowl Lake]], and [Wet-Turn]{.name data-type="lore/calendar"} is the season they live by.
+Storms that come in from the sea break on the crest where the wind-stones stand and reach the Bowl as rain. The rain falls on the terraces. Most of the food the interior eats grows on those terraces, along the eastern and southern shores of [[place-klhrlake|the Bowl Lake]], and [[lore-walksreckon|Wet-Turn]] is the season they live by.
 
 ## The Holding
 

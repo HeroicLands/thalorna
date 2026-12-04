@@ -20,7 +20,7 @@ The Deep Forest covers the western and northern reaches of [[place-klhrbowl|the 
 
 ## The Lineages
 
-The forest is held in reaches, each by its own lineage, and the Kuathivel hold the oldest stand, on the northern shore of the lake; the [Maethukoa]{.name data-type="affiliation/lineage"} and others hold the reaches between it and the Ring. The forest lineages live by hunting and gathering, taking from their reaches what the [Whole]{.name data-type="lore/cosmology"} can spare and keeping in their [sílhari]{.name data-type="lore/custom"} accounts what they take. The forest holds beasts and birds found nowhere else on the island, and no naturalist from abroad has seen them.
+The forest is held in reaches, each by its own lineage, and the Kuathivel hold the oldest stand, on the northern shore of the lake; the [Maethukoa]{.name data-type="affiliation/lineage"} and others hold the reaches between it and the Ring. The forest lineages live by hunting and gathering, taking from their reaches what the [[affiliation-tharivaan|Whole]] can spare and keeping in their [sílhari]{.name data-type="lore/custom"} accounts what they take. The forest holds beasts and birds found nowhere else on the island, and no naturalist from abroad has seen them.
 
 ## What Is Seen from It
 
@@ -28,7 +28,7 @@ Inside the forest nothing is seen beyond the next trunks, and the light on the f
 
 ## The Cost of Crossing
 
-No road crosses the Deep Forest. The forest lineages keep paths through their own reaches and lead a traveler from one reach to the next, and a stranger off those paths is lost within a day. The crossing from [[place-klhrwstsddl|the Western Saddle]] to the lakeshore takes three or four days on foot. In [Deepwater]{.name data-type="lore/calendar"} the streams flood the lower forest and the paths along them go under water.
+No road crosses the Deep Forest. The forest lineages keep paths through their own reaches and lead a traveler from one reach to the next, and a stranger off those paths is lost within a day. The crossing from [[place-klhrwstsddl|the Western Saddle]] to the lakeshore takes three or four days on foot. In [[lore-walksreckon|Deepwater]] the streams flood the lower forest and the paths along them go under water.
 
 ## See Also {#see-also}
 

@@ -244,7 +244,7 @@ A heavy, deep-chested cat, dark-coated, with a faint broken green dapple that sh
 
 ## In the Land
 
-A naokalo keeps a range of many miles in the steep forest above the lowland villages and below the terraces, and on the lower slopes of the ring. It leaves the range only in [Deepwater]{.name data-type="lore/calendar"}, when the ridge paths flood. It shares the forest with the gliders overhead and the pigs and deer below, and it shares the carcasses of the shore with the behemoth, which holds the mangrove while the cat holds everything above the mud.
+A naokalo keeps a range of many miles in the steep forest above the lowland villages and below the terraces, and on the lower slopes of the ring. It leaves the range only in [[lore-walksreckon|Deepwater]], when the ridge paths flood. It shares the forest with the gliders overhead and the pigs and deer below, and it shares the carcasses of the shore with the behemoth, which holds the mangrove while the cat holds everything above the mud.
 
 ## Key Behaviors
 

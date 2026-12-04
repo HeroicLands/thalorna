@@ -22,11 +22,11 @@ Koathevoi is the terrace town. It stands where the broadest of the eastern valle
 
 ## The Holding
 
-The lineage Koathevoi holds the town, its granaries and the terraces round it, and its households have worked the same walls for thirty generations or more. A household's terrace is its own part of the [Whole]{.name data-type="lore/cosmology"}, and a wall is rebuilt by whoever it belongs to. The granaries are low stone halls roofed in thick thatch, one to a valley, and the Master of the Terraces counts what goes into them. Custodians come down from [[place-mirthaan|Mirthaan]] with the Master's word to tend the works the terraces depend on.
+The lineage Koathevoi holds the town, its granaries and the terraces round it, and its households have worked the same walls for thirty generations or more. A household's terrace is its own part of the [[affiliation-tharivaan|Whole]], and a wall is rebuilt by whoever it belongs to. The granaries are low stone halls roofed in thick thatch, one to a valley, and the Master of the Terraces counts what goes into them. Custodians come down from [[place-mirthaan|Mirthaan]] with the Master's word to tend the works the terraces depend on.
 
 ## The Failing
 
-The lake has risen over the lowest terraces of Koathevoi, and their walls stand in the water. The oldest granary stands lowest of the halls and is damp at the base. The [Wet-Turn]{.name data-type="lore/calendar"} also falls less evenly than it did, and the terraces that depended on it for a steady flow carry less than they did. The Master has made the count of the loss, and the Elder of the lineage has made another, and the two do not agree on the reason. The work at the head of [[place-klhrkthrgap|the Kuethori Gap]], which the Kuethori hold keeps the lake to its level, is gray and gives under the hand as it always has, and the [Rite of Last Tending]{.name data-type="lore/custom"}, which the custodians keep for dark works, has not been performed on it.
+The lake has risen over the lowest terraces of Koathevoi, and their walls stand in the water. The oldest granary stands lowest of the halls and is damp at the base. The [[lore-walksreckon|Wet-Turn]] also falls less evenly than it did, and the terraces that depended on it for a steady flow carry less than they did. The Master has made the count of the loss, and the Elder of the lineage has made another, and the two do not agree on the reason. The work at the head of [[place-klhrkthrgap|the Kuethori Gap]], which the Kuethori hold keeps the lake to its level, is gray and gives under the hand as it always has, and the [Rite of Last Tending]{.name data-type="lore/custom"}, which the custodians keep for dark works, has not been performed on it.
 
 ## What Is Seen from It
 

@@ -20,7 +20,7 @@ The Still-Water Sill lies across the bed of the river at the head of [[place-klh
 
 ## What It Does
 
-The Kuethori, who hold the sill, and the custodians who tend it believe that it keeps the lake to its level. Until the present rise, every account they keep has the lake holding its level through [Deepwater]{.name data-type="lore/calendar"} and not draining in the dry months, with the terraces on its shores neither drowned nor dried. Every terrace wall on the lake was built to that level. Nothing confirms that the one follows from the other.
+The Kuethori, who hold the sill, and the custodians who tend it believe that it keeps the lake to its level. Until the present rise, every account they keep has the lake holding its level through [[lore-walksreckon|Deepwater]] and not draining in the dry months, with the terraces on its shores neither drowned nor dried. Every terrace wall on the lake was built to that level. Nothing confirms that the one follows from the other.
 
 ## The Holding
 

@@ -20,7 +20,7 @@ The Southern Stair is the road over the southern side of [[place-klhrring|the Ri
 
 ## The Lineage and the Road
 
-The lineages of the valley work the lower terraces, and the Avothani hold everything above them: the upper terraces, the steps and the crest. Each household of the Avothani keeps a stretch of the stair and its walls as its own part of the [Whole]{.name data-type="lore/cosmology"}, and rebuilds what the rains bring down. A wind-stone stands on the crest at the head of the stair.
+The lineages of the valley work the lower terraces, and the Avothani hold everything above them: the upper terraces, the steps and the crest. Each household of the Avothani keeps a stretch of the stair and its walls as its own part of the [[affiliation-tharivaan|Whole]], and rebuilds what the rains bring down. A wind-stone stands on the crest at the head of the stair.
 
 ## What Is Seen from It
 
@@ -28,7 +28,7 @@ Looking down, the stair shows the whole southern coast: the valley it leaves, th
 
 ## The Cost of Crossing
 
-The stair is the longest climb of the three passes, steps the whole way, and it takes three days from the valley floor to the crest. Loads go up on porters' backs, since nothing else can manage the upper steps. In [Deepwater]{.name data-type="lore/calendar"} the terrace walls slump and the stair is closed until the Avothani have rebuilt them.
+The stair is the longest climb of the three passes, steps the whole way, and it takes three days from the valley floor to the crest. Loads go up on porters' backs, since nothing else can manage the upper steps. In [[lore-walksreckon|Deepwater]] the terrace walls slump and the stair is closed until the Avothani have rebuilt them.
 
 ## See Also {#see-also}
 

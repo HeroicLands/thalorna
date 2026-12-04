@@ -18,11 +18,11 @@ data:
 
 ## Overview {#overview}
 
-Mirthaan is the sanctuary of the [Ithakan]{.name data-type="affiliation/order"} in the eastern river valleys of [[place-klhrbowl|the Bowl]], among [[place-klhrestrrc|the Eastern Terraces]] and below [[place-klhrcldpss|the Cloud Pass]]. It trains the custodians of the works the island's food depends on: the village works of the terraces, the wind-stones along the crest of [[place-klhrring|the Ring]], which the custodians hold bring the storms from the sea down on the Bowl as rain, and the work at the head of [[place-klhrkthrgap|the Kuethori Gap]], which the Kuethori hold keeps [[place-klhrlake|the lake]] to its level. The custodians of the terraces serve the Master of the Terraces, and they go out from Mirthaan to every part of the Bowl where a terrace or a stone needs them.
+Mirthaan is the sanctuary of the [[affiliation-tharivaan#the-ithakan|Ithakan]] in the eastern river valleys of [[place-klhrbowl|the Bowl]], among [[place-klhrestrrc|the Eastern Terraces]] and below [[place-klhrcldpss|the Cloud Pass]]. It trains the custodians of the works the island's food depends on: the village works of the terraces, the wind-stones along the crest of [[place-klhrring|the Ring]], which the custodians hold bring the storms from the sea down on the Bowl as rain, and the work at the head of [[place-klhrkthrgap|the Kuethori Gap]], which the [[affiliation-lineagekuethori|Kuethori]] hold keeps [[place-klhrlake|the lake]] to its level. The custodians of the terraces serve the Master of the Terraces, and they go out from Mirthaan to every part of the Bowl where a terrace or a stone needs them.
 
 ## The Holding
 
-The valley is held by the terrace lineages, the [Koathevoi]{.name data-type="affiliation/lineage"} chief among them, whose walls run up to the sanctuary's own; the sanctuary itself is the custodians'. Its kaan-sili come from every lineage of the island, and the terrace households see more of its custodians than any other Kaliharans of the interior do.
+The valley is held by the terrace lineages, the [[place-koathevoi|Koathevoi]] chief among them, whose walls run up to the sanctuary's own; the sanctuary itself is the custodians'. Its kaan-sili come from every lineage of the island, and the terrace households see more of its custodians than any other Kaliharans of the interior do.
 
 ## What Is Seen from It
 

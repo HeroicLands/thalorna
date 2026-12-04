@@ -34,7 +34,7 @@ Most days the crest shows nothing but cloud. On a clear morning in the dry month
 
 ## The Cost of Crossing
 
-From the last coastal valley the climb to the crest takes two days and the descent to the terraces a third. The cloud wets everything, the steps are slick, and the crest is cold for people raised on the coast. In [Deepwater]{.name data-type="lore/calendar"} the road is closed, and the Avoluthei stay in their villages until the rains end.
+From the last coastal valley the climb to the crest takes two days and the descent to the terraces a third. The cloud wets everything, the steps are slick, and the crest is cold for people raised on the coast. In [[lore-walksreckon|Deepwater]] the road is closed, and the Avoluthei stay in their villages until the rains end.
 
 ## See Also {#see-also}
 
