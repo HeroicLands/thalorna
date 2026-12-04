@@ -4,7 +4,7 @@ name: {full: Sohiyo}
 type: being
 subType: npc
 description: A Sun of the One Fire raised for thirteen years as the coast's pledge at the Great Shell, whom the coast calls its own Sun.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -55,6 +55,42 @@ The Shell Chiefs mean to make Sohiyo the next Great Sun. They have told the Sun 
 A party that comes up the river from the coast finds him an easy host and a curious one. A party that serves him well in the next year serves the man who may hold the fire on the great mound, and makes an enemy of the man who also wants it.
 
 What he wants is to be chosen Great Sun, and to keep the Shell Promise whole once he is.
+
+## Psyche
+
+### Personality
+
+Easy-mannered, curious and unhurried, with the coast's salt in his speech.
+
+### Motivation
+
+He wants to be chosen Great Sun, and to keep the Shell Promise whole once he is.
+
+### Strengths
+
+He was the coast's pledge for thirteen years and the coast believes him when he says he would keep the promise.
+
+### Weaknesses
+
+He is a poor dancer and a better swimmer, and the Keepers' men do not trust him.
+
+## Social
+
+### Companions
+
+The Shell Chiefs, who call him their own.
+
+### Patrons
+
+[[being-otoki|Otoki]] and the Shell Chiefs.
+
+### Enemies
+
+[[being-naksochi|Naksochi]], his rival for the choice.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Sohiyo is a Sun and one of the two the Sun Mother can choose from.
 
 ## Plot Hooks
 

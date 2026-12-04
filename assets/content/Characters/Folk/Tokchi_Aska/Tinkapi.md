@@ -4,7 +4,7 @@ name: {full: Tinkapi}
 type: being
 subType: npc
 description: The eldest woman of the Eastern Mothers of the Other Fire, descended from the sister of the hill towns' rival Sun, to whom the hill clans bring their quarrels first.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,42 @@ What she wants is a coal of the Eastern Sun's fire kept alive, and never needed.
 A party in the hill towns hears her name in every quarrel, and a party that needs the hills' help, salt, mica, skins or a safe road east, gets it through her or not at all.
 
 What she wants is the hill towns' quarrels settled in the hills, and the river's men kept out of them.
+
+## Psyche
+
+### Personality
+
+Tall, heavy and sparing with her words at the feasts where she is served first.
+
+### Motivation
+
+She wants the hill towns' quarrels settled in the hills, and the river's men kept out of them.
+
+### Strengths
+
+The clan mothers bring their quarrels to her before anyone else, and she is served before the Mound Chief.
+
+### Weaknesses
+
+She keeps the hills apart from the river, and the river's men take that as an affront.
+
+## Social
+
+### Companions
+
+The clan mothers of the hill towns.
+
+### Patrons
+
+The line of the Eastern Suns, whose house she heads.
+
+### Enemies
+
+The river's men who meddle in the hills.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Tinkapi is the eldest of the Eastern Mothers of Other Fire.
 
 ## Plot Hooks
 

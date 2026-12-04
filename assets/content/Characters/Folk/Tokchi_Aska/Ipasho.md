@@ -4,7 +4,7 @@ name: {full: Ipasho}
 type: being
 subType: npc
 description: The Eldest Keeper of the Fire on the great mound, who has recited the line of the Suns at forty New Fires and wants the dying Great Sun buried with a full following.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ He holds that the Third Gathering has lasted because its Suns kept the rites, an
 He is seventy, thin, and courteous in a way that makes most people uneasy. He distrusts the knowers of the swamp towns and has twice tried to have [[being-kachima|Kachima]] of Ash put out. A party that needs the Keepers' leave for anything on the great mound needs his, and a party that can tell him something true about a knower is very welcome.
 
 What he wants is Opahiko sent up to the sky with the full following the rites require.
+
+## Psyche
+
+### Personality
+
+Thin, dry-tongued and courteous in a way that unsettles.
+
+### Motivation
+
+He wants Opahiko sent up to the sky with the full following the rites require.
+
+### Strengths
+
+He has a famous memory and has recited the line of the Suns at forty New Fires.
+
+### Weaknesses
+
+He distrusts the knowers and holds that the promise covers the coast's people and not a fisher.
+
+## Social
+
+### Companions
+
+The hereditary priesthood of the Keepers of the Fire.
+
+### Patrons
+
+[[being-naksochi|Naksochi]], the Falcon Chief, whom he favors.
+
+### Enemies
+
+[[being-kachima|Kachima]] of Ash, whom he has twice tried to have put out, and the Shell Chiefs.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Ipasho is the Eldest Keeper of the Fire and head of the hereditary priesthood.
 
 ## Plot Hooks
 

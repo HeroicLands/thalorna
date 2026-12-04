@@ -4,7 +4,7 @@ name: {full: Kelkawa}
 type: being
 subType: npc
 description: The eldest woman of the largest clan of Ash, who decides which households put out of their towns may stay in the swamp.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -59,6 +59,42 @@ What she wants is Pakalo's bones left where they lie, and the Keepers never told
 She is sixty-nine, deaf in one ear and impossible to hurry. A party fleeing the heartland can ask her for a place in the swamp, and she asks hard questions before she gives one. A party sent by the Keepers is shown round Ash courteously and slowly.
 
 What she wants is Ash kept a refuge, and the Keepers' men kept out of it.
+
+## Psyche
+
+### Personality
+
+Deaf in one ear, impossible to hurry and hard in her questions.
+
+### Motivation
+
+She wants Ash kept a refuge, and the Keepers' men kept out of it.
+
+### Strengths
+
+She decides which put-out households stay, and her clan is the oldest in the town.
+
+### Weaknesses
+
+She cannot be hurried, and she shows a stranger the town slowly.
+
+## Social
+
+### Companions
+
+The clan mothers of Ash.
+
+### Patrons
+
+The old families of Ash, who descend from the coast women.
+
+### Enemies
+
+The Keepers of the Fire and their men.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Kelkawa is the eldest woman of the largest clan of Ash.
 
 ## Plot Hooks
 

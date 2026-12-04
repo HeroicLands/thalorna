@@ -4,7 +4,7 @@ name: {full: Otoki}
 type: being
 subType: npc
 description: The Shell Chief of the Great Shell, the leading shell town of the One Fire, who recites the Shell Promise louder than any chief on the coast.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -63,6 +63,42 @@ The Last Shore's captain [[being-chasise|Chasise]] followed the coast south for 
 A party at the Shell Fair deals with his people, and a party that wants anything carried up the river to the great mound can send it with his tribute canoes.
 
 What he wants is the Shell Promise kept to the letter at the Great Sun's funeral.
+
+## Psyche
+
+### Personality
+
+Broad, slow-spoken and loud only when he recites the promise.
+
+### Motivation
+
+He wants the Shell Promise kept to the letter at the Great Sun's funeral.
+
+### Strengths
+
+His family has held the summit house as long as the coast remembers, and thirty towns send him tribute.
+
+### Weaknesses
+
+He recites the promise louder than any Shell Chief, and the Keepers hear the sound.
+
+## Social
+
+### Companions
+
+The Shell Chiefs of the smaller towns that pay him tribute.
+
+### Patrons
+
+The families of the coast, whose tribute he sends up the river in part.
+
+### Enemies
+
+The Keepers of the Fire who want a following at the funeral.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Otoki is the Shell Chief of Great Shell, the largest of the shell towns.
 
 ## Plot Hooks
 

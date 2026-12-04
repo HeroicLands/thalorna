@@ -4,7 +4,7 @@ name: {full: Chasise}
 type: being
 subType: npc
 description: The best-known captain of the Last Shore, a lean, quiet man who has made the southern run nine times and tells fewer stories than anyone.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -55,6 +55,42 @@ He does not like what the southern merchants pay for, and he has not said so to 
 A party that wants to go south by sea needs a captain who can find the way, and he is the best on the coast. He takes passengers who can paddle and keep quiet, and he sets his own course once the shore is out of sight.
 
 What he wants is to sail south again, farther than the southern run goes, and see where the coast ends.
+
+## Psyche
+
+### Personality
+
+Lean, quiet and watchful, a man who reads the sky more than the people around him.
+
+### Motivation
+
+He wants to sail south again, farther than the southern run goes, and see where the coast ends.
+
+### Strengths
+
+He has made the southern run nine times, and no captain on the coast finds the way better.
+
+### Weaknesses
+
+He tells fewer stories than anyone, and he sets his own course once the shore is out of sight, which passengers do not always welcome.
+
+## Social
+
+### Companions
+
+A double-canoe crew of paddlers who keep quiet.
+
+### Patrons
+
+[[being-tiloho|Tiloho]], the Shell Chief of Last Shore.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Chasise is a captain of Last Shore and takes the southern run every spring.
 
 ## Plot Hooks
 

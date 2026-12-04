@@ -4,7 +4,7 @@ name: {full: Liyahi}
 type: being
 subType: npc
 description: The Mound Chief of Two Rivers, the One Fire's northern gate, who smokes the red pipe with the Maple People and sends war parties up their valleys.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,42 @@ What he wants is his landing kept open, whichever of his masters he has to betra
 He is tall, cheerful and sharp, and he makes strangers welcome on his landing because strangers pay. A party going north into Ha'nal Shi'lan or to the Red Quarry starts from his landing, and a party that can tell him which way the Maple People's councils are leaning has something he will buy.
 
 What he wants is his landing kept open.
+
+## Psyche
+
+### Personality
+
+Tall, cheerful and sharp, he welcomes every stranger because strangers pay.
+
+### Motivation
+
+He wants his landing kept open.
+
+### Strengths
+
+He has smoked the red pipe with more of the Maple People than any man of the heartland.
+
+### Weaknesses
+
+He sees no contradiction in sending delegates to the Red Stone Compact and war parties against the Maple People, and he serves two masters.
+
+## Social
+
+### Companions
+
+The warriors and clans of Two Rivers.
+
+### Patrons
+
+The Falcon Chief, to whom he reports.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Liyahi is the Mound Chief of Two Rivers, the northern gate of the nation.
 
 ## Plot Hooks
 

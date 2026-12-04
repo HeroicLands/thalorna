@@ -4,7 +4,7 @@ name: {full: Ikinko}
 type: being
 subType: npc
 description: The old Mound Chief of the Falcon Mound, who knows the plains band leaders by name and wants the autumn trade more than another war.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,42 @@ A party that rides with the plains bands, or speaks their tongue, is the kind of
 A party crossing between the One Fire and the grass passes his walls, and he can find it a band that will receive it.
 
 What he wants is the autumn trade with the plains bands kept, and no war west while he holds the mound.
+
+## Psyche
+
+### Personality
+
+Old, limping and patient, with a long memory for every band leader he has bargained with.
+
+### Motivation
+
+He wants the autumn trade with the plains bands kept, and no war west while he holds the mound.
+
+### Strengths
+
+He knows the band leaders by name, and the plains bands trust his word under the red pipe.
+
+### Weaknesses
+
+He cannot be seen to oppose the war faction openly, so he resists in quiet and alone.
+
+## Social
+
+### Companions
+
+The falcon dancers and the warriors who muster at the mound.
+
+### Patrons
+
+The Great Sun, whose fire the mound serves.
+
+### Enemies
+
+None is named; he and the Falcon Chief are civil in the falcon house.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Ikinko is the Mound Chief of Falcon Mound.
 
 ## Plot Hooks
 

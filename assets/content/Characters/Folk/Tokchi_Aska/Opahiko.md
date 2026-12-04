@@ -4,7 +4,7 @@ name: {full: Opahiko}
 type: being
 subType: npc
 description: The old Great Sun of the One Fire at Hayo Pokta, whose coming funeral divides the Keepers of the Fire from the Shell Chiefs.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -61,6 +61,42 @@ Naksochi wants a war before the Great Sun dies, to win the choice and to give th
 :::
 
 What he wants is to die without his funeral breaking the Gathering.
+
+## Psyche
+
+### Personality
+
+Old and dying, mindful of what his funeral will settle.
+
+### Motivation
+
+He wants to die without his funeral breaking the Gathering.
+
+### Strengths
+
+His fire burns on the great mound of the Third Gathering, which has lasted five Great Suns.
+
+### Weaknesses
+
+He is dying with the question of the funeral and of his heir unanswered.
+
+## Social
+
+### Companions
+
+His wives, his retainers and the Suns' households on the great mound.
+
+### Patrons
+
+[[being-shimaya|Shimaya]], the Sun Mother, his sister, who advises him.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Opahiko is the Great Sun, whose fire burns on the great mound of Sun Mound.
 
 ## Plot Hooks
 

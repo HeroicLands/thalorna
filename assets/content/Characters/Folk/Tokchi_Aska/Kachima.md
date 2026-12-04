@@ -4,7 +4,7 @@ name: {full: Kachima}
 type: being
 subType: npc
 description: The most famous knower of the One Fire, a woman of Ash who is said to have brought a drowned Mound Chief's son back alive from the Black Water.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The Keepers of the Fire distrust the knowers, because a knower who can bargain w
 She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Great Sun, and she has been asked more often than any. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
 
 What she wants is the knowers left to work the swamp without the Keepers' leave.
+
+## Psyche
+
+### Personality
+
+Broad, slow-moving and amused by most things.
+
+### Motivation
+
+She wants the knowers left to work the swamp without the Keepers' leave.
+
+### Strengths
+
+She is the most famous knower in the nation, and the swamp towns have twice refused to give her up.
+
+### Weaknesses
+
+Every accusation of witchcraft falls first on a knower, and she sets her price by what a party can bear, which can be too much.
+
+## Social
+
+### Companions
+
+The knowers and households of Ash.
+
+### Patrons
+
+The swamp towns, who protect her from the Keepers.
+
+### Enemies
+
+The Keepers of the Fire, and [[being-ipasho|Ipasho]] first among them.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Kachima is a knower of Ash.
 
 ## Plot Hooks
 
