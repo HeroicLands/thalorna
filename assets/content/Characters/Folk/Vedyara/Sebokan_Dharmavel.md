@@ -424,7 +424,7 @@ Sebokan is a middle-sized man of 24, 5' 4", with dark brown skin, dark brown hai
 
 ## The Seboka
 
-Sebokan holds the office of **Seboka** in [[affiliation-triyangasampradeya|Ritual: Triyanga-sampradeya]]. Its own account of the office:
+Sebokan holds the office of **Seboka** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: "Servant"—acolytes and assistants, who train at least five years in all three forms before requesting ordination to one.
 
 ## Psyche
 
@@ -450,8 +450,8 @@ The Eagerness
 
 ### Affiliations
 
-[[affiliation-triyangasampradeya|Ritual: Triyanga-sampradeya]]
-: Seboka.
+[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
+: Seboka, an acolyte in training.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.

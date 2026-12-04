@@ -429,7 +429,7 @@ Devamitran is a heavily built man of 65, 5' 6", with medium skin, gray hair and 
 
 Devamitran holds the office of **Triyacharya** in [[affiliation-vyalendra2|Vyalendra City-State]]. Its own account of the office: Senior priest of the city's Triyanga temple, who keeps the rites of all three forms and whose sanction the Council's acts require.
 
-Devamitran holds the office of **Triyacharya** in [[affiliation-triyangasampradeya|Ritual: Triyanga-sampradeya]]. Its own account of the office:
+Devamitran holds the office of **Triyacharya** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
 
 ## Psyche
 
@@ -456,10 +456,10 @@ The Hire Bargain
 ### Affiliations
 
 [[affiliation-vyalendra2|Vyalendra City-State]]
-: Triyacharya.
+: Triyacharya, the senior priest of the city's Triyanga temple.
 
-[[affiliation-triyangasampradeya|Ritual: Triyanga-sampradeya]]
-: Triyacharya.
+[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
+: Triyacharya, who serves all three forms at once.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.

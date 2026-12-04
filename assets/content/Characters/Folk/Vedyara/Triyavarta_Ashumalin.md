@@ -426,7 +426,7 @@ Triyavarta is a slight woman of 58, 5' 5", with tanned skin, gray hair and hazel
 
 ## The Keeper of the Three Rites
 
-Triyavarta holds the office of **Keeper of the Three Rites** in [[affiliation-triyangasampradeya|Ritual: Triyanga-sampradeya]]. Its own account of the office:
+Triyavarta holds the office of **Keeper of the Three Rites** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: Charged with the temple's observance of all three forms in their proper proportion, which is what the Tradition exists to maintain.
 
 ## Psyche
 
@@ -452,8 +452,8 @@ The Correction
 
 ### Affiliations
 
-[[affiliation-triyangasampradeya|Ritual: Triyanga-sampradeya]]
-: Keeper of the Three Rites.
+[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
+: Keeper of the Three Rites, who holds the temple's three forms in proportion.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
