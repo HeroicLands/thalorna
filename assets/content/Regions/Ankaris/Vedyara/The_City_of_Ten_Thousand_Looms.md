@@ -7,11 +7,12 @@ description: "The City of Ten Thousand Looms and the capital of the Vyalendra ci
 tags: [city, capital, river, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vyalendraland]
   population: {actual: 80000}
   market: international
   type: city
+  culture: vedyariclt
   packFolder: vedyara
   government: vyalendra2
   notes: "The City of Ten Thousand Looms and the capital of the Vyalendra city-state—a shrena republic in the street-plan of a kingdom, where the Loom-Council sits in the last Maharava's audience hall."

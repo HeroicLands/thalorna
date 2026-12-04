@@ -7,11 +7,12 @@ description: "The one Rajapuri village on the north bank, reached by ferry for e
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 560}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The one Rajapuri village on the north bank, reached by ferry for eight months of the year."

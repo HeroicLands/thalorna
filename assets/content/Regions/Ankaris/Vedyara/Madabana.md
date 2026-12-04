@@ -7,11 +7,12 @@ description: "Orchard village on the sheltered southern slope, which grows the t
 tags: [village, mountain, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 560}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Orchard village on the sheltered southern slope, which grows the temperate fruit the lowland plain will not take."

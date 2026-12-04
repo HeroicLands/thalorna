@@ -7,12 +7,13 @@ description: "The fortress-capital of Shikhalaya, built across the throat of Sur
 tags: [city, fortress, caravan, market, mountain]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [shikhalayaland]
   population: {actual: 40000}
   market: regional
   type: city
   routes: [{to: suryadvar, bearing: N, mode: land, days: 20, terrain: [road, mountains, ice]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: shikhalaya
   notes: "The fortress-capital of Shikhalaya, built across the throat of Suryadvar—citadel, customs-house and caravanserai, full for two months of the year and garrisoned for twelve."

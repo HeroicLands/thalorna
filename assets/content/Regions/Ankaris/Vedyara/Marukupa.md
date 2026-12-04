@@ -7,12 +7,13 @@ description: "The last Vedyari wells on the march road, where the foothills give
 tags: [village, oasis, caravan, frontier]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [bhumipalland]
   population: {actual: 900}
   type: village
   market: local
   routes: [{to: ashvapada, bearing: E, mode: land, days: 3, terrain: [road, hills, desert]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: bhumipal
   notes: "The last Vedyari wells on the march road, where the foothills give out and the sand begins—a well-village, a company post, and the Sameja's tower above it."

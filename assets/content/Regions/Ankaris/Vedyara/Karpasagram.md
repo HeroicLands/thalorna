@@ -7,11 +7,12 @@ description: "Cotton village of the lower curve, whose Karmija weaver workshops 
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 930}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Cotton village of the lower curve, whose Karmija weaver workshops clothe most of the janpoda."

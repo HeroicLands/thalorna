@@ -7,12 +7,13 @@ description: "The capital of Bhumipal and the only town on Vedyara's western sho
 tags: [town, capital, coastal, port, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [bhumipalland, sandvsmdr]
   population: {actual: 12000}
   type: town
   market: local
   routes: [{to: ashvapada, bearing: N, mode: land, days: 5, terrain: [road, desert]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: bhumipal
   notes: "The capital of Bhumipal and the only town on Vedyara's western shore—a court, a roadstead behind a sand spit, the salt pans, and the southern end of the march road."

@@ -7,11 +7,12 @@ description: "Cattle village on the upland grazing north of the valley."
 tags: [village, hill, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 470}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Cattle village on the upland grazing north of the valley."

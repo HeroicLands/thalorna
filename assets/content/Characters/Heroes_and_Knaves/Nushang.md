@@ -3,6 +3,7 @@ shortcode: nshng
 name: {full: Nushang}
 type: being
 subType: npc
+description: "Guide-mother of a hearth at Tsokhar, the poorest village on the western wall, whose lineages hold the Guides' Road and whose word on the weather ends the question."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person

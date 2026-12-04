@@ -7,11 +7,12 @@ description: "Millet village on the dry western terraces, and the largest single
 tags: [village, mountain, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 930}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Millet village on the dry western terraces, and the largest single contributor to the janpoda's famine store."

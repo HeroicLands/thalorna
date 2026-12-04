@@ -7,12 +7,13 @@ description: "The white city at the head of the Chandramahi delta—the capital 
 tags: [city, capital, river, market, craft, temple]
 data:
   demonym: Chandrapuri
-  lore: []
+  lore: [vedyariclt]
   parents: [chendrapurland]
   population: {actual: 90000}
   type: city
   market: international
   routes: [{to: chandrmukha, bearing: S, mode: boat, days: 1, terrain: [river]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: chendrapur
   notes: "The white city at the head of the Chandramahi delta—the capital of the city-state, the gem market the whole region cuts for, and the nine quarters the Nine Houses keep."

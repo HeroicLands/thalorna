@@ -7,11 +7,12 @@ description: "The horse village above the bow-fort, where the Academy of the Swi
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 600}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "The horse village above the bow-fort, where the Academy of the Swift Hand keeps its mounts."

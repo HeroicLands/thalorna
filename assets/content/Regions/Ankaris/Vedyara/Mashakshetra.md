@@ -7,11 +7,12 @@ description: "Pulse village of the higher ground, which carries the janpoda thro
 tags: [village, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 490}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "Pulse village of the higher ground, which carries the janpoda through a failed rice year."

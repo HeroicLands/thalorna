@@ -3,6 +3,7 @@ shortcode: tarvikatamrak
 name: {full: Tarvika Tamraksha, en: [Overseer Tarvika]}
 type: being
 subType: npc
+description: "Overseer of the lower workings of the Silver Gorges, who keeps the tally of the ore the smithing clans lease to the Merchant Collective."
 tags: [guilded, administration]
 data:
   icon: icon-person

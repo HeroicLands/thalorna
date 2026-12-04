@@ -7,11 +7,12 @@ description: "The downstream village of Rajepur, whose Rasikara cremation-ground
 tags: [village, river, sacred]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 780}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The downstream village of Rajepur, whose Rasikara cremation-ground receives the dead of every constituent village."

@@ -7,11 +7,12 @@ description: "The copying village of Rajepur, whose four scriptoria work on an e
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 720}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The copying village of Rajepur, whose four scriptoria work on an endowment six hundred years old."

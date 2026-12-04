@@ -7,11 +7,12 @@ description: "Cattle village on the upper Bharava, which keeps the draft oxen th
 tags: [village, mountain, river]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 390}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Cattle village on the upper Bharava, which keeps the draft oxen the terraces and the smelters both depend on."

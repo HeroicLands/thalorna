@@ -7,11 +7,12 @@ description: "Landing on the Bharava where the upland tracks meet the river road
 tags: [village, river, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 610}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Landing on the Bharava where the upland tracks meet the river road, and where the janpoda's imports come ashore."

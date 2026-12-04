@@ -7,11 +7,12 @@ description: "The one town of the mountain kingdom of Bharyastan—a palace, a h
 tags: [town, capital, mountain, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 3000}
   type: town
   market: local
+  culture: vedyariclt
   packFolder: vedyara
   government: bharyastan
   notes: "The one town of the mountain kingdom of Bharyastan—a palace, a horse-ground and a market week, on the shelf where the eight valleys meet."

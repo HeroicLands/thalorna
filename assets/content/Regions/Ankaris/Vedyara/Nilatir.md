@@ -7,12 +7,13 @@ description: "Vyalendra's outport at the mouth of the Nilachari—a mile of bale
 tags: [town, port, coastal, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vyalendraland]
   population: {actual: 12000}
   type: town
   market: international
   routes: [{to: tantsouregin, bearing: NE, mode: ship, days: 45, terrain: [open-sea]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: vyalendra2
   notes: "Vyalendra's outport at the mouth of the Nilachari—a mile of bale-yards, a customs shed and a road to the city, where the cloth is sealed, counted and put aboard."

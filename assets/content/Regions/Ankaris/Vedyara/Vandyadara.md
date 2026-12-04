@@ -7,11 +7,12 @@ description: "The village on the one stream of the gold mountain that has never 
 tags: [village, mountain, sacred]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 640}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "The village on the one stream of the gold mountain that has never yielded gold, below the Rasikara shrine at its spring."

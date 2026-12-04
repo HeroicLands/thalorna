@@ -7,11 +7,12 @@ description: "The largest of the rice villages, set back a mile from the water a
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 830}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The largest of the rice villages, set back a mile from the water as the farming villages of the Mahanodi are."

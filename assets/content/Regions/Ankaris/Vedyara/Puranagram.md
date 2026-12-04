@@ -7,11 +7,12 @@ description: "Village a mile below the town, built of brick robbed from the ruin
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 410}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "Village a mile below the town, built of brick robbed from the ruins of the old kingdom."

@@ -7,11 +7,12 @@ description: "The smelting village below the panning ground, whose furnaces make
 tags: [village, mountain, mining]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 910}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "The smelting village below the panning ground, whose furnaces make the best iron in inland Vedyara."

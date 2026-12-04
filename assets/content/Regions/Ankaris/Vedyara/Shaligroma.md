@@ -7,11 +7,12 @@ description: "The largest of the rice villages, on the flood-plain the Sarveda s
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 910}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "The largest of the rice villages, on the flood-plain the Sarveda silts and does not cut."

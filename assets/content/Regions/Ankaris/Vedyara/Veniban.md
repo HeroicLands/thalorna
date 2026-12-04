@@ -7,11 +7,12 @@ description: "The bamboo village of the upper Sarveda, whose groves supply the s
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 890}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "The bamboo village of the upper Sarveda, whose groves supply the staves every Danurkot bow is made from."

@@ -7,11 +7,12 @@ description: "The reed village in the marsh of the dead channel, which shafts an
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 760}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "The reed village in the marsh of the dead channel, which shafts and fletches the janpoda's arrows."

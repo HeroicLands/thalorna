@@ -7,11 +7,12 @@ description: "The panning village on the richest of the gold mountain's streams,
 tags: [village, mountain, mining]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 980}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "The panning village on the richest of the gold mountain's streams, where nine of the twenty-eight hereditary families work."

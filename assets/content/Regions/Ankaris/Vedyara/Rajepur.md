@@ -7,11 +7,12 @@ description: "The temple-seat of the Rajepur Janpoda, standing in the street-pla
 tags: [town, river, sacred, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 1800}
   market: local
   type: town
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The temple-seat of the Rajepur Janpoda, standing in the street-plan of the royal capital the sabhra dissolved."

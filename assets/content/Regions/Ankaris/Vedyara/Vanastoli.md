@@ -7,11 +7,12 @@ description: "Small woodland village at the head of the valley, which cuts the t
 tags: [village, woodland, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 330}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Small woodland village at the head of the valley, which cuts the timber of the academy halls and the fort."

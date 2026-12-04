@@ -7,11 +7,12 @@ description: "Indigo village of the lower valley, which dyes for the weavers of 
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 510}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Indigo village of the lower valley, which dyes for the weavers of Karpasagram."
