@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tokchiliclt
   homes: [hayopokta]
-  affiliations: {tokchiaska: {rank: 4}}
+  affiliations: {tokchiaska: {rank: 4, office: Hayo Hasko}}
   gender: male
   species: humanflk
   born: "646.140"

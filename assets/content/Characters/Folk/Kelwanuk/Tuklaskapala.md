@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kelwanukclt
   homes: [tsilkasis]
-  affiliations: {eaglehouse: {rank: 3}, kelwanuk: {rank: 2}}
+  affiliations: {eaglehouse: {rank: 3, office: tukwamis}, kelwanuk: {rank: 2, office: tukwamis}}
   gender: male
   species: humanflk
   born: "686.203"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osetakonaclt
   homes: [ostakaten]
-  affiliations: {osetakona: {rank: 2}}
+  affiliations: {osetakona: {rank: 2, office: tsiotsi okwaria}}
   gender: male
   species: humanflk
   born: "674.80"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osetakonaclt
   homes: [tsiontaha]
-  affiliations: {osetakona: {rank: 2}}
+  affiliations: {osetakona: {rank: 2, office: rotsikwen}}
   gender: male
   species: humanflk
   born: "689.210"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kelwanukclt
   homes: [malkisis]
-  affiliations: {kelwanuk: {rank: 1}}
+  affiliations: {kelwanuk: {rank: 1, office: gunismis}}
   gender: male
   species: humanflk
   born: "659.27"

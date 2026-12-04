@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [qapteltzakl2]
-  affiliations: {qapteltzakl: {rank: 3}}
+  affiliations: {qapteltzakl: {rank: 3, office: Ts'opilbal}}
   gender: female
   species: humanflk
   born: "661.260"
@@ -80,7 +80,7 @@ A traveler who refuses to pay the priests' fees and crosses without an offering.
 
 ### Affiliations
 
-- **[[affiliation-qapteltzakl|Q'aptel Tsa'kul]]**: She is a priest of its fortress-temple, and its priesthood rules the realm.
+- **[[affiliation-qapteltzakl|Q'aptel Tsa'kul]]**: She is a priest of its fortress-temple and the keeper of its storehouses (_Ts'opilbal_), and its priesthood rules the realm.
 
 ## Plot Hooks
 

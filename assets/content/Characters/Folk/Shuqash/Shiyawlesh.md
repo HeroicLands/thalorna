@@ -13,7 +13,7 @@ data:
   lore: []
   culture: shuqashclt
   homes: [shuqwil]
-  affiliations: {canoekin: {rank: 3}, shuqash: {rank: 1}}
+  affiliations: {canoekin: {rank: 3, office: alkulai}, shuqash: {rank: 1}}
   gender: male
   species: humanflk
   born: "681.71"

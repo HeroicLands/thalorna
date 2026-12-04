@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tokchiliclt
   homes: [kiyopokta]
-  affiliations: {tokchiaska: {rank: 3}}
+  affiliations: {tokchiaska: {rank: 3, office: Poktimala}}
   gender: male
   species: humanflk
   born: "657.120"

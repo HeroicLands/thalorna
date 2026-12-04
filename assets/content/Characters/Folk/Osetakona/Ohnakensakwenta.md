@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osetakonaclt
   homes: [tsinikasiwa]
-  affiliations: {osetakona: {rank: 3}}
+  affiliations: {osetakona: {rank: 3, office: sakwentahen}}
   gender: male
   species: humanflk
   born: "641.200"

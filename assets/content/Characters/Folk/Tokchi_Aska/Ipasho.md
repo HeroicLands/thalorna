@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tokchiliclt
   homes: [hayopokta]
-  affiliations: {tokchiaska: {rank: 3}}
+  affiliations: {tokchiaska: {rank: 3, office: Tokchi Hapilo}}
   gender: male
   species: humanflk
   born: "649.250"

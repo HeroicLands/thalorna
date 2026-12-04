@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osetakonaclt
   homes: [kaniestraten]
-  affiliations: {osetakona: {rank: 3}}
+  affiliations: {osetakona: {rank: 3, office: kontiesa}}
   gender: female
   species: humanflk
   born: "644.110"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tenlayaclt
   homes: [kuntontoshe]
-  affiliations: {tenlaya: {rank: 3}}
+  affiliations: {tenlaya: {rank: 3, office: yuchanka}}
   gender: male
   species: humanflk
   born: "674.320"

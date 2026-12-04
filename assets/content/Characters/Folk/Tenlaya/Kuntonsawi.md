@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tenlayaclt
   homes: [wehioshtergn]
-  affiliations: {tenlaya: {rank: 2}}
+  affiliations: {tenlaya: {rank: 2, office: kewitaka}}
   gender: male
   species: humanflk
   born: "699.80"

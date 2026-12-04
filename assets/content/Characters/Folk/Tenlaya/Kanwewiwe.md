@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tenlayaclt
   homes: [watotenlargn]
-  affiliations: {tenlaya: {rank: 3}}
+  affiliations: {tenlaya: {rank: 3, office: yashenka}}
   gender: male
   species: humanflk
   born: "681.120"

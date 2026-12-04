@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tenlayaclt
   homes: [tansheyawa]
-  affiliations: {tenlaya: {rank: 3}}
+  affiliations: {tenlaya: {rank: 3, office: chekanka}}
   gender: male
   species: humanflk
   born: "649.200"

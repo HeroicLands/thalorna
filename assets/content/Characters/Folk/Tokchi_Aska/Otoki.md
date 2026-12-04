@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tokchiliclt
   homes: [koyohasko]
-  affiliations: {tokchiaska: {rank: 3}}
+  affiliations: {tokchiaska: {rank: 3, office: Koyo Imala}}
   gender: male
   species: humanflk
   born: "669.10"

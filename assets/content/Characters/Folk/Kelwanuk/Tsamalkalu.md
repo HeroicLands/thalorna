@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kelwanukclt
   homes: [lamekis]
-  affiliations: {bearhouse: {rank: 3}, kelwanuk: {rank: 2}}
+  affiliations: {bearhouse: {rank: 3, office: kalumis}, kelwanuk: {rank: 2}}
   gender: female
   species: humanflk
   born: "662.301"

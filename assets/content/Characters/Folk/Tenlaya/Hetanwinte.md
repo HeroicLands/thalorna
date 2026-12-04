@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tenlayaclt
   homes: [henushewan]
-  affiliations: {tenlaya: {rank: 3}}
+  affiliations: {tenlaya: {rank: 3, office: hoyanka}}
   gender: male
   species: humanflk
   born: "669.290"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osetakonaclt
   homes: [kaniestraten]
-  affiliations: {osetakona: {rank: 2}}
+  affiliations: {osetakona: {rank: 2, office: katirohen}}
   gender: male
   species: humanflk
   born: "681.96"
