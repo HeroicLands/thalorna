@@ -108,11 +108,11 @@ The men's house of Walrus Place in the dark of the year, its benches full, lamps
 
 **Situation.** The men's house at Napamiq in late winter, if the party has brought both villages to it, with Walrus Place on one side, Whale Point's two houses on the other, and the shaman at the center.
 
-**NPCs.** Every man named in this scenario, and Pinaqaklu.
+**NPCs.** Everyone named in this scenario, with Pinaqaklu at the center.
 
 **Player choices.** Keep Tikukuvla and Nalvaqkuvla apart, speak for a custom that answers a gift, or simply witness.
 
-**Clues and rewards.** Pinaqaklu tells what the whales said, in the Game Master's words. Whatever she tells, a gift sent east from Whale Point's boats answers the Taking in Walrus Place's eyes and costs Whale Point nothing it has not already lost.
+**Clues and rewards.** Pinaqaklu tells what the whales said. Where the Game Master wants a ready answer, she says that the whales led the crews east and that a gift taken is still owed, and each village hears its own reading in it: Whale Point that the whales chose, Walrus Place that the gift stands unanswered. Whatever she tells, a gift sent east from Whale Point's boats answers the Taking in Walrus Place's eyes and costs Whale Point nothing it has not already lost.
 
 **Consequences.** If both villages leave the Telling with a gift agreed, Whale Point's bladders go to Walrus Place's ice hole at the next Bladder Feast. If either village walks out, the quarrel is worse than before, because the coast has seen it refuse a Telling.
 

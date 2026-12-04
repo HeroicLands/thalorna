@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [apowosipa, kawiskakrgn]
-  cast: [osipisa, yahkinisa, kitoskapo]
+  cast: [osipisa, yahkinisa, kitoskapo, ahpikapo]
   factions: []
   follows: []
   party: {size: standard, archetypes: [woodsman, scholar, cleric, commoner]}
@@ -32,6 +32,8 @@ Now the whole lake is gathering, and the lodge-shaker of the Loon band has a pro
 **The bands.** Nobody gives orders in a band. Each trail-breaker leads for as long as his choices feed his people, and each band that meets the Barren-Ground People decides alone what they are. They are coming south again, pushed off their land. [[being-kitoskapo|Kitoskapo]], trail-breaker of the Beaver band, gave half his ground for a winter to a starving band of them two winters ago, and says nothing either way.
 
 **The strangers.** The family has been asked nothing. Nobody at the lake speaks their tongue well, and they have watched every argument about them without understanding a word.
+
+**The hunter.** The family's man hunts with [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, in whose camp the strangers' lodge stands. Early in the winter, when the herds did not come, the stranger showed him how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge, and the two go out together before dawn every few days. Ahpikapo brings the meat back and lets the band believe he found it alone. He has decided for himself that there is no ice in the stranger and does not say so, because his band would split on the day he did, and because a man who takes meat from a stranger and then speaks for him at the lake is a man bought.
 
 > [!IMPORTANT]
 > Osipisa and Yahkinisa both want the lake free of the old shame, by opposite roads. The scenario does not decide what the strangers are. It decides whether the lake gives them a hearing, a test, or neither.
@@ -96,7 +98,7 @@ The Loon Lake at the first of the summer gathering, with birch-bark canoes comin
 
 **Player choices.** Try to speak with them, bring them food, or tell them what the lake means to do.
 
-**Clues and rewards.** With any shared tongue or patient signs, the family can say where they came from, what drove them south, and that they know they are feared. What else they say is the Game Master's.
+**Clues and rewards.** With any shared tongue or patient signs, the family can say where they came from, what drove them south, and that they know they are feared. The man, asked how the family has eaten since the winter, points to Ahpikapo's lodge.
 
 **Consequences.** A party that brings the strangers' own words to the gathering has made a hearing possible.
 
@@ -108,11 +110,11 @@ The Loon Lake at the first of the summer gathering, with birch-bark canoes comin
 
 **Situation.** The whole lake gathered on the shore, the bands seated by their trail-breakers, the fat heating over a fire, the strangers brought to the center.
 
-**NPCs.** Osipisa, Yahkinisa, Kitoskapo, the trail-breakers of the other bands.
+**NPCs.** Osipisa, Yahkinisa, Kitoskapo, Ahpikapo, the trail-breakers of the other bands.
 
 **Player choices.** Speak for the strangers, stand witness to the fat, carry the strangers' words, or take them away before the fire is hot.
 
-**Clues and rewards.** Kitoskapo speaks if the party has asked him to, and a trail-breaker who has fed the barrens' people says what they did on his ground. The lake can hold a hearing, give the fat, or send the strangers on.
+**Clues and rewards.** Kitoskapo speaks if the party has asked him to, and says that the band he fed wintered on his ground and harmed nobody. Ahpikapo speaks only if the party has learned where his meat comes from and asks him to before the lake. The lake can hold a hearing, give the fat, or send the strangers on. If the fat is given, starving people forced to drink it hot are sick on it, and the scenario does not say what they bring up: the Loon band reads any sickness as ice melting, and Osipisa reads it as hungry people made to drink what their bodies cannot hold.
 
 **Consequences.** A hearing that lets the strangers speak is a thing the lake has not done since the killing, and it binds every band that sat through it. The fat given without a hearing satisfies the Loon band and leaves half the lake ashamed. Strangers sent on into the forest meet the next band alone.
 
