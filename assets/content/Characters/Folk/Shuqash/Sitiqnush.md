@@ -4,7 +4,7 @@ name: {full: Sitiqnush}
 type: being
 subType: npc
 description: A canoe master of the Canoe Kin at Tikoq Hipai who sails north three times a year to buy back captives from the Cedar People.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -47,6 +47,43 @@ Sitiqnush, Star Walking, is a canoe master (_alkulai_) of the [[affiliation-cano
 He crosses rough water in a sewn canoe, bargains hard and pays exactly, so that no Cedar chief can say the Shell-Bead People cheat. He is also poor. His canoe is the oldest on the beach, its seams tarred over many times, his crew are mostly young men of the town who paddle for nothing, his own crossing strand is short, and his wife's family complains of it in public. The chief of Tikoq Hipai, [[being-hiluqkanan|Hiluqkanan]], praises him at every feast and has never paid toward a voyage. A party that wants to reach the Cedar People's beaches by sea needs a canoe master willing to take it, and Sitiqnush is the one who goes.
 
 What he wants is every captive of the coast brought home, whoever's kin they are.
+
+## Psyche
+
+### Personality
+
+Quiet, stubborn and exact, a man who bargains hard and pays to the bead.
+
+### Motivation
+
+He wants every captive of the coast brought home, whoever's kin they are.
+
+### Strengths
+
+He crosses rough water in a sewn canoe and is trusted by the Cedar chiefs because he never cheats.
+
+### Weaknesses
+
+He is poor, his canoe is the oldest on the beach, and his wife's family says so in public.
+
+## Social
+
+### Companions
+
+A crew of eight, mostly young men of North Door who paddle for nothing.
+
+### Patrons
+
+The Bear House at Bear Beach, which sells to him at its own price and treats him as an honored guest.
+
+### Enemies
+
+No one among the Cedar People; his wife's family and the chief's empty praise cost him more.
+
+### Affiliations
+
+- **[[affiliation-canoekin|Canoe Kin]]**: Sitiqnush is a canoe master and takes the northern crossings.
+- **[[affiliation-shuqash|Shell-Bead People]]**: He is a commoner of the coast, famous for the people he brings home.
 
 ## Plot Hooks
 

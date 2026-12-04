@@ -4,7 +4,7 @@ name: {full: Sitiqyush}
 type: being
 subType: npc
 description: An astronomer-priest of the house at Hipal Halaq, the best voice on the Crossing Shore, who sings the names of the dead at the Feast of Strands.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,42 @@ A party that asks her a direct question about the shelf at low tide gets a long 
 A party bringing its dead to the headland may be given her as its singer.
 
 What she wants is to give every family that asks for her the singing its dead are owed.
+
+## Psyche
+
+### Personality
+
+Still and unhurried, with a singer's calm and a mourner's patience.
+
+### Motivation
+
+She wants to give every family that asks for her the singing its dead are owed.
+
+### Strengths
+
+She has the best voice in the house, and she keeps the calendar and the names of the sky.
+
+### Weaknesses
+
+She has taken a share she cannot spend, and the Feast she serves rests on a practice she cannot undo alone.
+
+## Social
+
+### Companions
+
+The astronomer-priests of the house at Crossing Shore.
+
+### Patrons
+
+[[being-tiyuplesh|Tiyuplesh]], the chief of the town, who divides the winter's shelf with her.
+
+### Enemies
+
+No one declared.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Sitiqyush is an astronomer-priest of the chief's kin and sings the names of the dead.
 
 ## Plot Hooks
 
