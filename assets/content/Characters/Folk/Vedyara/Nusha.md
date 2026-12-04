@@ -452,6 +452,12 @@ She leads a Chinnasutra cell and keeps its cellar.
 
 The cell takes from houses in mourning, which [[affiliation-adanshreni|the Adanshreni]] forbid, and hides its takings in the cellar below the landing's gallery, down a stair that the river floods. Four cutthroats from the river serve under her, and sentries of the unburned dead stand along the stair in the sacking they were taken in. She works with the Lamp-Seller, who sells the hour between the conch and the fire, and the late conch is her doing. She is not cruel by temper. She regards the dead as a trade.
 
+## Background
+
+**The first husband.** Nusha was young when she first sat as a widow in white at a pyre and learned how much a grieving house will say to a kind stranger. She has not stopped learning.
+
+**The cell.** She leads a cell of the Chinnasutra from [[place-dahanaghat|Dahanaghat]] and the river towns. She chooses her houses by their funerals, and she keeps a cloth wrapped over her left wrist at every one.
+
 ## Psyche
 
 ### Personality
@@ -493,3 +499,9 @@ The Chinnasutra
 
 The Bench
 : A party that sits beside her at a pyre is told a convincing story about a husband.
+
+The Funeral Guest
+: A household in mourning invites a party to sit the vigil. A woman in white is already there, offers to look after the keys, and is the only one who has thought to ask.
+
+The Weeping Widow
+: A merchant at the landing says he saw the same widow weep at three different pyres. Nobody who loved her has agreed.

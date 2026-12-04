@@ -428,6 +428,10 @@ Valsi belongs to the gathering peoples who work the edge of [[place-bharavaban|t
 
 She knows the first rule of the road to [[place-sorhupur|Sorhupur]]: no flame carried in may be lit from the city's, and none carried out burns true. She guides a party along the causeway and turns back at the posts.
 
+## Background
+
+Valsi was born to a gathering village at the forest's edge and has worked its resin, wax and lac since she could walk. She buried her husband and her brother at the rim, and the graves were open when the rains ended. She guides travelers along the causeway of lamps and no farther, and her grandmother's counsel has kept her out of the interior.
+
 ## Psyche
 
 ### Personality

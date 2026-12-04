@@ -431,6 +431,10 @@ Kavrapal served in the Maharava's host as a Sentija and came to [[place-madukupa
 
 He drinks from the jar himself before and after every guest. He has seen the walkers cross the courtyard on the nights the household sends one down, and he has persuaded himself, with the priest's help, that it is a rite his betters understand.
 
+## Background
+
+Kavrapal served in the Maharava's host as a Sentija for fifteen years and took a sword across the forearm at a ford. When his captain's age ended the company, he came to [[place-madukupa|Madukupa]] and was given the gate. The Samonta pays him in coin and trust, and he has come to prize the second more.
+
 ## Psyche
 
 ### Personality

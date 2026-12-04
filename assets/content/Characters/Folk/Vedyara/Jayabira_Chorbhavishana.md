@@ -424,6 +424,14 @@ His household is large and quiet. His wife Sundeli keeps its accounts and its do
 
 The well gives water because the line has sworn it a life in every dry season, and the Samonta's grandfather made the oath. Jayabira keeps it because he has found no way to stop. He has asked a monastery of dream-readers to read a dream he cannot describe, and he has sent a letter to a ranking Ritrija asking for a purgation without saying what must be purged. He will help a party that comes close to the truth and will not be able to say so aloud. If he is pressed in front of his own household, he defends the rite.
 
+## Background
+
+**The inheritance.** Jayabira was twenty when his father put the Samonta's seal-ring on his hand, and he has held [[place-madukupa|Madukupa]] for nearly thirty years. He grew up at the high table of a household whose fame is its cup, and he learned hospitality as other boys learn the sword.
+
+**The wall.** He has walked the wall at night since his father's death and sleeps in the afternoon. Caravan masters call him the kindest Samonta on the road, and he takes the praise as if it were a debt.
+
+**The heir.** His son Anandabira is sixteen, and Jayabira has begun to arrange everything the boy will inherit as if it were already a ledger.
+
 ## Psyche
 
 ### Personality
@@ -477,3 +485,9 @@ The Letter
 
 The Seal-Ring
 : The Samonta's ring is missing from his hand at the feast. He did not lose it.
+
+The Heir's Errand
+: Jayabira asks a party to escort Anandabira to the Maharava's court for his first season there, and to keep him away from the fort through the dry months.
+
+The Toll
+: A rival Samonta presses the Maharava to set a toll on the foothill well. Jayabira asks the party to speak at court for the road's free water, and does not say what he fears the inquiry will turn up.

@@ -425,6 +425,12 @@ A Jvelita of the Path of the Flame keeps a vessel of live coal that is lit once 
 
 He asks a traveler to walk the forest with him, because a Jvelita goes where the vessel points and cannot go alone.
 
+## Background
+
+**The temple.** Dahanadasa came to the Agmi-pantra young and learned the keeping of fire before he learned to read. He was ordained a Jvelita at [[place-bharavaban|Bharavaban]], and the vessel he carries was lit there from the temple fire.
+
+**The road.** A Jvelita goes where the vessel burns low, and his has dimmed whenever he has turned toward the forest's interior. He has walked the edge of it alone and returned each time, because a Jvelita cannot go in alone.
+
 ## Psyche
 
 ### Personality
@@ -469,3 +475,6 @@ The Low Flame
 
 The Borrowed Fire
 : A party that takes a lamp from the city's flame is the first thing his vessel burns against.
+
+The Ash-Gray Guest
+: A village at the forest's edge offers a party its hearth for the night and asks them to keep Dahanadasa from walking out before dawn. The vessel burns lowest after dark.

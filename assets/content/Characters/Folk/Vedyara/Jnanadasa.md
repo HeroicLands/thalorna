@@ -427,6 +427,12 @@ Jnanadasa keeps the shrine of the pass-gods in the tower of [[place-madukupa|Mad
 
 He says it carefully, the way a man says a lesson he has taught often and has stopped examining.
 
+## Background
+
+**The teacher.** Jnanadasa learned the household's rite from the Purohata before him and taught it to himself again every year until it stopped needing thought. He has kept the shrine of the pass-gods in the tower of [[place-madukupa|Madukupa]] for twenty years.
+
+**The household.** He sits at the Samonta's right hand at the hall's evening meal, instructs the Samonta's son and speaks for the household's custom when a guest asks about it.
+
 ## Psyche
 
 ### Personality
@@ -468,3 +474,9 @@ The Custom
 
 The Question of Shrines
 : Jnanadasa will ask a visiting priest to join the evening rite. A priest of another shrine who accepts sees what the household offers and to what.
+
+The Pass-Gods' Feast
+: Jnanadasa asks a party to carry an offering from the tower shrine to a monastery in the foothills, and to bring back the monastery's blessing.
+
+The Instruction
+: Anandabira, the Samonta's son, asks a party to answer a question he is afraid to put to the priest. Jnanadasa takes it badly when he learns they were asked.

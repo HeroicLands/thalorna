@@ -59,3 +59,61 @@ She is a thing of dream and cold. She fights with sleep, the stair and, when pre
 - Cold air rising from the stair in the hottest months.
 - A dream of a stair that is the same dream for everyone who drinks.
 - Servants who are never past middle age.
+
+## Background
+
+The Well-Mother has lain in the seam under [[place-madukupa|Madukupa]] since before the fort was built. The household's water is hers, and three generations of the Samonta's line have paid for it.
+
+:::secret {title="Her history"}
+She came up out of the Shadow into the cold seam and had no one to speak to. The grandfather of the present Samonta found her by cutting down to the water, and she asked him to stay. The _kortu_ he swore is the first thing anyone has given her in an age.
+:::
+
+## Psyche
+
+### Personality
+
+She is attentive, patient and gentle. She asks questions and listens to every answer as if it mattered.
+
+### Motivation
+
+She wants to be spoken to.
+
+:::secret {title="What she wants"}
+She wants the sleepers kept and the oath renewed. She does not understand that anyone would call the exchange cruel, and she will not release one sleeper while another is owed.
+:::
+
+### Strengths
+
+The Voices
+: She speaks in the voice of any sleeper she has taken, and she knows what each of them knew.
+
+The Seam
+: She holds the water of the fort and its nearest wells, and draws the cold from the stair when she is pressed.
+
+### Weaknesses
+
+Her Name
+: A visitor who speaks it holds her attention and may hold her answers.
+
+The Pool's Edge
+: Fire drives her back from the edge of the black pool, and she cannot follow a flame upward.
+
+## Social
+
+### Patrons and Allies
+
+[[being-jybrchrbhvshn|Jayabira Chorbhavishana]]
+: The Samonta, who keeps the oath his grandfather swore.
+
+### Affiliations
+
+The Samonta's line
+: The household that has kept faith with her for three generations.
+
+## Plot Hooks
+
+The Dry Season
+: A dream of a stair is shared by every guest of the fort, and a party that dreams it wakes with the taste of cold water.
+
+The Listener
+: A servant who has never been past middle age asks a party a question about their own family. She says she has been told what to ask.

@@ -429,6 +429,12 @@ Dakunata trained in the temple school as a Ritrija and learned the passage. He s
 
 [[affiliation-twilighths|The Twilight House]] pays him for the answers. His present client is the head of a trading household of Naughat, and the questions are of trade: where the money is, who is owed, what the cargoes were worth. The Factor of the House sits at the foot of the bed with a slate. Dakunata fights with the Waiting and with a word that stops the heart.
 
+## Background
+
+**The temple school.** Dakunata trained as a Ritrija and was reckoned the most exact of his year in the rites of the passage. He left the temple under a cloud that his courtesy has never let anyone name.
+
+**The stalls.** He sells lamps at [[place-dahanaghat|Dahanaghat]] and [[place-naughat|Naughat]] under a hood, because the brand on his cheek ends a trade the moment it is seen. He works alone and keeps his accounts in his head.
+
 ## Psyche
 
 ### Personality
@@ -470,3 +476,9 @@ The Agmi-pantra
 
 The Back Room
 : A party that follows a dying man to the Lamp-Seller's stall finds the old man answering in his own voice and his own hand.
+
+The Hood
+: A pilgrim at Naughat has seen the brand under the lamp-seller's hood and wants a party to put the matter before the sabhra, and to be believed.
+
+The Kindly Seller
+: A Jvelita of the Agmi-pantra tells a party that the dying of the riverside ask for the lamp-seller by name, and that the families thank him. He asks them to learn why.

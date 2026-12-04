@@ -450,6 +450,10 @@ Olgupal keeps the household's ledger at a table at the far end of the hall at [[
 
 He will show the ledger to a guest who sits with him and eats from his dish, which nobody of the household does. A party that does so learns that the second column of the ledger runs ahead of the first.
 
+## Background
+
+Olgupal was born an Outcaste at [[place-madukupa|Madukupa]] and was given the ledger when the last steward's eyes failed. He is the fort's only literate servant and has kept the tally of its grain, its servants and its sendings-down in his own hand since. He is seated below the salt and has never been asked to the high table.
+
 ## Psyche
 
 ### Personality

@@ -449,6 +449,10 @@ Kholu keeps the pyres at [[place-dahanaghat|Dahanaghat]], the burning landing, a
 
 The urns come home too light, and the dead stand in the river at night. Kholu is afraid of both, and of the warrant that has come from [[place-naughat|Naughat]].
 
+## Background
+
+Kholu took the conch from his father and keeps the pyres of [[place-dahanaghat|Dahanaghat]] as his family has for three generations. His wife and sons help at the landing and know the villages by their dead. The river has been his whole life, and it has become a place he does not like to be alone.
+
 ## Psyche
 
 ### Personality
