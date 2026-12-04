@@ -3,7 +3,7 @@ shortcode: olgpl
 name: {full: Olgupal}
 type: being
 subType: npc
-description: "An Outcaste steward of the Samonta's household at the Sweet Well, never asked to the high table, who keeps the ledger and is the only person in the fort who has counted."
+description: "An Outcaste steward of the Samonta's household at the Sweet Well, never asked to the high table, who keeps the household's ledger in his own hand."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -446,13 +446,15 @@ Olgupal is a thin, careful man of thirty-six, 5'7", with brown skin, early gray 
 
 ## The Steward's Table
 
-Olgupal keeps the household's ledger at a table at the far end of the hall at [[place-madukupa|Madukupa]], below the salt, where an Outcaste is seated. He buys the household's grain, pays its servants in kind, and records every bonded servant bought and every one sent down. The Samonta never asked him to the high table, and he has never asked why.
+Olgupal keeps the household's ledger at a table at the far end of the hall at [[place-madukupa|Madukupa]], below the salt, where an Outcaste is seated. He buys the household's grain, pays its servants in kind, and writes every purchase down. The Samonta never asked him to the high table, and he has never asked why.
 
-He will show the ledger to a guest who sits with him and eats from his dish, which nobody of the household does. A party that does so learns that the second column of the ledger runs ahead of the first.
+:::secret {title="What the ledger shows"}
+The ledger records every bonded servant bought and every one _sent down_, and the second column runs ahead of the first. Olgupal will show it to a guest who sits with him and eats from his dish, which nobody of the household does.
+:::
 
 ## Background
 
-Olgupal was born an Outcaste at [[place-madukupa|Madukupa]] and was given the ledger when the last steward's eyes failed. He is the fort's only literate servant and has kept the tally of its grain, its servants and its sendings-down in his own hand since. He is seated below the salt and has never been asked to the high table.
+Olgupal was born an Outcaste at [[place-madukupa|Madukupa]] and was given the ledger when the last steward's eyes failed. He is the fort's only literate servant and has kept the tally of its grain and its servants in his own hand since. He is seated below the salt and has never been asked to the high table.
 
 ## Psyche
 
@@ -462,12 +464,20 @@ Olgupal is quiet, exact and slow to trust. He answers a question with a figure a
 
 ### Motivation
 
+He wants someone of standing to take his word.
+
+:::secret {title="What he wants"}
 He wants someone with the standing to read the second column aloud.
+:::
 
 ### Strengths
 
 The Ledger
-: Every purchase and every sending-down at the fort is written in his hand.
+: Every purchase at the fort is written in his hand.
+
+:::secret {title="What the ledger holds"}
+Every sending-down at the fort is written in the ledger beside the purchases.
+:::
 
 ### Weaknesses
 
@@ -493,8 +503,10 @@ Sundeli
 
 ## Plot Hooks
 
+:::secret {title="Plot hooks"}
 The Second Column
 : Olgupal gives a party the ledger on one condition: that the pages leave the fort with a Ritrija and not with a thief.
 
 The Bound Wrist
 : A servant of the household whom Olgupal has counted twice stands in the kitchen without a token. He wants her out of the fort before the next dry season.
+:::
