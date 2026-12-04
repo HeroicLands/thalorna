@@ -4,7 +4,7 @@ name: {full: The Coming Down, telu: [Genbuntsemhat]}
 type: lore
 subType: literature
 description: "The Tellumi foundation legend as a Delkoshekh tells it to a child at the water: the first lineages coming down from seven named peaks to seven springs, by the labyrinth of Vurdish or by the Western Descent, with the roll of the peaks recited at every princely funeral set at its heart, and the quarrel of the two accounts left where the Council leaves it."
-tags: [draft, khazryn]
+tags: [khazryn]
 data:
   packFolder: settinglore
   culture: khazrynclt
