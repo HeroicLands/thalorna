@@ -69,6 +69,9 @@ Ashore, the cape works on the people of [[place-vrathavan|Vrathavan]]. Crews cal
 
 ## See Also {#see-also}
 
+[[scenario-hzltllcmpgn|The Hazel Tally]]
+: the campaign frame that runs through here
+
 [[place-vrathavan|Vrathavan]]
 : the harbor town that raises its stones on the cape
 

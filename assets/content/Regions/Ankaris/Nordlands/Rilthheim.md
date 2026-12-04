@@ -35,6 +35,9 @@ The settlement gathers around the Skalds' Hall, where skalds and loremasters mee
 
 ## See Also {#see-also}
 
+[[scenario-vrshhllcnnthr|The Verse the Hall Cannot Hear]]
+: a scenario set here
+
 [[being-rlthrvrnskld|Rilthorv Runaskald]]
 : a skald the Hall counts among its finest
 

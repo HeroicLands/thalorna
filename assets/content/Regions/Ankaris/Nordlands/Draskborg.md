@@ -42,6 +42,9 @@ A hirvman of the king keeps the tower, and every bundi of Targud stands his week
 
 ## See Also {#see-also}
 
+[[scenario-hzltllcmpgn|The Hazel Tally]]
+: the campaign frame that runs through here
+
 [[being-krldthnshldbr|Krildthann Shieldbearer]]
 : the defender the songs put on its walls
 

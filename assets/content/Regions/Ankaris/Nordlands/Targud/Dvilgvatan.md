@@ -69,6 +69,9 @@ The kingdom does not act on it. The wardens of [[place-driskborg|Draskborg]] see
 
 ## See Also {#see-also}
 
+[[scenario-hzltllcmpgn|The Hazel Tally]]
+: the campaign frame that runs through here
+
 [[place-driskborg|Draskborg]]
 : the fortress that watches the river and sees the lake's dark
 

@@ -43,6 +43,9 @@ The offices that cluster in the capital keep the town busy through the year. The
 
 ## See Also {#see-also}
 
+[[scenario-sltvrthhld|Salt Over the Hold]]
+: a scenario set here
+
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]
 : its seat and the king's hall
 

@@ -4,14 +4,14 @@ name: {full: The Cup for the Empty Chair}
 type: scenario
 subType: adventure
 description: "A dead king sits in his chair beneath a fell above the pass road, his grave-ale undrunk, and by night his hall wakes."
-tags: [draft]
+tags: [gm]
 data:
-  parents: []
+  parents: [hzltllcmpgn]
   locations: [unthmylsfell]
-  cast: []
+  cast: [knrvthnskflmk, hrmrnhrnsdtr, hrndndskflfdrk]
   factions: [nalok, ravenguard]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, mage, cleric, infiltrator]}
   packFolder: adventures
 ---
 
@@ -19,18 +19,42 @@ A hall-lord of the [Age of Halls]{.name data-type="lore/calendar"} sits in his h
 
 ## Overview {#overview}
 
-Above the farms of [[place-horgsvangur|Horgsvangur]], the pass road runs under the fell of [[place-unthmylsfell|Unthmilsfell]]. Under the turf lies the ship of [Unthmil]{.name data-type="being/npc"}, who held the pass before there were kings. His heir died beside him, nobody drank the grave-ale, and in the north's reckoning he is a dead man still in his chair. That was a sorrow and not a danger until a **Drottmadur of [[affiliation-nalok|Nalok]]**, [Knirvthann]{.name data-type="being/npc"}, climbed the fell in the autumn and set a shard of black glass cut from the ice of [[place-dvilgvatan|Dvilgvatan]] into the ship's prow-post. The glass gives [[lore-theshadow|the Shadow]] a place to grip. The dead hall now wakes by night, the war-band stands at the toll-cairns on the pass road, and Knirvthann means to bind the hall-lord as a [[lore-nagengir|nágengir]] and the war-band as [[lore-haugverdir|hrúmverdir]] for a hidden hov.
+Above the farms of [[place-horgsvangur|Horgsvangur]], the pass road runs under the fell of [[place-unthmylsfell|Unthmilsfell]]. Under the turf lies the ship of [Unthmil]{.name data-type="being/npc"}, who held the pass before there were kings. His heir died beside him, nobody drank the grave-ale, and in the north's reckoning he is a dead man still in his chair. That was a sorrow and not a danger until a **Drottmadur of [[affiliation-nalok|Nalok]]**, [[being-knrvthnskflmk|Knirvthann Skalfumak]], climbed the fell in the autumn and set a shard of black glass cut from the ice of [[place-dvilgvatan|Dvilgvatan]] into the ship's prow-post. The glass gives [[lore-theshadow|the Shadow]] a place to grip. The dead hall now wakes by night, the war-band stands at the toll-cairns on the pass road, and Knirvthann means to bind the hall-lord as a [[lore-nagengir|nágengir]] and the war-band as [[lore-haugverdir|hrúmverdir]] for a hidden hov.
 
 The [[affiliation-ravenguard|Raven Guard]] of [[place-odholm|Odholm]] have heard of it and cannot spare the warriors.
+
+## What Is Really Happening {#what-is-really-happening}
+
+**The hall.** Unthmil held the pass before there were kings, and what was owed to him was a cup. His heir died beside him, nobody drank the grave-ale, and the pass has never had a hall-lord to relieve him. He is a dead man in his chair who does not know it, courteous and tired, and the oath he swore to hold the pass until relieved is the only thing that keeps his war-band at the toll-cairns.
+
+**The glass.** In the autumn [[being-knrvthnskflmk|Knirvthann Skalfumak]], the tally-clerk the herders trust for his sums, climbed the fell as a Drottmadur of [[affiliation-nalok|Nalok]] and set a shard of black glass from [[place-dvilgvatan|Dvilgvatan]] in the prow-post. The glass gives [[lore-theshadow|the Shadow]] a place to grip, and it is turning a sorrow into a weapon: when the rite is done the hall-lord is a nágengir and the war-band are hrúmverdir, and the pass belongs to a hidden hov.
+
+**The cup.** The grave-ale is the only thing that ends it. A person of the old odel-line, or any person who will stand as the head of the hall and take on its debts, fills the horn, speaks the reckoning aloud and drinks standing at the foot of the high seat. The cost is real: the drinker holds a claim on a pass nobody holds and the debts of a hall that broke up in the Age of Halls.
+
+**What the party can see.** Black rim-glass on the nearest cairn. A herder's tally-stick notched in a count that fits no farm. A hazel stick in the satchel of the man who asks the party to be careful of the fell. [[being-hrmrnhrnsdtr|Hrumrún Hrandisdottir]] will not climb the fell, and she says why.
+
+> [!IMPORTANT]
+> Knirvthann is not a villain in his own mind. He believes the dead are owed a rest only Nahild gives, and he is kind to the herders. Play him as a clerk who is sorry about the price and has already paid it.
 
 ## Hooks {#hooks}
 
 - **The thief.** A fence in the trading stead below Horgsvangur will pay for hack-silver of the old make, which the traders say lies in the ship of Unthmil. He does not mention the toll-stones. Taking goods from a howe is theft from the dead and the line together, and the thief knows it. The fence knows it too, and pays well enough to be forgiven.
-- **The mercenary or common soldier.** [Hrandinda]{.name data-type="being/npc"}, a sworn warrior of the Raven Guard, needs strong arms to carry the baggage and hold the road behind her while she sets a ward on the howe. The Guard cannot send a company, and she has the pay of three men in her own purse.
+- **The mercenary or common soldier.** [[being-hrndndskflfdrk|Hrandinda Skalfidrok]], a sworn warrior of the Raven Guard, needs strong arms to carry the baggage and hold the road behind her while she sets a ward on the howe. The Guard cannot send a company, and she has the pay of three men in her own purse.
 - **The leader.** A hersvald of the district, whose last two trade caravans vanished on the pass road, wants a captain to clear it. He has the muster for the work and no stomach for the pass after dark.
 - **The lone wanderer.** The wanderer has a grandmother's song of an empty chair on a high pass, and the song's last line names the wanderer's own clan. A wanderer of the old odel-line of Unthmil is owed the cup, and is the only one who can drink it without having to be forgiven.
 
-## Scene One: The Toll-Stones
+## The Opening {#opening}
+
+The party reaches the last stead below the fell at dusk. Read or paraphrase:
+
+> The road narrows and a line of waist-high cairns runs up the slope beside it. At each cairn a figure stands in gray rime with its eyes shut. A herder's boy at the stead's gate does not look up the hill. "They ask who holds the pass," he says. "Say something true."
+
+> [!TIP]
+> Let the party count the cairns before anyone speaks. The count is the first clue to how many dead there are.
+
+## Scenes {#scenes}
+
+### Scene One: The Toll-Stones
 
 **Purpose.** Show the pass road's dead, and give the party a reason to go through the howe and not around it.
 
@@ -46,11 +70,11 @@ The [[affiliation-ravenguard|Raven Guard]] of [[place-odholm|Odholm]] have heard
 
 **If bypassed.** A party that goes up by a high shepherds' track reaches the fell at the north flank, where the gap in the turf is, and meets the toll-line from above on the way out.
 
-## Scene Two: The Howe-Wake
+### Scene Two: The Howe-Wake
 
 **Purpose.** Learn what the dead man wants and what is owed to him.
 
-**Situation.** The wake must be sat on the crown of the fell, awake, from dusk to dawn on Veturnetur or on the ninth night of [[lore-jol|Jel]]. A velva's leave is customary and seldom given. [Hrumrún]{.name data-type="being/npc"}, the seeress of Horgsvangur who knows the fell, listens to the party's reasons in the cold of the altar-field and gives leave to one of them, the one she judges can bear a question. She warns that the dead may ask a truthful answer in return.
+**Situation.** The wake must be sat on the crown of the fell, awake, from dusk to dawn on Veturnetur or on the ninth night of [[lore-jol|Jel]]. A velva's leave is customary and seldom given. [[being-hrmrnhrnsdtr|Hrumrún Hrandisdottir]], the seeress of Horgsvangur who knows the fell, listens to the party's reasons in the cold of the altar-field and gives leave to one of them, the one she judges can bear a question. She warns that the dead may ask a truthful answer in return.
 
 **NPCs and threats.** Hrumrún is a gaunt old woman with a voice like a wind in a doorway. She will not go up the fell herself and tells the party plainly why: she has seen what the Shadow does to the ones who listen too long. At the wake, the thing in the howe speaks. Unthmil is courteous, confused and very tired. He does not know that he is dead. He asks his questions as a host asks a guest, and each one is a test: _has my seat been filled? who drank for me? who holds the pass?_
 
@@ -62,7 +86,7 @@ The [[affiliation-ravenguard|Raven Guard]] of [[place-odholm|Odholm]] have heard
 
 **If bypassed.** A party that does not sit the wake can learn the same from the herders and from Hrumrún, though the truth is harder to credit second-hand. It meets Unthmil in the hall with less to say to him.
 
-## Scene Three: The Gap and the Feast
+### Scene Three: The Gap and the Feast
 
 **Purpose.** A trick of the hall, and the courtesy that governs it.
 
@@ -78,7 +102,7 @@ The [[affiliation-ravenguard|Raven Guard]] of [[place-odholm|Odholm]] have heard
 
 **If bypassed.** A party that crosses the hall in a rush by the fighting-gangway through the benches reaches the stern with the war-band stirring behind it and no time to take the cup quietly.
 
-## Scene Four: The High Seat
+### Scene Four: The High Seat
 
 **Purpose.** The confrontation with the hall-lord, his captor and the oath.
 
@@ -94,7 +118,7 @@ The [[affiliation-ravenguard|Raven Guard]] of [[place-odholm|Odholm]] have heard
 
 **If bypassed.** A party that skips the high seat and flees with the hoard is chased by the war-band to the edge of the cairns, and the toll-stones close the road behind them.
 
-## Scene Five: The Tally-Stick
+### Scene Five: The Tally-Stick
 
 **Purpose.** Pay the reward and reveal the larger design.
 
@@ -109,6 +133,10 @@ The [[affiliation-ravenguard|Raven Guard]] of [[place-odholm|Odholm]] have heard
 **Consequences.** The shards are in other howes, and each of them holds a dead man whose cup was never drunk. A party that follows the tally will find that the Nalok work is wider than this fell.
 
 **If bypassed.** A party that leaves the stern at once hears of the tally from Hrumrún within a season, when a herder finds a bone case on the fell and brings it to her.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+By midwinter the Drottmadur finishes the rite. Unthmil becomes a nágengir, the war-band becomes hrúmverdir, and the pass road closes to anyone who cannot answer the cairns. The herders send their flocks the long way round, the trade caravans take the coast road, and the [[affiliation-ravenguard|Raven Guard]] hear of it only when a hersvald's riders do not come back. The next shard goes into another howe.
 
 ## Aftermath {#aftermath}
 

@@ -80,6 +80,9 @@ The wider north leaves it where it lies. The velvur of [[place-horgsvangur|Horgs
 
 ## See Also {#see-also}
 
+[[scenario-hzltllcmpgn|The Hazel Tally]]
+: the campaign frame that runs through here
+
 [[lore-nrdlndsfnrl|The Pyre, the Ship and the Howe]]
 : the grave-ale and the empty high seat
 
