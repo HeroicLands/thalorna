@@ -4,14 +4,14 @@ name: {full: The Oarsmen of the Lowest Ebb}
 type: scenario
 subType: adventure
 description: "At the lowest ebb a sea-cave opens beneath a cape of carved stones, and inside a ship waits with the drowned at its oars."
-tags: [draft]
+tags: [gm]
 data:
-  parents: []
+  parents: [hzltllcmpgn]
   locations: [thraldholl]
-  cast: []
+  cast: [svlthmylgnrthdrk]
   factions: [nghtwghtcncl]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [mariner, warrior, cleric, skirmisher]}
   packFolder: adventures
 ---
 
@@ -19,9 +19,22 @@ A jarl who could not put down his drowned sons has learned the names of the sea 
 
 ## Overview {#overview}
 
-Under the stones of the cape, half a day's row from [[place-vrathavan|Vrathavan]], the sea-cave of [[place-thraldholl|Thraldholl]] opens at the lowest ebb. Inside, Jarl [Svilthmil]{.name data-type="being/npc"} keeps a ship on a cradle of whale-ribs, and at its oars he keeps the drowned: his three sons, the crews of lost Vrathavan ships and the bodies the coast gave up to him as it gave up the rest. He calls them by the names cut on the stones above the cave. His teacher is [Thilmorv]{.name data-type="being/creature"}, the Reeve of Quiet, a [[being-tereb|nightwight lord]] of the [[affiliation-nghtwghtcncl|Nightwight Council]]. The price was a hall of the dead, and Thilmorv comes on the longest night of [[lore-jol|Jel]] to take delivery.
+Under the stones of the cape, half a day's row from [[place-vrathavan|Vrathavan]], the sea-cave of [[place-thraldholl|Thraldholl]] opens at the lowest ebb. Inside, Jarl [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]] keeps a ship on a cradle of whale-ribs, and at its oars he keeps the drowned: his three sons, the crews of lost Vrathavan ships and the bodies the coast gave up to him as it gave up the rest. He calls them by the names cut on the stones above the cave. His teacher is [Thilmorv]{.name data-type="being/creature"}, the Reeve of Quiet, a [[being-tereb|nightwight lord]] of the [[affiliation-nghtwghtcncl|Nightwight Council]]. The price was a hall of the dead, and Thilmorv comes on the longest night of [[lore-jol|Jel]] to take delivery.
 
 All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a grieving man who would not let them go.
+
+## What Is Really Happening {#what-is-really-happening}
+
+**The jarl.** [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]] is a father who could not put down his drowned sons. He has not eaten at his own table in three winters. A nightwight lord of the [[affiliation-nghtwghtcncl|Nightwight Council]], Thilmorv, the Reeve of Quiet, taught him the names of the sea in exchange for a hall of the dead.
+
+**The handles.** The names cut on the stones of the cape are how the jarl calls the drowned. A person's name spoken truthfully at the right oar frees the drowned from the call. This is why kin have begun to deface the stones, and why the defaced stones have gone quiet.
+
+**The debt.** On the longest night of [[lore-jol|Jel]] the Reeve comes by a ship of his own to collect. He holds a ledger of hazel tally-sticks that names the Council's other debtors, and one of them is a Vrathavan captain who has promised a crew. He leaves the jarl alive if the jarl is useful and kills him if tidiness serves.
+
+**The one who can still speak.** Skilfrinna, a Vrathavan shipmaster's daughter drowned in the autumn, has no stone, so the jarl cannot call her. She keeps more of herself than the others and wants her name spoken at her mother's hearth.
+
+> [!IMPORTANT]
+> The jarl never bargains for the drowned as an opponent bargains. He chooses between his sons and his bargain, and the scenario turns on whether the party gives him a way to choose.
 
 ## Hooks {#hooks}
 
@@ -30,7 +43,18 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 - **The leader.** A skipstjori whose brother drowned with his ship and whose stone has been defaced by his own kin wants his crew's dead brought home for the grave-ale they never got. He will pay in silver and the loan of his longship.
 - **The lone wanderer.** The wanderer's brother is a name on the cape. Late at night, a voice outside the wanderer's door, in the brother's speech, says the wanderer's own name.
 
-## Scene One: The Ebb-Door
+## The Opening {#opening}
+
+The party stands on the cape at the lowest ebb. Read or paraphrase:
+
+> The cape is a ridge of black rock crowned with carved stones, each with a name at its foot. Below the cliff a mouth clears the water and a skiff pulls out of it with two rowers. They do not speak, and water runs out of them when they turn their heads. The mouth will stay open for an hour.
+
+> [!TIP]
+> Let the party read the stones. A party that copies the names down has the handles for Scene Two.
+
+## Scenes {#scenes}
+
+### Scene One: The Ebb-Door
 
 **Purpose.** Get the party into the cave, and show them what the sea gives back.
 
@@ -46,7 +70,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 
 **If bypassed.** A party that reaches the cave by boat on the lowest tide of the next day finds the same mouth, with the skiff already moored.
 
-## Scene Two: The Oars
+### Scene Two: The Oars
 
 **Purpose.** Let the party speak to the dead, and learn what the cave is for.
 
@@ -62,7 +86,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 
 **If bypassed.** A party that goes straight to the high seat hears Skilfrinna's voice behind it, calling for someone to speak her name.
 
-## Scene Three: The Flood-Lamps
+### Scene Three: The Flood-Lamps
 
 **Purpose.** A trick of the cave, and a setback that forces the party onto its own wits.
 
@@ -78,7 +102,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 
 **If bypassed.** A party that leaves the cave by the sea-door before the tide turns comes back on the next ebb, and the jarl has had time to prepare.
 
-## Scene Four: The High Seat
+### Scene Four: The High Seat
 
 **Purpose.** The confrontation with the sorcerer-jarl and the Helspawn lord.
 
@@ -94,7 +118,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 
 **If bypassed.** A party that flees the cave before the Reeve arrives hears a month later that the longest night went as the jarl and Thilmorv planned.
 
-## Scene Five: The Strongroom
+### Scene Five: The Strongroom
 
 **Purpose.** Pay the reward and reveal the Council's reach.
 
@@ -109,6 +133,10 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 **Consequences.** The goods belong to the families of the drowned. A party that keeps them is a grave-robber twice over in the eyes of the coast.
 
 **If bypassed.** A party that leaves without the goods hears of the strongroom from the thralls within the month.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The Reeve of Quiet comes on the longest night of Jel and collects the hall. The drowned of the whole coast row for the Council, the stones of the cape are defaced by the next family to lose a ship, and the [[lore-jelride|Jel-Ride]] has more riders than Vrathavan can name. The Shield-Hall's shield-maiden writes the broken crew-bond to the king and waits for an answer.
 
 ## Aftermath {#aftermath}
 

@@ -63,6 +63,9 @@ The valley has its own telling. The district calls the jarl Brildorv the Ashen J
 
 ## See Also {#see-also}
 
+[[scenario-hzltllcmpgn|The Hazel Tally]]
+: the campaign frame that runs through here
+
 [[scenario-furnaceashnjarl|The Furnace of the Ashen Jarl]]
 : a scenario set here
 
