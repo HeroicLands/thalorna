@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [hosaoyalargn]
-  affiliations: {teyumi: {rank: 2}}
+  affiliations: {teyumi: {rank: 2, office: matsauyo}}
   gender: male
   species: humanflk
   born: "649.330"

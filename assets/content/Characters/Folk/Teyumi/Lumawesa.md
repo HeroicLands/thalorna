@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [teyumirgn]
-  affiliations: {teyumi: {rank: 2}}
+  affiliations: {teyumi: {rank: 2, office: ponuyo}}
   gender: male
   species: humanflk
   born: "684.70"

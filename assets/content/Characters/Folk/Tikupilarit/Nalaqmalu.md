@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [kavrumiq]
-  affiliations: {tikupilarit: {rank: 1}}
+  affiliations: {tikupilarit: {rank: 1, office: malutiq}}
   gender: male
   species: humanflk
   born: "700.80"

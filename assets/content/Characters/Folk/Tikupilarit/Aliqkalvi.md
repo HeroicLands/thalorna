@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [napamiq]
-  affiliations: {tikupilarit: {rank: 2}}
+  affiliations: {tikupilarit: {rank: 2, office: talquntiq}}
   gender: female
   species: humanflk
   born: "679.50"
