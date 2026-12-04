@@ -4,7 +4,7 @@ name: {full: The Road Recitation, kiichek: [ch'umel kil ish'lan]}
 type: lore
 subType: literature
 description: "The short recitation of the trials of Ch'al Ts'umaq that a road shrine keeper says over a traveler who dies on the white road, as the keeper at Ts'ilil Ch'imik said it over a runner who came in, handed on his cord and died: five of the chambers, a deception in four of them and the jaguar in the fourth, and the dead sent on behind the night sun until the death-walkers can reach him."
-tags: [draft, kiichchik]
+tags: [kiichchik]
 data:
   packFolder: settinglore
   form: road recitation

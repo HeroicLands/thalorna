@@ -4,7 +4,7 @@ name: {full: The Late Fire, kiichek: ["k'ayumel ch'ush ts'ekal"]}
 type: lore
 subType: literature
 description: "The stair text of the fire temple at Ne' Ts'umul: the Living Flame that closed the fifty-ninth round of the Fifth Age, a dawn under cloud, a Reckoner who declared the age ended and a high priest who refused to hear it before sunset, and a Master of the Living Flame who stood at the mirror all day and gave his eyes; with the river quarter's tale of the ember that was never put out."
-tags: [draft, kiichchik]
+tags: [kiichchik]
 data:
   packFolder: settinglore
   form: stair text
