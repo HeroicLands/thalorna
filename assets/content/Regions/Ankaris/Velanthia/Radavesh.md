@@ -72,3 +72,6 @@ The landing began as a camp where boats unloaded when the port's quays were full
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-shrtblrdvsh|A Short Bale at Radavesh]]{.show}
+: a scenario: a boatwoman wants to know why the port paid more for the same pelts

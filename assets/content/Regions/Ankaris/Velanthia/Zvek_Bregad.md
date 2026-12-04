@@ -58,5 +58,5 @@ The landing lies some hours' travel from the fort that watches it, and the bell 
 [[place-velanthrgn|Velanthia Region]]
 : the land the bank belongs to
 
-[[scenario-rlftrvgr|The Relief of Torvogor]]
+[[scenario-rlftrvgr|The Relief of Torvogor]]{.show}
 : a scenario: the quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes

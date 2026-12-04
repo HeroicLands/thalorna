@@ -79,5 +79,5 @@ The town grew from the drovers' escorts that guarded the grain road, who became 
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]
+[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]{.show}
 : a scenario: the last trains over the pass

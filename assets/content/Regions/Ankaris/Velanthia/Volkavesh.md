@@ -75,3 +75,6 @@ The Host's first ataman held a ford on the caravan road, and the Host grew aroun
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]]{.show}
+: a scenario: a caravan reaches the gate with a letter excusing its toll

@@ -75,3 +75,6 @@ The town grew where the carts of the lowland villages met the river, and a weigh
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-cntdbrvsh|The Count at Dobravesh]]{.show}
+: a scenario: the prince's keeper wants the monastic barn counted in a short year

@@ -72,3 +72,6 @@ The Host's grass was overrun by the third union of the steppe about 548 AF ([[lo
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-twcllctrssmkrv|Two Collectors at Semukarov]]{.show}
+: a scenario: a river village answers two collectors, and a message reaches the ataman's hall

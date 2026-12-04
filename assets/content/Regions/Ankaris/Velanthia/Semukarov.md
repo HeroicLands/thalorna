@@ -73,3 +73,6 @@ The village keeps the river law as it kept it before the tribe held it. The thir
 
 [[place-velanthrgn|Velanthia Region]]
 : the land
+
+[[scenario-twcllctrssmkrv|Two Collectors at Semukarov]]{.show}
+: a scenario: the Host's rider and the river-warden collect on the same day

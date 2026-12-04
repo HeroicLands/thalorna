@@ -86,5 +86,14 @@ The port grew where three trades met: the grain barges of the lowlands, the fur 
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt
+
+[[scenario-frstshfhrsks|The First Sheaf at Horse Oaks]]{.show}
+: a scenario: the prince's mill-wrights want the oldest oaks of the grove upstream
+
+[[scenario-shrtblrdvsh|A Short Bale at Radavesh]]{.show}
+: a scenario: a fur buyer's grade and the port grader who confirms it
+
+[[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]]{.show}
+: a scenario: a caravan carries a letter under the prince's seal that excuses its toll
