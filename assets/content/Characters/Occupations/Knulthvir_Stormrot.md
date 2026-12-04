@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [thraldfjord]
-  affiliations: {kngdmnrdhm: {rank: 4}, eidgar: {rank: 1}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Landvordur}, eidgar: {rank: 1}}
   gender: male
   species: humanflk
   born: 686.98
@@ -402,6 +402,8 @@ Knulthvir Stormrót is a 34-year-old man who stands 5'6" tall and is of moderate
 # Dossier {#dossier}
 
 Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Knulthvir Stormrót came into the world of the litigant through a combination of circumstance and aptitude.
+
+Knulthvir is Landvordur of a district of Nordheim, the king's reeve who collects his dues and holds his courts in the hall at Thraldfjord.
 
 Knulthvir hails from a prominent family of lawyers and has made a name for himself in the [Litigants' Guild]{.name data-type="affiliation/guild"}. Known for his sharp intellect and eloquence, he specializes in contract disputes and property law. Knulthvir has a reputation for being a strong opponent in the courtroom and is sought after by clients seeking to protect their interests. He believes strongly in justice and fairness.
 

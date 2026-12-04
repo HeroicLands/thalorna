@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [knalthstead]
-  affiliations: {kngdmnrdhm: {rank: 3}, motefnir: {rank: 1}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Hringvordur}, motefnir: {rank: 1}}
   gender: male
   species: humanflk
   born: "676.260"
@@ -403,6 +403,8 @@ Murvir Hrafansvald is a 44-year-old man who stands 5'10" tall and is broad and s
 # Dossier {#dossier}
 
 Born in the [[place-nordheim|Nordheim]] region to a guilded family of [[lore-nordheimnclt|Nordheimn]] heritage, Murvir Hrafansvald is a jeweler.
+
+Murvir is Hringvordur of the king's hall, keeper of the rings the king gives and the silver of his table, and the court's amber and silver pass through his bench.
 
 Murvir has spent more than two decades in the jewelry trade, honing his skill at both traditional and newer pieces. He has a reputation for valuing gemstones well and negotiating prices hard. He runs a successful shop that draws clients from nobles to common folk, and for all his success he enjoys teaching young apprentices the craft.
 

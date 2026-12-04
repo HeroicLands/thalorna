@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [knalthstead]
-  affiliations: {}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Skipstjori}}
   gender: female
   species: humanflk
   born: "688.191"
@@ -43,6 +43,8 @@ Anthinda Thraskaruk is a 31-year-old woman of medium build who stands 5'6" tall 
 # Dossier {#dossier}
 
 Anthinda Thraskaruk is a merchant captain of [[place-knalthstead|Knalthstead]] whom [[being-gnrthnvtrdmr|Gnirthann Veturdomur]], the harbor watch commander, respects. Gnirthann is fair with the captains who trade at the port, and a captain he respects is one whose manifests match her cargo and whose word on the quay holds.
+
+Anthinda is Skipstjori, master of a ship who answers for her in the king's levy and commands her crew at sea.
 
 She trades by sea and works through partnerships with other captains and merchant houses. Her standing in the harbor rests on those arrangements as much as on her own hull, and the watch treats her as a captain who keeps to the rules of the port. Her standing with Gnirthann is part of her standing on the quay, and the respect runs in both directions: he is a commander whose fairness the captains of Knalthstead rely on.
 
