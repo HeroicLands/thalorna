@@ -5,7 +5,30 @@ type: lore
 subType: history
 description: "How Okharis came to be a kingdom of three temple-cities and the herds around them: rain-fed country with no canals, the compact between the flame-cities and the clans, the Khelathi count and coin it took without taking the empire, and the tribute attempt that failed."
 tags: [history, okharis]
-data: {packFolder: okharis, culture: okharinclt}
+data:
+  packFolder: okharis
+  culture: okharinclt
+  events:
+    - id: tribute
+      when: -311
+      until: -286
+      kind: conquest
+      depth: region
+      sources: [lore-templetrib, affiliation-empireakhlth, affiliation-okharis, place-sthmrchsrgn]
+      summary: >-
+        In the years of the sun-house of Magu-Thelqen the Khelathi court sends an army and an embassy across the South Marches to make the eastern temple-cities of Okharis pay tribute to the Gar-Au, digs wells and builds a chain of forts for the road, and abandons the whole when the house closes. Okharis never becomes a tributary.
+      standing: attested
+      where:
+        locus: [place-sthmrchsrgn]
+        reach:
+          - place: place-okharisrgn
+            how: the temple-cities receive the embassy, and treat a Khelathi embassy as a thing that wants something ever after
+            knowledge: named
+          - place: place-khuqetzalu
+            how: the forts of the tribute road stand across the Marches
+            knowledge: named
+      who: [{ref: affiliation-empireakhlth, role: actor}, {ref: affiliation-okharis, role: victim}]
+      unresolved: ["how much the temple-cities paid, since the Khelathi record keeps no sum"]
 ---
 
 Okharis keeps no founding date, and its account of itself begins with a flame. A kingdom of herds and rain became one realm under three temple-cities, and its history touches the empire and Bethua at the frontier.

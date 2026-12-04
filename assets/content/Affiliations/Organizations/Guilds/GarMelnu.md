@@ -135,7 +135,7 @@ A guild master's seal is a brass die carrying his personal mark and the cartouch
 
 ## The Present Quarrel {#present}
 
-The Council of Smiths is divided over [[affiliation-lethunu2|the Lethunu]], younger Great Smiths and senior Masters pressing to have apprentices trained faster, recruits taken from outside the smithing families and the books kept in the modern way. The First Smith, [[being-khelfrzbnmry|Khelafra Zebenmeryu]], works against them without declaring it, and the vote on their petition is close. A second grievance runs alongside: the quartermasters' contract gives [[being-shezurzingat|Shezur Zin'Gatau]] first pick of the metal in the imperial stores, and some councillors name that a breach of the equality between masters.
+The Council of Smiths is divided over [[affiliation-lethunu2|the Lethunu]], younger Great Smiths and senior Masters pressing to have apprentices trained faster, recruits taken from outside the smithing families and the books kept in the modern way. The First Smith, [[being-khelfrzbnmry|Khelafra Zebenmeryu]], works against them without declaring it, and the vote on their petition is close. A second grievance runs alongside: the quartermasters' contract gives [[being-shezurzingat|Shezur Zin'Gatau]] first pick of the metal in the imperial stores, and some councilors name that a breach of the equality between masters.
 
 ## Plot Hooks
 

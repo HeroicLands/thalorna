@@ -47,7 +47,7 @@ data:
         One of the village's own governors, holding its little courts and speaking for the brotherhood outside the walls.
       Keeper of the Locations: >-
         The brotherhood's real secret is not how the tombs are cut but where they are. The men of Zel-Qar know better than anyone where the dead and their treasures lie, which is what makes the village at once the most trusted and the most watched community in the selat.
-      Master Draughtsman: >-
+      Master Draftsman: >-
         Sets out the work the cutters and painters follow. Khelathi art is held to be a magical act rather than a depiction—a properly executed tomb painting is the afterlife, made real through correct form—so the draftsman's fidelity to the established form is a religious duty, not a matter of taste.
       Warden of the Shrines: >-
         Keeps the village's own shrines, which it maintains apart from the great temples it works for.
@@ -72,7 +72,7 @@ The brotherhood guards two secrets together: how a tomb is made and where it is.
 
 Behind the walls the village governs itself. Its headmen keep its own little courts and speak for the brotherhood to the mortuary priesthoods and the Halzi'a. A **Warden of the Shrines** keeps the village's shrines apart from the great temples it works for, and the brotherhood stays aligned with the faiths of [[affiliation-psaqaru|Saq'aru]], [[affiliation-wethur|Weth'ur]] and [[affiliation-hezmuiri|Hezmu'iri]]. A **Keeper of the Locations** holds the brotherhood's real secret.
 
-The Master Draughtsman sets out the work that the cutters and painters follow, and the draughtsman's rule is fidelity. [[lore-khelathiclt|Khelathi]] art is held to be a magical act and not a depiction: a properly executed tomb painting is the afterlife, made real through correct form. Departing from the established form is a religious fault, not a matter of taste.
+The Master Draftsman sets out the work that the cutters and painters follow, and the draftsman's rule is fidelity. [[lore-khelathiclt|Khelathi]] art is held to be a magical act and not a depiction: a properly executed tomb painting is the afterlife, made real through correct form. Departing from the established form is a religious fault, not a matter of taste.
 
 A man who is cast out loses the village and the trade together, since the trade is the village. He still knows where the tombs are and no longer answers to the brotherhood, and he is watched for the rest of his life.
 

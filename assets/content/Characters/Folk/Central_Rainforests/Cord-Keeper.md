@@ -425,7 +425,7 @@ She answers to the King alone.
 
 :::secret {title="Plot hooks"}
 
-1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]: the Cord-Keeper stands beside the King in the Throne Cave and begs strangers who reach it to leave.
+1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}: the Cord-Keeper stands beside the King in the Throne Cave and begs strangers who reach it to leave.
 2. **A cord gone from the bundle.** One of her cords is missing, and she asks a stranger, not a hunter, to learn who in the Court took it.
 3. **The dusk walk.** A gift-bearer has watched her climb toward the cave each dusk with something in her arms, and wants a party to learn what she carries.
 

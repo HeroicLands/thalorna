@@ -104,7 +104,7 @@ When Ánevimia came to her end she did what every Dómissa in this hall will do,
 
 She did not name her eldest daughter, [Pédhoria]{.name data-type="being/npc"}, whose spade had come up wet on the ninth day. She named her third, [Lofortha]{.name data-type="being/npc"}, who had kept the count of the cups on the board through all forty days and the year after without one cup wrong. The roll gives her reason in her words: the spade finds the water once, and the count keeps it every morning.
 
-Pédhoria was passed over in front of the shore, and the roll gives what she did. She did not leave. She took the keeping of the vein under the fig, which was a lesser office then and is a great one now, and she kept it until she died, and she was the first of the sisters of the water, from whom the [Order of the Waters]{.name data-type="affiliation/order"} reads its line. She waited, and she served, and the roll honors her waiting as it honors her sister's seal. Hear that, you daughters who are passed over. The first of you found the water.
+Pédhoria was passed over in front of the shore, and the roll gives what she did. She did not leave. She took the keeping of the vein under the fig, which was a lesser office then and is a great one now, and she kept it until she died, and she was the first of the sisters of the water, from whom the [[affiliation-orderwaters|Order of the Waters]] reads its line. She waited, and she served, and the roll honors her waiting as it honors her sister's seal. Hear that, you daughters who are passed over. The first of you found the water.
 
 ## The Five Lines
 

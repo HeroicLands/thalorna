@@ -68,5 +68,5 @@ The Granary-Keepers of Zarhanis keep the estate off their registers, and the cou
 [[lore-theshadow|The Shadow]]
 : what a fire that does not renew serves
 
-[[scenario-shuremisadv|The Hearth Without Light]]
+[[scenario-shuremisadv|The Hearth Without Light]]{.show}
 : the adventure set here

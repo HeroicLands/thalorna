@@ -27,6 +27,7 @@ data:
     offices:
       Gar-Au: >-
         The throne, held by the house's head while the dynasty stood.
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

@@ -53,3 +53,5 @@ Linnuseret Gaset'Zabu is a 45-year-old man who stands 5'9" tall with a medium bu
 # Dossier {#dossier}
 
 Linnuseret Gaset'Zabu is the Halzi'a of [[affiliation-selatzbtrlpt|The Selat of Zebt-Relepet]], a workmanlike mortuary selat of cavern-tombs and natron. At [[place-zebtrelepet|Zebt-Relepet]] he sells natron to the embalmers of [[place-khelzuret|Khelzuret]], charges the tomb-diggers by the cavern, and keeps his accounts as plainly as he keeps his tombs.
+
+He wants his natron tribute delivered in full and the dead of the selat buried, fees or no fees.

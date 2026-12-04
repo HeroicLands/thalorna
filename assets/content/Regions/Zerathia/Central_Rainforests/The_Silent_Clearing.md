@@ -30,9 +30,13 @@ At the center, according to those few who have approached, there is a place wher
 ## Who Knows of It, and What They Say
 
 - **The forest tribes** teach their children to turn back at the first silence. A hunter who loses his birdsong turns around, and he does not discuss the reason.
-- [[place-lpdkngcrt|The Leopard King's Court]] knows it best, and its hunters patrol the rim. The hunters carry torches and oil as readily as spears.
+- **Hunters patrol the rim.** Travelers who come near the Clearing find their camps and their spent torches along the edge, and the hunters carry torches and oil as readily as spears. They keep out of sight of strangers.
 - **The [[lore-kubindoclt|Kubindo]] elders** who have been near it say the Clearing belongs to no spirit and has no manners at all. A place with no manners has no patron to bargain with, which they take as the mark of the Shadow.
 - **Northern scholars** have heard of it from river-factors and file it with the other rumors of the interior.
+
+:::secret {title="The rim hunters"}
+The hunters on the rim belong to [[place-lpdkngcrt|the Leopard King's Court]], which knows the Clearing best. The gifts its neighbors send feed the watch.
+:::
 
 ## Reaching It
 
@@ -41,6 +45,16 @@ The Clearing lies a ten-day march from the nearest river, on no trail the tribes
 ## Layers {#history}
 
 Generations of watchers have kept the Clearing with bell-posts, a ring of burned earth and ash-marked paths ([[lore-rainforhist|the History of the Central Rainforests]]).
+
+## What Is There Now {#present}
+
+The Quiet Dead rise from the gray soil at dusk and walk outward along the game trails until the sun puts them down. The bell-posts around the rim keep their clapperless bells, the ring of burned earth is scorched each season, and a warden whom strangers seldom see renews the ash-marked paths. Hunters patrol the rim with torches and oil as readily as spears, and keep out of sight of strangers.
+
+:::secret {title="Who keeps the rim"}
+The rim hunters serve [[place-lpdkngcrt|the Leopard King's Court]].
+:::
+
+The forest tribes teach their children to turn back at the first silence, and a hunter who loses his birdsong turns around and does not discuss the reason. Northern scholars file the place with the other rumors of the interior.
 
 ## See Also {#see-also}
 
@@ -53,5 +67,5 @@ Generations of watchers have kept the Clearing with bell-posts, a ring of burned
 [[lore-undead|Undead]]
 : the dead made animate
 
-[[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]
+[[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]{.show}
 : a scenario set here

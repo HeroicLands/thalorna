@@ -42,5 +42,5 @@ The Leopard King once was a chieftain. He took the leopard's shape by a rite of 
 [[place-cntrlrnfrsts|Central Rainforests]]
 : the region
 
-[[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]
-: a scenario that ends here
+[[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}
+: a scenario set here

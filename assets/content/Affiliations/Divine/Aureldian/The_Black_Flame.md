@@ -119,6 +119,8 @@ The faith's reach makes proscription very difficult for any Orzas, and the one k
 
 Beyond the Empire the faith fights. [[affiliation-sonsmuspell|The Sons of Eldheim]] campaign out of Stormveld against the Varokhi villages of Vristwald.
 
+In the delta ports of [[affiliation-empireakhlth|Au'Khelathu]], rumor puts the faith's cells among the foreign traders. It is rumor only.
+
 :::secret {title="The Flame-Warden's sack"}
 On the Night of Ashes Torzemos's Scorchmasters take the written grievances of officers, senators' clients, clerks of the Offices and men of the Watch out of the crowd's hands, and he reads them afterward. A grievance from last spring's sack told him that a claimant's house had sent a priest of the Sacred Forge up the holy road to Nartun. He has let every claimant's household know, privately, that a claimant who promises to proscribe the faith loses its officers, its patrons and its preachers before he is adopted.
 :::

@@ -41,6 +41,10 @@ The hunters of the Zeghet'Nelgu are the ones who know the place, and their Steer
 
 The stones come from before the count, in a script older than Khelathi reading, and the temple will not date them ([[lore-khelathclndr|the Khelathi Calendar]]).
 
+## What Is There Now {#present}
+
+The marsh fishermen pole round the reach and will not tie up in it. At the lowest water of the year the tops of two walls stand above the mud, and in the flood the walls lie a hand's depth down, visible only on a still, bright morning. Lights move under the water along the walls at night and are gone when a boat is poled nearer. The temples do not date the stones and have not been told of the lights. The Steersman of the Zeghet'Nelgu has told the hunters to forget the place, and the hunters keep it off their routes. The fishermen say something in the stones is driving the animals north.
+
 ## Hooks {#hooks}
 
 - **The herd.** The hippopotamus herds have moved into the farm country, and the fishermen say something in the stones woke. The hunters want to know whether the herds went because of the wall or in spite of it.

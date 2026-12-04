@@ -423,6 +423,6 @@ The yard keeps its own elder, who holds the hearth and the soured-milk bowl and 
 
 ## Plot Hooks
 
-1. [[scenario-shuremisadv|The Hearth Without Light]]: the yard's elder hands a stranger soured milk at the Ash-Fold, and the yard stands to see whether it is drunk.
+1. [[scenario-shuremisadv|The Hearth Without Light]]{.show}: the yard's elder hands a stranger soured milk at the Ash-Fold, and the yard stands to see whether it is drunk.
 2. **Hides for grain.** A shurem of the yard comes to a herders' camp to trade hides for grain, and the clan's chieftain wants a stranger to make the trade so that no herder is seen doing it.
 3. **A passage with no mark.** A shurem wants a child of the yard attended at a passage by a shaman of [[affiliation-yenorzhrng|the Spirit Path]], which holds no rank in any temple, and needs an escort to the shaman's camp across the clans' grazing.

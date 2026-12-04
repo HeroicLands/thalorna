@@ -29,6 +29,7 @@ data:
         description: >-
           Holds mastery of the house and lends its name to the ventures it expects to profit by.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

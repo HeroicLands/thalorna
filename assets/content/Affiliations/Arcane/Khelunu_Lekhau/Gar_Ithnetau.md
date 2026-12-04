@@ -5,6 +5,7 @@ name:
   en: [The House of the Westward Road, The House of the Zulaten, The House of the Underworld]
 type: affiliation
 subType: arcanetradition
+description: "The House of the Westward Road, the Khelathi arcane tradition that guides the soul through the night and wards the tomb."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

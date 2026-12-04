@@ -428,6 +428,6 @@ The scribe answers to the temple's priests and serves the families whose dead th
 
 ## Plot Hooks
 
-1. [[scenario-sldmouthsadv|The House of Sealed Mouths]]: the scribe holds the older burial records of a dwindled house, has had no new tablets from its funerary estate in years, and sends a party up a failing canal to fetch them before the heirs go to law.
+1. [[scenario-sldmouthsadv|The House of Sealed Mouths]]{.show}: the scribe holds the older burial records of a dwindled house, has had no new tablets from its funerary estate in years, and sends a party up a failing canal to fetch them before the heirs go to law.
 2. **A name without a house.** A family claims a house name before the Genzet, and the scribe needs a genealogy tablet brought from a village shrine before the hearing, because without it the claim reads as fraud.
 3. **One niche, two payments.** Two families have paid the temple for the same niche, and the scribe wants strangers to find which entry is false before either burial is held.

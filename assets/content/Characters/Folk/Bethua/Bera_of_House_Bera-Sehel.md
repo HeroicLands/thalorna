@@ -20,11 +20,11 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "667.200"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 8"
+  weight: 165 lbs
+  frame: heavy
   appearance:
     eye_color: null
     hair_color: null
@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Bera of House Bera-Sehel walks the horse-yards behind the quay at [[place-bethura|Bethura]] in a silk cloak over a silk shirt, with her House's seal on a cord at her belt. Grooms and carters step aside for her without being told, and she looks at a stall before she looks at the person who keeps it.
+Bera of House Bera-Sehel is a 52-year-old woman who stands 5'8" tall and is of heavy build. She walks the horse-yards behind the quay at [[place-bethura|Bethura]] in a silk cloak over a silk shirt, with her House's seal on a cord at her belt. Grooms and carters step aside for her without being told, and she looks at a stall before she looks at the person who keeps it.
 
 # Dossier {#dossier}
 

@@ -25,6 +25,7 @@ data:
         description: >-
           "Servant of the God"—an ordained priest of one of the sterner gods who presses the movement's cause.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -43,6 +44,10 @@ The Wazulu are a severe and active movement within the priesthood of the sterner
 ## Keeping a License
 
 Keep your license where a priest can read it, and keep your plays inoffensive to the temple that holds it. The temple is the one place a license can be questioned.
+
+## The Movement Now {#present}
+
+The Wazulu are Lem'Nelgir of the sterner gods of [[place-aukhelathrgq|Au'Khelathu]], and the priesthood is their platform. They press for the empire's players to be put down, not regulated or taxed, and their influence at a given temple is a standing hazard to a company's license, such as that of [[affiliation-linshlnglzkr|Lin'Shelun elu Galezkara]]. A company in a temple town learns which god's priests have the council's ear before it sets up a stage. The license is held by a temple, and the temple is where it can be questioned.
 
 ## See Also {#see-also}
 

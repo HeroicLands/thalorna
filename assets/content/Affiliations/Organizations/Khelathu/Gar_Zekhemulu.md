@@ -31,6 +31,7 @@ data:
     offices:
       Steward: >-
         Manages the household's affairs on the master's behalf, and is replaced when the work falls short.
+  range: [galezkara]
   seat: null
   population: {actual: 0}
   economy: []

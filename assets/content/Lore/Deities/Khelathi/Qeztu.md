@@ -3,6 +3,7 @@ shortcode: qeztudty
 name: {full: Qeztu}
 type: lore
 subType: deity
+description: "The Khelathi war-god of the border selatu, strongest where the empire's writ runs thin, with his great temple at Balehen."
 tags: [draft]
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---

@@ -25,6 +25,7 @@ data:
         description: >-
           A traveling performer or itinerant who extends the fellowship's courtesy on the road.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

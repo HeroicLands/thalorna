@@ -421,6 +421,6 @@ A gatherer answers to the band's elders and camps beside the leader's fire at th
 
 ## Plot Hooks
 
-1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]: honey-gatherers of the Ngotola wait in the Hall of Pelts with their bands' gift and want to send less than they did.
+1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}: honey-gatherers of the Ngotola wait in the Hall of Pelts with their bands' gift and want to send less than they did.
 2. **The comb inside the patrol.** A gatherer wants company to a flowering stand inside the Court's patrol range, where the first comb of the season hangs.
 3. **Honey for metal.** A young gatherer wants to carry honey to the Lihola landing for metal and asks a party to come along and bargain for the band.

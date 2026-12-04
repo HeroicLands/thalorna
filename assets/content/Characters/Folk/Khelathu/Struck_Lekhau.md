@@ -426,6 +426,6 @@ No House receives a Struck Lekhau. The House that struck the name keeps an inter
 
 ## Plot Hooks
 
-1. [[scenario-clublstvltadv|The Unwritten Vault]]: a Struck Lekhau of [[affiliation-garqeltnu|Gar-Qelt'nu]] drives the dead of a failed burial club to haul stone in a walled vault in the western margin.
+1. [[scenario-clublstvltadv|The Unwritten Vault]]{.show}: the dead of a failed burial club haul stone in a walled vault in the western margin, and a Struck Lekhau of [[affiliation-garqeltnu|Gar-Qelt'nu]] is seen at its door.
 2. **The cutters for sale.** A set of stone-cutters stamped with a House's mark is offered in a scribes' market, and the House pays well to learn who sold them and where its struck practitioner went.
 3. **A rite with no weight.** A poor family paid a Struck Lekhau to speak a rite over its dead, and no temple will enter the burial. The family wants a party to learn what the rite was worth and who will say it again.

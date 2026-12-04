@@ -3,6 +3,7 @@ shortcode: igelnarudty
 name: {full: Igelnaru}
 type: lore
 subType: deity
+description: "The River-God of the Khelathi, the local name of Chelsur on the Zumelesh, whose sacred waters belong to a noble family in law."
 tags: [draft]
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---

@@ -25,6 +25,7 @@ data:
         description: >-
           A master or guild conservative who organizes against departures from established methods.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -45,6 +46,10 @@ data:
 The test the consortium applies is the master's practice, not the product's performance.
 
 If you bring a new method to a guild, bring a master who is willing to say he taught it to you. The consortium will accept a method with a lineage before it accepts a method with a result.
+
+## The Consortium Now {#present}
+
+The consortium has no hall. Its older masters and guild conservatives sit in their own guilds' meetings across [[place-aukhelathrgq|Au'Khelathu]] and vote together against changes to technique, training or admission. When a proposal departs from what their masters taught them, they treat it as an attack on the craft and not as an experiment to be judged on its results. A method that comes with a master willing to name it as his teaching fares better with them than one that comes with a result.
 
 ## See Also {#see-also}
 

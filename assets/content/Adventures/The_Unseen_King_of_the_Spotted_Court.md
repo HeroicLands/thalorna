@@ -4,7 +4,7 @@ name: {full: The Unseen King of the Spotted Court}
 type: scenario
 subType: adventure
 description: "The tribes around a forest tribe bring gifts to its sorcerer-leader, who is said to take a leopard's shape, though the bearers have not seen him in two seasons."
-tags: [draft, central-rainforests]
+tags: [gm, draft, central-rainforests]
 data:
   parents: []
   locations: [lpdkngcrt]
@@ -19,6 +19,21 @@ data:
 
 A sorcerer-leader in the forest is said to take the leopard's shape, and the tribes around him bring him gifts out of fear. The party must enter [[place-lpdkngcrt|the Leopard King's Court]], survive its hospitality, and learn what the gifts buy. [[being-lpdkngldr|The Leopard King]]'s secret is a cost, not a triumph, and the Court that keeps it is holding back something worse than itself.
 
+## What Is Really Happening {#what-is-really-happening}
+
+### The adventure’s truth
+
+**The rite.** The Leopard King, once a chieftain, takes the leopard's shape by a rite of his own making, and every change costs him a name. The [[being-cordkeeper|Cord-Keeper]], an old woman, ties each forgotten name into a cord, and the cords hang in the high chamber of [[place-thronecave|the Throne Cave]] so that the Court remembers what he cannot. He has taken the shape so often that he forgets his own children. He is lucid for an hour at a time, and in those hours he knows what he has become. The rite is sorcery, costly, rare and corrupting. It is not [[lore-theshadow|the Shadow]]'s work, but it opens the one who works it to the Shadow's kind.
+
+**What the gifts buy.** The Court is not a tyrant. It is a watch on [[place-slntclrng|the Silent Clearing]], where the forest's undead rise. The neighbors give out of fear of the King, and the gifts feed the hunters who patrol the Clearing's rim. The King's night hunts are patrols: his leopard-shape walks the rim in the dark, where torchlight would draw the dead, and he has hunted the [Quiet Dead]{.name data-type="being/creature"} for decades. A trail from the gift-store behind the throne runs deep into the forest toward the rim.
+
+**Who knows.** [[being-dagbekpalula|Dagbe Kpalula]], the Speaker, knows, and gives the King's judgments in his name while no delegation has met him in two seasons. She does not lie, and she chooses what to say. [[being-ndokokpalula|Ndoko Kpalula]], called Red-Spear, does not know. He thinks she is hiding something and wants the King to rule openly. The Night Hunt is the Court's test of its guests, and the cat that hunts them knows what it is hunting for.
+
+**The clock.** The rite is failing, and the Court knows it has a few years left. Ending the rite kills the leopard and frees the man, who may die. Continuing it keeps the Court intact for a few more years, while the King's lucid hours grow shorter.
+
+> [!IMPORTANT]
+> The truth is the reward. A party that reaches the King's lucid hour, the cords or the Speaker's account learns why the gifts matter, and every choice after that is a choice about who watches the rim.
+
 ## Hooks {#hooks}
 
 Offer the entry that suits the hero.
@@ -27,6 +42,15 @@ Offer the entry that suits the hero.
 - **The mercenary or soldier: the withheld gift.** A tribe has sent no gift for a year, and word comes down to the landings that its war-leader pays hired spears for the reckoning to come. The contract carries a safe-conduct to the Court.
 - **The leader: the Court's offer at the border.** The party's chieftain faces a bad season, a feud, and an offer carried by a [[being-spottedguard|Hunter of the Spotted Guard]]: send the gifts, and the Court will leave the tribe alone and its hunters will stand at the border. The terms are said to be generous. The chieftain wants to see the King before swearing.
 - **The lone wanderer: the claw token.** The wanderer carries a leopard's claw token from a [[affiliation-sengala|Sengala]] trader who died on the trail and asked that it be returned. The token's owner was the Court's trade-agent.
+
+## The Opening {#opening}
+
+Read or paraphrase this on the gift road, a day short of the Court's valley:
+
+> A file of bearers goes ahead of you under the canopy, each bent under a bundle, each bundle tied with knotted cord. At their head walks a worn headwoman who has not looked back once. A sign cut into the bark of a tree marks the trail as theirs. Then, without a sound from above, a throwing spear drops out of the leaves and stands quivering in the path between you and them. The bearers walk on as if they had not seen it.
+
+> [!TIP]
+> Let the players decide what to do about the spear before anyone explains it. Stepping over it marks a stranger as an enemy of the Spotted Guard, and the bearers do not say so.
 
 ## Scenes {#scenes}
 
@@ -148,6 +172,10 @@ Offer the entry that suits the hero.
 **Consequences.** The twist: the Court is not a tyrant. It is a watch. The neighbors give out of fear of the King, and the gifts keep a wall against the dead, with the King as its sentry. The rite will fail within a few years, and the Court knows it.
 
 **If bypassed.** If the party leaves, the Speaker finds them on the trail and asks them to carry a message to the Sengala.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The gifts keep coming, and the King keeps walking the rim at night. The tribe that withheld its gift is visited by the Spotted Guard. Red-Spear presses the Speaker harder in the Hall of Pelts, the King's lucid hours grow shorter, and the Court holds the rim for the few years the rite has left.
 
 ## Aftermath {#aftermath}
 

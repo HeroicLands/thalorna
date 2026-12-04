@@ -21,6 +21,10 @@ Kheset is the convict-station of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], one of
 
 What sets Kheset apart is who does the work. The other camps are worked by miners and quarrymen; Kheset's labor is convicts. The quarry-roads that link the camps are guarded by forts and water-stations, and Kheset depends on that guard more than any of its neighbors: a convict who walks away from the station walks into a desert where the only water is at the stations the soldiers hold.
 
+## History {#history}
+
+Kheset is a camp of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], held by [[affiliation-selatzuzlqtt|the Selat of Zu-Zel-Iaqtet]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The selat's seat, [[place-balqu|Balku]], records the same membership ([[place-balqu#history|Balku's history]]), and the selat's own account is in [[affiliation-selatzuzlqtt#history|its history]].
+
 ## See Also {#see-also}
 
 [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]]

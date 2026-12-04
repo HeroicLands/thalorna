@@ -85,5 +85,5 @@ Gift-bearers report that no delegation has met the King in two seasons, and that
 [[being-leopard|Leopard]]
 : the animal
 
-[[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]
+[[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}
 : a scenario set here

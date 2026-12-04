@@ -55,3 +55,5 @@ Zelegezu is a 40-year-old man who stands 5'6" tall with a medium build. He has d
 Zelegezu is a calculating noble of middling talent, home in [[place-khelenetzu|Khelenet-Zu]]. The calculation compensates for the talent everywhere the talent alone would fall short.
 
 He is the Halzi'a of [[affiliation-selatkhelntz|The Selat of Khelenet-Zu]], the selat of the assize-courts, the lawyer-priests and the land-survey scribes, and he sits at [[place-khelenetzu|Khelenet-Zu]] among men more learned than he and has learned to rely on their reckoning.
+
+He wants the courts' recorded decisions to stand as his protection when the capital asks why the selat's tribute is down.

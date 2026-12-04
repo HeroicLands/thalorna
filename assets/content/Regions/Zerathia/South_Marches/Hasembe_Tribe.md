@@ -77,7 +77,7 @@ data:
       population: {actual: 400}
       market: subsistence
       notes: A far-belt camp the herds reach at the end of the dry months.
-  population: {actual: null}
+  population: {actual: 220000}
   territorial_population: {actual: 220000}
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]

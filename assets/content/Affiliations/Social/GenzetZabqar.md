@@ -25,6 +25,7 @@ data:
         description: >-
           Pools wealth with the circle toward commissions larger than one patron would back.
     offices: {}
+  range: [galezkara]
   seat: null
   population: {actual: 0}
   economy: []

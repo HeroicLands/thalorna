@@ -24,6 +24,10 @@ data:
 
 The population is about 14,000, and Megit-Gar is humbler and saltier than the port: fishers, boatwrights and dock labor, with no merchant-princes among them. The catch and the crews it supplies are part of what keeps the empire's sea-gate working.
 
+## Politics {#present}
+
+Megit-Gar lives by what a low river does to the fish. The catch comes in later and from farther out, and fewer grain barges come down from the valley, so the barges that carry the city's fish up to [[place-garanlaghet|Gar-Anlaghet]] return with less bread. The city supplies the port with fish and crews and takes the coasting trade the great harbor does not, and it is busy in a year when everyone wants a cheaper way to move cargo. The port it feeds is crowded with factors who are there to sell wheat.
+
 ## History {#history}
 
 Megit-Gar belongs to [[affiliation-selatgrnlght|the Selat of Gar-Anlaghet]], one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]].

@@ -43,6 +43,10 @@ The house of Tha'Ulgau does not leave them alone. Its Halzi'a rides out once a y
 
 The barrows hold the first of the hill-nomad house, buried with their horses before the house took the throne ([[lore-thaulgau|the Coming of the Tha'Ulgau]]). The house kept the way after its last Gar-Au died ([[lore-hillhouse|the Closing of the Hill House]], [[lore-akhdivriver|the Divided River]]).
 
+## What Is There Now {#present}
+
+The herders keep their stock off the tops, and the best pasture in the district grazes around the mounds and not on them. The Khelathi villages do not cross the barrows, and the priests of Hezmu'iri do not bless them. No ward is cut on any mound. Once a year the Halzi'a of the Tha'Ulgau house rides out with a few retainers and no priest, and the herders find the grass at the foot of the nearest mound pressed down in the morning. The priesthood does not know what the house still visits, and robbers find a rich grave unprotected in the Khelathi way.
+
 ## Hooks {#hooks}
 
 - **The opened mound.** Robbers dig into a barrow and let out something the hill-people bound with a horse instead of a seal. The herders see it first, and the Halzi'a's house wants the robbers found before the priesthood learns what its lord visits.

@@ -23,6 +23,10 @@ data:
 
 The fortress stands on an island in the river at the second cataract, and the selat is built around that one narrow passage. The river's banks carry the usual [[lore-khelathiclt|Khelathi]] villages, estates and temple lands, where farmers owe a share of the harvest and labor on the canals, and the scribes keep the rolls; but the island is what a traveler sees, and the island is what the selat is for. It is a gateway and a toll-gate, and traffic on the river passes under the fortress.
 
+## Current Situation {#present}
+
+The boatmen who shoot the rapids report the river's stage to the toll-house before the priests of the capital read the Measure, so the island fortress knows how short the river is before the capital does. Traffic is thin on both sides of the cataract: the boats below carry less silt, and the boats above carry less ivory and gold because the southern road is thin. The Halzi'a enters part of the toll against the fortress's upkeep. When the capital asks what the river's traffic is doing, he sends the stage and leaves out the sum.
+
 ## Settlements {#settlements}
 
 [[place-linmut|Linmut]] (~4,500)

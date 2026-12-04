@@ -55,3 +55,5 @@ Kheladen Itha'Letu is a 45-year-old man who stands 5'7" tall with a light build.
 Kheladen Itha'Letu collects and funds craftsmen of the first rank out of [[place-lutgetha|Lut-Getha]]. He expects the results to be worth exactly what he has paid for them, and says so when they are not. Craftsmen working for Kheladen deliver before being asked twice.
 
 He is the Halzi'a of [[affiliation-selatltgthzl|The Selat of Lut-Getha-Zalu]], the smith-towns and craft-temples of bronze, gold and the ceremonial arms of the nobility, and he keeps his collection at [[place-lutgetha|Lut-Getha]].
+
+He wants the great houses to go on ordering from his smith-towns, and his ledger of who bought what to stay his own.

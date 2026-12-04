@@ -29,6 +29,7 @@ data:
         description: >-
           Answered for the house and its charter to the Gar-Au.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

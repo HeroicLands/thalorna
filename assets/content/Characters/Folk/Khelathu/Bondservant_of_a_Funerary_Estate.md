@@ -422,6 +422,6 @@ A bondservant answers to the estate's steward, and through the steward to the ho
 
 ## Plot Hooks
 
-1. [[scenario-sldmouthsadv|The House of Sealed Mouths]]: a sister and a brother in service at a dwindled house's funerary estate, up a failing canal, have sent no word to their family for two seasons.
+1. [[scenario-sldmouthsadv|The House of Sealed Mouths]]{.show}: a sister and a brother in service at a dwindled house's funerary estate, up a failing canal, have sent no word to their family for two seasons.
 2. **A debt worked off.** A bondservant bound to an estate for a family's debt says the debt is paid and the steward says it is not, and wants someone who reads the estate's tablets to look.
 3. **Sent downriver alone.** A bondservant carrying an estate's accounts to the house's heirs asks a party for passage and company on the river, and does not want to make the journey back alone.

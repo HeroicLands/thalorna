@@ -3,6 +3,7 @@ shortcode: linhurdty
 name: {full: Linhur}
 type: lore
 subType: deity
+description: "The Khelathi patron of the hunt who watches the hunter's conduct, paired with Linkur in every rite of the hunters' guild."
 tags: [draft]
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---

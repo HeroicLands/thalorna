@@ -25,6 +25,7 @@ data:
         description: >-
           Gathers and trades what the circle's ledgers hold, and is named in none of them.
     offices: {}
+  range: [galezkara]
   seat: null
   population: {actual: 0}
   economy: []
@@ -49,6 +50,10 @@ The circle's members move through [[place-galezkara|Galezkara]]'s rooms as guest
 In a land where a name in a record binds the person it names, the circle keeps its own names out of its records and enters everyone else's.
 
 If you are offered a ledger, ask what is in it and not who wrote it. The second question ends the sale.
+
+## The Circle Now {#present}
+
+The circle's members move through the rooms of [[place-galezkara|Galezkara]] as guests, each with her own standing, and gather what is said there. What they gather goes into the circle's ledgers, which carry every name but their own. Through the year the ledgers pass to members for their use and to patrons who buy leverage over a rival. A member put out of the circle is named in none of them and is talked about by the rest.
 
 ## See Also {#see-also}
 

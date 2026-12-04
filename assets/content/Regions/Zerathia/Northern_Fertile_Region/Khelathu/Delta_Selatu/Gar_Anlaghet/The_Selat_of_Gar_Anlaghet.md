@@ -120,6 +120,10 @@ Gar-Anlaghet is the empire's commercial nerve, and it plays like a great trading
 
 Gar-Anlaghet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]], but its harbor is the one place in the empire where foreign coin circulates freely and openly, weighed and discounted against the gezan standard by the Gar-Hálzi money-changers of the waterfront. The selat's banking-houses do the empire's heaviest letter-of-credit and foreign-exchange business. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Gar-Anlaghet** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garanlaghet|Gar-Anlaghet]], records the same membership ([[place-garanlaghet#history|Gar-Anlaghet's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+
 ## See Also {#see-also}
 
 [[affiliation-deltaselatu|The Delta Selatu]]

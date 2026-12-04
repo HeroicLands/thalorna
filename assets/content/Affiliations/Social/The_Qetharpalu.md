@@ -25,6 +25,7 @@ data:
         description: >-
           Holds a seat on a council and votes with the faction against revision.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

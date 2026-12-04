@@ -27,7 +27,9 @@ The prayer-wheels are bronze drums on upright spindles, the length of a man's ar
 
 The hands belong to **Wheel-Keepers**, the helpers the keeper took, whose bodies sit in niches behind the wheels. They are [[being-damut|damutu]], the dead driven by a binding that holds the soul in pieces and gives the body one task. The Keepers have a single task. Nothing is known of them as persons, and the forest peoples do not give their names.
 
+:::secret {title="What the wheels were for"}
 The rite that bound them was the priesthood's attempt to keep the serpent-patron from dying. The wheels were meant to turn its worship forever, and a patron that is worshipped forever is a spirit that cannot fade. The attempt opened a door. What came through is [[lore-theshadow|the Shadow]], chaos from outside creation, and the Shadow keeps the wheels turning for its own purposes, not the cult's. A god or a great spirit that touches it goes mad, and the patron of the Ziggurat went first.
+:::
 
 ## Who Knows of It, and What They Say
 
@@ -48,16 +50,17 @@ At the end of the channel, the river-terraces of the Ziggurat rise from the wate
 
 The Kubindo tell of a court on a black river whose keeper made himself its leader, and the court is the Ziggurat ([[lore-rainforhist|the History of the Central Rainforests]]).
 
+## Current Situation {#present}
+
+The preserved hands of the Wheel-Keepers turn the prayer-wheels without rest, one revolution to a long breath, and on still nights the creak carries a mile across the flooded forest. The river tribes hold the water below the drowned plain as forbidden and do not fish it. The Kubindo tell the story to every child, and the deep-forest tribes name the wrong river to anyone who asks the way. Sengala traders skirt the plain and reveal no route to it. In the northern river-ports the rumor of a temple roofed in green stone draws salvage crews who do not come back. Everywhere the account is that the wheels must not be stopped, and no two tellers give the same reason.
+
 ## See Also {#see-also}
 
 [[place-cntrlrnfrsts|Central Rainforests]]
 : the region
 
-[[lore-theshadow|The Shadow]]
-: the corrupting chaos behind the undead
-
 [[lore-undead|Undead]]
 : the dead made animate
 
-[[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]
+[[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]{.show}
 : a scenario set here

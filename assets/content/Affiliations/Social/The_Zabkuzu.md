@@ -25,6 +25,7 @@ data:
         description: >-
           A former soldier put out of the military for serious conduct, whatever the prior record.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -45,6 +46,10 @@ The Zab'kuzu (the **Dishonorable Order**) are former soldiers of [[place-aukhela
 A Zab'kuzu veteran seeks work on the strength of his skill, which a commander weighs against the reason for the stripping. A commander with a hard assignment and few soldiers might hire one; a commander with a good name to keep might not.
 
 If you are one, tell the commander the reason before he finds it. The skill is the part he wants, and the reason is the part he needs.
+
+## The Order Now {#present}
+
+The Zab'kuzu are former soldiers of [[place-aukhelathrgq|Au'Khelathu]] whose names the military struck from its records, and they keep company with one another because no other order will have them. Each seeks work on the strength of his skill. A commander with a hard assignment and few soldiers might hire one, and a commander with a good name to keep might not. A veteran who tells the commander the reason for the stripping before he learns it elsewhere is the better placed.
 
 ## See Also {#see-also}
 

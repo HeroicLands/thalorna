@@ -20,11 +20,11 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "671.140"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 7"
+  weight: 138 lbs
+  frame: medium
   appearance:
     eye_color: null
     hair_color: null
@@ -390,7 +390,7 @@ sohl:
 
 # Appearance {#appearance}
 
-The Izet-Mu is an unhurried woman in a linen robe with a stylus-callus on her fingers, who writes the College's account under her seal and rises from a qanat head's rim with dust to her knees.
+The Izet-Mu is a 48-year-old woman who stands 5'7" tall and is of medium build. She is unhurried, wears a linen robe, has a stylus-callus on her fingers, writes the College's account under her seal and rises from a qanat head's rim with dust to her knees.
 
 # Dossier {#dossier}
 

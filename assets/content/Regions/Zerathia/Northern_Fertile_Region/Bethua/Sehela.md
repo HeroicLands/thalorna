@@ -11,6 +11,7 @@ data:
   parents: [bethuargn]
   population: {actual: 650}
   type: village
+  holder: being-tazithakhlthn
   market: local
   culture: bethuanclt
   government: mtrrchybth

@@ -56,3 +56,5 @@ Gerra Geze'el'Anlaghu is a 41-year-old man who stands 6'0" tall with a medium bu
 # Dossier {#dossier}
 
 Gerra Geze'el'Anlaghu is the Halzi'a of [[affiliation-selatlennnzt|The Selat of Lenen-Nezut]] and head of [[affiliation-gezeelanlaghu|Geze'el'Anlaghu]], the house of the three Gar-Auu buried in [[place-lnzways|The Lenen-Nezut Ways]]. His home is [[place-lenennezut|Lenen-Nezut]], the proud, faded old capital of that line, and he presses a claim in the succession crisis on the strength of the descent. His supporters outnumber his real prospects by some distance, and the numbers have not yet translated into a throne.
+
+He wants his house's descent from the Gar-Auu of Lenen-Nezut counted in the court's reckoning without being made a candidate.

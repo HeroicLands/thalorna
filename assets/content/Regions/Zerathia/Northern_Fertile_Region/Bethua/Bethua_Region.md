@@ -22,6 +22,8 @@ data:
 
 ## Overview {#overview}
 
+The Bethua Region is a land of water engineered into grain, where the Matriarchy of Bethua keeps its coast and interior fed with aqueducts, qanats and cisterns, and where the Council of Houses and the Sacred College dispute what becomes of the surplus.
+
 The Bethua Region is the middle of the
 [[place-nrthrnfrtlrgn|Northern Fertile Region]], between [[place-okharisrgn|Okharis]] to the west and
 [[place-aukhelathrgq|Au'Khelathu]] to the east—the coast and hinterland held

@@ -25,6 +25,7 @@ data:
         description: >-
           One of the retired master's children, holding that the craft should have passed to them.
     offices: {}
+  range: [galezkara]
   seat: null
   population: {actual: 0}
   economy: []
@@ -43,6 +44,10 @@ A client choosing a locksmith in [[place-galezkara|Galezkara]] is told two stori
 ## Choosing a Locksmith
 
 Judge the locks, not the quarrel. Ask to see the work, and ask the person who made it whom they were taught by. Reputation is the thing both sides are fighting over, so the work is the part nobody can argue.
+
+## The Fellowship Now {#present}
+
+The children of [[being-zokhothu2|Zokhothu]] press their campaign against the man who took the master's succession, and they press it in the households of [[place-galezkara|Galezkara]] that need a lock repaired. They hold that the craft and its reputation should have passed to them, and they say so wherever a client is choosing a locksmith. The successor's customers tell the story the other way. A client who wants a lock mended does best to judge the work and to ask who taught the maker.
 
 ## See Also {#see-also}
 

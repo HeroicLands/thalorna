@@ -29,6 +29,7 @@ data:
         description: >-
           Holds the estate and its seal, and keeps the servants who keep it.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

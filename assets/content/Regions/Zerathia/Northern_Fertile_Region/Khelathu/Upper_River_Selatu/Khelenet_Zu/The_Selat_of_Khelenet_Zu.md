@@ -96,6 +96,10 @@ Khelenet-Zu is the selat of old assize-courts and land-survey scribes, and after
 
 Khelenet-Zu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. A tenant who pays his share in sacks is entered at the granary, and the entry, not the memory of two neighbors, settles what was paid. The local chapter of [[affiliation-garhalzi|Gar-Hálzi]] at the chief temple attests the weight-pieces and holds those granary accounts. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Khelenet-Zu** is one of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara.
+
 ## See Also {#see-also}
 
 [[affiliation-upperrivrslt|The Upper River Selatu]]

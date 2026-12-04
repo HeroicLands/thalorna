@@ -17,11 +17,11 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "675.60"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 5"
+  weight: 124 lbs
+  frame: light
   appearance:
     eye_color: null
     hair_color: null
@@ -393,7 +393,7 @@ sohl:
 
 # Appearance {#appearance}
 
-The Izet-Halzi sits behind a table of tallies in a silk robe, a weighing balance at her elbow and her seal on the table beside her hand, and writes the Council of Houses' account while clerks stand. She reads a figure aloud before she writes it.
+The Izet-Halzi is a 44-year-old woman who stands 5'5" tall and is of light build. She sits behind a table of tallies in a silk robe, a weighing balance at her elbow and her seal on the table beside her hand, and writes the Council of Houses' account while clerks stand. She reads a figure aloud before she writes it.
 
 # Dossier {#dossier}
 

@@ -29,6 +29,7 @@ data:
         description: >-
           Keeps the line's techniques and answers for the work done under its name.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

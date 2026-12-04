@@ -72,5 +72,5 @@ The valley's guard, the [[affiliation-meglai|Meglai]], patrol only the river and
 [[place-zulaten|Zulaten]]
 : the realm the club's dead never reached
 
-[[scenario-clublstvltadv|The Unwritten Vault]]
+[[scenario-clublstvltadv|The Unwritten Vault]]{.show}
 : the adventure set here

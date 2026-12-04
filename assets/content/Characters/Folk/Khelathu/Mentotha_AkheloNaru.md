@@ -53,3 +53,5 @@ Mentotha Akhelo'Naru is a 53-year-old man who stands 5'8" tall with a light buil
 # Dossier {#dossier}
 
 Mentotha Akhelo'Naru is the Halzi'a of [[affiliation-selatyathlmt|The Selat of Yath-Lemet]], the smallest of the upper selatu, a narrow gorge where the valley pinches to almost nothing. He holds a small court at [[place-yathlemet|Yath-Lemet]] and owes a small render, and the Overseer of the Granaries lists his selat last in every reckoning.
+
+He wants the small selat to stay out of the court's attention and to pay what it owes, even a week late.

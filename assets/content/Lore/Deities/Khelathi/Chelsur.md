@@ -3,6 +3,7 @@ shortcode: chelsurdty
 name: {full: Chelsur}
 type: lore
 subType: deity
+description: "The Crocodile-God of the Khelathi, patron of the river-beast hunters, whose sacred animal must sometimes be culled."
 tags: [draft]
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---

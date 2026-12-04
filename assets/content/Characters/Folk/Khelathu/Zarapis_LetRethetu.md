@@ -53,3 +53,5 @@ Zarapis Let'Rethetu is a 55-year-old man who stands 5'8" tall with a light build
 # Dossier {#dossier}
 
 Zarapis Let'Rethetu is the Halzi'a of [[affiliation-selatgarzant|The Selat of Gar-Zanit]], whose flax fields feed the linen-weaving towns that clothe the empire. From [[place-garzanit|Gar-Zanit]] he sets the retting season and the loom-guilds' quotas, and his steward carries bolts of the finest weave to the capital after each flood.
+
+He wants the retting pits wet again and the linen towns' looms working, and the funerary trades' silver in hand while the throne pays in promises.

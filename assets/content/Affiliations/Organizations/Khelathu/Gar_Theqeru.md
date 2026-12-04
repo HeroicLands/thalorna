@@ -29,6 +29,7 @@ data:
         description: >-
           Answers at law for the house and holds its patronage of physicians and remedies.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

@@ -12,6 +12,7 @@ data:
   parents: [gekhenuselat]
   population: {actual: 6100}
   type: town
+  holder: affiliation-rethsaar
   market: regional
   packFolder: regkhsett
   culture: khelathiclt

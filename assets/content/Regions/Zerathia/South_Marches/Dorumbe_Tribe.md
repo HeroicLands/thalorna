@@ -67,7 +67,7 @@ data:
       population: {actual: 450}
       market: subsistence
       notes: A small camp on the streambed grass, held by one clan's households.
-  population: {actual: null}
+  population: {actual: 280000}
   territorial_population: {actual: 280000}
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]

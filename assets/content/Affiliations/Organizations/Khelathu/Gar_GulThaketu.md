@@ -29,6 +29,7 @@ data:
         description: >-
           Answers at law for the house, and for every smith it vouches for.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

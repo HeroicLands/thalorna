@@ -96,20 +96,20 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The temple of Zarhanis"
+      holder: affiliation-nkaruthar
       population: {actual: 200}
       market: local
-      notes: "Gate of the Flame. A temple estate on the grazing country east of Zarhanis, with a granary for the tribute-grain, pens for the temple's herds, a yard of bondsmen and the flame-marked cairn at its gate."
+      notes: "Gate of the Flame. The temple estate of Shuremis, the Ash-Fold, on the grazing country east of Zarhanis, with a granary for the tribute-grain, pens for the temple's herds, a yard of bondsmen and the flame-marked cairn at its gate. The temple of Shuremis holds it under the Eternal Flame, and the temple answers to the faith in doctrine only."
     - settlement: Ombelu Shimbing
       polity: affiliation-okharis
       location: place-okharisrgn
       type: village
       fortification: none
       stronghold: null
-      holder: "The temple of Kaljekor"
+      holder: affiliation-nkaruthar
       population: {actual: 250}
       market: local
-      notes: "House of Gold. A temple estate of the Golden Flame behind the coast, whose bondsmen work its fields and herds for the temple's granaries."
+      notes: "House of Gold. The estate of the Golden Flame temple at Kaljekor, behind the coast, whose bondsmen work its fields and herds for the temple's granaries. The Golden Flame temple holds it under the Eternal Flame, and the temple answers to the faith in doctrine only."
   economy: [lore-aukhlthcrncy, affiliation-crwntrdskhrs, affiliation-garhalzi]
   lore: [humanflk]
   parents: []

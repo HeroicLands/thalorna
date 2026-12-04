@@ -3,6 +3,7 @@ shortcode: ashendamgr
 name: {full: Ashenda of the Magara, given: Ashenda, clan: Magara, en: [The Spirit Blade Warrior]}
 type: being
 subType: character
+description: "A Magara swordmaster who carries the Spirit Blade and joins Kiroba to restore the balance between the living and the spirits."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
   icon: icon-person

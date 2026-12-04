@@ -53,7 +53,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Chelsur"
+      holder: affiliation-chelsur
       population: {actual: 820}
       market: local
       notes: "Estate of the Crocodile. A farm village on the richest ground of the marsh, among the estates of the chief temple of Chelsur."
@@ -102,6 +102,10 @@ In Lut-Chelsur the low water drives the river-beasts into the few pools that rem
 ## Commerce and Currency {#commerce}
 
 Lut-Chelsur uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of Gar-Hálzi attached to the chief temple attests the weight-pieces and holds the granary accounts, and a hunter paid for a season's work is paid in pieces the chapter has weighed. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
+
+## History {#history}
+
+**The Selat of Lut-Chelsur** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
 
 ## See Also {#see-also}
 

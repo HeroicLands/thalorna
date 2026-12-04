@@ -62,7 +62,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Uqa'a"
+      holder: affiliation-uqaa
       population: {actual: 690}
       market: local
       notes: "Estate of the Island. A village of barley and onion growers on a silt-island, on the estates of the chief temple of Uqa'a."
