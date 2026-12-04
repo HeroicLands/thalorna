@@ -54,7 +54,7 @@ She knows what he has not admitted. Each strand buys less every year, the debts 
 
 :::
 
-What he wants is the first seat, taken before the count catches up with him.
+What he wants is the first seat on the coast, and his house remembered as the one that took it.
 
 ## Plot Hooks
 

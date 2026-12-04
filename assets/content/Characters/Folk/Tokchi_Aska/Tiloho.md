@@ -74,7 +74,7 @@ He is a former captain with one hand, and his town builds the largest dugouts on
 
 ### Weaknesses
 
-He gives nothing away that he has not been paid for, and his stories hide what he is not selling.
+He gives nothing away that he has not been paid for, and his tall stories cost him the trust of sober buyers.
 
 ## Social
 

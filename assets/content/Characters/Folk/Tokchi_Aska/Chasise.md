@@ -54,7 +54,7 @@ He does not like what the southern merchants pay for, and he has not said so to 
 
 A party that wants to go south by sea needs a captain who can find the way, and he is the best on the coast. He takes passengers who can paddle and keep quiet, and he sets his own course once the shore is out of sight.
 
-What he wants is to sail south again, farther than the southern run goes, and see where the coast ends.
+What he wants is a quiet crew, a sound hull and a sea that keeps its weather.
 
 ## Psyche
 
@@ -64,7 +64,7 @@ Lean, quiet and watchful, a man who reads the sky more than the people around hi
 
 ### Motivation
 
-He wants to sail south again, farther than the southern run goes, and see where the coast ends.
+He wants a quiet crew, a sound hull and a sea that keeps its weather.
 
 ### Strengths
 

@@ -74,7 +74,7 @@ He knows the band leaders by name, and the plains bands trust his word under the
 
 ### Weaknesses
 
-He cannot be seen to oppose the war faction openly, so he resists in quiet and alone.
+He cannot be seen to oppose the Falcon Chief, whose warriors muster at his own mound.
 
 ## Social
 
