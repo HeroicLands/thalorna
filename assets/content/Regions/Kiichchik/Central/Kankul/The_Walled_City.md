@@ -35,7 +35,7 @@ Inside the wall the town is built close. The houses of the lords stand on low pl
 
 ## Who Governs
 
-Ts'okilkul has its own Ts'enmah, who rules by descent and names his heir as a child in the manner of every city of K'ankul, but the harbor belongs to the Ilkanmah, the lord of the shore, who holds it for him. The present Ilkanmah is [Tsul Q'aptel Shelem]{.name data-type="being/npc"}, a broad, cheerful man of forty who was a canoe-master himself and who takes the lord's share of every cargo landed on the beach.
+Ts'okilkul has its own Ts'enmah, who rules by descent and names his heir as a child in the manner of every city of K'ankul, but the harbor belongs to the Ilkanmah, the lord of the shore, who holds it for him. The present Ilkanmah is [[being-tslqptlshlm|Tsul Q'aptel Shelem]], a broad, cheerful man of forty who was a canoe-master himself and who takes the lord's share of every cargo landed on the beach.
 
 Ts'okilkul is one of the two harbors through which most of K'ankul's sea trade passes. The other is [[place-tzililnetzik|the Island of Swallows]] (Ts'ilil Ne'ts'ik), a port that the realm of [[affiliation-neokbaate|Ne'ok Ba'ate]] holds, and the two compete for every K'ankul cargo. The Ilkanmah would like all of it.
 

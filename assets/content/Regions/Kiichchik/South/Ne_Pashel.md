@@ -29,7 +29,7 @@ The town is two halves, as every town of the realm is. The upper half holds the 
 
 ## Who Governs
 
-Each half has its own lord, its own kin groups and its own wharves. The lord of the upper half, the Ts'ikmah, takes precedence and speaks first at the rites, and his kin groups are mostly highlanders who load and drive the trains. The lord of the lower half, the Ch'almah, leads the kin groups of the river, who crew the canoes and work the downriver wharves. The present Ch'almah is [K'ushi Ts'alam]{.name data-type="being/npc"}, a broad-shouldered woman who was a canoe-steerer before she was raised, and who still takes a paddle on the river at the great festivals.
+Each half has its own lord, its own kin groups and its own wharves. The lord of the upper half, the Ts'ikmah, takes precedence and speaks first at the rites, and his kin groups are mostly highlanders who load and drive the trains. The lord of the lower half, the Ch'almah, leads the kin groups of the river, who crew the canoes and work the downriver wharves. The present Ch'almah is [[being-kushitsalam|K'ushi Ts'alam]], a broad-shouldered woman who was a canoe-steerer before she was raised, and who still takes a paddle on the river at the great festivals.
 
 The town's wealth is the toll. Every cargo that passes the junction pays a share of itself, counted out in kind on the wharf where it lands: a share for the temples, a share for the Ts'enmah's storehouse, and a share for the half that owns the wharf. The priestly assessors stand on every wharf and value each load, and the cord-keepers knot every cargo, its owner and its toll into the town's _k'otsel_. The inspectors sent by the Ts'enmah read those cords against the storehouses, and a half whose cords and stores disagree loses its lord.
 
