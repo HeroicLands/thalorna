@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [smkrv, krdshv]
-  cast: [byknsmkrv, blknkldv]
+  cast: [byknsmkrv, blknkldv, grnrrdr, rdrsvrthst]
   factions: [sqrtrtrb, hstkhrd, vrkrtrb, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [courtier, warrior, scholar, skirmisher]}
@@ -59,7 +59,7 @@ The shore at Semukarov in the morning, with the nets drying on their stakes and 
 
 **Situation.** The landing at the river bend. The Host's rider and the river-warden both wait for Beyukan's answer, and the village watches from the net-stakes.
 
-**NPCs and threats.** Beyukan, calm, wry and stubborn, who tells both collectors that the village pays for protection and pays whoever gives it. The Host's rider, young and certain of his orders. The river-warden, older, who has sat beside the headman for years and does not like being made to choose in public.
+**NPCs and threats.** Beyukan, calm, wry and stubborn, who tells both collectors that the village pays for protection and pays whoever gives it. The Host's rider, young and certain of his orders, run as [[being-rdrsvrthst|Rider of the Sevret Host]], a stock Host rider. The river-warden, older, who has sat beside the headman for years and does not like being made to choose in public.
 
 **Player choices.** Stand beside Beyukan, speak for the Host, speak for the tribe, or ask each collector what he does if the village refuses him.
 
@@ -89,7 +89,7 @@ The shore at Semukarov in the morning, with the nets drying on their stakes and 
 
 **Purpose.** The dovaq's terms and the ataman who hears them.
 
-**Situation.** The ataman's hall in the muster town of [[place-krdshv|Krodashov]], two days west along the river road. The council of clan heads sits in the hall when the party arrives.
+**Situation.** The ataman's hall in the muster town of [[place-krdshv|Krodashov]], a long day's ride up the river road. The council of clan heads sits in the hall when the party arrives.
 
 **NPCs and threats.** Belukan, dry, patient and courteous, who hears the terms in front of his clan heads and then asks the party to stay after they leave. The clan heads, who want the toll and do not want a feast with the tribe.
 
@@ -107,7 +107,7 @@ The shore at Semukarov in the morning, with the nets drying on their stakes and 
 
 **Situation.** The bank above the bend at dusk, on the party's return or on the day the verdict is given. A rider of the Vurakur comes down to the shore with a dozen riders behind him and asks for the village's silver.
 
-**NPCs and threats.** The silver-rider, courteous and patient, who says that a village paying two masters can pay a third. His riders. The Soqritur, if the river-warden has sent for them in time.
+**NPCs and threats.** The silver-rider, courteous and patient, who says that a village paying two masters can pay a third. His riders, a dozen of them; the silver-rider and each of his riders are run as [[being-grnrrdr|Gorenur Raider]], a stock steppe rider. The Soqritur, if the river-warden has sent for them in time, run the same way.
 
 **Player choices.** Turn the silver-rider back in the dovaq's name, in the Host's name, by force, or by paying him.
 

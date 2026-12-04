@@ -107,7 +107,7 @@ The upper hall of the stone fort at Brevavesh, after the quarter's rolls. A youn
 
 **Player choices.** Bargain with the War Chief alone, ask the Other Chief what she needs, speak with Withrún, or answer Dorghár's question about command.
 
-**Clues and rewards.** The War Chief agrees readily, and the war-band follows him for the season. Withrún and half the band say they will hold the gate only on a witnessed bargain. The Other Chief names her condition: the bargain spoken at the gatehouse before both peoples, nothing in it tribute, and an answer to who feeds the garrison in a season without silver.
+**Clues and rewards.** The War Chief agrees readily, and the war-band follows him for the season. Withrún and half the band say they will hold the gate only on a witnessed bargain. The Other Chief names her condition: the bargain spoken at the gatehouse before both peoples, nothing in it tribute, and an answer to who feeds the garrison in a season without silver. Dorghár stands a watch at the fort if the answer to his question leaves each people under its own leaders with one shared watch; an answer that puts the war-band under the prince's officers sends him home, and a few of the younger fighters with him.
 
 **Consequences.** The party leaves for the gatehouse with the Other Chief or without her, and the war-band divided or whole.
 

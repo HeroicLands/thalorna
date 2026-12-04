@@ -110,7 +110,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Player choices.** Read the roster, carry Kodvan's count to the prince, carry Teshena's sorrel to the upper post, or ask which post burned.
 
-**Clues and rewards.** The roster shows every share the riders at the upper post have taken, set against the arrears, so the Host claims that the prince owes less each day and that the toll is lawful. Teshena gives the week the pass closes, and the party knows how long the last train has. Kodvan names the rider who found the burned post, and the day.
+**Clues and rewards.** The roster shows every share the riders at the upper post have taken, set against the arrears, so the Host claims that the prince owes less each day and that the toll is lawful. Teshena gives the week the pass closes, and the party knows how long the last train has. The sorrel is her warning in the form the pass riders read: a rider handed a sprig of it from her knows that the pass closes within the week. Carried to the upper post, it tells the riders there that their toll cannot wait out the snow. Kodvan names the rider who found the burned post, and the day.
 
 **Consequences.** The party carries a count, a warning or a handful of sorrel up the pass road.
 
@@ -126,7 +126,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Player choices.** Pay the riders, refuse them, settle with both tolls at once, go round by the lesser drove road farther east, or ride to the burned post first.
 
-**Clues and rewards.** The riders take less from a wagon master who carries the Host's count or Radora's word that grain is coming. The March's officers settle for a figure once the riders have named theirs. The burned post shows whether marauders or a rider fired it, as the Game Master has chosen. A party that has guessed right reaches the marauders before they reach the last train.
+**Clues and rewards.** The riders take less from a wagon master who carries the Host's count or Radora's word that grain is coming. A party that brings Teshena's sorrel finds the riders ready to let the last train through for a smaller share, so that they can come down before the snow. The March's officers settle for a figure once the riders have named theirs. The burned post shows whether marauders or a rider fired it, as the Game Master has chosen. A party that has guessed right reaches the marauders before they reach the last train.
 
 **Consequences.** The train crosses whole, short a share, or not at all, and the riders know who spoke for them.
 

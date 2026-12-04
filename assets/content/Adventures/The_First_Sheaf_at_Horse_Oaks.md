@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [hrsoks, brlvsh]
-  cast: [mlgryrgrch, yrnbrlvdch, zhtvddbrvdch]
+  cast: [mlgryrgrch, yrnbrlvdch, zhtvddbrvdch, ervthbrnthr, alvrkrnthl]
   factions: [prncdmbrlvsh, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [courtier, woodsman, entertainer, commoner]}
@@ -61,7 +61,7 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Player choices.** Take the mill-wrights' fee, ask Yarana who told her the tale, talk to the miller's man, or go upriver on their own errand.
 
-**Clues and rewards.** Yarana heard the tale from the miller's man and from nobody else. The master mill-wright names the price for a standing oak and, asked about windfall, laughs and says that oaks of that size do not fall.
+**Clues and rewards.** Yarana heard the tale from the miller's man and from nobody else. The miller's man pays for his drinks in lowland silver; taken aside and pressed, he admits that a miller of the lowland river pays his ale, and that he carried the same tale up the bluff the week before. The master mill-wright names the price for a standing oak and, asked about windfall, laughs and says that oaks of that size do not fall.
 
 **Consequences.** The party leaves for the bluff with an offer, a question, or both.
 
@@ -89,7 +89,7 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Situation.** After dark the mill-wrights bring a cart up the river track to measure the trees, as the master planned. The villagers, expecting riders, wait in the hedges above the steepest bend.
 
-**NPCs and threats.** The master mill-wright and his crew, with ropes, rods and a lantern, and no weapons beyond their axes. The young men of the bluff, armed with flails and angry. The mud, which puts a cart and its horses over the edge of the track at the first shove.
+**NPCs and threats.** The master mill-wright and his crew, with ropes, rods and a lantern, and no weapons beyond their axes; the master and each of his crew are run as [[being-ervthbrnthr|Ervotho Bránthira]], a stock laborer. The young men of the bluff, armed with flails and angry, each run as [[being-alvrkrnthl|Alvarik Árenthar]], a stock farmer. The mud, which puts a cart and its horses over the edge of the track at the first shove.
 
 **Player choices.** Warn the mill-wrights, warn the villagers, stand between them, or let the fight happen and watch who gains from it.
 

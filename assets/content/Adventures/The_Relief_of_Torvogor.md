@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [trvgrfrt, zvekbregad]
-  cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch]
+  cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch, vlkrkdgrch]
   factions: [prncdmbrvvsh, hsttrvl]
   follows: []
   party: {size: standard, archetypes: [warrior, skirmisher, healer, trader]}

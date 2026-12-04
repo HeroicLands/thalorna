@@ -105,7 +105,7 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Player choices.** Let Teshvan bargain, set the village's tally beside his count, tell the go-between that the captive is a villager, ask her who told the war-band which post to take, or ask for time before the ice.
 
-**Clues and rewards.** Set against the village's tally-stick, the purse is short by a tenth, and Teshvan does not deny it once it is counted in front of him. The go-between asks a warden's price because the man wore the coat and stood a warden's post. She lowers it to a family's price only if someone convinces her that he is a villager. Asked who chose the post, she says that the war-band watched it for three nights and saw one man on it each night. She gives time until the first ice, and not a day past it.
+**Clues and rewards.** Set against the village's tally-stick, the purse is short by a tenth, and Teshvan does not deny it once it is counted in front of him. The go-between asks a warden's price because the man wore the coat and stood a warden's post. She lowers it to a family's price only if someone convinces her that he is a villager: the headwoman's tally-stick, with the captive's household share notched on it, convinces her, and so does the captive's own answer when she asks him in front of the party what his household sows. A warden's word, or Teshvan's, does not. Asked who chose the post, she says that the war-band watched it for three nights and saw one man on it each night. She gives time until the first ice, and not a day past it.
 
 **Consequences.** The party knows the price, the reason for it and the broker's tenth. The go-between knows whatever the party has told her about the forts.
 

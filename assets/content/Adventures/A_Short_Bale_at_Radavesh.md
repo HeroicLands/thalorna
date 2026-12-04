@@ -113,7 +113,7 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **Consequences.** The boatwomen are paid back, or move their trade, and Radavesh keeps its fur or loses some of it.
 
-**If bypassed.** Tveskan pays the boatwoman the difference on her last bale and nobody else, and keeps grading.
+**If bypassed.** Nobody tells the boatwomen. Tveskan, warned that the party has asked, grades honestly until the last boat of the season leaves, keeps what he took, and grades the best bales low again next season.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
