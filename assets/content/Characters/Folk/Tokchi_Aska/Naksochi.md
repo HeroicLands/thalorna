@@ -4,7 +4,7 @@ name: {full: Naksochi}
 type: being
 subType: npc
 description: The Falcon Chief of the One Fire, the Sun Mother's son, who has led three wars west and is one of the two men she may name the Great Sun's heir.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -61,6 +61,42 @@ The war parties of Two Rivers go up the valleys on Naksochi's orders while their
 :::
 
 What he wants is to be named the Great Sun's heir.
+
+## Psyche
+
+### Personality
+
+Hard and popular, a war leader who is easy with the western towns.
+
+### Motivation
+
+He wants to be named the Great Sun's heir.
+
+### Strengths
+
+He has led three wars west, and the Keepers of the Fire and the western towns favor him.
+
+### Weaknesses
+
+He presses for war before the Great Sun dies, and a rival the coast calls its own stands against him.
+
+## Social
+
+### Companions
+
+The falcon dancers and the warriors of Falcon Mound.
+
+### Patrons
+
+The Keepers of the Fire, and his mother the Sun Mother.
+
+### Enemies
+
+[[being-sohiyo|Sohiyo]], her sister's son, and [[being-ikinko|Ikinko]], who prefers trade to war.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Naksochi is the Falcon Chief and raises a war when the Great Sun calls one.
 
 ## Plot Hooks
 

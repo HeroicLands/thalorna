@@ -4,7 +4,7 @@ name: {full: Tashusawi}
 type: being
 subType: npc
 description: The oldest man of the falls band at Falling Water, who owns the platform where the first fish is taken and must decide what the camp does about the captive the Cedar People brought to sell.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The falls are the great market of the west, and every summer the [[affiliation-k
 Tashusawi is seventy-two, white-haired and slow, and he has not decided. The traders are packing to go back before the snow. A party at the falls is asked what its own people do with a bought child, and its answer is weighed.
 
 What he wants is an answer about the girl that the whole camp at the falls can live with after the traders have gone.
+
+## Psyche
+
+### Personality
+
+Slow, white-haired and deliberate; a man who weighs a question until the camp can live with it.
+
+### Motivation
+
+He wants an answer about the girl that the whole camp at the falls can live with after the traders have gone.
+
+### Strengths
+
+He owns the platform where the first fish is taken, and his word holds because his band owns the best rocks on the river.
+
+### Weaknesses
+
+At seventy-two he has not decided, and the traders are packing to leave.
+
+## Social
+
+### Companions
+
+The families of the falls band, and the camp that gathers at the platforms.
+
+### Patrons
+
+His band, whose rocks give his word its weight.
+
+### Enemies
+
+None is named; the Cedar traders are partners and the quarrel is in his own camp.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Tashusawi is the head of the falls band at Falling Water.
 
 ## Plot Hooks
 

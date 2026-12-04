@@ -4,7 +4,7 @@ name: {full: Waimahalu}
 type: being
 subType: npc
 description: The rain chief of the Grandmother House, who has asked for the first Dry Search at the canyon feast since the Year of Shut Doors.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Three summers have come up short of rain. At last year's feast Waimahalu said al
 This summer, on the last day of the rain dances, the clowns swept the plaza with a turkey feather looking under the pots for dry hearts, and named every dog and child they passed through a lump of quartz. Waimahalu laughed as he had to. He has not sent the clowns' chamber its corn. He is fifty-five, gaunt, devout and frightened for his people, and he believes every word he says. A party at the feast is watched by his bear doctors, and a party of strangers who eat from the canyon's corn in a dry year are the first thing they will look at.
 
 What he wants is the dry hearts found and named at the canyon feast, so that the rain can find the canyon again.
+
+## Psyche
+
+### Personality
+
+Gaunt, devout and frightened for his people, he believes every word he says.
+
+### Motivation
+
+He wants the dry hearts found and named at the canyon feast, so that the rain can find the canyon again.
+
+### Strengths
+
+He speaks first at the feast, and the bear doctors follow his request.
+
+### Weaknesses
+
+Fear drives him to name a cause for the drought, and his search would fall on the guests and the hungry.
+
+## Social
+
+### Companions
+
+The bear doctors, and the chambers whose rites he orders.
+
+### Patrons
+
+No one above him; his sister keeps the corn that feeds his rites.
+
+### Enemies
+
+[[being-teyuhesi|Teyuhesi]] and the Door House, which he accuses, and the clowns' chamber.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Waimahalu is the rain chief of the Grandmother House.
 
 ## Plot Hooks
 

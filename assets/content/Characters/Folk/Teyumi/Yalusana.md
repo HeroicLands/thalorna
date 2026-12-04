@@ -4,7 +4,7 @@ name: {full: Yalusana}
 type: being
 subType: npc
 description: A clown of the Grandmother House who swept the plaza for dry hearts with a turkey feather on the last day of the rain dances, and whose chamber has had no corn since.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ This summer, on the last day of the rain dances, two clowns swept the plaza with
 She is twenty-eight, small, quick and very funny, and off the plaza she is shy. Her chamber is eating from its members' own stores, and some of its older members blame her for it. A party at the Grandmother House at feast time may find itself mocked by name in front of the whole canyon, which is an honor, and a party that helps her chamber through the winter finds her a loyal friend.
 
 What she wants is to dance at the canyon feast and make the whole plaza laugh at the Dry Search before the bear doctors begin it.
+
+## Psyche
+
+### Personality
+
+Small, quick and very funny on the plaza, shy off it.
+
+### Motivation
+
+She wants to dance at the canyon feast and make the whole plaza laugh at the Dry Search before the bear doctors begin it.
+
+### Strengths
+
+She mocks by name where no one may answer, and she thinks of the plaza jest first.
+
+### Weaknesses
+
+Her chamber is eating from its own stores because of her jest, and its older members blame her for it.
+
+## Social
+
+### Companions
+
+The clowns of her chamber, and the cloud dancers she dances among.
+
+### Patrons
+
+The clowns' chamber, which gives her the license to mock.
+
+### Enemies
+
+[[being-waimahalu|Waimahalu]], who has withheld the chamber's corn.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Yalusana is a clown and an initiate of the clowns' chamber.
 
 ## Plot Hooks
 

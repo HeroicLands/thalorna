@@ -4,7 +4,7 @@ name: {full: Shiyawliq}
 type: being
 subType: npc
 description: The fifteen-year-old chief of Shuqwil on Bead Island, whose beads her counter held for her through three winters and whose canoe masters test her every spring.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ She is fifteen now, tall for her age, and quicker than the island's canoe master
 A party that can paddle, or that owns a canoe outside the brotherhood's reach, is worth a great deal to her, and she knows it. She is careful not to say so to anyone of the [[affiliation-canoekin|Canoe Kin]].
 
 What she wants is to be a chief the canoe masters stop testing.
+
+## Psyche
+
+### Personality
+
+Quick, watchful and careful with what she says, a chief who has learned early that a town reads her silences.
+
+### Motivation
+
+She wants to be a chief the canoe masters stop testing.
+
+### Strengths
+
+She answers each test as it comes, and she has the counter Ayulchim's faithful accounting behind her.
+
+### Weaknesses
+
+She is fifteen, and a man who does not respect her youth is not afraid of her; she cannot say so to anyone of the Canoe Kin.
+
+## Social
+
+### Companions
+
+[[being-ayulchim|Ayulchim]], the town's counter, who held her beads for three winters.
+
+### Patrons
+
+[[being-shuqkanan|Shuqkanan]], the chief of Kulaiwil, to whom she has gone twice and whose favor she owes.
+
+### Enemies
+
+The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh]].
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Shiyawliq is the chief of Bead Place, the town where most of the people's beads are drilled.
 
 ## Plot Hooks
 

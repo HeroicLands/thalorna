@@ -4,7 +4,7 @@ name: {full: Tseyahesi}
 type: being
 subType: npc
 description: The seed keeper of the Corn clan in a canyon town north of the South House, who let her own grandchildren go hungry rather than open the seed jars in the last dry run.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ In the last dry run her own grandchildren went hungry while the jars stood full,
 She is sixty-two, small and straight-backed, and she knows the corn of every clan in the canyons: which seed comes up in a dry spring, which in a wet one, which the south sends and which the north grows. A party that brings seed from another country is the most interesting thing she has seen in years. A party that asks her to open the jars to anyone outside her clan is refused, politely, every time.
 
 What she wants is the Corn clan planting from its own seed in the first wet spring, whatever the dry years cost before it.
+
+## Psyche
+
+### Personality
+
+Small, straight-backed and unyielding; a keeper who is courteous and never moves.
+
+### Motivation
+
+She wants the Corn clan planting from its own seed in the first wet spring, whatever the dry years cost before it.
+
+### Strengths
+
+She knows the corn of every clan in the canyons and what each seed does in a dry or wet year.
+
+### Weaknesses
+
+She let her own grandchildren go hungry rather than open the jars, and she will not lend seed beyond the clan.
+
+## Social
+
+### Companions
+
+Her grandchildren and the women of the Corn clan.
+
+### Patrons
+
+The Corn clan, which entrusts its seed to her.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Tseyahesi is the seed keeper of the Corn clan.
 
 ## Plot Hooks
 

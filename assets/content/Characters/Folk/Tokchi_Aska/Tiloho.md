@@ -4,7 +4,7 @@ name: {full: Tiloho}
 type: being
 subType: npc
 description: The one-handed Shell Chief of the Last Shore, a former captain whose town's double canoes sail farther south than anyone's.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,42 @@ What he wants is the Last Shore made the coast's door to the south, with the tol
 A party that wants to go south by sea, or to have a double canoe built, comes to him. He takes its measure over a meal and a story, and he gives nothing away that he has not been paid for.
 
 What he wants is a Last Shore canoe under every chief on the gulf who can pay for one.
+
+## Psyche
+
+### Personality
+
+Loud, generous and a teller of tall stories, which he sells as freely as canoes.
+
+### Motivation
+
+He wants a Last Shore canoe under every chief on the gulf who can pay for one.
+
+### Strengths
+
+He is a former captain with one hand, and his town builds the largest dugouts on the coast.
+
+### Weaknesses
+
+He gives nothing away that he has not been paid for, and his stories hide what he is not selling.
+
+## Social
+
+### Companions
+
+The captains of Last Shore, [[being-chasise|Chasise]] among them.
+
+### Patrons
+
+[[being-otoki|Otoki]] of Great Shell.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Tiloho is the Shell Chief of Last Shore.
 
 ## Plot Hooks
 

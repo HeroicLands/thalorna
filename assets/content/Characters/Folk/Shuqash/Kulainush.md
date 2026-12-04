@@ -4,7 +4,7 @@ name: {full: Kulainush}
 type: being
 subType: npc
 description: The Keeper of the Store of the Canoe Kin at Kulaiwil, an old master sewer who pays the brotherhood's drowned, crippled and widowed from the only common store on the coast.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,43 @@ He is sixty-six and has not paddled to the islands in ten years. His hands still
 The chief of Kulaiwil, [[being-shuqkanan|Shuqkanan]], would like the store's beads in her storehouse at a good rate of keeping, and he has refused her three times. A party can meet him at the brotherhood's house, where he hears requests for crossings and for canoes, and a party that brings home the body of a drowned brother, or news of one, is owed by the store and paid.
 
 What he wants is no brother's widow left to her kin while the store holds a strand.
+
+## Psyche
+
+### Personality
+
+Patient, exact and unhurried, an old sewer who counts a debt the way he counts a seam.
+
+### Motivation
+
+He wants no brother's widow left to her kin while the store holds a strand.
+
+### Strengths
+
+He knows every bow plank and every household the store pays, and his word settles disputes among the master sewers.
+
+### Weaknesses
+
+He is stubborn about the oath and cannot bring himself to bargain with the chief of Kulaiwil on any term.
+
+## Social
+
+### Companions
+
+The master sewers of the Canoe Kin who sit with him to judge a brother.
+
+### Patrons
+
+The brotherhood, whose cargo shares fill the store.
+
+### Enemies
+
+[[being-shuqkanan|Shuqkanan]], whose offers of a good rate of keeping he has refused three times.
+
+### Affiliations
+
+- **[[affiliation-canoekin|Canoe Kin]]**: Kulainush is a master sewer and the Keeper of the Store.
+- **[[affiliation-shuqash|Shell-Bead People]]**: He is a commoner of the coast and pays its dead from the only common store.
 
 ## Plot Hooks
 

@@ -4,7 +4,7 @@ name: {full: Tikukuvla}
 type: being
 subType: npc
 description: A young hunter of Walrus Place who wants Whale Point made to answer for the bladders it no longer sends, and would bring back the bone armor to do it.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Since the speaker of his men's house, [[being-kavrukali|Kavrukali]], said at the
 A party that wants a guide on the tundra, or a bow in a fight, finds him eager and good. A party that brings word from Whale Point is questioned hard, and a party that insults Walrus Place in his hearing has a feud on its hands.
 
 What he wants is Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
+
+## Psyche
+
+### Personality
+
+Restless, eager and quick to take offense for his village.
+
+### Motivation
+
+He wants Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
+
+### Strengths
+
+He is the best shot with a bow among the young men of the largest village.
+
+### Weaknesses
+
+He takes the Whale Point quarrel as a personal insult and asks after armor no one has worn in a war.
+
+## Social
+
+### Companions
+
+The young men of the men's house.
+
+### Patrons
+
+[[being-kavrukali|Kavrukali]], the speaker whose teaching he follows.
+
+### Enemies
+
+Whale Point, and anyone who insults Walrus Place in his hearing.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Tikukuvla is a youth of the men's house of Walrus Place.
 
 ## Plot Hooks
 

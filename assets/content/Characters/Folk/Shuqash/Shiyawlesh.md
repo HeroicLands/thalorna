@@ -4,7 +4,7 @@ name: {full: Shiyawlesh}
 type: being
 subType: npc
 description: A canoe master of Bead Island who carries Shuqwil's wood and food across the channel and tests its young chief every spring for a larger share of the cargoes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,43 @@ He is thirty-eight, strong, cheerful and openly greedy, and he does not think of
 A party that wants to reach Bead Island hires him or one of his brothers; he takes passengers for strands and decides who comes aboard. A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first.
 
 What he wants is a larger share of every cargo that crosses to Bead Island, and a chief who gives it without being pushed.
+
+## Psyche
+
+### Personality
+
+Strong, cheerful and openly greedy, he does not think himself a villain.
+
+### Motivation
+
+He wants a larger share of every cargo that crosses to Bead Island, and a chief who gives it without being pushed.
+
+### Strengths
+
+He carries more of the island's wood, acorns and meat than any other master, and he reads the weather over the crossing better than most.
+
+### Weaknesses
+
+He tests every chief he serves, and the tests are petty enough to cost him the goodwill of the town.
+
+## Social
+
+### Companions
+
+His brothers of the Canoe Kin, who crew the canoes he commands.
+
+### Patrons
+
+The master sewers of the brotherhood, who back his claim to the island's cargoes.
+
+### Enemies
+
+[[being-shiyawliq|Shiyawliq]], the young chief, whose complaints to Shuqkanan have cost him two cargoes, and [[being-ayulchim|Ayulchim]], who counts everything he lands.
+
+### Affiliations
+
+- **[[affiliation-canoekin|Canoe Kin]]**: Shiyawlesh is a canoe master and keeps his plank canoe on the beach at Bead Place.
+- **[[affiliation-shuqash|Shell-Bead People]]**: He is a commoner of the coast who is paid in beads for the mainland's wood.
 
 ## Plot Hooks
 

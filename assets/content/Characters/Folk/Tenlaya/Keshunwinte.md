@@ -4,7 +4,7 @@ name: {full: Keshunwinte}
 type: being
 subType: npc
 description: A hunter of the Cairn band whom the Grass People name when they say what a man should be, who gave away the robes of his first raid before he reached his mother's lodge.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ He is thirty-five, lean, quiet, and owns almost nothing; what he takes he gives,
 A party on the eastern grass that needs a guide, a hunter or a fighter who keeps his word can do no better. A party that offers him wealth finds he has nowhere to keep it.
 
 What he wants is to die with nothing left in his lodge to give.
+
+## Psyche
+
+### Personality
+
+Lean, quiet and unattached to anything he owns.
+
+### Motivation
+
+He wants to die with nothing left in his lodge to give.
+
+### Strengths
+
+He keeps his word, counts seven coups, and has twice laid down the office of hunt chief on the day the season ended.
+
+### Weaknesses
+
+He owns almost nothing, so no one can bind him with a debt and no one can reward him.
+
+## Social
+
+### Companions
+
+The lodges of the Cairn band, which keeps the drive lanes at Thunder Cliff.
+
+### Patrons
+
+His band, which names him when it says what a man should be.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Keshunwinte is a hunter of the Cairn band, twice its hunt chief.
 
 ## Plot Hooks
 

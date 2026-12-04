@@ -4,7 +4,7 @@ name: {full: Nalaqmalu}
 type: being
 subType: npc
 description: A young messenger of Walrus Place's men's house, who carries the village's invitations and lists of requests along the coast for the Messenger Feast.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The one is [[place-imlakkagaq|Whale Point]]. Since the speaker of his men's hous
 A party traveling the coast can travel with a messenger, who is welcome everywhere he goes and fed in every men's house, and a party that carries a message between Walrus Place and Whale Point that neither speaker can be seen to send is doing something Nalaqmalu would like to do himself.
 
 What he wants is to carry Walrus Place's invitation into Whale Point's men's house and bring back a list of what it wants.
+
+## Psyche
+
+### Personality
+
+Long-legged, talkative and impatient with a quarrel he thinks foolish.
+
+### Motivation
+
+He wants to carry Walrus Place's invitation into Whale Point's men's house and bring back a list of what it wants.
+
+### Strengths
+
+He is the fastest messenger of the men's house, and he says an invitation exactly.
+
+### Weaknesses
+
+He has spoken against his own speaker in the men's house, which a youth does not do.
+
+## Social
+
+### Companions
+
+The other youths of the men's house at Walrus Place.
+
+### Patrons
+
+[[being-kavrukali|Kavrukali]], whose invitations he carries.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Nalaqmalu is a youth of the men's house of Walrus Place and its fastest messenger.
 
 ## Plot Hooks
 

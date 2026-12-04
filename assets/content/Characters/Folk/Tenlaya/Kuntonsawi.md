@@ -4,7 +4,7 @@ name: {full: Kuntonsawi}
 type: being
 subType: npc
 description: A young contrary of the Cairn band who dreamed of the Thunders in the spring, and who said loudly that this autumn's drive at Thunder Cliff would certainly succeed.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ He is among the Cairn band's lodges in the valley below [[place-kuntontoshe|Thun
 He is twenty, wiry and very serious, and he finds being a contrary harder than any fight. A party that meets him is asked the opposite of what he means, and a party that answers him the right way round is the first company in months that has not watched him for omens.
 
 What he wants is to learn what the Thunders dreamed him for, and to be freed once he has done it.
+
+## Psyche
+
+### Personality
+
+Serious, wiry and worn by a vow that makes every statement its opposite.
+
+### Motivation
+
+He wants to learn what the Thunders dreamed him for, and to be freed once he has done it.
+
+### Strengths
+
+He is the first into any fight, and his word of yes or no is read as an omen.
+
+### Weaknesses
+
+He finds the contrary's life harder than any fight, and he cannot answer a plain question plainly.
+
+## Social
+
+### Companions
+
+The lodges of the Cairn band, where he is watched and kept company.
+
+### Patrons
+
+The Thunders who dreamed him, whose voice is a spring storm.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Kuntonsawi is a contrary of the Cairn band who holds no office in council.
 
 ## Plot Hooks
 

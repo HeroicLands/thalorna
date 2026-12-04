@@ -4,7 +4,7 @@ name: {full: Lumawesa}
 type: being
 subType: npc
 description: A dry farmer and runner of the Cloud clan from a canyon town north of the South House, whom the canyon towns name when they say what a man should be.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ He is a runner (_ponuyo_) as well, one of the young men who carry word along the
 He is thirty-five, wiry, and talks very little. A party that needs word carried along the roads can ask a runner, and a party that needs it carried fast and exactly asks for him. A party that wants a guide to the desert's edge, or to the Old Houses beyond it, finds that he leaves cornmeal at every one.
 
 What he wants is his corn up on the mesa top in a dry year, and nobody's help in getting it there.
+
+## Psyche
+
+### Personality
+
+Wiry, quiet and patient to the point of stubbornness.
+
+### Motivation
+
+He wants his corn up on the mesa top in a dry year, and nobody's help in getting it there.
+
+### Strengths
+
+He runs the straight roads word for word, and he reads dry ground better than his neighbors.
+
+### Weaknesses
+
+He talks very little and accepts help from no one, which leaves him alone when a dry year bites.
+
+## Social
+
+### Companions
+
+The other runners who carry word between the great houses.
+
+### Patrons
+
+The rain chief of the Canyon of Houses, to whom he carried the word of the war party.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Lumawesa is a dry farmer of a canyon town and a runner between the great houses.
 
 ## Plot Hooks
 

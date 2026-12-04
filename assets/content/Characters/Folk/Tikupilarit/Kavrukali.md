@@ -4,7 +4,7 @@ name: {full: Kavrukali}
 type: being
 subType: npc
 description: The speaker of the men's house at Walrus Place, the oldest man of the village, who said at the Bladder Feast that the Taking was a gift taken and not answered.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ At the Bladder Feast four winters ago, Kavrukali said that the [Taking]{.name da
 He is seventy-eight, bald, with a voice that fills the men's house without effort. A party that comes to Walrus Place as guests at a Messenger Feast sits where he tells it to sit. He listens to strangers' accounts of other peoples' customs with real hunger, because he is looking for one that answers a gift to the dead.
 
 What he wants is the Taking answered before he dies, by Whale Point or by the coast for it.
+
+## Psyche
+
+### Personality
+
+Bald, seventy-eight and unhurried, with a voice that fills the men's house without effort.
+
+### Motivation
+
+He wants the Taking answered before he dies, by Whale Point or by the coast for it.
+
+### Strengths
+
+He keeps the village's memory of names, gifts and feuds, and the coast listens when he speaks.
+
+### Weaknesses
+
+He named the Taking a gift not answered, and that sentence cost the coast its bladders from Whale Point.
+
+## Social
+
+### Companions
+
+The men and boys of the men's house at Walrus Place.
+
+### Patrons
+
+The village, which sits under his word and the harpoon of Piqanmalu.
+
+### Enemies
+
+The boat-holders of Whale Point who say the whales chose them.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Kavrukali is the speaker of the men's house of Walrus Place.
 
 ## Plot Hooks
 

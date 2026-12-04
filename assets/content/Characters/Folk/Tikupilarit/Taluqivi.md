@@ -4,7 +4,7 @@ name: {full: Taluqivi}
 type: being
 subType: npc
 description: The oldest woman of Weir Place, who has given the drink of water to every seal brought into the village for fifty years and fed every house alike in the hungry winter.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [taqvamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 2}}
   gender: female
   species: humanflk
   born: "643.220"
@@ -49,6 +49,42 @@ Eighteen years ago the fish failed. Taluqivi took charge of every cache in the v
 She is seventy-six, nearly blind, and still sews. She sits by the racks in summer and tells the women which fish are cut badly. A party that winters at Weir Place eats from shares she has counted, and a party that needs a parka, a boot or a boat cover sewn to keep out the sea has nobody better to ask.
 
 What she wants is to see the girls she taught give the seals their drink as well as she did, before she goes beneath.
+
+## Psyche
+
+### Personality
+
+Nearly blind, seventy-six and still sewing, with a firm opinion of every badly cut fish.
+
+### Motivation
+
+She wants to see the girls she taught give the seals their drink as well as she did, before she goes beneath.
+
+### Strengths
+
+She divided the village's caches in a failed year so that every house came through, and she taught every girl to cut a seal.
+
+### Weaknesses
+
+She is nearly blind, and she thinks [[being-qalaktayu|Qalaktayu]] asks too little of the forest.
+
+## Social
+
+### Companions
+
+The women of Weir Place, who sit by the racks with her in summer.
+
+### Patrons
+
+The families fed in the winter of the failed fish, who return to honor her dead.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Taluqivi is the oldest woman of Weir Place and gives each seal its drink at the door.
 
 ## Plot Hooks
 

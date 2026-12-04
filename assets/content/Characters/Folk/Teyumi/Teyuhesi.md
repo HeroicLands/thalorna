@@ -4,7 +4,7 @@ name: {full: Teyuhesi}
 type: being
 subType: npc
 description: The house head of the Door House, of the line of the woman who opened her storerooms in the Year of Shut Doors, who feeds every family that comes down the roads from the dry towns.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Three short summers have sent families down the roads from the [[place-wahaulahu
 She is tall, tired and stubborn, and she does not ask the people at her door where they came from. A party that arrives hungry is fed. A party that brings corn is welcome beyond anything it expects, and a party that stands with the Door House at the canyon feast, when the two houses meet over this, is remembered.
 
 What she wants is to keep the Door House's door open through another short summer without the canyon turning on the people inside it.
+
+## Psyche
+
+### Personality
+
+Tall, tired and stubborn, and she does not ask where anyone came from.
+
+### Motivation
+
+She wants to keep the Door House's door open through another short summer without the canyon turning on the people inside it.
+
+### Strengths
+
+She keeps to the oath her line swore, and she answers an accusation with an open storeroom.
+
+### Weaknesses
+
+Her storerooms are half empty in autumn, and she asks no questions that would let her refuse anyone.
+
+## Social
+
+### Companions
+
+The kinsmen she sends to the Grandmother House for corn, and the families fed at her door.
+
+### Patrons
+
+No one; she asks the Grandmother House for corn.
+
+### Enemies
+
+[[being-waimahalu|Waimahalu]], the rain chief, who says she gathers every dry heart in the north.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Teyuhesi is the house head of the Door House.
 
 ## Plot Hooks
 

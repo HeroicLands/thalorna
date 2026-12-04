@@ -4,7 +4,7 @@ name: {full: Pinaqaklu}
 type: being
 subType: npc
 description: The shaman of Napamiq, held the strongest alive on the Ice Coast, who will tell what the whales said only before Whale Point and Kavrumiq together.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [napamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 3}}
   gender: female
   species: humanflk
   born: "670.27"
@@ -47,6 +47,42 @@ Pinaqaklu, Wind Diving, is the shaman of [[place-napamiq|Cliff Place]], the isla
 Last winter the boat-holders of [[place-imlakkagaq|Whale Point]] sent for her. Their leading boat-holder, [[being-tikumalu|Tikumalu]], holds that the whales chose the Whale Point crews when they led them east, and that the [Taking]{.name data-type="lore/history"} was the whales' choice and no breach. He asked her to go beneath to the whales' house and ask them. She went. When the lamps were lit again she said that she would tell what the whales said at a Telling, and only at a Telling held by Whale Point and [[place-kavrumiq|Walrus Place]] together, in one men's house, with both villages on the benches. Neither village has asked the other.
 
 What she wants is Whale Point and Kavrumiq on one set of benches, to hear what the whales said together.
+
+## Psyche
+
+### Personality
+
+Calm and remote, a woman who has been gone nine days and has gone beneath since too many times to count.
+
+### Motivation
+
+She wants Whale Point and Kavrumiq on one set of benches, to hear what the whales said together.
+
+### Strengths
+
+The coast holds her the strongest shaman alive, and her Tellings are said to empty a men's house of every breach in it.
+
+### Weaknesses
+
+She has bound her answer to a meeting neither village will ask for.
+
+## Social
+
+### Companions
+
+The carvers of Cliff Place, whose masks follow her descriptions.
+
+### Patrons
+
+The villages that send men across the ice to see the Asking.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Pinaqaklu is the shaman of Cliff Place.
 
 ## Plot Hooks
 

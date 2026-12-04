@@ -4,7 +4,7 @@ name: {full: Tiyupliq}
 type: being
 subType: npc
 description: The Sky Elder of the Shell-Bead People at Kulaiwil, eldest of the astronomer-priests and keeper of the Measure of Kulaiwil.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -47,6 +47,42 @@ Tiyupliq, Clear Sky, is the [Sky Elder]{.name data-type="lore/custom"} (_tiyup t
 The dream drink belongs to the priests by the society's oath, and in the [[place-tulishlumuqrgn|Oak Valleys]] the grandmothers give it to their own grandchildren without beads and without a priest. This autumn a girl of a valley village above [[place-tulishwil|Oak Place]] died of a cup too strong, given her by her grandmother. At the [Acorn Gathering]{.name data-type="lore/gathering"} Tiyupliq asked the headmen of the valleys to forbid the grandmothers' cup. [[being-ayullesh|Ayullesh]], the headman of Tulishwil, said that he would forbid it in the year a priest gave the drink to a valley child for the price of a basket. The priests have not lowered their price.
 
 What she wants is the dream drink back in the priests' keeping, in the valleys as on the coast.
+
+## Psyche
+
+### Personality
+
+Measured, formal and quietly firm, a woman whose word is heard in every town and who weighs it accordingly.
+
+### Motivation
+
+She wants the dream drink back in the priests' keeping, in the valleys as on the coast.
+
+### Strengths
+
+She keeps the Measure of Kulaiwil, and her word carries from the shore to the oak country.
+
+### Weaknesses
+
+She has pressed the valleys on the grandmothers' cup, and the headmen answer with the priests' own price.
+
+## Social
+
+### Companions
+
+The astronomer-priests of the house behind Canoe Place.
+
+### Patrons
+
+The chiefs of the coast, who hear her at the Holding of the Sun.
+
+### Enemies
+
+[[being-ayullesh|Ayullesh]], the headman of Tulishwil, who will not forbid the grandmothers' cup.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Tiyupliq is the Sky Elder, the eldest of the astronomer-priests.
 
 ## Plot Hooks
 

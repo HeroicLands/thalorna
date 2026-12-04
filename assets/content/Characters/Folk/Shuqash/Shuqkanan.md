@@ -4,7 +4,7 @@ name: {full: Shuqkanan}
 type: being
 subType: npc
 description: The chief of Kulaiwil, the richest beach on the Bead Coast, whose marriages tie her town to six others and to whose house every quarrel on the coast comes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ She has never joined a quarrel between towns, and every quarrel on the coast com
 She is about fifty, heavy, slow-moving and very hard to surprise. A party that wants anything done on the [[place-shuqhalaqrgn|Bead Coast]], a canoe found, a debt collected, a quarrel ended, comes to her in the end. She helps in exchange for a favor named later, and she always names it.
 
 What she wants is every quarrel on the coast settled in her house, and none of them fought on her beach.
+
+## Psyche
+
+### Personality
+
+Heavy, slow-moving and very hard to surprise, she listens more than she speaks.
+
+### Motivation
+
+She wants every quarrel on the coast settled in her house, and none of them fought on her beach.
+
+### Strengths
+
+Her marriages and her daughters' tie Kulaiwil to six other towns, and her storehouse holds more beads than some islands.
+
+### Weaknesses
+
+She helps only in exchange for a favor named later, and a party that does not want to owe her has nowhere else to go on the coast.
+
+## Social
+
+### Companions
+
+Her five daughters, married into six towns, and the counters who keep her storehouse.
+
+### Patrons
+
+No one; the chiefs of half the coast eat at her midwinter feasts.
+
+### Enemies
+
+[[being-kulaynush|Kulainush]], who has refused her three times and keeps the only store she cannot reach.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Shuqkanan is the chief of Canoe Place and the nearest thing the coast has to a ruler.
 
 ## Plot Hooks
 

@@ -4,7 +4,7 @@ name: {full: Moshentiyu}
 type: being
 subType: npc
 description: A lodge owner of Bison Ford who raised her own earth lodge and opened her cache pits in midwinter to three starving bands.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Four winters ago, when the herds went west and three bands came to Tanshe Yawa s
 She is forty-five, heavy-handed and warm, with a laugh that carries across the village. A party that comes to Bison Ford hungry is fed at her lodge before anyone asks what it wants. A party that wants robes quilled for a gift that must impress a chief brings them to her, and waits a winter.
 
 What she wants is a winter in which no band comes to Bison Ford starving.
+
+## Psyche
+
+### Personality
+
+Warm, heavy-handed and openly generous, with a laugh that carries across the village.
+
+### Motivation
+
+She wants a winter in which no band comes to Bison Ford starving.
+
+### Strengths
+
+She raised her own lodge, quills the finest robes in the village, and is trusted by the hungry.
+
+### Weaknesses
+
+Her seed was borrowed after the starving winter, and some who ate from her pits have not repaid her.
+
+## Social
+
+### Companions
+
+Her sisters, who set the posts of her lodge with her.
+
+### Patrons
+
+The council of Bison Ford, where she sits.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Moshentiyu is a lodge owner of Bison Ford and sits in the village's council.
 
 ## Plot Hooks
 

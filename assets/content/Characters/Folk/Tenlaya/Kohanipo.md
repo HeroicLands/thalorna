@@ -4,7 +4,7 @@ name: {full: Kohanipo}
 type: being
 subType: npc
 description: The bundle keeper of Bison Ford, who has kept the village's bundle and the Corn Pipe for thirty winters and must answer the Forks' quarrel over the cache pits.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Every village speaker on the river and every society head of the bands knows his
 He is seventy and will not be rushed. A party at Bison Ford before the trading may be asked by him to go to the Forks, or to the Coyote band's camp, and come back and tell him what it saw, because what he answers will be the Corn Pipe's answer, and he means to answer once.
 
 What he wants is an answer for the Forks after which the Corn Pipe still binds both sides of the quarrel.
+
+## Psyche
+
+### Personality
+
+Small, bald and unhurried; he answers once, and he does not answer until he is sure.
+
+### Motivation
+
+He wants an answer for the Forks after which the Corn Pipe still binds both sides of the quarrel.
+
+### Strengths
+
+Every village speaker on the river and every society head knows his lodge, and the Corn Pipe is in his keeping.
+
+### Weaknesses
+
+He cannot be rushed, and a quarrel that needs a quick answer finds him slow.
+
+## Social
+
+### Companions
+
+The runners who come to his lodge from both sides of the quarrel.
+
+### Patrons
+
+The villages of the river, whose peace the Corn Pipe holds.
+
+### Enemies
+
+None is named; he serves both sides of the quarrel.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Kohanipo is the bundle keeper of Bison Ford and keeps the Corn Pipe.
 
 ## Plot Hooks
 

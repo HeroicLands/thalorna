@@ -4,7 +4,7 @@ name: {full: Kavrukuvla}
 type: being
 subType: npc
 description: A walrus hunter and provider of Kavrumiq, an orphan raised on other men's catches, whose first share goes to the village's orphans and widows.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -47,6 +47,42 @@ Kavrukuvla, Walrus Hunting, is a provider of [[place-kavrumiq|Walrus Place]], an
 He is past forty now, and his catch feeds eleven houses. The first share of every animal he takes goes to the orphans and widows of the village before his own wife's kin take theirs, and he has done this every year since his first walrus. He takes walrus at the ice edge in spring with a crew of three kayaks, and he goes out in weather when others stay in, because a hungry village is worse than a rough sea. He sits nearest the elders in the men's house and speaks little there, and when he does, the elders stop talking. He has lost two kayak partners to the sea in twenty years, and his wife's family complains that the orphans of the village eat before her sisters do.
 
 What he wants is a village where no child eats last, as he did.
+
+## Psyche
+
+### Personality
+
+Quiet, steady and unboastful; when he speaks, the elders stop talking.
+
+### Motivation
+
+He wants a village where no child eats last, as he did.
+
+### Strengths
+
+His catch feeds eleven houses, and he goes out in weather when others stay in.
+
+### Weaknesses
+
+He has lost two kayak partners to the sea, and his wife's kin resent that orphans eat before them.
+
+## Social
+
+### Companions
+
+His crew of three kayaks, and his wife's kin.
+
+### Patrons
+
+The elders, who give him the seat nearest them in the men's house.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Kavrukuvla is a provider of Walrus Place.
 
 ## Plot Hooks
 
