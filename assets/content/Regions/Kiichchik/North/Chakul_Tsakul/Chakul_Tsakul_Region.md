@@ -53,6 +53,10 @@ No trading posts, way-stations, seasonal settlements or staffed oases operate in
 
 The crossing limits north-south trade to a trickle, and only goods light and precious enough to justify the risk make it. Southern traders and pilgrims carry cacao, scarlet macaws and cast copper bells north, and bring turquoise back. The routes end in the north at the Turquoise People, whose great houses receive everyone who comes out of the desert and decide what goes on to the rest of the north. Now and then a southern expedition crosses with other aims, and the Turquoise People are the first to meet it.
 
+## Current Situation {#present}
+
+Nobody lives in the desert, and no garrison, trading post, way-station or staffed oasis stands in it. The [[affiliation-teyumi|Turquoise People]] keep its northern gate, and their great houses receive everyone who comes out of it. A crossing is an unsupported expedition of several weeks, and a few parties make it each year. What comes out of the ruins sells in the markets at either end: painted pots, cloth that has kept its color, carved stone, copies of the Written Wall's signs. Only goods light and precious enough to justify the risk cross, among them cacao, scarlet macaws and cast copper bells going north and turquoise coming south.
+
 ## See Also {#see-also}
 
 [[place-northkiichchik|Northern Kì'ìch'chik]]

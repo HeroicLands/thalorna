@@ -33,6 +33,10 @@ The clear rooms hold what the sand has kept. Jars of painted clay stand along th
 
 The traders say the pyramid shows itself after a winter of hard west winds, and that a party should leave it before the wind turns.
 
+## Current Situation {#present}
+
+Most years only the small white shrine shows on the dune crest. After a winter of hard west winds the dune moves off and the five painted tiers stand clear, and the northern traders who find it uncovered take what they can carry from the clear rooms. The rooms of the lower tiers are full of sand to the ceiling, and a party that digs into one brings the sand above it down on its own heads. The traders say to leave before the wind turns.
+
 ## See Also {#see-also}
 
 [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]

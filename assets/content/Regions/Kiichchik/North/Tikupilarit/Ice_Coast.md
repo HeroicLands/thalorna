@@ -41,6 +41,10 @@ North of Whale Point the coast turns east along the northern ocean, and that coa
 
 The coast trades with itself at the Messenger Feast: oil, ivory and walrus hide from the capes go to the river villages, and dried fish, caribou skins and wood from up the rivers come back. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore and take ivory, furs, gut parkas and oil. Almost nothing from farther south reaches the coast.
 
+## Current Situation {#present}
+
+The coast trades with itself at the Messenger Feast: oil, ivory and walrus hide from the capes for dried fish, caribou skins and wood from up the rivers. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore. North of Whale Point the coast belongs to the East People, kin who have gone east along the ice, and the home coast knows it only from the crews that come back.
+
 ## See Also {#see-also}
 
 [[affiliation-tikupilarit|Tikupilarit]]

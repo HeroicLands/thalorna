@@ -44,7 +44,7 @@ Copper goes east. It leaves Hammerstone as lumps, sheets and finished blades, cr
 
 The Birch People's trade runs west as well. Every summer they meet the Grass People's bands at the forest's edge with maize, copper and birch canoes, and take robes, dried meat and red stone from the quarry in return. In a year when the bands raid instead, the same villages are the ones burned.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Copper People sell copper to the One Fire, which uses it for the plates and headdresses of its Suns and for the war clubs it carries into the River People's valleys. The River People have asked the great council three times to stop the trade, and three times the Copper People have refused to agree. A council of the Grove decides nothing until every nation agrees, so the copper still goes south, and the River People still bury dead killed under copper blades.
 

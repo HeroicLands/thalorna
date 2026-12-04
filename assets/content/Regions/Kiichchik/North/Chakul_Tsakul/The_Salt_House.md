@@ -35,6 +35,10 @@ The flat is the great danger, going and coming. The house adds its brine: the fl
 
 What the salt keeps is the treasure. Cloth that has kept its color sells in the south as a wonder, and the baskets, bowls and cord are like nothing woven in [[place-kiichchik|Kì'ìch'chik Continent]]. The traders who know the house carry out what they can, and take nothing from the seated dead; they leave the ornaments where the salt has grown over them.
 
+## What Is There Now {#present}
+
+The house stands white on its island two days out on the flat, every wall grown over with salt, and its rooms keep their cloth, baskets and cord under a skin of crystal. The seated dead sit along the walls of the inner rooms of the top terrace. The traders who know the house carry out cloth, baskets, bowls and cord, and they leave the dead and their ornaments alone. The brine pools in the lower rooms and the crust on the flat are the dangers of the visit.
+
 ## See Also {#see-also}
 
 [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]

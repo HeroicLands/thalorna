@@ -41,6 +41,10 @@ Each autumn after the harvest the roads fill with pilgrims walking into the cany
 
 This year's feast carries a quarrel the whole north is talking about. The rain chief of the Grandmother House has asked for a [Dry Search]{.name data-type="lore/custom"} at the feast, the first since the Year of Shut Doors, and the house head of the Door House has answered by feeding every hungry family that reaches her.
 
+## Current Situation {#present}
+
+Each autumn the roads fill with pilgrims, and for the days of the feast the canyon holds some twelve thousand people. This year's feast carries a quarrel the whole north is talking about. The rain chief of the Grandmother House has asked for a Dry Search, the first since the Year of Shut Doors, and the house head of the Door House answers by feeding every hungry family that reaches her. The canyon's fields are poor, and the houses live on their own corn, the corn the pilgrims carry in and the work parties of the outlying towns.
+
 ## See Also {#see-also}
 
 [[place-teyumirgn|Teyumi Region]]

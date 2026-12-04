@@ -33,6 +33,10 @@ The traders who cross the western mesas know the Green Spring. They go down by d
 
 The traders strip the dead of what they carry and take nothing from the stone. Under the grass of the lowest terraces, carved slabs lie fallen from the wall above them: rows of seated figures in tall headdresses, worn almost smooth, with their hands raised toward the pool. The fig trees drop their fruit into the water, and the fruit is good to eat.
 
+## What Is There Now {#present}
+
+The sink is green and cool, and its floor is the best camp in Ch'akul Tsa'kul and littered with the dead: coyotes, foxes, a dog still in its harness, and men with their packs beside them, none wounded. The traders of the western mesas go down by day, fill their skins at the pool and climb out before the sun leaves the rim. They camp on the rocks above without fires. The fig fruit is good, and the fallen slabs of seated figures lie in the grass of the lowest terraces.
+
 ## See Also {#see-also}
 
 [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]

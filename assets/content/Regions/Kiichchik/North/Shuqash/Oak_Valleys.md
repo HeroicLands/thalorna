@@ -41,6 +41,10 @@ A village stands where a stream leaves the foothills, with its domed houses, its
 
 The Oak Valleys pay no Northern Strand and have no watchers on headlands. Since the [Pointing]{.name data-type="lore/history"}, when a coast chief's herald guided the Cedar People's war canoes up the rivers, the villages have kept watch fires on the ridges above the rivers. When war canoes are seen coming up from the bay, the fires are lit one after another down the valley, and the villages carry their children and their seed acorns into the hills. The fires were first set by [Kowiqnaq]{.name data-type="being/npc"}, Acorn Seed, a basket maker of a village near Tulishwil, and the valleys still light them in her name.
 
+## Current Situation {#present}
+
+The valleys pay no Northern Strand and keep no watchers on headlands. They keep watch fires on the ridges above the rivers, and when war canoes are seen coming up from the bay the fires are lit one after another down the valley. Every village lives by the oaks, and the valley people trade acorns, seeds, deer meat and baskets with the coast for beads, dried fish and shell.
+
 ## See Also {#see-also}
 
 [[affiliation-shuqash|Shuqash]]

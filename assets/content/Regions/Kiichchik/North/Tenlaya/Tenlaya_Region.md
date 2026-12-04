@@ -43,6 +43,10 @@ West, beyond the plateaus, the mountains of the coast range close the Grass Peop
 
 The bands trade with the villages above all: meat, fat, robes and hides for corn, beans, squash, sunflower cakes and tobacco, at an autumn trading that is part market and part truce, opened each year with the Corn Pipe at [[place-tansheyawa|Tanshe Yawa]]. Robes and hides go on east to the Maple People and the One Fire, southwest to the Turquoise People for cotton cloth, pottery and turquoise, and west over the passes to the Cedar People.
 
+## Current Situation {#present}
+
+The bands trade with the villages above all, at an autumn trading that is part market and part truce, opened each year with the Corn Pipe at [[place-tansheyawa|Tanshe Yawa]]: meat, fat, robes and hides for corn, beans, squash, sunflower cakes and tobacco. Robes and hides go on east to the Maple People and the One Fire, and southwest to the Turquoise People for cotton cloth and pottery. The western bands take salmon at the falls of the great gorge in spring and autumn, and the Cedar People's traders cross the passes to meet them.
+
 ## See Also {#see-also}
 
 [[affiliation-tenlaya|Tenlaya]]

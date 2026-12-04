@@ -31,6 +31,10 @@ The temple on the top is a single long room with a doorway wide enough for the d
 
 Nobody comes to the Black Pyramid but thieves and those who come to kill the dragon, and the bones on the glazed road are most of them. The guides of the badlands take a party to the mouth of the canyon and no further. The traders who leave tribute at the foot of the dragon's mesa speak of the pyramid as the dragon's house and nothing else, and they know no name for it but the black one.
 
+## Current Situation {#present}
+
+The [[being-mtrfrdrg|Mature Fire Dragon]] keeps its hoard in the temple on the top, and the hoard spills from the doorway onto the stair. Nobody comes but thieves and those who come to kill the dragon, and their bones lie in drifts on the glazed road. The guides of the badlands take a party to the mouth of the canyon and no further, and the traders who leave tribute at the foot of the dragon's mesa call the pyramid the dragon's house.
+
 ## See Also {#see-also}
 
 [[being-mtrfrdrg|Mature Fire Dragon]]

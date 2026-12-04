@@ -74,6 +74,10 @@ Furs and copper go south. Beaver, marten, otter and lynx pelts, the Barren-Groun
 
 Each winter band of the Spruce People holds its own ground, and each comes down to a summer lake when the ice goes out. In the far north the [[affiliation-apowak|Apowak]], the Loon band, winter around the [[place-apowosipa|Apowosipa]], the Loon Lake, where eight bands meet below the treeline and a starving family of Barren-Ground People has stayed since last winter. South of it and down the rivers, the [[affiliation-kopiskak|Kopiskak]], the Beaver band, summer at the [[place-kopiskosipa|Kopiskosipa]], the Beaver Lake, and their beaver have not come back since they shared their ground with strangers. In the north-west the [[affiliation-tapiskak|Tapiskak]], the Copper band, summer at the [[place-tapiskosipa|Tapiskosipa]], the Copper Lake, and go up from it to the treeline each late summer to trade for the Barren-Ground copper. In the south the [[affiliation-okiskak|Okiskak]], the Fish band, winter above the Fish Lake, keep its sturgeon falls, and meet the Grass People there each summer.
 
+## Current Situation {#present}
+
+The bands hold their own winter ground and come down to a summer lake when the ice goes out. No Spruce band belongs to the [[affiliation-redstncmpct|Red Stone Compact]], and none has sent anyone to its council. At the Loon Lake eight bands meet below the treeline, and a starving family of Barren-Ground People has stayed there since last winter. The northern bands come south to the Fish Lake each summer to trade with the Grass People.
+
 ## See Also {#see-also}
 
 [[lore-kawiskakclt|Kawiskak]]

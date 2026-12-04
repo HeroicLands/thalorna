@@ -45,7 +45,7 @@ A good year fills the cache pits for two winters. A bad one, a dry summer or a h
 
 The river is the plains' road. Bull boats carry corn and robes from village to village, and the villages trade with each other by marriage and gift more than by bargaining. Flint goes downstream from Flint Hill, and at Tanshe Yawa it meets the robes and hides of the bands, the tobacco grown in every village, and the occasional southern good come up the trails from the [[affiliation-teyumi|Turquoise People]]. Robes, corn and flint go on down the river to the One Fire's western towns, in trade in a good year and as plunder in a bad one. In the far north-west, where the river comes out of the parkland, the northern bands go on to trade at the edge of the forest with the [Spruce People]{.name data-type="lore/culture"}, and furs and birch-bark canoes come back down to the villages.
 
-## The Present Trouble
+## Current Situation {#present}
 
 Last autumn a war party of the Coyote band came home from the One Fire's western towns with robes and captives, and in midwinter the One Fire answered by burning a third of the lodges of the Forks. The lodge owners of the Forks have said that they will not open their cache pits to the Coyote band at this autumn's trading, Corn Pipe or no Corn Pipe, and every village on the river is waiting to see what the bundle keeper of Tanshe Yawa says about it.
 

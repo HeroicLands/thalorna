@@ -45,6 +45,10 @@ West, the Long Grass ends at the Village River and its villages. East and south-
 
 Robes, hides and dried meat go east, to the One Fire's towns for shell beads, engraved shell, copper and fine pottery, and to the Maple People for corn, copper and maple sugar, in trade in summer and as plunder in autumn. Captives go both ways. Red stone comes down from the quarry as pipe bowls, carried by delegates and traders under the compact's peace.
 
+## Current Situation {#present}
+
+The Red Stone Compact meets each summer at the Red Quarry in the northeast, and the bands raid and trade with the One Fire's western towns in the same season. Raiding is the grass's other harvest: war trails run east to the One Fire and northeast to the Birch People, who raid back and adopt the captives they take. The Coyote band is the greatest of the raiding bands, and its war leader [[being-kanwewiwe|Kanwewiwe]] has counted more coups on the One Fire than any man alive. Robes, hides and dried meat go east for shell, copper, corn and maple sugar, and red stone comes down from the quarry as pipe bowls under the compact's peace.
+
 ## See Also {#see-also}
 
 [[place-tenlayargn|Tenlaya Region]]

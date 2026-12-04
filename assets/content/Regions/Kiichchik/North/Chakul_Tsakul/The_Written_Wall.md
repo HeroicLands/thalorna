@@ -37,6 +37,10 @@ The stair is the second danger, and a fall from it is a fall of the whole height
 
 The signs themselves are the treasure. Scribes and priests of the south pay well for careful copies on bark paper, and a copy of a whole row is worth a porter's load of cacao in the markets of the south. The painted pots in the hall are whole often enough to be worth carrying. Some of the guides of the badlands say a party should copy only from the ground, by day, and touch nothing.
 
+## What Is There Now {#present}
+
+The cliff is cut with its rows of signs from foot to rim, and no scribe reads them. Scorpions fill nearly every hollow and cover the cliff at dusk. The stair at the eastern end is the only way up, and the roofless hall on the mesa top lies in fallen slabs among painted pots. Scribes and priests of the south pay for careful copies on bark paper, and the guides of the badlands advise copying from the ground, by day.
+
 ## See Also {#see-also}
 
 [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]

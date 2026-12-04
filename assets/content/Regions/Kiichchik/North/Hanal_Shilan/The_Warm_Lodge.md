@@ -32,6 +32,10 @@ The [[affiliation-hanalxilanmktcncl|Ha'nal Shi'lan Market Council]] holds its wi
 
 The Maple People hold that a spirit keeps the lodge and warms it for guests who honor it. Their traders who winter in the town leave tobacco at the oval when they first go in each season, and speak quietly inside. The council pays the same courtesy, since many of its families are of Maple blood, and it suits a market town to agree with its best customers.
 
+## What Is There Now {#present}
+
+The dome stands gray on the bank, warm inside through the winter and faintly lit after dark. Its south oval is open and nobody living has seen it otherwise. The [[affiliation-hanalxilanmktcncl|Ha'nal Shi'lan Market Council]] holds its winter sittings there from a council house built against the south face. Traders of the Maple People leave tobacco at the oval when they first go in each season and speak quietly inside, and the council keeps the same courtesy.
+
 ## Hooks {#hooks}
 
 - **The notched stick.** Two old women who have slept nearest the wall for a decade have been measuring the oval against a notched stick. It is a hand's breadth narrower than it was three winters ago, and the far side of the lodge is no longer warm enough to sleep in. They have told nobody on the council. They tell the party, because the party will be gone in spring.

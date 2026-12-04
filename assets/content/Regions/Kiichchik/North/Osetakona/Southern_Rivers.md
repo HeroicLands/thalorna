@@ -39,7 +39,7 @@ The River People keep fourteen villages, most of them double-palisaded, and the 
 
 In peace the rivers carry trade south: copper, furs and maple sugar going down to the One Fire's northern landing, and shell, pots and engraved gorgets coming up. The One Fire's towns have no maples, and they pay for the sugar in shell. In war the same rivers carry raiding parties both ways. Most years have both, the trade in summer under the pipe and the raids in autumn after the pipe kinship lapses.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The River People accuse the One Fire of raiding their valleys under cover of pipe kinship, and say so at every council of the [[affiliation-redstncmpct|Red Stone Compact]]. The One Fire answers that the River People's villages are being built on its land. Within the Grove the River People have a second grievance: the copper of the [[place-kahnionrgn|Western Lakes]] goes south to the One Fire and comes back as war clubs, and the Copper People will not agree to stop selling it. The River People's speakers raise the question at every great council, and every great council ends without agreeing.
 
