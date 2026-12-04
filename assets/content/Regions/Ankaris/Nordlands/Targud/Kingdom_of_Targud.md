@@ -138,6 +138,14 @@ The crown has changed hands often of late, a hard run for a kingdom with three s
 
 The watch holds knowledge of the Grukar that comes from patrols and survivors, and a border lord has no peace to buy from a nest or ransom to pay for a person taken in a raid. With the other four kingdoms Targud deals as an equal at the table on Domsei, and the one enemy it keeps is the one on its own border.
 
+## History {#history}
+
+Targud acclaimed its king in the generation of the acclamations, around 260 to 290, and the [Driskaruk]{.name data-type="affiliation/lineage"} kings held their hall at [[place-nulthgard|Nulthgard]] from then until 613. Skruldmil I, about 528 to 556, raised the first eastern watchtowers.
+
+In 604 a Grukar tribe in the marsh country raised a horde and drove it at the eastern farms, and in 613 the horde reached Nulthgard. The king's hirv and the bundi of the eastern districts held the ford at [[place-dvulgvangur|Dvulgvangur]] for three days so that the steadings behind them could empty west, and about eight hundred of them died there ([[lore-burningeast|The Burning of the East]]). Skruldmil II, about 604 to 630, moved the hall to [[place-tvalgard|Tvalgard]] and ordered every bundi onto the wall in turn, which is the fort-rotation the kingdom keeps. About 640 Braldmil I raised the fort at [[place-driskborg|Draskborg]] and a line of beacons across the burned ground, so that a raid seen on the frontier is known at Tvalgard the same night. The sword Vrellbrandur is said to predate the burning and to hang bound behind the king's seat at Tvalgard ([[lore-trgdahstry|Histories and Legends of Targud]]).
+
+Braldmil II has held the crown since 707, after the short reign of Thraldvir.
+
 ## See Also
 
 [[place-targud|Targud]]

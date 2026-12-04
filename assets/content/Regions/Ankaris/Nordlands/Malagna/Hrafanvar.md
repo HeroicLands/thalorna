@@ -59,6 +59,10 @@ Holds
 
 The Hrafanvar keep their half of the oath-stave and say that it binds, so the quarrel over the Málstead wergild is closed by their reckoning and open by the [[affiliation-grimvar|Grimvar]]'s. They do not fear [[miscgear-crwnwyrm|the Crown of the Wyrm]], and they say so wherever a Grimvar teller can hear it. Each of the two clans means to see its own candidate chosen when the ting next names a king of [[place-malagna|Malagna]].
 
+## History {#history}
+
+Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalfvatan|Skalfvatan]] in 466, and the clan's quarrel with its rival dates from about 645, in the reign of King Gnaldrorv. A Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at [[place-gnarthborg|Gnarthborg]]. The Hrafanvar offered wergild, the Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]], both jarls marked a split oath-stave, and the Grimvar jarl's brother then burned his clan's half before the priest. King Gnaldrorv would not choose between the two clans, and neither has forgotten that. [[lore-mlgnahstry|Histories and Legends of Malagna]] gives both accounts.
+
 ## See Also {#see-also}
 
 [[affiliation-grimvar|Grimvar]]

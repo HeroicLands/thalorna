@@ -16,6 +16,10 @@ data:
   packFolder: nordlands
 ---
 
+# Appearance {#appearance}
+
+Knalthann is a human man of the [[place-nrdlndsrgn|Nordlands]], a warrior retired from the field, and the byname the Gray is how the northern clans tell him from [[being-knlthnlwgvr|Knalthann Lawgiver]].
+
 # Dossier {#dossier}
 
 Knalthann the Gray is a mighty warrior of the [[place-nrdlndsrgn|Nordlands]], now retired from active combat but still influential among the northern clans. He is the father of [[being-hvlgthyrknlthnsdtr|Hvilgthira Knalthannsdottir]], who strives to surpass his legacy through the runes, an understanding he never achieved.

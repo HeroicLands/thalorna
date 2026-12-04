@@ -139,6 +139,12 @@ The question of Malagna is who follows [[being-knghlrthni|King Hlurthann III]]. 
 
 Meanwhile the ships go west. The yards at [[place-gnarthborg|Gnarthborg]] work for buyers from Élavendre, Eilwìth and Kalipsa and keep their hulls' lines to themselves, and the king does not try to rule Gnarthborg the way he rules the rest of the kingdom, because a crown that leans on one clan's yards risks a strike it cannot compel. The merchant households of the port towns keep standing arrangements with foreign traders. In the farms, disputes are heard at the marked stone in [[place-malstead|Málstead]] before whichever Lawspeaker is riding circuit, and Nordheim stays the sister kingdom Malagna competes with for leadership of the Nordmen.
 
+## History {#history}
+
+Malagna acclaimed its first king in the generation of the acclamations, around 260 to 290, and its king sat on [[place-domsey|Domsei]] in 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). From 420 to 471 the kingdom fought Nordheim for the first place in the north, and in 466 King Gnirthorv took his host across the frozen lake of [[place-skalfvatan|Skalfvatan]] and went through the ice with about eleven hundred men. His younger son's line, the Hlurthidrok, takes its name from Hlurthann I, who reigned from about 480 to 523 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]).
+
+From 519 the yards at [[place-gnarthborg|Gnarthborg]] built the hulls of the fleets that went south for eleven years ([[lore-southrnfleets|The Southern Fleets]]). About 645, in the reign of Gnaldrorv, a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg yard, and the quarrel that followed split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]). Hlurthann III has held the crown since about 686.
+
 ## See Also
 
 [[place-malagna|Malagna]]

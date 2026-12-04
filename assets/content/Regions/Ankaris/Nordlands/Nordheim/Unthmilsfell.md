@@ -53,6 +53,10 @@ The glass is not from the fell. The gudi of Horgsvangur know it by its look, the
 
 From the farms below Horgsvangur the pass road climbs for two days. In summer the way is merely steep. In winter the road is ice, and the cairns are the only marks of it. The fell is visible from the second day and is a bare brown hump with a black post at one end. The toll-stones begin half a day below it.
 
+## Layers {#history}
+
+The howe is older than the kingdoms. [Unthmil]{.name data-type="being/npc"} held the pass in [The Age of Halls]{.name data-type="lore/calendar"}, before there were kings, and fell holding it with his heir at his side. The dead were carried up the fell, the ship was dragged to the crown and the turf was raised over it with the war-band laid around the keel, and no one was left to drink the grave-ale. The cairns along the pass road mark the hall-lord's drott who fell in the pass, and the herders' share at [[lore-veturnetur|Veturnetur]] is the courtesy the people of the upper steads have kept to him since.
+
 ## What Is There Now {#present}
 
 The howe is kept by courtesy and avoided after dark. The herders of the upper steads set the share of slaughter-meat in the nearest hall's door-seat at [[lore-veturnetur|Veturnetur]], find it gone by morning, and will not climb the fell once the light fails. Travelers on the pass road report the rime-gray figures at the cairns and the question they ask, and traders pay the herders a silver ring for guides who know which cairns to pass at noon.

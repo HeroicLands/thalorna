@@ -36,6 +36,10 @@ People
 Holds
 : the royal hall, the garrison and the winter markets.
 
+## History {#history}
+
+Thrunborg has held the crown of Vithgard since the acclamations, when the [Thalmidrok]{.name data-type="affiliation/lineage"} first sat in the king's hall. King Tvarnthann died there in the winter dark of 694 with no heir acclaimed, and his elder son Snirvmil held the town and the coast through seven summers of war with his brother ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]). After the truce of 701 he was acclaimed by the kingdom's ting and has kept the hall since.
+
 ## The Present {#present}
 
 With the first snow the kingdom's hersvaldar come within the walls of Thrunborg for the long dark. The king's hall stands in the middle of the town, the garrison holds the gate against the ice-choked coast, and the ting's business is done by firelight with cloaks kept on. The velvur read the season's portents for the year ahead, and the winter markets draw traders from across [[place-vithgard|Vithgard]]'s scattered settlements.

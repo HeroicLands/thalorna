@@ -55,6 +55,10 @@ The watch stands at its morning posts, waiting for its lord's word. Each one ros
 
 By the pass road through the Flarnfjall, a day's climb above the last summer pasture, and then by a switchback track up the spur to the gatehouse. The workings under the fortress run through the mountain, and an old haulage tunnel carries ore down from them to a sledge-road on the far side of the pass, below the snow line. Late in the year, snow closes the pass road behind a party that goes up.
 
+## Layers {#history}
+
+Vruthborg stands on its spur over the mouths of its own mines, and its iron and silver go to the king's smiths at [[place-asgarthul|Asgarthul]] as a tally. It was the odel of [Brildorv Braldendik]{.name data-type="being/npc"}, a jarl of the interior who held the workings and the pass from the king and was a smith before he was a jarl. The forge-cough took his breath in his last winters, and in the winter a guest went up the pass road the household was last seen. The tally has not come down since, and the district's officer has not gone up to ask why.
+
 ## The Present {#present}
 
 From the pass road, Vruthborg looks like a hold in good order, because its chimney smokes through the worst of the winter. Close to, the gate is unbarred and warm under the hand in snow that freezes a man's breath, a hammer strikes slowly in the foundry and the household's drengir stand rimed with ice on the wall-walk and in the courtyard, every one facing the foundry.

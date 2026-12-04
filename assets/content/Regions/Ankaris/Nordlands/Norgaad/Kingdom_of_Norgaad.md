@@ -127,6 +127,12 @@ The crown carries a quarrel of right that the ting has not closed. [Ilthmil]{.na
 
 Norgaad keeps the part of go-between that its central place gives it. When Nordheim and Malagna quarrel it brokers the peace, when the [[lore-grukarfolk|Grukar]] press north the Lawspeaker's voice can call the Great Moot, and on [[place-domsey|Domsei]] it holds that its seats undercount the realm. The mines work through the seasons: a district's officer weighs each camp's ore against what the king's smiths are owed, silver comes out of [[place-flarnbrekka|Flarnbrekka]], and the road carries iron, timber and salt south to [[place-tvarnmark|Tvarnmark]]. Pilgrims cross the kingdom to the seid of [[place-gnaldurfjord|Gnaldurfjord]], and at [[place-holafell|Holafell]] the Wound is renewed at the turn of each winter.
 
+## History {#history}
+
+Norgaad acclaimed its first king in the generation of the acclamations, around 260 to 290, with the other four land-names, and its king was among the five who landed on [[place-domsey|Domsei]] at Somarmál of 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). The kingdom's standing among the five comes from 471, when King Snirvthann called the crowns of [[affiliation-kngdmnrdhm|Nordheim]] and [[affiliation-kingdomlgn|Malagna]] to his hall at [[place-asgarthul|Asgarthul]] after the ice at [[place-skalfvatan|Skalfvatan]] and brokered the peace from which the Great Moot comes ([[lore-nordkinwars|The Kin-Wars]]).
+
+In 660 Norgaad's fleet sailed with Nordheim's and Vithgard's to Stormveld ([[lore-stormveldtkn|The Taking of Stormveld]]). While much of that fleet was away, a smith of [[place-vrathavan|Vrathavan]] made the iron guard that stood the winter and walked into the fjord. In 684 Ilthmil was acclaimed over his elder brother Ilthorv, who led forty companions up the road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]] in 688 and did not come back. The claim of Ilthorv's line that the ting chose wrongly dates from that loss. [[lore-nrgadhstry|Histories and Legends of Norgaad]] gives both accounts.
+
 ## See Also
 
 [[place-norgaad|Norgaad]]

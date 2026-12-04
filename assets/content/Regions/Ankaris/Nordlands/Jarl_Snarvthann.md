@@ -16,6 +16,10 @@ data:
   packFolder: nordlands
 ---
 
+# Appearance {#appearance}
+
+Snarvthann is a human man and a jarl of the [[place-nrdlndsrgn|Nordlands]], and he carries himself with the arrogance of wealth, the manner that made him easy for [[being-dvrnmyldcvr|Dvirnmil the Deceiver]] to flatter.
+
 # Dossier {#dossier}
 
 Jarl Snarvthann is a wealthy and corrupt jarl of the [[place-nrdlndsrgn|Nordlands]], arrogant and greedy. [[being-dvrnmyldcvr|Dvirnmil the Deceiver]] posed before him as a disgraced nobleman fallen on hard times, with forged documents and a crafted history, and took a place in his court. He convinced the jarl that he knew where treasure lay hidden, and led him to a remote mountain place where bandits he had hired were waiting. With the jarl stranded there, Dvirnmil raided the estate and turned its assets into a private fortune.

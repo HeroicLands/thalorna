@@ -18,6 +18,10 @@ Inthstead is a steading on the borders of [[place-vithgard|Vithgard]]. The levie
 
 At [The Burning of Inthstead]{.name data-type="lore/history"}, one night of [[lore-vthgrdsccwrs|the Vithgard Succession Wars]] of 694 to 701, fire took the levy's tent-lines, and the canvas that should have sheltered the men trapped them instead. Dvarnvir, a young soldier at the start of fifteen years in the levy, carried burning canvas out of his company's tent before it could close over his companions, and earned his fire tattoo for it. The night taught him that good men can be killed by the failure of their gear, and he became a tentmaker because of it.
 
+## Layers {#history}
+
+The steading's one layer is a night of [[lore-vthgrdsccwrs|the Vithgard Succession Wars]], between the winter dark of 694 and the truce of 701. A levy camped beside it, and fire took the tent-lines with the men inside. Dvarnvir, a young levyman, carried burning canvas out of his company's tent before it could close over his companions, and the rule he gives levymen since is the place's whole inheritance.
+
 ## The Present {#present}
 
 Inthstead is a border steading near which the levies of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] camp in the border conflicts. What the place is remembered for is a rule: [[being-dvrnvrhrfnsvld|Dvarnvir Hrafansvald]] tells levymen to check the tent-lines before they check their swords, and the night of [The Burning of Inthstead]{.name data-type="lore/history"} is the reason he gives.

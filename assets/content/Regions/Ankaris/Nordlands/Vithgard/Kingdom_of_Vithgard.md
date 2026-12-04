@@ -138,6 +138,12 @@ Vithgard lives under a truce. [Snirvmil]{.name data-type="being/npc"} is king at
 
 The coast works to the hunt's calendar. Whalers and sealers bring in the oil, bone and hides that light halls across the north, the carvers of [[place-marvstead|Marvstead]] turn tusk and antler into trade goods, and [[place-knarvik|Knarvík]] reinforces ships before a whaling run or a winter crossing. In the long dark the hersvaldar come within the walls at Thrunborg, and the kingdom's seers are consulted by messengers from all five kingdoms. A prophecy alone is not treated as sorcery, because the Sworn Hand's ruling binds every ting. The burning at [[place-askholm|Askholm]] remains a grievance, and some plateau clans still avoid [[place-dvarnvik|Dvarnvík]]. On the border the levies camp near [[place-inthstead|Inthstead]], and [[place-hringstead|Hringstead]] stays neutral ground where Vithgard and Nordheim meet as equals.
 
+## History {#history}
+
+Vithgard was the last of the five land-names to acclaim a king, within the generation of the acclamations around 260 to 290, and its king sat on [[place-domsey|Domsei]] in 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). In the winter of 512 to 514 the old of the poorest halls went over the death-fell above [[place-marvstead|Marvstead]] ([[lore-threewinters|The Three Winters]]). About 630 a sickness killed every household but one child in [[place-isdal|Isdal]], and the Hrandstead ting has held the empty farms for the dead since. In 660 Vithgard's fleet sailed to Stormveld with Nordheim's and Norgaad's ([[lore-stormveldtkn|The Taking of Stormveld]]).
+
+In 679, after a winter of failed whaling, the ting at [[place-dvarnvik|Dvarnvík]] burned eleven people on [[place-askholm|Askholm]] for working the winds, and a Sworn Hand ruled that foretelling alone is no working against a named person. King Tvarnthann died in the winter dark of 694 with no heir acclaimed, and his sons fought seven summers until a Sworn Hand brought them to [[place-logstead|Logstead]] in 701 to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]). [[lore-vthgdhstry|Histories and Legends of Vithgard]] keeps the rest.
+
 ## See Also
 
 [[place-vithgard|Vithgard]]

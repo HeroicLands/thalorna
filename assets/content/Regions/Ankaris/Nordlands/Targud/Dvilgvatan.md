@@ -43,6 +43,10 @@ The members are not all fanatics. The burned east produces a steady supply of th
 
 From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge road. From Draskborg to the lake is another day up the river, on the frozen channel in winter and on the burned bank in summer. The ice at the shore is safe. The black is not.
 
+## Layers {#history}
+
+No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling, and the hidden hov of Nahild under the ice is kept by the Nalok, who work to widen the Eye's reach. The burned east that came after 604 sends a steady supply of the desperate to its door: bundi who lost their farms and families to the Grukar ([[lore-burningeast|The Burning of the East]]) and found no room at the fortress.
+
 ## What Is There Now {#present}
 
 The black grows. In a hard winter it spreads outward from the center by a hand's breadth, the ice over it holds no footprint, and the bodies of those who die on it rise again as the [[lore-undead|undead]] the Nordmen call Ginnborn. The hunters of [[place-targud|Targud]] will not cross it and say the old trails go around.

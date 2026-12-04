@@ -59,6 +59,10 @@ Keeps
 
 The Grimvar hold that the Málstead wergild is unsettled, because a burned half of a stave binds no one. The clan keeps [[miscgear-crwnwyrm|the Crown of the Wyrm]] in its howe at [[place-braldheim|Braldheim]], and the clan's tellers use the guardian beneath it as proof that the Crown is more than a king's ornament. The [[affiliation-hrafanvar|Hrafanvar]] answer that fear keeps the Crown off Grimvar heads, and the two clans each mean to see their own candidate chosen when the ting next names a king of [[place-malagna|Malagna]].
 
+## History {#history}
+
+Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalfvatan|Skalfvatan]] in 466, and the clan's quarrel with its rival dates from about 645, in the reign of King Gnaldrorv. A Hrafanvar shipwright killed a Grimvar boy in a shipyard quarrel at [[place-gnarthborg|Gnarthborg]]. The Hrafanvar offered wergild, the Grimvar refused it and took a life, and the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]], both jarls marked a split oath-stave, and the Grimvar jarl's brother then burned his clan's half before the priest. King Gnaldrorv would not choose between the two clans, and neither has forgotten that. [[lore-mlgnahstry|Histories and Legends of Malagna]] gives both accounts.
+
 ## See Also {#see-also}
 
 [[affiliation-hrafanvar|Hrafanvar]]

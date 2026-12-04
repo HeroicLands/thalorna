@@ -31,6 +31,10 @@ The harbor-reeve who tolls the wharves and the landvordur who rides the king's d
 
 The town's quays and fields draw others. [[being-flrnyndstrmrt|Flirninda Stormrót]] works the town as a ratter, setting her own traps and keeping a trained cat. [[being-thrskrvjrnskl|Thraskorv Jarnskel]] carries a jarl's grain from the farmland around the town to the quays, and [[being-svlthrnskrsdtr|Svalthrinna Skorrsdottir]] was born here, the daughter of a weaponcrafter whose forge stands at the quays. Two ship captains call the town home: [[being-hvalgmylsval|Hvalgmil Svaltharuk]] trades under a thin merchant cover in its waters, and [[being-anthyndathra|Anthinda Thraskaruk]] is a merchant captain the harbor watch respects.
 
+## History {#history}
+
+The first royal hall of the north was raised at Knalthstead when Nordheim acclaimed Svalthorv of the Knalthidrok about 270, and the clan has kept the hall and the royal howes on the slope below it ever since ([[lore-nordfirstsit|The First Sitting on Domsei]]). Svalthorv's son Snilthorv took [[place-domsey|Domsei]] into keeping at the sitting of 287 and convened the sittings from this hall. In the years from 519 to 529 the southern fleets sent home the silver that went into a royal howe by the king's road ([[lore-southrnfleets|The Southern Fleets]]). [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the later tellings.
+
 ## Politics {#present}
 
 The hall at Knalthstead is where the king's standing is read. He holds the realm only while the ting hands back his arm-ring, and every clan with business in the hall watches how generously he gives. A hringberi slighted here is slighted before all of them.

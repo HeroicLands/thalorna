@@ -21,6 +21,10 @@ From the ford the rise looks like any other low hill on the burned ground until 
 
 Below the hall on the river side stand four howes, each with its stone and its names, and every king of Targud from the acclamation to the father of [Skruldmil II]{.name data-type="being/npc"} lies in one of them, because the [Driskaruk]{.name data-type="affiliation/lineage"} opened a howe again for each king who died and laid him with his forebears. When the hall burned the howes were left where they stood, and the line the kingdom holds now runs a day's walk to the west of them, so the kings of the Driskaruk lie on the wrong side of their own frontier. Once in his reign a king of Targud rides out from [[place-tvalgard|Tvalgard]] with his hirv to pour the grave-ale at the four howes, and comes back past the ford at [[place-dvulgvangur|Dvulgvangur]] before dusk if he has timed it well. The ride is the only royal rite in the north performed on ground the crown does not hold.
 
+## Layers {#history}
+
+Nulthgard was the hall of the kings of Targud from the acclamations, in the generation around 260 to 290, until 613. The [Driskaruk]{.name data-type="affiliation/lineage"} opened a howe below it for each king who died until the hall burned. In 613 the Grukar horde reached the hall after nine summers of burning the east, the king's hirv and the bundi held the ford at [[place-dvulgvangur|Dvulgvangur]] below it for three days, and the king fell back to [[place-tvalgard|Tvalgard]] ([[lore-burningeast|The Burning of the East]]). The shell has stood on the rise since, with the royal howes on the wrong side of the line.
+
 ## What Is There Now {#present}
 
 The [[lore-grukarfolk|Grukar]] do not camp on the rise. The watch's patrols say that the horde that burned the hall never used it, and that nothing has used it since but foxes and the crows, which is the kind of thing the watch says about ground it does not understand. Robbers have been at the howes, and one of the four was found a few years ago opened from the inside, with the stone pushed outward and nothing taken; the watch set the stone back without going in, and the king's ride that year poured ale at three.

@@ -167,6 +167,14 @@ The edges of the kingdom press as well. Inland, the blight from [[place-haulonna
 
 Through all of it the longship fleets sail, the court at Knalthstead names its nidings and reckons its wergilds, and the king keeps his realm for as long as the ting keeps handing back his arm-ring.
 
+## History {#history}
+
+Nordheim's crown comes from the acclamations of the generation around 260 to 290, when the district tings of the five old land-names each chose a king. Nordheim acclaimed first, about 270, and chose Svalthorv of the Knalthidrok ([[lore-nordfirstsit|The First Sitting on Domsei]]). At Somarmál of 287 Svalthorv landed on [[place-domsey|Domsei]] with the other four kings for the first common assembly and was killed in the afternoon's fighting on the strand. The survivors gave the island to Nordheim's keeping as the wergild nobody else could pay, and his son Snilthorv, who reigned from 287 to 318, convened the sittings from then on.
+
+From 420 to 471 Nordheim and [[affiliation-kingdomlgn|Malagna]] fought over the first place in the north. In 466 Thrildorv held the far shore of [[place-skalfvatan|Skalfvatan]] while Malagna's host went through the ice, and the peace brokered at [[place-asgarthul|Asgarthul]] in 471 left Nordheim the island and the first seat ([[lore-nordkinwars|The Kin-Wars]]). Three winters of failed thaw, 512 to 514, emptied the byres and sent the old of the poorest halls over the death-fell, and King Bruldmil swore the door-seat oath at the sitting of 518 ([[lore-threewinters|The Three Winters]]).
+
+From 519 King Thraskmil sent the fleets south every summer for eleven years, and the southern silver they brought home filled the royal howes ([[lore-southrnfleets|The Southern Fleets]]). About 560 the captains of the free companies signed the Compact at Hringstead ([[lore-compactsignd|The Signing of the Compact]]). In 660 King Vruthorv sent the fleets of Nordheim, Norgaad and Vithgard to the north of Eilwìth and took the plain of Stormveld ([[lore-stormveldtkn|The Taking of Stormveld]]). In 708 settlers from halls with more sons than land planted their hall-posts at Hrindstead ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). Hvarnorv has held the crown since 689. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the tellings that no sitting has settled.
+
 ## See Also
 
 [[place-nordheim|Nordheim]]
