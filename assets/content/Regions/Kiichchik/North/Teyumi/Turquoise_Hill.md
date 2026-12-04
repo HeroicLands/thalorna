@@ -4,7 +4,7 @@ name: {full: Turquoise Hill, teyu: [teyu potama]}
 type: place
 subType: settlement
 description: "Turquoise Hill: the digging camp in the bare hills north of the Canyon of Houses, where work parties from every town cut the sacred stone out of the rock in turn, and the deep pits are going quiet."
-tags: [village, draft]
+tags: [village]
 data:
   culture: teyumiclt
   demonym: null
@@ -34,7 +34,7 @@ No town owns the hills. Each town sends a work party in its turn, and the rain c
 
 The families who live at Turquoise Hill all year keep the pits braced and the work parties fed, and they know which pits are safe. They are a mixed lot: younger sons who married into the camp, widowers, and families who left a dry town and stayed. The camp has no great house, and its storerooms are filled from Yaahosa. The canyon holds its people to be a little strange, because the camp feeds anyone who picks up a maul and does not ask where he came from.
 
-## The Quiet Pits
+## The Failing or the Quarrel {#present}
 
 The deep pits on the eastern hill have gone quiet. A work party from a canyon town came up out of one at midsummer and would not go down again. They said they heard something moving below the lowest brace, and that the cornmeal at the lip was gone in the morning. The camp's people say a pit that deep always sounds like that. The canyon's rain chiefs have sent no party there since, and the stone from the eastern hill was the bluest in the hills.
 

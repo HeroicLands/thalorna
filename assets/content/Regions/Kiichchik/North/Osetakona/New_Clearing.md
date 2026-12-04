@@ -4,7 +4,7 @@ name: {full: New Clearing, oset: [tsiontaha tahsiren]}
 type: place
 subType: settlement
 description: "New Clearing, the River People's southernmost village, built down a valley toward Ha'nal Shi'lan, burned by the One Fire's raiders and rebuilt on the same ground out of stubbornness."
-tags: [village, draft]
+tags: [village]
 data:
   culture: osetakonaclt
   demonym: null
@@ -36,7 +36,7 @@ The village's war leader is [[being-tiahwentahkon|Tiahwentahkon]], Otter Comes, 
 
 The clan mother of the Sturgeon clan, [[being-otsitsentiotenha|Otsitsentiotenha]], Sturgeon Waits, has refused to consent, and without the consent of the clan mothers whose names it is meant to raise, no mourning war goes out. She says the village came too far south, and that the clan mothers who chose this site chose it for the soil and forgot whose land it was beside. Tiahwentahkon answers that she chose it herself. Both are right, and the village knows it.
 
-## What the Village Argues About
+## The Failing or the Quarrel {#present}
 
 The raiders came in autumn, after the pipe kinship of the summer had lapsed, and the One Fire calls the raid a fair act of war against a village built on its land. The River People call it a raid under cover of the pipe, because the war party's men had traded at New Clearing's landing that summer and seen its walls. Both accounts are told at every council of the [[affiliation-redstncmpct|Red Stone Compact]].
 

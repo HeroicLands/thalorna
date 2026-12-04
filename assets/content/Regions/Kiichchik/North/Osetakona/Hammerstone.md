@@ -4,7 +4,7 @@ name: {full: Hammerstone, oset: [kahnekwaroten]}
 type: place
 subType: settlement
 description: "Hammerstone, the Copper People's chief village on the Copper Lake, where smiths beat pure copper cold for the whole north and the Grove argues about who may buy it."
-tags: [city, draft]
+tags: [city]
 data:
   culture: osetakonaclt
   demonym: null
@@ -42,11 +42,13 @@ Inside the palisade stand thirty longhouses with the clan animals over their doo
 
 The village's speaker on the great council is [[being-tsikenhakahtiron|Tsikenhakahtiron]], Holds Copper, of the Otter clan, a smith himself and the best maker of throat plates in the Grove. Half the speakers at the Kettle wear his work.
 
-## What the Village Argues About
+## Politics {#present}
 
 The River People want the copper trade with the [[affiliation-tokchiaska|One Fire]] stopped, because the One Fire's warriors carry copper-headed clubs into their valleys. Hammerstone sells to the One Fire's traders every summer, by way of the Falls Country and the rivers south, and has refused three times at the great council to stop. Tsikenhakahtiron says that copper is the Copper People's maize and that a village does not stop planting because someone might steal its corn. The River People's speakers answer that it is their corn being stolen. His clan mother, [[being-kenrisatsiotie|Kenrisatsiotie]], has not told him which answer she wants him to give at the next council, and the village knows she is thinking about it.
 
 ## History {#history}
+
+The pits on the island are shallow and old, hundreds of them in rows along the ridges, and some were dug before anyone in the Grove can remember. The Copper People hold that the copper belongs to the Great Sturgeon under the lake, and that the pure lumps are scales it has shed. Hammerstone has sold to the One Fire's traders every summer and has refused three times at the great council to stop.
 
 The copper of the lake comes out of the ground pure, and the smiths of Hammerstone beat it cold with round hammerstones. Each summer, after the Sap Feast and the planting, the men cross to the long island in the big canoes and dig, leaving tobacco at each pit before they dig. The village sells to the One Fire's traders every summer, and the River People want the sale stopped.
 

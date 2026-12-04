@@ -4,7 +4,7 @@ name: {full: Bison Ford, tenl: [tanshe yawa]}
 type: place
 subType: settlement
 description: "Bison Ford: the largest earth-lodge village of the Grass People, where the herds cross the river and the hunting bands come each autumn to trade meat and robes for corn under the Corn Pipe."
-tags: [city, draft]
+tags: [city]
 data:
   culture: tenlayaclt
   demonym: null
@@ -36,7 +36,7 @@ The village chooses a village speaker (_hoyanka_) to deal with the bands, and th
 
 The pipe's keeping is the reason the village is first among the villages. It was made after the Winter of the Ditch, when the bands burned a village of their own people downstream; the ruins of the [Burned Village]{.name data-type="place/site"} lie half a day's walk below the ford, its ditch still visible in the grass, and Tanshe Yawa deepened its own ditch and doubled its palisade the spring after. The two sides need each other and do not entirely trust each other, and the village keeps its palisade in repair.
 
-## The Bundle Keeper's Answer
+## Politics {#present}
 
 The bundle keeper of Tanshe Yawa is [[being-kohanipo|Kohanipo]], Mountain Sits, a small, bald old man who has kept the village's bundle and the Corn Pipe for thirty winters and has never once been seen in a hurry. Every village speaker on the river and every society head of the bands knows his lodge, and this summer runners from both sides of one quarrel have been in it.
 
@@ -47,6 +47,8 @@ Downstream at [[place-henushewan|Henu Shewan]], the Forks, the lodge owners have
 The village trades on to the east and the southwest: robes and hides to the Maple People and the One Fire, and to the Turquoise People for cotton cloth, pottery and turquoise. Now and then a southern good comes up the trails from the Turquoise People, a macaw feather or a copper bell, and a war leader who gets one wears it until he gives it away.
 
 ## History {#history}
+
+The Corn Pipe was made after the Winter of the Ditch, when the bands burned a village of their own people downstream. The ruins of the Burned Village lie half a day's walk below the ford, its ditch still visible in the grass, and Tanshe Yawa deepened its own ditch and doubled its palisade the spring after. The pipe's keeping is the reason the village is first among the villages, and the village keeps its palisade in repair.
 
 The bundle lodge at the center of the village keeps the oldest bundle on the river, and its keeper, Kohanipo, has kept the bundle and the Corn Pipe for thirty winters. The lodges belong to the women who raised them. Each autumn the hunting bands come in off the grass to wait for the Corn Pipe and trade meat and robes for corn, and the bargaining is the same every year.
 

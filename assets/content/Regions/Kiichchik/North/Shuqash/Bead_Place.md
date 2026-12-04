@@ -4,7 +4,7 @@ name: {full: Bead Place, shuq: [shuqwil]}
 type: place
 subType: settlement
 description: "Bead Place: the drilling town of Bead Island, where nearly every household makes shell beads and the counter's strands are the ones the coast measures against."
-tags: [town, draft]
+tags: [town]
 data:
   culture: shuqashclt
   demonym: null
@@ -32,7 +32,7 @@ The town's counter is [[being-ayulchim|Ayulchim]], Moon Rising, whose strands ar
 
 The island has little water and almost no wood. Shuqwil's water comes from one spring in a ravine above the town, and its households take turns there by a count the counter keeps. Its wood, its acorns and much of its meat come over from the mainland by canoe, paid in beads. A Shuqwil family that drills well eats as well as any on the coast. A winter of storms that keeps the canoes ashore for a month leaves the town hungry.
 
-## The Young Chief
+## The Present {#present}
 
 The chief is [[being-shiyawliq|Shiyawliq]], Clear Sea, who was nine when her father died in a coughing sickness. Ayulchim held the town's beads for her for three winters and counted them back to her at her first feast. Shiyawliq is fifteen now, and the island's canoe masters, who would like a larger share of the cargoes, test her every spring.
 

@@ -4,7 +4,7 @@ name: {full: Last Shore, tokc: [koyalo lintako]}
 type: place
 subType: settlement
 description: "The Last Shore, the southernmost shell town of the One Fire, among mangrove islands at the end of the gulf coast, whose captains say they have sailed farther south than anyone."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tokchiliclt
   demonym: Koyoli
@@ -34,7 +34,7 @@ The captains of the Last Shore go south every spring, well before the storm seas
 
 The Shell Chief, [[being-tiloho|Tiloho]], is a former captain with one hand, who lost the other to a shark and talks about it freely. The town's best-known captain is [[being-chasise|Chasise]], a lean, quiet man who has made the southern run nine times and tells fewer stories than anyone.
 
-## What the Town Owes
+## The Present {#present}
 
 The Last Shore pays its tribute to [[place-koyohasko|Koyo Hasko]], which sends it on up the river, and it pays in canoes as much as in shell. The great double canoes of the One Fire's war fleet on the gulf are built here, and a Great Sun who wants to move warriors by sea asks the Last Shore for them.
 

@@ -4,7 +4,7 @@ name: {full: First Sugar, oset: [tsinikwen kasiwa]}
 type: place
 subType: settlement
 description: "First Sugar, the Rapids People's chief village on the Great River, which always stands within a walk of the sugar bush where the Grove began, and which wants to be the next Kettle."
-tags: [city, draft]
+tags: [city]
 data:
   culture: osetakonaclt
   demonym: null
@@ -38,11 +38,13 @@ Inside the palisade stand thirty-five longhouses and a council house. Below the 
 
 The village's rememberer is [[being-ohnakensakwenta|Ohnakensakwenta]], Remembers the Corn, an old blind man of the Crane clan who is said to know the Founding better than any rememberer at the Kettle. The other rememberers come to First Sugar to check their recitations against his, and he sends them home corrected.
 
-## What the Village Wants
+## Politics {#present}
 
 The Rapids People are the Grove's second nation, and they are tired of being second. The great council has sat in the Falls People's villages for most of eleven generations, and the Kettle is about to move again. The Dawn People want it moved to the sea, the Falls People want it to stay among their own villages, and the clan mother [[being-osetarahion|Osetarahion]] of First Sugar has offered her village, which stands between the two, beside the First Grove where the Grove began. She has sent sugar from the First Grove to every clan mother of the Falls People with the offer. None has answered, and the Rapids People know that a Falls clan mother who does not answer has not said no.
 
 ## History {#history}
+
+First Sugar has moved six times in eleven generations and has never moved out of sight of one stand of maples. The rememberers say that Siwenkatiro, Sweet Words, carried his kettle of the Falls People's sugar into the First Grove and set it down before the Rapids People's clan mothers, and that the oldest trees there were tapped that spring. The great council has sat in the Falls People's villages for most of eleven generations.
 
 First Sugar has moved six times in eleven generations, and it has never moved out of sight of the stand of maples where, the rememberers say, [Siwenkatiro]{.name data-type="being/npc"}, Sweet Words, set down his kettle of the Falls People's sugar before the Rapids People's clan mothers and the oldest trees were tapped that spring. The great council has sat in the Falls People's villages for most of eleven generations, and the Rapids People want the next Kettle.
 

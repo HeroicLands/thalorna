@@ -4,7 +4,7 @@ name: {full: "Ts'alukul"}
 type: place
 subType: settlement
 description: "The City of Rivers: the Shelem river town built across several tributaries of the Misty River, where the jungle's feathers, hides, cacao and herbs are gathered for the north, governed by a council of merchant families and priests."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -33,7 +33,7 @@ The town is also the farthest station of the [[affiliation-chumishlan|Ch'um Ish'
 
 Pink river dolphins live in the channels around the town, and the people of Ts'alukul will not harm them. The priests of the town teach that the dolphins guide canoes through bad water, and they read omens in which way a dolphin turns when it rises beside a boat. A canoe-man who sees one rise on his left before a journey waits a day.
 
-## Who Governs
+## Politics {#present}
 
 Ts'alukul is a council town. It is governed by a council of the heads of its merchant families, the P'ik'ulmah, and the priests of its temples, which meets in a long house on the largest mound. Each year, when the town renews its trade agreements and its gifts with the north, the council chooses a Ts'omeshmah, a speaker, who speaks for the town to the envoys from Ish'ilankul and K'ankul and holds the seat for that year alone. The speaker this year is [[being-chakulneshlm|Ch'akul Ne' Shelem]], head of the family with the most dugouts on the river, who has bargained for the town three times before. A merchant family holds its seat on the council by its canoes and its trade, and a family that loses its fleet loses its seat.
 
@@ -42,6 +42,8 @@ The runners of the relay station are paid by the merchant families. A master mer
 :::
 
 ## History {#history}
+
+Ts'alukul stands where four tributaries of the Misty River come together, on mounds and banks between the channels, and in the rains the river rises until only the mounds and the treetops show. It is the farthest station of the Speaking Road on this river: a message from Ish'ilankul reaches it in three or four days, by the coastal road through K'ankul and then by river, and beyond Ts'alukul the Road does not go. A merchant family holds its seat on the council by its canoes and its trade, and a family that loses its fleet loses its seat.
 
 The town stands where four tributaries of the Misty River come together, on mounds and banks raised between the channels, and its people go from one quarter to the next by canoe. The people of the town will not harm the river dolphins, and the priests read omens in the way a dolphin turns. A council of merchant families and priests renews the town's trade agreements each year.
 

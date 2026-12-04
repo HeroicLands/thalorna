@@ -4,7 +4,7 @@ name: {full: "Kul'taq'an"}
 type: place
 subType: settlement
 description: "The Seat of the Priests: the plateau city of Ish'ilankul where the Q'emul Tq'an sits at the Sacred Foundation, the Speaking Road has its central dispatch, and every pilgrim of the continent hopes to come once."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -45,7 +45,7 @@ No lord commands a runner, and no Ts'enmah reads a cord before the priests have 
 Every cord that passes through the dispatch is copied once more than its sender knows. The extra copy goes down a stair under the hall to a sealed archive kept by the Q'emul Tq'an's inner circle, and the archive holds every message the Speaking Road has carried in the present round. This year the inner circle is reading the cords that the Presiding Ch'alish Tq'an of the other cities send one another about the coming conclave, and it knows which of them mean to choose whom.
 :::
 
-## Who Governs
+## Politics {#present}
 
 Kul'taq'an has its own Ts'enmah, chosen from its royal line by the four P'eshalmah, the lords of its quarters, and confirmed by its Presiding Ch'alish Tq'an, with a Ch'ikalmah who holds the city when he is in the field. The present Ts'enmah is [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]], a lean man in his forties who has led the city's captive-hunts against [[place-qokulqat|Q'o Kul'qat]] in nine war months and taken eleven captives himself. He holds the quarters, their wards and levies, and the fees of the great plaza. He does not hold the precinct, the dispatch or the hostels, and he collects no tribute from their estates. The Q'emulmah, first of the Sun Lords, sits at [[place-ixilankul2|Ish'ilankul]], and the Ts'enmah of Kul'taq'an rules the holiest city on the continent as one Sun Lord among the others.
 
@@ -54,6 +54,8 @@ Kul'taq'an has its own Ts'enmah, chosen from its royal line by the four P'eshalm
 The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-itsaniclndr#round|Living Flame]] falls at the winter solstice of 722. When the fire has been drawn, the Presiding Ch'alish Tq'an of every city come to Kul'taq'an, each carrying a coal of his own city's new fire in a covered jar, and choose the Q'emul Tq'an for the next fifty-two years. The **Keeper of the Conclave** is already sending to every city the cords reach, to learn whose hierarch will come and in what order they will speak. The Steward is raising new hostels on the lower slopes, and the wards are called out by turns to carry stone for them. Envoys of a dozen cities have taken houses near the plaza for the two years ahead, and in the evenings they visit one another.
 
 ## History {#history}
+
+Kul'taq'an holds the place where the Itsani Pantheon teaches that the creator first breathed the world into being, and the Ts'ultel Ch'alish rises over it in nine tiers with a thread of warm vapor from a volcanic vent standing over its summit. The estates of the Sacred Foundation owe nothing to the city's lords. At every Living Flame the Presiding Ch'alish Tq'an of every city come to the city, each carrying a coal of his own city's new fire, and choose the Q'emul Tq'an for the next fifty-two years.
 
 The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], where the faith teaches that the creator first breathed the world into being at the dawn of the First Age. Each Living Flame brings the Presiding Ch'alish Tq'an of every city here with a coal of their own city's new fire. The Q'emul Tq'an who sits now was chosen here at the flame of 670 AF for the fifty-two years of the round, and the choice comes again in 722 ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 

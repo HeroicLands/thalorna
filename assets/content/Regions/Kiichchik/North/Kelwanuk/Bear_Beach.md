@@ -4,7 +4,7 @@ name: {full: Bear Beach, kelw: [lamekis]}
 type: place
 subType: settlement
 description: "Bear Beach: the Bear House's village at the mouth of the South River, the southernmost of the coast, which receives the Northern Strand of beads, sells captives to every house, and means to take the first seat."
-tags: [city, draft]
+tags: [city]
 data:
   culture: kelwanukclt
   demonym: null
@@ -30,7 +30,7 @@ The Bear House receives the Strand for the whole coast, and gives it away at its
 
 The captives come back to Lamekis. The Bear House sells them on its beach to any house that can pay, in blankets, grease and copper, and the slaves of half the houses of the coast passed through Lamekis. Three times a year a Shell-Bead canoe master, [[being-sitiqnush|Sitiqnush]], comes north to buy captives back, and the Bear House sells to him at its own price. He pays exactly and never argues, and the Bear House treats him as an honored guest.
 
-## Yaldukita
+## Politics {#present}
 
 The chief of the Bear House is [[being-yaldukita|Yaldukita]], Gives Wealth, the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House of [[place-tsilkasis|Tsilkasis]] has answered, and this winter he gives a third. If the Eagle House cannot answer it, the coast seats the Bear House first.
 
@@ -49,6 +49,8 @@ Tsamalkalu knows what Yaldukita has not admitted. There are more beads on the Sh
 The houses stand in a double row on the sandspit, the only village on the coast that needs two rows, with the Bear House's great house at the end, its crest pole topped by a bear holding a copper. Behind the spit lie marshes and a lagoon full of wildfowl, and the river beyond is a mile wide. The village has no headland refuge; it has the river, and in danger its people take to the canoes and go upstream.
 
 ## History {#history}
+
+Twenty years ago Lamekis was a minor village of a minor house. The Strand began as beads sent by the chiefs of the northern Shell-Bead People so that the Cedar war canoes would leave their towns alone, and the Bear House became the house that receives it. Yaldukita is the third of his house to hold its highest name, and the first to turn the Strand and the captive market into feasts the whole coast must answer.
 
 Twenty years ago Bear Beach was a minor village of a minor house. [Yaldukita]{.name data-type="being/npc"}, Gives Wealth, is the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House has answered, and his Keeper of the Count, Tsamalkalu, has kept the Bear House's count for thirty years. The house receives the Northern Strand of beads each spring for the whole coast.
 

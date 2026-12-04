@@ -4,7 +4,7 @@ name: {full: Dawn Place, oset: [tsiorhenten]}
 type: place
 subType: settlement
 description: "The Dawn Place: the Dawn People's village that the men from the water burned, moved a day inland out of sight of the sea, with four names neither lying down nor given."
-tags: [village, draft]
+tags: [village]
 data:
   culture: osetakonaclt
   demonym: null
@@ -40,7 +40,7 @@ The clan mother of the Loon clan is the village's first voice, and the Dawn Peop
 
 The young men call her old and cold, and some of them want to take a canoe out along the coast to look for the men from the water. Their war leader, [[being-atoniatienha|Atoniatienha]], has agreed to wait one more year.
 
-## What the Village Argues About
+## The Failing or the Quarrel {#present}
 
 The Dawn Place has two quarrels. The first is the Feast of Bones: the old village's dead are still in the ground by the sea, and the clan mothers cannot agree whether to hold the feast at the old site, where the boat came, or carry the bones inland. The second is the four names, and whether a name can be held open forever.
 

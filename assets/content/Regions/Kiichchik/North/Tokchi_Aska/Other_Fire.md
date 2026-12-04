@@ -4,7 +4,7 @@ name: {full: Other Fire, tokc: [tokchi hinchaka]}
 type: place
 subType: settlement
 description: "The Other Fire, chief of the hill towns of the Old Ranges, which kept a rival Sun's fire through the Scattering and lights its New Fire from a coal its own Keeper carries."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tokchiliclt
   demonym: null
@@ -34,7 +34,7 @@ At the end of the Second Gathering, when the valley towns were still burying [La
 
 The Third Gathering won the town back without a war. [Tamoska]{.name data-type="being/npc"} the Gatherer made the town one concession that no other town has: at the New Fire, its coal is carried from the great mound by the town's own Keeper, walking, and never by the Great Sun's runners. The town holds that concession dearer than anything it got from the Scattering.
 
-## The Eastern Mothers
+## The Present {#present}
 
 The Mound Chief is [Lofamme]{.name data-type="being/npc"}, a cautious Noble who keeps the town's tribute exact and its warriors home. The voice the town listens to belongs to [[being-tinkapi|Tinkapi]], eldest woman of the house descended from Apiyo's sister. The heartland ranks her line as Nobles. In Tokchi Hinchaka her household is called the Eastern Mothers, she is served at feasts before the Mound Chief, and the town's clan mothers bring their quarrels to her before they bring them to anyone else.
 
