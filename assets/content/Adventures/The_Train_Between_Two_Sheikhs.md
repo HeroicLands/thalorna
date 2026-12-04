@@ -8,7 +8,16 @@ tags: [gm]
 data:
   parents: []
   locations: [gharzadez, mirrorsea, delmavad, marchroad]
-  cast: [khavarivarak, shadznkmrz, bashvarddarv, razasharperu, delnshfrdn, zarvashkaver]
+  cast:
+    - khavarivarak
+    - shadznkmrz
+    - bashvarddarv
+    - razasharperu
+    - delnshfrdn
+    - zarvashkaver
+    - farzahan
+    - gidana
+    - eskaram
   factions: [kngdmmrdd, dunhartrbs]
   follows: []
   party: {size: standard, archetypes: [warrior, trader, courtier, skirmisher]}
@@ -33,7 +42,7 @@ The party enters as hired guards for the train, as the garrison's messengers to 
 
 **Khavari's tithe.** The kinless band that raids the last stage of the road pays a tithe to Khavari's camp in exchange for water and a place to sell its plunder. Her escorts always arrive because the raiders she shelters spare her trains. The band is about thirty riders under a hard, quiet man named [Eskaram]{.name data-type="being/npc"}, and it strikes Kamruz pickets and unescorted trains and leaves Varakan riders alone. If the party accuses her before the camps and the accusation holds, her escorts stop arriving.
 
-**The kinless.** Eskaram's riders were cast out by their own kin and are claimed by none. They are owed no water, no hospitality and no vengeance, and they live on the gap between the two escorts. What they want is not plunder but a claim: a tribe, or any power, that will take them in. They turn back when [[being-delnshfrdn|Delanash Ferudan]] rides out from the fort, because they know her story, a tribeless girl taken onto the wall, and they say among themselves that she is what a kinless rider could become.
+**The kinless.** [[being-eskaram|Eskaram]]'s riders were cast out by their own kin and are claimed by none. They are owed no water, no hospitality and no vengeance, and they live on the gap between the two escorts. What they want is not plunder but a claim: a tribe, or any power, that will take them in. They turn back when [[being-delnshfrdn|Delanash Ferudan]] rides out from the fort, because they know her story, a tribeless girl taken onto the wall, and they say among themselves that she is what a kinless rider could become.
 
 **Razashar's tally.** [[being-razasharperu|Razashar Perudan]], a captain of the garrison, writes down each order of Delanash's that a Dunhari warrior would not have given and sends the tally each month to [[being-zarvashkaver|Zarvash Kaveran]], an elder at [[place-delmavad|Delmavad]], who reads it aloud to the conservative elders. This month's rider was waylaid by Eskaram's band on the way to Delmavad, and the packet lies in the plunder at Khavari's camp. Carried to Delanash, the tally splits the garrison. Carried to Zarvash, it reaches the elders on time. Carried to Bashvard, it settles the order of his successors.
 
@@ -75,9 +84,9 @@ The yard inside the desert gate of Gharzadez, an hour after dawn. Loaded wagons 
 
 **Purpose.** The stranded train, two camps that will not yield, and a raid at night.
 
-**Situation.** A stone well in a gravel hollow a day east of the gate, with the train's wagons drawn up round it and their teams picketed. The eastern escort turned back when its stage ended. Kamruz riders camp on the north side of the hollow under [Farzahan]{.name data-type="being/npc"}, a kinsman of Shadezan's. Varakan riders camp on the south side under [Gidana]{.name data-type="being/npc"}, a lean woman who answers every question with a smile. The Laws of the Well hold, and neither side draws a blade within sight of the water.
+**Situation.** A stone well in a gravel hollow a day east of the gate, with the train's wagons drawn up round it and their teams picketed. The eastern escort turned back when its stage ended. Kamruz riders camp on the north side of the hollow under [[being-farzahan|Farzahan]], a kinsman of Shadezan's. Varakan riders camp on the south side under [[being-gidana|Gidana]], a lean woman who answers every question with a smile. The Laws of the Well hold, and neither side draws a blade within sight of the water.
 
-**NPCs and threats.** Farzahan, proud and blunt, who says his chieftain's riders hold more of the road than any. Gidana, who offers to take the train in at half Farzahan's price and promises that it arrives. The train's drivers, who want to go home.
+**NPCs and threats.** [[being-farzahan|Farzahan]], proud and blunt, who says his chieftain's riders hold more of the road than any. [[being-gidana|Gidana]], who offers to take the train in at half Farzahan's price and promises that it arrives. The train's drivers, who want to go home.
 
 **Player choices.** Bargain with each camp, try to lead the train in under the party's own escort, or wait for the night.
 
@@ -125,7 +134,7 @@ The yard inside the desert gate of Gharzadez, an hour after dawn. Loaded wagons 
 
 **Situation.** The handover well, three days after the party first came. Shadezan accepts Khavari's challenge, because he cannot be seen to refuse a fair fight, and sends a champion. Both camps gather at the hollow. The train is still there, short of fodder. Garrison riders from Gharzadez watch from the ridge, and Eskaram's band watches from farther off.
 
-**NPCs and threats.** The two champions. Farzahan and Gidana, each sure of the outcome. Delanash Ferudan, if the party has sent for her, at the head of the garrison's riders. Eskaram's band, which strikes the Kamruz horse lines while every eye is on the fight.
+**NPCs and threats.** The two champions, [[being-farzahan|Farzahan]] and [[being-gidana|Gidana]], each sure of the outcome. [[being-delnshfrdn|Delanash Ferudan]], if the party has sent for her, at the head of the garrison's riders. [[being-eskaram|Eskaram]]'s band, which strikes the Kamruz horse lines while every eye is on the fight.
 
 **Player choices.**
 

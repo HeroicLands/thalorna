@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [madukupa, bhumipalland, marchroad, ashvapada]
-  cast: [jybrchrbhvshn, kvrpl, olgpl, jnndsa]
+  cast: [jybrchrbhvshn, kvrpl, olgpl, jnndsa, wellmother]
   factions: [bhumipal, adanshreni, agmipantra, mrchntclctvvdyr]
   follows: []
   party: {size: standard, archetypes: [warrior, infiltrator, cleric, courtier]}
@@ -96,7 +96,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 
 **Situation.** The shaft descends past the water-line into a low cavern the grandfather found when he cut the well. The floor is a pool of black, still water, and around it, laid in rows on ledges of limestone, are the sleepers. They breathe. Some of them have been here since the grandfather's day. Their faces are smooth and young, or they were young once. At the pool's center, something stirs.
 
-**NPCs and threats.** The [Well-Mother]{.name data-type="being/creature"} is a woman made of water, tall and smiling, with long unbound hair that falls into the pool and does not end. She is not a god and not an animal. She is older than the stone, and she is a thing of [[lore-theshadow|the Shadow]] that has learned the shape of those she has taken, and wears a woman's. She speaks in the voices of the sleepers: their mothers, their children, their old friends. She is kind. She says she is lonely and means it, and she holds the water of the whole seam, which lies under the fort and the three nearest wells. She fights by dream, with sleep and with the stair, and when pressed she fights with the cold.
+**NPCs and threats.** The [[being-wellmother|Well-Mother]] is a woman made of water, tall and smiling, with long unbound hair that falls into the pool and does not end. She is not a god and not an animal. She is older than the stone, and she is a thing of [[lore-theshadow|the Shadow]] that has learned the shape of those she has taken, and wears a woman's. She speaks in the voices of the sleepers: their mothers, their children, their old friends. She is kind. She says she is lonely and means it, and she holds the water of the whole seam, which lies under the fort and the three nearest wells. She fights by dream, with sleep and with the stair, and when pressed she fights with the cold.
 
 **Player choices.**
 

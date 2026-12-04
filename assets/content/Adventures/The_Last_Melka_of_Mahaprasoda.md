@@ -17,7 +17,7 @@ data:
     - suvargeri
     - tirnuhall
     - puranastan
-  cast: [jayarshapadm, kalyanikakal, madurvstrpl]
+  cast: [mahaprof, podmaskaneka, jayarshapadm, kalyanikakal, madurvstrpl]
   factions:
     - janpdsvdyr
     - mddlsrvdjnpd
@@ -31,15 +31,15 @@ data:
   packFolder: adventures
 ---
 
-Every twelve years a quarter of a million people stand on [[place-melkaground|the Melka Ground]], where [[place-mahanodi|the Mahanodi]] takes its greatest tributary. The first thirty days of the [Mahva-Melka]{.name data-type="lore/gathering"} are the religious observances, and the last ten are the business of the [[affiliation-janpdsvdyr|confederation]]. The next Mahva-Melka is eight years off. It is the last at which [Mahaprasoda of the Sarveda]{.name data-type="being/npc"} convenes, and the business of those ten days is already being done in letters, at temple doors and in copyists' rooms. This frame runs through the years before the gathering and ends on the ground.
+Every twelve years a quarter of a million people stand on [[place-melkaground|the Melka Ground]], where [[place-mahanodi|the Mahanodi]] takes its greatest tributary. The first thirty days of the [Mahva-Melka]{.name data-type="lore/gathering"} are the religious observances, and the last ten are the business of the [[affiliation-janpdsvdyr|confederation]]. The next Mahva-Melka is eight years off. It is the last at which [[being-mahaprof|Mahaprasoda of the Sarveda]] convenes, and the business of those ten days is already being done in letters, at temple doors and in copyists' rooms. This frame runs through the years before the gathering and ends on the ground.
 
 ## The Situation and the Stakes
 
-**The succession.** The senior priest of [[place-sangema|Sangema]] is **Sabhapavi of the Melka**. He convenes the assembly, puts its questions and declares what it has agreed, and he holds no authority at all between assemblies. Mahaprasoda is about seventy and the most respected priestly authority in inland Vedyara. His successor is being negotiated now, and the negotiators are the other two members of [The Council of Three]{.name data-type="affiliation/governmental"}: the senior priests of [[place-surtatempl|the Surta temple]] and of [[place-bhrnytemple|the Mahajaya Temple at Bharanya]]. A joint word of the three carries near-universal weight. It works as an executive committee, and the priests deny that it is one. The next Sabhapavi decides whether they go on denying it.
+**The succession.** The senior priest of [[place-sangema|Sangema]] is **Sabhapavi of the Melka**. He convenes the assembly, puts its questions and declares what it has agreed, and he holds no authority at all between assemblies. [[being-mahaprof|Mahaprasoda]] is about seventy and the most respected priestly authority in inland Vedyara. His successor is being negotiated now, and the negotiators are the other two members of [The Council of Three]{.name data-type="affiliation/governmental"}: the senior priests of [[place-surtatempl|the Surta temple]] and of [[place-bhrnytemple|the Mahajaya Temple at Bharanya]]. A joint word of the three carries near-universal weight. It works as an executive committee, and the priests deny that it is one. The next Sabhapavi decides whether they go on denying it.
 
 **The dissolution.** [Shemapal Rajapali]{.name data-type="being/npc"}, a Rajapuri scholar living under [[affiliation-chendrapur|Chendrapur]]'s patronage, writes to the kingdoms urging further dissolutions on the model of [[affiliation-rajeprjnpd|the Janpoda of the King's-Town]], which replaced a kingdom with a janpoda. The kingdoms call him a dangerous radical and have asked Chendrapur to expel him, and Chendrapur has declined. The Melka recognizes newly formed janpodas, so a dissolution ends on the ground, in the roll at Sangema.
 
-**The gold outside the Compact.** [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]] never signed into [[affiliation-assmblycmpct|the Assembly of the Compact]], and its gold reaches the coast anyway. The Assembly wants a sixth seat and the gold behind it. [The Twenty-Eight]{.name data-type="affiliation"} panning-families want their cap kept. The janpoda's convening priest, Podmashri Kaneka-Hasta, is expected to be a major voice at the gathering.
+**The gold outside the Compact.** [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]] never signed into [[affiliation-assmblycmpct|the Assembly of the Compact]], and its gold reaches the coast anyway. The Assembly wants a sixth seat and the gold behind it. [The Twenty-Eight]{.name data-type="affiliation"} panning-families want their cap kept. The janpoda's convening priest, [[being-podmaskaneka|Podmashri Kaneka-Hasta]], is expected to be a major voice at the gathering.
 
 **The day.** The Surta temple's sighting of the year fixes the Melka's date. [[affiliation-ganokashalda|The Reckoners' College]] computes the year instead, and the two methods have differed by a day for as long as anyone has checked. A day moves the opening of the thirty days, and a court states which method it follows.
 
@@ -49,13 +49,13 @@ The stakes are who speaks for the confederation, whether a kingdom can become a 
 
 ## Who Moves It
 
-[Mahaprasoda of the Sarveda]{.name data-type="being/npc"}, Sabhapavi of the Melka
+[[being-mahaprof|Mahaprasoda of the Sarveda]], Sabhapavi of the Melka
 : He convenes his last assembly and has named no successor. The office has no means of naming one.
 
 The Council of Three
 : The senior priests of Sangema, the Surta temple and Bharanya. They deny that they are an executive, and they are choosing the next head of the one body they deny governing.
 
-[Podmashri Kaneka-Hasta]{.name data-type="being/npc"}, convening priest of Suvargeri
+[[being-podmaskaneka|Podmashri Kaneka-Hasta]], convening priest of Suvargeri
 : She has to be seen to want both the sixth seat and the cap, and to bring her janpoda's gold to the ground on terms the Twenty-Eight accept.
 
 [[being-jayarshapadm|Jayarsha Padmadiksha]], head of the Padmadiksha
