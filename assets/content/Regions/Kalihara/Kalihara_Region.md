@@ -81,3 +81,6 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 
 [[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|the Ankarian Trade at the Ports]]
 : the island's history with the elder peoples and the merchants of the continent
+
+[[place-manoroa|Manoroa]], [[place-sorinei|Sorinei]] and [[place-kalorakaan|Kalorakaan]]
+: market towns of the coasts

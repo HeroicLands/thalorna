@@ -55,3 +55,6 @@ The count of the dead works is kept close by. At [[place-kuomethei|Kuomethei]], 
 
 [[place-klhrcldpss|The Cloud Pass]], [[place-klhrwstsddl|the Western Saddle]] and [[place-klhrkthrgap|the Kuethori Gap]]
 : the other ways through the Ring
+
+[[place-siravao|Siravao]]
+: the market town at the foot of the stair

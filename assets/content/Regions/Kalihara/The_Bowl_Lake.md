@@ -32,3 +32,6 @@ The lake is reached from the west only through [[place-klhrdpfrst|the Deep Fores
 
 [[place-klhrwstsddl|The Western Saddle]]
 : the pass on the far side of the forest
+
+[[place-narukaan|Narukaan]]
+: the forest's market town on the northern shore

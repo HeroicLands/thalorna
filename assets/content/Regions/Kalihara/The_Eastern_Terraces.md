@@ -59,3 +59,6 @@ Each party holds its own reason. The Master of the Terraces has counted the drow
 [[place-ithorianu|Ithorinu]]
 
 [[place-koathevoi|Koathevoi]]
+
+[[place-vaanari|Vaanari]]
+: the gathering town of the southern shore
