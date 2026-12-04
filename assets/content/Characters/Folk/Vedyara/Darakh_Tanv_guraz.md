@@ -6,7 +6,6 @@ subType: npc
 description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols above the hold and wants nobody on the slopes above the valley who has not been seen first."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior, woodsman]

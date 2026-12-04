@@ -6,7 +6,6 @@ subType: npc
 description: "The foremost general of his age, whose granted name is still sung."
 tags: [draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]

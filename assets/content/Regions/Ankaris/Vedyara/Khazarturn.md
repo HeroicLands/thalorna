@@ -6,7 +6,6 @@ subType: settlement
 description: "The sealed city of the Khazari, cut into the cliff of a mountain valley around seven spurs finished as towers, intact, in good order and the tomb of the thirty thousand who died in it."
 tags: [mountain, sacred]
 data:
-  pack: gm-journals
   demonym: null
   lore: [flkkhazar]
   parents: [ankrscntnnt]

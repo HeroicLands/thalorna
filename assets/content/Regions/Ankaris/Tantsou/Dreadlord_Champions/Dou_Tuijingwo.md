@@ -6,7 +6,6 @@ subType: npc
 description: "The Emperor's own champion, never beaten, who led the longest campaign beyond the Wall."
 tags: [draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]

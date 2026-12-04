@@ -6,7 +6,6 @@ subType: site
 description: "The Grukar nest at the far end of the Grimhreth cause-walk, in the western edge of Skathengrund, the Drowned Country."
 tags: [site, marsh]
 data:
-  pack: gm-journals
   demonym: null
   lore: [grukarfolk]
   parents: [skathengrund, grkrhlmrgn]

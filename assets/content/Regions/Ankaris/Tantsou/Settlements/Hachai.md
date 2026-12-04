@@ -14,7 +14,6 @@ data:
   market: subsistence
   government: mwonouprv
   packFolder: tantsou
-  pack: gm-journals
   culture: tantsouclt
   notes: "A village of about 180 people in the high country of Mwonou Province, above the uppermost terraces, living on millet, goats and what the passes bring."
 ---

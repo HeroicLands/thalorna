@@ -6,7 +6,6 @@ subType: npc
 description: "An old woman of the Leopard King's Court who keeps the knotted cords of the Court and waits on the King at the Throne Cave."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [scholar]

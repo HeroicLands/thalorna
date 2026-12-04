@@ -28,7 +28,6 @@ data:
     skin_color: null
     complexion: []
     extra_features: []
-  pack: gm-actors
   packFolder: ankaristantsou
 ---
 

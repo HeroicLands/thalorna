@@ -6,7 +6,6 @@ subType: npc
 description: "A Khazár of Clan Summág, senior of the Khazari who sat on the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]

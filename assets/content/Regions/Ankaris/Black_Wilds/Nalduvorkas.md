@@ -26,7 +26,6 @@ data:
     skin_color: null
     complexion: []
     extra_features: [a fragment of black ore set in the brow]
-  pack: gm-actors
   packFolder: ankaristantsou
 ---
 

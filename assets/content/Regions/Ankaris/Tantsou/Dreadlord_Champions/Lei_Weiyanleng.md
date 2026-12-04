@@ -6,7 +6,6 @@ subType: npc
 description: "A warrior-sage without equal in healing or the sword."
 tags: [draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]

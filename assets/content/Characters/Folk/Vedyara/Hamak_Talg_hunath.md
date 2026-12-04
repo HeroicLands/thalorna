@@ -6,7 +6,6 @@ subType: npc
 description: "Elder of the house of the spanning of the snow and Master of Works of Talg-nugár Hold, who keeps the valley's channels and wants no cut entered against the hold that she could have prevented."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, scholar]

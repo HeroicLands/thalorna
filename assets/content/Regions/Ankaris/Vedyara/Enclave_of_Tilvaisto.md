@@ -6,7 +6,6 @@ subType: polity
 description: "The Senali enclave on the ridge the gatherers of the upper Bharava call the Standing Lights, kept by its Tilvainno and divided over the gatherers an estate keeper has licensed past the old line."
 tags: [gm]
 data:
-  pack: gm-items
   templatePriority: null
   demonym: null
   epithet: null

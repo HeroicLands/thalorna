@@ -6,7 +6,6 @@ subType: polity
 description: "A hold of the Khazár Folk above the tree line, governed by the council of its houses' elders and fed by the farmers of the valley beneath it."
 tags: []
 data:
-  pack: gm-items
   templatePriority: null
   demonym: null
   epithet: null

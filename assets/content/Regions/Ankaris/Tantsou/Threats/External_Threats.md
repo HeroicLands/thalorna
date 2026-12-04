@@ -4,7 +4,7 @@ name: {full: External Threats}
 type: doc
 subType: concept
 tags: []
-data: {pack: gm-journals, packFolder: threats}
+data: {packFolder: threats}
 ---
 
 The [[affiliation-tantsouempr|Empire of Tantsou]] has always feared its own provinces more than any foreign power, and for most of its history it has been right to. Three frontiers trouble it now. The steppe warlord of [[place-blackwilds|the Black Wilds]] in the north is the gravest, and [[being-wogenhenzhuo|Wogen Henzhwo]] has his own note. The other two are the old enemy across the eastern strait and the long, thin western passes.

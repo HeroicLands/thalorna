@@ -6,7 +6,6 @@ subType: settlement
 description: "A lived-in Khazari hold in a limestone range, fed by the farming community at its gate, whose water-line is the long tunnel the holds tell apprentices about."
 tags: [mountain]
 data:
-  pack: gm-journals
   demonym: null
   lore: [flkkhazar]
   parents: []

@@ -6,7 +6,6 @@ subType: polity
 description: "The Khazari hold of Magar-thubád, governed by the council of its houses' elders and fed by the farming community at its gate."
 tags: []
 data:
-  pack: gm-items
   templatePriority: null
   demonym: null
   epithet: null

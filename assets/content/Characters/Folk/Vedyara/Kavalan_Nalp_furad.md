@@ -6,7 +6,6 @@ subType: npc
 description: "Elder of the house of the enduring of the cold and Speaker at the Gate of Talg-nugár Hold, who hears the valley at the gate and wants every stranger turned back by the people whose valley it is."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, scholar]

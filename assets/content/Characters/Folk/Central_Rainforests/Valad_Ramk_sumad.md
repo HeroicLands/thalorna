@@ -6,7 +6,6 @@ subType: npc
 description: "Elder of the house of the raising of the course and Speaker at the Gate of Magar-thubád Hold, who hears the people of the gate and holds that the tie with them is the hold's first work."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, scholar]

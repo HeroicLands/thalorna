@@ -6,7 +6,6 @@ subType: npc
 description: "The greatest seer-champion of her generation, who read the north in dreams and went to meet it."
 tags: [draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]

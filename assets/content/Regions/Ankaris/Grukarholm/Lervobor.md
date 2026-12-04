@@ -6,7 +6,6 @@ subType: site
 description: "The Grukar nests on the slow rivers upstream of Zvek Bregad, in the pine woods above the river meadows of northwestern Velanthia, whose raiding canoes come down to the landing in summer."
 tags: [site, river]
 data:
-  pack: gm-journals
   demonym: null
   lore: [grukarfolk]
   parents: [velanthrgn, grkrhlmrgn]
