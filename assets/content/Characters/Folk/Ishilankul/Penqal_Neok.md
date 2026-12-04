@@ -14,7 +14,7 @@ data:
   culture: kiichchikclt
   homes: [ishtalhun]
   affiliations:
-    takingsocs: {rank: 4, office: Elder of the Patterned Cloaks}
+    takingsocs: {rank: 4, office: [Elder of the Patterned Cloaks, Marshal of the Hunt]}
     ixilankul: {rank: 5}
   gender: male
   species: humanflk
