@@ -54,6 +54,8 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.

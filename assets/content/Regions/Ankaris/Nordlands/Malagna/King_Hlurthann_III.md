@@ -12,7 +12,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [gnarthborg]
-  affiliations: {kingdomlgn: {rank: 7}}
+  affiliations: {kingdomlgn: {rank: 7, office: King}}
   gender: male
   species: humanflk
   height: 6' 0"
@@ -41,6 +41,8 @@ Hlurthann III is an aging human man, king of [[affiliation-kingdomlgn|Malagna]],
 # Dossier {#dossier}
 
 King Hlurthann III is a king of the [[place-nrdlndsrgn|Nordlands]], seated at [[place-gnarthborg|Gnarthborg]]. He is the third king of his name in the [Hlurthidrok]{.name data-type="affiliation/lineage"}, the royal clan of [[affiliation-kingdomlgn|Malagna]] that reckons itself from [Hlurthann I]{.name data-type="being/npc"}, and he is aging with no heir the ting has acclaimed; [[affiliation-kingdomlgn|Kingdom of Malagna]] gives the line.
+
+Hlurthann holds the crown as King of Malagna, acclaimed at the ting from the Hlurthidrok. His queen, [[being-thrskndvrthmk|Thraskinda Vruthumak]], keeps the hall beside him, and the ting has not acclaimed an heir.
 
 A [[lore-konungrnk|king]] is chosen from the royal clans and acclaimed at the ting, and he keeps his arm-ring on the assembly's consent: an assembly that can decline to hand it back can also decline to name a successor. Hlurthann holds his hall at Gnarthborg, where the finest shipyards in the north stand in the harbor, and he does not lean on the clans that work them, because a strike by shipwrights is the one pressure a levy cannot answer.
 
