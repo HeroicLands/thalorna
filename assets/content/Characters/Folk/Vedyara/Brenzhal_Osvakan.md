@@ -427,6 +427,12 @@ Brenzhal is a middle-sized man of 58, 5' 4", with tanned skin, greying black hai
 
 Brenzhal holds the office of **Bone-bringer** in [[affiliation-hvarnguides|The Hvarn]]. Its own account of the office: Recoverer of the dead from the gorges, and keeper of where each was found.
 
+## Background
+
+Brenzhal was a guide's son at [[place-nurvhrn|Nurvharn]] who found his first body at seventeen and has not stopped since. The Hvarn guide the gorges of the Eastern Reach, and someone must bring home those the gorges take.
+
+He was named Bone-bringer when the old holder's knees gave out, and he remembers where each of the dead was found.
+
 ## Psyche
 
 ### Personality
@@ -458,3 +464,12 @@ The Gorges
 
 The Missing Climber
 : Brenzhal asks the party to help search a gorge for a lost climber before the snow covers the ledge.
+
+The Ledge Under the Long Lip
+: [[being-vrndzlbrn|Vurn Dzelbern]]'s aunt lies on a ledge no Hvarn rope from above can reach. Brenzhal asks the party, if they climb rock, to fix a line from the far wall before midwinter.
+
+The Unnamed Dead
+: A body has come out of the gorge with no hearth's mark. Brenzhal asks the party to carry it to the shrines below and learn whose it is before the snow.
+
+The Turn and the Fee
+: A lowland party has asked for his services out of turn. He asks the party to put the case to the hearth-heads at Nurvharn.

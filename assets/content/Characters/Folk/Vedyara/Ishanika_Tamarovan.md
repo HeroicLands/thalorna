@@ -405,6 +405,20 @@ Ishanika is a slight woman of 78, 5' 4", with brown skin, white hair and amber e
 
 Ishanika holds the office of **Mistress of the Long Evening** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: The Sandva-matva, who governs the House, its curriculum and the sale of what it hears.
 
+## Background
+
+### The Companion
+
+Ishanika came to the Twilight House at [[place-sandyagrha|Sandyagrha]] as a girl and trained as a Companion. She learned to hear and to forget at the same time, and she rose through the House's tiers until its elders named her Mistress of the Long Evening, the Sandva-matva.
+
+### The House's Mistress
+
+She governs the House, its curriculum and the sale of what it hears. The House keeps what the last Maharava's line left, and she has read it.
+
+### Present Circumstances
+
+She is dying, and three candidates for her place each hold part of what the House knows. Every faction has a candidate and the campaign has begun. She wants the House's knowledge left to the right hands.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,9 @@ The Dying Mistress
 
 The Three Candidates
 : Ishanika asks the party to carry a private letter to each of three candidates and report how each opens it.
+
+The Burned Transcript
+: A Companion's debrief has been destroyed before it reached the handler, and the conversation it recorded would have been worth a fortune. Ishanika asks the party to learn who burned it and why, and whether the Companion is to be praised or executed.
+
+What the Last King Left
+: A Loom-Master wants the accounting of how the last Maharava's line ended never read aloud in the cloth-court. Ishanika asks the party to learn which candidate holds the part that was never written down.

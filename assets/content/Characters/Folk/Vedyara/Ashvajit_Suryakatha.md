@@ -405,6 +405,12 @@ Ashvajit is a middle-sized man of 21, 5' 5", with dark brown skin, black hair an
 
 Ashvajit holds the office of **Yuvarava** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: The designated heir, commonly given a province to govern as his apprenticeship.
 
+## Background
+
+Ashvajit is the son of the Maharava of Shikhalaya and the Rojni [[being-meghalsuryak|Meghaliya Suryakatha]], and was named Yuvarava as a young man. The Yuvarava is commonly given a province to govern, and he governs the near pass from [[place-suryagarha|Suryagarha]].
+
+The clans of the near pass already call him by the title. The Martial Council has not given it, and he knows it.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,12 @@ The Unacclaimed
 
 The Open Season
 : Ashvajit asks the party to visit three clan chieftains of the far valleys and learn what each would want for a vote.
+
+The Hour of the Acclamation
+: [[being-ishbdptkshn|Ishobi Diptakshana]]'s hour for the acclamation falls in the closed season by the computed year and in the open season by the sighted one. Ashvajit asks the party to learn which reckoning the Martial Council will accept.
+
+The Far Chieftains
+: The far chieftains outvote the near ones when the councils sit together. He asks the party to carry his gifts to the chieftains of the far valleys and listen to what each says of the Priestly Court.
+
+The Silver Lease
+: The smithing clans lease silver from the Silver Gorges, and the Collective's foreman has written four warnings. Ashvajit asks the party to find out whether the clans hold the risk.

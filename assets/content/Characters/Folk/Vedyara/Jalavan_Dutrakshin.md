@@ -405,6 +405,12 @@ Jalavan is a slight man of 47, 5' 5", with golden skin, black hair and black eye
 
 Jalavan holds the office of **Dutsa** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: Envoy to a foreign court, whose person is protected by custom on both sides of the passes.
 
+## Background
+
+Jalavan came up through the Moon House's chancery and was named Dutsa after a successful embassy to a pass court. The envoy's person is protected by custom on both sides of the passes, and he carries the Maharava's word with the seal unbroken.
+
+The fleet's command is unconfirmed, and foreign courts ask him about it.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Easy Smile
 
 The Pass Embassy
 : Jalavan asks the party to travel with him over the passes to a foreign court, to carry the gifts and to say nothing of the fleet.
+
+Unconfirmed
+: The temples have neither confirmed nor refused [[being-vjrtnsrntk|Vajratan Sirnataka]] as Nau-senapavi in three years. Jalavan asks the party to learn which of the Nine is pressing the Purohata, so that he can answer a foreign court truthfully.
+
+A Broken Seal
+: A seal on a letter he carried has been cracked in the pass. Jalavan asks the party to learn who handled it between the passes and the Moon City.

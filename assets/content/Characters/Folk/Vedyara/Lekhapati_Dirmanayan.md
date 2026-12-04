@@ -409,6 +409,12 @@ Lekhapati is a slight man of 59, 5' 5", with brown skin, greying brown hair and 
 
 Lekhapati holds the office of **Smiritibhara** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]. Its own account of the office: The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
 
+## Background
+
+Lekhapati trained as a copyist at [[place-dirmapur|Dirmapur]] and became Smiritibhara, the Memory-Keeper of the Middle Sarveda Janpoda. He holds its genealogies, boundary records and precedents and recites them when the sabhra asks.
+
+The janpoda's copy of the last Melka's roll goes to the Melka Ground with its Circuit-Speaker. He wants the roll complete and its copies correct.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Footnote
 
 The Wrong Copy
 : Lekhapati asks the party to find the copy of the precedent-roll that was sent out a decade ago with a mistake in it.
+
+Which Water
+: A border janpoda's circuit has been in litigation at Sangema over which river its fields drink. Lekhapati asks the party to find an old survey among the copyists of Dirmapur that shows which.
+
+The Roll Carried
+: The janpoda's copy of the last roll goes with the candidate to the Melka. Lekhapati asks the party to escort the copy and see that no leaf is changed on the road.

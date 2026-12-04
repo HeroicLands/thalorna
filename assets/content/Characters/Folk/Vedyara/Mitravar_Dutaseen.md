@@ -405,6 +405,12 @@ Mitravar is a heavily built man of 46, 5' 6", with tawny skin, dark brown hair a
 
 Mitravar holds the office of **Dutsa** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Envoy to a foreign court, whose person is protected by custom on both sides of the frontier.
 
+## Background
+
+Mitravar came to the court of [[place-bharyastan2|Bharyastan]] as a young clerk and became Dutsa, whose person is protected on both sides of the frontier. He carries the tribute receipt home.
+
+The renewal at the succession is near, and the receipt is the treaty's proof.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Divided Loyalty
 
 The Tribute Receipt
 : Mitravar asks the party to carry the tribute receipt back to Bharyastan under escort, and not to lose it.
+
+A Tribute Spoken Of
+: [[being-snrshbhmrn|Sunarsha Bhimarna]] has said at a fire that the tribute must rise. Mitravar asks the party to learn who heard it and whether a copy of his words has reached Suvargeri.
+
+The Treaty's Text
+: The treaty is read at the renewal. Mitravar asks the party to carry a copy of its wording to the Rajagorva and compare it with the monastery's record.

@@ -405,6 +405,12 @@ Dutarakshin is a middle-sized man of 48, 5' 9", with brown skin, black hair and 
 
 Dutarakshin holds the office of **Dutsa** in [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
 
+## Background
+
+Dutarakshin entered the sabhra's service as a scribe at [[place-suvargeri|Suvargeri]] and became Dutsa of the Gold Mountain Janpoda, the envoy who carries its word to patron courts and to the Melka. Each spring he receives Bharyastan's tribute escort and returns the receipt that is the treaty's proof.
+
+The escort split at a washed-out ford two springs ago and a mule and its load were lost from the Suvargeri bank. The loss is argued before each renewal, and he is the one who must answer for the bank.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Receipt
 
 The Washed-Out Ford
 : Dutarakshin asks the party to retrace the escort's route and find what happened at the washed-out ford.
+
+A Tribute Raised
+: [[being-snrshbhmrn|Sunarsha Bhimarna]] has said at a fire that the tribute must rise or the treaty lapse. Dutarakshin asks the party to learn whether he has written to any of the buyers for four hundred horse on the plain or in Chendrapur.
+
+The Receipt Returned
+: A receipt for the tribute has come back from Bharyastan with a corner torn. Dutarakshin asks the party to learn who handled it between Suvargeri and the fort, before the renewal is argued.

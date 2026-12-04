@@ -423,6 +423,12 @@ Dvaravan is a middle-sized man of 62, 5' 10", with tawny skin, white hair and da
 
 Dvaravan holds the office of **Doorkeeper** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Warden of the threshold, who knows every client's face and admits no servant behind him.
 
+## Background
+
+Dvaravan came to the Twilight House at [[place-sandyagrha|Sandyagrha]] as a gate-boy and has kept its door since he was a young man. He knows every client's face and admits no servant behind him.
+
+The House sells what it hears, and the door is the only place a visitor is seen before the House has chosen what to say. He has watched a client withdraw and a stranger linger.
+
 ## Psyche
 
 ### Personality
@@ -457,3 +463,9 @@ The Gentle Guard
 
 The Unknown Visitor
 : Dvaravan asks the party to find a visitor who has been watching the House's threshold.
+
+The Withdrawing Client
+: A senior client has stopped coming. Dvaravan asks the party to learn whether he has been warned or is about to move, and to carry a courtesy to him that does not say which the House fears.
+
+The Apprentice at the Door
+: A thirteen-year-old of the House overheard what she should not, and Dvaravan is the one who admitted the visitor she overheard. He asks the party to carry a private message to her teacher before the House decides what to do with her.

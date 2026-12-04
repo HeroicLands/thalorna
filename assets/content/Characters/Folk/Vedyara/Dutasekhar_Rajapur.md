@@ -405,6 +405,12 @@ Dutasekhar is a slight man of 46, 5' 10", with tawny skin, black hair and dark b
 
 Dutasekhar holds the office of **Dutsa** in [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
 
+## Background
+
+Dutasekhar came to the sabhra of [[place-rajepur|Rajepur]] as a student of the Rajavali Library and became its Dutsa, the envoy who carries the sabhra's word to neighboring halls. He serves a janpoda whose argument is that a government can end, and he is the man who must make it to kingdoms that think otherwise.
+
+The scholar Shemapal Rajapali writes to kingdoms urging further dissolutions, and the kingdoms have asked Chendrapur to expel him. Dutasekhar answers for the sabhra when they ask whether it endorses him.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Unspoken Indictment
 
 The Upper-River Villages
 : Dutasekhar asks the party to carry the sabhra's invitation to the upper-river villages and to report how it is received.
+
+The Upper-River Villages
+: The upper-river villages send no delegate to any sabhra on the anniversary of the Unburned Ford, and a session the whole janpoda must attend falls on that day this year. Dutasekhar asks the party to carry the sabhra's proposal upriver and report how it is received.
+
+The Envoy at the Cold Chamber
+: A kingdom's envoy has asked for the Cold Chamber of the Rajavali Library, whose correspondence shelf holds Shemapal's letters. Dutasekhar asks the party to learn what he means to read and whether he has already read it.

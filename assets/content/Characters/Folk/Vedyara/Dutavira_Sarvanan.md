@@ -410,6 +410,12 @@ Dutavira holds the office of **Dutsa** in [[affiliation-mddlsrvdjnpd|Middle Sarv
 
 Dutavira holds the office of **Dutsa** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
 
+## Background
+
+Dutavira came from the copyists of [[place-dirmapur|Dirmapur]] and was named Dutsa of two janpodas, Middle Sarveda and Sarveda Mouth, whose sabhras share an envoy. She carries their joint word to patron courts and to the Melka, and must keep their voices one.
+
+The next Mahva-Melka is the last that Mahaprasoda presides over. She watches which candidate the Surta temple and Bharanya favor.
+
 ## Psyche
 
 ### Personality
@@ -447,3 +453,9 @@ The Divided Seal
 
 The Two Janpodas
 : Dutavira asks the party to carry both janpodas' joint reply to a patron court and to see it received.
+
+The Circuit-Speaker
+: The Sarveda circuit's sabhra means its candidate for Circuit-Speaker to reach the Melka Ground for the first of the thirty days with the janpoda's copy of the last Melka's roll. Dutavira asks the party to escort him.
+
+Paid and Argued
+: The anchorage dues at Naughat are argued after payment, and the temple has asked for a larger share. Dutavira asks the party to carry the two sabhras' joint position to the temple without admitting that the agreement is lost.

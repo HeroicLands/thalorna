@@ -433,6 +433,12 @@ Dhanurvel is a slight man of 45, 5' 7", with medium skin, dark brown hair and br
 
 Dhanurvel holds the office of **Senapavi** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Commander of the host, holding the martial council's confidence as well as the king's.
 
+## Background
+
+Dhanurvel rode as a trooper in the horse of [[place-bharyastan2|Bharyastan]] and rose by knowing every man and horse of the four hundred. The Senapavi commands the host and holds the martial council's confidence as well as the king's.
+
+He has seen the tribute escort go up each spring and the treaty argued at each renewal.
+
 ## Psyche
 
 ### Personality
@@ -467,3 +473,12 @@ The Hot Pride
 
 The Ford Washout
 : Dhanurvel asks the party to trace what happened when the tribute escort split at the washed-out ford.
+
+The Ford Washout
+: The escort split at a washed-out ford two springs ago and a mule and its load vanished. Dhanurvel asks the party to ride this spring's escort and watch the ford.
+
+Four Hundred for Sale
+: [[being-snrshbhmrn|Sunarsha Bhimarna]] has said at a fire that the tribute must rise, and there are buyers for four hundred horse on the plain. Dhanurvel asks the party to learn whether a trooper has been approached.
+
+The Heir's Ride
+: The Yuvarava means to ride the escort. Dhanurvel asks the party to ride beside him and learn what the troopers say of the heir.

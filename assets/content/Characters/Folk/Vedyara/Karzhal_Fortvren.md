@@ -427,6 +427,12 @@ Karzhal is a middle-sized man of 47, 5' 8", with golden skin, dark brown hair an
 
 Karzhal holds the office of **Fort-carrier** in [[affiliation-hvarnguides|The Hvarn]]. Its own account of the office: Holder of the contract by which the garrison on the col is fed, and the one Hvarn who deals with lowland officers.
 
+## Background
+
+Karzhal came to [[place-nurvhrn|Nurvharn]] as a porter and became the one Hvarn who deals with lowland officers. He holds the contract by which the garrison on the col is fed.
+
+The Hvarn are fewer and poorer than the Osket and keep the one fort on the wall alive. If the pass closes before the grain arrives, the garrison goes hungry.
+
 ## Psyche
 
 ### Personality
@@ -458,3 +464,9 @@ The Officer's Friend
 
 The Garrison Contract
 : Karzhal asks the party to carry a load of grain to the garrison before the pass closes.
+
+Silver in the Winter Store
+: [[being-dlzhvrstn|Delzh Vrestun]] suspects one hearth has taken Shikhalayan silver into its winter store against a draw the council has not made. Karzhal asks the party to learn which hearth before the hearth-heads sit at Nurvharn.
+
+The Lowland Officer
+: A lowland officer wants a larger garrison contract on lower terms. Karzhal asks the party to carry the Hvarn's answer to the officer and bring back the officer's meaning in writing.

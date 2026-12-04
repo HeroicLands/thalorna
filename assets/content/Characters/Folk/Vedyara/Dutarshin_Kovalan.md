@@ -423,6 +423,12 @@ Dutarshin is a slight man of 45, 5' 4", with dark brown skin, dark brown hair an
 
 Dutarshin holds the office of **Dutsa** in [[affiliation-adanshreni|The Adanshreni]]. Its own account of the office: The envoy who carries the shrena's business to courts, to the temples and to the Twilight House.
 
+## Background
+
+Dutarshin came to the Adanshreni from the clerks of the Moon City and is trusted with the shrena's letters because he reads them without remembering. He carries the shrena's business to courts, to the temples and to the Twilight House.
+
+The shrena's charter is a matter of its standing. A young ruler intends to let it lapse, and he is the envoy the shrena sends to prevent it.
+
 ## Psyche
 
 ### Personality
@@ -457,3 +463,9 @@ The Many Doors
 
 The Twilight Errand
 : Dutarshin asks the party to carry a sealed packet to the Twilight House and bring back the receipt.
+
+The Charter Falls Due
+: A reforming ruler means to let the shrena's charter lapse, and the Merchant Collective is quietly divided. Dutarshin asks the party to carry the shrena's case to a Collective house and learn how its factor reads it.
+
+The Wrong Client
+: The Twilight House has sold intelligence to a client whose interests the shrena opposes. Dutarshin asks the party to learn who the client is without telling the House that the shrena knows.

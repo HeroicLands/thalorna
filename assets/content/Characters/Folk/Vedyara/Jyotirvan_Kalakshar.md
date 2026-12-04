@@ -409,6 +409,12 @@ Jyotirvan is a heavily built man of 58, 5' 5", with brown skin, greying brown ha
 
 Jyotirvan holds the office of **Ganoka** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations.
 
+## Background
+
+Jyotirvan studied the stars at the monastery above the eight valleys and became Ganoka of [[place-bharyastan2|Bharyastan]], court astrologer. He fixes the hour for campaigns, marriages and coronations.
+
+The tribute escort goes out in the hour the reckoners compute and the priests accept. He wants them to agree before the renewal.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Slate
 
 The Late Hour
 : Jyotirvan asks the party to find the escort's hour-table, which the Rojni's household has mislaid.
+
+A Day's Difference
+: The computed year and the sighting disagree by a day. Jyotirvan asks the party to carry his tables to the Surta temple and bring back the priests' answer.
+
+The Renewal's Hour
+: The treaty is renewed at the succession, and the Maharava is old. Jyotirvan asks the party to learn whether anyone has asked the priests of Suvargeri to fix the hour.

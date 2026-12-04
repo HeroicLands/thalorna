@@ -405,6 +405,12 @@ Kosharakin is a middle-sized man of 54, 5' 8", with tawny skin, gray hair and br
 
 Kosharakin holds the office of **Koshadyoksha** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
 
+## Background
+
+Kosharakin served the temple of [[place-danurkot|Danurkot]] as a clerk of its endowments and became Koshadyoksha of the Bow-Fort Janpoda. He pays the academies' stipends and the wall's upkeep.
+
+The patron kingdoms' retainers feed the janpoda's Sentija households, and the closed months stop the trade. He wants the stipends and the upkeep paid regardless.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Closed Months
 
 The Closed Wall
 : Kosharakin asks the party to carry a payment to the wall's garrison before the closed months.
+
+The Retainer
+: The patron kingdom's retainer feeds a good part of the janpoda's Sentija households, and the Hidden String has refused its contract. Kosharakin asks the party to carry the treasury's count to the sabhra and learn whether the stipends can stand without it.
+
+The Stipends Withheld
+: A patron kingdom has withheld an academy's stipend. Kosharakin asks the party to learn which and why.

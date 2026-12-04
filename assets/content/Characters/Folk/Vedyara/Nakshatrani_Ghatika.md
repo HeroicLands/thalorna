@@ -409,6 +409,12 @@ Nakshatrani is a middle-sized woman of 50, 5' 4", with medium skin, gray hair an
 
 Nakshatrani holds the office of **Ganoka** in [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]. Its own account of the office: The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
 
+## Background
+
+Nakshatrani came to [[place-suvargeri|Suvargeri]] as a student of the Reckoners' College and became Ganoka of the Gold Mountain Janpoda. She fixes the panning seasons to the hours and settles disputes over the water by the numbers.
+
+She wants the figures accepted, because the gold is read aloud at the rail every new moon.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Cautious Reading
 
 The Hour of the Gold
 : Nakshatrani asks the party to witness the weighing-station's hour for the spring clean-up and carry the result to Bharyastan.
+
+A Light Moon
+: Last moon's gold reads lighter than the panning families' own count. Nakshatrani asks the party to witness a count at the weighing-station and carry the constants to [[being-podmaskaneka|Podmashri Kaneka-Hasta]].
+
+The Water Dispute
+: Two panning families dispute the water of a stream. Nakshatrani asks the party to measure its flow at three hours and carry the figures to both heads.

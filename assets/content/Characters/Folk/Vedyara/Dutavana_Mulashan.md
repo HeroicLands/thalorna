@@ -405,6 +405,12 @@ Dutavana is a slight man of 44, 5' 7", with brown skin, black hair and hazel eye
 
 Dutavana holds the office of **Dutsa** in [[affiliation-bhrvdvbhon|The Forest Estates]]. Its own account of the office: The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber.
 
+## Background
+
+Dutavana came to the Forest Estates as a clerk of one mother-temple and became the envoy the temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber. Price is the one matter on which the mother-temples act together, and he carries their instructions.
+
+The Merchant Collective still seeks a weighing-house on the lower river, and every mother-temple still refuses it. He carries the refusal with courtesy.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Collective's Offer
 
 The Weighing-House
 : Dutavana asks the party to carry a refusal to a Collective house on the coast and to carry back its reply.
+
+Price by Pilgrim
+: The doorkeeper of the free hostel nearest the quay at Bharavamukha has noticed pilgrims carrying word upriver for a buyer's coin. Dutavana asks the party to walk the hostel road and learn whose word it is.
+
+A Road the God Opened
+: A chapter of the Agmi-pantra means to cross [[being-bhrjvrmdbd|Bhrijivara Madibada]]'s estates in the dry season to burn the City That Kept Its Dead. Dutavana asks the party to carry the mother-temples' refusal to the chapter's Jvelita.

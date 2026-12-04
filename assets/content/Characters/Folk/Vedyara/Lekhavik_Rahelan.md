@@ -409,6 +409,12 @@ Lekhavik is a slight man of 50, 5' 7", with dark brown skin, greying black hair 
 
 Lekhavik holds the office of **Keeper of the Ledger** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Custodian of the product and its three tiers, and of who has bought which of them.
 
+## Background
+
+Lekhavik was a clerk of the Twilight House at [[place-sandyagrha|Sandyagrha]] before becoming Keeper of the Ledger, custodian of the product and its three tiers and of who has bought which.
+
+He wants it sold to the right buyers and nobody receiving more than they paid for.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Locked Room
 
 The Ledger's Buyer
 : Lekhavik asks the party to learn who has been buying the second tier through a go-between.
+
+The Second Tier
+: Someone has been buying the second tier through a go-between. Lekhavik asks the party to learn who the buyer is without alarming the go-between.
+
+The Candidates' Ledgers
+: Each of the three candidates for the Mistress's place has asked to see the ledger. Lekhavik asks the party to carry the House's refusal, and bring back each candidate's reaction.

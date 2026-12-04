@@ -405,6 +405,12 @@ Kosharat is a slight man of 52, 5' 10", with brown skin, gray hair and amber eye
 
 Kosharat holds the office of **Koshadyoksha** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
 
+## Background
+
+Kosharat grew up at [[place-naughat|Naughat]] and served as a clerk of the landing before becoming Koshadyoksha. The anchorage dues are the sabhra's largest revenue, and he collects them.
+
+A master pays on arrival and argues afterward, and the temple holds the landing with the sabhra and has asked for a larger share.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Suspicion
 
 The Sailed-Without-Paying
 : Kosharat asks the party to collect an unpaid due from a master at his next port.
+
+Two Holders of One Landing
+: The agreement dividing the dues lies among the temple's records and the sabhra's convening priest has not found it. Kosharat asks the party to find it before the temple's claim is argued.
+
+The Bar Closes
+: The rains are closing the bar and a master has sailed without paying. Kosharat asks the party to collect at his next port before the dues are written off.

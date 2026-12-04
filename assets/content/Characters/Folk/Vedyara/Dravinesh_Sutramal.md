@@ -405,6 +405,12 @@ Dravinesh is a heavily built man of 54, 5' 10", with tawny skin, greying brown h
 
 Dravinesh holds the office of **Koshadyoksha** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]. Its own account of the office: Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
 
+## Background
+
+Dravinesh began as a granary clerk of the Mahajaya temple at [[place-bharanya|Bharanya]] and learned the river's habits from the wet sacks. He rose to Koshadyoksha because he was the clerk who could say, to the sack, what the water had cost the reserve.
+
+The river sets the janpoda's year, and the second flood-rite's reading is a legal record, so the grain he counts and the loss the priests read are two accounts of one flood. He wants them to agree.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Locked Granary
 
 The Short Tithe
 : Dravinesh asks the party to count a granary the river has wetted and learn how much grain is truly spoiled.
+
+The Pilgrims on the Wrong Mound
+: The causeways are under, a thousand pilgrims are on the wrong mound, and the temple's three days of charity are running out. Dravinesh asks the party to learn which village granary on the reach can lend grain without being thanked in a speech and repaid in promises.
+
+The Read-Short Village
+: A village says the second flood-rite read its loss short last year. Dravinesh asks the party to count its wet stores with him before the next reading, so that the figure he reads and the figure the priests read are the same.

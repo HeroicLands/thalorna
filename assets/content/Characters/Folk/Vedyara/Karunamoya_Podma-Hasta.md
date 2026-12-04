@@ -426,6 +426,20 @@ Karunamoya is a heavily built woman of 60, 5' 1", with brown skin, gray hair and
 
 Karunamoya holds the office of **Sabhapavi** in [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]. Its own account of the office: The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed.
 
+## Background
+
+### The Priest of the Vyalendra Temple
+
+Karunamoya was a temple scholar of [[place-rajepur|Rajepur]] and became senior priest of the Vyalendra temple. As Sabhapavi she convenes the sabhra, puts its questions and declares what it has agreed.
+
+### The Argument That a Government Can End
+
+Her sabhra's standing is its argument that a government can end. The Memory-Keeper opens every session with the recitation of the Kings of Mahanodi, and she presides under the weight of it.
+
+### Present Circumstances
+
+The argument travels. Shemapal Rajapali writes to several kingdoms urging dissolutions on the Rajapuri model, and they ask Chendrapur to expel him. An envoy has asked for the Cold Chamber, and the upper-river villages send no delegate to a sabhra on the Unburned Ford's anniversary, which falls on a day the whole janpoda must attend.
+
 ## Psyche
 
 ### Personality
@@ -460,3 +474,9 @@ The Ceremonial Woman
 
 The Altar's Question
 : Karunamoya asks the party to carry a theological letter to a rival temple and to bring back its answer in writing.
+
+The Ford's Anniversary
+: The upper-river villages send no delegate to a sabhra that sits on the anniversary of the Unburned Ford. Karunamoya asks the party to carry the sabhra's proposal upriver and bring back the villages' answer before the session opens.
+
+The Feast-Meal
+: [[being-mandulikulan|Manduli Kulanaya]] wants the temple's priests to eat [[being-danvikartns|Danvika Ratnisen]]'s feast-meal from the fire chamber's own dish, and a Jvelita of the Agmi-pantra has come for the feast. Karunamoya asks the party to keep him from the chamber door until it is over.

@@ -423,6 +423,12 @@ Mudravik is a heavily built man of 52, 5' 8", with golden skin, greying brown ha
 
 Mudravik holds the office of **Mudrakara** in [[affiliation-adanshreni|The Adanshreni]]. Its own account of the office: The seal-maker, whose craft-line forges seals, charters and letters of credit, and which is the most closely watched line in the shrena.
 
+## Background
+
+Mudravik learned the burin as an apprentice in the seal-makers' line of the Adanshreni and became its head, the Mudrakara. The line forges seals, charters and letters of credit, and is the most closely watched in the shrena.
+
+He wants the shrena's seals beyond forgery.
+
 ## Psyche
 
 ### Personality
@@ -457,3 +463,9 @@ The Watched Line
 
 The Forged Letter
 : Mudravik asks the party to find the engraver who cut a copy of a seal of the shrena.
+
+Robberies in the Shrena's Name
+: Someone has begun arranging robberies designed to look like the shrena's work. Mudravik asks the party to learn who, and whether the charter falling due is the aim.
+
+A Shroshtin's Succession
+: A Shroshtin has died without the Sabhra agreeing on a successor, and two craft-lines are arming. Mudravik asks the party to carry his line's neutrality to both.

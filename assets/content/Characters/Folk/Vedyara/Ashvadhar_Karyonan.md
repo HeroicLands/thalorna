@@ -433,6 +433,12 @@ Ashvadhar is a middle-sized man of 47, 5' 10", with golden skin, dark brown hair
 
 Ashvadhar holds the office of **Senapavi** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: Commander of the mounted escort, which exists to make raiding a herd more expensive than buying one.
 
+## Background
+
+Ashvadhar rode in the Cattle-Road's mounted escort from boyhood and rose to command it when the old Senapavi's sons were not chosen. The escort exists to make raiding a herd more expensive than buying one, and its commander is answerable to the crown for every well it covers.
+
+He serves a court that moves, and sees the Maharava only where the circuit brings them together.
+
 ## Psyche
 
 ### Personality
@@ -467,3 +473,12 @@ The Heavy Hand
 
 The Raiders' Price
 : Ashvadhar asks the party to ride with the escort to a well and find out who sold the raiders their information.
+
+The Dead Droveway
+: A drover has watched a dead droveway for twenty nights. Ashvadhar asks the party to ride with the escort to the place where the beasts go into the dark.
+
+A Raider's Hanging
+: A family of the Barren Country asks for a raider's body. Ashvadhar asks the party to carry the escort's account to the lineage that lost the herd, and to see that it is believed.
+
+The Factor's Wells
+: The Merchant Collective's factor wants a post at the winter wells. Ashvadhar asks the party to learn whether the Rojni's household has already agreed.

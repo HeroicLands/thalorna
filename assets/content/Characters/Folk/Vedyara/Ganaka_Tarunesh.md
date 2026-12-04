@@ -409,6 +409,12 @@ Ganaka is a middle-sized woman of 48, 5' 5", with tanned skin, black hair and br
 
 Ganaka holds the office of **Ganoka** in [[affiliation-bhrvdvbhon|The Forest Estates]]. Its own account of the office: The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood.
 
+## Background
+
+Ganaka grew up among the foresters of the Forest Estates and learned their calendar before she learned the reckoners' notation. She became Ganoka when the old reckoner's eyes failed, and she fixes the felling season, the tapping rounds and the day the rafts go down on the flood.
+
+The coast's price for lac governs the harvest's hour, and the price reaches the keepers by roads the temples did not choose.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Star-Reader
 
 The Lac Hour
 : Ganaka asks the party to carry the lac harvest's hour to the outlying estates.
+
+One Tree
+: [[being-tanavarnashu|Tanavarna Shuravan]] marked one tree in an old stand forty years ago, and [[being-bhrjvrmdbd|Bhrijivara Madibada]] has refused every license for that stand. Ganaka asks the party to carry the felling season's date to the keeper and press his case without leaning on it.
+
+Rafts on an Early Flood
+: The flood has come early and rafts are on the upper river. Ganaka asks the party to carry the new hour to the estates before the water takes them.

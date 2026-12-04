@@ -433,6 +433,12 @@ Garudan is a middle-sized man of 49, 5' 10", with golden skin, black hair and am
 
 Garudan holds the office of **Senapavi** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Commander of the host, holding the martial council's confidence as well as the king's.
 
+## Background
+
+Garudan rose through the companies of [[place-sandyapur|Sandyapur]] and became Senapavi of Bhumipal, commander of the host and holder of the Martial Council's confidence. Five companies keep the road round the wall's end and the crown pays them out of the escort money.
+
+One company, [[being-umrtdrtn|Umarti Daritan]]'s, has gone two seasons without its full pay, and a lean season is coming. A caravan master who finds the escort dear can decline it and pay the same money at the next well.
+
 ## Psyche
 
 ### Personality
@@ -467,3 +473,9 @@ The Short Temper
 
 The Missing Pay
 : Garudan asks the party to count the escort money at the wells, in secret, and report who is skimming it.
+
+The Dunhara Sheikhs
+: A lean season sends the Dunhara sheikhs, who signed nothing, to the road. Garudan asks the party to ride to the sheikhs' meeting and learn what the tribes would take to leave the escort alone.
+
+Umarti Daritan's Company
+: [[being-umrtdrtn|Umarti Daritan]]'s company has not been paid in full for two seasons. Garudan asks the party to carry the crown's promise to its camp and learn whether its captain still takes his orders from the court.

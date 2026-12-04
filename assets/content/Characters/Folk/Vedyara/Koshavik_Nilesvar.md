@@ -405,6 +405,12 @@ Koshavik is a slight man of 54, 5' 9", with medium skin, greying black hair and 
 
 Koshavik holds the office of **Koshadyoksha** in [[affiliation-vyalendra2|Vyalendra City-State]]. Its own account of the office: Superintendent of the city treasury, answerable for the cloth-tax, the warehouse dues and the Council's reserve.
 
+## Background
+
+Koshavik came to the Loom-Council's treasury at [[place-vyalendra3|Vyalendra]] as a clerk of the cloth-tax and became Koshadyoksha, answerable for the warehouse dues and the Council's reserve. He argues the hire with Chendrapur each season.
+
+The deep-water hull at Nilatir would end the argument, and he has seen its shipwright turned down for a mastership more than once.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Hire Quarrel
 
 The Deep-Water Hull
 : Koshavik asks the party to inspect the half-built hull at Nilatir and report what it needs to finish.
+
+A Bonded Weaver
+: A bonded weaver has run from a loom village and is hiding up the river from Nilatir. Koshavik asks the party to bring [[being-jslvrdb|Jasili Varidaba]]'s charge down to the yards and out of his bale before the Koshadyoksha's shed opens it.
+
+The Master's Bill
+: [[being-priturajasam|Prituraja Samudraya]]'s yard cannot pay its next bill. Koshavik asks the party to carry a loan offer to him that does not bind the Council until the Triyacharya sanctions it.

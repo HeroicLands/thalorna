@@ -405,6 +405,20 @@ Gomatesh is a middle-sized man of 61, 5' 10", with tanned skin, gray hair and gr
 
 Gomatesh holds the office of **Maharava** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: The crown, which travels the well-circuit through the year and holds court wherever the herds and the season have brought it.
 
+## Background
+
+### The Court on the Road
+
+Gomatesh was born to a herd lineage and followed the court from the winter wells as a boy. He learned the circuit before he learned the crown's duties: where each well lies, which lineage fills it and which has a grievance.
+
+### The Wells' Guarantee
+
+He took the crown when the herd lineages chose him, and holds it by keeping the wells' guarantee. A Maharava who loses the confidence of four or five lineages faces an empty circuit, and the kingdom has had one before.
+
+### Present Circumstances
+
+The lineage that filled the Empty Well means to clear it, and has asked whether it is a new well or the old one still owed the guarantee the crown failed to give. He answers petitions only as the circuit brings the court to them.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,12 @@ The Moving Court
 
 The Well Petition
 : Gomatesh asks the party to carry a petition to the lineage that means to clear the Empty Well, and to bring back its terms.
+
+The Dead Droveway
+: A Margapala's drover has watched a dead droveway for twenty nights and found where his beasts went into the dark. Gomatesh asks the party to watch beside him and tell him what the drover has not.
+
+The Factor's Offer
+: The Merchant Collective's newest offer of a factor waits at the winter wells. Gomatesh asks the party to learn what the Rojni has promised and what the lineages would say.
+
+The Cooling Lineages
+: Several herd lineages have not sent their usual gifts. He asks the party to learn which has been spoken to by the Collective.

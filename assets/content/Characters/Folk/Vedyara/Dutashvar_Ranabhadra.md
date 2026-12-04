@@ -405,6 +405,12 @@ Dutashvar is a middle-sized man of 47, 5' 9", with tawny skin, black hair and gr
 
 Dutashvar holds the office of **Dutsa** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
 
+## Background
+
+Dutashvar came to [[place-danurkot|Danurkot]] as an academy clerk and was named Dutsa after he carried the four masters' letters to a patron court without breaking a seal. The four academies' patrons are the janpoda's income.
+
+Two of the three patron kingdoms are arming against each other. He carries the academies' letters and brings the answers back sealed.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Horse-Fancier
 
 The Four Letters
 : Dutashvar asks the party to carry the four academies' letters and see each one delivered.
+
+A Contract Refused
+: The Hidden String has refused a patron kingdom's contract as dishonorable, and the kingdom's retainer feeds a good part of the janpoda's Sentija households. Dutashvar asks the party to learn what the kingdom's envoy means to do about it.
+
+A Field Across the Border
+: A Karmija graduate has bought a field across the border in a patron kingdom whose court will not register it. Dutashvar asks the party to put his case before that kingdom's Dandanayeka.

@@ -409,6 +409,12 @@ Jalamapak is a slight woman of 46, 5' 2", with tawny skin, black hair and brown 
 
 Jalamapak holds the office of **Tide-reader** in [[affiliation-ganokashalda|The Reckoners' College]]. Its own account of the office: Publishes the harbor tables the coastal polities' pilots work from, revised each season.
 
+## Background
+
+Jalamapak came to [[place-chandrmukha|Chandramukha]] as a girl and learned the bar by rowing it. She trained at the Reckoners' College and became Tide-reader, publishing the harbor tables the coastal polities' pilots work from.
+
+She revises them each season. The pilots' queue forms behind her figures and behind the Maharava's answer on the sailing hour.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Sea's Moods
 
 The Season's Revision
 : Jalamapak asks the party to row out to the bar and read the tide-staff at the turn.
+
+A Day Apart
+: The Ganoka gives the first sailing by the computed year and the Purohata by the sighting, a day later. Jalamapak asks the party to carry her revised tables to the pilots and tell them which hour the tide supports.
+
+The Bar Silting
+: The bar is shallower than the tables say. Jalamapak asks the party to take soundings at three tides and carry them to [[being-darmejadar|Darmeja Daranir]] before he crosses.

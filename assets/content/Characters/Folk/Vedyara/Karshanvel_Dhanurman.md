@@ -433,6 +433,12 @@ Karshanvel is a middle-sized man of 58, 5' 8", with golden skin, greying brown h
 
 Karshanvel holds the office of **Danurachorya** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: Master of one of the four archery academies, holding its reserved seat on the sabhra. The four are seated together and answer together on any question of war.
 
+## Background
+
+Karshanvel studied at the Academy of the High Draw and became its master, the Danurachorya, holding the academy's reserved seat on the sabhra. The four academies' masters answer together on any question of war.
+
+A graduate takes Sentija prerogatives whatever his birth, and orthodox opinion finds this scandalous. He wants the seat held and his students kept out of the wall's quarrels.
+
 ## Psyche
 
 ### Personality
@@ -467,3 +473,9 @@ The Academy's Pride
 
 The Seat on the Sabhra
 : Danurachorya asks the party to carry a motion to the sabhra and see it voted on the day.
+
+A Field Across the Border
+: A Karmija graduate of the High Draw holds land in his own name inside the janpoda and has bought a field in a patron kingdom whose court will not register it. Karshanvel asks the party to put the case before that kingdom's Dandanayeka.
+
+Both Hosts
+: Two patron kingdoms are arming against each other, and graduates of the High Draw serve in both hosts. Karshanvel asks the party to carry the masters' word to his graduates in each host the day it is given.

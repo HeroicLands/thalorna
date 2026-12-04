@@ -422,6 +422,12 @@ Gyalten is a middle-sized man of 51, 5' 11", with tanned skin, greying brown hai
 
 Gyalten holds the office of **Fee-reckoner** in [[affiliation-osketguides|The Osket]]. Its own account of the office: Setter of a season's price against a caravan's worth, and keeper of what is owed between lineages.
 
+## Background
+
+Gyalten grew up at [[place-oskhelt|Oskhelt]] among the Osket hearths and learned the sums from the old reckoner. He became Fee-reckoner because he could say what a season's crossing was worth against a caravan's cargo and be believed by both sides.
+
+The Osket answer to no authority below the cols, so what is owed between lineages is kept in his head and ledger.
+
 ## Psyche
 
 ### Personality
@@ -453,3 +459,9 @@ The Bargain
 
 The Debt Between Lineages
 : Gyalten asks the party to carry an account between two lineages and see it settled.
+
+Owed at Oskhelt
+: A caravan master borrowed at Oskhelt against last season's crossing and has not come back up. Gyalten asks the party to find him below the shrines and collect in the months when no Osket goes down.
+
+A Season Too Dear
+: A court at Suryagarha says the crossing is too dear. Gyalten asks the party to carry the lineages' reckoning to the court and bring back what it would pay.

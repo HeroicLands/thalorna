@@ -405,6 +405,12 @@ Dhanesar is a heavily built man of 55, 5' 10", with tawny skin, greying brown ha
 
 Dhanesar holds the office of **Koshadyoksha** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Superintendent of the treasury, answerable for revenue, stores and the mint.
 
+## Background
+
+Dhanesar rose through the treasury of [[place-sandyapur|Sandyapur]] as a clerk of the mint and became its superintendent. The Koshadyoksha of Bhumipal reads the revenue and the charge against it at the end of each season, and his accounts have never been proved wrong.
+
+Nobody likes to hear them.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,12 @@ The Closed Ledger
 
 The Gold and the Lapis
 : Dhanesar asks the party to travel to the Moon City and bring back from a jeweler's workshop what the late Maharava paid for.
+
+The Late Pay
+: [[being-umrtdrtn|Umarti Daritan]]'s company has gone two seasons without its full pay. Dhanesar asks the party to count the escort money at the wells and learn where the shortfall lies.
+
+The Companies' Figures
+: A company has produced a figure that disputes the treasury's. He asks the party to learn which clerk supplied it.
+
+The Collar
+: The gold and lapis for the late king's unfinished collar lie with [[being-prtmjkydr|Pritimaja Kayadara]] in the Moon City. Dhanesar asks the party to recover them before the company's men do.

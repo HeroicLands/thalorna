@@ -426,6 +426,12 @@ Danurmoya is a heavily built man of 63, 5' 5", with golden skin, gray hair and h
 
 Danurmoya holds the office of **Sabhapavi** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed.
 
+## Background
+
+Danurmoya studied as a boy at the great temple of Mahajaya at [[place-danurkot|Danurkot]] and was chosen its senior priest. The Sabhapavi convenes the sabhra and declares what it has agreed, and in the Bow-Fort Janpoda that sabhra seats the four academies.
+
+He is proud of the academies and cannot hide which one he prefers.
+
 ## Psyche
 
 ### Personality
@@ -460,3 +466,12 @@ The Bowman's Priest
 
 The Academies' Case
 : Danurmoya asks the party to carry a question of war to each of the four academies and to bring back each reply sealed.
+
+The Academies' Case
+: Danurmoya asks the party to carry a question of war to each of the four academies and bring back each master's answer in writing.
+
+A Contract Refused
+: The Hidden String has refused a patron kingdom's contract and the kingdom's retainer feeds the Sentija households. Danurmoya asks the party to learn what the master of the Hidden String knows that the kingdom's envoy does not.
+
+Both Hosts
+: Two patron kingdoms are arming against each other and graduates serve in both hosts. He asks the party to carry the masters' word to the graduates on both sides the day it is given.

@@ -423,6 +423,12 @@ Koshapalan is a middle-sized man of 50, 5' 6", with tanned skin, gray hair and a
 
 Koshapalan holds the office of **Koshapala** in [[affiliation-bhrvdvbhon|The Forest Estates]]. Its own account of the office: Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple.
 
+## Background
+
+Koshapalan came to a mother-temple's estate as a clerk and became Koshapala, keeper of its stores and takings. He deals with a buyer when the keeper is at the temple.
+
+The estate sells resin, lac and hardwood and pays for the pilgrim road out of it. Price reaches the keepers by roads the temples did not choose.
+
 ## Psyche
 
 ### Personality
@@ -457,3 +463,9 @@ The Buyer's Friend
 
 The Coastal Buyer
 : Koshapalan asks the party to carry a sample of resin to a coastal house and bring back its price.
+
+Price by Pilgrim
+: Pilgrims are carrying word upriver for a buyer's coin. Koshapalan asks the party to walk the hostel road at Bharavamukha with him and learn whose word it is.
+
+The Coastal Buyer's Counter
+: A coastal house has countered the price he sent. Koshapalan asks the party to carry a second sample of resin and bring back the price, then carry it to Ganaka before the felling hour.

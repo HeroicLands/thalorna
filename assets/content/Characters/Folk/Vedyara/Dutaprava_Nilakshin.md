@@ -405,6 +405,12 @@ Dutaprava is a slight woman of 46, 5' 5", with dark brown skin, black hair and d
 
 Dutaprava holds the office of **Dutsa** in [[affiliation-vyalendra2|Vyalendra City-State]]. Its own account of the office: Envoy to a foreign court or a neighboring council, whose person is protected by custom on both sides.
 
+## Background
+
+Dutaprava came up through the Loom-Council's secretariat at [[place-vyalendra3|Vyalendra]] and was named Dutsa after three sailing seasons of carrying its figures to Chendrapur. The envoy's person is protected by custom on both sides, and she is the Council's only voice in the argument over the hire.
+
+She has learned that neither city has held terms for more than a year, and carries the next offer to Chendrapur knowing it will be argued again.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Sample-Book
 
 The Khelathi Ports
 : Dutaprava asks the party to carry a sample of Vyalendra's cloth to a Khelathi port and bring back a buyer's price.
+
+The First Hull of Nilatir
+: [[being-priturajasam|Prituraja Samudraya]]'s half-built hull would carry cloth to the Khelathi ports without Chendrapur's galleys. Dutaprava asks the party to put his mastership to [[being-senpvvkrmd|Senapavi Vikramada]], who has declined everything he has offered, ahead of the yard's next bill.
+
+A Hire Argued Late
+: The hire with Chendrapur is settled late each sailing season. Dutaprava asks the party to carry the Council's last figure to a Kulena of the Nine before the pilots' queue forms, and to read his face when he hears it.

@@ -405,6 +405,12 @@ Kosharan is a middle-sized man of 56, 5' 7", with golden skin, gray hair and bro
 
 Kosharan holds the office of **Koshadyoksha** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]. Its own account of the office: Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
 
+## Background
+
+Kosharan began as an endowment clerk of the temple at [[place-dirmapur|Dirmapur]] and became Koshadyoksha of the Middle Sarveda Janpoda. He keeps the temple's endowments and pays the copyists on the day they are owed.
+
+A court has commissioned an illuminated text at four times the plain rate, and the younger masters are tempted. He pays the plain rate on time.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Meager Hand
 
 The Short Endowment
 : Kosharan asks the party to trace why the temple's endowment from a distant village arrives short each year.
+
+Four Times the Rate
+: A court has commissioned an illuminated text from a younger master and will wait two years. Kosharan asks the party to bring the orpiment and lac up the river from Naughat so that the master is not paid late.
+
+The Distant Village
+: The temple's endowment from a distant village arrives short each year. Kosharan asks the party to trace the shortfall and learn whether the village or the carrier is keeping it.

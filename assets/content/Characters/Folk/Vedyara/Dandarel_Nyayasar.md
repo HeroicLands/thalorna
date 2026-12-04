@@ -405,6 +405,12 @@ Dandarel is a middle-sized man of 48, 5' 7", with medium skin, black hair and am
 
 Dandarel holds the office of **Dandanayeka** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Magistrate and keeper of the king's justice within a district.
 
+## Background
+
+Dandarel came to [[place-suryagarha|Suryagarha]] as a clerk of the customs-house and became the Dandanayeka as the crown's justice came to depend on a gate court. Caravan masters accept his judgments because they cannot afford to wait for a better one.
+
+He has heard the same five disputes so often that he has stopped listening to the fifth.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,12 @@ The Weary Magistrate
 
 The Cheated Master
 : Dandarel asks the party to find a customs-clerk who has been taking a second fee at the gate.
+
+The Cheated Master
+: Dandarel asks the party to find a customs clerk who has been taking more than the date on the pass-token allows.
+
+The Summons Up the Mountain
+: Dandarel has summoned an Osket guide-mother to answer for a party lost on her road. He asks the party to carry the summons to her and bring back whatever she sends down.
+
+A Suit for the Maharava
+: A caravan master threatens to take his case over Dandarel's head. He asks the party to learn who has told him the Maharava will hear it.

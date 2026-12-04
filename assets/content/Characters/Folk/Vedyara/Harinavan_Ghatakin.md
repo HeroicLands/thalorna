@@ -433,6 +433,12 @@ Harinavan is a middle-sized man of 43, 5' 9", with tawny skin, dark brown hair a
 
 Harinavan holds the office of **Senoni** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
 
+## Background
+
+Harinavan grew up at [[place-naughat|Naughat]] and served as a landing guard before the sabhra named him Senoni, captain of the militia raised from the villages at its call and dismissed when the need ends.
+
+He guards the landing between sailings, where the warehouse street stands empty in the rains and the bar closes with ships inside.
+
 ## Psyche
 
 ### Personality
@@ -467,3 +473,9 @@ The Loud Captain
 
 The Thieves' Night
 : Harinavan asks the party to help catch a gang of thieves working the warehouse street.
+
+Caught Inside the Bar
+: The rains have closed the bar with a coasting ship still inside, her cargo bound for the Moon City. Harinavan asks the party to guard the cargo on the warehouse street while the master arranges an overland carrier.
+
+The Unpaid Master
+: A master sailed without paying the anchorage dues. Harinavan asks the party to carry the sabhra's demand to his next port before the bar closes for the rains.

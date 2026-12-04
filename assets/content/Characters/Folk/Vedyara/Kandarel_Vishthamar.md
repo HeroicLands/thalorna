@@ -405,6 +405,12 @@ Kandarel is a middle-sized man of 62, 5' 10", with brown skin, gray hair and amb
 
 Kandarel holds the office of **Montrin** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Minister of the crown, one of the small council through which the kingdom is actually run.
 
+## Background
+
+Kandarel rose in the customs-house of [[place-suryagarha|Suryagarha]] and became Montrin, a minister of the crown and one of the small council through which the kingdom is actually run. The customs-house is the kingdom's chief revenue.
+
+He holds that the date on the pass-token stays in the crown's gift for another season.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Silent Minister
 
 The Early Token
 : Kandarel asks the party to follow a caravan master who crossed before the date on his token and find who sold it.
+
+The Silver Gorges
+: The Collective's foreman at the Silver Gorges has warned [[being-tarvikatamrak|Tarvika Tamraksha]] four times in writing that the new faces below the water-line are unsafe. Kandarel asks the party to get copies of the letters before the lease falls due.
+
+A Token Sold Early
+: A caravan master crossed before the date on his token. Kandarel asks the party to follow the master and learn who sold it, and whether a clerk of the customs-house has been selling dates.

@@ -449,6 +449,12 @@ Lhamo is a middle-sized woman of 57, 5' 3", with medium skin, greying black hair
 
 Lhamo holds the office of **Hearth-warden** in [[affiliation-osketguides|The Osket]]. Its own account of the office: Holder of the winter stores and of the obligation to shelter whoever reaches the door.
 
+## Background
+
+Lhamo grew up in an Osket hearth at [[place-oskhelt|Oskhelt]] and became Hearth-warden after her aunt. She holds the winter stores and the obligation to shelter whoever reaches the door.
+
+The Osket cannot go below the last Pass-Shrine in the closed months, so the hearth's stores are all that stand between a stranger and the snow.
+
 ## Psyche
 
 ### Personality
@@ -480,3 +486,9 @@ The Open Door
 
 The Stranger at the Door
 : Lhamo asks the party to carry a load of wood to the hearth before a snowstorm.
+
+A Stranger Welcomed
+: A man arrives at the door in the closed months and says he was shown the road. Lhamo asks the party to learn who he is before [[being-nshng|Nushang]] learns he is there.
+
+The Winter Count
+: The stores are short. Lhamo asks the party to bring grain from the lowlands before the pass closes, without telling the hearths how short.

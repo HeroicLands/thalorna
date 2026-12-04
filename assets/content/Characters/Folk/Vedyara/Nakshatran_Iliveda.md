@@ -409,6 +409,12 @@ Nakshatran is a heavily built woman of 59, 5' 3", with tawny skin, gray hair and
 
 Nakshatran holds the office of **Ganoka** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: Court astrologer, fixing the auspicious hour for sailings, marriages and coronations.
 
+## Background
+
+Nakshatran studied at the Reckoners' College and became Ganoka of [[place-chendrapur2|Chendrapur]], the court astrologer who fixes the hour for sailings, marriages and coronations. She follows the year the reckoners compute.
+
+The Purohata holds the Surta temple's sighting, a day later. She wants the computed year accepted as the court's calendar.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Rival Calendar
 
 The Day's Difference
 : The Ganoka asks the party to carry her tables to the Surta temple and bring back whatever the priests say in reply.
+
+The First Sailing
+: The hour of the season's first sailing depends on which reckoning the Maharava declares. Nakshatran asks the party to carry [[being-darmejadar|Darmeja Daranir]] her tables and learn which hour he intends to cross at.
+
+The Pilots' Queue
+: The pilots' queue forms behind the Maharava's answer. Nakshatran asks the party to carry her tables to [[being-jalamavelani|Jalamapak Velanidhi]] and ask which hour the tide will support.

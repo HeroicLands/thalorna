@@ -405,6 +405,20 @@ Meghaliya is a heavily built woman of 49, 5' 2", with dark brown skin, black hai
 
 Meghaliya holds the office of **Rojni** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: The chief queen, holding her own revenues, household and voice at court.
 
+## Background
+
+### The Queen's Household
+
+Meghaliya came to [[place-suryagarha|Suryagarha]] as the Maharava's chief queen and runs her own revenues, household and voice at court. She is the mother of the Yuvarava Ashvajit.
+
+### The Son's Cause
+
+She wants her son acclaimed before the closed season locks the Martial Council out. The Priestly Court and the Martial Council each argue from the reign of Jvalasundi.
+
+### Present Circumstances
+
+The hour of the acclamation falls in the closed season by the computed year and in the open one by the sighted year. A clan chieftain has not answered two summonses.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,9 @@ The Son's Cause
 
 The Pass-Token
 : The Rojni asks the party to carry her seal to a clan chieftain who has not answered two summonses.
+
+The Unanswered Summons
+: A clan chieftain of the far valleys has not answered two summonses. Meghaliya asks the party to carry her seal to him and bring back what he wants for his vote.
+
+Glass for the Temple
+: [[being-viduliyadan|Viduliya Danasur]]'s glass has reached the top of the terrace road at one crate in three, and the gift to pay for it must come from one council or the other. Meghaliya asks the party to carry her offer to the carrier on her own revenues.

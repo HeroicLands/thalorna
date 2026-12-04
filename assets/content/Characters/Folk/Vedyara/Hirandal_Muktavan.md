@@ -405,6 +405,12 @@ Hirandal is a heavily built man of 58, 5' 9", with dark brown skin, greying brow
 
 Hirandal holds the office of **Koshadyoksha** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: Superintendent of the treasury, answerable for revenue, the gem-assay and the mint.
 
+## Background
+
+Hirandal began as an assayer of [[place-chendrapur2|Chendrapur]] and became Koshadyoksha, superintendent of the treasury, the gem-assay and the mint. Chendrapur's coin must pass in every port on the coast.
+
+He keeps the assay beyond reproach, and coin shaved at a river port reflects on his mint.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Grudge
 
 The Short Weight
 : Hirandal asks the party to find out who has been shaving the coin that comes up the river from Dirmapur.
+
+Where the Money Went
+: A factor of one of the Nine Houses has died in his counting-room with a season's receipts unaccounted for. Hirandal asks the party to find a Threshold-keeper who puts the question as one of inheritance before the pyre is lit.
+
+A Seal Copied
+: A seal of the mint has been copied by a hand that cut it clean. Hirandal asks the party to find the engraver, and to carry the matter to [[being-mudravtamras|Mudravik Tamrasen]]'s line before the shrena hears of it.

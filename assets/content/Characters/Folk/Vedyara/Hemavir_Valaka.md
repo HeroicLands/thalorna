@@ -405,6 +405,20 @@ Hemavir is a middle-sized man of 29, 5' 7", with medium skin, black hair and bro
 
 Hemavir holds the office of **Yuvarava** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The designated heir, commonly given a province to govern as his apprenticeship.
 
+## Background
+
+### The Heir at Home
+
+Hemavir was named Yuvarava as a boy and has been governed by the council's suspicion since. The martial council passed over an heir once before for staying home, and he has never ridden the tribute road to [[place-suvargeri|Suvargeri]].
+
+### The Ride
+
+He means to ride this spring's escort and to be seen come back with its respect. The Senapavi's four hundred know his father and not him.
+
+### Present Circumstances
+
+The Maharava is old, the treaty is renewed at the succession and [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise. Hemavir needs the council's regard before the renewal.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,9 @@ The Stay-at-Home
 
 The Heir's Road
 : Hemavir asks the party to ride the tribute road ahead of the escort and to tell him what is wrong with it.
+
+The Mule in the Stream
+: [[being-vrnntklnt|Vrinnati Kalanat]] wants to know who moved a pack-mule and its load from the Suvargeri bank the night the escort split at a washed-out ford. Hemavir asks the party to learn it on the road before the renewal.
+
+The Council's Count
+: Hemavir asks the party to learn, from the Samontas with estates on the plain, how the martial council would vote if the heir were put to it.
