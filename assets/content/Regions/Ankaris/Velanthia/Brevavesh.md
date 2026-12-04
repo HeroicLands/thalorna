@@ -9,6 +9,8 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
+  routes:
+    - {to: velriverroad, bearing: SE, mode: land, days: 5, terrain: [forest, road]}
   population: {actual: 3000}
   government: prncdmbrvvsh
   type: town
@@ -61,6 +63,9 @@ The fort is a square of gray stone with a tower at the river corner and a barrac
 
 [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]]
 : the princedom whose seat it is
+
+[[place-velriverroad|The River Road]]
+: the road down the river to the port
 
 [[being-sdrshvrkv|Sedrash Ovrikov]]
 : the armorer under the fort's wall

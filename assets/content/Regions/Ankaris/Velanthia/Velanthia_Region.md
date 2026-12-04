@@ -121,6 +121,8 @@ Raiding is constant on the western and northwestern frontier. Captives taken the
 
 Velanthia's economy is built on grain, furs, horses, and the trade-routes that move them. The rivers carry grain to the markets and to the passes, and the pass roads carry it south to Helionis and Bizaria and on to Midhalión, where Velanthian wheat fills the granaries of the Hellád and beyond. Furs from the northern forest belt travel the same rivers and roads. Horses bred in the eastern Host country are exported east to the Khazrin tribes (which prize Velanthian-bred crossbreeds) and west to the Aureldian heavy cavalry market.
 
+Three ways carry the trade of the three named princedoms. [[place-velbargerun|The Barge Run]] takes the lowland grain down the river from [[place-zhtvsh|Zhitavesh]] to the quays of [[place-brlvsh|Brelavesh]]. [[place-velgrainroad|The Grain Road]] takes it south by wagon from Zhitavesh, over the river at the Ferry Granary, to the pass market of [[place-tvskvsh|Tveskavesh]] under Karvogora. [[place-velriverroad|The River Road]] takes the port's silver up the river to the wardens at [[place-brvvsh|Brevavesh]] and brings the frontier's furs and ransoms down.
+
 In return, Velanthia imports Aureldian and Vilérian finished goods (textiles, glassware, fine metalwork, books), Midhalión luxuries (wine, olive oil, citrus when shipping permits), Helládian philosophical-and-medical literature, Khazrin silver and salt, and the small steady trickle of distant Tantsou silk and porcelain that reaches the eastern grain-belt through Khazrin intermediaries.
 
 The merchant houses of the grain-belt towns are the principal financial intermediaries; the river-princes maintain the mints; the monastic establishments hold the grain reserves; the Hosts collect tolls on the eastern caravan routes. The whole system runs on overlapping authority, hand-to-mouth in any given year, and has never produced the great unified mercantile institutions of Midhalión—but it sustains a population of perhaps four million people in a region that no single power has ever managed to govern.
@@ -208,6 +210,9 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 
 [[place-frrygrnry|Ferry Granary]]
 : a granary monastery on the grain road
+
+[[place-velgrainroad|The Grain Road]], [[place-velbargerun|The Barge Run]], [[place-velriverroad|The River Road]]
+: the wagon road to the passes, the barge passage to the port and the road up the river to the forts
 
 [[place-hrsoks|Horse Oaks]]
 : a sacred grove above the river-port
