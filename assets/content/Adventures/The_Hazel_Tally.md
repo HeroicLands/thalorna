@@ -89,16 +89,16 @@ The arcs run in any order, and each moves the winter whether or not the party fi
 ## The Hooks It Gathers {#hooks}
 
 [[place-unthmylsfell|Unthmilsfell]]
-: The pass and its howe: _The toll-stones_, _A seeress's leave_ and _The tally-clerk's satchel_.
+: The pass and its howe: _The door-seat share_, _Leave for a wake_ and _The black glass_.
 
 [[place-dvilgvatan|Dvilgvatan]] · [[place-driskborg|Draskborg]]
-: The lake and the fortress that watches it: _The walker with the ring_, _The shoal camp_ and _The tally behind the altar_.
+: The lake and the fortress that watches it: _The shards_, _One more mouth_ and _The look away_.
 
 [[place-thraldholl|Thraldholl]]
-: The cape and its cave: _The names on the stones_, _The ebb-door_ and _The reeve's ledger_.
+: The cape and its cave: _What became of them_, _The defaced stones_ and _The skiff_.
 
 [[place-vruthborg|Vruthborg]]
-: The forge-fortress: _The warm gate_, _The roll called at dawn_ and _The runes on the chamber doors_.
+: The forge-fortress: _The unsent tally_, _The answering timber_ and _The warm gate_.
 
 ## See Also {#see-also}
 

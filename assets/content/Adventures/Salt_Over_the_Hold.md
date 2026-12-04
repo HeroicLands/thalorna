@@ -29,7 +29,7 @@ Knalthstead is the seat of [[affiliation-kngdmnrdhm|Nordheim]], and the harbor s
 
 **The partner.** [[being-anthyndathra|Anthinda Thraskaruk]] is a merchant captain whom Gnirthann respects. She is entangled with Hvalgmil's operation through her trading partnerships and does not know that those partnerships carry slavery. Her ship's papers name the same factor who stamps Hvalgmil's, and her good name is the cover he has borrowed.
 
-**The watch.** Gnirthann cannot open a hold without a finding from the harbor-reeve, and the reeve is paid by the tolls Hvalgmil's lawful cargo brings. He has asked twice. The reeve told him that the book does not move on a commander's weight.
+**The watch.** Gnirthann cannot open a hold without a finding from the harbor-reeve. The reeve, [Hvalgthann Hnirvendik]{.name data-type="being/npc"}, is an aging man who leaves the working of the watch to Gnirthann and shields him from the king's hall, but a finding to open a hold is his alone, and his harbor is paid by the tolls Hvalgmil's lawful cargo brings. Gnirthann has asked twice. The reeve told him that the book does not move on a commander's weight.
 
 **The weight.** [[being-knrvthnhfrngr|Knurvthann Hafringur]], the longshoreman who has loaded the quays for most of his life, has felt the barrels. He knows the weight of salt fish, and he says the third berth's barrels are wrong in a way that matters. He has not told the watch because the foreman's silver bought his silence.
 
