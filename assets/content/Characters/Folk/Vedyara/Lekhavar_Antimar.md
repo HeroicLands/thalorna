@@ -409,6 +409,12 @@ Lekhavar is a middle-sized man of 56, 5' 9", with medium skin, gray hair and bro
 
 Lekhavar holds the office of **Keeper of the Register** in [[affiliation-thresholdkeepers|The Threshold-keepers]]. Its own account of the office: Holds the record of every consultation made under a warrant, open to the court that issued it and to nobody else.
 
+## Background
+
+Lekhavar came up through the clerks of [[place-suvargeri|Suvargeri]] and was named Keeper of the Register of the Threshold-keepers. The register holds the record of every consultation made under a warrant, open to the court that issued it and to nobody else.
+
+The gap in the law that the Threshold-keepers occupy is the register's own, and he wants every consultation recorded.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Closed Book
 
 The Missing Page
 : Lekhavar asks the party to find a page of the register taken from a court's copy.
+
+The Dead Factor
+: No warrant lets a Threshold-keeper ask a dead factor where the money went. Lekhavar asks the party to find a keeper who puts the question as one of inheritance, and to see that the register records it as such.
+
+A Court's Copy
+: A court asks for its warrant's register. Lekhavar asks the party to carry it and bring back the court's seal.

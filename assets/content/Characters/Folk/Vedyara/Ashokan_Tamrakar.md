@@ -409,6 +409,12 @@ Ashokan is a middle-sized man of 64, 5' 4", with dark brown skin, gray hair and 
 
 Ashokan holds the office of **Rajagorva** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The king's own teacher and spiritual authority, whose counsel outweighs any minister's.
 
+## Background
+
+Ashokan taught the old king to read and has taught his son, grandson and the heir after him. He came to the Rajagorva's seat in [[place-bharyastan2|Bharyastan]] from the temple school at the fort above the eight valleys and has never left the royal house's service.
+
+He is fond of the Yuvarava, and has seen the martial council pass over an heir once for staying home.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,12 @@ The Doting Tutor
 
 The Lost Genealogy
 : Ashokan asks the party to find the page torn from the royal genealogy, which has a name the martial council would prefer to lose.
+
+The Heir's Letters
+: Ashokan has been writing to the Yuvarava while he rides the tribute road. He asks the party to carry the letters and bring back whatever the heir sends, without telling the council.
+
+The Treaty's Wording
+: The treaty is renewed at every succession and the Rajagorva is the one who reads it aloud. He asks the party to find the earliest copy of its wording in the monastery's records, because [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise.
+
+A Name Struck Out
+: A name has been scratched from the royal genealogy where the heir's line is written. Ashokan asks the party to learn who held the pen.

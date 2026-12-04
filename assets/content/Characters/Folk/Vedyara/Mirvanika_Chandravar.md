@@ -405,6 +405,20 @@ Mirvanika is a slight woman of 54, 5' 7", with tawny skin, greying black hair an
 
 Mirvanika holds the office of **Rojni** in [[affiliation-chendrapur|Chendrapur]]. Its own account of the office: The chief queen, holding her own revenues, household and voice at court.
 
+## Background
+
+### The Queen's Revenues
+
+Mirvanika was a daughter of one of the Nine Houses and became Rojni of [[place-chendrapur2|Chendrapur]], the chief queen holding her own revenues, household and voice at court.
+
+### The Nine and the Queen
+
+She wants her household revenues kept clear of the Nine Houses' charters. The pearl rights are her own, and she holds them against the fleet.
+
+### Present Circumstances
+
+The Maharava refused a House's succession, and the Houses are searching for his reasons. She asks what the crown meant to say.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,9 @@ The Open Hand
 
 The Pearl Rights
 : The Rojni asks the party to carry a sealed letter to a pearl-fishers' village and bring back the fishers' answer on her share.
+
+The Refused Succession
+: Mirvanika asks the party to learn, from the House whose heir was refused, what it believes the Maharava saw, and whether another House has been telling it otherwise.
+
+The Fleet's Charter
+: The fleet's commander is unconfirmed, and the Nine press three candidates. Mirvanika asks the party to carry her view of the charter to the Maharava without being seen to.

@@ -405,6 +405,20 @@ Korvathan is a middle-sized man of 72, 5' 9", with tawny skin, white hair and gr
 
 Korvathan holds the office of **Maharava** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
 
+## Background
+
+### A Highland King's Youth
+
+Korvathan was born to the royal house of [[place-bharyastan2|Bharyastan]], the small mountain kingdom of eight valleys with a fort above each, and rode the tribute road to Suvargeri as a young man. He knows the escort's pace and the weather on the pass.
+
+### The Treaty Renewals
+
+He took the crown at the rites of the Varnuka ushtakas and has renewed the treaty with the Gold Mountain Janpoda at the cost of an annual weight of gold. The escort that carries it rides as it always has.
+
+### Present Circumstances
+
+He is old, and the treaty is renewed at every succession. The heir has never ridden the tribute road, and [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise or the treaty lapse. He wants the treaty renewed with the escort riding as it always has.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,12 @@ The Old Man's Fear
 
 The Spring Escort
 : Korvathan asks the party to ride in the tribute escort and to watch his heir's conduct without being seen to.
+
+The Escort's Account
+: The escort split at a washed-out ford two springs ago and a mule and its load went missing from the Suvargeri bank. Korvathan asks the party to ride this spring's escort and bring him the escort's own account of the ford before the renewal.
+
+The Heir Unseen
+: The martial council has passed over an heir once for staying home. Korvathan asks the party to ride beside the Yuvarava and report to him, without being seen to, what the troopers say of the heir.
+
+Four Hundred Horse
+: There are buyers for four hundred horse on the plain and in Chendrapur. Korvathan asks the party to learn which Samonta with plain estates has been approached.

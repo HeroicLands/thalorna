@@ -409,6 +409,12 @@ Ganakavit is a middle-sized man of 52, 5' 10", with medium skin, gray hair and b
 
 Ganakavit holds the office of **Ganoka** in [[affiliation-dnrktjnpd|The Janpoda of the Bow-Fort]]. Its own account of the office: The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
 
+## Background
+
+Ganakavit studied the calendar at the temple of [[place-danurkot|Danurkot]] and became Ganoka of the Bow-Fort Janpoda. He keeps the survey of the fields, computes each village's share of the water and fixes the ritual calendar.
+
+[[being-annavelshali|Annavel Shalidar]] reads the flood-marks better than he does, and the sabhra has taken her reading over his more than once. He wants the figures reconciled, not won.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Dry Wit
 
 The Planting Hour
 : Ganakavit asks the party to carry the planting calendar to the villages on the upper terraces.
+
+The Shaligroma Marks
+: [[being-annavelshali|Annavel Shalidar]]'s flood-marks disagree with his survey. Ganakavit asks the party to carry his figures to Shaligroma and stand witness while the two are compared.
+
+A Calendar for War
+: The four academies want an auspicious hour for a campaign that the four masters have not agreed on. Ganakavit asks the party to carry his refusal to fix the hour until they answer together.

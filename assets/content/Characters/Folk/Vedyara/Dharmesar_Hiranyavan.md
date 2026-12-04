@@ -426,6 +426,12 @@ Dharmesar is a middle-sized man of 68, 5' 6", with golden skin, white hair and b
 
 Dharmesar holds the office of **Purohata** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Royal chaplain, who performs the rites on which the king's legitimacy rests.
 
+## Background
+
+Dharmesar entered the Priestly Court of [[place-suryagarha|Suryagarha]] as a boy of the temple school and rose to royal chaplain, the Purohata who performs the rites on which the king's legitimacy rests. His name is attached to the Court's reading of the reign of Jvalasundi, which he defends in every council.
+
+He holds that the Court's reading is the whole of the argument, and the Martial Council holds the same of its own. The quarrel is fought over timing because the councils sit together only in the open season.
+
 ## Psyche
 
 ### Personality
@@ -460,3 +466,12 @@ The Court's Man
 
 The Reading
 : Dharmesar asks the party to find a lost copy of the Widow's Acclamation as the Priestly Court first wrote it.
+
+The Court's Hour
+: [[being-ishbdptkshn|Ishobi Diptakshana]]'s hour for the heir's acclamation falls in the closed season by the computed year and a day into the open season by the sighted one. Dharmesar asks the party to bring this year's sighting down from the Surta temple before either council has it.
+
+Glass on the Terrace Road
+: [[being-viduliyadan|Viduliya Danasur]]'s east window is glazed at one crate in three, and the treasury cannot pay without a gift from one council or the other. Dharmesar asks the party to carry the Court's offer to the crates' carrier and see that the gift is not read as a vote.
+
+The Far Chieftains
+: The Court's reading says the far chieftains can outvote the near ones. Dharmesar asks the party to learn whether any chieftain has promised his vote to the Martial Council.

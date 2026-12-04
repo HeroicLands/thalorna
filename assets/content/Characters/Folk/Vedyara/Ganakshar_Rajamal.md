@@ -409,6 +409,12 @@ Ganakshar is a middle-sized woman of 51, 5' 7", with tanned skin, greying black 
 
 Ganakshar holds the office of **Ganoka** in [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]. Its own account of the office: The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
 
+## Background
+
+Ganakshar was a student of the reckoners at [[place-rajepur|Rajepur]] and took the office of Ganoka when the old reckoner died. The janpoda's figures are published where all can read them, and she computes every village's share of the water.
+
+The upper-river villages send no delegate. Her survey is the one place their water is counted at all.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Slate Habit
 
 The Surveyor's Trip
 : Ganakshar asks the party to escort her on a survey of the upper-river villages that send no delegate.
+
+The Head-Gate
+: [[being-dvaravitjal|Dvaravit Jalanar]] opens the head-gate at Khandapur only when the division is set. Ganakshar asks the party to carry her figure to the shrine and the gate-keeper on the same day, so that neither opens on a rumor.
+
+Posted Where All Can Read
+: A downstream village complains that her figures were not posted. Ganakshar asks the party to carry the written division to every village and bring back a mark from each headman.

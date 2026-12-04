@@ -431,6 +431,12 @@ Devamitran holds the office of **Triyacharya** in [[affiliation-vyalendra2|Vyale
 
 Devamitran holds the office of **Triyacharya** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
 
+## Background
+
+Devamitran serves the Triyanga temple of [[place-vyalendra3|Vyalendra]] as Triyacharya, keeper of the rites of all three forms. The Loom-Council acts only with his sanction and has learned to ask beforehand.
+
+He has held the seat through several sailing seasons of the argument over the hire with Chendrapur, and has taken a fixed fee for the temple's voice in that argument.
+
 ## Psyche
 
 ### Personality
@@ -468,3 +474,12 @@ The Hire Bargain
 
 The Hire Question
 : Devamitran asks the party to carry a draft of the hire to Chendrapur and bring back the Maharava's reply.
+
+The Voice for Hire
+: Vyalendra has offered the Triyacharya's voice for [[being-vjrtnsrntk|Vajratan Sirnataka]] as Nau-senapavi in exchange for a fixed hire. Devamitran asks the party to learn which of the Nine Houses is pressing the Purohata.
+
+The Master's Bill
+: [[being-priturajasam|Prituraja Samudraya]]'s yard at Nilatir cannot pay its next bill. Devamitran asks the party to learn whether the Council will ask for his sanction before it lends.
+
+The Mistress's Candidates
+: The Mistress of the Twilight House is dying and three candidates hold what the House knows. Devamitran asks the party to carry a private letter to each and read how each answers.

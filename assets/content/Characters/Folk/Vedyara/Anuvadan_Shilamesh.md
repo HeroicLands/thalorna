@@ -426,6 +426,12 @@ Anuvadan is a middle-sized man of 71, 5' 11", with dark brown skin, white hair a
 
 Anuvadan holds the office of **Rajagorva** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: The king's own teacher and spiritual authority, whose counsel outweighs any minister's.
 
+## Background
+
+Anuvadan was a temple scholar of [[place-sandyapur|Sandyapur]] before the Priestly Court chose him to teach the heir, and he has been the king's own teacher through three reigns. His counsel is weighed above any minister's, because he has no household of his own to enrich and no company to pay.
+
+Now past seventy, he still sits in the council and still asks a question twice, once to hear the answer and once to hear what the answerer meant.
+
 ## Psyche
 
 ### Personality
@@ -460,3 +466,12 @@ The Old Man's Habit
 
 The Lesson
 : The Rajagorva asks the party to find the pupil who left the court's school with the old king's notebooks.
+
+A Promise in Season
+: Anuvadan wants the Maharava to make one public promise before the next caravan season and keep it where the captains can see. He asks the party to carry a list of the five companies' complaints to the court and find which is the cheapest to answer.
+
+The Sleeper's Question
+: The Rajagorva dozed through the Montrin's case against the monastery at Svapnastambha and woke to answer a question nobody had put. He asks the party to find out what the abbot would say if he were asked the same.
+
+The Companies' Pay
+: [[being-umrtdrtn|Umarti Daritan]]'s company has gone two seasons without full pay. Anuvadan asks the party to ride to the company's camp and learn whether its captain still takes his orders from the crown.

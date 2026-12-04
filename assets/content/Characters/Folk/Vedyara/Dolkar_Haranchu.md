@@ -427,6 +427,12 @@ Dolkar is a middle-sized man of 55, 5' 9", with medium skin, gray hair and dark 
 
 Dolkar holds the office of **Road-holder** in [[affiliation-osketguides|The Osket]]. Its own account of the office: Holder of a crossing by descent, answerable for every party that goes over it.
 
+## Background
+
+Dolkar holds a crossing at [[place-oskhelt|Oskhelt]] by descent. His family has brought parties over the wall for generations, and the Osket answer to no authority below the cols.
+
+He keeps a ledger of every party that went up and every party that came down.
+
 ## Psyche
 
 ### Personality
@@ -458,3 +464,12 @@ The Descent
 
 The Late Party
 : Dolkar asks the party to meet a crossing that is overdue.
+
+Owed at Oskhelt
+: A caravan master borrowed at Oskhelt against last season's crossing and has not come back up. Dolkar asks the party to find him below the shrines and collect.
+
+A Crossing Overdue
+: A party is a day late over the col. Dolkar asks the party to meet it from the lower side before the weather closes.
+
+The Summons
+: A court at Suryagarha has summoned an Osket guide-mother. Dolkar asks the party to carry the lineage's refusal and learn what the court will do.

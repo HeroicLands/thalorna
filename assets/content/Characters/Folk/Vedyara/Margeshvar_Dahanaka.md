@@ -427,6 +427,12 @@ Margeshvar is a middle-sized man of 52, 5' 5", with brown skin, greying black ha
 
 Margeshvar holds the office of **Margapala** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: Keeper of a droveway—its width, its watering rights, the tolls taken along it and the settlement of every quarrel that starts on it.
 
+## Background
+
+Margeshvar walked droveways as a boy and became Margapala, keeper of a droveway, its width, its watering rights and its tolls. He settles every quarrel that starts on it.
+
+A dead droveway is his present anxiety: his drover has found where beasts went into the dark.
+
 ## Psyche
 
 ### Personality
@@ -461,3 +467,9 @@ The Measure
 
 The Dark Beasts
 : Margeshvar asks the party to walk the dead droveway at night with his drover and learn what takes the herds.
+
+The Toll Book
+: A toll recorded in his book has no payer. Margeshvar asks the party to find which drover wrote it and whether a lineage's tally is wrong.
+
+The Narrowed Way
+: A lineage has narrowed a droveway at a well. Margeshvar asks the party to measure it and carry the width to the lineage's headman.

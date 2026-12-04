@@ -405,6 +405,12 @@ Kosheshvar is a heavily built man of 55, 5' 11", with golden skin, greying brown
 
 Kosheshvar holds the office of **Koshadyoksha** in [[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]. Its own account of the office: Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
 
+## Background
+
+Kosheshvar served the temple of [[place-rajepur|Rajepur]] as an endowment clerk and became Koshadyoksha. He keeps the granary full and the endowments' interest paid to the school.
+
+The upper-river villages send no delegate, and their tithes run short.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Granary Keys
 
 The Short Tithe
 : Kosheshvar asks the party to find why a village's tithe has run short for three years.
+
+Three Years Short
+: A village's tithe has run short three years in a row. Kosheshvar asks the party to count its stores and learn whether the village or the carrier is keeping it.
+
+The School's Interest
+: The school's interest from an endowment is late. Kosheshvar asks the party to learn who holds the paper.

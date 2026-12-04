@@ -409,6 +409,12 @@ Gananika is a middle-sized woman of 53, 5' 5", with brown skin, gray hair and da
 
 Gananika holds the office of **Ganoka** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]. Its own account of the office: The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
 
+## Background
+
+Gananika came to [[place-dirmapur|Dirmapur]] as a student of the canal surveys and became Ganoka of the Middle Sarveda Janpoda. The janpoda's work is copying and its quarrel is over style, so the reckoner's figures are the one thing the villages accept without argument.
+
+She wants them accepted still. A canal share is a matter of rice, and rice does not wait for a copyist's quarrel.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Handwriting
 
 The Spring Calendar
 : Gananika asks the party to carry the spring calendar to the outlying villages and bring back any disputes.
+
+The Roll for the Melka
+: The janpoda's sabhra means to send its candidate for Circuit-Speaker to the Melka Ground with the janpoda's copy of the last Melka's roll. Gananika asks the party to check the copy's dates against the calendar before it leaves.
+
+A Canal Share Taken
+: A village at the canal's end says the town has drawn more than its share. Gananika asks the party to measure the channel at the head and the tail, and to carry the figures to both without taking sides.

@@ -38,3 +38,56 @@ Dvaravit Jalanar is a wiry, silent man of thirty-nine with black eyes, black hai
 Dvaravit hears every figure the reckoner and the shrine priest argue for three days and says nothing until the gate is his to open. He raises the beams in the order the division sets and keeps the gate-house wall in repair himself. He knows the tenth that is disputed to the hand's breadth.
 
 Dvaravit lives at [[place-khandapur|Khandapur]], in the [[place-rajepurjnpd|Rajepur Janpoda]].
+
+## Background
+
+Dvaravit keeps the head-gate at [[place-khandapur|Khandapur]], where the irrigation works of Rajepur open and the shrine divides the year's water. His father kept it before him, and he took the beams at eighteen.
+
+He hears the reckoner and the shrine priest argue the division for three days and says nothing.
+
+## Psyche
+
+### Personality
+
+Dvaravit is silent, patient and unhurried. He opens the gate when the division is set and not before.
+
+### Motivation
+
+He wants the water divided as the shrine and the reckoner agree, and the channels opened in the order that division sets.
+
+### Strengths
+
+The Disputed Tenth
+: He knows the contested tenth of the division to the hand's breadth.
+
+Upkeep
+: He keeps the gate-house wall in repair with his own hands.
+
+### Weaknesses
+
+Pressure
+: Villages that lose a share blame the gatekeeper, and he cannot answer them.
+
+Silence
+: His refusal to speak in the argument leaves some of the downstream villages convinced he favors the shrine.
+
+## Social
+
+### Affiliations
+
+[[place-khandapur|Khandapur]]
+: Keeper of the head-gate.
+
+[[affiliation-rajeprjnpd|The Janpoda of the King's-Town]]
+: Opens the channels for the janpoda once the division is set.
+
+## Plot Hooks
+
+The Tenth
+: The disputed tenth of the water has been argued three days and the gate is not yet opened. Dvaravit asks the party to carry a measure of the channel to the reckoner and the priest and bring back their agreement.
+
+A Beam Cut Through
+: A beam of the head-gate has been cut partway in the night. Dvaravit asks the party to find who wanted the gate to fail before the division.
+
+The Downstream Delegates
+: Downstream villages send a delegation to accuse him of favoring the shrine. He wants a party to stand with him at the gate and watch the water go in the order set.

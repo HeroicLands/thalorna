@@ -409,6 +409,12 @@ Ankuravit is a slight woman of 50, 5' 2", with dark brown skin, greying black ha
 
 Ankuravit holds the office of **Ganoka** in [[affiliation-lwrmhndjnpd|Lower Mahanodi Janpoda]]. Its own account of the office: The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
 
+## Background
+
+Ankuravit trained as a reckoner at the Mahajaya temple of [[place-bharanya|Bharanya]] and learned the river from the survey chain. She became Ganoka when the old reckoner stepped down from the reach, and she fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
+
+The second flood-rite's reading is a legal record, so a village that thinks its loss was read short can only count before the next reading. Her figures are what the villages count against.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Quarrel on the Slate
 
 The Water-Share
 : Ankuravit asks the party to carry her survey chain to a village that disputes its share and stand witness while it is measured.
+
+Read Short
+: A village of the reach says the second flood-rite read its losses short last year. Ankuravit asks the party to walk the reach with its headman and count before this year's reading, with her chain and her figures to hand.
+
+The Fifth Landing
+: The river has taken Bharanya's landing for the fifth time, and the janpoda and the temple disagree where to rebuild it. Ankuravit asks the party to carry her survey of the channel to [[being-kevatintara|Kevatin Taraman]]'s shrena and to the temple on the same day.

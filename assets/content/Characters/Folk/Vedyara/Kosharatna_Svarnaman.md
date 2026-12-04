@@ -405,6 +405,12 @@ Kosharatna is a heavily built man of 57, 5' 11", with golden skin, greying brown
 
 Kosharatna holds the office of **Koshadyoksha** in [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]. Its own account of the office: Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
 
+## Background
+
+Kosharatna came up through the weighing-station and became Koshadyoksha of the Gold Mountain Janpoda, answerable for the temple share, the tax and the allocation.
+
+He counts to the grain, and the figure is read aloud at the rail every new moon.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Cold Weigher
 
 The Light Beam
 : Kosharatna asks the party to find who has been filing the weights at the weighing-station.
+
+A Light Moon
+: Last moon's gold reads lighter than the panning families' own count when checked against the Reckoners' College's assay constants. Kosharatna asks the party to bring an examiner up from Chendrapur before the new moon.
+
+More Than the Cap
+: A buyer at the edge of the territory is selling more gold to the coast than the distribution share explains. Kosharatna asks the party to trace the buyer to the household whose holding exceeds the cap.

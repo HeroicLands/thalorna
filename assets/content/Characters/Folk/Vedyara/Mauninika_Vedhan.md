@@ -405,6 +405,12 @@ Mauninika is a middle-sized woman of 72, 5' 4", with dark brown skin, white hair
 
 Mauninika holds the office of **Elder of the House** in [[affiliation-twilighths|The Twilight House]]. Its own account of the office: Retired from clients, setting the curriculum, the intelligence tiers and the terms of sale.
 
+## Background
+
+Mauninika served the Twilight House at [[place-sandyagrha|Sandyagrha]] as a Companion and retired from clients to become Elder of the House. She sets the curriculum, the intelligence tiers and the terms of sale.
+
+The Mistress is dying, and the House's next generation leans toward whichever faction its next Mistress favors.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +445,9 @@ The Retired Eye
 
 The Terms of Sale
 : Mauninika asks the party to carry a private revision of the terms to a satellite house.
+
+The Apprentice Who Saw
+: A thirteen-year-old in training overheard something she should not have. Mauninika asks the party to carry her protection to the girl before the House decides whether to promote her early or quietly disappear her.
+
+The Succession
+: Every faction has a candidate for the Mistress's place. Mauninika asks the party to learn which faction each candidate serves, and to carry her answer to the Council of the Veil.

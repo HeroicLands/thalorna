@@ -431,6 +431,14 @@ Bharanamoya holds the office of **Sabhapavi** in [[affiliation-lwrmhndjnpd|Lower
 
 Bharanamoya holds the office of **The Council of Three** in [[affiliation-janpdsvdyr|Janpodas of Vedyara]]. Its own account of the office: The senior priests of the three great pilgrim-temples of central Vedyara, whose joint pronouncements carry across every janpoda and who insist they are not an executive.
 
+## Background
+
+Bharanamoya came to [[place-bharanya|Bharanya]] as a boy of the temple school and rose through its offices to senior priest. He is Sabhapavi of the Lower Mahanodi Janpoda and, by the same seat, one of the Council of Three whose joint word carries across the janpodas.
+
+He has read out the second flood-rite many times, and knows every village's losses by name.
+
+The river has taken the landing for the fifth time, and the janpoda and the temple disagree where to rebuild. Bharanamoya stands between them, convenor of the sabhra and priest of the temple that wants a different site.
+
 ## Psyche
 
 ### Personality
@@ -468,3 +476,12 @@ The Fifth Landing
 
 The Short Reading
 : Mahajaya asks the party to count a village's loss before the next flood-rite reading.
+
+The Sixth Landing
+: Bharanamoya will not give the temple's answer on the new landing until the soundings are in. He asks the party to carry them from the boatmen's shrena to the temple and the sabhra on the same day.
+
+The Next Sabhapavi of the Melka
+: The next Mahva-Melka is Mahaprasoda's last as convening priest, and the Council of Three carries the choice. Bharanamoya asks the party to learn which candidate the Surta temple favors before he speaks.
+
+The Three Days' Charity
+: The causeways are under and the temple's three days of charity run short. He asks the party to learn which village's granary can lend grain to the pilgrims on the wrong mound.

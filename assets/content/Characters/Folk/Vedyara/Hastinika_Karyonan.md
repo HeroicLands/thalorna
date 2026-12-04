@@ -405,6 +405,20 @@ Hastinika is a slight woman of 57, 5' 2", with brown skin, greying black hair an
 
 Hastinika holds the office of **Rojni** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: The chief queen, who keeps the standing camp at the winter wells with the treasury, the records and the hostages while the crown moves.
 
+## Background
+
+### The Chief Queen
+
+Hastinika was married into the Cattle-Road's crown from a herd lineage and learned the standing camp from the old Rojni. She keeps the treasury, the records and the hostages at the winter wells while the court moves.
+
+### The Camp
+
+The camp counts the crown's wealth in stock and watering dues, and she knows every lineage's tally. She is the one who answers the Merchant Collective when it comes with an offer.
+
+### Present Circumstances
+
+The Collective's newest offer of a factor waits at her camp, and the lineages would resent a factor who could lend against a herd. She wants the records and hostages kept through the circuit, whatever the court decides.
+
 ## Psyche
 
 ### Personality
@@ -439,3 +453,9 @@ The Hostage Ledger
 
 The Factor's Offer
 : Hastinika asks the party to learn what the Merchant Collective's factor would really do with a herd lent against.
+
+A Hostage Ill
+: A hostage of a herd lineage has fallen ill in the winter camp. Hastinika asks the party to bring a healer without telling the lineage until the crisis is past.
+
+The Records
+: A line of the camp's records has been altered. Hastinika asks the party to learn who held the stylus and whether a lineage's tally was the aim.

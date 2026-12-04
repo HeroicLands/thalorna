@@ -423,6 +423,12 @@ Dutaseva is a slight man of 49, 5' 11", with tanned skin, black hair and amber e
 
 Dutaseva holds the office of **Dutsa** in [[affiliation-gomarga|The Kingdom of the Cattle-Road]]. Its own account of the office: Envoy to a river court or a janpoda sabhra, and in practice the kingdom's cattle-broker as well.
 
+## Background
+
+Dutaseva rode with the Cattle-Road's court as a boy and learned the herds' prices from the lineages that own them. He became Dutsa because he could carry the crown's word to a river court and bring back the price of a herd in the same breath.
+
+The crown's revenue is counted in stock and watering dues, so the Dutsa is in practice its cattle-broker.
+
 ## Psyche
 
 ### Personality
@@ -457,3 +463,9 @@ The Broker's Appetite
 
 The Sabhra Herd
 : Dutaseva asks the party to drive a herd to a janpoda's sabhra and to see the price is paid in full.
+
+The Factor at the Winter Wells
+: The Merchant Collective has wanted a factor at the winter wells for a century. Dutaseva asks the party to learn, from the brokers who sell plateau cattle at the edge, what the crown would take for a factor who could lend against a herd.
+
+The Price the Lineages Set
+: Dutaseva has brokered a herd to a river court at the lineages' price, and the court says the lineages have undersold. He asks the party to carry the lineages' reckoning to the court and bring back the difference.

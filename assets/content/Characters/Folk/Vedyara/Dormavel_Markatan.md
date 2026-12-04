@@ -419,6 +419,12 @@ Dormavel is a middle-sized man of 43, 5' 5", with medium skin, black hair and bl
 
 Dormavel holds the office of **Broker** in [[affiliation-chayavreta|The Chaya-vreta]]. Its own account of the office: Stands between a line and a shadow-brotherhood's contract, so that neither has to know the other's name.
 
+## Background
+
+Dormavel came to [[place-vyalendra3|Vyalendra]] as a factor's clerk and drifted into the work of brokering between a line of the Chaya-vreta and a shadow-brotherhood. A broker stands between them so that neither has to know the other's name.
+
+He has never learned either name, and prefers it.
+
 ## Psyche
 
 ### Personality
@@ -453,3 +459,12 @@ The Forgettable Man
 
 The Introduction
 : Dormavel asks the party to act as a witness to an introduction and to leave without remembering the faces.
+
+The Introduction
+: Dormavel asks the party to witness an introduction and leave without remembering the faces.
+
+A Name Spoken
+: One of his principals has said a name aloud in his hearing. He asks the party to learn which and quiet it before the brotherhood does.
+
+The Hired Hand
+: A brotherhood's contract has been passed to a hand who was not named. Dormavel asks the party to learn who handed it on.

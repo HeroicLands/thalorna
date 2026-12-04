@@ -409,6 +409,12 @@ Nakshavel is a slight woman of 61, 5' 4", with brown skin, greying black hair an
 
 Nakshavel holds the office of **Ganoka** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations.
 
+## Background
+
+Nakshavel studied at the Reckoners' College and became Ganoka of Bhumipal, the court astrologer who fixes the hour for campaigns, marriages and coronations. She wants a campaign hour that is the same by the computed year and the sighted one.
+
+A lean season is coming and the companies are unpaid.
+
 ## Psyche
 
 ### Personality
@@ -443,3 +449,9 @@ The Two Calendars
 
 The Wrong Hour
 : The Ganoka asks the party to take a sealed table to the Surta temple and bring back its priests' reading of the next sighting.
+
+The Campaign Hour
+: A lean season sends the Dunhara sheikhs to the road. Nakshavel asks the party to carry the campaign hour to the five companies and report which company's captain asks the hour twice.
+
+The Escort Money's Day
+: The escort money falls due on a day the two reckonings place apart. Nakshavel asks the party to carry both dates to the Koshadyoksha and bring back the one he uses.

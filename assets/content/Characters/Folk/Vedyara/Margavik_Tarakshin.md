@@ -423,6 +423,12 @@ Margavik is a slight man of 50, 5' 6", with tawny skin, greying brown hair and g
 
 Margavik holds the office of **Margapala** in [[affiliation-adanshreni|The Adanshreni]]. Its own account of the office: The road-keeper, who licenses takings on a stretch of road and collects the shrena's share.
 
+## Background
+
+Margavik began as a toll-clerk of the Adanshreni on the gold road and became Margapala of a stretch of it. He licenses takings on the road and collects the shrena's share.
+
+The shrena pays surety on the caravans it licenses, and he wants every taking counted.
+
 ## Psyche
 
 ### Personality
@@ -457,3 +463,9 @@ The Toll
 
 The Unlicensed Takings
 : Margavik asks the party to find who has been taking without a license on his stretch of the road.
+
+The Surety Called
+: A caravan under shrena surety has been taken. Margavik asks the party to recover the goods, working with professional thieves who know exactly what the cargo is worth.
+
+The Improper Taking
+: Something was taken from a house in mourning on his stretch of road. Margavik asks the party to find the taker before the temple makes the matter public.
