@@ -3,7 +3,7 @@ shortcode: hamaktlghnth
 name: {full: Hamak Talg-hunáth}
 type: being
 subType: npc
-description: "Elder of the house of the spanning of the snow and Master of Works of Talg-nugár Hold, who keeps the Lunvharn valley's channels and wants no cut entered against the hold that she could have prevented."
+description: "Elder of the house of the spanning of the snow and Master of Works of Talg-nugár Hold, who keeps the valley's channels and wants no cut entered against the hold that she could have prevented."
 tags: []
 data:
   pack: gm-actors
@@ -387,7 +387,7 @@ Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of about thre
 
 **Master of Works of [[affiliation-talgnugarhld|Talg-nugár Hold]]. Wants every channel in the valley running, every terrace wall standing, and no cut entered against the hold that she could have prevented.**
 
-Hamak is an elder of the house of [Talg-hunáth]{.name data-type="affiliation/lineage"}, the spanning of the snow, and sits for it at the council of Talg-nugár Hold. Her house bridges the ice and the gullies of the Reach, and as Master of Works she keeps the channels that lead the meltwater to the [Lunvharn]{.name data-type="affiliation"} terraces, the terrace walls, the granaries and the hold's own works. Her given name is built on the note a hammer rings from sound stone.
+Hamak is an elder of the house of [Talg-hunáth]{.name data-type="affiliation/lineage"}, the spanning of the snow, and sits for it at the council of Talg-nugár Hold. Her house bridges the ice and the gullies of the high cols, and as Master of Works she keeps the channels that lead the meltwater to the valley's terraces, the terrace walls, the granaries and the hold's own works. Her given name is built on the note a hammer rings from sound stone.
 
 ## Background
 

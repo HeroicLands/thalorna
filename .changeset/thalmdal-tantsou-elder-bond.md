@@ -9,5 +9,5 @@
 
 **Tantsou**
 
-- The Senali enclaves and the Khazari holds of Tantsou describe each other as close neighbors bound to each other, in place of peoples who do not speak.
+- The Tantsou Senali enclaves and Khazari holds describe each other as close, bound neighbors.
 - Porkitta Lorraminto's secret about the packs keeps a reason that fits those neighbors.

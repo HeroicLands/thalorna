@@ -58,6 +58,26 @@ The blight is not contained. It has crept outward since the Age of Halls, slowly
 **The Thordimalon.** The [[affiliation-ordoarcanis|Thordimalon]] is keenly interested in how Hlusmil pierced the wards, and certain factions within the Arcane Order would dearly love to acquire that knowledge, for defensive purposes, they claim.
 :::
 
+## Dangerous Neighbors {#dangerous-neighbors}
+
+The blight is the first danger. Water from the streams that run out of the valley sickens whoever drinks it, and game near its edge is lean and wrong. Wolves and bears hunt the highlands around it and do not follow a quarry into the valley, so the margin is no refuge from them. Past the line where the birdsong stops, the dead of the fallen enclave are bound to the ground, and Hlusmil Svartrunar keeps the valley as his own.
+
+## What a Party Finds {#what-a-party-finds}
+
+A mountain valley of dead trees that will not fall, gray and bare in every season, over a floor where nothing green grows. The streams run dark over black stones, the air is cold and stale even in high summer, and no bird sings. Deep in the valley, among the largest of the dead trees, black runes are cut into the earth, and the roots of the old trees run in rings and arches where the living wood of the enclave once stood.
+
+## Hooks {#hooks}
+
+- **The poisoned stream.** A highland clan's herds are sickening below a stream that comes down out of the interior, and its chief pays whoever finds where the water turns bad and whether it can be stopped.
+- **The lost searchers.** An old velvur's apprentices went up to learn whether the songs are true and have not come back, and the velvur wants them found, or their fate known.
+
+:::secret {title="Hooks behind the boundary"}
+
+- **The patient stranger.** A Senali agent who has watched the valley for years wants someone who can reach the spirit of Ansorutti Lonkunto at the heart of the necropolis and bring back what the guardian knows of unmaking the runes.
+- **The Thordimalon's commission.** A faction of the Thordimalon pays well for a true copy of the runes by which Hlusmil pierced the wards, and does not say what it means to do with them.
+
+:::
+
 ## See Also {#see-also}
 
 [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]]

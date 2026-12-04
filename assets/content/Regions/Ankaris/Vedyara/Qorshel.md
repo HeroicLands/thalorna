@@ -42,6 +42,11 @@ The cold kills first: the valley lies above the snow line for most of the year, 
 
 A level valley floor of bright, close turf, starred with small blue and white flowers, under bare gray walls of rock and ice. The ring of junipers stands in the middle of it, about forty paces across, its trunks grown into one another to the height of two men and its gaps arched over at the top. Two trunks on the outer side are cut through near the ground, and green shoots stand up from both stumps. Inside the ring the floor is laid with flat stones, mossed over, and the junipers on the inner side are bent into a circle of low alcoves, each roofed with living branches and floored with stone. The spring rises in a basin of worked stone at the center, and the rim of the basin is carved with a row of marks that no Osket reads.
 
+## Hooks {#hooks}
+
+- **The spring drive.** Ghulmash wants hands to stand with the Tsolang when the burners come back up the herders' path at the thaw, and pays in butter, wool and a place on the Tsolang road.
+- **The burners' escort.** The smithing clans of the Gorges pay a party to see their burners up to the valley and the charcoal safely down, whatever the Tsolang say about it.
+
 ## See Also {#see-also}
 
 [[place-graznmntns|The Grazian Mountains]]

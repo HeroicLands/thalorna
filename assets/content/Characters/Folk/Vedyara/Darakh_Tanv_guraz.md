@@ -3,7 +3,7 @@ shortcode: darakhtnvgrz
 name: {full: Darakh Tanv-guráz, en: [The Warden of the Watch]}
 type: being
 subType: npc
-description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols of the Eastern Reach and wants nobody on the slopes above the valley who has not been seen first."
+description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols above the hold and wants nobody on the slopes above the valley who has not been seen first."
 tags: []
 data:
   pack: gm-actors
@@ -391,14 +391,14 @@ Darakh Tanv-guráz (_DAH-rahkh tahnv-goo-RAHZ_) is a Khazár woman of about two 
 
 **Warden of the Watch of [[affiliation-talgnugarhld|Talg-nugár Hold]]. Wants nobody on the slopes above the valley who has not been seen first, and nobody at the cliff at all.**
 
-Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/lineage"}, the guarding of the gate, and sits for it at the council of Talg-nugár Hold. Her house keeps gates and approaches in more than one hold, and as Warden of the Watch she keeps the watchers on the cols of [[place-estrnreach|the Eastern Reach]] and on the slopes above the [Lunvharn]{.name data-type="affiliation"} valley. Her given name is built on holding fast.
+Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/lineage"}, the guarding of the gate, and sits for it at the council of Talg-nugár Hold. Her house keeps gates and approaches in more than one hold, and as Warden of the Watch she keeps the watchers on the cols above the hold and on the slopes above the valley its farmers work. Her given name is built on holding fast.
 
 ## Background
 
 Darakh is near the end of her second century, the youngest elder the council of the hold has seated, raised to it when her mother died on the col in a storm she had gone out into after a lost yak-train. She has spent more of her life above the snow line than in the rock, and the watchers of the cols are hers by choice as well as by office.
 
 :::secret {title="The watchers' season"}
-It was her watchers who saw the silver prospector on the valley track last summer before the Lunvharn did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
+It was her watchers who saw the silver prospector on the valley track last summer before the [Lunvharn]{.name data-type="affiliation"} did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
 :::
 
 ## Psyche
@@ -413,7 +413,7 @@ She wants the cliff kept as it has always been kept, unseen by anyone the hold d
 
 ### Strengths
 
-She knows every col, gully and slope of the Reach above the valley in every season, and her watchers follow her into weather that would turn the Hvarn back.
+She knows every col, gully and slope above the valley in every season, and her watchers follow her into weather that would turn any human guide back.
 
 ### Weaknesses
 

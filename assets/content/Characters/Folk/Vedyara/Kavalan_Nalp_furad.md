@@ -3,7 +3,7 @@ shortcode: kavalannlpfrd
 name: {full: Kavalan Nalp-furád}
 type: being
 subType: npc
-description: "Elder of the house of the enduring of the cold and Speaker at the Gate of Talg-nugár Hold, who hears the Lunvharn at the gate and wants every stranger turned back by the people whose valley it is."
+description: "Elder of the house of the enduring of the cold and Speaker at the Gate of Talg-nugár Hold, who hears the valley at the gate and wants every stranger turned back by the people whose valley it is."
 tags: []
 data:
   pack: gm-actors
@@ -388,14 +388,14 @@ Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of about th
 
 **Speaker at the Gate of [[affiliation-talgnugarhld|Talg-nugár Hold]]. Wants the valley fed, the cliff left a cliff, and every stranger turned back by the people whose valley it is.**
 
-Kavalan is an elder of the house of [Nalp-furád]{.name data-type="affiliation/lineage"}, the enduring of the cold, and sits for it at the council of Talg-nugár Hold. The council sends him to the gate as its Speaker, to hear what the [Lunvharn]{.name data-type="affiliation"} of the valley bring up and to give the hold's answer. His given name is built on the shaping of things, and the elders of his house gave it plainly, as the work as it stands.
+Kavalan is an elder of the house of [Nalp-furád]{.name data-type="affiliation/lineage"}, the enduring of the cold, and sits for it at the council of Talg-nugár Hold. The council sends him to the gate as its Speaker, to hear what the farmers of the valley bring up and to give the hold's answer. His given name is built on the shaping of things, and the elders of his house gave it plainly, as the work as it stands.
 
 ## Background
 
-Kavalan is near the end of a Khazár life, in his three hundred and ninetieth year. He was named in a good year and apprenticed to the archive, where he learned the hold's records before he learned its gate. He came to the gate in middle life, when the Speaker before him died in the deep, and he has stood there since. He knows the Lunvharn hearth-heads by name, their fathers' names and the yields of their terraces for a hundred years, and the eldest of them, [Ourn]{.name data-type="being/npc"}, brings the valley's word to him at every tally.
+Kavalan is near the end of a Khazár life, in his three hundred and ninetieth year. He was named in a good year and apprenticed to the archive, where he learned the hold's records before he learned its gate. He came to the gate in middle life, when the Speaker before him died in the deep, and he has stood there since. He knows the valley's hearth-heads by name, their fathers' names and the yields of their terraces for a hundred years, and the eldest of them brings the valley's word to him at every tally.
 
 :::secret {title="At the council"}
-In the autumn Ourn brought up the word of a lowland prospector walked back down from the upper fields, and Kavalan carried it to the council. He holds that the valley's way with strangers has kept the hold for longer than the record of any house, and that the hold has no business improving on it.
+In the autumn [Ourn]{.name data-type="being/npc"}, the eldest of the [Lunvharn]{.name data-type="affiliation"} hearth-heads, brought up the word of a lowland prospector walked back down from the upper fields, and Kavalan carried it to the council. He holds that the valley's way with strangers has kept the hold for longer than the record of any house, and that the hold has no business improving on it.
 :::
 
 ## Psyche
@@ -440,7 +440,7 @@ None he would name. On the council, [[being-darakhtnvgrz|Darakh Tanv-guráz]] op
 
 :::secret {title="Plot hooks"}
 
-1. **The tally.** Kavalan wants an honest count of the barley the highest terraces lost to the late thaw, and suspects the Lunvharn have told the gate a kinder number than the truth.
+1. **The tally.** Kavalan wants an honest count of the barley the highest terraces lost to the late thaw, and suspects the [Lunvharn]{.name data-type="affiliation"} have told the gate a kinder number than the truth.
 2. **The prospector's name.** Kavalan wants to know who the silver prospector is, who backs him in the Gorges, and what he has said there about the cliff.
 3. **The long house.** Kavalan wants to learn, without asking, whether the winter council at Nurvharn means to grant the prospector a road.
 
