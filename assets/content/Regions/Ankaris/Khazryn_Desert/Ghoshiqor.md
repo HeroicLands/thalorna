@@ -47,6 +47,17 @@ The dry lake [[place-ewod|Evod]] is crusted with salt over brine mud, and steppe
 
 Beyond the cities there are giant camel spiders at every well, bone scorpions in the shade of the standing towers, and the dune collapses that take a camel and its load in a breath. Every lidded well has its telling. Of [[place-qelodwatri|Kelodvotri]], an owned spring under twelve palms at the foot of a black mesa, the guides of the grass say the thing in its cistern is no [[being-qelodud|kelodud]], and they drink there only from their own skins.
 
+## History {#history}
+
+The sands hold the oldest layers of the Khazrin, and nobody alive can name the people who made them.
+
+- **About 2600 BF.** A people with no name for themselves farm the shores of a great lake in the heart of the region. They cut canals, raise stepped mounds of baked brick at [[place-ewod|Evod]] and dig stair-wells, among them [[place-qelod|Kelod]], to a water table far below the lake. The tribes call them [[lore-basinbldrs|the Basin Builders]] and say no more.
+- **About 2200 to 1700 BF.** The lake falls over some five centuries, and the people fall with it. The tribes say the water drained down the wells and will return when the last of the builders' blood is paid for.
+- **About 1000 BF.** [[lore-towercities|The Tower League]] rises along the first road across the waste, its cities lit at night by towers: [[place-jilaq|Jilaq]], the chief city, and [[place-wilud|Vulud]], which the dunes later drown. The league digs the deep wells the road still drinks from.
+- **About 190 BF.** The steppe is forced into [[lore-frstorqwnq|the First Orghunoq]]. Jilaq refuses the tribute the union demands, and the city is killed in a day and a night. The wells of the road pass to the tribes of the sands, who keep them and sell passage.
+- **About 312 AF.** The orghun who will lead [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] comes to the Green Oasis and kills the last tribe that refuses his banner. [[place-wemaq|Vomek]] becomes the blood-field it is now ([[lore-wemaqbattle|The Battle of Vomek]]).
+- **About 548 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] rides south down the spur in the week of the autumn market and kills everyone in [[place-qimod|Qiimod]]. The spur bends round the town ever since, and [[place-qisomrktcmp|Qiiso]], where the spur leaves the road, is the camp whose deepest well nobody claims to have cut.
+
 ## Hooks {#hooks}
 
 - A Bizarian factor will pay a fortune for one lens of tower-glass from [[place-jilaq|Jilaq]], the clearest anyone has seen, and the road bends three days round it for a reason.
