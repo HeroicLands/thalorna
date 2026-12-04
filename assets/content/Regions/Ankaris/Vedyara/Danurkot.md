@@ -7,11 +7,12 @@ description: "The bow-fort town on the upper Sarveda, temple-seat of the Danurko
 tags: [town, river, fortified, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 2000}
   market: local
   type: town
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "The bow-fort town on the upper Sarveda, temple-seat of the Danurkot Janpoda and home of its four archery academies."

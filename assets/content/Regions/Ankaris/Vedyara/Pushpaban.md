@@ -7,11 +7,12 @@ description: "Flower gardens for the temple, whose garland-makers supply the spr
 tags: [village, river, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 270}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "Flower gardens for the temple, whose garland-makers supply the spring festival."

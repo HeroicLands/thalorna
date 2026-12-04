@@ -7,11 +7,12 @@ description: "Village at the foot of the great tank, whose sluices water six vil
 tags: [village, mountain, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 840}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Village at the foot of the great tank, whose sluices water six villages below it."

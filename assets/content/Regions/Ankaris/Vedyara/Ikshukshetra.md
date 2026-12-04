@@ -7,11 +7,12 @@ description: "Sugarcane village on the wet ground inside the river bend."
 tags: [village, river, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 870}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Sugarcane village on the wet ground inside the river bend."

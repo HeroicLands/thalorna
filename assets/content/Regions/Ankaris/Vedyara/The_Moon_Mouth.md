@@ -7,7 +7,7 @@ description: "The deep-water port at the Chandramahi's mouth—the bar, the road
 tags: [town, port, coastal, naval, trading]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [chendrapurland, chandrmahi]
   population: {actual: 16000}
   type: town
@@ -16,6 +16,7 @@ data:
     - {to: chendrapur2, bearing: N, mode: boat, days: 1, terrain: [river]}
     - {to: aukhelathrgq, bearing: SW, mode: ship, days: 30}
     - {to: bharanya, bearing: E, mode: ship, days: 5, terrain: [coast]}
+  culture: vedyariclt
   packFolder: vedyara
   government: chendrapur
   notes: "The deep-water port at the Chandramahi's mouth—the bar, the roadstead, the yards that build Chendrapur's galleys, and the one place in Vedyara the Thordimalon is licensed to stand."

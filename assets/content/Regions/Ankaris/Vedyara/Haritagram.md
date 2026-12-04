@@ -7,11 +7,12 @@ description: "Small terrace village on the northern slope, with two panning fami
 tags: [village, mountain, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 350}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Small terrace village on the northern slope, with two panning families and no other trade."

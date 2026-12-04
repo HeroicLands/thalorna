@@ -7,11 +7,12 @@ description: "Orchard and bee-keeping village of the northern hills, whose wax g
 tags: [village, hill, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 380}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Orchard and bee-keeping village of the northern hills, whose wax goes to the fletchers for their bindings."

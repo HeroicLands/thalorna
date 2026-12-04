@@ -7,11 +7,12 @@ description: "The sugar village of the Mahanodi floodplain, where the cane is cu
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 890}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The sugar village of the Mahanodi floodplain, where the cane is cut and the pale grade is boiled."

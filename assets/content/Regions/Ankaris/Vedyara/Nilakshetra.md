@@ -7,11 +7,12 @@ description: "Rice terraces on the eastern shoulder of the gold mountain, the la
 tags: [village, mountain, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 870}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Rice terraces on the eastern shoulder of the gold mountain, the largest block of watered ground in the janpoda."

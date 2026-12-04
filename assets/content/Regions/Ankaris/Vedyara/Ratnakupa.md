@@ -7,11 +7,12 @@ description: "Lapidary village below Lower Suvargeri, whose cutters rough out th
 tags: [village, mountain, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 520}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Lapidary village below Lower Suvargeri, whose cutters rough out the stones the jewelers' quarter sets."

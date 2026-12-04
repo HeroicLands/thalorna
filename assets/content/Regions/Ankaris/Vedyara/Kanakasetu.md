@@ -7,11 +7,12 @@ description: "The bridge village on the pilgrim road below the gold mountain, an
 tags: [village, river, pilgrimage]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 720}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "The bridge village on the pilgrim road below the gold mountain, and one of the twenty-three houses of the Bharava-Devastena."

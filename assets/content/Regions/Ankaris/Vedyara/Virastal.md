@@ -7,11 +7,12 @@ description: "Sentija lineage village on the hill above the ford, which sends mo
 tags: [village, hill, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 680}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Sentija lineage village on the hill above the ford, which sends more men to the muster than any other."

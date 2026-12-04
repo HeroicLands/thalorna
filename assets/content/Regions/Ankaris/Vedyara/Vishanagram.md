@@ -7,11 +7,12 @@ description: "Horn and sinew village below the fort, which supplies the bowyers 
 tags: [village, river, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 720}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Horn and sinew village below the fort, which supplies the bowyers their facings and backings."

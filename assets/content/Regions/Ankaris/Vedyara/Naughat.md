@@ -7,12 +7,13 @@ description: "The seasonal port at the mouth of the Sarveda—a beach, a bar and
 tags: [town, coastal, port, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vedyarargn, sarvedarivr]
   population: {actual: 1600}
   type: town
   market: local
   government: srvdmthjnpd
+  culture: vedyariclt
   packFolder: vedyara
   notes: "The seasonal port at the mouth of the Sarveda—a beach, a bar and a warehouse street that is a town for eight months and a fishing village for four."
 ---

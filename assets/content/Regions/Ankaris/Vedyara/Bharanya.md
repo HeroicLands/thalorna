@@ -7,13 +7,14 @@ description: "The pilgrim town of the lower Mahanodi, built on mounds around one
 tags: [town, river, sacred, pilgrimage, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [mahanodi, vedyarargn]
   population: {actual: 5400}
   market: regional
   type: town
   routes: [{to: chandrmukha, bearing: W, mode: ship, days: 5, terrain: [coast]}]
   government: lwrmhndjnpd
+  culture: vedyariclt
   packFolder: vedyara
   notes: "The pilgrim town of the lower Mahanodi, built on mounds around one of the three great Mahajaya temples of inland Vedyara."
 ---

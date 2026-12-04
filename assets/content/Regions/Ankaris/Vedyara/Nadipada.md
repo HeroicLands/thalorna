@@ -7,11 +7,12 @@ description: "Fishing village on the bank itself, the one Rajapuri settlement th
 tags: [village, river, fishing, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 350}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "Fishing village on the bank itself, the one Rajapuri settlement the river has moved twice."

@@ -7,11 +7,12 @@ description: "Sesame village of the dry terrace above the flood-line, which pres
 tags: [village, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 540}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "Sesame village of the dry terrace above the flood-line, which presses the janpoda's lamp-oil."

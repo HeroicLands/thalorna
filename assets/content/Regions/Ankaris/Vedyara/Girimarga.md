@@ -7,11 +7,12 @@ description: "Village astride the mountain road, which keeps the road and is pai
 tags: [village, mountain, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 760}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Village astride the mountain road, which keeps the road and is paid out of the common share for it."

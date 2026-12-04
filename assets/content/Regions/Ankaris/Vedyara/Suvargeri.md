@@ -7,11 +7,12 @@ description: "The temple-seat of the Suvargeri Janpoda, in three parts on the st
 tags: [town, mountain, sacred, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 2400}
   market: local
   type: town
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "The temple-seat of the Suvargeri Janpoda, in three parts on the streams of the gold mountain, holding the weighing-station and the jewelers' quarter."

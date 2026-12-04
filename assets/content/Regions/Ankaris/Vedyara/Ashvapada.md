@@ -7,7 +7,7 @@ description: "The horse fair of the march, where the road turns west under the f
 tags: [town, market, caravan, frontier]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [bhumipalland]
   population: {actual: 3200}
   type: town
@@ -15,6 +15,7 @@ data:
   routes:
     - {to: sandyapur, bearing: S, mode: land, days: 5, terrain: [road, desert]}
     - {to: marukupa, bearing: W, mode: land, days: 3, terrain: [road, hills, desert]}
+  culture: vedyariclt
   packFolder: vedyara
   government: bhumipal
   notes: "The horse fair of the march, where the road turns west under the foothills—the crown's second escort-stage, and the largest gathering of animals anywhere in Vedyara."

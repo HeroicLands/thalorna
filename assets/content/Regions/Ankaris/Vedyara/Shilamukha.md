@@ -7,11 +7,12 @@ description: "Quarry village at the rock face above Upper Suvargeri, which cut t
 tags: [village, mountain, inland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 480}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Quarry village at the rock face above Upper Suvargeri, which cut the stone of all three great temples."

@@ -7,11 +7,12 @@ description: "Charcoal village at the forest edge, and the jewelers' supplier in
 tags: [village, mountain, woodland, draft]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 440}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "Charcoal village at the forest edge, and the jewelers' supplier in the long quarrel over the cutting-rotation."

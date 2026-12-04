@@ -7,12 +7,13 @@ description: "The largest of the copying towns of the middle Sarveda, whose Scri
 tags: [town, river, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 4200}
   market: local
   type: town
   government: mddlsrvdjnpd
+  culture: vedyariclt
   packFolder: vedyara
   notes: "The largest of the copying towns of the middle Sarveda, whose Scribes' Shrena sets the rate for a finished page across the subcontinent."
 ---

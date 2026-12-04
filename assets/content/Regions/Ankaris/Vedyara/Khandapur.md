@@ -7,11 +7,12 @@ description: "The upstream village of Rajepur, at the head-gate of the irrigatio
 tags: [village, river, sacred]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 940}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "The upstream village of Rajepur, at the head-gate of the irrigation works and the Mahajaya shrine where the year's water is divided."

@@ -7,11 +7,12 @@ description: "The crossing village where the Sarveda leaves the hills, and the o
 tags: [village, river, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 820}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: dnrktjnpd
   notes: "The crossing village where the Sarveda leaves the hills, and the only place a loaded cart gets over the river above the bow-fort."
