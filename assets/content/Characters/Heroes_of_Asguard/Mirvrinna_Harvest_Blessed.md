@@ -3,6 +3,7 @@ shortcode: mrvrnhrvstblsd
 name: {full: Mirvrinna Harvest-Blessed, given: Mirvrinna, en: [Harvest-Blessed]}
 type: being
 subType: character
+description: "A priest of Frodvin who saves her village from famine with a rite at the standing stones of Vuldvangur."
 tags: [paragon, heroes-of-asguard, clergy]
 data:
   icon: icon-person

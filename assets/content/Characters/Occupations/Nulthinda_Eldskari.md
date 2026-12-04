@@ -4,7 +4,7 @@ name: {full: Nulthinda Eldskari}
 type: being
 subType: npc
 description: "A farm laborer of Raltholm who works the inland fields each summer and is known for her strength and reliability."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

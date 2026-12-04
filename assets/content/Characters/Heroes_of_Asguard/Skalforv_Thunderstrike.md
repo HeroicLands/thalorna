@@ -3,6 +3,7 @@ shortcode: sklfrvthndrstrk
 name: {full: Skalforv Thunderstrike, given: Skalforv, en: [Thunderstrike]}
 type: being
 subType: character
+description: "A champion blessed by Thrunvald who fights the sea serpent Heimsormur from a small boat."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

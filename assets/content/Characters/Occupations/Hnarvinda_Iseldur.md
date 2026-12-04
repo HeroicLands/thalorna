@@ -4,7 +4,7 @@ name: {full: Hnarvinda Iseldur}
 type: being
 subType: npc
 description: "A woodcutter of Odholm who finds her way through dense forest to the best trees and works beside her brothers."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

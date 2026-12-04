@@ -4,7 +4,7 @@ name: {full: Gnarthorv Snarvaruk}
 type: being
 subType: npc
 description: "The chief huntsman of Wildwood Manor above Thraldfjord in Nordheim, a fisherman's son who keeps the manor's forest, its game and the hunting quarrels of the fjord."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

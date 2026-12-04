@@ -3,6 +3,7 @@ shortcode: vrthrvflmhrt
 name: {full: Vrithorv Flameheart, given: Vrithorv, en: [Flameheart]}
 type: being
 subType: character
+description: "A champion of Svartbrandur who journeys to the heart of a volcano to fight the Frost Giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

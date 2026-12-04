@@ -3,6 +3,7 @@ shortcode: gnldrthyrfrskn
 name: {full: Gnuldurthira the Forsaken, given: Gnuldurthira, en: [the Forsaken]}
 type: being
 subType: character
+description: "A wanderer and warrior made in Mótefnir's laboratory and abandoned by her creator."
 tags: [demigod, heroes-of-asguard, unguilded, soldiery]
 data:
   icon: icon-person

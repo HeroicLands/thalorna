@@ -3,6 +3,7 @@ shortcode: dvlgyndshdwwlkr
 name: {full: Dvulginda Shadow-Walker, given: Dvulginda, en: [Shadow-Walker]}
 type: being
 subType: character
+description: "A thief and spy who steals the Crown of Ages from a jarl's vault."
 tags: [hero, heroes-of-asguard, unguilded, underworld]
 data:
   icon: icon-person

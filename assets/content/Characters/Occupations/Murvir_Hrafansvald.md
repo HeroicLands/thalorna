@@ -4,7 +4,7 @@ name: {full: Murvir Hrafansvald}
 type: being
 subType: npc
 description: "A Knalthstead jeweler who sets amber and silver for the town's court and values gemstones for nobles and traders."
-tags: [draft, guilded, tradesfolk]
+tags: [guilded, tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

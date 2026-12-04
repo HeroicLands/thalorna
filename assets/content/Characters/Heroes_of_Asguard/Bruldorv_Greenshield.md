@@ -3,6 +3,7 @@ shortcode: brldrvgrnshld
 name: {full: Bruldorv Greenshield, given: Bruldorv, en: [Greenshield]}
 type: being
 subType: character
+description: "A farmer and protector of the fields who goes into the ancient forest to end a drought."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

@@ -4,7 +4,7 @@ name: {full: Skilfvir Asgrind}
 type: being
 subType: npc
 description: "The head huntsman of Lord Gnildurmil of Ashenwood Manor, who keeps the lord's grounds stocked and leads the hunting parties at his feasts."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

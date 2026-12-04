@@ -3,6 +3,7 @@ shortcode: glrvsldslvrhnd
 name: {full: Glurvselda Silverhand, given: Glurvselda, en: [Silverhand]}
 type: being
 subType: character
+description: "A merchant and diplomat who bargains with a dragon for a share of its hoard."
 tags: [hero, heroes-of-asguard, tradesfolk]
 data:
   icon: icon-person

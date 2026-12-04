@@ -4,7 +4,7 @@ name: {full: Gnurthselda Hafringur}
 type: being
 subType: npc
 description: "A man-at-arms of the hill fort at Skraldborg on the Nordheim coast, a shield-maiden's daughter who has served the fort's hersvald for twenty-five years as guard and scout and teaches the warrior's path to younger women."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
