@@ -39,6 +39,7 @@ data:
   population: {actual: null}
   economy: []
   lore: []
+  range: [kaliharargn]
   parents: [tharivaan]
   relations: {tharivaan: rival, councilisland: unaligned}
   packFolder: kalihara

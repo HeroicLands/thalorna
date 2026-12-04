@@ -64,7 +64,7 @@ data:
       holder: its households
       population: {actual: 10000}
       market: regional
-      notes: "In Mirthaan's valley, the festival town of the terraces, where the return of the rains is kept at Wet-Turn."
+      notes: "In Mirthaan's valley, the town of the terraces, where the return of the rains is kept at Wet-Turn."
     - settlement: Korunei
       polity: affiliation-morakaan
       location: place-klhrring
