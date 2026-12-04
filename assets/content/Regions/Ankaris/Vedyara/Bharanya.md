@@ -35,6 +35,10 @@ Pilgrims are the trade. There are lodging-houses along both causeways, garland-m
 
 The rest is river work: grain out of the reach behind the town, the ferry across, and the yards that build the flat-bottomed craft the lower river uses. The temple owns the ferry and lets it by the year.
 
+## Who Leads It {#who-leads}
+
+[[being-kevatintara|Kevatin Taraman]] keeps the boatmen's shrena that carries worshippers between the causeways and the upstream reaches. He sets the roster for the poled crossings and answers to the temple for the ferry's yearly letting.
+
 ## The Present {#present}
 
 The town is a pilgrim trade. Lodging-houses line both causeways, and the town keeps garland-makers, sellers of lamp-oil and of the coarse red cloth the [[affiliation-mahajaya|Mahajaya]] observance uses, and a shrena of boatmen who bring worshippers down from the upstream reaches and take them back. Most households live off some part of that traffic, and the rest work the river: grain out of the reach behind the town, the ferry, which the temple owns and lets by the year, and the yards that build the flat-bottomed craft of the lower river. In a bad year the causeways go under and the town becomes four islands for a month, which the townspeople treat as weather. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}, and what it has instead is the temple's standing, which is greater than the janpoda's.
@@ -44,3 +48,4 @@ The town is a pilgrim trade. Lodging-houses line both causeways, and the town ke
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]
 - [[place-bhrnytemple|The Mahajaya Temple at Bharanya]]—the temple the town serves
 - [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here
+- [[being-kevatintara|Kevatin Taraman]]—the master of the boatmen's shrena
