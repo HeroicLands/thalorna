@@ -71,5 +71,5 @@ Nobody holds the marsh, and everyone who borders it pays for that. The Varokh vi
 [[lore-grukarfolk|Grukar Folk]]
 : the people of the nests
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw

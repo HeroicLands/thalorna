@@ -71,7 +71,7 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 
 :::secret {title="Hooks"}
 
-- **Before the thaw.** [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] has a season's furs on the margin, and the walk closes within days of the ice going gray ([[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]).
+- **Before the thaw.** [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] has a season's furs on the margin, and the walk closes within days of the ice going gray ([[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}).
 - **The step on the logs.** [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] hears a raiding party on the walk, and one horn from Hildholt brings the neighboring villages to its gate.
 - **The sound logs.** The Skathwald villages want the nest burned, and [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] knows which logs of the walk bear a footing, the one way in that does not wait for the ice.
 
@@ -99,3 +99,6 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country of the nests
+
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
+: a scenario: a fur hunter needs carriers across the walk before the thaw, and the nest's hunters are on his line

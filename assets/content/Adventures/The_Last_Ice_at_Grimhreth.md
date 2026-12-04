@@ -4,14 +4,14 @@ name: {full: The Last Ice at Grimhreth}
 type: scenario
 subType: adventure
 description: "At the end of winter a Varokh fur hunter needs carriers to bring a season's furs out of the Grukar-infested margin of the Drowned Country across the cause-walk at Grimhreth before the thaw closes it, and the night watcher at Hildholt has heard a step on the logs."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
-  locations: [hildholt, grimhreth, skathengrund]
+  locations: [hildholt, grimhreth, skathengrund, skathak]
   cast: [skthrkrvndvth, wlfrnrfrdrnd, ncrtcmr]
   factions: [vrystwldtrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, skirmisher, woodsman]}
   packFolder: adventures
 ---
 
@@ -31,7 +31,7 @@ The work is recovery from very dangerous ground: a season's furs, and what is le
 
 **The Mire's crossing.** Before the freeze the [[being-ncrtcmr|Necrotic Mire]] crossed the walk far out, where it meets the deep marsh, and left a stretch of its logs black, soft and rotted through. The nests do not use a cause-walk the Mire has crossed until a season has passed, so the nest that keeps Grimhreth has neither walked it nor laid a log on it since. Skathrik went in on the winter ice, which bore him over the rotten stretch under the snow, and he has not seen it. His crossing times, and the one he sold, are good for a walk the nest keeps, and this winter the nest is not keeping it. The Mire lies up where creatures must cross and learns where they cross, and it waits in the deep water beside the rotten stretch.
 
-**The nest's hunters.** With its own walk closed, the nest's hunters go out over the ice for food, and they have found Skathrik's line, which is what he wants least in any season. Some of his snares are empty and some are cut. A party on the line is food to them, as any person is.
+**The nest's hunters.** The nest that keeps Grimhreth is [[place-skathak|Skathak]], on its island at the walk's far end. With its own walk closed, its hunters go out over the ice for food, and they have found Skathrik's line, which is what he wants least in any season. Some of his snares are empty and some are cut. A party on the line is food to them, as any person is.
 
 **The horn.** Wulfrún is never wrong about a sound, and she knows that she heard one walker and not a raiding party. The elders take her warnings without a vote, so the horn waits on her word. If she gives it, the neighbors come in with their families, the Other Chief keeps the promise of room, and the stores of the last winter weeks are shared out among far more people than they were laid in for. She wants to know what she heard before she says anything.
 
@@ -40,9 +40,9 @@ The work is recovery from very dangerous ground: a season's furs, and what is le
 
 ## Hooks {#hooks}
 
-- **The mercenary or soldier: carriers for the bales.** Skathrik wants a party that can carry his bales out across the walk in a day, and he pays in pelts.
-- **The wanderer: the step on the logs.** Wulfrún wants a party to look at the edge of the copse before the horn is blown.
-- **The thief: a season's furs.** A party that wants furs of its own learns at Hildholt that Skathrik knows the walk and is looking for hands, and that he alone knows where his snares are set.
+- **The warrior: carriers for the bales.** Skathrik wants a party that can carry his bales out across the walk in a day, and he pays in pelts.
+- **The skirmisher: the step on the logs.** Wulfrún wants a party to look at the edge of the copse before the horn is blown.
+- **The woodsman: a season's furs.** A party that wants furs of its own learns at Hildholt that Skathrik knows the walk and is looking for hands, and that he alone knows where his snares are set.
 
 ## The Opening {#opening}
 
@@ -110,7 +110,7 @@ The palisade of Hildholt in the last hour of the night, three nights after the s
 
 **Player choices.** Clear the line, fight the Uk or slip past them, look for the walker, or start back at once with what is in the tree.
 
-**Clues and rewards.** The bales in the tree are the season's work and worth a season's pay at the forts' yards at [[place-brvvsh|Brevavesh]]. Beyond the end of the line, on an island of alder, lie the walker's pack, his bale of furs and his spear in snow trampled round with broad, splay-toed prints: the nest's hunters found him before anyone else did. The bale is a season's work for a family on the Velanthian side, and the pack holds a tally-cord knotted at the hour he crossed.
+**Clues and rewards.** The bales in the tree are the season's work and worth a season's pay at the forts' yards at [[place-brvvsh|Brevavesh]]. Beyond the end of the line, on a hummock of alder toward the walk's far end, lie the walker's pack, his bale of furs and his spear in snow trampled round with broad, splay-toed prints: the nest's hunters found him before anyone else did. The bale is a season's work for a family on the Velanthian side, and the pack holds a tally-cord knotted at the hour he crossed.
 
 **Consequences.** The party leaves the line with full bales, half the line or none, and with the walker's pack or without it. The nest knows a party is on the margin.
 
@@ -144,7 +144,7 @@ Wulfrún hears no second step and keeps the horn silent. Skathrik goes in alone,
 - **Out with the bales.** Skathrik pays the party in pelts and sells the rest at the forts' yards. He hunted alone for ten years, and next autumn he asks for the same hands.
 - **The walker's pack brought out.** His bale and pack go back to his people on the Velanthian side, and the knotted cord tells them the hour he crossed. If the party says who sold him that hour, Skathrik's trade in crossing times ends, or the party is asked to keep quiet about it.
 - **The closed walk told.** If the party tells Hildholt's elders that the nest will not use Grimhreth this season, the horn hangs quiet until summer and the families stop bringing food to the gate. The nest lays the walk again when its season has passed, and the elders want to know when that is.
-- **The nest at the end of the walk.** The party has seen the walk's far end and the nest's hunters on the ice. When the walk opens, the Skathwald villages want the nest found and burned, as they burned the nest at [[place-grimak|Grimak]], and the party knows the way in.
+- **The nest at the end of the walk.** The party has seen the walk's far end and Skathak's hunters on the ice. When the walk opens, the Skathwald villages want the nest found and burned, as they burned the nest at [[place-grimak|Grimak]], and the party knows the way in.
 
 ## See Also {#see-also}
 
@@ -159,6 +159,9 @@ Wulfrún hears no second step and keeps the horn silent. Skathrik goes in alone,
 
 [[being-ncrtcmr|Necrotic Mire]]
 : the dreadspawn of the marsh, and what a nest does about it
+
+[[place-skathak|Skathak]]
+: the nest that keeps the walk
 
 [[being-grukaruk|Grukar-Uk]]
 : the nest's hunters on the line
