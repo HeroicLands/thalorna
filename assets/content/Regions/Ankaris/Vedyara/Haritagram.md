@@ -4,7 +4,7 @@ name: {full: Haritagram}
 type: place
 subType: settlement
 description: "Small terrace village on the northern slope, with two panning families and no other trade."
-tags: [village, mountain, inland, draft]
+tags: [village, mountain, inland]
 data:
   demonym: null
   lore: []
@@ -17,7 +17,25 @@ data:
   notes: "Small terrace village on the northern slope, with two panning families and no other trade."
 ---
 
+## Overview {#overview}
+
 **Haritagram** is a small terrace village on the northern slope of the [[place-suvargerijnpd|Suvargeri Janpoda]], and it is two panning families and the households that live beside them. The two are among the twenty-eight hereditary families, take the sabhra's fixed wage like the rest, and carry what their stream gives down to the weighing-station. The village has no other trade.
+
+## The Village {#the-village}
+
+Haritagram is a terrace village on the north slope. Two panning families and the households beside them live there, and the terraces grow a little barley. The market is a few stalls selling rope, pans, wool and tea, and the buyers are the pilgrims on the road above.
+
+## The Holding {#the-holding}
+
+The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the stream and the panning families take the sabhra's fixed wage. The gold goes to the weighing-station and the village keeps none, and it is represented in the sabhra by two members like any other.
+
+## Who Leads It {#who-leads}
+
+[[being-harindipanva|Harindi Panvaran]] speaks for the village and for the panning families at the quarterly meeting of the Twenty-Eight. She delivers the take and signs the weighing-book.
+
+## The Present {#present}
+
+The stream's yield has fallen for three seasons. Harindi suspects a bar upstream, where another family's gravel is being washed onto hers, and has asked the sabhra to send a surveyor. The other family says the stream has simply thinned.
 
 ## See Also {#see-also}
 
@@ -26,3 +44,6 @@ data:
 
 [[affiliation-suvrgrjnpd|Suvargeri Janpoda]]
 : the temple-republic that holds it
+
+[[being-harindipanva|Harindi Panvaran]]
+: the head of the village
