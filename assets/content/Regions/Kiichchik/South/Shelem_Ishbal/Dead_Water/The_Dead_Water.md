@@ -35,7 +35,7 @@ The swamp's beasts are the worst of the waste's reptilian things, massive and ar
 
 Very few accounts at the gate come from the Dead Water, because very few parties reach it and fewer leave it. Those that do agree on two rules: carry all the water a party drinks, as in a desert, and never camp on a mat. The returners from the swamp come back yellow with fever and thinner than they went, and some of them shake with it for the rest of their lives.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Dead Water quarrels over what is carried out of it. The water of the Sweet Water tastes like rain and kills over weeks, and the priests of [[place-xelemchalix|Shelem Ch'alish]] pour out every jar of it they find on a returner. Some returners carry a jar out anyway, because a water nobody can taste in a cup sells in the north as a poison, and the buyers are not healers. The priests hold that the Sweet Water stays south of their wall. The buyers in the camps outside the gate pay a returner more for a sealed jar of it than for any crystal. The Drowned Pyramid is the other quarrel. Returners who have dived to its flooded doorways speak of something glinting on the floor of the first room, every backer of treasure-seekers wants their account, and the returners who give it come back yellow with fever.
 

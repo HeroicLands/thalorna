@@ -31,6 +31,10 @@ Nothing marks it. Returners have swung axes at it, struck it with obsidian and s
 
 The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]], who recite the underworld to each party the night before it leaves the gate, add a warning about the Sill to their recitation. They hold that it is the roof of a road the dead walk below, and that its silence is the dead listening. They tell a party to say nothing on the Sill that it would not want carried down to [[place-chaltzumaq|Ch'al Ts'umaq]], and never to speak a companion's name there.
 
+## What Is There Now {#present}
+
+The returners' accounts tell every party to find the Sill, and every party that can find it walks on it, for ash will not lie on it and it is faintly warm through a boot. Footsteps make no sound on it, and its gray shows no scratch from axe, obsidian or fire. A factor of [[place-nepaxel|Ne' P'ashel]] holds a grant from the Q'aptelmah to whatever comes off it and pays by weight. The death-walkers of the gate warn each party to say nothing on the Sill that it would not want carried.
+
 ## Hooks {#hooks}
 
 - **The cuttings.** A factor of [[place-nepaxel|Ne' P'ashel]], with Ankarian silver behind him, holds a grant from the Q'aptelmah to whatever comes off the Quiet Sill, and pays by weight. Three crews he sent have come back with nothing. He is outfitting a fourth, with better steel, and wants a party to lead it.

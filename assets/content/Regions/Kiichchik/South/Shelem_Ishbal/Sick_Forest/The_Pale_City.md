@@ -35,6 +35,10 @@ The temple on the top of the pyramid is the one room in the city with no felt in
 
 The returners say the temple is the only place in the Sick Forest where a party can sleep safely. They also say it is a long way down the stair in the morning, and that a party should mark its causeway before it climbs.
 
+## Current Situation {#present}
+
+The felt grows fast enough that a party's tracks across a plaza are gone by morning, and the four causeways look alike under it. The felt releases its spores when cut or trodden hard. The temple at the top of the pyramid is the one room with no felt in it, and its plates of pale green stone and cups of untarnished gray metal are what returners carry out. The returners say it is the only safe place to sleep in the Sick Forest, and that a party should mark its causeway before it climbs.
+
 ## See Also {#see-also}
 
 [[place-sickforest|The Sick Forest]]

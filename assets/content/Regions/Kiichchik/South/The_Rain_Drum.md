@@ -31,6 +31,10 @@ The shrine belongs to the kin groups of the fortress's lower half, who hold the 
 
 The terrace families hold that the note calls the rain. In their account, the first planting on the eastern slope was made in a drought, and the rain came on the afternoon of the first stroke and has come every planting since. A dull note, to them, means a dry year, and the last two have frightened them more than any raid.
 
+## What Is There Now {#present}
+
+The terrace families strike the disc at every planting, and for the last two plantings the note has been duller and shorter. The shrine-keeper means to have a disc of steel cast at [[place-nekiahkul|Ne' Ki'ahkul]] and laid over the Rain-Drum to be beaten instead. The terrace families want nothing laid on it, and each side names the year that proves its point. To the families a dull note means a dry year, and the last two have frightened them more than any raid.
+
 ## Hooks {#hooks}
 
 - **The steel disc.** The shrine-keeper means to have a disc of steel cast at [[place-nekiahkul|Ne' Ki'ahkul]], laid over the Rain-Drum and beaten instead, so that the note rings true again. The terrace families want nothing laid on it at all. A party carrying goods up the pass is asked to bring the steel up, and asked by the families to lose it on the way.

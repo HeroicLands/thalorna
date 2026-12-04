@@ -33,6 +33,10 @@ For a generation that stretch has been growing shorter. The walkers step over th
 
 [[affiliation-tzumaqkalanil|The Serpent Awakeners]] hold that the Cold Spine is the back of [[lore-puqilchaqundty|P'uqil Ch'akun]], the storm-serpent, lying asleep under the waste, and that the walkers keep away from it out of fear of what it will be when it wakes. They take its shortening as the serpent stirring. A few of their devoted go south through the gate each year to sleep one night with their backs against the gray, and come home, if they come home, to be honored in their cells.
 
+## What Is There Now {#present}
+
+The ridge is cold at noon, and the walkers of the plains stand on its north-west side and do not cross it, so parties camp against its south-east face. The stretch where that holds has been growing shorter for a generation, and the walkers step over the gray near both its ends. The gate's priests want the safe stretch paced and knotted afresh, because the last two parties back say the accounts of its length are wrong. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] take its shortening as the serpent stirring.
+
 ## Hooks {#hooks}
 
 - **The resurvey.** The returners' accounts at the gate give the length of the safe stretch, and the last two parties to come back say the accounts are wrong. The gate priests want the stretch paced and knotted afresh by a party that will come back with the cord.

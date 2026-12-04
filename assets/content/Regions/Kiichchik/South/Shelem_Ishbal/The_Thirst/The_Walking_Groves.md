@@ -29,6 +29,10 @@ The keepers' directions are the only directions in the waste that hold. A keeper
 
 The groves do not lie on the road to anything. Every party that has found one found it by chance, usually on the day it would have died of thirst.
 
+## What Is There Now {#present}
+
+Each grove stands ringed around its spring, kept by its small keepers, who are rude to the rude and answer an offering with full jars and directions. A keeper asked the way to a spring, a range or a place points, says how many days, and is right. The groves lie on the road to nothing, and every party that has found one found it by chance, usually on the day it would have died of thirst.
+
 ## See Also {#see-also}
 
 [[place-thethirst|The Thirst]]

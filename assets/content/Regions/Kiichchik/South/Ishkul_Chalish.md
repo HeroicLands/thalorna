@@ -43,6 +43,10 @@ The wool from the temple herds is spun and woven in the weavers' courts, and the
 
 The lake's southern shore is closed. Its reeds have died back over a long reach, the water there tastes bitter, and the priests have forbidden pilgrims to bathe on it or to take water from it. Boats do not land there. The water priestesses send a boat to the edge of the bitter reach at each turning of the moon's count, and the priestess in its bow tastes the water and reports to the Ch'alish Tq'an. What she reports is not told to the pilgrims.
 
+## Politics {#present}
+
+The Ch'alish Tq'an of the lake temples rules the city and names its two half-lords from among the temple's servants, and has them put out of office when he chooses. The priesthood's word prevails over the Ts'enmah's wherever they differ. The southern shore is closed: the reeds have died back, the water tastes bitter, and pilgrims are forbidden to bathe or take water there. A boat goes to the edge of the bitter reach at each turning of the moon's count, and the priestess in its bow reports to the Ch'alish Tq'an. What she says is not told to the pilgrims.
+
 ## See Also {#see-also}
 
 [[affiliation-kuxiixbal|K'ushi Ish'bal]]

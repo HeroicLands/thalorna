@@ -43,6 +43,10 @@ The returners bring back flakes from the passage floor and copies of the columns
 
 They also say to read nothing aloud in the chamber, to touch the walls as little as possible, and to leave by daylight, because the rubble at the doorway is the only way out and it moves.
 
+## Current Situation {#present}
+
+The pyramid is coming down. The passage narrows to a crawl in two places under slipped roof slabs, the doorway fills a little more after every windstorm, and the painted plaster comes away in flakes at a touch. The returners bring back flakes and copies of the columns on bark paper for the gate's storehouses to sell north. Some scrape a whole sitter from the wall and sew it into a cloak against losing the road, and others say carrying one off is how a party loses the road. They advise reading nothing aloud in the chamber and leaving by daylight.
+
 ## See Also {#see-also}
 
 [[place-thethirst|The Thirst]]

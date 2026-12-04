@@ -35,6 +35,10 @@ A party that comes to the pyramid comes at dusk, poles in close after the last b
 
 The temple holds nothing a party can carry. The flooded rings hold doorways, seen when the water clears, low and square, opening into the pyramid below the waterline. Returners who have dived to them speak of rooms full of black water, and of something on the floor of the first room that glints.
 
+## Current Situation {#present}
+
+The beasts of the Dead Water bask on the sunny rings by day and slide into the water at dusk, so the rings and the temple are empty until the sun is well up. A party comes at dusk, poles in after the last beast is in the water, and climbs to the temple and leaves before the sun is on the rings. The temple holds nothing a party can carry, and the swarms that rise off the water at dusk do not enter it. Returners who have dived to the flooded doorways speak of black water and something that glints on the floor of the first room.
+
 ## See Also {#see-also}
 
 [[place-deadwater|The Dead Water]]

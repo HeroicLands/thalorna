@@ -37,7 +37,7 @@ The forest's beasts are its own. Its packs are smaller and quieter than the ones
 
 Few accounts at the gate come from the Sick Forest, and those that do are short. They agree that a party must keep moving, must never sleep under the great fungi, and must burn the clothes it wore in the forest before it reaches the gate. The gate's priests burn them for any returner who did not.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Sick Forest quarrels over what may leave it. The priests of [[place-xelemchalix|Shelem Ch'alish]] burn the clothes of every returner from the forest who did not burn them himself, and they burn with the clothes whatever of the forest the returner carries. The northern markets pay for organic matter that no healer or scholar can name, and the herbalists of [[place-chalpuuts|Ch'al Pu'uts]] pay most for anything that grew in the forest, so a returner from the Sick Forest comes up to the gate with something hidden on him more often than not. The gate holds that it is keeping the spores on the far side of its wall. The buyers hold that it is keeping the price for itself.
 

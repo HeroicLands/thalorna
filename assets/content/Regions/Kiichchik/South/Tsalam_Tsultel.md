@@ -39,6 +39,10 @@ A merchant declares his cargo at the gate. The cord-keepers knot each load, its 
 
 The toll makes the fortress rich, and almost none of the wealth stays in the upper city. Life there is plain and martial. The people are soldiers, their families, the storehouse keepers and a few merchants who sell to the garrison, and rank and standing in the garrison decide almost everything.
 
+## Current Situation {#present}
+
+The pass is held and tolled. [[being-penqalqaptl|P'enqal Q'aptel]] is the Ts'ikmah and walks both walls twice a day. The levy of the valleys serves its turn on the walls beside the standing garrison, and the two do not mix much. Every train is declared, counted, knotted on a cord and tolled in kind at the gate, and the inspectors read the cords against those of the towns the trains came from. The wealth goes down into the galleries and not into the upper city.
+
 ## See Also {#see-also}
 
 [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]

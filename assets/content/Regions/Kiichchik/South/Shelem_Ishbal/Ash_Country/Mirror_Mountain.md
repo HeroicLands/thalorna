@@ -27,6 +27,10 @@ The choosing is the whole of it. A warrior who has chosen walks out on the far s
 
 A traveler who cannot choose does not come out. Parties wait at the foot of the hill for a companion for days, and hear him moving among the slabs and calling, and do not go in after him, because a man who goes in to fetch someone faces his own deaths too. The returners' accounts at the gate speak of voices on the hill that answer to the names of men who went in seasons ago.
 
+## What Is There Now {#present}
+
+The slabs stand in no order and flash in the sun like water. A warrior who walks between them sees every death he might die and must choose one, and the returners say he walks out on the far side proof against all but that one. Many wear a shard of the glass at the throat and do not say what they chose. Parties wait at the foot of the hill for a companion who has not chosen, hear him calling among the slabs, and do not go in after him.
+
 ## See Also {#see-also}
 
 [[place-ashcountry|The Ash Country]]

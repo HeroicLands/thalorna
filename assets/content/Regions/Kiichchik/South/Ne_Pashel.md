@@ -43,6 +43,10 @@ Ne' P'ashel is the most mixed town of the south. Highlanders, river people and c
 
 The road priests are the town's busiest clergy. They call the day, bless every canoe that leaves, and keep the shrines on the river trail down to the coast. Travelers on the rivers make offerings to Shilan Ish'lan at the wharf shrine before they push off, and canoe crews who reach Ne' P'ashel on a closed day tie up at the town's edge and wait there for the next opened one.
 
+## The Present {#present}
+
+The wharf quarrel is the town's politics. A cargo pays its wharf's half, so the Ts'ikmah's upper half and the Ch'almah's lower half compete for every load, and their boatmen meet the trains and canoes at the edge of town with offers. Every cargo pays a share to the temples, the Ts'enmah's storehouse and the half that owns the wharf, and the assessors value each load. A road priest calls the day each morning, and on a closed day nobody launches and the cargo waits in the warehouses at a fee.
+
 ## See Also {#see-also}
 
 [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]

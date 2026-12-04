@@ -33,7 +33,7 @@ Cold kills nearly everyone who reaches the Long Winter. A party from the cities 
 
 The treasure-seekers' rumors say the ruins of a civilization older than the present age lie buried beneath the ice of the Long Winter, with their devices and their wealth still in them. The few returners from the ice do not deny it, and do not say they saw them.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Long Winter quarrels over what a man may claim. The southern cities rank a warrior's oath by the distance he swore to, and the priests of [[place-xelemchalix|Shelem Ch'alish]] ask him at his return whether he reached it, but the Long Winter lies months beyond anything their cords can check. The cords hold few accounts from the ice and none from anyone who claims to have stood on the Ice Shore, so a lord who swore to the ice and comes back has only his own word and his companions'. The southern houses quarrel over whether such an oath ranks with the others at all. The treasure-seekers' backers quarrel with everyone over the ruins said to lie beneath the ice, which the few returners from it neither deny nor claim to have seen.
 

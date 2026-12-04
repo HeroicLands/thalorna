@@ -31,6 +31,10 @@ The Stair is full of the dead. They stand in the ash on the lower terraces, upri
 
 More parties turn back on the Stair than anywhere else in the waste. A party sees the country below it, or loses its first member to a slide or a storm, and climbs back to the gate within the week. The cord-keeper knots its members home like any other returners, and the gate gives them their gate-names. In the southern cities everyone knows which gate-names were earned on the Stair, and a lord who swore his oath to its foot is not much honored at a rite.
 
+## What Is There Now {#present}
+
+The terraces are soft and slide, and an ash-storm can rise in the time it takes to eat. The dead stand in the ash on the lower terraces, roped in lines, and nobody digs them out. More parties turn back here than anywhere else in the waste, and the cord-keeper at the gate knots each of them home like any other returners.
+
 ## See Also {#see-also}
 
 [[place-ashcountry|The Ash Country]]

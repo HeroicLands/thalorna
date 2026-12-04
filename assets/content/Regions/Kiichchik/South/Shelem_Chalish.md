@@ -47,6 +47,10 @@ The permanent people of the fortress are its priests, who serve Ts'uqil Ish'bal 
 
 Outside the north wall is a second, poorer camp. It belongs to the **Blood-Denied**, whom [[affiliation-shaqalob|the Severers]] have barred from offering blood, from the calendar and from the funerary rites. Nobody at the gate reads their rank, and nobody recites for them. They cannot wait for an opened day, because the calendar is closed to them, so they buy water and cloth at the storehouses and go out through the south gate on any morning they choose, with no priest at the gate to name the gods. Many of them hold that a death in the waste reaches the [Eternal Garden]{.name data-type="place/site"} of [[lore-piqalkulqatdty|P'iqal Kul'qat]] without any priest's help, and the priests of the gate say nothing either way.
 
+## Current Situation {#present}
+
+The gate is working. [[being-tsultelne|Ts'ultel Ne']] rules the court, and the Q'aptelmah sets the fee for every party that passes south. Parties wait in the cells for an opened day, which can be weeks off, and pay for every cell, jar and cloth meanwhile. The south gate opens for one party at a time, after each member's funeral is recited. Outside the north wall the Blood-Denied camp apart. They go out on any morning they choose, with no priest at the gate to name the gods.
+
 ## See Also {#see-also}
 
 [[affiliation-qapteltzakl|Q'aptel Tsa'kul]]

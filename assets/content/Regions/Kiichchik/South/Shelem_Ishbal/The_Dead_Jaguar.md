@@ -27,6 +27,10 @@ The few who claim to have stood on the glass describe it alike. It is utterly fl
 
 Shards of black glass with a red fleck deep inside them sell in the northern markets as pieces of the Dead Jaguar, and command more than any crystal. Nobody can say which of them are true, and the gate priests buy none.
 
+## What Is There Now {#present}
+
+Nobody agrees where it lies. The gate's cords hold a handful of accounts that claim it and place it in every direction, and the gate priests buy none of the black glass shards with a red fleck that sell in the northern markets as pieces of it. The few who claim to have stood on the glass describe it alike: utterly flat, a reflection walking under the feet, the cracks glowing at night.
+
 ## See Also {#see-also}
 
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]

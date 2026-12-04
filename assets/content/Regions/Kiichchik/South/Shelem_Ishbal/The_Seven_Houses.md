@@ -39,6 +39,10 @@ The seventh house has no rule anyone can name and nothing in it. It is a long, c
 
 The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] hold that the Seven Houses are chambers of [[place-chaltzumaq|Ch'al Ts'umaq]], the passage below, standing in the open air, and that a soul which passes all seven living knows the way through the underworld before it dies. They recite the houses' rules to any party that tells them it means to try. The priests of the cities teach nothing about the houses at all, and nobody claims to know who built them.
 
+## What Is There Now {#present}
+
+Each house keeps its rule and takes its price, and the returners' accounts knotted at the gate agree on them more closely than on anything else in the waste. The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] recite the houses' rules to any party that will listen. The seventh house, the House of Stillness, has no rule anyone can name and holds nothing, and most parties that reach it sit down in it and fail.
+
 ## See Also {#see-also}
 
 [[place-ashcountry|The Ash Country]]

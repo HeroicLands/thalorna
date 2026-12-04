@@ -33,6 +33,10 @@ The game in the Playing House is the game of the cities' own courts, played with
 
 A challenger who loses pays his stake from his own side: a boon lost costs a thing of the same weight, a life lost costs his own, and a name lost is gone. In the southern cities a returner who lost his name at the Playing House is known only by his gate-name, and his family speaks of him as though he had died.
 
+## What Is There Now {#present}
+
+The court is swept though nobody keeps it, and at dusk the tall players come out and wait at the far end of the alley for a challenger. A challenger states his stake aloud before the first throw: a boon, a life or a name. Returners who won a boon come home with it and do not say how. A returner who lost his name is known only by his gate-name, and his family speaks of him as though he had died.
+
 ## See Also {#see-also}
 
 [[place-thethirst|The Thirst]]

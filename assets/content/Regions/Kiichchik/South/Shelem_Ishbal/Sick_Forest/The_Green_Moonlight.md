@@ -23,6 +23,10 @@ The valleys are quiet. The great fungi of the forest do not grow on their floors
 
 The floors are full of sleepers. They lie on the glowing carpet singly and in groups, travelers with their packs beside them, and the fungus has grown over them so evenly that they glow too. Some have lain there long enough to be only a shape under the light. The returners' rule is to cross the valleys by day, when the carpet does not glow, and to be on the ridge by dusk.
 
+## Converging Interests {#present}
+
+The valleys glow green from dusk and lie quiet by day, and the returners' rule stands: cross by day and be on the ridge by dusk. The sleepers under the carpet are still there, with their packs beside them, and a party that has walked days through the rot is drawn to lie down among them.
+
 ## See Also {#see-also}
 
 [[place-sickforest|The Sick Forest]]

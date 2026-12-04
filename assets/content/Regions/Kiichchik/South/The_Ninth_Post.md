@@ -34,6 +34,10 @@ On the opened day, after the gate priest names the gods and the cord-keeper read
 
 The gate priests teach that the Ninth Post is the gate's ninth keeper, the one who counts the leavers, and that what gives under a traveler's palm is the post taking his count. Most travelers touch it once without trouble. Some, perhaps one in five, take their hand away quickly and will not lay it there again. It does nothing else that anyone has seen.
 
+## What Is There Now {#present}
+
+The ninth post stands warm and gray in the ring of eight red ones, and every traveler lays a palm on it before the south gate opens. The cord-keeper holds the cord to the post while each traveler's knot is tied, and a traveler who will not touch it is not knotted. Perhaps one in five take their hand away quickly and will not lay it there again. A Severer at the gate has demanded that the post be taken up, and the attempt with forty men, levers and a ramp did not move it by a hair.
+
 ## Hooks {#hooks}
 
 - **The forty men.** One of [[affiliation-shaqalob|the Severers]] at the gate has demanded that the post be taken up so that its foot can be examined. The attempt was made before witnesses, with forty men, levers and a ramp cut into the paving, and the post did not move by a hair. The Severer says the failure settles nothing. The gate priest says it settles everything. Each wants the party, as outsiders who watched, to give its account to the Ch'alish Tq'an, and each wants it told differently.
