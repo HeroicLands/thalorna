@@ -4,7 +4,7 @@ name: {full: Nagaqkali}
 type: being
 subType: npc
 description: A widow of Whale Point who went east with her husband's boat, buried him among the East People, and came home to speak against sending the boats east.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The boat-holders of Whale Point count it a blessing that so many crews stay east
 She is thirty-six, sharp-tongued and unafraid of the boat-holders. A party that wants to know what the east is really like should ask her before it ships with anyone. She knows the eastern points, the leads and the camps, and she can be persuaded to go back only for a reason she believes.
 
 What she wants is Whale Point's boats kept home in spring, so that no other wife buries a husband in the east.
+
+## Psyche
+
+### Personality
+
+Sharp-tongued and unafraid of the boat-holders.
+
+### Motivation
+
+She wants Whale Point's boats kept home in spring, so that no other wife buries a husband in the east.
+
+### Strengths
+
+She knows the eastern points, the leads and the camps, and she may speak at the Feast of the Dead.
+
+### Weaknesses
+
+The first men's house has not forgiven her, and a widow's share is the only support she has.
+
+## Social
+
+### Companions
+
+Her two children.
+
+### Patrons
+
+The village, which feeds her from the first shares of every catch.
+
+### Enemies
+
+[[being-tikumalu|Tikumalu]], who sends crews east.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Nagaqkali is a widow of Whale Point and is fed by right from the first shares of every catch.
 
 ## Plot Hooks
 

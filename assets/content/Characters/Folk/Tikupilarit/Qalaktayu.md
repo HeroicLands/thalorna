@@ -4,7 +4,7 @@ name: {full: Qalaktayu}
 type: being
 subType: npc
 description: A woman of Weir Place who trades with the forest hunters across the channel each spring and wants to go up the river past the first spruce.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [taqvamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 2}}
   gender: female
   species: humanflk
   born: "686.170"
@@ -49,6 +49,42 @@ Qalaktayu has sat at that fire for twelve springs, longer than anyone but the ol
 A party coming down the river from the forest is met at the fire by her first. A party going up it needs someone who can make the signs, and she has been waiting years for a reason to go.
 
 What she wants is to go up the river past the first spruce and see where the forest hunters live.
+
+## Psyche
+
+### Personality
+
+Quick, curious and ready to ask questions her husband would rather she did not.
+
+### Motivation
+
+She wants to go up the river past the first spruce and see where the forest hunters live.
+
+### Strengths
+
+She has sat at the spring fire for twelve years and learned the hunters' signs and words.
+
+### Weaknesses
+
+She keeps three names to herself, and the village thinks her curiosity risky.
+
+## Social
+
+### Companions
+
+The forest hunters who come down at spring, whom she meets at the fire.
+
+### Patrons
+
+No one; her husband and the oldest woman of the village are her critics.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Qalaktayu is a fisher and trader of Weir Place.
 
 ## Plot Hooks
 

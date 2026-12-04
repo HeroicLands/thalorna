@@ -4,7 +4,7 @@ name: {full: Kalgaqmalu}
 type: being
 subType: npc
 description: A hunter of Trading Shore who bargains with the Cedar People's canoes at the midsummer trade and keeps his bone armor oiled for the summers they come at night.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ Every few years the canoes come north with warriors instead of goods and land at
 He is fifty, gray at the temples, patient, and he trusts the Cedar leader who comes every year, [[being-kwayukapala|Kwayukapala]] of the [[affiliation-eaglehouse|Eagle House]], as far as he trusts anyone who comes by sea. A party that comes north with the Cedar canoes is met on the beach by him and watched until it leaves.
 
 What he wants is a midsummer trade that never turns into a raid, and seven names he can give to children again.
+
+## Psyche
+
+### Personality
+
+Patient, gray at the temples and wary of every canoe that comes by sea.
+
+### Motivation
+
+He wants a midsummer trade that never turns into a raid, and seven names he can give to children again.
+
+### Strengths
+
+He bargains with signs and a few dozen words of the Cedar tongue, and he has ransomed captives before.
+
+### Weaknesses
+
+He trusts no one who comes by sea, however long he has known him.
+
+## Social
+
+### Companions
+
+The men of Trading Shore, each of whom keeps armor and a sinew-backed bow.
+
+### Patrons
+
+The village, which puts him forward at the midsummer trade.
+
+### Enemies
+
+The Cedar warriors who raid every few years.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Kalgaqmalu is a hunter of Trading Shore and bargains at the midsummer trade.
 
 ## Plot Hooks
 

@@ -4,7 +4,7 @@ name: {full: Kilnaqaklu}
 type: being
 subType: npc
 description: A boat-holder of Whale Point's second men's house, a descendant of the children brought back from the east after the Taking, whose house is silent while the other dances its mask.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ He is a great-grandson of one of the two children of the eastern camp whom [Kiln
 He is forty-five, deliberate, broad in the shoulder from twenty springs at the paddle. He has never said in the men's house what he thinks of the Taking. A party that has traveled east along the northern ice, or met the people the coast calls Those Who Give Way, is someone he will feed and question for a week.
 
 What he wants is a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
+
+## Psyche
+
+### Personality
+
+Deliberate and broad-shouldered, with a boat-holder's weight and a private mind.
+
+### Motivation
+
+He wants a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
+
+### Strengths
+
+He owns a skin boat and outfits its crew of eight, and the second men's house follows him.
+
+### Weaknesses
+
+He has never said in the men's house what he thinks of the Taking, and his silence is read as agreement.
+
+## Social
+
+### Companions
+
+His crew of eight, and the families of the second men's house.
+
+### Patrons
+
+No one; the leading man of the second house stands on his own boat.
+
+### Enemies
+
+[[being-tikumalu|Tikumalu]], who sends two boats east every spring.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Kilnaqaklu is a boat-holder and the leading man of the second men's house of Whale Point.
 
 ## Plot Hooks
 

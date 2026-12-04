@@ -4,7 +4,7 @@ name: {full: Aliqkalvi}
 type: being
 subType: npc
 description: The mask carver of Cliff Place, who carves the Asking's masks to the shaman Pinaqaklu's descriptions and watches each one left to the wind.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [napamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 2}}
   gender: female
   species: humanflk
   born: "679.50"
@@ -49,6 +49,42 @@ Villages send men across the ice in late winter to see the Asking danced in Napa
 She is forty, small, with ivory dust in the creases of her hands. Napamiq's carvers also make the toggling harpoon heads the whole coast prefers, and she makes those too, between masks. A party that wants a harpoon head, a needle case or a carved figure can trade with her for it, and a party that has seen the masks of other peoples, and can describe them, is the only kind of visitor she seeks out.
 
 What she wants is to carve one mask so true to what the shaman saw that the wind does not take it.
+
+## Psyche
+
+### Personality
+
+Small, exact and quiet, with ivory dust in the creases of her hands.
+
+### Motivation
+
+She wants to carve one mask so true to what the shaman saw that the wind does not take it.
+
+### Strengths
+
+She carves to the shaman's description, and she makes the harpoon heads the whole coast prefers.
+
+### Weaknesses
+
+She knows every mask she carves is danced once and left to the wind, and she grieves each of them.
+
+## Social
+
+### Companions
+
+The carvers of Cliff Place, and the dancers who wear her masks.
+
+### Patrons
+
+[[being-pinaqaklu|Pinaqaklu]], whose descriptions she carves.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Aliqkalvi is the mask maker of Cliff Place.
 
 ## Plot Hooks
 

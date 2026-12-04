@@ -4,7 +4,7 @@ name: {full: Nalvaqkuvla}
 type: being
 subType: npc
 description: A boat-holder of Whale Point who has wintered twice in the east and means to take a point of his own there, whoever hunts from it now.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ He has wintered twice in the east, with the East People, the coast's kin who fol
 He is thirty-eight, handsome, generous with his catch and well liked by his crew, and he has said in the men's house that a point the whales give is a point the whales meant to be taken. The speaker of [[place-kavrumiq|Walrus Place]] says the Taking was a gift not answered; Nalvaqkuvla says it was a gift received. A party that wants to go east along the northern ice can ship in his boat, and finds out on the way what he means to do when he gets there.
 
 What he wants is a point of his own in the east, whoever hunts from it now.
+
+## Psyche
+
+### Personality
+
+Handsome, generous and confident that a point the whales give is a point the whales meant to be taken.
+
+### Motivation
+
+He wants a point of his own in the east, whoever hunts from it now.
+
+### Strengths
+
+He is one of the hardest whalers on the coast and is liked by his crew.
+
+### Weaknesses
+
+He treats the people of the eastern tundra as Those Who Give Way and does not weigh what they might answer.
+
+## Social
+
+### Companions
+
+His crew, who share his catch.
+
+### Patrons
+
+[[being-tikumalu|Tikumalu]], who sends him east every spring.
+
+### Enemies
+
+The speaker of Walrus Place, who calls the Taking a gift not answered.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Nalvaqkuvla is a boat-holder of Whale Point and sleeps in the first men's house.
 
 ## Plot Hooks
 
