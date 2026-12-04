@@ -18,7 +18,7 @@ data:
   type: village
   holder: affiliation-lineageavoluthei
   packFolder: kalihara
-  government: kalihara
+  government: morakaan
   culture: kaliharanclt
   notes: "The pass village at the crest of the Cloud Pass, home of the lineage that keeps the road over Kalihara's Ring and the only village outsiders are ever walked through."
 ---

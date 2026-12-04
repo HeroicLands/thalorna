@@ -9,12 +9,12 @@ data:
   demonym: null
   lore: []
   parents: [klhrestrrc]
-  population: {actual: 3500}
-  market: local
-  type: town
+  population: {actual: 14000}
+  market: regional
+  type: city
   holder: the lineage Koathevoi
   packFolder: kalihara
-  government: kalihara
+  government: kulanoa
   culture: kaliharanclt
   notes: "The terrace town on the eastern shore of Kalihara's Bowl Lake, seat of the Master of the Terraces and home of the granaries, whose lowest terraces stand under the risen water."
 ---

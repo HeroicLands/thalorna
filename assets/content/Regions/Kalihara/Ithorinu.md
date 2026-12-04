@@ -9,12 +9,12 @@ data:
   demonym: null
   lore: []
   parents: [klhrestrrc]
-  population: {actual: 4500}
-  market: local
-  type: town
+  population: {actual: 18000}
+  market: regional
+  type: city
   holder: the lineage Ithorinu
   packFolder: kalihara
-  government: kalihara
+  government: morakaan
   culture: kaliharanclt
   notes: "The lake-shore town of Kalihara's Bowl, where the Elders of the lineages keep their inland houses and the island's record of Council decisions is kept."
 ---

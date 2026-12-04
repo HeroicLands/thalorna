@@ -15,7 +15,7 @@ data:
   type: village
   holder: the lineage Reithovani
   packFolder: kalihara
-  government: kalihara
+  government: luanoa
   culture: kaliharanclt
   notes: "A fishing village on the eastern coast of Kalihara, a half-day south of Ilovanu, whose fishing-stone has gone dark and whose kaan-vaar has done something to the village that nobody names."
 ---

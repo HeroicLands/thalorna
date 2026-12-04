@@ -14,7 +14,7 @@ data:
   type: village
   holder: the lineage Narivothei
   packFolder: kalihara
-  government: kalihara
+  government: luorei
   culture: kaliharanclt
   notes: "A lineage village in a spring valley on the northern inner slope of Kalihara's Ring, whose spring-stone has gone bone-white and whose spring runs muddy."
 ---
