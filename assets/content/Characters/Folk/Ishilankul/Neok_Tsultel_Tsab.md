@@ -13,8 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations:
-    tzenultqan: {rank: 6, office: "Warden of the Debt"}
+  affiliations: {tzenultqan: {rank: 6, office: "Warden of the Debt"}}
   gender: female
   species: humanflk
   born: "664.210"
