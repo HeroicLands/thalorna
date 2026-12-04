@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [ewod, hskrrgn, qisomrktcmp]
-  cast: [orqazjilaq, orqazdovaq, iqodlunkhil, mirjoltoliz]
+  cast: [orqazjilaq, orqazdovaq, iqodlunkhil, mirjoltoliz, kodubeyukmrjlr, voghaljilaqkhldr]
   factions: [mrjlrtrb, khldrtrb]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -127,20 +127,20 @@ Read or paraphrase:
 **NPCs and threats.**
 
 - **Iqodlun Khilodur**, the dovaq, a woman in her thirties, the youngest dovaq on the central sands. She says that her tribe killed no one, that her tribe is blamed for everything on the rim, and that a quarrel with the Mirjolur is the quarrel the Khilodur cannot afford.
-- **The lot-keeper**, an old woman who draws the salt-lot each spring. She has the year's lot by heart.
+- **[[being-voghaljilaqkhldr|Voghaljilaq Khilodur]]**, the lot-keeper, a pale, white-haired man who draws the salt-lot each spring. He has the year's lot by heart.
 - **The elders**, who want to stay silent and give the Mirjolur nothing.
 
 **Player choices.**
 
 - _Parley:_ ask for the salt-lot; ask why the Khilodur are said to kill that way.
-- _Cleverness:_ ask the lot-keeper how a drowned man looks. She has pulled cutters out of the brine pans and knows.
+- _Cleverness:_ ask the lot-keeper how a drowned man looks. He has pulled cutters out of the brine pans and knows.
 - _Force or threat:_ carry the younger horde's demand as given. The moot hears it in silence and gives the party a guest's meal before an answer.
 
-**Clues and rewards.** The lot-keeper says the cutting where the body lay fell to no Khilodur household this spring, and nobody of hers has been near it. Asked about a man with brine in him, she says the brine dries white on the skin and fills the mouth like salt, and that the mud of the flat is black. Iqodlun's offer: if the party can show the moot what happened, the Khilodur speak for the party at Qiiso for as long as she is dovaq.
+**Clues and rewards.** The lot-keeper says the cutting where the body lay fell to no Khilodur household this spring, and nobody of the tribe has been near it. Asked about a man with brine in him, he says the brine dries white on the skin and fills the mouth like salt, and that the mud of the flat is black. Iqodlun's offer: if the party can show the moot what happened, the Khilodur speak for the party at Qiiso for as long as she is dovaq.
 
 **Consequences.** The Khilodur refuse the demand. Iqodlun sends two riders north to look for the gathering man's camp, and the elders do not stop her.
 
-**If bypassed, failed or cut short.** A party that never comes to Iqod meets the lot-keeper at the moot in Scene Five, where she says what she knows in front of everyone.
+**If bypassed, failed or cut short.** A party that never comes to Iqod meets the lot-keeper at the moot in Scene Five, where he says what he knows in front of everyone.
 
 ## Scene Three: The Younger Horde's Camp
 
