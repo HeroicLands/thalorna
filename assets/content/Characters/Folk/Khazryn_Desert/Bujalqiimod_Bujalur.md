@@ -446,6 +446,6 @@ The young riders who want the camps out of the March before the League turns the
 
 ## Plot Hooks
 
-1. **Beside the truce-rider.** He wants someone the March trusts to stand beside his truce-rider when the officers come to count the camps, because the count is the first step of something: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+1. **Beside the truce-rider.** He wants someone the March trusts to stand beside his truce-rider when the officers come to count the camps, because the count is the first step of something: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 2. **The boys' horses.** Bujalur boys hold good horses their fathers did not breed, and some carry the March's brand. He wants to know who sold them before a patrol asks.
 3. **The camp heads' judgment.** If a camp has broken the truce, the camp heads must put it out of the winter ground themselves. He wants a witness the League will believe when the tribe has done it.

@@ -4,14 +4,14 @@ name: {full: Masks in the Dry Wash}
 type: scenario
 subType: adventure
 description: "Grave-robbers have dug into a sacked palace's tomb in a dry wash, and figures in cracked gold masks now stand at the edge of every campfire."
-tags: []
+tags: [gm]
 data:
   parents: []
-  locations: [relvanvesul]
-  cast: []
+  locations: [relvanvesul, zargandur]
+  cast: [hosikqenod, danilul, roqeshor, nushirnrsf, gureshayzarg]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -36,7 +36,7 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 
 **Situation.** At the lower end of the wash, in the lee of a bank, the raiders' camp is a ring of low fires with the tents pitched close and the animals picketed inside the ring. The wind brings it first as a smell: lamp-oil, burned hair and the sweetish rot of something dug out of cold sand. The fire is never let down. Two men sit awake in turns with their backs to the flames and their faces to the dark, and the rest sleep in the middle of the camp wrapped head to foot, like men who have been told what happens to a sleeper at the edge. Beyond the bank the raw cut of the trench shows pale in the starlight. The men are thin, jumpy and armed, and half of them have not slept properly in a month. Horses shy at the wash and have to be hobbled hard.
 
-**NPCs and threats.** [Hosikqenod]{.name data-type="being/npc"}, the band's chief, a heavy rider of the [[lore-sowidesclt|Sovidur]] with a brand on his cheek, runs the camp by fear and by the promise of gold. He speaks little, spits often and counts heads at every meal. He is cunning and no fool: he knows the trench is wrong, and he wants a bigger crew to dig it faster and be gone before the season turns. His men include a Tellumi digger, [Danilul]{.name data-type="being/npc"}, a stooped man with sand worked into the creases of his knuckles, who reads the old hand on the seals and is the only one who knows what the band has dug. He is terrified of Hosikqenod and more terrified of the trench, and he keeps his tablet inside his shirt. The sentries are frightened of the dark and shoot at shadows. A shout in the night brings a flight of arrows into empty gravel before anyone asks what called.
+**NPCs and threats.** [[being-hosikqenod|Hosikqenod]], the band's chief, a heavy rider of the [[lore-sowidesclt|Sovidur]] with a brand on his cheek, runs the camp by fear and by the promise of gold. He speaks little, spits often and counts heads at every meal. He is cunning and no fool: he knows the trench is wrong, and he wants a bigger crew to dig it faster and be gone before the season turns. His men include a Tellumi digger, [[being-danilul|Danilul]], a stooped man with sand worked into the creases of his knuckles, who reads the old hand on the seals and is the only one who knows what the band has dug. He is terrified of Hosikqenod and more terrified of the trench, and he keeps his tablet inside his shirt. The sentries are frightened of the dark and shoot at shadows. A shout in the night brings a flight of arrows into empty gravel before anyone asks what called.
 
 **Player choices.** Force: break the camp and take the gold already dug; the band outnumbers a small party and fights with the desperation of men who have nowhere to go, but they scatter if their chief falls. Stealth: approach from the dry bank, lie in the gravel and watch the changing of the sentries; the pattern is slack at the fourth hour. Guile: pose as a buying party come for the gold, or as relief diggers sent by a backer in the city; Hosikqenod wants hands badly enough to believe the second story if it is told with a shovel in the fist. Parley: offer a share and a safe fire in return for a look at the trench, and speak to Danilul alone, since he is the one man in camp who would give a great deal to be elsewhere.
 
@@ -50,7 +50,7 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 
 **Purpose.** Introduce the Atarzád knowledge of the dead and its price.
 
-**Situation.** A Zhoqarod patrol is camped on the bank above the wash at a distance, under a Delkoshekh named [Roqeshor]{.name data-type="being/npc"}. They have been sent by the prefect to watch and to do nothing, and they do it with the stiff discomfort of soldiers ordered to keep their backs to a grave. The patrol's tents are pitched in a square, the lamps are lit before dark and a fire-pot hangs from a tripod at the center, burning low and steady with a smell of cedar and hot iron. Roqeshor is a thin man with a burned hand who has stood the same watch for a season and does not like it. He tells the party that only fire puts the dead of this trench down. He has seen it, he says, and he will not say where.
+**Situation.** A Zhoqarod patrol is camped on the bank above the wash at a distance, under a Delkoshekh named [[being-roqeshor|Roqeshor]]. They have been sent by the prefect to watch and to do nothing, and they do it with the stiff discomfort of soldiers ordered to keep their backs to a grave. The patrol's tents are pitched in a square, the lamps are lit before dark and a fire-pot hangs from a tripod at the center, burning low and steady with a smell of cedar and hot iron. Roqeshor is a thin man with a burned hand who has stood the same watch for a season and does not like it. He tells the party that only fire puts the dead of this trench down. He has seen it, he says, and he will not say where.
 
 **NPCs and threats.** Roqeshor is honest and ashamed. He keeps the burned hand wrapped in a cloth when strangers are near, and unwraps it when he is tired. The Zhoqarod soldiers with him are loyal and silent; they are ordered not to cross the lip of the wash, and they eye the party's boots to see whether the party will do what they cannot. A Tellumi chandler, [[being-nushirnrsf|Nushir Narsafi]], who sells lamp-oil to the garrison and to the quarter alike, is camped with the patrol on business and can be spoken to. She is round, watchful and amiable, counts a customer's wants while she talks and has a story for every door in the quarter that burns a lamp until dawn.
 
@@ -104,7 +104,7 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 
 **Player choices.** Force: burn everything and bury the evidence; the prefect never learns what the garrison's priests have known, and the household burns unreceived with the sixty. Stealth: take the seals and leave before the riders arrive. Guile: sell the Atarzád secret to the prefect's rivals in the garrison, who want the fire-priests discredited and will pay in favor, not coin. Parley: bring Roqeshor and a Shekhul to the same grave, the first time in ninety years, and let both rites be said.
 
-**Clues and rewards.** The party leaves with some gold: a pair of lamp-stands, a cup and a handful of seals, worth a few weights of silver each. [Gureshai]{.name data-type="being/npc"}'s signet, if found, is worth a place at his table in [[place-amradadrgn|Amradad]]. The chain of office is a relic, and the Tellumi of the quarter will give a party that returns it a good deal more than a goldsmith would. A party that reads the names to the end hears the lamps of the quarter, on the next night, lit early.
+**Clues and rewards.** The party leaves with some gold: a pair of lamp-stands, a cup and a handful of seals, worth a few weights of silver each. [[being-gureshayzarg|Gureshai of Zargandur]]'s signet, if found, is worth a place at his table in [[place-amradadrgn|Amradad]]. The chain of office is a relic, and the Tellumi of the quarter will give a party that returns it a good deal more than a goldsmith would. A party that reads the names to the end hears the lamps of the quarter, on the next night, lit early.
 
 **Consequences.** The Atarzád secret is out. The prefect learns the garrison's fire-priests have known for ninety years and what they have kept from him, and Roqeshor is recalled to answer for it. The Tellumi learn the Zhoqarod dead lie among theirs, and the quarter cannot decide whether this is grief or insult.
 

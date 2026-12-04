@@ -55,5 +55,5 @@ A sand-front has opened a street on the eastern edge of the city, and this seaso
 [[place-bolidqiso|Bolidqiiso]]
 : a counting-house tower in a street the dunes have opened
 
-[[scenario-wludwtchmn|The Watchman beneath Vulud]]
+[[scenario-wludwtchmn|The Watchman beneath Vulud]]{.show}
 : a scenario set here

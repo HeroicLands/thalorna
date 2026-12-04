@@ -4,14 +4,14 @@ name: {full: The Voice at the Barred Gate}
 type: scenario
 subType: adventure
 description: "Each night a settlement bars its gate against a knocking that speaks in a dead champion's words, and the few who answered it are gone."
-tags: []
+tags: [gm]
 data:
   parents: []
-  locations: [velkunvartun]
-  cast: []
+  locations: [velkunvartun, vahurdash]
+  cast: [khorsadvahur, hagele, murelul, dulmenul]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -26,7 +26,7 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 ## Hooks {#hooks}
 
 - **The thief.** A broker in the yards of [[place-kethramir|Kethramír]] will pay well for any one of the clay tablets in the record-house cellars, no questions asked as to which. He does not say which house he fronts for. The cellars are under the settlement, and the settlement does not like strangers who dig.
-- **The mercenary or common soldier.** The [House of Vahurdash]{.name data-type="affiliation/lineage"} keeps a token guard and cannot man its gate. [Khorsád-Vahur]{.name data-type="being/npc"} hires hard men for the dusk watch at a daily wage in barter-weights of dates and iron, and does not say what the watch is for until the first night.
+- **The mercenary or common soldier.** The [House of Vahurdash]{.name data-type="affiliation/lineage"} keeps a token guard and cannot man its gate. [[being-khorsadvahur|Khorsád-Vahur]] hires hard men for the dusk watch at a daily wage in barter-weights of dates and iron, and does not say what the watch is for until the first night.
 - **The leader.** A caravan chief of the quarter of the [[lore-khazrynclt|Tellumi]] in Kethramír has a string due at the rim in four days. She cannot afford to let it stand outside the wall at dusk. She asks a trusted captain to go ahead and make the road safe.
 - **The lone wanderer.** The party arrives alone and benighted, and the Tellumi law of the guest says the gate must open. The warden has to choose between the law and the knocking, and the wanderer is the cause of the choice.
 
@@ -34,7 +34,7 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 
 **Purpose.** Establish the rule of the place, put the party under the gate's discipline, and let them hear the knock.
 
-**Situation.** The party reaches the gate near dusk. The cedar door stands open and the warden, [Hagele]{.name data-type="being/npc"}, a broad woman with a bronze-bound staff and a face that has not slept in a month, is waiting for the last light to drain from the western wall. If the party is late, she meets them with the lamp in one hand and the bar in the other and does not open. She will explain the rule: the door does not open between the first lamp and the second. If a party insists on guest-right, she opens a wicket in the side wall, a hand's-breadth of iron grating, and passes water and bread through it and asks them to wait for morning. A fully outside party is not safe in the open rim, so the choice presses.
+**Situation.** The party reaches the gate near dusk. The cedar door stands open and the warden, [[being-hagele|Hagele]], a broad woman with a bronze-bound staff and a face that has not slept in a month, is waiting for the last light to drain from the western wall. If the party is late, she meets them with the lamp in one hand and the bar in the other and does not open. She will explain the rule: the door does not open between the first lamp and the second. If a party insists on guest-right, she opens a wicket in the side wall, a hand's-breadth of iron grating, and passes water and bread through it and asks them to wait for morning. A fully outside party is not safe in the open rim, so the choice presses.
 
 **NPCs and threats.** Hagele is stubborn, kindly and frightened, and her fear sounds like duty. She has opened the door once in the dark and does not mean to open it again. Behind her stand two watchmen, young settlers who have not been given any explanation they believe. The Gate-dead is beyond the door. By night it is a tall figure in a travel-stained cloak with a spear held butt-first, whose face the lamp does not light. It knocks, it speaks the oath and it waits. It does not shout and it never strikes with force. If the door is opened, it steps over the threshold with great courtesy and says _wake and walk_.
 
@@ -50,9 +50,9 @@ The adventure runs over three days and two nights. Day one is the arrival and th
 
 **Purpose.** Give the party the shape of the thing, through the song and through the people who own it.
 
-**Situation.** [Murelul]{.name data-type="being/npc"}, the Shekhul of Vahurdash, keeps a shuttered house near the lower well and a room full of copied tablets, and he receives the party at an hour when he knows they will come. He knows the whole of the song, and he knows where it is wrong. He tells the party that the Gate-dead is the oath without the man, that it will answer only the oath, and that the oath can be taken back by the one who has the right to take it. He also tells them what he has told no one in the settlement: the keepers of the record-house were never named.
+**Situation.** [[being-murelul|Murelul]], the Shekhul of Vahurdash, keeps a shuttered house near the lower well and a room full of copied tablets, and he receives the party at an hour when he knows they will come. He knows the whole of the song, and he knows where it is wrong. He tells the party that the Gate-dead is the oath without the man, that it will answer only the oath, and that the oath can be taken back by the one who has the right to take it. He also tells them what he has told no one in the settlement: the keepers of the record-house were never named.
 
-**NPCs and threats.** Murelul is small, exact and weary, a man who has read the names of the dead of every household in the settlement and none of the household under it. He wants the keepers received. He cannot go into the cellars, because the warden has forbidden it and because he is afraid of what he will find. Khorsád-Vahur, head of the house, receives the party only in the presence of his steward and is courteous in the way of a man who has learned that anything he says is carried to [[affiliation-kngdmmrdd|Amradad]]. A rival house's agent, [Dulmenul]{.name data-type="being/npc"}, a plump Tellumi clerk who passes as a cloth-merchant and sleeps in the caravan yard, watches the party and offers them a gift for any tablet.
+**NPCs and threats.** Murelul is small, exact and weary, a man who has read the names of the dead of every household in the settlement and none of the household under it. He wants the keepers received. He cannot go into the cellars, because the warden has forbidden it and because he is afraid of what he will find. Khorsád-Vahur, head of the house, receives the party only in the presence of his steward and is courteous in the way of a man who has learned that anything he says is carried to [[affiliation-kngdmmrdd|Amradad]]. A rival house's agent, [[being-dulmenul|Dulmenul]], a plump Tellumi clerk who passes as a cloth-merchant and sleeps in the caravan yard, watches the party and offers them a gift for any tablet.
 
 **Player choices.** Force: threaten Murelul for the whole of what he knows; he gives it, and the settlement's goodwill turns. Stealth: read the copied tablets in his room while he sleeps; they carry the cellar plan. Guile: let Dulmenul believe the party is for sale and learn what the rival house wants. Parley: persuade Khorsád-Vahur that the party can end the knocking without opening the cellars to his rivals.
 

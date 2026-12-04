@@ -50,7 +50,7 @@ This season the stone over Kelodvotri is new, and it is chained. The Kuuyoyur ca
 ## Hooks {#hooks}
 
 - **The watchers at the cleft.** The two Kuuyoyur at the cleft want the well opened and their warden brought up, and will not say what is under the stone. They will not let a stranger draw, and they will not go to the palms themselves.
-- **Blown off the road.** A caravan driven off the road in the Long Dry reaches the twelve palms by the stars with its skins nearly empty, and the only water within three days is under a chained stone: [[scenario-weightwell|The Weight upon the Well]].
+- **Blown off the road.** A caravan driven off the road in the Long Dry reaches the twelve palms by the stars with its skins nearly empty, and the only water within three days is under a chained stone: [[scenario-weightwell|The Weight upon the Well]]{.show}.
 
 :::secret {title="This season"}
 
@@ -79,7 +79,7 @@ Kelodvotri is marked on no map and lies off every caravan track. A string blown 
 [[lore-towercities|The Tower Cities]]
 : the builders who roofed the spring
 
-[[scenario-weightwell|The Weight upon the Well]]
+[[scenario-weightwell|The Weight upon the Well]]{.show}
 : a scenario set here
 
 # The Truth of Kelodvotri {#truth .secret}

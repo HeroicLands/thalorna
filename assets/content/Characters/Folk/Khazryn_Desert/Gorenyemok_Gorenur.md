@@ -455,7 +455,7 @@ He leads the raids and nothing else. Inside a line the white-beards rule, and a 
 :::secret {title="The gift for the gathering man"}
 Gorenyemok means the first raid of this spring as a gift to the gathering man: the March's horses, driven east through the winter ground of the Bujalur, with the League hunting the Bujalur for them while the Gorenur ride north. He wants the Bujalur ruined as well as the herd taken. The white-beards of the fifth line, who remember the winter after the last union broke, can say before the League what the four lines did.
 
-**Hook: a share to say otherwise.** At Khelid he offers a party that has followed the track a share of the herd to go home and say the Bujalur took it: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+**Hook: a share to say otherwise.** At Khelid he offers a party that has followed the track a share of the herd to go home and say the Bujalur took it: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 
 **Hook: the gift.** The best of the March's herd goes north to the gathering man, and the riders who take it need the road clear.
 :::

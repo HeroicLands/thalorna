@@ -4,14 +4,14 @@ name: {full: The Weight upon the Well}
 type: scenario
 subType: adventure
 description: "Lost from their caravan, the party reaches an owned spring whose well is chained shut, and something under the stone is winding up a rope that nobody let down."
-tags: [dread, hosikor]
+tags: [gm, dread, hosikor]
 data:
   parents: []
-  locations: [qelodwatri]
-  cast: []
+  locations: [qelodwatri, hskrrgn]
+  cast: [numaqlun, budaqtoliz, gorenghakhiq, qelodud, bnscrpn]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -62,8 +62,8 @@ The full truth of the spring—what the Bodekud is, the custom it keeps, what it
 
 The reveal lands in Scene Three, and it reaches the party by whichever route it took.
 
-- **At the palms.** When the tethered camel is reeled in and [Gorenghakhiq]{.name data-type="being/npc"}'s riding camel beside it is left standing, Gorenghakhiq counts aloud. Six skins on the warden's cord; two of the riders' camels taken before the party came; one tonight; and tonight the winding stopped at three. He says it plainly: the thing is collecting, and it keeps the custom.
-- **In the cleft or below.** [Budaqtoliz]{.name data-type="being/npc"} leads the party down the steps by moonlight to the first turning, where the lamp reaches across the water to the air pocket under the south ledge. The riders' two camels stand in it alive, tied to stones in the warden's hitch. [Numaqlun]{.name data-type="being/npc"}, seeing them, says the word the tribe does not use in front of strangers, and says what it means.
+- **At the palms.** When the tethered camel is reeled in and [[being-gorenghakhiq|Gorenghakhiq]]'s riding camel beside it is left standing, Gorenghakhiq counts aloud. Six skins on the warden's cord; two of the riders' camels taken before the party came; one tonight; and tonight the winding stopped at three. He says it plainly: the thing is collecting, and it keeps the custom.
+- **In the cleft or below.** [[being-budaqtoliz|Budaqtoliz]] leads the party down the steps by moonlight to the first turning, where the lamp reaches across the water to the air pocket under the south ledge. The riders' two camels stand in it alive, tied to stones in the warden's hitch. [[being-numaqlun|Numaqlun]], seeing them, says the word the tribe does not use in front of strangers, and says what it means.
 - **Already in the cistern at midnight.** The party watches an arm bring the warden's rope down the overflow channel, coil it on the ledge beside the drawing-basin, and lay his knife beside it, its blade dark with blood. It is the proof of the drawing and the proof of the fight, set out together as an owner sets them before the eldest.
 
 > [!TIP]

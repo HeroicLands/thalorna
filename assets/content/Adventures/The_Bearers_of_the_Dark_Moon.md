@@ -4,14 +4,14 @@ name: {full: The Bearers of the Dark Moon}
 type: scenario
 subType: adventure
 description: "North of a conquered city stands a tower empty but for vultures, and when the moon goes dark the newly buried vanish from the camps below."
-tags: []
+tags: [gm]
 data:
   parents: []
-  locations: [talbemsirvel]
-  cast: []
+  locations: [talbemsirvel, ashkarad]
+  cast: [yumelul, nerire, voghalyemok]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -19,7 +19,7 @@ A priest who refused to let a hundred dead go keeps them on a stone platform whe
 
 ## Overview {#overview}
 
-In the fifth year of [The Breaking]{.name data-type="lore/history"}, when the [[affiliation-tribestrzd|Atarzád]] took [[place-ashkarad|Ashkarad]], the Expositor [Yumelul]{.name data-type="being/npc"} of the Tower of Silence ([[place-talbemsirvel|Tashbemsirvesh]]) on the bench north of the city faced a field of unreceived dead of the [[lore-khazrynclt|Tellumi]] and a spirit realm full of hunters. He did the one thing the rite of [[affiliation-azravan|Azravan]] forbids. He bound the dead to their bodies so the hunters could not take them, and he has kept them bound for ninety years. The binding is the opening [[lore-theshadow|the Shadow]] needs. What he started in grief has become a corruption he cannot stop and will not admit to: the dead walk on the dark of the moon to bring him more, and the Shadow in him has turned his protection into a collection.
+In the fifth year of [The Breaking]{.name data-type="lore/history"}, when the [[affiliation-tribestrzd|Atarzád]] took [[place-ashkarad|Ashkarad]], the Expositor [[being-yumelul|Yumelul]] of the Tower of Silence ([[place-talbemsirvel|Tashbemsirvesh]]) on the bench north of the city faced a field of unreceived dead of the [[lore-khazrynclt|Tellumi]] and a spirit realm full of hunters. He did the one thing the rite of [[affiliation-azravan|Azravan]] forbids. He bound the dead to their bodies so the hunters could not take them, and he has kept them bound for ninety years. The binding is the opening [[lore-theshadow|the Shadow]] needs. What he started in grief has become a corruption he cannot stop and will not admit to: the dead walk on the dark of the moon to bring him more, and the Shadow in him has turned his protection into a collection.
 
 Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's water, which the craft councils entrusted to Yumelul in the fifth year of the war, and which the Atarzád tax assessors have never seen.
 
@@ -27,14 +27,14 @@ Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's wate
 
 - **The thief.** A craft council of Ashkarad needs a set of deeds back from a tower no priest will enter. The reward is a share in the water of a family shaft, which is worth more than silver. The council says nothing of the dead.
 - **The mercenary or common soldier.** A [Teghumod]{.name data-type="affiliation/polity"} factor needs the road north of Ashkarad made safe by dark of moon, when freshly buried corpses go missing from the caravan camps. He hires men to watch a camp from the rocks and to follow what takes the dead.
-- **The leader.** A Delkoshekh of Azravan, [Nerire]{.name data-type="being/npc"}, asks a trusted captain to escort her to the tower. She is the last living student of the Expositor's master and she believes she can end this. She cannot go alone.
+- **The leader.** A Delkoshekh of Azravan, [[being-nerire|Nerire]], asks a trusted captain to escort her to the tower. She is the last living student of the Expositor's master and she believes she can end this. She cannot go alone.
 - **The lone wanderer.** The wanderer's own dead, a companion killed on the road, vanished from their grave in the night. The track of the carriers leads to the bench.
 
 ## Scene One: The Birds
 
 **Purpose.** Establish the wrongness of the place and force the party to decide how they will approach.
 
-**Situation.** The track from Ashkarad ends at the foot of the bench. The tower stands on it with the vultures in a row along its parapet. They do not move at the party's approach, and none of them takes to the air. A guide, [Voghalyemok]{.name data-type="being/npc"} of the [[lore-sowidesclt|Sovidur]], a lean man in a rider's wrappings who has walked this road a hundred times, will take the party this far and no nearer. He will tell them what he knows and sit at the marker-stone with the animals.
+**Situation.** The track from Ashkarad ends at the foot of the bench. The tower stands on it with the vultures in a row along its parapet. They do not move at the party's approach, and none of them takes to the air. A guide, [[being-voghalyemok|Voghalyemok]] of the [[lore-sowidesclt|Sovidur]], a lean man in a rider's wrappings who has walked this road a hundred times, will take the party this far and no nearer. He will tell them what he knows and sit at the marker-stone with the animals.
 
 **NPCs and threats.** The vultures are the first threat. They do not hunt, but if the party climbs they turn their heads in unison and rise as one, a cloud of black wings that is not an attack and is nonetheless blinding. The stair has a **doorward**, a dead man in an Expositor's robe who sits on the seventh step with a clay fire-pot between his knees. He is not hostile. He asks for the first line of the [Prayer of Passage]{.name data-type="lore/custom"} in the old hand and will not stand aside for a wrong answer.
 

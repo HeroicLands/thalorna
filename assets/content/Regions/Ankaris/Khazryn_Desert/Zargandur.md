@@ -71,3 +71,6 @@ Outside the northern wall, past the last irrigated plot, lies the [[place-henhul
 
 [[scenario-sprngbfrbnnr|The Spring Before the Banner]]
 : a scenario set here
+
+[[scenario-trenchprinces|Masks in the Dry Wash]]{.show}
+: a scenario at the dry wash where the palace household lies
