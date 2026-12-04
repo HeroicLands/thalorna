@@ -63,7 +63,7 @@ The tribe sells its stretch of [[lore-celestialroad|the Celestial Road]] like an
 
 The moot chooses the dovaq as every Sovidur moot does, and the moot is where the Naqkhakur differ. The heads of the winter houses sit in it beside the heads of the herding tents, and the housemasters outnumber them. Grain, sown ground and the bargains of the March decide more at a Naqkhakur moot than grazing does, and a herder who wants a raid answered finds the moot counting what a raid costs the grain trade first.
 
-The dovaq is [Vilaqlun Naqkhakur]{.name data-type="being/npc"}, "cloth", a woman in her forties who has been to Velanthia twice and sits as easily in a Velanthian factor's hall as at her own fire.
+The dovaq is [[being-vilaqlunnqkhkr|Vilaqlun Naqkhakur]], "cloth", a woman in her forties who has been to Velanthia twice and sits as easily in a Velanthian factor's hall as at her own fire.
 
 ## Feuds
 

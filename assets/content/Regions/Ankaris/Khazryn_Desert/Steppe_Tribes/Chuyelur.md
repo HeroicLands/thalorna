@@ -58,9 +58,9 @@ They sell no stretch of [[lore-celestialroad|the Celestial Road]], which runs no
 
 ## The Singer
 
-The Chuyelur have a dovaq and a moot like every tribe, and they have [Koyozlun Chuyelur]{.name data-type="being/npc"}, "song", an old woman who has sung the tribe's raids for forty years. A Chuyelur child has no name of its own until the singer gives it one, and a youth keeps a child's name until he has taken a herd in a raid and the singer names him for it. When two households quarrel past the moot's power to settle it, the singer hears both and gives judgment in a song, and the moot does not depart from it.
+The Chuyelur have a dovaq and a moot like every tribe, and they have [[being-koyozlunchylr|Koyozlun Chuyelur]], "song", an old woman who has sung the tribe's raids for forty years. A Chuyelur child has no name of its own until the singer gives it one, and a youth keeps a child's name until he has taken a herd in a raid and the singer names him for it. When two households quarrel past the moot's power to settle it, the singer hears both and gives judgment in a song, and the moot does not depart from it.
 
-The dovaq is [Atazdovaq Chuyelur]{.name data-type="being/npc"}, "dusk-chief", a man of about forty whose name the singer gave him for a raid on the March's herds that every Chuyelur child can sing.
+The dovaq is [[being-atazdovaqchylr|Atazdovaq Chuyelur]], "dusk-chief", a man of about forty whose name the singer gave him for a raid on the March's herds that every Chuyelur child can sing.
 
 ## Raiding and Brides
 

@@ -65,7 +65,7 @@ Each horde has its own head and its own moot. The head of the elder horde is the
 
 A quarrel between the hordes goes to a speaker, a man chosen for the force and justice of his words, who hears both sides at Voyer and gives a judgment the three moots take. The Mirjolur hold that a horde which refuses a speaker's judgment has left the tribe, and none has.
 
-The dovaq is [Mirjoltoliz Mirjolur]{.name data-type="being/npc"}, "herd-spear", a man past seventy who has held the elder horde for thirty years. The head of the younger horde is [Orqazjilaq Mirjolur]{.name data-type="being/npc"}, "heat-lantern", a man of forty-five who holds the western cuttings and wants the rest of the rim.
+The dovaq is [[being-mirjoltolizmrjlr|Mirjoltoliz Mirjolur]], "herd-spear", a man past seventy who has held the elder horde for thirty years. The head of the younger horde is [[being-orqazjilaqmrjlr|Orqazjilaq Mirjolur]], "heat-lantern", a man of forty-five who holds the western cuttings and wants the rest of the rim.
 
 ## Feuds
 

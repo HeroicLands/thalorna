@@ -71,7 +71,7 @@ What lies beyond it is the north, and the Ghotakur say no more of it than that t
 
 The moot chooses the dovaq from the wall-sworn, and the dovaq leads the men north. From the first frost to the thaw each valley camp answers to its valley-mother, the eldest woman there, who holds its herds and its water and speaks for it, and a raid on a valley in winter falls on women, boys and old men.
 
-The dovaq is [Ghotaqtoliz Ghotakur]{.name data-type="being/npc"}, "forest-spear", a broad man of about fifty with two fingers lost to the cold, who has gone north twenty-six winters.
+The dovaq is [[being-ghotaqtolizghtkr|Ghotaqtoliz Ghotakur]], "forest-spear", a broad man of about fifty with two fingers lost to the cold, who has gone north twenty-six winters.
 
 ## Feuds
 

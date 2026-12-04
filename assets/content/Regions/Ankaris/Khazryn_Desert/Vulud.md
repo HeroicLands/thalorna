@@ -37,7 +37,7 @@ What a street holds depends on the season: shop-stock of a dozen peoples, weight
 
 ## A Street Open {#present}
 
-A sand-front has opened a street on the eastern edge of the city, and this season the wind has scoured the drift from its lower end so that the counting-house tower of [[place-bolidqiso|Bolidqiiso]] stands clear to its sill. [Uruvolun]{.name data-type="being/npc"} of the [[affiliation-rwlstrb|Uruvolur]], the hidden-water bands who guide the Ghoshiqor, has sold the news to two buyers at [[place-qisomrktcmp|Qiiso]], a Bizarian factor and a Tantsou collector, and guides whichever arrives first. The street will stay open a few years at most before the next front covers it.
+A sand-front has opened a street on the eastern edge of the city, and this season the wind has scoured the drift from its lower end so that the counting-house tower of [[place-bolidqiso|Bolidqiiso]] stands clear to its sill. [[being-uruvolunrwls|Uruvolun]] of the [[affiliation-rwlstrb|Uruvolur]], the hidden-water bands who guide the Ghoshiqor, has sold the news to two buyers at [[place-qisomrktcmp|Qiiso]], a Bizarian factor and a Tantsou collector, and guides whichever arrives first. The street will stay open a few years at most before the next front covers it.
 
 ## Hooks {#hooks}
 

@@ -53,7 +53,7 @@ The league's writing has never been read, and the signs on the watchman can be r
 - **They say** it does not cross a threshold out of the counting-house: not the service door, not the lamp-stair, and not the shaded entrance once the sand has filled it.
 - **The market at [[place-qisomrktcmp|Qiiso]]** says a whole seal of the league is a pass, and that the figure does not trouble anyone who holds one up to it. A collector there pays more for a whole seal than for a broken one on the strength of it.
 - **The tellers who have seen the palms close** say the signs that bind it are cut into its palms, which is why they are not worn away, and that a construct whose signs are broken stops.
-- [Uruvolun]{.name data-type="being/npc"} tells the street at the fire at Qiiso as the street she sold twice. Her tale has a counting-house door at the end of the street, which the Tantsou collector's men reached first, and has them carry out seals and weights of the counting-house while she waited at the street. The Uruvolur say Bolidqiiso is that door, and that the Tantsou's men were the first into the house since the league left it. In the tale both buyers went home content.
+- [[being-uruvolunrwls|Uruvolun]] tells the street at the fire at Qiiso as the street she sold twice. Her tale has a counting-house door at the end of the street, which the Tantsou collector's men reached first, and has them carry out seals and weights of the counting-house while she waited at the street. The Uruvolur say Bolidqiiso is that door, and that the Tantsou's men were the first into the house since the league left it. In the tale both buyers went home content.
 
 ## Treasure
 

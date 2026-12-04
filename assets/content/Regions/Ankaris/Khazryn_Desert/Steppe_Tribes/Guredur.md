@@ -60,7 +60,7 @@ A caravan coming east takes the Guredur token at the edge of the Qibudur grass, 
 
 The Guredur are a tribe of camel-camps, each under its own head, and the dovaq is the first of the heads, not their master. He holds the office by keeping the largest guest-tent on the sand: any traveler, rider or stranger who reaches it is fed, and a dovaq whose tent turns a guest away or runs short of meat is replaced by a head whose tent does not. He judges quarrels inside the tribe, and his judgment is taken because refusing it would shame the camp that refused.
 
-The dovaq is [Guredkenod Guredur]{.name data-type="being/npc"}, "camel-sword", a lean man past fifty who owns fewer camels than three of his camp heads and feeds more guests than all of them.
+The dovaq is [[being-guredkenodgrdr|Guredkenod Guredur]], "camel-sword", a lean man past fifty who owns fewer camels than three of his camp heads and feeds more guests than all of them.
 
 ## The Brother-Share
 

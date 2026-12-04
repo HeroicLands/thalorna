@@ -65,7 +65,7 @@ The Voghalur keep what each of the three orghuns said to the tribes, as their el
 
 ## How the Tribe Is Led
 
-The dovaq is [Voghalghakhiq Voghalur]{.name data-type="being/npc"}, "wolf-bow", a man of about forty who has held the office six years and who has never been inside a wall. The moot chooses the dovaq as every Sovidur moot does. The stone-keeper may refuse its choice, and the refusal stands: a man who has served a city, slept in a garrison or taken a gift from a customs-house is not invested at the stones.
+The dovaq is [[being-voghalghakhiqvghlr|Voghalghakhiq Voghalur]], "wolf-bow", a man of about forty who has held the office six years and who has never been inside a wall. The moot chooses the dovaq as every Sovidur moot does. The stone-keeper may refuse its choice, and the refusal stands: a man who has served a city, slept in a garrison or taken a gift from a customs-house is not invested at the stones.
 
 ## Feuds
 

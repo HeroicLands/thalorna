@@ -63,7 +63,7 @@ The Kesukur sell passage to every tribe on the road, which is the reason the cal
 
 A Kesukur belongs to the line of his mother. The tents and the herds are the women's and pass from mother to daughter, and a man rides out with his wife's herds and comes home to his mother's line. The office of dovaq goes the same way: when a dovaq dies, the moot chooses his successor from among the sons of his sisters, never from his own sons.
 
-The dovaq is [Khuvankharu Kesukur]{.name data-type="being/npc"}, "deer-patience", a man in his fifties chosen from among the sons of the last dovaq's sisters. His name carries the deer of the Khuvanur. The eldest, who speaks the calling, sits at the moot beside him and speaks before him on anything touching the dead.
+The dovaq is [[being-khuvankharukskr|Khuvankharu Kesukur]], "deer-patience", a man in his fifties chosen from among the sons of the last dovaq's sisters. His name carries the deer of the Khuvanur. The eldest, who speaks the calling, sits at the moot beside him and speaks before him on anything touching the dead.
 
 ## Feuds
 

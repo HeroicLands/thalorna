@@ -69,7 +69,7 @@ The village is owed the tribe's protection and not its feud. A raid on the villa
 
 The moot chooses the dovaq, and the dovaq holds both laws and judges by the riders' one. Each spring, when the river ice breaks, the dovaq goes down to the village and takes the first fish of the year from the water with a hook, and the tribe's year opens with a feast on the river flats that the village and the tribe eat together.
 
-The dovaq is [Soqritlun Soqritur]{.name data-type="being/npc"}, "fish", a woman of about forty who speaks the village's Velanthian as well as her own tongue.
+The dovaq is [[being-soqritlunsqrtr|Soqritlun Soqritur]], "fish", a woman of about forty who speaks the village's Velanthian as well as her own tongue.
 
 ## Feuds
 

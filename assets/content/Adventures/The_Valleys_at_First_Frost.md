@@ -35,13 +35,13 @@ This is a quarrel between two tribes over ground both need, with a third tribe o
 
 ## What Is Really Happening {#what-is-really-happening}
 
-[Savaghjilaq Savaghur]{.name data-type="being/npc"}, head of the Savaghur camp, lost half his beasts in the ice winter and more this summer. His own valley is open to the north wind and will not carry what he has left through another hard winter. He has brought the camp to the mouth of the Ghotakur valley to ask for shelter as guests. He cannot ask: while blood is owed between two kindreds, a man of one does not eat in the tent of the other, and guest-right begins with salt. The only roads out of a feud are a payment of horses or a marriage, and he has no horses.
+[[being-savaghjilaqsvghr|Savaghjilaq Savaghur]], head of the Savaghur camp, lost half his beasts in the ice winter and more this summer. His own valley is open to the north wind and will not carry what he has left through another hard winter. He has brought the camp to the mouth of the Ghotakur valley to ask for shelter as guests. He cannot ask: while blood is owed between two kindreds, a man of one does not eat in the tent of the other, and guest-right begins with salt. The only roads out of a feud are a payment of horses or a marriage, and he has no horses.
 
 His young riders have a third road. The riders of a dovaq gathering the steppe under his banner have offered the Savaghur herds to replace the dead ones if the tribe swears, and the young men say a camp that took the Ghotakur valley would bring the man something worth the herds. They are waiting for the first snow and for Savaghjilaq to fail.
 
-In the valley, [Jiboqlun Ghotakur]{.name data-type="being/npc"}, the valley-mother, sees a Savaghur camp at her valley mouth the week her men left, as it was in the ice winter. She has boys, old men, a few women who can shoot, and the memory of the last time.
+In the valley, [[being-jiboqlunghtkr|Jiboqlun Ghotakur]], the valley-mother, sees a Savaghur camp at her valley mouth the week her men left, as it was in the ice winter. She has boys, old men, a few women who can shoot, and the memory of the last time.
 
-North at the wall, a long stretch that fell last winter has fallen further, and [Ghotaqtoliz Ghotakur]{.name data-type="being/npc"}, the dovaq, has sent a man back to the valleys for every boy who can carry a stone.
+North at the wall, a long stretch that fell last winter has fallen further, and [[being-ghotaqtolizghtkr|Ghotaqtoliz Ghotakur]], the dovaq, has sent a man back to the valleys for every boy who can carry a stone.
 
 > [!IMPORTANT]
 > Play the custom as hard ground, not as an obstacle the party can argue away. Nobody in either camp breaks it, and the party's offer of a meal shared across the feud is refused politely and finally by both sides. The scenario is about finding the ending the custom allows.
@@ -162,7 +162,7 @@ Read or paraphrase:
 
 **Purpose.** The north's demand. Bring the wall into the valley and change the valley-mother's arithmetic.
 
-**Situation.** A wall-sworn man, [Voghaltoliz Ghotakur]{.name data-type="being/npc"}, comes out of the forest on foot, three weeks after the men left, with a frostbitten hand and a message. The stretch of the wall that fell last winter has fallen further. Ghotaqtoliz wants every boy of the valleys who can carry a stone sent north at once. Voghaltoliz will not say what came through the gap before the men closed it, and his face says enough.
+**Situation.** A wall-sworn man, [[being-voghaltolizghtkr|Voghaltoliz Ghotakur]], comes out of the forest on foot, three weeks after the men left, with a frostbitten hand and a message. The stretch of the wall that fell last winter has fallen further. Ghotaqtoliz wants every boy of the valleys who can carry a stone sent north at once. Voghaltoliz will not say what came through the gap before the men closed it, and his face says enough.
 
 **NPCs and threats.**
 

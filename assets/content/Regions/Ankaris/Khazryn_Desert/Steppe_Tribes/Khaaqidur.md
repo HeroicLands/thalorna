@@ -71,7 +71,7 @@ The dovaq calls the moot into the smoke tent at Dujar, a closed tent of felt in 
 
 A rider who kills an enemy of the tribe in a feud brings back the head. The skull is cleaned, rimmed in gold and made a cup, and the rider drinks from it at every moot for the rest of his life. A cup-holder speaks at the moot before a householder who holds none.
 
-The dovaq is [Khaaqidlun Khaaqidur]{.name data-type="being/npc"}, "gold", a woman of twenty-four, the youngest of five, who keeps the sky-gold over two elder brothers who lead the riders.
+The dovaq is [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]], "gold", a woman of twenty-four, the youngest of five, who keeps the sky-gold over two elder brothers who lead the riders.
 
 ## Feuds
 

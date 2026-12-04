@@ -15,7 +15,7 @@ data:
   packFolder: adventures
 ---
 
-The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street of [[place-wilud|Vulud]] that [Uruvolun]{.name data-type="being/npc"} sold twice four years ago, and at its end the counting-house tower of the league of [[lore-towercities|the Tower Cities]] whose door the [[lore-tantsouclt|Tantsou]] collector's men forced then, the first to enter it in some nine hundred years. [[affiliation-rwlstrb|An Uruvol guide]] brings the party to it a day behind a rival crew. A sandstorm drives the party inside, where it finds the rival crew's work half done, one of them crushed flat with nothing on top of him, and a stone watchman at the foot of the stair that is never quite where the party left it. The watchman is not hunting the party. It keeps the house's goods, and it comes for whatever the party carries.
+The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street of [[place-wilud|Vulud]] that [[being-uruvolunrwls|Uruvolun]] sold twice four years ago, and at its end the counting-house tower of the league of [[lore-towercities|the Tower Cities]] whose door the [[lore-tantsouclt|Tantsou]] collector's men forced then, the first to enter it in some nine hundred years. [[affiliation-rwlstrb|An Uruvol guide]] brings the party to it a day behind a rival crew. A sandstorm drives the party inside, where it finds the rival crew's work half done, one of them crushed flat with nothing on top of him, and a stone watchman at the foot of the stair that is never quite where the party left it. The watchman is not hunting the party. It keeps the house's goods, and it comes for whatever the party carries.
 
 ## Overview {#overview}
 

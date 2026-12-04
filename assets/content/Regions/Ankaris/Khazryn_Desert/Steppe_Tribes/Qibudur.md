@@ -75,11 +75,11 @@ The herds winter at Bulach, where the shaft is deep enough to water every horse 
 
 The Qibudur trade as much as they raid. A Qibudur horse-trader carries the tribe's credit in his head and sells on loan to riders he trusts, and debt is how the Qibudur bind other tribes to them. A rider in debt to a Qibudur trader fights beside the Qibudur and sells them news, and the trader keeps the account.
 
-The dovaq is [Kodutoliz Qibudur]{.name data-type="being/npc"}, "horse-spear", a breeder who sold his first string at twelve and keeps the lines of the tribe's stallions by heart, back seven generations. He owes his office to the traders, whose accounts bind half the central steppe to the tribe, and he consults them before the elders.
+The dovaq is [[being-kodutolizqbdr|Kodutoliz Qibudur]], "horse-spear", a breeder who sold his first string at twelve and keeps the lines of the tribe's stallions by heart, back seven generations. He owes his office to the traders, whose accounts bind half the central steppe to the tribe, and he consults them before the elders.
 
 ## The Raid
 
-In the year the Koserur wells failed, a Qibudur riding party drove off nearly a third of the Koserur horses and killed two warriors. The Qibudur call it a dry-year bargain and say they have no quarrel with the Koserur. The Koserur call it an insult they cannot yet answer. The Qibudur horse-trader [Kodujibun Qibudur]{.name data-type="being/npc"} now holds a Koserur archer's debt and wants it repaid in information about the Koserur wells.
+In the year the Koserur wells failed, a Qibudur riding party drove off nearly a third of the Koserur horses and killed two warriors. The Qibudur call it a dry-year bargain and say they have no quarrel with the Koserur. The Koserur call it an insult they cannot yet answer. The Qibudur horse-trader [[being-kodujibunqbdr|Kodujibun Qibudur]] now holds a Koserur archer's debt and wants it repaid in information about the Koserur wells.
 
 ## Caravans
 

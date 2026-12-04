@@ -61,7 +61,7 @@ No branch of [[lore-celestialroad|the Celestial Road]] crosses the Savaghur gras
 
 The Savaghur are a summer tribe and a winter scatter. From the first frost to the thaw each camp lives alone in its valley under its own head, who rules it without answer to anyone. At the thaw the camps come together at Bovi, the moot chooses or keeps the dovaq, and for the summer the dovaq speaks for the whole tribe. A camp head who has lost his herds in the winter has lost his seat by the summer.
 
-The dovaq is [Savaghbiiloq Savaghur]{.name data-type="being/npc"}, "moon-banner", a man of about forty-five who was chosen at Bovi this spring, after the winter killed the old dovaq's herds and the moot put him out.
+The dovaq is [[being-savaghbiiloqsvghr|Savaghbiiloq Savaghur]], "moon-banner", a man of about forty-five who was chosen at Bovi this spring, after the winter killed the old dovaq's herds and the moot put him out.
 
 ## The Ice Winter
 
