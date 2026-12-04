@@ -4,7 +4,7 @@ name: {full: Logthul}
 type: place
 subType: settlement
 description: "A Nordlands town whose Court of Justice is the oldest seat of law in the northern territories, where Knalthann Lawgiver earned his name."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
@@ -13,6 +13,8 @@ data:
   packFolder: nordlands
   notes: "A Nordlands town whose Court of Justice is the oldest seat of law in the northern territories, where Knalthann Lawgiver earned his name."
 ---
+
+## Overview {#overview}
 
 A suitor at the [Court of Justice at Logthul]{.name data-type="affiliation/governmental"} brings a witness and brings patience, because Logthul takes the cases the district tings cannot. The town is built around its court. The **Court of Justice at Logthul** is the oldest seat of law in the northern territories, and it is the court the north reaches for when a case is too great for a district ting.
 
@@ -31,6 +33,12 @@ The name is a plain statement of what the town is for: _log-_ is the law as it i
 ## The Present {#present}
 
 The town is built around its court, and its business is the cases the district tings cannot carry. A suitor arrives with a witness and prepares to wait. Itinerant judges who hold the standing of Vraldorv One-Hand ride out from the town to halls many days away, and the rulings they give there carry the court's weight.
+
+## Hooks {#hooks}
+
+- **A case for the court.** A party with a case too great for a district ting brings its witnesses and its patience to Logthul, and learns that the court weighs the principles of Eidgar before it weighs the testimony.
+- **The riding judge.** A judge who holds the standing of Vraldorv One-Hand rides to a hall many days away, and the ruling given there carries the court's weight. A party escorting or opposing him arrives at that hall with him.
+- **The hidden rune.** The great verdict turned on a rune hidden among the accused's belongings. A party defending or prosecuting a treason charge searches the belongings first.
 
 ## See Also {#see-also}
 

@@ -4,7 +4,7 @@ name: {full: Skulfheim}
 type: place
 subType: settlement
 description: "A Norgaad mining place whose miners knock on their timber and listen for the thursar before entering a gallery."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
@@ -31,6 +31,11 @@ The same lore reaches the saddle on the upper road from [[place-tvarnmark|Tvarnm
 Every shift at Skulfheim begins at the timber. A hand raps the roof-prop of the gallery, waits for the mountain's answer and goes in only when none comes, and a new hand learns the habit before anything else.
 
 The upper road toward the [[place-shtrdpks|Shattered Peaks]] is part of the place's ground. Travelers who climb it leave cloaks at the great stone on the saddle for the people the mountains took, and the memorial stones along it name some of the lost.
+
+## Hooks {#hooks}
+
+- **The answering knock.** The miners of Skulfheim say the Vruthborg workings knock back every time. A party hired to open a gallery waits at the timber for an answer, and the miners decide among themselves what to do when one comes.
+- **A name on a stone.** The king's brother and most of his forty companions never came back from the upper road. A family wants a name found among the memorial stones, and the party climbs from Tvarnmark toward the Shattered Peaks to read them.
 
 ## See Also {#see-also}
 

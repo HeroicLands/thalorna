@@ -4,7 +4,7 @@ name: {full: Hrindstead}
 type: place
 subType: settlement
 description: "A Nordheim settlement down the Nalthmark road, raised on old hall-posts in an oak grove the Varokhi Eichthúl clan claims as its own."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
@@ -31,6 +31,12 @@ To the settlers the grove is ground walked and witnessed. To the Eichthúl it is
 The stockade stands on its old posts, and the grove around it remains disputed. The [Eichthúl]{.name data-type="affiliation/lineage"} hold that the oaks are theirs and that no one may take from them without the shaman's consent. The settlers hold that the ground they walked with fire is theirs. Neither side yields the grove, and the second stockade stands on the first one's posts.
 
 Anyone coming down the [[place-nalthmark|Nalthmark]] road arrives in the middle of the quarrel. The oak ring is holy to the Eichthúl and the walked bounds are holy to the settlers, so each cut of wood in the grove is an act one side calls a taking.
+
+## Hooks {#hooks}
+
+- **The first cut.** Each cut of wood in the grove is an act one side calls a taking. A party hired to fetch timber or escort a cart is in the quarrel at the first axe-stroke.
+- **The shaman's consent.** The Eichthúl hold that no one takes from a protected grove without the shaman's consent. A party that can bring the shaman to the table is offered a hearing by one side and watched by the other.
+- **New timber on old posts.** The first stockade was burned and the second stands on its posts. A party that stays the night learns who keeps watch on the ring of oaks.
 
 ## See Also {#see-also}
 
