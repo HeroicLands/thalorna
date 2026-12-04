@@ -96,6 +96,10 @@ The First of the Wall is [[being-shlmishtmtsl|Shelem Ishtem Tsul]], a small, bow
 - **Find a man.** A party hunting someone who came south may ask the Keeper of the Wall-Names. He will say whether a man of that description took the wall, and he will not say which wall-name he took.
 - **News of the flats.** The Guides know which springs have turned, which paths have fallen in and which parties have not come back, and they tell it to a party they are about to walk with.
 
+## What It Wants Now {#present}
+
+The order wants to keep the wall manned and the flats crossed. [[being-shlmishtmtsl|Shelem Ishtem Tsul]] is First of the Wall at [[place-qptlulneok|Q'aptel'ul Ne'ok]] and has guided more expeditions to the gate than any brother living. The garrison lord, [[being-tsulishkul|Tsul Ishkul]], confirms the First and counts the Wall-Sworn among his stores, and the order holds that its wall-names bind a man more closely than his lord does. Two orders are its rivals. The Blood-Workers hold the same walls and march with the same expeditions and do not eat with them, and the Severers wait at the gate for each returning band's ledger and look hard at every Wall-Sworn who comes in with it. The Severers say a sentence still stands on a Blood-Denied brother, and the Wall-Sworn say the wall-name stands on him instead. Merchants who sell the expeditions their own guides undercut the order's escorts, and the Wall-Sworn call them the quickest way onto the flats and the slowest way back.
+
 ## See Also {#see-also}
 
 [[place-qptlulneok|Q'aptel'ul Ne'ok]]

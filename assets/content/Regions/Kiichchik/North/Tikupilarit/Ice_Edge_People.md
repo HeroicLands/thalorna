@@ -119,6 +119,10 @@ The Ice-Edge People deal with outsiders as little as they can.
 
 The Ice-Edge People fight with sinew-backed bows, spears and knives of stone and copper, and in the old wars they wore armor (_salaq_) of bone and ivory plates. They have fought no war between peoples in living memory. Feuds between families still end in killings, and a killing still ends in a name or in blood. Their danger to the compact is not war. It is the East People, who outhunt every people they meet with skin boats, dogs and the toggling harpoon, and whose advance pushes Those Who Give Way into the hunting country at the edge of the [[affiliation-osetakona|Maple People]].
 
+## Current Situation {#present}
+
+The villages keep to themselves and the coast around them is shifting. The East People, kin who have gone east from Whale Point along the frozen coast, outhunt every people they meet with skin boats, dogs and the toggling harpoon, and their advance pushes Those Who Give Way south into the hunting country at the edge of the [[affiliation-osetakona|Maple People]]. The Cedar People trade at [[place-simimanik|Simi Manik]], the southernmost village, every midsummer, and every few years their war canoes come north for slaves instead, so the village keeps a watch and a set of bone armor for them. The forest hunters come down the rivers of the Lake Tundra in spring to trade at [[place-taqvamiq|Taqvamiq]]. Feuds between families still end in killings, and each killing is settled in the men's houses with a name or with blood. A village that refuses a Messenger Feast invitation has declared a feud, and a village that gives less than it was given is sung about for years. The [[affiliation-redstncmpct|Red Stone Compact]] gives no one standing here.
+
 ## See Also {#see-also}
 
 [[lore-tikupilaritclt|Tikupilarit]]

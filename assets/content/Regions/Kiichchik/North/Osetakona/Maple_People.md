@@ -178,6 +178,10 @@ The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to
 
 The Grove's lake country is where the north's copper comes from. It lies in the ground pure on the shores of the [Copper Lake]{.name data-type="place/feature"}, and the Copper People's smiths hammer it cold into blades, awls and sheets that the other nations want. Canoes carry it with furs, maple sugar and dried fish along the waterways to Ha'nal Shi'lan and beyond. Southern goods reach the Grove last and fewest, by way of the Turquoise People and the One Fire.
 
+## Current Situation {#present}
+
+The Grove's quarrels are with its neighbors, and its own kettle is slow. The copper trade with the [[affiliation-tokchiaska|One Fire]] has been an unboiled kettle for three councils, so each nation trades as it likes. [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier, is claimed by the One Fire as well, and each side accuses the other of raiding under cover of pipe kinship. The Grass People raid the Birch People's villages in the west. [[lore-nordheimnclt|Nordmen]] from the [[place-nrdlndsrgn|Nordlands]] burned [[place-tsiorhenten|Tsiorhenten]], a Dawn People village, last summer and carried four of its people away, and the Maple People have no name for them and no agreement on what to do. Hunting bands driven out of the far woods by newcomers from the ice are moving into the Pine People's country. The Grove's delegates to the [[affiliation-redstncmpct|Red Stone Compact]] can promise only what the great council has boiled down, so when the Turquoise People sent Pipe Bearers the Grove did not smoke, and the Turquoise People have not forgotten it. Of the saplings at the Kettle, [[being-taroskwakerens|Taroskwakerens]] is a Crane man whose defenders cite his seat as proof that the titles are open, and whose clan mothers point out that it took a deed of that size to seat one.
+
 ## See Also {#see-also}
 
 [[lore-osetakonaclt|Osetakona]]
