@@ -4,7 +4,7 @@ name: {full: Kanwewiwe}
 type: being
 subType: npc
 description: The war leader of the Coyote band of the Long Grass, who has counted more coups on the One Fire than any man alive and whose raid brought the One Fire down on the Forks.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The autumn before last he raided two of the One Fire's western towns and brought
 He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Forks' demand in public and has not laughed at it in private. A party that wants to ride east to the One Fire's towns, or wants the Coyote band's help in a fight, finds him delighted. A party that asks him to go and fetch the thirty-one is asking him to raid the One Fire again, which he has been waiting to be asked.
 
 What he wants is his mother's brother's death at the Red Quarry paid for by the One Fire.
+
+## Psyche
+
+### Personality
+
+Generous, proud and scarred, he laughs in public at what he does not laugh at in private.
+
+### Motivation
+
+He wants his mother's brother's death at the Red Quarry paid for by the One Fire.
+
+### Strengths
+
+He has counted more coups on the One Fire than any man alive, and his band follows him gladly.
+
+### Weaknesses
+
+His raids draw answers that fall on others: the Forks burned while his band was a hundred miles away.
+
+## Social
+
+### Companions
+
+The warriors of the Coyote band, who paint coyotes on their shields.
+
+### Patrons
+
+His band, which keeps the robe his mother's brother wore, with the hole in it.
+
+### Enemies
+
+The One Fire's nobles, and the lodge owners of the Forks who would shut their pits against him.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Kanwewiwe is the war leader of the Coyote band of the Long Grass.
 
 ## Plot Hooks
 

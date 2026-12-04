@@ -4,7 +4,7 @@ name: {full: Mahintayu}
 type: being
 subType: npc
 description: The bundle keeper of the Cairn band, who will not open the bundle at Thunder Cliff until the bands give away a robe for every animal that rotted.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -47,6 +47,42 @@ Mahintayu, Sky Dream, is the bundle keeper (_chekanka_) of the Cairn band of the
 Last autumn the drive at Thunder Cliff went too well: well over a thousand animals went over the cliff in one run, and half of them rotted before the bands could butcher them. The herds have been thin in the west since. Mahintayu says, as the bundle keepers of the west say in [[lore-nipanheshehin|Earth's Breath]], that the herd went back under the earth because it was wasted, and that it will not come to Thunder Cliff this autumn unless the bands that drove there give away a robe for every animal that rotted. She will not open the bundle on the cliff until they do. This autumn's hunt chief, [[being-toshewiwan|Toshewiwan]] of the Cliff band, says that the herds are thin across the whole west, and that the bands should not be made to pay for a dry summer. Neither will drive against the other, and the bands are already gathering in the valley below the cliff.
 
 What she wants is the waste answered with a robe for every animal that rotted, so that the herds come back.
+
+## Psyche
+
+### Personality
+
+Firm and grave, she holds that what is wasted is owed.
+
+### Motivation
+
+She wants the waste answered with a robe for every animal that rotted, so that the herds come back.
+
+### Strengths
+
+She keeps the bundle and leads the singing over it, and the Cairn band stands behind her.
+
+### Weaknesses
+
+She will not open the bundle until she is paid, and the bands will not pay on her word alone.
+
+## Social
+
+### Companions
+
+The Cairn band, who keep the drive lanes at Thunder Cliff.
+
+### Patrons
+
+The bundle keepers of the west, who share her teaching.
+
+### Enemies
+
+[[being-toshewiwan|Toshewiwan]], the hunt chief, who says the dry summer is to blame.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Mahintayu is the bundle keeper of the Cairn band.
 
 ## Plot Hooks
 

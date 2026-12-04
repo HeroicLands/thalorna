@@ -4,7 +4,7 @@ name: {full: Shewantiyu}
 type: being
 subType: npc
 description: The eldest lodge owner of the Forks, whose lodge burned and whose youngest daughter was carried off, who has shut the village's cache pits against the Coyote band.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The war party came because the Coyote band of the [[place-watotenlargn|Long Gras
 She is a thin, hard woman of fifty-five, living in a lodge her sisters' husbands are still roofing. The village's speaker, [[being-hetanwinte|Hetanwinte]], says the Forks is doing what the [Burned Village]{.name data-type="place/site"} did; she says the Burned Village shut its pits against the hungry, and the Coyote band is not hungry. A party willing to go east into the One Fire's country after the captives has her blessing, her best robes, and the whole village's.
 
 What she wants is her youngest daughter brought home from the One Fire, by the band whose raid let her be taken.
+
+## Psyche
+
+### Personality
+
+Thin, hard and unbending, a woman who has counted what she lost.
+
+### Motivation
+
+She wants her youngest daughter brought home from the One Fire, by the band whose raid let her be taken.
+
+### Strengths
+
+She is the eldest lodge owner of the Forks, and the lodge owners follow her.
+
+### Weaknesses
+
+Grief makes her rigid; she would shut the pits against the one band that can bring the captives back.
+
+## Social
+
+### Companions
+
+Her sisters and their husbands, who are still roofing her lodge.
+
+### Patrons
+
+The lodge owners of the Forks.
+
+### Enemies
+
+[[being-kanwewiwe|Kanwewiwe]] and the Coyote band, whose raid brought the burning.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Shewantiyu is the eldest lodge owner of the Forks.
 
 ## Plot Hooks
 

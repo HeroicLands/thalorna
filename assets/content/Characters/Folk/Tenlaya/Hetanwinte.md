@@ -4,7 +4,7 @@ name: {full: Hetanwinte}
 type: being
 subType: npc
 description: The village speaker of the Forks, who has bargained with the bands for fifteen years and holds that shutting the cache pits against a band under the Corn Pipe is the old crime again.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -49,6 +49,42 @@ The lodge owners of the Forks, led by [[being-shewantiyu|Shewantiyu]], have agre
 He is fifty, soft-spoken, with a trader's memory for every debt on the river. He lost a sister's son in the raid. A party at the Forks this autumn is asked to witness the trading, and a party that can carry a word to the Coyote band's camp on the winter grass, and bring one back, is doing what he cannot be seen to do.
 
 What he wants is the Forks' cache pits open to every band under the Corn Pipe this autumn, the Coyote band among them.
+
+## Psyche
+
+### Personality
+
+Careful, soft-spoken and patient, with a trader's memory for every debt on the river.
+
+### Motivation
+
+He wants the Forks' cache pits open to every band under the Corn Pipe this autumn, the Coyote band among them.
+
+### Strengths
+
+He has kin in three of the bands, and he has kept the peace of the autumn trading for fifteen years.
+
+### Weaknesses
+
+He lost a sister's son in the raid, and the village's anger sits close to his own.
+
+## Social
+
+### Companions
+
+Kin in three of the hunting bands, and the runners he sends to Bison Ford.
+
+### Patrons
+
+[[being-kohanipo|Kohanipo]], the bundle keeper of Bison Ford, whose answer he waits on.
+
+### Enemies
+
+[[being-shewantiyu|Shewantiyu]] and the lodge owners who would shut the cache pits, whom he calls the heirs of the Burned Village.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Hetanwinte is the village speaker of the Forks and bargains with the hunting bands.
 
 ## Plot Hooks
 
