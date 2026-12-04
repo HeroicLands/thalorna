@@ -17,16 +17,17 @@ data:
   socialTies: {being-haldrekvane: patron}
   gender: male
   species: humanflk
-  born: null
+  born: "691.180"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 11"
+  weight: 165 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: blue
+    hair_color: dark_blonde
+    skin_color: fair
+    complexion: [weathered]
+    hair_style: braided
     extra_features: []
   packFolder: aureldiaaelwyth
   items:
@@ -406,7 +407,7 @@ sohl:
 
 # Appearance {#appearance}
 
-A Warrior of the Nine Fords is a lean, weathered forest clansman in mail and plaid, with a spear, a round shield and a long knife, who walks the trackstone paths in single file behind his war-chief.
+A Warrior of the Nine Fords is a lean, weathered forest clansman of about twenty-eight, 5'11" and medium build, with fair skin, braided dark blond hair and blue eyes, in mail and plaid, with a spear, a round shield and a long knife, who walks the trackstone paths in single file behind his war-chief.
 
 # Dossier {#dossier}
 

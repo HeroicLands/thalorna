@@ -247,6 +247,12 @@ data:
     - {name: garrad, tongue: peshtari, built: [garbod, humrad], gloss: the cattle stead}
     - {name: skarrad, tongue: peshtari, built: [skarod, humrad], gloss: the horse stead}
     - {name: barrad, tongue: peshtari, built: [barod, humrad], gloss: the pig stead}
+    - {name: dumrad, tongue: peshtari, built: [dummak, humrad], gloss: the count stead}
+    - {name: lugrad, tongue: peshtari, built: [lugen, humrad], gloss: the small stead}
+    - {name: slagrad, tongue: peshtari, built: [slagor, humrad], gloss: the spear stead}
+    - {name: nokrad, tongue: peshtari, built: [nokel, humrad], gloss: the night stead}
+    - {name: krosrad, tongue: peshtari, built: [krosk, humrad], gloss: the raid stead}
+    - {name: ardelrad, tongue: peshtari, built: [ardel, humrad], gloss: the deer stead}
     - {name: vailenri, tongue: peshtari, built: [vailen], gloss: the still wood}
     - {name: ardelri, tongue: peshtari, built: [ardel], gloss: the deer wood}
     - {name: sedalri, tongue: peshtari, built: [sedal], gloss: the stream wood}
@@ -305,7 +311,7 @@ The Peshtari Language is the tongue of Eilwìth's five tribal peoples: the [[lor
 
 All five peoples speak Peshtari, each in a way of its own. The three tribes of [[lore-peshtarclans|the Peshtar]] speak three ways of it that each follows easily: the Kelgar quick and clipped, the Bradhar softest of the three, the Lonagar slow and rounded. The Durrask and the Seilvri went south from the Peshtar clans long ago, and their two ways of speaking have drifted furthest. A Durrask and a Seilvri speaking their own ways can barely follow each other, and each is hard going for a clansman of the north, but it is one tongue: the same words for herd, stone, fog and death stand in all five, and a speaker who slows down is understood.
 
-Nobody writes it. The clans keep their law, their bargains and their dead in memory, and the shamans, the Grey Heads and the name-keepers hold the most. Lowlanders who write a Peshtari name set it down in the island's roman letters as they hear it.
+Nobody writes it. The clans keep their law, their bargains and their dead in memory, and the shamans, the Gray Heads and the name-keepers hold the most. Lowlanders who write a Peshtari name set it down in the island's roman letters as they hear it.
 
 ## Where It Comes From
 

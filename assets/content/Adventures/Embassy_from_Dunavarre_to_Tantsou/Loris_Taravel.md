@@ -7,7 +7,7 @@ description: "Diplomatic aide and translator of Dúnavarre’s embassy to Tantso
 tags: [embassy-to-tantsou]
 data:
   templatePriority: null
-  archetypes: [courtier, infiltrator]
+  archetypes: [courtier, scholar]
   occupation: Diplomatic Aide
   lore: []
   culture: aelwythanclt

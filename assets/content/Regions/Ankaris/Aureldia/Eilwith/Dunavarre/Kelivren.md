@@ -23,7 +23,7 @@ data:
 
 ## Overview {#overview}
 
-**Kelivren** (_keh-LIV-ren_) is the commandery of the [[affiliation-justbladeordr|Order of the Just Blade]], a walled house of grey stone on a spur at the foot of [[place-dunavarre|Dúnavarre]]'s western hills, with a village of about six hundred people in the valley beneath it. Below the walls lies the tiltyard of the [[lore-kelivrentrny|Royal Kelivren Tournament of Chivalry]], the greatest martial gathering on [[place-eilwith|Eilwìth]]. Behind it, a day's ride up the valley, the Order's road goes into [[place-teilvari|Teilvari]].
+**Kelivren** (_keh-LIV-ren_) is the commandery of the [[affiliation-justbladeordr|Order of the Just Blade]], a walled house of gray stone on a spur at the foot of [[place-dunavarre|Dúnavarre]]'s western hills, with a village of about six hundred people in the valley beneath it. Below the walls lies the tiltyard of the [[lore-kelivrentrny|Royal Kelivren Tournament of Chivalry]], the greatest martial gathering on [[place-eilwith|Eilwìth]]. Behind it, a day's ride up the valley, the Order's road goes into [[place-teilvari|Teilvari]].
 
 ## History {#history}
 

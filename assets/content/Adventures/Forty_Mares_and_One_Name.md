@@ -4,7 +4,7 @@ name: {full: Forty Mares and One Name}
 type: scenario
 subType: adventure
 description: The highland breeders want their brood mares back; the war-leader who took them wants the names of the riders who killed his brother.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [thornwold, stonyford, cntrlhghlnds]
@@ -55,7 +55,7 @@ The pursuit’s surviving herdsmen describe the ford and their weapons. They ack
 
 **If bypassed.** Kadrum asks how the party knows its accusation is true. A name bought from tavern rumor is a weapon he can use, but the party has no evidence to defend when the wrong household is threatened.
 
-### What the Grey Heads count
+### What the Gray Heads count
 
 At a Durrask stead in [[place-thornwold|the Thornwold]], Kadrum hears the report in the presence of those who keep his people’s count. This is a meeting during his present term, not a second autumn swearing. He names his brother’s death and asks for the name that answers it.
 
@@ -68,7 +68,7 @@ At a Durrask stead in [[place-thornwold|the Thornwold]], Kadrum hears the report
 
 ### Taking horses through a watched country
 
-The surviving mares are kept on Durrask grazing in the oak folds. The party’s copied records identify which animals belong to the stolen stock. A negotiated recovery gives time to sort the herd. A theft must be accomplished while its keepers are elsewhere, and a chase risks mares and foals on rough ground.
+The surviving mares are hidden in the oak folds of Krosrad, the raid stead on the western ridges of the Thornwold nearest the Central Highlands. The party’s copied records identify which animals belong to the stolen stock. A negotiated recovery gives time to sort the herd. A theft must be accomplished while its keepers are elsewhere, and a chase risks mares and foals on rough ground.
 
 **Choices and consequences.** Recover a smaller sound group, risk the whole herd, or accept a delayed delivery witnessed by both communities. Armed pursuit in the folds favors the Durrask. Open grazing favors riders who know the animals. Neither side gains a new army because the party draws a sword.
 
@@ -80,7 +80,7 @@ The route also shows the uneven pattern of raids: one Aldorathi estate’s stock
 
 At the pens the party accounts for the recovered mares and the promises it makes. At the stead Kadrum receives whatever testimony it undertakes to carry. These reports can be made separately, but neither employer is entitled to a false report.
 
-**Choices and rewards.** A party can return the mares without giving a name; take Kadrum’s horses and deliver the witnessed account; disclose his selective protection to the count’s keepers; or hide one bargain from the other side. The fair-court can settle ownership and payment. It cannot declare a Durrask death avenged. The Grey Heads can question Kadrum’s fitness for another term; they cannot make the levy disappear.
+**Choices and rewards.** A party can return the mares without giving a name; take Kadrum’s horses and deliver the witnessed account; disclose his selective protection to the count’s keepers; or hide one bargain from the other side. The fair-court can settle ownership and payment. It cannot declare a Durrask death avenged. The Gray Heads can question Kadrum’s fitness for another term; they cannot make the levy disappear.
 
 **If bypassed.** The employers act on the missing report. Alfmund treats unrecovered animals as a loss; Kadrum searches for the riders by other means. A party holding witnesses’ names still chooses whether to release them later.
 
@@ -92,7 +92,7 @@ The levy keeps the southern grazing thinly watched. Kadrum seeks the killers and
 
 - Returned mares preserve a breeding season and pay the party without ending the feud.
 - A named killer becomes a particular target. Follow what the party actually reveals, including whether it warns the household.
-- A bargain witnessed by the Grey Heads limits what Kadrum can deny, but binds only the acts it names.
+- A bargain witnessed by the Gray Heads limits what Kadrum can deny, but binds only the acts it names.
 - Evidence of the baron’s silver threatens Kadrum’s next swearing. An unsupported accusation may instead strengthen his claim that outsiders lie about the steads.
 
 ## See Also {#see-also}

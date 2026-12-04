@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "684.160"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 9"
+  weight: 150 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
-    extra_features: []
+    eye_color: brown
+    hair_color: dark_brown
+    skin_color: pale
+    complexion: [wan]
+    hair_style: short
+    extra_features: [palms rubbed raw]
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Godrik Stonibi appears beyond a dark window, his face close to the glass. His clothes are soaked, his palms raw, and he asks calmly to be let inside before the tide comes.
+Godrik Stonibi is a 35-year-old man of 5'9" and medium build, with wan, pale skin, short dark brown hair and brown eyes. He appears beyond a dark window, his face close to the glass. His clothes are soaked, his palms raw, and he asks calmly to be let inside before the tide comes.
 
 # Dossier {#dossier}
 

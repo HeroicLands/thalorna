@@ -119,6 +119,193 @@ data:
       market: local
       economicFocus: rendering
       notes: "The rendering village at the mouth of the shore's one sheltered inlet, where fish and seal are boiled down for lamp oil."
+    - settlement: Hlomvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 580}
+      market: local
+      economicFocus: fishing
+      notes: "Gray inlet. A cove of gray shingle under the shoulder of Hlomfell, the nearest of the smaller coves to the cart road from the city."
+    - settlement: Skromvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 560}
+      market: local
+      economicFocus: fishing
+      notes: "Crag inlet. A cove under the crags west of Vrellnes, whose boats are hauled high up the shingle before a westerly."
+    - settlement: Snivlavík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 550}
+      market: local
+      economicFocus: fishing
+      notes: "Stream inlet. A cove where a stream comes down through turf to the shingle, with the greenest grazing on the shore behind it."
+    - settlement: Flomvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 540}
+      market: local
+      economicFocus: fishing
+      notes: "Blubber inlet. A cove facing the seal skerries east of Dvonvík, whose families take seals in the autumn and cart the blubber to Glervhavan."
+    - settlement: Thresknes
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 520}
+      market: local
+      economicFocus: fishing
+      notes: "Keel headland. A low point where the shore's boats are built and tarred, and where the other coves bring their keels for mending."
+    - settlement: Snirnes
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 500}
+      market: local
+      economicFocus: fishing
+      notes: "Wind headland. An exposed point facing the westerlies, whose boats go out in an easterly and stay on the shingle otherwise."
+    - settlement: Vatanvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 500}
+      market: local
+      economicFocus: fishing
+      notes: "Water inlet. A cove named for the spring that runs down its cliff into the spring-house above the shingle."
+    - settlement: Fosknes
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 480}
+      market: local
+      economicFocus: fishing
+      notes: "Ash headland. A point whose turf burned to the rock in a dry summer beyond memory and has grown back thin."
+    - settlement: Hrafanvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 460}
+      market: local
+      economicFocus: fishing
+      notes: "Raven inlet. A cove under a cliff where the ravens nest, at the western end of the shore."
+    - settlement: Hrumvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 450}
+      market: local
+      economicFocus: fishing
+      notes: "Barrow inlet. A cove below an old howe on the slope, which the village keeps clear of its goats."
+    - settlement: Skipvík
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 420}
+      market: local
+      economicFocus: fishing
+      notes: "Ship inlet. A cove where the city's hulls put in each spring to take on crews from the shore."
+    - settlement: Solvanes
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: village
+      fortification: null
+      stronghold: null
+      holder: "The village families"
+      population: {actual: 400}
+      market: local
+      economicFocus: fishing
+      notes: "Sun headland. A point facing south toward Élavendre, where the fish dry fastest on the racks."
+    - settlement: Hrimstead
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: hamlet
+      fortification: null
+      stronghold: null
+      holder: "The shipping houses of the city"
+      population: {actual: 80}
+      market: subsistence
+      economicFocus: herding
+      notes: "Rime farmstead. Steadings high under the bare turf of Hlomfell, whose goats come down when the frost does."
+    - settlement: Hrendstead
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: hamlet
+      fortification: null
+      stronghold: null
+      holder: "The shipping houses of the city"
+      population: {actual: 80}
+      market: subsistence
+      economicFocus: herding
+      notes: "Boundary farmstead. Steadings by the boundary stone on the ridge, where the cart road crosses from the city's side to the shore's."
+    - settlement: Steinstead
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: hamlet
+      fortification: null
+      stronghold: null
+      holder: "The shipping houses of the city"
+      population: {actual: 70}
+      market: subsistence
+      economicFocus: herding
+      notes: "Stone farmstead. Steadings walled in dry stone on the slope above Vrellnes, which make goat cheese for the city's market."
+    - settlement: Mosstead
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: hamlet
+      fortification: null
+      stronghold: null
+      holder: "The shipping houses of the city"
+      population: {actual: 60}
+      market: subsistence
+      economicFocus: herding
+      notes: "Moss farmstead. Steadings on the wet ground above Glervhavan, where a few sheep graze the moss and the turf."
+    - settlement: Frildstead
+      polity: affiliation-calypsa
+      location: place-calypsashore
+      type: hamlet
+      fortification: null
+      stronghold: null
+      holder: "Its families"
+      population: {actual: 40}
+      market: subsistence
+      economicFocus: herding
+      notes: "Free farmstead. Steadings whose families hold their turf outright and graze no house's ground on shares."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []

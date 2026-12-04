@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "620.200"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 6' 4"
+  weight: 240 lbs
+  frame: massive
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: greying_black
+    skin_color: pale
+    complexion: [ashen]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Gerolt Sarne stands amid the largest kiln’s heat, a great figure in black mail. Pale bone shows between the plates; the outline wavers in the rising air. His voice has the rasp and thrust of bellows.
+Gerolt Sarne is a man of 6'4" and massive build, with ashen, pale skin, short black hair gone gray and gray eyes. The priory's accounts enter a Flame-Warden of about forty-five, and the figure at the kiln shows no age at all. He stands amid the largest kiln’s heat, a great figure in black mail. Pale bone shows between the plates; the outline wavers in the rising air. His voice has the rasp and thrust of bellows.
 
 # Dossier {#dossier}
 

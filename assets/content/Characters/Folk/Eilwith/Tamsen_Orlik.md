@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "656.040"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 9"
+  weight: 130 lbs
+  frame: light
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: grey
+    skin_color: pale
+    complexion: [wan, wrinkled]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Tamsen Orlik sits beside a cold brazier, gaunt in his gray robe. His sack holds salt, his bell hangs within reach, and his record lies open across his knees. He speaks courteously and takes time to rise.
+Tamsen Orlik is a 63-year-old man of 5'9" and light build, with wan, lined, pale skin, short gray hair and gray eyes. He sits beside a cold brazier, gaunt in his gray robe. His sack holds salt, his bell hangs within reach, and his record lies open across his knees. He speaks courteously and takes time to rise.
 
 # Dossier {#dossier}
 

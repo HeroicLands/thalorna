@@ -15,12 +15,24 @@ data:
   affiliations: {kingdmdnvr: {rank: 2}}
   gender: male
   species: humanflk
+  born: "671.200"
+  died: null
+  height: 5' 8"
+  weight: 165 lbs
+  frame: medium
+  appearance:
+    eye_color: brown
+    hair_color: greying_dark_brown
+    skin_color: light
+    complexion: [smooth]
+    hair_style: short
+    extra_features: [ink-stained fingers]
   packFolder: adventures
 ---
 
 # Appearance {#appearance}
 
-Baridan Aléndavel keeps his chamberlain's staff of office within reach and his tablets under his arm. His clothes are neat and unadorned, and he is rarely seen without a clerk or a servant waiting for his next instruction.
+Baridan Aléndavel is a 48-year-old man of 5'8" and medium build, with smooth, light skin, short dark hair going gray and brown eyes, and ink stains on his fingers. He keeps his chamberlain's staff of office within reach and his tablets under his arm. His clothes are neat and unadorned, and he is rarely seen without a clerk or a servant waiting for his next instruction.
 
 # Dossier {#dossier}
 

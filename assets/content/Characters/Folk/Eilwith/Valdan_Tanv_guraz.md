@@ -37,7 +37,7 @@ data:
 
 # Appearance {#appearance}
 
-Valdan Tanv-guráz (_VAHL-dahn tahnv-goo-RAHZ_) is a Khazár man of about three hundred years, 5'1" and of heavy build, with pale, rough skin, grey hair and a grey beard worn short and square, and grey eyes. An old scar runs along the line of his jaw. At the Gate he wears a plain grey mantle over mail, and he carries no weapon there.
+Valdan Tanv-guráz (_VAHL-dahn tahnv-goo-RAHZ_) is a Khazár man of about three hundred years, 5'1" and of heavy build, with pale, rough skin, gray hair and a gray beard worn short and square, and gray eyes. An old scar runs along the line of his jaw. At the Gate he wears a plain gray mantle over mail, and he carries no weapon there.
 
 # Dossier {#dossier}
 

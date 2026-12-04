@@ -4,7 +4,7 @@ name: {full: Nets from Both Shores}
 type: scenario
 subType: adventure
 description: A missing boat divides two shores, while the nets they cut from one another line the dens above the reed-beds.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [reedgill, koldmere, brynwold, stonyford]

@@ -44,7 +44,7 @@ The hearing matters to more than the parties. If the syndicates pay, the Norodar
 
 ## What a Party Finds {#what-a-party-finds}
 
-The hall is one long room. The three chairs stand on a low step at the landward end under the window that looks up at the old city, the parties stand before them, and benches for listeners run along both walls to the harbor doors. A witness speaks from a stone set in the floor before the step, and anyone who speaks from it is held to have spoken under the Sea-Law. Behind the step a door leads to the master arbitrators' rooms and the chest where the roll is kept.
+The hall is one long room. The three chairs stand on a low step at the landward end under the window that looks up at the old city, the parties stand before them, and benches for listeners run along both walls to the harbor doors. A witness speaks from a stone set in the floor before the step, and whatever is said from the stone is held to be spoken under the Sea-Law. Behind the step a door leads to the master arbitrators' rooms and the chest where the roll is kept.
 
 A stranger may come in and listen to any hearing, and a stranger who has a dispute with a Kalipsan house may bring it here, pay his half of the arbitrators' fee, and be heard as a citizen would be.
 

@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "670.300"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 6' 0"
+  weight: 185 lbs
+  frame: heavy
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: blue
+    hair_color: greying_brown
+    skin_color: fair
+    complexion: [weathered, ruddy]
+    hair_style: long
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Gorlen travels with a small company in the mail and plaid of the forest clans. He speaks for the company at the trackstones and expects his companions to wait while he finishes.
+Gorlen is a 49-year-old man of 6'0" and heavy build, with weathered, ruddy skin, long brown hair going gray and blue eyes. He travels with a small company in the mail and plaid of the forest clans. He speaks for the company at the trackstones and expects his companions to wait while he finishes.
 
 # Dossier {#dossier}
 

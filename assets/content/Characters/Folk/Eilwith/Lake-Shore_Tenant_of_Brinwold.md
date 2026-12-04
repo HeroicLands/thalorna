@@ -17,16 +17,17 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "675.110"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 8"
+  weight: 160 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: brown
+    skin_color: fair
+    complexion: [weathered, ruddy]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
   items:
@@ -408,7 +409,7 @@ sohl:
 
 # Appearance {#appearance}
 
-A Lake-Shore Tenant of Brinwold is a weather-reddened upland man in a wool tunic and trousers, with a reed-hook and a knife at his belt and a fish-spear in his boat, who stands on his own shingle as though he owns it.
+A Lake-Shore Tenant of Brinwold is a man of about forty-four, 5'8" and medium build, with weathered, ruddy skin, short brown hair and gray eyes, a weather-reddened upland man in a wool tunic and trousers, with a reed-hook and a knife at his belt and a fish-spear in his boat, who stands on his own shingle as though he owns it.
 
 # Dossier {#dossier}
 

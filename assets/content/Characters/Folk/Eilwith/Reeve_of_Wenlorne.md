@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "-1034.200"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 6' 3"
+  weight: 165 lbs
+  frame: light
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: grey
+    skin_color: pale
+    complexion: [ashen]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-The Reeve of Wenlorne is a tall, dry-faced host in a gray coat, carrying keys and a lantern. He bows at the gate, writes a guest’s name in his ledger and speaks in a level, dusty voice.
+The Reeve of Wenlorne is a tall, dry-faced man of about fifty, 6'3" and light build, with ashen, pale skin, short gray hair and gray eyes, a host in a gray coat, carrying keys and a lantern. He bows at the gate, writes a guest’s name in his ledger and speaks in a level, dusty voice.
 
 # Dossier {#dossier}
 

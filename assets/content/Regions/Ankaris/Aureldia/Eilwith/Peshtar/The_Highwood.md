@@ -19,6 +19,12 @@ data:
 
 It is the country of [[affiliation-bradhar|the Bradhar]], about twenty-four thousand people in some forty clans, and the largest of the three Peshtar countries. Their stone circle stands on a bare shoulder of moor, and from it the sea and the legion's camp can both be seen on a clear day.
 
+The Bradhar are horse-people, and the open heights above the pines are their grazing: a clan's standing is reckoned in mares, and the herds of moor horses run in bands on the high moor. They hunt deer and boar from the saddle on the moor and on foot in the pines, run sheep and goats behind the horses, and keep a few cattle in the sheltered glens.
+
+The clans fall into two kinds. The river clans winter their cattle in the glens nearest Kaermouth, at Sedloban and Garloban, and trade the cattle for salt and iron with the merchant houses' factors at the forest edge. The hill clans hold the high ground: Skelros, a steading at the edge of the high moor, and Lourgel, a summer camp on the open heights where mares and foals run in bands.
+
+Each clan is ruled by its war-chief and its shaman, and the shamans gather at the stone circle on the shoulder of moor. The War-Leader is [[being-taskain|Taskain]], war-chief of a hill clan. The Republic of Ondareth holds the southern frontier, and its legion has burned the ground north of Kaermouth into a belt of ash and stumps that the clans cross at night. The dead pines of Blackkiln Priory in the south-east are entered by no Bradhar. The high pastures to the north and east are shared, by force, with [[affiliation-kelgar|the Kelgar]].
+
 ## Current Situation {#present}
 
 The [[lore-grukaraelwyth|Grukar]] nest at Mossglen, in a granite glen under the high moor, takes the hill clans' sheep while their fighters face the legion, and the nest at Pinehollow in the northern pines kills herdsmen on the high pastures.
@@ -30,3 +36,6 @@ The [[lore-grukaraelwyth|Grukar]] nest at Mossglen, in a granite glen under the 
 
 [[place-kaermouth|Kaermouth]]
 : the legion's town below its southern edge
+
+[[place-blackkilnpriory|Blackkiln Priory]]
+: the dead pines on its south-eastern fringe

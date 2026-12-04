@@ -19,7 +19,7 @@ data:
   government: jrldmstrmvld
   culture: nordheimnclt
 
-# terran_analog: "Northern Scotland—the fjord-cut Highland coast (Caithness, Sutherland, Orkney-and-Shetland-analog islands). The mountainous north-centre of the compact Eilwìthan island."
+# terran_analog: "Northern Scotland—the fjord-cut Highland coast (Caithness, Sutherland, Orkney-and-Shetland-analog islands). The mountainous north-center of the compact Eilwìthan island."
 ---
 
 ## Overview {#overview}

@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Mildrik Hushwell is a 55-year-old man of 5'6" and light build, with pale, clear skin, greying brown hair combed flat and hazel eyes behind a reading-glass he wears on a cord. His mantle is the best-cut in the chamber.
+Mildrik Hushwell is a 55-year-old man of 5'6" and light build, with pale, clear skin, graying brown hair combed flat and hazel eyes behind a reading-glass he wears on a cord. His mantle is the best-cut in the chamber.
 
 # Dossier {#dossier}
 

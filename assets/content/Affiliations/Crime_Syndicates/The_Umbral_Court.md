@@ -221,9 +221,9 @@ Aldorath's lords fund the idea of a restored Dúnavarran monarchy intermittently
   destroyed.
 - **The unmasking.** A Herald's register surfaces that bears on who the Veiled Crown is. Every possible
   answer is catastrophic for somebody.
-- **A Knight-Captain's conscience.** A knight of the Just Blade asks the party to carry a sealed
-  letter he will not explain, and believes he is serving Árdavon. He may be right, and it will get
-  him killed either way.
+- **A sealed letter.** A knight of the Just Blade asks the party to carry a sealed
+  letter he will not explain, and believes he is serving Árdavon. Whatever the letter holds, it will
+  get him killed.
 
 ## See Also {#see-also}
 

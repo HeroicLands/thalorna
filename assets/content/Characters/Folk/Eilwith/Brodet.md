@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "621.080"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 4"
+  weight: 125 lbs
+  frame: light
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: white
+    skin_color: pale
+    complexion: [wrinkled, weathered]
+    hair_style: long
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Brodet works a loom beside a table of stoppered jars, her white hands moving carefully. She looks about sixty. Her voice stays quiet, and she puts down her work before naming a price.
+Brodet is a small, slight woman of 5'4" with pale, lined skin, long white hair and gray eyes. She works a loom beside a table of stoppered jars, her white hands moving carefully. She looks about sixty, and the neighboring clans put her years far beyond that. Her voice stays quiet, and she puts down her work before naming a price.
 
 # Dossier {#dossier}
 

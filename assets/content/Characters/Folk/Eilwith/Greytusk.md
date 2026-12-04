@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-repblcndrth: nemesis}
   gender: none
   species: grukarfolk
-  born: null
+  born: "706.100"
   died: null
   height: 6' 5"
   weight: 330 lbs
@@ -36,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Greytusk is a [[being-grkrhshk|Grukar-Hushk]] of 6'5" and massive build, with olive hide gone leathery and crossed with the scars of every rival it has outlived, black bristles grizzled at the shoulders, and amber eyes. Its left tusk is broken short and has gone gray, which is how the breeders of [[place-stonyford|Stoniford]] know it, and a notch is cut out of its right ear. It carries a herder's long-handled axe taken years ago and a shield of horsehide on a wicker frame. Use the Grukar-Hushk's statistics.
+Greytusk is a [[being-grkrhshk|Grukar-Hushk]] about thirteen years out of the egg, 6'5" and massive build, with olive hide gone leathery and crossed with the scars of every rival it has outlived, black bristles grizzled at the shoulders, and amber eyes. Its left tusk is broken short and has gone gray, which is how the breeders of [[place-stonyford|Stoniford]] know it, and a notch is cut out of its right ear. It carries a herder's long-handled axe taken years ago and a shield of horsehide on a wicker frame. Use the Grukar-Hushk's statistics.
 
 # Dossier {#dossier}
 

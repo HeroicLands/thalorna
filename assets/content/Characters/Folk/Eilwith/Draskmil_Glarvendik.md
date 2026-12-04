@@ -39,7 +39,7 @@ data:
 
 # Appearance {#appearance}
 
-Draskmil Glarvendik is a 39-year-old man of 5'10" and medium build, with fair, weathered skin, dark blonde hair cut short and grey eyes, and a silver ring through his left eyebrow. He wears a seal-skin coat and talks with his hands.
+Draskmil Glarvendik is a 39-year-old man of 5'10" and medium build, with fair, weathered skin, dark blonde hair cut short and gray eyes, and a silver ring through his left eyebrow. He wears a seal-skin coat and talks with his hands.
 
 # Dossier {#dossier}
 

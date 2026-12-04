@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "681.140"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 10"
+  weight: 175 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: brown
+    hair_color: dark_brown
+    skin_color: fair
+    complexion: [weathered]
+    hair_style: cropped
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Sergeant Wilrik counts the people in his party whenever the trail turns. He speaks each name distinctly and waits for an answer before moving on.
+Sergeant Wilrik is a 38-year-old man of 5'10" and medium build, with weathered, fair skin, cropped dark brown hair and brown eyes. He counts the people in his party whenever the trail turns. He speaks each name distinctly and waits for an answer before moving on.
 
 # Dossier {#dossier}
 

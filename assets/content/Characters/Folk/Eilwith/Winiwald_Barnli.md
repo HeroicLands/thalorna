@@ -36,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Winiwald Barnli is a 66-year-old man of 5'7" and light build, with pale, wrinkled skin, thin white hair and grey eyes. His left hand shakes, and he writes with his right and keeps the left in his sleeve.
+Winiwald Barnli is a 66-year-old man of 5'7" and light build, with pale, wrinkled skin, thin white hair and gray eyes. His left hand shakes, and he writes with his right and keeps the left in his sleeve.
 
 # Dossier {#dossier}
 

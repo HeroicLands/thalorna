@@ -914,6 +914,7 @@ packageBuild:
           reason: an independent town or city; its feeding countryside lies in neighboring polities
         - address: affiliation-calypsa
           reason: an island port that feeds itself through trade and maritime goods
+          scope: urban-share
         - address: affiliation-brdrmltia
           reason: a garrison force attached to the kingdom's town of Valdun, with no territory of its own and so no territorial population or settlement table
 

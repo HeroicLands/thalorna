@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "667.250"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 9"
+  weight: 160 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
-    extra_features: []
+    eye_color: grey
+    hair_color: greying_brown
+    skin_color: fair
+    complexion: [weathered, ruddy]
+    hair_style: short
+    extra_features: [cracked hands from the oars]
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Aldgar Wreimon sits low at the oars and watches the channels between strokes. He speaks in short answers, with his attention on the mudbanks and the last stones of the causeway.
+Aldgar Wreimon is a 52-year-old man of 5'9" and medium build, with weathered, ruddy skin, short brown hair going gray and gray eyes. His hands are cracked from the oars. He sits low at the oars and watches the channels between strokes. He speaks in short answers, with his attention on the mudbanks and the last stones of the causeway.
 
 # Dossier {#dossier}
 

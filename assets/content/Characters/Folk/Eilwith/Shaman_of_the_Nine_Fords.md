@@ -17,16 +17,17 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "667.050"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 6"
+  weight: 135 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: greying_brown
+    skin_color: fair
+    complexion: [weathered]
+    hair_style: braided
     extra_features: []
   packFolder: aureldiaaelwyth
   items:
@@ -406,7 +407,7 @@ sohl:
 
 # Appearance {#appearance}
 
-A Shaman of the Nine Fords is a woman of the forest clans in a plain wool dress and a plaid cloak, with a staff for the trackstone paths and a pouch of herbs and carved tokens at her belt, who listens to a quarrel to its end before she speaks.
+A Shaman of the Nine Fords is a woman of about fifty-two, 5'6" and medium build, with weathered, fair skin, braided brown hair going gray and gray eyes, a woman of the forest clans in a plain wool dress and a plaid cloak, with a staff for the trackstone paths and a pouch of herbs and carved tokens at her belt, who listens to a quarrel to its end before she speaks.
 
 # Dossier {#dossier}
 

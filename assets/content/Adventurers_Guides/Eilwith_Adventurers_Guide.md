@@ -57,7 +57,7 @@ The king who asks his barons for an heir, the Prime who presides over a Synod di
 - **Three nights in the wood.** [[being-neilwa|Neilwa]] asks for passage to her people’s dead; the Order posts the paths. [[scenario-seilvririte|Three Nights for the Hushwood]] can begin among the Seilvri or with a commission from the Order.
 - **A boat and two cutters.** [[being-elfithwgdn|Elfith Wigden]] wants an account of Koldmere’s missing people and equipment. [[scenario-reedgillnets|Nets from Both Shores]] takes the party onto disputed reed-beds below [[place-reedgill|Reedgill]].
 - **Horses for a name.** The highland breeders want their mares back, and [[being-kadrum|Kadrum]] wants the names of his brother’s killers. [[scenario-durraskcount|Forty Mares and One Name]] carries those offers between [[place-stonyford|Stoniford]] and the Thornwold.
-- **Service beyond the island.** The Synod needs staff for a diplomatic mission. [[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]] opens its mainland adventures with a commission at [[place-beravel|Péravel]].
+- **Service beyond the island.** The Synod needs staff for a diplomatic mission. [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]] opens its mainland adventures with a commission at [[place-beravel|Péravel]].
 
 ## An Eilwìth Campaign {#campaign}
 

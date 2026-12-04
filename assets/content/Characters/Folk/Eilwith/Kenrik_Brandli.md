@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "692.210"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 9"
+  weight: 150 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
-    extra_features: []
+    eye_color: brown
+    hair_color: brown
+    skin_color: fair
+    complexion: [sallow]
+    hair_style: cropped
+    extra_features: [dark hollows under the eyes]
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Kenrik Brandli holds a crossbow with steady hands. His clothes are filthy, his face hollow with missed sleep, and his eyes keep returning to the beams above a doorway.
+Kenrik Brandli is a 27-year-old man of 5'9" and medium build, with sallow, fair skin, cropped brown hair and brown eyes. He holds a crossbow with steady hands. His clothes are filthy, his face hollow with missed sleep, and his eyes keep returning to the beams above a doorway.
 
 # Dossier {#dossier}
 

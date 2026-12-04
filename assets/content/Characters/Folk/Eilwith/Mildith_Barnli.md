@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "700.230"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 3"
+  weight: 115 lbs
+  frame: light
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: hazel
+    hair_color: dark_brown
+    skin_color: fair
+    complexion: [clear]
+    hair_style: pinned_up
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Mildith Barnli is a young novice in the faith’s black, speaking softly and keeping a small knife near her hand. She watches a doorway through a whole conversation and marks what she sees before offering an explanation.
+Mildith Barnli is a 19-year-old woman of 5'3" and light build, with clear, fair skin, dark brown hair pinned up and hazel eyes, a young novice in the faith’s black, speaking softly and keeping a small knife near her hand. She watches a doorway through a whole conversation and marks what she sees before offering an explanation.
 
 # Dossier {#dossier}
 

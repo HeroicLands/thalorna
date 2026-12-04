@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "673.060"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 6' 1"
+  weight: 190 lbs
+  frame: heavy
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: brown
+    skin_color: fair
+    complexion: [weathered]
+    hair_style: cropped
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Aldmund Hardwik wears the practical kit of an upland captain. His speech is economical, and his instructions name a person and a task rather than the honor of the service.
+Aldmund Hardwik is a 46-year-old man of 6'1" and heavy build, with weathered, fair skin, cropped brown hair and gray eyes. He wears the practical kit of an upland captain. His speech is economical, and his instructions name a person and a task rather than the honor of the service.
 
 # Dossier {#dossier}
 

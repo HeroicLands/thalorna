@@ -129,7 +129,7 @@ The Senali keep two enclaves in [[place-cntrlrnfrsts|the Central Rainforests]], 
 
 Two encounters sit at the edge of what the Senali will say, and both are passed over in silence.
 
-:::secret
+:::secret {title="What the Senali pass over"}
 
 On [[affiliation-kalihara|Kalihara]], Senalian wayfarers found a human civilization already established on the teachings of an older people who were still in the world. The Kaliharans received them with courtesy and refused them settlement. The Senali have never given a public account of it.
 

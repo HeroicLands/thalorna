@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Elowir Nimavren is a 26-year-old man who stands 5'7" tall and is of light build. He has fair, freckled skin, auburn hair worn to the shoulder and tied back for work, and grey eyes, and he stands slightly stooped, as though the writing desk has shaped him. He has ink on his fingers and a satchel of rolled documents and sealing wax at his hip, and he dresses in dull, serviceable cloth.
+Elowir Nimavren is a 26-year-old man who stands 5'7" tall and is of light build. He has fair, freckled skin, auburn hair worn to the shoulder and tied back for work, and gray eyes, and he stands slightly stooped, as though the writing desk has shaped him. He has ink on his fingers and a satchel of rolled documents and sealing wax at his hip, and he dresses in dull, serviceable cloth.
 
 # Dossier {#dossier}
 

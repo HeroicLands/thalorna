@@ -36,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Gnarthorv Dvalgidrok is a 53-year-old man of 6'1" and heavy build, with fair, scarred and weathered skin, grey hair and beard and grey eyes, and a broad scar across his throat that leaves his voice rough. He carries a long-hafted axe and leans on it.
+Gnarthorv Dvalgidrok is a 53-year-old man of 6'1" and heavy build, with fair, scarred and weathered skin, gray hair and beard and gray eyes, and a broad scar across his throat that leaves his voice rough. He carries a long-hafted axe and leans on it.
 
 # Dossier {#dossier}
 
