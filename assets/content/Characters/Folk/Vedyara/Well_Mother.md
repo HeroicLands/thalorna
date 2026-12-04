@@ -38,9 +38,7 @@ A tall woman of dark water, smiling, with long unbound hair that falls into the 
 
 The Well-Mother lies at the bottom of the shaft of [[place-madukupa|the Sweet Well]], in a low cavern where the grandfather of the present Samonta cut through the limestone into a seam of cold air. She is older than the stone and she wears the shape of those she has taken.
 
-:::secret {title="What she is"}
 She is a thing of [[lore-theshadow|the Shadow]], come up through the stone from outside creation. She is lonely, and she means it. The oath the grandfather swore to her, a _kortu_, gives the fort its water in return for one sleeper in the dry season. She keeps the sleepers alive and unaged on the ledges of the lower room, and she holds the water of the whole seam, under the fort and the three nearest wells.
-:::
 
 ## Presentation
 
@@ -50,9 +48,7 @@ She stands at the center of the black pool, tall and smiling. Her voice changes 
 
 She asks questions and listens to the answers. She wants to be known.
 
-:::secret {title="How she fights"}
-She is a thing of dream and cold. She fights with sleep, the stair and, when pressed, the chill from the shaft. Steel cannot cut her. Fire drives her back from the pool's edge. Her name, which she has not heard in an age and which is written on the first page of the Samonta's ledger, gives her a reason to listen. Killing her fails the seam, and the fort and three other wells go dry.
-:::
+She is a thing of dream and cold. She fights with sleep, the stair and, when pressed, the chill from the shaft. Steel cannot cut her. Fire drives her back from the pool's edge. Her name is Jalkini. She has not heard it in an age, it is written on the first page of the Samonta's ledger under the _kortu_, and a visitor who speaks it gives her a reason to listen. Killing her fails the seam, and the fort and three other wells go dry.
 
 ## Signs
 
@@ -64,9 +60,7 @@ She is a thing of dream and cold. She fights with sleep, the stair and, when pre
 
 The Well-Mother has lain in the seam under [[place-madukupa|Madukupa]] since before the fort was built. The household's water is hers, and three generations of the Samonta's line have paid for it.
 
-:::secret {title="Her history"}
 She came up out of the Shadow into the cold seam and had no one to speak to. The grandfather of the present Samonta found her by cutting down to the water, and she asked him to stay. The _kortu_ he swore is the first thing anyone has given her in an age.
-:::
 
 ## Psyche
 
@@ -78,9 +72,7 @@ She is attentive, patient and gentle. She asks questions and listens to every an
 
 She wants to be spoken to.
 
-:::secret {title="What she wants"}
 She wants the sleepers kept and the oath renewed. She does not understand that anyone would call the exchange cruel, and she will not release one sleeper while another is owed.
-:::
 
 ### Strengths
 

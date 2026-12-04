@@ -62,7 +62,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 - _Question the priest._ The Purohata says the stair is a rite of the household. He says it carefully.
 - _Be quiet._ A party that eats and watches sees the servants refill the Samonta's cup from a different jar than the guests'.
 
-**Clues and rewards.** The fort sends down one a season, always a servant bought in the dry months, never a member of the household. The Samonta's grandfather wrote an oath into the first page of the ledger, a _kortu_, naming a debt to the well. The Samonta is a man trying to break it.
+**Clues and rewards.** The fort sends down one a season, always a servant bought in the dry months, never a member of the household. The Samonta's grandfather wrote an oath into the first page of the ledger, a _kortu_, naming a debt to the well, and under it the name of the one the oath was sworn to: **Jalkini**, the Well-Mother's own name. Nobody in the household has spoken it since. The Samonta is a man trying to break the oath.
 
 **Consequences.** A party that reads the ledger is trusted by Olgupal and watched by Sundeli. A party that confronts the Samonta openly loses the household's goodwill and hears nothing more.
 
@@ -104,7 +104,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 - _Bargain._ The oath names the Samonta's line, not the household, and a new oath with a lighter price can be sworn if the party offers it: one night's dream each season, freely given, from the Samonta's own head.
 - _Purge._ A Jvelita can burn the cold out of the seam with his ember, at the cost of the ember and the water.
 - _Pay the debt._ The Samonta may descend himself. The oath is satisfied by the line's own blood and not by servants. He was always willing, and was always afraid.
-- _Ask her name._ She has one, and has not heard it in an age. A party that finds it in the ledger's first page and speaks it gives her a reason to listen.
+- _Ask her name._ She has one, and has not heard it in an age. It is Jalkini, written under the oath on the ledger's first page. A party that reads it there and speaks it gives her a reason to listen.
 
 **Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again; the line has kept the oath and never the thing it was made with. She will release the sleepers to someone who talks to her.
 
