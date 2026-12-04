@@ -9,6 +9,9 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
+  routes:
+    - {to: velbargerun, bearing: W, mode: boat, days: 3, terrain: [river]}
+    - {to: velriverroad, bearing: NW, mode: land, days: 5, terrain: [plain, road]}
   population: {actual: 20000}
   government: prncdmbrlvsh
   type: city
@@ -61,6 +64,12 @@ The port grew where three trades met: the grain barges of the lowlands, the fur 
 
 [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]]
 : the princedom whose seat it is
+
+[[place-velbargerun|The Barge Run]]
+: the river passage the grain barges come down by
+
+[[place-velriverroad|The River Road]]
+: the road up the river to the frontier forts
 
 [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]]
 : the houses of its quays

@@ -9,6 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
+  routes: [{to: velgrainroad, bearing: N, mode: land, days: 2, terrain: [plain, road]}]
   population: {actual: 3500}
   government: prncdmzhtvsh
   type: town
@@ -57,6 +58,9 @@ The town grew from a stable at the foot of the range where the drovers' escorts 
 
 [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]]
 : the princedom that holds it
+
+[[place-velgrainroad|The Grain Road]]
+: the wagon road up from the lowlands
 
 [[place-zhtvsh|Zhitavesh]]
 : the seat whose grain it sells
