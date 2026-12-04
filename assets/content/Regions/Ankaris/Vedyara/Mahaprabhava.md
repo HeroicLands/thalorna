@@ -25,6 +25,10 @@ The glacier-mouth itself is a cave some sixty feet across, blue inside, that mov
 
 The rite is simple to the point of bareness: a pilgrim goes to the water, says nothing, and comes away. Every elaboration attempted here in four hundred years has been abandoned within a generation, which the priests regard as the mountain's own editing.
 
+## Layers {#history}
+
+The source is the destination of the great pilgrimage of the Mahanodi, and the road to it has the standing of a road. The terraced hill of [[place-puranastan|Puranastan]] on the way up is the seat the upper river remembers for the first kings of [[lore-mhndkngdm|the Kingdom of Mahanodi]]. Every elaboration of the rite tried at the mouth in four hundred years has been abandoned within a generation, so the rite has the bareness it has now. The janpodas whose land holds the seasonal town keep the standing arrangement for its rubbish.
+
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]] · [[place-sthrnwall|the Southern Wall]]

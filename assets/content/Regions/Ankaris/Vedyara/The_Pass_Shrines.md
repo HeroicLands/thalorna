@@ -35,6 +35,10 @@ A register-writer will turn the book round for anyone who asks and can read it. 
 
 A caravan takes the blessing at the summit before it begins the descent, and pays what it chooses. The shrine may also refuse it. A refusal is rare, is never explained, and is not appealable; a caravan that goes down unblessed will find [[affiliation-osketguides|the Osket]] unwilling to take it, and no lowland court has ever found a way to compel either.
 
+## History {#history}
+
+The Pass-Shrines are older than any lowland record of them, and their register volumes are kept and not shown, so the shrines' own history is not dated. The line of ushtakas that keeps them stood with the northern clans when they chartered a king to hold the throat of Suryadvar about 60 AF ([[lore-passcharter|the Charter of the Pass Road]]). A shrine stands at each of the five crossings with the Guides' Road excepted, and there never has been one on that road; the shrines' refusal to bless it is older than any of the four reasons now given, and the reasons change. About 320 AF an adventurer with Tantsou backing came over Shankhadvar, the easternmost and worst of the crossings, and took a string of eastern janpodas ([[lore-conchdoor|the Conch-Door Incursion]]).
+
 ## See Also {#see-also}
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]] · [[place-gudesroad|the Guides' Road]]

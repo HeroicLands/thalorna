@@ -52,6 +52,10 @@ The gap, left open too often in one place, stops closing. The ground at the Land
 
 A road runs upriver from Naughat along the north bank, a mile of packed earth between rice-ground and reeds. Carts of the dead come down it at dawn. The Landing can also be reached by river, and the keeper keeps a landing-boat. At night the road is empty.
 
+## Layers {#history}
+
+The Landing is the burning-ground of the Sarveda Mouth Janpoda, and its rule is the janpoda's: a household within a day's cart brings its dead to the stair, the conch is sounded, the pyre is lit within the day, and the ash is given back in an urn. The keeper's house has tended the pyres for three generations. Nobody dates its stair. What has changed is recent: the villages' sayings about light urns, clean slabs and a late conch cover about two years, which is also the age of the widow in white at the large funerals.
+
 ## Hooks {#hooks}
 
 - **The light urn.** A Danhija household buried an urn that rattled. The widow has been told to say nothing, and wants someone to ask the ash.

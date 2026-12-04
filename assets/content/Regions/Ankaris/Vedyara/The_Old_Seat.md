@@ -29,6 +29,10 @@ Pilgrims climbing to the source stop on the top terrace for the view, which runs
 - **Correspondents of [Shemapal Rajapali]{.name data-type="being/npc"}** and other scholars of the kingdom, who want the stone the first kings were hallowed on and have not found it.
 - **The upper-river villages**, whose goats graze it and whose elders tell the legend.
 
+## Layers {#history}
+
+The hill is legend and not record. The upper-river villages say the first kings of [[lore-mhndkngdm|Mahanodi]] sat here before they moved to Rajepur in 480 BF, and the kingdom's chronicle, which begins its count at Rajepur, does not say where the kings sat before then. [[lore-foundingage|The Founding Age]] records the same gap: the line took the upper river about 640 BF, and its library never recorded its first seat. The terraces and the ring of dressed stone are undated, and the Rajapuri scholars say plainly that they have found no evidence either way. The hollow in the ring is where the villagers say an altar stood, and the sandstone altar cut at Rajepur is the only altar of the kings that is attested.
+
 ## Hooks {#hooks}
 
 - **The buyer.** The hill has been bought, quietly, through two intermediaries, by a family of the upper river. The Memory-Keeper's recitation names in each generation the collateral heir of the Mahanodi line, the one who would have reigned, and that heir's family is alive and holds land upriver. The kingdoms that call Shemapal a radical would find a living Mahanodi heir more useful than a dead precedent, and so would Shemapal.

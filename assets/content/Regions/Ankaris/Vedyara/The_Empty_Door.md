@@ -33,6 +33,10 @@ Every Osket crossing of the road walks through it. Not round it, though round is
 
 [[place-pssshrines|The Pass-Shrines]]' refusal to bless the sixth road is older than any of the four reasons currently given for it, and the reasons change.
 
+## Layers {#history}
+
+The wall is undated and has no recorded builder. Nothing is written on it, so there is no inscription to date, and the Gorges smiths who came up to try it, twice a century apart, learned nothing from it. The only dated fact about the place is a refusal: the Pass-Shrines will not bless the sixth road that crosses the col, and the refusal is older than any of the four reasons now given for it, which change. Every Osket crossing of the road has walked through the opening, single file, for as long as the lineages' own accounts go back, and the lineages will not say why.
+
 ## See Also {#see-also}
 
 - [[place-gudesroad|The Guides' Road]] · [[affiliation-osketguides|the Osket]] · [[place-pssshrines|the Pass-Shrines]]

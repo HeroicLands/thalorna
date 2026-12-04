@@ -50,6 +50,10 @@ Above all of them stand the temples of the [[affiliation-vrnkpnthn|Varnuka]], wh
 
 A stone stair a quarter-mile long runs the whole of the city's river face, and the city's public life happens on it. The boats come up to it from [[place-chandrmukha|the Moon-Mouth]] on the tide. Pilgrims wash on it. Accessions are proclaimed from the head of it. In the dry months the water drops far enough to expose the oldest courses, which are of a heavier and plainer stonework than anything above them and belong to a city the present one was built on top of. [[place-lowercourses|The Lower Courses of Chendrapur]] show under the cellars of the oldest quarters as well.
 
+## History {#history}
+
+The city stands on an older one: the heavier stonework of [[place-lowercourses|the lower courses]] shows along the river stair in the dry months and under the cellars of the cutting quarters, and no record in Chendrapur says whose it was. The temples of the Varnuka are older than the crown and have twice refused to confirm it. The first refusal is about 312 AF, when they would not crown the dead king's son Ratnasura and the nine great cutting houses put his cousin Elvunata on the throne on their own terms: nine seats of one height, each House's quarter its own, and the tenth district, the waterfront and market ground, the crown's ([[lore-moonsettle|the Moon House Settlement]]). The arrangement has held for four centuries. Chendrapur holds a seat in the Assembly of the Compact that the polities founded at the Melka of 320 AF, and the Assembly sits in the city each spring ([[lore-thirdcmpct|the Third Compact]]).
+
 ## See Also {#see-also}
 
 [[affiliation-chendrapur|Chendrapur]]

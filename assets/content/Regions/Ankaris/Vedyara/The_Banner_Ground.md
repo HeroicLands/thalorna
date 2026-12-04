@@ -65,6 +65,10 @@ On a rise in the southern part of the field stands a squat stone shrine with a d
 
 The drivers at Ashvapada say that a caravan of three wagons belonging to a cloth factor, [Pallivata]{.name data-type="being/npc"}, went onto the field last dry season and nobody came out of it, and that its guide came back alone.
 
+## Layers {#history}
+
+The ground was a wayside stretch of the old march before it was a field. A squat stone shrine stands on the rise in its southern part, older than the ruin. In the spring of 315 AF the march kingdom of Marupal took its whole host up the road to meet [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] on this fan of stony ground, the last open ground before the foothills, and the host was overrun and its last king killed with it ([[lore-marupalfl|the Fall of Marupal]]). Nobody was left to burn the dead, and the steppe's dead were not received by their own rites either, so the field is the third blood-field of Vedyara and the thinnest. The Bhumipal court that took the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) built every fort on the road after that spring and made the field's three rules the march's own: the road goes round, the road is barred at dusk, and the edge is marked.
+
 ## Hooks {#hooks}
 
 - **The caravan on the stones.** A company captain is accused at [[place-sandyapur|Sandyapur]] of driving a caravan onto the field at dusk so that the field would leave its goods for him to collect. The witnesses are dead, the drivers who lived are not sane, and the court needs someone to go and see what is lying past the stones.

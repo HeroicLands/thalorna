@@ -27,6 +27,10 @@ The march companies winter in it. The wall still turns the wind, the cisterns un
 
 The dead of Ludrapur were the townspeople, killed in their streets, and the town burned over them. The companies treat it as a ruin and not as a _shorukshetra_ (blood-field), and the ruin has given them no reason to think otherwise. They do not sleep in the palace hollow all the same.
 
+## Layers {#history}
+
+Ludrapur was the capital of the march kingdom of Marupal. In the spring of 315 AF [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] destroyed the kingdom's army at [[place-lantustal|Lantustal]] ([[lore-marupalfl|the Fall of Marupal]]), came down the march road and burned the town, killing the townspeople in their streets. About a generation later the Bhumipal court carried the temple's image down to Sandyapur and installed it there, leaving the temple at Ludrapur without a god. The Samontas who raised Bhumipal in the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) seated their court at Sandyapur and never moved back in, and the town has been a ruin of walls and mounds since.
+
 ## Hooks {#hooks}
 
 - **The treasury.** [Marupal]{.name data-type="affiliation/polity"}'s treasury was never found. It was not in the palace when the host burned it, and the steppe did not carry it off, because the orghunoq's camps in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] had no march gold in them. A company sergeant has found a stair going down under the palace platform, below the cisterns.

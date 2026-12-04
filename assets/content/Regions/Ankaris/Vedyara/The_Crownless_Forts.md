@@ -27,6 +27,10 @@ A typical one is a ring of dry-stone wall on a spur, with a gate-tower, a cister
 
 The forts are not _shorukshetras_ (blood-fields). Their kingdoms ended in successions, debts and lost wars fought elsewhere, and their dead were burned. The hill villages keep away from them at night all the same, because a fort with its gate walled up is a place someone wanted shut.
 
+## Layers {#history}
+
+Most of the forts are seats of the small kingdoms of [[lore-hundredcrwn|the Hundred Crowns]], and the rest belong to mountain dynasties whose names change as their dynasties rise and fall. Each was left when its kingdom stopped, by succession, debt or a war lost elsewhere, and the dead were burned. When a kingdom's last garrison left, the villages below went up and walled the gate so that nothing would lair in the fort, and the walling is the janpodas' work. The fort above the Rajepur Janpoda's fields is the one recorded breach: Rajepur and two neighbors cleared it of bandits eighty-three years ago, the last armed conflict on Rajapuri ground, and walled it up again afterward.
+
 ## Hooks {#hooks}
 
 - **The charter.** A family with its clan name in a dead kingdom's charter wants its fort, and has asked the janpoda below for leave to unwall the gate. The janpoda's sabhra is divided: an occupied fort above the fields is a kingdom waiting to happen.

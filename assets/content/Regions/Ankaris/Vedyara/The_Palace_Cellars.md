@@ -51,6 +51,10 @@ katru lampu, pachgroha ro jalpu,/
 
 Once a year, at the [Day of the Dissolution]{.name data-type="lore/gathering"}, the recitation is given in the temple precinct and not here. The Rajapuri position is that the cellars are not a monument and are not to be treated as one.
 
+## Layers {#history}
+
+The palace was raised beside the temple of Vyalendra when the kings of Mahanodi made Rajepur their capital in 480 BF, the year of the standardization at Madustan. It lasted until the first year of the Age of Copyists, 241 BF by the western count, when a king died in a famine with grain in the palace and the villages asked the senior priest of the temple to convene a sabhra ([[lore-mhndkngdm|the Kingdom of Mahanodi]]). The sabhra sat forty days and dissolved the kingdom with full honors to the line. The palace was taken down on purpose and its stones went into the enlargement of the temple, so that the kingdom's work would go on holding something up. The cellars were left open, and the Memory-Keeper's recitation names the rooms a listener can then stand in.
+
 ## See Also {#see-also}
 
 - [[place-rajepur|Rajepur]] · [[place-rajepurjnpd|Rajepur Janpoda]]

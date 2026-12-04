@@ -37,6 +37,10 @@ So the upper river keeps its rules. Nobody crosses after sunset. A drover who mu
 
 [[affiliation-thresholdkeepers|The Threshold-keepers]] do not come. The dead here are a war's, and nothing on the field may be asked of them.
 
+## Layers {#history}
+
+Olurtaran is the oldest dated blood-field in Vedyara. About 300 BF the second of the six last kings of Mahanodi destroyed a rising of the upper-river villages at this crossing and forbade the pyre to the dead ([[lore-unburnford|the Unburned Ford]]). About 290 BF the ascetic Bhasmadasa spent a season trying to burn the ford, kept the one fire that took on the east bank, and carried its ember away; every ember of the Agmi-pantra descends from it ([[lore-kindlford|the Kindling at the Ford]]). The east bank has been quiet since, and the west bank is the silence it was made. The chronicle's first count against the line of the six kings was made here, which is why the scholars of Rajepur come to stand on it.
+
 ## Hooks {#hooks}
 
 - **The fire will not catch.** The rendezvous year comes round and the common fire will not light on the east bank either. Either the half-settlement is failing, or someone has done something to the ground, and the sect wants to know which before the next twelve years begin.

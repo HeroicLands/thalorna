@@ -27,6 +27,10 @@ What the temple does, year in and year out, is measure. Every day of the open se
 
 The series is nine hundred years long. It is the best single record of the wall's melt anybody has. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has twice offered to buy a copy, and the temple has twice declined without giving a reason, which the Collective has correctly read as the price going up.
 
+## Layers {#history}
+
+The temple on the shelf has been rebuilt eleven times on the same footing, each rebuilding finished within a single open season and each separated from the last by between one and two centuries. The priests' daily readings of the outflow against the graduated post form a series nine hundred years long, and the series has never been copied out for anyone. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has offered to buy a copy twice and been refused twice.
+
 ## See Also {#see-also}
 
 - [[place-vyalsrctmp|The Vyalendra Source-Temple]]—the building on the shelf

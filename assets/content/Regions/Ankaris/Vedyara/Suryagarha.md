@@ -60,6 +60,10 @@ South of the city the road drops through the terraced valleys that feed it—ric
 
 It is an easy road and a well-kept one, and it is the reason Suryagarha is a city rather than a fort. The crown's writ runs along it and along the pass-road above, and not much beyond either. Out in the side valleys the clan-chieftains govern, and a **Samonta** who has held a crossing against a winter raid comes to the city when it suits him and is received at the citadel with the honor due a senior ushtaka of the temples.
 
+## History {#history}
+
+The city is the work of [[lore-passcharter|the Charter of the Pass Road]]. About 60 AF the northern clans and the line of the Pass-Shrines chartered Himabira, a chieftain of one of the clans, to hold the throat of Suryadvar, and he built the citadel across it with the hall of the Martial Council beside it. The Priestly Court won its own hall, forty paces from the Martial Council's, about 260 AF, and in the same years the Martial Council acclaimed a younger brother over the expected heir, the first acclamation the kingdom remembers ([[lore-hundredcrwn|the Hundred Crowns]]). In the open season about 590 AF the Martial Council refused the Priestly Court's candidate and acclaimed a dead king's widow ([[lore-widowaccl|the Widow's Acclamation]]), and both councils argue from that precedent now. The crown collects on the road and not on the rock, and has for four generations; the quarrel over the ore is kept unsettled on purpose.
+
 ## See Also {#see-also}
 
 - [[affiliation-shikhalaya|Shikhalaya]]—the kingdom seated here

@@ -52,6 +52,10 @@ The orthodox hold that the unburned dead are Kalavrata's affair and that no prie
 
 From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station on the river's south bank cuts a season's path inland to a gathering ground, three days on foot through closed canopy. The causeway starts where the path ends, and nothing marks the place but the stone under the moss. The path is closed in the rains. A guide from the gathering peoples is needed, and a guide who walks out to a plains town with a wrist anyone asks to see is an **Outcaste** the moment it is asked.
 
+## Layers {#history}
+
+Sorhupur was a city of the Sorhu-vreta, the ancestors' vow, and it fell before the nearest janpoda had a name; the silk wrapping the seated dead in the Hall is the silk of that city. Its sect refused its dead the passage and kept them seated and lit, and the holding went on until it opened a way in for [[lore-theshadow|the Shadow]]. The orthodox temples and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the unburned dead since the sect's [[lore-agmipartng|first parting]], and the city is the oldest case in that argument. The forest closed over it so completely that the gathering peoples walk past the causeway without seeing stone, and the estates of the [[affiliation-bhrvdvbhon|Bharava-Devabhona]] keep no survey of the interior and strike it from their roll.
+
 ## Hooks {#hooks}
 
 - **The overdue cell.** A receiver of the shrena shows a bronze lamp with a flame in it and asks where the cell that carried it out has gone.

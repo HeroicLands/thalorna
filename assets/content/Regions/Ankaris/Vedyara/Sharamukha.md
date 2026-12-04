@@ -29,6 +29,10 @@ The dead were few by the standard of the river wars, and both sides carried thei
 - **Returning graduates**, each autumn.
 - **Bharyastani horse** on exercise, who ride the gorge to keep the road known.
 
+## Layers {#history}
+
+The gorge-mouth took its name and its cairn from [[lore-hghlndwar|the Highland War]]. About 415 AF the host of Daunapur came up the gold road toward Suvargeri and was stopped here by Bharyastan's four hundred horse and the graduates the Danurkot academies had recalled from Daunapur's service. The dead were few, and both sides carried theirs home and burned them, so the ground never became a blood-field. The cairn of broken arrows and the Mahajaya shrine beside it are the whole of what was built afterward, and the autumn custom of breaking one arrow on the cairn is kept by the graduates who come home for the Festival of the Returning. The gold treaty under which Bharyastan's horse were called is the one sworn after [[lore-lastgldrd|the Last Gold Raid]].
+
 ## Hooks {#hooks}
 
 - **The struck roll.** The academies struck from their rolls the names of the graduates who stayed in Daunapur's service. One of those names belongs to a family now prominent in a patron kingdom, and the family wants it restored before a marriage. The academy masters want evidence of what that graduate did at Sharamukha, and the only witness left is the cairn.

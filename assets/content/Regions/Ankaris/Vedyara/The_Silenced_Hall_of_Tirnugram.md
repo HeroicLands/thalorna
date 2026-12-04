@@ -30,6 +30,10 @@ That does not make the hall a pleasant place at night. The hill people keep away
 - **Priests of the [[place-bharavarivr|Bharava circuit]]** on their way up to a turn at the Sangra-fort, who stop to light a lamp at the bricked door and go on.
 - **Descendants of Tirnugram's lineages**, scattered through the neighboring janpodas, who come on the anniversary and say the names of their families at the gate.
 
+## Layers {#history}
+
+About 320 AF the adventurer who came over the conch-door refused by Tirnugram shut its sabhra in this hall and fired the roof ([[lore-silenthall|the Silenced Hall]], [[lore-conchdoor|the Conch-Door Incursion]]). The sabhra burned with the janpoda's survey, boundary register and genealogies, and the janpoda did not survive. The Mahva-Melka of that year mourned it on the roll in the same ten days in which it swore the Third Compact ([[lore-thirdcmpct|the Third Compact]]), and ordered the doors bricked to the lintel with the Melka's own brick and the clapper taken out of the bell. The priests struck the adventurer's name from their speech. The hill villages that took Tirnugram's land have held it since, and the division is about four centuries old.
+
 ## Hooks {#hooks}
 
 - **The petition.** A descendant of Tirnugram's lineages is preparing a petition to the next Melka, at [[place-sangema|Sangema]], asking that Tirnugram be recognized as newly formed. Recognition would undo a four-century division of its land, and the janpodas that hold the land want the petitioner discredited before the assembly meets.

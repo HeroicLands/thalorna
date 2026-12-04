@@ -49,6 +49,10 @@ The watch is two thousand men and is commanded by a graduate of the [[affiliatio
 
 [[place-sandyagrha|Sandyagriha]] stands in the palace quarter, four streets from the Council's hall, and is the principal house of [[affiliation-twilighths|the Twilight House]]. It was a royal foundation and it outlived the court that founded it. Every Loom-Master of consequence is a client; every Loom-Master of consequence knows what that means; and the Council does its serious business in the cloth-court in the mornings for that reason.
 
+## History {#history}
+
+Vyalendra was a cloth city before it had a crown. About 125 BF Nilapati, a master of the indigo valleys, took it and was crowned in it ([[lore-vylndrcrwn|the Raising of the Vyalendri Crown]]); his line laid out the palace quarter, the audience hall and the street-plan the city still lives in, and lasted eleven reigns. By tradition about 150 AF the eleventh and last Maharava's line ended, and the Loom-Council took the kings' audience hall and has governed from it since ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). The hall was built for a throne and holds sixty-one seats, one to each chartered shrena. About 560 AF the Agmi-pantra scoured the sanctuary of Mahajaya, first of the city's temples, and the Loom-Council banned the sect; a generation later it set up the statue of the banned priest in the cloth-court ([[lore-agmipartng|the Three Partings of the Agmi-pantra]]). The Twilight House's principal house, Sandyagriha, was a royal foundation that outlived the court that founded it.
+
 ## See Also {#see-also}
 
 [[affiliation-vyalendra2|Vyalendra]]

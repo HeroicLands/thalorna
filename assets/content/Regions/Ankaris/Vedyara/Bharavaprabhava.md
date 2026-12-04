@@ -25,6 +25,10 @@ The spring rises under a hanging glacier that drops ice into the upper basin eve
 
 The temple here is small, is staffed in rotation by houses that send two priests each for a season at a time, and keeps no record of who comes. That is deliberate: the eastern pilgrimage is the one a person makes when he does not wish it known where he has gone.
 
+## Layers {#history}
+
+The source is the oldest fixed point of the Bharava pilgrimage, and the pilgrim road took its shape from it. The chain of hostels that serves the road is the work of the highland gold temples and the forest temple-domains, whose gifts go back to the [[lore-hghlndfndn|Highland Foundations]]. The temple at the source is a rotating charge and keeps no register, so no list of its priests or its visitors exists to date anything by. The one event the place carries is the burial of the direct path with a party on it, after which the path was cut along the eastern wall of the basin.
+
 ## See Also {#see-also}
 
 - [[place-bharavarivr|The Bharava]] · [[place-estrnreach|the Eastern Reach]] · [[place-slvrgorges|the Silver Gorges]]

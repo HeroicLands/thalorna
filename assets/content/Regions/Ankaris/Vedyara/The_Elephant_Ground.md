@@ -35,6 +35,10 @@ Living elephants refuse the slope at any season, by day or night, and a mahout w
 
 Nobody tends the field. The [[affiliation-agmipantra|Agmi-pantra]] tried to burn it about 280 AF against the kings' ban, and it was a recurrence before the sect came and a recurrence after.
 
+## Layers {#history}
+
+About 270 AF the coalition of Gomarga and the river kingdom of Purnatir met on this slope with their war-elephants, both lines broke among the beasts, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). The war followed the king of Gomarga's seizure of three lineages' wells about 265 AF ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 280 AF the Agmi-pantra fasted and burned the slope in lines against the ban of the kings of [[lore-hundredcrwn|the Hundred Crowns]], and three capitals banned the sect for it ([[lore-agmipartng|the Three Partings]]); the field was a recurrence before and after. The villages along the foot have built the bones into their walls for five centuries, and the field is the second blood-field in Vedyara.
+
 ## Hooks {#hooks}
 
 - **The tusks under the cairn.** A Kulena's house in [[place-chendrapur2|Chendrapur]] wants the tusks of a famous war-elephant said to lie under a cairn at the center of the slope. Digging there takes more than one day, and the house wants it done by night, when nobody will see the hole.

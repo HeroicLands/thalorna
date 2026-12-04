@@ -27,6 +27,10 @@ No siege technique short of sustained heavy magic will breach the place. Danurko
 
 The fort's value to the janpoda is not only military. It is where the sabhra sits, where the students are examined and where the temple keeps the granary that carries the villages through a bad year.
 
+## Layers {#history}
+
+The lower courses are the oldest layer and are undated. The blocks are megalithic and unmortared, and the [[lore-unnumbrdage|Unnumbered Age]] lists them among the stones nobody laid within memory. The four archery academies were founded inside the fort in the age of [[lore-hghlndfndn|the Highland Foundations]], about 780 BF, and have sat there since with the temple, the sabhra chamber and the granary. The walls on top of the old courses are ordinary Vedyari work of the last four centuries. The fort has been tested once, in the reprisal of [[lore-hghlndwar|the Highland War]] about 415 AF, when a column from Daunapur came in sight of the walls and turned back.
+
 ## See Also {#see-also}
 
 - [[place-danurkot|Danurkot]]—the town below the walls

@@ -31,6 +31,10 @@ The work takes the better part of two years and is the standing occupation of th
 
 Pilgrims come in the eleven intervening years as well, in ones and twenties rather than in delegations, and the bathing place at the confluence is held sacred whether the confederation is sitting or not. The grazing is let to the villages of the reach, on the understanding that the herds come off the plain in the year before a Melka and that nothing is built.
 
+## Layers {#history}
+
+The ground has been the seat of the confederation's twelve-yearly assembly for as long as the janpodas have sworn compacts in common, and the temple of Sangema keeps the plain between assemblies. The Melka of 320 AF swore the Third Compact and, in the same ten days, mourned the janpoda of Tirnugram on the roll ([[lore-thirdcmpct|the Third Compact]], [[lore-silenthall|the Silenced Hall]]). The Mahanodi has changed its course four times within written record, so no survey of the ground is inherited: the temple lays the lanes, camping grounds and bathing places afresh before each assembly from the last assembly's survey and whatever the last flood left.
+
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]

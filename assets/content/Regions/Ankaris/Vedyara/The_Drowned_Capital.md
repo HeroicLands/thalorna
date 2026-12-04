@@ -33,6 +33,10 @@ The drowning is the one move anyone dates. The Mahanodi has moved three other ti
 
 Those are the **oxbow towns**: river-towns stranded in the floodplain, their landing stairs going down to grass. A dead channel runs past each of them as a long crescent of marsh and reed-bed, wet in the rains and cracked in the dry season, and the stone steps where boats once tied up end in pasture. Most were abandoned within a generation. A few kept their people, and the best known of those is [[place-rushaghat|Rushaghat]], the dust landing, whose ghat-steps lead down to a field.
 
+## Layers {#history}
+
+The town was a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]], and the kingdom's chronicle counts it among the kingdom's works. About 120 AF, some three and a half centuries after the forty-day sabhra dissolved the kingdom, the Mahanodi moved its channel below Rajepur and drowned it ([[lore-drwnngseat|the Drowning of the Royal Seat]]). The town the river took was by then governed by a sabhra and not by a king, but the royal buildings are what remain as the hazard, and the kingly name stayed. It is the only one of the river's four recorded moves whose year the record gives. The [[place-rajavalilib|Rajavali Library]] holds the year and the chronicle holds the name, and nobody holds a plan.
+
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]]—the river that moved

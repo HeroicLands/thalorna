@@ -25,6 +25,10 @@ The plateau says "he filled the well" of a man who broke his word, and this is t
 
 Drovers will not water near it, and the droveway that passed it has a new course two days to the south. The dead well-villages are not a _shorukshetra_ (blood-field); nobody died here in any number. The drovers keep away from them at night all the same, because empty villages on the plateau are where anything that hunts the herds goes to ground.
 
+## Layers {#history}
+
+The well belongs to the plateau's law of wells, which is called a hundred generations old: the crown of Gomarga holds the wells and the droveways, and a lineage keeps the well it keeps. About 265 AF the king took three lineages' wells into his own hand to pay for a war ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 440 AF a raid out of the river country took this lineage's wells and the king did not ride to them, and the lineage filled the well with stones so the raiders could not use it, then walked its herds off the circuit ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). For a century, to about 540, the moving court arrived at wells with nobody at them. The droveway that passed here has a new course two days to the south, and the plateau says "he filled the well" of a man who broke his word.
+
 ## Hooks {#hooks}
 
 - **Reopening the well.** The lineage that filled it proposes to clear it and water at it again. The crown must decide whether a reopened Shunyakupa is a new well, the lineage's to keep on its own terms, or the old one, still owed the old guarantee the crown failed to honor. Either answer sets a precedent for every well on the plateau.
