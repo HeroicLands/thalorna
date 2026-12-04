@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The governing council of the temple of Gewa'atis, drawn from its senior priests and the captains whose voyages the god protects. It administers the temple's holdings and sanctions the voyages that claim his protection.
+      The governing council of the temple of Gewa'atis, drawn from its senior priests and the captains whose voyages the god protects, with the temple's Thaz'Lekhau presiding. It administers the temple's holdings and sanctions the voyages that claim his protection.
     ranks:
       - level: 0
         title: Put Out of the Council
@@ -24,7 +24,9 @@ data:
         title: Councilor
         description: >-
           A senior priest of the temple, or a captain seated beside them.
-    offices: {}
+    offices:
+      Thaz'Lekhau: >-
+        The temple's High Priest, who presides over the council and manages the temple's holdings.
   seat: null
   population: {actual: 0}
   economy: []
@@ -56,7 +58,7 @@ Say you want to carry silk to a port across the sea. Before a merchant house len
 
 ## The Order Now {#present}
 
-The council is made up of the senior priests of [[affiliation-lutgewaatis|Lut-Gewa'atis]] and the captains whose voyages are held to be protected by Gewa'atis, so the people who bless a crossing have usually made one. Each season it administers the temple's holdings and decides which voyages sail under the god's protection. A captain with a plan for a hard crossing puts it to the council, and insurers and investors wait for its sanction before they back the venture. A voyage without the sanction sails without the protection the council claims for the god.
+The council is made up of the senior priests of [[affiliation-lutgewaatis|Lut-Gewa'atis]] and the captains whose voyages are held to be protected by Gewa'atis, so the people who bless a crossing have usually made one. Each season it administers the temple's holdings and decides which voyages sail under the god's protection. A captain with a plan for a hard crossing puts it to the council, and insurers and investors wait for its sanction before they back the venture. A voyage without the sanction sails without the protection the council claims for the god. The temple's Thaz'Lekhau, [[being-kuzlegiruqq|Kuzlegir Uqa'Qerahu]], presides over the council.
 
 ## See Also {#see-also}
 

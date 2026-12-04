@@ -60,7 +60,7 @@ Ask a scribe of the guild for an introduction before you ask for a text. A good 
 
 ## The Order Now {#present}
 
-The Imperial Library holds the empire's texts under the hand of [[affiliation-linzethkhlth|Lin'Zethu elu Au'Khelathu]], the scribes' guild, and the guild grants every reader's permission. A scholar the scribes know and vouch for is admitted; one they do not know waits at the door, and a doorkeeper asks who stands for him. The texts on the spirit-realm sit behind a further door held by a Keeper of the Further Door, and fewer readers pass it than any other threshold in the library. The library sells nothing, and an introduction from a scribe of the guild is the usual way in.
+The Imperial Library holds the empire's texts under the hand of [[affiliation-linzethkhlth|Lin'Zethu elu Au'Khelathu]], the scribes' guild, and the guild's Keeper of Lut-Zethu, [[being-methenalkhl|Methena Le'Kheleshu]], grants every reader's permission. A scholar the scribes know and vouch for is admitted; one they do not know waits at the door, and a doorkeeper asks who stands for him. The texts on the spirit-realm sit behind a further door held by a Keeper of the Further Door, and fewer readers pass it than any other threshold in the library. The library sells nothing, and an introduction from a scribe of the guild is the usual way in.
 
 ## See Also {#see-also}
 

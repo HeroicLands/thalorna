@@ -14,7 +14,7 @@ data:
   governance:
     model: bureaucracy
     summary: >-
-      The imperial service that collects the Gar-Au's dues and enforces the law of trade, its assessors weighing and taxing goods at the point of sale or transit. It treats the taking of anything unweighed as theft.
+      The imperial service that collects the Gar-Au's dues and enforces the law of trade, its assessors weighing and taxing goods at the point of sale or transit. An Overseer of Scribes at the capital heads it and holds the reckonings of what the assessors take. It treats the taking of anything unweighed as theft.
     ranks:
       - level: 0
         title: Dismissed the Service
@@ -25,6 +25,8 @@ data:
         description: >-
           Empowered to weigh and tax goods at a market or a ford.
     offices:
+      Overseer of Scribes: >-
+        Heads the service from the bureaus of the capital and holds the reckonings of the dues its assessors take. Held by a Zelar.
       Weighmaster: >-
         Keeps the service's weights at a market or ford worth taxing.
   seat: null
@@ -58,7 +60,7 @@ The business of the service is weighing and taxing goods at the point of sale or
 
 ## The Order Now {#present}
 
-Assessors of the Exaction Service stand at every market and ford worth taxing, each with a weighmaster who keeps the service's weights. Goods are weighed and taxed where they are sold or where they cross, a clerk enters the weight, and the dues follow from it. Every season is a season of carts and sacks, because the service works wherever goods change hands, and a taking of anything unweighed is treated as theft. The service collects for the [[lore-garauu|Gar-Au]] across [[place-aukhelathrgq|Au'Khelathu]].
+Assessors of the Exaction Service stand at every market and ford worth taxing, each with a weighmaster who keeps the service's weights. Goods are weighed and taxed where they are sold or where they cross, a clerk enters the weight, and the dues follow from it. Every season is a season of carts and sacks, because the service works wherever goods change hands, and a taking of anything unweighed is treated as theft. The service collects for the [[lore-garauu|Gar-Au]] across [[place-aukhelathrgq|Au'Khelathu]], and its Overseer of Scribes, [[being-lehbetezglz|Lehbet ez Galezkara]], holds the reckonings at the capital.
 
 ## See Also {#see-also}
 

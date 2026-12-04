@@ -14,7 +14,7 @@ data:
   governance:
     model: meritocracy
     summary: >-
-      The scribal schools under Reth'Sa'ar's patronage, taking pupils on ability rather than birth and producing the administrators the imperial state runs on.
+      The scribal schools under Reth'Sa'ar's patronage, taking pupils on ability rather than birth and producing the administrators the imperial state runs on. The schools have no single head: each is taught by priests of Reth'Sa'ar under the faith's patronage.
     ranks:
       - level: 0
         title: Dismissed
