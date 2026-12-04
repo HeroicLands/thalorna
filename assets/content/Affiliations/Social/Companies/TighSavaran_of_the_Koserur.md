@@ -16,56 +16,42 @@ data:
   governance:
     model: stratocracy
     summary: >-
-      A company bound by its articles, its members sharing in what it takes and its officers holding by consent.
+      A tribal warband whose riders follow the war captain the dovaq names, by the dovaq's leave and their own consent, and share what the band takes after the tribe's portion.
     ranks:
       - level: 0
-        title: Discharged in Disgrace
+        title: Turned Out
         description: >-
-          Put out with the share forfeit and the name published, so that no other company will take them.
+          Sent from the band's fire for cowardice or theft from a brother rider, and named so at the moot.
       - level: 1
-        title: Servant
-        description: >-
-          Attached to the company for its baggage, its cooking, its animals; not sworn and not shared with.
+        title: Horse-Holder
+        description: A boy of the tribe who holds the riders' spare horses and carries water, not yet sworn.
       - level: 2
-        title: Hand
-        description: Taken on for a season or a voyage, paid a wage, and holding no share of the undertaking.
+        title: Rider
+        description: Sworn to the band for a season, riding with it and drawing a rider's share of what it takes.
       - level: 3
-        title: Sworn Member
+        title: Sworn Blade
         description: >-
-          Sworn to the company's articles, entitled to a share of what it takes and bound by what it agrees.
+          Sworn to the band for life, with a voice at its fire and a larger share, and named in the songs of its raids.
       - level: 4
-        title: Veteran
-        description: >-
-          Of proven service across several undertakings, drawing a larger share and consulted before the company commits.
+        title: Second
+        description: The war captain's chosen second, who holds the band when the captain is away.
       - level: 5
-        title: Officer
-        description: Holding a charge in the company—its stores, its scouts, its accounts, its discipline.
-      - level: 6
-        title: Lieutenant
-        description: Second in the company, commanding in the captain's absence and detached with a part of it.
-      - level: 7
-        title: Captain
-        description: Commanding the company, holding its articles and negotiating its contracts.
-      - level: 8
-        title: Master of the Company
+        title: War Captain
         description: >-
-          Where a company outlives its captains: the standing head who holds the name, the charter and the contracts between them.
+          Named by the dovaq to lead the band, holding its plans, its share-out and the dovaq's leave.
     offices:
-      Master of the Company: Standing head of a company that outlives its captains, holding the name and the contracts.
-      Captain: Commander of the company, holder of its articles and negotiator of its contracts.
-      Lieutenant: Second in command, holding the company in the captain's absence.
-      Quartermaster: Keeper of the company's stores, its baggage and the division of what it takes.
-      Purser: Keeper of the accounts—wages, shares, debts and the contract's terms.
-      Navigator: Holder of the routes, whether by chart at sea or by memory overland.
-      Bosun: Master of the working of the ship or the ordering of the march.
-      Master-at-Arms: Keeper of the company's discipline and of its weapons.
-      Surgeon: Keeper of the company's wounded, and commonly the only lettered member besides the purser.
-      Standard-Bearer: Carrier of the company's banner, by which it is known and hired.
+      War Captain: Leader of the band, named by the dovaq and answerable to the moot.
+      Second: The captain's chosen second, holding the band in his absence.
+      Master Archer: The band's best bow, who trains the young riders to shoot at the gallop.
+      Scout: Rider sent ahead alone to find water, camps and the enemy's patrols.
+      Horse-Master: Keeper of the war-steeds, and commonly a shaman's apprentice.
+      Keeper of the Songs: Holder of the band's history in memory, who names the dead and the brave at its fire.
   seat: null
   population: {actual: null}
   economy: []
   lore: []
   parents: [ksrrtrb]
+  range: [hskrrgn]
   relations: {}
   packFolder: politiescompanies
 sohl: {system: {commonSkills: []}}
@@ -164,6 +150,10 @@ The band maintains warrior solidarity, but the crisis has exposed fault lines th
 - **Armanad's desperation** makes him the most dangerous warrior in the band—not because of his skill, but because he will not retreat if retreating means leaving his wife and son behind. In a rescue operation, a man who cannot withdraw is a liability.
 
 The band functions well as a unit, but Orqazkenod's grip on authority depends on success. If the rescue fails—or worse, if warriors die and the captives are not recovered—the Tigh'Savaran will fracture, and the Koserur tribe will follow.
+
+## The Present {#present}
+
+The Tigh'Savaran has one season, by the dovaq's leave, to bring home the eight Koserur held by the [[affiliation-kndrtrb|Kenodur]]. Its twelve riders are drilling for a strike thirty miles into Kenodur country, its scout has found two camps where the captives may be held, and its captain has not yet chosen between them. The band's quarrels sharpen with every week the captives stay away.
 
 ## Plot Hooks
 
