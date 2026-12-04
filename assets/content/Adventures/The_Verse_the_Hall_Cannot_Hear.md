@@ -114,7 +114,7 @@ The party arrives at the Hall as the first snow dusts the long bench. Read or pa
 
 **Player choices.** Persuade Rilthorv to open it for a raised dispute, break in, read the older text aloud in the Hall's hearing or let Knilthann read it himself.
 
-**Clues and rewards.** The shelf holds the older full text with the verse in its place. A party that gets Knilthann to read it hears a man learn that his craft was edited by his patron.
+**Clues and rewards.** The shelf holds the older full text with the verse in its place. A party that gets Knilthann to read it hears a man face the verse he cut for his patron years ago.
 
 **Consequences.** Knilthann reads the verse and says nothing for a long time. He will recite it before the assembly if he is asked and will answer to the jarl for it.
 

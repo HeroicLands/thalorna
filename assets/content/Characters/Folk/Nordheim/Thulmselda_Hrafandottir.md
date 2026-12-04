@@ -48,6 +48,50 @@ Thulmselda was bound to a traveling skald for ten years and learned the whole of
 
 She is quick, proud and afraid. She sings truer than she speaks.
 
+## Background
+
+### The binding
+
+Her mother bound her at nine to the skald Hrafnvir, who walked the halls of the province and asked only that an apprentice listen. She learned his sagas by walking beside him, a verse for each mile of road.
+
+### The road to Rilthheim
+
+Her master was killed on the road three days short of Rilthheim. She heaped road-stones over him and will not leave the cairn until a stone is raised in his name. She has his repertoire in her head and his last commission's pay in her purse.
+
+## Psyche
+
+### Personality
+
+She is sharp, proud and quick to take offense, and she hides her fear behind her pride. When she recites, the fear goes and the voice is her master's.
+
+### Motivation
+
+She wants her master's saga recited as he taught it and his death answered. The ring of the Circle matters to her because he meant her to have it.
+
+### Strengths
+
+Her memory is exact. She holds the whole of Hrafnvir's repertoire word for word, including the verse the Hall's standard leaves out.
+
+### Weaknesses
+
+She is young, alone and unknown at the Hall, and her word counts for little against a huscarl's or a court skald's. She does not know why the standard is a verse shorter than her master's saga.
+
+## Social
+
+### Patrons
+
+- Hrafnvir: her master, killed on the Rilthheim road.
+
+### Enemies
+
+- Whoever killed her master, whose name she does not know.
+
+### Affiliations
+
+- [[affiliation-skaldscrcl|Skalds' Circle]]: the fellowship whose ring she seeks.
+
 ## Plot Hooks
 
 1. **The geldra.** She needs a witness who will stand in the Hall and say what her master recited, and she cannot say who killed him.
+2. **The last three days.** She has her master's pay and no one to walk the last of the road with her, and asks for a hand that can carry a lute and watch a hedge.
+3. **The missing verse.** She asks a party to learn why the Hall's standard of her master's saga is one verse shorter than the saga he taught her.
