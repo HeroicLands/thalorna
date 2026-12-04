@@ -54,13 +54,13 @@ Ish'ilankul is the greatest trading city of the heartland. Obsidian from the vol
 The tribute rolls show every subject town paying in full, and they are false. Three towns in the eastern valleys have been short in maize for two years running after poor rains, and a short count read out in the Court of Tribute would tell the temples that the Q'emulmah's hold is slipping, two years before the conclave. The Ch'ikalmah has the stewards enter those towns' dues as paid and makes up the difference from the city's own granaries at night. The granaries hold far less than the palace believes, and the city's own maize is enough for one bad dry season, not two. Two scribes of the Court of Tribute know, and one of them owes money in [[place-tsamash|Tsa'mash]].
 :::
 
-## History {#history}
-
-The Q'emulmah's line holds the first place among the Sun Lords of the plateau, and the city counts its tribute in the Court of Tribute on the fixed days of the calendar. Its summit houses have kept their own sightings of the sun, the moon and the fixed stars through every round of the age, and every new day-table from K'ankul is checked against their stones before the Presiding Ch'alish Tq'an issues it. The city's Presiding Ch'alish Tq'an went to Kul'taq'an after the flame of 670 AF, as every city's does, and goes again in 722 ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
-
 ## Politics {#present}
 
 Nelush Puq'em Ish'bal is the Ts'enmah and the Q'emulmah, and he holds that standing only while [[affiliation-itsanihierarchy|the Itsani Hierarchy]] and the great temples respect his city. The court is divided over [[affiliation-kankul|K'ankul]]. The captains of the captive-hunts and two of the four P'eshalmah want K'ankul's standing as a partner of the faith reduced to plain tribute before the [[lore-itsaniclndr#round|Living Flame]] at the winter solstice of 722, when a new Q'emul Tq'an is chosen. The Court of Tribute fills on the fixed days of the calendar, and the priesthood takes its one part in twenty at the four entrances of the market.
+
+## History {#history}
+
+The Q'emulmah's line holds the first place among the Sun Lords of the plateau, and the city counts its tribute in the Court of Tribute on the fixed days of the calendar. Its summit houses have kept their own sightings of the sun, the moon and the fixed stars through every round of the age, and every new day-table from K'ankul is checked against their stones before the Presiding Ch'alish Tq'an issues it. The city's Presiding Ch'alish Tq'an went to Kul'taq'an after the flame of 670 AF, as every city's does, and goes again in 722 ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 
 ## See Also {#see-also}
 

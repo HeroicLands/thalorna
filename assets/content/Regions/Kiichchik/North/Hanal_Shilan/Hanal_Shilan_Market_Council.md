@@ -61,13 +61,13 @@ When a canoeman of the Maple People and a One Fire factor quarrel over a bargain
 
 The council fears the day a war party arrives with a claim to the town. The Market Warden's watchmen are few, and the town has no walls worth the name. It also fears a patron: the nation that gets to pay the Weigher and the watchmen will soon give the orders, and the other will burn the town to take it back.
 
-## History {#history}
-
-The council seats the heads of the trading families and the elders of the town's quarters, and it governs a river town that the Maple People and the One Fire both claim. The town has no walls worth the name, and the council has kept it from falling to either nation by courting both and belonging to neither. The Weigher's scale on the landing and the Market Warden's watchmen, who take every knife and war club into keeping until sunset, are what the council has to keep the peace of a market day.
-
 ## Current Situation {#present}
 
 The council's fear is a claim. The [[affiliation-osetakona|Maple People]] and the [[affiliation-tokchiaska|One Fire]] each send gifts and envoys and each hopes to be the town's patron, and neither owns it. The Market Warden's watchmen are few and the town has no walls worth the name, so the council fears the day a war party arrives with a claim to the town. It also fears a patron: the nation that pays the Weigher and the watchmen soon gives the orders, and the other burns the town to take it back. When a canoeman of the Maple People and a One Fire factor quarrel over a bargain, three Family Heads whose families have no stake in the goods hear both and award the price, and a trader who ignores the ruling finds every shed in the town closed to him. Both nations accept this because a market that cannot be trusted would empty within a season. The town's people are a mixture of both nations, with plains traders who stayed and people whose villages were burned, and southern merchants trade in the market and sit on no council.
+
+## History {#history}
+
+The council seats the heads of the trading families and the elders of the town's quarters, and it governs a river town that the Maple People and the One Fire both claim. The town has no walls worth the name, and the council has kept it from falling to either nation by courting both and belonging to neither. The Weigher's scale on the landing and the Market Warden's watchmen, who take every knife and war club into keeping until sunset, are what the council has to keep the peace of a market day.
 
 ## See Also {#see-also}
 

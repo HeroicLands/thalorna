@@ -142,13 +142,13 @@ Tribute flows constantly to the temples: the finest goods, the most precious off
 
 The Ts'enmah of Ish'bal Tsa'ku chafes at one thing. [[affiliation-itsanihierarchy|The Itsani Hierarchy]] (Q'emul Tq'an), the supreme high priest of the whole faith, sits at Kul'taq'an in Ish'ilankul, and the Sun Lords of Ish'ilankul's cities treat him as their own. At each conclave the Presiding Ch'alish Tq'an of Ish'bal Tsa'ku goes north with his city's coal and his Ts'enmah's instruction to press for a Q'emul Tq'an from the south, and at each conclave the heartland's high priests choose one of their own. The Ts'enmah's court says openly that a realm whose cities rival Ish'ilankul's deserves a voice at the top of the ladder.
 
-## History {#history}
-
-The realm is the uppermost reach of the south, fully joined to the unified Itsani Pantheon, and its priesthood has held absolute control of trade. The western coast belongs to the realm and to the priesthood, and its lords of the sea keep their own fleets and guards. Tribute flows to the temples constantly: the finest goods, the most precious offerings and a share of every cargo.
-
 ## Current Situation {#present}
 
 The realm wants a voice at the top of the priesthood and does not get one. At each conclave the Presiding Ch'alish Tq'an of Ish'bal Tsa'ku goes north with his Ts'enmah's instruction to press for a Q'emul Tq'an from the south, and the heartland's high priests choose one of their own. The Ts'enmah's court says openly that a realm whose cities rival those of Ish'ilankul deserves a seat at the top of the ladder, and it takes the refusal as the cost of its place under [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. On the coast, [[being-chakulish|Ch'akul Ish]] is Ne'kalmah of [[place-tzalamne|Ts'alam Ne']] and keeps the city's fleet and its cords himself. The inspectors count what he shows them, while the temple's [[affiliation-stormfleet|Storm Fleet]] counts what it sees. [[being-penqalqaptl|P'enqal Q'aptel]] is Ts'ikmah of the upper half of the pass-fortress of [[place-tzalamtzltl|Ts'alam Ts'ultel]], which the valleys garrison in their labor turn. The lords of the sea guard their autonomy, and the rulers of [[place-nepaxel|Ne' P'ashel]] take a toll from every cargo that passes their two halves.
+
+## History {#history}
+
+The realm is the uppermost reach of the south, fully joined to the unified Itsani Pantheon, and its priesthood has held absolute control of trade. The western coast belongs to the realm and to the priesthood, and its lords of the sea keep their own fleets and guards. Tribute flows to the temples constantly: the finest goods, the most precious offerings and a share of every cargo.
 
 ## See Also {#see-also}
 

@@ -148,13 +148,13 @@ Drought is the Turquoise People's great fear. A town's fields, its canals and th
 
 The dry years are already pressing the towns against one another. Hungry families from the Cave Mesas are walking south to be fed at the Door House, the canal towns are quarreling over water turns, and a southern trader has wintered at the Canal House without ever going on to Kwatuhosa, and the Keeper of the South Road has sent a runner to ask why.
 
-## History {#history}
-
-The towns lived on the mesa tops beside their fields a generation ago, and now most live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation. The dry years are already pressing the towns against one another.
-
 ## Current Situation {#present}
 
 Rain is the quarrel. The last three summers have been short of rain, and the rain chief of the Grandmother House has asked for a Dry Search at this autumn's canyon feast, the first such search since the Year of Shut Doors. Hungry families from the Cave Mesas are walking south to be fed at the Door House, and the canal towns quarrel over water turns. The rain dances cannot be danced without macaw feathers, and some elders say the people send their rain away in turquoise to buy the masks they call it with. A southern trader has wintered at the Canal House without going on to [[place-kwatuhosa|Kwatuhosa]], and the Keeper of the South Road has sent a runner to ask why. At the compact the towns' delegates demand every summer that a southern war party is everyone's danger. The Grass People smoked the towns' pipe and their warriors arrived after the war party had turned back, and the Maple People did not smoke, and the towns remember both answers. The other nations suspect the towns of standing too close to the south.
+
+## History {#history}
+
+The towns lived on the mesa tops beside their fields a generation ago, and now most live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation. The dry years are already pressing the towns against one another.
 
 ## See Also {#see-also}
 

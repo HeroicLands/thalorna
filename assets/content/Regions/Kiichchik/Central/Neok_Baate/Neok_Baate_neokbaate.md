@@ -130,13 +130,13 @@ This fragmentation is both weakness and strength. Ne'ok Ba'ate cannot field the 
 
 Yet Ne'ok Ba'ate's merchants remain acutely aware of their vulnerability. The great cities of Ish'ilankul have on occasion been tempted to seize control of Ne'ok Ba'ate's trade by military force, and only diplomatic skill and strategic marriage alliances have allowed Ne'ok Ba'ate's Ts'enmah to maintain autonomy. The delicate balance between Ne'ok Ba'ate's useful independence and Ish'ilankul's hegemonic ambitions defines much of the political tension of the region.
 
-## History {#history}
-
-The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. The great cities of Ish'ilankul have on occasion been tempted to seize its trade by force, and the merchants of the isthmus have held them off by diplomatic skill and strategic marriage.
-
 ## Current Situation {#present}
 
 Ne'ok Ba'ate pays its tribute and resents it. [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] is Ts'enmah of the realm, a tall, quick-tempered man with a merchant's head for numbers, and the tribute sent to Ish'ilankul is the figure he resents most. [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] is Ish'kanmah of the Island of Swallows and goes out with its war canoes, and the royal ladies married between the cities are the thread that holds the realm's cities together. The cities that send regular tribute, [[place-netsumul|Ne' Ts'umul]] and [[place-qokulqat|Q'o Kul'qat]] among them, sit beside coastal and highland kingdoms that keep their own bargains with their own gods. Ish'ilankul's cities are tempted to take the isthmus trade by force, and the Ts'enmah answer with envoys, marriages and mutual defense. A messenger network outside the priesthood is an old ambition here, and the Itsani answer each attempt with a reminder of who holds the Speaking Road.
+
+## History {#history}
+
+The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. The great cities of Ish'ilankul have on occasion been tempted to seize its trade by force, and the merchants of the isthmus have held them off by diplomatic skill and strategic marriage.
 
 ## See Also {#see-also}
 
