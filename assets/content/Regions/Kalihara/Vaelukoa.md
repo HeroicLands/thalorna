@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [kaliharargn]
-  population: {actual: null}
+  population: {actual: 700}
+  market: local
+  type: village
+  holder: the lineage Vaelukoa
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt
@@ -24,7 +27,7 @@ Vaelukoa is the reef village of the eastern coast of [[place-klhrcntnnt|Kalihara
 
 The lineage Vaelukoa holds the shore, the reef and the channels through it. An inherited work, one of the current-stones that stand on reefs and islets around the island, rises from the reef a short way offshore, and near it the currents run wrong for anyone who does not know them. The lineage knows them, and the village has been the cradle of pilots for as long as the approaches have had a Warden: a child of Vaelukoa learns the channels with the first boat, and the pilots who bring foreign hulls in past Telvari are drawn from its households more than from any other. The custodians out of [[place-thalari|Thal-ari]] tend the stone and live in the village in the dry months.
 
-## The Failing
+## The Failing {#present}
 
 The current-stone has run intermittently for a generation. It is gray and gives under the hand, exactly as in the old accounts, and the currents behind it are not what the old pilots taught: a channel that held for a year sets differently in the next. The lineage's pilots carry knotted tally-cords for the channels and recut them more often than they did. One pilot of the village lost a ship in a channel she had taken a hundred times, and the village argues whether it was the stone or the pilot. Foreign captains have begun to make landfall on this coast without a pilot, and the households watch them do it.
 

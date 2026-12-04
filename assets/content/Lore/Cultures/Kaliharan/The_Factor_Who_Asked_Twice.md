@@ -109,7 +109,7 @@ His cargo was held through Dry-Turn, and into Stillwater. He couldn't sell, and 
 
 At first he sat there because he had nowhere else to sit. After a while he sat there because it was the only thing left to do. And then, because he was clever, and because he was exact, and because there was nothing else, he began to look.
 
-He looked at the coasters coming in. He saw which ones came from Nalurithan, because they came in round the north breakwater and their crews tied up with a different knot. He saw what came off them. Baskets, mostly. Spice. Bark. And now and then, maybe one coaster in eight, a small box carried by two men, and taken straight up the steps to the arcades, and never put down on the quay.
+He looked at the coasters coming in. He saw which ones came from Nalurithan, because they came in around the north breakwater and their crews tied up with a different knot. He saw what came off them. Baskets, mostly. Spice. Bark. And now and then, maybe one coaster in eight, a small box carried by two men, and taken straight up the steps to the arcades, and never put down on the quay.
 
 He began to count. He'd no papers, his papers were in the held cargo, so he counted in his head, the way they do here. He counted the boxes. He counted the coasters. He counted which days they came, and he noticed something.
 

@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [klhrring]
-  population: {actual: null}
+  population: {actual: 300}
+  market: local
+  type: village
+  holder: the Ithakan
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt

@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [klhrring]
-  population: {actual: null}
+  population: {actual: 400}
+  market: local
+  type: village
+  holder: the lineage Kuomanei
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt
@@ -26,7 +29,7 @@ The custodians who tend the wind-stones along the crest, and the pass lineages w
 
 Above the houses a grove stands over a smooth swelling out of the hillside, an inherited work about the height of a kneeling woman, cold in the hottest month. The lineage tends it as a grove-stone for as long as it has held the slope. The grove fruits no better than any other, and in the Deepwater rains of four centuries every hillside round Kuomethei has come down at least once, and this one has stayed.
 
-## The Failing
+## The Failing {#present}
 
 Of the wind-stones along the southern crest, one stands bone-white and hard, a dead work, to be seen from the head of the stair, and another is intermittent. Storms the stones once broke now reach the southern slopes whole, and the lineage has lost terrace walls in Deepwater that stood a hundred years. The custodians of the dark works have little to do but keep the count.
 

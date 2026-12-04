@@ -246,7 +246,7 @@ sohl:
 
 ![[mngbhmth|Mangrove Behemoth]]{float=top-left}
 
-The path along the mangrove edge is packed mud and roots, and halfway along it there is a log lying across it that was not there this morning. Then the log lifts a head as broad as a shield and looks at you. It is a lizard, gray-green and warty, as long as a fishing boat, and it does not hurry. A forked yellow tongue slides out, tastes the air in your direction, and slides back. The smell reaches you a moment later, sweet and rotten, like a carcass left a week in the sun, and you notice that the mud round its jaws is stained dark.
+The path along the mangrove edge is packed mud and roots, and halfway along it there is a log lying across it that was not there this morning. Then the log lifts a head as broad as a shield and looks at you. It is a lizard, gray-green and warty, as long as a fishing boat, and it does not hurry. A forked yellow tongue slides out, tastes the air in your direction, and slides back. The smell reaches you a moment later, sweet and rotten, like a carcass left a week in the sun, and you notice that the mud around its jaws is stained dark.
 
 # Dossier {#dossier}
 
@@ -258,7 +258,7 @@ A low, heavy body slung between four bowed, thick-clawed legs, and a tail nearly
 
 ## In the Land
 
-Behemoths hold the coastal lowlands of eastern Kalihara, the strip of mangrove, mudflat and jungle edge between the sea and the steep ridges that close off the interior. They are thickest round the river mouths, where the tide strands fish and the villages' pigs and goats come down to drink, and on the islets off the eastern shore, where they swim across between the tides and share the beaches with the [[being-slndtrtl|Island Turtle]]. Each animal keeps a range of a few miles, with a burrow in a bank or under a root-mass for the cool of the night, and a few sunning places it uses every morning. They do not climb the ridges and they are not met in the terraced valleys above them. Round [[place-ilovanu|Ilovanu]] they come to the edge of the cleared ground and no further, but the harbor-wardens tell every foreign factor not to walk the mangrove path beyond the last warehouse at dusk, and the warning is about behemoths.
+Behemoths hold the coastal lowlands of eastern Kalihara, the strip of mangrove, mudflat and jungle edge between the sea and the steep ridges that close off the interior. They are thickest around the river mouths, where the tide strands fish and the villages' pigs and goats come down to drink, and on the islets off the eastern shore, where they swim across between the tides and share the beaches with the [[being-slndtrtl|Island Turtle]]. Each animal keeps a range of a few miles, with a burrow in a bank or under a root-mass for the cool of the night, and a few sunning places it uses every morning. They do not climb the ridges and they are not met in the terraced valleys above them. Round [[place-ilovanu|Ilovanu]] they come to the edge of the cleared ground and no further, but the harbor-wardens tell every foreign factor not to walk the mangrove path beyond the last warehouse at dusk, and the warning is about behemoths.
 
 ## Key Behaviors
 
@@ -288,7 +288,7 @@ The behemoth lunges with its jaws wide and closes them on a leg, an arm or a fla
 
 ### Tail Strike
 
-The tail swings sideways like a felled tree rolling, low and heavy, and knocks a man off his feet or breaks his shin. The behemoth uses it to clear space round itself when it is surrounded, and to sweep away whoever is behind it.
+The tail swings sideways like a felled tree rolling, low and heavy, and knocks a man off his feet or breaks his shin. The behemoth uses it to clear space around itself when it is surrounded, and to sweep away whoever is behind it.
 
 ## Special Abilities
 

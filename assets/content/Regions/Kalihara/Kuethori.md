@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [klhrkthrgap]
-  population: {actual: null}
+  population: {actual: 800}
+  market: local
+  type: village
+  holder: affiliation-lineagekuethori
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt
@@ -24,7 +27,7 @@ Kuethori is the village at the head of [[place-klhrkthrgap|the Kuethori Gap]], w
 
 The Kuethori hold the gorge from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall. At the head of the gap an inherited work lies across the riverbed, a long low swell of gray stone over which the water slides smooth, and the Kuethori tend it jointly with the custodians of [[place-mirthaan|Mirthaan]]. The Kuethori hold that the work keeps the lake to its level, and the lineage has held the work since its memory begins. Below the gorge the river reaches the sea through mangrove and marsh, at a mouth where no port stands and none has stood, and the lineage does not go down it.
 
-## The Failing
+## The Failing {#present}
 
 Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]] are under water. The work across the river is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has. The Elder has said she will treat with anyone who can say what the lake will do.
 

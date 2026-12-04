@@ -26,7 +26,7 @@ Storms that come in from the sea break on the crest where the wind-stones stand 
 
 The custodians of the wind-stones are formed at [[place-mirthaan|Mirthaan]] and serve the Master of the Terraces; they winter at [[place-kuomethei|Kuomethei]], high on the southern crest, while [Deepwater]{.name data-type="lore/calendar"} closes the high paths. The lineages that hold the passes walk the stones with them: [[affiliation-lineageavoluthei|the Avoluthei]] at [[place-klhrcldpss|the Cloud Pass]], the [Theinuvael]{.name data-type="affiliation/lineage"} at [[place-klhrwstsddl|the Western Saddle]] and the [Avothani]{.name data-type="affiliation/lineage"} at the head of [[place-klhrsthstr|the Southern Stair]]. The lineage [Kuomanei]{.name data-type="affiliation/lineage"} keeps the crest paths of the south.
 
-## The Failing
+## The Failing {#present}
 
 Three of the twelve have gone bone-white and hard, and two more are gray and giving and work badly: [[place-klhrestrrc|the eastern terraces]] under the Cloud Pass have had a dry Wet-Turn, and storms now come over the southern crest whole.
 

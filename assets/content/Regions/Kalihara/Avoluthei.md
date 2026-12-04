@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [klhrcldpss]
-  population: {actual: null}
+  population: {actual: 600}
+  market: local
+  type: village
+  holder: affiliation-lineageavoluthei
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt
@@ -24,7 +27,7 @@ Avoluthei is the village in the notch of [[place-klhrcldpss|the Cloud Pass]], on
 
 The Avoluthei keep the road: the cut steps, the rope bridges, the shelters below the crest and the gate at the village, where every traveler is stopped and asked for a lineage's word. A traveler without one is turned back, and the lineage's gatekeepers do not discuss the matter. The wind-stone of the pass stands on the crest above the village, a smooth gray swelling out of the wet rock, and the Avoluthei walk it with the custodians out of [[place-mirthaan|Mirthaan]] who tend it. The blindfolded walk by which the island admits an outsider, on the rare occasions it does, begins and ends with this lineage, and the band is woven in the village.
 
-## The Failing
+## The Failing {#present}
 
 The wind-stone of the pass is among those that give and are gray, and the Avoluthei say it is well. They say it often. Storms that once broke on the crest above the village now reach the inner face with less of their rain, and [[place-klhrestrrc|the eastern terraces]] beneath the pass have been dry in the [[lore-walksreckon|Wet-Turn]]. The lineage lays the blame on the ports below, whose foreign hulls, it holds, have drawn the failing in. The village does not argue the matter with anyone from the coast, and it keeps the gate shut a little longer each year.
 

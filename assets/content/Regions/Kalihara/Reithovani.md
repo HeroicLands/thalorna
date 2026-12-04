@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [kaliharargn]
-  population: {actual: null}
+  population: {actual: 300}
+  market: local
+  type: village
+  holder: the lineage Reithovani
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt
@@ -24,7 +27,7 @@ Reithovani is a fishing village on the eastern coast of [[place-klhrcntnnt|Kalih
 
 The lineage Reithovani holds the beach, the reef and the spring behind the village. An inherited work stands on the reef side of the beach, one of the tending-stones that the village holds keep a fishing ground and a spring, and the village has fished the reef under it for as long as it has kept a record. The reef spear is the village's tool, and its catch goes to Ilovanu's coasters.
 
-## The Failing
+## The Failing {#present}
 
 The fishing-stone has gone bone-white and hard. The reef gives less each season, and the spring behind the village is salt in the dry months. The village has stopped sending its catch to the coasters, and the coasters have stopped calling. Ilovanu has had no word from the village for months. After the stone went dark the kaan-vaar of the village, who holds the stone in her charge, did something that the custodians' procedures do not cover, and the village will not say what. The people who remain are quiet, and the boats do not go out at dawn.
 

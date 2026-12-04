@@ -10,7 +10,7 @@ data:
   lang: kali
   glossary:
     - name: "Ithakan"
-      definition: '"Keepers of What Was Left": the custodians of the Ithari works and of Thari''vaan'
+      definition: '"Keepers of What Was Left": the custodians of the Ithari works and of Thári-vaan'
       common: true
     - name: "kaan-sili"
       definition: '"One who watches": a custodian in training, apprenticed at a sanctuary from childhood'
@@ -194,7 +194,11 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 Every real culture has a blind spot its own thoughtful members argue about, and the Kaliharans' is the exactness itself. A people who hold that the balance has lasted ten thousand years because the practice was never altered find the practice failing, and have only the practice to answer with. Thoughtful Kaliharans dispute when the old way has demonstrably failed, and whether the question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer.
 
-The sin is the silence. The works are failing, and the silkan who carry the count of failures speak of it to no one outside their rank. A people whose first duty is to hand the world on in the condition they found it keep from their own households how far the world they were handed has gone. If the works that calm the storms fail, the harvest goes with them, and the household that is not answered on its terrace learns of it from its own account and not from its custodian. An office of recent and unadmitted creation, the Keeper of the Failing Works, holds the account. The habit of not explaining, which keeps the interior closed to the world, has reached the people it was meant to protect.
+The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account and not from its custodian. The habit of not explaining, which keeps the interior closed to the world, has reached the people it was meant to protect.
+
+:::secret {title="The silence"}
+The silkan who carry the count of failures speak of it to no one outside their rank. A people whose first duty is to hand the world on in the condition they found it keep from their own households how far the world they were handed has gone. The Keeper of the Failing Works holds an office of recent and unadmitted creation, and the Council has never admitted to it.
+:::
 
 ## See Also {#see-also}
 

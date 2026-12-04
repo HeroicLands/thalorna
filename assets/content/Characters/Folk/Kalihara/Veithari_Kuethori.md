@@ -1,6 +1,6 @@
 ---
 shortcode: veitharikuet
-name: {full: Veithari Kuethori, en: [Merchant Prince Veithari]}
+name: {full: Veithari Kuethori, en: [Merchant-Prince Veithari]}
 type: being
 subType: npc
 description: A wealthy foreign trader who visits Au'Khelathu regularly for business, named in Thamiyra Geza'Uzu.
@@ -9,7 +9,7 @@ data:
   icon: icon-person
   templatePriority: null
   archetypes: [trader]
-  occupation: Merchant Prince
+  occupation: Merchant-Prince
   lore: []
   culture: kaliharanclt
   homes: []

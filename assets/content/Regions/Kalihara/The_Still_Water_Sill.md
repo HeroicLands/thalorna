@@ -26,7 +26,7 @@ The Kuethori, who hold the sill, and the custodians who tend it believe that it 
 
 [[affiliation-lineagekuethori|The lineage Kuethori]] holds the sill, and has held it since the lineage's memory begins; its village stands on pilings at the lip of the gorge, along the last quiet water above the work. The custodians of [[place-mirthaan|Mirthaan]] tend the sill jointly with the Kuethori, who walk it with them and keep the marks by which the lake's level is read.
 
-## The Failing
+## The Failing {#present}
 
 The lake stands three hands above the Kuethori's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]], on the eastern shore, are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the river still slides over it smooth.
 

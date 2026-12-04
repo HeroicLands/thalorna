@@ -40,7 +40,7 @@ data:
       Warden of the Approaches: >-
         Held by an Islander. Keeper of the sea-lanes, the pilots and the reception of anyone who arrives, charged with the strangers who must never be allowed to land uninvited. The pilots are chosen from those the current-stones answer.
       Keeper of the Failing Works: >-
-        Held by an Ithakan. Charged with the structures that falter and the ones that have ended—an office of recent and unadmitted creation, held at Kuomethei on the southern crest, where the custodians of dark works serve under it and keep the count of the white ones.
+        Held by an Ithakan. Charged with the structures that falter and the ones that have ended—held at Kuomethei on the southern crest, where the custodians of dark works serve under it and keep the count of the white ones.
       Master of the Terraces: >-
         Held by an Islander. Warden of the island's agriculture, and of the weather-works it has always depended on, keeping house at Koathevoi among the granaries; the custodians of Mirthaan serve the office.
       Harbor-Warden: >-
@@ -203,6 +203,7 @@ data:
       notes: "Tide Pool. A lineage village of the coast holding and tending the tide pools it is named for, counted with its households; the lineage of the Mirthaan custodian Reithuano Thavurithei."
     - settlement: Ithavanu
       polity: affiliation-kalihara
+      location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
@@ -212,6 +213,7 @@ data:
       notes: "Still Water. The lineage village of the still water it is named for, counted with its households; the lineage of the Mirthaan custodian Kualorei Ithavanu."
     - settlement: Reiluvao
       polity: affiliation-kalihara
+      location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
@@ -221,6 +223,7 @@ data:
       notes: "Old Vine. The lineage village of the old vine it is named for, counted with its households; the lineage of the Mirthaan custodian Tavaelith Reiluvao."
     - settlement: Ithevanoa
       polity: affiliation-kalihara
+      location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
@@ -230,6 +233,7 @@ data:
       notes: "Mossy Stone. The lineage village of the mossy stone it is named for, counted with its households; the lineage of the Mirthaan custodian Koatheni Ithevanoa."
     - settlement: Avonithei
       polity: affiliation-kalihara
+      location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null

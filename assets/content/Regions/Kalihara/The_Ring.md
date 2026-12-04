@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-The Ring is the first thing of [[place-klhrcntnnt|Kalihara]] a ship raises and the last thing a foreigner understands about it. Tall mountains stand all the way round the island, and their peaks, wrapped in cloud for most of the year, show from far out at sea. Nothing a foreigner sees from the water or from the quays of the four ports lies beyond them.
+The Ring is the first thing of [[place-klhrcntnnt|Kalihara]] a ship raises and the last thing a foreigner understands about it. Tall mountains stand all the way around the island, and their peaks, wrapped in cloud for most of the year, show from far out at sea. Nothing a foreigner sees from the water or from the quays of the four ports lies beyond them.
 
 ## The Mountains
 
