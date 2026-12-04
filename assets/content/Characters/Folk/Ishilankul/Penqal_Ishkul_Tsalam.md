@@ -13,7 +13,9 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itsanihierarchy: {rank: 6, office: Steward of the Sacred Foundation}}
+  affiliations:
+    itsanihierarchy: {rank: 6, office: Steward of the Sacred Foundation}
+    itzanpnthn: {rank: 6, office: Steward of the Temple Estates}
   gender: female
   species: humanflk
   born: "659.088"
@@ -85,6 +87,7 @@ She treats the wards of the city as labor and is surprised when they resent it.
 ### Affiliations
 
 - **[[affiliation-itsanihierarchy|The Itsani Hierarchy]]**: Steward of the Sacred Foundation.
+- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: Steward of the Temple Estates, who administers the lands, granaries, workshops, tribute and fees on which the priestly caste subsists.
 
 ## Plot Hooks
 
