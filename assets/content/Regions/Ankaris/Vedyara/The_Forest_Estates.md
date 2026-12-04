@@ -114,9 +114,21 @@ The orthodox temples of the plains hold that a country without a sabhra is a cou
 
 The Devabhona's reply is that the forest was given to the gods before the [[affiliation-janpdsvdyr|Mahva-Sangra]] kept a roll at all, that an endowment cannot be revoked by a body the endowment predates, and that the plains are welcome to send a sabhra into the forest and see how far it gets. Nobody has sent one.
 
+## Current Situation {#present}
+
+Price is the one matter on which the mother-temples act together, and it is where pressure falls. A hostel doorkeeper near the quay at Bharavamukha has noticed pilgrims carrying word upriver for a buyer's coin, so the price of lac and resin may be reaching the keepers by a road the temples did not choose. The Merchant Collective still seeks a weighing-house on the lower river and is still refused by every mother-temple.
+
+A **Shetrapalda** of one estate refuses every license for an old stand of hardwood, against the wish of a man who marked a tree in it forty years ago. That estate's keeper also faces a chapter of the Agmi-pantra that means to cross his estates in the dry season, with leave or without it, to burn the City That Kept Its Dead, and the forest has no army to turn it back. A **Vanapalda** walks the bounds and asks to see the license; nobody in the estates has authority to do more than that.
+
 ## Commerce and Currency {#commerce}
 
 The Bharava-Devabhona uses [[lore-vdyrnbnkng|the Vedyaran banking system]], administered through the Merchant Collective, and uses it at arm's length. Its tribute is rendered in goods to a temple and not in coin to a treasury, and the coin enters only where the estates sell, at the coastal end of the river, where a Khelathi buyer's metal is assayed and discounted like anyone else's. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system and [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] for the institution.
+
+## History {#history}
+
+The forest was given to a temple in perpetuity as devabhona, the god's portion, about fifteen centuries ago, in the same age as the highland temples ([[lore-hghlndfndn|the Highland Foundations]]). The gift was made again and again across fifteen centuries, and what accumulated is a country with no assembly, no sabhra and no roll. The estates are older than the Mahva-Sangra's roll, and the Devabhona holds that an endowment cannot be revoked by a body it predates.
+
+The estates and the hostels they pay for date to the same foundation as the gold temples of Suvargeri. The Merchant Collective, which dates from the Third Compact of 320 ([[lore-thirdcmpct|the Third Compact]]), has been refused a weighing-house on the lower river by every mother-temple it has asked.
 
 ## Outside the Ladder
 

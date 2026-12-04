@@ -79,7 +79,15 @@ The "King's-Town" of the name is a memory. There has been no king here for nine 
 
 Visiting scholars are met at the gate of [[place-rajavalilib|the Rajavali Library]] by one of the **Memory-Keeper**'s junior scribes, and the first thing the scribe tells them is a warning. "If you have come for the [Day of the Dissolution]{.name data-type="lore/gathering"}, you will get nothing done on it. Nobody sells, nobody works, nobody opens a book but the one being read aloud. Come the day after, and the whole town will want to tell you why."
 
-## The Fall of the Kingdom
+## Current Situation {#present}
+
+The sabhra's standing is its argument that a government can end. Karunamoya Podma-Hasta, who holds the offices of **Sabhapavi** and senior priest of the Vyalendra temple, convenes it, and the **Memory-Keeper** opens every formal session with the recitation of the Kings of Mahanodi. The argument now travels. The scholar Shemapal Rajapali, resident in Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model; the kingdoms call him a dangerous radical and have asked Chendrapur to expel him, and Chendrapur has declined.
+
+An envoy of one kingdom has asked for the dry room of the Rajavali Library, the Cold Chamber, whose correspondence shelf holds Shemapal's letters, and the Memory-Keeper cannot refuse him. The upper-river villages send no delegate to any assembly that sits on the anniversary of the Unburned Ford, and a session the whole janpoda must attend falls on that day this year.
+
+Rajepur has no army, and its security rests on Chendrapur's protection and the Mahva-Sangra's disapproval of any aggressor.
+
+## The Fall of the Kingdom {#history}
 
 [[place-rajepur|Rajepur]] was the later capital of [[lore-mhndkngdm|the Kingdom of Mahanodi]], a middling Vedyari kingdom of the early classical period. Its ruling dynasty traced its descent from a heroic ancestor of legendary virtue, as Vedyari dynasties generally do. The chronicles give it some four centuries of flourishing. For the last two and a half of them it ruled from Rajepur, where its kings founded their capital in the year of [[lore-stndrdmdstn|the standardization at Madustan]]. Across the four centuries it dominated the upper Mahanodi valley, fielded a respectable army, kept extensive temple-patronage, and produced several monarchs the classical chronicles recount as exemplary.
 
@@ -115,6 +123,8 @@ _Gloss._ The last four words are the whole of the matter, and the chronicler wro
 ::: {.verse form=prose lang=vedy enc=vedyvedyaksharaenc work=rajepur-janpoda-2}
 shaltun. kaldunganstal sotra shaltu kartum varsu orsa, le lepika vena nortu navu shaltu shem lipak.
 :::
+
+The janpoda kept no soldiers after the dissolution. About 525 a kingdom up the river took its head-gate village of Khandapur for a season and was put out by Chendrapur's money and a hired company, and the sabhra signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]).
 
 ## The Memory-Keeper
 
@@ -190,7 +200,7 @@ Ramavahan Smiritibhara
 [Shemapal Rajapali]{.name data-type="being/npc"}
 : a Rajapuri-born scholar resident in [[place-chendrapur2|Chendrapur]], who corresponds with several of the major Vedyari kingdoms on the merits of further dissolutions on the Rajapuri model. He is controversial and well received in some janpodas. The kingdoms call him a dangerous radical and have asked Chendrapur to expel him; Chendrapur has declined.
 
-## Commerce and Currency {#commerce}
+## Commerce and Currency
 
 Rajepur holds one of the five seats in the [[affiliation-assmblycmpct|Assembly of the Compact]], so its sabhra has a voice in the [[lore-vdyrnbnkng|Vedyaran banking system]] that [[affiliation-mrchntclctvvdyr|the Merchant Collective]] runs. Like every janpoda it strikes no coin of its own; its river traders deal in the silver chendra [[place-moonhouse|the Moon House]] strikes at Chendrapur and in whatever copper comes up the river. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system and [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] for the institution.
 

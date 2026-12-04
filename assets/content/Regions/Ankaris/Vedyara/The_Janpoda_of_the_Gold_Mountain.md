@@ -129,6 +129,14 @@ Shrines to [[affiliation-vyalendra|Vyalendra]] and [[affiliation-rasikara|Rasika
 
 The [Weighing]{.name data-type="lore/custom"} is Suvargeri's own rite. At each new moon, at the weighing-station, the previous moon's gold is weighed in public before the sabhra's representatives and the weights are recorded. Any Suvargeri may attend and watch. The whole mechanism rests on it: the gold is _visible_, nobody accumulates quietly, and the community knows every month how much gold has come out of the mountain and where it has gone.
 
+## Current Situation {#present}
+
+The gold is read aloud at the rail every new moon, and this season the figure is in question. Last moon's gold reads lighter than the panning families' own count when checked against the Reckoners' College's assay constants, and the convening priest, Podmashri Kaneka-Hasta of Middle Suvargeri, has to see an examiner up from Chendrapur before the next weighing. A buyer at the edge of the territory is also selling more gold to the coast than the distribution share explains, which points to a household holding more than the cap allows.
+
+Among **The Twenty-Eight**, a family head means to name his daughter to the family's seat while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it, and each of the other twenty-seven has been promised something by one side or the other.
+
+The Assembly of the Compact would like a sixth seat and the gold behind it, and the Twenty-Eight would like the cap kept exactly where it is. Suvargeri stays outside the Compact by its own constitution, and the janpoda's gold reaches the coast anyway.
+
 ## Defense
 
 The gold makes Suvargeri a better target than most janpodas, and it is defended more seriously than most. It keeps a permanent body of three hundred trained guards, drawn from its **Sentija** households and paid from the common share, and observation posts on the mountain's higher slopes. The three temples are fortified well enough to hold any likely raiding force until help arrives.
@@ -158,6 +166,14 @@ The Twenty-Eight
 ## Commerce and Currency {#commerce}
 
 Suvargeri's gold leaves the territory as the tribute weighed out to Bharyastan and as metal sold at the edge of the territory to buyers who pay in coin, and Chendrapur strikes its gold [[miscgear-suvorna|suvorna]] from it. Inside the janpoda, ordinary trade runs on the Vedyaran coin the Merchant Collective clears, and the common treasury does the lending a Collective house would do elsewhere. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system.
+
+## History {#history}
+
+The three Mahajaya temples were raised about fifteen centuries ago, within a century of one another and of a size, around the Gold Mountain ([[lore-hghlndfndn|the Highland Foundations]]). The Gold Constitution came in one provision at a time across those centuries, each following a near-failure of the arrangement before it. The cap on personal holdings is six centuries old: a wealthy family tried to buy an amendment to the panning rolls in its own favor, the attempt was found out, the family was stripped of all its gold and exiled, and the cap was written into law.
+
+About 80 BF raiders from a neighboring hill kingdom took a month's gold from the weighing-station. Bharyastan's king Dursabira rode them down in the gorges and returned the gold by weight, and at the next weighing the janpoda and the king swore the treaty of horse for gold ([[lore-lastgldrd|the Last Gold Raid]]). The guard was raised to three hundred, observation posts were set on the high slopes and the Raiders' Cairn stands where the raiders fell.
+
+About 415 the kingdom of Daunapur marched on Suvargeri with Danurkot graduates in its companies. The academies recalled them, and they rode with Bharyastan's horse to stop the host at Sharamukha ([[lore-hghlndwar|the Highland War]]). Suvargeri has not been seriously threatened since.
 
 ## Outside the Ladder
 
