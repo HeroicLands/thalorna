@@ -66,7 +66,7 @@ data:
         Performs the Ish'lan Tsoqol over assembling caravans, anointing travelers and issuing charms cut with the god's glyph.
       Master of Runners: >-
         Trains and posts the relay runners, and holds the schedule by which a message crosses the continent.
-      Keeper of the Traveller Rolls: >-
+      Keeper of the Traveler Rolls: >-
         Consolidates the shrine registers into the branch's record of who moved, when, and carrying what.
       Master of the Fair: >-
         Convenes the trading festivals, fixes their peace, and adjudicates the disputes that arise under it.
@@ -100,7 +100,7 @@ Blood is given lightly and often—a thumb at a shrine, a few drops at a crossro
 
 The priesthood is unique in being partially distributed and mobile. Road shrines dot the white roads, each maintaining a resident priest who records travelers, provides refreshment, monitors the road for damage, and is a living node in the information network. A **Road Shrine Keeper** may go a season without seeing another priest of his own branch, and the office is given to men of settled temperament; conversely, the runners and caravan chaplains are almost never in one place, and the branch's internal life is conducted largely by message.
 
-That message network is the branch's real asset. Reports move from shrine to shrine by relay and are consolidated by the **Keeper of the Traveller Rolls**, so that the priesthood in any large city knows, within days, which roads are cut, which cities are mustering and what is moving on the causeways. Kings pay for portions of this and never for all of it. The branch's standing rule is that the roads belong to the god and the information belongs to the roads, which is understood on all sides to mean it sells to everyone.
+That message network is the branch's real asset. Reports move from shrine to shrine by relay and are consolidated by the **Keeper of the Traveler Rolls**, so that the priesthood in any large city knows, within days, which roads are cut, which cities are mustering and what is moving on the causeways. Kings pay for portions of this and never for all of it. The branch's standing rule is that the roads belong to the god and the information belongs to the roads, which is understood on all sides to mean it sells to everyone.
 
 Because their priests cross borders continually, the road priests are the tradition's habitual mediators. A dispute between two city-states is commonly opened by a Ch'alish Ish'lan, since he can be received in both without either conceding precedence, and the branch has grown practiced at carrying terms it has no authority to set.
 

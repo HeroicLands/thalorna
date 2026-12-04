@@ -13,7 +13,9 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 7, office: "Voice of Succession"}}
+  affiliations:
+    itzanpnthn: {rank: 7, office: "Voice of Succession"}
+    tzenultqan: {rank: 7, office: "Voice of Succession"}
   gender: female
   species: humanflk
   born: "657.055"
@@ -90,6 +92,7 @@ Lords whose heirs she has refused.
 ### Affiliations
 
 - **[[affiliation-itzanpnthn|Itsani Pantheon]]**: She is its Voice of Succession.
+- **[[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]**: She is its Voice of Succession.
 
 ## Plot Hooks
 

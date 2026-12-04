@@ -73,7 +73,7 @@ He lets a visitor who loves books stay long past the hour, and the archive's rul
 
 ### Companions
 
-- [[being-nktsltish|Ne'ok Ts'ultel Ish]]: the Warden of the Debt, who consults the old registers of pledged blood..
+- [[being-nktsltstsb|Ne'ok Ts'ultel Ts'ab]]: the Warden of the Debt, who consults the old registers of pledged blood..
 
 ### Patrons
 
