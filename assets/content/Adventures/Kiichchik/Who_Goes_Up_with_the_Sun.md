@@ -4,7 +4,7 @@ name: {full: Who Goes Up with the Sun}
 type: scenario
 subType: adventure
 description: "The Great Sun of the One Fire is dying, the Keepers of the Fire want him buried with a full following, the Shell Chiefs say one coastal death breaks the Shell Promise, and the Sun Mother has not named the heir each side is counting on."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [hayopokta, koyohasko, kiyopokta, koyalolint, tokchihinch, ishochi, tokchiaskargn]
@@ -20,9 +20,11 @@ data:
     - chasise
     - kachima
     - tinkapi
+    - onefirewrrr
+    - cytbndwrrr
   factions: [tokchiaska]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [courtier, healer, woodsman, cleric]}
   packFolder: adventures
 ---
 
@@ -109,7 +111,7 @@ The great plaza below Sun Mound at dusk. Smoke rises from the summit where the f
 
 **Situation.** The double-walled town on the western bank where the falcon dancers train and the trading ground lies below the outer wall.
 
-**NPCs.** Naksochi, hard and popular. Ikinko, old, limping, civil to the Falcon Chief in the falcon house.
+**NPCs.** Naksochi, hard and popular. Ikinko, old, limping, civil to the Falcon Chief in the falcon house. Use [[being-onefirewrrr|Warrior of the One Fire]] for the warriors who muster to Naksochi, and [[being-cytbndwrrr|Warrior of the Coyote Band]] for the plains bands' warriors a party meets if it rides west.
 
 **Player choices.** Ride west to the plains bands for Ikinko, join Naksochi's muster, or tell either man what the other is doing.
 

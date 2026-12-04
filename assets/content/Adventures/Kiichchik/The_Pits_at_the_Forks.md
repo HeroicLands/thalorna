@@ -4,14 +4,22 @@ name: {full: The Pits at the Forks}
 type: scenario
 subType: adventure
 description: "The bands are coming in to the river villages for the autumn trading, the Forks means to shut its cache pits against the Coyote band whose raid brought the One Fire down on it, and the keeper of the Corn Pipe has one answer to give that both sides must live under."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [henushewan, tansheyawa, watotenlargn, tenlayargn]
-  cast: [shewantiyu, hetanwinte, kohanipo, kanwewiwe, moshentiyu, keshunwinte]
+  cast:
+    - shewantiyu
+    - hetanwinte
+    - kohanipo
+    - kanwewiwe
+    - moshentiyu
+    - keshunwinte
+    - cytbndwrrr
+    - onefirewrrr
   factions: [tenlaya, tokchiaska]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [courtier, infiltrator, skirmisher, commoner]}
   packFolder: adventures
 ---
 
@@ -76,7 +84,7 @@ The Forks on a gray morning, smoke rising from the earth lodges that still stand
 
 **Situation.** The Coyote band's camp on the grass, a few days out from the river, its lodges painted and its warriors' shields marked with coyotes. The robe of [Kanwesawi]{.name data-type="being/npc"}, with the hole in it, hangs in the war leader's lodge.
 
-**NPCs.** Kanwewiwe, tall, scarred and proud. The band's women, who will need corn whatever the men say.
+**NPCs.** Kanwewiwe, tall, scarred and proud. The band's women, who will need corn whatever the men say. Use [[being-cytbndwrrr|Warrior of the Coyote Band]] for Kanwewiwe's warriors, and [[being-onefirewrrr|Warrior of the One Fire]] for the One Fire's warriors met by a party that rides east with him.
 
 **Player choices.** Carry Hetanwinte's word to the band, ask Kanwewiwe to fetch the thirty-one, or ask the women what the band will do without the Forks' corn.
 
