@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [relvanvesul, zargandur]
-  cast: [hosikqenod, danilul, roqeshor, nushirnrsf, gureshayzarg]
+  cast: [hosikqenod, danilul, roqeshor, nushirnrsf, gureshayzarg, damut]
   factions: []
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -72,7 +72,7 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 
 **Player choices.** Force: dig fast and take what can be taken before dark; the first layer yields the most gold, and the cost of every plate is a pair of open eyes. Stealth: take only what lies on top, in the first hour, and leave the deeper layers to the dark. Guile: use the digger's tablet to name each piece before lifting it, if Danilul was taken alive or the tablet was seized in the camp. Parley: speak to the dead as the Tellumi do, naming the house and asking leave, with the ritual courtesy that costs nothing but takes an hour.
 
-**Clues and rewards.** Each plate is stamped with the name of a shrine. A plate whose name is spoken comes up clean and quiet, and the eyes under it stay shut. The party finds the chain of office and the prince's seal, lying on the chest of a body in the third layer that wears more gold than any other, with a tag of beaten metal on the chain that carries a name in the old hand. The tag is the key to the fourth scene, and a reader who looks at it finds the prince's name on the underside.
+**Clues and rewards.** Each plate is stamped with the name of a shrine. A plate whose name is spoken comes up clean and quiet, and the eyes under it stay shut. The party finds the chain of office and the prince's seal, lying on the chest of a body in the third layer that wears more gold than any other, with a tag of beaten metal on the chain. Its face carries, in the old hand, the name of the prince who died on the field, Garmeshai. A reader who turns it over finds a second name scratched on the underside, Tenhurai, the boy the household made prince when word of the field came. The underside is the key to the fourth scene.
 
 **Consequences.** Pieces taken without a name wake the dead one by one. A party that lifts a plate in silence hears a single breath drawn, and then the next body breathes. The sun goes down in the middle of the work, and the party is on the floor of the trench when the first of them stands. Any treasure in the party's hands at that hour is a weight the party must choose to keep or drop.
 
@@ -84,11 +84,11 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 
 **Situation.** At full dark the dead rise in the trench: forty, then a hundred, then more. They are slow and they do not make a sound. The only noise is the dry rasp of gold plates sliding over leather and the creak of a rope ladder under a weight that is not on it. In front of them, standing on the lip with the prince's gold chain across its chest and a cracked mask where a face should be, is the one the Shadow has taken as its own. The moon catches the mask and turns it to a cold coin. The air is cold enough that breath smokes in midsummer.
 
-**NPCs and threats.** The [Gold Mask]{.name data-type="being/creature"} is a prince's body in a prince's regalia. It does not speak and it does not tire. It commands the others with a lift of the hand, and they turn at the gesture like cattle at a drover's stick. Its touch carries the cold of the void and takes the heat out of a living man, so that a gripped arm goes white to the shoulder in a few breaths. Where fire reaches the dead they fall; where it does not, they come on. The raiders are on the lip, firing arrows that do nothing, and some of them are weeping. Hosikqenod stands among them with his sword drawn, because it is the one thing he can do.
+**NPCs and threats.** The [Gold Mask]{.name data-type="being/creature"} is the body of the last prince of the palace, in a prince's regalia. Use [[being-damut|Damut]] for it and for the risen dead of the trench: the gold plates, the silence and the Gold Mask's command of the others are their particular signs. It does not speak and it does not tire. It commands the others with a lift of the hand, and they turn at the gesture like cattle at a drover's stick. Its touch carries the cold of the void and takes the heat out of a living man, so that a gripped arm goes white to the shoulder in a few breaths. Where fire reaches the dead they fall; where it does not, they come on. The raiders are on the lip, firing arrows that do nothing, and some of them are weeping. Hosikqenod stands among them with his sword drawn, because it is the one thing he can do.
 
 **Player choices.** Force: burn them with the fire-pots, lamp oil and torches; this works and it is expensive, because the dead burn and the gold and the household burn with them. Stealth: hold the party in the trench shadow while the dead pass; the dead hunt by warmth, so lying still and cold in the sand lets a line of them go by. Guile: lead the dead to the raiders' camp and let the band take the weight; it costs the band, and it costs the sons the chieftain wants back if they are among the diggers. Parley: read the names. The digger's tablet, the chain and the seal give the names of the household's heads, and each name read aloud calms a part of the dead, so that the nearest rank stops and stands with its hands at its sides.
 
-**Clues and rewards.** The Gold Mask breaks if the prince's own name is read over it: the chain of office carries it on a tag. The party that speaks it hears the thing stop, and the mask falls from the face with a flat bright sound, and under it is a child. The child is the youngest of the household, a boy of seven or eight whose body the Shadow wore as the least resisting. The party that sees the face understands what the grave holds.
+**Clues and rewards.** The Gold Mask breaks if the name on the underside of the tag, Tenhurai, is read over it. The party that speaks it hears the thing stop, and the mask falls from the face with a flat bright sound, and under it is a child. The child is the youngest of the household, a boy of seven or eight whose body the Shadow wore as the least resisting. The party that sees the face understands what the grave holds.
 
 **Consequences.** Fire clears the trench for a year, and what burns does not rise again. The reading receives the household and quiets the trench. A party that does neither is overrun, and the dead do not kill so much as lay their cold hands on a man until he lies down in the cut. The survivors wake in the gray before dawn with the gold plates pressed to their own eyes.
 
@@ -102,11 +102,11 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 
 **NPCs and threats.** Roqeshor arrives at sunrise. He wants the Zhoqarod dead burned and the Tellumi dead left; the party must decide. He stands at the lip with the burned hand unwrapped, looking down at the folded men, and does not come closer. The prefect's riders come down the wash by midday, and their captain is a man who has been waiting a long time for an excuse to hang a foreigner. If the party kept the chain or the seal, the captain asks for it. If the party has told anyone what the trench holds, the captain knows it already.
 
-**Player choices.** Force: burn everything and bury the evidence; the prefect never learns what the garrison's priests have known, and the household burns unreceived with the sixty. Stealth: take the seals and leave before the riders arrive. Guile: sell the Atarzád secret to the prefect's rivals in the garrison, who want the fire-priests discredited and will pay in favor, not coin. Parley: bring Roqeshor and a Shekhul to the same grave, the first time in ninety years, and let both rites be said.
+**Player choices.** Force: burn everything and bury the evidence; the prefect never learns what the garrison's priests have known, and the household burns unreceived with the sixty. Stealth: take the seals and leave before the riders arrive. Guile: sell the Atarzád secret to the prefect's rivals in the garrison, who want the fire-priests discredited and will pay in favor, not coin. Parley: bring Roqeshor and a Shekhul to the same grave, the first time in a hundred years, and let both rites be said.
 
 **Clues and rewards.** The party leaves with some gold: a pair of lamp-stands, a cup and a handful of seals, worth a few weights of silver each. [[being-gureshayzarg|Gureshai of Zargandur]]'s signet, if found, is worth a place at his table in [[place-amradadrgn|Amradad]]. The chain of office is a relic, and the Tellumi of the quarter will give a party that returns it a good deal more than a goldsmith would. A party that reads the names to the end hears the lamps of the quarter, on the next night, lit early.
 
-**Consequences.** The Atarzád secret is out. The prefect learns the garrison's fire-priests have known for ninety years and what they have kept from him, and Roqeshor is recalled to answer for it. The Tellumi learn the Zhoqarod dead lie among theirs, and the quarter cannot decide whether this is grief or insult.
+**Consequences.** The Atarzád secret is out. The prefect learns the garrison's fire-priests have known for a hundred years and what they have kept from him, and Roqeshor is recalled to answer for it. The Tellumi learn the Zhoqarod dead lie among theirs, and the quarter cannot decide whether this is grief or insult.
 
 **If bypassed.** A party that leaves without the lowest layer never learns the truth. They hear it from Roqeshor within the year, in the mouth of a man who has been broken by a hearing and wants an audience.
 
@@ -115,7 +115,7 @@ The adventure runs over a day and a night. The party reaches the wash in the aft
 - **If the dead are burned.** The wash is quiet for a season and the gold is lost with the bodies. The Tellumi quarter is not told, and the lamps at its doors burn for a household that no one has avenged. Hosikqenod's band scatters among the tribes, and the stories they take with them are of a grave that screamed when it burned.
 - **If the names are read.** The household is received. The Tellumi quarter learns it and lights its lamps for a different reason. The chieftain's sons, if any lived, come home with their eyes on the ground and their mouths shut. Gureshai hears of it at Amradad and sends for the party.
 - **If both rites are said.** The Zhoqarod and the Tellumi share a grave, and the garrison cannot decide what to do about it. The prefect forbids the story and cannot forbid the lamps.
-- **If the party fails.** The trench is deeper, the raiders are dead and the dead begin to walk toward the city. The east gate is shut at dusk for the first time in ninety years.
+- **If the party fails.** The trench is deeper, the raiders are dead and the dead begin to walk toward the city. The east gate is shut at dusk for the first time in a hundred years.
 
 ## See Also {#see-also}
 

@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [talbemsirvel, ashkarad]
-  cast: [yumelul, nerire, voghalyemok]
+  cast: [yumelul, nerire, voghalyemok, damut]
   factions: []
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -36,7 +36,7 @@ Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's wate
 
 **Situation.** The track from Ashkarad ends at the foot of the bench. The tower stands on it with the vultures in a row along its parapet. They do not move at the party's approach, and none of them takes to the air. A guide, [[being-voghalyemok|Voghalyemok]] of the [[lore-sowidesclt|Sovidur]], a lean man in a rider's wrappings who has walked this road a hundred times, will take the party this far and no nearer. He will tell them what he knows and sit at the marker-stone with the animals.
 
-**NPCs and threats.** The vultures are the first threat. They do not hunt, but if the party climbs they turn their heads in unison and rise as one, a cloud of black wings that is not an attack and is nonetheless blinding. The stair has a **doorward**, a dead man in an Expositor's robe who sits on the seventh step with a clay fire-pot between his knees. He is not hostile. He asks for the first line of the [Prayer of Passage]{.name data-type="lore/custom"} in the old hand and will not stand aside for a wrong answer.
+**NPCs and threats.** The vultures are the first threat. They do not hunt, but if the party climbs they turn their heads in unison and rise as one, a cloud of black wings that is not an attack and is nonetheless blinding. The stair has a **doorward**, a dead man in an Expositor's robe who sits on the seventh step with a clay fire-pot between his knees. Use [[being-damut|Damut]] for him and for the walking dead of the platform: their perfect, undecaying skin and their obedience to the Expositor are their particular signs. He is not hostile. He asks for the first line of the [Prayer of Passage]{.name data-type="lore/custom"} in the old hand and will not stand aside for a wrong answer.
 
 **Player choices.** Force: drive the vultures off with slings and fire and fight the doorward; it is slow and silent and does not die easily. Stealth: climb by night from the east side, where the wall has handholds. Guile: bring a Delkoshekh's robe and recite the prayer; the doorward recognizes the form. Parley: sit with Voghalyemok and learn what he can offer, which is the track on the east side and the information that the tower empties when the moon is dark.
 
@@ -70,7 +70,7 @@ Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's wate
 
 **NPCs and threats.** The dead are not hunting the party; they walk past them in silence, though if the party stands in the way they will go through it. They walk to the road to find the freshly dead, and on this night there is a caravan camp three miles off with a man dying in it. The party may follow, intercept or stay. The **vultures** descend at last and cover the platform, and at dawn every one has gone.
 
-**Player choices.** Force: block the stair and fight the dead as they pass; it is a hard fight against a hundred slow bodies who feel nothing. Stealth: follow the dead to the camp and watch. Guile: lead the dead away from the camp by carrying a fresh body in the opposite direction. Parley: speak to the leading dead, who is a young man named in Birvale's list, and ask him to turn back.
+**Player choices.** Force: block the stair and fight the dead as they pass; it is a hard fight against a hundred slow bodies who feel nothing. Stealth: follow the dead to the camp and watch. Guile: lead the dead away from the camp by carrying a fresh body in the opposite direction. Parley: speak to the leading dead, a young man whose name stands on the Expositor's roll, and ask him to turn back.
 
 **Clues and rewards.** The dead carry nothing back but one body; they lay it on the platform and the sky takes no part. The man who died in the camp was a Tellumi herder; his family finds his bed empty in the morning. The party learns what the tower does with its guests and that the dead who walk are not malicious, only obedient.
 

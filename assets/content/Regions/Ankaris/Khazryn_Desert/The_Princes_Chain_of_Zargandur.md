@@ -46,7 +46,7 @@ The chain does nothing a goldsmith could not make. Its worth is the name on its 
 - A Zhoqarod Delkoshekh on picket above the wash lends a party a fire-pot and a lamp kindled at the temple altar, on terms, and asks for nothing gold in return.
 
 :::secret {title="The name on the tag"}
-The name cut on the face of the tag is the prince's who rode out of the north gate and died on [[place-henhulpedin|Henhutpedin]]. When word of the riders reached the palace, the household took the chain from its chest and put it on the youngest boy of the line, seven or eight years old, as the last prince in the palace, and scratched his name on the underside of the tag. He went into the trench wearing it, in the third layer, under more gold than anyone near him.
+The name cut on the face of the tag is [Garmeshai]{.name data-type="being/npc"}, the prince who rode out of the north gate and died on [[place-henhulpedin|Henhutpedin]]. When word of the riders reached the palace, the household took the chain from its chest and put it on the youngest boy of the line, seven or eight years old, as the last prince in the palace, and scratched his name, [Tenhurai]{.name data-type="being/npc"}, on the underside of the tag. He went into the trench wearing it, in the third layer, under more gold than anyone near him.
 
 [[lore-theshadow|The Shadow]] wears his body as the Gold Mask. Read over it, the boy's name from the underside of the tag stops it, and the mask falls and shows the child's face. Read over the trench with the rest of the household's names, it quiets the dead rank by rank.
 :::
