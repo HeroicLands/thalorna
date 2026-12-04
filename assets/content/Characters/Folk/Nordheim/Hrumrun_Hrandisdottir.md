@@ -48,6 +48,46 @@ Hrumrún keeps the altar-field of [[place-horgsvangur|Horgsvangur]] and decides 
 
 She has seen what the Shadow does to a listener who stays too long, and she says so plainly.
 
+## Background
+
+### The wake she sat
+
+Hrumrún sat her first wake on a howe of the district as a young velva, with an older seeress beside her. The older woman stayed to hear a second question and came down the hill unable to speak a whole sentence again. Hrumrún has given leave sparingly since.
+
+### The high seat of the altar-field
+
+She sits in the high seat of the altar-field's women, and the gudi of Horgsvangur defer to her on the dead. She knows the black glass in the prow-post on Unthmilsfell by its look, and she will not touch it.
+
+## Psyche
+
+### Personality
+
+She is gaunt, blunt and unhurried, with a voice like a wind in a doorway. She asks a petitioner why they want to hear the dead and listens to the whole answer before she says anything.
+
+### Motivation
+
+She wants the dead answered and the living kept whole. A wake is a debt paid to the dead, and she holds that it must not cost the one who pays it more than it is worth.
+
+### Strengths
+
+She reads a person's nerve quickly and is seldom wrong. She knows the old courtesies owed to a howe, the questions the dead ask and the answers that bind them.
+
+### Weaknesses
+
+She is old and does not climb the fell. Her caution has left the howe untended for years, and she knows it.
+
+## Social
+
+### Patrons
+
+- The gudi of Horgsvangur, who keep the altar-field and send the bereaved of the district to her.
+
+### Affiliations
+
+- The velvur of Horgsvangur, the seeresses of the altar-field, among whom she holds the high seat.
+
 ## Plot Hooks
 
 1. **The leave.** A traveler needs her leave to sit a wake, and she asks a price: a name of the dead that someone in the district has stopped saying.
+2. **A tally to read.** She is brought a hazel tally-stick notched in a count she does not know, and asks a party to find the clerk who can read it.
+3. **The listener who stayed.** A young velva of the altar-field sat a wake without leave and has not spoken since. Hrumrún asks a party to learn what the dead asked her.
