@@ -132,7 +132,7 @@ The janpodas hold the overwhelming mass of Vedyara's people: on the order of **e
 
 ## Famous Figures
 
-[Mahaprasoda of the Sarveda]{.name data-type="being/npc"}
+[[being-mahaprof|Mahaprasoda of the Sarveda]]
 : Sabhapavi of the Melka and senior priest of Sangema, about seventy. He presided over the most recent Mahva-Melka four years ago and is reckoned the most respected priestly authority in inland Vedyara. The next Melka is his last as convening priest, and the succession is already under negotiation.
 
 [The Council of Three]{.name data-type="affiliation/governmental"}

@@ -100,7 +100,7 @@ The three are of a size, were built within a century of each other, and house Ma
 Three senior priests hold the temples:
 
 - [Suryamaha Hirenya-Padsa]{.name data-type="being/npc"} of Upper Suvargeri, in his seventies, the senior of the three by age and the senior theologian of the Suvargeri Mahajaya tradition.
-- [Podmashri Kaneka-Hasta]{.name data-type="being/npc"} of Middle Suvargeri, a woman in her fifties, reckoned the most politically able of the three. By the rotation she is the present convening priest.
+- [[being-podmaskaneka|Podmashri Kaneka-Hasta]] of Middle Suvargeri, a woman in her fifties, reckoned the most politically able of the three. By the rotation she is the present convening priest.
 - [Vajranata Tomra-Mukhva]{.name data-type="being/npc"} of Lower Suvargeri, in his early forties, the youngest, recently elevated and still establishing his own voice.
 
 ## The Sabhra

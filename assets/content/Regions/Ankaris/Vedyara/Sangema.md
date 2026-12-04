@@ -19,7 +19,7 @@ data:
 
 The senior priest of Sangema is **Sabhapavi of the Melka**. He convenes the twelve-yearly assembly of the [[affiliation-janpdsvdyr|confederation]], puts its questions and declares what it has agreed, and he holds no authority at all between assemblies. The office is the nearest thing the confederation has to a head, which is to say that it is not one.
 
-[Mahaprasoda of the Sarveda]{.name data-type="being/npc"} holds it. He is about seventy, presided over the most recent [Mahva-Melka]{.name data-type="lore/gathering"} four years ago, and is reckoned the most respected priestly authority in the inland part of the [[place-vedyarargn|Vedyara Region]]. The next Mahva-Melka is his last as convening priest, and the succession is under negotiation now.
+[[being-mahaprof|Mahaprasoda of the Sarveda]] holds it. He is about seventy, presided over the most recent [Mahva-Melka]{.name data-type="lore/gathering"} four years ago, and is reckoned the most respected priestly authority in the inland part of the [[place-vedyarargn|Vedyara Region]]. The next Mahva-Melka is his last as convening priest, and the succession is under negotiation now.
 
 ## The Roll
 
@@ -33,7 +33,7 @@ Sangema's senior priest is one of the three whose informal consultations are cal
 
 ## The Present {#present}
 
-[Mahaprasoda of the Sarveda]{.name data-type="being/npc"}, about seventy, is the Sabhapavi of the Melka. He presided over the most recent [Mahva-Melka]{.name data-type="lore/gathering"} and is reckoned the most respected priestly authority in the inland part of the [[place-vedyarargn|Vedyara Region]]. The next Mahva-Melka is his last as convening priest, and the succession is under negotiation. Between assemblies he holds no authority at all, but the temple keeps the roll of the janpodas, and everyone who quotes the reckoning of about six thousand temple-republics quotes Sangema. Which circuit a border janpoda belongs to goes to litigation heard here, in one case for two hundred and ten years. The senior priest sits on [The Council of Three]{.name data-type="affiliation/governmental"}, whose joint pronouncement carries near-universal weight and which the priests deny is an executive committee.
+[[being-mahaprof|Mahaprasoda of the Sarveda]], about seventy, is the Sabhapavi of the Melka. He presided over the most recent [Mahva-Melka]{.name data-type="lore/gathering"} and is reckoned the most respected priestly authority in the inland part of the [[place-vedyarargn|Vedyara Region]]. The next Mahva-Melka is his last as convening priest, and the succession is under negotiation. Between assemblies he holds no authority at all, but the temple keeps the roll of the janpodas, and everyone who quotes the reckoning of about six thousand temple-republics quotes Sangema. Which circuit a border janpoda belongs to goes to litigation heard here, in one case for two hundred and ten years. The senior priest sits on [The Council of Three]{.name data-type="affiliation/governmental"}, whose joint pronouncement carries near-universal weight and which the priests deny is an executive committee.
 
 ## See Also {#see-also}
 
