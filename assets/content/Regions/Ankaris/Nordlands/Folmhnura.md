@@ -4,7 +4,7 @@ name: {full: Folmhnura, en: [The Sickness-Lament]}
 type: lore
 subType: literature
 description: "A shipwright's lament for her daughter dead of fever, made as a suit at the ting inside the grave-ale at Gnarthborg and sung by the women of the Malagna yards for every sickness death."
-tags: [draft, nordlands]
+tags: [nordlands]
 data:
   packFolder: nordlands
   culture: nordheimnclt

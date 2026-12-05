@@ -158,3 +158,57 @@ The Nordlands live by the sea and by the season. The longships carry the north's
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
+
+[[place-nordheim|Nordheim]]
+: the land of the Kingdom of Nordheim
+
+[[place-norgaad|Norgaad]]
+: the land of the Kingdom of Norgaad
+
+[[place-malagna|Malagna]]
+: the land of the Kingdom of Malagna
+
+[[place-targud|Targud]]
+: the land of the Kingdom of Targud
+
+[[place-vithgard|Vithgard]]
+: the land of the Kingdom of Vithgard
+
+[[place-shtrdpks|Shattered Peaks]]
+: the frost-split mountains of Norgaad's interior
+
+[[place-braldfjall|Braldfjall]]
+: the mountain of the Flame Temple
+
+[[place-frodfjall|Frodfjall]]
+: the mountain of the waters of life
+
+[[place-vyldvangur|Vuldvangur]]
+: the field of standing stones Frodvin blessed
+
+[[place-gnaldurholm|Gnaldurholm]]
+: the port city of money and organized crime
+
+[[place-tvurnholm|Tvurnholm]]
+: the city of strict laws and its bounty
+
+[[place-logthul|Logthul]]
+: the town of the oldest Court of Justice
+
+[[place-rilthheim|Rilthheim]]
+: the Skalds' Hall and its saga archives
+
+[[place-kruldheim|Kruldheim]]
+: the settlement where thralls are bought
+
+[[place-flurnheim|Flurnheim]]
+: the realm a rune lifted a blight from
+
+[[place-hvulgdal|Hvulgdal]]
+: the farming dale under Jarl Hlaskinda
+
+[[place-ralthvik|Ralthvík]]
+: the fishing village Skalforv Thunderstrike saved
+
+[[place-snarvfjord|Snarvfjord]]
+: the fjord seat of Jarl Hvurnvir

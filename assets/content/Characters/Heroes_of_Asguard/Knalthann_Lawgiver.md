@@ -3,6 +3,7 @@ shortcode: knlthnlwgvr
 name: {full: Knalthann Lawgiver, given: Knalthann, en: [Lawgiver]}
 type: being
 subType: character
+description: "A judge and lawman who hears the trial of a hersvald accused of treason at Logthul."
 tags: [paragon, heroes-of-asguard, administration]
 data:
   icon: icon-person

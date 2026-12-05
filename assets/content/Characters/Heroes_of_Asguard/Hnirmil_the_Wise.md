@@ -3,6 +3,7 @@ shortcode: hnirvmylwise
 name: {full: Hnirmil the Wise, given: Hnirmil, en: [the Wise]}
 type: being
 subType: character
+description: "A seer and runemaster of Odvar who stops a war between two jarls with a single rune."
 tags: [paragon, heroes-of-asguard, mages]
 data:
   icon: icon-person

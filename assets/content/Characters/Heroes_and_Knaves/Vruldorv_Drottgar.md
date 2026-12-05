@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nalthmark]
-  affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 1}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Merkberi}, frodvin: {rank: 1}}
   gender: male
   species: humanflk
   born: "686.90"
@@ -442,6 +442,8 @@ Vruldorv stands 5'11" tall with a medium build. He has light fair skin, red hair
 # Dossier {#dossier}
 
 ## Background
+
+Vruldorv is Merkberi, the king's standard-bearer, a post of the highest honor and the shortest life, carried by the guard of the hill road at Nalthmark.
 
 ### The Boy from Nordheim
 

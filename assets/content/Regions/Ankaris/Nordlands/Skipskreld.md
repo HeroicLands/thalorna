@@ -4,7 +4,7 @@ name: {full: Skipskreld, en: [The Ship-Flyting]}
 type: lore
 subType: literature
 description: "The Nordheim coast's Midsomar flyting, in which Thrunvald and Velgrimur trade insults across a becalmed boat until the trickster says the one true thing and the Thunderer answers it in two lines."
-tags: [draft, nordlands]
+tags: [nordlands]
 data:
   packFolder: nordlands
   culture: nordheimnclt

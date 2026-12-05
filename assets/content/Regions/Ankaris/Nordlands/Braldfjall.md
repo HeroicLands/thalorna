@@ -4,7 +4,7 @@ name: {full: Braldfjall}
 type: place
 subType: feature
 description: "The mountain of Svartbrandur's most sacred temple, the Flame Temple, whose high priests arm and guide the god's chosen."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
@@ -13,23 +13,42 @@ data:
   packFolder: nordlands
 ---
 
+## Overview {#overview}
+
 The fires at Braldfjall show long before the mountain does: an orange smear on the dark where the summit ought to be, which is the temple, and the mark a pilgrim of [[affiliation-svartbrandur|Svartbrandur]] keeps her eyes on when the path gets bad.
 
 Braldfjall is a mountain of the [[place-nrdlndsrgn|Nordlands]] sacred to [[lore-svartbrandurdty|Svartbrandur]]. On it stands **the [Flame Temple of Braldfjall]{.name data-type="place/structure"}**, the god's most sacred temple and the primary seat of the faith.
 
-## The High Priests
+## The Land {#the-land}
 
-The temple's high priests decide whom the god has blessed, and they back that judgment with arms, provisions and spiritual guidance. They recognize [[being-vrthrvflmhrt|Vrithorv Flameheart]] as blessed by Svartbrandur and supply him accordingly, so the champion who carries the god's name into a fight is one the temple has chosen to arm.
-
-The ranking priest, **Hofgudi [[being-brildmyl|Brildmil]] of Braldfjall**, regards [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]] as a potential successor and protects her from political enemies within the faith. That protection is the clearest sign that the faith at Braldfjall has politics of its own.
+Braldfjall is a mountain of the [[place-nrdlndsrgn|Nordlands]], and its fires show long before its stone does: an orange smear on the dark where the summit ought to be. The Flame Temple is that smear. The path to it gets bad in the dark and in weather, and a pilgrim of [[affiliation-svartbrandur|Svartbrandur]] keeps her eyes on the fires.
 
 ## The Name
 
 The name suits the god's fire: _brald-_ is a fire banked to keep overnight, and the generic that follows it is the one for a mountain.
 
+## The High Priests {#who-uses-it}
+
+The temple's high priests decide whom the god has blessed, and they back that judgment with arms, provisions and spiritual guidance. They recognize [[being-vrthrvflmhrt|Vrithorv Flameheart]] as blessed by Svartbrandur and supply him accordingly, so the champion who carries the god's name into a fight is one the temple has chosen to arm.
+
+The ranking priest, **Hofgudi [[being-brildmyl|Brildmil]] of Braldfjall**, regards [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]] as a potential successor and protects her from political enemies within the faith. That protection is the clearest sign that the faith at Braldfjall has politics of its own.
+
+## Dangers {#dangers}
+
+The path is the first danger, since a pilgrim who loses the fires on the climb has nothing else to steer by. The second is the faith's own politics. [[being-brildmyl|Brildmil]] shields [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]] from enemies within the faith, and a party that takes the side of one priest at the temple takes a side against another.
+
+## What Is Told {#what-is-told}
+
+Pilgrims tell that the high priests decide whom the god has blessed, and that the champion who carries Svartbrandur's name into a fight is the one the temple arms. The fires on the mountain are the proof offered: the god's seat is lit, and the temple keeps it so.
+
 ## The Present {#present}
 
 Pilgrims of Svartbrandur climb toward the fires, and the Flame Temple receives them as the seat of the faith. The high priests decide whom the god has blessed. They arm and supply Vrithorv Flameheart for the fights he takes the god's name into, and Brildmil keeps Svilthselda Ashenmaiden close and shields her from rivals within the faith.
+
+## Hooks {#hooks}
+
+- **The blessed.** The high priests recognize Vrithorv Flameheart as blessed by Svartbrandur and supply him. A party that wants the temple's arms or provisions for a champion of its own has to argue that its candidate is one the god has chosen.
+- **The successor.** Brildmil regards Svilthselda Ashenmaiden as a potential successor and protects her. A party hired by her enemies in the faith finds the Hofgudi between it and her.
 
 ## See Also {#see-also}
 

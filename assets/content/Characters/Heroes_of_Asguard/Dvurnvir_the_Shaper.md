@@ -3,6 +3,7 @@ shortcode: dvrnvrshpr
 name: {full: Dvurnvir the Shaper, given: Dvurnvir, en: [the Shaper]}
 type: being
 subType: character
+description: "An alchemist and scholar of the Dreadspawn who tries to fuse two of them into a more perfect creature."
 tags: [paragon, heroes-of-asguard, mages]
 data:
   icon: icon-person

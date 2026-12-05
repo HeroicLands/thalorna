@@ -4,7 +4,7 @@ name: {full: Njorven's Cult}
 type: affiliation
 subType: spirittradition
 description: "The cult that venerates Njorven."
-tags: [draft]
+tags: []
 data:
   culture: nordheimnclt
   templatePriority: null
@@ -26,6 +26,7 @@ data:
           Belongs to the cult that venerates Njorven.
     offices: {}
   seat: null
+  range: [nrdlndsrgn]
   population: {actual: null}
   economy: []
   lore: []
@@ -34,6 +35,8 @@ data:
   packFolder: nordlands
 sohl: {system: {commonSkills: []}}
 ---
+
+## Overview {#overview}
 
 "Some of the coastal clans have stopped asking [[lore-thrunvalddty|Thrunvald]] for a fair wind," a netmender on a coastal landing says quietly to the stranger sharing her bench, "and the sea has taken to answering them." Njorven's Cult venerates the Sea Wraith [[being-njorven|Njorven]] and means to see it free.
 
@@ -52,6 +55,12 @@ The cult's tellings of its god are the most confident anyone gathers and the lea
 ## What It Wants Now {#present}
 
 The cult is at work on the coast now. Some coastal clans have turned from the [[affiliation-thrunvald|Faith of Thrunvald]] and stopped asking for a fair wind. They work against [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]], and they press on the three things [[lore-njordurritlbinding|the Ritual of Binding]] needs: its hidden temple, its long working and an invoker who cannot defend themselves while they work it.
+
+## Hooks {#hooks}
+
+- **The stopped wind.** A netmender on a coastal landing says quietly that some clans have stopped asking Thrunvald for a fair wind and that the sea answers them. A party that asks whose boats go out on those clans' word learns where the cult has taken hold.
+- **The three things.** The Ritual of Binding needs a specific hidden coastal temple, a long working and an invoker who cannot defend themselves. A party that guards any of the three is an obstacle the cult wants removed.
+- **The skalds' collection.** The skalds who gather the cult's tellings say every telling disagrees with the last on everything but the cold. A party that carries a telling to a skald learns which parts the skalds have heard before.
 
 ## See Also {#see-also}
 

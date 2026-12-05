@@ -3,6 +3,7 @@ shortcode: knrvthyrgldnhr
 name: {full: Knirvthira Goldenhair, given: Knirvthira, en: [Goldenhair]}
 type: being
 subType: character
+description: "A courtesan and power broker who rises from a brothel to the city's elite."
 tags: [hero, heroes-of-asguard, administration]
 data:
   icon: icon-person

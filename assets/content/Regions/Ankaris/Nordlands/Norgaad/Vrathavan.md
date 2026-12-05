@@ -33,6 +33,10 @@ Vrathavan is foremost a military settlement, though commerce follows strength. T
 
 A smith of Vrathavan is the center of one of the kingdom's grimmer tales, of a guard made from iron plates and human bones in the [[lore-stormveldtkn|Stormveld year]], while much of the fleet was away ([[lore-nrgadhstry|Histories and Legends of Norgaad]] has the account).
 
+## History {#history}
+
+Vrathavan is the northern harbor and garrison of Norgaad. In 660, with much of the fleet away at Stormveld, a smith of the town made a guard of iron plates and human bones and a rune-worker cut a working into its chest; the guard stood the winter, killed its maker and walked into the fjord ([[lore-stormveldtkn|The Taking of Stormveld]], [[lore-nrgadhstry|Histories and Legends of Norgaad]]). The tale is disputed, and the fjord keeps a reach the nets avoid.
+
 ## The Present {#present}
 
 Vrathavan is a garrison harbor in every season. The bells sound dawn and dusk from the watchtowers, the garrison of professional warriors drills, and young fighters from across [[place-norgaad|Norgaad]] arrive hoping to earn a seat in a raider's crew. Longships are repaired and provisioned, crews recruit for the summer raids and tribute comes in from the outlying settlements, while the smithies work day and night.

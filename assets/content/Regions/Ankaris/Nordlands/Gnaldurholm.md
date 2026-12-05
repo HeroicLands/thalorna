@@ -4,15 +4,17 @@ name: {full: Gnaldurholm}
 type: place
 subType: settlement
 description: "A Nordlands port city of influential money and organized crime, home to the Gilded Cage salon and its enemies on the Morality Council."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 1800}
   packFolder: nordlands
   notes: "A Nordlands port city of influential money and organized crime, home to the Gilded Cage salon and its enemies on the Morality Council."
 ---
+
+## Overview {#overview}
 
 The ferry to Gnaldurholm is paid before the crossing, and a purse stays out of sight until the quay: the islet is rich, and it knows how to keep what it earns. The port city stands on an islet of the [[place-nrdlndsrgn|Nordlands]] coast, rich enough to support a class of influential figures who trade in secrets as readily as in goods, and organized enough to support a criminal network that runs heists and cons the way other cities run guilds.
 
@@ -32,6 +34,12 @@ The name fits the way the city does business: _gnaldur-_ is floes grinding on on
 
 Gnaldurholm lives by the contest among its three powers. The Gilded Cage trades in invitations and in what Knirvthira Goldenhair's informants and clients carry to her, the Underworld Guild plans the next heist or con with Dvirnmil the Deceiver and shields him from the law, and the Morality Council presses to have the salon shut and its mistress exiled. A newcomer who crosses on the ferry pays before the crossing and learns which of the three a person answers to before trusting a word.
 
+## Hooks {#hooks}
+
+- **The invitation.** An invitation to the Gilded Cage is worth more than gold. A party that holds one is asked by Knirvthira Goldenhair's informants what it saw on the road.
+- **The next job.** The Underworld Guild pays Dvirnmil the Deceiver a share and shields him from the law for each heist or con. A party that learns where the next one falls can be hired by either side of it.
+- **The Council's petition.** The Morality Council wants the salon shut and its mistress exiled, and needs people who can prove what goes on inside the Gilded Cage without being invited in.
+
 ## See Also {#see-also}
 
 [[being-knrvthyrgldnhr|Knirvthira Goldenhair]]
@@ -39,3 +47,6 @@ Gnaldurholm lives by the contest among its three powers. The Gilded Cage trades 
 
 [[being-dvrnmyldcvr|Dvirnmil the Deceiver]]
 : the Underworld Guild's favored hand
+
+[[being-grlnyrwhrfhnd|Grelnira Wharfhand]]
+: the ferrywoman

@@ -4,14 +4,14 @@ name: {full: The Furnace of the Ashen Jarl}
 type: scenario
 subType: adventure
 description: "Snow closes the pass, and the only shelter is a dead jarl's fortress whose gate is warm and whose foundry has not stopped hammering."
-tags: [draft]
+tags: [gm]
 data:
-  parents: []
+  parents: [hzltllcmpgn]
   locations: [vruthborg]
-  cast: []
+  cast: [brldrvbrldndk, krldndvrthdrk, vruthcaptive, damut]
   factions: [nghtwghtcncl]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, artisan, infiltrator, scholar]}
   packFolder: adventures
 ---
 
@@ -19,7 +19,7 @@ Caught by snow in a high pass of [[place-norgaad|Norgaad]], the party climbs to 
 
 ## Overview {#overview}
 
-[[place-vruthborg|Vruthborg]] was the odel of Jarl [Brildorv Braldendik]{.name data-type="being/npc"}, a smith-jarl of the [[place-flarnfjall|Flarnfjall]] dying of the forge-cough with no heir to take his forge. A guest no record describes came up the pass and taught him a binding: a sealed chamber of runed iron under the furnace, an anvil in the heart of the fire, and one great firing to be struck until the iron took it. The firing went through the flues under the hall and the barracks, and the household died in their beds. They are _helthrall_ now, [[lore-undead|Helspawn]] of the driven kind, and they move only when the heat runs through the fortress. Each stroke of the jarl's hammer sends it.
+[[place-vruthborg|Vruthborg]] was the odel of Jarl [[being-brldrvbrldndk|Brildorv Braldendik]], a smith-jarl of the [[place-flarnfjall|Flarnfjall]] dying of the forge-cough with no heir to take his forge. A guest no record describes came up the pass and taught him a binding: a sealed chamber of runed iron under the furnace, an anvil in the heart of the fire, and one great firing to be struck until the iron took it. The firing went through the flues under the hall and the barracks, and the household died in their beds. They are _helthrall_ now, [[being-damut|Damut]], [[lore-undead|Helspawn]] of the driven kind, and they move only when the heat runs through the fortress. Each stroke of the jarl's hammer sends it.
 
 The party arrives believing what the valley believes, and everything in the first two scenes agrees: a dead household, a furnace fed with people, a jarl still at work in the fire. The fortress has a way out under it, in the cold of the old workings, and a way to break the binding, in the miners' rule of fire, then water.
 
@@ -30,7 +30,7 @@ The full truth of the fortress—the guest's promise, the night of the firing, w
 This section covers what that truth does at the table: where the party can find it, how it lands on each route, and what the party wants once it knows.
 
 > [!IMPORTANT]
-> Krildinda is honest and wrong. She believes the valley's telling, that the jarl burned his household on purpose, and she says so. Everything she has seen with her own eyes is so. The party must be able to find each true fact without her, so that the one wrong thing she tells it is the only thing that rests on her word alone.
+> [[being-krldndvrthdrk|Krildinda Vruthidrok]] is honest and wrong. She believes the valley's telling, that the jarl burned his household on purpose, and she says so. Everything she has seen with her own eyes is so. The party must be able to find each true fact without her, so that the one wrong thing she tells it is the only thing that rests on her word alone.
 
 ### The planted clues
 
@@ -46,7 +46,7 @@ This section covers what that truth does at the table: where the party can find 
 
 ### How the reveal lands
 
-The reveal belongs in Scene Three, when the strokes quicken and the roll comes round to the name [Krildinda]{.name data-type="being/npc"}. Whatever route the party is on, a name is called and nobody dead answers it.
+The reveal belongs in Scene Three, when the strokes quicken and the roll comes round to the name Krildinda. Whatever route the party is on, a name is called and nobody dead answers it.
 
 - **With Krildinda.** Her own name comes out of the foundry in a man's voice. Every dead thing within sight quickens at the stroke, and none rises. She alone is standing, and she says, very quietly, "He is calling the morning." Then she says nothing else for a while.
 - **In the workings without her.** The hoist shaft carries the hammer and the names, one at each stroke, in the order of the last stave, and each name called is the next of the dead to stir in the galleries behind the party and walk toward the gallery mouth. When the voice reaches Krildinda's name, nothing moves, and somewhere ahead a lamp is shaded.
@@ -85,7 +85,9 @@ The storm has been building since noon. Read or paraphrase:
 > [!TIP]
 > The scream is the jarl calling a name, too far off for the words. Play it as a scream here and keep playing it as one until the party is in the yard.
 
-## Scene One: The Frozen Watch
+## Scenes {#scenes}
+
+### Scene One: The Frozen Watch
 
 **Purpose.** Get the party inside the walls, and show it that the garrison is dead and still on duty.
 
@@ -109,13 +111,13 @@ The storm has been building since noon. Read or paraphrase:
 **Clues and rewards.** The watch moves only with the heat. The scream comes after every stroke and is too regular to be a person, until the fourth or fifth time, when it breaks into a word: a name, a man's name, called the way a name is called across a yard. At the next stroke it is another name. The gatehouse stores keep the party alive for as long as the walls do.
 
 > [!TIP]
-> Give the first name in full and let the party wonder whose it is. A party that writes the names down has the roll before it has the stave.
+> Give the first name in full and let the party wonder whose it is. The roll opens with Knurvmil, the jarl's smith, and runs through the drengir of the watch, the stokers, the miners and the servants in the order of the last stave; Krildinda's name comes late, among the miners of the night shift. A party that writes the names down has the roll before it has the stave.
 
 **Consequences.** A party that cuts down a soldier of the watch learns that a body cut through still moves while the heat lasts. A party that counts the strokes has the rhythm it needs for the rest of the fortress.
 
 **If bypassed, failed or cut short.** A party that climbs the wall instead of using the gate drops into the yard behind the watch and meets the same thing from the other side, and sees that every face is turned toward the foundry. A party that runs from the turned soldier into the nearest door finds itself in the barracks, and Scene Two begins there. A party that tries to wait out the storm in the gatehouse is found by the scream, which goes on all night and calls a new name with every stroke, and by the heat of each stroke, which grows.
 
-## Scene Two: The Smith's Staves
+### Scene Two: The Smith's Staves
 
 **Purpose.** Show the party what happened to the household, and give it the records that explain the furnace and the roll.
 
@@ -147,7 +149,7 @@ The storm has been building since noon. Read or paraphrase:
 
 **If bypassed, failed or cut short.** A party that never finds the smithy meets Krildinda anyway: she comes up out of a floor-hatch in the gatehouse cellar, where an old gallery runs, because she saw the party's lamps. She carries the last stave, which she took from the smithy because her name is on it, and she cannot read the rest. If the staves are burned or lost, the dam and its sluice can still be seen from the walls, the chamber's runes speak for themselves in Scene Four, and the names come from the foundry one stroke at a time.
 
-## Scene Three: The Walls Come Down
+### Scene Three: The Walls Come Down
 
 **Purpose.** The fortress closes on the party, the heat rises until staying is not possible, and the roll comes round to a living name.
 
@@ -179,13 +181,13 @@ Then the voice from the foundry calls Krildinda. See How the reveal lands for ea
 
 **If bypassed, failed or cut short.** A party that holes up in the gatehouse is cooked out of it by the floors, or found by the dead when the heat comes, and the only door that leads anywhere cool is the cellar hatch into the workings. A party without Krildinda finds her lamp-marks on the gallery walls, a chalk line she drew to the ore-hoist so that she could listen at it, and her name is called while the party follows it. A party that tries the haulage tunnel early finds it dark and long and, at the far end, a drift of snow it cannot dig through before the cold kills it, and comes back.
 
-## Scene Four: The Furnace
+### Scene Four: The Furnace
 
 **Purpose.** The confrontation with the bound jarl and the apparatus that keeps him, and the choice of whether he dies knowing.
 
 > The foundry is a high stone hall, red-lit and roaring. In the middle stands the furnace, taller than three men, its iron doors shut, a water-wheel's shaft turning its great bellows. Dead men work at it without a word. From inside the furnace, through the doors, comes the hammer, and after it a voice: "Welcome, guests. You come early. Stay, and warm yourselves; my people will be up by morning."
 
-**Situation.** Six dead stokers work at their stations: two at the feed-chute, two at the bellows, two at the doors. Under the furnace, reached by a stair behind it, is the binding chamber, iron-lined, its doors cut with runes, and in it a living man is chained to a ring. Above the foundry, on the wall-walk, stands the quench-dam, a stone cistern of snowmelt with a sluice that opens onto the casting floor.
+**Situation.** Six dead stokers work at their stations: two at the feed-chute, two at the bellows, two at the doors. Under the furnace, reached by a stair behind it, is the binding chamber, iron-lined, its doors cut with runes, and in it a [[being-vruthcaptive|living traveler]]{.show} is chained to a ring. Above the foundry, on the wall-walk, stands the quench-dam, a stone cistern of snowmelt with a sluice that opens onto the casting floor.
 
 Each hammer stroke comes from inside the furnace. Jarl Brildorv is there, in the heart of the fire, at an anvil the guest set in it, striking.
 
@@ -213,7 +215,7 @@ Each hammer stroke comes from inside the furnace. Jarl Brildorv is there, in the
 
 **If bypassed, failed or cut short.** A party driven out of the foundry has the workings, and the workings lead under every part of the fortress; it can come up again at the ore-hoist, at the gatehouse cellar, or at the foot of the quench-dam's stair, where the snowmelt runs off the wall into the rock. A party that never reaches the sluice can break the dam's wall from below with the miners' own tools, which floods the foundry with the same result, slower. A party that never tells him can still quench him, and he calls the next name as the water comes in.
 
-## Scene Five: The Cold Treasury
+### Scene Five: The Cold Treasury
 
 **Purpose.** Pay the reward, and give the party a way off the mountain while the pass is closed.
 
@@ -236,6 +238,10 @@ Each hammer stroke comes from inside the furnace. Jarl Brildorv is there, in the
 **Consequences.** The arm-rings and the freed man's word settle the odel at the next ting. The later weapons stay warm, and a party that keeps one carries a little of the furnace with it.
 
 **If bypassed, failed or cut short.** The haulage tunnel runs from the lowest gallery of the workings under the pass to a sledge-road below the snow line, and it is the way out whatever happened in the foundry. A party that escapes by it without the treasury can come back up it in spring, when the pass opens, to a fortress that is cold if the binding broke and warm if it did not.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The hammer goes on. The storm closes the pass for the winter, the roll goes round at every stroke, and each traveler the snow catches below the spur climbs to the warm gate and is not seen at the next stead. Krildinda waits out the cold in the lowest galleries until the household of the dead is large enough that she goes down the haulage tunnel alone. In spring the district's officer finds a fortress still warm to the hand, and the valley's name for the jarl is the only account anyone carries to the ting.
 
 ## Aftermath {#aftermath}
 

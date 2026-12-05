@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy of a scattered western coast, with the ting at Logstead and the king's court at Thrunborg.
     ranks:
       - level: 0
         title: Niding
@@ -54,11 +54,13 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
       Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
-      Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
+      Lawspeaker: Keeper of the law in memory, who recites it at the ting at Logstead and declares what it is.
       Hirvstjori: The king's marshal, commander of his household men and master of the muster.
       Buvordur: >-
         Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.
@@ -70,7 +72,7 @@ data:
         Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi.
       Landvordur: The king's reeve in a district, collecting his dues and holding his courts.
       Skipstjori: Master of a ship, commanding her crew at sea and answering for her in the levy.
-      Harbor-reeve: Keeper of a haven, collecting its tolls and adjudicating disputes on its wharves.
+      Harbor-reeve: Keeper of a drift-ice haven, collecting its tolls and adjudicating disputes on the wharves where the whalers land.
   seat: thrunborg
   population: {actual: 300000}
   territorial_population: {actual: 300000}
@@ -103,8 +105,8 @@ Law is kept in more than one place. The kingdom's own ting sits at [[place-logst
 
 Vithgard's kings come from the [Thalmidrok]{.name data-type="affiliation/lineage"} at Thrunborg. [Tvarnthann]{.name data-type="being/npc"} reigned from about 668 to 694, through the failed whaling winter that ended in the burning at [[place-askholm|Askholm]], and died in the winter dark without an heir the ting had acclaimed. His two sons by two wives fought seven summers for the crown, and in 701 a Sworn Hand brought them to Logstead to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
 
-- [Snirvmil]{.name data-type="being/npc"}, the elder, is king at Thrunborg, acclaimed by the kingdom's ting after the truce.
-- [Glirvorv]{.name data-type="being/npc"}, his half-brother, holds the Hrandstead district as its jarl for his life, with his own ting under him and no voice in the succession.
+- [[being-snrvmlthlmdrk|Snirvmil Thalmidrok]], the elder, is king at Thrunborg, acclaimed by the kingdom's ting after the truce.
+- [[being-glrvrvthlmdrk|Glirvorv Thalmidrok]], his half-brother, holds the Hrandstead district as its jarl for his life, with his own ting under him and no voice in the succession.
 
 The truce says nothing of what becomes of Hrandstead when Glirvorv dies, and both brothers' halls have been counting the years since 701.
 
@@ -134,9 +136,15 @@ Vithgard strikes no coin. Where a deal is made in money, the money is [[lore-vyl
 
 ## Current Situation {#present}
 
-Vithgard lives under a truce. [Snirvmil]{.name data-type="being/npc"} is king at [[place-thrunborg|Thrunborg]], acclaimed by the kingdom's ting, and his half-brother [Glirvorv]{.name data-type="being/npc"} holds the [[place-hrandstead|Hrandstead]] district as jarl for his life, with a ting of his own and no voice in the succession. The truce is silent on what becomes of Hrandstead when Glirvorv dies, and both halls watch that silence.
+Vithgard lives under a truce. Snirvmil is king at [[place-thrunborg|Thrunborg]], acclaimed by the kingdom's ting, and his half-brother Glirvorv holds the [[place-hrandstead|Hrandstead]] district as jarl for his life, with a ting of his own and no voice in the succession. The truce is silent on what becomes of Hrandstead when Glirvorv dies, and both halls watch that silence.
 
 The coast works to the hunt's calendar. Whalers and sealers bring in the oil, bone and hides that light halls across the north, the carvers of [[place-marvstead|Marvstead]] turn tusk and antler into trade goods, and [[place-knarvik|Knarvík]] reinforces ships before a whaling run or a winter crossing. In the long dark the hersvaldar come within the walls at Thrunborg, and the kingdom's seers are consulted by messengers from all five kingdoms. A prophecy alone is not treated as sorcery, because the Sworn Hand's ruling binds every ting. The burning at [[place-askholm|Askholm]] remains a grievance, and some plateau clans still avoid [[place-dvarnvik|Dvarnvík]]. On the border the levies camp near [[place-inthstead|Inthstead]], and [[place-hringstead|Hringstead]] stays neutral ground where Vithgard and Nordheim meet as equals.
+
+## History {#history}
+
+Vithgard was the last of the five land-names to acclaim a king, within the generation of the acclamations around 260 to 290, and its king sat on [[place-domsey|Domsei]] in 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). In the winter of 512 to 514 the old of the poorest halls went over the death-fell above [[place-marvstead|Marvstead]] ([[lore-threewinters|The Three Winters]]). About 630 a sickness killed every household but one child in [[place-isdal|Isdal]], and the Hrandstead ting has held the empty farms for the dead since. In 660 Vithgard's fleet sailed to Stormveld with Nordheim's and Norgaad's ([[lore-stormveldtkn|The Taking of Stormveld]]).
+
+In 679, after a winter of failed whaling, the ting at [[place-dvarnvik|Dvarnvík]] burned eleven people on [[place-askholm|Askholm]] for working the winds, and a Sworn Hand ruled that foretelling alone is no working against a named person. King Tvarnthann died in the winter dark of 694 with no heir acclaimed, and his sons fought seven summers until a Sworn Hand brought them to [[place-logstead|Logstead]] in 701 to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]). [[lore-vthgdhstry|Histories and Legends of Vithgard]] keeps the rest.
 
 ## See Also
 
