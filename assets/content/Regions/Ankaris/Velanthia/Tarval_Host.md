@@ -67,6 +67,36 @@ data:
       population: {actual: 700}
       market: subsistence
       notes: "A village of horse-keepers beside a river well."
+    - settlement: Torvashov
+      polity: affiliation-hsttrvl
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hsttrvl
+      population: {actual: 800}
+      market: local
+      notes: "A village of caravan-feeders at a river ford."
+    - settlement: Kodashov
+      polity: affiliation-hsttrvl
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hsttrvl
+      population: {actual: 700}
+      market: subsistence
+      notes: "A village of horse-keepers on the caravan road."
+    - settlement: Rodashov
+      polity: affiliation-hsttrvl
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hsttrvl
+      population: {actual: 600}
+      market: subsistence
+      notes: "A village of salt-carriers at a well."
   economy: []
   lore: [humanflk, thrdorqwnq, hostsforpay, tarvalturn]
   parents: [prncdmbrlvsh]

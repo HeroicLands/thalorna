@@ -9,6 +9,9 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
+  routes:
+    - {to: velgrainroad, bearing: S, mode: land, days: 3, terrain: [plain, road]}
+    - {to: velbargerun, bearing: E, mode: boat, days: 2, terrain: [river]}
   population: {actual: 8000}
   government: prncdmzhtvsh
   type: town
@@ -58,6 +61,12 @@ The town grew where its first barn stood at a ferry, and the seat has been held 
 [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]]
 : the princedom whose seat it is
 
+[[place-velgrainroad|The Grain Road]]
+: the wagon road south to the pass market
+
+[[place-velbargerun|The Barge Run]]
+: the river passage of the grain barges down to the port
+
 [[affiliation-grnrymnstrs|Granary Monasteries of Lizelas]]
 : the houses of the lowland barns
 
@@ -76,5 +85,5 @@ The town grew where its first barn stood at a ferry, and the seat has been held 
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt

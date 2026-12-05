@@ -8,7 +8,16 @@ tags: [gm]
 data:
   parents: []
   locations: [trvgrfrt, zvekbregad]
-  cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch, grkrhshk, grukaruk]
+  cast:
+    - krvgrlrvkv
+    - brvnbrvkv
+    - brlndvshv
+    - skgrdbrshv
+    - vrklrvgrch
+    - vlkrkdgrch
+    - dbrkslvkv
+    - grukaruk
+    - grkrhshk
   factions: [prncdmbrvvsh, hsttrvl]
   follows: []
   party: {size: standard, archetypes: [warrior, skirmisher, healer, trader]}
@@ -27,7 +36,9 @@ The party enters as the escort of the silver, as passengers on Brelana's boat on
 
 **The roll.** The silver pays Torvogor's garrison by the roll the prince reads each quarter. Ovrik keeps a second roll, which shows that a third of the wardens the prince pays are not in the barracks; he pays their wages to the bell-ringers, cooks and village watches beneath the forts, because the silver comes late and the grain later. The men who can turn out of Torvogor's hall are fewer than the names the party's silver pays.
 
-**The dusk watch.** On most dusks the one man the village sends to the landing is a boy of twelve, because the men are in the fields. Karvogor writes the watch on the roll as a man's and has told the captain of the forts nothing different. When canoes come down at dusk, the boy must see them and carry the word to the hill, hours away, before the fire is lit.
+**The dusk watch.** On most dusks the one man the village sends to the landing is a boy of thirteen, because the men are in the fields. Karvogor writes the watch on the roll as a man's and has told the captain of the forts nothing different. When canoes come down at dusk, the boy sees them only once they are on the bank, and the word reaches the hill hours later. The bell is rung twice when it arrives.
+
+**The second bell.** The village knows the custom. At the second ringing it drives in its beasts and the people who cannot fight go up the path to the fort, while the garrison comes down the same path to march for the landing. The household at the lowest pens, nearest the bank, is last in every time, because its beasts are farthest out.
 
 **The garrison's habit.** Every time the fire burns, Karvogor turns the garrison out and marches it to the landing, and Brevana follows with her cart for the wounded. The fort and the village beneath it are emptiest in the hours after the fire is lit.
 
@@ -91,13 +102,13 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **Situation.** The low bank at Zvek Bregad on the second evening, with the forest behind it and the marsh upstream. The boy is on the watch. In the last light the war-canoes come down the river and are drawn up on the bank in plain sight.
 
-**NPCs and threats.** The boy, frightened and fast, who knows only that he must reach the hill. A few Uk by the canoes, who stay with them and do not come up the bank. The rest of the canoes are empty.
+**NPCs and threats.** [[being-dbrkslvkv|Dobrek Sulvakov]], the boy, frightened and fast, who must choose between running for the hill at once and staying to count what the canoes carried, and who fears the warden will ask him a question he cannot answer. A few Uk by the canoes, who stay with them and do not come up the bank. The rest of the canoes are empty.
 
 **Player choices.** Run with the boy, send him and stay to watch, count the canoes and the Grukar beside them, or go down the bank toward the hidden logs.
 
 **Clues and rewards.** There are far more canoes than there are Grukar beside them. A party that knows about the hidden walk can see that the raiders the canoes carried have already gone along the bank. A party with Brelana's boat can carry the word to the hill faster than the boy can run.
 
-**Consequences.** The word reaches the hill early, late, or carrying the truth about the empty canoes.
+**Consequences.** The word reaches the hill early, late, or carrying the truth about the empty canoes. Early word gives the village time to bring in the lowest pens and the defenders time to close the gate before the raid reaches the fields.
 
 **If bypassed.** The boy runs, and reaches the hill in the dark.
 
@@ -105,7 +116,7 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **Purpose.** The fire, and the garrison's habit.
 
-**Situation.** The fire is lit and the bell rings over the village. Karvogor turns the garrison out for the landing, as he does every time the fire burns, and the men who are in the hall take their spears down. In the village Brevana loads her cart.
+**Situation.** The fire is lit and the bell rings twice over the village. At the second ringing the village does what the custom says: it drives in its beasts, and the people who cannot fight start up the path to the fort with what they can carry. Karvogor turns the garrison out for the landing, as he does every time the fire burns, and the wardens march down the same path against the people coming up it. In the village Brevana loads her cart.
 
 **NPCs and threats.** Karvogor, who knows the river, the landing and the raiding paths, and who is about to empty his fort the way he always has. Brevana, brisk and plain-spoken, who never lets a wound wait and means to follow the garrison down the road. The wardens go where the fire sends them, and the fire sends them to the landing.
 
@@ -131,11 +142,11 @@ Brevana stays if someone tells her where the wounded will be. A party at the lan
 
 **Purpose.** The raid comes where the watch is thinnest.
 
-**Situation.** Full dark. The raiding party comes up off the bank into the village fields below the fort: a Hushk at its head and a few dozen Uk in a file behind it. The village's stock is penned and its households are at their doors, listening to the bell.
+**Situation.** Full dark. The raiding party comes up off the bank into the village fields below the fort: a Hushk at its head and a few dozen Uk in a file behind it. The village is still going up to the fort. Most households are on the path or inside the walls; the household at the lowest pens is still driving its beasts in, and the last of the stock is in the pens nearest the water.
 
 **NPCs and threats.** The Hushk, who wades in without let-up and does not plan beyond the fight in front of it. The Uk, who do not stand once their Hushk is dead. A fight against the whole raiding party in the open is one a seasoned party does not win; at the gate, with Karvogor, Sokogor and whatever wardens stayed beside it, it wins at a cost, and with the whole garrison at the walls the raid breaks on the gate.
 
-**Player choices.** Bring the village up inside the fort's walls, hold the gate with Karvogor and Sokogor if they stayed, put the children in Brelana's boat on the open water where a raiding party on foot cannot follow, go for the Hushk, or pull the logs out of the hidden walk behind the raiders.
+**Player choices.** Cover the last of the village on the path, bring in the household at the lowest pens or leave its beasts, hold the gate with Karvogor and Sokogor if they stayed, put the children in Brelana's boat on the open water where a raiding party on foot cannot follow, go for the Hushk, or pull the logs out of the hidden walk behind the raiders.
 
 **Clues and rewards.** Kill the Hushk and the Uk scatter back toward the bank. A village brought inside the walls in time loses its stock and keeps its people. A walk with its logs pulled, or canoes cut adrift at the landing, leaves the raiders to go back through the mud or along the open bank, where any wardens returning from the landing meet them.
 
@@ -149,7 +160,7 @@ Brevana stays if someone tells her where the wounded will be. A party at the lan
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The silver comes up late with another escort. At dusk the canoes come down, the boy runs and reaches the hill in the dark, and the fire is lit. Karvogor takes the garrison to the landing and finds empty canoes and a few Uk, who push off when the wardens come. Brevana goes down the road with her cart. The raiding party comes up the bank into the village, takes the penned stock and the people it finds outside their doors, and is gone along the hidden walk before the garrison comes back. At the next quarter the prince asks how a fort with a full roll lost a village's people, and the second roll and the boy on the watch come out together.
+The silver comes up late with another escort. At dusk the canoes come down, the boy runs and reaches the hill in the dark, and the fire is lit. Karvogor takes the garrison to the landing and finds empty canoes and a few Uk, who push off when the wardens come. Brevana goes down the road with her cart. At the second bell the village starts up to the fort, and the raiding party comes up the bank before the last of it is in. It takes the stock still in the pens and the household at the lowest pens, and is gone along the hidden walk before the garrison comes back. At the next quarter the prince asks how a fort with a full roll lost a village's people, and the second roll and the boy on the watch come out together.
 
 ## Aftermath {#aftermath}
 

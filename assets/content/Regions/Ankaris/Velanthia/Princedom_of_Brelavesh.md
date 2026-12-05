@@ -89,6 +89,46 @@ data:
       population: {actual: 500}
       market: subsistence
       notes: "A hamlet-sized village of rope-makers and net-menders."
+    - settlement: Yarovesh
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: town
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 3000}
+      market: local
+      notes: "A salt-works town downriver of the port."
+    - settlement: Charashov
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 800}
+      market: local
+      notes: "A village of rope-walkers and sail-makers that supplies the port."
+    - settlement: Tvekashov
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 700}
+      market: subsistence
+      notes: "A village of charcoal-burners and pitch-boilers in the pine woods."
+    - settlement: Vrelashov
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 600}
+      market: subsistence
+      notes: "A village of reed-cutters and eel-fishers on the river flats."
   economy: []
   lore: [humanflk, tarvalturn]
   parents: []
