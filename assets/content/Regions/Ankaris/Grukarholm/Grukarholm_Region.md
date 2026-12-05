@@ -7,7 +7,7 @@ description: A landlocked concentration of Grukar nests amid dense mixed forest,
 tags: [region]
 data:
   demonym: null
-  lore: [grukarfolk, grukarclt, grimakburning, burningeast]
+  lore: [grukarfolk, grukarclt, hstrygrkrhlm, grimakburning, burningeast]
   borders:
     - {to: vrystwald, bearing: W}
     - {to: skathwald, bearing: W}
@@ -80,7 +80,7 @@ No Ahk acknowledges another as a superior, and no tribe can make terms for its n
 
 ## The Frontier Gives Nothing Back
 
-There is no trade, envoy or ransom with a Grukar nest. An Uk cannot learn a bargain; a Hushk understands the immediate fight but not the obligation beyond it. Only a Sha can take in an outsider's words, and it uses that knowledge for its own spawner. Hearing a Sha speak is not a parley or a promise of safe passage. No neighbor takes Grukar as slaves either: the Uk cannot be taught new work, the Hushk learns only tactics, and a captive Sha would work toward escape.
+There is no trade, envoy or ransom with a Grukar nest. An Uk cannot learn a bargain; a Hushk understands the immediate fight but not the obligation beyond it. Only a Sha can take in an outsider's words, and it uses that knowledge for its own spawner. A Sha's grasp of an outsider's words is no parley and no promise of safe passage. No neighbor takes Grukar as slaves either: the Uk cannot be taught new work, the Hushk learns only tactics, and a captive Sha would work toward escape.
 
 The result is a costly frontier without the returns other frontiers offer. No captive can be sold, no captured neighbor bought home, and no market repays the labor of keeping watch. Along [[place-skathwald|Skathwald]], villages store less and spend more on their walls; a path through the nests has no protected stopping place. The account of caste learning, appetite and the Ahk's inheritance rite belongs to the [[lore-grukarfolk|folk note]].
 
@@ -110,7 +110,7 @@ Raids come as small parties along the rivers and the cause-walks, and the villag
 
 ## History {#history}
 
-The country's history is told through two of its worst disasters. About 532 AF a nest woke in a marsh thicket in Skathwald and took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]). From 604 to 614 a tribe from the marsh country burned the east of Targud ([[lore-burningeast|The Burning of the East]]).
+The country's history is told through two of its worst disasters. About 532 AF a nest woke in a marsh thicket in Skathwald and took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]). From 604 to 614 a tribe from the marsh country burned the east of Targud ([[lore-burningeast|The Burning of the East]]). [[lore-hstrygrkrhlm|The History of Grukarholm]] gathers the two.
 
 ## Relations with Neighboring Regions
 
@@ -158,7 +158,7 @@ Velanthia lies on the southeastern side of the thickest Grukar country, which ov
 [[scenario-rlftrvgr|The Relief of Torvogor]]{.show}
 : the quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw
 
 [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] and [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]]

@@ -3,6 +3,7 @@ shortcode: kalyanikakal
 name: {full: Kalyanika Kalira, en: [Herald Kalyanika the Modernizer, Herald Kalyanika]}
 type: being
 subType: npc
+description: "Herald of the Moon City, who reads the heralds' archive of lineages, arms and marriages for households that must prove their descent."
 tags: [administration]
 data:
   icon: icon-person

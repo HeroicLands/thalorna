@@ -3,6 +3,7 @@ shortcode: nshng
 name: {full: Nushang}
 type: being
 subType: npc
+description: "Guide-mother of a hearth at Tsokhar, the poorest village on the western wall, whose lineages hold the Guides' Road and whose word on the weather ends the question."
 tags: [heroes-and-knaves, common-folk]
 data:
   icon: icon-person
@@ -12,7 +13,7 @@ data:
   lore: []
   culture: osketclt
   homes: [tsokhar]
-  affiliations: {osketguides: {rank: 6}}
+  affiliations: {osketguides: {rank: 6, office: Guide-mother}}
   gender: female
   species: humanflk
   born: "664.12"
@@ -429,15 +430,17 @@ Nushang is **Guide-mother** of the hearth of Shomber. She holds its knowledge of
 
 The Shomber hearth lost most of its herd to a murrain two winters ago. The common store at [[place-oskhelt|Oskhelt]] is the [[place-suryadvar|Sun-Door]] lineages' habit, not Tsokhar's, and a Tsokhar hearth that cannot feed itself through the closed months feeds itself on the generosity of the hearth next door, which has its own children. The hearth of Shomber has been taken in once already, in a winter the village still tells of. Nushang did not mean it to be taken in again.
 
+This autumn the herd at Shomber is restocked, and better than it was before the murrain. Nobody at Tsokhar has asked where the beasts came from, and she has not said.
+
+:::secret {title="The sale and the window"}
 In the last open weeks a lowlander came up to Tsokhar, as one does in most years, from a long way off and without saying from where. He did not ask to be taken over the sixth road hooded, as such people do. He asked to be shown it. He offered gold enough to restock the hearth twice.
 
-[[affiliation-osketguides|The Osket]] put out of every lineage anyone who sells a road, and nobody takes the Roadless over the wall again. The two occasions on which a lineage sold the sixth road are remembered by the Osket in detail. Nushang knew all of it when she said yes. She took him over unhooded, let him count his stages and see the shelves, and brought him back. The herd at Shomber is restocked. Nobody at Tsokhar has asked where the beasts came from, and she has not said.
-
-## Before the Window
+[[affiliation-osketguides|The Osket]] put out of every lineage anyone who sells a road, and nobody takes the Roadless over the wall again. The two occasions on which a lineage sold the sixth road are remembered by the Osket in detail. Nushang knew all of it when she said yes. She took him over unhooded, let him count his stages and see the shelves, and brought him back. The gold restocked the herd.
 
 The sixth road opens when the western doors are shut and shuts when nothing else is, and only the Osket can say which. At the thaw it opens first. If the man she sold it to walks it, or takes anyone else over it, or sells what he knows to whoever paid him to learn it, it will be known below the shrines before the window on the western doors opens, and then her hearth will be Roadless and the sixth road will be the Osket's no longer.
 
-She wants him dead before the window opens. She cannot go below the last [[place-pssshrines|the Pass-Shrines]] herself in the closed months, and she cannot ask anyone of the blood without telling them why. She has the name he gave, which is not his, his face, and the town he went down to.
+She wants him dead before the window opens. She cannot go below the last [[place-pssshrines|the Pass-Shrines]] herself in the closed months, and she cannot ask anyone of the blood without telling them why. She has the name he gave, which is not his, his face, and the town he went down to. He is a clerk in the customs-house at [[place-suryagarha|Suryagarha]], and the man who paid him is the Koshadyoksha, [[being-pravessumara|Pravesh Sumaran]].
+:::
 
 ## Psyche
 
@@ -449,7 +452,11 @@ She feeds every stranger who reaches her door, as the rule requires, and she wat
 
 ### Motivation
 
+She wants her hearth fed through every closed season and never taken in again.
+
+:::secret {title="What she wants now"}
 She wants the man she sold the sixth road to dead before the window opens.
+:::
 
 ### Strengths
 
@@ -461,14 +468,16 @@ The Last Word
 
 ### Weaknesses
 
-The Sale
-: If it is known, she is Roadless and her hearth with her.
-
 No Lowland Hands
 : She has no one below the shrines and no tongue to hire anyone in.
 
+:::secret {title="What the sale costs her"}
+The Sale
+: If it is known, she is Roadless and her hearth with her.
+
 A Doubt
 : She has begun to wonder whether he was sent by someone who means to send more.
+:::
 
 ## Social
 
@@ -479,14 +488,19 @@ Her hearth
 
 ### Rivals
 
+The watch at Tsokhar
+: Which keeps the approaches through the open months and sees more than it says.
+
+:::secret {title="Her rivals in the sale"}
 The man she sold it to
-: A lowlander who gave a name that is not his.
+: A lowlander who gave a name that is not his, now a clerk in the customs-house at Suryagarha.
+
+[[being-pravessumara|Pravesh Sumaran]]
+: The Koshadyoksha of Shikhalaya, who paid the man to learn the road.
 
 The Speaker of the Cols
 : Who will convene the lineages the day the sale is known.
-
-The watch at Tsokhar
-: Which keeps the approaches through the open months and sees more than it says.
+:::
 
 ### Affiliations
 
@@ -495,11 +509,13 @@ The watch at Tsokhar
 
 ## Plot Hooks
 
-The Name He Gave
-: The party winters at Tsokhar, fed from Shomber's store, and Nushang asks them through a drover who speaks both tongues to find a man in [[place-suryagarha|Suryagarha]]'s caravanserai by his face and a false name before the thaw. She will not say why, and she will pay in gold of a weight the party has not seen come out of an Osket hand.
-
 The Light on the Approach
 : Tsokhar's watch has seen a light on the high approach in the closed months, where no lowlander should be able to come. Nushang asks the party to go out with her and find who carried it before the watch does.
 
+:::secret {title="Hooks that turn on the sale"}
+The Name He Gave
+: The party winters at Tsokhar, fed from Shomber's store, and Nushang asks them through a drover who speaks both tongues to find a man in [[place-suryagarha|Suryagarha]]'s caravanserai by his face and a false name before the thaw. She will not say why, and she will pay in gold of a weight the party has not seen come out of an Osket hand.
+
 The Second Buyer
 : In the lowlands someone offers the party a great deal of money for the way over the sixth road. He already knows the first three stages, and he knows them exactly.
+:::

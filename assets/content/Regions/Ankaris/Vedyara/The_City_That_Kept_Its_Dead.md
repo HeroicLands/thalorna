@@ -4,7 +4,7 @@ name: {full: The City That Kept Its Dead, vedy: [sorhupur]}
 type: place
 subType: site
 description: "A temple-city deep in the Bharavaban, swallowed by the forest, where a forbidden sect refused its dead the passage and kept them seated and lit for ever."
-tags: [ruin, forest, haunted, sacred, draft]
+tags: [ruin, forest, haunted, sacred]
 data:
   culture: vedyariclt
   demonym: null
@@ -14,15 +14,7 @@ data:
   packFolder: vedyara
 ---
 
-**Sorhupur**, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them. What kept them there was not the sect's devotion, and the city has been the worse for it since before anyone kept a count.
-
-## What Is There
-
-A causeway of dressed stone runs straight into the forest from the last gathering ground, buckled by roots and roofed by vines, and lined on both sides with stone lamp-posts at the height of a standing man. On the terraces beyond it stand the city's ring of halls: the [Hall of Seats]{.name data-type="place/site"}, a roofless assembly floor with rows on rows of stone chairs; a **Tank** of black water with a lotus-stair; the [Gate of Lamps]{.name data-type="place/structure"}, a pillared porch where the causeway ends; and at the center the [Hearth]{.name data-type="place/structure"}, a low dome with one door.
-
-The lamps are the first thing a visitor meets. Every post along the causeway holds a bronze bowl, and every bowl holds a flame that has not gone out in all the years the forest has stood over it. Rain does not drown them. A wind that bends the trees leaves them upright. Nothing is burning in them that a person can find.
-
-The seats of the Hall are occupied. Brown, dry, cord-wrapped figures sit in their rows with their hands in their laps, their faces turned toward the dais, and the cloth that wraps them is the silk of a city that fell before the nearest janpoda had a name.
+**Sorhupur**, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them, and the forest says nothing of what came after.
 
 ## What the Forest Says
 
@@ -36,7 +28,9 @@ The gathering peoples have a word for it that means _the hearth-town_, and they 
 
 ## What It Is
 
+:::secret {title="What the lamps are"}
 [[lore-theshadow|The Shadow]] is chaos from outside creation, and every undead thing in [[place-vedyarargn|Vedyara]] is its work, whatever the local theology says is the reason the dead walk. Sorhupur is a city that held its dead against the gate for so long that the holding opened a way in. The sect's rite for the dead was a perversion of the household's own: the threshold lamp was lit at a death, as in any Vedyari house, and was never tended to its end, and the conch was never sounded, and no pyre was kindled. Every lamp in the causeway is one such lamp. The flame is a soul that has been kept at the threshold and has nowhere to go.
+:::
 
 The orthodox hold that the unburned dead are Kalavrata's affair and that no priest may presume on him. The [[affiliation-agmipantra|Agmi-pantra]] holds that the fire is owed to the dead before it is owed to anyone, and it counts Sorhupur among the grounds it means to burn when the road gives it the strength. The two have disputed the point since the sect's [[lore-agmipartng|first parting]], and the city has been the oldest case in the argument.
 
@@ -52,18 +46,29 @@ The orthodox hold that the unburned dead are Kalavrata's affair and that no prie
 
 From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station on the river's south bank cuts a season's path inland to a gathering ground, three days on foot through closed canopy. The causeway starts where the path ends, and nothing marks the place but the stone under the moss. The path is closed in the rains. A guide from the gathering peoples is needed, and a guide who walks out to a plains town with a wrist anyone asks to see is an **Outcaste** the moment it is asked.
 
+## Layers {#history}
+
+The city was a temple-city of a sect that refused its dead the passage, and the forest took it afterward. The orthodox and the [[affiliation-agmipantra|Agmi-pantra]] have disputed the sect's teaching since the [[lore-agmipartng|first parting]], and the city has been the oldest case in the argument.
+
+## What Is There {#present}
+
+A causeway of dressed stone runs straight into the forest from the last gathering ground, buckled by roots and roofed by vines, and lined on both sides with stone lamp-posts at the height of a standing man. On the terraces beyond it stand the city's ring of halls: the [Hall of Seats]{.name data-type="place/site"}, a roofless assembly floor with rows on rows of stone chairs; a **Tank** of black water with a lotus-stair; the [Gate of Lamps]{.name data-type="place/structure"}, a pillared porch where the causeway ends; and at the center the [Hearth]{.name data-type="place/structure"}, a low dome with one door.
+
+The lamps are the first thing a visitor meets. Every post along the causeway holds a bronze bowl, and every bowl holds a flame that has not gone out in all the years the forest has stood over it. Rain does not drown them. A wind that bends the trees leaves them upright. Nothing is burning in them that a person can find.
+
+The seats of the Hall are occupied. Brown, dry, cord-wrapped figures sit in their rows with their hands in their laps, their faces turned toward the dais, and the cloth that wraps them is the silk of a city that fell before the nearest janpoda had a name.
+
 ## Hooks {#hooks}
 
 - **The overdue cell.** A receiver of the shrena shows a bronze lamp with a flame in it and asks where the cell that carried it out has gone.
 - **The felling crew.** An estate loses a crew's worth of timber-men to a road of dressed stone in the felling-line, one at a time, over a month.
 - **The hearth-town.** A gathering group asks for armed help to bring its dead home from a place it names and will not describe.
 
-[[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]] gives these as a five-scene adventure.
+[[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
 - [[place-bharavaban|Bharavaban]]—the forest country it lies in
 - [[affiliation-bhrvdvbhon|The Bharava-Devabhona]]—the estates that strike it from the survey
-- [[lore-bloodfield|Blood-fields]]—what ground the unburned dead make
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-agmipantra|Agmi-pantra]]
-- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]—a scenario set here
+- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}—a scenario set here

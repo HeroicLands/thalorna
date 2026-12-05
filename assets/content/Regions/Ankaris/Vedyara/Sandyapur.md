@@ -7,12 +7,13 @@ description: "The capital of Bhumipal and the only town on Vedyara's western sho
 tags: [town, capital, coastal, port, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [bhumipalland, sandvsmdr]
   population: {actual: 12000}
   type: town
   market: local
   routes: [{to: ashvapada, bearing: N, mode: land, days: 5, terrain: [road, desert]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: bhumipal
   notes: "The capital of Bhumipal and the only town on Vedyara's western shore—a court, a roadstead behind a sand spit, the salt pans, and the southern end of the march road."
@@ -41,6 +42,10 @@ Everything else moves up the road. Dried fish, salt and the coast's own coarse c
 [[affiliation-mrchntclctvvdyr|The Merchant Collective]] keeps a house on the road quarter's one paved street, and it is the westernmost house the Collective has. Its factor lends against a caravan, weighs foreign metal and issues the letters of credit the western trade runs on. He tells a stranger who lays foreign silver on the scale the one rule that matters: "Whatever it was stamped as where you got it, here it is metal, and I pay for the metal."
 
 A Dunhari factor lives on the same street and is the only man of the sand in the town with a house of his own. He buys for the oases and sells for them, he is dealt with at the palace on terms no Vedyari merchant is offered, and both facts are resented in about equal measure.
+
+## The Present {#present}
+
+Ships lie in an open roadstead behind the spit with their cables ready and a man watching the weather, and cargo comes ashore in lighters over a beach. In the worst month a master stands off to the south. The shipping is coastwise, and no house keeps a factor on any farther shore, though the eastern coast of [[place-xerathia|Zerathia]] lies due west and no master on the beach goes to it. The salt pans east of the town pay for the place: salt is raked, dried, weighed at the crown's shed and sold by the wagonload, and the crown's share of the weighing is its steadiest revenue. Dried fish, salt and coarse cloth go north and west up the road, grain, cotton and worked metal come down, and escort money is collected here for the first stage. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] keeps its westernmost house on the road quarter's one paved street, and its factor lends against a caravan, weighs foreign metal and issues letters of credit; foreign silver is metal here and he pays for the metal. The one Dunhari factor with a house of his own in the town buys and sells for the oases and is dealt with at the palace on terms no Vedyari merchant is offered, and both facts are resented in about equal measure.
 
 ## See Also {#see-also}
 

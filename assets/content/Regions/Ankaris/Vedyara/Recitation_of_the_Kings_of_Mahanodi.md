@@ -4,7 +4,7 @@ name: {full: Recitation of the Kings of Mahanodi, en: [The Recitation of the Kin
 type: lore
 subType: literature
 description: "The Memory-Keeper's recitation at Rajepur: the line of the Kingdom of Mahanodi from its ancestor to the six worsening kings, the forty-day sabhra, and the acknowledgment that the kingdom is no more."
-tags: [draft]
+tags: []
 data:
   culture: vedyariclt
   form: recitation

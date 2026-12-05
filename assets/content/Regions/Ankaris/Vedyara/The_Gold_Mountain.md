@@ -27,6 +27,10 @@ Every stream off the mountain is panned but one. [[place-rasikarastrm|The Rasika
 
 Three great temples ring the lower slopes at the three principal stream-confluences, one at each, and the weighing-station stands beside the treasury in the middle of the three.
 
+## Converging Interests {#present}
+
+Twenty-eight hereditary families pan the central valley's stream-beds at a fixed wage from the sabhra, and nobody digs into the mountain, because the Suvargeri hold that the wash is what the mountain gives and a shaft is what a man takes. The upper slopes carry only the janpoda's observation posts, and the villages sit on the terraces below. Every stream is panned except [[place-rasikarastrm|the Rasikara stream]] on the back slope, where panning is forbidden by tradition. Three great temples ring the lower slopes, one at each principal stream-confluence, and the weighing-station stands beside the treasury in the middle of the three. [[place-suvhermitage|Aruti's hermitage]] stands high above the panning grounds.
+
 ## See Also {#see-also}
 
 - [[place-bharavarivr|The Bharava]] · [[place-suvargeri|Suvargeri]]

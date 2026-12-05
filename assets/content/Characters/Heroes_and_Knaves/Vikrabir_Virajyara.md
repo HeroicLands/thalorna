@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [suryagarha]
-  affiliations: {shikhalaya: {rank: 8}, vrnkpnthn: {rank: 1}}
+  affiliations: {shikhalaya: {rank: 8, office: Maharava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: 676.212

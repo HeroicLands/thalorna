@@ -3,6 +3,7 @@ shortcode: garunyataray
 name: {full: Garunya Tarayara, en: [Captain Garunya the Reckless, Captain Garunya]}
 type: being
 subType: npc
+description: "Master of a coaster out of Nilatir, a rope-maker's son who rose to command young and keeps his left wrist wrapped."
 tags: [tradesfolk]
 data:
   icon: icon-person

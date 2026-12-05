@@ -31,7 +31,11 @@ Both the grain and the silver come late, and the garrison is owed several months
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - A fur hunter wants a night's passage past the fort, and the warden is owed months of pay.
+
+:::
 
 ## See Also {#see-also}
 

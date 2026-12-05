@@ -27,6 +27,10 @@ The house of the upper temple is the school. Priests for all three temples are t
 
 Above the temple there is nothing but the observation posts and the bare slope. The two streams that meet below it are the coldest water on the mountain and the poorest panning, and the families working them are the ones [The Twenty-Eight]{.name data-type="affiliation"} take least notice of.
 
+## The Present {#present}
+
+[Suryamaha Hirenya-Padsa]{.name data-type="being/npc"}, in his seventies, holds the temple. He is the senior of the three priests by age and the seniormost theologian of the Suvargeri tradition of Mahajaya, and the other two temples cite his commentaries on the [Gold Constitution]{.name data-type="lore/law"} when they argue with him. The house is the school where priests for all three temples are trained. The convening of the sabhra rotates annually among the three senior priests, and by custom it cannot meet in one temple two years running. The ground above the temple is bare slope and observation posts, and the two streams below it are the coldest on the mountain and the poorest panning, worked by the families [The Twenty-Eight]{.name data-type="affiliation"} take least notice of.
+
 ## See Also {#see-also}
 
 - [[place-goldmountain|The Gold Mountain]] · [[place-suvargeri|Suvargeri]]

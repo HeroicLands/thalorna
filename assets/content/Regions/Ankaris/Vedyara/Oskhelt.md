@@ -32,6 +32,10 @@ For the other ten months there is no market at all, the smiths are shoeing beast
 
 Anyone who reaches a door in Oskhelt is fed and housed from the common store, and that includes people the village would much rather not have. The hearth-warden whose house it is asks for no payment and makes no exception; the rule is the same one the Osket keep on every col.
 
+## The Present {#present}
+
+A lowlander arranges a crossing here instead of being granted one. For two months of the year the village is a market: caravan-masters come up to negotiate, fee-reckoners sit in the open, loads are broken down onto yaks and the smiths work three deep, and a traveler can buy most ordinary things at prices that reflect the four days it took to carry them up. For the other ten months there is no market, the smiths shoe beasts again and the common store is the whole of the village's economy. The hearth-wardens hold the store and everyone draws on it, and the [[place-suryadvar|Suryadvar]] lineages provision it out of their own fees. Anyone who reaches a door is fed and housed from the store, including people the village would much rather not have, and the hearth-warden whose house it is asks no payment and makes no exception.
+
 ## See Also {#see-also}
 
 - [[place-suryadvar|Suryadvar]] · [[affiliation-osketguides|the Osket]] · [[place-tsokhar|Tsokhar]]

@@ -3,6 +3,7 @@ shortcode: jayarshapadm
 name: {full: Jayarsha Padmadiksha, en: [Jayarsha of the Padmadiksha]}
 type: being
 subType: npc
+description: "Head of the Padmadiksha, one of the twenty-eight panning-families of the Janpoda of the Gold Mountain, who sits at the quarterly table of the Twenty-Eight."
 tags: [administration]
 data:
   icon: icon-person
@@ -12,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [suvargeri]
-  affiliations: {suvrgrjnpd: {rank: 3}, vrnkpnthn: {rank: 1}}
+  affiliations: {suvrgrjnpd: {rank: 3, office: The Twenty-Eight}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "645.60"

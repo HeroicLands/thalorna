@@ -3,6 +3,7 @@ shortcode: vatesabhasur
 name: {full: Vatesa Bhasura, en: [Priest Vatesa]}
 type: being
 subType: npc
+description: "Senior priest of a Kamavrata temple of lotus pond and flowering garden below the Moon City, where newly married couples are garlanded."
 tags: [clergy]
 data:
   icon: icon-person

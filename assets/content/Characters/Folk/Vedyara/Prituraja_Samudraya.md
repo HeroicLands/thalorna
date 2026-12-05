@@ -3,6 +3,7 @@ shortcode: priturajasam
 name: {full: Prituraja Samudraya, en: [Captain-Merchant Prituraja]}
 type: being
 subType: npc
+description: "Captain-merchant of Nilatir, a chandler's son who owns two coasters and carries Vyalendra's cloth down the coast to the Moon-Mouth."
 tags: [tradesfolk, guilded]
 data:
   icon: icon-person
@@ -12,7 +13,11 @@ data:
   lore: []
   culture: vedyariclt
   homes: [nilatir]
-  affiliations: {vyalendra2: {rank: 3}, mrchntclctvvdyr: {rank: 2}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    vyalendra2: {rank: 3}
+    mrchntclctvvdyr: {rank: 2}
+    vrnkpnthn: {rank: 1}
+    assmblycmpct: {rank: 1, office: Foreign Trade Committee}
   gender: male
   species: humanflk
   born: "670.200"

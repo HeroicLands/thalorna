@@ -3,6 +3,7 @@ shortcode: samuratrat
 name: {full: Samurat Ratamar, en: [Captain Samurat]}
 type: being
 subType: npc
+description: "Retired master of the merchant hull The Merchant's Fortune, known on every coast of the Chendrapuri trade for exacting standards."
 tags: [tradesfolk]
 data:
   icon: icon-person

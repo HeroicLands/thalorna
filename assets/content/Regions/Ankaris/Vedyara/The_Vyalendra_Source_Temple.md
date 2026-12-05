@@ -38,6 +38,10 @@ It is the best record of the wall's melt that exists. [[affiliation-mrchntclctvv
 
 The approach is the hardest of the four source-pilgrimages. The last two days are a stair cut in rock, there is no way to carry a man up it, and perhaps four hundred pilgrims a year finish it. They come for a child, mostly, the Shaper being the god of foundations and so of beginnings of every kind, and they come from the villages of the upper Sarveda rather than from any distance. The temple lodges them in the forecourt, feeds them from the cistern and the caravan stores, and asks nothing.
 
+## The Present {#present}
+
+Twenty men live in the temple, masons, carpenters and surveyors who have taken orders, and there is no scholar on the establishment and no library in the building. The present building is in its ninth decade. A priest reads the outflow against a graduated post below the spring every day of the open season and enters the reading with the day and the weather, and the readings go down with the last caravan of the year to the reckoners in the lowlands, who use them and do not own them. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has twice offered to buy a copy of the record and been refused without a reason, which the Collective reads as the price rising. About four hundred pilgrims a year finish the last two days of stair, mostly from the villages of the upper Sarveda and mostly for a child. The temple lodges them in the forecourt, feeds them from the cistern and the caravan stores, and asks nothing.
+
 ## See Also {#see-also}
 
 [[place-sarvaprbhv|Sarvaprabhava]]

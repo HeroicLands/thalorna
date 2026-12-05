@@ -3,6 +3,7 @@ shortcode: dlzhvrstn
 name: {full: Delzh Vrestun}
 type: being
 subType: npc
+description: "Hvarn hearth-head and Turn-keeper of Nurvharn, named for the guide who died at the Ear and remembering all that is said in the long house."
 tags: [heroes-and-knaves, administration]
 data:
   icon: icon-person
@@ -12,7 +13,7 @@ data:
   lore: []
   culture: hvarnclt
   homes: [nurvhrn]
-  affiliations: {hvarnguides: {rank: 6}}
+  affiliations: {hvarnguides: {rank: 6, office: [Hearth-head, Turn-keeper]}}
   gender: female
   species: humanflk
   born: "679.302"
