@@ -410,7 +410,7 @@ Tirashan is a broad man of fifty, 5'10", with sun-dark skin, dark brown eyes and
 
 ## The Caravan-Master
 
-Tirashan brings grain and salt from [[place-tahrodan|Tahrodan]] to the fort at [[place-gharzadez|Gharzadez]] and has done so every season for twenty years. This season the Kingdom's escort has gone home, the riders of the two sheikhs refuse the road, and thirty wagons stand at the handover well with their teams and no one to protect them.
+Tirashan brings grain and salt from [[place-tahrodan|Tahrodan]] to the fort at [[place-gharzadez|Gharzadez]] and has done so every season for twenty years. This season the escort that brought his train across the desert has turned back at the end of its stage, the riders of the two sheikhs each refuse to let the other take the train in, and thirty wagons stand at the handover well with their teams and no one to protect them.
 
 ## Background
 
@@ -457,7 +457,7 @@ His head teamster
 ### Enemies
 
 The riders of the sheikhs
-: Refuse the road and would take the grain if the train stood long enough.
+: Each camp refuses to let the other take the train in, and neither lets him hire an escort of his own.
 
 ### Affiliations
 

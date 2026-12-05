@@ -3,7 +3,7 @@ shortcode: eskaram
 name: {full: Eskaram}
 type: being
 subType: npc
-description: "The leader of a band of kinless riders who raid the last stage of the March Road and cut out wagons at night, wanting a claim more than plunder."
+description: "The leader of a band of kinless riders who raid the last stage of the March Road and cut out wagons at night."
 tags: []
 data:
   icon: icon-person
@@ -48,7 +48,11 @@ He is watchful, practical and tired of running. He listens longer than he speaks
 
 ### Motivation
 
-He wants a claim for his band, the garrison's pay or a tribe's adoption, more than another season's plunder.
+He wants something for his band that plunder does not buy, and he does not say what.
+
+:::secret {title="What the band wants"}
+He wants a claim for his band, the garrison's pay or a tribe's adoption, more than another season's plunder. A party that offers one takes the band out of the gap.
+:::
 
 ### Strengths
 
@@ -56,7 +60,7 @@ He knows every track of the last stage, and his riders move fast and light.
 
 ### Weaknesses
 
-His band is fewer than either camp and has nowhere to go if the stage is settled. A party that offers a claim takes the band out of the gap.
+His band is fewer than either camp and has nowhere to go if the stage is settled.
 
 ## Social
 
@@ -66,12 +70,14 @@ The kinless. He belongs to no clan.
 
 ## Plot Hooks
 
-1. **The claim.** He will treat with a party that carries the garrison's pay or a tribe's adoption, and with nobody else.
+1. **The cut-out wagons.** His band cuts wagons out of a stranded train at night, and the train's master wants them back.
 
 :::secret {title="Whose camp"}
 The band sells its plunder at a camp south of the Mirror Sea, and the camp is [[being-khavarivarak|Khavari Varakan]]'s. The band pays her a tithe in water and market ground and spares the Varakan trains.
 
 While the camps quarrel at the handover well, Eskaram watches it from a distance with his band and strikes the Kamruz horse lines when every eye is on the contest.
+
+**Hook: the claim.** He will treat with a party that carries the garrison's pay or a tribe's adoption, and with nobody else.
 
 **Hook: the strike.** On the night of the contest he strikes the Kamruz horse lines, and a party that watches the lines can warn Farzahan's riders or let the band take half the train.
 :::
