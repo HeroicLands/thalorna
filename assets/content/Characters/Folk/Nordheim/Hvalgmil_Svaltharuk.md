@@ -64,17 +64,25 @@ He wants his trade to run without a finding against it, and he wants the watch t
 
 ### Strengths
 
-He is a skilled fighter with a loyal crew, his papers are bought and stamped and true, and he knows exactly how far the harbor's law reaches.
+He is a skilled fighter with a loyal crew, his papers have never failed an inspection, and he knows exactly how far the harbor's law reaches.
+
+:::secret {title="Strengths"}
+His thrall-papers are bought, stamped by a factor of the harbor and true in every particular the law checks. The people they name are freeborn.
+:::
 
 ### Weaknesses
 
+He keeps his crew to strict orders that a watchful hand on the quay notices, and he guards his reputation as a merchant more closely than his hull.
+
+:::secret {title="Weaknesses"}
 He trusts papers more than people. A witness from his own quay, or a captain whose good name he has borrowed, can undo what the papers cover.
+:::
 
 ## Social
 
 ### Patrons and Allies
 
-- The factor whose stamp is on his papers.
+- A factor of the harbor who handles his cargo.
 - The crew of his ship at the third berth.
 
 ### Enemies

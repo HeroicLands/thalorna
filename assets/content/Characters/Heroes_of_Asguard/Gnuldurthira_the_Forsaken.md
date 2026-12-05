@@ -3,7 +3,7 @@ shortcode: gnldrthyrfrskn
 name: {full: Gnuldurthira the Forsaken, given: Gnuldurthira, en: [the Forsaken]}
 type: being
 subType: character
-description: "A wanderer and warrior made in Mótefnir's laboratory and abandoned by her creator."
+description: "A wanderer and warrior of fused human and monstrous nature, abandoned by her maker, whom her saga names as the god Mótefnir."
 tags: [demigod, heroes-of-asguard, unguilded, soldiery]
 data:
   icon: icon-person
@@ -371,7 +371,7 @@ Gnuldurthira stands 5'5" with a lithe, predatory frame, weighing about 130 pound
 
 According to her saga, Gnuldurthira was one of [[lore-motefnirdty|Mótefnir]]'s early creations, a being of both human and monstrous traits. She was born in one of Mótefnir's laboratories, a fusion of different beings, but was quickly abandoned by her creator when he deemed her unworthy of his attention. Left to wander the world, Gnuldurthira struggled with her identity, torn between her human emotions and her monstrous nature. Despite the rejection, she never lost faith in Mótefnir, believing that her existence had a purpose, even if Mótefnir had not yet seen it. Gnuldurthira became known as the Forsaken, a title she wore with pride as she sought to prove her worth to her creator.
 
-In this tradition, a hero made directly by a god is a celestial, a retainer of the god itself and set above all mortals. Gnuldurthira is a celestial of Mótefnir by her making, so she holds no rank in the mortal ladder of his faith or of any other.
+In this tradition, a hero made directly by a god is a celestial, a retainer of the god itself and set above all mortals. Her saga's tellers count her a celestial of Mótefnir by that making, so she holds no rank in the mortal ladder of his faith or of any other.
 
 The saga of Gnuldurthira the Forsaken tells of her journey to reclaim her place in Mótefnir's creation. She heard rumors of the [Heart of the Firstborn]{.name data-type="miscgear"}, hidden deep within one of Mótefnir's oldest and most dangerous laboratories. This relic was said to hold the essence of Mótefnir's first and most beloved creation. The journey was perilous, filled with traps and hostile [[lore-dreadspawncrtr|Dreadspawn]], but Gnuldurthira's determination drove her forward. In the heart of the laboratory, she faced a guardian created by Mótefnir himself. In a fierce battle, Gnuldurthira defeated the guardian, claiming the Heart of the Firstborn. Rather than offering it to Mótefnir, she absorbed its essence into herself, transforming into a being of immense power and beauty—a champion of Mótefnir's path.
 

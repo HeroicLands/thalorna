@@ -17,6 +17,7 @@ data:
     - svlthmylgnrthdrk
     - brldrvbrldndk
     - krldndvrthdrk
+    - tereb
   factions: [nalok, nghtwghtcncl, ravenguard]
   follows: []
   party: {size: standard, archetypes: [warrior, infiltrator, cleric, mage]}
@@ -53,9 +54,33 @@ The frame follows the sticks. Each arc turns one strand of the winter, and none 
 2. **The lake.** [[scenario-lakelooksback|The Roof Beneath the Ice]] runs Dvilgvatan, where the glass is cut and the seep is fed.
 3. **The coast.** [[scenario-drownedhallthrld|The Oarsmen of the Lowest Ebb]] runs the sea-cave of [[place-thraldholl|Thraldholl]], where a jarl keeps the drowned and a reeve comes on the longest night to collect.
 4. **The mountain.** [[scenario-furnaceashnjarl|The Furnace of the Ashen Jarl]] runs Vruthborg, where black runes cut on the doors of a forge-chamber are credited by the north to the Council.
-5. **The longest night.** The arcs end at a howe. The party stands at a mound on the ninth night of Jel with the cup, the lamp and the names, or watches the Ride come down on a hall that left no lamp in its door.
+5. **The longest night.** The arcs end on the cape above Thraldholl on the ninth night of Jel, set out under The Ninth Night below.
 
 The arcs run in any order, and each moves the winter whether or not the party finishes it. A party that carries one stick to the next place carries it past everyone else who is looking.
+
+## The Ninth Night {#ninth-night}
+
+**The timetable.** The pass, the lake and the mountain have no fixed night, and each runs in a week or two of travel and play between the Winter Nights and Jel. The coast has one fixed night: Thilmorv, the Reeve of Quiet, comes to [[place-thraldholl|Thraldholl]] on the flood of the ninth night of Jel, and the frame keeps that date. The rest of the coast runs on any ebb before it. A party that speaks the jarl's sons' names at the first oars on an earlier ebb plays _The Oarsmen of the Lowest Ebb_'s Scene Four then, without the Reeve: the jarl chooses between his sons and his bargain with no one at his shoulder, and the hall is empty when the Reeve's ship comes. A party that leaves the coast unresolved until the ninth night plays that Scene Four on the flood as the adventure has it, and climbs from the cave to the cape when it is done or when it flees.
+
+**The place.** The cape of carved stones above the cave, half a day's row from [[place-vrathavan|Vrathavan]], with the gully road behind it climbing to the fells. The Raven Guard reckons the cape the place where the Ride comes down from the fells to the sea, because more unmourned names stand there than anywhere else on the coast. [[being-hrndndskflfdrk|Hrandinda Skalfidrok]] brings what warriors she has, a cask of grave-ale and a lamp for every stone, and asks the party to hold the cape with her until dawn.
+
+**The danger.** At moonrise the Jel-Ride comes down the gully road: the unmourned dead of every howe that still holds a shard, riding behind a leader the frame does not name. Each strand left unresolved adds riders. If the Reeve still has a claim on the cave, his ship stands off the cape on the flood and the drowned row in its wake. The Ride's purpose is disputed, and the frame does not settle it.
+
+**What each strand gives the party on the cape.**
+
+- **The pass.** If the grave-ale was drunk for the hall-lord at Unthmilsfell, his war-band does not ride. The clerk's tally of seven howes lets the party send word ahead before the night, and each of those halls that hangs a lamp in its door is passed over.
+- **The lake.** The roll from behind the altar of black ice names every howe where a shard is set. Hrandinda wards one howe on that roll for each day the party gives her before Jel, and a howe she wards does not wake. A shard taken out of a howe before the ninth night keeps that howe asleep; breaking the shards does not close the lake.
+- **The coast.** A party that freed the drowned has the names the jarl cut on the stones, and a rider whose name is spoken truthfully at the rider's own stone turns aside from the Ride. The Reeve's ledger names the Vrathavan captain who promised the Council a crew; a party that exposed him before Jel keeps that crew off the water.
+- **The mountain.** A party that heard the mine roll at Vruthborg knows the dead answer their names. The Vruthborg dead ride with the rest, and a party that calls them from the roll turns them home to the mountain.
+
+A party with none of these has the cup, the lamp and its own courage, and holds the cape by force of arms until dawn.
+
+**Outcomes.**
+
+- **If the cape held and every strand was resolved.** The Ride crosses the cape, finds a lamp on every stone and passes on to the sea without taking a hall. The Raven Guard counts the howes in spring and finds none awake.
+- **If the cape held and some strands were left.** The cape and the road to Vrathavan are kept. The halls of each unresolved strand pay its cost: the pass halls without lamps are taken if the hall-lord's band rode, the howes on the lake's roll wake if no one warded them, and the Vruthborg dead stay with the Ride if no one called them. The Raven Guard counts those halls in spring and credits the party with the rest.
+- **If the Reeve still held the cave.** The drowned of the cave row for the Council whatever happens on the cape, and the coast's halls without lamps are taken.
+- **If the cape fell.** The Ride comes down on Vrathavan's halls without lamps, and the shield-maiden of the Shield-Hall counts the dead with the Raven Guard in the spring.
 
 ## Ways In {#ways-in}
 
@@ -79,7 +104,7 @@ The arcs run in any order, and each moves the winter whether or not the party fi
 
 **The count.** The sticks name howes, and the howes name dead men. The frame does not say how many howes hold a shard, which of them the Raven Guard has already warded, or whether the number on the sticks is a plan or a record.
 
-**The glass.** A shard set in a howe is a handle on the dead and a seed of the Eye's reach. The frame does not say whether breaking a shard ends the work, whether the lake can be closed at all, or whether the glass in the howes answers to the lake at Dvilgvatan or only came from it.
+**The glass.** A shard set in a howe is a handle on the dead and a seed of the Eye's reach. A shard taken out of a howe, or a howe warded with the cup and the lamp, keeps that howe asleep on the ninth night. The frame does not say whether breaking the shards ends the work, whether the lake can be closed at all, or whether the glass in the howes answers to the lake at Dvilgvatan or only came from it.
 
 **The price.** Every party that wins a howe loses something small and real: a name said aloud, a cup drunk, an arm-ring left in the stern chest. The frame does not say what the dead are owed in sum, or whether anyone living can pay it.
 

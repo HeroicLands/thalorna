@@ -134,7 +134,7 @@ The party comes up the road three days below Rilthheim as the first snow dusts t
 
 **Consequences.** Naming Gnaldorv without the ring on his thong is the apprentice's word against a huscarl's. With the ring it is the Hall's finding.
 
-**If bypassed.** The assembly breaks the apprentice's ring on the stone and the verse is lost to the next generation.
+**If bypassed.** The assembly breaks the apprentice's ring on the stone, and the verse stays out of the repertoire.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
@@ -142,7 +142,7 @@ The apprentice recites against the standard, and the assembly finds her recital 
 
 ## Aftermath {#aftermath}
 
-- **If the verse was recited and Gnaldorv named.** The jarl answers to the ting for his huscarl, the Hall's repertoire is restored and Knilthann's name is entered on the shelf as the man who read the older text aloud.
+- **If the verse was recited and Gnaldorv named.** The jarl answers to the ting for his huscarl and the Hall's repertoire is restored. The shelf enters the name of whoever gave the Hall the older text: Knilthann if he read it aloud, Rilthorv if he recited it from memory after the fire, or the member of the party who read it. Knilthann is reconciled with the Hall only if he read it himself; if he did not, he keeps his place at the jarl's table and the Hall's members stop asking him to recite.
 - **If the verse was recited without proof of the killing.** The Hall holds its saga and the apprentice holds her ring. Gnaldorv rides home, and the jarl's province hears the verse from every skald who passes.
 - **If the archive was burned and Rilthorv was not asked.** The older text is lost, Rilthorv keeps the verse in his head and the Circle holds a dispute that cannot be settled.
 - **If the party failed.** Thulmselda leaves Rilthheim with no ring and her master's saga, and sings it at hearths that do not ask who taught her.

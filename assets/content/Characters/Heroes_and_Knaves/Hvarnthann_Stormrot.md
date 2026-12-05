@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [hrandstead]
-  affiliations: {kngdmvthgrd: {rank: 4, office: Skipstjori}, solrun: {rank: 1}}
+  affiliations: {kngdmvthgrd: {rank: 3}, solrun: {rank: 1}}
   gender: male
   species: humanflk
   born: 690.45
@@ -451,7 +451,7 @@ Hvarnthann stands 6'2" tall with a medium build. He has tanned weathered skin, b
 
 Hvarnthann was born in [[place-hrandstead|Hrandstead]], a fortified plateau town of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] with a harbor on its inland rivers, to parents of modest means. His mother, [Hvurnthira]{.name data-type="being/npc"}, ran a small inn catering to sailors, while his father, [Dvurnorv Stormrót]{.name data-type="being/npc"}, was himself a ship's navigator until a boarding accident left him partially crippled. Rather than burden his aging parents further, Hvarnthann took to the sea at fourteen, climbing the ranks from cabin boy through sheer competence and an intuitive understanding of ships and seafaring.
 
-Hvarnthann is Skipstjori, master of a ship who answers for her in the king's levy and commands her crew at sea.
+Hvarnthann is a bundi of Vithgard by his clan's share in the inn ground at Hrandstead. He holds no royal office. When the king's levy is called he owes an oar and his skill at the steering-board under whatever Skipstjori the levy names, and he answers for no ship and commands no crew.
 
 For sixteen years, Hvarnthann has served aboard merchant vessels, fishing fleets, and occasionally military patrol ships contracted to Vithgard's coastal defense. He has sailed the straits, the island chains of the north and the shoal-ridden passages the merchants fear, surviving tempests that sank larger, better-equipped vessels. His reputation is earned through uncountable small acts of seamanship—the ability to read weather before it manifests, to navigate by stars when maps fail, to remain calm when the deck pitches forty degrees and the masts groan with the strain of violent wind.
 
@@ -547,7 +547,7 @@ The Crew of the _[Stormrider]{.name data-type="vehicle"}_
 ## Plot Hooks
 
 The Flagship Contract
-: At [[place-hrandstead|Hrandstead]] a contract is read aloud before signing and read back by the clerk, and the jarl's garrison enforces what is written. The merchant [[being-thruldselda|Thruldselda]] offers him her flagship, wages for life and a signature that binds him to the ship. He has refused casually before. Now he can sign and give up the freedom to choose his captain, or refuse before the clerk and the garrison, and lose the contract and her goodwill.
+: At [[place-hrandstead|Hrandstead]] a contract is read aloud before signing and read back by the clerk, and the jarl's garrison enforces what is written. The merchant [[being-thruldselda|Thruldselda]] offers him her flagship, wages for life and a signature that binds him to the ship. He has refused casually before. The master of a hull that size is Skipstjori and answers for her in the king's levy, so signing makes him answer to the crown for a ship and her crew as well as to Thruldselda. He can sign and give up the freedom to choose his captain, or refuse before the clerk and the garrison, and lose the contract and her goodwill.
 
 The Harbor-reeve's Count
 : A merchant crew refuses an order at the Hrandstead quays, and Harbor-reeve [[being-hrindvirhval|Hrindvir Hvalgendik]] blames Hvarnthann for stirring them. The harbor-reeve will settle the matter at the wharf unless the crew's names are given. Naming them keeps Hvarnthann out of a fine and ends his standing among sailors, and refusing means paying for what the crew did.

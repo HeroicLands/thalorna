@@ -68,7 +68,11 @@ She knows the trade of the northern coast and its captains, and her word is take
 
 ### Weaknesses
 
-She trusts her partners' papers because her own are honest.
+She is protective of her reputation and slow to believe ill of a partner.
+
+:::secret {title="Weaknesses"}
+She trusts her partners' papers because her own are honest, and her papers carry the same factor's stamp as the third berth's.
+:::
 
 ## Social
 
@@ -80,4 +84,9 @@ She trusts her partners' papers because her own are honest.
 ## Plot Hooks
 
 1. **The slow cargo.** She hires a ship's hand and wants to know why her partner's cargo is slow in the unloading.
-2. **The ledger.** She will read her own papers aloud to anyone who asks her plainly, and they carry a factor's stamp she has never questioned.
+2. **The good name.** A rumor on the quay ties her ship to the third berth's, and she wants to know who is spreading it before it costs her a cargo.
+
+:::secret {title="Further hooks"}
+
+- **The ledger.** She will read her own papers aloud to anyone who asks her plainly, and they carry a factor's stamp she has never questioned.
+  :::
