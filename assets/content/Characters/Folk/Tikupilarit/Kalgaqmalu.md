@@ -93,5 +93,5 @@ The Cedar warriors who raid every few years.
 ## Plot Hooks
 
 1. **On the beach.** A party that comes north with the Cedar canoes is met on the beach by Kalgaqmalu and watched until it leaves.
-2. **Seven names.** Kalgaqmalu asks a party going south to the Cedar beaches to look for any of the seven people the last raid took.
+2. **Seven names.** Kalgaqmalu asks a party going south to the Cedar beaches to look for any of the seven people the last raid took. He gives the party their names only once it has agreed to go, and asks it to say them to nobody else. A dozen winters is long enough for a captive to have children on a Cedar beach, and if one of the seven will not come home, he has to decide whether that name can go to a child of the village again.
 3. **A canoe at night.** A canoe comes into the bay at night out of season, and Kalgaqmalu puts on his armor and asks the party to stand with the village on the beach.

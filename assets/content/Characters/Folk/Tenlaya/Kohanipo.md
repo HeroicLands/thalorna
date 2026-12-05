@@ -48,6 +48,8 @@ Every village speaker on the river and every society head of the bands knows his
 
 He is seventy and will not be rushed. A party at Bison Ford before the trading may be asked by him to go to the Forks, or to the Coyote band's camp, and come back and tell him what it saw, because what he answers will be the Corn Pipe's answer, and he means to answer once.
 
+Either answer costs the pipe something. If he tells the Forks to open its pits, he tells a burned village to feed the band whose raid brought the burning; if he lets it shut them, a pipe that bends once binds nobody the next hungry winter.
+
 What he wants is an answer for the Forks after which the Corn Pipe still binds both sides of the quarrel.
 
 ## Background
@@ -94,4 +96,4 @@ None is named; he serves both sides of the quarrel. [[being-hetanwinte|Hetanwint
 
 1. **Go and see.** Kohanipo asks the party to go to the Forks, or to the Coyote band's camp, and come back and tell him what it saw.
 2. **Runners from both sides.** A runner on his way to Kohanipo's lodge is waylaid on the river. Kohanipo asks the party to learn by whom.
-3. **The Corn Pipe.** Kohanipo carries the Corn Pipe to the opening of the trading at a village where the pipe has not been smoked in years, and asks the party to walk with him. Before he answers the Forks, he asks Moshentiyu what the three bands she fed have repaid. The party carries the question to those bands, and one of them may be the Coyote band; the notes do not say.
+3. **The Corn Pipe.** Kohanipo carries the Corn Pipe to the opening of the trading at a village where the pipe has not been smoked in years, and asks the party to walk with him. Before he answers the Forks, he asks Moshentiyu what the three bands she fed have repaid. The party carries the question to those bands, and one of them may be the Coyote band.

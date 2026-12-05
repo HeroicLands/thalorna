@@ -48,6 +48,8 @@ This winter a southern trader came up out of the desert by a western route to th
 
 He is exact, unsmiling and fair, and the plain trusts him more than it likes him. A party coming up out of the desert by the western route arrives at his door, and he feeds it, asks what it carries, and lets it trade. A party that wants water for its animals on the plain takes it in turn, like everyone else, or finds out how far his word runs.
 
+His answer to the Keeper has made the Canal House a door the south now knows, and he does not want what follows. Every southern trader brings mouths and animals to canals he rations by turns, and the farmers who lose a turn to a guest's mules will blame the canal chief who fed him.
+
 What he wants is every turn of water on the plain kept, and no house in the canyons telling the Canal House whom it may feed.
 
 ## Background

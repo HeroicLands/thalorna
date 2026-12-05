@@ -50,6 +50,8 @@ This winter his hold on the trade has a crack in it. A southern trader came up o
 
 He is forty-five, sleek, courteous and quick, and he wears more southern copper than any man in the north. A party that comes up out of the desert meets him first, and a party that can tell him who uses the western route, and when, can name its price.
 
+He can fight the western route, and every trader who hears of the quarrel learns that the Canal House feeds strangers; or he can ask the Canal House to send its southern guests on to him, and admit in front of the canyons that the South House is no longer the only door.
+
 What he wants is every trader out of the desert brought to the South House, and to no other door.
 
 ## Background

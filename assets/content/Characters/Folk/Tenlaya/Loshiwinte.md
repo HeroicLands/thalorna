@@ -93,5 +93,5 @@ Bands that dig on her ground without asking.
 ## Plot Hooks
 
 1. **Flint and a guide north.** A party that wants flint, a guide north or a birch-bark canoe deals with Loshiwinte, and she gives good weight to anyone who asks first.
-2. **Digging unasked.** A young war leader in a hurry digs on Loshiwinte's ground without asking, and she asks the party to help her take his blanks off him at the foot of the bluff.
+2. **Digging unasked.** A young war leader in a hurry digs on Loshiwinte's ground without asking, and she asks the party to help her take his blanks off him at the foot of the bluff. He is in a hurry because his band means to ride to war, and taking his flint may keep it home. Half the village thanks her for that, and the other half says a lodge owner has no business deciding a war.
 3. **The northern bands.** The northern bands are late back from trading with the Spruce People, and Loshiwinte asks the party to go north through the aspen country and meet them.
