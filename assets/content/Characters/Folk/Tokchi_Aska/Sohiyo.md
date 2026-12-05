@@ -56,6 +56,10 @@ A party that comes up the river from the coast finds him an easy host and a curi
 
 What he wants is to be chosen Great Sun, and to keep the Shell Promise whole once he is.
 
+## Background
+
+He was seven when the Sun Mother sent him down to Great Shell as the coast's pledge, and twenty when he came back to Sun Mound speaking Tokchili with a salt accent. He has lived among the Suns for the ten years since, and the coast still calls him its own.
+
 ## Psyche
 
 ### Personality
@@ -80,6 +84,8 @@ He is a poor dancer and a better swimmer, and the Keepers' men do not trust him.
 
 The Shell Chiefs, who call him their own.
 
+His mother's sister [[being-shimaya|Shimaya]], the Sun Mother, whose choice he waits on, and his mother's brother [[being-opahiko|Opahiko]], the dying Great Sun.
+
 ### Patrons
 
 [[being-otoki|Otoki]] and the Shell Chiefs.
@@ -87,6 +93,8 @@ The Shell Chiefs, who call him their own.
 ### Enemies
 
 [[being-naksochi|Naksochi]], his rival for the choice.
+
+[[being-ipasho|Ipasho]], the Eldest Keeper, whose full following for Opahiko's funeral is the one thing Sohiyo has promised the coast never to allow.
 
 ### Affiliations
 
@@ -97,6 +105,7 @@ The Shell Chiefs, who call him their own.
 1. **A curious host.** A party coming up the river from the coast finds Sohiyo an easy and curious host at Sun Mound.
 2. **A swim on the gulf.** Sohiyo misses the coast, and asks the party to take him down the river in secret for a day on the gulf.
 3. **Friends from far away.** Sohiyo asks the party to stay at Sun Mound as his guests, because a Sun with friends from far away is worth watching, and the Falcon Chief's friends notice.
+4. **The following.** Sohiyo asks the party to learn how many the Keepers mean to send with Opahiko, and whether the young volunteers of the coast were sent by anyone.
 
 :::secret {title="The coast's candidate"}
 

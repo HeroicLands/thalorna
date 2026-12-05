@@ -50,6 +50,10 @@ He is honest, stubborn and not cruel, and he has the warrior societies behind hi
 
 What he wants is the drive at Thunder Cliff run this autumn, with the bundle opened or without it.
 
+## Background
+
+He grew up in the Cliff band, ran the cairn lanes at Thunder Cliff as a boy for the older drivers, and rose through the warrior societies that police the drive. The bands named him hunt chief for each of the two drives he has led there, and named him again at this summer's gathering.
+
 ## Psyche
 
 ### Personality
@@ -91,3 +95,4 @@ The bands that named him hunt chief at the summer gathering.
 1. **Which of the two.** A party in the valley below Thunder Cliff is asked by Toshewiwan which of the two it believes, the bundle keeper or the hunt chief.
 2. **Find the herd.** A party that can find where the herd has gone has found what both Toshewiwan and Mahintayu need.
 3. **The societies.** The warrior societies police the drive. One of them means to drive without the bundle opened, and Toshewiwan asks the party to learn whether it will wait for his word.
+4. **Which way he meant it.** [[being-kuntonsawi|Kuntonsawi]], the young contrary, said loudly that the drive would certainly succeed, and both Toshewiwan and [[being-mahintayu|Mahintayu]] read it for their side; Toshewiwan asks the party to learn which way round he meant it.

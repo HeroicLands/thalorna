@@ -52,11 +52,17 @@ People are in them. A band of the Dry, expelled from their towns in the last two
 
 What she wants is the eastern pits left quiet, and no work party sent down them until the rains come back.
 
+[[being-waimahalu|Waimahalu]] names the work-party turns at Turquoise Hill and wants the dry hearts found. He does not know what the eastern pits hold, and she does.
+
 :::
 
 She is thirty-eight, strong-armed and calm. A party that wants turquoise can dig for it at the camp if it works, and a party that wants to go down the eastern pits is told, firmly, that they are not safe.
 
 What she wants is every work party up out of the pits with as many hands as it took down.
+
+## Background
+
+She grew up in a dry town of the canyons and learned corn and the loom there, not the pits. She came to Turquoise Hill with her husband and child, took up a maul the first season, and in the years since has learned the hills well enough that the work parties ask her which pits are safe.
 
 ## Psyche
 
@@ -84,7 +90,7 @@ The camp's families and its work parties.
 
 ### Patrons
 
-The Grandmother House, which fills the camp's storerooms.
+[[being-yalutseya|Yalutseya]], house head of the Grandmother House, which fills the camp's storerooms.
 
 ### Enemies
 
@@ -99,6 +105,7 @@ None is named.
 1. **Digging for turquoise.** A party that wants turquoise can dig for it at the camp if it works, and Teyukwa shows it which pits are safe.
 2. **The eastern pits.** A party that wants to go down the eastern pits is told, firmly, that they are not safe.
 3. **A work party.** A work party from the canyon goes down a pit Teyukwa has not braced, and she asks the party to help bring them up.
+4. **The eastern work party.** [[being-waimahalu|Waimahalu]] names a work party for the eastern hill at the feast, and Teyukwa asks the party to keep it out of the deep pits.
 
 :::secret {title="What is in the pits"}
 

@@ -58,6 +58,10 @@ A party in the hill towns hears her name in every quarrel, and a party that need
 
 What she wants is the hill towns' quarrels settled in the hills, and the river's men kept out of them.
 
+## Background
+
+She was born in Other Fire among the descendants of Apiyo's sister and ate at the Eastern Mothers' table as a girl. She became the eldest of the house when the older women died, and the clan mothers have brought their quarrels to her since.
+
 ## Psyche
 
 ### Personality
@@ -99,6 +103,7 @@ The river's men who meddle in the hills.
 1. **A safe road east.** A party that needs the hills' help, salt, mica, skins or a safe road east, gets it through Tinkapi or not at all.
 2. **A hill quarrel.** The river's men come into the hills to settle a quarrel between two hill clans, and Tinkapi asks the party to see it settled in the hills before they arrive.
 3. **The walking coal.** At the New Fire the Other Fire's Keeper carries the town's coal home from the great mound on foot. Tinkapi asks the party to walk with him.
+4. **A word from the Great Sun.** A party that carries [[being-opahiko|Opahiko]]'s last message to the Eastern Mothers is received by Tinkapi, who asks what the Great Sun wants of her house before she lets it leave.
 
 :::secret {title="The fire in the hills"}
 

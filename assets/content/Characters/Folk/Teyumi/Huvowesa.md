@@ -50,6 +50,10 @@ He is seventy, stooped, and gentle with the sick. He has cured more people in th
 
 What he wants is to learn, before he looks through his crystal at the canyon, whether his mother's heart was dry.
 
+## Background
+
+He was the boy carrying the meal at the Dry Search that named his mother, and he entered the Bear chamber not long after. He learned the crystal and the sucking cure from the bear doctors of his youth, and is the oldest of them now because the doctors who taught him have died.
+
 ## Psyche
 
 ### Personality
@@ -91,3 +95,4 @@ None is named.
 1. **A sickness in the canyon.** A party with a sickness in the canyon is taken to Huvowesa, who cures more than anyone living.
 2. **His mother.** A party that asks Huvowesa about his mother is answered once, and not again. He asks in return whether the party has heard anywhere of two sisters who walked out of a canyon town together.
 3. **The younger doctors.** The younger bear doctors look to Huvowesa and wait to see whether he will lead the Dry Search. One of them asks the party what its own healers do when a town asks them to name a neighbor.
+4. **The families at the Door House.** If Huvowesa leads the Dry Search it falls on the families [[being-teyuhesi|Teyuhesi]] feeds at the Door House, and he asks the party to learn who they are before he answers [[being-waimahalu|Waimahalu]].

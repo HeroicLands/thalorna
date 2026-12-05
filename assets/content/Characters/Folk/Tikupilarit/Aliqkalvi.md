@@ -50,6 +50,10 @@ She is forty, small, with ivory dust in the creases of her hands. Napamiq's carv
 
 What she wants is to carve one mask so true to what the shaman saw that the wind does not take it.
 
+## Background
+
+She was born at Cliff Place and learned carving from the island's old mask maker, first cutting needle cases and harpoon heads and then masks. She took the old carver's place when his hands failed, and carves to whatever the shaman Pinaqaklu describes.
+
 ## Psyche
 
 ### Personality
@@ -91,3 +95,4 @@ None is named.
 1. **A harpoon head.** A party that wants a harpoon head, a needle case or a carved figure can trade with Aliqkalvi for it.
 2. **Other peoples' masks.** A party that has seen the masks of other peoples, and can describe them, is the only kind of visitor Aliqkalvi seeks out.
 3. **A mask the wind left.** After the Asking a mask left at the top of the island is still there in the spring. Aliqkalvi asks the party to climb up with her and see.
+4. **A mask the wind cannot take.** Aliqkalvi wants one mask so true that the wind does not take it, needs a fuller description than [[being-pinaqaklu|Pinaqaklu]] has given, and asks the party to be present when Pinaqaklu tells what the whales said.

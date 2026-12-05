@@ -50,6 +50,10 @@ She is seventy-six, nearly blind, and still sews. She sits by the racks in summe
 
 What she wants is to see the girls she taught give the seals their drink as well as she did, before she goes beneath.
 
+## Background
+
+She was born at Weir Place and learned from the old woman before her how to give the seal its drink at the door. She took that duty at twenty-six, and has taught every girl of the village to cut and sew since.
+
 ## Psyche
 
 ### Personality
@@ -74,6 +78,8 @@ She is nearly blind, and she thinks [[being-qalaktayu|Qalaktayu]] asks too littl
 
 The women of Weir Place, who sit by the racks with her in summer.
 
+[[being-qalaktayu|Qalaktayu]], whom she taught to cut a seal and sew a seam, and who in her view does not ask enough of the forest hunters.
+
 ### Patrons
 
 The families fed in the winter of the failed fish, who return to honor her dead.
@@ -91,3 +97,4 @@ None is named.
 1. **A winter's shares.** A party that winters at Weir Place eats from shares Taluqivi has counted.
 2. **A seam that holds.** A party that needs a parka, a boot or a boat cover sewn to keep out the sea has nobody better to ask than Taluqivi.
 3. **The Feast of the Dead.** The families Taluqivi fed in the hungry winter come back from all along the river for the Feast of the Dead at Weir Place. She asks the party to help feed them.
+4. **What the forest hunters eat.** Taluqivi asks the party to go up the river with [[being-qalaktayu|Qalaktayu]] and to bring back what the forest hunters eat in a hungry winter.

@@ -50,11 +50,17 @@ Chasise has made the voyage both ways. Two years ago he followed the coast south
 
 He does not like what the southern merchants pay for, and he has not said so to his chief. What he wants is to sail south again, past the river mouth where the bell came from, and see what the merchants' own country is.
 
+His chief means to sell the route, and he would not sail it for what it carries; he has not told Tiloho so.
+
 :::
 
 A party that wants to go south by sea needs a captain who can find the way, and he is the best on the coast. He takes passengers who can paddle and keep quiet, and he sets his own course once the shore is out of sight.
 
 What he wants is a quiet crew, a sound hull and a sea that keeps its weather.
+
+## Background
+
+He was born at Last Shore into a family of canoe builders and went out as a boy on a captain's southern run, bailing and watching the sky. He earned his own double canoe by being the one hand the old captains trusted to find the coast again, and has made the run nine times.
 
 ## Psyche
 
@@ -97,6 +103,7 @@ None is named.
 1. **South by sea.** A party that wants to go south by sea needs a captain who can find the way. Chasise takes passengers who can paddle and keep quiet, and sets his own course once the shore is out of sight.
 2. **The storm season.** Chasise is late back from the southern run, and the storm season is near. Tiloho sends the party down the islands in a double canoe to look for him.
 3. **Fewer stories.** A party that has heard every one of Tiloho's tall stories asks Chasise which of them are true. He watches the sky and answers one.
+4. **The proving voyage.** [[being-tiloho|Tiloho]] sends the party south with Chasise to show an envoy from Sun Mound that the southern run can be made, and Chasise sets a course of his own once the shore is out of sight.
 
 :::secret {title="The bell"}
 

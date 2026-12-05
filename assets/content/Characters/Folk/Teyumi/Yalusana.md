@@ -50,6 +50,10 @@ She is twenty-eight, small, quick and very funny, and off the plaza she is shy. 
 
 What she wants is to dance at the canyon feast and make the whole plaza laugh at the Dry Search before the bear doctors begin it.
 
+## Background
+
+She was raised in the Grandmother House and entered the clowns' chamber as a girl because she could make the old women laugh. She has been a clown for most of her adult life, and the plaza knows her only as the clown who names people aloud.
+
 ## Psyche
 
 ### Personality
@@ -74,6 +78,8 @@ Her chamber is eating from its own stores because of her jest, and its older mem
 
 The clowns of her chamber, and the cloud dancers she dances among.
 
+[[being-yalutseya|Yalutseya]], the house head, who like her wants the canyon feast to end without a Dry Search and decides who eats while the chamber lives on its own stores.
+
 ### Patrons
 
 The clowns' chamber, which gives her the license to mock.
@@ -91,3 +97,4 @@ The clowns' chamber, which gives her the license to mock.
 1. **Mocked by name.** A party at the Grandmother House at feast time may find itself mocked by name in front of the whole canyon, which is an honor.
 2. **A winter's stores.** A party that helps Yalusana's chamber through the winter finds her a loyal friend.
 3. **The plaza laughing.** Yalusana asks the party to help her make the whole plaza laugh at the Dry Search before the bear doctors begin it.
+4. **The chamber's hunger.** Yalusana asks the party to put her chamber's hunger to [[being-yalutseya|Yalutseya]], and whether the house head feeds the chamber is the first thing she says in public.

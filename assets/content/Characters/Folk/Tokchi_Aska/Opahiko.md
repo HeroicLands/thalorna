@@ -62,6 +62,10 @@ Naksochi wants a war before the Great Sun dies, to win the choice and to give th
 
 What he wants is to die without his funeral breaking the Gathering.
 
+## Background
+
+He was born a Sun on the great mound and was chosen Great Sun by the Sun Mother of his day from among her sons and sisters' sons. He has held the fire on Sun Mound for many years and is old and dying.
+
 ## Psyche
 
 ### Personality
@@ -86,13 +90,15 @@ He is dying with the question of the funeral and of his heir unanswered.
 
 His wives, his retainers and the Suns' households on the great mound.
 
+His sister's sons [[being-sohiyo|Sohiyo]] and [[being-naksochi|Naksochi]], Suns of his line and the two candidates for his fire.
+
 ### Patrons
 
 [[being-shimaya|Shimaya]], the Sun Mother, his sister, who advises him.
 
 ### Enemies
 
-None is named.
+[[being-ipasho|Ipasho]], the Eldest Keeper, who will conduct his funeral and means to send him up with the full following that the Shell Chiefs say breaks the Shell Promise.
 
 ### Affiliations
 
@@ -103,3 +109,4 @@ None is named.
 1. **Gifts for a dying Sun.** The towns of the One Fire send gifts up the river to the dying Great Sun, and the party is hired to carry one and to see who else is waiting on the mound.
 2. **The volunteers.** Opahiko asks to see the coastal volunteers who have offered to go with him, and the party is the only company the Keepers and the Shell Chiefs will both let bring them.
 3. **A last word.** Opahiko wants a message carried to the Eastern Mothers of the Other Fire in the hills before he dies, and he will not tell the party what it says.
+4. **The funeral.** Opahiko asks the party to learn what the Keepers and the Shell Chiefs each mean to do at his funeral, because Ipasho wants the full following and he wants the Gathering whole.

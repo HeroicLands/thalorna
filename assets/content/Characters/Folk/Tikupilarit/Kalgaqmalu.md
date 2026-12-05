@@ -50,6 +50,10 @@ He is fifty, gray at the temples, patient, and he trusts the Cedar leader who co
 
 What he wants is a midsummer trade that never turns into a raid, and seven names he can give to children again.
 
+## Background
+
+He was born at Trading Shore and first stood on the beach at the midsummer trade as a boy carrying boxes for his father. He learned the Cedar speech a word at a time at each trade and from the ransoming, and the village has put him forward at the trade since the last raid.
+
 ## Psyche
 
 ### Personality

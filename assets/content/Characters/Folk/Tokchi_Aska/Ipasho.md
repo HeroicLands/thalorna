@@ -50,6 +50,10 @@ He is seventy, thin, and courteous in a way that makes most people uneasy. He di
 
 What he wants is Opahiko sent up to the sky with the full following the rites require.
 
+## Background
+
+He was born into the hereditary priesthood of the great mound and learned the line of the Suns as a boy from the Eldest Keeper before him. He fed the fire as a junior Keeper for decades, and became Eldest Keeper when his master died.
+
 ## Psyche
 
 ### Personality
@@ -82,6 +86,10 @@ The hereditary priesthood of the Keepers of the Fire.
 
 [[being-kachima|Kachima]] of Ash, whom he has twice tried to have put out, and the Shell Chiefs.
 
+[[being-kelkawa|Kelkawa]], whose Ash keeps the Keepers' men out and shelters the households the Keepers put out; [[being-otoki|Otoki]], who leads the Shell Chiefs and says that one coastal attendant at the funeral breaks the Shell Promise, with a Keeper at his shoulder at every New Fire while he recites it; and [[being-sohiyo|Sohiyo]], the Shell Chiefs' candidate for the fire, whom the Keepers' men do not trust.
+
+Over the funeral he is the rival of [[being-opahiko|Opahiko]] himself: he means to send the Great Sun up with the full following, and Opahiko wants to die without his funeral breaking the Gathering.
+
 ### Affiliations
 
 - **[[affiliation-tokchiaska|One Fire]]**: Ipasho is the Eldest Keeper of the Fire and head of the hereditary priesthood.
@@ -91,3 +99,4 @@ The hereditary priesthood of the Keepers of the Fire.
 1. **The Keepers' leave.** A party that needs anything on the great mound needs the Eldest Keeper's leave, and Ipasho gives it only after he has learned whose the party is.
 2. **A knower's truth.** Ipasho asks the party to go into the swamp towns and bring him something true about the knower Kachima of Ash.
 3. **The volunteers.** Young people of the coast offer to go with the old Great Sun. Ipasho asks the party to learn whether anyone sent them.
+4. **The Shell Chiefs' messenger.** A party that carries anything for Otoki or Sohiyo up to Sun Mound is questioned by Ipasho before it is let near the Suns, and he asks what Sohiyo has promised the coast about the funeral.

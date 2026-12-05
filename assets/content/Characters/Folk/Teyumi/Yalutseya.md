@@ -50,6 +50,10 @@ A party at the Grandmother House for the feast is fed from her storerooms, and a
 
 What she wants is the canyon feast ended without a Dry Search, and with every town fed.
 
+## Background
+
+She was born in the Grandmother House of the Cloud clan and learned the storerooms from the house head before her, counting jars as a girl. She became house head twenty years ago and swore her oath in the doorway of the Door House across the canyon.
+
 ## Psyche
 
 ### Personality
@@ -74,6 +78,8 @@ She has stopped agreeing with her brother, and she has said nothing in public, w
 
 Her house's storekeepers and the kin of her house.
 
+[[being-yalusana|Yalusana]], the clown, who like her wants the canyon feast to end without a Dry Search; [[being-teyuhesi|Teyuhesi]], house head of the Door House, whom she feeds; [[being-lumawesa|Lumawesa]], the runner, of her Cloud clan; and [[being-teyukwa|Teyukwa]], the pit keeper, whose Turquoise Hill camp her storerooms fill.
+
 ### Patrons
 
 Her oath, which she swore in the doorway of the Door House.
@@ -81,6 +87,8 @@ Her oath, which she swore in the doorway of the Door House.
 ### Enemies
 
 [[being-waimahalu|Waimahalu]], her younger brother, who asks for the search.
+
+She and her brother have stopped agreeing over the Dry Search, and her silence is itself a statement.
 
 ### Affiliations
 
@@ -91,3 +99,4 @@ Her oath, which she swore in the doorway of the Door House.
 1. **Fed from the storerooms.** A party at the Grandmother House for the feast is fed from Yalutseya's storerooms.
 2. **Something to say.** A party that can tell Yalutseya truly who is coming down the roads, and why, gives her something to say when she decides to speak.
 3. **Corn across the canyon.** Yalutseya sends corn to the Door House a third time, and asks the party to carry it across the canyon floor by night.
+4. **The camp's count.** Yalutseya asks the party to count how many the camp at Turquoise Hill is feeding from her storerooms.

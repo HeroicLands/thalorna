@@ -50,6 +50,10 @@ She is sixty, broad, slow-moving and amused by most things. Every knower in the 
 
 What she wants is the knowers left to work the swamp without the Keepers' leave.
 
+## Background
+
+She was born at Ash and trained among its knowers, first learning the swamp and its plants and then its bargains. The story of the Black Water made her name, and she has been the knower the swamp towns send for ever since.
+
 ## Psyche
 
 ### Personality
@@ -78,6 +82,8 @@ The knowers and households of Ash.
 
 The swamp towns, who protect her from the Keepers.
 
+Above all [[being-kelkawa|Kelkawa]], the eldest woman of the largest clan of Ash, who decides who stays in the swamp.
+
 ### Enemies
 
 The Keepers of the Fire, and [[being-ipasho|Ipasho]] first among them.
@@ -91,3 +97,4 @@ The Keepers of the Fire, and [[being-ipasho|Ipasho]] first among them.
 1. **A lost companion.** A party with a sickness, a lost companion or a question about the swamp can hire Kachima, and she sets her price by what she thinks the party can bear.
 2. **The seeing stone.** The Keepers say there is no such stone as the one Kachima is said to keep. A rich household of the Suns hires the party to find out.
 3. **What happens to those who go.** A household of Sun Mound hires Kachima to say what will happen to those who go with the old Great Sun, and she brings the party as her bearers up the river.
+4. **Kelkawa's word.** A party that wants Kachima's help is sent first to [[being-kelkawa|Kelkawa]], who decides who stays in Ash, and is asked what the Keepers have been saying of the knower.

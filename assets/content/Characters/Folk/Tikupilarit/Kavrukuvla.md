@@ -48,6 +48,10 @@ He is past forty now, and his catch feeds eleven houses. The first share of ever
 
 What he wants is a village where no child eats last, as he did.
 
+## Background
+
+The old women who fed him as an orphan are the reason he keeps the first share for the village's orphans and widows. He joined a kayak crew as its youngest member and took his first walrus at the ice edge, and the village has called him a provider since.
+
 ## Psyche
 
 ### Personality
@@ -72,9 +76,13 @@ He has lost two kayak partners to the sea, and his wife's kin resent that orphan
 
 His crew of three kayaks, and his wife's kin.
 
+[[being-tikukuvla|Tikukuvla]], the young man who has no kayak and hunts on foot.
+
 ### Patrons
 
 The elders, who give him the seat nearest them in the men's house.
+
+[[being-kavrukali|Kavrukali]] is the speaker and the oldest of them.
 
 ### Enemies
 
@@ -89,3 +97,4 @@ None is named.
 1. **Out in weather.** Kavrukuvla goes out to the ice edge in weather when others stay in, and asks the party to crew a kayak when one of his partners is hurt.
 2. **The orphans' share.** Kavrukuvla's wife's family complains that the orphans eat before her sisters do. They ask the party to persuade him otherwise.
 3. **A lost partner.** Kavrukuvla's kayak partner does not come back from the ice edge, and he asks the party to help him search.
+4. **A partner in the kayak.** Kavrukuvla, raised without a provider, needs a kayak partner, and asks the party to put the case to [[being-tikukuvla|Tikukuvla]] and the men's house.

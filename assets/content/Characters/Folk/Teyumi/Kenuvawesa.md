@@ -50,6 +50,10 @@ He is exact, unsmiling and fair, and the plain trusts him more than it likes him
 
 What he wants is every turn of water on the plain kept, and no house in the canyons telling the Canal House whom it may feed.
 
+## Background
+
+He was raised among the ditch tenders of the Canal Plain and learned each head gate by walking the canals with the sun watcher at planting and at flood. He became canal chief when the chief before him could no longer walk the main canal, and has named the turns of water since.
+
 ## Psyche
 
 ### Personality
