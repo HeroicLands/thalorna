@@ -80,7 +80,7 @@ No Ahk acknowledges another as a superior, and no tribe can make terms for its n
 
 ## The Frontier Gives Nothing Back
 
-There is no trade, envoy or ransom with a Grukar nest. An Uk cannot learn a bargain; a Hushk understands the immediate fight but not the obligation beyond it. Only a Sha can take in an outsider's words, and it uses that knowledge for its own spawner. Hearing a Sha speak is not a parley or a promise of safe passage. No neighbor takes Grukar as slaves either: the Uk cannot be taught new work, the Hushk learns only tactics, and a captive Sha would work toward escape.
+There is no trade, envoy or ransom with a Grukar nest. An Uk cannot learn a bargain; a Hushk understands the immediate fight but not the obligation beyond it. Only a Sha can take in an outsider's words, and it uses that knowledge for its own spawner. A Sha's grasp of an outsider's words is no parley and no promise of safe passage. No neighbor takes Grukar as slaves either: the Uk cannot be taught new work, the Hushk learns only tactics, and a captive Sha would work toward escape.
 
 The result is a costly frontier without the returns other frontiers offer. No captive can be sold, no captured neighbor bought home, and no market repays the labor of keeping watch. Along [[place-skathwald|Skathwald]], villages store less and spend more on their walls; a path through the nests has no protected stopping place. The account of caste learning, appetite and the Ahk's inheritance rite belongs to the [[lore-grukarfolk|folk note]].
 
