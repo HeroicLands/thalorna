@@ -8,7 +8,16 @@ tags: [gm]
 data:
   parents: []
   locations: [trvgrfrt, zvekbregad]
-  cast: [krvgrlrvkv, brvnbrvkv, brlndvshv, skgrdbrshv, vrklrvgrch, vlkrkdgrch]
+  cast:
+    - krvgrlrvkv
+    - brvnbrvkv
+    - brlndvshv
+    - skgrdbrshv
+    - vrklrvgrch
+    - vlkrkdgrch
+    - dbrkslvkv
+    - grukaruk
+    - grkrhshk
   factions: [prncdmbrvvsh, hsttrvl]
   follows: []
   party: {size: standard, archetypes: [warrior, skirmisher, healer, trader]}
@@ -91,7 +100,7 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **Situation.** The low bank at Zvek Bregad on the second evening, with the forest behind it and the marsh upstream. The boy is on the watch. In the last light the war-canoes come down the river and are drawn up on the bank in plain sight.
 
-**NPCs and threats.** The boy, frightened and fast, who knows only that he must reach the hill. A few Uk by the canoes, who stay with them and do not come up the bank. The rest of the canoes are empty.
+**NPCs and threats.** [[being-dbrkslvkv|Dobrek Sulvakov]], the boy, frightened and fast, who knows only that he must reach the hill. A few Uk by the canoes, who stay with them and do not come up the bank. The rest of the canoes are empty.
 
 **Player choices.** Run with the boy, send him and stay to watch, count the canoes and the Grukar beside them, or go down the bank toward the hidden logs.
 
