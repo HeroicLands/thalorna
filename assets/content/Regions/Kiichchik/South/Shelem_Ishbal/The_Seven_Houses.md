@@ -17,6 +17,10 @@ data:
 
 The Seven Houses, Nuq'el Ch'alish, are seven buildings strung a few days apart along a line that runs south from [[place-ashcountry|the Ash Country]] into [[place-thethirst|the Thirst]]. Each is a single long hall of fitted gray stone, roofless or roofed, with one doorway at its northern end and one at its southern, and no other opening. They stand alone in open country with no road between them. Every house has a rule a party must keep while it is inside, and a price the party pays to come out of the far door. A warrior of the southern cities who swears to pass all seven in order has sworn the boldest oath the waste allows.
 
+## History {#history}
+
+The Seven Houses stand a few days apart along a line that runs south from the Ash Country into the Thirst, each a single long hall of fitted gray stone. The returners' accounts knotted at the gate agree more closely on the houses' rules and prices than on anything else in the waste. The death-walkers of Ts'uqil Ish'bal hold that the houses are chambers of the passage below standing in the open air, and recite their rules to any party that means to try them.
+
 ## The Rules and the Prices
 
 The returners' accounts knotted at the gate give each house its rule and its price, and on these the accounts agree more closely than on anything else in [[place-xelemixbalrgn|Shelem Ish'bal Region]].
@@ -38,6 +42,10 @@ The seventh house has no rule anyone can name and nothing in it. It is a long, c
 ## What Is Said of Them
 
 The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] hold that the Seven Houses are chambers of [[place-chaltzumaq|Ch'al Ts'umaq]], the passage below, standing in the open air, and that a soul which passes all seven living knows the way through the underworld before it dies. They recite the houses' rules to any party that tells them it means to try. The priests of the cities teach nothing about the houses at all, and nobody claims to know who built them.
+
+## What Is There Now {#present}
+
+Each house keeps its rule and takes its price, and the returners' accounts knotted at the gate agree on them more closely than on anything else in the waste. The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] recite the houses' rules to any party that will listen. The seventh house, the House of Stillness, has no rule anyone can name and holds nothing, and most parties that reach it sit down in it and fail.
 
 ## See Also {#see-also}
 

@@ -9,6 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
+  routes: [{to: velriverroad, bearing: SE, mode: land, days: 5, terrain: [forest, road]}]
   population: {actual: 3000}
   government: prncdmbrvvsh
   type: town
@@ -62,6 +63,9 @@ The fort is a square of gray stone with a tower at the river corner and a barrac
 [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]]
 : the princedom whose seat it is
 
+[[place-velriverroad|The River Road]]
+: the road down the river to the port
+
 [[being-sdrshvrkv|Sedrash Ovrikov]]
 : the armorer under the fort's wall
 
@@ -80,11 +84,11 @@ The fort is a square of gray stone with a tower at the river corner and a barrac
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-cnfrfrd|Coin for the Ford]]
+[[scenario-cnfrfrd|Coin for the Ford]]{.show}
 : a scenario: a village's ransom for the man taken from its watch, carried to the ford at Yaravesh
 
-[[scenario-gthsthdbrg|The Gatehouse at Theodburg]]
+[[scenario-gthsthdbrg|The Gatehouse at Theodburg]]{.show}
 : a scenario: the heir of Brevavesh's bid to hold the shared fort at Theodburg again with a forest war-band
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt

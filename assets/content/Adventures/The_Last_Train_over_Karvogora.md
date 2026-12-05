@@ -4,7 +4,7 @@ name: {full: The Last Train over Karvogora}
 type: scenario
 subType: adventure
 description: "The last wagon trains of a short harvest load at Tveskavesh for the passes of Karvogora, the Sevret Host's harvest pay has not come, and the riders at the upper pass have begun to collect their own toll."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [tvskvsh, frrygrnry, tvsknv, krvgr]
@@ -25,7 +25,7 @@ data:
     - mrdrmnngcntry
   factions: [hstsvrt, prncdmzhtvsh, grnrymnstrs, mrchnthsrvr, blackflame]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, trader, courtier, cleric, scholar]}
   packFolder: adventures
 ---
 
@@ -74,7 +74,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** Tveskavesh lives by the change of teams. Its main street is a long yard of wagon-sheds, harness shops and stables, and every wagon in it faces the pass or the lowlands. The customary law of the market is simple: a bargain struck in the square binds until the wagon has crossed the south gate.
 
-**NPCs and threats.** Tveskana, brisk and unimpressed by rank, who tolls every wagon but the monks' and remembers every one. Mevrash, pleasant and curious, who pays a fair price for a list of wagons and leaves one kind off his own. The wagon master, who has a last load of grain, a heavy team, and a bargain struck in the square with a buyer in the March that ends when his wagons pass the gate.
+**NPCs and threats.** Tveskana, brisk and unimpressed by rank, who tolls every wagon but the monks' and remembers every one. Mevrash, pleasant and curious, who pays a fair price for a list of wagons and leaves one kind off his own. The [[being-wgnmstrlsttrn|Wagon Master of the Last Train]], who has a last load of grain, a heavy team, and a bargain struck in the square with a buyer in the March that ends when his wagons pass the gate.
 
 **Player choices.** Take the wagon master's commission, sell Mevrash a list, ask the reeve why she marks the monks' wagons, or follow a monastic wagon to its yard.
 
@@ -90,7 +90,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** The house stands on the river that the grain road crosses a day's ride below the range, with a barn of dressed stone, a wharf for the ferry, a chapel of the [[affiliation-lizelas|Faith of Lizelas]] and a guest barn. The ferry runs from first light until the bell at dusk. A guest eats at the monks' long table, keeps the hours, and works for a bowl. On this night Duvek arrives from the lowlands for a count, Sovidan rides down from the foothills for an advance, and Radora comes from Zhitavesh to hear both.
 
-**NPCs and threats.** The starbrat of the house, who gives neither man what he asks on his word. Duvek, anxious and exact, who has been refused twice and is not a bold man. Sovidan, young, quick and impatient with princes, who keeps his word to a drover as he keeps it to a clan head. Radora, mild and immovable, who answers every question with a question.
+**NPCs and threats.** The [[being-strbrtfrrygrnry|Starbrat of the Ferry Granary]], who gives neither man what he asks on his word. Duvek, anxious and exact, who has been refused twice and is not a bold man. Sovidan, young, quick and impatient with princes, who keeps his word to a drover as he keeps it to a clan head. Radora, mild and immovable, who answers every question with a question.
 
 **Player choices.** Witness for Duvek, carry Sovidan's pledge, ask the granary-keeper for a bowl's work in the barn, or offer Radora a sealed count.
 
@@ -106,11 +106,11 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** [[place-tvsknv|Tveskanov]], the Sevret Host's muster town close under the range. In the ataman's hall Kodvan keeps the roster of every pass post and the signals between them. On the edge of the town Teshena reads the sky for the foothill farms and the Host's riders, and charges no rider for a warning.
 
-**NPCs and threats.** Kodvan, slow-spoken and dry, who writes everything on the roster before he speaks of it, and whose clan of riders would follow him if the ataman asked them to. Teshena, spare, cheerful and certain, whose knot against the first frost has come undone. The keeper of the muster, who holds the banner and the roll.
+**NPCs and threats.** Kodvan, slow-spoken and dry, who writes everything on the roster before he speaks of it, and whose clan of riders would follow him if the ataman asked them to. Teshena, spare, cheerful and certain, whose knot against the first frost has come undone. The [[being-kprmstrtvsknv|Keeper of the Muster at Tveskanov]], who holds the banner and the roll.
 
 **Player choices.** Read the roster, carry Kodvan's count to the prince, carry Teshena's sorrel to the upper post, or ask which post burned.
 
-**Clues and rewards.** The roster shows every share the riders at the upper post have taken, set against the arrears, so the Host claims that the prince owes less each day and that the toll is lawful. Teshena gives the week the pass closes, and the party knows how long the last train has. Kodvan names the rider who found the burned post, and the day.
+**Clues and rewards.** The roster shows every share the riders at the upper post have taken, set against the arrears, so the Host claims that the prince owes less each day and that the toll is lawful. Teshena gives the week the pass closes, and the party knows how long the last train has. The sorrel is her warning in the form the pass riders read: a rider handed a sprig of it from her knows that the pass closes within the week. Carried to the upper post, it tells the riders there that their toll cannot wait out the snow. Kodvan names the rider who found the burned post, and the day.
 
 **Consequences.** The party carries a count, a warning or a handful of sorrel up the pass road.
 
@@ -122,11 +122,11 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** The grain road climbs from the town to the lowest pass in a long pale line against the range, past the Host's posts, to the crest and the March's customs post beyond it. Snow lies in the gullies already. The riders at the upper post have a rope across the road.
 
-**NPCs and threats.** The riders of the upper post, who are owed the longest and say so. The March's customs officers on the far slope, who tax what the riders leave. Marauders from the mining country, who know that the signal post on the northern side is dark.
+**NPCs and threats.** The riders of the upper post, each run as a [[being-rdrsvrthst|Rider of the Sevret Host]], who are owed the longest and say so. The March's customs officers on the far slope, each run as a [[being-cstmsffcrnrthrnmrch|Customs Officer of the Northern March]], who tax what the riders leave. Marauders from the mining country, each run as a [[being-mrdrmnngcntry|Marauder of the Mining Country]], who know that the signal post on the northern side is dark.
 
 **Player choices.** Pay the riders, refuse them, settle with both tolls at once, go round by the lesser drove road farther east, or ride to the burned post first.
 
-**Clues and rewards.** The riders take less from a wagon master who carries the Host's count or Radora's word that grain is coming. The March's officers settle for a figure once the riders have named theirs. The burned post shows whether marauders or a rider fired it, as the Game Master has chosen. A party that has guessed right reaches the marauders before they reach the last train.
+**Clues and rewards.** The riders take less from a wagon master who carries the Host's count or Radora's word that grain is coming. A party that brings Teshena's sorrel finds the riders ready to let the last train through for a smaller share, so that they can come down before the snow. The March's officers settle for a figure once the riders have named theirs. The burned post shows whether marauders or a rider fired it, as the Game Master has chosen. A party that has guessed right reaches the marauders before they reach the last train.
 
 **Consequences.** The train crosses whole, short a share, or not at all, and the riders know who spoke for them.
 

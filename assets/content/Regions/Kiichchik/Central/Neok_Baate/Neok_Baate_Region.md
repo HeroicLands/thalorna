@@ -43,7 +43,7 @@ Ne'ok Ba'ate's prosperity rests on its position as a crossroads. Highland goods 
 
 The maritime trade is particularly significant. Ne'ok Ba'ate's merchants have established networks of trading posts along the coasts, and their merchant canoes venture far beyond the traditional bounds of Kì'ìch'chik culture. It is Ne'ok Ba'ate traders who have made the first contacts with peoples far to the south and have begun to establish the trade relationships that are slowly bringing southern regions into the Kì'ìch'chik commercial sphere. The ports of Ts'ilil Ne'ts'ik and the other eastern-coast city-states handle an enormous volume of maritime trade, and the merchant families that control these ports have become immensely wealthy.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 Ne'ok Ba'ate quarrels with the priesthood over its own word. Every cord the isthmus sends north goes by the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, and every Sun Lord of the isthmus knows that his letters pass through priests' hands at the dispatch of [[place-kultaqan|Kul'taq'an]]. The Sun Lords have tried more than once to run messengers of their own, and the priesthood has broken each attempt. The sea offers what the road does not: the war canoes of the Island of Swallows go where no runner goes, and a letter that travels by sea is one no priest has read. Beneath the quarrel over letters lies the older one over tribute. The isthmus is too rich and too useful for Ish'ilankul to conquer and too small to refuse it outright, and its Sun Lords resent every round in which the north sets what they send.
 

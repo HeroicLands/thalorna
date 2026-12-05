@@ -76,9 +76,9 @@ The princely houses are old and intermarried, and a prince is addressed by his r
 
 ## The Hall and the Retinue
 
-A prince keeps a _dvorad_, a retinue of riders and household sworn to his hall. They eat at his table, ride at his stirrup and carry his word to the villages, and a rider who leaves a prince's hall takes nothing with him but his horse and his name. The hall is also where a prince's _pravad_, his judge, sits. Every princely house recognizes one body of customary law, and a _pravad_ rules by it, so that a dispute between two rivers is argued from the same custom on both banks.
+A prince keeps a _dvorad_, a retinue of riders and household sworn to his hall. They eat at his table, ride at his stirrup and carry his word to the villages, and a rider who leaves a prince's hall takes nothing with him but his horse and his name. The hall is also where a prince's _pravad_, his judge, sits. Every princely house recognizes one body of customary law, [[lore-velriverlaw|the Custom of the Rivers]], and a _pravad_ rules by it, so that a dispute between two rivers is argued from the same custom on both banks.
 
-On the frontier the prince's riders do not stand the watch themselves. A _tverad_, a paid fort, is garrisoned by wardens who draw a prince's pay and answer to the warden of the fort, and the forts along the edge of the Grukar forest are such posts. Fur hunters go into the margins of that country in the cold months and come out again with their bales. The forts mark where the settled land ends, and the hunters do not go past them in numbers.
+On the frontier the prince's riders do not stand the watch themselves. A _tverad_, a paid fort, is garrisoned by wardens who draw a prince's pay and answer to the warden of the fort, and the forts along the edge of the Grukar forest are such posts. Fur hunters go into the margins of that country in the cold months and come out again with their bales. The forts mark where the settled land ends, and the hunters do not go past them in numbers. The villages beneath the forts keep a watch of their own, [[lore-velbellfire|the bell and the fire]], and do not leave their safety to paid men.
 
 ## The Hosts
 
@@ -90,7 +90,7 @@ Hosts deal with the steppe tribes across the frontier on their own account. They
 
 ## The Monasteries and the Granaries
 
-The grain-belt monasteries are houses of the [[affiliation-lizelas|Faith of Lizelas]], large and endowed, with fields, mills and barns. A _bratar_ works the land and keeps the offices, and the _starbrat_ who heads a house is a figure of real weight: he or she sits between princes and Hosts as a mediator that neither side can accuse of taking the other's part. A _zhitnad_ is a granary, and in the grain belt the same word names the monastery that keeps it. The monasteries hold grain against bad years and bad neighbors, and a famine year shows how many people in a prince's lands eat from a monastic barn.
+The grain-belt monasteries are houses of the [[affiliation-lizelas|Faith of Lizelas]], large and endowed, with fields, mills and barns. A _bratar_ works the land and keeps the offices, and the _starbrat_ who heads a house is a figure of real weight: he or she sits between princes and Hosts as a mediator that neither side can accuse of taking the other's part. A _zhitnad_ is a granary, and in the grain belt the same word names the monastery that keeps it. The monasteries hold grain against bad years and bad neighbors, and a famine year shows how many people in a prince's lands eat from a monastic barn. Every house keeps [[lore-velguestbarn|a guest barn]] beside its granary, where any traveler is fed for an hour's work in the yard and nobody is shown the granary.
 
 They also hold the letters. Monks copy the liturgies and the court's letters in the [[skill-helnkscrpt|Helónika Script]], the script the courtly tongue is written in, and a village scribe is almost always a monk's pupil. A prince who wants a charter written sends to the nearest house.
 
@@ -112,7 +112,7 @@ The courtly and liturgical tongue is [[skill-velanthlng|Velanthian]], unrelated 
 
 The greeting is _dobrogesh_, "good guest". The one who holds the place says it first: a warden on his quay, a keeper at a barn door, a householder at his gate, a prince in his hall. The one who arrives says it back, and in saying it takes the welcome. A stranger who answers nothing has not accepted the greeting. Three gestures go with the word, and each belongs to the people it suits.
 
-**The hand on the chest** is the everyday greeting of villages, quays, markets and merchant houses. The palm lies flat on the breastbone while the word is said. It means that the speaker's word is straight and will be kept as a word given at the ford is kept. A merchant or a boatman offers it to anyone he deals with, and a stranger who gives the word without the hand is taken for a man who has not learned the country. A prince's retinue and the people of a prince's hall use it among themselves.
+**The hand on the chest** is the everyday greeting of villages, quays, markets and merchant houses. The palm lies flat on the breastbone while the word is said. It means that the speaker's word is straight and will be kept as a word given at the ford is kept, the promise of [[lore-wordatford|The Word at the Ford]]. A merchant or a boatman offers it to anyone he deals with, and a stranger who gives the word without the hand is taken for a man who has not learned the country. A prince's retinue and the people of a prince's hall use it among themselves.
 
 **The open palm** belongs to the riders of the Hosts and the people who deal with them. The fingertips touch the brow, and the hand then opens outward at shoulder height with the fingers spread and pointing up and the palm forward. It says that the rider sees the other and that his hand is empty of any weapon. On the open grass a rider is a bowshot off before he can be heard, so the newcomer lifts the palm while still at a distance, and the camp's holder answers it with his own and says the word when the newcomer is within hearing. A rider who rides into a muster without the open palm, or with a hand on his sword, is met as a raider.
 
@@ -138,6 +138,15 @@ No office joins the rivers. When the whole country must act, against a great ste
 
 [[skill-helnkscrpt|The Helónika]]
 : the script the courtly tongue is written in
+
+[[lore-velriverlaw|The Custom of the Rivers]]
+: the customary law every princely house recognizes
+
+[[lore-velguestbarn|The Guest Barn]] · [[lore-velbellfire|The Bell and the Fire]]
+: the monasteries' welcome and the frontier villages' watch
+
+[[lore-wordatford|The Word at the Ford]]
+: the tale of the prince, the _polvod_ and the promise at the ford
 
 [[lore-sowidesclt|Sovidur]]
 : the steppe tribes across the eastern frontier

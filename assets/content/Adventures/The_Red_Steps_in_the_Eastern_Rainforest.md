@@ -4,14 +4,14 @@ name: {full: The Red Steps in the Eastern Rainforest}
 type: scenario
 subType: adventure
 description: "A landslide takes the trail, the rain will not stop, and the only shelter is a red stair climbing to a temple whose keeper was supposed to be dead."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [kulqattzumul]
-  cast: []
-  factions: [puqilchaqun, piqalkulqat]
+  cast: [ishmeltsmchp, tsililnalik, ishtemtsab, tsokumneok, chimikhanal, chalkuliq, chkalhnltsl]
+  factions: [puqilchaqun, piqalkulqat, tzumaqkalanil]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -19,7 +19,7 @@ A landslide strands the party below a forgotten binding temple in the eastern ra
 
 ## Overview {#overview}
 
-[[place-kulqattzumul|The Red Steps]] (Kul'qat Ts'umul) is a binding temple of P'uqil Ch'akun raised by the builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] and shut so long ago that the forest has taken its road. The serpent-keepers of [[place-netsumul|Ne' Ts'umul]] have sent [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]], a Warden of the Sealed Chambers, to bring back its seal-stone, the [[miscgear-stormseye|Storm's Eye]], and its codices before the seals are next inspected. The Warden of the Ruins records the temple's guardian as failed. It is not. [Ch'al Kul'iq]{.name data-type="being/creature"}, the strength beneath, is a [[lore-dreadspawncrtr|Dreadspawn]] set over the sealed chamber, and when Ish'mel went down for the Eye it came up the stair behind her.
+[[place-kulqattzumul|The Red Steps]] (Kul'qat Ts'umul) is a binding temple of P'uqil Ch'akun raised by the builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] and shut so long ago that the forest has taken its road. The serpent-keepers of [[place-netsumul|Ne' Ts'umul]] have sent [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]], a Warden of the Sealed Chambers, to bring back its seal-stone, the [[miscgear-stormseye|Storm's Eye]], and its codices before the seals are next inspected. The Warden of the Ruins records the temple's guardian as failed. It is not. [[being-chalkuliq|Ch'al Kul'iq]], the strength beneath, is a [[lore-dreadspawncrtr|Dreadspawn]] set over the sealed chamber, and when Ish'mel went down for the Eye it came up the stair behind her.
 
 The party learns how the guardian works from several sources, and each fact can be had more than one way:
 
@@ -56,7 +56,7 @@ The reveal belongs in Scene Three, and it comes from the guardian's own conduct.
 
 - **In the gallery.** The scrape answers from beyond the barrier and then from the foot of the service stair, closing on the room where Ish'mel kneels. A party that lays a blood trail away from the gallery hears the scrape pass the end of the trail and keep coming.
 - **In the sanctuary.** A party that never went down hears Ish'mel coming up the service stair, and every lamp flame in the hall leans toward the stair door before she reaches it, then turns to follow her across the floor.
-- **With [Ts'ilil Nal'ik]{.name data-type="being/npc"}.** The boy, coaxed out and fed, or frightened by the lean of the flames, says what she told him not to: when she came up the stair she had it in her hand, the round green one.
+- **With [[being-tsililnalik|Ts'ilil Nal'ik]].** The boy, coaxed out and fed, or frightened by the lean of the flames, says what she told him not to: when she came up the stair she had it in her hand, the round green one.
 - **By the culvert.** A party that crawled the culvert in Scene Two has already seen the empty jade box. Ish'mel's denial lands on people who know better.
 
 If the reveal has not landed by Scene Four, the guardian makes it: between the lightning flashes it goes for whichever group holds the satchel, every time, and passes the others by.
@@ -82,7 +82,7 @@ Once the reveal lands, the party is no longer only trying to live through the ni
 - **The thief.** A Ne' Ts'umul jade-dealer has heard that the serpent-keepers sent a Warden into the eastern forest with porters and an empty chest, and wants to know what she is bringing back.
 - **The mercenary or common soldier.** A master merchant hires the party to escort two baggage animals of cacao and feather-work over the eastern trail to the coast before the worst of the rains.
 - **The leader.** A Ha'nalmah of the eastern valleys sends the party to find out why the serpent-keepers' party has not come back down the trail, because his district supplied its porters.
-- **The lone wanderer.** One of the Warden's guards, [Ch'imik Ha'nal]{.name data-type="being/npc"}, is the wanderer's cousin, or friend, or debtor, and has not come home.
+- **The lone wanderer.** One of the Warden's guards, [[being-chimikhanal|Ch'imik Ha'nal]], is the wanderer's cousin, or friend, or debtor, and has not come home.
 
 > [!TIP]
 > The thief's hook gives one player a reason to watch the satchel from the first scene with Ish'mel. Let that player watch it, and answer every question about it with what can be seen: a leather satchel, heavy, held by the strap, never set down.
@@ -91,7 +91,9 @@ Once the reveal lands, the party is no longer only trying to live through the ni
 
 The rain has not stopped for three days. Read or paraphrase:
 
-> The hillside lets go above you with a sound like a drum heard underwater, and when it is over the trail is gone, and both baggage animals with it, somewhere down the gorge in the brown water. Behind you there is only mud and broken trees. Ahead, through the rain, red steps climb out of the forest toward a temple on the shoulder of the mountain. Something lies across the lowest stair. Your guide, Ha'ik Ts'alu, goes a few steps closer and stops. It is a human hand. Then the water running down the stair turns it over, and there is nothing attached to it.
+> The hillside lets go above you with a sound like a drum heard underwater, and when it is over the trail is gone, and both baggage animals with it, somewhere down the gorge in the brown water. Behind you there is only mud and broken trees. Ahead, through the rain, red steps climb out of the forest toward a temple on the shoulder of the mountain. Something lies across the lowest stair. Your guide goes a few steps closer and stops. It is a human hand. Then the water running down the stair turns it over, and there is nothing attached to it.
+
+The guide is [[being-chkalhnltsl|Ch'ukal Ha'nal Tsul]], a forest guide of the eastern valleys whom the party hired at [[place-netsumul|Ne' Ts'umul]] for the trail to the coast. He is the one who stops at the hand, and he will not set foot on the old paving of the stair: he waits at its foot, in the mud, and says why in a few dry words. Play him as a hireling who stays with the party and declines the stone.
 
 > [!TIP]
 > Let the hand sit. The opening's job is the first cold certainty that something on this mountain kills people, and the red stair is the only roof in reach.
@@ -104,7 +106,7 @@ The rain has not stopped for three days. Read or paraphrase:
 
 **Situation.** The red stair climbs a stepped platform eight times a person's height to a temple doorway. Halfway up, under the stair's overhang, sits a wounded temple guard with a spear across his knees. Beside the gate at the top of the first flight lies his companion in a cuirass of hardened hide and wooden slats, face down. The guard's orders are to keep the stair, and he keeps it.
 
-**NPCs and threats.** [Ts'okum Ne'ok]{.name data-type="being/npc"} is a guard of the serpent-keepers' household, with a broken arm bound in his belt and a fever coming on. He bars the stair, threatens, then bargains. His companion, Ch'imik Ha'nal, is dead. Something moves through the forest below the platform while the party argues: a long line of ferns bending flat, steadily, the way grass bends under a dragged weight, and the smell of wet stone. Nothing can be seen making it. The guard looks at it and lets the party up.
+**NPCs and threats.** [[being-tsokumneok|Ts'okum Ne'ok]] is a guard of the serpent-keepers' household, with a broken arm bound in his belt and a fever coming on. He bars the stair, threatens, then bargains. His companion, Ch'imik Ha'nal, is dead. Something moves through the forest below the platform while the party argues: a long line of ferns bending flat, steadily, the way grass bends under a dragged weight, and the smell of wet stone. Nothing can be seen making it. The guard looks at it and lets the party up.
 
 > [!IMPORTANT]
 > The line of moving ferns must go along the buried paving and nowhere else. It is the party's first sight of the stone rule, and the first sight of the guardian moving toward the temple.
@@ -225,7 +227,7 @@ The rain has not stopped for three days. Read or paraphrase:
 
 **Consequences.** A guardian dropped into the pit is alive and shut in, with the Eye under it, and the pit gate is all that holds it. A guardian sent home by the Eye down the shaft lies in its chamber again, as the serpent-keepers left it. A guardian under the fallen roof is buried with the sanctuary and the barrier stair, and the Eye is wherever it was when the roof came down. A guardian still following the Eye follows it to the edge of the paving and no farther.
 
-**If bypassed, failed or cut short.** A party driven off the platform reaches the processional way and the river landing, where the paving ends at the water's edge. The guardian will not leave the stone, so the landing's mud is safe. If Ish'mel reaches the landing with the satchel, the guardian comes down the processional way behind her and stops where the paving ends, and lies there.
+**If bypassed, failed or cut short.** A party driven off the platform reaches the processional way and the river landing, where the paving ends at the water's edge. The guardian will not leave the stone, so the landing's mud is safe. If Ish'mel reaches the landing with the satchel, the guardian comes down the processional way behind her and stops where the paving ends, and lies there. The boy at the canoe is [[being-ishtemtsab|Ishtem Ts'ab]], below.
 
 ## Scene Five: The Storm's Eye
 
@@ -250,6 +252,8 @@ The rain has not stopped for three days. Read or paraphrase:
 **Consequences.** A party that hands the codices to Ish'mel earns her branch's gratitude, which is real and watchful. A party that keeps them has something the serpent-keepers will want back and the [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]] will kill for. A party that took the pins has left Ch'al Kul'iq a way out.
 
 **If bypassed, failed or cut short.** A party that fled to the landing without the chamber can come back by the culvert on a later night, when the guardian has fed and lies still. The processional stair leads from the platform down to a sheltered landing on the river, where a canoe left by the Warden's party is drawn up under the trees, and the river runs down to the coast.
+
+**The boy at the canoe.** [[being-ishtemtsab|Ishtem Ts'ab]], the Warden's twelve-year-old household attendant, keeps the canoe at the landing, where she left him when she went up with Ts'ilil to carry her lamp. He was never on the platform: he saw nothing of the stair, the wall or the Eye, and he has waited since without anyone coming down. He knows how many went up, and that he carried the Warden's plans in their case the whole way down the river while she sat with her hands empty. A party that has heard her say nobody else may carry her satchel because of the plans has a reason to doubt it. He wants to go up to her. A party that takes him up the processional way has a boy on the paving; a party that leaves him with the canoe has its way down the river kept. If the party leaves by the river without the Warden, he will not go until he is told what happened to her.
 
 ## Aftermath {#aftermath}
 

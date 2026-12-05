@@ -4,7 +4,7 @@ name: {full: Wolf Beach, kelw: [mukwasis]}
 type: place
 subType: settlement
 description: "Wolf Beach: the Wolf House's village at the head of the longest inlet, where the eulachon grease is rendered and carried over the mountains on the Grease Trail, and where a captive went over the passes for sale this summer."
-tags: [town, draft]
+tags: [town]
 data:
   culture: kelwanukclt
   demonym: null
@@ -34,7 +34,7 @@ In early summer, once the snow is off the pass, the carriers of Mukwasis go over
 
 The carriers are led by [[being-melumniksala|Melumniksala]], Carries the Grease, a noble of the Wolf House who has walked the trail twenty-two times and speaks enough of the Grass People's tongue to bargain without signs. The noble of the Eagle House who holds the coast's seat at the [[affiliation-redstncmpct|Red Stone Compact]] goes over the mountains with her each summer, because hers is the only road from the coast toward the Red Quarry.
 
-## The Captive
+## The Present {#present}
 
 This summer the carriers took something other than grease over the pass. The Bear House of [[place-lamekis|Lamekis]] sent a captive girl of about twelve up the inlets to Wolf Beach, taken in the oak valleys behind the Shell-Bead coast, and asked the Wolf House to sell her at Falling Water for robes. No captive has ever gone over the Grease Trail for sale. The Grass People adopt their captives and do not buy or sell people, and the Bear House wants to know whether they can be taught to.
 

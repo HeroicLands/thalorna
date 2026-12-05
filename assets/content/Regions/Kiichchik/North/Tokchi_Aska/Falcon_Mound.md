@@ -4,7 +4,7 @@ name: {full: Falcon Mound, tokc: [kiyo pokta]}
 type: place
 subType: settlement
 description: "The Falcon Mound, the double-walled town on the western bank where the One Fire musters against the plains bands, the falcon dancers train, and maize is traded for robes in the same season as the raids."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tokchiliclt
   demonym: null
@@ -34,7 +34,7 @@ On the plaza's west side, facing the grass, stands the falcon house: a long coun
 
 When the Great Sun calls a war against the plains, the Falcon Chief, the _Kiyo Imala_, comes to Kiyo Pokta to raise it. The present Falcon Chief is [[being-naksochi|Naksochi]], the Great Sun's sister's son, a hard, popular man of about forty-five who has led three wars west and spends more of the year here than at [[place-hayopokta|Hayo Pokta]].
 
-## Trade and Raids
+## The Present {#present}
 
 The town fights the plains and feeds on them. Every autumn, under the red pipe, the plains bands bring robes, dried meat, fat and hides to a trading ground below the outer wall, and the town's women trade maize, beans, pots and tobacco for them. Every spring and summer, when the pipe kinship has lapsed, young men of the bands come back to take maize, captives and names. The town's own young men go out the other way for the same reasons. Captives cross the grass in both directions, and some of the town's households have a grandmother who was born in a plains lodge.
 
@@ -60,5 +60,5 @@ Naksochi wants a war, and wants it before the Great Sun dies. A victory would ma
 [[place-hayopokta|Hayo Pokta]]
 : the Sun Mound, downriver
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

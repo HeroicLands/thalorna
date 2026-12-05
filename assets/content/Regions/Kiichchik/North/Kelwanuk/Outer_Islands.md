@@ -39,7 +39,7 @@ Canoes go out. A canoe builder of the islands chooses a cedar standing, roughs o
 
 Everything else comes in: grease from the inlets, because the islands have no eulachon river, and beads and copper as the price of the canoes. The islanders say the mainland cannot raid without them, and the mainland has never found an answer to it.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Thunderbird House sold war canoes to the Eagle House for the raids that made the Eagle House rich, and now it sells them to the Bear House of [[place-lamekis|Lamekis]]. The island chiefs argue among themselves whether to keep selling to every house that pays, or to sell only to the house they want to see sit first.
 

@@ -23,6 +23,10 @@ From the hills the Ice Shore is a wall of white ice, taller than any pyramid, ru
 
 No ship lands on the Ice Shore, and none leaves from it. No harbor is known on it, no fire has ever been seen on it, and no vessel of the cities has sailed far enough south to look.
 
+## Converging Interests {#present}
+
+Nobody in [[place-kiichchik|Kì'ìch'chik Continent]] holds an account of standing on the shore. It is seen only from the hills above, where the ice wall runs east and west under a silent black sea. No harbor, no fire and no ship is known there, and what travels north about it is rumor.
+
 ## See Also {#see-also}
 
 [[place-longwinter|The Long Winter]]

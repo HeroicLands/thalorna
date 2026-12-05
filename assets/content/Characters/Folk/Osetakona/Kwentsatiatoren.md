@@ -4,7 +4,7 @@ name: {full: Kwentsatiatoren}
 type: being
 subType: npc
 description: The eldest healer at the Kettle, who has worn a Face for fifty years and is said to read a dream from its first three words.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,60 @@ The healers of the Grove call it witchcraft that the Pine People's speaker, [[be
 
 What she wants is every power answered where the people can see what is asked and what is given.
 
+## Background
+
+She was six when a fever nearly killed her, and the healers who cured her at the Kettle kept her, because in the Answering the price of being healed is to heal. She grew up among the Faces and the corn-husk rattles and learned from the older healers what to ask a sick person about their dreams. She became the eldest healer as those who taught her died.
+
+## Psyche
+
+### Personality
+
+Kwentsatiatoren is small, still and unhurried. She listens to a person's first three words of a dream and then waits, and the waiting does most of the work. She does not argue with the healers who call the spirit-doctor's lodge witchcraft. She answers them by pointing at what the Answering requires, that a power be asked and paid in front of the people.
+
+### Motivation
+
+She wants every power answered where the household can see what is asked and what is given. A healer who works in the open keeps the Grove's trust, and she holds that a healer who works in the dark loses it, whatever the healer means by it.
+
+### Strengths
+
+Reading dreams
+: She takes a dream apart from its first three words and finds the question the dreamer did not ask.
+
+Standing among households
+: Fifty years of Faces and rattles in every longhouse have taught her which houses hold a quarrel under a sickness.
+
+Stillness
+: People who tell her a dream tell her more than the dream, and she does not repeat it.
+
+### Weaknesses
+
+Slow answers
+: She will not be hurried, and a sick household that wants a quick word gets a long silence first.
+
+Her own rule
+: She holds that every power must be answered in public, and she is slow to allow that a closed lodge could do honest work.
+
+## Social
+
+### Companions
+
+The healers of the Kettle, who go through every longhouse beside her at the thaw and in the Long Night, wearing their Faces and shaking their husk rattles.
+
+### Patrons
+
+The households that send for her, and the Porcupine clan, whose woman she is.
+
+### Enemies
+
+None declared. The healers of the Grove who call the doctor's lodge witchcraft are her colleagues, and she answers them with the Answering rather than against them.
+
+### Affiliations
+
+- **[[affiliation-osetakona|Maple People]]**: Kwentsatiatoren is the eldest healer at the Kettle and a woman of the Porcupine clan.
+
 ## Plot Hooks
 
 1. **A dream told.** A member of the party dreams something it cannot shake. Kwentsatiatoren answers the dream before the household, as the Answering requires, and asks a question in return.
 2. **The Long Night.** A party at the Kettle in the Long Night sees the healers go through every longhouse in their Faces. Kwentsatiatoren asks a stranger to carry the rattle for her, because the young healer who usually carries it is ill.
 3. **The doctor's lodge.** The great council asks Kwentsatiatoren to go north to the Pine Country and see the spirit-doctor's lodge for herself. She asks the party to come as witnesses who belong to neither side.
+4. **A sick household.** A household at the Kettle sends for her in the middle of a quarrel, and she asks the party to stand witness, as strangers, while she asks the sick person what they have dreamed.

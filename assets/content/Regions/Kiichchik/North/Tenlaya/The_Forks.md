@@ -4,7 +4,7 @@ name: {full: The Forks, tenl: [henu shewan]}
 type: place
 subType: settlement
 description: "The Forks: the fortified downstream village of the Village River, nearest the One Fire, a third burned last winter in answer to the Coyote band's raids, whose lodge owners now refuse that band at the autumn trading."
-tags: [village, draft]
+tags: [village]
 data:
   culture: tenlayaclt
   demonym: null
@@ -36,7 +36,7 @@ The One Fire's war party did not come for the Forks. It came because the Coyote 
 
 The village knows this, and says it. The lodge owners of the Forks have said at every autumn trading for twenty years that the bands make the names and the villages pay for them. This year they have done more than say it.
 
-## The Refusal
+## The Failing or the Quarrel {#present}
 
 [[being-shewantiyu|Shewantiyu]], River Heart, is the eldest lodge owner of the Forks, a thin, hard woman whose lodge was one of the eighteen that burned. Her youngest daughter is among the thirty-one captives. At the end of the winter she called the lodge owners together in the bundle lodge, and they agreed that when the bands come in this autumn, the Forks will open its cache pits to every band that comes, as the [Corn Pipe]{.name data-type="miscgear"} binds it to, except the Coyote band. They have sent word to the Coyote band that if it wants corn from the Forks, it can bring back the thirty-one first.
 
@@ -62,5 +62,5 @@ A trade is possible. The One Fire's towns would ransom their own people for robe
 [[affiliation-tokchiaska|One Fire]]
 : the mound towns down the river
 
-[[scenario-pitsatforks|The Pits at the Forks]]
+[[scenario-pitsatforks|The Pits at the Forks]]{.show}
 : a scenario set here

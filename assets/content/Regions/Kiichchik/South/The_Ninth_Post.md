@@ -20,6 +20,10 @@ Nine posts stand in a ring on the paving before the south gate of [[place-xelemc
 
 It is a hand's breadth taller than the others and rounder: one body with no seam, ribbed in long true curves that run into one another and close at the top in a smooth crown. It is an even gray from foot to crown, with no vein, no grain and no blemish anywhere. There is no straight edge on it and no square corner, and no ornament.
 
+## History {#history}
+
+The Ninth Post was on the shelf before the fortress. The oldest course of the court's paving is laid to the curve of its foot, and the cords of the gate's founding speak of the ring of eight being raised around a gray post already standing there. The paving around it is scratched over with names, knots and petitions, four centuries of them, one over another, and the scratching stops at the post's foot as if cut off with a knife.
+
 ## What It Is Like
 
 The Ninth Post is warm. The shelf the fortress stands on is high and the mornings are cold, and the post is as warm as a hand all year round. It gives a little under a palm, the way well-worked hide gives, and comes back. The eye says polished stone and the hand says something else, and the two never agree. Parties who have touched it once talk about that more than anything else in the court.
@@ -33,6 +37,10 @@ The paving around it tells the opposite story. Every flagstone of the ring is sc
 On the opened day, after the gate priest names the gods and the cord-keeper reads the party's name back from the cord, each traveler lays a palm flat on the Ninth Post before the gate opens. The cord-keeper knots the departure against it: he holds the cord to the post while each traveler's knot is tied. A traveler who will not touch it is not knotted, and a party with an unknotted member does not leave that day.
 
 The gate priests teach that the Ninth Post is the gate's ninth keeper, the one who counts the leavers, and that what gives under a traveler's palm is the post taking his count. Most travelers touch it once without trouble. Some, perhaps one in five, take their hand away quickly and will not lay it there again. It does nothing else that anyone has seen.
+
+## What Is There Now {#present}
+
+The ninth post stands warm and gray in the ring of eight red ones, and every traveler lays a palm on it before the south gate opens. The cord-keeper holds the cord to the post while each traveler's knot is tied, and a traveler who will not touch it is not knotted. Perhaps one in five take their hand away quickly and will not lay it there again. A Severer at the gate has demanded that the post be taken up, and the attempt with forty men, levers and a ramp did not move it by a hair.
 
 ## Hooks {#hooks}
 

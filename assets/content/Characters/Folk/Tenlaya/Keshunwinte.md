@@ -4,7 +4,7 @@ name: {full: Keshunwinte}
 type: being
 subType: npc
 description: A hunter of the Cairn band whom the Grass People name when they say what a man should be, who gave away the robes of his first raid before he reached his mother's lodge.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,49 @@ A party on the eastern grass that needs a guide, a hunter or a fighter who keeps
 
 What he wants is to die with nothing left in his lodge to give.
 
+## Background
+
+He was born Kuntonwiwan, Stands in Thunder, in the Cairn band, which keeps the drive lanes at Thunder Cliff, and he grew up restacking the cairns each autumn and learning the drive. In his twentieth winter he came home from his first raid on a town of the One Fire with four robes and gave all four away before he reached his mother's lodge. The band gave him his new name for it.
+
+## Psyche
+
+### Personality
+
+Lean, quiet and unattached to anything he owns.
+
+### Motivation
+
+He wants to die with nothing left in his lodge to give.
+
+### Strengths
+
+He keeps his word, counts seven coups, and has twice laid down the office of hunt chief on the day the season ended.
+
+### Weaknesses
+
+He owns almost nothing, so no one can bind him with a debt and no one can reward him.
+
+## Social
+
+### Companions
+
+The lodges of the Cairn band, which keeps the drive lanes at Thunder Cliff. [[being-kanwewiwe|Kanwewiwe]], the war leader of the Coyote band, is a friend: in the quarrel at the Forks Keshunwinte offers his own hands on the burned lodges and his share of the next hunt on the Coyote band's behalf. [[being-mahintayu|Mahintayu]], the bundle keeper of the Cairn band, is a friend: her demand that the bands give away a robe for every animal that rotted is the giving he is named for, and he has none left to give.
+
+### Patrons
+
+His band, which names him when it says what a man should be.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Keshunwinte is a hunter of the Cairn band, twice its hunt chief.
+
 ## Plot Hooks
 
 1. **A guide who keeps his word.** A party on the eastern grass that needs a guide, a hunter or a fighter who keeps his word can do no better than Keshunwinte.
 2. **Wealth with nowhere to keep it.** A party that offers Keshunwinte wealth for a service finds he has nowhere to keep it, and gives it away before the party has left the camp.
-3. **The valley below the cliff.** Keshunwinte asks the party to ride with him to find where the herd has gone, because the bands below Thunder Cliff are running short of meat.
+3. **The valley below the cliff.** Keshunwinte asks the party to walk with him to find where the herd has gone, because the bands below Thunder Cliff are running short of meat. Mahintayu asks him to speak for the robes among the bands, and he asks the party to give in his place.
+4. **Hands for the Forks.** Keshunwinte asks the party to go with Kanwewiwe to fetch the thirty-one, so that the Coyote band's debt to him is paid in people.

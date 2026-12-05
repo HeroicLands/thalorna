@@ -46,7 +46,7 @@ The Beaver People's villages are smaller and closer together, and their council 
 
 Every road in the Grove runs through the Falls Country. Copper from the [[place-kahnionrgn|Western Lakes]] comes east over the portage, dried fish and sea shell come up from the Dawn Shore, and furs come down from the [[place-tsitarargn|Pine Country]]. The runners of the great council go out from the Kettle in every direction, and a runner who reaches the Falls People with news finds that someone else has usually brought it first. In the spring the speakers of the eight nations come in to council, and the portage is crowded with canoes going the same way.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Falls People host the council and feed it, and they say so. The other nations accept the hosting and resent the hearing: a council that always sits in the Falls Country always sits among the Falls People's clan mothers, who sit where they can hear. The Kettle is about to move, and the Dawn People want the next one nearer the sea. The Rapids People have offered First Sugar, between the two, and the clan mothers of the Falls People have not answered.
 
@@ -67,5 +67,5 @@ The Falls People host the council and feed it, and they say so. The other nation
 [[place-kahnionrgn|Western Lakes]]
 : the copper country beyond the falls
 
-[[scenario-coppersouth|Copper Going South]]
+[[scenario-coppersouth|Copper Going South]]{.show}
 : a scenario set here

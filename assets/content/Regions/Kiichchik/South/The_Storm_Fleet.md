@@ -96,6 +96,10 @@ The priesthood takes its share of every cargo that comes into Ts'alam Ne', and t
 - **A season at the paddle.** A party member with a debt of blood to clear may vow a season as a Vowed Paddler.
 - **A hidden cargo.** The Captain of the Storm Fleet pays well for proof of a cargo that came into the harbor without being counted, and pays best for proof of one of the Ne'kalmah's.
 
+## What It Wants Now {#present}
+
+The fleet wants proof of cargoes the levy has missed. [[being-kushiqaptel|K'ushi Q'aptel]], its Captain, reads cords better than any Keeper of the Levy the temple has had, and he pays well for proof of a cargo that came into the harbor without being counted, and best for proof against the fleet of the Ne'kalmah, [[being-chakulish|Ch'akul Ish]]. The two fleets share one harbor and escort different cargoes, and each holds that the other's cords are not the only ones that count its ships. The fleet cannot sail without the shore shrines of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]], and the road priests who keep them can hold a temple canoe on a beach by calling the day late. The temple's tables open days to the storm god, and the Binder of the Coast speaks the binding of storms before each season's first voyage. [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] counts the fleet as a rival, so each season's levy is also a measure of the temple against the city.
+
 ## See Also {#see-also}
 
 [[place-tzalamne|Ts'alam Ne']]

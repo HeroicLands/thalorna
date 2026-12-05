@@ -4,7 +4,7 @@ name: {full: "Lishep'ikum"}
 type: place
 subType: settlement
 description: "The Thrice-Built: the K'ankul city whose temple groups stand on an artificial platform raised three times, each over the last, to give its reckoners a clean horizon on every side."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -37,9 +37,15 @@ Most of the city lives below the platform, in house compounds of pole and thatch
 When the builders raised the platform the third time, they buried the drains of the second. The rain that falls on the eastern half of the platform no longer runs out through the cisterns but soaks down into the old fill, and every rainy season the eastern facing sweats water from between its stones for days after a storm. The builder-priests have found a long crack in the facing below the eastern temple group, and it is wider every year. They have told the Ts'enmah that the eastern group is sliding and that it could come down in a hard rainy season. He has told them to say nothing and to find a way to stop it.
 :::
 
-## Who Governs
+## Politics {#present}
 
 A Ts'enmah rules Lishep'ikum by descent, with Kulmah over the lesser seats in the scrub around it and Ha'nalmah over its towns. His court reckoner keeps the city's stone tables, and every new calculation is announced as the Ts'enmah's own. Lishep'ikum and [[place-nechakalkul|Ne' Ch'akalkul]] are rivals in the reckoning of the sky, and each sends a reckoner to copy the other's newest tables every year.
+
+## History {#history}
+
+The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old, so the lowest temples of the city lie inside it with their roofs still on, and the tops of two old pyramids come up through the present platform as low mounds in its plazas. The name Thrice-Built is a boast about that platform, and the court reckoners keep tables of the moon that the other cities of K'ankul copy.
+
+The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old, so the lowest temples of the city lie inside it with their roofs still on. The tops of two old pyramids come up through the present platform as low mounds in its plazas, where the priests keep shrines. The third raising buried the drains of the second, and the eastern facing sweats after a storm.
 
 ## See Also {#see-also}
 

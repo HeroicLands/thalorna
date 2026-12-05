@@ -45,6 +45,7 @@ data:
       malutiq: >-
         Messenger: a young man sent by his men's house to carry its invitation and its list of requests to another village for the Messenger Feast.
   seat: null
+  range: [tikumanikrgn, taluqnapiqrgn]
   population: {actual: 50000}
   territorial_population: {actual: 50000}
   settlements:
@@ -118,6 +119,14 @@ The Ice-Edge People deal with outsiders as little as they can.
 ## War
 
 The Ice-Edge People fight with sinew-backed bows, spears and knives of stone and copper, and in the old wars they wore armor (_salaq_) of bone and ivory plates. They have fought no war between peoples in living memory. Feuds between families still end in killings, and a killing still ends in a name or in blood. Their danger to the compact is not war. It is the East People, who outhunt every people they meet with skin boats, dogs and the toggling harpoon, and whose advance pushes Those Who Give Way into the hunting country at the edge of the [[affiliation-osetakona|Maple People]].
+
+## Current Situation {#present}
+
+The villages keep to themselves and the coast around them is shifting. The East People, kin who have gone east from Whale Point along the frozen coast, outhunt every people they meet with skin boats, dogs and the toggling harpoon, and their advance pushes Those Who Give Way south into the hunting country at the edge of the [[affiliation-osetakona|Maple People]]. The Cedar People trade at [[place-simimanik|Simi Manik]], the southernmost village, every midsummer, and every few years their war canoes come north for slaves instead, so the village keeps a watch and a set of bone armor for them. The forest hunters come down the rivers of the Lake Tundra in spring to trade at [[place-taqvamiq|Taqvamiq]]. Feuds between families still end in killings, and each killing is settled in the men's houses with a name or with blood. A village that refuses a Messenger Feast invitation has declared a feud, and a village that gives less than it was given is sung about for years. The [[affiliation-redstncmpct|Red Stone Compact]] gives no one standing here.
+
+## History {#history}
+
+The villages remember the hungry winter eighteen years ago when the fish failed at Weir Place, where the oldest woman has given the drink of water to every seal brought in for fifty years. The Ice-Edge People fought the old wars in armor of bone and ivory plates, and Trading Shore alone still keeps it in use. Every few years the war canoes of the Cedar People come north for slaves, and the village keeps its watch.
 
 ## See Also {#see-also}
 

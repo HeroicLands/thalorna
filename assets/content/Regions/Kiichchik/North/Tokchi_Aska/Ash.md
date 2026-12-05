@@ -4,7 +4,7 @@ name: {full: Ash, tokc: [ishochi]}
 type: place
 subType: settlement
 description: "Ash, the largest swamp-edge town of the Dark Water, which takes in the households whose fires have been put out and says it was founded by the coast women Pakalo saved."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tokchiliclt
   demonym: null
@@ -30,7 +30,7 @@ Ishochi takes in the households nobody else will. Putting out is the gravest pun
 
 The heartland knows. The Great Sun tolerates the town because its scouts hold the swamp edge for him, its hunters send up margrush hides and alligator teeth in tribute, and a put-out household in Ishochi is a household that is not raiding the ranges. The Keepers call it a sin against the fire and send a Keeper every year to say so.
 
-## The Town
+## The Present {#present}
 
 The town is poor and proud of it. Its mound is low, its palisade is cypress posts carved from top to bottom with coiled serpents, and its houses stand on posts against the floods. Its people fish the black-water channels, hunt the swamp islands and farm a little maize on the ridge. Its carvers make the posts, masks and paddles that the heartland's priests buy and argue over.
 
@@ -60,5 +60,5 @@ Pakalo is buried in Ishochi's mound. He came to the town with the coast women, l
 [[lore-tokchihapaka|Fire-Keeping]]
 : the faith of the fire, and the knowers it distrusts
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

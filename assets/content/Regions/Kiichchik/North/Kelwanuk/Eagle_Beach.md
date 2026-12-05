@@ -4,7 +4,7 @@ name: {full: Eagle Beach, kelw: [tsilkasis]}
 type: place
 subType: settlement
 description: "Eagle Beach: a row of carved cedar plank houses facing a salmon river's mouth on a northern fjord, the village of the house that sits first on the coast."
-tags: [town, draft]
+tags: [town]
 data:
   culture: kelwanukclt
   demonym: null
@@ -30,7 +30,7 @@ Twelve houses stand on the beach. Each is a single great room of split cedar pla
 
 The chief of the Eagle House is the ninth [[being-lukwahakwa|Lukwahakwa]], who holds the first seat on the coast. The first to hold his name gave the [Killing Feast]{.name data-type="lore/history"} on this beach, and the people of Tsilkasis do not speak of it to guests.
 
-## The Challenge
+## The Present {#present}
 
 This winter the Eagle House must answer the Bear House of [[place-lamekis|Lamekis]], which has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not yet given. His nephew [[being-tuklaskapala|Tuklaskapala]], who holds the coast's seat at the compact's council, has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
 
@@ -60,5 +60,5 @@ The salmon run is the pulse of the village's year. In late summer the whole vill
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the northern nations
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

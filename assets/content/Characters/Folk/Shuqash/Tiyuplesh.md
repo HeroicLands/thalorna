@@ -4,7 +4,7 @@ name: {full: Tiyuplesh}
 type: being
 subType: npc
 description: The chief of Hipal Halaq, the Crossing Shore, who keeps the path of the dead and takes a bead in ten of every mourner's gift.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,6 +57,46 @@ A party that walks the headland at night in winter, at the lowest tides, sees so
 He is fifty-five, gray, courteous to grief and generous to the priests' house. A party that brings a dead companion to the Crossing Shore is treated with every kindness.
 
 What he wants is the Crossing Shore as crowded with mourners in his grandchildren's time as in his own.
+
+## Background
+
+He grew up in a fishing town on the windward headland, where families from every town come to send their dead's names off the ledge, and he watched the chief before him greet each mourning family himself. When he became chief he took the keeping of the path, the pool and the ledge.
+
+## Psyche
+
+### Personality
+
+Courteous to grief, generous to the priests' house, gray and unhurried.
+
+### Motivation
+
+He wants the Crossing Shore as crowded with mourners in his grandchildren's time as in his own.
+
+### Strengths
+
+He greets every mourning family himself, and the town's fishermen, divers and priests answer to him.
+
+### Weaknesses
+
+He measures every kindness to a mourner in beads, and the town's custom matters more to him than any one family's grief.
+
+## Social
+
+### Companions
+
+The astronomer-priests of the house, [[being-sitiqyush|Sitiqyush]] among them.
+
+### Patrons
+
+[[being-tiyupliq|Tiyupliq]], the Sky Elder, whose priests sing the names of the dead at his ledge.
+
+### Enemies
+
+No one declared.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Tiyuplesh is the chief of Crossing Shore and keeps the path, the pool and the ledge of the dead.
 
 ## Plot Hooks
 

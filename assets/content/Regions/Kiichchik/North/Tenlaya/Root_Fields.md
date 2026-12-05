@@ -45,6 +45,10 @@ West, beyond the coast range and its passes, lies the cedar coast of the [[affil
 
 The Root Fields are the meeting place of the plains and the coast. Robes and bison meat come over the passes from the east, shell and coastal goods over the coast range from the west, and both meet at the falls, where the western bands trade them on with their own dried salmon and roots. Obsidian from the volcanic country to the south goes east to the plains as arrowheads. A traveler going from the Grass People to the Cedar People or back goes through the falls in summer or not at all, because the passes close in winter.
 
+## Current Situation {#present}
+
+The western bands live on roots in spring, salmon in summer and autumn, and game in winter, and they come east to the summer gathering on the Cairn Plain once in a few years. Every summer the salmon run up to [[place-hiyespito|Hiye Spito]], and the bands build platforms out over the water. The Cedar People's traders come over the passes every summer for robes, roots and dried meat, and bring shell, coastal salmon and carved horn. The falls are where the goods of the plains and the coast meet.
+
 ## See Also {#see-also}
 
 [[place-tenlayargn|Tenlaya Region]]

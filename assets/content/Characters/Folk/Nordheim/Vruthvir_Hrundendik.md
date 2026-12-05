@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Vruthvir Hrundendik is a 64-year-old man who stands 5'9" tall with a light build. He has tanned skin, smooth complexion, black hair, and hazel eyes.
+Vruthvir Hrundendik is a 63-year-old man who stands 5'9" tall with a light build. He has tanned skin, smooth complexion, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

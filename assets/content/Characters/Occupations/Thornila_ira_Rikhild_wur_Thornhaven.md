@@ -4,7 +4,7 @@ name: {full: Thornila ira Rikhild wur Thornhaven}
 type: being
 subType: npc
 description: "A priestess of Árdavon at Thornhaven who organizes help for the vulnerable at the landing and serves the few followers of the faith on the Velanthian frontier."
-tags: [draft, clergy]
+tags: [clergy]
 data:
   icon: icon-person
   templatePriority: null
@@ -405,11 +405,17 @@ Thornila ira Rikhild wur Thornhaven is a 31-year-old woman who stands 6'0" tall 
 
 # Dossier {#dossier}
 
-Born in [[place-thornhaven|Thornhaven]] to a [[lore-varokhiclt|Varokh]] family with [[lore-velanthclt|Velanthian]] kin, Thornila became a priestess of [[affiliation-ardavon|Árdavon]] through the traders and mixed households of the frontier.
+**Age 31. Priestess of [[affiliation-ardavon|Árdavon]] at [[place-thornhaven|Thornhaven]]. Wants the strong to defend those who cannot defend themselves.**
 
 Thornila is devoted to the teachings of Árdavon and often organizes help for the vulnerable at Thornhaven’s landing. Her certainty in her own judgment can make that help feel like a debt rather than a gift. She urges those who can fight to defend the weak, yet she struggles to listen when the people she helps tell her what they need.
 
-At thirty-one, she is known to the small circle of Árdavon worshippers along the Velanthian frontier.
+## Background
+
+**Formation.** She was born in Thornhaven to a [[lore-varokhiclt|Varokh]] family with [[lore-velanthclt|Velanthian]] kin, and came to the faith of Árdavon through the traders and mixed households of the frontier.
+
+**The faith.** She is a priestess of Árdavon, known to the small circle of its worshippers along the Velanthian frontier.
+
+**Now.** She organizes help for the vulnerable at Thornhaven’s landing and argues for a war-band at the fort on the Thornwald crossing.
 
 ## Psyche
 
@@ -423,17 +429,19 @@ Thornila wants the village’s stronger households and warriors to defend those 
 
 ### Strengths
 
-She is passionate about her beliefs, and a strong leader.
+She is passionate about her beliefs and a strong leader.
+
+### Weaknesses
+
+She struggles to listen when the people she helps tell her what they need, and her help can feel like a debt.
 
 ## Social
 
 Thornila serves the few followers of Árdavon at Thornhaven, where Velanthian visitors and mixed households have brought the faith across the frontier. She is a priestess of that faith, while the village’s Shaman keeps its totem and rites.
 
-## Companions
+### Allies
 
-### Patrons
-
-Her supporters are traders and households who keep Árdavon’s rites. They shelter her work by choice, while other villagers keep the fox totem and ask their own Shaman for spiritual help.
+- **Traders and households who keep Árdavon’s rites**: They shelter her work by choice, while other villagers keep the fox totem and ask their own Shaman for spiritual help.
 
 ### Enemies
 
@@ -452,6 +460,9 @@ A Relief That Did Harm
 
 A Feud Over a Foreign Faith
 : A feud with Velanthian kin makes the faith Thornila serves suspect in Thornhaven. She can mediate, leave, or insist on staying, while the village's Shaman keeps the fox totem and its rites.
+
+The Fort She Argues For
+: Thornila argues louder than anyone for a war-band at the half-burned fort on the Thornwald crossing, because a garrison there stands between the Grukar and the clearings. Her Velanthian kin make the village ask whose fort she means, and she wants a party that has seen the crossing to say what it protects.
 
 A Shrine's Offer of a Settled Post
 : A Velanthian shrine offers Thornila a settled post. Taking it means leaving the few Thornhaven households who rely on her.

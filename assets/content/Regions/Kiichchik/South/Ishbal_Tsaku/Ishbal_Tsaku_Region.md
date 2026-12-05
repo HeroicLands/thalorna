@@ -47,7 +47,7 @@ Trade flows in multiple directions: from the highlands down to the coasts, from 
 
 Markets in the great cities—particularly [[place-nepaxel|Ne' P'ashel]] and Ts'alam Ne'—bustle with merchant cries in a dozen dialects.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 Ish'bal Tsa'ku quarrels over who counts. The priesthood levies every cargo, the Ts'enmah's inspectors weigh every town's tribute against its cords, and each of the realm's working towns keeps a count it would rather nobody checked. At Ts'alam Ne' the Ne'kalmah, the lord of the sea, keeps the city's fleet and its cords himself, and the inspectors come to the coast by appointment and count what he shows them. [[affiliation-stormfleet|The Storm Fleet]], the temple's navy in the same harbor, counts what it sees, and its Captain holds that the Ne'kalmah's cords are not the only ones that count his ships. Inland, [[affiliation-steelkin|The Steel Kin]] of Ne' Ki'ahkul meet the capital's inspectors at the edge of their town and walk them from forge to forge, and the merchants of Ne' P'ashel want to buy steel at forges the smiths will not open to them. A piece of steel without a kin group's mark is steel that should have gone into the Ts'enmah's weight, and somebody in the south is selling it.
 

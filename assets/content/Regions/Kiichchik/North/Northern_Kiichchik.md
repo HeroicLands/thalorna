@@ -82,6 +82,10 @@ The [Red Quarry]{.name data-type="place/site"}, where the compact's council meet
 
 North of the Maple People and the grasslands lies the [[place-kawiskakrgn|Kawiskak Region]], the boreal forest of spruce, rock and lakes, which runs out into tundra at the treeline. It is sparse hunting country, held by the family bands of the [[lore-kawiskakclt|Spruce People]], who meet at the fishing lakes in summer and trade furs and copper south at the forest's edge. Beyond the treeline small bands of caribou hunters live on the barren grounds, between the Maple People's reach and the Ice-Edge People's coast.
 
+## Current Situation {#present}
+
+Five nations bound by the [[affiliation-redstncmpct|Red Stone Compact]] hold most of the north, and the compact argues every summer whether a danger to one nation is a danger to all, and has never settled it. Three dangers press on it. Expeditions probing north across Ch'akul Tsa'kul reach the Turquoise People first and the One Fire after them. [[lore-nordheimnclt|Nordmen]] have come three times in twenty-one years across the eastern ocean, and the last landing on the Maple People's coast was a year ago. Kin of the Ice-Edge People are moving east along the arctic coasts and pushing older peoples south toward the Maple People's northern edge.
+
 ## See Also {#see-also}
 
 [[affiliation-redstncmpct|Red Stone Compact]]

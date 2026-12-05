@@ -4,7 +4,7 @@ name: {full: The Count of the Suns, kiichek: [ts'obel kil ts'en]}
 type: lore
 subType: literature
 description: "The recitation the Reckoner of Ages gives at the Binding of the Serpent, as the serpent-keepers of K'ankul give it: the four dead suns read out like a builder's record of a collapse, the maize people made able to give back, the count of the fifth sun to the year, and the end of it, which is counted and locked away."
-tags: [draft, kiichchik]
+tags: [kiichchik]
 data:
   packFolder: settinglore
   form: binding recitation

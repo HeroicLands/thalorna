@@ -47,6 +47,10 @@ The Pine People's speaker [[being-okwiahasterio|Okwiahasterio]], Watches the Bea
 
 Furs go south: beaver, marten, otter and moose hide, down the rivers to the Falls Country. Maize comes north, with copper blades, beads and pots. The bands bring caribou hides and the tools of the far north, and they have begun to bring news of the newcomers from the ice, which the Pine People's runners carry to the Kettle every spring.
 
+## Current Situation {#present}
+
+Hunting bands from the far woods have camped along the Pine People's rivers in birchbark lodges for three summers now. They say that newcomers from the ice have taken their coasts and caribou crossings, and they are asking to come in. The villages are divided. Some clan mothers want to adopt the bands family by family, as the Grove has always taken in captives. Some want to trade with them and keep them outside the palisade, and the young men want to drive them off before they are too many. The Pine People's runners carry the bands' news of the newcomers to the Kettle every spring.
+
 ## See Also {#see-also}
 
 [[place-osetakonargn|Osetakona Region]]

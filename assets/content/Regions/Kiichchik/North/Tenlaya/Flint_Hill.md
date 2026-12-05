@@ -4,7 +4,7 @@ name: {full: Flint Hill, tenl: [kopen mokin]}
 type: place
 subType: settlement
 description: "Flint Hill: the upstream village of the Village River, whose lodge owners own the flint pits in the bluffs above it, and whose men catch eagles by hand from pits on the ridges."
-tags: [village, draft]
+tags: [village]
 data:
   culture: tenlayaclt
   demonym: null
@@ -42,7 +42,7 @@ Eagle catching belongs to Flint Hill, and the men of the village teach it to no 
 
 Flint Hill is the last village up the river. Above it the valley narrows, the grass thins into aspen parkland, and the northern bands go on toward the forest to trade with the [Spruce People]{.name data-type="lore/culture"}. When they come back down the river in autumn, they bring furs, birch-bark canoes, and copper from beyond the forest, and Flint Hill trades for them first. A birch-bark canoe from the north is the finest thing on the river, and the village keeps three of them for ferrying the lodge owners across.
 
-## The Old Points
+## The Failing or the Quarrel {#present}
 
 Last summer a lodge owner's daughter, digging deeper than anyone had dug on that stretch of bluff, broke into a pocket of stone below the flint layer and found eleven spear points laid together in red earth. Each is longer than a hand, thin as a leaf and fluted down both faces, made by a skill nobody on the plains has. The bundle keeper (_chekanka_) of the village has wrapped them in a new robe and keeps them in the bundle lodge, and says they belong to the people who lived on the plains before the herds came up out of the [Breathing Hole]{.name data-type="place/feature"}. A war leader of the Coyote band has offered forty robes for one of them, and the bundle keeper has said no.
 

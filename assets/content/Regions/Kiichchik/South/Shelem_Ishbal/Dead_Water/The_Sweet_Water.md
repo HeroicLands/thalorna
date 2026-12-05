@@ -25,6 +25,10 @@ The lake is round and shallow, a few hours' poling across, and its bottom is whi
 
 A traveler who drinks from the Sweet Water feels well for a day, better than he has felt since the gate. Then it takes him one of two ways. Some go mad: they grow quiet, then cheerful, and walk into the swamp in the night, smiling. The rest waste away over weeks, eating and drinking as much as they can hold and growing thinner with every day, until they die looking like men who have starved. The returners' accounts tell of whole parties found on the white shore, with their water jars full of the lake.
 
+## Converging Interests {#present}
+
+The lake is clear, the shore is firm and dry, and the water tastes sweet. It is the safest-looking camp in the Dead Water, and parties are found on its white shore with their jars full of the lake. A party that arrives with its own water running low is the party in danger.
+
 ## See Also {#see-also}
 
 [[place-deadwater|The Dead Water]]

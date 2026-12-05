@@ -4,7 +4,7 @@ name: {full: "Ch'al Pu'uts"}
 type: place
 subType: settlement
 description: "Beneath the Mesa: the Shelem town at the foot of a sheer-walled table mountain, where oath-bound herbalists sell the vision-vine and plants found nowhere else, and the rarest goods of the jungle change hands."
-tags: [town, draft]
+tags: [town]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -37,7 +37,7 @@ The herbalists' most expensive goods are the plants they say come from the top o
 None of the herbalists of Ch'al Pu'uts has been to the top of the mountain. Halfway up the north face, hidden behind the fall of the waterfall's mist, a deep cleft opens in the wall, and its floor holds a hanging garden of the mesa's own plants, seeded from above and watered by the falls. One family reaches it by a ladder of lianas it renews each dry season, and sells the plants of the cleft to the others, who sell them on as their own climbing. The top of the mountain is as far beyond that family as it is beyond anyone else.
 :::
 
-## Who Governs
+## The Present {#present}
 
 Ch'al Pu'uts is a council town, governed by the heads of its herbalist families and its master merchants together with the priests of its one temple. The council chooses a Ts'omeshmah each year, when the town renews its agreements with the river towns and sends its gifts north, and the speaker is nearly always the head of an herbalist family, because the merchants of the town have little to sell that the herbalists do not supply. The town keeps no levy. The highland peoples around it trade with it and owe it nothing.
 

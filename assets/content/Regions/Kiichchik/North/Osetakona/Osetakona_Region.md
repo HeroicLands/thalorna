@@ -62,6 +62,10 @@ To the west the forest gives way to the grassland of [[place-tenlayargn|P'enqal 
 
 The Maple People's canoes carry copper, furs, maple sugar and dried fish along the waterways to Ha'nal Shi'lan and on to the other nations. Their copper reaches every corner of the north, and the One Fire's engravers depend on it.
 
+## Current Situation {#present}
+
+The great council of the Grove sits at Ostakaten, the Kettle, in the Falls Country. The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]] with the One Fire to the southwest, and its canoes carry copper, furs, maple sugar and dried fish along the waterways to the frontier and beyond. Its copper reaches every corner of the north, and the One Fire's engravers depend on it.
+
 ## See Also {#see-also}
 
 [[affiliation-osetakona|Osetakona]]

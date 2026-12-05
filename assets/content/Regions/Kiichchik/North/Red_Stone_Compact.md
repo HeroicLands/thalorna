@@ -38,6 +38,7 @@ data:
       Rememberer: >-
         A Delegate of the Maple People who recites the compact's past agreements at the opening of each council; an agreement no Rememberer recites is held never to have been made.
   seat: null
+  range: [osetakonargn, tokchiaskargn, tenlayargn, teyumirgn, kelwanukrgn]
   population: {actual: null}
   economy: []
   lore: []
@@ -114,6 +115,10 @@ The compact has one strong answer: a nation under attack can send Pipe Bearers t
 ## Outside the Compact
 
 Two peoples of the north stand outside the compact. The [[affiliation-shuqash|Shell-Bead People]] of the southwestern coast are rich, crowded and walled off by mountains and desert, and they see no need for it; the Cedar People and the Turquoise People both trade with them and court them. The Ice-Edge People of the far northwest are remote, self-sufficient and uninterested in southern quarrels. A pipe kinsman of the compact has no standing with either.
+
+## What It Is Fighting About {#present}
+
+The compact's question is whether one nation's danger is everyone's, and it answers it worst. A nation under attack sends Pipe Bearers to every other nation, and a nation that smokes has accepted the danger as its own, while a refusal is remembered and the Rememberers recite both. Probes from the southern city-states cross [[place-chakultzklrgn|Ch'akul Tsa'kul]] and strike the Turquoise People first and the One Fire second, and the Maple People, who have never seen a southern soldier, ask why they should send warriors. Nordmen from the [[place-nrdlndsrgn|Nordlands]] have raided the Maple People's coast, and the Grass People, who have never seen the sea, ask why they should help. Kin of the [[affiliation-tikupilarit|Ice-Edge People]] are moving east along the frozen coasts, and the older peoples of the arctic fringe fall back south before them into the Maple People's northern hunting country. The Maple People and the One Fire contest [[place-hanalxilanrgn|Ha'nal Shi'lan]]. The Grass People leave the council early every summer, the others suspect the Turquoise People of standing too close to the south, and the One Fire is the nation most tempted to a private bargain with it. The [[affiliation-shuqash|Shell-Bead People]] and the Ice-Edge People stand outside, and the Cedar People and the Turquoise People both court the first.
 
 ## See Also {#see-also}
 

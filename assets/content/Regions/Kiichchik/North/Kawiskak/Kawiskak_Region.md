@@ -58,7 +58,7 @@ North, the forest thins. The spruce grow shorter and further apart and stand in 
 
 The Barren-Ground People live out there. They are an older people of the open land: small bands in hide tents and half-sunken houses ringed with stone, who spear caribou at river crossings with lances and take seal on the ice of the Bitter Water's shore. They also dig copper. Lumps of pure copper lie in the gravels of the [Copper River]{.name data-type="place/feature"} in the far north-west, and every late summer the Barren-Ground bands bring them to the treeline and trade them to the forest bands for spruce gum, birch bark and wood for spear shafts. That copper goes south from hand to hand. In the hills above the river a Barren-Ground band keeps its winter meat in [[place-stonerooms|the Stone Rooms]], square rooms cut into a cliff above a caribou crossing, which none of its people remembers cutting.
 
-Now the [[affiliation-tikupilarit|Ice-Edge People]]' kin are moving east along the arctic coasts, with dog teams, big skin boats and harpoons whose heads turn in the wound. They take the coasts, the sealing grounds and the best caribou crossings, and the Barren-Ground People fall back south toward the trees. Each winter more of their bands come into the forest, onto ground the Spruce People's bands have hunted for generations. Some forest bands take them in and some drive them off. A few of the northernmost Spruce bands have given up their ground and moved south-east into the Pine People's country.
+Now the [[affiliation-tikupilarit|Ice-Edge People]]' kin are moving east along the arctic coasts, with dog teams, big skin boats and harpoons whose heads turn in the wound. They take the coasts, the sealing grounds and the best caribou crossings, and the Barren-Ground People fall back south toward the trees. Each winter more of their bands come into the forest, onto ground the Spruce People's bands have hunted for generations. Ice-Edge families follow them into the trees when the herds fail. The forest bands call anyone who comes out of the barrens a Barren-Ground person, whichever people they belong to, and most bands below the treeline do not tell the older people from the newcomers. Some forest bands take them in and some drive them off. A few of the northernmost Spruce bands have given up their ground and moved south-east into the Pine People's country.
 
 ## Borders
 
@@ -73,6 +73,10 @@ Furs and copper go south. Beaver, marten, otter and lynx pelts, the Barren-Groun
 ## The Bands and Their Lakes
 
 Each winter band of the Spruce People holds its own ground, and each comes down to a summer lake when the ice goes out. In the far north the [[affiliation-apowak|Apowak]], the Loon band, winter around the [[place-apowosipa|Apowosipa]], the Loon Lake, where eight bands meet below the treeline and a starving family of Barren-Ground People has stayed since last winter. South of it and down the rivers, the [[affiliation-kopiskak|Kopiskak]], the Beaver band, summer at the [[place-kopiskosipa|Kopiskosipa]], the Beaver Lake, and their beaver have not come back since they shared their ground with strangers. In the north-west the [[affiliation-tapiskak|Tapiskak]], the Copper band, summer at the [[place-tapiskosipa|Tapiskosipa]], the Copper Lake, and go up from it to the treeline each late summer to trade for the Barren-Ground copper. In the south the [[affiliation-okiskak|Okiskak]], the Fish band, winter above the Fish Lake, keep its sturgeon falls, and meet the Grass People there each summer.
+
+## Current Situation {#present}
+
+The bands hold their own winter ground and come down to a summer lake when the ice goes out. No Spruce band belongs to the [[affiliation-redstncmpct|Red Stone Compact]], and none has sent anyone to its council. At the Loon Lake eight bands meet below the treeline, and a starving family of Barren-Ground People has stayed there since last winter. The northern bands come south to the Fish Lake each summer to trade with the Grass People.
 
 ## See Also {#see-also}
 
@@ -121,5 +125,5 @@ Each winter band of the Spruce People holds its own ground, and each comes down 
 [[lore-ostinak|Givers]]
 : the faith: the animals that give themselves, the shaking lodge and the ice in the heart
 
-[[scenario-fatbeforelake|The Fat Before the Lake]]
+[[scenario-fatbeforelake|The Fat Before the Lake]]{.show}
 : a scenario set here

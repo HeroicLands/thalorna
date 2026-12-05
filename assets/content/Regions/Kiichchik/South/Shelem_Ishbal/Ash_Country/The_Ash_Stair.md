@@ -17,6 +17,10 @@ data:
 
 The Ash Stair, Pu'talal K'aipuk (the stair of ash), is the first day in [[place-xelemixbalrgn|Shelem Ish'bal Region]]. Below the place where the guides of [[place-xelemchalix|Shelem Ch'alish]] turn back, the high ground of the threshold breaks off in a long slope of gray ash terraces, each a few spans deep and a few hundred paces wide, falling a full day's walk to the floor of [[place-ashcountry|the Ash Country]]. From the top a party sees the whole of its first week laid out below it: the plain, the cones, the steam of [[place-boilingground|the Boiling Ground]], and the mountains standing pale to the west.
 
+## History {#history}
+
+The Stair has been the first day of the waste for every party the gate has knotted. The dead who stand in the ash on its lower terraces are travelers who stopped to wait out a storm and were buried standing, and nobody digs them out. The wind uncovers new ones every season and buries others.
+
 ## The Descent
 
 The terraces are soft. Each one gives a little under the foot and slides a little toward the next, and a party that tries to hurry starts a slide that carries the ash, and the party, down three or four terraces at once. The returners' advice is to go down slowly, in a single line, with each traveler stepping into the prints of the one ahead. A party that leaves the gate at first light reaches the foot of the Stair at dusk, if the wind holds.
@@ -31,6 +35,10 @@ The Stair is full of the dead. They stand in the ash on the lower terraces, upri
 
 More parties turn back on the Stair than anywhere else in the waste. A party sees the country below it, or loses its first member to a slide or a storm, and climbs back to the gate within the week. The cord-keeper knots its members home like any other returners, and the gate gives them their gate-names. In the southern cities everyone knows which gate-names were earned on the Stair, and a lord who swore his oath to its foot is not much honored at a rite.
 
+## What Is There Now {#present}
+
+The terraces are soft and slide, and an ash-storm can rise in the time it takes to eat. The dead stand in the ash on the lower terraces, roped in lines, and nobody digs them out. More parties turn back here than anywhere else in the waste, and the cord-keeper at the gate knots each of them home like any other returners.
+
 ## See Also {#see-also}
 
 [[place-ashcountry|The Ash Country]]
@@ -42,7 +50,7 @@ More parties turn back on the Stair than anywhere else in the waste. A party see
 [[place-boilingground|The Boiling Ground]]
 : the next landmark, two days south
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
 
 # The Truth of the Ash Stair {#truth .secret}

@@ -50,7 +50,7 @@ Salt is a crucial K'ankul export—produced by evaporation in coastal salt pans,
 
 The system of sacred pools itself generates trade: the rare minerals and salts that precipitate in the water of a sacred pools, the cave pearls and stone formations that are believed to hold mystical power, and the underground waters themselves (which are traded in sealed containers as sacred offerings) flow into the hands of K'ankul merchant families who have inherited the right to harvest specific sacred pools. Pilgrims journey to K'ankul specifically to obtain these pool-touched materials, viewing them as objects of profound spiritual power.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 K'ankul quarrels with Ish'ilankul over whether it is a partner or a tributary, and the quarrel turns on the day-tables. [[affiliation-ishilanshulum|The Star House]] at [[place-kankul2|K'ankul]] computes the tables for every city the cords reach, Ish'ilankul's among them, and K'ankul is treated as a partner in the management of the faith because no one has found a way to do without them. The courts of Ish'ilankul call that partnership a courtesy, and the hawks among them want it reduced to plain tribute before the round turns. The house keeps its arithmetic in K'ankul and sends the cities only its conclusions. [[affiliation-shaqalob|The Severers]], whose every sentence rests on a table, ask to see that arithmetic more often than anyone, and are shown it in K'ankul and nowhere else. Within the realm the cities quarrel with the house as well. Their court reckoners compete for a finer count than their neighbors', and a city whose reckoner catches the house in an error has something to sell.
 
