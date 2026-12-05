@@ -104,11 +104,11 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 - _Bargain._ The oath names the Samonta's line, not the household, and a new oath with a lighter price can be sworn if the party offers it: one night's dream each season, freely given, from the Samonta's own head.
 - _Purge._ A Jvelita can burn the cold out of the seam with his ember, at the cost of the ember and the water.
 - _Pay the debt._ The Samonta may descend himself. The oath is satisfied by the line's own blood and not by servants. He was always willing, and was always afraid.
-- _Ask her name._ She has one, and has not heard it in an age. It is Jalkini, written under the oath on the ledger's first page. A party that reads it there and speaks it gives her a reason to listen.
+- _Ask her name._ She has one, and has not heard it in an age. It is Jalkini, written under the oath on the ledger's first page. A party that reads it there and speaks it gives her a reason to listen, and she hears a bargain or the Samonta's offer from someone who has named her.
 
-**Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again; the line has kept the oath and never the thing it was made with. She will release the sleepers to someone who talks to her.
+**Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again; the line has kept the oath and never the thing it was made with. While the oath stands as it was sworn, she holds every sleeper on the ledges and releases none. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper go, the oldest with the newest. Her death or the purge ends her hold, and the sleepers wake then too. Talking with her is how a party brings her to settle; talk alone frees nobody.
 
-**Consequences.** Kill her and the seam fails, and the fort and three other wells go dry. Bargain, and the fort keeps its water at a price it can afford. Leave her, and the sleepers go on.
+**Consequences.** Kill her and the seam fails, and the fort and three other wells go dry. Bargain, and the fort keeps its water at a price it can afford. Leave the oath unsettled, and the sleepers stay on the ledges.
 
 **If bypassed.** A party that stops at the stair's foot and does not enter the room finds the water on the stair rising behind it.
 
@@ -116,7 +116,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 
 **Purpose.** The twist and the reward.
 
-**Situation.** Whatever the party chooses, the sleepers on the ledges stir. They are alive. The bonded servants sent down in the grandfather's day, and the strangers without kin, have slept in the lower room for decades, tended in their sleep and unaged. If the Well-Mother releases them, they wake as they were, and their world is decades gone.
+**Situation.** Once the oath is settled or her hold is ended, the sleepers on the ledges stir. They are alive. The bonded servants sent down in the grandfather's day, and the strangers without kin, have slept in the lower room for decades, tended in their sleep and unaged. They wake as they were, and their world is decades gone.
 
 **NPCs and threats.** The sleepers wake confused, frightened and hungry. Among them is the herder woman's son from the hook, who stands up on the ledge and asks what year it is. Beside him is a man in the dress of a generation ago, a servant of the grandfather's, who knows the oath's text and says it aloud. There is no villain in the room. The Samonta, if he lives, kneels in the water and weeps.
 
@@ -131,7 +131,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 
 **Consequences.** The household breaks apart or knits together depending on how the Samonta is treated. The next dry season tests the new terms.
 
-**If bypassed.** The Well-Mother lets the sleepers go herself, a few at a time, over the next season, and the fort fills with strangers who do not know the year.
+**If bypassed.** A party that settles the oath and climbs out before the sleepers wake leaves them to the Well-Mother, who lets them go herself, a few at a time, over the next season, and the fort fills with strangers who do not know the year. After her death or the purge they wake together in the dark and climb out unled. A party that leaves the oath unsettled frees nobody, and the sleepers stay on the ledges.
 
 ## Aftermath {#aftermath}
 

@@ -48,7 +48,7 @@ She stands at the center of the black pool, tall and smiling. Her voice changes 
 
 She asks questions and listens to the answers. She wants to be known.
 
-She is a thing of dream and cold. She fights with sleep, the stair and, when pressed, the chill from the shaft. Steel cannot cut her. Fire drives her back from the pool's edge. Her name is Jalkini. She has not heard it in an age, it is written on the first page of the Samonta's ledger under the _kortu_, and a visitor who speaks it gives her a reason to listen. Killing her fails the seam, and the fort and three other wells go dry.
+She is a thing of dream and cold. She fights with sleep, the stair and, when pressed, the chill from the shaft. Steel cannot cut her. Fire drives her back from the pool's edge. Her name is Jalkini. She has not heard it in an age, it is written on the first page of the Samonta's ledger under the _kortu_, and a visitor who speaks it gives her a reason to listen. She settles the oath only by talking it through with someone: a new oath sworn with her, or the Samonta's own descent. Killing her fails the seam, and the fort and three other wells go dry.
 
 ## Signs
 
@@ -72,7 +72,7 @@ She is attentive, patient and gentle. She asks questions and listens to every an
 
 She wants to be spoken to.
 
-She wants the sleepers kept and the oath renewed. She does not understand that anyone would call the exchange cruel, and she will not release one sleeper while another is owed.
+She wants the sleepers kept and the oath renewed. She does not understand that anyone would call the exchange cruel. While the oath stands as it was sworn she releases no sleeper. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper on the ledges go. Her death, or the purge of the seam, ends her hold and wakes them all.
 
 ### Strengths
 

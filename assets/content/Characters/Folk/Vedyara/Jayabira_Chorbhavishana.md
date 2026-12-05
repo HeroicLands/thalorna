@@ -428,7 +428,7 @@ The well gives water because the line has sworn it a life in every dry season, a
 
 **The inheritance.** Jayabira was twenty when his father put the Samonta's seal-ring on his hand, and he has held [[place-madukupa|Madukupa]] for nearly thirty years. He grew up at the high table of a household whose fame is its cup, and he learned hospitality as other boys learn the sword.
 
-**The wall.** He has walked the wall at night since his father's death and sleeps in the afternoon. Caravan masters call him the kindest Samonta on the road, and he takes the praise as if it were a debt.
+**The wall.** For a year he has walked the wall at night and slept in the afternoon. Caravan masters call him the kindest Samonta on the road, and he takes the praise as if it were a debt.
 
 **The heir.** His son Anandabira is sixteen, and Jayabira has begun to arrange everything the boy will inherit as if it were already a ledger.
 
