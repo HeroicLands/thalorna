@@ -100,7 +100,7 @@ Her Son
 ## Plot Hooks
 
 The Marriage Offer
-: A captive girl, the daughter of the Koserur war captain's blood-brother, has been offered in marriage to the dovaq's son. The offer expires on a day Kharulun has named, and the Koserur ask a stranger to carry their answer. The girl is [Fazhina]{.name data-type="being/npc"}, and her father is the warband's Second, [[being-shirvandkhrznd|Shirvand Khorzand]].
+: A captive girl, the daughter of the Koserur war captain's blood-brother, has been offered in marriage to the dovaq's son. The offer expires on a day Kharulun has named, and the Koserur ask a stranger to carry their answer. The girl is [Jilaqlun]{.name data-type="being/npc"}, and her father is the warband's Second, [[being-shirvandkhrznd|Koyozdovaq Koserur]].
 
 Fifty Horses
 : The Koserur say the price is more than their herds can bear. Kharulun asks a party to count the horses on the Koserur southern graze and tell her what is left to lose.

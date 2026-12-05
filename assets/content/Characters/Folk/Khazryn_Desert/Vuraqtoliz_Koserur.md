@@ -1,6 +1,6 @@
 ---
 shortcode: razasharvrdn
-name: {full: Razashar Varidan}
+name: {full: Vuraqtoliz Koserur}
 type: being
 subType: npc
 description: "Master Archer of the Tigh'Savaran, who shoots true from a galloping horse and owes a Qibudur horse-trader more than he can pay."
@@ -32,17 +32,17 @@ data:
 
 # Appearance {#appearance}
 
-Razashar Varidan is a 29-year-old man who stands 5'6" tall and is of light build, with black hair and amber eyes. He wears a horn thumb-ring and keeps three bows strung in turn.
+Vuraqtoliz Koserur is a 29-year-old man who stands 5'6" tall and is of light build, with black hair and amber eyes. He wears a horn thumb-ring and keeps three bows strung in turn.
 
 # Dossier {#dossier}
 
-Razashar Varidan is the Master Archer of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]]. He trains the young riders to shoot at the gallop and is the best bow in the band.
+Vuraqtoliz Koserur is the Master Archer of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]]. He trains the young riders to shoot at the gallop and is the best bow in the band.
 
 ## Background
 
 **The bow.** He hits a running target from a galloping horse more often than any rider of the Koserur, and he knows it.
 
-**The debt.** He has gambled against horse-traders at the markets, and he owes [[being-kodujibunqbdr|Kodujibun Qibudur]] more than a season's share could pay. [[being-orqazkenodksrr|Orqazkenod]] knows that he is in debt but not to whom, and Razashar is too proud to tell him.
+**The debt.** He has gambled against horse-traders at the markets, and he owes [[being-kodujibunqbdr|Kodujibun Qibudur]] more than a season's share could pay. [[being-orqazkenodksrr|Orqazkenod]] knows that he is in debt but not to whom, and Vuraqtoliz is too proud to tell him.
 
 ## Psyche
 
@@ -79,6 +79,6 @@ He gambles and overrates himself. His creditor is a Qibudur, and the Qibudur wan
 
 ## Plot Hooks
 
-1. **The debt comes due.** Kodujibun wants the Koserur well locations and the timing of the strike. Razashar has neither agreed nor refused, and a party that learns of it must choose whether to tell the captain.
-2. **Horses for the debt.** Razashar asks a party to win or buy enough horses at the market to clear his debt before the strike.
-3. **The shooting match.** Razashar has staked the band's spare horse on a match against a Qibudur archer, and he wants a second bow he can trust.
+1. **The debt comes due.** Kodujibun wants the Koserur well locations and the timing of the strike. Vuraqtoliz has neither agreed nor refused, and a party that learns of it must choose whether to tell the captain.
+2. **Horses for the debt.** Vuraqtoliz asks a party to win or buy enough horses at the market to clear his debt before the strike.
+3. **The shooting match.** Vuraqtoliz has staked the band's spare horse on a match against a Qibudur archer, and he wants a second bow he can trust.

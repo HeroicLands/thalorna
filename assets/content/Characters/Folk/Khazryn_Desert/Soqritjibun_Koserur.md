@@ -1,9 +1,9 @@
 ---
 shortcode: parvuzhanszdr
-name: {full: Parvuzhan Sazadar}
+name: {full: Soqritjibun Koserur}
 type: being
 subType: npc
-description: "Scout of the Tigh'Savaran, a limping veteran who tracks better than anyone in the band except Kavezhan and trusts caution more than speed."
+description: "Scout of the Tigh'Savaran, a limping veteran who tracks better than anyone in the band except Jiboqyemok and trusts caution more than speed."
 tags: []
 data:
   icon: icon-person
@@ -32,11 +32,11 @@ data:
 
 # Appearance {#appearance}
 
-Parvuzhan Sazadar is a 40-year-old man who stands 5'6" tall and is of medium build, with greying black hair and gray eyes. An old arrow wound in his thigh gives him a limp on foot, and none in the saddle.
+Soqritjibun Koserur is a 40-year-old man who stands 5'6" tall and is of medium build, with greying black hair and gray eyes. An old arrow wound in his thigh gives him a limp on foot, and none in the saddle.
 
 # Dossier {#dossier}
 
-Parvuzhan Sazadar is a Scout of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]], and a Sworn Blade of long standing. He is the band's best tracker after [[being-kavezhanmhvrn|Kavezhan Mahvaran]], and more cautious.
+Soqritjibun Koserur is a Scout of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]], and a Sworn Blade of long standing. He is the band's best tracker after [[being-kavezhanmhvrn|Jiboqyemok Koserur]], and more cautious.
 
 ## Background
 
@@ -67,7 +67,7 @@ He is slow on foot, and his caution reads to the angrier riders as fear.
 ### Companions
 
 - [[being-orqazkenodksrr|Orqazkenod Koserur]]: His captain.
-- [[being-kavezhanmhvrn|Kavezhan Mahvaran]]: The band's first scout, whose reports he checks.
+- [[being-kavezhanmhvrn|Jiboqyemok Koserur]]: The band's first scout, whose reports he checks.
 
 ### Enemies
 
@@ -80,6 +80,6 @@ He is slow on foot, and his caution reads to the angrier riders as fear.
 
 ## Plot Hooks
 
-1. **The old track.** Parvuzhan has found a track that suggests the captives were moved from one of Kavezhan's camps, and he asks a party to follow it while the band argues.
-2. **The cautious word.** Parvuzhan wants an outsider to tell the captain what he has seen, because Shirvand will not hear it from him.
-3. **The Qibudur archer.** Parvuzhan has recognized at a market the Qibudur archer who wounded him, and he asks a party to learn the man's name before he decides what to do.
+1. **The old track.** Soqritjibun has found a track that suggests the captives were moved from one of Jiboqyemok's camps, and he asks a party to follow it while the band argues.
+2. **The cautious word.** Soqritjibun wants an outsider to tell the captain what he has seen, because Koyozdovaq will not hear it from him.
+3. **The Qibudur archer.** Soqritjibun has recognized at a market the Qibudur archer who wounded him, and he asks a party to learn the man's name before he decides what to do.

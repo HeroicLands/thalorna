@@ -1,6 +1,6 @@
 ---
 shortcode: kavezhanmhvrn
-name: {full: Kavezhan Mahvaran}
+name: {full: Jiboqyemok Koserur}
 type: being
 subType: npc
 description: "Scout of the Tigh'Savaran, the fastest rider of the band, who has watched the Kenodur camps alone for months and found two where the captives may be held."
@@ -32,11 +32,11 @@ data:
 
 # Appearance {#appearance}
 
-Kavezhan Mahvaran is a 25-year-old man who stands 5'5" tall and is of light build, with black hair and brown eyes. He rides a small dun mare and carries his water in two skins slung under her belly.
+Jiboqyemok Koserur is a 25-year-old man who stands 5'5" tall and is of light build, with black hair and brown eyes. He rides a small dun mare and carries his water in two skins slung under her belly.
 
 # Dossier {#dossier}
 
-Kavezhan Mahvaran is a Scout of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]]. He is the fastest rider in the band, and he knows the [[affiliation-kndrtrb|Kenodur]] camps and patrols better than any rider of the Koserur.
+Jiboqyemok Koserur is a Scout of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]]. He is the fastest rider in the band, and he knows the [[affiliation-kndrtrb|Kenodur]] camps and patrols better than any rider of the Koserur.
 
 ## Background
 
@@ -67,8 +67,8 @@ He has seen the camps but not the captives, and he cannot tell which camp holds 
 ### Companions
 
 - [[being-orqazkenodksrr|Orqazkenod Koserur]]: His captain, who is weighing the two camps.
-- [[being-parvuzhanszdr|Parvuzhan Sazadar]]: The band's veteran scout, more cautious than he is.
-- [[being-ashudarkhvndr|Ashudar Khavandar]]: The youngest scout, whom he does not take south.
+- [[being-parvuzhanszdr|Soqritjibun Koserur]]: The band's veteran scout, more cautious than he is.
+- [[being-ashudarkhvndr|Iqodbiiloq Koserur]]: The youngest scout, whom he does not take south.
 
 ### Enemies
 
@@ -81,6 +81,6 @@ He has seen the camps but not the captives, and he cannot tell which camp holds 
 
 ## Plot Hooks
 
-1. **Which camp.** Kavezhan asks a party whose faces the Kenodur do not know to ride into one of the two camps and count who is held there.
-2. **The moved camp.** One of the two camps has struck its tents, and Kavezhan needs a second rider to follow its track while he watches the other.
-3. **The hidden water.** Kavezhan guides a party across the southern steppe in return for news of the Kenodur patrols it has met.
+1. **Which camp.** Jiboqyemok asks a party whose faces the Kenodur do not know to ride into one of the two camps and count who is held there.
+2. **The moved camp.** One of the two camps has struck its tents, and Jiboqyemok needs a second rider to follow its track while he watches the other.
+3. **The hidden water.** Jiboqyemok guides a party across the southern steppe in return for news of the Kenodur patrols it has met.

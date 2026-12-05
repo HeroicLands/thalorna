@@ -40,7 +40,7 @@ Kodujibun Qibudur holds the office of Keeper of the Feud among the [[affiliation
 
 ## Background
 
-Kodujibun is the Keeper of the Feud of the [[affiliation-qbdrtrb|Qibudur]] and a horse-trader who holds debts across the central steppe. He holds the debt of [[being-razasharvrdn|Razashar Varidan]], the Master Archer of the Koserur warband, and wants it repaid in information about the Koserur wells. He records what the Qibudur owe and are owed in blood and in horses, and he does not always tell the two apart.
+Kodujibun is the Keeper of the Feud of the [[affiliation-qbdrtrb|Qibudur]] and a horse-trader who holds debts across the central steppe. He holds the debt of [[being-razasharvrdn|Vuraqtoliz Koserur]], the Master Archer of the Koserur warband, and wants it repaid in information about the Koserur wells. He records what the Qibudur owe and are owed in blood and in horses, and he does not always tell the two apart.
 
 ## Psyche
 
@@ -75,7 +75,7 @@ Blood and Horses
 ### Enemies
 
 [[affiliation-ksrrtrb|Koserur]]
-: Whose Master Archer, [[being-razasharvrdn|Razashar Varidan]], owes him.
+: Whose Master Archer, [[being-razasharvrdn|Vuraqtoliz Koserur]], owes him.
 
 [[affiliation-grdrtrb|Guredur]]
 : Over the seeps.

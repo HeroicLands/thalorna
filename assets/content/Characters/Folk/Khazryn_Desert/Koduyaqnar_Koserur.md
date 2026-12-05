@@ -1,6 +1,6 @@
 ---
 shortcode: rostadartvrd
-name: {full: Rostadar Tavrud}
+name: {full: Koduyaqnar Koserur}
 type: being
 subType: npc
 description: "Horse-Master of the Tigh'Savaran and a shaman's apprentice, whose readings of the wind-spirits have twice foretold Kenodur movements."
@@ -32,11 +32,11 @@ data:
 
 # Appearance {#appearance}
 
-Rostadar Tavrud is a 27-year-old man who stands 5'7" tall and is of medium build, with black hair and dark brown eyes. He wears a shaman's apprentice's strip of storm-blue felt in his hair.
+Koduyaqnar Koserur is a 27-year-old man who stands 5'7" tall and is of medium build, with black hair and dark brown eyes. He wears a shaman's apprentice's strip of storm-blue felt in his hair.
 
 # Dossier {#dossier}
 
-Rostadar Tavrud is the Horse-Master of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]], and an apprentice to the tribe's shaman. He tends the war-steeds and reads the wind-spirits for the band.
+Koduyaqnar Koserur is the Horse-Master of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]], and an apprentice to the tribe's shaman. He tends the war-steeds and reads the wind-spirits for the band.
 
 ## Background
 
@@ -80,6 +80,6 @@ His growing influence over the riders makes the captain watch him, and a wrong r
 
 ## Plot Hooks
 
-1. **The reading.** Rostadar wants a stranger present when he reads the wind before the strike, so that no rider can say he read it to please the captain.
-2. **The lame mare.** The band's best war-mare has gone lame, and Rostadar asks a party to bring a herb he names from the Kenodur side of the border.
-3. **A horse for the band.** Rostadar asks a party to buy horses for the band at a market where the Qibudur trade, because no Koserur rider can go there.
+1. **The reading.** Koduyaqnar wants a stranger present when he reads the wind before the strike, so that no rider can say he read it to please the captain.
+2. **The lame mare.** The band's best war-mare has gone lame, and Koduyaqnar asks a party to bring a herb he names from the Kenodur side of the border.
+3. **A horse for the band.** Koduyaqnar asks a party to buy horses for the band at a market where the Qibudur trade, because no Koserur rider can go there.

@@ -1,6 +1,6 @@
 ---
 shortcode: nersadbrkrn
-name: {full: Nersad Barkarin}
+name: {full: Numaqyitboq Koserur}
 type: being
 subType: npc
 description: "Keeper of the Songs of the Tigh'Savaran, who holds the band's history in memory and names the dead and the brave at its fire."
@@ -32,11 +32,11 @@ data:
 
 # Appearance {#appearance}
 
-Nersad Barkarin is a 42-year-old man who stands 5'5" tall and is of medium build, with gray hair and brown eyes. He carries a two-stringed fiddle in a felt case behind his saddle.
+Numaqyitboq Koserur is a 42-year-old man who stands 5'5" tall and is of medium build, with gray hair and brown eyes. He carries a two-stringed fiddle in a felt case behind his saddle.
 
 # Dossier {#dossier}
 
-Nersad Barkarin is the Keeper of the Songs of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]]. He holds the band's history in memory and names the dead and the brave at its fire.
+Numaqyitboq Koserur is the Keeper of the Songs of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], the warband of the [[affiliation-ksrrtrb|Koserur]]. He holds the band's history in memory and names the dead and the brave at its fire.
 
 ## Background
 
@@ -67,7 +67,7 @@ He is past his best as a fighter, and he will not sing a lie, even to hold the b
 ### Companions
 
 - [[being-orqazkenodksrr|Orqazkenod Koserur]]: His captain, who asks him to steady the band.
-- [[being-shirvandkhrznd|Shirvand Khorzand]]: The Second, whose daughter he has not yet named in a song.
+- [[being-shirvandkhrznd|Koyozdovaq Koserur]]: The Second, whose daughter he has not yet named in a song.
 
 ### Enemies
 
@@ -80,6 +80,6 @@ He is past his best as a fighter, and he will not sing a lie, even to hold the b
 
 ## Plot Hooks
 
-1. **The names of the captives.** Nersad asks a party to carry the names of the eight to the Kenodur camps and bring back word of which are alive, so that he can sing them rightly.
-2. **A stranger's deed.** Nersad offers to put a party's deed into the band's songs, which every Koserur camp will hear, if the party rides with the band.
-3. **The old song.** Nersad knows an old song of a Koserur raid on the Kenodur that names a hidden water on the southern road, and he asks a party to find out whether it is still there.
+1. **The names of the captives.** Numaqyitboq asks a party to carry the names of the eight to the Kenodur camps and bring back word of which are alive, so that he can sing them rightly.
+2. **A stranger's deed.** Numaqyitboq offers to put a party's deed into the band's songs, which every Koserur camp will hear, if the party rides with the band.
+3. **The old song.** Numaqyitboq knows an old song of a Koserur raid on the Kenodur that names a hidden water on the southern road, and he asks a party to find out whether it is still there.
