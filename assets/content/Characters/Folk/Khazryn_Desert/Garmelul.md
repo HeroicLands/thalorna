@@ -40,7 +40,7 @@ Garmelul is a tall man of fifty years' appearance who stands 6'1" tall, with a g
 
 **The last prince of the cadet house of Nimeshun.**
 
-Garmelul is the last prince of the cadet house of [Nimeshun]{.name data-type="affiliation/lineage"}, and sits at the head of the long table in the great hall of [[place-relvanninel|Relvanninesh]], the palace beyond [[place-ashkarad|Ashkarad]] that the [[affiliation-hshldrlvnnsh|Household of Relvanninesh]] keeps. His wife, his daughter [[being-yelhule|Yelhule]], his brother, his steward, a physician, a lamp-maker and five servants sit with him. They have not aged.
+Garmelul is the last prince of the cadet house of [Nimeshun]{.name data-type="affiliation/lineage"}, and sits at the head of the long table in the great hall of [[place-relvanninel|Relvanninesh]], the palace beyond [[place-ashkarad|Ashkarad]] that the [[affiliation-hshldrlvnnsh|Household of Relvanninesh]] keeps. His wife, his daughter [[being-yelhule|Yelhule]], his brother [[being-karvemai|Karvemai]], his steward [[being-bamdenai|Bamdenai]], the physician [[being-hulena|Hulena]], the lamp-maker [[being-reluma|Reluma]] and five servants sit with him. They have not aged.
 
 ## Background
 
@@ -66,13 +66,15 @@ The household obeys him without question, and the law of the guest binds every g
 
 ### Weaknesses
 
-He cannot say what the bargain is, because it is part of the bargain, and the law of the guest binds the household: it has never turned away a guest and cannot.
+The law of the guest binds the household: it has never turned away a guest and cannot.
 
 ## Social
 
 ### Others
 
-- [[being-yelhule|Yelhule]]: His daughter, who can say what he cannot.
+- [[being-yelhule|Yelhule]]: His daughter, who sits beside him at the table.
+- [[being-karvemai|Karvemai]]: His younger brother, whose counsel he hears at every meal.
+- [[being-bamdenai|Bamdenai]]: His steward, who keeps the gate and carries out what he decides.
 - [[being-nimeshayashk|Nimeshai of Ashkarad]]: Head of the House of Ashkarad in exile, kin to his line.
 
 ### Affiliations
@@ -86,5 +88,5 @@ He cannot say what the bargain is, because it is part of the bargain, and the la
 3. **The lamp-maker's name.** A woman of Ashkarad's craft quarter wants her great-grandmother's name brought back from the palace, and Garmelul knows the name.
 
 :::secret {title="The bargain"}
-In the fifth year of the Breaking he went down to the vein of black glass in the cistern under the palace and spoke, and it answered. The house keeps its twelve alive and ageless, and the Tenant takes years from every guest who shares the house's bread. He is brave about defending it, because the bargain is the only thing keeping his line alive.
+In the fifth year of the Breaking he went down to the vein of black glass in the cistern under the palace and spoke, and it answered. The house keeps its twelve alive and ageless, and the Tenant takes years from every guest who shares the house's bread. He cannot say what the bargain is, because it is part of the bargain. He is brave about defending it, because the bargain is the only thing keeping his line alive.
 :::

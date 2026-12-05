@@ -49,7 +49,7 @@ The **Household of Relvanninesh** governs [[place-relvanninel|Relvanninesh]], th
 
 ## Who Sits at the Table
 
-Twelve people make up the household. The prince, [[being-garmelul|Garmelul]], sits at the head of the long table in the great hall, with his wife, his daughter [[being-yelhule|Yelhule]] and his brother beside him. Below them sit the steward, the physician, the lamp-maker and five servants. The prince decides; his kin give their counsel at the table, and a Tellumi prince who disregards his brother's counsel does so at his cost. The steward carries out what is decided.
+Twelve people make up the household. The prince, [[being-garmelul|Garmelul]], sits at the head of the long table in the great hall, with his wife, his daughter [[being-yelhule|Yelhule]] and his brother [[being-karvemai|Karvemai]] beside him. Below them sit the steward [[being-bamdenai|Bamdenai]], the physician [[being-hulena|Hulena]], the lamp-maker [[being-reluma|Reluma]] and five servants. The prince decides; his kin give their counsel at the table, and a Tellumi prince who disregards his brother's counsel does so at his cost. The steward carries out what is decided.
 
 ## Current Situation {#present}
 

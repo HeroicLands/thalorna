@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [talbemsirvel, ashkarad]
-  cast: [yumelul, nerire, voghalyemok, damut]
+  cast: [yumelul, nerire, birvale, voghalyemok, damut]
   factions: []
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -50,7 +50,7 @@ Hidden in the walls of the tower are the original shaft-deeds of Ashkarad's wate
 
 **Purpose.** Show the dead and let them speak, giving the party the history and the stakes.
 
-**Situation.** The platform is a circle of pale stone forty paces across, with the dead laid in rows to the rim. They are dry and perfect. One of them, an old woman in a fine indigo shroud, opens her eyes when the party reaches her row and speaks in a voice like paper. She says her name, [Birvale]{.name data-type="being/npc"}, and asks that it be read. She says the others are listening. She does not say what is wrong.
+**Situation.** The platform is a circle of pale stone forty paces across, with the dead laid in rows to the rim. They are dry and perfect. One of them, an old woman in a fine indigo shroud, opens her eyes when the party reaches her row and speaks in a voice like paper. She says her name, [[being-birvale|Birvale]], and asks that it be read. She says the others are listening. She does not say what is wrong.
 
 **NPCs and threats.** The dead are not hostile by day. They are aware, in the way of a sleeper who half hears a conversation. If the party handles them roughly, strips them of their grave-goods or moves a body from its place, the whole platform turns its heads. If Nerire is with the party, the dead beg her. Birvale tells the party that the Expositor has done this for love and that he does not know any more what it costs.
 

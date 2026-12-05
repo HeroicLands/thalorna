@@ -62,7 +62,7 @@ She wants someone to say no to the house.
 
 ### Strengths
 
-Of everyone at the table she is the one who can say aloud what the bargain is, and she knows every name of the household.
+She knows every name of the household, and she watches every guest who sits down at the table.
 
 ### Weaknesses
 
@@ -82,4 +82,4 @@ She is afraid of her father's eyes, and she has never once acted against him.
 
 1. **The whisper.** At the long table she whispers to a party in a moment when the others are looking away: [[scenario-glassprincetbl|Twelve at the Glass Table]]{.show}.
 2. **The key.** She wears a key of green glass against her skin, and a guest who asks what it opens is answered with a look at her father.
-3. **The way out.** She is the one person in the house who might help a guest who wants to leave, and she is afraid to.
+3. **The names.** She knows the name of everyone at the table, and gives them only to a guest she trusts.

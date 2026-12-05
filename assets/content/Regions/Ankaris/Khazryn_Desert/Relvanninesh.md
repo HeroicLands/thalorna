@@ -27,7 +27,7 @@ The [Nimeshun]{.name data-type="affiliation/lineage"} were a cadet line of the c
 
 ## The Household
 
-Twelve people live in the palace, and they have lived there for nearly a hundred years. They are the last prince, [[being-garmelul|Garmelul]], his wife, his daughter [[being-yelhule|Yelhule]], his brother, his steward, a physician, a lamp-maker and five servants. They sit at a long table in the great hall in the clothes they wore when the [[affiliation-tribestrzd|Atarzád]] came, and they have not aged a day. Their skin is clear and cold, with the faint green translucence of the glass the house worked. They breathe. They eat what they are given. They are polite, curious and very hungry for news.
+Twelve people live in the palace, and they have lived there for nearly a hundred years. They are the last prince, [[being-garmelul|Garmelul]], his wife, his daughter [[being-yelhule|Yelhule]], his brother [[being-karvemai|Karvemai]], his steward [[being-bamdenai|Bamdenai]], the physician [[being-hulena|Hulena]], the lamp-maker [[being-reluma|Reluma]] and five servants. They sit at a long table in the great hall in the clothes they wore when the [[affiliation-tribestrzd|Atarzád]] came, and they have not aged a day. Their skin is clear and cold, with the faint green translucence of the glass the house worked. They breathe. They eat what they are given. They are polite, curious and very hungry for news.
 
 A traveler who enters the gate is welcomed by the steward, given water to wash and a seat at the table, and asked nothing, as the law of the guest requires. The Tellumi rule of hospitality is absolute, and the house keeps it with an exactness no other house has ever managed.
 
