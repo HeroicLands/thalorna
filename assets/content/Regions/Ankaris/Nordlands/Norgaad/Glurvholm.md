@@ -3,7 +3,7 @@ shortcode: glurvholm
 name: {full: Glurvholm, en: [The Hov in the Tide]}
 type: place
 subType: site
-description: "A tide-islet off Hvarnvík with a ring of sea-worn stones awash at high water, an old hov of Hafvald where the fishers leave the year's first catch, and the place Njorven's cult is sure the Ritual of Binding's hidden temple stands, which it does not."
+description: "A tide-islet off Hvarnvík with a ring of sea-worn stones awash at high water, an old hov of Hafvald where the fishers leave the year's first catch, and the place Njorven's cult is sure the Ritual of Binding is to be worked."
 tags: [site, hov, coast]
 data:
   demonym: null
@@ -25,7 +25,13 @@ What Hafvald was, and what became of him when the Ásvinir took the coast's pray
 
 ## What the Cult Believes
 
-[[affiliation-njorvencult|Njorven's cult]] is certain that Glurvholm is the hidden temple of [[lore-njordurritlbinding|the Ritual of Binding]], the place where [[lore-thrunvalddty|Thrunvald]] bound the wyrm under the sea and the place where the binding can be undone. The cult is wrong. Its members come to the islet at low water in the dark months, cut their own signs beside the fist, and leave offerings in the hollow that the fishers throw back into the sea at dawn, and they have dug under two of the stones and found rock. The Ritual's temple is somewhere else, and nothing on Glurvholm says where. What the islet does hold is the cult's attention, which is a thing a seid-worker hunting the cult can use: the people who come to the stones in the dark months are the people she is looking for.
+[[affiliation-njorvencult|Njorven's cult]] is certain that Glurvholm is the hidden temple of [[lore-njordurritlbinding|the Ritual of Binding]], the place where [[lore-thrunvalddty|Thrunvald]] bound the wyrm under the sea and the place where the binding can be undone. Its members come to the islet at low water in the dark months, cut their own signs beside the fist, and leave offerings in the hollow that the fishers throw back into the sea at dawn, and they have dug under two of the stones and found rock.
+
+:::secret {title="Where the temple is not"}
+The cult is wrong. The Ritual's temple is somewhere else, and nothing on Glurvholm says where.
+:::
+
+What the islet does hold is the cult's attention, which is a thing a seid-worker hunting the cult can use: the people who come to the stones in the dark months are the people she is looking for.
 
 ## The Present {#present}
 
@@ -42,7 +48,7 @@ The islet draws a second kind of visitor in the dark months. [[affiliation-njorv
 : the thumb tucked under, and the island that rises without birds
 
 [[affiliation-njorvencult|Njorven's cult]]
-: the people who are wrong about it
+: the people who come to it in the dark months
 
 [[lore-domseycount|The Domsei Count]]
 : the Fjord-Taking, before the sittings

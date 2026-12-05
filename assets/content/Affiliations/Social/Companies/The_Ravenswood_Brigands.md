@@ -73,7 +73,7 @@ The teamsters of [[place-chrysamar|Krisamar]] and the other eastern towns treat 
 
 The beginnings of the confederation are not recorded, and the teamsters who tell its tale begin with the refusal. [[being-orshkrnlkt|Órashkar Naulakit]], a teamster of Krisamar, was asked for tribute and refused, and the brigands have hunted his loads since. The feud has made the eastern routes steadily more dangerous for his shipments.
 
-In the same years a spirit began to hunt the wood. The [[being-shdwstlk|Shadowstalker]] of Ravenswood kills brigands: a sentry here and a straggler there, never two in a night, and never a caravan or a teamster. Bands that have lost men to it have left the wood for the hills. The teamsters say it is the spirit of a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all.
+In the same years a spirit began to hunt the wood. The [[being-shdwstlk|Shadowstalker]] of Ravenswood kills brigands: a sentry here and a straggler there, never two in a night, and the teamsters who cross the wood say it has not touched them. Bands that have lost men to it have left the wood for the hills. The teamsters say it is the spirit of a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all.
 
 ## Relations
 

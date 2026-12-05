@@ -35,14 +35,24 @@ The crust is the danger. Over most of the basin it holds a camel, but over the o
 
 The mounds are the prize, and they are not empty. Glazed tiles in blue and green, nowhere else made in the waste, come out of the lower courses. Sealed jars of gray clay are found whole, some holding seed, some oil, and a few a black paste no one has dared taste. The salt itself is worth the labor: a slab-cutter's wage in a good season is more than a caravan guard's, and a party with a dozen camels and a week of patience can carry out a fortune in white stone.
 
-## The Stair under the Crust {#present}
+## This Season {#present}
 
-The slab-cutters work the salt as they always have, and none of them works the middle of the flat or sleeps out on it. This season a salt-cutter's son, working a canal bank half a day from the nearest cutting, put his pick through the crust where it should have been mud and broke into a dry stair going down. He covered the hole with his shirt and told his mother, who told the tribe's elders, who have told no one outside. The boy is the only person alive who can find the place again, and he is eleven. His father wants to know whether he was lying.
+The slab-cutters work the salt as they always have, and none of them works the middle of the flat or sleeps out on it. This season word goes round the rim that something has been found under the crust, and the tribe that cuts the western rim says nothing about it.
+
+:::secret {title="The stair under the crust"}
+This season a salt-cutter's son, working a canal bank half a day from the nearest cutting, put his pick through the crust where it should have been mud and broke into a dry stair going down. He covered the hole with his shirt and told his mother, who told the tribe's elders, who have told no one outside. The boy is the only person alive who can find the place again, and he is eleven. His father wants to know whether he was lying.
+:::
 
 ## Hooks {#hooks}
 
+- **Under the crust.** A buyer at [[place-qisomrktcmp|Qiiso]] has heard that something has been found under the crust on the rim, and pays well to reach it before the tribe that found it opens it to anyone else.
+
+:::secret {title="Hooks that name the stair"}
+
 - **The boy who can find it.** The tribe's elders want the stair opened before anyone outside hears of it, and the only guide they have is eleven years old.
 - **Lying or not.** The boy's father wants to know whether his son broke into a stair or into a story, and the boy is the only one who can show him.
+
+:::
 
 ## See Also {#see-also}
 
@@ -62,4 +72,4 @@ The slab-cutters work the salt as they always have, and none of them works the m
 : the Oroqidur star-song of the lake that went down
 
 [[scenario-sltnthmth|Salt in the Mouth]]{.show}
-: a rider dead on the western rim, and the stair his horde found
+: a rider dead on the western rim with salt in his mouth

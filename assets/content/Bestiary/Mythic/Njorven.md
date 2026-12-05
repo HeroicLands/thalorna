@@ -67,7 +67,7 @@ The Sea Wraith was overthrown long ago by [[lore-thrunvalddty|Thrunvald]] and pu
 
 What the people of the [[place-nrdlndsrgn|Nordlands Region]] meet is the stirring, never the thing itself. Storms come in violently and out of season, old curses that had gone quiet wake up, and the influence seeps inland far enough that the troubles of the [[affiliation-kingdomlgn|Kingdom of Malagna]] can no longer be separated from it. [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] has had a vision of three threats to the north, and she calls this one the most urgent, because the other two, the kingdom's internal strife and the foreign fleets, grow worse in proportion to it.
 
-**Njorven is not a problem that can be hit.** Nothing engages it in melee. Its minions can be fought and the cult can be fought, and both will be. The thing itself is reached only through a rite that the sagas name and do not describe.
+**Njorven is not a problem that can be hit.** Nothing engages it in melee. Its minions can be fought and the cult can be fought, and both will be. The thing itself is reached only through the rite.
 
 :::secret {title="How the campaign meets it"}
 The campaign material states this early and by design, and [[miscgear-sprsigrid|the Spear of Skraldthira]] is placed first in play so that a party learns it before committing to the wrong approach: the Spear is won in the spirit world by trials of wisdom, wit and resolve, and brute strength there produces failure, not a harder fight.
@@ -85,7 +85,7 @@ It does not act as a creature acts. It wakes, slowly, and as it wakes the sea an
 The one place where it can be sealed is a specific hidden temple on the coast, which the rite requires and nowhere else will serve, and which the cult knows as well as anyone.
 :::
 
-[Hafvald]{.name data-type="lore"} is not one of the [[affiliation-asguardian|Asguardian Ten]]. The name belongs to an older sea-power of the Nordlands, largely displaced by the [[lore-asvinir|Ásvinir]] and surviving now in place-names, in a few coastal observances the priests of [[affiliation-thrunvald|Thrunvald]] tolerate without approving, and in the horn that bears the name. Every version of the story notices the resemblance between Hafvald and Njorven, and no two versions agree on what it means. Some tellings make them enemies of old, and the horn the instrument by which the elder power bound the younger the first time. Some make them kin. A few, told quietly and not in halls, make them the same thing under two names, which raises an obvious and unwelcome question about what a rite of binding actually invokes.
+[Hafvald]{.name data-type="lore"} is not one of the [[affiliation-asguardian|Asguardian Ten]]. The name belongs to an older sea-power of the Nordlands, largely displaced by the [[lore-asvinir|Ásvinir]] and surviving now in place-names, in a few coastal observances the priests of [[affiliation-thrunvald|Thrunvald]] tolerate without approving, and in the horn that bears the name. Every version of the story notices the resemblance between Hafvald and Njorven, and no two versions agree on what it means. Some tellings make them enemies of old, and the horn the instrument by which the elder power bound the younger the first time. Some make them kin. A few, told quietly and not in halls, make them the same thing under two names, which raises an obvious and unwelcome question about what the Ritual of Binding actually invokes. Tvarninda has been advised not to pursue the question until after the sealing.
 
 ## What the North Does
 

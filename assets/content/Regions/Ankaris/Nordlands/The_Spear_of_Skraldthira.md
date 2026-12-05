@@ -29,8 +29,6 @@ This makes the Spear the natural first regalia in play, because it establishes t
 before the party has invested in the wrong approach: Njorven is not a problem that can be hit.
 :::
 
-The sagas say only that the guardian is old, that it does not leave the shrine, and that those who went to take the Spear came back quiet or did not come back.
-
 ## Skraldthira
 
 An ancestral figure of the [[place-nrdlndsrgn|Nordlands]] whose name survives on the spear and very little else. The

@@ -3,7 +3,7 @@ shortcode: mrjlrtrb
 name: {full: Mirjolur}
 type: affiliation
 subType: polity
-description: "A large herding tribe of the grass west of the dead lake Evod, split into three hordes from three brothers, whose younger horde cuts salt on the western rim and has found a stair under the crust."
+description: "A large herding tribe of the grass west of the dead lake Evod, split into three hordes from three brothers, whose younger horde cuts salt on the western rim beside the Khilodur."
 tags: []
 data:
   culture: sowidesclt
@@ -70,7 +70,7 @@ The dovaq is [Mirjoltoliz Mirjolur]{.name data-type="being/npc"}, "herd-spear", 
 
 On the western rim the younger horde cuts salt beside the [[affiliation-khldrtrb|Khilodur]], who cut the southern rim, and the two quarrel over the western cuttings. The Mirjolur call the Khilodur the builders' kin to their faces, and the Khilodur answer with blood. The elder horde holds no feud with the Khilodur and does not answer for the younger's.
 
-## The Stair and the Banner {#present}
+## The Rim and the Banner {#present}
 
 A dovaq of the northern steppe is gathering tribes by victory and by marriage, and the three hordes are three answers. Mirjoltoliz will not swear, and has said so at Voyer. Orqazjilaq wants the younger horde under the man's banner before the Khilodur think of it, with the western rim promised to it. The middle horde waits to see which of the two the speaker favors.
 
@@ -104,4 +104,4 @@ The Mirjolur count themselves from three brothers who divided their father's her
 : the sands and grass the tribe herds
 
 [[scenario-sltnthmth|Salt in the Mouth]]{.show}
-: the dead rider on the western rim, and the stair under the crust
+: the dead rider on the western rim, with salt in his mouth

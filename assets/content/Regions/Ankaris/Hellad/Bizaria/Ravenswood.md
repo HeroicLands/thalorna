@@ -35,7 +35,7 @@ The wood is oaks and holly, with gullies and thickets on either side of the road
 
 ## What Is Told {#what-is-told}
 
-The teamsters say the spirit is a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all. Teamsters crossing the wood at night carry bright lanterns and keep to the road, and nothing has touched them.
+The teamsters say the spirit is a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all. Teamsters crossing the wood at night carry bright lanterns and keep to the road, and they say nothing has touched them.
 
 [[being-orshkrnlkt|Órashkar Naulakit]], a teamster of Krisamar, refused the brigands their tribute, and the eastern road tells of the feud as much as of the spirit. He has driven the road through Ravenswood a hundred times and has never left it inside the wood.
 

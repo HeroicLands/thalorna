@@ -157,7 +157,11 @@ Operational deployments take the company throughout western Ankaris under whatev
 
 The company's operational doctrine is conventional military, applied at mercenary scale. The Iron Wolves favor disciplined heavy infantry supported by archery and light scouting elements; they do not specialize in any exotic warfare style but execute conventional tactics with notable competence. What distinguishes them is their willingness to apply this competence in contexts other professional companies refuse: against civilian populations, against insurrectionary movements with substantial popular support, against targets that others say were defending themselves.
 
-Training is rigorous and selective. The company recruits primarily from cashiered League regulars, from frontier-hardened freemen, and from the surviving children of villages it has previously suppressed (a recruitment pipeline the company's critics call cynical).
+Training is rigorous and selective. The company recruits primarily from cashiered League regulars and from frontier-hardened freemen.
+
+:::secret {title="The other recruits"}
+The company also recruits from the surviving children of villages it has previously suppressed.
+:::
 
 ## Internal Dynamics
 

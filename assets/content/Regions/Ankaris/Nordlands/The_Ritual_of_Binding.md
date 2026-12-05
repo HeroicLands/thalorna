@@ -12,7 +12,7 @@ The rite that binds [[being-njorven|Njorven]], the Sea Wraith, is not for the st
 
 ## What the Rite Needs
 
-The velva counts what it needs on her fingers, and the sagas agree with her. She will not say the count to a stranger.
+The velva counts what it needs on her fingers, and the sagas agree with her.
 
 :::secret {title="What the rite needs"}
 
@@ -23,8 +23,6 @@ The velva counts what it needs on her fingers, and the sagas agree with her. She
   :::
 
 ## The Shape of It
-
-The rite is long, and the sagas say that those who work it are not to be disturbed.
 
 :::secret {title="The shape of the rite"}
 The Ritual is long, and that length is the point of the encounter it produces: the climax of the campaign is a defense in which the party protects someone who is deliberately helpless while everything that has been building arrives at once.
