@@ -40,7 +40,7 @@ data:
       Guide: Holder of the tribe's stretch of road and its wells, sent with a caravan that has bought passage.
   seat: null
   range: [idwkrrgn]
-  population: {actual: 28000}
+  population: {actual: 2800}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

@@ -50,7 +50,7 @@ He is quiet, observant and sure of his own sky. He is the only man the dovaq con
 
 ### Motivation
 
-He wants every foal blessed and every dry year foreseen.
+He wants every foal blessed and every dry year foreseen. He foretold the last drought, and this spring he sees the same signs. He means to name the dry year at the moot before the traders sell the herds' fodder south, and a dry year named wrongly would end his office.
 
 ### Strengths
 

@@ -87,4 +87,6 @@ She serves the house and does not act against the prince.
 
 :::secret {title="What the pulse counts"}
 She counts the years each guest has already given to the house. Asked privately, she tells a party how many years each of them has given, to the month.
+
+**Hook: the last guest.** The guest who came in the spring is still in the house, and she has not counted that guest's pulse in a month because she fears the count. Asked to count it, she must choose between her office and the prince: a count that says the guest has little left is an act against the house, and she has never yet made one.
 :::

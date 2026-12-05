@@ -86,5 +86,5 @@ She cannot leave the table, and she has no word at it.
 3. **The lamps.** The lamps of the palace are her work, and a lamp-maker of Ashkarad pays to know how they were made.
 
 :::secret {title="The great-granddaughter"}
-Reluma is the great-grandmother whose name the woman of Ashkarad's craft quarter wants brought back, and she is still alive at the table. The great-granddaughter knows her name, one of the twelve a reading in the cistern needs. If the Tenant is broken, Reluma dies in the party's presence with her name spoken.
+Reluma is the great-grandmother of the woman of Ashkarad's craft quarter who sends a party to the palace, and she is still alive at the table. The great-granddaughter gives the party Reluma's name, one of the twelve a reading in the cistern needs, and asks that it be spoken to her. Spoken to her, it is the first word Reluma has answered at table in a lifetime: she gives the mark she cut under the foot of every lamp she made, the answer the great-granddaughter asked for, and the party has its first proof that a name read aloud reaches the household. If the Tenant is broken, Reluma dies in the party's presence with her name spoken.
 :::

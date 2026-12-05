@@ -50,7 +50,7 @@ Heshbiiloq is broad, calm and braided like a rider. He is slow to commit riders 
 
 ### Motivation
 
-He wants the borders held and no rider lost, because the tribe grows by receiving, and a tribe that spends riders cannot receive.
+He wants the borders held and no rider lost, because the tribe grows by receiving, and a tribe that spends riders cannot receive. He has never lost a rider on the border and means to keep that record, so he turns away a family that brings its feud with it, even when the dovaq's word is to take every family in.
 
 ### Strengths
 

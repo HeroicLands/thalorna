@@ -90,4 +90,6 @@ He is tired, and says so when pressed.
 
 :::secret {title="The steward's ledger"}
 The cloth in his hand never dries, and the bowl stays full however many wash in it. Every guest for nearly a hundred years stands in his ledgers by name, day and years taken, in his one level hand, and the same ledgers record the silver sent to Amradad at midwinter. The most recent guest came in the spring and is still in the house, and Bamdenai has left that guest's line for the years taken open. Asked what became of the last guests, he answers that they were very welcome.
+
+**Hook: the open line.** He wants that line closed with the guest alive. A party that promises to take the guest out through the gate learns from him where the guest is kept, and telling it is the first breach of the law of the guest he has made in nearly a hundred years.
 :::

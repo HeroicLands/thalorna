@@ -50,7 +50,7 @@ He is old, patient and exact. He reads the cord in the same voice for every fami
 
 ### Motivation
 
-He wants every debt counted, every kindred's settlement witnessed, and the taken-in families not left outside the count.
+He wants every debt counted, every kindred's settlement witnessed, and the taken-in families not left outside the count. His wife came in with a taken-in family, and her kin's debts count against his kindred. He wants them counted fairly even when his own kin ask him to leave them out.
 
 ### Strengths
 

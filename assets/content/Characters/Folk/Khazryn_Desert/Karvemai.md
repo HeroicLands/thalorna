@@ -87,4 +87,6 @@ He cannot leave the table any more than the rest of the household can, and his b
 
 :::secret {title="The brother's stare"}
 He stares at the guests' throats while he questions them. Every guest who eats at the table gives the house a year, and he watches each guest eat.
+
+**Hook: the brother's hand.** He wants out of the bargain more than his brother does. A party that tells him plainly what the Tenant is finds him ready to hold Garmelul back at the vein for the length of one reading, at the cost of his brother's trust and, if the reading fails, his own place at the table.
 :::

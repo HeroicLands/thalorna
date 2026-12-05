@@ -50,7 +50,7 @@ She is exact, quiet and cautious. She weighs everything twice and says the numbe
 
 ### Motivation
 
-She wants the tally right and the stair kept until the horde's head decides what to do with it.
+She wants the tally right and the stair kept until the horde's head decides what to do with it. She wants the dead rider's killer named more than the stair kept, and she would trade what she knows of the stair to the Khilodur for that name, which breaks faith with the horde's head.
 
 ### Strengths
 

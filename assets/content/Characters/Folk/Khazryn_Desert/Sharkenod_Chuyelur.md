@@ -83,3 +83,7 @@ None.
 1. **The order of the song.** A young rider brings a raid he says came before another, so that his name is sung first. The elder wants a witness who owns no raid to hear both orders and say which the song keeps.
 2. **The singer's silence.** The moot waits on [[being-koyozlunchylr|Koyozlun]] for a judgment on whether to ride, and he wants a stranger who has seen the gathering man to describe him to her, word for word, before the moot is called again.
 3. **The dead raider's brothers.** The brothers of the raider killed at the clay pan want the Naqkhakur grain taken under a banner. He wants someone outside the tribe to ask them what the song says of a raid taken under another man's name.
+
+:::secret {title="The raid nobody sang"}
+His own first raid ended in a death that [[being-koyozlunchylr|Koyozlun Chuyelur]] has never sung, a herd-boy of a tribe the Chuyelur were not at feud with. He fears a faithful account more than the young riders do, because a faithful account of the tribe's raids would have to include it. A party that learns of it can press him for his counsel at the moot, or carry it to the singer, who would have to decide whether to sing it.
+:::

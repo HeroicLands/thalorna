@@ -41,7 +41,7 @@ data:
       Horse-Seller: The camp's seller at the caravanserai horse fairs.
   seat: null
   range: [wlqtrrgn]
-  population: {actual: 12000}
+  population: {actual: 1200}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

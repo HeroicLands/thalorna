@@ -52,7 +52,7 @@ She is practical, careful and unsentimental about the dry. She listens to the gr
 
 ### Motivation
 
-She wants the pans worked and the gates closed against anyone the house has not admitted. She wants Mernagord kept free and its salt moving.
+She wants the pans worked and the gates closed against anyone the house has not admitted. She wants Mernagord kept free and its salt moving. She has worked the pans since girlhood, and she would admit an Atarzád merchant before she lets a string break the crust, which the exile houses count as betrayal.
 
 ### Strengths
 

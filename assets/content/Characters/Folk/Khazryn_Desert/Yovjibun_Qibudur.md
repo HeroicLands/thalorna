@@ -50,7 +50,7 @@ He is dry, shrewd and watchful. He values a thing by what a camp would pay for i
 
 ### Motivation
 
-He wants the tribe's strings to reach the central steppe at the right price and the wells to hold in a dry year.
+He wants the tribe's strings to reach the central steppe at the right price and the wells to hold in a dry year. He has a price of his own: he wants the dry-year string's loss charged to the trader who sold it and not to the riders who drove it, and he will say so at the seeps before witnesses, which ends his place in the trade.
 
 ### Strengths
 

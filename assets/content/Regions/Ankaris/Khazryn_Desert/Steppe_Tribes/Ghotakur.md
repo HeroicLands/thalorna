@@ -42,7 +42,7 @@ data:
       Shaman: Keeper of the storm rites and the wall-oath, who swears each new man to the wall at the first frost.
   seat: null
   range: [hskrrgn, gwtkrrgn]
-  population: {actual: 14000}
+  population: {actual: 1400}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

@@ -50,7 +50,7 @@ Meshurai is square and quiet, in the Kingdom's plain gray, with a swordsman's wr
 
 ### Motivation
 
-He wants the retinue small, drilled and unnoticed, because the house's name is its only army.
+He wants the retinue small, drilled and unnoticed, because the house's name is its only army. He loves the city more than the house, and the count the heir wants would make him a spy on the guards he once drilled beside. He makes it only if the heir swears the count is not for a reclamation in this generation.
 
 ### Strengths
 

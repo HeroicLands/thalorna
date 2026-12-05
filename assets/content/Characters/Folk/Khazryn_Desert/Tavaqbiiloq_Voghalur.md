@@ -50,7 +50,7 @@ He is spare, stern and exact. He says a saying of the stones the same way each t
 
 ### Motivation
 
-He wants the words kept exactly or not at all, and a dovaq invested who has kept clear of every wall.
+He wants the words kept exactly or not at all, and a dovaq invested who has kept clear of every wall. The young rider who wears the customs-house gift is his sister's son, and judging him by the stones costs him his sister's tent.
 
 ### Strengths
 

@@ -85,7 +85,7 @@ The camp heads who lost most want the herds, and the Jobizur families with Savag
 
 ## Plot Hooks
 
-1. **The sky's word.** He wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the Savaghur shaman read the ice winter wrong.
+1. **The sky's word.** He wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the camps hold that the Savaghur shaman read the ice winter wrong.
 2. **The Ghotakur valley.** A Savaghur camp with too few beasts to winter in its own valley has come to the mouth of a Ghotakur valley the week the men left for the north: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 3. **The wrong herd.** A raiding party took a Jobizur horse herd by mistake, and the Savaghur families among the Jobizur want it returned before it is counted.
 4. **The muster.** The gathering man's riders return for an answer, and Savaghbiiloq wants a witness at the answer who belongs to no tribe.

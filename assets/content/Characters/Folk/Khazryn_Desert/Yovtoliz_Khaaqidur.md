@@ -50,7 +50,7 @@ He is loud, proud and direct. He says what the riders say and does not soften it
 
 ### Motivation
 
-He wants the tribe to ride under the gathering man's banner and take the Budakur grass.
+He wants the tribe to ride under the gathering man's banner and take the Budakur grass. He took his cup from a Budakur rider who had once been his guest, and he wants the Budakur grass taken so that the killing was for something.
 
 ### Strengths
 

@@ -50,7 +50,7 @@ He is measured, quiet and slow to anger. He says that what the tribe keeps it ke
 
 ### Motivation
 
-He wants the tribe's range defended and its dead kept, and no war fought for a grievance the names were never meant to carry.
+He wants the tribe's range defended and its dead kept, and no war fought for a grievance the names were never meant to carry. He refuses because he once avenged a death and the feud it began outlived the man he killed by twenty years, and he would lose command of the young riders before he does it again.
 
 ### Strengths
 

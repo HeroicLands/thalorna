@@ -42,7 +42,7 @@ data:
       Escort: Rider sent with a caravan on the southern spur that has bought the tribe's escort.
   seat: null
   range: [dkrqrrgn]
-  population: {actual: 14000}
+  population: {actual: 1400}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

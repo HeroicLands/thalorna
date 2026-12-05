@@ -42,7 +42,7 @@ data:
       Escort: Rider sent with a caravan bound for the Tellumel or Amradad that has bought the tribe's escort.
   seat: null
   range: [dkrqrrgn]
-  population: {actual: 20000}
+  population: {actual: 2000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

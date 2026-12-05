@@ -58,7 +58,7 @@ Ildrunai is neat and unremarkable, in a good coat of Amradad cut. He looks at a 
 
 ### Motivation
 
-He wants the Council's position carried without alteration, because a messenger who alters what he carries stops being the Council's messenger.
+He wants the Council's position carried without alteration, because a messenger who alters what he carries stops being the Council's messenger. He has one question of his own: whether his sister's household in Shirvan is alive. A party that brings him the answer has a messenger who owes it a word given outside his office, the one thing his office forbids.
 
 ### Strengths
 

@@ -50,7 +50,7 @@ Dunlun is calm, scarred about the hands by lead ropes, and polite in the flat wa
 
 ### Motivation
 
-She wants the camp's name clean with the League's quartermaster, because the tribe's winter grass and its truce depend on the March's trust.
+She wants the camp's name clean with the League's quartermaster, because the tribe's winter grass and its truce depend on the March's trust. She vouched for the boy who sold the branded horse, and if the March's officers count the horse, her word at the quartermaster's tent goes with it.
 
 ### Strengths
 

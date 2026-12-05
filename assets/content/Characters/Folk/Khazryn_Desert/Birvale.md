@@ -86,4 +86,6 @@ She cannot leave her row, and she does not say what is wrong until she is asked.
 
 :::secret {title="What Birvale knows"}
 She names the Expositor and says he sleeps below, in the ring of chambers under the platform, in the hour before dusk. The dead gather on the dark of the moon because he sends them to the roads to bring in the unreceived; he cannot bear one to be lost. He has done this for love and no longer knows what it costs. She knows that deeds are hidden in the tower's walls, behind the third panel of the chamber of records. A party that reads her name aloud gains an ally among the dead.
+
+**Hook: the deeds.** She gives the third panel only to a party that means to return the deeds to her family in Ashkarad; a party that means to sell them gets her name read and nothing more.
 :::

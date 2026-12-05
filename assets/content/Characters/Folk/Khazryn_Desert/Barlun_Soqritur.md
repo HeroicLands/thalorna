@@ -50,7 +50,7 @@ Barlun is broad-shouldered, rolling in her walk and fond of the river. She says 
 
 ### Motivation
 
-She wants the village protected and the first-fish feast kept, because the village is worth more to the tribe fed than frightened.
+She wants the village protected and the first-fish feast kept, because the village is worth more to the tribe fed than frightened. She married into the village and her children fish the bend, so a Host patrol at the bend threatens her own house before it is a question of the tribe's law.
 
 ### Strengths
 

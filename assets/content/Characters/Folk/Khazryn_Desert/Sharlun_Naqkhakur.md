@@ -50,7 +50,7 @@ She is brisk, careful and wary. She counts the string twice before she leaves th
 
 ### Motivation
 
-She wants the tribe's grain to reach Qiiso whole.
+She wants the tribe's grain to reach Qiiso whole. She refuses both the hard tribe's triple price and the dovaq's banner road if either puts a string where she cannot see the next water, and the refusal loses the tribe the season's best sale.
 
 ### Strengths
 

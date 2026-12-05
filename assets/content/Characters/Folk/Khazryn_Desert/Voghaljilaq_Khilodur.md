@@ -56,7 +56,7 @@ He is pale, slow-spoken and exact, and he answers a question about the lot befor
 
 ### Motivation
 
-He holds that the lot keeps the tribe a single tribe, and he wants it never drawn crooked.
+He holds that the lot keeps the tribe a single tribe, and he wants it never drawn crooked. If the idle cutting worked by night proves to be his own household's, he will name them, which costs him the household he keeps the lot for.
 
 ### Strengths
 

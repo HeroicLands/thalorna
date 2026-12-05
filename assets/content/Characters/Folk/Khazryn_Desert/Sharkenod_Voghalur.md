@@ -50,7 +50,7 @@ He is blunt, gaunt and unhurried. He tells a hard story in the same voice as an 
 
 ### Motivation
 
-He wants the tribe to know how the last winter ended before it rides again.
+He wants the tribe to know how the last winter ended before it rides again. His brother died in that winter, and he wants the young riders to hear how before they ride, though telling it in the moot means telling his own part in it.
 
 ### Strengths
 

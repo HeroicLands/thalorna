@@ -52,7 +52,7 @@ Kelvuma is tall and thin, with a ring of keys at her waist and a habit of counti
 
 ### Motivation
 
-She wants the house's silver spent where it keeps people alive, which is the loans to craft families that [[being-nimeshayashk|Nimeshai of Ashkarad]] sends back to the old quarter.
+She wants the house's silver spent where it keeps people alive, which is the loans to craft families that [[being-nimeshayashk|Nimeshai of Ashkarad]] sends back to the old quarter. She grew up in the old quarter, and when the silver will not cover every family she lends by need and not by the house's interest, a choice Nimeshai does not know she makes.
 
 ### Strengths
 

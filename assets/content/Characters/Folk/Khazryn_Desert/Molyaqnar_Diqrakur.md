@@ -50,7 +50,7 @@ He is reserved, dependable and sharp-eyed. He lets the master do the talking and
 
 ### Motivation
 
-He wants his record to stand and the string he guards to reach the gate unraided.
+He wants his record to stand and the string he guards to reach the gate unraided. He knows a way onto the plateau's southern face that the tribe's raiders use and has never told it. A party that earns his trust can buy it, and selling it ends his standing with the raiders who taught it to him.
 
 ### Strengths
 

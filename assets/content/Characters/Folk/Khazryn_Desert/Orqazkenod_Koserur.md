@@ -13,7 +13,9 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {ksrrtrb: {rank: 4, office: War Captain}}
+  affiliations:
+    ksrrtrb: {rank: 4, office: War Captain}
+    tghsvrnksrr: {rank: 5, office: War Captain}
   gender: male
   species: humanflk
   born: "683.155"
@@ -71,6 +73,8 @@ The Koserur have no riders to spare from the wells. The dovaq leans toward buyin
 ### Companions
 
 - [[being-tavaqkharuksrr|Tavaqkharu Koserur]]: The Keeper of the Feud, who counts the tribe's debts to the Kenodur and the Qibudur.
+- [Shirvand Khorzand]{.name data-type="being/npc"}: His blood-brother and the band's Second, whose daughter [Fazhina]{.name data-type="being/npc"} is among the captives.
+- [Torvash Kaviran]{.name data-type="being/npc"}: The band's tactician, who argued for paying the Kenodur price and was overruled.
 
 ### Enemies
 
@@ -78,7 +82,8 @@ The Koserur have no riders to spare from the wells. The dovaq leans toward buyin
 
 ### Affiliations
 
-- **[[affiliation-ksrrtrb|Koserur]]**: War Captain, captain of the Tigh'Savaran.
+- **[[affiliation-ksrrtrb|Koserur]]**: War Captain.
+- **[[affiliation-tghsvrnksrr|Tigh'Savaran of the Koserur]]**: War Captain, over its Second, Master Archer, Scouts, Horse-Master and Keeper of the Songs.
 
 ## Plot Hooks
 

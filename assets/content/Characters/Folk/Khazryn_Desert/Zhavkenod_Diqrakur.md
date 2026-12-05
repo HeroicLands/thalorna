@@ -50,7 +50,7 @@ He is vehement, rhetorical and proud of his row. He speaks at the moot with his 
 
 ### Motivation
 
-He wants the Atarzád cleared off the plateau's slopes and the rows lengthened by the dead who earn them.
+He wants the Atarzád cleared off the plateau's slopes and the rows lengthened by the dead who earn them. He killed the Burqalod herd-chief's son himself, and the price for the body would end the feud one stone short of the row he promised his own dead.
 
 ### Strengths
 

@@ -50,7 +50,7 @@ Barkenod is round, calm and clean-booted, with a barley-miller's powdered sleeve
 
 ### Motivation
 
-He wants the grain trade safe from every banner, which means from the Chuyelur warband that would take Jonkhiq's barley and call it a tithe.
+He wants the grain trade safe from every banner, which means from the Chuyelur warband that would take Jonkhiq's barley and call it a tithe. He has never drawn a blade in a feud and is proud of it, and if the Chuyelur come for the barley he must choose between paying them and asking riders of his own house to die for grain.
 
 ### Strengths
 

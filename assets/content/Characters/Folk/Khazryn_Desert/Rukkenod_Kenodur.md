@@ -50,7 +50,7 @@ He is exact, dry and unapologetic about the trade. He treats a captive as an acc
 
 ### Motivation
 
-He wants every captive's price paid in full, and the Kenodur's tolls and ransoms kept as a right.
+He wants every captive's price paid in full, and the Kenodur's tolls and ransoms kept as a right. He holds the youngest Koserur captive's release as his own charge, and he keeps that price as named even against his dovaq's wish to raise it, because a price changed after it is named is a lie.
 
 ### Strengths
 

@@ -56,7 +56,7 @@ Kodutoliz is quiet, shrewd and fond of a good animal. He treats debt as kinship.
 
 ### Motivation
 
-He wants the Qibudur herds whole and the grass safe, and he fears above all a drought that reaches Bulach.
+He wants the Qibudur herds whole and the grass safe, and he fears above all a drought that reaches Bulach. He watched his father's herds die in the last drought, and he would leave the Koserur insult unanswered in return for news of one sure seep, which the young riders would call cowardice.
 
 ### Strengths
 

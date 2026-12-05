@@ -3,7 +3,7 @@ shortcode: atazbiiloqkhqdr
 name: {full: Atazbiiloq Khaaqidur}
 type: being
 subType: npc
-description: "Elder Kin of the Khaaqidur, a brother of the last dovaq who counsels the young dovaq at the moot."
+description: "Elder Kin of the Khaaqidur, an elder brother of the last dovaq, whose word the riders need to ride under another's banner."
 tags: []
 data:
   icon: icon-person
@@ -36,11 +36,11 @@ Atazbiiloq Khaaqidur is a 61-year-old man who stands 5'7" tall and is of light b
 
 # Dossier {#dossier}
 
-Atazbiiloq Khaaqidur holds the office of Elder Kin among the [[affiliation-khqdrtrb|Khaaqidur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-idwkrrgn|Idvaqor]]. He sits at the dovaq's right in the smoke tent at Dujar and speaks before her. He was passed over for the office by his brother's youngest child and says he is glad of it.
+Atazbiiloq Khaaqidur holds the office of Elder Kin among the [[affiliation-khqdrtrb|Khaaqidur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-idwkrrgn|Idvaqor]]. He sits at the dovaq's right in the smoke tent at Dujar and speaks before her. The sky-gold went past him to his youngest brother a generation ago, and he says he is glad of it. Without his word the tribe does not ride under another's banner.
 
 ## Background
 
-Atazbiiloq is a brother of the last dovaq of the [[affiliation-khqdrtrb|Khaaqidur]]. The sky-gold passes to the youngest of a dovaq's children, so it went past him to his brother's youngest child, [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]], and an elder brother of a dovaq leads the riders and has no voice at the moot beyond a householder's. He sits at her right in the smoke tent at Dujar and speaks before her, which is the only counsel the tribe's custom gives him a place to offer.
+Atazbiiloq is an elder brother of the last dovaq of the [[affiliation-khqdrtrb|Khaaqidur]]. The sky-gold passes to the youngest of a dovaq's children, so it went past him to his youngest brother, and from that brother to his own youngest child, [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]]. As the eldest living of the line passed over, he holds the office of Elder Kin. Her two elder brothers lead the riders on raids and feuds on their own word, but the tribe rides under another's banner only on his word and the dovaq's together. He sits at her right in the smoke tent at Dujar and speaks before her, and he has no voice at the moot beyond a householder's.
 
 He has seen a city, which few in the tribe can say, and the collar of beaten gold he wears under his coat is the one piece of the tribe's gold that has been where other people live.
 
@@ -52,7 +52,7 @@ Atazbiiloq is dry, patient and amused by the young. He says he is glad to have b
 
 ### Motivation
 
-He wants the young dovaq to keep the tribe whole while her elder brothers pull it toward the banner of the northern steppe, and to be remembered as the one who gave her good counsel.
+He wants the young dovaq to keep the tribe whole while her elder brothers pull it toward the banner of the northern steppe, and to be remembered as the one who gave her good counsel. His nephews need his word to take the riders north, and he means to give it only to her bargain.
 
 ### Strengths
 
@@ -65,17 +65,17 @@ The Right Hand
 ### Weaknesses
 
 The Passed-Over
-: He says he is glad of his office and the gladness does not always sound like his own.
+: He says he is glad to have been passed over and the gladness does not always sound like his own.
 
 Elder Kin
-: He has no voice at the moot beyond a householder's, so his counsel reaches the tribe only through her.
+: He has no voice at the moot beyond a householder's, so his counsel reaches the tribe only through her, and his one real power is a refusal his nephews resent.
 
 ## Social
 
 ### Companions
 
 [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]]
-: His brother's youngest child, the dovaq he counsels.
+: His youngest brother's youngest child, the dovaq he counsels.
 
 ### Affiliations
 

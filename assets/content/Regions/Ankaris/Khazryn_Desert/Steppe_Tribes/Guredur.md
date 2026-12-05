@@ -39,7 +39,7 @@ data:
       Guide: Holder of the tribe's routes across the sands, sent with a caravan that has bought passage.
   seat: null
   range: [hskrrgn]
-  population: {actual: 28000}
+  population: {actual: 2800}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

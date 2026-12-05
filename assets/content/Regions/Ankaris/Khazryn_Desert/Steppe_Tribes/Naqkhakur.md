@@ -42,7 +42,7 @@ data:
       Guide: Holder of the tribe's stretch of road and its springs, sent with a caravan that has bought passage.
   seat: null
   range: [wlqtrrgn]
-  population: {actual: 40000}
+  population: {actual: 4000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

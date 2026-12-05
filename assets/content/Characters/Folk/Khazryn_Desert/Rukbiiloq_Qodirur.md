@@ -50,7 +50,7 @@ He is stubborn, protective and tired. He rides the mesa edges at night and count
 
 ### Motivation
 
-He wants the clients kept inside the ring's protection and the warband free to guard them.
+He wants the clients kept inside the ring's protection and the warband free to guard them. One of the two client heads who kept back their gifts is his cousin, and he wants the man back inside the ring before the warband must treat him as an enemy.
 
 ### Strengths
 

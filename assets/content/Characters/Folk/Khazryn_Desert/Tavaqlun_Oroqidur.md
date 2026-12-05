@@ -50,7 +50,7 @@ She is old, unhurried and certain. She sings a prophecy in the same voice she te
 
 ### Motivation
 
-She wants the prophecies sung true to the rangers and the water kept hidden from every stranger who might find it again.
+She wants the prophecies sung true to the rangers and the water kept hidden from every stranger who might find it again. She has sung the same prophecies for fifty years and wants to die before a stranger's reading proves one wrong, which makes her harder on a true vision than on a false one.
 
 ### Strengths
 

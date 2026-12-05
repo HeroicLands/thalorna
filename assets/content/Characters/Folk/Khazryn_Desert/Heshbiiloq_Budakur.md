@@ -50,7 +50,7 @@ Heshbiiloq is lean, sunburnt and dry. He is not offended by what he is called.
 
 ### Motivation
 
-He wants the pass kept and his riders alive, and he wants no clan to swear to a union that would put the garrison against him.
+He wants the pass kept and his riders alive, and he wants no clan to swear to a union that would put the garrison against him. His record is clean because he has never had to choose between the garrison's orders and a Budakur rider. The first rider of his own clan he finds riding to the gathering man forces that choice, and he has already decided that he cannot hand a Budakur boy to the garrison.
 
 ### Strengths
 

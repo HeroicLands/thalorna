@@ -41,7 +41,7 @@ data:
         Held by an Attendant. Carries the Council's single position to a foreign court, and carries nothing else.
   seat: null
   range: [swoasisbelt]
-  population: {actual: 800000}
+  population: {actual: 80}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]
@@ -56,7 +56,7 @@ The **Council of the Princes**, the _tselvun_ in [[skill-tellumilng|Tellumi]], i
 
 ## The Session
 
-Each house comes in a party. The prince sits for it, or, for the four houses in exile, the man or woman who would rule if the house were restored. The senior elders of the house come behind the prince, and the senior Delkoshekh of its court comes with them. The High Shekhul of [[affiliation-ahurdaen|Ahurdaen]] at the [[place-grtfiretmpl|Great Fire-Temple of Amradad]] convenes the session as a neutral party, a role the Kingdom's Shekhul took up about sixty years ago, when he agreed to underwrite the Council in perpetuity. The present convenor is [[being-aravdnstrgz|Aravdán the Stargazer]], an astronomer of about sixty who has held the exile community together through three decades of small crises.
+Each house comes in a party. The prince sits for it, or, for the four houses in exile, the man or woman who would rule if the house were restored. The senior elders of the house come behind the prince, and the senior Delkoshekh of its court comes with them. The seven parties and the Council's attendants make some eighty people in the hall, and those eighty speak for every Tellumi of the Confederation. The High Shekhul of [[affiliation-ahurdaen|Ahurdaen]] at the [[place-grtfiretmpl|Great Fire-Temple of Amradad]] convenes the session as a neutral party, a role the Kingdom's Shekhul took up about sixty years ago, when he agreed to underwrite the Council in perpetuity. The present convenor is [[being-aravdnstrgz|Aravdán the Stargazer]], an astronomer of about sixty who has held the exile community together through three decades of small crises.
 
 The prince of the [[affiliation-hseshirvan|House of Shirvan]], the senior house, speaks first on every question by custom so old that nobody can name its beginning, and the present First of the Seven is the heir-in-exile, [[being-mureshashirv|Muresha of Shirvan]]. The [[affiliation-hsevahurdash|House of Vahurdash]] sits as a kind of seventh among equals, because its head holds his title by the acclamation of settlers and not by ancient right.
 

@@ -39,7 +39,7 @@ data:
       War Captain: Leader of a raid, held by whoever the riders follow.
   seat: null
   range: [wlqtrrgn]
-  population: {actual: 9000}
+  population: {actual: 900}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

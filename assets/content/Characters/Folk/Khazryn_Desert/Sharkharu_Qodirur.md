@@ -50,7 +50,7 @@ He is deliberate, patient and fond of an argument made in order. He answers a cl
 
 ### Motivation
 
-He wants the clients to stay inside the ring's protection and the moot to remember that the ring's wealth is their flocks.
+He wants the clients to stay inside the ring's protection and the moot to remember that the ring's wealth is their flocks. He is a client's son raised into a household, and the householders know it. Arguing once more for the clients may cost him his seat at the moot, and he means to argue anyway.
 
 ### Strengths
 

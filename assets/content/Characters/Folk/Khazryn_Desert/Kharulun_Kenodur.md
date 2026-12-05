@@ -100,7 +100,7 @@ Her Son
 ## Plot Hooks
 
 The Marriage Offer
-: A captive girl, the daughter of the Koserur war captain's blood-brother, has been offered in marriage to the dovaq's son. The offer expires on a day Kharulun has named, and the Koserur ask a stranger to carry their answer.
+: A captive girl, the daughter of the Koserur war captain's blood-brother, has been offered in marriage to the dovaq's son. The offer expires on a day Kharulun has named, and the Koserur ask a stranger to carry their answer. The girl, [Fazhina]{.name data-type="being/npc"}, will not leave the camp ahead of the other captives, and the son has not asked for the marriage.
 
 Fifty Horses
 : The Koserur say the price is more than their herds can bear. Kharulun asks a party to count the horses on the Koserur southern graze and tell her what is left to lose.

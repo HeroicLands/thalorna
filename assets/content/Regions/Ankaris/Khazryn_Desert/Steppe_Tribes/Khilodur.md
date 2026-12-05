@@ -40,7 +40,7 @@ data:
       Salt-Guide: Rider who takes the salt strings from the rim to Qiiso.
   seat: null
   range: [hskrrgn]
-  population: {actual: 3000}
+  population: {actual: 300}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

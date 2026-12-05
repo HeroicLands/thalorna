@@ -47,7 +47,7 @@ data:
       Horse-Master: Keeper of the war-steeds, and commonly a shaman's apprentice.
       Keeper of the Songs: Holder of the band's history in memory, who names the dead and the brave at its fire.
   seat: null
-  population: {actual: null}
+  population: {actual: 12}
   economy: []
   lore: []
   parents: [ksrrtrb]
@@ -81,9 +81,9 @@ The Tigh'Savaran is the tribe's last weapon, and Orqazkenod knows it.
 
 ## Organization
 
-**Orqazkenod Koserur** is the war captain, a man in his late thirties with the scarred face and missing ear of someone who has survived twenty years of steppe combat. He commands through a combination of personal charisma, demonstrated skill in combat, and an almost supernatural ability to predict rival tribal movements. He answers to the dovaq through tribal hierarchy, but the dovaq has given him effectively unlimited authority for this season's campaign. The dovaq's mandate is simple: bring back the captives, punish the Kenodur, and hold the tribe together. How Orqazkenod accomplishes this is his problem.
+[[being-orqazkenodksrr|Orqazkenod Koserur]] is the war captain, a man in his late thirties with the scarred face and missing ear of someone who has survived twenty years of steppe combat. He commands through a combination of personal charisma, demonstrated skill in combat, and an almost supernatural ability to predict rival tribal movements. He answers to the dovaq through tribal hierarchy, but the dovaq has given him effectively unlimited authority for this season's campaign. The dovaq's mandate is simple: bring back the captives, punish the Kenodur, and hold the tribe together. How Orqazkenod accomplishes this is his problem.
 
-The band currently musters twelve warriors—every fighting man the Koserur can spare without leaving the wells undefended:
+The band currently musters twelve warriors—every fighting man the Koserur can spare without leaving the wells undefended. Its offices are held by Orqazkenod (War Captain), Shirvand Khorzand (Second), Razashar Varidan (Master Archer), Kavezhan Mahvaran, Ashudar Khavandar and Parvuzhan Sazadar (Scouts), Rostadar Tavrud (Horse-Master) and Nersad Barkarin (Keeper of the Songs); the other four ride as Sworn Blades and Riders:
 
 Orqazkenod Koserur
 : War Captain. Hard-eyed and economical with words, he radiates competence and danger in equal measure. The weight of the tribe's survival sits visibly on his shoulders.
@@ -161,6 +161,11 @@ The Tigh'Savaran has one season, by the dovaq's leave, to bring home the eight K
 - **The Qibudur Betrayal.** Razashar's gambling debts have come due. His Qibudur creditor—a horse-trader named [[being-kodujibunqbdr|Kodujibun Qibudur]]—is demanding payment in information: the Koserur's well locations, patrol routes, and the timing of Orqazkenod's planned strike. Razashar has not yet agreed, but he has not refused either. If the party learns of this before Orqazkenod does, they face a choice: expose the betrayal and destroy the warband's cohesion before the rescue, or handle it quietly and risk the information leaking anyway.
 - **The Dovaq's Doubt.** The aging dovaq Ghotazkharu is losing faith in Orqazkenod's plan. He has been in quiet communication with the Jobizur, exploring the possibility of vassalage—surrendering the Koserur's independence in exchange for Jobizur military protection. If the Tigh'Savaran learns that their dovaq is negotiating the tribe's extinction while they prepare to die for it, the result could be mutiny, desertion, or a challenge to the dovaq's authority that tears the tribe apart.
 - **The Blood Price.** Shirvand's daughter Fazhina has been offered in marriage to a Kenodur chieftain's son—a political alliance that would end the hostility but permanently absorb the captives into the Kenodur. The Kenodur have sent a messenger to the Koserur with this "generous offer." Shirvand considers it an act of war. Torvash considers it the best deal they are likely to get. The warband is divided, and Orqazkenod must decide before the offer expires.
+
+:::secret {title="Fazhina's terms"}
+Fazhina has her own position, and nobody in the warband has asked her for it. She refuses to be the first captive to leave, by ransom, rescue or marriage, because once the war captain's blood-brother has his daughter back the Kenodur can keep the other seven and the Koserur will stop paying for them. She knows that the captives are split between two camps and has the names of those held in the second, which Kavezhan's scouting cannot give. She gives those names only to a visitor she trusts to carry them to the warband and not to her father alone. The Kenodur dovaq's son has not asked for the marriage, and he says privately that a bride taken as a price is a feud kept in his own tent. A rescue that takes Fazhina first, an exchange that leaves the other seven, and a marriage forced on either of them each play differently.
+:::
+
 - **The Oasis Road.** A merchant caravan from [[place-taruzelrgn|Taruzel]] is crossing Koserur territory, heading east. The caravan master carries goods worth a fortune by steppe standards—weapons, textiles, spices—and the caravan guard is light. Orqazkenod has always maintained the Koserur's reputation as reliable protectors of trade (the caravan tolls are a vital income source), but the warband needs weapons and supplies desperately. Some warriors are arguing that one robbery would fund the entire rescue operation. The question is whether the short-term gain is worth the permanent loss of caravan revenue—and the Koserur's honor.
 
 ## Using the Tigh'Savaran

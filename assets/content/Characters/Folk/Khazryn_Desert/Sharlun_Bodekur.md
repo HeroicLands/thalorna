@@ -50,7 +50,7 @@ She is restless, proud and stubborn. She rides alone by choice and does not like
 
 ### Motivation
 
-She wants the Bodekur mark to stand on every well of her clan's water and on Jibun above all.
+She wants the Bodekur mark to stand on every well of her clan's water and on Jibun above all. She has never seen a feud killing, and she wants the recutting to prove the clan's right without one. She recuts at Jibun with a witness from outside the tribes if she can find one, and alone if she cannot.
 
 ### Strengths
 

@@ -50,7 +50,7 @@ Dunlun is wiry, tanned red over a pale hairline, with a wrap of gray cloth over 
 
 ### Motivation
 
-She wants the salt strings through and her riders home, and she wants the tribe's name kept clear of the stair that has been found under a canal bank.
+She wants the salt strings through and her riders home, and she wants the tribe's name kept clear of the stair that has been found under a canal bank. She would rather lose a string than ask the Mirjolur for the safer route, because asking puts her in their debt in the season they are looking for someone to blame for the stair.
 
 ### Strengths
 

@@ -40,7 +40,7 @@ data:
       Well-Cutter: The rider who cuts the tribe's mark over its wells and recuts it where it has been cut over.
   seat: null
   range: [hskrrgn]
-  population: {actual: 18000}
+  population: {actual: 1800}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

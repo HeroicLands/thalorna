@@ -52,7 +52,7 @@ Hurmedai is broad and weathered, in a leather corselet with the house's mark, st
 
 ### Motivation
 
-He wants Mernagord safe and its guard honest about its size, and he wants the Atarzád merchants who dine at the prince's table watched.
+He wants Mernagord safe and its guard honest about its size, and he wants the Atarzád merchants who dine at the prince's table watched. He has told the prince the true size of the guard, and if the prince opens the gate to the merchants without telling them that size, he means to tell them himself, which would end his service.
 
 ### Strengths
 

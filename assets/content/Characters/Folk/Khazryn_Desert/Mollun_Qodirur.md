@@ -50,7 +50,7 @@ She is blunt, dry and good company on a long march. She does not praise a place 
 
 ### Motivation
 
-She wants the strings she escorts to arrive and the tribe's name on the road kept clean.
+She wants the strings she escorts to arrive and the tribe's name on the road kept clean. She was born in a client camp and holds that a string's master owes the ring no more than a client does, so when a master refuses the ring she would rather water his string at her own cost than see the Ring-Ward force him.
 
 ### Strengths
 

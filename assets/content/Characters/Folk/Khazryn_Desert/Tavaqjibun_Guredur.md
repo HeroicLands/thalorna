@@ -50,7 +50,7 @@ He is sharp, impatient and sure of the rule. He lays a raid out in order to the 
 
 ### Motivation
 
-He wants the Guredur mark on Jibun and the Bodekur gone from the sands.
+He wants the Guredur mark on Jibun and the Bodekur gone from the sands. He wants the office past one raid, and he will lead a raid he doubts sooner than give the camp heads cause to choose another man.
 
 ### Strengths
 

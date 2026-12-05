@@ -40,7 +40,7 @@ data:
       War Captain: Leader of a raid, held by whoever the riders follow.
   seat: null
   range: [hskrrgn]
-  population: {actual: 15000}
+  population: {actual: 1500}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -85,7 +85,7 @@ The Savaghur have held the northern grass at the forest's edge as long as their 
 
 ## Hooks {#hooks}
 
-- Savaghbiiloq wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the Savaghur shaman read the ice winter wrong.
+- Savaghbiiloq wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the camps hold that the Savaghur shaman read the ice winter wrong.
 - A Savaghur camp with too few beasts to winter on its own valley has come to the mouth of a Ghotakur valley the week the Ghotakur men left for the north, and its camp head cannot ask for what he came for: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 - A Savaghur raiding party has taken a Jobizur horse herd by mistake in the dark, and the Savaghur families living among the Jobizur want it returned before anyone counts it.
 

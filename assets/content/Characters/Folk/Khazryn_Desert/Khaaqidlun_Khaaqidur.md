@@ -42,7 +42,7 @@ Khaaqidlun Khaaqidur is the dovaq of the [[affiliation-khqdrtrb|Khaaqidur]], a [
 
 ### The Youngest
 
-Khaaqidlun is the dovaq of the [[affiliation-khqdrtrb|Khaaqidur]], a woman of twenty-four, the youngest of five. The sky-gold, a cup, a bridle-bit and a short knife of gold that the tribe says fell from the sky into the first dovaq's camp, passes to the youngest of a dovaq's children, and she keeps it over two elder brothers who lead the riders. Her uncle, [[being-atazbiiloqkhqdr|Atazbiiloq Khaaqidur]], was passed over for the office by her and sits at her right in the smoke tent at Dujar.
+Khaaqidlun is the dovaq of the [[affiliation-khqdrtrb|Khaaqidur]], a woman of twenty-four, the youngest of five. The sky-gold, a cup, a bridle-bit and a short knife of gold that the tribe says fell from the sky into the first dovaq's camp, passes to the youngest of a dovaq's children, and she keeps it over two elder brothers who lead the riders. Her uncle, [[being-atazbiiloqkhqdr|Atazbiiloq Khaaqidur]], an elder brother of her father passed over for the sky-gold in his own generation, holds the office of Elder Kin and sits at her right in the smoke tent at Dujar. Her brothers lead the riders on raids and feuds on their own word; to ride under the gathering man's banner they need his word and hers.
 
 ### The Bargain
 
@@ -69,7 +69,7 @@ The Bargain
 ### Weaknesses
 
 The Brothers
-: Two elder brothers lead the riders and want to ride without the bargain.
+: Two elder brothers lead the riders and want to ride without the bargain, and only her uncle's word and her own can take the riders north.
 
 The Shaman's Two Answers
 : The smoke has said yes and no.

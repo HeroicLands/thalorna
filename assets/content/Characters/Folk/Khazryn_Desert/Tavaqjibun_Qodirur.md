@@ -50,7 +50,7 @@ He is gruff, methodical and proud of his wall. He speaks at the gate in the voic
 
 ### Motivation
 
-He wants the ring whole, the count right and the gate shut at dusk.
+He wants the ring whole, the count right and the gate shut at dusk. He would rather find the sheep stolen than the loyalties changed, because a theft he can count and a lost client he cannot, and he is slow to ask because he fears the answer.
 
 ### Strengths
 

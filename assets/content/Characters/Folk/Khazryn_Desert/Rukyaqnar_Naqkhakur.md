@@ -50,7 +50,7 @@ He is steady, wry and thick-skinned. He takes the mockery as the price of the po
 
 ### Motivation
 
-He wants the barley fields at Jonkhiq unburned and the tribe's name on the road something other than an insult.
+He wants the barley fields at Jonkhiq unburned and the tribe's name on the road something other than an insult. He wants the truth of the burned pan before the feud, and he will give the moot a Naqkhakur culprit if the inquiry finds one, though the culprit's kin are riders he leads.
 
 ### Strengths
 

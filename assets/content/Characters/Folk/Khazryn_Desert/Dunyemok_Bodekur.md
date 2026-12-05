@@ -50,7 +50,7 @@ Dunyemok is broad in the shoulder and short in the leg, loud at the moot and fai
 
 ### Motivation
 
-He wants no dealing with the Guredur over the well at Jibun, and the Word kept to the syllable.
+He wants no dealing with the Guredur over the well at Jibun, and the Word kept to the syllable. His line has cut the mark at Jibun since before the tribe's tellings begin, and if the dovaq bargains over Jibun he means to name the bargain a breach of the Word before the moot, which would cost his line its seat.
 
 ### Strengths
 

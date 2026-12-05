@@ -50,7 +50,7 @@ data:
       Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
   seat: null
   range: [hskrrgn]
-  population: {actual: 9000}
+  population: {actual: 900}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

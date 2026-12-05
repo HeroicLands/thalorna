@@ -50,7 +50,7 @@ He is cheerful, practical and unbothered by the Koserur's anger. He speaks of th
 
 ### Motivation
 
-He wants the horses kept, the Koserur wells watched and the Qibudur seeps held against the [[affiliation-grdrtrb|Guredur]].
+He wants the horses kept, the Koserur wells watched and the Qibudur seeps held against the [[affiliation-grdrtrb|Guredur]]. He led the raid on the Koserur herds himself, and he would pay back a share in horses before a Koserur answer costs a Qibudur rider, though paying admits the raid was wrong.
 
 ### Strengths
 

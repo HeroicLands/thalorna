@@ -50,7 +50,7 @@ He is old, plain and unimpressed. He settles a brand by naming the stallion's li
 
 ### Motivation
 
-He wants the tribe to be horse-breeders first and traders second.
+He wants the tribe to be horse-breeders first and traders second. He sets the price of the Kenodur well in horses himself rather than let the traders set it in silver, even if a horse price leaves the tribe poorer, because a tribe that pays in silver is a tribe of traders.
 
 ### Strengths
 

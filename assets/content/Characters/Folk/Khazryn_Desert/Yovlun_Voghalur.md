@@ -50,7 +50,7 @@ She is blunt, weathered and uncompromising. She names a price once and does not 
 
 ### Motivation
 
-She wants the stone desert crossed on the tribe's terms and no seal of the Empire on its ground.
+She wants the stone desert crossed on the tribe's terms and no seal of the Empire on its ground. She turns away a sealed caravan even when it has paid, and she returns its silver from her own share so that nobody can call the tribe a thief.
 
 ### Strengths
 

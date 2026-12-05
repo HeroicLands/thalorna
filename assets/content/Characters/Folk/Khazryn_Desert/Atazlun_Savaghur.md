@@ -36,17 +36,17 @@ Atazlun Savaghur is a 60-year-old woman who stands 5'5" tall and is of light bui
 
 # Dossier {#dossier}
 
-Atazlun Savaghur holds the office of Shaman among the [[affiliation-svghrtrb|Savaghur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. She read the ice the autumn before it killed the herds, and the tribe did not listen. She is the one who speaks at the burying of the herds, and she says the tribe should not go in to the Jobizur as a body.
+Atazlun Savaghur holds the office of Shaman among the [[affiliation-svghrtrb|Savaghur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. The camps say she read the ice winter wrong, and she has not answered them. She is the one who speaks at the burying of the herds, and she says the tribe should not go in to the Jobizur as a body.
 
 ## Background
 
-Atazlun is the Shaman of the [[affiliation-svghrtrb|Savaghur]], who keep the cold northern grass at the forest's edge. She read the ice the autumn before it killed the herds, and the tribe did not listen. Last winter's early thaw froze again and lay on the valleys as a skin of ice no hoof could break, and some camps lost all their herds. She speaks at the burying of the herds.
+Atazlun is the Shaman of the [[affiliation-svghrtrb|Savaghur]], who keep the cold northern grass at the forest's edge. Last winter's early thaw froze again and lay on the valleys as a skin of ice no hoof could break, and some camps lost all their herds. She speaks at the burying of the herds, and since the thaw the camps have said that their shaman read the winter wrong.
 
 ## Psyche
 
 ### Personality
 
-Atazlun is small, bent and stern, in a coat of white fox, with a small fire that never leaves her side. She does not say that she told them.
+Atazlun is small, bent and stern, in a coat of white fox, with a small fire that never leaves her side. She does not answer the camps.
 
 ### Motivation
 
@@ -55,15 +55,15 @@ She wants the tribe to stay on its own grass and not go in to the [[affiliation-
 ### Strengths
 
 The Ice
-: She reads it, and her reading of the autumn was right.
+: She reads it, and she has read it for forty winters.
 
 The Burying
 : The tribe turns to her when the herds are lost.
 
 ### Weaknesses
 
-Right and Unheard
-: The tribe did not heed her, and the camp heads who lost most want herds more than a shaman who was right.
+Blamed
+: The camps hold her answerable for the winter, and the camp heads who lost most want herds more than a shaman's word.
 
 The Cold
 : Her fire is the only warmth she trusts.
@@ -92,3 +92,11 @@ What the Sky Says
 
 A Camp Without Beasts
 : A camp too poor to winter on its valley has come to the mouth of a Ghotakur valley. Atazlun asks the party to go with the camp head and say the burying words if the Ghotakur ride in before the thaw.
+
+:::secret {title="What she read"}
+Atazlun read the ice right. At the autumn moot before the ice winter she told the camps to winter in the sheltered valleys and to cut hay against a hard frost. The old dovaq, whose herds were the fattest on the grass, said the sky had given no such sign in his lifetime, and the moot followed him. When the herds died the old dovaq's camp heads said the shaman had read the winter wrong, because the other account put the dead herds on the moot that ignored her, and the moot put the old dovaq out anyway.
+
+[[being-savaghbiiloqsvghr|Savaghbiiloq Savaghur]] was not at that autumn moot and believes the camps' account. [[being-savaghjilaq|Savaghjilaq Savaghur]] was there. He moved half his herd to his sheltered valley on her word, which is why he lost half and not all, and he says nothing, because the camp heads he speaks for are the ones who blamed her.
+
+**Hook: whose reading.** A party carrying her reading to [[being-tijodorquns|Tijodorghun Savaghur]] can carry it as the tribe tells it or as she told it. If Savaghjilaq says before the moot what he heard, the camps that blamed her lose standing in the summer moot and he loses the camp heads who follow him.
+:::

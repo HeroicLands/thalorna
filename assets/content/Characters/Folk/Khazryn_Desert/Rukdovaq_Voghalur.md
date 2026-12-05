@@ -50,7 +50,7 @@ He is hard, plain and incorruptible. He answers a question with the fewest words
 
 ### Motivation
 
-He wants the union that the Voghalur's stones remember and a banner worth swearing to. He wants the tribe's riders ready when it comes.
+He wants the union that the Voghalur's stones remember and a banner worth swearing to. He wants the tribe's riders ready when it comes. He gives the young riders his own horses for the west road to keep them off the Tantsou patrols, and the gift leaves his own tent short when the union calls for riders.
 
 ### Strengths
 

@@ -50,7 +50,7 @@ He is thoughtful, dry and a little weary of the stars. He tells a guide what he 
 
 ### Motivation
 
-He wants every guide to reach the water and every well to hold for the days it must.
+He wants every guide to reach the water and every well to hold for the days it must. He has twice refused a Bizarian factor's silver for a reading of the next street, and with the bands blaming him anyway, the third offer is harder to refuse.
 
 ### Strengths
 

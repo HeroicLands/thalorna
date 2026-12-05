@@ -42,7 +42,7 @@ data:
       Salt-Master: Head of the younger horde's cuttings on the western rim of Evod.
   seat: null
   range: [hskrrgn]
-  population: {actual: 45000}
+  population: {actual: 4500}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

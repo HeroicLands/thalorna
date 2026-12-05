@@ -50,7 +50,7 @@ Dunkharu is lean, clean-shaven and careful. He treats the village with courtesy 
 
 ### Motivation
 
-He wants the road held and the village kept, so that the tribe's grain and fish keep coming whatever the Hosts say.
+He wants the road held and the village kept, so that the tribe's grain and fish keep coming whatever the Hosts say. He has promised the village that no rider of the tribe draws a blade at the road this year, and he keeps that promise even when a Host patrol gives him reason to break it, because the village would not trust a second.
 
 ### Strengths
 

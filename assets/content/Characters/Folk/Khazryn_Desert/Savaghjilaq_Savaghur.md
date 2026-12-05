@@ -92,5 +92,7 @@ The custom he keeps leaves him no words for what he needs, and his young riders 
 :::secret {title="The camp at the valley mouth"}
 He has brought the camp to the mouth of a Ghotakur valley the week the men went north to the wall, to ask for shelter as guests. While blood is owed between the kindreds, a man of one does not eat in the tent of the other, and he cannot ask. The only roads out of a feud are a payment of horses or a marriage, and he has no horses. His young riders, meanwhile, have heard the gathering man's offer of herds and are waiting for the first snow and for him to fail: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 
+He heard [[being-atazlunsvghr|Atazlun Savaghur]] warn the autumn moot before the ice winter, and he moved half his herd to his sheltered valley on her word, which is why he lost half and not all. The camp heads he speaks for are the ones who say she read the winter wrong, and saying what he heard would cost him their following.
+
 **Hook: the go-between.** A stranger who has eaten his salt is the one person who can carry his request to the valley-mother, and he asks it of a guest he trusts.
 :::

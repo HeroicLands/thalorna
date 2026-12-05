@@ -50,7 +50,7 @@ He is courteous, tired and guarded. He says what the truce requires and stops.
 
 ### Motivation
 
-He wants every camp sworn in and every rider home in spring with the truce unbroken.
+He wants every camp sworn in and every rider home in spring with the truce unbroken. He promised the head of the camp whose rider broke the truce last spring that the camp would not be put out of its winter ground for it, and he means to keep that promise at the count even if the dovaq wants the camp made an example.
 
 ### Strengths
 

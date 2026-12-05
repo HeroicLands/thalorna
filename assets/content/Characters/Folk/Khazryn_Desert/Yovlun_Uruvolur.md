@@ -50,7 +50,7 @@ She is wiry, tight-lipped and calm. She speaks of a well as another speaks of a 
 
 ### Motivation
 
-She wants the band's water kept secret and kept full, and the band's name unspoiled.
+She wants the band's water kept secret and kept full, and the band's name unspoiled. She wants the apprentice to carry the waters if she is taken, and she means to walk the child through the last stage early, which puts the band's secret in a child's mouth before the band agrees.
 
 ### Strengths
 

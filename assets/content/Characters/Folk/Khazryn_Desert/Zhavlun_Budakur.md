@@ -50,7 +50,7 @@ She is brisk, precise and watchful. She names a day and holds it.
 
 ### Motivation
 
-She wants every string she guides to reach the patrols on the day she names.
+She wants every string she guides to reach the patrols on the day she names. She wants the surety who ran found by his clan before the garrison finds him, and she will lead the officer's search a day astray to give the clan that day, which risks her tribe's pay.
 
 ### Strengths
 

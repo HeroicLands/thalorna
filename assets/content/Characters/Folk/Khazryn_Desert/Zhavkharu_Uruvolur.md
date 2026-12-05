@@ -50,7 +50,7 @@ He is dry, cautious and clear-headed. He speaks of a feud as another man speaks 
 
 ### Motivation
 
-He wants the bands out of every feud, and the few debts they carry paid before they spread.
+He wants the bands out of every feud, and the few debts they carry paid before they spread. The oldest of the band's debts is his own line's, and paying it would cost his household its herd for a generation. He wants it found and paid anyway before it spreads to the bands.
 
 ### Strengths
 

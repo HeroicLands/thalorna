@@ -50,7 +50,7 @@ He is watchful, restrained and tireless. He prefers a turned stranger to a dead 
 
 ### Motivation
 
-He wants the water unfound and the band's standing intact.
+He wants the water unfound and the band's standing intact. He turned the surveyor away himself, and he will not give up the band's water to an escort to save his own standing. If the escort forces the matter he means to lead it astray in the dunes and take the blame for whatever is lost.
 
 ### Strengths
 

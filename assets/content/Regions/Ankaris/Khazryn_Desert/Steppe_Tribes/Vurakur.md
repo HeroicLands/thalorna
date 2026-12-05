@@ -42,7 +42,7 @@ data:
       Bride-Speaker: The elder who makes the tribe's marriages into the headmen's houses across the frontier.
   seat: null
   range: [wlqtrrgn]
-  population: {actual: 18000}
+  population: {actual: 1800}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

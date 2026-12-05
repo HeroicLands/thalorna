@@ -50,7 +50,7 @@ Atazlun is round-faced, plain and unhurried. She treats a feud as a thing to be 
 
 ### Motivation
 
-She wants the tribe's feuds few and closed, so that the Oroqidur keep their hidden water and the strangers who find it without leave do not become a debt.
+She wants the tribe's feuds few and closed, so that the Oroqidur keep their hidden water and the strangers who find it without leave do not become a debt. She has paid two of her own horses into settlements this year to keep feuds closed, and she has few left to pay with.
 
 ### Strengths
 

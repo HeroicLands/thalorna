@@ -42,7 +42,7 @@ data:
       War Captain: Leader of the riders sent after a debt, held by whoever the riders follow.
   seat: null
   range: [idwkrrgn]
-  population: {actual: 30000}
+  population: {actual: 3000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []

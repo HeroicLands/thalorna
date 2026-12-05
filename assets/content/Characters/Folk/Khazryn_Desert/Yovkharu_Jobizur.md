@@ -50,7 +50,7 @@ He is generous, steady and quick to size a person. He gives a caravan a guide an
 
 ### Motivation
 
-He wants every well kept and every caravan guided to Qiiso, and he wants to know what the tribe has been offered.
+He wants every well kept and every caravan guided to Qiiso, and he wants to know what the tribe has been offered. The fur party a month overdue carries his only son, and he wants it found before the tribe counts it lost, at the cost of riders the border needs.
 
 ### Strengths
 
