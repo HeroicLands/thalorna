@@ -77,7 +77,7 @@ The party reaches the quay at the end of the day's loading. Read or paraphrase:
 
 **Consequences.** A party that presses him in front of the foreman loses him. A party that finds him after the loading has a witness.
 
-**If bypassed.** The ship casts off on the morning tide with the party still ashore.
+**If bypassed.** A party that misses the loading has no witness from the quay yet. Knurvthann can still be found at the end of the next day's loading, and he speaks only out of the foreman's sight.
 
 ### Scene Two: The Watch-House
 
@@ -93,7 +93,7 @@ The party reaches the quay at the end of the day's loading. Read or paraphrase:
 
 **Consequences.** A party that brings a witness to the reeve has the finding. A party that brings only a rumor has a closed door.
 
-**If bypassed.** The watch-house learns of it from the clerk and Gnirthann loses his chance.
+**If bypassed.** Without the watch's book the party has no record of the weight, and the reeve hears whatever it brings him as a stranger's rumor.
 
 ### Scene Three: Anthinda's Hull
 

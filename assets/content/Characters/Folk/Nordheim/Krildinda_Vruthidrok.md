@@ -42,7 +42,7 @@ She is a 30-year-old woman of 5'4" and light build, with a miner's pallor, dark 
 
 # Dossier {#dossier}
 
-**Age 30. Miner of Vruthborg. Wants her kin buried as the rite requires.**
+**Age 30. Miner of Vruthborg. Answers a knock on the timbers.**
 
 Krildinda is a miner of the Vruthborg workings in the [[place-flarnfjall|Flarnfjall]], of a family that has cut the jarl's iron for three generations. She knows the galleries under the fortress by touch, and she answers a knock on the timbers in the miners' way.
 
@@ -72,10 +72,10 @@ She is quick, blunt and watchful, and she shades her lamp before she rounds a co
 
 ### Motivation
 
-She wants her kin buried as the rite requires.
+She keeps faith with her kin in the Vruthborg household and with the miners' rule.
 
 :::secret {title="Motivation"}
-She wants her kin carried out through the wall, and she wants out of the mountain. Her anger at the jarl is the one thing she says without fear.
+She wants her kin buried as the rite requires. She wants them carried out through the wall, and she wants out of the mountain. Her anger at the jarl is the one thing she says without fear.
 :::
 
 ### Strengths
@@ -94,7 +94,7 @@ She knows the cold places where the heat cannot follow. She believes the jarl bu
 
 ### Family
 
-- Three of her kin, who served in the Vruthborg household.
+- Three of her kin, who serve in the Vruthborg household.
 
 ### Affiliations
 
@@ -113,10 +113,6 @@ She knows the cold places where the heat cannot follow. She believes the jarl bu
 
 - **The knock.** A party that knocks on the timbers of the old haulage tunnel in the miners' way is answered from somewhere deep in the mountain.
 - **The miners' rule.** A party that has to work a gallery under the fortress needs someone who knows which seams are cold and which shafts still carry the hammer.
-  :::
-
-:::secret {title="Further hooks"}
-
 - **Her kin.** Three of her kin lie among the dead of the barracks, and she wants them carried out of the heat and buried.
 - **Her name.** When the jarl's roll comes round to her name, she has to decide whether to answer it, and whether she wants him to know what he has done.
   :::

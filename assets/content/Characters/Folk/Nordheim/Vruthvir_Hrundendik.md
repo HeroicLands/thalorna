@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Vruthvir Hrundendik is a 64-year-old man of light build who stands 5'9" tall and weighs 142 pounds. His skin is tanned and smooth, and his straight black hair falls to his shoulders. Hazel eyes look out from a long face with an aquiline nose, straight brows and a wide mouth.
+Vruthvir Hrundendik is a 63-year-old man of light build who stands 5'9" tall and weighs 142 pounds. His skin is tanned and smooth, and his straight black hair falls to his shoulders. Hazel eyes look out from a long face with an aquiline nose, straight brows and a wide mouth.
 
 # Dossier {#dossier}
 

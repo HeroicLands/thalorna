@@ -395,7 +395,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hrundmil Snarvaruk is a 51-year-old man who stands 6'0" tall and is broad and solidly built. He has a broad face with soft cheekbones, a narrow forehead, and a strong jaw that leads to a broad chin. His round green eyes sit beneath heavy brows and give him a candid gaze. He has a strong nose and narrow lips. He has fair skin with a fair complexion. His white hair is thick and unkempt.
+Hrundmil Snarvaruk is a 50-year-old man who stands 6'0" tall and is broad and solidly built. He has a broad face with soft cheekbones, a narrow forehead, and a strong jaw that leads to a broad chin. His round green eyes sit beneath heavy brows and give him a candid gaze. He has a strong nose and narrow lips. He has fair skin with a fair complexion. His white hair is thick and unkempt.
 
 # Dossier {#dossier}
 

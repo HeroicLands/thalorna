@@ -92,7 +92,7 @@ She speaks as a person speaks underwater: slowly, with long pauses between sente
 
 - The shipmasters of Vrathavan, her father's trade.
 
-:::secret {title="What the Game Master knows"}
+:::secret {title="Hidden ties"}
 
 - **Companions.** The drowned at the oars of the ship, whom she cannot warn and who do not answer her.
 - **Enemies.** [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]], whose calling by stones holds the other drowned and whom she cannot answer.
