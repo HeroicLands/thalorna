@@ -43,7 +43,7 @@ data:
         Keeps the watch on the cols and the slopes above the valley, and carries word of whoever climbs toward the cliff.
       Hearth-head of the Lunvharn: >-
         Chosen by the Lunvharn hearths. Speaks for the valley at the gate, and answers to the Speaker at the Gate.
-  seat: hvolvern
+  seat: {ref: hvolvern, secret: true}
   population: {actual: 2400}
   territorial_population: {actual: 2400}
   settlements:
