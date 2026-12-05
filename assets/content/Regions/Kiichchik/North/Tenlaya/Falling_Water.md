@@ -46,6 +46,8 @@ This summer the Cedar People's traders have brought a captive with them to sell:
 
 The camp is divided. Some families want to buy her and adopt her, because a child bought out of a Cedar house is a child saved. Others say that a band that pays for a person teaches the Cedar People that the plains will pay, and that next summer the traders will bring ten. Tashusawi has not decided, and the traders are packing to go back over the passes before the snow.
 
+The girl is [[being-sitiqkal|Sitiqkal]], and nobody at the falls has asked her anything. She wants word sent to her family in the Oak Valleys that she is alive, and she will not go back down the trail to the canoes that brought her, whatever the camp decides. The one person on the Cedar side she trusts is the carriers' leader, [[being-melumniksala|Melumniksala]], who has said she will not carry her back.
+
 ## See Also {#see-also}
 
 [[place-potontayuntorgn|Root Fields]]

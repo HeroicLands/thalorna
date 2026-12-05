@@ -95,6 +95,7 @@ Short on allies
 ### Companions
 
 - [[being-tuklaskapala|Tuklaskapala]]: The Eagle House's Seat Holder walks over the mountains with her carriers each summer to hold the coast's seat at the Red Stone Compact.
+- [[being-sitiqkal|Sitiqkal]]: The captive girl she walked over the pass, who trusts her and nobody else on the Cedar side, and who asks her to get word to her family in the Oak Valleys.
 - [[being-tashusawi|Tashusawi]]: The head of the falls band is her partner among the Grass People, and she will not carry the captive girl back over the pass.
 
 ### Patrons
