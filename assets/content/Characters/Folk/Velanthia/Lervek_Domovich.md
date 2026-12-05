@@ -53,7 +53,7 @@ Lervek Domovich is a 22-year-old man who stands 5' 8" tall and is of light build
 Lervek Domovich writes the receipts of the port's mint at [[place-brlvsh|Brelavesh]] and keeps the seal-press that stamps them. He is a frightened young man with a debt at the quay inns and a good hand.
 
 :::secret {title="The blanks"}
-He keeps back sheets pressed with the prince's seal from the mint's count and sells them to whoever pays. He sold one to the Khazrin caravan-master [[being-drbshsvghr|Dorbeshai Savaghur]] and two others to caravan-masters on the road behind him. He sells them at an inn of the quays.
+He keeps back sheets pressed with the prince's seal from the mint's count and sells them to whoever pays. He sold three to the Khazrin caravan-master [[being-drbshsvghr|Dorbeshai Savaghur]] in one purchase, at an inn of the quays, and has never met the caravan-masters to whom Dorbeshai sold two of them.
 :::
 
 ## Background

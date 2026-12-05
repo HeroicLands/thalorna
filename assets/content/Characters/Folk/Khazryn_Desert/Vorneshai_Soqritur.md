@@ -68,7 +68,7 @@ He is calm, dry and courteous, and he keeps his anger out of his voice.
 
 ### Motivation
 
-He wants the tribe's share paid and the villagers' law respected beside the riders'.
+He wants the tribe's share paid and the villagers' law respected beside the riders'. He will stand surety for a rider of his own tribe with his own horses, if that rider admits the wrong, because a river-warden whose rider refuses a verdict loses the village's catch and its trust together.
 
 ### Strengths
 

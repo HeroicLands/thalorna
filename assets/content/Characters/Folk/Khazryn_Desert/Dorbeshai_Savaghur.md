@@ -53,7 +53,7 @@ Dorbeshai Savaghur is a 48-year-old man who stands 5' 11" tall and is of medium 
 Dorbeshai Savaghur leads a caravan of salt and silver from the Khazrin steppe to the markets of the west, and each trip stops at the gate of [[place-vlkvsh|Volkavesh]] to pay its toll. He is courteous and patient, he feeds the riders at his fire, and he boasts of the bargain he made in [[place-brlvsh|Brelavesh]].
 
 :::secret {title="The letter"}
-He bought a sealed blank from a clerk of the port's mint last season and wrote the excuse above the prince's seal himself, and he has sold two more blanks to other caravan-masters on the road behind him. His drovers know he paid for the letter and not how much.
+He bought three sealed blanks from a clerk of the port's mint last season, wrote the excuse above the prince's seal on one himself, and sold the other two at his fire to caravan-masters on the road behind him, for more than he paid. His drovers know he paid for the letter and not how much.
 :::
 
 ## Background

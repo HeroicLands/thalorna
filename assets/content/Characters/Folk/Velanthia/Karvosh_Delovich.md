@@ -68,7 +68,7 @@ He is gentle, patient and a little distant, and he speaks slowly of the weather.
 
 ### Motivation
 
-He wants the harvest blessed in its order and the grove left in peace.
+He wants the harvest blessed in its order and the grove left in peace. He knows the higher field dries first and that a sheaf from it would end the wait, and he will not ask for it unless the wait itself puts the villages in danger, because asking spends the trust that keeps him at the headman's table.
 
 ### Strengths
 
@@ -96,3 +96,4 @@ He is reluctant to take a side in a village quarrel, and his silence is often ta
 
 1. **The blessing.** He asks a party to wait on the field with him until it dries.
 2. **The grove.** He asks a party to walk the grove with him once the field is dry.
+3. **The higher field.** He asks a party whether the quarrel over the oaks is close enough to blows that he should ask the headman for a sheaf from the higher field.

@@ -68,7 +68,7 @@ He is proud, quick and stubborn, and he does not apologize.
 
 ### Motivation
 
-He wants his name kept clean and the case judged by the riders' law.
+He wants his name kept clean and the case judged by the riders' law. His horse and his place in the muster are all he owns, and pledging the one costs him the other until the price is paid.
 
 ### Strengths
 
@@ -100,3 +100,5 @@ He cannot admit fault in front of a village, and he will not leave before a verd
 
 1. **A drawn knife.** He says the boy cut his horse-line and drew a knife when caught.
 2. **A verdict.** He accepts a death-price if his name is not spoken as a murderer.
+3. **The sheathed knife.** Shown the boy's knife still in its sheath, he must hold to his story in front of his own riders or admit that he struck first.
+4. **A pledged horse.** He asks a party to find a second surety among the riders, so that he can pledge his horse and still look the other riders in the face.

@@ -84,11 +84,11 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Situation.** A steep, muddy track climbs from the river to the bluff, where the grove stands above the fields. The headman of the nearest village keeps the paths and the fence. The near field stands uncut and wet.
 
-**NPCs and threats.** [[being-dbrgrchrvkv|Dobrogor Chervakov]], the headman, slow-spoken and certain, who sells windfall and nothing standing. The villagers, who have heard that the prince sends riders and keep their axes by the door. [[being-krvshdlvch|Karvosh Delovich]], a priest of the [[affiliation-lizelas|Faith of Lizelas]], come up from the river to bless the sheaf, who waits for the field to dry.
+**NPCs and threats.** [[being-dbrgrchrvkv|Dobrogor Chervakov]], the headman, slow-spoken and certain, who sells windfall and nothing standing. The villagers, who have heard that the prince sends riders and keep their axes by the door. [[being-krvshdlvch|Karvosh Delovich]], a priest of the [[affiliation-lizelas|Faith of Lizelas]], come up from the river to bless the sheaf, who waits for the field to dry. The higher field on the bluff dries days sooner, and Karvosh can bless a sheaf cut there if he asks the headman for it in front of the villages; he has not asked, because asking takes a side.
 
-**Player choices.** Carry the mill-wrights' offer, help bring in the field, walk the grove, or tell the headman what the party has heard at the quays.
+**Player choices.** Carry the mill-wrights' offer, help bring in the field, walk the grove, persuade the priest to ask for a sheaf from the higher field, or tell the headman what the party has heard at the quays.
 
-**Clues and rewards.** A party that walks the grove with a woodsman's eye, or with the charcoal-burner, finds the ring cut under the ivy and sees that the crown above it is thinning. A party that works the field earns the headman's ear. The headman refuses any offer for a standing tree before the sheaf is laid.
+**Clues and rewards.** A party that walks the grove with a woodsman's eye, or with the charcoal-burner, finds the ring cut under the ivy and sees that the crown above it is thinning. A party that works the field earns the headman's ear. The headman refuses any offer for a standing tree before the sheaf is laid. If Karvosh asks for the higher field, the headman gives way to the priest, the sheaf is laid days sooner and the bargaining opens with it, and some of the villagers say the priest has done the mill-wrights' work for them.
 
 **Consequences.** The headman trusts the party, or takes it for the prince's men.
 

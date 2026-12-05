@@ -97,3 +97,4 @@ She will not carry a quarrel to a house of the merchant factors without proof, a
 
 1. **A short bale.** She wants a party to find out why the port paid her partner more for the same pelts than the sheds paid her.
 2. **A seat in the boat.** She takes a party as passengers down to Radavesh and asks them to watch the grading without letting the buyer see them watch.
+3. **The winter load.** If the sheds pay back what they took, she spends the silver on grain at the landing and carries it up the river for the households that sold through her, and she wants hands at the oars before the ice.

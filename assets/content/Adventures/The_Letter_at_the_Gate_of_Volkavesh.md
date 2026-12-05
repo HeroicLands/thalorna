@@ -33,10 +33,20 @@ The party enters as travelers held at the gate behind the caravan, as riders Duv
 
 **The port-warden.** [[being-trvkmvrnch|Torvik Mevranich]] knows the hands of every clerk on the quays and at the mint. Shown the letter, he recognizes the seal as true and the hand as a stranger's, and he wants the clerk who sold the blank, because a sealed blank can excuse a toll on the quays as easily as at a Host's gate.
 
-**The caravan-master.** He is a Khazrin trader with a dozen wagons and a reputation on the road. He bought the blank to save a toll, and he has sold two more to other caravan-masters on the road behind him.
+**The caravan-master.** He is a Khazrin trader with a dozen wagons and a reputation on the road. He bought three sealed blanks from the mint's clerk to save a toll, kept one, and sold the other two at his fire on the road to the caravan-masters behind him, at a price above what he paid. Asked whom they paid, both of those caravan-masters name Dorbeshai and nobody else; neither has been to the mint.
+
+**The clock.** The first caravan reaches the gate on the first morning. The second and third reach it the next day, each with a sealed letter. The ride to Brelavesh and back takes days. Volkar therefore answers twice: once on the second day, about the wagons standing at his gate, and once at a hearing in his yard, where the Host's law hears any quarrel between a caravan-master and the toll-house. He sets that hearing for the day the riders come back from the port, and the clan heads give him that long and not a day more.
 
 > [!IMPORTANT]
-> Nobody at the gate wants a quarrel between the Host and the port. The forged letter forces one unless somebody proves it false without making the prince look careless or the ataman look defiant. The Game Master decides how many other blanks are already on the road.
+> Nobody at the gate wants a quarrel between the Host and the port. The forged letter forces one unless somebody proves it false without making the prince look careless or the ataman look defiant. Three blanks are on this road. Whether the clerk has sold others to other buyers is the port's question, and the Game Master answers it.
+
+**Settling it at the gate.** A party that does not ride to the port still has ways to move the gate:
+
+- **A paid toll.** Paying Dorbeshai's toll moves his wagons through and settles nothing. The two letters behind him still arrive, and the clan heads note that a stranger paid the Host's toll for a man who carried the prince's seal.
+- **A confession.** Dorbeshai confesses at the gate only when shown that his drovers or the two caravan-masters behind him have already named him. With a confession, the council can refuse all three letters as one trader's forgery and fine him, and the port hears only that the Host fined a Khazrin trader. The seal is still the prince's, the clerk keeps selling, and Volkar has not refused the prince's word because nobody asked the prince.
+- **Evidence at the gate.** The letter names the caravan's goods in Khazrin weights and in a trader's hand. Dorbeshai's own wagon tallies are in the same hand. Laid side by side before the council, they prove the trader wrote the excuse and achieve what a confession achieves.
+
+Only the port can say that the seal left the mint without the prince's leave, and only the port's word lets Volkar refuse the seal itself without quarrelling with the prince.
 
 ## Hooks {#hooks}
 
@@ -63,7 +73,7 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **Player choices.** Read the letter, offer to carry it to Brelavesh, speak to the caravan-master, or pay the caravan's toll to move the road.
 
-**Clues and rewards.** The letter is written in a trader's hand, not a clerk's, and names the caravan's goods in Khazrin weights. Duvash knows the seal by its device and nothing more.
+**Clues and rewards.** The letter is written in a trader's hand, not a clerk's, and names the caravan's goods in Khazrin weights. Dorbeshai's wagon tallies, which Duvash checks against his own, are in the same hand. Duvash knows the seal by its device and nothing more.
 
 **Consequences.** The party takes up the letter's question, or the gate stays shut.
 
@@ -79,7 +89,7 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **Player choices.** Sit at the fire as fellow travelers, ask about the road behind, buy a sealed blank of their own, or tell the caravan-master that the gate knows the letter is false.
 
-**Clues and rewards.** The caravan-master says he bought the paper from a clerk of the mint, already sealed, and that two other caravan-masters on the road behind bought the same. He names the inn in Brelavesh where the clerk sells them.
+**Clues and rewards.** The caravan-master says he bought the paper from a clerk of the mint, already sealed, and that he bought three and let two go to friends on the road behind him at a fair price. He names the inn in Brelavesh where the clerk sells them.
 
 **Consequences.** The party knows the seal is true and the letter is not, and knows where the blanks come from.
 
@@ -101,32 +111,48 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **If bypassed.** Volkar answers the letter without the port's word, and whatever he chooses, he chooses alone.
 
-### Scene Four: The Ataman's Yard
+### Scene Four: The Road Behind
 
-**Purpose.** The ataman's answer, and the caravans behind.
+**Purpose.** The waiting wagons, decided on the second day.
 
-**Situation.** Volkar's yard at Volkavesh, where the banner and the roll are kept, with the clan heads gathering for the council and the next caravans arriving at the gate.
+**Situation.** The caravan road a day east of the gate on the second morning, the two caravans coming on with their teams thirsty, and by evening three caravans' animals waiting outside the gate.
 
-**NPCs and threats.** Volkar, easy, watchful and slow to promise, who laughs at a prince's offers and does not laugh at this. The clan heads, who want to know why the gate is shut. The second and third caravans, each with a sealed letter.
+**NPCs and threats.** The two caravan-masters, who carry sealed letters and answer plainly when asked whom they paid: Dorbeshai, at his fire. Their drovers, who want water. Volkar, who must say by nightfall whether three caravans' animals come in.
 
-**Player choices.** Give Volkar the port's letter, advise him to refuse the forged letters, advise him to honor them and send the bill to the port, or let him decide alone.
+**Player choices.** Turn the caravans back to camp on the road, escort them in and advise Volkar to let the animals reach water against a bond, or let them reach the gate and wait in line behind Dorbeshai.
 
-**Clues and rewards.** With the port's letter in hand, Volkar refuses all three forged excuses, collects the toll, and sends the forged letters to the prince with his compliments. Without it, he honors the first letter to avoid insulting the prince and refuses the others, and the clan heads ask him in council why.
+**Clues and rewards.** A bond is the toll in silver, held by Duvash and tallied on a stick, to be kept as the toll or returned at the hearing. Volkar takes the bond if a party proposes it, and the animals are watered. Some clan heads take the bond as a concession to the prince's seal, and say so in the yard. Turning the caravans back keeps the gate's answer clean and costs the Host their goodwill: one of the two caravan-masters swears to take the river road to the port next season.
 
-**Consequences.** The toll stays the Host's own and the port is spared a quarrel, or the Host and the port each believe the other has tested it.
+**Consequences.** The animals are watered and the Host is seen to bend, or the gate holds and a caravan's custom is lost, or three caravans wait outside the palisade and their drovers grow angry.
+
+**If bypassed.** The caravans reach the gate, Volkar keeps them outside, and by the second night the drovers of all three are drawing water at the ford without leave.
+
+### Scene Five: The Ataman's Yard
+
+**Purpose.** The hearing, and the ataman's answer.
+
+**Situation.** Volkar's yard at Volkavesh, where the banner and the roll are kept, on the day the riders come back from the port, with the clan heads seated for the hearing and three caravan-masters waiting at the gate.
+
+**NPCs and threats.** Volkar, easy, watchful and slow to promise, who laughs at a prince's offers and does not laugh at this. The clan heads, who want to know why the gate is shut and, if a bond was taken, why the Host bent. Dorbeshai and the two caravan-masters behind him, each with a sealed letter.
+
+**Player choices.** Give Volkar the port's letter, lay the evidence from the gate before the council, advise him to refuse the forged letters, advise him to honor them and send the bill to the port, or let him decide alone.
+
+**Clues and rewards.** With the port's letter in hand, Volkar refuses all three forged excuses, keeps any bond as the toll, and sends the forged letters to the prince with his compliments. With a confession or the matched hands but no port's letter, he refuses the three letters as Dorbeshai's forgery, fines him, and says nothing about the seal. With neither, he honors the first letter to avoid insulting the prince and refuses the others, and the clan heads ask him in council why.
+
+**Consequences.** The toll stays the Host's own and the port is spared a quarrel, or the Host fines a trader and leaves the seal unanswered, or the Host and the port each believe the other has tested it.
 
 **If bypassed.** Volkar honors the first letter, the clan heads hear that the prince has excused a toll, and at the next gathering at Banner Field the Tarvál Host asks for its pay to be raised.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-Duvash holds the caravan until the ataman answers. Volkar honors the first letter rather than refuse the prince's seal, refuses the two caravans behind it, and the clan heads ask him in council why. They conclude that the prince is taking their toll a caravan at a time, and Volkar weighs the steppe tribes' offer more carefully than before.
+Duvash holds the caravan until the ataman answers. The two caravans behind it wait outside the gate without water, and their drovers water at the ford without leave. Volkar honors the first letter rather than refuse the prince's seal, refuses the two caravans behind it, and the clan heads ask him in council why. They conclude that the prince is taking their toll a caravan at a time, and Volkar weighs the steppe tribes' offer more carefully than before.
 
 ## Aftermath {#aftermath}
 
 - **The blanks traced.** The mint's clerk is caught, the sealed blanks stop, and both the port and the Host owe the party a favor.
 - **The toll kept.** The Host refuses the forged letters with the port's word behind it, and the toll stays the part of its living the prince does not control.
 - **The toll excused.** The Host honors a forged letter, and the next quarrel between the ataman and the prince starts from a letter neither of them wrote.
-- **The caravan-master.** The Khazrin trader pays his toll and a fine, and the caravan road learns that a sealed letter is read closely at Volkavesh.
+- **The caravan-master.** The Khazrin trader pays his toll and a fine and repays the two caravan-masters who bought from him, and the caravan road learns that a sealed letter is read closely at Volkavesh.
 
 ## See Also {#see-also}
 

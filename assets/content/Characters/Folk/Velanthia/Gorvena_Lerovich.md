@@ -67,7 +67,7 @@ She is grieving, exact and unbending, and she repeats the facts without raising 
 
 ### Motivation
 
-She wants the verdict spoken in front of the village and the death-price paid.
+She wants the verdict spoken in front of the village and the death-price paid. The household needs the silver for bread, and she will take it in installments rather than not at all, but only if the rider names the debt as his own before both peoples.
 
 ### Strengths
 
@@ -95,3 +95,4 @@ She cannot hear the rider's side without weeping, and she refuses any verdict th
 
 1. **The net-stakes.** She shows a party where the stakes were broken and where the boy's knife lies in the mud.
 2. **A name spoken.** She asks a party to carry her demand to the river-warden.
+3. **The first fish.** At the feast she decides where the rider who owes her eats, and she asks a party which of the guests at her fire deserve the first of the catch.

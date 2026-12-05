@@ -49,7 +49,7 @@ Sedrena Tveskovich is a 47-year-old woman who stands 5' 5" tall and is of medium
 
 **Age 47. Headwoman of the village at Dobravesh. Wants to know how long the house can feed the town.**
 
-Sedrena Tveskovich speaks for the growers who bring their grain to the great granary house at [[place-dbrvsh|Dobravesh]] and the households that buy their winter bread from it. She holds the village's tally-sticks, one for each household's sacks, and she stands in the market whenever the keeper of the house or a prince's officer asks the town for a figure.
+Sedrena Tveskovich speaks for the growers who bring their grain to the great granary house at [[place-dbrvsh|Dobravesh]] and the households that buy their winter bread from it. She holds the village's tally-sticks, one for each household, notched with its mouths and with every sack of winter bread it draws from the house, and she stands in the market whenever the keeper of the house or a prince's officer asks the town for a figure.
 
 ## Background
 
@@ -67,11 +67,11 @@ She is plain-spoken, patient and unimpressed by titles, and she asks a question 
 
 ### Motivation
 
-She wants the town fed through the winter and the village told the truth about the barn.
+She wants the say over who eats first if the winter is hard, and the village told the truth about the barn. She would give up the village's claim on the side door before she let the house shut that door to the town.
 
 ### Strengths
 
-She knows what every household sowed and delivered, and the growers follow her to the square without being asked.
+She knows how many mouths every household feeds and what it draws through the winter, and the growers follow her to the square without being asked.
 
 ### Weaknesses
 
@@ -82,7 +82,7 @@ She distrusts any figure she has not counted herself, and her patience ends wher
 ### Companions
 
 - **The growers**: They bring their sacks to the house and tell her what they were paid.
-- **Dobrena Duvekov**: The miller keeps a tally of every grower's delivery.
+- **[[being-dbrndvkv|Dobrena Duvekov]]**: The miller's sticks show what comes into the barn; Sedrena's show what goes out of it.
 
 ### Affiliations
 

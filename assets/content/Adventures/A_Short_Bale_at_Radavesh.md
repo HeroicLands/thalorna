@@ -31,6 +31,8 @@ The party enters as passengers on the boatwoman's boat, as buyers sent by a riva
 
 **The offer.** When someone investigates, Tveskan keeps them at the landing with ale and kindness and offers to value the next bale himself. He grades that bale honestly, every time, so that the investigator goes home satisfied.
 
+**The landing's appeal.** The customary law of the landing gives a boatwoman a remedy, and the boatwoman knows it: a boat's mistress who disputes a grade refuses the silver and carries the bale across the landing to the clerk of the toll-house, who calls two buyers of different houses to grade it in front of both parties. A bale graded and weighed is sold once its silver is taken, so the appeal lies only on a bale whose silver has not been taken. The boatwoman took Tveskan's silver for her winter pelts, and they are already in his house's hands at the port; nothing she still holds proves anything, because Tveskan grades honestly any bale he knows is watched. The appeal works on one bale and one grade at a time, in public, and a boatwoman who uses it on a buyer the landing likes stakes her name on the result.
+
 **The landing.** Radavesh lives on the fur boats. Its inns, tanners and coopers depend on the boatwomen choosing the landing over the port, and the town grows no grain of its own. If the boatwomen learn that the sheds have cheated them, they take their boats past Radavesh to the port, tolls and all, and the landing feels it within a season.
 
 > [!IMPORTANT]
@@ -59,9 +61,9 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **NPCs and threats.** [[being-hlvrnrdrwthwrthrnwld|Hilvrun ira Dorwith wur Thornwald]], the boatwoman, a broad, gray-braided mistress of a fur boat, who is not sure she has been cheated and does not want to be made a fool. Tveskan, cheerful, round-voiced and generous with ale, who remembers the name of every boatwoman's children.
 
-**Player choices.** Watch Tveskan grade a bale, ask the boatwoman's partner what the port paid, ask Tveskan directly, or take a bale to the port to be graded.
+**Player choices.** Watch Tveskan grade a bale, ask the boatwoman's partner what the port paid, ask Tveskan directly, carry one of Hilvrun's last bales to the clerk of the toll-house, or take a bale to the port to be graded.
 
-**Clues and rewards.** Tveskan grades fast and by touch, and he grades the bales of a boat he is not watched at more harshly than the bales of a boat he is. The partner's silver came from a buyer of the same house that Tveskan sells to.
+**Clues and rewards.** Tveskan grades fast and by touch, and he grades the bales of a boat he is not watched at more harshly than the bales of a boat he is. The partner's silver came from a buyer of the same house that Tveskan sells to. The clerk's panel grades one of Hilvrun's last bales fairly, and so does Tveskan once he sees it has been to the clerk, so a first appeal proves only that the panel and Tveskan agree. Hilvrun explains the appeal if asked, and says she will not use it again until she is sure.
 
 **Consequences.** The party has a reason to doubt the grade, and Tveskan knows the party is asking.
 
@@ -77,7 +79,7 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **Player choices.** Accept the valuation, compare it with the boatwoman's grade, ask Tveskan to grade a bale he thinks belongs to a boatwoman, or slip a known pelt into a boatwoman's bale.
 
-**Clues and rewards.** Tveskan grades the fur hunter's bale correctly. A pelt the party has had graded honestly elsewhere, slipped into a boatwoman's bale, comes back from Tveskan's hands one grade lower.
+**Clues and rewards.** Tveskan grades the fur hunter's bale correctly. A pelt the party has had graded honestly elsewhere, slipped into a boatwoman's bale, comes back from Tveskan's hands one grade lower. If the boatwoman refuses his silver and carries that bale to the clerk of the toll-house, the two buyers of the panel grade the known pelt a grade higher in front of the landing. That proves one short bale under the landing's own law; Tveskan calls it one slip in a long season, and the pattern needs Torvik's tallies.
 
 **Consequences.** The party has a test of the grade, or it leaves satisfied, as Tveskan intends.
 
@@ -107,9 +109,9 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **NPCs and threats.** Tveskan, who offers to make it good, one boat at a time and quietly. The boatwomen, who can take their boats past Radavesh to the port. The landing's innkeepers and tanners, who need the boats to stop.
 
-**Player choices.** Tell the boatwomen publicly, make Tveskan pay back quietly, bring his house's factor up from the port, or let the landing settle it.
+**Player choices.** Tell the boatwomen publicly, put the proof before the clerk of the toll-house and his panel, make Tveskan pay back quietly, bring his house's factor up from the port, or let the landing settle it.
 
-**Clues and rewards.** A public telling sends some boats past Radavesh for a season. A quiet repayment keeps the boats and leaves Tveskan in the sheds. His house dismisses him if it learns from someone else before he tells it himself.
+**Clues and rewards.** A public telling sends some boats past Radavesh for a season. A panel at the toll-house that hears the marked pelt and Torvik's tallies together orders restitution under the landing's law, which the boatwomen trust more than a buyer's promise, and the whole landing hears it. A quiet repayment keeps the boats and leaves Tveskan in the sheds. His house dismisses him if it learns from someone else before he tells it himself.
 
 **Consequences.** The boatwomen are paid back, or move their trade, and Radavesh keeps its fur or loses some of it.
 

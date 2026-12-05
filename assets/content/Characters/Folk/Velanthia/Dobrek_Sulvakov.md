@@ -48,15 +48,15 @@ Dobrek Sulvakov is a 13-year-old boy who stands 5' 2" tall and is of light build
 
 # Dossier {#dossier}
 
-**Age 13. Watch of the landing at Zvek Bregad. Wants to reach the hill before the canoes land.**
+**Age 13. Watch of the landing at Zvek Bregad. Wants the warden to trust him with a man's turn on the roll.**
 
-Dobrek Sulvakov stands the village's watch at the landing at [[place-zvekbregad|Zvek Bregad]] when the garrison of [[place-trvgrfrt|Torvogor Fort]] goes down with the fire. He knows the bank and the canoes and runs faster than any man in the village.
+Dobrek Sulvakov stands the village's watch at the landing at [[place-zvekbregad|Zvek Bregad]], below [[place-trvgrfrt|Torvogor Fort]], on the dusks when the men are in the fields. The landing is some hours from the hill, so he sees canoes only once they are on the bank, and he must decide whether to run at once or stay long enough to count what they carried. He knows the bank and the canoes and runs faster than any man in the village.
 
 ## Background
 
 **Formation.** He was born in the village beneath the walls and grew up on the bank.
 
-**The place.** The village set him on the landing watch when the garrison could spare no one.
+**The place.** His household sends him in its turn on the watch rota, because the men are needed in the fields at dusk, and the warden writes the turn on the roll as a man's.
 
 **Now.** He holds a horn, a lantern and the way up the hill.
 
@@ -68,7 +68,7 @@ He is quick, frightened and proud of his duty.
 
 ### Motivation
 
-He wants to reach the bell on the hill before the raiders land.
+He wants to bring the warden word worth having, and to keep his turn on the watch when the men come back from the fields.
 
 ### Strengths
 
@@ -76,7 +76,7 @@ He runs fast and knows the bank by night.
 
 ### Weaknesses
 
-He has no plan beyond reaching the hill, and he does not stop to explain.
+He fears that Karvogor will find him wanting more than he fears the canoes, and he would rather run with half the news than be caught standing still.
 
 ## Social
 
@@ -86,7 +86,7 @@ He has no plan beyond reaching the hill, and he does not stop to explain.
 
 ### Patrons
 
-- **Karvogor Lervikov**: The garrison commander counts on his bell.
+- **[[being-krvgrlrvkv|Karvogor Lervikov]]**: The warden of the fort, who writes the watch on his roll and whose good word he wants.
 
 ### Affiliations
 
@@ -94,5 +94,5 @@ He has no plan beyond reaching the hill, and he does not stop to explain.
 
 ## Plot Hooks
 
-1. **The word to carry.** He asks a party to carry the alarm to the hill.
+1. **The word to carry.** He asks a party to run the alarm to the hill so that he can stay and count the canoes, or to stay and count so that he can run.
 2. **Canoes without men.** He counts the canoes and cannot count the Grukar.

@@ -79,9 +79,13 @@ The shore at Semukarov in the morning, with the nets drying on their stakes and 
 
 **Player choices.** Hear the witnesses, walk the mooring and the net-stakes, propose a verdict that both laws can accept, or advise one judge to give way.
 
-**Clues and rewards.** The net-stakes are broken where a horse-line was tied, and the boy's knife lies in the river mud below the post, still sheathed. A verdict that pays the household the death-price and calls the rider's act a wrong against a guest of the tribe satisfies both judges, because the riders' law also owes a protected village what a guest is owed.
+**Clues and rewards.** The net-stakes are broken where a horse-line was tied, and the boy's knife lies in the river mud below the post, still sheathed. A verdict that awards the household the death-price and calls the rider's act a wrong against a guest of the tribe satisfies both judges, because the riders' law also owes a protected village what a guest is owed.
 
-**Consequences.** The village has a verdict and trusts the party, or the case stays open and the household's anger stays with it.
+Shown the sheathed knife before the judges, Khelvun chooses between two answers: he holds to the drawn knife and the riders behind him go quiet, or he says that the boy's hand went to the knife and he struck before it came out. The second answer admits the wrong without the name of murderer, and it is the only one Gorvena will hear.
+
+An award is not a payment. Khelvun cannot pay the price, and the judges cannot make him. He can pledge his horse against it, with two riders as named sureties; the river-warden stands as one if Khelvun has admitted the wrong. A rider who has pledged his horse rides in no muster until it is redeemed. Gorvena can take the price in installments over the seasons, if Khelvun names the debt as his own before both peoples at the feast of the first fish. Either can refuse. Khelvun can refuse to pledge and keep his place among the riders, and the case stays open; Gorvena can refuse installments and demand the whole price at once, and the household goes on keeping its catch from the river-warden.
+
+**Consequences.** The village has a verdict and trusts the party. Khelvun pledges his horse and names his debt at the feast, or keeps his horse and his place and leaves the price unpaid; Gorvena takes the first installment, or holds out for the whole price. Without a verdict the case stays open and the household's anger stays with it.
 
 **If bypassed.** The judges part without a verdict, and the boy's household stops sharing its catch with the river-warden.
 
@@ -125,7 +129,7 @@ Beyukan pays the river-warden, the Host's rider rides home, and the case over th
 
 - **Under the Host.** Belukan takes the village under the Khorad Host's protection, the tribe keeps its fish and its feast, and the village pays one toll.
 - **Under the tribe.** The village refuses the Host, the Soqritur keep it, and the Khorad riders come back with more men.
-- **The verdict.** The case over the nets is settled by both laws together, and the village asks the party back to eat the first fish in spring.
+- **The verdict.** The case over the nets is settled by both laws together, and the village asks the party back to eat the first fish in spring. If Khelvun named his debt, Gorvena decides at the feast whether he eats at her household's fire or stands while the others eat, and the village takes its lead from her.
 - **The third master.** The Vurakur take the village's silver, and every river community on that stretch hears of it.
 
 ## See Also {#see-also}

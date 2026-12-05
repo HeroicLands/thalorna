@@ -68,7 +68,7 @@ He is slow-spoken, certain and courteous, and he answers a question after the qu
 
 ### Motivation
 
-He wants the sheaf laid at the roots of the largest tree and the grove left whole.
+He wants the sheaf laid at the roots of the largest tree and the grove left whole. He fears the young men who keep their axes by the door more than he fears the mill-wrights, and he would sell a dead tree as windfall before he let them meet the prince's men on the track.
 
 ### Strengths
 
@@ -86,7 +86,7 @@ He does not bargain over a standing tree, and a field that stands wet holds his 
 
 ### Patrons
 
-- **The priest of Lizelas**: He blesses the sheaf when the field is dry.
+- **[[being-krvshdlvch|Karvosh Delovich]]**: The priest of Lizelas blesses the sheaf when the field is dry, and the headman gives way to him on the order of the harvest.
 
 ### Enemies
 

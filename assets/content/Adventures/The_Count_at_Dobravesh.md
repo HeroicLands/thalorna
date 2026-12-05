@@ -33,6 +33,8 @@ The party enters as the witness both keepers can accept, as hands the guest barn
 
 **The scales.** Duvek does not trust the monks' scale, and Lervash does not trust the prince's. Both trust Dobrena's, because she weighs every grower's sack in front of him and writes the number on a tally-stick. Her runner stone has cracked a week before the harvest, and until it is replaced she has time to bring her scale up to the square.
 
+**What can be known.** Three witnesses together give a figure without opening the east aisle. Dobrena weighed the barn's carryover on the day the house cleared its bins for last harvest, and every cart it took in after, and her sticks are notched by the day: that is what the barn held at its fullest. The house's ledger shows what has gone out since, to the market and the spring dole, and is true except for the forty sacks. [[being-sdrntvskvch|Sedrena Tveskovich]] holds the tally of the side door's sacks, of every household's mouths, and of what each household draws from the house for its winter bread. One full market-side bin, weighed on Dobrena's scale under seal, shows whether the ledger's bin figures are honest. From these an honest witness can certify a range: the ledger's figure at the top, and forty sacks less at the bottom for anything the ledger cannot show. Both ends feed the town through one hard winter, if the side door closes when the village's harvest is in, and neither feeds it through two. The east aisle cannot change that answer.
+
 > [!IMPORTANT]
 > Lervash is an honest man who did one dishonest thing for the house's sake and is mending it from his own share. Duvek is an honest keeper who needs a number. Neither is a villain, and the forty sacks are small against the barn. The Game Master decides whether anyone counts the east aisle. If the table also plays [[scenario-lsttrnkrvgr|The Last Train over Karvogora]], the carter's wagon can be one of the monastic wagons that passed the south gate of Tveskavesh untolled.
 
@@ -77,7 +79,7 @@ The market square of Dobravesh in the gray before the morning bell. A thin monk 
 
 **Player choices.** Haul the stone, pay for it, persuade Dobrena to come without it, or leave the scale out of the count.
 
-**Clues and rewards.** Dobrena's tally-sticks show what every grower around Dobravesh has brought in, and she knows within a cart or two what the house's barn took in last harvest. She says so only to someone who has helped her.
+**Clues and rewards.** Dobrena's tally-sticks show what every grower around Dobravesh has brought in, and she holds a dated stick for the barn's carryover and for every cart the house took in last harvest. She says so only to someone who has helped her, and she weighs one sealed bin for the count if both keepers ask her together.
 
 **Consequences.** The count is weighed on a scale both keepers accept, or it rests on the monks' scale and the prince's suspicion.
 
@@ -89,11 +91,11 @@ The market square of Dobravesh in the gray before the morning bell. A thin monk 
 
 **Situation.** Night at the guest barn. The village's families sleep in the straw, and Lervash brings sacks out of the side door of the main barn by lamplight, two at a time.
 
-**NPCs and threats.** Lervash, carrying sacks he cannot spare. [[being-sdrntvskvch|Sedrena Tveskovich]], the village's headwoman, who asks how long the house can feed them. A boy from the prince's granary across the square, sent to watch the side door.
+**NPCs and threats.** Lervash, carrying sacks he cannot spare. Sedrena, the village's headwoman, who asks how long the house can feed them and notches every sack on her stick. A boy from the prince's granary across the square, sent to watch the side door.
 
 **Player choices.** Help carry the sacks, keep the watcher away, ask Lervash why the bins he draws from are so light, or tell the prince's keeper what the side door is doing.
 
-**Clues and rewards.** The sacks come from the east aisle, and the bins there are lighter than the ledger by about forty sacks. Pressed gently, Lervash tells the party about the roof and the carter. Pressed hard, he says nothing and keeps carrying.
+**Clues and rewards.** The sacks come from the east aisle, and the bins there are lighter than the ledger by about forty sacks. Sedrena's sticks show how many sacks have gone out of the side door, how many mouths eat from them, and how many weeks remain until the village's harvest is in. She lays them before the count only if the house goes on feeding the village while the count is argued. Pressed gently, Lervash tells the party about the roof and the carter. Pressed hard, he says nothing and keeps carrying.
 
 **Consequences.** The village is fed, and the party knows what the barn holds.
 
@@ -109,7 +111,7 @@ The market square of Dobravesh in the gray before the morning bell. A thin monk 
 
 **Player choices.** Keep the count to the market side as agreed, open the east aisle, propose a figure for the whole barn by weight and leave the aisles unopened, or help Lervash tell Duvek the truth on condition that the prince keeps it.
 
-**Clues and rewards.** The market-side bins are full. The whole barn, weighed by Dobrena's tally of last harvest against the side door's sacks, holds enough to feed the town through a hard winter and not two. Duvek accepts that figure if he trusts whoever gives it. He keeps a confidence about the east aisle if the prince gains a true figure by it.
+**Clues and rewards.** The market-side bins are full. Dobrena's dated sticks, the ledger's outgoings, Sedrena's tally of the side door and one sealed bin give the range set out above: one hard winter and not two, whatever the east aisle holds. Without Dobrena's sticks the witness has no top to the range, and without Sedrena's the side door is a guess. Duvek accepts the range if he trusts whoever gives it. He keeps a confidence about the east aisle if the prince gains a true figure by it.
 
 **Consequences.** The prince gets a count, the house keeps its price hidden or shows it, and Lervash's secret stays with the party, the keeper or the starbrat.
 
