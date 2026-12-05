@@ -15,14 +15,14 @@ data:
   type: village
   holder: the lineage Vaelukoa
   packFolder: kalihara
-  government: kalihara
+  government: luanoa
   culture: kaliharanclt
   notes: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Telvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."
 ---
 
 ## Overview {#overview}
 
-Vaelukoa is the reef village of the eastern coast of [[place-klhrcntnnt|Kalihara]]. It stands on a shore of broken coral between [[place-nalurithan|Nalurithan]] and the approaches off [[place-telvari|Telvari]], behind a reef that shows as a line of white water a mile out, and the Kaliharans call the shore _vaelukoa_ (coral shore). The lineage [Vaelukoa]{.name data-type="affiliation/lineage"} that holds it takes the name from the shore. Its houses are raised on coral blocks above the tide, and its boats are the long narrow ones that can cross a reef at the top of the water.
+Vaelukoa is the reef village of the eastern coast of [[place-klhrcntnnt|Kalihara]]. It stands on a shore of broken coral between [[place-nalurithan|Nalurithan]] and the approaches off [[place-telvari|Telvari]], behind a reef that shows as a line of white water a mile out, and the Kaliharans call the shore _vaelukoa_ (coral shore). The lineage [Vaelukoa]{.name data-type="affiliation/lineage"} that holds it takes the name from the shore. Its houses are raised on coral blocks above the tide, and its boats are the long narrow ones that can cross a reef at the top of the water. The village belongs to the district of [[affiliation-luanoa|Luanoa]], and its market is [Nalivei]{.name data-type="place/settlement"}, the market of the mangrove coast.
 
 ## The Holding {#the-holding}
 

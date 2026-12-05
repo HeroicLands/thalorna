@@ -14,14 +14,14 @@ data:
   type: village
   holder: the lineage Narivothei
   packFolder: kalihara
-  government: kalihara
+  government: luorei
   culture: kaliharanclt
   notes: "A lineage village in a spring valley on the northern inner slope of Kalihara's Ring, whose spring-stone has gone bone-white and whose spring runs muddy."
 ---
 
 ## Overview {#overview}
 
-Narivothei is a lineage village in a spring valley on the northern inner slope of [[place-klhrring|the Ring]], where [[place-klhrdpfrst|the Deep Forest]] climbs the foot of the mountains. The Kaliharans call the spring _narivothei_ (clear spring), and the lineage [Narivothei]{.name data-type="affiliation/lineage"} that holds the valley is named for it. The village is a cluster of houses on stilts among tree-ferns, a footpath's length from the spring, and it is the first village of the island whose loss of its work has been counted by name.
+Narivothei is a lineage village in a spring valley on the northern inner slope of [[place-klhrring|the Ring]], where [[place-klhrdpfrst|the Deep Forest]] climbs the foot of the mountains. The Kaliharans call the spring _narivothei_ (clear spring), and the lineage [Narivothei]{.name data-type="affiliation/lineage"} that holds the valley is named for it. The village is a cluster of houses on stilts among tree-ferns, a footpath's length from the spring, and it is the first village of the island whose loss of its work has been counted by name. The village belongs to the district of [[affiliation-luorei|Luorei]], and its market is [Valoranu]{.name data-type="place/settlement"}, in the spring valleys of the northern Ring.
 
 ## The Holding {#the-holding}
 

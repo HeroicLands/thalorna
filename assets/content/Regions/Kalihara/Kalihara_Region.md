@@ -40,7 +40,7 @@ The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps
 
 ## Politics and Power
 
-The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thári-vaan carry great influence and do not rule. There is no rival power on the island and never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
+The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thári-vaan carry great influence and do not rule. Below the Council the interior is organized around its villages, in six districts governed by assemblies of delegates, each with six market towns where its lineages trade and meet: among them [[place-manoroa|Manoroa]] and [[place-sorinei|Sorinei]] in the valleys behind the eastern ports, [[place-siravao|Siravao]] at the foot of the Southern Stair, [[place-kalorakaan|Kalorakaan]] on the west coast, [[place-ithorianu|Ithorinu]], [[place-koathevoi|Koathevoi]] and [[place-vaanari|Vaanari]] on the terraces, and [[place-narukaan|Narukaan]] on the northern lake shore. There is no rival power on the island and never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
 
 ## Current Situation {#present}
 
@@ -81,3 +81,6 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 
 [[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|the Ankarian Trade at the Ports]]
 : the island's history with the elder peoples and the merchants of the continent
+
+[[place-manoroa|Manoroa]], [[place-sorinei|Sorinei]] and [[place-kalorakaan|Kalorakaan]]
+: market towns of the coasts
