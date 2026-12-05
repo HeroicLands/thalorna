@@ -46,6 +46,8 @@ Tsul Ishkul is the Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garr
 
 He is a heavy, unhurried man who has walked every storehouse at least once a month since he was named, and he can say from memory how many cloaks are in each. He counts the brothers of [[affiliation-wallsworn|The Wall-Sworn]] the same way, and knows how many of them have crossed the flats. This season more expeditions are coming up the road than his storehouses can outfit, because the temples took their share of the plateau's herds first, and he means to ask the lake temples of [[place-ixkulchalix|Ishkul Ch'alish]] for a herd, with his count of cloaks to show that he asks for no more than he needs.
 
+He also keeps the town's custom that nobody in the secular companies is asked where he came from, and he has kept it as faithfully as his counts. Now that a Severer has named one of the Wall-Sworn, the count and the custom are the same question, and he cannot keep both.
+
 **Motivation:** that no expedition goes south from his town short of what it needs.
 
 ## Background

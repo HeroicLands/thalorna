@@ -44,7 +44,7 @@ Nelush Ishtem is a 71-year-old man who stands 5'6" tall with a light build. He h
 
 Nelush Ishtem is the Ch'alish Tq'an of the lake temples of [[place-ixkulchalix|Ishkul Ch'alish]], the temple-city of the sacred lake of [[affiliation-kuxiixbal|K'ushi Ish'bal]], and an old priest of the [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]. In K'ushi Ish'bal the priesthood's word prevails over the Ts'enmah's wherever the two differ, and at Ishkul Ch'alish there is nothing else. He rules the city, names its two half-lords from among the temple's own servants and puts them out of office when he chooses. The water priestesses of the [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]] keep the bathing pools and the rites of the shallows under him.
 
-He is famous for his memory and for never raising his voice. The lake's southern shore has turned bitter over a long reach, and the priests have closed it. At each turning of the moon's count a priestess tastes the water at the edge of the bitter reach and reports to him, and what she reports goes no farther, not even to the Ts'enmah, who has asked.
+He is famous for his memory and for never raising his voice. The lake's southern shore has turned bitter over a long reach, and the priests have closed it. At each turning of the moon's count a priestess tastes the water at the edge of the bitter reach and reports to him, and what she reports goes no farther, not even to the Ts'enmah, who has asked. Nelush Ishtem holds that a Sun Lord who knew the lake was failing would take its shore for his own, and he would rather keep the lake's trouble in the temples' hands than see the temples lose the lake.
 
 **Motivation:** to keep the lake's secrets with the temples, beyond the Sun Lord's reach.
 
@@ -108,6 +108,6 @@ Memory as the archive
 ## Plot Hooks
 
 1. **The bitter shore.** The kin groups of the garrison towns ask whether the bitter ground of the lake is spreading, and hire the party to go and see what the priests have closed.
-2. **The Ts'enmah's question.** The Ts'enmah has asked what the water priestesses report each month and been refused. He hires the party to learn it.
+2. **The Ts'enmah's question.** The Ts'enmah has asked what the water priestesses report each month and been refused. He hires the party to learn it. The priestess who tastes the water fears that the bitter reach is growing, and she is the one person at the lake who might tell the party, at the cost of her place.
 3. **A herd for the garrison.** The garrison lord of Q'aptel'ul Ne'ok sends the party to Nelush Ishtem to ask the temples for a herd, with his count of cloaks.
 4. **The herd for the garrison.** Tsul Ishkul sends the party to Nelush Ishtem with a count of cloaks and a request for a herd, and the Ch'alish Tq'an asks what the party saw at the storehouses before he answers.

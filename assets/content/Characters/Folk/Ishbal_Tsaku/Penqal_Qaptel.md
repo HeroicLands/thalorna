@@ -44,7 +44,7 @@ P'enqal Q'aptel is a 58-year-old man who stands 5'3" tall with a medium build. H
 
 P'enqal Q'aptel is the Ts'ikmah of [[place-tzalamtzltl|Ts'alam Ts'ultel]], the fortress of the highest pass in the mountains of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]. As lord of the upper half he is one of the Sun's kin, named by the Ts'enmah, and he commands the garrison and the pass. He is a gray, exacting man who walks both walls twice a day.
 
-Every load that crosses the mountains is opened, named and knotted at his gates, and the inspectors read the cords of the pass against the cords of the towns the trains came from. A merchant whose loads were lighter at the pass than at the market below swears they were not, so either the market's count or the pass's is false, and P'enqal Q'aptel wants to know which.
+Every load that crosses the mountains is opened, named and knotted at his gates, and the inspectors read the cords of the pass against the cords of the towns the trains came from. A merchant whose loads were lighter at the pass than at the market below swears they were not, so either the market's count or the pass's is false, and P'enqal Q'aptel wants to know which. No count of the pass has been found false while he has held it. If this one is, he means to tell the Ts'enmah himself before anyone else can, though it costs him the one boast he has.
 
 **Motivation:** that no count of the pass is ever found false.
 
@@ -98,7 +98,7 @@ A fixed rival
 
 ## Plot Hooks
 
-1. **Lighter at the pass.** A merchant's loads were lighter at the pass than at the market below, and P'enqal Q'aptel hires the party to learn which count is false.
+1. **Lighter at the pass.** A merchant's loads were lighter at the pass than at the market below, and P'enqal Q'aptel hires the party to learn which count is false. If the fault is an honest slip by one of his own knotters, he has to choose between his clean record and the man who made it.
 2. **Opened at the gate.** A party crossing the mountains has every load opened, named and knotted at P'enqal Q'aptel's gates, and he asks about anything he cannot name.
 3. **Both walls.** P'enqal Q'aptel walks both walls twice a day, and on one walk finds something that should not be on the upper wall. He asks the party to learn who left it.
 4. **The coast's count.** A merchant whose loads were lighter at the pass bought on the Ts'alam Ne' waterfront, and P'enqal Q'aptel asks the party to learn from Ch'akul Ish's harbor which count is false, without letting the Ne'kalmah guess why.

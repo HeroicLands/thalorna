@@ -114,7 +114,8 @@ Courtesy to the buyer
 1. **Paddlers wanted.** Tsawahakwa needs paddlers for the raiding season and offers the party places in his Gwemlasis hull. He tells it plainly where the canoe goes.
 2. **A canoe on the river.** A party in the oak valleys behind the Shell-Bead coast meets Tsawahakwa's canoe coming upriver, and he keeps his word to anyone who has paid him.
 3. **A captive bought.** A party buying a captive on the beach at Lamekis deals with Tsawahakwa, who names the house's price and will not move from it.
-4. **Whose hull.** A party hunting a raiding canoe is told by Kelwatsuma that the hull is Tsawahakwa's, and Tsawahakwa answers any questions put to him by someone who has paid.
+4. **A strand short.** Sitiqnush comes up the beach a strand short for a child Tsawahakwa brought home. The captain can cover the difference from his own share and earn the canoe master's goodwill, or hold to the house's price in front of the beach and keep his chief's favor, and he asks the party which a stranger would think the better name.
+5. **Whose hull.** A party hunting a raiding canoe is told by Kelwatsuma that the hull is Tsawahakwa's, and Tsawahakwa answers any questions put to him by someone who has paid.
 
 :::secret {title="The Strand buys less"}
 

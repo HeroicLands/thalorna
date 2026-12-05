@@ -48,6 +48,8 @@ The watch on the headland at Trading Shore looks for Cedar war canoes, and has r
 
 This winter the Eagle House must answer the [[affiliation-bearhouse|Bear House]]'s third feast, and its chief, [[being-lukwahakwa|Lukwahakwa]], needs every tusk and fur she can bring. Her canoes take a few passengers who can paddle, and a party that wants to reach the [[place-tikumanikrgn|Ice Coast]], or to come home from it, can earn a place in one.
 
+Every landing she has made under the headland has ended in trade, and she knows that a single Cedar war canoe seen from it would end the road she has built. When her chief talks of sending war canoes north with her to make the Ice-Edge People trade faster, she refuses outright, and a chief who needs every tusk does not like hearing it.
+
 What she wants is a road to the north that only the Eagle House can paddle.
 
 ## Background

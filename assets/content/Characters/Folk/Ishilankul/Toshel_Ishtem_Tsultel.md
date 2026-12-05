@@ -104,8 +104,8 @@ Open feud
 
 ## Plot Hooks
 
-1. **Plumes for the new fire.** Toshel Ishtem Ts'ultel hires the party to bring plumes from Shelem for his warriors before the Living Flame, below the price his steward was quoted.
+1. **Plumes for the new fire.** Toshel Ishtem Ts'ultel hires the party to bring plumes from Shelem for his warriors before the Living Flame, below the price his steward was quoted. The steward, who has to find the silver, asks the party privately to bring fewer, and the Ts'enmah will count every warrior who stands at the new fire undressed.
 2. **A hunt against Q'o Kul'qat.** Toshel Ishtem Ts'ultel leads the city's captive-hunt in the war month, and offers the party a place in it.
 3. **The precinct.** The Sacred Foundation is not his to rule. Toshel Ishtem Ts'ultel asks the party to learn what the precinct's steward means to ask of the city before the conclave.
-4. **The terms of a hunt.** P'enqal Ne'ok asks the party to carry the Marshal's terms for the next hunt against Q'o Kul'qat to Toshel Ishtem Ts'ultel,.
+4. **The terms of a hunt.** P'enqal Ne'ok asks the party to carry the Marshal's terms for the next hunt against Q'o Kul'qat to Toshel Ishtem Ts'ultel.
 5. **A kinsman among the captives.** A captive taken in the next hunt is a kinsman of Ishkul Ne'ok Ts'ultel's sister, and Toshel Ishtem Ts'ultel asks the party what ransom would be offered.

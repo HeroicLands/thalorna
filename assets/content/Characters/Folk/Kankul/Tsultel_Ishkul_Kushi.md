@@ -104,5 +104,5 @@ Distrust of the dispatch
 
 1. **Before the envoy arrives.** Ts'ultel Ishkul K'ushi asks the party to learn what Ish'ilankul's envoy means to ask before he reaches K'ankul.
 2. **Other roads.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to Ne'ok Ba'ate by any road but the Speaking Road.
-3. **His reckoner's figures.** Ts'ultel Ishkul K'ushi checks his own reckoner's figures and finds one wrong. He asks the party to learn whether it was an error.
+3. **His reckoner's figures.** Ts'ultel Ishkul K'ushi checks his own reckoner's figures and finds one wrong. He asks the party to learn whether it was an error. If it was a test, the reckoner who set it is the one who checks the Star House's tables, and Ts'ultel Ishkul must decide whether to thank him in the court where those tables are called his own.
 4. **A letter by sea.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to Ishkul Ne'ok Ts'ultel at Ne'ok Ba'ate by a road that does not pass the dispatch at Kul'taq'an.
