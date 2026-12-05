@@ -103,6 +103,31 @@ The real work of governing falls to the provinces and the bureaus.
 
 So a decree from the throne needs a Halzi'a to act on it and a clerk to enter what was done, and a petitioner may have to win over all three.
 
+### The Councils and Bureaus
+
+The throne governs through councils that meet in session and bureaus that never close.
+
+[[affiliation-genzetgarau|Genzet'Gar-Au]] (The Gar-Au's Court)
+: the household and council of the throne, where appointments are made, favor is handed out and the factions contend in person
+
+[[affiliation-genzethalzia|Genzet'Halzi'a]] (The Provincial Governors' Council)
+: the Halzi'a of the selats in session, bargaining with the center over taxes and levies and with one another over water, roads and boundaries
+
+[[affiliation-genzetqeztu|Genzet'Qeztu]] (The Military Council)
+: the senior commanders in session, where a retired general's counsel still weighs with the officers he trained
+
+[[affiliation-genzetyalgu|Genzet'Yalgu]] (The Court of the Nine Moons)
+: a body of the court that does its business out of the Gar-Au's hearing
+
+[[affiliation-garzeglar|Gar-Zeglar]] (The Bureaucratic Ministry)
+: the administrative arm, whose ministers hold the paperwork of the realm
+
+[[affiliation-gargezanu|Gar-Gezanu]] (The Exaction Service)
+: the service that collects the dues and enforces the law of trade
+
+[[affiliation-garmglykhqtm|Gar-Meglai Khuqet-Miglet]] (The Imperial Garrison at Khuqet-Miglet)
+: the frontier command holding the forts and wells of the northern desert road against the tribes
+
 ### The Priesthood
 
 The priesthood is the most powerful institution in the empire after the Gar-Au, and in some reigns more powerful than the Gar-Au. Each major temple complex is an economic, political and spiritual enterprise at once: the great temples own enormous tracts of farmland, employ thousands of workers, keep their own treasuries and wield real political influence. The high priests of the major gods—above all [[lore-uqaadty|Uqa'a]] (the sun), [[lore-qearetdty|Qe'aret]] (order and justice) and [[lore-psaqarudty|Saq'aru]] (creation and craftsmanship)—are among the most powerful people in the empire.

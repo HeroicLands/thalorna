@@ -62,6 +62,22 @@ archetypeUncountedSpecies:
 
 # An archetype a land's canon excludes: land id, then archetype, then the reason.
 archetypeAbsences:
+    aureldia:
+        warrior: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        skirmisher: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        infiltrator: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        mage: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        cleric: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        healer: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        scholar: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        courtier: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        woodsman: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        mariner: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        artisan: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        trader: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        commoner: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        entertainer: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
+        guildsperson: "The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them."
     grukarholm:
         infiltrator: "The Grukar cannot be infiltrated, since no one bargains with a nest, and the human side has no court or house to spy on."
         mage: "No practitioner is cast in a Grukarholm scenario; the only magic of the region itself is the dreadspawn's, and the Skathwald shamans belong to Vristwald's villages and are counted there."

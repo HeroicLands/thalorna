@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-"Everything the big ships leave the port with, one of our hands put aboard it," says a net-loft master of Megit-Gar, holding a half-mended seine up to the light. The city lies on a northern channel of the delta, half a day downriver from [[place-garanlaghet|Gar-Anlaghet]], and it is the working city that feeds and crews the great port. Its boats fish the offshore grounds and the marsh-channels, its quays take the lesser coasting-trade that the big harbor cannot be bothered with, and its victualers, chandlers and net-lofts stock the ships that load at Gar-Anlaghet. Fish pays for its own bread: the barges that carry its catch up to the port return with the valley's grain, beans and onions.
+"Everything the big ships leave the port with, one of our hands put aboard it," says [[being-lgztwzanlgh|Legezat Waz'Anlaghu]], the net-loft master of Megit-Gar, holding a half-mended seine up to the light. The city lies on a northern channel of the delta, half a day downriver from [[place-garanlaghet|Gar-Anlaghet]], and it is the working city that feeds and crews the great port. Its boats fish the offshore grounds and the marsh-channels, its quays take the lesser coasting-trade that the big harbor cannot be bothered with, and its victualers, chandlers and net-lofts stock the ships that load at Gar-Anlaghet. Fish pays for its own bread: the barges that carry its catch up to the port return with the valley's grain, beans and onions.
 
 The population is about 14,000, and Megit-Gar is humbler and saltier than the port: fishers, boatwrights and dock labor, with no merchant-princes among them. The catch and the crews it supplies are part of what keeps the empire's sea-gate working.
 
@@ -42,3 +42,6 @@ Megit-Gar belongs to [[affiliation-selatgrnlght|the Selat of Gar-Anlaghet]], one
 
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
 : Imperial overview
+
+[[being-lgztwzanlgh|Legezat Waz'Anlaghu]]
+: the net-loft master who feeds and crews the port's ships

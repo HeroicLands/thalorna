@@ -26,6 +26,7 @@ data:
           "Servant of the God"—an ordained priest of Qe'aret who holds with the Qethalu.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [qearetdty]

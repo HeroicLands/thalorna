@@ -28,6 +28,7 @@ data:
       Thaz'Lekhau: >-
         The temple's High Priestess, who presides over the council and manages the temple's holdings.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [uzneradty]

@@ -26,6 +26,10 @@ data:
 
 What passes under it is the gold, ivory, ebony and slaves of the southern trade, taxed and escorted through the toll-house and the tribute-store, and the embassies and war-parties of the southern tribes, watched from the battlements. Balehen is a hard, soldierly, mixed [[lore-khelathiclt|Khelathi]]-and-southern town, and the empire's writ here is exactly as strong as its garrison.
 
+## History {#history}
+
+Balehen is the fortress-capital of [[affiliation-selatzuzllgl|the Selat of Zu-Zalu-Legulu]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the selat's warden-[[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]].
+
 ## Current Situation {#present}
 
 Balehen's stores are the frontier's stores. The fortress eats the barley and onions of [[place-zelzalu|Zel-Zalu]], whose terraces stand half-watered after two low floods, and what the terraces cannot give it requisitions, so the town and the garrison are a short step from a quarrel. The tribal embassies that bring tribute up the river-road are fewer, the cattle-peoples beyond the cataract press harder on the border, and the toll-house collects less than the garrison spends.
@@ -54,10 +58,6 @@ The toll-house and tribute-store tax everything that comes up from the south. [[
 - The toll-house and tribute-store of the southern gold-and-ivory trade
 - The war-temple of Qeztu, the war-god
 - The garrison barracks and the seat of the warden-Halzi'a
-
-## History {#history}
-
-Balehen is the fortress-capital of [[affiliation-selatzuzllgl|the Selat of Zu-Zalu-Legulu]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the selat's warden-[[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]].
 
 ## See Also {#see-also}
 

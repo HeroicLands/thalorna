@@ -30,6 +30,7 @@ data:
       Weighmaster: >-
         Keeps the service's weights at a market or ford worth taxing.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [humanflk]

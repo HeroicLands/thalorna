@@ -26,6 +26,7 @@ data:
           A senior or retired commander whose counsel the officers he trained still seek.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [humanflk]

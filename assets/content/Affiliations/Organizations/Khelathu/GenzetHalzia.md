@@ -26,6 +26,7 @@ data:
           Governor of a selat, speaking in session for the province.
     offices: {}
   seat: null
+  range: [galezkara]
   population: {actual: 0}
   economy: []
   lore: [humanflk]
