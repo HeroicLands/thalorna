@@ -46,6 +46,10 @@ Ts'ultel Ne'ok is the master of the carvers' ward of [[place-qokulqat|Q'o Kul'qa
 
 Carvers come from the other cities of the realm and from [[affiliation-kankul|K'ankul]] to learn the work. His ward takes their fees and teaches them everything except how it sharpens its chisels.
 
+## Background
+
+He entered the carvers' ward as a boy and cut feather edges and sandal knots for twenty years before the masters let him cut a face. The ward made him its master when his own master died.
+
 ## Psyche
 
 ### Personality

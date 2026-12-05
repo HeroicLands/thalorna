@@ -46,6 +46,10 @@ K'ushi Ts'alam is the Ch'almah of [[place-nepaxel|Ne' P'ashel]], the lord of the
 
 The town's wealth is the toll: every cargo that passes the junction pays a share of itself, counted out in kind on the wharf where it lands, with a share for the temples, a share for the Ts'enmah's storehouse and a share for the half that owns the wharf. The inspectors sent by the Ts'enmah read the town's cords against the storehouses, and a half whose cords and stores disagree loses its lord.
 
+## Background
+
+She grew up among the river kin groups of Ne' P'ashel and steered a trade canoe on the river for twenty years before she was raised to lead the lower half. She knows the wharves from the water, and the steerers who follow her steered beside her.
+
 ## Psyche
 
 ### Personality

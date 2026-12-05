@@ -46,6 +46,10 @@ Toshel Ts'alam is the court reckoner of [[place-lishepikum|Lishep'ikum]], the Th
 
 Every new calculation she makes is announced as the Ts'enmah's own. Lishep'ikum and [[place-nechakalkul|Ne' Ch'akalkul]] are rivals in the reckoning of the sky, and each sends a reckoner to copy the other's newest tables every year.
 
+## Background
+
+She learned the sky from the court reckoner before her, sighting from the same platform edge through a long apprenticeship, and took the stone tables when her master's eyes failed.
+
 ## Psyche
 
 ### Personality

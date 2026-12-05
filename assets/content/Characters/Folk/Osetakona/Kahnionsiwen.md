@@ -46,6 +46,10 @@ Kahnionsiwen is the head of one of the trading families of [[place-hanalxilan2|H
 
 Canoes of the [[affiliation-osetakona|Maple People]] come down the rivers with copper, furs, maple sugar and dried fish, traders of the [[affiliation-tokchiaska|One Fire]] come up from the south with shell, engraved copper plates and fine pottery, and the Grass People bring hides and robes overland from the west. Her family feeds them, stores their goods, brokers their bargains and takes a share.
 
+## Background
+
+She was born to the family she heads and learned its trade at the landing, counting furs and copper for her mother. She took her mother's seat on the Market Council when the family named her its head.
+
 ## Psyche
 
 ### Personality

@@ -46,6 +46,10 @@ Ish'bal Ishkul is a provisioner of [[place-kuxiixbal2|K'ushi Ish'bal]], the thin
 
 Messages from [[affiliation-ixilankul|Ish'ilankul]] take five or six days to reach the realm's outpost cities, and beyond [[place-qptlulneok|Q'aptel'ul Ne'ok]] the Speaking Road falls silent. Those who go south from here go with offerings and prayers heavy on their lips, and he sells them what they carry.
 
+## Background
+
+He took the warehouse from his father, who provisioned the garrison, and added the trade with travelers bound for the far south. He has outfitted more parties for the south than any provisioner on the plateau, and seen few of them come back.
+
 ## Psyche
 
 ### Personality

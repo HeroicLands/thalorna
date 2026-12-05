@@ -46,6 +46,10 @@ Nelush Puq'em Ish'bal is the Ts'enmah of [[place-ixilankul2|Ish'ilankul]], chose
 
 No cord reaches him except through the priests' hands, because the Speaking Road is run from [[place-kultaqan|Kul'taq'an]]. His court is divided this year over [[affiliation-kankul|K'ankul]]: the captains of the captive-hunts and two of the four P'eshalmah want its standing reduced to plain tribute before the Living Flame of 722, and the Ch'eshmah answer that a realm which computes every city's days cannot be made to pay for them.
 
+## Background
+
+He was raised in the royal line of Ish'ilankul and schooled by its priests in the day-tables and the rites before the four P'eshalmah chose him. His standing as Q'emulmah came with the city rather than with him, and he has spent his reign keeping the respect that holds it.
+
 ## Psyche
 
 ### Personality

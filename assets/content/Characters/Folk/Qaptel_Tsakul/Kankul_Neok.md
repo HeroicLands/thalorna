@@ -46,6 +46,10 @@ K'ankul Ne'ok is a priest of the fortress-temple at [[place-qapteltzakl2|Q'aptel
 
 Her priesthood is intensely focused on two deities: [[lore-puqilchaqundty|P'uqil Ch'akun]], who commands the weather and the fury of storms, and [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]], mistress of death. Blood flows freely on the altars in the hope of safe passage through what lies beyond.
 
+## Background
+
+She came to the fortress-temple as a novice and has blessed travelers at its gate for most of her life. She has seen more parties leave for the wastes than she can count, and she keeps no count of those that return.
+
 ## Psyche
 
 ### Personality

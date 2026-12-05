@@ -46,6 +46,10 @@ Ch'alish Puq'em is a priest of the Itsani faith at [[place-ixbaltzaku2|Ish'bal T
 
 The highlands export worked gold and silver, in ceremonial vessels, jewelry and temple adornments, along with steel blades and breastplates, iron and copper implements and finished textiles. The valleys send cacao, fruit, jaguar pelts, medicinal herbs, rubber and the feathers of the quetzal and macaw. The levy falls on all of it.
 
+## Background
+
+He entered the temple school of Ish'bal Tsa'ku as a boy and learned to read the cords from the cord-keepers before he learned the prayers. He has assessed the levy on the city's markets for most of his priesthood, and the merchants of the coast know his face better than the face of any lord.
+
 ## Psyche
 
 ### Personality

@@ -46,6 +46,10 @@ Shelem Q'aptel heads one of the old families of herbalists of [[place-chalpuuts|
 
 Buyers come from the river towns and the temples of the north, and she sells them sealed jars and tells them nothing about where the contents grew. She sits on the council that governs the town together with the other family heads, the master merchants and the priests of its one temple.
 
+## Background
+
+She swore the blood oath as an initiate of her family's household and rose through it to head the family. The initiates she has sworn since are its next keepers.
+
 ## Psyche
 
 ### Personality

@@ -46,6 +46,10 @@ Lumasana is the moon watcher of the [[place-yaluhepu|Moon Door]], an initiate wh
 
 The moon has been rising closer to the gap every year, and she says it will rise inside it in two winters, or three. The Far Rising means building, because every town adds a story or a wing to a great house in that year, and building means feeding the builders through a season.
 
+## Background
+
+She learned the verses of the count from the moon watcher before her and took the ridge when that watcher died. She has watched the moonrise creep toward the gap through every winter of her watch.
+
 ## Psyche
 
 ### Personality

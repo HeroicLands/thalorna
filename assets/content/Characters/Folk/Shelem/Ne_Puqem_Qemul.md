@@ -46,6 +46,10 @@ Ne' Puq'em Q'emul is the Ts'enmah of [[place-xelem2|Shelem]], the seat of the ri
 
 Each year, when the trade agreements and the gifts with the north are renewed, he sits with the P'ik'ulmah and the envoys of [[place-ixilankul2|Ish'ilankul]] and [[affiliation-kankul|K'ankul]], and the city's allegiance is bargained over again with its feathers. He has never left the city except by canoe.
 
+## Background
+
+He was named heir as a child in the public rite and raised in the palace among the sons of the P'ik'ulmah, and he took the city when his father died.
+
 ## Psyche
 
 ### Personality

@@ -46,6 +46,10 @@ Tsul Q'aptel Shelem is the Ilkanmah of [[place-tzokilkul|Ts'okilkul]], the lord 
 
 Ts'okilkul is one of the two harbors through which most of [[affiliation-kankul|K'ankul]]'s sea trade passes. The other is [[place-tzililnetzik|the Island of Swallows]], a port that the realm of [[affiliation-neokbaate|Ne'ok Ba'ate]] holds, and the two compete for every cargo. The Ilkanmah would like all of it.
 
+## Background
+
+He worked the coast as a canoe-master for twenty years before the city's Ts'enmah raised him to hold the harbor, and he knows the gap in the reef from the water as well as from the cliff.
+
 ## Psyche
 
 ### Personality
