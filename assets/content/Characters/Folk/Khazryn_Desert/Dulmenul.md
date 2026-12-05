@@ -8,13 +8,12 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [infiltrator, trader]
+  archetypes: [trader]
   occupation: "Cloth-merchant"
   lore: []
   culture: khazrynclt
   homes: [kethramir]
   affiliations: {khzrncnfdrtn: {rank: 3}}
-  socialTies: {being-khorsadvahur: rival}
   gender: male
   species: humanflk
   born: "683.040"
@@ -83,7 +82,7 @@ He is no fighter, his hands have never worked a loom or a bale, and the real clo
 3. **The letter.** Dulmenul pays a party bound for Amradad to carry a sealed letter, and does not say to whom until the party is on the road.
 
 :::secret {title="The clerk and his employer"}
-Dulmenul is no merchant. He kept accounts for a Kethramír cloth house for ten years, and an exile house in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] now pays him to watch Vahurdash. His instructions are to find out whether the knocking under the settlement is a story the House of Vahurdash tells to keep strangers from the cellars, and to buy any tablet that could lay its descent open, because his employer means to contest the title [[being-khorsadvahur|Khorsád-Vahur]] holds. The sealed letter goes to that house.
+Dulmenul is no merchant. He kept accounts for a Kethramír cloth house for ten years, and an exile house in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] now pays him to watch Vahurdash. His instructions are to find out whether the knocking under the settlement is a story the House of Vahurdash tells to keep strangers from the cellars, and to buy any tablet that could lay its descent open, because his employer means to contest the title [[being-khorsadvahur|Khorsád-Vahur]] holds. The sealed letter goes to that house. That makes Khorsád-Vahur his employer's rival, and his own.
 
 An exile house that pays a spy can disown one, and he knows it. A party that exposes him by his clean hands, his unsold cloth or his price for a tablet can sell him to Khorsád-Vahur's steward, turn him for the house of Vahurdash, or let him run with what he has bought.
 :::

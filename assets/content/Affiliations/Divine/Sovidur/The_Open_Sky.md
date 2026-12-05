@@ -56,6 +56,7 @@ data:
   economy: []
   lore: []
   parents: []
+  range: [khzryndsrtrgn]
   relations: {ashanpnthn: aligned, strmcltsbzhrms: rival}
   packFolder: ashaian
 sohl: {system: {commonSkills: [bazhramis, korsadra]}}

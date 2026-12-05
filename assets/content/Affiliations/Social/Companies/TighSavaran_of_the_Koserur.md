@@ -73,7 +73,7 @@ But the balance that sustained them is collapsing.
 
 Two years ago, a severe drought dried up the Koserur's seasonal water sources, leaving only their three permanent wells. The Qibudur, whose own wells held, took advantage: they raided the Koserur's eastern herds while the tribe was concentrated around its remaining water, driving off nearly a third of their horses and killing two warriors. The Koserur could not retaliate—they lacked the numbers and the mounts—and the humiliation sent tremors through the tribe. Three families defected to the Jobizur, taking their herds and their fighting men with them.
 
-Then, six months ago, the Kenodur made the crisis existential. A Kenodur raiding party struck the Koserur's southern grazing grounds and kidnapped eight people—four women and four children, including the daughter of [[being-orqazkenodksrr|Orqazkenod Koserur]]'s blood-brother [Shirvand Khorzand]{.name data-type="being/npc"}. The Kenodur demanded a ruinous ransom: fifty horses, access to the Koserur's central well at [Juchonkelod]{.name data-type="place/site"}, and permanent grazing rights on the southern steppe. The Koserur dovaq—an aging man named [[being-ghotazkharu|Ghotazkharu Koserur]]—refused the terms but could not muster the strength for a rescue. The captives remain with the Kenodur.
+Then, six months ago, the Kenodur made the crisis existential. A Kenodur raiding party struck the Koserur's southern grazing grounds and kidnapped eight people—four women and four children, including the daughter of [[being-orqazkenodksrr|Orqazkenod Koserur]]'s blood-brother [[being-shirvandkhrznd|Shirvand Khorzand]]. The Kenodur demanded a ruinous ransom: fifty horses, access to the Koserur's central well at [Juchonkelod]{.name data-type="place/site"}, and permanent grazing rights on the southern steppe. The Koserur dovaq—an aging man named [[being-ghotazkharu|Ghotazkharu Koserur]]—refused the terms but could not muster the strength for a rescue. The captives remain with the Kenodur.
 
 Orqazkenod has been given one season to solve the problem. If he cannot recover the captives and punish the Kenodur, the remaining families will lose confidence in the Koserur dovaq, and the tribe will fragment—absorbed piecemeal by its stronger neighbors. Everything the Koserur have built over generations will be gone in a year.
 
@@ -81,41 +81,41 @@ The Tigh'Savaran is the tribe's last weapon, and Orqazkenod knows it.
 
 ## Organization
 
-[[being-orqazkenodksrr|Orqazkenod Koserur]] is the war captain, a man in his late thirties with the scarred face and missing ear of someone who has survived twenty years of steppe combat. He commands through a combination of personal charisma, demonstrated skill in combat, and an almost supernatural ability to predict rival tribal movements. He answers to the dovaq through tribal hierarchy, but the dovaq has given him effectively unlimited authority for this season's campaign. The dovaq's mandate is simple: bring back the captives, punish the Kenodur, and hold the tribe together. How Orqazkenod accomplishes this is his problem.
+[[being-orqazkenodksrr|Orqazkenod Koserur]] is the war captain, a man of thirty-six with a scar through one eyebrow and twenty years of steppe combat behind him. He commands through a combination of personal charisma, demonstrated skill in combat, and an almost supernatural ability to predict rival tribal movements. He answers to the dovaq through tribal hierarchy, but the dovaq has given him effectively unlimited authority for this season's campaign. The dovaq's mandate is simple: bring back the captives, punish the Kenodur, and hold the tribe together. How Orqazkenod accomplishes this is his problem.
 
-The band currently musters twelve warriors—every fighting man the Koserur can spare without leaving the wells undefended. Its offices are held by Orqazkenod (War Captain), Shirvand Khorzand (Second), Razashar Varidan (Master Archer), Kavezhan Mahvaran, Ashudar Khavandar and Parvuzhan Sazadar (Scouts), Rostadar Tavrud (Horse-Master) and Nersad Barkarin (Keeper of the Songs); the other four ride as Sworn Blades and Riders:
+The band currently musters twelve warriors—every fighting man the Koserur can spare without leaving the wells undefended. Its offices are held by Orqazkenod (War Captain), [[being-shirvandkhrznd|Shirvand Khorzand]] (Second), Razashar Varidan (Master Archer), Kavezhan Mahvaran, Ashudar Khavandar and Parvuzhan Sazadar (Scouts), Rostadar Tavrud (Horse-Master) and Nersad Barkarin (Keeper of the Songs); the other four ride as Sworn Blades and Riders:
 
-Orqazkenod Koserur
+[[being-orqazkenodksrr|Orqazkenod Koserur]]
 : War Captain. Hard-eyed and economical with words, he radiates competence and danger in equal measure. The weight of the tribe's survival sits visibly on his shoulders.
 
-Shirvand Khorzand
+[[being-shirvandkhrznd|Shirvand Khorzand]]
 : Second-in-command. Orqazkenod's closest confidant and blood-brother. Equally skilled with bow and lance, but the kidnapping of his daughter [Fazhina]{.name data-type="being/npc"} has made him reckless and volatile. He wants blood, not strategy.
 
-[Razashar Varidan]{.name data-type="being/npc"}
+[[being-razasharvrdn|Razashar Varidan]]
 : Master archer. Great accuracy from a galloping horse; prone to gambling and overconfidence. His debts to a Qibudur horse-trader are a vulnerability the enemy could exploit.
 
 [Torvash Kaviran]{.name data-type="being/npc"}
 : Spear-specialist and tactician. Older warrior, once proposed for captain but content now as strategist. He was the one who argued for accepting the Kenodur ransom—Orqazkenod overruled him, and the disagreement has not been forgotten.
 
-[Kavezhan Mahvaran]{.name data-type="being/npc"}
+[[being-kavezhanmhvrn|Kavezhan Mahvaran]]
 : Cavalry scout and tracker. Fastest rider in the band, with an almost supernatural sense for water and hidden camps. He has been conducting solo reconnaissance of the Kenodur camps for months, and he knows their patrol patterns better than they do.
 
 [Armanad Gazvan]{.name data-type="being/npc"}
 : Heavy cavalry. Largest warrior in the band, prefers the lance to any other weapon. His wife and infant son were among those taken by the Kenodur—he is fighting for his family, and he will not accept any outcome that does not include their return.
 
-[Rostadar Tavrud]{.name data-type="being/npc"}
+[[being-rostadartvrd|Rostadar Tavrud]]
 : Horse-master and shaman's apprentice. Tends the war-steeds and interprets the spirits of the wind. Quietly influential—some warriors consult him more than they consult Orqazkenod, and his readings of the wind-spirits have accurately predicted Kenodur movements twice.
 
-[Ashudar Khavandar]{.name data-type="being/npc"}
+[[being-ashudarkhvndr|Ashudar Khavandar]]
 : Scout and raider. Youngest and most reckless member, always pushing for more aggressive action. He wants to ride into the Kenodur camp at night with fire arrows and solve the problem with violence. Orqazkenod tolerates his fire because the boy has talent.
 
 [Darizhan Narshad]{.name data-type="being/npc"}
 : Weapons-master and smith. Maintains the blades and composite bows; known for volatile temper. He lost a brother in the Qibudur raid two years ago, and his hatred of the Qibudur borders on obsession.
 
-[Parvuzhan Sazadar]{.name data-type="being/npc"}
+[[being-parvuzhanszdr|Parvuzhan Sazadar]]
 : Veteran scout and ranger. Scarred from a bad arrow wound, walks with a limp but still rides better than most. The band's best tracker after Kavezhan—and more cautious.
 
-[Nersad Barkarin]{.name data-type="being/npc"}
+[[being-nersadbrkrn|Nersad Barkarin]]
 : Cultural keeper and musician. Maintains the songs and traditions of the Koserur; holds the war-band's history in memory. His role is not merely ceremonial—when morale falters, Nersad reminds them who they are and what they are fighting for.
 
 [Jamaris Parvaran]{.name data-type="being/npc"}

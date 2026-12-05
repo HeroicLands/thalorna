@@ -73,7 +73,7 @@ The Koserur have no riders to spare from the wells. The dovaq leans toward buyin
 ### Companions
 
 - [[being-tavaqkharuksrr|Tavaqkharu Koserur]]: The Keeper of the Feud, who counts the tribe's debts to the Kenodur and the Qibudur.
-- [Shirvand Khorzand]{.name data-type="being/npc"}: His blood-brother and the band's Second, whose daughter [Fazhina]{.name data-type="being/npc"} is among the captives.
+- [[being-shirvandkhrznd|Shirvand Khorzand]]: His blood-brother and the band's Second, whose daughter [Fazhina]{.name data-type="being/npc"} is among the captives.
 - [Torvash Kaviran]{.name data-type="being/npc"}: The band's tactician, who argued for paying the Kenodur price and was overruled.
 
 ### Enemies
