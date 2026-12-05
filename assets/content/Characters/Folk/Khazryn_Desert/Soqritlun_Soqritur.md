@@ -12,7 +12,7 @@ data:
   occupation: Dovaq
   lore: []
   culture: sowidesclt
-  homes: []
+  homes: [wlqtrrgn]
   affiliations: {sqrtrtrb: {rank: 4, office: Dovaq}}
   gender: female
   species: humanflk
@@ -51,7 +51,7 @@ Soqritlun Soqritur is a 40-year-old woman who stands 5' 6" tall and is of medium
 
 **Age 40. Dovaq of the [[affiliation-sqrtrtrb|Soqritur]]. Wants the tribe's fish and its feast kept, whoever protects the village.**
 
-Soqritlun Soqritur was chosen dovaq by the tribe's moot, and she holds both the riders' law and the river law and judges by the riders' one. Each spring, when the river ice breaks, she comes down to the village of [[place-smkrv|Semukarov]] and takes the first fish of the year from the water with a hook, and the tribe and the village eat together on the river flats. She speaks the village's Velanthian as well as her own tongue. She has sent the riders of the dovaq who is gathering the northern tribes home with nothing, and she has opened talk with an ataman of the nearest Host over the village's protection.
+Soqritlun Soqritur is the dovaq of the Soqritur, a [[lore-sowidesclt|Sovidur]] tribe of the [[place-wlqtrrgn|Volketor]]. The tribe's moot chose her, and she holds both the riders' law and the river law and judges by the riders' one. Each spring, when the river ice breaks, she comes down to the village of [[place-smkrv|Semukarov]] and takes the first fish of the year from the water with a hook, and the tribe and the village eat together on the river flats. She speaks the village's Velanthian as well as her own tongue, and the headman answers her without an interpreter. She has sent the riders of the dovaq who is gathering the northern tribes home with nothing, and she has opened talk with an ataman of the nearest Host over the village's protection.
 
 ## Background
 
@@ -59,13 +59,15 @@ Soqritlun Soqritur was chosen dovaq by the tribe's moot, and she holds both the 
 
 **The place.** The moot chose her dovaq for her judgment in the riders' law and her standing with the village at the bend.
 
-**Now.** She holds the moot's trust, the first-fish hook and a frontier that three powers want to collect from.
+**The law she leaves.** She judges by the riders' law and leaves the river law to the headman and the river-warden, and the village trusts her to hear a case out in its own words before she judges. Twice her riders have turned the Vurakur silver-rider back from the river.
+
+**Now.** She holds the moot's trust, the first-fish hook and a frontier that three powers want to collect from. The Hosts of the frontier have told the communities to stop paying the tribes, and an ataman of the nearest Host has sent riders to the village. The riders of the man gathering the northern tribes left her camp with nothing, because the last union took the frontier communities from the tribes that held them.
 
 ## Psyche
 
 ### Personality
 
-She is patient, plain-spoken and unhurried, and she says less than she knows.
+She is patient, plain-spoken and unhurried, dry and courteous, and she says less than she knows. She says what she means in the village's tongue and keeps the rest to the riders' one.
 
 ### Motivation
 
@@ -73,17 +75,22 @@ She wants the tribe's share of the fish and the feast of the first fish kept, an
 
 ### Strengths
 
-She speaks both tongues and both laws, and the village and the moot each take her word.
+She speaks both tongues and both laws, has never been caught favoring one, and the village and the moot each take her word.
 
 ### Weaknesses
 
 She cannot send her own riders west without the Vurakur reading it as weakness, and she must find others to carry her word.
+
+:::secret {title="The talk with the ataman"}
+She has opened talk with a Velanthian ataman, and she offers to let the village go under his Host's protection so long as the tribe keeps its share of the fish and the first-fish feast. If the tribe learns of it before the terms are settled, the moot may call it a sale.
+:::
 
 ## Social
 
 ### Companions
 
 - **[[being-vrnshsqrtr|Vorneshai Soqritur]]**: The river-warden she set beside the headman of Semukarov, who keeps her count.
+- **[[being-byknsmkrv|Beyukan Semukarov]]**: The headman of the village, who keeps the river law and answers her in his own tongue.
 
 ### Patrons
 
@@ -91,7 +98,7 @@ She cannot send her own riders west without the Vurakur reading it as weakness, 
 
 ### Enemies
 
-- **The Vurakur**: Their silver-rider has twice been turned back from the river by her riders.
+- **[[affiliation-vrkrtrb|Vurakur]]**: The neighbors to the south, who take silver from the frontier communities and hold that the whole stretch is theirs to ask. Their silver-rider has twice been turned back from the river by her riders.
 
 ### Affiliations
 
@@ -99,5 +106,7 @@ She cannot send her own riders west without the Vurakur reading it as weakness, 
 
 ## Plot Hooks
 
-1. **Terms to carry.** She asks a party that is neither rider nor Velanthian to carry her terms to the ataman at [[place-krdshv|Krodashov]].
-2. **The first fish.** She invites a party that has served the village to the feast on the river flats in spring.
+1. **Terms to carry.** She asks a party that is neither rider nor Velanthian to carry her terms to the ataman at [[place-krdshv|Krodashov]], because the Vurakur are watching the river road.
+2. **The nets.** A rider has killed a villager's son in a quarrel over nets, and the river-warden and the headman cannot agree on the case. The village wants an outsider to sit with them.
+3. **The silver-rider.** The Vurakur silver-rider has been seen at the river's far bank with more riders than before. She wants to know whether [[being-vuraqlunvrkr|Vuraqlun Vurakur]] means to ask for the village or to ask the ataman.
+4. **The first fish.** She invites a party that has served the village to the feast on the river flats in spring, as a witness who can tell both tables what the other said.

@@ -69,7 +69,7 @@ Neither Side's
 
 ### Companions
 
-[[being-soqritlunsqrtr|Soqritlun Soqritur]]
+[[being-sqrtlnsqrtr|Soqritlun Soqritur]]
 : The dovaq who opened talk with an ataman of the nearest Host.
 
 ### Patrons

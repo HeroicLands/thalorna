@@ -74,7 +74,7 @@ The Village's Fear
 
 ### Patrons
 
-[[being-soqritlunsqrtr|Soqritlun Soqritur]]
+[[being-sqrtlnsqrtr|Soqritlun Soqritur]]
 : The dovaq.
 
 ### Enemies

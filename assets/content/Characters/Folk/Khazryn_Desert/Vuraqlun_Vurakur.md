@@ -68,7 +68,7 @@ A community that stops paying sends her daughters-in-law home, and a union would
 
 ### Companions
 
-- [[being-soqritlunsqrtr|Soqritlun Soqritur]]: the rival, whose river village the Vurakur hold is theirs to ask.
+- [[being-sqrtlnsqrtr|Soqritlun Soqritur]]: the rival, whose river village the Vurakur hold is theirs to ask.
 
 ### Patrons
 
