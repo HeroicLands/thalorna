@@ -44,7 +44,7 @@ Naksochi is a 44-year-old man who stands 5'8" tall with a heavy build. He has ta
 
 Naksochi is the Falcon Chief (_Kiyo Imala_) of the [[affiliation-tokchiaska|One Fire]], who comes to [[place-kiyopokta|Falcon Mound]] to raise a war when the Great Sun calls one against the plains. He is the son of the Sun Mother, [[being-shimaya|Shimaya]], and a sister's son of the Great Sun, [[being-opahiko|Opahiko]]: a hard, popular man of about forty-five who has led three wars west and spends more of the year at Kiyo Pokta than at [[place-hayopokta|Sun Mound]]. The Keepers of the Fire favor him and the western towns love him. He and the Mound Chief of Kiyo Pokta, [[being-ikinko|Ikinko]], are civil to each other in the falcon house.
 
-When the Sun Mother chooses the Great Sun's heir, his rival is her sister's son, [[being-sohiyo|Sohiyo]], whom the Shell Chiefs call their own.
+When the Sun Mother chooses the Great Sun's heir, his rival is her sister's son, [[being-sohiyo|Sohiyo]], whom the Shell Chiefs call their own. Every war that makes Naksochi the man the western towns follow also turns the Shell Chiefs further against him, and an heir needs every town to take his coal at the New Fire.
 
 :::secret {title="The Falcon Chief's war"}
 
