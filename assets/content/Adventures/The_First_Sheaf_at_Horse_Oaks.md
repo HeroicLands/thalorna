@@ -8,7 +8,16 @@ tags: [gm]
 data:
   parents: []
   locations: [hrsoks, brlvsh]
-  cast: [mlgryrgrch, yrnbrlvdch, zhtvddbrvdch, ervthbrnthr, alvrkrnthl]
+  cast:
+    - mlgryrgrch
+    - yrnbrlvdch
+    - zhtvddbrvdch
+    - ervthbrnthr
+    - alvrkrnthl
+    - klvshmvrvch
+    - zhvshlrvkv
+    - dbrgrchrvkv
+    - krvshdlvch
   factions: [prncdmbrlvsh, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [courtier, woodsman, entertainer, commoner]}
@@ -57,7 +66,7 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Situation.** The inn on the quays where Yarana holds a corner seat. The master mill-wright drinks with his crew at one table and a lowland miller's man at another, and both listen to the harper.
 
-**NPCs and threats.** Yarana, quick and curious, who tells the party what she has heard and from whom. The master mill-wright, broad and cheerful, who offers the party a fee to carry an offer up the bluff and says the prince wants an honest sale. The miller's man, who buys drinks and asks what the party knows of the bluff.
+**NPCs and threats.** Yarana, quick and curious, who tells the party what she has heard and from whom. [[being-klvshmvrvch|Kolvash Mevrovich]], the master mill-wright, broad and cheerful, who offers the party a fee to carry an offer up the bluff and says the prince wants an honest sale. [[being-zhvshlrvkv|Zhivosh Lervokov]], the miller's man, who buys drinks and asks what the party knows of the bluff.
 
 **Player choices.** Take the mill-wrights' fee, ask Yarana who told her the tale, talk to the miller's man, or go upriver on their own errand.
 
@@ -73,7 +82,7 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Situation.** A steep, muddy track climbs from the river to the bluff, where the grove stands above the fields. The headman of the nearest village keeps the paths and the fence. The near field stands uncut and wet.
 
-**NPCs and threats.** The headman, slow-spoken and certain, who sells windfall and nothing standing. The villagers, who have heard that the prince sends riders and keep their axes by the door. A priest of the [[affiliation-lizelas|Faith of Lizelas]], come up from the river to bless the sheaf, who waits for the field to dry.
+**NPCs and threats.** [[being-dbrgrchrvkv|Dobrogor Chervakov]], the headman, slow-spoken and certain, who sells windfall and nothing standing. The villagers, who have heard that the prince sends riders and keep their axes by the door. [[being-krvshdlvch|Karvosh Delovich]], a priest of the [[affiliation-lizelas|Faith of Lizelas]], come up from the river to bless the sheaf, who waits for the field to dry.
 
 **Player choices.** Carry the mill-wrights' offer, help bring in the field, walk the grove, or tell the headman what the party has heard at the quays.
 
@@ -89,7 +98,7 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Situation.** After dark the mill-wrights bring a cart up the river track to measure the trees, as the master planned. The villagers, expecting riders, wait in the hedges above the steepest bend.
 
-**NPCs and threats.** The master mill-wright and his crew, with ropes, rods and a lantern, and no weapons beyond their axes; the master and each of his crew are run as [[being-ervthbrnthr|Ervotho Bránthira]], a stock laborer. The young men of the bluff, armed with flails and angry, each run as [[being-alvrkrnthl|Alvarik Árenthar]], a stock farmer. The mud, which puts a cart and its horses over the edge of the track at the first shove.
+**NPCs and threats.** The master mill-wright and his crew, with ropes, rods and a lantern, and no weapons beyond their axes; each of his crew is run as [[being-ervthbrnthr|Ervotho Bránthira]], a stock laborer. The young men of the bluff, armed with flails and angry, each run as [[being-alvrkrnthl|Alvarik Árenthar]], a stock farmer. The mud, which puts a cart and its horses over the edge of the track at the first shove.
 
 **Player choices.** Warn the mill-wrights, warn the villagers, stand between them, or let the fight happen and watch who gains from it.
 
