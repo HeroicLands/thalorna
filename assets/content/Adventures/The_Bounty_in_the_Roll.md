@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [tvurnholm]
-  cast: [hvlgthrdvrnmk, knrvrvskldrk, hlrthrvsldr, sklfmylfrtng]
+  cast: [hvlgthrdvrnmk, knrvrvskldrk, hlrthrvsldr, hnrvnnsklmndk, brldvrvrlmrk, brnvldgtwtch]
   factions: []
   follows: []
   party: {size: standard, archetypes: [entertainer, scholar, infiltrator, courtier]}
@@ -32,6 +32,8 @@ This year a cooper's journeyman tells the old stories in the lanes after the wat
 **The marshal.** [[being-knrvrvskldrk|Knurvorv Skalfaruk]] does not know the chest is empty. He knows the city has a story, and a voice in the lanes means the first stone of a riot. He wants the voice stopped before the reading and does not care whose it is.
 
 **The reading.** The registrar reads the bounty aloud at the turn of the year before the council and as many citizens as the hall holds. If she reads the sum without comment the city hears a promise that nobody can keep. If she reads the count she has found, the council hears that it cannot pay and the city hears what has been done in its name.
+
+**The cast and the subject.** The playable cast is the registrar, the marshal, the journeyman and the people of the gate: the captain, her clerk and the gate-guard. [[being-sklfmylfrtng|Skulfmil Fire-Tongue]] is the historical subject of the bounty and never appears in a scene; the party meets his story and his bounty, not the man.
 
 > [!IMPORTANT]
 > Skulfmil is not in the city, and the scenario does not say where he is. The song sets the riots in the Age of Halls, and the council keeps the bounty in its rolls as it keeps the rest. The scenario turns on a registrar who wants the rolls to be true and a city that has forgotten how.
@@ -60,11 +62,11 @@ The party reaches the gate at dusk on the last day of the old year. Read or para
 
 **Situation.** The gate of Tvurnholm at dusk, with the watch drawn up for the festival. Strangers are asked for a name, a trade and a lodging, and a bard is asked for a song.
 
-**NPCs and threats.** The captain of the gate, a woman of the marshal's watch with a crooked nose and a carefully empty face. A clerk at her elbow writes every answer.
+**NPCs and threats.** [[being-hnrvnnsklmndk|Hnarvinna Skalmendik]], the captain of the gate, a woman of the marshal's watch with a crooked nose and a carefully empty face, who questions each arrival and decides whom the watch follows. [[being-brldvrvrlmrk|Brildvir Vralmaruk]], her clerk, at her elbow, who writes every answer and marks each traveler who gives a trade of voice. [[being-brnvldgtwtch|Brenvald Gatewatch]], who recites the city's laws at the gate and takes her lead on a bard.
 
 **Player choices.** Give true names, give false ones, sing, refuse or bribe.
 
-**Clues and rewards.** The clerk marks any traveler who gives a trade of voice. A party that sings an old song is watched. A party that sings a new one is let through and followed.
+**Clues and rewards.** Brildvir marks any traveler who gives a trade of voice. A party that sings an old song is watched. A party that sings a new one is let through and followed.
 
 **Consequences.** A party that lies at the gate is on the marshal's list before it reaches its lodging.
 
