@@ -90,6 +90,8 @@ The **river-prince kingdoms** of the heartland
 
 Three of the princely states are told in full: the [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]], which holds the grain lowlands and their granaries from its seat at [[place-zhtvsh|Zhitavesh]]; the [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]], which holds the river-port and its merchant houses from [[place-brlvsh|Brelavesh]], the one city of the land; and the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]], which holds the frontier forts against the Grukar from [[place-brvvsh|Brevavesh]]. Together they hold about 1,500,000 of Velanthia's 4,000,000 people, and about 300,000 of those live in the country of the three Hosts. The other princely states hold the remaining 2,500,000 and are told here only in outline. Their capitals are towns.
 
+The roughly 2,500,000 people who live outside the named polities stand in a tail: the unnamed towns, villages and farms of the lesser princely states, which carry no settlement rows of their own.
+
 The **Velanthian Hosts** of the eastern frontier
 : formally subordinate to nearby river-princes, practically self-governing under their atamans and Host councils. Each Host serves a river-prince for pay, musters its own forces, makes its own peace with the steppe tribes across the frontier, and sometimes makes its own war. A Host wants autonomy, pay and plunder rights, and it can walk away from a prince who pays late or badly. The princes fear a Host changing sides more than any raid, because the frontier it guards then opens from the inside.
 
