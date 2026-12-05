@@ -74,7 +74,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** Tveskavesh lives by the change of teams. Its main street is a long yard of wagon-sheds, harness shops and stables, and every wagon in it faces the pass or the lowlands. The customary law of the market is simple: a bargain struck in the square binds until the wagon has crossed the south gate.
 
-**NPCs and threats.** Tveskana, brisk and unimpressed by rank, who tolls every wagon but the monks' and remembers every one. Mevrash, pleasant and curious, who pays a fair price for a list of wagons and leaves one kind off his own. The wagon master, who has a last load of grain, a heavy team, and a bargain struck in the square with a buyer in the March that ends when his wagons pass the gate.
+**NPCs and threats.** Tveskana, brisk and unimpressed by rank, who tolls every wagon but the monks' and remembers every one. Mevrash, pleasant and curious, who pays a fair price for a list of wagons and leaves one kind off his own. The [[being-wgnmstrlsttrn|Wagon Master of the Last Train]], who has a last load of grain, a heavy team, and a bargain struck in the square with a buyer in the March that ends when his wagons pass the gate.
 
 **Player choices.** Take the wagon master's commission, sell Mevrash a list, ask the reeve why she marks the monks' wagons, or follow a monastic wagon to its yard.
 
@@ -90,7 +90,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** The house stands on the river that the grain road crosses a day's ride below the range, with a barn of dressed stone, a wharf for the ferry, a chapel of the [[affiliation-lizelas|Faith of Lizelas]] and a guest barn. The ferry runs from first light until the bell at dusk. A guest eats at the monks' long table, keeps the hours, and works for a bowl. On this night Duvek arrives from the lowlands for a count, Sovidan rides down from the foothills for an advance, and Radora comes from Zhitavesh to hear both.
 
-**NPCs and threats.** The starbrat of the house, who gives neither man what he asks on his word. Duvek, anxious and exact, who has been refused twice and is not a bold man. Sovidan, young, quick and impatient with princes, who keeps his word to a drover as he keeps it to a clan head. Radora, mild and immovable, who answers every question with a question.
+**NPCs and threats.** The [[being-strbrtfrrygrnry|Starbrat of the Ferry Granary]], who gives neither man what he asks on his word. Duvek, anxious and exact, who has been refused twice and is not a bold man. Sovidan, young, quick and impatient with princes, who keeps his word to a drover as he keeps it to a clan head. Radora, mild and immovable, who answers every question with a question.
 
 **Player choices.** Witness for Duvek, carry Sovidan's pledge, ask the granary-keeper for a bowl's work in the barn, or offer Radora a sealed count.
 
@@ -106,7 +106,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** [[place-tvsknv|Tveskanov]], the Sevret Host's muster town close under the range. In the ataman's hall Kodvan keeps the roster of every pass post and the signals between them. On the edge of the town Teshena reads the sky for the foothill farms and the Host's riders, and charges no rider for a warning.
 
-**NPCs and threats.** Kodvan, slow-spoken and dry, who writes everything on the roster before he speaks of it, and whose clan of riders would follow him if the ataman asked them to. Teshena, spare, cheerful and certain, whose knot against the first frost has come undone. The keeper of the muster, who holds the banner and the roll.
+**NPCs and threats.** Kodvan, slow-spoken and dry, who writes everything on the roster before he speaks of it, and whose clan of riders would follow him if the ataman asked them to. Teshena, spare, cheerful and certain, whose knot against the first frost has come undone. The [[being-kprmstrtvsknv|Keeper of the Muster at Tveskanov]], who holds the banner and the roll.
 
 **Player choices.** Read the roster, carry Kodvan's count to the prince, carry Teshena's sorrel to the upper post, or ask which post burned.
 
@@ -122,7 +122,7 @@ The south gate of Tveskavesh at first light, in a smell of axle-grease and frost
 
 **Situation.** The grain road climbs from the town to the lowest pass in a long pale line against the range, past the Host's posts, to the crest and the March's customs post beyond it. Snow lies in the gullies already. The riders at the upper post have a rope across the road.
 
-**NPCs and threats.** The riders of the upper post, who are owed the longest and say so. The March's customs officers on the far slope, who tax what the riders leave. Marauders from the mining country, who know that the signal post on the northern side is dark.
+**NPCs and threats.** The riders of the upper post, each run as a [[being-rdrsvrthst|Rider of the Sevret Host]], who are owed the longest and say so. The March's customs officers on the far slope, each run as a [[being-cstmsffcrnrthrnmrch|Customs Officer of the Northern March]], who tax what the riders leave. Marauders from the mining country, each run as a [[being-mrdrmnngcntry|Marauder of the Mining Country]], who know that the signal post on the northern side is dark.
 
 **Player choices.** Pay the riders, refuse them, settle with both tolls at once, go round by the lesser drove road farther east, or ride to the burned post first.
 

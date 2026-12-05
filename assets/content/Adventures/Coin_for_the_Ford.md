@@ -69,7 +69,7 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Situation.** The village lies under the stone wall of Sedrovod Fort on the forest road, with its bell and signal fire on the hill. The war-band crossed the edge at the end of the night, took the man on the path below the hill before he reached the bell and went back into the trees without touching a house. The captive's mother has given her cow's price to the purse, and the headwoman has written every household's share on a tally-stick in front of the village.
 
-**NPCs and threats.** The headwoman, who is exact and frightened. Teshvan, who counts the coin, does not offer comfort and asks only whether the village wants him to ride. The warden of the fort, who is tired and says that the man was on the watch. Sokogor, a rider of the [[affiliation-hsttrvl|Tarvál Host]] lent to the fort as a tracker, who has walked the trail at first light.
+**NPCs and threats.** The [[being-hdwmnbnthsdrvd|Headwoman beneath Sedrovod]], who is exact and frightened. Teshvan, who counts the coin, does not offer comfort and asks only whether the village wants him to ride. The [[being-wrdnsdrvdfrt|Warden of Sedrovod Fort]], who is tired and says that the man was on the watch. Sokogor, a rider of the [[affiliation-hsttrvl|Tarvál Host]] lent to the fort as a tracker, who has walked the trail at first light.
 
 **Player choices.** Take Teshvan's commission, take the village's, read the trail with Sokogor, or ask the warden why a villager was wearing the fort's coat.
 
@@ -85,7 +85,7 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Situation.** Two days down the river road from the forest edge to the ford, past the posts of the paid wardens, who know Teshvan's face and let him through at any hour, since it is in no warden's interest to stop a ransom. Beyond the last post the road runs between the river and the trees.
 
-**NPCs and threats.** Teshvan, who is soft-spoken and exact, and who will tell the party how a ransom is carried and nothing about how it is paid. A second band from the forest, not the one that holds the captive, has heard that a broker rides with a purse and waits at a ferry where the road crosses a side-stream. The peace of the ford holds at the ford and not on the road.
+**NPCs and threats.** Teshvan, who is soft-spoken and exact, and who will tell the party how a ransom is carried and nothing about how it is paid. A second band from the forest, not the one that holds the captive, led by the [[being-ldrfrybnd|Leader of the Ferry Band]], has heard that a broker rides with a purse and waits at a ferry where the road crosses a side-stream. The peace of the ford holds at the ford and not on the road.
 
 **Player choices.** Fight at the ferry, ford the stream higher up, let Teshvan talk, or send for a warden's escort and let the posts know the purse is passing.
 
@@ -101,7 +101,7 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Situation.** Yaravesh is a small town of the prince's at the ford, and the counting is done on the gravel bank below it, in sight of both shores. The go-between waits on the far side with the captive beside her, his hands untied, in the fort's coat. She names the price once. It is a warden's price.
 
-**NPCs and threats.** The go-between, a broad, gray-haired woman of a forest landing with a set of scales, who keeps the custom of the ford and is not in a hurry. Two riders of the war-band behind her. Teshvan, who opens the purse, counts it out on a cloth and begins to lower the price as he has lowered every price before.
+**NPCs and threats.** The [[being-gbtwnyrvsh|Go-Between of Yaravesh]], a broad, gray-haired woman of a forest landing with a set of scales, who keeps the custom of the ford and is not in a hurry. Two riders of the war-band behind her, each run as a [[being-frstwrbndrdr|Forest War-Band Rider]]. The [[being-cptvbllhll|Captive of the Bell Hill]], who answers when she asks what his household sows. Teshvan, who opens the purse, counts it out on a cloth and begins to lower the price as he has lowered every price before.
 
 **Player choices.** Let Teshvan bargain, set the village's tally beside his count, tell the go-between that the captive is a villager, ask her who told the war-band which post to take, or ask for time before the ice.
 
