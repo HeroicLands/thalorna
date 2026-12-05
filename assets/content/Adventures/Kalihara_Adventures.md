@@ -4,7 +4,7 @@ name: {full: Kalihara Adventures}
 type: scenario
 subType: adventure
 description: "A foreign hull lies off Telvari waiting for a pilot who does not come, because the pilots' households have lost the held stone of the Telvari Stone, and the party lands on Kalihara's eastern coast with the island's door in an uproar behind it."
-tags: [draft, gm]
+tags: [gm]
 data:
   parents: [apprchshold]
   locations: [telvari, telvaristone, reithovani, ilovanu]
@@ -42,7 +42,7 @@ The held stone of the Telvari Stone is warm in the hand while the Telvari Stone 
 
 [[being-korevanivaeluk|Korevani Vaelukoa]], a pilot of [[place-vaelukoa|Vaelukoa]], took the held stone from the pilots' households of Telvari. She lost a ship in a channel she had taken a hundred times, and she has heard that the Warden means to strike her off the roll at the end of the season so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. She means to put the held stone in the hand of the Speaker for the Island when the Council sits, and to ask the Council to send for a woman of the pilots' households to say how warm it should be.
 
-She crossed to the coast by night and went south of Ilovanu to Reithovani, where the coasters no longer call and the village talks to nobody. She is proud, plain and stubborn, she does not frighten, and she takes the blame for the ship in front of anyone who asks without believing it. She does not think of the held stone as stolen, and the pilots' households do.
+She crossed to the coast by night and went south of Ilovanu to Reithovani, where the coasters do not call and the village talks to nobody. She is proud, plain and stubborn, she does not frighten, and she takes the blame for the ship in front of anyone who asks without believing it. She does not think of the held stone as stolen, and the pilots' households do.
 
 ### What the Warden Feels
 

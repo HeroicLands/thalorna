@@ -56,3 +56,6 @@ The failing comes to Veshvaan as questions for its archive. The silkan convene h
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here
+
+[[scenario-walksend|The Walk's End]]{.show}
+: a scenario set here

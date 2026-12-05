@@ -33,7 +33,7 @@ The harbor is the city's reason. Two natural breakwaters shelter it from the swe
 
 ## The Two Cities
 
-Ilovanu is two cities with one harbor. The **foreign quarter** holds the Vedyaran trading houses, the Taruzelian captains' lodgings, the gem dealers' arcades, and an [[affiliation-arldnpnthn|Aureldian temple]] kept for the foreign population and for the Kaliharans of the port who have taken up one of those faiths; its bazaars are dense with spice vendors and stone-cutters, each stall set to catch a merchant buying in bulk. A foreign merchant lives, trades, worships and dies inside its walls, and a man who has traded here for twenty years has seen nothing else of the island. The Kaliharan city climbs the slope behind it: gardened households, the quays where the island's own coasters land, the warden's halls, and the paths up into the ridges that a foreigner is not shown.
+Ilovanu is two cities with one harbor. The **foreign quarter** holds the Vedyaran trading houses, the Taruzelian captains' lodgings, the gem dealers' arcades, and an [[affiliation-arldnpnthn|Aureldian temple]] kept for the foreign population and for the Kaliharans of the port who have taken up one of those faiths; its bazaars are dense with spice vendors and stone-cutters, each stall set to catch a merchant buying in bulk. A foreign merchant lives, trades, worships and dies inside its walls, and a man who has traded here for twenty years has seen nothing else of the island. At the back of the quarter, where the last warehouses run up against the ridge, [[place-klhrdryroom|the Dry Room]] keeps a cargo dry through Deepwater for the factors whose hand it opens to. The Kaliharan city climbs the slope behind it: gardened households, the quays where the island's own coasters land, the warden's halls, and the paths up into the ridges that a foreigner is not shown.
 
 The population of the quarter is as mixed as any port on the Vilérian Sea: native Kaliharan families who have chosen the port over the interior, Vedyaran traders settled for generations, Taruzelian ship captains, and adventurers from every realm. The harbor pidgin [[skill-valtarlng|Valtari]] is the language of the quay, and its Ilovanu dialect is the one the other ports measure themselves against. A port Kaliharan speaks it, [[skill-kalihrlng|Kalihari]] and usually [[skill-taruzelilng|Taruzeli]], and is not admitted inland for all three.
 
@@ -70,6 +70,9 @@ The island's quarrels reach the city from inland. The Avoluthei, who hold the ro
 
 [[affiliation-arldnpnthn|Aureldian Pantheon]]
 : the faith of the foreign quarter's temple
+
+[[place-klhrdryroom|The Dry Room]]
+: the work at the back of the foreign quarter, let by the day
 
 [[skill-valtarlng|Valtari]]
 : the harbor pidgin of the quay

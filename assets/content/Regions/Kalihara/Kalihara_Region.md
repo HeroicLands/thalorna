@@ -7,7 +7,7 @@ description: The inhabited country of the island of Kalihara—jungle lowlands, 
 tags: [region]
 data:
   demonym: Kaliharan
-  lore: [humanflk]
+  lore: [humanflk, hstrykalihara, elderrefusd, klhrprttrd, lasttendings, klhrcurfalt, klhrlakerise]
   parents: [klhrcntnnt]
   population: {actual: 3000000}
   packFolder: kalihara
@@ -52,6 +52,10 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 - **The lineage villages.** At [[place-narivothei|Narivothei]] and [[place-reithovani|Reithovani]] the stones have gone white. Narivothei has lost its standing and waits on a petition the Council has not answered, and Reithovani has gone silent.
 - **The custodians.** The [[affiliation-silharicircle|Sílhari Circle]] holds that the procedures do not keep the works and that their principles must be sought abroad. The rest of the custodianship holds to the procedures as they were handed down, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomethei]].
 
+## History {#history}
+
+The region's people have lived on the island for as long as their record runs, and the record is recited, not written. In their own account they were given their civilization by teachers who left them the works. They received the [[lore-flksenali|Senali]] and the [[lore-flkkhazar|Khazari]] with courtesy and refused both settlement ([[lore-elderrefusd|The Elder Peoples Refused]]), and they let the merchants of the continent trade at four eastern ports and no farther ([[lore-klhrprttrd|The Ankarian Trade at the Ports]]). The failing of the works is the region's recent history: the Rites of Last Tending quicken from about 645 AF and three wind-stones go white ([[lore-lasttendings|The Quickening of the Last Tendings]]), the current-stones falter from about 695 ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]), the lake rises from about 670, and the Ring trembles from about 710 ([[lore-klhrlakerise|The Rising of the Lake]]). [[lore-hstrykalihara|The History of Kalihara]] tells it as one account.
+
 ## See Also {#see-also}
 
 [[place-klhrcntnnt|Kalihara]]
@@ -78,6 +82,9 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here
+
+[[lore-hstrykalihara|The History of Kalihara]]
+: the island's history as one account
 
 [[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|the Ankarian Trade at the Ports]]
 : the island's history with the elder peoples and the merchants of the continent

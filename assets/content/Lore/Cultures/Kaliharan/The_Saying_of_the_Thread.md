@@ -4,7 +4,7 @@ name: {full: The Saying of the Thread}
 type: lore
 subType: literature
 description: "The line of a Mirthaan custodian said knot by knot as her keepers' thread is tied at her wrist: each teacher back to the first, one thing held of each, the Last Tendings each one said, crowding toward the newest knots, and at the far end the keeper who received more in the night and in the morning had nobody to give it back to."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore

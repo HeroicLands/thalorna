@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-The Massif stands in [[place-klhrlake|the Bowl Lake]] as a mount. The deep water of the lake lies around it.
+The Massif stands in [[place-klhrlake|the Bowl Lake]] as a mount. The deep water of the lake lies around it. [[place-veshvaan|Veshvaan]] stands on its eastern shoulder, [[place-sulvaan|the Warm]] on its summit, and [[place-itharisari|Ithari-sari]], the floor where every Tenth-Year Walk ends, on its western shoulder.
 
 ## See Also {#see-also}
 
@@ -27,5 +27,10 @@ The Massif stands in [[place-klhrlake|the Bowl Lake]] as a mount. The deep water
 : the basin that holds both
 
 [[place-veshvaan|The Sanctuary of Veshvaan]]
+: the sanctuary on its eastern shoulder
 
 [[place-sulvaan|The Warm]]
+: the work on its summit
+
+[[place-itharisari|Ithari-sari]]
+: the floor on its western shoulder

@@ -23,7 +23,7 @@ A rubbing gives a reader the marks without the slab. Most of what the marks stan
 : the custodians who want the slabs read
 
 [[being-ilmnnlr|Ilumanei Naoliru]]
-: the scribe of [[place-vashuran|Vashurán]], to whom a bundle in a script older than any the ports use comes
+: the scribe of [[place-vashuran|Vashurán]], to whom a bundle of rubbings bearing marks older than any the ports use comes
 
 [[lore-itharisul|Precursor Stone]]
 : the custodians’ account of the unmarked material

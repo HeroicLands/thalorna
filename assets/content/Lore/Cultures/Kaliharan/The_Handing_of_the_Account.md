@@ -4,7 +4,7 @@ name: {full: The Handing of the Account}
 type: lore
 subType: literature
 description: "A Koathevoi woman's sílhari account, said through by her daughter at the first Deepwater after her death: sixty years of one terrace, its frogs, its swifts and its wall, the lake climbing the wall course by course until the terrace lies under the water, the custodian who said the count back and nothing else, and the morning the daughter looked in her place."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore

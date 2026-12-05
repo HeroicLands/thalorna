@@ -73,3 +73,6 @@ The work answers whom it answers, and not by rank. A bondservant may be answered
 
 [[affiliation-tharivaan|Thári-vaan]]
 : the custodians, their ranks and the Bearer of the Crisis
+
+[[scenario-walksend|The Walk's End]]{.show}
+: a scenario set here

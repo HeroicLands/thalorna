@@ -23,6 +23,7 @@ data:
     being-reivanokoamn: acquaintance
     being-kulaneiavolut: rival
     being-luathenvaeluk: rival
+    being-avotharikoalu: dependent
   gender: male
   species: humanflk
   born: "650.118"
