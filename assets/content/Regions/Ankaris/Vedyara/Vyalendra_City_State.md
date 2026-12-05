@@ -99,6 +99,14 @@ The **Koshadyoksha** answers for the city treasury: the cloth-tax, the warehouse
 
 The **Commander of the Watch** is a graduate of the [[affiliation-dnrktjnpd|Danurkot academies]] and never a Vyalendri, by a custom nobody remembers the beginning of. The Council values him for having no kin in the city to favor. Because the academies take students of any station, the man who holds the gates and the treasury is as often born to the serving station as not, and **Sentija** of the loom households, born to arms, refuse him the salute. The Council has twice been asked to end the custom and has twice declined.
 
+## Current Situation {#present}
+
+The **Loom-Council** governs without a king, and what it governs is a trade it cannot ship. Vyalendra has the cargo and no deep-water hulls, so every sailing season the **Dutsa** and the **Koshadyoksha** argue out a new hire with [[affiliation-chendrapur|Chendrapur]], and neither city has held terms for more than a year. A half-built deep-water hull at the yards of [[place-nilatir|Nilatir]] would let the cloth reach the Khelathi ports without Chendrapur's galleys, and the shipwright seeking a mastership for it has been turned down before.
+
+The Council acts only with the **Triyacharya**'s sanction, and has learned to ask beforehand. The **Commander of the Watch** is a Danurkot graduate and not a Vyalendri, and the Sentija of the loom households refuse him the salute; the Council has twice been asked to end the custom and has twice declined.
+
+One question sits under all of this. [[affiliation-twilighths|The Twilight House]] keeps what the last Maharava's line left, its Mistress is dying, and three candidates for her place each hold part of what the House knows. A Loom-Master who wants the accounting never read aloud in the cloth-court has reason to learn which holds the unwritten part.
+
 ## The Port and the Fleet
 
 Vyalendra keeps no deep-water hulls. The cloth goes down the river road to [[place-nilatir|Nilatir]] at the river's mouth, three days below the last of the valleys, where it is sealed, counted and taxed in the Koshadyoksha's shed and put aboard. It goes to sea in [[affiliation-chendrapur|Chendrapur]]'s galleys under a hire the two cities argue out before every sailing season. Vyalendra has the cargo and Chendrapur has the ships, and neither has ever got terms out of the other that held for more than one year.
@@ -106,6 +114,12 @@ Vyalendra keeps no deep-water hulls. The cloth goes down the river road to [[pla
 ## Commerce and Currency {#commerce}
 
 Vyalendra holds a seat in the [[affiliation-assmblycmpct|Assembly of the Compact]], which sits here each autumn, and strikes its own copper [[miscgear-tomra|tomra]] as the kingdoms and Chendrapur do. A [[affiliation-mrchntclctvvdyr|Collective grade-mark]] on a bolt of its silk carries across every seat of the Compact, and the larger sales settle by the Merchant Collective's letters of credit. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system and [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] for the institution.
+
+## History {#history}
+
+The city's weaving rule is older than any crown: a pattern drawn for a hall is woven in that hall and nowhere else while its master lives. About 125 BF Nilapati, a master of the indigo valleys upstream, took the cloth city and was crowned in it ([[lore-vylndrcrwn|the Raising of the Vyalendri Crown]]). His line laid out the palace quarter, the audience hall with its dais and the street-plan that runs down to the water-gate, and lasted eleven reigns. The eleventh and last laid out the pleasure-house now called [[place-sandyagrha|Sandyagriha]].
+
+By tradition about 150 AF the line ended, and the Loom-Council sat down in the kings' hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). How the line ended is unresolved. The Council has met there since on sixty-one seats round the step where the dais stood. About 560 the Agmi-pantra scoured a first sanctuary in the city and was banned from it, and a generation later the council that banned it put up a statue of the priest ([[lore-agmipartng|the Three Partings of the Agmi-pantra]]).
 
 ## Outside the Ladder
 

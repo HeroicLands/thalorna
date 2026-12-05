@@ -25,6 +25,8 @@ The Southern Stair is the road over the southern side of [[place-klhrring|the Ri
 
 The lineages of the valley work the lower terraces, and the Avothani hold everything above them: the upper terraces, the steps and the crest. Each household of the Avothani keeps a stretch of the stair and its walls as its own part of the [[affiliation-tharivaan|Whole]], and rebuilds what the rains bring down. A wind-stone stands on the crest at the head of the stair.
 
+The market at the foot of the stair is [[place-siravao|Siravao]], in the valley behind Vashurán, where the stair lineages bring their loads down and the assembly of the district of [[affiliation-thuari|Thuari]] meets on a terraced court.
+
 ## What Is Seen from It
 
 Looking down, the stair shows the whole southern coast: the valley it leaves and the port at its mouth, the terraces stepping down its sides, the green ridges on either hand and the sea beyond. From the crest the southern shore of the lake and its cleared land lie below on the other side. Along the crest to the west, one of the wind-stones stands bone-white and hard, a dead work that can be told from the stair a day's climb below.
@@ -55,3 +57,6 @@ The count of the dead works is kept close by. At [[place-kuomethei|Kuomethei]], 
 
 [[place-klhrcldpss|The Cloud Pass]], [[place-klhrwstsddl|the Western Saddle]] and [[place-klhrkthrgap|the Kuethori Gap]]
 : the other ways through the Ring
+
+[[place-siravao|Siravao]]
+: the market town at the foot of the stair

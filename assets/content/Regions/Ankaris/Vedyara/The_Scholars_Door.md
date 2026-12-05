@@ -44,6 +44,6 @@ Three interests meet at the door. The [[affiliation-tantsouempr|Empire of Tantso
 
 - [[place-estrnreach|The Eastern Reach]] · [[place-shankhadvr|Shankhadvar]] · [[place-pssshrines|the Pass-Shrines]]
 - [[affiliation-hvarnguides|The Hvarn]] · [[affiliation-tantsouempr|Empire of Tantsou]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}
 - [[scenario-doornvrexst|A Door That Has Never Existed]]
 - [[scenario-pgrgstrhld|A Page the Register Can Hold]]

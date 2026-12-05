@@ -13,7 +13,10 @@ data:
   lore: []
   culture: kaliharanclt
   homes: [mirthaan]
-  affiliations: {tharivaan: {rank: 5, office: Convener of the Councils}, kalihara: {rank: 3}}
+  affiliations:
+    tharivaan: {rank: 5, office: Convener of the Councils}
+    morakaan: {rank: 1, office: Voice of the Works}
+    kalihara: {rank: 3}
   socialTies:
     being-reivanokoamn: friend
     being-ithavaokoath: acquaintance
@@ -92,6 +95,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-tharivaan|Thári-vaan]]**: Luorithei is a silkan and holds the office of Convener of the Councils.
+- **[[affiliation-morakaan|Morakaan]]**: she sits with the assembly as its Voice of the Works.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan.
 
 ## Plot Hooks
@@ -101,6 +105,6 @@ None.
 
 :::secret {title="The Petition from Narivothei"}
 
-1. _Narivothei · Council — The Petition Not Carried._ The petition the Elder of [[place-narivothei|Narivothei]] sent in the second year after the spring-stone went white reached Mirthaan, and Luorithei kept it from the Council, because a custodian sent to answer it could only confirm what the village already knows. The village, and its herb-woman [[being-naometheinariv|Naomethei Narivothei]] loudest of all, still waits for an answer.
+1. _Narivothei · Council — The Petition Not Carried._ The petition the Elder of [[place-narivothei|Narivothei]] sent in the second year after the spring-stone went white reached Mirthaan, and Luorithei kept it from the Council, because a custodian sent to answer it could only confirm what the village already knows. The village, and its herb-woman [[being-naometheinariv|Naomethei Narivothei]] loudest of all, still waits for an answer. In Morakaan's assembly she is heard first on any matter touching a work, and when a delegate raises Narivothei there she answers on procedure alone, while her household knows the petition lies with her.
 
 :::

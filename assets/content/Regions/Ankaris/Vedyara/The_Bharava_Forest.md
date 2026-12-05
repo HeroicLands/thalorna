@@ -48,6 +48,10 @@ The road is also the only continuous line through the forest. Everything else is
 
 The [[affiliation-bhrvdvbhon|Bharava-Devabhona]] is the whole of the government here: estates endowed to the temples of the river, each held by an ordained keeper who answers to the temple that holds his endowment and to nobody else. There is no assembly above them. What coordination exists is the mother-temples consulting each other, which they do when the price of lac moves and not otherwise.
 
+## Current Situation {#present}
+
+No sabhra or assembly sits in the forest, and the roll of the [[affiliation-janpdsvdyr|Mahva-Sangra]] has no entry for any part of it. The [[affiliation-bhrvdvbhon|Bharava-Devabhona]] is the whole of the government: estates endowed to the temples of the river, each held by an ordained keeper who answers to the temple that holds his endowment and to nobody else. What coordination exists is the mother-temples consulting each other, which they do when the price of lac moves and not otherwise. Almost everything here is gathered and nothing is farmed at scale: resin, lac, wild pepper, cardamom, honey, wax, medicinal bark and root, dyewoods, and the great hardwoods, felled in the dry season, dragged to the water and floated to the coast on the flood. The yield is reckoned by estate and is the only wealth in Vedyara that arrives without a sabhra's tithe on it. The gatherers live in the interior in small mobile groups, take the estates' licenses and turn their gathering in at the margin. The lowland records name them collectively and individually not at all. A gatherer at the forest margin is received, paid and not asked to show a wrist, and one who walks out to a plains town is an **Outcaste** the moment somebody asks. The pilgrim road is the only continuous line through the forest, and everything else is a season's path to a gathering ground, cut for a season and closed after it.
+
 ## Settlements {#settlements}
 
 ```sql {allow-empty=true}
@@ -101,5 +105,5 @@ The query names the settlements of the forest country. A gathering group moves w
 [[place-sorhupur|Sorhupur]]
 : a temple-city in the interior that the forest has closed over
 
-[[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]
+[[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}
 : a scenario set here

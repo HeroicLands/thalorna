@@ -71,7 +71,7 @@ sohl: {system: {commonSkills: [khazarlng, hvarnlng]}}
 Outside the valley the hold is a rumor of Khazari halls above the tree line. The farmers of the valley tell no outsider anything about it.
 
 :::secret {title="Where it lies"}
-The cliff is [[place-hvolvern|Hvolvern]], as its farmers call it in the tongue of the [[affiliation-hvarnguides|Hvarn]], on the side of [[place-estrnreach|the Eastern Reach]] that faces [[place-tantsouregin|Tantsou]]. The farmers are the [Lunvharn]{.name data-type="affiliation"}, a Hvarn-speaking people, and the eldest of their hearth-heads is [Ourn]{.name data-type="being/npc"}. "The cave houses are full" is all the Lunvharn tell an outsider.
+The cliff is [[place-hvolvern|Hvolvern]], as its farmers call it in the tongue of the [[affiliation-hvarnguides|Hvarn]], on the side of [[place-estrnreach|the Eastern Reach]] that faces [[place-tantsouregin|Tantsou]]. The farmers are the [Lunvharn]{.name data-type="affiliation"}, a Hvarn-speaking people, and the eldest of their hearth-heads is [[being-ourn|Ourn]]. "The cave houses are full" is all the Lunvharn tell an outsider.
 :::
 
 ## How It Is Ruled {#how-it-is-ruled}

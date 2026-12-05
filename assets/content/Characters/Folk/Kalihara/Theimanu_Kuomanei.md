@@ -17,6 +17,7 @@ data:
     keepershouse: {rank: 1, office: Keeper of the Failing Works}
     kalihara: {rank: 3, office: Keeper of the Failing Works}
     tharivaan: {rank: 3}
+    thuari: {rank: 1, office: Voice of the Works}
   socialTies:
     being-ithavaokoath: acquaintance
     being-arovaelthein: friend
@@ -101,6 +102,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-keepershouse|The Keeper's House]]**: Theimanu is a Custodian of a Dark Work and holds the House as Keeper of the Failing Works.
+- **[[affiliation-thuari|Thuari]]**: he sits with the assembly as its Voice of the Works, and when it hears the crest walls he is heard first, with his count of the white stones, which the delegates asking for labor would rather leave out.
 - **[[affiliation-kalihara|Kalihara]]**: he stands as an Ithakan and holds the office of Keeper of the Failing Works.
 - **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-vaar.
 

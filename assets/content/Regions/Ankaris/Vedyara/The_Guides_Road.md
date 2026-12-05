@@ -32,6 +32,10 @@ A lowlander who learned the road would be worth killing, and an Osket who sold i
 
 The [[place-shunydvar|Shunyadvar]] stands on the col, and every Osket crossing walks through the opening in it. None of them will say why. [[place-pssshrines|The Pass-Shrines]]' refusal to bless this road is older than any of the four reasons currently given for it, and the reasons change.
 
+## Converging Interests {#present}
+
+The road is on no register at [[place-suryagarha|Suryagarha]], and the [[affiliation-shikhalaya|Shikhalayan]] crown holds that it does not exist, though its own wardens know perfectly well that it is there. [[affiliation-osketguides|The Osket]] use it whenever they please, and it is open when the western doors are shut and shut when nothing else is. A lowlander crosses hooded, on foot, holding a cord, and arrives a month and a half later with no idea where he has been. What it carries is passage for people and packets that cannot be seen to cross, paid in advance and in gold, and it is worth more per pound than anything that goes by [[place-suryadvar|Suryadvar]]. The [[place-pssshrines|Pass-Shrines]] bless it for nobody, and the reasons given for the refusal change. A lowlander who learned the road would be worth killing and an Osket who sold it would be worth more; the Osket deal with the second case themselves and do not discuss how.
+
 ## Hooks {#hooks}
 
 - **A fourth offer.** [[being-krvlydbr|Krivalaya Adibar]] has three times offered the Osket guide who once took him over this road a year's caravan profit to take a load of bows over it in the closed months. He asks the party to carry a fourth offer up to [[place-tsokhar|Tsokhar]] and bring back the answer by mouth, since the drover who carried the third will not repeat it.
@@ -42,4 +46,4 @@ The [[place-shunydvar|Shunyadvar]] stands on the col, and every Osket crossing w
 
 - [[place-meghadvar|Meghadvar]] · [[place-suryadvar|Suryadvar]] · [[place-shunydvar|Shunyadvar]]
 - [[affiliation-osketguides|The Osket]] · [[place-sthrnwall|the Southern Wall]]
-- [[scenario-wallopenwks|The Weeks the Wall Is Open]]
+- [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}

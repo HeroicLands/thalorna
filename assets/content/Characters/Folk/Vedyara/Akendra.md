@@ -3,6 +3,7 @@ shortcode: akendra2
 name: {full: Akendra, en: [Chef Akendra]}
 type: being
 subType: npc
+description: "Chef of the cookhouse near the temple at Rajepur, who cooks in a style of his own, fast and over fierce heat, for the janpoda's well-off."
 tags: [tradesfolk, guilded]
 data:
   icon: icon-person
@@ -12,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [rajepur]
-  affiliations: {rajeprjnpd: {rank: 3}, vrnkpnthn: {rank: 1}}
+  affiliations: {rajeprjnpd: {rank: 3}, vrnkpnthn: {rank: 1, office: Householder}}
   gender: male
   species: humanflk
   born: "676.221"

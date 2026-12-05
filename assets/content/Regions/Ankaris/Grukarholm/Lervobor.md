@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [grukarfolk]
   parents: [velanthrgn, grkrhlmrgn]
-  population: {actual: null}
+  population: {actual: 900}
   packFolder: grukarholm
 ---
 
@@ -19,7 +19,7 @@ data:
 
 ## Who Holds It {#who-holds-it}
 
-Each nest is one tribe of the [[lore-grukarfolk|Grukar]], a few hundred around its own spawner, and no nest holds the reach for the others. Each keeps its own canoes, its own landing places on the bank and its own hidden walks along the water. Which nest sends the canoes of a given summer is not known at the forts, and the canoes of one summer need not come from the nest of the last.
+Each nest is one tribe of the [[lore-grukarfolk|Grukar]], a few hundred around its own spawner, and no nest holds the reach for the others. Each keeps its own canoes, its own landing places on the bank. Which nest sends the canoes of a given summer is not known at the forts, and the canoes of one summer need not come from the nest of the last.
 
 ## Layers {#history}
 
@@ -32,7 +32,7 @@ The nests hold the ridges and the river meadows below them, and the forts of Bre
 :::secret {title="The hunting range"}
 Each nest hunts about a league out from its ridge, along both banks, through the backwaters and into the pine. The leagues of neighboring nests meet and overlap on the rivers, and the hunters of two nests fight where they meet. How long a league takes by canoe against the slow current is for the GM to set.
 
-The canoes carry a raid much farther than a nest hunts. A raiding party goes down the river to Zvek Bregad and beyond it to the fields of the bank villages; how far upstream the nests lie from the landing is for the GM to set.
+Each nest also keeps hidden walks along the water: logs laid under the surface along the banks that carry its parties where no canoe mark shows. The canoes carry a raid much farther than a nest hunts. A raiding party goes down the river to Zvek Bregad and beyond it to the fields of the bank villages; how far upstream the nests lie from the landing is for the GM to set.
 :::
 
 ## Dangerous Neighbors {#dangerous-neighbors}
@@ -46,12 +46,12 @@ The [[being-ncrtcmr|Necrotic Mire]] moves through the marsh the rivers rise in, 
 :::secret {title="What hems the nests in"}
 The game is thin. The nests crowd the same rivers, each hunts the meadows to its league's edge, and the fur hunters take what fur the nests would eat. The nests fight one another for the reaches: a nest that loses its stretch of river loses its hunting, and a nest that gains one grows.
 
-The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whose answer could break the tribe, and a settlement under a paid fort is such a neighbor. A nest that keeps taking stock from beneath Torvogor's hill has either a lean range or a Hushk pushing for the raid, and its Ahk tolerates the risk only while the meadows fail to feed the tribe. The hidden walk that runs along the bank from above the landing to the fields below the fort belongs to one such nest ([[scenario-rlftrvgr|The Relief of Torvogor]]).
+The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whose answer could break the tribe, and a settlement under a paid fort is such a neighbor. A nest that keeps taking stock from beneath Torvogor's hill has either a lean range or a Hushk pushing for the raid, and its Ahk tolerates the risk only while the meadows fail to feed the tribe. The hidden walk that runs along the bank from above the landing to the fields below the fort belongs to one such nest ([[scenario-rlftrvgr|The Relief of Torvogor]]{.show}).
 :::
 
 ## What a Party Finds {#what-a-party-finds}
 
-A party going upstream finds the meadows empty of people, the reeds full of canoe channels and the banks marked by landing places too small to be a Velanthian landing. On the ridges the pine is cut back around the nests, and the longhouses stand above the flood line. Logs laid under the water along the banks carry the nests' parties where no canoe mark shows. The Grukar here do not parley, ransom or trade, and the Uk and Hushk among them cannot bargain at all.
+A party going upstream finds the meadows empty of people, the reeds full of canoe channels and the banks marked by landing places too small to be a Velanthian landing. On the ridges the pine is cut back around the nests, and the longhouses stand above the flood line. The Grukar here do not parley, ransom or trade, and the Uk and Hushk among them cannot bargain at all.
 
 :::secret {title="What the meadows are worth"}
 The river meadows are the treasure. Flat, flood-fed and deep in silt, they are the kind of ground the rest of Velanthia grows its grain on, and they are the one good ground in a country otherwise worthless to a plough. They give no return while a nest hunts over them, because nobody ploughs them. A nest stamped out leaves a stretch of meadow the Princedom of Brevavesh could settle, and holding it gives the princedom ploughland on a frontier where its forts cost only silver.
@@ -67,7 +67,7 @@ These nests crowd one another on rivers that do not feed them all. A nest that l
 
 :::secret {title="Hooks"}
 
-- **The canoes at dusk.** The canoes come down to [[place-zvekbregad|Zvek Bregad]], the one man on the watch must reach the hill, and [[being-krvgrlrvkv|Karvogor Lervikov]] marches the garrison to the landing when the fire burns ([[scenario-rlftrvgr|The Relief of Torvogor]]).
+- **The canoes at dusk.** The canoes come down to [[place-zvekbregad|Zvek Bregad]], the one man on the watch must reach the hill, and [[being-krvgrlrvkv|Karvogor Lervikov]] marches the garrison to the landing when the fire burns ([[scenario-rlftrvgr|The Relief of Torvogor]]{.show}).
 - **Logs under the water.** [[being-skgrdbrshv|Sokogor Dobrashov]] has a track at the marsh edge that stops at a bank with no crossing, and following it upstream leads to a nest.
 - **Lost stock.** [[being-brlndvshv|Brelana Duvashov]] hears at the bank villages that pens lose their stock with no canoe mark on the mud, and the nest that takes them is somewhere upstream.
 

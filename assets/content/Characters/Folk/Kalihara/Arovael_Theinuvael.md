@@ -16,6 +16,7 @@ data:
   affiliations:
     silharicircle: {rank: 2, office: Elder of the Circle}
     tharivaan: {rank: 4}
+    theivao: {rank: 1, office: Voice of the Works}
     kalihara: {rank: 3}
   socialTies:
     being-theimanukuom: friend
@@ -98,6 +99,7 @@ None.
 
 - **[[affiliation-silharicircle|The Sílhari Circle]]**: Arovael is a Companion and holds the office of Elder of the Circle.
 - **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-thari.
+- **[[affiliation-theivao|Theivao]]**: he sits with the assembly as its Voice of the Works, heard first whenever the shifting grounds come before it, and he asks the delegates to bring him every pattern they find in them.
 - **[[affiliation-kalihara|Kalihara]]**: he stands as an Ithakan.
 
 ## Plot Hooks

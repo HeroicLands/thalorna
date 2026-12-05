@@ -65,6 +65,7 @@ data:
       Dutsa: >-
         Envoy to a river court or a janpoda sabhra, and in practice the kingdom's cattle-broker as well.
   seat: null
+  range: [vandyabhumi]
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}
   settlements:
@@ -117,6 +118,14 @@ The productive tarona outranks the warrior tarona here in everything but precede
 
 Orthodox opinion in the river kingdoms finds the arrangement improper. Plateau ushtakas reply that the order is intact and only the wealth has moved, which is the answer the order itself gives, and the argument has been at that point for a very long time.
 
+## Current Situation {#present}
+
+The crown's standing depends on the wells' guarantee, and one well is in doubt. The lineage that filled the Empty Well means to clear it and has asked the moving court whether it is a new well or the old one still owed the guarantee the crown failed to give. The crown's answer, in writing, is wanted before the stones come out, and the court answers petitions only as the circuit brings it to them.
+
+On a dead droveway a **Margapala**'s drover has watched twenty nights and found where his beasts went into the dark. The **Rojni** keeps the standing camp at the winter wells, and the Merchant Collective's newest offer of a factor waits there; the crown's revenue is counted in stock and watering dues, and a Collective house wants to know what the crown would take for a factor who could lend against a herd.
+
+The herd lineages are the kingdom's leverage and its risk. A Maharava who loses the confidence of four or five of them faces an empty circuit, not a rebellion, and the kingdom has had one before.
+
 ## Beyond the Plateau
 
 Gomarga sells into the river valleys and the coast and buys grain, cloth and iron back. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has wanted a factor at the winter wells for a century and has not been given one: the crown's revenue is counted in stock and in watering dues, neither of which a letter of credit values well, and a Collective factor who could lend against a herd would be lending against the kingdom's only security. The Collective's houses buy plateau cattle at the edge of the plateau instead, from brokers who are usually the crown's own envoys.
@@ -126,6 +135,12 @@ The [[affiliation-janpdsvdyr|Mahva-Sangra's roll]] carries the few plateau janpo
 ## Commerce and Currency {#commerce}
 
 Gomarga uses [[lore-vdyrnbnkng|the Vedyaran banking system]], administered through the Merchant Collective. It is an inland kingdom with no frontier of its own, so foreign coin reaches it only after passing a Vedyari frontier first—weighed rather than counted beyond the northern passes, assayed at the southern ports—and by the time it is on the plateau it is Vedyaran coin, or it is metal. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system and [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] for the institution.
+
+## History {#history}
+
+The kingdom's law is the law of wells: the crown holds the wells and the droveways, not the grazing, and says so at every accession. Its worst century followed two broken bargains. About 265 its king Vrishasura took three lineages' wells into the crown's own hand to pay for a war on the river; the lineages walked their herds off the circuit, the war was lost, the wells were returned, and the accession oath gained its clause about wells ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 270 a coalition under Gomarga came down off the plateau against the river kingdom of Purnatir, and both lines broke among the war-elephants on the slope that became Gajastal ([[lore-fieldelephnt|the Field of Elephants]]).
+
+About 440 a raid out of the river country took a great lineage's wells and the king, Vishanpal, did not ride to them. The great lineages walked their herds off the circuit, and for a century, to about 540, the moving court arrived at wells with nobody at them ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). The Rojni's standing camp keeps the hostages from that century.
 
 ## Outside the Ladder
 

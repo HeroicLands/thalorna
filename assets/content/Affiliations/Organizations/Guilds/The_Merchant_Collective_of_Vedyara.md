@@ -85,7 +85,7 @@ The Collective is governed by the Assembly of the Compact (_Sangra-Sabhra_), whi
 - The [Foreign Trade Committee]{.name data-type="affiliation/governmental"} negotiates with non-Vedyaran polities and licenses members to operate beyond the Compact.
 - The [Disputes Committee]{.name data-type="affiliation/governmental"} arbitrates the internal conflicts the parties would rather not take to a ruler's court.
 
-At the apex sits the **High Speaker of the Collective**, elected by the kulena from among themselves for a seven-year term. The present Speaker is [Subirya Romadasa]{.name data-type="being/npc"}, an elderly silver merchant of Suryagarha whose tenure is known for caution and for the quiet expansion of the Collective's mining holdings.
+At the apex sits the **High Speaker of the Collective**, elected by the kulena from among themselves for a seven-year term. The present Speaker is [[being-subiryromada|Subirya Romadasa]], an elderly silver merchant of Suryagarha whose tenure is known for caution and for the quiet expansion of the Collective's mining holdings.
 
 ## Operations
 

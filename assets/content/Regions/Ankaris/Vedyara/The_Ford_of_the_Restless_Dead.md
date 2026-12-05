@@ -37,6 +37,14 @@ So the upper river keeps its rules. Nobody crosses after sunset. A drover who mu
 
 [[affiliation-thresholdkeepers|The Threshold-keepers]] do not come. The dead here are a war's, and nothing on the field may be asked of them.
 
+## Layers {#history}
+
+Olurtaran is the oldest dated blood-field in Vedyara. About 300 BF the second of the six last kings of Mahanodi destroyed a rising of the upper-river villages at this crossing and forbade the pyre to the dead ([[lore-unburnford|the Unburned Ford]]). About 290 BF the ascetic Bhasmadasa spent a season trying to burn the ford, kept the one fire that took on the east bank, and carried its ember away; every ember of the Agmi-pantra descends from it ([[lore-kindlford|the Kindling at the Ford]]). The east bank has been quiet since, and the west bank is the silence it was made. The chronicle's first count against the line of the six kings was made here, which is why the scholars of Rajepur come to stand on it.
+
+## What Is There Now {#present}
+
+The ford is two places. The east bank is grazed and ordinary, and the village above it waters its cattle there. The west bank is a mile of tall grass and a silence: a lamp lit on it gutters out within a breath and cooking-fires will not draw. Cattle driven across drink fast and leave, and no bird nests in the grass. In the low-water months bones come up out of the gravel, and the village above puts them back in the river and will not touch fire to them. By day the west bank is uneasy and no worse. After dark travelers report men moaning in the grass with no one there, figures standing in the shallows looking upstream, and a cold that comes up through the feet. The upper river keeps its rules: nobody crosses after sunset, and a drover who must cross waters his beasts on the east bank first and drives them over at noon. The saying is "Cross where the sun can see you, and do not answer anything that calls." [[affiliation-thresholdkeepers|The Threshold-keepers]] do not come, since the dead here are a war's and nothing on the field may be asked of them.
+
 ## Hooks {#hooks}
 
 - **The fire will not catch.** The rendezvous year comes round and the common fire will not light on the east bank either. Either the half-settlement is failing, or someone has done something to the ground, and the sect wants to know which before the next twelve years begin.

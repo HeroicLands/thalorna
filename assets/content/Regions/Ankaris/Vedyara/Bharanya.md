@@ -7,13 +7,14 @@ description: "The pilgrim town of the lower Mahanodi, built on mounds around one
 tags: [town, river, sacred, pilgrimage, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [mahanodi, vedyarargn]
   population: {actual: 5400}
   market: regional
   type: town
   routes: [{to: chandrmukha, bearing: W, mode: ship, days: 5, terrain: [coast]}]
   government: lwrmhndjnpd
+  culture: vedyariclt
   packFolder: vedyara
   notes: "The pilgrim town of the lower Mahanodi, built on mounds around one of the three great Mahajaya temples of inland Vedyara."
 ---
@@ -34,8 +35,24 @@ Pilgrims are the trade. There are lodging-houses along both causeways, garland-m
 
 The rest is river work: grain out of the reach behind the town, the ferry across, and the yards that build the flat-bottomed craft the lower river uses. The temple owns the ferry and lets it by the year.
 
+## Who Leads It {#who-leads}
+
+[[being-kevatintara|Kevatin Taraman]] keeps the boatmen's shrena that carries worshippers between the causeways and the upstream reaches. He sets the roster for the poled crossings and answers to the temple for the ferry's yearly letting.
+
+## The Present {#present}
+
+This year the river has taken the landing a fifth time, in the same flood that put the causeways under, and a thousand pilgrims wait on the wrong mound. Where to rebuild is argued in one room of the temple's guest-hall, and each of the four people in it wants something the others cannot give:
+
+- [[being-kevatintara|Kevatin Taraman]] wants the landing where his poled boats can reach it at low water, and his shrena will not carry pilgrims to any other site.
+- The Ganoka, [[being-ankurahastim|Ankuravit Hastimal]], has chained the reach, and her best ground is the foot of the east mound, where three households have their house-plots. She has not yet said aloud that her reading would move them.
+- The Koshadyoksha, [[being-dravinsutram|Dravinesh Sutramal]], has grain for the stranded pilgrims for nine days, and none for a landing crew besides.
+- The Senoni, [[being-senopaghatak|Senoparan Ghatakin]], has the militia out on the causeways and must send it home before the harvest, landing or no landing.
+
+The three households on the east mound can refuse Kevatin's boats and pole their own, which would leave his shrena carrying nobody from that mound for a generation. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}, and what it has instead is the temple's standing, which is greater than the janpoda's.
+
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]
 - [[place-bhrnytemple|The Mahajaya Temple at Bharanya]]—the temple the town serves
-- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]—a scenario set here
+- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here
+- [[being-kevatintara|Kevatin Taraman]]—the master of the boatmen's shrena

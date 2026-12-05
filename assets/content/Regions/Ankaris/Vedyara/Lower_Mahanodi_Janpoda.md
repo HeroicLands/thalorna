@@ -4,7 +4,7 @@ name: {full: Lower Mahanodi Janpoda}
 type: affiliation
 subType: polity
 description: "The janpoda of the lower Mahanodi circuit, to which the pilgrim town of Bharanya belongs."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -61,6 +61,7 @@ data:
       Senoni: >-
         Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
   seat: null
+  range: [bharanya]
   population: {actual: null}
   territorial_population: {actual: 5400}
   economy: []
@@ -72,6 +73,16 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
 The **Lower Mahanodi Janpoda** is the janpoda of the [[place-mahanodi|Mahanodi circuit]] to which [[place-bharanya|Bharanya]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}; what it has instead is the standing of its [[affiliation-mahajaya|Mahajaya]] temple, which is greater than the janpoda's and older.
+
+## Current Situation {#present}
+
+The river sets the janpoda's year. At the second flood-rite the priests of the Mahajaya Temple at Bharanya read out what the water took, village by village, and the reading is a legal record, so a village that thinks its loss was read short has no remedy except to count before the next reading. In the flood season the causeways of Bharanya go under, the town is four islands for a month, and the temple's three days of charity at the gate are all that stands between pilgrims on the wrong mound and the granary.
+
+The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times. The **Sabhapavi**, who is the temple's senior priest, convenes the sabhra, and the **Ganoka** computes each village's share of the water.
+
+## History {#history}
+
+The Mahajaya temple at Bharanya is older and greater than the janpoda that bears its circuit's name, and the town keeps no seat of its own at the Mahva-Melka. The janpoda is governed as every janpoda is, through a sabhra convened by the temple's senior priest ([[lore-janpdform|the Janpoda Form]]). The river has taken Bharanya's landing five times, and each loss has been argued between the temple and the janpoda.
 
 ## Hooks {#hooks}
 

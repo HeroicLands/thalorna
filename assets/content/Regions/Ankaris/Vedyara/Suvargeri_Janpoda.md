@@ -26,6 +26,10 @@ The mountain is a moderately sized peak, perhaps three thousand feet above the s
 
 Where the ounces go is the business of the [Gold Constitution]{.name data-type="lore/law"}: half to the three temples, a quarter to the common treasury, a quarter paid out to the households, and no household allowed to keep more than about twelve ounces of its own.
 
+## Current Situation {#present}
+
+The [Gold Constitution]{.name data-type="lore/law"} fixes where the year's gold goes: half to the three temples, a quarter to the common treasury, a quarter paid out to the households, and no household keeps more than about twelve ounces of its own. About half the year's gold is sold or traded into the wider Vedyari economy, and that is the cash the common-share expenditures are met from. Hereditary panning-families work the streams, and nobody has ever cut a vein. The sabhra meets in whichever of the three temples the rotation gives it. The janpoda grows millet at [[place-danyagram|Danyagram]], mountain rice at [[place-nilakshetra|Nilakshetra]], pulses and the temperate fruit of [[place-madabana|Madabana]]. Its smiths are better than the country around them, and the iron-smelting at [[place-tamraban|Tamraban]] is some of the best in inland Vedyara. The jewelers' quarter at Lower Suvargeri works the local gold with stones imported from [[place-chendrapur2|Chendrapur]], and the janpoda also sells ironwork, mountain produce and the manuscripts of the Suvargeri Mahajaya tradition. Its twenty-three hostels on the great roads are paid for out of the temple share.
+
 ## Settlements {#settlements}
 
 ```sql
@@ -60,6 +64,19 @@ Beyond the gold the land grows the standard Vedyari upland mix: millet at [[plac
 Its smiths are better than the country around them. The iron-smelting at [[place-tamraban|Tamraban]], fed by what the gold has taught, is some of the best in inland Vedyara, and the jewelers' quarter at [Lower Suvargeri]{.name data-type="place/site"} works the local gold with gemstones imported from [[place-chendrapur2|Chendrapur]]. Its reputation across the continent is second only to Chendrapur's own.
 
 The janpoda sells gold, iron and ironwork, fine jewelry, mountain produce, and the considerable manuscripts of the Suvargeri Mahajaya tradition. About half the year's gold is sold or traded into the wider Vedyari economy, and that is the cash the common-share expenditures are met from. It buys textiles, books, gemstones, salt, and the luxuries its households can afford within the cap.
+
+## Places in the Janpoda
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Place",
+       subType      AS "Kind",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND list_contains(data.parents, 'thalorna-note-place-suvargerijnpd')
+ORDER BY name.full COLLATE NOCASE
+```
 
 ## See Also {#see-also}
 

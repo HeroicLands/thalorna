@@ -23,6 +23,10 @@ Few know where she is, and those who do are not in the habit of saying. Some of 
 
 What a visitor gets is counsel on a matter of conscience, given in terms that are cryptic at the time and are generally found to have been right afterward. She does not adjudicate, she does not intercede, and she has never been heard to comment on the [Gold Constitution]{.name data-type="lore/law"}.
 
+## The Present {#present}
+
+Aruti the Wise holds the cell and its yard, and the villages below keep her: what they bring is left at the gate of the yard, and nobody goes in unless asked. Few know where she is and those who do do not say. Some who come have travelled far, and one is a woman holding a house against an orthodoxy that has barred her supporters from the temple's well and court. A visitor leaves with counsel on a matter of conscience, cryptic when given. She does not adjudicate or intercede, and she has never been heard to comment on the [Gold Constitution]{.name data-type="lore/law"}.
+
 ## See Also {#see-also}
 
 - [[place-goldmountain|The Gold Mountain]] · [[affiliation-suvrgrjnpd|Suvargeri Janpoda]]

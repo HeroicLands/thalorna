@@ -4,7 +4,7 @@ name: {full: Middle Sarveda Janpoda}
 type: affiliation
 subType: polity
 description: "The janpoda of the Sarveda circuit, to which the copying town of Dirmapur belongs."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -61,6 +61,7 @@ data:
       Senoni: >-
         Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
   seat: null
+  range: [dirmapur]
   population: {actual: null}
   territorial_population: {actual: 4200}
   economy: []
@@ -72,6 +73,14 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
 The **Middle Sarveda Janpoda** is the janpoda of the [[place-sarvedarivr|Sarveda circuit]] to which [[place-dirmapur|Dirmapur]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}.
+
+## Current Situation {#present}
+
+The janpoda's work is the copyists' shrena at Dirmapur, and its quarrel is over style. A court has commissioned an illuminated text from a younger master and will wait two years for it, while the older masters hold that a hand drawing attention to itself has failed at the work. The janpoda's sabhra means to send its candidate for Circuit-Speaker to the Melka Ground for the first of the thirty days with the janpoda's copy of the last Melka's roll, because Mahaprasoda of the Sarveda presides over the next Mahva-Melka for the last time.
+
+## History {#history}
+
+The town of Dirmapur sits in the Sarveda circuit and holds no seat of its own at the Mahva-Melka. Its shrena of copyists works at a rate other cities pay: [[being-kalyanikakal|Kalyanika Kalira]] has asked for her index of the rolls of the Moon City to be copied there.
 
 ## Hooks {#hooks}
 

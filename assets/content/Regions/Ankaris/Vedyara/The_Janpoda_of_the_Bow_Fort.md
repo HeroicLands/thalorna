@@ -128,6 +128,22 @@ Danurkot is defended far better than a janpoda of its size usually is. The four 
 
 Danurkot has not been seriously threatened in three centuries. Its reputation is its first defense, since no neighboring kingdom wants to learn what eight hundred elite archers cost on their own ground, and every Danurkot engagement in recent memory has been fought by academy graduates serving abroad in the wars of patron kingdoms. The last threat was [[lore-hghlndwar|the Highland War]], about 415, stopped at [[place-sharamukha|Sharamukha]].
 
+## Current Situation {#present}
+
+The academies' patrons are the janpoda's income and its problem. Two of the three patron kingdoms are arming against each other, and academy graduates serve in both hosts. The four **Danuracharyas** answer together on any question of war and have not agreed, so the sabhra's foreign policy waits on a joint word that has not been given. The Hidden String has refused a patron kingdom's contract as dishonorable, and its master is the only judge of that. That kingdom's retainer feeds a good part of the janpoda's Sentija households.
+
+Within the janpoda the quarrel is older. A graduate takes Sentija prerogatives whatever his birth, and orthodox opinion finds this scandalous; a Karmija graduate who has bought land across the border in a patron kingdom finds the court will not register it. The sabhra holds that the academies would not be what they are without the custom.
+
+Danurkot has not been seriously threatened for three centuries, and its reputation does the work of its eight hundred archers.
+
+## History {#history}
+
+The bow-fort is older than anything that holds it. Its megalithic foundations are unmortared blocks no living mason can explain, older than the janpoda and perhaps than the language. The four academies were founded inside it about fifteen centuries ago, the High Draw the oldest, whose own account places its foundation in the dim past ([[lore-hghlndfndn|the Highland Foundations]]). The bow came into the janpoda's name after the academies did.
+
+About 415 the mountain kingdom of Daunapur, one of the small kingdoms that stood patron to Danurkot, marched on Suvargeri with Danurkot graduates in its missile companies. The four masters did what no master had done before and recalled every graduate in Daunapur's service, ruling that a graduate's prerogatives do not stretch to shooting at a neighbor the janpoda has no quarrel with. Most came home and rode with Bharyastan's four hundred horse to the gorge-mouth of Sharamukha, where the host was stopped. The names of the graduates who stayed with Daunapur were struck from the rolls and stay struck, and the Festival of the Returning was first kept for those who answered the recall ([[lore-hghlndwar|the Highland War]]).
+
+About 525 small mountain kingdoms became patrons of Danurkot on the terms the age set, protection for retainers and not conquest ([[lore-agepatrons|the Age of Patrons]]).
+
 ## Relations
 
 Danurkot keeps formal patron-client relations with three neighboring kingdoms, small mountain kingdoms whose names change as their dynasties rise and fall. It keeps informal supplier relations with most of the major Vedyari cities, [[affiliation-chendrapur|Chendrapur]] and the inland branches of the great coastal merchant houses among them. Its closest tie is to [[affiliation-vyalendra2|Vyalendra]], which has taken a Danurkot graduate as commander of its city watch for as long as anyone can remember; the two keep up a continuous correspondence on military and commercial matters.

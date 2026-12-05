@@ -88,6 +88,22 @@ It also makes the Hvarn the confederation's eyes on a frontier the confederation
 
 The **Bone-bringer** is the Hvarn office with the longest memory. He recovers the dead from the eastern gorges wherever recovery is possible at all, and he keeps where each was found. The account is the longest continuous record the people hold, and the one they will show an outsider.
 
+## The Winter Council Now {#present}
+
+The Hvarn have nine thousand people to keep two crossings, and the rotation is the way they do it. The **Turn-keeper** carries what each season's assignments leave owing between hearths, and the council that sits at [[place-nurvhrn|Nurvharn]] each winter settles it before the next season's turns are given out. A hearth that drew the conch-door two years running is owed something, and a hearth that lost a party is given no road until the council says so.
+
+The largest strain is money. Pack-trains feed [[place-sangrafort|the Sangra-fort]] under a contract renewed every third year with the eastern janpodas, and the **Fort-carrier** who holds it is the one Hvarn the garrison's officers know by name. That contract is the people's largest income. [[affiliation-shikhalaya|Shikhalaya]] resents the fort and the Hvarn will not discuss it. A hearth that takes Shikhalayan silver into its winter store against a draw the council has not made breaks the rotation from within, and the council has reason to believe one has.
+
+Lowland parties also ask for guides out of turn. The Hvarn give out their work only by the turn, so a request is a petition to the hearth-heads, and the **Bone-bringer** keeps the record of those the eastern gorges have taken.
+
+## History {#history}
+
+The Hvarn have no kings and no founding charter. Their order is the rotation, and it exists because the eastern trade cannot carry the western arrangement of one lineage to one road. Two crossings, one of them almost unused, would not keep six lineages as a single Suryadvar lineage keeps itself.
+
+The fort is the one dated event in their keeping. About 320 an adventurer with Tantsou backing came over the conch-door and took a string of the eastern janpodas ([[lore-conchdoor|the Conch-Door Incursion]]), and the Janpodas raised the Sangra-fort on the col in answer. The pack-trains of the Hvarn have fed it under an old contract since, and the contract made them the confederation's eyes on a frontier it has no other way of watching.
+
+The **Bone-bringer**'s account of the dead is the longest continuous record the people hold.
+
 ## Hooks {#hooks}
 
 - **Silver in the winter store.** [[being-dlzhvrstn|Delzh Vrestun]], the Turn-keeper, has reason to think one hearth has taken Shikhalayan silver into its winter store against a draw the council has not made. She asks the party to learn which hearth before the hearth-heads sit at [[place-nurvhrn|Nurvharn]].

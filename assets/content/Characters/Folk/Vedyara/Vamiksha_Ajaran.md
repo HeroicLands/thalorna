@@ -3,6 +3,7 @@ shortcode: vamikshaajar
 name: {full: Vamiksha Ajaran, en: [Captain Vamiksha]}
 type: being
 subType: npc
+description: "Explorer and surveyor of Suvargeri who has walked further than any other Vedyari, guides parties out of Nurvharn and keeps her maps close."
 tags: [common-folk]
 data:
   icon: icon-person

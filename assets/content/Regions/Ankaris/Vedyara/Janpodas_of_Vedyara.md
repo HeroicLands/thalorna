@@ -58,6 +58,7 @@ data:
       Circuit-Speaker: >-
         The voice of one river-circuit's janpodas at the Melka, chosen by the circuit for the gathering and holding nothing between gatherings.
   seat: null
+  range: [vedyarargn]
   population: {actual: 84250000}
   territorial_population: {actual: 85000000}
   economy: [affiliation-mrchntclctvvdyr, lore-vdyrnbnkng]
@@ -132,15 +133,31 @@ The janpodas hold the overwhelming mass of Vedyara's people: on the order of **e
 
 ## Famous Figures
 
-[Mahaprasoda of the Sarveda]{.name data-type="being/npc"}
+[[being-mahaprof|Mahaprasoda of the Sarveda]]
 : Sabhapavi of the Melka and senior priest of Sangema, about seventy. He presided over the most recent Mahva-Melka four years ago and is reckoned the most respected priestly authority in inland Vedyara. The next Melka is his last as convening priest, and the succession is already under negotiation.
 
 [The Council of Three]{.name data-type="affiliation/governmental"}
 : the informal consultation of the senior priests of the three largest pilgrim-temples of central Vedyara, which are Sangema, [[place-surtatempl|the Surta temple]] at the source of the Chandramahi, and [[place-bhrnytemple|the Mahajaya Temple at Bharanya]], the great temple at [[place-bharanya|Bharanya]]. A joint pronouncement of the three on a matter before the Mahva-Sangra carries near-universal weight. It works as an executive committee, and the priests deny that it is one.
 
+## Current Situation {#present}
+
+The confederation is between gatherings, and what it holds is a roll and a succession. The last Mahva-Melka was four years ago; the next is the last of the **Sabhapavi of the Melka**, the senior priest of Sangema, as convening priest, and the choice of his successor is under negotiation before the gathering opens. The **Council of Three**, the senior priests of Sangema, the Surta temple and the Mahajaya Temple at Bharanya, insist they are not an executive and carry near-universal weight when they speak jointly, so each janpoda's Dutsa watches which candidate the Surta temple and Bharanya favor.
+
+The roll kept at Sangema is also the business of the ten days. A border janpoda's circuit has been in litigation over which river its fields drink for generations, and the roll is read at the next Melka. The descendants of Tirnugram have not accepted the division of its land and mean to raise it again in the last ten days, against the entry in the roll of the Melka of 320 that mourned it.
+
+Each **Circuit-Speaker** holds nothing between gatherings, so these quarrels are carried by janpodas, their Dutsas and the temples. The Sangra-fort on the col of Shankhadvar remains the one standing garrison the confederation keeps, manned in rotation by the Bharava circuit's janpodas, and Shikhalaya raises it at every gathering.
+
 ## Commerce and Currency {#commerce}
 
 A janpoda strikes no coin. Its traders carry whichever city's or kingdom's coin they deal in, and [[affiliation-mrchntclctvvdyr|the Merchant Collective]] clears it through [[lore-vdyrnbnkng|the Vedyaran banking system]]. Two janpodas, [[affiliation-rajeprjnpd|Rajepur]] and [[affiliation-dnrktjnpd|Danurkot]], hold seats of their own in the [[affiliation-assmblycmpct|Assembly of the Compact]] that governs the system; [[affiliation-suvrgrjnpd|Suvargeri]] keeps its gold outside it by its own constitution. Foreign coin and weighed metal are exchanged at the frontier moneylenders at Collective rates.
+
+## History {#history}
+
+The janpodas' own account is that their form, a cluster of villages governed from the hall of one temple, has run unbroken for nearly three thousand years, and nobody else has dated it ([[lore-janpdform|the Janpoda Form]]). The highland janpodas laid down their three institutions about fifteen centuries ago: Suvargeri's gold temples and constitution, Danurkot's four archery academies and the first forest gift of the Bharava-Devabhona ([[lore-hghlndfndn|the Highland Foundations]]).
+
+The Mahva-Sangra has raised a confederation army three times in its history, and the last was about 320 AF, when an adventurer with Tantsou backing brought a few hundred men over the conch-door and took a string of the eastern janpodas ([[lore-conchdoor|the Conch-Door Incursion]]). He shut the sabhra of Tirnugram in its temple hall and fired the roof ([[lore-silenthall|the Silenced Hall]]), and the janpoda did not survive. The army put him out and dissolved; the Sangra-fort stayed. The Melka of 320 mourned Tirnugram on the roll in the same ten days that it swore the Third Compact ([[lore-thirdcmpct|the Third Compact]]), and the Assembly of the Compact and the Merchant Collective came of it.
+
+About 525 Rajepur, which had kept no soldiers since the dissolution of Mahanodi, signed a formal protection with Chendrapur ([[lore-rjprprotct|Rajepur Under Protection]]). Small mountain kingdoms became patrons of Danurkot and Suvargeri on the same terms, and protection replaced conquest as the way a strong polity held a weak one ([[lore-agepatrons|the Age of Patrons]]).
 
 ## Outside the Ladder
 

@@ -31,7 +31,11 @@ Both the grain and the silver come late, and the garrison is owed several months
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - A fur hunter wants a night's passage past the fort, and the warden is owed months of pay.
+
+:::
 
 ## See Also {#see-also}
 
@@ -56,5 +60,5 @@ Both the grain and the silver come late, and the garrison is owed several months
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country its forts face
 
-[[scenario-rlftrvgr|The Relief of Torvogor]]
+[[scenario-rlftrvgr|The Relief of Torvogor]]{.show}
 : a scenario: the quarter's silver comes up late to the fort in the season of the raiding canoes
