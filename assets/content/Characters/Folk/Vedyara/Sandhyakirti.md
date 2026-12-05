@@ -3,7 +3,7 @@ shortcode: sandhykirti
 name: {full: Sandhyakirti}
 type: being
 subType: npc
-description: "A Factor of the Twilight House, a courtesan in gray-green silk who writes down what the dying tell the House and sells it to the right buyers."
+description: "A Factor of the Twilight House, a courtesan in gray-green silk who writes down what she hears and sells it to the right buyers."
 tags: []
 data:
   icon: icon-person
@@ -446,8 +446,10 @@ The Room
 
 ### Weaknesses
 
+:::secret {title="Her exposure"}
 The Commission
 : She has put the House's name behind a practice the Keepers forbid, and a party that proves it can bargain for her silence.
+:::
 
 Her Warmth
 : She is fond of her clients, and it shows when one of them is hurt.
@@ -466,8 +468,10 @@ Two Companions of the House
 
 ### Enemies
 
-The Threshold-keepers
+:::secret {title="Who would name her"}
+[[affiliation-thresholdkeepers|The Threshold-keepers]]
 : Forbid the practice she has bought and would name the House before every court on the river.
+:::
 
 ### Affiliations
 
@@ -476,8 +480,10 @@ The Threshold-keepers
 
 ## Plot Hooks
 
-The Silent Bargain
-: Sandhyakirti offers a party silver for a month of silence about a vault.
-
 The Trade of Records
 : She offers a party the House's whole record of an inheritance if they will carry the House's letter to a sabhra.
+
+:::secret {title="The vault hook"}
+The Silent Bargain
+: Sandhyakirti offers a party silver for a month of silence about the vault below Dahanaghat.
+:::

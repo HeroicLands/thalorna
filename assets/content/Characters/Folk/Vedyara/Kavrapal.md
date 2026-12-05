@@ -488,5 +488,5 @@ The household priest
 The Offered Cup
 : A party that spills its first swallow to the pass-gods earns his puzzled respect and an hour's talk of the old host.
 
-The Walkers
-: Kavrapal watched a servant of the household walk out through the gate last season and does not know where she went. He will hire a party to find out, if he can be sure the Samonta does not hear of it.
+The Missing Servant
+: A servant of the household has not been seen since a night last season, and Kavrapal does not believe she left by the gate. He will hire a party to find where she went, if he can be sure the Samonta does not hear of it.

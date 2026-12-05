@@ -410,7 +410,11 @@ Anandabira is the son of [[being-jybrchrbhvshn|Jayabira Chorbhavishana]], the Sa
 
 ## Background
 
-Anandabira has seen the household's sleepers walk and has learned to keep to the stairs when the lamps are low. He drinks only from his own skin.
+Anandabira drinks only from his own skin and keeps out of the courtyard when the lamps are low.
+
+:::secret {title="What he has seen"}
+He has seen the household's sleepers walk to the well in the night and go down the stair.
+:::
 
 ## Psyche
 
@@ -456,8 +460,10 @@ The household of the Samonta
 
 ## Plot Hooks
 
-The Boy Who Does Not Drink
-: Anandabira takes a party to the sleepers if they promise to tell no one.
-
 The Night Stair
 : He asks a party to walk the stairs with him when the lamps are low.
+
+:::secret {title="The sleepers hook"}
+The Boy Who Does Not Drink
+: Anandabira takes a party to the sleepers if they promise to tell no one.
+:::

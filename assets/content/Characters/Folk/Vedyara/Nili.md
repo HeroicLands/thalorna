@@ -406,7 +406,11 @@ Nili carries the cup at the gate of [[place-madukupa|the Sweet Well]] and stands
 
 ## Background
 
-Nili's family sold her bond at nine, and she has drunk nothing at the gate in the years since. She has seen the sleepers walk and has learned which guests the gate-ward will warn.
+Nili's family sold her bond three dry seasons ago, when she was twelve, and she has drunk nothing at the gate since. She has learned which guests the gate-ward will warn.
+
+:::secret {title="What she has seen"}
+She has seen the sleepers walk to the well in the night and go down the stair, and she wants them left alone.
+:::
 
 ## Psyche
 
@@ -416,7 +420,7 @@ Nili is watchful, quiet and kind in small ways. She answers only what she is ask
 
 ### Motivation
 
-She wants the sleepers left alone and herself unnoticed.
+She wants to stay unnoticed.
 
 ### Strengths
 
