@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [dahanaghat, naughat]
-  cast: [khlu, styddrshn, nusha, dkunta, rivercutthroat, damut]
+  cast: [khlu, styddrshn, dhanratnap, sandhykirti, nusha, dkunta, rivercutthroat, damut]
   factions: [adanshreni, agmipantra, twilighths, srvdmthjnpd]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, cleric]}
@@ -52,7 +52,7 @@ At [[place-dahanaghat|Dahanaghat]] the urns come home too light and the dead sta
 
 **Situation.** The next day. The gallery is quiet, and the keeper's family eats at the long table. On the table stands the great pair of scales, and beside them the keeper's ledger and a basket of the coins recovered from the ash. A Keeper of the Register of [[affiliation-thresholdkeepers|the Threshold-keepers]], [[being-styddrshn|Satyadarshin]], is in the shrine, with two witnesses and a court's warrant.
 
-**NPCs and threats.** Kholu is helpful and afraid. His wife and sons have the instincts of a family who think their house is being looked at. Satyadarshin, a lean man in gray with a witness-cord round his wrist, has come under warrant from the sabhra at [[place-naughat|Naughat]] for an inheritance question in the household of [Dhanapati Ratnapala]{.name data-type="being/npc"}, a trading house whose head is dying and has not come home. He refuses to put it, because the gap before the Landing's pyres has been open too long and nothing he asks would be answerable. He will say so to anyone who sits with him. The **widow in white** is back, sitting at the end of the bench with a cloth over her wrist.
+**NPCs and threats.** Kholu is helpful and afraid. His wife and sons have the instincts of a family who think their house is being looked at. Satyadarshin, a lean man in gray with a witness-cord round his wrist, has come under warrant from the sabhra at [[place-naughat|Naughat]] for an inheritance question in the household of [[being-dhanratnap|Dhanapati Ratnapala]], a trading house whose head is dying and has not come home. He refuses to put it, because the gap before the Landing's pyres has been open too long and nothing he asks would be answerable. He will say so to anyone who sits with him. The **widow in white** is back, sitting at the end of the bench with a cloth over her wrist.
 
 **Player choices.**
 
@@ -96,7 +96,7 @@ At [[place-dahanaghat|Dahanaghat]] the urns come home too light and the dead sta
 
 **Situation.** Beyond the cellar, a second stair descends to a round vault lined with white clay. On a bed in the center lies a dying man in gold-threaded cloth, and over him burns a single threshold lamp. The old man is not dead. He has not died, for days, and his lips move. Around him stand a dozen of the Waiting ([[being-damut|Damut]]) in a ring, facing outward, a coin in every hand.
 
-**NPCs and threats.** [[being-dkunta|Dakunata]], the Lamp-Seller, is a Ritrija fallen, with the brand of a Patuta on his face and a hood to hide it. He was a priest of the temple school, trained to the passage, and he has learned how to keep a soul at the threshold and ask it things. He is quiet, exact and intensely courteous. He addresses the dying man by the polite name of his station, and the dying man answers him. The old man is [Dhanapati Ratnapala]{.name data-type="being/npc"}, the head of a trading household of [[place-naughat|Naughat]], and the questions are of trade: where the money is, who is owed, what the cargoes were worth. [[affiliation-twilighths|The Twilight House]] has commissioned the answers. Its Factor, [Sandhyakirti]{.name data-type="being/npc"}, a courtesan in gray-green silk, sits at the foot of the bed with a slate, writing. Dakunata fights with the Waiting and with a word that stops the heart.
+**NPCs and threats.** [[being-dkunta|Dakunata]], the Lamp-Seller, is a Ritrija fallen, with the brand of a Patuta on his face and a hood to hide it. He was a priest of the temple school, trained to the passage, and he has learned how to keep a soul at the threshold and ask it things. He is quiet, exact and intensely courteous. He addresses the dying man by the polite name of his station, and the dying man answers him. The old man is [[being-dhanratnap|Dhanapati Ratnapala]], the head of a trading household of [[place-naughat|Naughat]], and the questions are of trade: where the money is, who is owed, what the cargoes were worth. [[affiliation-twilighths|The Twilight House]] has commissioned the answers. Its Factor, [[being-sandhykirti|Sandhyakirti]], a courtesan in gray-green silk, sits at the foot of the bed with a slate, writing. Dakunata fights with the Waiting and with a word that stops the heart.
 
 **Player choices.**
 
