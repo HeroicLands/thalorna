@@ -32,7 +32,7 @@ data:
     - {form: kongkòr, class: v, gloss: overcome or subdue, field: Ordinary speech}
     - {form: skeptìk, class: n, gloss: one who doubts, field: Ordinary speech}
     - {form: pàk, class: n, field: Needs and the household, gloss: a bundle carried for a journey}
-    - {form: pluk, class: v, field: Doing and being, gloss: pull or pick out}
+    - {form: plòk, class: v, field: Doing and being, gloss: pull or pick out}
     - form: ófòrìng
       class: n
       field: Ordinary speech
@@ -48,38 +48,38 @@ data:
       field: Senses and the body
       gloss: to see
       concept: see-verb
-      variants: [saw, siin]
-    - form: sight
+      variants: [saa, siin]
+    - form: sait
       class: n
       field: Senses and the body
       gloss: a sight; what is seen
       concept: see-noun
-    - form: hear
+    - form: hiir
       class: v
       field: Senses and the body
       gloss: to hear
       concept: hear-verb
-      variants: [heard]
-    - {form: sound, class: n, field: Senses and the body, gloss: a sound, concept: hear-noun}
-    - {form: smell, class: v, field: Senses and the body, gloss: to smell, concept: smell-verb}
+      variants: [hùrd]
+    - {form: saund, class: n, field: Senses and the body, gloss: a sound, concept: hear-noun}
+    - {form: smel, class: v, field: Senses and the body, gloss: to smell, concept: smell-verb}
     - form: sent
       class: n
       field: Senses and the body
       gloss: a smell; a scent
       concept: smell-noun
-    - {form: taste, class: v, field: Senses and the body, gloss: to taste, concept: taste-verb}
-    - form: savour
+    - {form: teist, class: v, field: Senses and the body, gloss: to taste, concept: taste-verb}
+    - form: seivòr
       class: n
       field: Senses and the body
       gloss: a taste or flavor
       concept: taste-noun
-    - form: touch
+    - form: tòch
       class: v
       field: Senses and the body
       gloss: to touch; to feel with the hand
       concept: touch-verb
-      variants: [touched]
-    - {form: a touch, class: n, field: Senses and the body, gloss: a touch, concept: touch-noun}
+      variants: [tòcht]
+    - {form: ò tòch, class: n, field: Senses and the body, gloss: a touch, concept: touch-noun}
     - form: lùk
       class: v
       field: Senses and the body
@@ -92,58 +92,58 @@ data:
       gloss: to watch; to observe attentively
       concept: watch
       variants: [wàcht, wàcheth, wàchìng]
-    - form: outward show
+    - form: autwòrd sho
       class: n
       field: Senses and the body
       gloss: appearance; how someone or something looks
       concept: appearance
-    - {form: visible, class: adj, field: Senses and the body, gloss: visible, concept: visible}
-    - form: invisible
+    - {form: vì́zòbòl, class: adj, field: Senses and the body, gloss: visible, concept: visible}
+    - form: ìnvì́zòbòl
       class: adj
       field: Senses and the body
       gloss: invisible
       concept: invisible
-    - form: hearken
+    - form: harkòn
       class: v
       field: Senses and the body
       gloss: to listen attentively
       concept: listen
-    - {form: noise, class: n, field: Senses and the body, gloss: noise, concept: noise}
-    - {form: voise, class: n, field: Senses and the body, gloss: voice, concept: voice}
+    - {form: noiz, class: n, field: Senses and the body, gloss: noise, concept: noise}
+    - {form: vois, class: n, field: Senses and the body, gloss: voice, concept: voice}
     - {form: sailòns, class: n, field: Senses and the body, gloss: silence, concept: silence}
-    - form: loud
+    - form: laud
       class: adj
       field: Senses and the body
       gloss: loud
       concept: loud
-      variants: [louder]
-    - {form: quiet, class: adj, field: Senses and the body, gloss: quiet, concept: quiet}
-    - form: sweet smelling
+      variants: [laudòr]
+    - {form: kwaiòt, class: adj, field: Senses and the body, gloss: quiet, concept: quiet}
+    - form: swiit smelìng
       class: adj
       field: Senses and the body
       gloss: fragrant; having a pleasant smell
       concept: fragrant
-    - form: stinking
+    - form: stìngkìng
       class: adj
       field: Senses and the body
       gloss: foul-smelling; having an unpleasant smell
       concept: foul
-    - {form: sweet, class: adj, field: Senses and the body, gloss: sweet, concept: sweet}
-    - {form: sour, class: adj, field: Senses and the body, gloss: sour, concept: sour}
-    - {form: bitter, class: adj, field: Senses and the body, gloss: bitter, concept: bitter}
-    - {form: salt, class: adj, field: Senses and the body, gloss: salty in taste, concept: salty}
-    - form: feel
+    - {form: swiit, class: adj, field: Senses and the body, gloss: sweet, concept: sweet}
+    - {form: sauòr, class: adj, field: Senses and the body, gloss: sour, concept: sour}
+    - {form: bìtòr, class: adj, field: Senses and the body, gloss: bitter, concept: bitter}
+    - {form: saalt, class: adj, field: Senses and the body, gloss: salty in taste, concept: salty}
+    - form: fiil
       class: v
       field: Senses and the body
       gloss: to feel a sensation
       concept: feel-verb
-    - form: feeling
+    - form: fiilìng
       class: n
       field: Senses and the body
       gloss: a bodily sensation
       concept: sensation
-    - {form: smooth, class: adj, field: Senses and the body, gloss: smooth, concept: smooth}
-    - {form: rough, class: adj, field: Senses and the body, gloss: rough, concept: rough}
+    - {form: smuudh, class: adj, field: Senses and the body, gloss: smooth, concept: smooth}
+    - {form: ròf, class: adj, field: Senses and the body, gloss: rough, concept: rough}
     - {form: soft, class: adj, field: Senses and the body, gloss: soft, concept: soft}
     - form: hard
       class: adj
@@ -155,291 +155,275 @@ data:
       field: Senses and the body
       gloss: [to notice; to pay attention to something, make a visible sign on something]
       concept: notice
-      variants: [marked]
-    - form: perseive
+      variants: [markt]
+    - form: pòrsíiv
       class: v
       field: Senses and the body
       gloss: to perceive through the senses or understanding
       concept: perceive
-    - form: kno again
+    - form: kno ògén
       class: v
       field: Senses and the body
       gloss: to recognize someone or something encountered before
       concept: recognize
-    - {form: seem, class: v, field: Senses and the body, gloss: to appear to be, concept: seem}
-    - form: wrath
+    - {form: siim, class: v, field: Senses and the body, gloss: to appear to be, concept: seem}
+    - form: ràth
       class: n
       field: Feelings and affections
       gloss: wrath; intense anger
       concept: wrath
     - {form: envi, class: n, field: Feelings and affections, gloss: envy, concept: envy}
-    - {form: hope, class: n, field: Feelings and affections, gloss: hope, concept: hope}
-    - form: kovetousness
+    - {form: hop, class: n, field: Feelings and affections, gloss: hope, concept: hope}
+    - form: kò́vòtòsnòs
       class: n
       field: Feelings and affections
       gloss: greed; an excessive desire to possess
       concept: greed
-    - form: boasting
-      class: n
-      field: Feelings and affections
-      gloss: boasting
-      concept: boasting
-    - {form: pride, class: n, field: Feelings and affections, gloss: pride, concept: pride}
-    - form: lust
+    - {form: bostìng, class: n, field: Feelings and affections, gloss: boasting, concept: boasting}
+    - {form: praid, class: n, field: Feelings and affections, gloss: pride, concept: pride}
+    - form: lòst
       class: n
       field: Feelings and affections
       gloss: sexual desire, considered separately from romantic attachment
       concept: lust
-    - {form: despair, class: n, field: Feelings and affections, gloss: despair, concept: despair}
-    - form: sorrow for a hope deseived
+    - {form: dìspér, class: n, field: Feelings and affections, gloss: despair, concept: despair}
+    - form: soro for ò hop dìsíivd
       class: n
       field: Feelings and affections
       gloss: disappointment; the feeling when a hope is not fulfilled
       concept: disappointment
-    - {form: faith, class: n, field: Feelings and affections, gloss: faith, concept: faith}
+    - {form: feith, class: n, field: Feelings and affections, gloss: faith, concept: faith}
     - {form: joi, class: n, field: Feelings and affections, gloss: joy, concept: joy}
-    - form: happiness
+    - form: hà́pinòs
       class: n
       field: Feelings and affections
       gloss: happiness
       concept: happiness
-    - form: pleasure
-      class: n
-      field: Feelings and affections
-      gloss: pleasure
-      concept: pleasure
-    - form: kontentment
+    - {form: plezhòr, class: n, field: Feelings and affections, gloss: pleasure, concept: pleasure}
+    - form: kòntentmònt
       class: n
       field: Feelings and affections
       gloss: contentment
       concept: contentment
-    - form: thankfulness
+    - form: thà́ngkfòlnes
       class: n
       field: Feelings and affections
       gloss: gratitude for a kindness or benefit
       concept: gratitude
-    - form: high regard
+    - form: hai rìgárd
       class: n
       field: Feelings and affections
       gloss: admiration; appreciative esteem for someone or something
       concept: admiration
-    - {form: trust, class: n, field: Feelings and affections, gloss: trust, concept: trust}
-    - {form: kourage, class: n, field: Feelings and affections, gloss: courage, concept: courage}
-    - {form: anger, class: n, field: Feelings and affections, gloss: anger, concept: anger}
-    - {form: hatred, class: n, field: Feelings and affections, gloss: hatred, concept: hatred}
-    - form: jealousi
-      class: n
-      field: Feelings and affections
-      gloss: jealousy
-      concept: jealousy
-    - {form: fear, class: n, field: Feelings and affections, gloss: fear, concept: fear}
-    - {form: terror, class: n, field: Feelings and affections, gloss: terror, concept: terror}
-    - {form: sadness, class: n, field: Feelings and affections, gloss: sadness, concept: sadness}
-    - {form: grief, class: n, field: Feelings and affections, gloss: grief, concept: grief}
-    - {form: shame, class: n, field: Feelings and affections, gloss: shame, concept: shame}
-    - form: guilt
+    - {form: tròst, class: n, field: Feelings and affections, gloss: trust, concept: trust}
+    - {form: kùròj, class: n, field: Feelings and affections, gloss: courage, concept: courage}
+    - {form: ànggòr, class: n, field: Feelings and affections, gloss: anger, concept: anger}
+    - {form: heitròd, class: n, field: Feelings and affections, gloss: hatred, concept: hatred}
+    - {form: jélòsi, class: n, field: Feelings and affections, gloss: jealousy, concept: jealousy}
+    - {form: fiir, class: n, field: Feelings and affections, gloss: fear, concept: fear}
+    - {form: teròr, class: n, field: Feelings and affections, gloss: terror, concept: terror}
+    - {form: sàdnòs, class: n, field: Feelings and affections, gloss: sadness, concept: sadness}
+    - {form: griif, class: n, field: Feelings and affections, gloss: grief, concept: grief}
+    - {form: sheim, class: n, field: Feelings and affections, gloss: shame, concept: shame}
+    - form: gìlt
       class: n
       field: Feelings and affections
       gloss: felt guilt over one's own fault
       concept: guilt
-    - form: repentanse
+    - form: rìpentòns
       class: n
       field: Feelings and affections
       gloss: regret for something done or left undone
       concept: regret
-    - form: humiliti
+    - form: hyumì́lìti
       class: n
       field: Feelings and affections
       gloss: humility
       concept: humility
-    - form: konfidense
+    - form: kónfòdòns
       class: n
       field: Feelings and affections
       gloss: confidence
       concept: confidence
-    - form: shame before others
+    - form: sheim bìfór òdhòrz
       class: n
       field: Feelings and affections
       gloss: embarrassment; discomfort at being exposed to others' judgment
       concept: embarrassment
-    - form: kompassion
+    - form: kòmpàshòn
       class: n
       field: Feelings and affections
       gloss: compassion
       concept: compassion
-    - {form: piti, class: n, field: Feelings and affections, gloss: pity, concept: pity}
-    - form: sharing anotheres joi or grief
+    - {form: pìti, class: n, field: Feelings and affections, gloss: pity, concept: pity}
+    - form: sherìng ònò́dhòres joi or griif
       class: n
       field: Feelings and affections
       gloss: sympathy; sharing or understanding another person's feelings
       concept: sympathy
-    - form: ill will for a wrong
+    - form: ìl wìl for ò rong
       class: n
       field: Feelings and affections
       gloss: resentment; lasting displeasure at a perceived wrong
       concept: resentment
-    - form: kontempt
+    - form: kòntémpt
       class: n
       field: Feelings and affections
       gloss: contempt
       concept: contempt
-    - form: forgiveness
+    - form: fòrgìvnòs
       class: n
       field: Feelings and affections
       gloss: forgiveness
       concept: forgiveness
-    - {form: desire, class: n, field: Feelings and affections, gloss: desire, concept: desire}
-    - {form: longing, class: n, field: Feelings and affections, gloss: longing, concept: longing}
-    - form: kontent in a desire fulfilled
+    - {form: dìzaiòr, class: n, field: Feelings and affections, gloss: desire, concept: desire}
+    - {form: longìng, class: n, field: Feelings and affections, gloss: longing, concept: longing}
+    - form: kòntént ìn ò dìzaiòr fùlfì́ld
       class: n
       field: Feelings and affections
       gloss: satisfaction; the contentment of having a desire fulfilled
       concept: satisfaction
-    - form: veksation at being hindered
+    - form: vekseishòn àt biiìng hìndòrd
       class: n
       field: Feelings and affections
       gloss: frustration; distress at an obstacle to one's purpose
       concept: frustration
-    - form: desire to kno
+    - form: dìzaiòr tuu kno
       class: n
       field: Feelings and affections
       gloss: curiosity; wanting to learn or discover
       concept: curiosity
-    - form: perpleksiti
+    - form: pòrpléksòti
       class: n
       field: Feelings and affections
       gloss: confusion; inability to make sense of something
       concept: confusion
-    - {form: doubt, class: n, field: Feelings and affections, gloss: doubt, concept: doubt}
-    - form: assuranse
+    - {form: daut, class: n, field: Feelings and affections, gloss: doubt, concept: doubt}
+    - form: òshùròns
       class: n
       field: Feelings and affections
       gloss: certainty; confidence that something is so, whether or not it is true
       concept: certainty
-    - form: wonder at the unekspekted
+    - form: wòndòr àt dhò ònìkspektìd
       class: n
       field: Feelings and affections
       gloss: surprise; the feeling caused by something unforeseen
       concept: surprise
-    - form: weariness of tedious business
+    - form: wì́rinòs òv tíidiòs bìznòs
       class: n
       field: Feelings and affections
       gloss: boredom; mental weariness from tedious activity or lack of engaging occupation
       concept: boredom
-    - form: ekspektation
+    - form: ekspekteishòn
       class: n
       field: Feelings and affections
       gloss: anticipation; looking ahead to something expected
       concept: anticipation
-    - {form: belief, class: n, field: Feelings and affections, gloss: belief, concept: belief}
-    - form: reverense
+    - {form: bìlíif, class: n, field: Feelings and affections, gloss: belief, concept: belief}
+    - form: révòròns
       class: n
       field: Feelings and affections
       gloss: reverence
       concept: reverence
-    - {form: awe, class: n, field: Feelings and affections, gloss: awe, concept: awe}
-    - form: loverses lòv
+    - {form: aa, class: n, field: Feelings and affections, gloss: awe, concept: awe}
+    - form: lò́vòrzes lòv
       class: n
       field: Feelings and affections
       gloss: romantic love; attachment between lovers, distinct from sexual desire alone
       concept: love-eros
-    - form: lòv of friends
+    - form: lòv òv frendz
       class: n
       field: Feelings and affections
       gloss: friendship; affectionate regard between friends
       concept: love-philia
-    - form: lòv of kindred
+    - form: lòv òv kìndrìd
       class: n
       field: Feelings and affections
       gloss: the love of family members for one another
       concept: love-storge
-    - form: chariti toward all
+    - form: chérìti tòwórd aal
       class: n
       field: Feelings and affections
       gloss: selfless love extended to everyone, without requiring kinship or a return
       concept: love-agape
-    - form: affektion
+    - form: òfekshòn
       class: n
       field: Feelings and affections
       gloss: affection
       concept: affection
-    - form: the heartes drawing toward another
+    - form: dhò hartes draaìng tòwórd ònòdhòr
       class: n
       field: Feelings and affections
       gloss: attraction; feeling drawn to another person
       concept: attraction
-    - form: klose familiariti
+    - form: klos fòmìlyéròti
       class: n
       field: Feelings and affections
       gloss: intimacy; a close personal relationship with shared private knowledge
       concept: intimacy
-    - form: devotion
+    - form: dìvoshòn
       class: n
       field: Feelings and affections
       gloss: devotion
       concept: devotion
-    - form: faithfulness
+    - form: féithfòlnes
       class: n
       field: Feelings and affections
       gloss: loyalty; remaining true to a person, group or cause
       concept: loyalty
-    - form: fellowship
+    - form: féloshìp
       class: n
       field: Feelings and affections
       gloss: companionship; sharing company with a companion
       concept: companionship
-    - {form: enmiti, class: n, field: Feelings and affections, gloss: enmity, concept: enmity}
+    - {form: énmòti, class: n, field: Feelings and affections, gloss: enmity, concept: enmity}
     - {form: hed, class: n, field: Senses and the body, gloss: the head, concept: head}
-    - {form: hair, class: n, field: Senses and the body, gloss: the hair, concept: hair}
-    - {form: fase, class: n, field: Senses and the body, gloss: the face, concept: face}
-    - form: eye
+    - {form: her, class: n, field: Senses and the body, gloss: the hair, concept: hair}
+    - {form: feis, class: n, field: Senses and the body, gloss: the face, concept: face}
+    - form: ai
       class: n
       field: Senses and the body
       gloss: the eye
       concept: eye
-      variants: [eyes]
-    - form: ear
+      variants: [aiz]
+    - form: iir
       class: n
       field: Senses and the body
       gloss: the ear
       concept: ear
-      variants: [ears]
-    - {form: nose, class: n, field: Senses and the body, gloss: the nose, concept: nose}
-    - {form: mouth, class: n, field: Senses and the body, gloss: the mouth, concept: mouth}
-    - {form: lip, class: n, field: Senses and the body, gloss: the lip, concept: lip}
-    - {form: tooth, class: n, field: Senses and the body, gloss: the tooth, concept: tooth}
-    - {form: tongue, class: n, field: Senses and the body, gloss: the tongue, concept: tongue}
+      variants: [iirz]
+    - {form: noz, class: n, field: Senses and the body, gloss: the nose, concept: nose}
+    - {form: mauth, class: n, field: Senses and the body, gloss: the mouth, concept: mouth}
+    - {form: lìp, class: n, field: Senses and the body, gloss: the lip, concept: lip}
+    - {form: tuuth, class: n, field: Senses and the body, gloss: the tooth, concept: tooth}
+    - {form: tòng, class: n, field: Senses and the body, gloss: the tongue, concept: tongue}
     - {form: nek, class: n, field: Senses and the body, gloss: the neck, concept: neck}
-    - form: shoulder
-      class: n
-      field: Senses and the body
-      gloss: the shoulder
-      concept: shoulder
+    - {form: sholdòr, class: n, field: Senses and the body, gloss: the shoulder, concept: shoulder}
     - form: arm
       class: n
       field: Senses and the body
       gloss: the arm
       concept: arm
-      variants: [arms]
-    - {form: elbow, class: n, field: Senses and the body, gloss: the elbow, concept: elbow}
-    - form: hand
+      variants: [armz]
+    - {form: elbo, class: n, field: Senses and the body, gloss: the elbow, concept: elbow}
+    - form: hànd
       class: n
       field: Senses and the body
       gloss: the hand
       concept: hand
-      variants: [hands]
-    - {form: finger, class: n, field: Senses and the body, gloss: the finger, concept: finger}
-    - form: fingernail
+      variants: [hàndz]
+    - {form: fìnggòr, class: n, field: Senses and the body, gloss: the finger, concept: finger}
+    - form: fì́nggòrneil
       class: n
       field: Senses and the body
       gloss: the fingernail
       concept: nail
     - {form: chest, class: n, field: Senses and the body, gloss: the chest, concept: chest}
-    - {form: breast, class: n, field: Senses and the body, gloss: the breast, concept: breast}
-    - {form: heart, class: n, field: Senses and the body, gloss: the heart, concept: heart}
-    - {form: belli, class: n, field: Senses and the body, gloss: the belly, concept: belly}
-    - {form: bak, class: n, field: Senses and the body, gloss: the back, concept: back}
-    - {form: hip, class: n, field: Senses and the body, gloss: the hip, concept: hip}
+    - {form: brest, class: n, field: Senses and the body, gloss: the breast, concept: breast}
+    - {form: hart, class: n, field: Senses and the body, gloss: the heart, concept: heart}
+    - {form: beli, class: n, field: Senses and the body, gloss: the belly, concept: belly}
+    - {form: bàk, class: n, field: Senses and the body, gloss: the back, concept: back}
+    - {form: hìp, class: n, field: Senses and the body, gloss: the hip, concept: hip}
     - {form: leg, class: n, field: Senses and the body, gloss: the leg, concept: leg}
     - form: knii
       class: n
@@ -447,69 +431,69 @@ data:
       gloss: the knee
       concept: knee
       variants: [kniiz]
-    - form: foot
+    - form: fùt
       class: n
       field: Senses and the body
       gloss: the foot
       concept: foot
-      variants: [feet]
-    - {form: toe, class: n, field: Senses and the body, gloss: the toe, concept: toe}
-    - {form: skin, class: n, field: Senses and the body, gloss: the skin, concept: skin}
-    - {form: bone, class: n, field: Senses and the body, gloss: the bone, concept: bone}
-    - {form: blood, class: n, field: Senses and the body, gloss: blood, concept: blood}
+      variants: [fiit]
+    - {form: to, class: n, field: Senses and the body, gloss: the toe, concept: toe}
+    - {form: skìn, class: n, field: Senses and the body, gloss: the skin, concept: skin}
+    - {form: bon, class: n, field: Senses and the body, gloss: the bone, concept: bone}
+    - {form: blòd, class: n, field: Senses and the body, gloss: blood, concept: blood}
     - {form: flesh, class: n, field: Senses and the body, gloss: flesh, concept: flesh}
-    - {form: forehead, class: n, field: Senses and the body, gloss: forehead, concept: forehead}
-    - {form: jaw, class: n, field: Senses and the body, gloss: jaw, concept: jaw}
-    - {form: chin, class: n, field: Senses and the body, gloss: chin, concept: chin}
-    - {form: cheek, class: n, field: Senses and the body, gloss: cheek, concept: cheek}
-    - {form: throat, class: n, field: Senses and the body, gloss: throat, concept: throat}
-    - {form: stomach, class: n, field: Senses and the body, gloss: stomach, concept: stomach}
-    - {form: waist, class: n, field: Senses and the body, gloss: waist, concept: waist}
-    - {form: bakbone, class: n, field: Senses and the body, gloss: the spine, concept: spine}
-    - {form: buttok, class: n, field: Senses and the body, gloss: buttock, concept: buttock}
-    - {form: wrist, class: n, field: Senses and the body, gloss: wrist, concept: wrist}
-    - {form: palm, class: n, field: Senses and the body, gloss: palm, concept: palm}
-    - {form: thumb, class: n, field: Senses and the body, gloss: thumb, concept: thumb}
-    - {form: thigh, class: n, field: Senses and the body, gloss: thigh, concept: thigh}
-    - {form: ankle, class: n, field: Senses and the body, gloss: ankle, concept: ankle}
-    - {form: heel, class: n, field: Senses and the body, gloss: heel, concept: heel}
-    - {form: sole, class: n, field: Senses and the body, gloss: sole, concept: sole}
-    - form: nail of the toe
+    - {form: forhed, class: n, field: Senses and the body, gloss: forehead, concept: forehead}
+    - {form: jaa, class: n, field: Senses and the body, gloss: jaw, concept: jaw}
+    - {form: chìn, class: n, field: Senses and the body, gloss: chin, concept: chin}
+    - {form: chiik, class: n, field: Senses and the body, gloss: cheek, concept: cheek}
+    - {form: throt, class: n, field: Senses and the body, gloss: throat, concept: throat}
+    - {form: stòmòk, class: n, field: Senses and the body, gloss: stomach, concept: stomach}
+    - {form: weist, class: n, field: Senses and the body, gloss: waist, concept: waist}
+    - {form: bàkbon, class: n, field: Senses and the body, gloss: the spine, concept: spine}
+    - {form: bòtòk, class: n, field: Senses and the body, gloss: buttock, concept: buttock}
+    - {form: rìst, class: n, field: Senses and the body, gloss: wrist, concept: wrist}
+    - {form: pam, class: n, field: Senses and the body, gloss: palm, concept: palm}
+    - {form: thòm, class: n, field: Senses and the body, gloss: thumb, concept: thumb}
+    - {form: thai, class: n, field: Senses and the body, gloss: thigh, concept: thigh}
+    - {form: àngkòl, class: n, field: Senses and the body, gloss: ankle, concept: ankle}
+    - {form: hiil, class: n, field: Senses and the body, gloss: heel, concept: heel}
+    - {form: sol, class: n, field: Senses and the body, gloss: sole, concept: sole}
+    - form: neil òv dhò to
       class: n
       field: Senses and the body
       gloss: a toenail
       concept: toenail
-    - {form: muskle, class: n, field: Senses and the body, gloss: muscle, concept: muscle}
-    - {form: fat, class: n, field: Senses and the body, gloss: fat, concept: fat}
-    - {form: sweat, class: n, field: Senses and the body, gloss: sweat (noun), concept: sweat}
-    - {form: tears, class: n, field: Senses and the body, gloss: tears, concept: tears}
-    - form: spittle
+    - {form: mòsòl, class: n, field: Senses and the body, gloss: muscle, concept: muscle}
+    - {form: fàt, class: n, field: Senses and the body, gloss: fat, concept: fat}
+    - {form: swet, class: n, field: Senses and the body, gloss: sweat (noun), concept: sweat}
+    - {form: tiirz, class: n, field: Senses and the body, gloss: tears, concept: tears}
+    - form: spìtòl
       class: n
       field: Senses and the body
       gloss: saliva; the fluid in the mouth
       concept: saliva
-    - {form: brain, class: n, field: Senses and the body, gloss: brain, concept: brain}
-    - {form: lung, class: n, field: Senses and the body, gloss: lung, concept: lung}
-    - {form: liver, class: n, field: Senses and the body, gloss: liver, concept: liver}
-    - {form: kidnei, class: n, field: Senses and the body, gloss: kidney, concept: kidney}
-    - {form: gut, class: n, field: Senses and the body, gloss: an intestine, concept: intestine}
-    - form: privi parts
+    - {form: brein, class: n, field: Senses and the body, gloss: brain, concept: brain}
+    - {form: lòng, class: n, field: Senses and the body, gloss: lung, concept: lung}
+    - {form: lìvòr, class: n, field: Senses and the body, gloss: liver, concept: liver}
+    - {form: kìdni, class: n, field: Senses and the body, gloss: kidney, concept: kidney}
+    - {form: gòt, class: n, field: Senses and the body, gloss: an intestine, concept: intestine}
+    - form: prìvi parts
       class: n
       field: Senses and the body
       gloss: the genitals; sexual organs
       concept: genitals
-    - {form: womb, class: n, field: Senses and the body, gloss: womb, concept: womb}
+    - {form: wuum, class: n, field: Senses and the body, gloss: womb, concept: womb}
     - form: yard
       class: n
       field: Senses and the body
       gloss: the penis; an anatomical use, distinct from the measure of length
       concept: penis
-    - form: the passage to a womanes womb
+    - form: dhò pàsòj tuu ò wù́mònes wuum
       class: n
       field: Senses and the body
       gloss: the vagina; the passage from the vulva to the cervix
       concept: vagina
-    - form: stone
+    - form: ston
       class: n
       field: Senses and the body
       gloss:
@@ -517,172 +501,168 @@ data:
         - a piece of rock
         - a hard deposit in the bladder or urinary tract; an ailment the play's Doctor claims to cure
       concept: [testicle, stone]
-      variants: [stonees, stones]
-    - {form: food, class: n, field: Needs and the household, gloss: food, concept: food}
-    - form: eat
+      variants: [stones, stonz]
+    - {form: fuud, class: n, field: Needs and the household, gloss: food, concept: food}
+    - form: iit
       class: v
       field: Needs and the household
       gloss: to eat
       concept: eat
-      variants: [ate, eaten]
-    - form: a drink
+      variants: [eit, iitòn]
+    - form: ò drìngk
       class: n
       field: Needs and the household
       gloss: a drink
       concept: drink-noun
-    - form: drink
+    - form: drìngk
       class: v
       field: Needs and the household
       gloss: to drink
       concept: drink-verb
-      variants: [drinken, drinketh]
-    - form: water
+      variants: [drìngken, drìngketh]
+    - form: waatòr
       class: n
       field: Needs and the household
       gloss: water
       concept: water
-      variants: [wateres]
-    - {form: air, class: n, field: Needs and the household, gloss: air, concept: air}
-    - {form: breath, class: n, field: Needs and the household, gloss: breath, concept: breath}
-    - form: breathe
-      class: v
-      field: Needs and the household
-      gloss: to breathe
-      concept: breathe
-    - {form: sleep, class: n, field: Needs and the household, gloss: sleep, concept: sleep-noun}
-    - form: to sleep
+      variants: [wáatòres]
+    - {form: er, class: n, field: Needs and the household, gloss: air, concept: air}
+    - {form: breth, class: n, field: Needs and the household, gloss: breath, concept: breath}
+    - {form: briidh, class: v, field: Needs and the household, gloss: to breathe, concept: breathe}
+    - {form: sliip, class: n, field: Needs and the household, gloss: sleep, concept: sleep-noun}
+    - form: tuu sliip
       class: v
       field: Needs and the household
       gloss: to sleep
       concept: sleep-verb
-      variants: [sleepen, slept]
-    - {form: urine, class: n, field: Needs and the household, gloss: urine, concept: urine}
-    - form: meik water
+      variants: [sliipen, slept]
+    - {form: yùròn, class: n, field: Needs and the household, gloss: urine, concept: urine}
+    - form: meik waatòr
       class: v
       field: Needs and the household
       gloss: to urinate
       concept: urinate
-    - {form: dung, class: n, field: Needs and the household, gloss: dung, concept: dung}
-    - form: void the bowels
+    - {form: dòng, class: n, field: Needs and the household, gloss: dung, concept: dung}
+    - form: void dhò bauòlz
       class: v
       field: Needs and the household
       gloss: to defecate; to pass solid bodily waste
       concept: defecate
-    - {form: warmth, class: n, field: Needs and the household, gloss: warmth, concept: warmth}
-    - {form: shelter, class: n, field: Needs and the household, gloss: shelter, concept: shelter}
-    - {form: hunger, class: n, field: Needs and the household, gloss: hunger, concept: hunger}
-    - {form: hungri, class: adj, field: Needs and the household, gloss: hungry, concept: hungry}
-    - {form: thirst, class: n, field: Needs and the household, gloss: thirst, concept: thirst}
-    - {form: thirsti, class: adj, field: Needs and the household, gloss: thirsty, concept: thirsty}
-    - form: draw breath
+    - {form: wormth, class: n, field: Needs and the household, gloss: warmth, concept: warmth}
+    - {form: sheltòr, class: n, field: Needs and the household, gloss: shelter, concept: shelter}
+    - {form: hònggòr, class: n, field: Needs and the household, gloss: hunger, concept: hunger}
+    - {form: hònggri, class: adj, field: Needs and the household, gloss: hungry, concept: hungry}
+    - {form: thùrst, class: n, field: Needs and the household, gloss: thirst, concept: thirst}
+    - {form: thùrsti, class: adj, field: Needs and the household, gloss: thirsty, concept: thirsty}
+    - form: draa breth
       class: v
       field: Needs and the household
       gloss: to inhale; to draw air into the lungs
       concept: inhale
-    - form: breathe out
+    - form: briidh aut
       class: v
       field: Needs and the household
       gloss: to exhale; to release air from the lungs
       concept: exhale
-    - form: choke for want of breath
+    - form: chok for want òv breth
       class: v
       field: Needs and the household
       gloss: to suffocate; to be unable to breathe
       concept: suffocate
-    - form: wake
+    - form: weik
       class: v
       field: Needs and the household
       gloss: wake
       concept: wake
-      variants: [woke]
-    - {form: awake, class: adj, field: Needs and the household, gloss: awake, concept: awake}
-    - {form: dream, class: n, field: Needs and the household, gloss: a dream, concept: dream}
+      variants: [wok]
+    - {form: òwéik, class: adj, field: Needs and the household, gloss: awake, concept: awake}
+    - {form: driim, class: n, field: Needs and the household, gloss: a dream, concept: dream}
     - {form: rest, class: n, field: Needs and the household, gloss: rest (noun), concept: rest}
-    - form: weari
+    - form: wìri
       class: adj
       field: Needs and the household
       gloss: tired; needing rest
       concept: tired
-    - form: to sweat
+    - form: tuu swet
       class: v
       field: Needs and the household
       gloss: to sweat
       concept: sweat-verb
-    - {form: heat, class: n, field: Needs and the household, gloss: heat, concept: heat}
-    - form: the kold
+    - {form: hiit, class: n, field: Needs and the household, gloss: heat, concept: heat}
+    - form: dhò kold
       class: n
       field: Needs and the household
       gloss: cold as a bodily temperature condition
       concept: cold-noun
     - {form: hot, class: adj, field: Needs and the household, gloss: hot, concept: hot}
-    - {form: warm, class: adj, field: Needs and the household, gloss: warm, concept: warm}
-    - {form: kool, class: adj, field: Needs and the household, gloss: cool, concept: cool}
+    - {form: worm, class: adj, field: Needs and the household, gloss: warm, concept: warm}
+    - {form: kuul, class: adj, field: Needs and the household, gloss: cool, concept: cool}
     - {form: friiz, class: v, field: Needs and the household, gloss: freeze, concept: freeze}
-    - form: burn
+    - form: bùrn
       class: v
       field: Needs and the household
       gloss: burn
       concept: burn
-      variants: [burned, burnen, burneth]
-    - {form: safeti, class: n, field: Needs and the household, gloss: safety, concept: safety}
-    - {form: danger, class: n, field: Needs and the household, gloss: danger, concept: danger}
-    - form: protektion
+      variants: [bùrnd, bùrnen, bùrneth]
+    - {form: seifti, class: n, field: Needs and the household, gloss: safety, concept: safety}
+    - {form: deinjòr, class: n, field: Needs and the household, gloss: danger, concept: danger}
+    - form: pròtekshòn
       class: n
       field: Needs and the household
       gloss: protection
       concept: protection
-    - form: karnal knowledge
+    - form: karnòl knolòj
       class: n
       field: Needs and the household
       gloss: sexual intercourse
       concept: sex
-    - form: konseive
+    - form: kònsíiv
       class: v
       field: Needs and the household
       gloss: to become pregnant
       concept: conceive
-    - form: being with child
+    - form: biiìng wìdh chaild
       class: n
       field: Needs and the household
       gloss: pregnancy; the state of carrying a developing child
       concept: pregnancy
-    - form: with child
+    - form: wìdh chaild
       class: adj
       field: Needs and the household
       gloss: pregnant; carrying a developing child
       concept: pregnant
-    - {form: birth, class: n, field: Needs and the household, gloss: birth, concept: birth}
-    - form: bring forth a child
+    - {form: bùrth, class: n, field: Needs and the household, gloss: birth, concept: birth}
+    - form: brìng forth ò chaild
       class: v
       field: Needs and the household
       gloss: to give birth
       concept: give-birth
-    - form: give suk
+    - form: gìv sòk
       class: v
       field: Needs and the household
       gloss: to nurse a child; to feed a child at the breast
       concept: nurse
-    - form: grow
+    - form: gro
       class: v
       field: Needs and the household
       gloss: grow
       concept: grow
       variants: [gruu]
-    - form: grow old
+    - form: gro old
       class: v
       field: Needs and the household
       gloss: to age; to become older
       concept: age-verb
-    - form: death
+    - form: deth
       class: n
       field: Needs and the household
       gloss: death
       concept: death
-      variants: [deaths]
-    - {form: dead, class: adj, field: Needs and the household, gloss: dead, concept: dead}
-    - {form: hale, class: adj, field: Senses and the body, gloss: healthy; hale, concept: healthy}
-    - {form: sik, class: adj, field: Senses and the body, gloss: sick; ill, concept: sick}
-    - form: wounded
+      variants: [deths]
+    - {form: ded, class: adj, field: Needs and the household, gloss: dead, concept: dead}
+    - {form: heil, class: adj, field: Senses and the body, gloss: healthy; hale, concept: healthy}
+    - {form: sìk, class: adj, field: Senses and the body, gloss: sick; ill, concept: sick}
+    - form: wuundìd
       class: adj
       field: Senses and the body
       gloss: injured; wounded
@@ -692,14 +672,14 @@ data:
       field: Senses and the body
       gloss: strong
       concept: strong
-      variants: [stronger]
-    - {form: weak, class: adj, field: Senses and the body, gloss: weak, concept: weak}
+      variants: [strongòr]
+    - {form: wiik, class: adj, field: Senses and the body, gloss: weak, concept: weak}
     - form: spent
       class: adj
       field: Senses and the body
       gloss: exhausted; having no strength left
       concept: exhausted
-    - form: full fed
+    - form: fùl fed
       class: adj
       field: Senses and the body
       gloss: sated; satisfied after eating
@@ -709,541 +689,544 @@ data:
       field: Senses and the body
       gloss: cold in temperature
       concept: cold
-    - {form: feverish, class: adj, field: Senses and the body, gloss: feverish, concept: feverish}
-    - form: pain
+    - {form: fíivòrìsh, class: adj, field: Senses and the body, gloss: feverish, concept: feverish}
+    - form: pein
       class: n
       field: Senses and the body
       gloss: bodily suffering or discomfort
       concept: pain
-    - form: hurt
+    - form: hùrt
       class: v
       field: Senses and the body
       gloss: to cause pain or injury to someone
       concept: hurt-verb
-    - form: ache
+    - form: eik
       class: n
       field: Senses and the body
       gloss: a persistent bodily pain
       concept: ache
-    - form: suffer
+    - form: sòfòr
       class: v
       field: Senses and the body
       gloss: to endure pain or distress
       concept: suffer
-    - {form: bleed, class: v, field: Senses and the body, gloss: bleed, concept: bleed}
-    - {form: heal, class: v, field: Senses and the body, gloss: heal, concept: heal}
-    - form: rekover
+    - {form: bliid, class: v, field: Senses and the body, gloss: bleed, concept: bleed}
+    - {form: hiil, class: v, field: Senses and the body, gloss: heal, concept: heal}
+    - form: rìkòvòr
       class: v
       field: Senses and the body
       gloss: to regain health or strength
       concept: recover
-    - {form: blind, class: adj, field: Senses and the body, gloss: blind, concept: blind}
-    - {form: deaf, class: adj, field: Senses and the body, gloss: deaf, concept: deaf}
-    - {form: lame, class: adj, field: Senses and the body, gloss: lame, concept: lame}
-    - {form: alive, class: adj, field: Senses and the body, gloss: alive, concept: alive}
-    - form: sensible of what is about one
+    - {form: blaind, class: adj, field: Senses and the body, gloss: blind, concept: blind}
+    - {form: def, class: adj, field: Senses and the body, gloss: deaf, concept: deaf}
+    - {form: leim, class: adj, field: Senses and the body, gloss: lame, concept: lame}
+    - {form: òláiv, class: adj, field: Senses and the body, gloss: alive, concept: alive}
+    - form: sénsòbòl òv hwòt ìz òbáut wòn
       class: adj
       field: Senses and the body
       gloss: conscious; awake and aware of one's surroundings
       concept: conscious
-    - form: without sense
+    - form: wìtháut sens
       class: adj
       field: Senses and the body
       gloss: unconscious; lacking awareness, as in a swoon
       concept: unconscious
-    - {form: young, class: adj, field: Senses and the body, gloss: young, concept: young}
+    - {form: yòng, class: adj, field: Senses and the body, gloss: young, concept: young}
     - form: old
       class: adj
       field: Senses and the body
       gloss: ["advanced in age, of a living being", "not new, of an object"]
       concept: [old, old-object]
-      variants: [older, oldest]
-    - form: growing old
+      variants: [oldòr, oldòst]
+    - form: groìng old
       class: adj
       field: Senses and the body
       gloss: aging; becoming older
       concept: aging
-    - form: feel pain
+    - form: fiil pein
       class: v
       field: Senses and the body
       gloss: to hurt; to experience bodily pain
       concept: hurt-pain
-    - {form: mother, class: n, field: Kindred and society, gloss: mother, concept: mother}
-    - {form: father, class: n, field: Kindred and society, gloss: father, concept: father}
-    - {form: parent, class: n, field: Kindred and society, gloss: parent, concept: parent}
-    - form: child
+    - {form: mòdhòr, class: n, field: Kindred and society, gloss: mother, concept: mother}
+    - {form: fadhòr, class: n, field: Kindred and society, gloss: father, concept: father}
+    - {form: perònt, class: n, field: Kindred and society, gloss: parent, concept: parent}
+    - form: chaild
       class: n
       field: Kindred and society
       gloss: child
       concept: child
-      variants: [children]
-    - {form: son, class: n, field: Kindred and society, gloss: son, concept: son, variants: [sons]}
-    - form: daughter
+      variants: [chìldròn]
+    - form: sòn
+      class: n
+      sense: son
+      field: Kindred and society
+      gloss: son
+      concept: son
+      variants: [sònz]
+    - form: daatòr
       class: n
       field: Kindred and society
       gloss: daughter
       concept: daughter
-      variants: [daughters]
-    - form: brother
+      variants: [daatòrz]
+    - form: bròdhòr
       class: n
       field: Kindred and society
       gloss: brother
       concept: brother
-      variants: [brothers]
-    - form: sister
+      variants: [bròdhòrz]
+    - form: sìstòr
       class: n
       field: Kindred and society
       gloss: sister
       concept: sister
-      variants: [sisteres]
-    - form: grandmother
+      variants: [sì́stòres]
+    - form: grà́ndmòdhòr
       class: n
       field: Kindred and society
       gloss: grandmother
       concept: grandmother
-    - form: grandfather
+    - form: grà́ndfadhòr
       class: n
       field: Kindred and society
       gloss: grandfather
       concept: grandfather
-      variants: [grandfatheres]
-    - form: grandchild
+      variants: [grà́ndfadhòres]
+    - form: gràndchaild
       class: n
       field: Kindred and society
       gloss: grandchild
       concept: grandchild
-    - form: unkle
+    - form: òngkòl
       class: n
       field: Kindred and society
       gloss: uncle
       concept: uncle
-      variants: [unklees]
-    - {form: aunt, class: n, field: Kindred and society, gloss: aunt, concept: aunt}
-    - {form: kousin, class: n, field: Kindred and society, gloss: cousin, concept: cousin}
-    - {form: husband, class: n, field: Kindred and society, gloss: husband, concept: husband}
-    - {form: wife, class: n, field: Kindred and society, gloss: wife, concept: wife}
-    - {form: ansestor, class: n, field: Kindred and society, gloss: ancestor, concept: ancestor}
-    - form: offspring
+      variants: [ò́ngkòles]
+    - {form: ànt, class: n, field: Kindred and society, gloss: aunt, concept: aunt}
+    - {form: kòzòn, class: n, field: Kindred and society, gloss: cousin, concept: cousin}
+    - {form: hòzbònd, class: n, field: Kindred and society, gloss: husband, concept: husband}
+    - {form: waif, class: n, field: Kindred and society, gloss: wife, concept: wife}
+    - {form: à́nsestòr, class: n, field: Kindred and society, gloss: ancestor, concept: ancestor}
+    - form: ofsprìng
       class: n
       field: Kindred and society
       gloss: a descendant; a child or later member of a line
       concept: descendant
-    - {form: orphan, class: n, field: Kindred and society, gloss: orphan, concept: orphan}
-    - {form: widow, class: n, field: Kindred and society, gloss: widow, concept: widow}
-    - form: a fatheres or motheres parent
+    - {form: orfòn, class: n, field: Kindred and society, gloss: orphan, concept: orphan}
+    - {form: wìdo, class: n, field: Kindred and society, gloss: widow, concept: widow}
+    - form: ò fádhòres or mò́dhòres perònt
       class: n
       field: Kindred and society
       gloss: a grandparent
       concept: grandparent
-    - {form: nephew, class: n, field: Kindred and society, gloss: nephew, concept: nephew}
-    - {form: niese, class: n, field: Kindred and society, gloss: niece, concept: niece}
-    - form: wedded mate
+    - {form: nefyu, class: n, field: Kindred and society, gloss: nephew, concept: nephew}
+    - {form: niis, class: n, field: Kindred and society, gloss: niece, concept: niece}
+    - form: wedìd meit
       class: n
       field: Kindred and society
       gloss: a spouse; a husband or wife
       concept: spouse
-    - {form: marriage, class: n, field: Kindred and society, gloss: marriage, concept: marriage}
-    - {form: marri, class: v, field: Kindred and society, gloss: marry, concept: marry}
-    - form: famili
+    - {form: màrìj, class: n, field: Kindred and society, gloss: marriage, concept: marriage}
+    - {form: màri, class: v, field: Kindred and society, gloss: marry, concept: marry}
+    - form: fà́mòli
       class: n
       field: Kindred and society
       gloss: family
       concept: family
-      variants: [families]
-    - {form: kin, class: n, field: Kindred and society, gloss: kin, concept: kin}
-    - {form: lineage, class: n, field: Kindred and society, gloss: lineage, concept: lineage}
-    - {form: widower, class: n, field: Kindred and society, gloss: widower, concept: widower}
-    - {form: friend, class: n, field: Kindred and society, gloss: friend, concept: friend}
-    - {form: enemi, class: n, field: Kindred and society, gloss: enemy, concept: enemy}
-    - {form: stranger, class: n, field: Kindred and society, gloss: stranger, concept: stranger}
-    - form: neighbour
+      variants: [fà́mòliz]
+    - {form: kìn, class: n, field: Kindred and society, gloss: kin, concept: kin}
+    - {form: lì́niòj, class: n, field: Kindred and society, gloss: lineage, concept: lineage}
+    - {form: wì́doòr, class: n, field: Kindred and society, gloss: widower, concept: widower}
+    - {form: frend, class: n, field: Kindred and society, gloss: friend, concept: friend}
+    - {form: énòmi, class: n, field: Kindred and society, gloss: enemy, concept: enemy}
+    - {form: streinjòr, class: n, field: Kindred and society, gloss: stranger, concept: stranger}
+    - form: neibòr
       class: n
       field: Kindred and society
       gloss: neighbor
       concept: neighbor
-      variants: [neighbours]
-    - {form: kompanion, class: n, field: Kindred and society, gloss: companion, concept: companion}
-    - {form: guest, class: n, field: Kindred and society, gloss: guest, concept: guest}
+      variants: [neibòrz]
+    - form: kòmpà́niòn
+      class: n
+      field: Kindred and society
+      gloss: companion
+      concept: companion
+    - {form: gest, class: n, field: Kindred and society, gloss: guest, concept: guest}
     - {form: host, class: n, field: Kindred and society, gloss: host, concept: host}
-    - {form: leader, class: n, field: Kindred and society, gloss: leader, concept: leader}
-    - {form: follower, class: n, field: Kindred and society, gloss: follower, concept: follower}
-    - {form: servant, class: n, field: Kindred and society, gloss: servant, concept: servant}
-    - form: master
+    - {form: liidòr, class: n, field: Kindred and society, gloss: leader, concept: leader}
+    - {form: fóloòr, class: n, field: Kindred and society, gloss: follower, concept: follower}
+    - {form: sùrvònt, class: n, field: Kindred and society, gloss: servant, concept: servant}
+    - form: màstòr
       class: n
       field: Kindred and society
       gloss: master
       concept: master
-      variants: [masteres]
-    - {form: teacher, class: n, field: Kindred and society, gloss: teacher, concept: teacher}
-    - form: scholar
+      variants: [mà́stòres]
+    - {form: tiichòr, class: n, field: Kindred and society, gloss: teacher, concept: teacher}
+    - form: skolòr
       class: n
       field: Kindred and society
       gloss: a student; a person who studies or learns
       concept: student
-    - {form: chair, class: n, field: Needs and the household, gloss: a chair, concept: chair}
-    - {form: table, class: n, field: Needs and the household, gloss: a table, concept: table}
+    - {form: cher, class: n, field: Needs and the household, gloss: a chair, concept: chair}
+    - {form: teibòl, class: n, field: Needs and the household, gloss: a table, concept: table}
     - {form: bed, class: n, field: Needs and the household, gloss: a bed, concept: bed}
-    - {form: floor, class: n, field: Needs and the household, gloss: a floor, concept: floor}
+    - {form: flor, class: n, field: Needs and the household, gloss: a floor, concept: floor}
     - {form: waal, class: n, field: Needs and the household, gloss: a wall, concept: wall}
-    - {form: roof, class: n, field: Needs and the household, gloss: a roof, concept: roof}
-    - form: house
+    - {form: ruuf, class: n, field: Needs and the household, gloss: a roof, concept: roof}
+    - form: haus
       class: n
       field: Needs and the household
       gloss: a house; a home or abode
       concept: abode
-    - form: fire
+    - form: faiòr
       class: n
       field: Needs and the household
       gloss: fire
       concept: fire
-      variants: [fires]
-    - {form: hearth, class: n, field: Needs and the household, gloss: a hearth, concept: hearth}
-    - form: door
+      variants: [faiòrz]
+    - {form: harth, class: n, field: Needs and the household, gloss: a hearth, concept: hearth}
+    - form: dor
       class: n
       field: Needs and the household
       gloss: a door
       concept: door
-      variants: [doors]
+      variants: [dorz]
     - {form: lok, class: n, field: Needs and the household, gloss: a lock, concept: lock}
     - {form: kei, class: n, field: Needs and the household, gloss: a key, concept: key}
-    - form: window
+    - form: wìndo
       class: n
       field: Needs and the household
       gloss: a window
       concept: window
-      variants: [windows]
-    - form: shutters
-      class: n
-      field: Needs and the household
-      gloss: shutters
-      concept: shutters
-    - {form: kup, class: n, field: Needs and the household, gloss: a cup, concept: cup}
-    - {form: bowl, class: n, field: Needs and the household, gloss: a bowl, concept: bowl}
-    - form: knife
+      variants: [wìndoz]
+    - {form: shòtòrz, class: n, field: Needs and the household, gloss: shutters, concept: shutters}
+    - {form: kòp, class: n, field: Needs and the household, gloss: a cup, concept: cup}
+    - {form: bol, class: n, field: Needs and the household, gloss: a bowl, concept: bowl}
+    - form: knaif
       class: n
       field: Needs and the household
       gloss: a knife
       concept: knife
-      variants: [knifees]
+      variants: [knaifes]
     - {form: spuun, class: n, field: Needs and the household, gloss: a spoon, concept: spoon}
     - {form: pot, class: n, field: Needs and the household, gloss: a pot, concept: pot}
-    - {form: lamp, class: n, field: Needs and the household, gloss: a lamp, concept: lamp}
+    - {form: làmp, class: n, field: Needs and the household, gloss: a lamp, concept: lamp}
     - {form: kloth, class: n, field: Needs and the household, gloss: cloth, concept: cloth}
-    - {form: klothes, class: n, field: Needs and the household, gloss: clothes, concept: clothes}
-    - {form: room, class: n, field: Needs and the household, gloss: room, concept: room}
-    - {form: seiling, class: n, field: Needs and the household, gloss: ceiling, concept: ceiling}
-    - {form: seat, class: n, field: Needs and the household, gloss: seat, concept: seat}
+    - {form: klodhz, class: n, field: Needs and the household, gloss: clothes, concept: clothes}
+    - {form: ruum, class: n, field: Needs and the household, gloss: room, concept: room}
+    - {form: siilìng, class: n, field: Needs and the household, gloss: ceiling, concept: ceiling}
+    - {form: siit, class: n, field: Needs and the household, gloss: seat, concept: seat}
     - {form: bench, class: n, field: Needs and the household, gloss: bench, concept: bench}
     - {form: jar, class: n, field: Needs and the household, gloss: jar, concept: jar}
-    - {form: bottle, class: n, field: Needs and the household, gloss: bottle, concept: bottle}
-    - {form: basket, class: n, field: Needs and the household, gloss: basket, concept: basket}
-    - {form: bag, class: n, field: Needs and the household, gloss: bag, concept: bag}
-    - {form: hammer, class: n, field: Needs and the household, gloss: hammer, concept: hammer}
-    - {form: rope, class: n, field: Needs and the household, gloss: rope, concept: rope}
+    - {form: botòl, class: n, field: Needs and the household, gloss: bottle, concept: bottle}
+    - {form: bàskòt, class: n, field: Needs and the household, gloss: basket, concept: basket}
+    - {form: bàg, class: n, field: Needs and the household, gloss: bag, concept: bag}
+    - {form: hàmòr, class: n, field: Needs and the household, gloss: hammer, concept: hammer}
+    - {form: rop, class: n, field: Needs and the household, gloss: rope, concept: rope}
     - {form: kord, class: n, field: Needs and the household, gloss: cord, concept: cord}
-    - {form: needle, class: n, field: Needs and the household, gloss: needle, concept: needle}
-    - {form: flame, class: n, field: Needs and the household, gloss: flame, concept: flame}
-    - {form: smoke, class: n, field: Needs and the household, gloss: smoke, concept: smoke}
-    - form: ashes
+    - {form: niidòl, class: n, field: Needs and the household, gloss: needle, concept: needle}
+    - {form: fleim, class: n, field: Needs and the household, gloss: flame, concept: flame}
+    - {form: smok, class: n, field: Needs and the household, gloss: smoke, concept: smoke}
+    - form: àshòz
       class: n
       field: Needs and the household
       gloss: the powder left after burning; ash
       concept: ash
-    - {form: koal, class: n, field: Needs and the household, gloss: coal, concept: coal}
+    - {form: kol, class: n, field: Needs and the household, gloss: coal, concept: coal}
     - {form: torch, class: n, field: Needs and the household, gloss: torch, concept: torch}
-    - form: kandle
+    - form: kàndòl
       class: n
       field: Needs and the household
       gloss: candle
       concept: candle
-      variants: [kandles]
-    - {form: garment, class: n, field: Needs and the household, gloss: garment, concept: garment}
-    - {form: shirt, class: n, field: Needs and the household, gloss: shirt, concept: shirt}
-    - {form: kloak, class: n, field: Needs and the household, gloss: cloak, concept: cloak}
+      variants: [kàndòlz]
+    - {form: garmònt, class: n, field: Needs and the household, gloss: garment, concept: garment}
+    - {form: shùrt, class: n, field: Needs and the household, gloss: shirt, concept: shirt}
+    - {form: klok, class: n, field: Needs and the household, gloss: cloak, concept: cloak}
     - {form: belt, class: n, field: Needs and the household, gloss: belt, concept: belt}
-    - {form: shoe, class: n, field: Needs and the household, gloss: shoe, concept: shoe}
-    - {form: boot, class: n, field: Needs and the household, gloss: boot, concept: boot}
-    - form: gate
+    - {form: shuu, class: n, field: Needs and the household, gloss: shoe, concept: shoe}
+    - {form: buut, class: n, field: Needs and the household, gloss: boot, concept: boot}
+    - form: geit
       class: n
       field: Needs and the household
       gloss: gate
       concept: gate
-      variants: [gatees]
+      variants: [geites]
     - form: bar
       class: n
       field: Needs and the household
       gloss: a barrier that blocks passage
       concept: barrier
-    - form: wood
+    - form: wùd
       class: n
       field: Needs and the household
       gloss: wood
       concept: wood
-      variants: [woodes]
-    - {form: metal, class: n, field: Needs and the household, gloss: metal, concept: metal}
+      variants: [wùdes]
+    - {form: metòl, class: n, field: Needs and the household, gloss: metal, concept: metal}
     - {form: klei, class: n, field: Needs and the household, gloss: clay, concept: clay}
-    - {form: leather, class: n, field: Needs and the household, gloss: leather, concept: leather}
-    - {form: wool, class: n, field: Needs and the household, gloss: wool, concept: wool}
-    - {form: thread, class: n, field: Needs and the household, gloss: thread, concept: thread}
-    - {form: earth, class: n, field: Land and living things, gloss: earth, concept: earth}
+    - {form: ledhòr, class: n, field: Needs and the household, gloss: leather, concept: leather}
+    - {form: wùl, class: n, field: Needs and the household, gloss: wool, concept: wool}
+    - {form: thred, class: n, field: Needs and the household, gloss: thread, concept: thread}
+    - {form: ùrth, class: n, field: Land and living things, gloss: earth, concept: earth}
     - {form: soil, class: n, field: Land and living things, gloss: soil, concept: soil}
     - {form: rok, class: n, field: Land and living things, gloss: rock, concept: rock}
-    - {form: sand, class: n, field: Land and living things, gloss: sand, concept: sand}
-    - {form: mud, class: n, field: Land and living things, gloss: mud, concept: mud}
-    - {form: dust, class: n, field: Land and living things, gloss: dust, concept: dust}
-    - form: land
+    - {form: sànd, class: n, field: Land and living things, gloss: sand, concept: sand}
+    - {form: mòd, class: n, field: Land and living things, gloss: mud, concept: mud}
+    - {form: dòst, class: n, field: Land and living things, gloss: dust, concept: dust}
+    - form: lànd
       class: n
       field: Land and living things
       gloss: land
       concept: land
-      variants: [lands]
-    - {form: mountain, class: n, field: Land and living things, gloss: mountain, concept: mountain}
-    - form: hill
+      variants: [làndz]
+    - {form: mauntòn, class: n, field: Land and living things, gloss: mountain, concept: mountain}
+    - form: hìl
       class: n
       field: Land and living things
       gloss: hill
       concept: hill
-      variants: [hills]
-    - {form: vallei, class: n, field: Land and living things, gloss: valley, concept: valley}
-    - form: a plain
+      variants: [hìlz]
+    - {form: vàli, class: n, field: Land and living things, gloss: valley, concept: valley}
+    - form: ò plein
       class: n
       field: Land and living things
       gloss: a plain; flat open land
       concept: plain-landform
-    - form: forest
+    - form: foròst
       class: n
       field: Land and living things
       gloss: forest
       concept: forest
-      variants: [forestes]
-    - {form: field, class: n, field: Land and living things, gloss: field, concept: field}
-    - {form: kave, class: n, field: Land and living things, gloss: cave, concept: cave}
-    - {form: river, class: n, field: Land and living things, gloss: river, concept: river}
-    - {form: stream, class: n, field: Land and living things, gloss: stream, concept: stream}
-    - {form: lake, class: n, field: Land and living things, gloss: lake, concept: lake}
-    - form: sea
+      variants: [fóròstes]
+    - {form: fiild, class: n, field: Land and living things, gloss: field, concept: field}
+    - {form: keiv, class: n, field: Land and living things, gloss: cave, concept: cave}
+    - {form: rìvòr, class: n, field: Land and living things, gloss: river, concept: river}
+    - {form: striim, class: n, field: Land and living things, gloss: stream, concept: stream}
+    - {form: leik, class: n, field: Land and living things, gloss: lake, concept: lake}
+    - form: sii
       class: n
       field: Land and living things
       gloss: sea
       concept: sea
       variants: [sii]
-    - {form: osean, class: n, field: Land and living things, gloss: ocean, concept: ocean}
-    - {form: shore, class: n, field: Land and living things, gloss: shore, concept: shore}
-    - {form: rain, class: n, field: Land and living things, gloss: rain, concept: rain}
-    - {form: snow, class: n, field: Land and living things, gloss: snow, concept: snow}
-    - {form: ise, class: n, field: Land and living things, gloss: ice, concept: ice}
+    - {form: oshòn, class: n, field: Land and living things, gloss: ocean, concept: ocean}
+    - {form: shor, class: n, field: Land and living things, gloss: shore, concept: shore}
+    - {form: rein, class: n, field: Land and living things, gloss: rain, concept: rain}
+    - {form: sno, class: n, field: Land and living things, gloss: snow, concept: snow}
+    - {form: ais, class: n, field: Land and living things, gloss: ice, concept: ice}
     - {form: skai, class: n, field: Land and living things, gloss: sky, concept: sky}
     - form: sòn
       class: n
+      sense: sun
       field: Land and living things
       gloss: sun
       concept: sun
       variants: [sònes]
-    - {form: moon, class: n, field: Land and living things, gloss: moon, concept: moon}
+    - {form: muun, class: n, field: Land and living things, gloss: moon, concept: moon}
     - {form: star, class: n, field: Land and living things, gloss: star, concept: star}
-    - {form: kloud, class: n, field: Land and living things, gloss: cloud, concept: cloud}
-    - {form: wind, class: n, field: Land and living things, gloss: wind, concept: wind}
+    - {form: klaud, class: n, field: Land and living things, gloss: cloud, concept: cloud}
+    - {form: wìnd, class: n, field: Land and living things, gloss: wind, concept: wind}
     - {form: storm, class: n, field: Land and living things, gloss: storm, concept: storm}
-    - {form: thunder, class: n, field: Land and living things, gloss: thunder, concept: thunder}
-    - form: lightning
+    - {form: thòndòr, class: n, field: Land and living things, gloss: thunder, concept: thunder}
+    - form: laitnìng
       class: n
       field: Land and living things
       gloss: lightning
       concept: lightning
-    - {form: plant, class: n, field: Land and living things, gloss: plant, concept: plant}
+    - {form: plànt, class: n, field: Land and living things, gloss: plant, concept: plant}
     - form: trii
       class: n
       field: Land and living things
       gloss: tree
       concept: tree
       variants: [triiz]
-    - form: leaf
+    - form: liif
       class: n
       field: Land and living things
       gloss: leaf
       concept: leaf
-      variants: [leaves]
-    - {form: root, class: n, field: Land and living things, gloss: root, concept: root}
-    - {form: branch, class: n, field: Land and living things, gloss: branch, concept: branch}
-    - {form: flower, class: n, field: Land and living things, gloss: flower, concept: flower}
-    - {form: fruit, class: n, field: Land and living things, gloss: fruit, concept: fruit}
-    - {form: seed, class: n, field: Land and living things, gloss: seed, concept: seed}
-    - {form: grass, class: n, field: Land and living things, gloss: grass, concept: grass}
-    - form: living kreature
+      variants: [liivz]
+    - {form: ruut, class: n, field: Land and living things, gloss: root, concept: root}
+    - {form: brànch, class: n, field: Land and living things, gloss: branch, concept: branch}
+    - {form: flauòr, class: n, field: Land and living things, gloss: flower, concept: flower}
+    - {form: fruut, class: n, field: Land and living things, gloss: fruit, concept: fruit}
+    - {form: siid, class: n, field: Land and living things, gloss: seed, concept: seed}
+    - {form: gràs, class: n, field: Land and living things, gloss: grass, concept: grass}
+    - form: lìvìng kriichòr
       class: n
       field: Land and living things
       gloss: an animal
       concept: animal
-    - form: beast
+    - form: biist
       class: n
       field: Land and living things
       gloss: beast
       concept: beast
-      variants: [beasts]
+      variants: [biists]
     - form: bùrd
       class: n
       field: Land and living things
       gloss: bird
       concept: bird
       variants: [bùrdz]
-    - {form: fish, class: n, field: Land and living things, gloss: fish, concept: fish}
-    - form: insekt
+    - {form: fìsh, class: n, field: Land and living things, gloss: fish, concept: fish}
+    - form: ìnsekt
       class: n
       field: Land and living things
       gloss: an insect, such as a bee or fly
       concept: insect
-    - {form: worm, class: n, field: Land and living things, gloss: worm, concept: worm}
+    - {form: wùrm, class: n, field: Land and living things, gloss: worm, concept: worm}
     - {form: wet, class: adj, field: Land and living things, gloss: wet, concept: wet}
-    - {form: dri, class: adj, field: Land and living things, gloss: dry, concept: dry}
-    - {form: bright, class: adj, field: Land and living things, gloss: bright, concept: bright}
+    - {form: drai, class: adj, field: Land and living things, gloss: dry, concept: dry}
+    - {form: brait, class: adj, field: Land and living things, gloss: bright, concept: bright}
     - {form: dark, class: adj, field: Land and living things, gloss: dark, concept: dark}
-    - form: klear
+    - form: kliir
       class: adj
       field: Land and living things
       gloss: ["without clouds, of the weather", clear in appearance; unclouded]
       concept: [clear-weather, clear-appearance]
-    - {form: kloudi, class: adj, field: Land and living things, gloss: cloudy, concept: cloudy}
+    - {form: klaudi, class: adj, field: Land and living things, gloss: cloudy, concept: cloudy}
     - {form: north, class: n, field: Land and living things, gloss: north, concept: north}
-    - {form: south, class: n, field: Land and living things, gloss: south, concept: south}
-    - {form: east, class: n, field: Land and living things, gloss: east, concept: east}
+    - {form: sauth, class: n, field: Land and living things, gloss: south, concept: south}
+    - {form: iist, class: n, field: Land and living things, gloss: east, concept: east}
     - {form: west, class: n, field: Land and living things, gloss: west, concept: west}
-    - {form: one, class: num, field: Number and appearance, gloss: one, concept: one}
-    - {form: two, class: num, field: Number and appearance, gloss: two, concept: two}
-    - {form: three, class: num, field: Number and appearance, gloss: three, concept: three}
-    - {form: four, class: num, field: Number and appearance, gloss: four, concept: four}
-    - {form: five, class: num, field: Number and appearance, gloss: five, concept: five}
-    - {form: siks, class: num, field: Number and appearance, gloss: six, concept: six}
-    - {form: seven, class: num, field: Number and appearance, gloss: seven, concept: seven}
-    - {form: eight, class: num, field: Number and appearance, gloss: eight, concept: eight}
-    - {form: nine, class: num, field: Number and appearance, gloss: nine, concept: nine}
+    - {form: wòn, class: num, field: Number and appearance, gloss: one, concept: one}
+    - {form: tuu, class: num, field: Number and appearance, gloss: two, concept: two}
+    - {form: thrii, class: num, field: Number and appearance, gloss: three, concept: three}
+    - {form: for, class: num, field: Number and appearance, gloss: four, concept: four}
+    - {form: faiv, class: num, field: Number and appearance, gloss: five, concept: five}
+    - {form: sìks, class: num, field: Number and appearance, gloss: six, concept: six}
+    - {form: sevòn, class: num, field: Number and appearance, gloss: seven, concept: seven}
+    - {form: eit, class: num, field: Number and appearance, gloss: eight, concept: eight}
+    - {form: nain, class: num, field: Number and appearance, gloss: nine, concept: nine}
     - {form: ten, class: num, field: Number and appearance, gloss: ten, concept: ten}
     - {form: twenti, class: num, field: Number and appearance, gloss: twenty, concept: twenty}
-    - {form: hundred, class: num, field: Number and appearance, gloss: a hundred, concept: hundred}
-    - form: thousand
+    - {form: hòndròd, class: num, field: Number and appearance, gloss: a hundred, concept: hundred}
+    - form: thauzònd
       class: num
       field: Number and appearance
       gloss: a thousand
       concept: thousand
-    - form: first
+    - form: fùrst
       class: num
       field: Number and appearance
       gloss: first in ordinal position
       concept: first
-    - {form: sekond, class: num, field: Number and appearance, gloss: second, concept: second}
-    - {form: third, class: num, field: Number and appearance, gloss: third, concept: third}
-    - {form: half, class: num, field: Number and appearance, gloss: half, concept: half}
+    - {form: sekònd, class: num, field: Number and appearance, gloss: second, concept: second}
+    - {form: thùrd, class: num, field: Number and appearance, gloss: third, concept: third}
+    - {form: hàf, class: num, field: Number and appearance, gloss: half, concept: half}
     - {form: meni, class: num, field: Number and appearance, gloss: many, concept: many}
-    - {form: few, class: num, field: Number and appearance, gloss: few, concept: few}
-    - form: none
+    - {form: fyuu, class: num, field: Number and appearance, gloss: few, concept: few}
+    - form: nòn
       class: pron
       field: Number and appearance
       gloss: none; no member of a set or no quantity of something
       concept: none
-    - form: naught
+    - form: naat
       class: pron
       field: Number and appearance
       gloss: nothing; not anything
       concept: none
-    - form: sipher
+    - form: saifòr
       class: num
       field: Number and appearance
       gloss: zero; the numeral denoting no quantity
       concept: zero
-    - form: fourth
+    - form: forth
       class: num
       field: Number and appearance
       gloss: "the ordinal position after third; later positions use fifth, sixth and so on: the fourth man, the twentieth day, the one and twentieth; compound numbers put the ordinal on the last part: the two hundred and fourth"
       concept: ordinal-construction
-    - {form: quarter, class: num, field: Number and appearance, gloss: quarter, concept: quarter}
-    - {form: whole, class: adj, field: Number and appearance, gloss: whole, concept: whole}
-    - {form: all, class: pron, field: Number and appearance, gloss: all, concept: all}
-    - {form: some, class: pron, field: Number and appearance, gloss: some, concept: some}
-    - {form: much, class: num, field: Number and appearance, gloss: much, concept: much}
-    - form: little
+    - {form: kwortòr, class: num, field: Number and appearance, gloss: quarter, concept: quarter}
+    - {form: hol, class: adj, field: Number and appearance, gloss: whole, concept: whole}
+    - {form: aal, class: pron, field: Number and appearance, gloss: all, concept: all}
+    - {form: sòm, class: pron, field: Number and appearance, gloss: some, concept: some}
+    - {form: mòch, class: num, field: Number and appearance, gloss: much, concept: much}
+    - form: lìtòl
       class: num
       field: Number and appearance
       gloss: a small quantity; also small in size as an adjective
       concept: little-quantity
-    - {form: enough, class: num, field: Number and appearance, gloss: enough, concept: enough}
-    - {form: more, class: num, field: Number and appearance, gloss: more, concept: more}
-    - {form: less, class: num, field: Number and appearance, gloss: less, concept: less}
+    - {form: ìnò́f, class: num, field: Number and appearance, gloss: enough, concept: enough}
+    - {form: mor, class: num, field: Number and appearance, gloss: more, concept: more}
+    - {form: les, class: num, field: Number and appearance, gloss: less, concept: less}
     - {form: most, class: num, field: Number and appearance, gloss: most, concept: most}
-    - {form: least, class: num, field: Number and appearance, gloss: least, concept: least}
-    - {form: equal, class: adj, field: Number and appearance, gloss: equal, concept: equal}
-    - {form: each, class: pron, field: Number and appearance, gloss: each, concept: each}
-    - {form: everi, class: adj, field: Number and appearance, gloss: every, concept: every}
+    - {form: liist, class: num, field: Number and appearance, gloss: least, concept: least}
+    - {form: iikwòl, class: adj, field: Number and appearance, gloss: equal, concept: equal}
+    - {form: iich, class: pron, field: Number and appearance, gloss: each, concept: each}
+    - {form: évòri, class: adj, field: Number and appearance, gloss: every, concept: every}
     - {form: both, class: pron, field: Number and appearance, gloss: both, concept: both}
-    - {form: either, class: pron, field: Number and appearance, gloss: either, concept: either}
-    - {form: neither, class: pron, field: Number and appearance, gloss: neither, concept: neither}
-    - form: about
+    - {form: iidhòr, class: pron, field: Number and appearance, gloss: either, concept: either}
+    - {form: niidhòr, class: pron, field: Number and appearance, gloss: neither, concept: neither}
+    - form: òbáut
       class: adv
       field: Number and appearance
       gloss: approximately; near a stated number or amount
       concept: about
-    - {form: almost, class: adv, field: Number and appearance, gloss: almost, concept: almost}
-    - form: presiseli
+    - {form: aalmost, class: adv, field: Number and appearance, gloss: almost, concept: almost}
+    - form: prìsaisli
       class: adv
       field: Number and appearance
       gloss: exactly; with no difference from the stated measure or manner
       concept: exactly
-    - {form: number, class: n, field: Number and appearance, gloss: number, concept: number}
-    - form: quantiti
+    - {form: nòmbòr, class: n, field: Number and appearance, gloss: number, concept: number}
+    - form: kwántòti
       class: n
       field: Number and appearance
       gloss: an amount; how much there is
       concept: amount
-    - form: measure
-      class: v
-      field: Number and appearance
-      gloss: measure
-      concept: measure-verb
-    - form: kount
+    - {form: mezhòr, class: v, field: Number and appearance, gloss: measure, concept: measure-verb}
+    - form: kaunt
       class: v
       field: Number and appearance
       gloss: count
       concept: count-verb
-      variants: [kounted]
-    - {form: blak, class: adj, field: Number and appearance, gloss: black, concept: black}
-    - {form: white, class: adj, field: Number and appearance, gloss: white, concept: white}
+      variants: [kauntìd]
+    - {form: blàk, class: adj, field: Number and appearance, gloss: black, concept: black}
+    - {form: hwait, class: adj, field: Number and appearance, gloss: white, concept: white}
     - {form: red, class: adj, field: Number and appearance, gloss: red, concept: red}
-    - {form: green, class: adj, field: Number and appearance, gloss: green, concept: green}
-    - {form: yellow, class: adj, field: Number and appearance, gloss: yellow, concept: yellow}
-    - {form: blue, class: adj, field: Number and appearance, gloss: blue, concept: blue}
+    - {form: griin, class: adj, field: Number and appearance, gloss: green, concept: green}
+    - {form: yelo, class: adj, field: Number and appearance, gloss: yellow, concept: yellow}
+    - {form: bluu, class: adj, field: Number and appearance, gloss: blue, concept: blue}
     - {form: grei, class: adj, field: Number and appearance, gloss: gray, concept: grey}
-    - {form: brown, class: adj, field: Number and appearance, gloss: brown, concept: brown}
-    - form: lait of kolour
+    - {form: braun, class: adj, field: Number and appearance, gloss: brown, concept: brown}
+    - form: lait òv kòlòr
       class: adj
       field: Number and appearance
       gloss: light in color
       concept: light-colour
-    - {form: pale, class: adj, field: Number and appearance, gloss: pale, concept: pale}
-    - form: letting no lait thruu
+    - {form: peil, class: adj, field: Number and appearance, gloss: pale, concept: pale}
+    - form: letìng no lait thruu
       class: adj
       field: Number and appearance
       gloss: opaque; allowing no light through
       concept: opaque
-    - form: transparent
+    - form: trànsperònt
       class: adj
       field: Number and appearance
       gloss: transparent
       concept: transparent
-    - form: shining
+    - form: shainìng
       class: adj
       field: Number and appearance
       gloss: shiny; reflecting light
       concept: shiny
-    - form: dull
+    - form: dòl
       class: adj
       field: Number and appearance
       gloss: dull in appearance; without shine
       concept: dull-appearance
-    - form: plain
+    - form: plein
       class: adj
       field: Number and appearance
       gloss: plain; without a pattern
       concept: plain-pattern
-    - {form: spotted, class: adj, field: Number and appearance, gloss: spotted, concept: spotted}
-    - form: streaked
+    - {form: spotìd, class: adj, field: Number and appearance, gloss: spotted, concept: spotted}
+    - form: striikt
       class: adj
       field: Number and appearance
       gloss: striped; marked with lines or bands
@@ -1253,37 +1236,37 @@ data:
       field: Doing and being
       gloss: to be
       concept: be
-      variants: [am, art, is, ben, was, wast, wert, were, biin]
-    - form: have
+      variants: [àm, art, ìz, ben, wòz, wast, wùrt, wùr, biin]
+    - form: hàv
       class: v
       field: Doing and being
       gloss: to have
       concept: have
-      variants: [hast, hath, haven, had]
+      variants: [hàst, hàth, hàven, hàd]
     - form: go
       class: v
       field: Doing and being
       gloss: to go
       concept: go
-      variants: [goest, goeth, goen, went, gone, goìng]
-    - form: kome
+      variants: [goest, goeth, goen, went, gaan, goìng]
+    - form: kòm
       class: v
       field: Doing and being
       gloss: to come
       concept: come
-      variants: [komest, kometh, komen, kame]
-    - form: give
+      variants: [kòmest, kòmeth, kòmen, keim]
+    - form: gìv
       class: v
       field: Doing and being
       gloss: to give
       concept: give
-      variants: [gave, given, giveth]
-    - form: take
+      variants: [geiv, gìvòn, gìveth]
+    - form: teik
       class: v
       field: Doing and being
       gloss: to take
       concept: take
-      variants: [taken, taketh, took]
+      variants: [teikòn, teiketh, tùk]
     - form: meik
       class: v
       field: Doing and being
@@ -1295,485 +1278,485 @@ data:
       field: Doing and being
       gloss: to do
       concept: do
-      variants: [dòst, dòth, duuen, did, dòn]
+      variants: [dòst, dòth, duuen, dìd, dòn]
     - form: sei
       class: v
       field: Doing and being
       gloss: to say
       concept: say
       variants: [seist, seith, seien, sed]
-    - form: speak
+    - form: spiik
       class: v
       field: Doing and being
       gloss: to speak
       concept: speak
-      variants: [speakest, speaketh, speaken, spoke, spoken]
+      variants: [spiikest, spiiketh, spiiken, spok, spokòn]
     - form: kno
       class: v
       field: Doing and being
       gloss: to know
       concept: know
       variants: [knoest, knoeth, knoen, knuu, knuuest, knon]
-    - form: think
+    - form: thìngk
       class: v
       field: Doing and being
       gloss: to think
       concept: think
-      variants: [thought]
+      variants: [thaat]
     - form: lòv
       class: v
       field: Feelings and affections
       gloss: to feel love or affection for someone or something
       variants: [lòvest, lòveth, lòven, lòvd]
-    - form: to desire
+    - form: tuu dìzaiòr
       class: v
       field: Doing and being
       gloss: to want or wish for
       concept: want
-    - {form: live, class: v, field: Doing and being, gloss: to live, concept: live}
-    - form: die
+    - {form: lìv, class: v, field: Doing and being, gloss: to live, concept: live}
+    - form: dai
       class: v
       field: Doing and being
       gloss: to die
       concept: die
-      variants: [died, dieth]
-    - form: walk
+      variants: [daid, daieth]
+    - form: waak
       class: v
       field: Doing and being
       gloss: to walk
       concept: walk
-      variants: [walked, walkest]
-    - form: run
+      variants: [waakt, waakest]
+    - form: ròn
       class: v
       field: Doing and being
       gloss: to run
       concept: run
-      variants: [ran, runneth]
+      variants: [ràn, ròneth]
     - form: sìt
       class: v
       field: Doing and being
       gloss: to sit
       concept: sit
-      variants: [sat, sìteth, sìtìng]
-    - form: stand
+      variants: [sàt, sìteth, sìtìng]
+    - form: stànd
       class: v
       field: Doing and being
       gloss: to stand
       concept: stand
-      variants: [standen, standing, stood]
-    - {form: lie down, class: v, field: Doing and being, gloss: to lie down, concept: lie-down}
+      variants: [stànden, stàndìng, stùd]
+    - {form: lai daun, class: v, field: Doing and being, gloss: to lie down, concept: lie-down}
     - form: hold
       class: v
       field: Doing and being
       gloss: to hold
       concept: hold
-      variants: [held, holden]
-    - form: bring
+      variants: [held, holdòn]
+    - form: brìng
       class: v
       field: Doing and being
       gloss: to bring
       concept: bring
-      variants: [bringen, bringeth, brought]
+      variants: [brìngen, brìngeth, braat]
     - {form: pùt, class: v, field: Doing and being, gloss: to put, concept: put}
-    - form: find
+    - form: faind
       class: v
       field: Doing and being
       gloss: to find
       concept: find
-      variants: [found]
-    - form: lose
+      variants: [faund]
+    - form: luuz
       class: v
       field: Doing and being
       gloss: to lose
       concept: lose
       variants: [lost]
-    - form: open
+    - form: opòn
       class: v
       field: Doing and being
       gloss: to open
       concept: open
-      variants: [opened]
-    - {form: shut, class: v, field: Doing and being, gloss: to close, concept: close}
-    - form: begin
+      variants: [opònd]
+    - {form: shòt, class: v, field: Doing and being, gloss: to close, concept: close}
+    - form: bìgì́n
       class: v
       field: Doing and being
       gloss: to begin
       concept: begin
-      variants: [began]
-    - {form: to end, class: v, field: Doing and being, gloss: to end, concept: end}
-    - {form: have being, class: v, field: Doing and being, gloss: to exist, concept: exist}
-    - {form: belong, class: v, field: Doing and being, gloss: to belong, concept: belong}
-    - {form: bekome, class: v, field: Doing and being, gloss: to become, concept: become}
-    - {form: remain, class: v, field: Doing and being, gloss: to remain, concept: remain}
-    - form: leave
+      variants: [bìgà́n]
+    - {form: tuu end, class: v, field: Doing and being, gloss: to end, concept: end}
+    - {form: hàv biiìng, class: v, field: Doing and being, gloss: to exist, concept: exist}
+    - {form: bìlóng, class: v, field: Doing and being, gloss: to belong, concept: belong}
+    - {form: bìkò́m, class: v, field: Doing and being, gloss: to become, concept: become}
+    - {form: rìméin, class: v, field: Doing and being, gloss: to remain, concept: remain}
+    - form: liiv
       class: v
       field: Doing and being
       gloss: to leave
       concept: leave
-      variants: [leaven]
-    - {form: arrive, class: v, field: Doing and being, gloss: to arrive, concept: arrive}
-    - {form: krawl, class: v, field: Doing and being, gloss: to crawl, concept: crawl}
-    - {form: klimb, class: v, field: Doing and being, gloss: to climb, concept: climb}
-    - {form: leap, class: v, field: Doing and being, gloss: to jump, concept: jump}
-    - form: fall
+      variants: [liiven]
+    - {form: òráiv, class: v, field: Doing and being, gloss: to arrive, concept: arrive}
+    - {form: kraal, class: v, field: Doing and being, gloss: to crawl, concept: crawl}
+    - {form: klaim, class: v, field: Doing and being, gloss: to climb, concept: climb}
+    - {form: liip, class: v, field: Doing and being, gloss: to jump, concept: jump}
+    - form: faal
       class: v
       field: Doing and being
       gloss: to fall
       concept: fall
-      variants: [falleth]
-    - form: rise
+      variants: [faaleth]
+    - form: raiz
       class: v
       field: Doing and being
       gloss: to rise
       concept: rise
-      variants: [risen, riseth, rising, rose]
-    - {form: enter, class: v, field: Doing and being, gloss: to enter, concept: enter}
-    - form: go out
+      variants: [rìzòn, raizeth, raizìng, roz]
+    - {form: entòr, class: v, field: Doing and being, gloss: to enter, concept: enter}
+    - form: go aut
       class: v
       field: Doing and being
       gloss: to exit; to leave a place
       concept: exit
-    - {form: return, class: v, field: Doing and being, gloss: to return, concept: return}
-    - form: follow
+    - {form: rìtù́rn, class: v, field: Doing and being, gloss: to return, concept: return}
+    - form: folo
       class: v
       field: Doing and being
       gloss: to follow
       concept: follow
-      variants: [following]
-    - {form: lead, class: v, field: Doing and being, gloss: to lead, concept: lead}
-    - form: karri
+      variants: [fóloìng]
+    - {form: liid, class: v, field: Doing and being, gloss: to lead, concept: lead}
+    - form: kàri
       class: v
       field: Doing and being
       gloss: to carry
       concept: carry
-      variants: [karriest, karrieth, karryen, karried, karrying]
-    - form: move
+      variants: [kà́riest, kà́rieth, kàryen, kàrid, kà́riìng]
+    - form: muuv
       class: v
       field: Doing and being
       gloss: to move
       concept: move
-      variants: [moveth]
-    - form: push
+      variants: [muuveth]
+    - form: pùsh
       class: v
       field: Doing and being
       gloss: to push
       concept: push
-      variants: [pushed]
-    - form: pull
+      variants: [pùsht]
+    - form: pùl
       class: v
       field: Doing and being
       gloss: to pull
       concept: pull
-      variants: [pulled]
-    - {form: lift, class: v, field: Doing and being, gloss: to lift, concept: lift}
+      variants: [pùld]
+    - {form: lìft, class: v, field: Doing and being, gloss: to lift, concept: lift}
     - {form: drop, class: v, field: Doing and being, gloss: to drop, concept: drop}
-    - form: throw
+    - form: thro
       class: v
       field: Doing and being
       gloss: to throw
       concept: throw
       variants: [thruu]
-    - {form: katch, class: v, field: Doing and being, gloss: to catch, concept: catch}
-    - {form: build, class: v, field: Doing and being, gloss: to build, concept: build}
-    - {form: kreate, class: v, field: Doing and being, gloss: to create, concept: create}
-    - form: break
+    - {form: kàch, class: v, field: Doing and being, gloss: to catch, concept: catch}
+    - {form: bìld, class: v, field: Doing and being, gloss: to build, concept: build}
+    - {form: kriéit, class: v, field: Doing and being, gloss: to create, concept: create}
+    - form: breik
       class: v
       field: Doing and being
       gloss: to break
       concept: break
-      variants: [broke]
-    - {form: destroi, class: v, field: Doing and being, gloss: to destroy, concept: destroy}
+      variants: [brok]
+    - {form: dìstrói, class: v, field: Doing and being, gloss: to destroy, concept: destroy}
     - {form: mend, class: v, field: Doing and being, gloss: to repair, concept: repair}
-    - {form: to change, class: v, field: Doing and being, gloss: to change, concept: change-verb}
-    - form: tell
+    - {form: tuu cheinj, class: v, field: Doing and being, gloss: to change, concept: change-verb}
+    - form: tel
       class: v
       field: Doing and being
       gloss: to tell
       concept: tell
-      variants: [telling, told]
-    - form: ask
+      variants: [telìng, told]
+    - form: àsk
       class: v
       field: Doing and being
       gloss: to ask
       concept: ask
-      variants: [asked, asketh, asking]
-    - form: answer
+      variants: [àskt, àsketh, àskìng]
+    - form: ànsòr
       class: v
       field: Doing and being
       gloss: to answer
       concept: answer
-      variants: [answered, answeren]
-    - form: kall
+      variants: [ànsòrd, à́nsòren]
+    - form: kaal
       class: v
       field: Doing and being
       gloss: to call
       concept: call
-      variants: [kalled, kalleth]
-    - form: kri aloud
+      variants: [kaald, kaaleth]
+    - form: krai òláud
       class: v
       field: Doing and being
       gloss: to shout
       concept: shout
-      variants: [krying]
-    - {form: whisper, class: v, field: Doing and being, gloss: to whisper, concept: whisper}
-    - form: meik plain
+      variants: [kraiìng]
+    - {form: hwìspòr, class: v, field: Doing and being, gloss: to whisper, concept: whisper}
+    - form: meik plein
       class: v
       field: Doing and being
       gloss: to explain; to make a meaning clear
       concept: explain
-    - form: to name
+    - form: tuu neim
       class: v
       field: Doing and being
       gloss: to name
       concept: name-verb
-      variants: [naming]
-    - {form: believe, class: v, field: Doing and being, gloss: to believe, concept: believe}
-    - form: understand
+      variants: [neimìng]
+    - {form: bìlíiv, class: v, field: Doing and being, gloss: to believe, concept: believe}
+    - form: òndòrstà́nd
       class: v
       field: Doing and being
       gloss: to understand
       concept: understand
-    - form: remember
+    - form: rìmembòr
       class: v
       field: Doing and being
       gloss: to remember
       concept: remember
-      variants: [rememberen]
-    - {form: forget, class: v, field: Doing and being, gloss: to forget, concept: forget}
-    - {form: learn, class: v, field: Doing and being, gloss: to learn, concept: learn}
-    - form: teach
+      variants: [rìmémbòren]
+    - {form: fòrgét, class: v, field: Doing and being, gloss: to forget, concept: forget}
+    - {form: lùrn, class: v, field: Doing and being, gloss: to learn, concept: learn}
+    - form: tiich
       class: v
       field: Doing and being
       gloss: to teach
       concept: teach
-      variants: [taught]
-    - form: determine
+      variants: [taat]
+    - form: dòtùrmòn
       class: v
       field: Doing and being
       gloss: to decide; to settle on a course of action
       concept: decide
-    - {form: imagine, class: v, field: Doing and being, gloss: to imagine, concept: imagine}
-    - {form: need, class: v, field: Doing and being, gloss: to need, concept: need-verb}
-    - {form: wish, class: v, field: Doing and being, gloss: to wish, concept: wish-verb}
-    - {form: to hope, class: v, field: Doing and being, gloss: to hope, concept: hope-verb}
-    - {form: intend, class: v, field: Doing and being, gloss: to intend, concept: intend}
-    - {form: choose, class: v, field: Doing and being, gloss: to choose, concept: choose}
-    - form: like better
+    - {form: ìmàjòn, class: v, field: Doing and being, gloss: to imagine, concept: imagine}
+    - {form: niid, class: v, field: Doing and being, gloss: to need, concept: need-verb}
+    - {form: wìsh, class: v, field: Doing and being, gloss: to wish, concept: wish-verb}
+    - {form: tuu hop, class: v, field: Doing and being, gloss: to hope, concept: hope-verb}
+    - {form: ìnténd, class: v, field: Doing and being, gloss: to intend, concept: intend}
+    - {form: chuuz, class: v, field: Doing and being, gloss: to choose, concept: choose}
+    - form: laik betòr
       class: v
       field: Doing and being
       gloss: to prefer one thing to another
       concept: prefer
-    - form: attempt
+    - form: òtémpt
       class: v
       field: Doing and being
       gloss: to try; to make an effort
       concept: try
-    - form: seek
+    - form: siik
       class: v
       field: Doing and being
       gloss: to search for something
       concept: search
-    - form: meet
+    - form: miit
       class: v
       field: Doing and being
       gloss: to meet
       concept: meet
-      variants: [meeteth, met]
+      variants: [miiteth, met]
     - {form: help, class: v, field: Doing and being, gloss: to help, concept: help}
-    - {form: share, class: v, field: Doing and being, gloss: to share, concept: share}
-    - {form: trade, class: v, field: Doing and being, gloss: to trade, concept: trade}
+    - {form: sher, class: v, field: Doing and being, gloss: to share, concept: share}
+    - {form: treid, class: v, field: Doing and being, gloss: to trade, concept: trade}
     - {form: bai, class: v, field: Doing and being, gloss: to buy, concept: buy}
-    - {form: sell, class: v, field: Doing and being, gloss: to sell, concept: sell}
-    - {form: promise, class: v, field: Doing and being, gloss: to promise, concept: promise-verb}
-    - {form: thank, class: v, field: Doing and being, gloss: to thank, concept: thank-verb}
-    - {form: forgive, class: v, field: Doing and being, gloss: to forgive, concept: forgive-verb}
-    - {form: refuse, class: v, field: Doing and being, gloss: to refuse, concept: refuse-verb}
-    - {form: agree, class: v, field: Doing and being, gloss: to agree, concept: agree-verb}
-    - form: fight
+    - {form: sel, class: v, field: Doing and being, gloss: to sell, concept: sell}
+    - {form: promòs, class: v, field: Doing and being, gloss: to promise, concept: promise-verb}
+    - {form: thàngk, class: v, field: Doing and being, gloss: to thank, concept: thank-verb}
+    - {form: fòrgì́v, class: v, field: Doing and being, gloss: to forgive, concept: forgive-verb}
+    - {form: ròfyúuz, class: v, field: Doing and being, gloss: to refuse, concept: refuse-verb}
+    - {form: ògríi, class: v, field: Doing and being, gloss: to agree, concept: agree-verb}
+    - form: fait
       class: v
       field: Doing and being
       gloss: to fight
       concept: fight
-      variants: [fighten, fighting]
-    - form: strike
+      variants: [faiten, faitìng]
+    - form: straik
       class: v
       field: Doing and being
       gloss: to hit
       concept: hit
-      variants: [striketh, struk]
-    - form: kill
+      variants: [straiketh, stròk]
+    - form: kìl
       class: v
       field: Doing and being
       gloss: to kill
       concept: kill
-      variants: [killed]
-    - {form: defend, class: v, field: Doing and being, gloss: to defend, concept: defend}
-    - {form: assail, class: v, field: Doing and being, gloss: to attack, concept: attack}
-    - form: flee
+      variants: [kìld]
+    - {form: dìfénd, class: v, field: Doing and being, gloss: to defend, concept: defend}
+    - {form: òséil, class: v, field: Doing and being, gloss: to attack, concept: attack}
+    - form: flii
       class: v
       field: Doing and being
       gloss: to flee
       concept: flee
       variants: [fled]
-    - {form: threaten, class: v, field: Doing and being, gloss: to threaten, concept: threaten}
-    - form: sease
+    - {form: thretòn, class: v, field: Doing and being, gloss: to threaten, concept: threaten}
+    - form: siis
       class: v
       field: Doing and being
       gloss: to stop; to come to an end or stop doing something
       concept: stop
-    - {form: kontinue, class: v, field: Doing and being, gloss: to continue, concept: continue}
-    - form: tarri
+    - {form: kòntì́niu, class: v, field: Doing and being, gloss: to continue, concept: continue}
+    - form: tàri
       class: v
       field: Doing and being
       gloss: to wait; to remain for a time
       concept: wait
-    - {form: kome to pass, class: v, field: Doing and being, gloss: to happen, concept: happen}
-    - form: kneel
+    - {form: kòm tuu pàs, class: v, field: Doing and being, gloss: to happen, concept: happen}
+    - form: kniil
       class: v
       field: Doing and being
       gloss: to kneel
       concept: kneel
-      variants: [kneeleth]
+      variants: [kniileth]
     - {form: bend, class: v, field: Doing and being, gloss: to bend, concept: bend}
-    - {form: lean, class: v, field: Doing and being, gloss: to lean, concept: lean}
-    - {form: kover, class: v, field: Doing and being, gloss: to cover, concept: cover-verb}
-    - {form: unkover, class: v, field: Doing and being, gloss: to uncover, concept: uncover}
-    - {form: hide, class: v, field: Doing and being, gloss: to hide, concept: hide}
-    - {form: reveal, class: v, field: Doing and being, gloss: to reveal, concept: reveal}
-    - {form: to lok, class: v, field: Doing and being, gloss: to lock, concept: lock-verb}
-    - {form: unlok, class: v, field: Doing and being, gloss: to unlock, concept: unlock}
-    - {form: here, class: adv, field: Place and time, gloss: here, concept: here}
-    - {form: there, class: adv, field: Place and time, gloss: there, concept: there}
-    - {form: somewhere, class: adv, field: Place and time, gloss: somewhere, concept: somewhere}
-    - {form: nowhere, class: adv, field: Place and time, gloss: nowhere, concept: nowhere}
-    - {form: everiwhere, class: adv, field: Place and time, gloss: everywhere, concept: everywhere}
-    - {form: near, class: adv, field: Place and time, gloss: near, concept: near}
+    - {form: liin, class: v, field: Doing and being, gloss: to lean, concept: lean}
+    - {form: kòvòr, class: v, field: Doing and being, gloss: to cover, concept: cover-verb}
+    - {form: ònkòvòr, class: v, field: Doing and being, gloss: to uncover, concept: uncover}
+    - {form: haid, class: v, field: Doing and being, gloss: to hide, concept: hide}
+    - {form: rìvíil, class: v, field: Doing and being, gloss: to reveal, concept: reveal}
+    - {form: tuu lok, class: v, field: Doing and being, gloss: to lock, concept: lock-verb}
+    - {form: ònlók, class: v, field: Doing and being, gloss: to unlock, concept: unlock}
+    - {form: hiir, class: adv, field: Place and time, gloss: here, concept: here}
+    - {form: dher, class: adv, field: Place and time, gloss: there, concept: there}
+    - {form: sòmwer, class: adv, field: Place and time, gloss: somewhere, concept: somewhere}
+    - {form: nower, class: adv, field: Place and time, gloss: nowhere, concept: nowhere}
+    - {form: évriwer, class: adv, field: Place and time, gloss: everywhere, concept: everywhere}
+    - {form: niir, class: adv, field: Place and time, gloss: near, concept: near}
     - {form: far, class: adv, field: Place and time, gloss: far, concept: far}
-    - {form: beside, class: part, field: Place and time, gloss: beside, concept: beside}
-    - {form: between, class: part, field: Place and time, gloss: between, concept: between}
-    - {form: among, class: part, field: Place and time, gloss: among, concept: among}
-    - {form: above, class: part, field: Place and time, gloss: above, concept: above}
-    - {form: below, class: part, field: Place and time, gloss: below, concept: below}
-    - {form: under, class: part, field: Place and time, gloss: under, concept: under}
-    - {form: over, class: part, field: Place and time, gloss: over, concept: over}
-    - form: within
+    - {form: bìsáid, class: part, field: Place and time, gloss: beside, concept: beside}
+    - {form: bìtwíin, class: part, field: Place and time, gloss: between, concept: between}
+    - {form: òmò́ng, class: part, field: Place and time, gloss: among, concept: among}
+    - {form: òbò́v, class: part, field: Place and time, gloss: above, concept: above}
+    - {form: bìló, class: part, field: Place and time, gloss: below, concept: below}
+    - {form: òndòr, class: part, field: Place and time, gloss: under, concept: under}
+    - {form: ovòr, class: part, field: Place and time, gloss: over, concept: over}
+    - form: wìdhì́n
       class: part
       field: Place and time
       gloss: inside; in the interior of
       concept: inside
-    - form: without
+    - form: wìtháut
       class: part
       field: Place and time
       gloss: outside; beyond a place's boundary, as in without the gate
       concept: outside
-    - {form: beyond, class: part, field: Place and time, gloss: beyond, concept: beyond}
-    - form: before
+    - {form: bìónd, class: part, field: Place and time, gloss: beyond, concept: beyond}
+    - form: bìfór
       class: part
       field: Place and time
       gloss: ["in front of, in space", "earlier than, in time"]
       concept: [before-spatial, before-time]
-    - {form: behind, class: part, field: Place and time, gloss: behind, concept: behind}
-    - form: the left hand
+    - {form: bìháind, class: part, field: Place and time, gloss: behind, concept: behind}
+    - form: dhò left hànd
       class: n
       field: Place and time
       gloss: the left side or direction
       concept: left-direction
-    - form: the rait hand
+    - form: dhò rait hànd
       class: n
       field: Place and time
       gloss: the right side or direction
       concept: right-direction
-    - {form: midst, class: n, field: Place and time, gloss: the center or middle, concept: center}
-    - {form: up, class: adv, field: Place and time, gloss: up, concept: up}
-    - {form: down, class: adv, field: Place and time, gloss: down, concept: down}
-    - {form: forward, class: adv, field: Place and time, gloss: forward, concept: forward}
-    - {form: bakward, class: adv, field: Place and time, gloss: backward, concept: backward}
-    - {form: toward, class: part, field: Place and time, gloss: toward, concept: toward}
-    - {form: awai, class: adv, field: Place and time, gloss: away, concept: away}
+    - {form: mìdst, class: n, field: Place and time, gloss: the center or middle, concept: center}
+    - {form: òp, class: adv, field: Place and time, gloss: up, concept: up}
+    - {form: daun, class: adv, field: Place and time, gloss: down, concept: down}
+    - {form: forwòrd, class: adv, field: Place and time, gloss: forward, concept: forward}
+    - {form: bàkwòrd, class: adv, field: Place and time, gloss: backward, concept: backward}
+    - {form: tòwórd, class: part, field: Place and time, gloss: toward, concept: toward}
+    - {form: òwéi, class: adv, field: Place and time, gloss: away, concept: away}
     - {form: thruu, class: part, field: Place and time, gloss: through, concept: through}
-    - {form: akross, class: part, field: Place and time, gloss: across, concept: across}
-    - form: round about
+    - {form: òkrós, class: part, field: Place and time, gloss: across, concept: across}
+    - form: raund òbáut
       class: part
       field: Place and time
       gloss: around; on all sides of
       concept: around
-    - {form: in, class: part, field: Place and time, gloss: in, concept: in}
+    - {form: ìn, class: part, field: Place and time, gloss: in, concept: in}
     - {form: on, class: part, field: Place and time, gloss: on, concept: on}
-    - {form: at, class: part, field: Place and time, gloss: at, concept: at}
-    - {form: from, class: part, field: Place and time, gloss: from, concept: from}
-    - {form: to, class: part, field: Place and time, gloss: to, concept: to}
-    - form: plase
+    - {form: àt, class: part, field: Place and time, gloss: at, concept: at}
+    - {form: fròm, class: part, field: Place and time, gloss: from, concept: from}
+    - {form: tuu, class: part, field: Place and time, gloss: to, concept: to}
+    - form: pleis
       class: n
       field: Place and time
       gloss: a place; a location
       concept: place-noun
-    - form: where a thing standeth
+    - form: hwer ò thìng stàndeth
       class: n
       field: Place and time
       gloss: position; the place occupied by something
       concept: position
-    - form: which wei
+    - form: hwìch wei
       class: n
       field: Place and time
       gloss: direction; the way something faces or goes
       concept: direction
-    - {form: distanse, class: n, field: Place and time, gloss: distance, concept: distance}
+    - {form: dìstòns, class: n, field: Place and time, gloss: distance, concept: distance}
     - {form: taim, class: n, field: Place and time, gloss: time, concept: time, variants: [taimz]}
-    - {form: moment, class: n, field: Place and time, gloss: moment, concept: moment}
+    - {form: momònt, class: n, field: Place and time, gloss: moment, concept: moment}
     - {form: dei, class: n, field: Place and time, gloss: day, concept: day, variants: [deiz]}
-    - form: night
+    - form: nait
       class: n
       field: Place and time
       gloss: night
       concept: night
-      variants: [nights]
-    - {form: morning, class: n, field: Place and time, gloss: morning, concept: morning}
-    - {form: noon, class: n, field: Place and time, gloss: noon, concept: noon}
-    - form: evening
+      variants: [naits]
+    - {form: mornìng, class: n, field: Place and time, gloss: morning, concept: morning}
+    - {form: nuun, class: n, field: Place and time, gloss: noon, concept: noon}
+    - form: iivnìng
       class: n
       field: Place and time
       gloss: evening
       concept: evening
-      variants: [eveninges]
-    - {form: midnight, class: n, field: Place and time, gloss: midnight, concept: midnight}
+      variants: [íivnìnges]
+    - {form: mìdnait, class: n, field: Place and time, gloss: midnight, concept: midnight}
     - {form: nau, class: adv, field: Place and time, gloss: now, concept: now}
-    - form: then
+    - form: dhen
       class: adv
       field: Place and time
       gloss: [at that time, introducing the consequence of a condition]
       concept: [then, then-conditional]
     - {form: tòdéi, class: adv, field: Place and time, gloss: today, concept: today}
-    - {form: yesterdai, class: adv, field: Place and time, gloss: yesterday, concept: yesterday}
-    - {form: tomorrow, class: adv, field: Place and time, gloss: tomorrow, concept: tomorrow}
-    - form: taim past
+    - {form: yéstòrdei, class: adv, field: Place and time, gloss: yesterday, concept: yesterday}
+    - {form: tòmoro, class: adv, field: Place and time, gloss: tomorrow, concept: tomorrow}
+    - form: taim pàst
       class: n
       field: Place and time
       gloss: the past; time that has already passed
       concept: past
-    - form: the present taim
+    - form: dhò prezònt taim
       class: n
       field: Place and time
       gloss: the present; the time now occurring
       concept: present
-    - form: taim to kome
+    - form: taim tuu kòm
       class: n
       field: Place and time
       gloss: the future; time that has not yet arrived
       concept: future
-    - {form: after, class: part, field: Place and time, gloss: after, concept: after}
-    - {form: during, class: part, field: Place and time, gloss: during, concept: during}
-    - {form: while, class: conj, field: Place and time, gloss: while, concept: while}
-    - {form: until, class: part, field: Place and time, gloss: until, concept: until}
-    - form: sinse
+    - {form: àftòr, class: part, field: Place and time, gloss: after, concept: after}
+    - {form: dùrìng, class: part, field: Place and time, gloss: during, concept: during}
+    - {form: hwail, class: conj, field: Place and time, gloss: while, concept: while}
+    - {form: òntì́l, class: part, field: Place and time, gloss: until, concept: until}
+    - form: sìns
       class: part
       field: Place and time
       gloss: from a stated past time until now
       concept: since-time
-    - {form: alwais, class: adv, field: Place and time, gloss: always, concept: always}
-    - {form: often, class: adv, field: Place and time, gloss: often, concept: often}
-    - {form: sometimes, class: adv, field: Place and time, gloss: sometimes, concept: sometimes}
-    - {form: seldom, class: adv, field: Place and time, gloss: rarely; not often, concept: rarely}
-    - {form: never, class: adv, field: Place and time, gloss: never, concept: never}
+    - {form: aalweiz, class: adv, field: Place and time, gloss: always, concept: always}
+    - {form: ofòn, class: adv, field: Place and time, gloss: often, concept: often}
+    - {form: sòmtaimz, class: adv, field: Place and time, gloss: sometimes, concept: sometimes}
+    - {form: seldòm, class: adv, field: Place and time, gloss: rarely; not often, concept: rarely}
+    - {form: nevòr, class: adv, field: Place and time, gloss: never, concept: never}
     - form: long
       class: adj
       field: Place and time
@@ -1784,71 +1767,71 @@ data:
       field: Place and time
       gloss: [lasting a short time, having little length in space]
       concept: [short-duration, short]
-    - form: brief
+    - form: briif
       class: adj
       field: Place and time
       gloss: brief in duration
       concept: brief-duration
-    - form: lasting
+    - form: làstìng
       class: adj
       field: Place and time
       gloss: lasting; continuing for a sustained time
       concept: lasting-duration
-    - {form: again, class: adv, field: Place and time, gloss: again, concept: again}
-    - {form: onse, class: adv, field: Place and time, gloss: once, concept: once}
-    - {form: twise, class: adv, field: Place and time, gloss: twice, concept: twice}
-    - form: again and again
+    - {form: ògén, class: adv, field: Place and time, gloss: again, concept: again}
+    - {form: wòns, class: adv, field: Place and time, gloss: once, concept: once}
+    - {form: twais, class: adv, field: Place and time, gloss: twice, concept: twice}
+    - form: ògén ànd ògén
       class: adv
       field: Place and time
       gloss: repeatedly; many times
       concept: repeatedly
-    - {form: alreadi, class: adv, field: Place and time, gloss: already, concept: already}
-    - {form: still, class: adv, field: Place and time, gloss: still, concept: still}
+    - {form: alredi, class: adv, field: Place and time, gloss: already, concept: already}
+    - {form: stìl, class: adv, field: Place and time, gloss: still, concept: still}
     - form: yet
       class: adv
       field: Place and time
       gloss: [up to this time; still, however; introducing a contrast]
       concept: [yet, however]
-    - {form: soon, class: adv, field: Place and time, gloss: soon, concept: soon}
-    - form: afterward
+    - {form: suun, class: adv, field: Place and time, gloss: soon, concept: soon}
+    - form: à́ftòrwòrd
       class: adv
       field: Place and time
       gloss: later; at a subsequent time
       concept: later
-    - {form: earli, class: adv, field: Place and time, gloss: early, concept: early}
-    - {form: late, class: adv, field: Place and time, gloss: late, concept: late}
-    - form: first of all
+    - {form: ùrli, class: adv, field: Place and time, gloss: early, concept: early}
+    - {form: leit, class: adv, field: Place and time, gloss: late, concept: late}
+    - form: fùrst òv aal
       class: adv
       field: Place and time
       gloss: first; before the other events in a sequence
       concept: first-sequence
     - {form: nekst, class: adj, field: Place and time, gloss: next, concept: next}
-    - {form: last, class: adj, field: Place and time, gloss: last, concept: last}
-    - form: at last
+    - {form: làst, class: adj, field: Place and time, gloss: last, concept: last}
+    - form: àt làst
       class: adv
       field: Place and time
       gloss: finally; at the end of a sequence
       concept: finally
-    - {form: season, class: n, field: Place and time, gloss: season, concept: season}
-    - {form: year, class: n, field: Place and time, gloss: year, concept: year, variants: [years]}
-    - {form: month, class: n, field: Place and time, gloss: month, concept: month}
-    - form: daibreak
+    - {form: siizòn, class: n, field: Place and time, gloss: season, concept: season}
+    - {form: yiir, class: n, field: Place and time, gloss: year, concept: year, variants: [yiirz]}
+    - {form: mònth, class: n, field: Place and time, gloss: month, concept: month}
+    - form: deibreik
       class: n
       field: Place and time
       gloss: dawn; the first light of day
       concept: dawn
-    - form: twilight
+    - form: twailait
       class: n
       field: Place and time
       gloss: dusk; the fading light after sunset
       concept: dusk
-    - form: I
+    - form: Ai
       class: pron
       field: Reference and questions
       gloss: the speaker as subject; me as object
       concept: i
       variants: [mii]
-    - form: mi
+    - form: mai
       class: pron
       field: Reference and questions
       gloss: possession by the speaker; mine when standing alone
@@ -1860,188 +1843,188 @@ data:
       gloss: one addressee as subject; thee as object, whether familiar or formal
       concept: you-reference
       variants: [dhii]
-    - form: ye
+    - form: yii
       class: pron
       field: Reference and questions
       gloss: plural addressees as subject; you as object
       concept: you-reference
-      variants: [you]
+      variants: [yuu]
     - form: dhai
       class: pron
       field: Reference and questions
       gloss: possession by one addressee; thine when standing alone or optionally before a vowel sound
       concept: your
       variants: [dhain]
-    - form: your
+    - form: yor
       class: pron
       field: Reference and questions
       gloss: possession by plural addressees; yours when standing alone
       concept: your
-      variants: [yours]
+      variants: [yorz]
     - form: hii
       class: pron
       field: Reference and questions
       gloss: a male person as subject; him as object
       concept: he
-      variants: [him]
+      variants: [hìm]
     - form: shii
       class: pron
       field: Reference and questions
       gloss: a female person as subject; her as object
       concept: she
-      variants: [her]
-    - {form: it, class: pron, field: Reference and questions, gloss: it, concept: it}
-    - form: thei
+      variants: [hùr]
+    - {form: ìt, class: pron, field: Reference and questions, gloss: it, concept: it}
+    - form: dhei
       class: pron
       field: Reference and questions
       gloss: several people or things as subject; them as object
       concept: they
-      variants: [them]
-    - form: we
+      variants: [dhem]
+    - form: wii
       class: pron
       field: Reference and questions
       gloss: the speaker and others as subject; us as object
       concept: we
-      variants: [us]
-    - form: our
+      variants: [òs]
+    - form: aur
       class: pron
       field: Reference and questions
       gloss: possession by the speaker and others; ours when standing alone
       concept: our
-      variants: [ours]
-    - {form: this, class: dem, field: Reference and questions, gloss: this, concept: this}
-    - {form: that, class: dem, field: Reference and questions, gloss: that, concept: that}
+      variants: [aurz]
+    - {form: dhìs, class: dem, field: Reference and questions, gloss: this, concept: this}
+    - {form: dhàt, class: dem, field: Reference and questions, gloss: that, concept: that}
     - {form: dhiiz, class: dem, field: Reference and questions, gloss: these, concept: these}
-    - {form: those, class: dem, field: Reference and questions, gloss: those, concept: those}
-    - form: somebodi
+    - {form: dhoz, class: dem, field: Reference and questions, gloss: those, concept: those}
+    - form: sò́mbodi
       class: pron
       field: Reference and questions
       gloss: someone; an unspecified person
       concept: someone
-    - form: eni man
+    - form: eni màn
       class: pron
       field: Reference and questions
       gloss: anyone; any person, with man used generically rather than restricted to male people
       concept: anyone
-    - form: everi one
+    - form: évòri wòn
       class: pron
       field: Reference and questions
       gloss: everyone; all the people in question
       concept: everyone
-    - form: no man
+    - form: no màn
       class: pron
       field: Reference and questions
       gloss: no one; no person, with man used generically
       concept: no-one
-    - form: something
+    - form: sòmthìng
       class: pron
       field: Reference and questions
       gloss: something
       concept: something
-    - form: enithing
+    - form: énithìng
       class: pron
       field: Reference and questions
       gloss: anything
       concept: anything
-    - form: all things
+    - form: aal thìngz
       class: pron
       field: Reference and questions
       gloss: everything
       concept: everything
-    - form: oneself
+    - form: wònsélf
       class: pron
       field: Reference and questions
       gloss: reflexive reference; use myself, thyself, himself, herself, itself, ourselves, yourselves or themselves to match the person
       concept: self
-      variants: [miself, dhaisélf, himself, herself, itself, ourselves, yourselves, themselves]
-    - {form: other, class: adj, field: Reference and questions, gloss: other, concept: other}
-    - form: another
+      variants: [maisélf, dhaisélf, hìmsélf, hòrsélf, ìtsélf, aursélvz, yorsélvz, dhemsélvz]
+    - {form: òdhòr, class: adj, field: Reference and questions, gloss: other, concept: other}
+    - form: ònòdhòr
       class: pron
       field: Reference and questions
       gloss: another
       concept: another
-    - {form: same, class: adj, field: Reference and questions, gloss: same, concept: same}
-    - form: different
+    - {form: seim, class: adj, field: Reference and questions, gloss: same, concept: same}
+    - form: dì́fòrònt
       class: adj
       field: Reference and questions
       gloss: different
       concept: different
-    - form: "Who art dhau."
+    - form: "Huu art dhau."
       class: call
       field: Reference and questions
       gloss: Who are you? A question asking for a person's identity; who introduces questions about a person
       concept: question-who
-    - form: "What is this."
+    - form: "Hwòt ìz dhìs."
       class: call
       field: Reference and questions
       gloss: What is this? A question asking what a thing is; what asks about a thing or action
       concept: question-what
-    - form: "Which wilt dhau have."
+    - form: "Hwìch wìlt dhau hàv."
       class: call
       field: Reference and questions
       gloss: Which will you have? A question choosing among alternatives; which asks for a selection
       concept: question-which
-    - form: "Where art dhau."
+    - form: "Hwer art dhau."
       class: call
       field: Reference and questions
       gloss: Where are you? A question asking for a location; where asks about place
       concept: question-where
-    - form: "When wilt dhau kome."
+    - form: "Hwen wìlt dhau kòm."
       class: call
       field: Reference and questions
       gloss: When will you come? A question asking for a time; when asks about time
       concept: question-when
-    - form: "Wherefore weepest dhau."
+    - form: "Hwerfór wiipest dhau."
       class: call
       field: Reference and questions
       gloss: Why are you crying? A question asking for a reason; why asks about cause or motive
       concept: question-why
-    - form: "How farest dhau."
+    - form: "Hau ferest dhau."
       class: call
       field: Reference and questions
       gloss: How are you? A question asking about condition; how also asks about manner or means
       concept: question-how
-    - form: "How meni ben there."
+    - form: "Hau meni ben dher."
       class: call
       field: Reference and questions
       gloss: How many are there? A question asking the number of countable things
       concept: question-how-many
-    - form: "How much wilt dhau give."
+    - form: "Hau mòch wìlt dhau gìv."
       class: call
       field: Reference and questions
       gloss: How much will you give? A question asking an amount or quantity
       concept: question-how-much
-    - form: "Whose house is this."
+    - form: "Huuz haus ìz dhìs."
       class: call
       field: Reference and questions
       gloss: Whose house is this? A question asking who owns something
       concept: question-whose
-    - form: "To whom speakest dhau."
+    - form: "Tuu huum spiikest dhau."
       class: call
       field: Reference and questions
       gloss: To whom are you speaking? A question asking the recipient or addressee
       concept: question-to-whom
-    - form: "Whense komest dhau."
+    - form: "Hwens kòmest dhau."
       class: call
       field: Reference and questions
       gloss: Where do you come from? A question asking the place of origin
       concept: question-from-where
-    - form: "To what end labourest dhau."
+    - form: "Tuu hwòt end léibòrest dhau."
       class: call
       field: Reference and questions
       gloss: For what purpose are you working? To what end asks about purpose
       concept: question-for-what-purpose
-    - form: "Knoest dhau him."
+    - form: "Knoest dhau hìm."
       class: call
       field: Reference and questions
       gloss: Do you know him? A yes-or-no question addressed to one person; invert the finite verb and subject
       concept: question-polar
-    - form: "What miinest dhau."
+    - form: "Hwòt miinest dhau."
       class: call
       field: Reference and questions
       gloss: What do you mean? A request to clarify what has just been said
       concept: [question-clarification, expression-what-do-you-mean]
-    - form: yea
+    - form: yei
       class: part
       field: Truth and reasoning
       gloss: yes; an affirmative response
@@ -2059,369 +2042,361 @@ data:
       field: Truth and reasoning
       gloss: in accordance with fact
       concept: "true"
-    - form: "false"
+    - form: "faals"
       class: adj
       field: Truth and reasoning
       gloss: not in accordance with fact
       concept: "false"
-    - form: truth
+    - form: truuth
       class: n
       field: Truth and reasoning
       gloss: what is true; agreement with fact, distinct from a person's confidence in it
       concept: truth
-    - form: lie
+    - form: lai
       class: n
       field: Truth and reasoning
       gloss: an intentionally deceptive statement
       concept: lie-noun
-    - form: truli
+    - form: truuli
       class: adv
       field: Truth and reasoning
       gloss: really; sincerely; asserting sincerity or reality
       concept: sincerity
-    - {form: indeed, class: adv, field: Truth and reasoning, gloss: indeed, concept: indeed}
-    - form: assuredli
+    - {form: ìndíid, class: adv, field: Truth and reasoning, gloss: indeed, concept: indeed}
+    - form: òshù́ròdli
       class: adv
       field: Truth and reasoning
       gloss: certainly; expressing confidence that something is so
       concept: certainly
-    - form: perchanse
+    - form: pòrchà́ns
       class: adv
       field: Truth and reasoning
       gloss: perhaps; possibly
       concept: perhaps
-    - form: belike
+    - form: bìláik
       class: adv
       field: Truth and reasoning
       gloss: probably; as is likely
       concept: probably
-    - form: not likeli
+    - form: not laikli
       class: adj
       field: Truth and reasoning
       gloss: unlikely; not probable
       concept: unlikely
-    - form: sure
+    - form: shùr
       class: adj
       field: Truth and reasoning
       gloss: certain; confident that something is so
       concept: certain
-    - form: unsure
+    - form: ònshù́r
       class: adj
       field: Truth and reasoning
       gloss: uncertain; not confident that something is so
       concept: uncertain
-    - form: Methinks
+    - form: Mithì́ngks
       class: call
       field: Truth and reasoning
       gloss: it seems to me; a fixed impersonal expression
-    - form: Meseems
+    - form: Misíimz
       class: call
       field: Truth and reasoning
       gloss: it appears to me; a fixed impersonal expression
-    - form: Mii likes
+    - form: Mii laiks
       class: call
       field: Feelings and affections
       gloss: it pleases me; a fixed impersonal expression
-    - form: Mii lists
+    - form: Mii lìsts
       class: call
       field: Feelings and affections
       gloss: I desire or am inclined; a fixed impersonal expression
-    - form: as it seemeth
+    - form: àz ìt siimeth
       class: adv
       field: Truth and reasoning
       gloss: apparently; according to how things appear
       concept: apparently
-    - form: as men seien
+    - form: àz men seien
       class: adv
       field: Truth and reasoning
       gloss: supposedly; according to what people claim, without endorsing it as fact
       concept: supposedly
-    - form: in truth
+    - form: ìn truuth
       class: adv
       field: Truth and reasoning
       gloss: in fact; actually
       concept: in-fact
-    - {form: to doubt, class: v, field: Truth and reasoning, gloss: doubt, concept: doubt-verb}
-    - {form: suspekt, class: v, field: Truth and reasoning, gloss: suspect, concept: suspect}
-    - {form: guess, class: v, field: Truth and reasoning, gloss: guess, concept: guess-verb}
-    - form: suppose
+    - {form: tuu daut, class: v, field: Truth and reasoning, gloss: doubt, concept: doubt-verb}
+    - {form: sòspékt, class: v, field: Truth and reasoning, gloss: suspect, concept: suspect}
+    - {form: ges, class: v, field: Truth and reasoning, gloss: guess, concept: guess-verb}
+    - form: sòpóz
       class: v
       field: Truth and reasoning
       gloss: to assume something for the sake of thought or action
       concept: assume-verb
-    - form: right
+    - form: rait
       class: adj
       field: Truth and reasoning
       gloss: [correct; free from error, morally acceptable]
       concept: [correct, right-ethical]
       variants: [rait]
-    - form: wrong
+    - form: rong
       class: adj
       field: Truth and reasoning
       gloss: [incorrect; mistaken, morally unacceptable]
       concept: [incorrect, wrong-ethical]
-    - {form: disagree, class: v, field: Truth and reasoning, gloss: disagree, concept: disagree}
-    - form: falsehood
+    - {form: dìsògríi, class: v, field: Truth and reasoning, gloss: disagree, concept: disagree}
+    - form: folsùd
       class: n
       field: Truth and reasoning
       gloss: a false claim, whether intentional or mistaken
       concept: falsehood
-    - {form: and, class: conj, field: Truth and reasoning, gloss: and, concept: and}
+    - {form: ànd, class: conj, field: Truth and reasoning, gloss: and, concept: and}
     - {form: or, class: conj, field: Truth and reasoning, gloss: or, concept: or}
-    - {form: but, class: conj, field: Truth and reasoning, gloss: but, concept: but}
+    - {form: bòt, class: conj, field: Truth and reasoning, gloss: but, concept: but}
     - {form: nor, class: conj, field: Truth and reasoning, gloss: nor, concept: nor}
-    - {form: bekause, class: conj, field: Truth and reasoning, gloss: because, concept: because}
-    - form: therefore
-      class: adv
-      field: Truth and reasoning
-      gloss: therefore
-      concept: therefore
-    - {form: if, class: conj, field: Truth and reasoning, gloss: if, concept: if}
-    - {form: unless, class: conj, field: Truth and reasoning, gloss: unless, concept: unless}
-    - form: otherwise
+    - {form: bìkáaz, class: conj, field: Truth and reasoning, gloss: because, concept: because}
+    - {form: dherfor, class: adv, field: Truth and reasoning, gloss: therefore, concept: therefore}
+    - {form: ìf, class: conj, field: Truth and reasoning, gloss: if, concept: if}
+    - {form: ònlés, class: conj, field: Truth and reasoning, gloss: unless, concept: unless}
+    - form: ò́dhòrwaiz
       class: adv
       field: Truth and reasoning
       gloss: otherwise
       concept: otherwise
-    - {form: although, class: conj, field: Truth and reasoning, gloss: although, concept: although}
-    - form: nevertheless
+    - {form: aaldhó, class: conj, field: Truth and reasoning, gloss: although, concept: although}
+    - form: nevòrdhòlés
       class: adv
       field: Truth and reasoning
       gloss: nevertheless
       concept: nevertheless
-    - form: notwithstanding
+    - form: notwìthstàndìng
       class: part
       field: Truth and reasoning
       gloss: despite; in spite of
       concept: despite
-    - form: in its stead
+    - form: ìn ìts sted
       class: adv
       field: Truth and reasoning
       gloss: instead; in place of something already named
       concept: instead
-    - form: so that
+    - form: so dhàt
       class: conj
       field: Truth and reasoning
       gloss: so that; introducing a purpose, as in come hither so that I may speak with thee
       concept: for-purpose
-    - {form: like unto, class: part, field: Truth and reasoning, gloss: like, concept: like}
-    - {form: unlike, class: part, field: Truth and reasoning, gloss: unlike, concept: unlike}
-    - {form: as, class: conj, field: Truth and reasoning, gloss: as, concept: as}
-    - {form: than, class: conj, field: Truth and reasoning, gloss: than, concept: than}
-    - form: either this or that
+    - {form: laik òntu, class: part, field: Truth and reasoning, gloss: like, concept: like}
+    - {form: ònláik, class: part, field: Truth and reasoning, gloss: unlike, concept: unlike}
+    - {form: àz, class: conj, field: Truth and reasoning, gloss: as, concept: as}
+    - {form: dhàn, class: conj, field: Truth and reasoning, gloss: than, concept: than}
+    - form: iidhòr dhìs or dhàt
       class: conj
       field: Truth and reasoning
       gloss: either alternative may hold or be chosen; either introduces alternatives joined by or
       concept: either-alternative
-    - form: neither this nor that
+    - form: niidhòr dhìs nor dhàt
       class: conj
       field: Truth and reasoning
       gloss: neither alternative holds; neither introduces alternatives joined by nor
       concept: neither-alternative
-    - form: both this and that
+    - form: both dhìs ànd dhàt
       class: conj
       field: Truth and reasoning
       gloss: both alternatives are included; both joins alternatives with and
       concept: both-conjunction
-    - {form: whether, class: conj, field: Truth and reasoning, gloss: whether, concept: whether}
-    - form: that is
+    - {form: hwedhòr, class: conj, field: Truth and reasoning, gloss: whether, concept: whether}
+    - form: dhàt ìz
       class: part
       field: Truth and reasoning
       gloss: that is; introducing a restatement or explanation
       concept: that-is
-    - {form: nameli, class: adv, field: Truth and reasoning, gloss: namely, concept: namely}
-    - form: for eksample
+    - {form: neimli, class: adv, field: Truth and reasoning, gloss: namely, concept: namely}
+    - form: for ìgzàmpòl
       class: part
       field: Truth and reasoning
       gloss: for example
       concept: for-example
-    - {form: ekssept, class: part, field: Truth and reasoning, gloss: except, concept: except}
+    - {form: ìksépt, class: part, field: Truth and reasoning, gloss: except, concept: except}
     - {form: onli, class: adv, field: Truth and reasoning, gloss: only, concept: only}
-    - form: even
+    - form: iivìn
       class: adv
       field: Truth and reasoning
       gloss: even; emphasizing something surprising, as in even the king
       concept: even
-    - {form: also, class: adv, field: Truth and reasoning, gloss: also, concept: also}
-    - form: espesialli
+    - {form: aalso, class: adv, field: Truth and reasoning, gloss: also, concept: also}
+    - form: òspeshli
       class: adv
       field: Truth and reasoning
       gloss: especially
       concept: especially
-    - form: great
+    - form: greit
       class: adj
       field: Number and appearance
       gloss: big; large in size
       concept: big
-    - {form: small, class: adj, field: Number and appearance, gloss: small, concept: small}
-    - form: veri little
+    - {form: smaal, class: adj, field: Number and appearance, gloss: small, concept: small}
+    - form: veri lìtòl
       class: adj
       field: Number and appearance
       gloss: tiny; very small in size
       concept: tiny
-    - {form: huge, class: adj, field: Number and appearance, gloss: huge, concept: huge}
-    - {form: high, class: adj, field: Number and appearance, gloss: high, concept: high}
-    - {form: low, class: adj, field: Number and appearance, gloss: low, concept: low}
-    - {form: tall, class: adj, field: Number and appearance, gloss: tall, concept: tall}
-    - {form: wide, class: adj, field: Number and appearance, gloss: wide, concept: wide}
-    - {form: narrow, class: adj, field: Number and appearance, gloss: narrow, concept: narrow}
-    - {form: heavi, class: adj, field: Number and appearance, gloss: heavy, concept: heavy}
+    - {form: hyuuj, class: adj, field: Number and appearance, gloss: huge, concept: huge}
+    - {form: hai, class: adj, field: Number and appearance, gloss: high, concept: high}
+    - {form: lo, class: adj, field: Number and appearance, gloss: low, concept: low}
+    - {form: taal, class: adj, field: Number and appearance, gloss: tall, concept: tall}
+    - {form: waid, class: adj, field: Number and appearance, gloss: wide, concept: wide}
+    - {form: nàro, class: adj, field: Number and appearance, gloss: narrow, concept: narrow}
+    - {form: hevi, class: adj, field: Number and appearance, gloss: heavy, concept: heavy}
     - form: lait
       class: adj
       field: Number and appearance
       gloss: light in weight; not heavy
       concept: light-weight
-    - {form: new, class: adj, field: Number and appearance, gloss: new, concept: new}
-    - form: swift
+    - {form: nuu, class: adj, field: Number and appearance, gloss: new, concept: new}
+    - form: swìft
       class: adj
       field: Number and appearance
       gloss: fast; moving quickly
       concept: fast
-    - form: slow
+    - form: slo
       class: adj
       field: Number and appearance
       gloss: slow
       concept: slow
-      variants: [slower]
-    - {form: easi, class: adj, field: Number and appearance, gloss: easy, concept: easy}
-    - form: diffikult
+      variants: [sloòr]
+    - {form: iizi, class: adj, field: Number and appearance, gloss: easy, concept: easy}
+    - form: dì́fòkòlt
       class: adj
       field: Number and appearance
       gloss: difficult
       concept: difficult
-    - {form: good, class: adj, field: Number and appearance, gloss: good, concept: good}
-    - {form: bad, class: adj, field: Number and appearance, gloss: bad, concept: bad}
-    - {form: better, class: adj, field: Number and appearance, gloss: better, concept: better}
-    - {form: worse, class: adj, field: Number and appearance, gloss: worse, concept: worse}
+    - {form: gùd, class: adj, field: Number and appearance, gloss: good, concept: good}
+    - {form: bàd, class: adj, field: Number and appearance, gloss: bad, concept: bad}
+    - {form: betòr, class: adj, field: Number and appearance, gloss: better, concept: better}
+    - {form: wùrs, class: adj, field: Number and appearance, gloss: worse, concept: worse}
     - {form: best, class: adj, field: Number and appearance, gloss: best, concept: best}
-    - {form: worst, class: adj, field: Number and appearance, gloss: worst, concept: worst}
-    - form: of great moment
+    - {form: wùrst, class: adj, field: Number and appearance, gloss: worst, concept: worst}
+    - form: òv greit momònt
       class: adj
       field: Number and appearance
       gloss: important; having serious significance or consequences
       concept: important
-    - form: of little moment
+    - form: òv lìtòl momònt
       class: adj
       field: Number and appearance
       gloss: trivial; having little significance
       concept: trivial
-    - form: nesessari
+    - form: nésòseri
       class: adj
       field: Number and appearance
       gloss: necessary
       concept: necessary
-    - form: presious
+    - form: preshòs
       class: adj
       field: Number and appearance
       gloss: valuable; of great worth
       concept: valuable
-    - form: worthless
+    - form: wùrthlòs
       class: adj
       field: Number and appearance
       gloss: worthless
       concept: worthless
-    - {form: useful, class: adj, field: Number and appearance, gloss: useful, concept: useful}
-    - form: of no use
+    - {form: yuusfòl, class: adj, field: Number and appearance, gloss: useful, concept: useful}
+    - form: òv no yuus
       class: adj
       field: Number and appearance
       gloss: useless; serving no purpose
       concept: useless
-    - {form: broken, class: adj, field: Number and appearance, gloss: broken, concept: broken}
-    - form: komplete
+    - {form: brokòn, class: adj, field: Number and appearance, gloss: broken, concept: broken}
+    - form: kòmplíit
       class: adj
       field: Number and appearance
       gloss: complete
       concept: complete
-    - form: not komplete
+    - form: not kòmplíit
       class: adj
       field: Number and appearance
       gloss: incomplete; unfinished or missing a part
       concept: incomplete
-    - {form: honest, class: adj, field: Number and appearance, gloss: honest, concept: honest}
-    - form: dishonest
+    - {form: onòst, class: adj, field: Number and appearance, gloss: honest, concept: honest}
+    - form: dìsonòst
       class: adj
       field: Number and appearance
       gloss: dishonest
       concept: dishonest
     - {form: veri, class: adv, field: Number and appearance, gloss: very, concept: very}
-    - form: eksseedingli
+    - form: ìksíidìngli
       class: adv
       field: Number and appearance
       gloss: extremely; to a very great degree
       concept: extremely
-    - form: somewhat
-      class: adv
-      field: Number and appearance
-      gloss: somewhat
-      concept: somewhat
-    - form: a little
+    - {form: sòmwòt, class: adv, field: Number and appearance, gloss: somewhat, concept: somewhat}
+    - form: ò lìtòl
       class: adv
       field: Number and appearance
       gloss: slightly; to a small degree
       concept: slightly
-    - form: skarse
+    - form: skers
       class: adv
       field: Number and appearance
       gloss: barely; only just, as in scarce enough to live
       concept: barely
-    - form: tuu much
+    - form: tuu mòch
       class: part
       field: Number and appearance
       gloss: too much
       concept: too-much
-    - form: tuu little
+    - form: tuu lìtòl
       class: part
       field: Number and appearance
       gloss: too little
       concept: too-little
-    - form: like
+    - form: laik
       class: adj
       field: Number and appearance
       gloss: similar; resembling something else
       concept: similar
-    - form: kontrari
+    - form: kóntreri
       class: adj
       field: Number and appearance
       gloss: opposite; opposed in position, direction or quality
       concept: opposite
-    - form: shall
+    - form: shàl
       class: v
       field: Ability and conversation
       gloss: obligation, determination or future action; an auxiliary followed by a bare verb
-      variants: [shalt]
-    - form: will
+      variants: [shàlt]
+    - form: wìl
       class: v
       field: Ability and conversation
       gloss: volition, intention or expectation; an auxiliary followed by a bare verb
-      variants: [wilt]
-    - form: would
+      variants: [wìlt]
+    - form: wùd
       class: v
       field: Ability and conversation
       gloss: conditional action or volition; an auxiliary followed by a bare verb
-      variants: [wouldst]
-    - form: should
+      variants: [wùdst]
+    - form: shùd
       class: v
       field: Ability and conversation
       gloss: expectation or obligation; an auxiliary followed by a bare verb
-      variants: [shouldst]
-    - form: kan
+      variants: [shùdst]
+    - form: kàn
       class: v
       field: Ability and conversation
       gloss: to be able to do something; an auxiliary followed by a bare verb
       concept: can
-      variants: [kanst, kould]
-    - form: kannot
+      variants: [kànst, kùd]
+    - form: kànot
       class: v
       field: Ability and conversation
       gloss: to be unable to do something; an auxiliary followed by a bare verb
       concept: cannot
-      variants: [kanst not]
-    - form: possible
+      variants: [kànst not]
+    - form: pósòbòl
       class: adj
       field: Ability and conversation
       gloss: possible
       concept: possible
-    - form: impossible
+    - form: ìmpósòbòl
       class: adj
       field: Ability and conversation
       gloss: impossible
@@ -2432,135 +2407,127 @@ data:
       gloss: to have permission to act; an auxiliary followed by a bare verb
       concept: may-permission
       variants: [meist]
-    - form: might
+    - form: mait
       class: v
       field: Ability and conversation
       gloss: an event is possible, or permission is conditional; an auxiliary followed by a bare verb
       concept: might-possibility
-      variants: [mightst]
-    - form: must
+      variants: [maitst]
+    - form: mòst
       class: v
       field: Ability and conversation
       gloss: to need to act; necessity expressed by an auxiliary followed by a bare verb
       concept: must
-    - form: must not
+    - form: mòst not
       class: v
       field: Ability and conversation
       gloss: to be obliged not to act; a prohibition followed by a bare verb
       concept: must-not
-    - form: ought
+    - form: aat
       class: v
       field: Ability and conversation
       gloss: to have a moral duty or obligation; followed by to and a bare verb
       concept: ought
-      variants: [oughtest]
-    - form: required
+      variants: [aatest]
+    - form: rikwaiòrd
       class: adj
       field: Ability and conversation
       gloss: required
       concept: required
-    - form: at dhai choise
+    - form: àt dhai chois
       class: adj
       field: Ability and conversation
       gloss: optional; left to your choice
       concept: optional
-    - form: allowed
-      class: adj
-      field: Ability and conversation
-      gloss: allowed
-      concept: allowed
-    - form: forbidden
+    - {form: òláud, class: adj, field: Ability and conversation, gloss: allowed, concept: allowed}
+    - form: fòrbìdòn
       class: adj
       field: Ability and conversation
       gloss: forbidden
       concept: forbidden
-    - {form: permit, class: v, field: Ability and conversation, gloss: permit, concept: permit}
-    - form: forbid
+    - {form: pòrmì́t, class: v, field: Ability and conversation, gloss: permit, concept: permit}
+    - form: fòrbì́d
       class: v
       field: Ability and conversation
       gloss: to prohibit
       concept: prohibit
-    - form: free
+    - form: frii
       class: adj
       field: Ability and conversation
       gloss: free to act; not constrained
       concept: free
-    - form: bound
+    - form: baund
       class: adj
       field: Ability and conversation
       gloss: constrained; not free to act
       concept: constrained
-    - form: willing
-      class: adj
-      field: Ability and conversation
-      gloss: willing
-      concept: willing
-    - form: unwilling
+    - {form: wìlìng, class: adj, field: Ability and conversation, gloss: willing, concept: willing}
+    - form: ònwìlìng
       class: adj
       field: Ability and conversation
       gloss: unwilling
       concept: unwilling
-    - form: intended
+    - form: ìntendìd
       class: adj
       field: Ability and conversation
       gloss: intended
       concept: intended
-    - form: bi chanse
+    - form: bai chàns
       class: adv
       field: Ability and conversation
       gloss: accidental; happening without intention
       concept: accidental
-    - form: Good dei
+    - form: Gùd dei
       class: call
       field: Ability and conversation
       gloss: hello; a greeting on meeting someone
       concept: hello
-    - form: Farewell
+    - form: Ferwél
       class: call
       field: Ability and conversation
       gloss: goodbye; a parting greeting
       concept: goodbye
-    - form: Welkome
+    - form: Welkòm
       class: call
       field: Ability and conversation
       gloss: welcome; a greeting of hospitality
       concept: expression-welcome
-    - form: I prai dhii
+    - form: Ai prai dhii
       class: call
       field: Ability and conversation
       gloss: please; a courteous introduction to a request addressed to one person
       concept: expression-please
-    - form: I thank dhii
+    - form: Ai thàngk dhii
       class: call
       field: Ability and conversation
       gloss: thank you; an expression of gratitude addressed to one person
       concept: expression-thank-you
-    - form: It is not worth thanks
+    - form: Ìt ìz not wùrth thàngks
       class: call
       field: Ability and conversation
       gloss: you're welcome; a courteous response to thanks
       concept: expression-youre-welcome
-    - form: Bi dhai leave
+    - form: Bai dhai liiv
       class: call
       field: Ability and conversation
       gloss: excuse me; asking one person for permission to pass or interrupt
       concept: expression-excuse-me
-    - form: I am sorri
+    - form: Ai àm sori
       class: call
       field: Ability and conversation
       gloss: sorry; expressing regret or sympathy
       concept: expression-sorry
-    - form: Forgive mii
+    - form: Fòrgì́v mii
       class: call
       field: Ability and conversation
       gloss: forgive me; a request for forgiveness
       concept: expression-forgive-me
-    - form: "Whi yea"
+    - form: "Hwai yei"
       class: call
       field: Ability and conversation
       gloss: of course; emphatic or reassuring agreement
       concept: of-course
-    - form: Hearken
+    - form: Harkòn
       class: call
       field: Ability and conversation
       gloss: listen; a call for attention
@@ -2570,17 +2537,17 @@ data:
       field: Ability and conversation
       gloss: look; a call to direct the eyes or attention
       concept: expression-look
-    - form: Tarri
+    - form: Tàri
       class: call
       field: Ability and conversation
       gloss: wait; a request to pause or remain
       concept: expression-wait
-    - form: Kome hither
+    - form: Kòm hìdhòr
       class: call
       field: Ability and conversation
       gloss: come here; a request to approach
       concept: expression-come-here
-    - form: Go hense
+    - form: Go hens
       class: call
       field: Ability and conversation
       gloss: go away; an order to leave
@@ -2595,561 +2562,556 @@ data:
       field: Ability and conversation
       gloss: stop; an urgent command to cease
       concept: expression-stop
-    - form: "What."
+    - form: "Hwòt."
       class: call
       field: Ability and conversation
       gloss: what; an expression of surprise or a request to hear something again
       concept: expression-what
-    - form: Speak onse again
+    - form: Spiik wòns ògén
       class: call
       field: Ability and conversation
       gloss: pardon; a request to repeat something unheard or unclear
       concept: expression-pardon
-    - form: Onse more
+    - form: Wòns mor
       class: call
       field: Ability and conversation
       gloss: again; a request to repeat what was said or done
       concept: expression-again
-    - form: I understand
+    - form: Ai òndòrstà́nd
       class: call
       field: Ability and conversation
       gloss: I understand; confirming comprehension
       concept: expression-i-understand
-    - form: I understand not
+    - form: Ai òndòrstà́nd not
       class: call
       field: Ability and conversation
       gloss: I do not understand; stating a failure to comprehend
       concept: expression-i-do-not-understand
-    - form: "How seist dhau this in Eilwìthi."
+    - form: "Hau seist dhau dhìs ìn Eilwìthi."
       class: call
       field: Ability and conversation
       gloss: How do you say this in Eilwìthi? A request for a translation or the words that express a thing or thought
       concept: expression-how-do-you-say
-    - form: "What kallest dhau this."
+    - form: "Hwòt kaalest dhau dhìs."
       class: call
       field: Ability and conversation
       gloss: What is this called? A request for the name of something
       concept: expression-what-is-this-called
-    - form: "Is it so."
+    - form: "Ìz ìt so."
       class: call
       field: Ability and conversation
       gloss: Really? A request for confirmation or an expression of surprise
       concept: expression-really
-    - form: Not a whit
+    - form: Not ò hwìt
       class: call
       field: Ability and conversation
       gloss: not at all; an emphatic denial or assurance that something is no trouble
       concept: expression-not-at-all
-    - {form: person, class: n, field: Kindred and society, gloss: person, concept: person}
-    - {form: people, class: n, field: Kindred and society, gloss: people, concept: people}
-    - form: man
+    - {form: pùrsòn, class: n, field: Kindred and society, gloss: person, concept: person}
+    - {form: piipòl, class: n, field: Kindred and society, gloss: people, concept: people}
+    - form: màn
       class: n
       field: Kindred and society
       gloss: ["a human being, regardless of sex", an adult male human being]
       concept: [human, man]
-    - {form: woman, class: n, field: Kindred and society, gloss: woman, concept: woman}
-    - form: boi
-      class: n
-      field: Kindred and society
-      gloss: boy
-      concept: boy
-      variants: [boyes]
-    - {form: girl, class: n, field: Kindred and society, gloss: girl, concept: girl}
-    - form: one of full age
+    - {form: wùmòn, class: n, field: Kindred and society, gloss: woman, concept: woman}
+    - {form: boi, class: n, field: Kindred and society, gloss: boy, concept: boy, variants: [boiz]}
+    - {form: gùrl, class: n, field: Kindred and society, gloss: girl, concept: girl}
+    - form: wòn òv fùl eij
       class: n
       field: Kindred and society
       gloss: an adult; a person who has reached maturity
       concept: adult
-    - form: an aged person
+    - form: àn eijd pùrsòn
       class: n
       field: Kindred and society
       gloss: an elder; an older member of a community
       concept: elder
-    - form: one person
+    - form: wòn pùrsòn
       class: n
       field: Kindred and society
       gloss: an individual; a single person
       concept: individual
-    - form: kompani
+    - form: kò́mpòni
       class: n
       field: Kindred and society
       gloss: a group of people
       concept: group
-    - {form: krowd, class: n, field: Kindred and society, gloss: crowd, concept: crowd}
-    - {form: klan, class: n, field: Kindred and society, gloss: clan, concept: clan}
-    - {form: tribe, class: n, field: Kindred and society, gloss: tribe, concept: tribe}
-    - form: the people of a plase
+    - {form: kraud, class: n, field: Kindred and society, gloss: crowd, concept: crowd}
+    - {form: klàn, class: n, field: Kindred and society, gloss: clan, concept: clan}
+    - {form: traib, class: n, field: Kindred and society, gloss: tribe, concept: tribe}
+    - form: dhò piipòl òv ò pleis
       class: n
       field: Kindred and society
       gloss: a community; the people who share a place and its common life
       concept: community
-    - {form: ruler, class: n, field: Kindred and society, gloss: ruler, concept: ruler}
-    - form: one that worketh
+    - {form: ruulòr, class: n, field: Kindred and society, gloss: ruler, concept: ruler}
+    - form: wòn dhàt wùrketh
       class: n
       field: Kindred and society
       gloss: a worker; someone who works
       concept: worker
-    - form: kraftsman
+    - form: kràftsmòn
       class: n
       field: Kindred and society
       gloss: an artisan; a skilled maker
       concept: artisan
-    - {form: merchant, class: n, field: Kindred and society, gloss: merchant, concept: merchant}
-    - form: name
+    - {form: mùrchònt, class: n, field: Kindred and society, gloss: merchant, concept: merchant}
+    - form: neim
       class: n
       field: Kindred and society
       gloss: name
       concept: name-noun
-      variants: [names]
-    - {form: title, class: n, field: Kindred and society, gloss: title, concept: title}
-    - form: degree
+      variants: [neimz]
+    - {form: taitòl, class: n, field: Kindred and society, gloss: title, concept: title}
+    - form: dìgríi
       class: n
       field: Kindred and society
       gloss: rank; a person's place in a hierarchy
       concept: rank
-    - {form: kustom, class: n, field: Kindred and society, gloss: custom, concept: custom}
-    - {form: tradition, class: n, field: Kindred and society, gloss: tradition, concept: tradition}
-    - {form: law, class: n, field: Kindred and society, gloss: law, concept: law}
-    - {form: rule, class: n, field: Kindred and society, gloss: rule, concept: rule}
-    - form: order
+    - {form: kòstòm, class: n, field: Kindred and society, gloss: custom, concept: custom}
+    - {form: tròdìshòn, class: n, field: Kindred and society, gloss: tradition, concept: tradition}
+    - {form: laa, class: n, field: Kindred and society, gloss: law, concept: law}
+    - {form: ruul, class: n, field: Kindred and society, gloss: rule, concept: rule}
+    - form: ordòr
       class: n
       field: Kindred and society
       gloss: an instruction directing someone to act
       concept: order-noun
-    - {form: kommand, class: n, field: Kindred and society, gloss: command, concept: command-noun}
-    - {form: obediense, class: n, field: Kindred and society, gloss: obedience, concept: obedience}
-    - {form: justise, class: n, field: Kindred and society, gloss: justice, concept: justice}
-    - {form: injustise, class: n, field: Kindred and society, gloss: injustice, concept: injustice}
-    - {form: pease, class: n, field: Kindred and society, gloss: peace, concept: peace}
-    - form: waar
-      class: n
-      field: Kindred and society
-      gloss: war
-      concept: war
-      variants: [waarz]
+    - {form: kòmà́nd, class: n, field: Kindred and society, gloss: command, concept: command-noun}
+    - {form: obíidiòns, class: n, field: Kindred and society, gloss: obedience, concept: obedience}
+    - {form: jòstòs, class: n, field: Kindred and society, gloss: justice, concept: justice}
+    - {form: ìnjòstìs, class: n, field: Kindred and society, gloss: injustice, concept: injustice}
+    - {form: piiz, class: n, field: Kindred and society, gloss: peace, concept: peace}
+    - {form: wor, class: n, field: Kindred and society, gloss: war, concept: war, variants: [worz]}
     - form: liberti
       class: n
       field: Kindred and society
       gloss: freedom; the state of being free
       concept: freedom
-    - {form: kaptiviti, class: n, field: Kindred and society, gloss: captivity, concept: captivity}
-    - {form: gift, class: n, field: Kindred and society, gloss: gift, concept: gift}
-    - form: ekschange
+    - form: kàptì́vòti
+      class: n
+      field: Kindred and society
+      gloss: captivity
+      concept: captivity
+    - {form: gìft, class: n, field: Kindred and society, gloss: gift, concept: gift}
+    - form: ìkschéinj
       class: n
       field: Kindred and society
       gloss: exchange
       concept: exchange-noun
-    - {form: debt, class: n, field: Kindred and society, gloss: debt, concept: debt}
-    - {form: wealth, class: n, field: Kindred and society, gloss: wealth, concept: wealth}
-    - {form: poverti, class: n, field: Kindred and society, gloss: poverty, concept: poverty}
-    - form: that which is onees own
+    - {form: det, class: n, field: Kindred and society, gloss: debt, concept: debt}
+    - {form: welth, class: n, field: Kindred and society, gloss: wealth, concept: wealth}
+    - {form: póvòrti, class: n, field: Kindred and society, gloss: poverty, concept: poverty}
+    - form: dhàt hwìch ìz wònes on
       class: n
       field: Kindred and society
       gloss: property; land, goods or other things owned
       concept: property
-    - form: the rait of possession
+    - form: dhò rait òv pòzeshòn
       class: n
       field: Kindred and society
       gloss: ownership; the right to hold something as one's own
       concept: ownership
-    - {form: honour, class: n, field: Kindred and society, gloss: honor, concept: honor}
-    - {form: sekret, class: n, field: Kindred and society, gloss: secret, concept: secret}
-    - {form: knowledge, class: n, field: Kindred and society, gloss: knowledge, concept: knowledge}
-    - {form: thing, class: n, field: Doing and being, gloss: thing, concept: thing}
-    - form: a thing that hath being
+    - {form: onòr, class: n, field: Kindred and society, gloss: honor, concept: honor}
+    - {form: siikròt, class: n, field: Kindred and society, gloss: secret, concept: secret}
+    - {form: knolòj, class: n, field: Kindred and society, gloss: knowledge, concept: knowledge}
+    - {form: thìng, class: n, field: Doing and being, gloss: thing, concept: thing}
+    - form: ò thìng dhàt hàth biiìng
       class: n
       field: Doing and being
       gloss: a being; an entity or thing that exists
       concept: being
-    - {form: life, class: n, field: Doing and being, gloss: life, concept: life}
-    - form: sourse
+    - {form: laif, class: n, field: Doing and being, gloss: life, concept: life}
+    - form: sors
       class: n
       field: Doing and being
       gloss: origin; where something comes from
       concept: origin
-    - {form: beginning, class: n, field: Doing and being, gloss: beginning, concept: beginning}
+    - {form: bìgìnìng, class: n, field: Doing and being, gloss: beginning, concept: beginning}
     - {form: end, class: n, field: Doing and being, gloss: end, concept: end-noun}
-    - form: finishing
+    - form: fì́nìshìng
       class: n
       field: Doing and being
       gloss: completion; bringing something to its end
       concept: completion
-    - {form: change, class: n, field: Doing and being, gloss: change, concept: change-noun}
-    - form: transformation
+    - {form: cheinj, class: n, field: Doing and being, gloss: change, concept: change-noun}
+    - form: trànsfòrmeishòn
       class: n
       field: Doing and being
       gloss: transformation
       concept: transformation
     - {form: part, class: n, field: Doing and being, gloss: part, concept: part}
-    - {form: kause, class: n, field: Doing and being, gloss: cause, concept: cause}
-    - {form: effekt, class: n, field: Doing and being, gloss: effect, concept: effect}
-    - {form: reason, class: n, field: Doing and being, gloss: reason, concept: reason}
-    - {form: purpose, class: n, field: Doing and being, gloss: purpose, concept: purpose}
-    - form: kind
+    - {form: kaaz, class: n, field: Doing and being, gloss: cause, concept: cause}
+    - {form: ìfékt, class: n, field: Doing and being, gloss: effect, concept: effect}
+    - {form: riizòn, class: n, field: Doing and being, gloss: reason, concept: reason}
+    - {form: pùrpòs, class: n, field: Doing and being, gloss: purpose, concept: purpose}
+    - form: kaind
       class: n
       field: Doing and being
       gloss: a kind, type or category
       concept: kind
-    - {form: real, class: adj, field: Doing and being, gloss: real, concept: real}
-    - form: not real
+    - {form: riil, class: adj, field: Doing and being, gloss: real, concept: real}
+    - form: not riil
       class: adj
       field: Doing and being
       gloss: unreal; not actually existing
       concept: unreal
-    - {form: natural, class: adj, field: Doing and being, gloss: natural, concept: natural}
-    - {form: unnatural, class: adj, field: Doing and being, gloss: unnatural, concept: unnatural}
-    - {form: fifth, class: num, field: Number and appearance, gloss: ordinal position 5}
-    - {form: siksth, class: num, field: Number and appearance, gloss: ordinal position 6}
-    - {form: seventh, class: num, field: Number and appearance, gloss: ordinal position 7}
-    - {form: eighth, class: num, field: Number and appearance, gloss: ordinal position 8}
-    - {form: ninth, class: num, field: Number and appearance, gloss: ordinal position 9}
+    - {form: nà́chòròl, class: adj, field: Doing and being, gloss: natural, concept: natural}
+    - {form: ònnà́chòròl, class: adj, field: Doing and being, gloss: unnatural, concept: unnatural}
+    - {form: fìfth, class: num, field: Number and appearance, gloss: ordinal position 5}
+    - {form: sìksth, class: num, field: Number and appearance, gloss: ordinal position 6}
+    - {form: sevònth, class: num, field: Number and appearance, gloss: ordinal position 7}
+    - {form: eitth, class: num, field: Number and appearance, gloss: ordinal position 8}
+    - {form: nainth, class: num, field: Number and appearance, gloss: ordinal position 9}
     - {form: tenth, class: num, field: Number and appearance, gloss: ordinal position 10}
-    - {form: eleventh, class: num, field: Number and appearance, gloss: ordinal position 11}
+    - {form: ìlevònth, class: num, field: Number and appearance, gloss: ordinal position 11}
     - {form: twelfth, class: num, field: Number and appearance, gloss: ordinal position 12}
-    - {form: thirteenth, class: num, field: Number and appearance, gloss: ordinal position 13}
-    - {form: fourteenth, class: num, field: Number and appearance, gloss: ordinal position 14}
-    - {form: fifteenth, class: num, field: Number and appearance, gloss: ordinal position 15}
-    - {form: siksteenth, class: num, field: Number and appearance, gloss: ordinal position 16}
-    - {form: seventeenth, class: num, field: Number and appearance, gloss: ordinal position 17}
-    - {form: eighteenth, class: num, field: Number and appearance, gloss: ordinal position 18}
-    - {form: nineteenth, class: num, field: Number and appearance, gloss: ordinal position 19}
-    - {form: twentieth, class: num, field: Number and appearance, gloss: ordinal position 20}
-    - {form: thirtieth, class: num, field: Number and appearance, gloss: ordinal position 30}
-    - {form: fortieth, class: num, field: Number and appearance, gloss: ordinal position 40}
-    - {form: fiftieth, class: num, field: Number and appearance, gloss: ordinal position 50}
-    - {form: sikstieth, class: num, field: Number and appearance, gloss: ordinal position 60}
-    - {form: seventieth, class: num, field: Number and appearance, gloss: ordinal position 70}
-    - {form: eightieth, class: num, field: Number and appearance, gloss: ordinal position 80}
-    - {form: ninetieth, class: num, field: Number and appearance, gloss: ordinal position 90}
-    - {form: hundredth, class: num, field: Number and appearance, gloss: ordinal position 100}
-    - {form: thousandth, class: num, field: Number and appearance, gloss: ordinal position 1000}
-    - {form: abide, class: v, field: Ordinary speech, gloss: remain or endure}
-    - {form: akorn, class: n, field: Ordinary speech, gloss: the nut of an oak, variants: [akorns]}
-    - {form: afraid, class: adj, field: Ordinary speech, gloss: feeling fear}
-    - {form: against, class: part, field: Ordinary speech, gloss: in opposition to; resting on}
-    - {form: ague, class: n, field: Ordinary speech, gloss: a fever with chills and shivering}
+    - {form: thùrtiinth, class: num, field: Number and appearance, gloss: ordinal position 13}
+    - {form: fortiinth, class: num, field: Number and appearance, gloss: ordinal position 14}
+    - {form: fìftíinth, class: num, field: Number and appearance, gloss: ordinal position 15}
+    - {form: sìkstíinth, class: num, field: Number and appearance, gloss: ordinal position 16}
+    - {form: sevòntíinth, class: num, field: Number and appearance, gloss: ordinal position 17}
+    - {form: eitíinth, class: num, field: Number and appearance, gloss: ordinal position 18}
+    - {form: naintiinth, class: num, field: Number and appearance, gloss: ordinal position 19}
+    - {form: twéntiòth, class: num, field: Number and appearance, gloss: ordinal position 20}
+    - {form: thù́rtiòth, class: num, field: Number and appearance, gloss: ordinal position 30}
+    - {form: fórtiìth, class: num, field: Number and appearance, gloss: ordinal position 40}
+    - {form: fì́ftiìth, class: num, field: Number and appearance, gloss: ordinal position 50}
+    - {form: sì́kstiìth, class: num, field: Number and appearance, gloss: ordinal position 60}
+    - {form: sévòntiìth, class: num, field: Number and appearance, gloss: ordinal position 70}
+    - {form: éitiìth, class: num, field: Number and appearance, gloss: ordinal position 80}
+    - {form: náintiìth, class: num, field: Number and appearance, gloss: ordinal position 90}
+    - {form: hòndròdth, class: num, field: Number and appearance, gloss: ordinal position 100}
+    - {form: thauzòndth, class: num, field: Number and appearance, gloss: ordinal position 1000}
+    - {form: òbáid, class: v, field: Ordinary speech, gloss: remain or endure}
+    - form: eikorn
+      class: n
+      field: Ordinary speech
+      gloss: the nut of an oak
+      variants: [eikornz]
+    - {form: òfréid, class: adj, field: Ordinary speech, gloss: feeling fear}
+    - {form: ògénst, class: part, field: Ordinary speech, gloss: in opposition to; resting on}
+    - {form: eigyu, class: n, field: Ordinary speech, gloss: a fever with chills and shivering}
     - form: Ahk
       class: n
       field: Ordinary speech
       gloss: a Grukar spawner; in the drovers' play, a chief
-    - {form: alak, class: call, field: Ordinary speech, gloss: an exclamation of dismay}
-    - {form: ale, class: n, field: Ordinary speech, gloss: beer brewed from grain}
-    - {form: alone, class: adj, field: Ordinary speech, gloss: without company}
-    - {form: along, class: part, field: Ordinary speech, gloss: following the length of}
-    - form: apron
+    - {form: òlàk, class: call, field: Ordinary speech, gloss: an exclamation of dismay}
+    - {form: eil, class: n, field: Ordinary speech, gloss: beer brewed from grain}
+    - {form: òlón, class: adj, field: Ordinary speech, gloss: without company}
+    - {form: òlóng, class: part, field: Ordinary speech, gloss: following the length of}
+    - form: eipròn
       class: n
       field: Ordinary speech
       gloss: a protective garment worn over the front of the body
     - {form: Argos, class: n, field: Ordinary speech, gloss: a coin named in the drovers' play}
-    - {form: arise, class: v, field: Ordinary speech, gloss: rise or get up}
-    - {form: around, class: part, field: Ordinary speech, gloss: on every side of}
-    - {form: ash, class: n, field: Ordinary speech, gloss: the ash tree or its timber}
-    - {form: ashamed, class: adj, field: Ordinary speech, gloss: feeling shame}
-    - {form: asleep, class: adj, field: Ordinary speech, gloss: sleeping}
-    - {form: autumn, class: n, field: Ordinary speech, gloss: the season between summer and winter}
-    - {form: aye, class: adv, field: Ordinary speech, gloss: always; continually}
-    - {form: ban, class: n, field: Ordinary speech, gloss: a formal prohibition, variants: [bans]}
-    - form: bank
+    - {form: òráiz, class: v, field: Ordinary speech, gloss: rise or get up}
+    - {form: òráund, class: part, field: Ordinary speech, gloss: on every side of}
+    - {form: àsh, class: n, field: Ordinary speech, gloss: the ash tree or its timber}
+    - {form: òshéimd, class: adj, field: Ordinary speech, gloss: feeling shame}
+    - {form: òslíip, class: adj, field: Ordinary speech, gloss: sleeping}
+    - {form: aatòm, class: n, field: Ordinary speech, gloss: the season between summer and winter}
+    - {form: ei, class: adv, field: Ordinary speech, gloss: always; continually}
+    - {form: bàn, class: n, field: Ordinary speech, gloss: a formal prohibition, variants: [bànz]}
+    - form: bàngk
       class: n
       field: Ordinary speech
       gloss: a raised slope or edge of earth
-      variants: [banks]
-    - form: banner
+      variants: [bàngks]
+    - form: bànòr
       class: n
       field: Ordinary speech
       gloss: a flag carried as a sign of allegiance
     - {form: bark, class: n, field: Ordinary speech, gloss: the outer covering of a tree}
-    - form: barlei
+    - form: barli
       class: n
       field: Ordinary speech
       gloss: a cereal grain used for food and brewing
-    - form: baron
+    - form: bàròn
       class: n
       field: Ordinary speech
       gloss: a noble holding lands under a ruler
-      variants: [barons]
-    - form: beam
+      variants: [bàrònz]
+    - form: biim
       class: n
       field: Ordinary speech
       gloss: a large supporting timber
-      variants: [beams]
-    - {form: beat, class: v, field: Ordinary speech, gloss: strike repeatedly}
-    - {form: beer, class: n, field: Ordinary speech, gloss: an alcoholic drink brewed from grain}
-    - {form: beneath, class: part, field: Ordinary speech, gloss: under or below}
-    - {form: besom, class: n, field: Ordinary speech, gloss: a broom made of bundled twigs}
-    - {form: betwikst, class: part, field: Ordinary speech, gloss: between}
-    - {form: bid, class: v, field: Ordinary speech, gloss: offer a greeting; command or invite}
-    - {form: big, class: adj, field: Ordinary speech, gloss: large}
-    - form: bill
+      variants: [biimz]
+    - {form: biit, class: v, field: Ordinary speech, gloss: strike repeatedly}
+    - {form: biir, class: n, field: Ordinary speech, gloss: an alcoholic drink brewed from grain}
+    - {form: bìníith, class: part, field: Ordinary speech, gloss: under or below}
+    - {form: biizòm, class: n, field: Ordinary speech, gloss: a broom made of bundled twigs}
+    - {form: bitwì́kst, class: part, field: Ordinary speech, gloss: between}
+    - {form: bìd, class: v, field: Ordinary speech, gloss: offer a greeting; command or invite}
+    - {form: bìg, class: adj, field: Ordinary speech, gloss: large}
+    - form: bìl
       class: n
       field: Ordinary speech
       gloss: a cutting or thrusting weapon with a hooked blade
-      variants: [bills]
-    - form: bit
+      variants: [bìlz]
+    - form: bìt
       class: n
       field: Ordinary speech
       gloss: [a small piece, a small silver coin also called an Ogdel]
-      variants: [bits]
-    - {form: blade, class: n, field: Ordinary speech, gloss: the cutting part of a knife or weapon}
-    - form: board
+      variants: [bìts]
+    - {form: bleid, class: n, field: Ordinary speech, gloss: the cutting part of a knife or weapon}
+    - form: bord
       class: n
       field: Ordinary speech
       gloss: a plank; a table or the food served at it
-      variants: [boards]
-    - form: boast
+      variants: [bordz]
+    - form: bost
       class: n
       field: Ordinary speech
       gloss: a proud claim about one's deeds or qualities
     - {form: bodi, class: n, field: Ordinary speech, gloss: a person's physical form; a corpse}
     - {form: bog, class: n, field: Ordinary speech, gloss: wet and marshy ground}
-    - {form: bold, class: adj, field: Ordinary speech, gloss: brave or daring, variants: [bolder]}
-    - form: book
+    - {form: bold, class: adj, field: Ordinary speech, gloss: brave or daring, variants: [boldòr]}
+    - form: bùk
       class: n
       field: Ordinary speech
       gloss: bound written pages or a written record
-      variants: [books]
-    - {form: bread, class: n, field: Ordinary speech, gloss: food baked from flour and water}
-    - form: breed
+      variants: [bùks]
+    - {form: bred, class: n, field: Ordinary speech, gloss: food baked from flour and water}
+    - form: briid
       class: v
       field: Ordinary speech
       gloss: rear or produce young
       variants: [bred]
-    - form: brew
+    - form: bruu
       class: v
       field: Ordinary speech
       gloss: make ale or another drink by steeping and fermenting
-      variants: [brewed]
-    - {form: bride, class: n, field: Ordinary speech, gloss: a woman at her marriage}
-    - form: bridge
+      variants: [bruud]
+    - {form: braid, class: n, field: Ordinary speech, gloss: a woman at her marriage}
+    - form: brìj
       class: n
       field: Ordinary speech
       gloss: a structure carrying a crossing over water or a gap
-      variants: [bridgees]
-    - {form: bundle, class: n, field: Ordinary speech, gloss: things bound or gathered together}
-    - form: buri
+      variants: [brìjes]
+    - {form: bòndòl, class: n, field: Ordinary speech, gloss: things bound or gathered together}
+    - form: beri
       class: v
       field: Ordinary speech
       gloss: put beneath the earth; inter a dead person
-      variants: [buried]
-    - {form: kalf, class: n, field: Ordinary speech, gloss: a young cow or bull}
-    - {form: kap, class: n, field: Ordinary speech, gloss: a close-fitting head covering}
-    - {form: kare, class: n, field: Ordinary speech, gloss: careful attention or concern}
-    - form: karve
+      variants: [berid]
+    - {form: kàf, class: n, field: Ordinary speech, gloss: a young cow or bull}
+    - {form: kàp, class: n, field: Ordinary speech, gloss: a close-fitting head covering}
+    - {form: ker, class: n, field: Ordinary speech, gloss: careful attention or concern}
+    - form: karv
       class: v
       field: Ordinary speech
       gloss: [cut a shape or mark into a material, cut portions from cooked meat]
-      variants: [karved]
-    - form: kast
+      variants: [karvd]
+    - form: kàst
       class: v
       field: Ordinary speech
       gloss: throw; shed or lose, as an ewe losing her unborn lamb
-      variants: [kasteth]
-    - form: champion
+      variants: [kàsteth]
+    - form: chà́mpiòn
       class: n
       field: Ordinary speech
       gloss: a fighter representing others
-      variants: [championes]
-    - {form: chapel, class: n, field: Ordinary speech, gloss: a small place of worship}
+      variants: [chà́mpiònes]
+    - {form: chàpòl, class: n, field: Ordinary speech, gloss: a small place of worship}
     - form: charm
       class: n
       field: Ordinary speech
       gloss: words spoken to seek protection or an effect
-    - form: cheer
+    - form: chiir
       class: v
       field: Ordinary speech
       gloss: raise one's voice in encouragement or celebration
-      variants: [cheereth]
-    - {form: chill, class: adj, field: Ordinary speech, gloss: cold}
-    - form: chine
+      variants: [chiireth]
+    - {form: chìl, class: adj, field: Ordinary speech, gloss: cold}
+    - form: chain
       class: n
       field: Ordinary speech
       gloss: a cut of meat along an animal's backbone
-    - form: choke
+    - form: chok
       class: v
       field: Ordinary speech
       gloss: block or fill a passage so that it cannot run freely
-      variants: [choked]
+      variants: [chokt]
     - {form: kliin, class: adj, field: Ordinary speech, gloss: free from dirt or stain}
-    - {form: koat, class: n, field: Ordinary speech, gloss: an outer garment}
+    - {form: kot, class: n, field: Ordinary speech, gloss: an outer garment}
     - form: koin
       class: n
       field: Ordinary speech
       gloss: a piece of metal stamped for use as money
-    - {form: kommon, class: adj, field: Ordinary speech, gloss: shared or ordinary}
+    - {form: komòn, class: adj, field: Ordinary speech, gloss: shared or ordinary}
     - {form: kon, class: v, field: Ordinary speech, gloss: learn or understand by studying}
-    - {form: korse, class: n, field: Ordinary speech, gloss: a corpse}
+    - {form: kors, class: n, field: Ordinary speech, gloss: a corpse}
     - {form: kost, class: v, field: Ordinary speech, gloss: require a price or sacrifice}
-    - form: kountri
+    - form: kòntri
       class: n
       field: Ordinary speech
       gloss: a region or land; the rural land outside towns
-    - form: kourt
+    - form: kort
       class: n
       field: Ordinary speech
       gloss: an enclosed yard; a ruler's household or an assembly administering justice
-    - form: kow
+    - form: kau
       class: n
       field: Ordinary speech
       gloss: an adult female of cattle
-      variants: [kine]
-    - {form: kradle, class: n, field: Ordinary speech, gloss: a small bed for an infant}
-    - form: kredit
+      variants: [kain]
+    - {form: kreidòl, class: n, field: Ordinary speech, gloss: a small bed for an infant}
+    - form: kredìt
       class: n
       field: Ordinary speech
       gloss: [trust in someone's word or ability to pay, praise or deserved approval]
-    - form: kross
+    - form: kros
       class: v
       field: Ordinary speech
       gloss: pass from one side to the other
-      variants: [krossed]
-    - form: krossroad
+      variants: [krost]
+    - form: krosrod
       class: n
       field: Ordinary speech
       gloss: a place where roads meet
-      variants: [krossroads]
-    - form: krown
+      variants: [krosrodz]
+    - form: kraun
       class: n
       field: Ordinary speech
       gloss: a ruler's ceremonial headpiece; kingship
-    - {form: kunning, class: n, field: Ordinary speech, gloss: skill or knowledge used cleverly}
-    - {form: kure, class: n, field: Ordinary speech, gloss: a remedy for illness}
-    - {form: kut, class: v, field: Ordinary speech, gloss: divide or wound with an edge}
-    - form: dare
+    - {form: kònìng, class: n, field: Ordinary speech, gloss: skill or knowledge used cleverly}
+    - {form: kyùr, class: n, field: Ordinary speech, gloss: a remedy for illness}
+    - {form: kòt, class: v, field: Ordinary speech, gloss: divide or wound with an edge}
+    - form: der
       class: v
       field: Ordinary speech
       gloss: have the courage to act
-      variants: [dareth]
-    - {form: dawn, class: n, field: Ordinary speech, gloss: the first light of day}
-    - {form: dear, class: adj, field: Ordinary speech, gloss: cherished; costly}
+      variants: [dereth]
+    - {form: daan, class: n, field: Ordinary speech, gloss: the first light of day}
+    - {form: diir, class: adj, field: Ordinary speech, gloss: cherished; costly}
     - form: dekláin
       class: n
       field: Ordinary speech
       gloss: a descent or lowering, as of the setting sun
-    - {form: deep, class: adj, field: Ordinary speech, gloss: extending far down or inward}
-    - form: deer
+    - {form: diip, class: adj, field: Ordinary speech, gloss: extending far down or inward}
+    - form: diir
       class: n
       field: Ordinary speech
       gloss: a hoofed woodland animal with antlers in the male
-      variants: [deeres]
+      variants: [diires]
     - {form: den, class: n, field: Ordinary speech, gloss: an animal's lair}
-    - {form: disease, class: n, field: Ordinary speech, gloss: an illness}
-    - {form: doktor, class: n, field: Ordinary speech, gloss: a practitioner of medicine}
+    - {form: dìzíiz, class: n, field: Ordinary speech, gloss: an illness}
+    - {form: doktòr, class: n, field: Ordinary speech, gloss: a practitioner of medicine}
     - {form: dog, class: n, field: Ordinary speech, gloss: a domesticated hound}
-    - form: draw
+    - form: draa
       class: v
       field: Ordinary speech
       gloss: pull; take out a weapon
-      variants: [drew]
-    - form: drive
+      variants: [druu]
+    - form: draiv
       class: v
       field: Ordinary speech
       gloss: urge animals along; force something onward
-      variants: [drove]
-    - form: drover
+      variants: [drov]
+    - form: drovòr
       class: n
       field: Ordinary speech
       gloss: a person who drives livestock to pasture or market
-      variants: [droveres, drovers]
-    - form: drum
+      variants: [dróvòres, drovòrz]
+    - form: dròm
       class: n
       field: Ordinary speech
       gloss: a percussion instrument with a stretched skin
-      variants: [drums]
-    - {form: due, class: adj, field: Ordinary speech, gloss: owed or required, variants: [duu]}
-    - {form: dun, class: adj, field: Ordinary speech, gloss: dull dark brown}
-    - {form: dusk, class: n, field: Ordinary speech, gloss: the fading light of evening}
-    - {form: dwell, class: v, field: Ordinary speech, gloss: live or reside, variants: [dwelleth]}
-    - form: edge
+      variants: [dròmz]
+    - {form: duu, class: adj, field: Ordinary speech, gloss: owed or required, variants: [duu]}
+    - {form: dòn, class: adj, field: Ordinary speech, gloss: dull dark brown}
+    - {form: dòsk, class: n, field: Ordinary speech, gloss: the fading light of evening}
+    - {form: dwel, class: v, field: Ordinary speech, gloss: live or reside, variants: [dweleth]}
+    - form: ej
       class: n
       field: Ordinary speech
       gloss: the outer boundary or cutting side of something
-    - form: else
-      class: adv
-      field: Ordinary speech
-      gloss: in addition; other than what is named
+    - {form: els, class: adv, field: Ordinary speech, gloss: in addition; other than what is named}
     - {form: empti, class: adj, field: Ordinary speech, gloss: containing nothing}
-    - {form: ere, class: conj, field: Ordinary speech, gloss: before a time or event}
-    - {form: ever, class: adv, field: Ordinary speech, gloss: at any time; continually}
-    - {form: ewe, class: n, field: Ordinary speech, gloss: an adult female sheep}
-    - {form: fair, class: n, field: Ordinary speech, gloss: a gathering for trade or celebration}
+    - {form: er, class: conj, field: Ordinary speech, gloss: before a time or event}
+    - {form: evòr, class: adv, field: Ordinary speech, gloss: at any time; continually}
+    - {form: yuu, class: n, sense: ewe, field: Ordinary speech, gloss: an adult female sheep}
+    - {form: fer, class: n, field: Ordinary speech, gloss: a gathering for trade or celebration}
     - form: farm
       class: n
       field: Ordinary speech
       gloss: land worked for crops or livestock
-      variants: [farms]
-    - {form: fast, class: adv, field: Ordinary speech, gloss: "firmly; deeply, as in sleep"}
-    - {form: feast, class: n, field: Ordinary speech, gloss: a ceremonial or plentiful meal}
-    - {form: fee, class: n, field: Ordinary speech, gloss: a payment for service}
-    - {form: feed, class: v, field: Ordinary speech, gloss: give food to; eat}
-    - form: fell
+      variants: [farmz]
+    - {form: fàst, class: adv, field: Ordinary speech, gloss: "firmly; deeply, as in sleep"}
+    - {form: fiist, class: n, field: Ordinary speech, gloss: a ceremonial or plentiful meal}
+    - {form: fii, class: n, field: Ordinary speech, gloss: a payment for service}
+    - {form: fiid, class: v, field: Ordinary speech, gloss: give food to; eat}
+    - form: fel
       class: n
       field: Ordinary speech
       gloss: a bare upland or high hill
-      variants: [fells]
-    - {form: fifteen, class: num, field: Ordinary speech, gloss: the number 15}
-    - {form: fill, class: n, field: Ordinary speech, gloss: as much food or drink as one wants}
+      variants: [felz]
+    - {form: fìftíin, class: num, field: Ordinary speech, gloss: the number 15}
+    - {form: fìl, class: n, field: Ordinary speech, gloss: as much food or drink as one wants}
     - {form: fain, class: adj, field: Ordinary speech, gloss: excellent or handsome}
-    - form: fit
+    - form: fìt
       class: v
       field: Ordinary speech
       gloss: place or make so that parts join closely
-      variants: [fitted]
-    - {form: fleese, class: n, field: Ordinary speech, gloss: a sheep's woolly coat}
-    - {form: foal, class: n, field: Ordinary speech, gloss: a young horse}
+      variants: [fìtòd]
+    - {form: fliis, class: n, field: Ordinary speech, gloss: a sheep's woolly coat}
+    - {form: fol, class: n, field: Ordinary speech, gloss: a young horse}
     - {form: fog, class: n, field: Ordinary speech, gloss: a thick cloud close to the ground}
     - {form: fold, class: n, field: Ordinary speech, gloss: an enclosure for livestock}
     - form: ford
       class: n
       field: Ordinary speech
       gloss: a shallow place where water can be crossed
-    - {form: foremost, class: adj, field: Ordinary speech, gloss: first or farthest ahead}
+    - {form: formost, class: adj, field: Ordinary speech, gloss: first or farthest ahead}
     - form: fork
       class: n
       field: Ordinary speech
       gloss: a branching point; a pronged tool
       variants: [forks]
     - {form: forti, class: num, field: Ordinary speech, gloss: the number 40}
-    - {form: fourteen, class: num, field: Ordinary speech, gloss: the number 14}
+    - {form: fortiin, class: num, field: Ordinary speech, gloss: the number 14}
     - form: frost
       class: n
       field: Ordinary speech
       gloss: freezing cold or its thin covering of ice
-    - {form: furrow, class: n, field: Ordinary speech, gloss: a groove made in the earth by a plow}
-    - {form: gainsai, class: v, field: Ordinary speech, gloss: contradict or deny}
-    - {form: gap, class: n, field: Ordinary speech, gloss: an opening between things}
-    - form: gentles
+    - {form: fùro, class: n, field: Ordinary speech, gloss: a groove made in the earth by a plow}
+    - {form: geinsei, class: v, field: Ordinary speech, gloss: contradict or deny}
+    - {form: gàp, class: n, field: Ordinary speech, gloss: an opening between things}
+    - form: jentòlz
       class: n
       field: Ordinary speech
       gloss: people addressed courteously as a company
-    - {form: glad, class: adj, field: Ordinary speech, gloss: pleased or happy}
-    - {form: gladli, class: adv, field: Ordinary speech, gloss: willingly or with pleasure}
+    - {form: glàd, class: adj, field: Ordinary speech, gloss: pleased or happy}
+    - {form: glàdli, class: adv, field: Ordinary speech, gloss: willingly or with pleasure}
     - {form: gold, class: n, field: Ordinary speech, gloss: a precious yellow metal}
-    - {form: gout, class: n, field: Ordinary speech, gloss: a painful disease of swollen joints}
-    - {form: gown, class: n, field: Ordinary speech, gloss: a long loose garment}
-    - {form: granari, class: n, field: Ordinary speech, gloss: a building for storing grain}
-    - {form: grand, class: adj, field: Ordinary speech, gloss: imposing or splendid}
-    - form: grandsire
+    - {form: gaut, class: n, field: Ordinary speech, gloss: a painful disease of swollen joints}
+    - {form: gaun, class: n, field: Ordinary speech, gloss: a long loose garment}
+    - {form: gréinòri, class: n, field: Ordinary speech, gloss: a building for storing grain}
+    - {form: grànd, class: adj, field: Ordinary speech, gloss: imposing or splendid}
+    - form: gràndsaiòr
       class: n
       field: Ordinary speech
       gloss: a grandfather or male ancestor
-      variants: [grandsirees, grandsires, grandsireses]
-    - {form: grave, class: n, field: Ordinary speech, gloss: a place where a dead person is buried}
-    - form: graze
+      variants: [gràndsaiòres, gràndsaiòrz, gràndsaiòrzes]
+    - {form: greiv, class: n, field: Ordinary speech, gloss: a place where a dead person is buried}
+    - form: greiz
       class: v
       field: Ordinary speech
       gloss: feed on growing grass
-      variants: [grazed, grazing]
-    - form: grind
+      variants: [greizd, greizìng]
+    - form: graind
       class: v
       field: Ordinary speech
       gloss: crush into small particles or flour
-      variants: [ground]
-    - {form: grove, class: n, field: Ordinary speech, gloss: a small group of trees}
-    - form: growl
+      variants: [graund]
+    - {form: grov, class: n, field: Ordinary speech, gloss: a small group of trees}
+    - form: graul
       class: v
       field: Ordinary speech
       gloss: make a low threatening sound
-      variants: [growling]
+      variants: [graulìng]
     - form: Grukar
       class: n
       field: Ordinary speech
@@ -3159,310 +3121,303 @@ data:
       class: n
       field: Ordinary speech
       gloss: a large meeting or dwelling room; the building containing it
-    - form: harvest
+    - form: harvòst
       class: n
       field: Ordinary speech
       gloss: the gathering of crops; the gathered crop
-    - {form: haste, class: n, field: Ordinary speech, gloss: great speed or urgency}
+    - {form: heist, class: n, field: Ordinary speech, gloss: great speed or urgency}
     - {form: hàt, class: n, field: Ordinary speech, gloss: a head covering}
-    - {form: health, class: n, field: Ordinary speech, gloss: the state of bodily well-being}
-    - form: height
+    - {form: helth, class: n, field: Ordinary speech, gloss: the state of bodily well-being}
+    - form: hait
       class: n
       field: Ordinary speech
       gloss: the distance upward; a person's stature
-    - {form: herdsman, class: n, field: Ordinary speech, gloss: a keeper of livestock}
-    - {form: hew, class: v, field: Ordinary speech, gloss: cut with an axe or heavy blade}
-    - {form: highland, class: n, field: Ordinary speech, gloss: high or mountainous country}
-    - {form: hind, class: n, field: Ordinary speech, gloss: a farm laborer; a female deer}
-    - form: his
+    - {form: hùrdzmòn, class: n, field: Ordinary speech, gloss: a keeper of livestock}
+    - {form: hyuu, class: v, field: Ordinary speech, gloss: cut with an axe or heavy blade}
+    - {form: hailònd, class: n, field: Ordinary speech, gloss: high or mountainous country}
+    - {form: haind, class: n, field: Ordinary speech, gloss: a farm laborer; a female deer}
+    - form: hìz
       class: pron
       field: Ordinary speech
       gloss: belonging to the male person referred to
-    - {form: home, class: adv, field: Ordinary speech, gloss: to or at one's dwelling}
-    - {form: hook, class: n, field: Ordinary speech, gloss: a bent piece for hanging or catching}
+    - {form: hom, class: adv, field: Ordinary speech, gloss: to or at one's dwelling}
+    - {form: hùk, class: n, field: Ordinary speech, gloss: a bent piece for hanging or catching}
     - form: horn
       class: n
       field: Ordinary speech
       gloss: an animal's hard pointed growth; a drinking vessel or sounding instrument made from it
-    - form: horse
+    - form: hors
       class: n
       field: Ordinary speech
       gloss: a large riding and draught animal
-      variants: [horsees, horses, horseses]
-    - form: hound
+      variants: [horses, horsòz, hórsòzes]
+    - form: haund
       class: n
       field: Ordinary speech
       gloss: a dog, especially one used for hunting
-      variants: [hounds]
-    - form: hour
-      class: n
-      field: Ordinary speech
-      gloss: a division of the day
-      variants: [hours]
-    - form: household
+      variants: [haundz]
+    - {form: aur, class: n, field: Ordinary speech, gloss: a division of the day, variants: [aurz]}
+    - form: hausold
       class: n
       field: Ordinary speech
       gloss: the people living together in a house
-    - {form: huntsman, class: n, field: Ordinary speech, gloss: a man who hunts}
-    - {form: huzza, class: call, field: Ordinary speech, gloss: a shout of celebration}
-    - {form: into, class: part, field: Ordinary speech, gloss: from outside to the inside of}
+    - {form: hòntsmòn, class: n, field: Ordinary speech, gloss: a man who hunts}
+    - {form: hòzá, class: call, field: Ordinary speech, gloss: a shout of celebration}
+    - {form: ìntu, class: part, field: Ordinary speech, gloss: from outside to the inside of}
     - {form: jòj, class: n, field: Ordinary speech, gloss: a person who gives judgment}
-    - form: jug
+    - form: jòg
       class: n
       field: Ordinary speech
       gloss: a vessel with a handle for holding and pouring drink
-    - form: keep
+    - form: kiip
       class: v
       field: Ordinary speech
       gloss: retain; guard or tend
-      variants: [keepen, keepeth, kept]
-    - {form: kindle, class: v, field: Ordinary speech, gloss: set alight, variants: [kindlest]}
+      variants: [kiipen, kiipeth, kept]
+    - {form: kìndòl, class: v, field: Ordinary speech, gloss: set alight, variants: [kì́ndòlest]}
     - form: kìng
       class: n
       field: Ordinary speech
       gloss: a male monarch
-      variants: [kìnges, kìngs]
-    - {form: knight, class: n, field: Ordinary speech, gloss: a mounted warrior of noble rank}
-    - form: lak
+      variants: [kìnges, kìngz]
+    - {form: knait, class: n, field: Ordinary speech, gloss: a mounted warrior of noble rank}
+    - form: làk
       class: v
       field: Ordinary speech
       gloss: have too little or none of
-      variants: [laketh]
-    - {form: lad, class: n, field: Ordinary speech, gloss: a boy or young man}
-    - {form: lamb, class: n, field: Ordinary speech, gloss: a young sheep}
-    - form: lap
+      variants: [làketh]
+    - {form: làd, class: n, field: Ordinary speech, gloss: a boy or young man}
+    - {form: làm, class: n, field: Ordinary speech, gloss: a young sheep}
+    - form: làp
       class: n
       field: Ordinary speech
       gloss: the surface formed by the thighs of a seated person
-    - form: laugh
+    - form: làf
       class: v
       field: Ordinary speech
       gloss: make the sounds of amusement
-      variants: [laughed]
-    - {form: lawful, class: adj, field: Ordinary speech, gloss: permitted by law}
+      variants: [làft]
+    - {form: laafòl, class: adj, field: Ordinary speech, gloss: permitted by law}
     - form: lei
       class: v
       field: Ordinary speech
       gloss: put or set something down
       variants: [leid, leiìng]
     - {form: let, class: v, field: Ordinary speech, gloss: allow or permit}
-    - {form: lisense, class: n, field: Ordinary speech, gloss: permission or freedom to act}
+    - {form: laisòns, class: n, field: Ordinary speech, gloss: permission or freedom to act}
     - form: lain
       class: n
       field: Ordinary speech
       gloss:
         - a row of written words; a narrow mark or boundary
         - a line of descent; a person's descendants
-    - {form: loaf, class: n, field: Ordinary speech, gloss: a shaped portion of baked bread}
+    - {form: lof, class: n, field: Ordinary speech, gloss: a shaped portion of baked bread}
     - form: lord
       class: n
       field: Ordinary speech
       gloss: a noble ruler or master
       variants: [lordes]
-    - form: lowland
+    - form: lolànd
       class: n
       field: Ordinary speech
       gloss: low-lying country
-      variants: [lowlands]
-    - {form: lubber, class: n, field: Ordinary speech, gloss: a clumsy or idle fellow}
-    - {form: luk, class: n, field: Ordinary speech, gloss: good or bad fortune}
-    - {form: mail, class: n, field: Ordinary speech, gloss: armor made of linked metal rings}
-    - form: manor
+      variants: [lolàndz]
+    - {form: lòbòr, class: n, field: Ordinary speech, gloss: a clumsy or idle fellow}
+    - {form: lòk, class: n, field: Ordinary speech, gloss: good or bad fortune}
+    - {form: meil, class: n, field: Ordinary speech, gloss: armor made of linked metal rings}
+    - form: mànòr
       class: n
       field: Ordinary speech
       gloss: a landed estate and its principal house
     - {form: march, class: n, field: Ordinary speech, gloss: a border district}
-    - {form: mare, class: n, field: Ordinary speech, gloss: an adult female horse}
+    - {form: mer, class: n, field: Ordinary speech, gloss: an adult female horse}
     - {form: miin, class: v, field: Ordinary speech, gloss: signify or intend}
-    - {form: meat, class: n, field: Ordinary speech, gloss: animal flesh used as food}
-    - {form: middle, class: n, field: Ordinary speech, gloss: the central part}
-    - form: midwinter
+    - {form: miit, class: n, field: Ordinary speech, gloss: animal flesh used as food}
+    - {form: mìdòl, class: n, field: Ordinary speech, gloss: the central part}
+    - form: mì́dwìntòr
       class: n
       field: Ordinary speech
       gloss: the middle of winter and its feast
-    - {form: mighti, class: adj, field: Ordinary speech, gloss: very powerful}
-    - form: milk
+    - {form: maiti, class: adj, field: Ordinary speech, gloss: very powerful}
+    - form: mìlk
       class: v
       field: Ordinary speech
       gloss: draw milk from an animal
-      variants: [milking]
-    - form: mind
+      variants: [mìlkìng]
+    - form: maind
       class: n
       field: Ordinary speech
       gloss: the faculty of thought; one's attention
-    - {form: moor, class: n, field: Ordinary speech, gloss: open uncultivated upland}
-    - {form: moorland, class: n, field: Ordinary speech, gloss: open country covered with moors}
+    - {form: mùr, class: n, field: Ordinary speech, gloss: open uncultivated upland}
+    - {form: mùrlànd, class: n, field: Ordinary speech, gloss: open country covered with moors}
     - {form: morn, class: n, field: Ordinary speech, gloss: morning}
-    - {form: morrow, class: n, field: Ordinary speech, gloss: the following day; morning}
-    - form: moss
+    - {form: moro, class: n, field: Ordinary speech, gloss: the following day; morning}
+    - form: mos
       class: n
       field: Ordinary speech
       gloss: a small soft plant growing in damp places
-    - form: mould
+    - form: mold
       class: n
       field: Ordinary speech
       gloss: earth, especially the earth of a grave
-    - form: nettle
+    - form: netòl
       class: n
       field: Ordinary speech
       gloss: a plant with stinging hairs
-      variants: [nettles]
-    - {form: notch, class: n, field: Ordinary speech, gloss: a small cut or indentation}
-    - form: oak
+      variants: [netòlz]
+    - {form: noch, class: n, field: Ordinary speech, gloss: a small cut or indentation}
+    - form: ok
       class: n
       field: Ordinary speech
       gloss: a large hardwood tree bearing acorns
-      variants: [oaks]
-    - {form: obstinate, class: adj, field: Ordinary speech, gloss: stubbornly refusing to yield}
-    - {form: off, class: adv, field: Ordinary speech, gloss: away from a place or surface}
-    - form: outlive
+      variants: [oks]
+    - {form: óbstònòt, class: adj, field: Ordinary speech, gloss: stubbornly refusing to yield}
+    - {form: of, class: adv, field: Ordinary speech, gloss: away from a place or surface}
+    - form: autlì́v
       class: v
       field: Ordinary speech
       gloss: remain alive longer than
-      variants: [outlived]
-    - {form: outside, class: part, field: Ordinary speech, gloss: beyond the outer boundary of}
-    - form: owe
+      variants: [autlì́vd]
+    - {form: autsaid, class: part, field: Ordinary speech, gloss: beyond the outer boundary of}
+    - form: o
       class: v
       field: Ordinary speech
       gloss: be required to pay or return something
-      variants: [owed]
+      variants: [od]
     - {form: oks, class: n, field: Ordinary speech, gloss: a bovine animal kept for work or meat}
-    - form: palsi
+    - form: paalzi
       class: n
       field: Ordinary speech
       gloss: a disorder causing shaking or loss of movement
-    - form: pass
+    - form: pàs
       class: n
       field: Ordinary speech
       gloss: a fencing exchange or movement
-      variants: [passes]
-    - form: path
+      variants: [pàsòz]
+    - form: pàth
       class: n
       field: Ordinary speech
       gloss: a track made for walking
-      variants: [paths]
+      variants: [pàdhz]
     - form: pei
       class: v
       field: Ordinary speech
       gloss: give money or another thing owed
       variants: [peid]
-    - form: peiment
+    - form: peimònt
       class: n
       field: Ordinary speech
       gloss: money or goods given to discharge a debt
-    - {form: phisik, class: n, field: Ordinary speech, gloss: medicine or a remedy}
-    - {form: piese, class: n, field: Ordinary speech, gloss: a part separated from a whole}
-    - form: pip
+    - {form: fìzìk, class: n, field: Ordinary speech, gloss: medicine or a remedy}
+    - {form: piis, class: n, field: Ordinary speech, gloss: a part separated from a whole}
+    - form: pìp
       class: n
       field: Ordinary speech
       gloss: an ailment of fowl; a comic name for a minor sickness
     - {form: plei, class: n, field: Ordinary speech, gloss: a dramatic performance}
-    - form: pleier
+    - form: pleiòr
       class: n
       field: Ordinary speech
       gloss: a performer or participant in a game
-      variants: [pleiers]
-    - {form: plough, class: n, field: Ordinary speech, gloss: a tool for turning the earth}
-    - {form: poor, class: adj, field: Ordinary speech, gloss: having little wealth; deserving pity}
-    - {form: portion, class: n, field: Ordinary speech, gloss: a person's share}
-    - form: pour
+      variants: [pleiòrz]
+    - {form: plau, class: n, field: Ordinary speech, gloss: a tool for turning the earth}
+    - {form: puur, class: adj, field: Ordinary speech, gloss: having little wealth; deserving pity}
+    - {form: porshòn, class: n, field: Ordinary speech, gloss: a person's share}
+    - form: por
       class: v
       field: Ordinary speech
       gloss: make liquid flow from a vessel
-      variants: [poureth]
-    - form: priest
+      variants: [poreth]
+    - form: priist
       class: n
       field: Ordinary speech
       gloss: a person serving a faith in sacred duties
-      variants: [priests]
-    - form: purse
+      variants: [priists]
+    - form: pùrs
       class: n
       field: Ordinary speech
       gloss: a small bag for money
-      variants: [purses]
-    - form: raise
+      variants: [pùrsìz]
+    - form: reiz
       class: v
       field: Ordinary speech
       gloss: lift up; bring a dead person back to life
-    - form: rat
+    - form: ràt
       class: n
       field: Ordinary speech
       gloss: a rodent with a long tail
-      variants: [rats]
-    - form: read
+      variants: [ràts]
+    - form: riid
       class: v
       field: Ordinary speech
       gloss: understand written words; speak them aloud
-    - {form: rekord, class: n, field: Ordinary speech, gloss: an account kept in writing}
-    - {form: rich, class: adj, field: Ordinary speech, gloss: possessing much wealth}
-    - {form: ride, class: v, field: Ordinary speech, gloss: travel on an animal, variants: [rode]}
-    - {form: ring, class: n, field: Ordinary speech, gloss: a circle or circular band}
-    - {form: rite, class: n, field: Ordinary speech, gloss: a ceremonial action, variants: [rites]}
-    - form: road
-      class: n
-      field: Ordinary speech
-      gloss: a way made for travel
-      variants: [roads]
-    - form: roast
+      variants: [red]
+    - {form: rekòrd, class: n, field: Ordinary speech, gloss: an account kept in writing}
+    - {form: rìch, class: adj, field: Ordinary speech, gloss: possessing much wealth}
+    - {form: raid, class: v, field: Ordinary speech, gloss: travel on an animal, variants: [rod]}
+    - {form: rìng, class: n, field: Ordinary speech, gloss: a circle or circular band}
+    - {form: rait, class: n, field: Ordinary speech, gloss: a ceremonial action, variants: [raits]}
+    - {form: rod, class: n, field: Ordinary speech, gloss: a way made for travel, variants: [rodz]}
+    - form: rost
       class: v
       field: Ordinary speech
       gloss: cook by direct dry heat
-      variants: [roasted]
-    - form: row
+      variants: [rostòd]
+    - form: ro
       class: n
       field: Ordinary speech
       gloss: a line of things placed beside one another
-    - {form: safe, class: adj, field: Ordinary speech, gloss: free from danger or harm}
-    - {form: sake, class: n, field: Ordinary speech, gloss: "a purpose, interest or benefit"}
-    - {form: save, class: v, field: Ordinary speech, gloss: rescue or preserve from harm}
-    - {form: skore, class: n, field: Ordinary speech, gloss: twenty; a counted total}
-    - {form: skratch, class: v, field: Ordinary speech, gloss: mark or scrape with a sharp point}
-    - form: seize
+    - {form: seif, class: adj, field: Ordinary speech, gloss: free from danger or harm}
+    - {form: seik, class: n, field: Ordinary speech, gloss: "a purpose, interest or benefit"}
+    - {form: seiv, class: v, field: Ordinary speech, gloss: rescue or preserve from harm}
+    - {form: skor, class: n, field: Ordinary speech, gloss: twenty; a counted total}
+    - {form: skràch, class: v, field: Ordinary speech, gloss: mark or scrape with a sharp point}
+    - form: siiz
       class: v
       field: Ordinary speech
       gloss: take hold of suddenly
-      variants: [seizing]
+      variants: [siizìng]
     - form: send
       class: v
       field: Ordinary speech
       gloss: cause someone or something to go
       variants: [sent]
-    - {form: sennight, class: n, field: Ordinary speech, gloss: a week}
+    - {form: senait, class: n, field: Ordinary speech, gloss: a week}
     - {form: set, class: v, field: Ordinary speech, gloss: place or put in position}
-    - {form: shade, class: n, field: Ordinary speech, gloss: shadow or shelter from light}
-    - form: shear
+    - {form: sheid, class: n, field: Ordinary speech, gloss: shadow or shelter from light}
+    - form: shiir
       class: v
       field: Ordinary speech
       gloss: cut wool from an animal
       variants: [shorn]
-    - form: shield
+    - form: shiild
       class: n
       field: Ordinary speech
       gloss: a defensive board carried against blows
-    - {form: shiver, class: v, field: Ordinary speech, gloss: tremble with cold or fear}
-    - {form: shout, class: v, field: Ordinary speech, gloss: call out loudly, variants: [shouting]}
-    - form: show
+    - {form: shìvòr, class: v, field: Ordinary speech, gloss: tremble with cold or fear}
+    - {form: shaut, class: v, field: Ordinary speech, gloss: call out loudly, variants: [shautìng]}
+    - form: sho
       class: v
       field: Ordinary speech
       gloss: make visible; point out
-      variants: [showed]
-    - form: side
+      variants: [shod]
+    - form: said
       class: n
       field: Ordinary speech
       gloss: an edge or face of something; one of two opposed parts
-      variants: [sides]
-    - form: sign
+      variants: [saidz]
+    - form: sain
       class: n
       field: Ordinary speech
       gloss: a visible mark or gesture conveying meaning
-    - form: signifi
+    - form: sì́gnòfai
       class: v
       field: Ordinary speech
       gloss: mean or stand for
-      variants: [signifieth]
-    - {form: silent, class: adj, field: Ordinary speech, gloss: making no sound}
-    - {form: sill, class: n, field: Ordinary speech, gloss: the ledge at the bottom of a window}
-    - form: sin
+      variants: [sì́gnòfaieth]
+    - {form: sailònt, class: adj, field: Ordinary speech, gloss: making no sound}
+    - {form: sìl, class: n, field: Ordinary speech, gloss: the ledge at the bottom of a window}
+    - form: sìn
       class: n
       field: Ordinary speech
       gloss: an act held to offend divine or moral law
@@ -3470,40 +3425,40 @@ data:
       class: v
       field: Ordinary speech
       gloss: make music with the voice
-      variants: [sang, sìngen, sìngeth, sìngìng, sung]
-    - {form: sir, class: n, field: Ordinary speech, gloss: a courteous title for one man}
-    - {form: slei, class: v, field: Ordinary speech, gloss: kill, variants: [slein, slew]}
-    - {form: sleet, class: n, field: Ordinary speech, gloss: rain mixed with ice or snow}
+      variants: [sàng, sìngen, sìngeth, sìngìng, sòng]
+    - {form: sùr, class: n, field: Ordinary speech, gloss: a courteous title for one man}
+    - {form: slei, class: v, field: Ordinary speech, gloss: kill, variants: [slein, sluu]}
+    - {form: sliit, class: n, field: Ordinary speech, gloss: rain mixed with ice or snow}
     - {form: softli, class: adv, field: Ordinary speech, gloss: quietly or gently}
     - form: Solden
       class: n
       field: Ordinary speech
       gloss: a gold coin of the imperial currency
       variants: [soldeni]
-    - form: spear
+    - form: spiir
       class: n
       field: Ordinary speech
       gloss: a long thrusting weapon with a pointed head
-    - {form: speech, class: n, field: Ordinary speech, gloss: spoken words or the ability to speak}
-    - form: spring
+    - {form: spiich, class: n, field: Ordinary speech, gloss: spoken words or the ability to speak}
+    - form: sprìng
       class: n
       field: Ordinary speech
       gloss: the season following winter; a source of water
-    - {form: stake, class: n, field: Ordinary speech, gloss: a pointed post driven into the ground}
+    - {form: steik, class: n, field: Ordinary speech, gloss: a pointed post driven into the ground}
     - {form: stei, class: v, field: Ordinary speech, gloss: remain in a place, variants: [steid]}
-    - form: steading
+    - form: stedìng
       class: n
       field: Ordinary speech
       gloss: a farmstead and its buildings
-      variants: [steadings, steadingses]
+      variants: [stedìngz, stedìngzes]
     - {form: step, class: n, field: Ordinary speech, gloss: one movement of the foot in walking}
-    - form: steward
+    - form: stuuòrd
       class: n
       field: Ordinary speech
       gloss: a person who manages an estate or household
-      variants: [stewardes]
-    - {form: stik, class: n, field: Ordinary speech, gloss: a slender piece of wood}
-    - form: stile
+      variants: [stúuòrdes]
+    - {form: stìk, class: n, field: Ordinary speech, gloss: a slender piece of wood}
+    - form: stail
       class: n
       field: Ordinary speech
       gloss: steps or a narrow crossing over a fence
@@ -3511,45 +3466,45 @@ data:
       class: v
       field: Ordinary speech
       gloss: come to an end or prevent further movement
-      variants: [stopped, stoppeth]
-    - {form: straight, class: adj, field: Ordinary speech, gloss: without bends}
-    - {form: strange, class: adj, field: Ordinary speech, gloss: unfamiliar or unusual}
-    - {form: straw, class: n, field: Ordinary speech, gloss: the dried stalks of cereal plants}
+      variants: [stopt, stopeth]
+    - {form: streit, class: adj, field: Ordinary speech, gloss: without bends}
+    - {form: streinj, class: adj, field: Ordinary speech, gloss: unfamiliar or unusual}
+    - {form: straa, class: n, field: Ordinary speech, gloss: the dried stalks of cereal plants}
     - {form: strei, class: v, field: Ordinary speech, gloss: wander from a course or company}
-    - {form: street, class: n, field: Ordinary speech, gloss: a road within a settlement}
-    - form: strip
+    - {form: striit, class: n, field: Ordinary speech, gloss: a road within a settlement}
+    - form: strìp
       class: n
       field: Ordinary speech
       gloss: a long narrow piece of land or material
-    - {form: such, class: adj, field: Ordinary speech, gloss: of the kind or degree mentioned}
-    - form: summer
+    - {form: sòch, class: adj, field: Ordinary speech, gloss: of the kind or degree mentioned}
+    - form: sòmòr
       class: n
       field: Ordinary speech
       gloss: the season following spring
-      variants: [summeres]
-    - form: swainmote
+      variants: [sò́mòres]
+    - form: sweinmot
       class: n
       field: Ordinary speech
       gloss: a forest court hearing offenses against forest law
-    - form: sweep
+    - form: swiip
       class: v
       field: Ordinary speech
       gloss: clean or move with a broom
-      variants: [sweeping]
-    - form: swell
+      variants: [swiipìng]
+    - form: swel
       class: n
       field: Ordinary speech
       gloss: a rounded rise of land
-      variants: [swells]
-    - {form: sword, class: n, field: Ordinary speech, gloss: a weapon with a long cutting blade}
-    - {form: tale, class: n, field: Ordinary speech, gloss: a story}
-    - {form: talli, class: n, field: Ordinary speech, gloss: a count or its record}
-    - {form: temple, class: n, field: Ordinary speech, gloss: a building devoted to worship}
-    - form: their
+      variants: [swelz]
+    - {form: sord, class: n, field: Ordinary speech, gloss: a weapon with a long cutting blade}
+    - {form: teil, class: n, field: Ordinary speech, gloss: a story}
+    - {form: tàli, class: n, field: Ordinary speech, gloss: a count or its record}
+    - {form: tempòl, class: n, field: Ordinary speech, gloss: a building devoted to worship}
+    - form: dher
       class: pron
       field: Ordinary speech
       gloss: belonging to the people or things referred to
-    - {form: thereon, class: adv, field: Ordinary speech, gloss: on that place or thing}
+    - {form: dherón, class: adv, field: Ordinary speech, gloss: on that place or thing}
     - form: thìk
       class: adj
       field: Ordinary speech
@@ -3559,55 +3514,55 @@ data:
       class: n
       field: Ordinary speech
       gloss: a sharp growth on a plant; a thorn-bearing bush
-    - {form: though, class: conj, field: Ordinary speech, gloss: although}
-    - {form: till, class: conj, field: Ordinary speech, gloss: until}
-    - form: timber
+    - {form: dho, class: conj, field: Ordinary speech, gloss: although}
+    - {form: tìl, class: conj, field: Ordinary speech, gloss: until}
+    - form: tìmbòr
       class: n
       field: Ordinary speech
       gloss: wood prepared or suitable for building
-    - {form: together, class: adv, field: Ordinary speech, gloss: with one another or in one place}
-    - {form: toll, class: n, field: Ordinary speech, gloss: a charge paid for passage}
+    - {form: tògedhòr, class: adv, field: Ordinary speech, gloss: with one another or in one place}
+    - {form: tol, class: n, field: Ordinary speech, gloss: a charge paid for passage}
     - {form: tònáit, class: adv, field: Ordinary speech, gloss: during this night}
-    - form: town
+    - form: taun
       class: n
       field: Ordinary speech
       gloss: a settlement larger than a village
-      variants: [townes]
-    - form: trak
+      variants: [taunes]
+    - form: tràk
       class: n
       field: Ordinary speech
       gloss: a mark left by passage; a trail
-      variants: [traks]
-    - {form: trim, class: adj, field: Ordinary speech, gloss: neat and well arranged}
-    - {form: tri, class: v, field: Ordinary speech, gloss: attempt; test}
-    - form: turn
+      variants: [tràks]
+    - {form: trìm, class: adj, field: Ordinary speech, gloss: neat and well arranged}
+    - {form: trai, class: v, field: Ordinary speech, gloss: attempt; test}
+    - form: tùrn
       class: v
       field: Ordinary speech
       gloss: change direction or position
-      variants: [turned, turnen]
-    - {form: turnip, class: n, field: Ordinary speech, gloss: a round edible root vegetable}
-    - {form: twelve, class: num, field: Ordinary speech, gloss: the number 12}
-    - form: twin
+      variants: [tùrnd, tùrnen]
+    - {form: tùrnòp, class: n, field: Ordinary speech, gloss: a round edible root vegetable}
+    - {form: twelv, class: num, field: Ordinary speech, gloss: the number 12}
+    - form: twìn
       class: n
       field: Ordinary speech
       gloss: one of two young born together
-      variants: [twins]
-    - {form: upon, class: part, field: Ordinary speech, gloss: on}
-    - {form: vain, class: adj, field: Ordinary speech, gloss: without success or useful result}
+      variants: [twìnz]
+    - {form: òpón, class: part, field: Ordinary speech, gloss: on}
+    - {form: vein, class: adj, field: Ordinary speech, gloss: without success or useful result}
     - {form: vein, class: n, field: Ordinary speech, gloss: a vessel carrying blood}
-    - form: wade
+    - form: weid
       class: v
       field: Ordinary speech
       gloss: walk through water, snow or another resisting material
-      variants: [waded]
-    - form: wait
+      variants: [weidìd]
+    - form: weit
       class: v
       field: Ordinary speech
       gloss: remain until an expected time or event
-      variants: [waited, waiting]
+      variants: [weitìd, weitìng]
     - {form: want, class: v, field: Ordinary speech, gloss: need or desire, variants: [wanteth]}
     - {form: wash, class: v, field: Ordinary speech, gloss: clean with water}
-    - form: wassail
+    - form: wasòl
       class: v
       field: Ordinary speech
       gloss: drink to the health of someone or something
@@ -3616,68 +3571,64 @@ data:
       field: Ordinary speech
       gloss: a route or manner of doing something
       variants: [weiz]
-    - form: wear
+    - form: wer
       class: v
       field: Ordinary speech
       gloss: carry clothing or armor on the body
-      variants: [weareth]
-    - {form: weep, class: v, field: Ordinary speech, gloss: shed tears, variants: [wept]}
-    - form: well
+      variants: [wereth]
+    - {form: wiip, class: v, field: Ordinary speech, gloss: shed tears, variants: [wept]}
+    - form: wel
       class: adv
       field: Ordinary speech
       gloss: successfully; properly; to a satisfactory degree
-    - {form: wether, class: n, field: Ordinary speech, gloss: a castrated male sheep}
-    - {form: whatever, class: pron, field: Ordinary speech, gloss: anything that; no matter what}
-    - form: whatsoever
+    - {form: wedhòr, class: n, field: Ordinary speech, gloss: a castrated male sheep}
+    - {form: hwòtevòr, class: pron, field: Ordinary speech, gloss: anything that; no matter what}
+    - form: hwòtsoevòr
       class: pron
       field: Ordinary speech
       gloss: anything that; an emphatic form of whatever
-    - {form: wherever, class: adv, field: Ordinary speech, gloss: in any place where}
-    - {form: whither, class: adv, field: Ordinary speech, gloss: to what place}
-    - {form: whoever, class: pron, field: Ordinary speech, gloss: any person who}
-    - form: winter
+    - {form: hwerevòr, class: adv, field: Ordinary speech, gloss: in any place where}
+    - {form: hwìdhòr, class: adv, field: Ordinary speech, gloss: to what place}
+    - {form: huevòr, class: pron, field: Ordinary speech, gloss: any person who}
+    - form: wìntòr
       class: n
       field: Ordinary speech
       gloss: the season following autumn
-      variants: [winters]
-    - {form: wise, class: adj, field: Ordinary speech, gloss: showing sound judgment}
-    - {form: wisp, class: n, field: Ordinary speech, gloss: a small thin tuft or trace}
-    - form: win
+      variants: [wìntòrz]
+    - {form: waiz, class: adj, field: Ordinary speech, gloss: showing sound judgment}
+    - {form: wìsp, class: n, field: Ordinary speech, gloss: a small thin tuft or trace}
+    - form: wìn
       class: v
       field: Ordinary speech
       gloss: gain victory or obtain by effort
-      variants: [won]
-    - {form: wooden, class: adj, field: Ordinary speech, gloss: made of wood}
-    - form: word
+      variants: [wòn]
+    - {form: wùdòn, class: adj, field: Ordinary speech, gloss: made of wood}
+    - form: wùrd
       class: n
       field: Ordinary speech
       gloss: a unit of speech; a promise
-      variants: [words]
+      variants: [wùrdz]
     - form: rait
       class: v
       field: Ordinary speech
       gloss: mark words or letters on a surface
-      variants: [raiteth, wrote]
-    - {form: yew, class: n, field: Ordinary speech, gloss: a dark evergreen tree}
-    - {form: yonder, class: adv, field: Ordinary speech, gloss: "over there, at some distance"}
-    - form: get
-      class: v
-      field: Ordinary speech
-      gloss: obtain; become
-      variants: [getteth, got]
-    - form: burial
+      variants: [raiteth, rot]
+    - {form: yuu, class: n, sense: yew, field: Ordinary speech, gloss: a dark evergreen tree}
+    - {form: yondòr, class: adv, field: Ordinary speech, gloss: "over there, at some distance"}
+    - {form: get, class: v, field: Ordinary speech, gloss: obtain; become, variants: [geteth, got]}
+    - form: bériòl
       class: n
       field: Ordinary speech
       gloss: the placing of a dead person in the earth
-    - {form: forester, class: n, field: Ordinary speech, gloss: an officer or keeper of a forest}
-    - {form: inside, class: part, field: Ordinary speech, gloss: within the boundary of}
-    - form: sìnger
+    - {form: fóròstòr, class: n, field: Ordinary speech, gloss: an officer or keeper of a forest}
+    - {form: ìnsáid, class: part, field: Ordinary speech, gloss: within the boundary of}
+    - form: sìngòr
       class: n
       field: Ordinary speech
       gloss: a person who sings
-      variants: [sìngers]
-    - {form: verse, class: n, field: Ordinary speech, gloss: a stanza or a passage of poetry}
-    - {form: village, class: n, field: Ordinary speech, gloss: a small settlement}
+      variants: [sìngòrz]
+    - {form: vùrs, class: n, field: Ordinary speech, gloss: a stanza or a passage of poetry}
+    - {form: vìlòj, class: n, field: Ordinary speech, gloss: a small settlement}
     - form: Harmund
       class: name
       field: Ordinary speech
@@ -3708,132 +3659,132 @@ data:
       field: Ordinary speech
       gloss: the established given name of the king crowned at Kingshollow
     - {form: born, class: adj, field: Ordinary speech, gloss: having come into life}
-    - {form: aching, class: adj, field: Ordinary speech, gloss: feeling a persistent dull pain}
-    - form: fattest
+    - {form: eikìng, class: adj, field: Ordinary speech, gloss: feeling a persistent dull pain}
+    - form: fàtòst
       class: adj
       field: Ordinary speech
       gloss: most plump; the superlative adjective of fat
-    - form: hurts
+    - form: hùrts
       class: n
       field: Ordinary speech
       gloss: injuries or causes of pain; the plural noun hurt
-    - form: learning
+    - form: lùrnìng
       class: n
       field: Ordinary speech
       gloss: knowledge gained by study or experience
-    - form: ground
+    - form: graund
       class: n
       field: Ordinary speech
       gloss: the surface of the earth; a place set apart for a purpose
-    - {form: a pale, class: n, field: Ordinary speech, gloss: a fence or enclosure}
-    - {form: a well, class: n, field: Ordinary speech, gloss: a deep source of water}
-    - {form: the lait, class: n, field: Ordinary speech, gloss: illumination or its source}
-    - {form: safe and sound, class: adj, field: Ordinary speech, gloss: healthy and unharmed}
-    - {form: straight ahead, class: adv, field: Ordinary speech, gloss: directly along a course}
-    - form: duu it kliin
+    - {form: ò peil, class: n, field: Ordinary speech, gloss: a fence or enclosure}
+    - {form: ò wel, class: n, field: Ordinary speech, gloss: a deep source of water}
+    - {form: dhò lait, class: n, field: Ordinary speech, gloss: illumination or its source}
+    - {form: seif ànd saund, class: adj, field: Ordinary speech, gloss: healthy and unharmed}
+    - {form: streit òhéd, class: adv, field: Ordinary speech, gloss: directly along a course}
+    - form: duu ìt kliin
       class: v
       field: Ordinary speech
       gloss: perform a task neatly or thoroughly
-    - form: to dream
+    - form: tuu driim
       class: v
       field: Ordinary speech
       gloss: experience images or events in sleep
-      variants: [dreamt]
-    - {form: to fase, class: v, field: Ordinary speech, gloss: turn toward, variants: [fasing]}
-    - form: to klear
+      variants: [dremt]
+    - {form: tuu feis, class: v, field: Ordinary speech, gloss: turn toward, variants: [feisìng]}
+    - form: tuu kliir
       class: v
       field: Ordinary speech
       gloss: remove trees or obstacles from
-      variants: [kleared]
-    - {form: to lait, class: v, field: Ordinary speech, gloss: set alight, variants: [lit]}
-    - {form: to like, class: v, field: Ordinary speech, gloss: take pleasure in, variants: [liken]}
-    - form: to lie
+      variants: [kliird]
+    - {form: tuu lait, class: v, field: Ordinary speech, gloss: set alight, variants: [lìt]}
+    - form: tuu laik
+      class: v
+      field: Ordinary speech
+      gloss: take pleasure in
+      variants: [laiken]
+    - form: tuu lai
       class: v
       field: Ordinary speech
       gloss: recline or rest horizontally
-      variants: [lien, lieth, lei]
-    - {form: to bark, class: v, field: Ordinary speech, gloss: make the sharp cry of a dog}
-    - form: to boast
+      variants: [laien, laieth, lei]
+    - {form: tuu bark, class: v, field: Ordinary speech, gloss: make the sharp cry of a dog}
+    - form: tuu bost
       class: v
       field: Ordinary speech
       gloss: speak proudly of one's deeds or qualities
-    - form: to krown
+    - form: tuu kraun
       class: v
       field: Ordinary speech
       gloss: place a crown on someone as ruler
-      variants: [krowned]
-    - {form: to kure, class: v, field: Ordinary speech, gloss: heal a disease or a sick person}
-    - {form: to fell, class: v, field: Ordinary speech, gloss: cut down a tree}
-    - {form: to fill, class: v, field: Ordinary speech, gloss: make full}
-    - {form: to mind, class: v, field: Ordinary speech, gloss: pay attention to; take care of}
-    - form: to pass
-      class: v
-      field: Ordinary speech
-      gloss: go by or through
-      variants: [passed]
-    - form: to plei
+      variants: [kraund]
+    - {form: tuu kyùr, class: v, field: Ordinary speech, gloss: heal a disease or a sick person}
+    - {form: tuu fel, class: v, field: Ordinary speech, gloss: cut down a tree}
+    - {form: tuu fìl, class: v, field: Ordinary speech, gloss: make full}
+    - {form: tuu maind, class: v, field: Ordinary speech, gloss: pay attention to; take care of}
+    - {form: tuu pàs, class: v, field: Ordinary speech, gloss: go by or through, variants: [pàst]}
+    - form: tuu plei
       class: v
       field: Ordinary speech
       gloss: perform a game, music or a dramatic role
       variants: [pleien]
-    - {form: to step, class: v, field: Ordinary speech, gloss: move by taking a step}
-    - form: to trim
+    - {form: tuu step, class: v, field: Ordinary speech, gloss: move by taking a step}
+    - form: tuu trìm
       class: v
       field: Ordinary speech
       gloss: prepare a candle by cutting its wick
-    - {form: wikedness, class: n, field: Ordinary speech, gloss: evil or wrongdoing}
-    - {form: yield, class: v, field: Ordinary speech, gloss: give way or surrender}
-    - {form: oath, class: n, field: Ordinary speech, gloss: a solemn binding promise}
-    - {form: warn, class: v, field: Ordinary speech, gloss: give notice of danger or consequences}
-    - form: footing
+    - {form: wì́kòdnòs, class: n, field: Ordinary speech, gloss: evil or wrongdoing}
+    - {form: yiild, class: v, field: Ordinary speech, gloss: give way or surrender}
+    - {form: oth, class: n, field: Ordinary speech, gloss: a solemn binding promise}
+    - {form: worn, class: v, field: Ordinary speech, gloss: give notice of danger or consequences}
+    - form: fùtìng
       class: n
       field: Ordinary speech
       gloss: the surface or support beneath the feet
-    - form: krossing
+    - form: krosìng
       class: n
       field: Ordinary speech
       gloss: a place where a road or waterway can be crossed
-    - {form: saw, class: n, field: Ordinary speech, gloss: a proverb or customary saying}
-    - {form: burden, class: n, field: Ordinary speech, gloss: the repeated refrain of a song}
-    - {form: saving, class: part, field: Ordinary speech, gloss: except; with the exception of}
-    - form: market
+    - {form: saa, class: n, field: Ordinary speech, gloss: a proverb or customary saying}
+    - {form: bùrdòn, class: n, field: Ordinary speech, gloss: the repeated refrain of a song}
+    - {form: seivìng, class: part, field: Ordinary speech, gloss: except; with the exception of}
+    - form: markòt
       class: n
       field: Ordinary speech
       gloss: a place where goods are bought and sold
-    - {form: wares, class: n, field: Ordinary speech, gloss: goods offered for sale}
-    - {form: deseived, class: v, field: Ordinary speech, gloss: misled or disappointed}
-    - {form: kontent, class: adj, field: Ordinary speech, gloss: satisfied}
-    - {form: fulfilled, class: v, field: Ordinary speech, gloss: accomplished or satisfied}
-    - {form: veksation, class: n, field: Ordinary speech, gloss: annoyance or frustration}
-    - {form: unekspekted, class: adj, field: Ordinary speech, gloss: not anticipated}
-    - {form: klose, class: adj, field: Ordinary speech, gloss: intimate or familiar}
-    - {form: karnal, class: adj, field: Ordinary speech, gloss: relating to the body or flesh}
-    - {form: suk, class: v, field: Ordinary speech, gloss: draw liquid into the mouth}
-    - {form: kreature, class: n, field: Ordinary speech, gloss: a living being}
-    - {form: kolour, class: n, field: Ordinary speech, gloss: the hue or appearance of something}
-    - {form: kri, class: v, field: Ordinary speech, gloss: call aloud}
-    - {form: whense, class: adv, field: Ordinary speech, gloss: from where}
-    - form: eksample
+    - {form: werz, class: n, field: Ordinary speech, gloss: goods offered for sale}
+    - {form: dìsíivd, class: v, field: Ordinary speech, gloss: misled or disappointed}
+    - {form: kòntént, class: adj, field: Ordinary speech, gloss: satisfied}
+    - {form: fùlfì́ld, class: v, field: Ordinary speech, gloss: accomplished or satisfied}
+    - {form: vekseishòn, class: n, field: Ordinary speech, gloss: annoyance or frustration}
+    - {form: ònìkspektìd, class: adj, field: Ordinary speech, gloss: not anticipated}
+    - {form: klos, class: adj, field: Ordinary speech, gloss: intimate or familiar}
+    - {form: karnòl, class: adj, field: Ordinary speech, gloss: relating to the body or flesh}
+    - {form: sòk, class: v, field: Ordinary speech, gloss: draw liquid into the mouth}
+    - {form: kriichòr, class: n, field: Ordinary speech, gloss: a living being}
+    - {form: kòlòr, class: n, field: Ordinary speech, gloss: the hue or appearance of something}
+    - {form: krai, class: v, field: Ordinary speech, gloss: call aloud}
+    - {form: hwens, class: adv, field: Ordinary speech, gloss: from where}
+    - form: ìgzàmpòl
       class: n
       field: Ordinary speech
       gloss: an instance used to illustrate something
-    - {form: choise, class: n, field: Ordinary speech, gloss: an act or opportunity of choosing}
-    - form: chanse
+    - {form: chois, class: n, field: Ordinary speech, gloss: an act or opportunity of choosing}
+    - form: chàns
       class: n
       field: Ordinary speech
       gloss: an unplanned occurrence or opportunity
-    - {form: hense, class: adv, field: Ordinary speech, gloss: from here}
-    - form: kallest
+    - {form: hens, class: adv, field: Ordinary speech, gloss: from here}
+    - form: kaalest
       class: v
       field: Ordinary speech
       gloss: second-person singular present of call
-    - {form: kandlelight, class: n, field: Ordinary speech, gloss: light given by a candle}
-    - form: pine
+    - {form: kà́ndòllait, class: n, field: Ordinary speech, gloss: light given by a candle}
+    - form: pain
       class: n
       field: Land and living things
       gloss: a cone-bearing evergreen tree
-      variants: [pines]
-    - {form: oer, class: part, field: Place and time, gloss: "over, across or above"}
+      variants: [painz]
+    - {form: or, class: part, field: Place and time, gloss: "over, across or above"}
     - form: dekríi
       class: v
       field: Kindred and society
@@ -4652,9 +4603,9 @@ data:
     - {form: brinley, instead: brinli, why: a surname ends in li}
     - {form: klay, instead: klei, why: closing y is not a spelling}
     - {form: many, instead: meni, why: y is never a vowel}
-    - {form: any man, instead: eni man, why: y is never a vowel}
-    - {form: anything, instead: enithing, why: y is never a vowel}
-    - {form: kompany, instead: kompani, why: y is never a vowel}
+    - {form: any man, instead: eni màn, why: y is never a vowel}
+    - {form: anything, instead: énithìng, why: y is never a vowel}
+    - {form: kompany, instead: kò́mpòni, why: y is never a vowel}
     - {form: stony, instead: stoni, why: y is never a vowel}
     - {form: Stonyhaugh, instead: Stonihaugh, why: y is never a vowel}
     - {form: Stonyford, instead: Stoniford, why: y is never a vowel}
@@ -4670,77 +4621,77 @@ data:
     - form: Eilwithan
       instead: Eilwìthan
       why: "respelled to Pronouncing Thalorna: the short i of sit"
-    - {form: already, instead: alreadi, why: y is never a vowel}
+    - {form: already, instead: alredi, why: y is never a vowel}
     - {form: ashby, instead: ashbi, why: y is never a vowel}
-    - {form: assuredly, instead: assuredli, why: y is never a vowel}
-    - {form: belly, instead: belli, why: y is never a vowel}
+    - {form: assuredly, instead: òshù́ròdli, why: y is never a vowel}
+    - {form: belly, instead: beli, why: y is never a vowel}
     - {form: body, instead: bodi, why: y is never a vowel}
     - {form: brynley, instead: brinli, why: y is never a vowel}
-    - {form: bury, instead: buri, why: y is never a vowel}
-    - {form: by, instead: bi, why: y is never a vowel}
-    - {form: charity, instead: chariti, why: y is never a vowel}
-    - {form: dry, instead: dri, why: y is never a vowel}
-    - {form: early, instead: earli, why: y is never a vowel}
-    - {form: easy, instead: easi, why: y is never a vowel}
-    - {form: eksseedingly, instead: eksseedingli, why: y is never a vowel}
+    - {form: bury, instead: beri, why: y is never a vowel}
+    - {form: by, instead: bai, why: y is never a vowel}
+    - {form: charity, instead: chérìti, why: y is never a vowel}
+    - {form: dry, instead: drai, why: y is never a vowel}
+    - {form: early, instead: ùrli, why: y is never a vowel}
+    - {form: easy, instead: iizi, why: y is never a vowel}
+    - {form: eksseedingly, instead: ìksíidìngli, why: y is never a vowel}
     - {form: empty, instead: empti, why: y is never a vowel}
-    - {form: enemy, instead: enemi, why: y is never a vowel}
-    - {form: enmity, instead: enmiti, why: y is never a vowel}
+    - {form: enemy, instead: énòmi, why: y is never a vowel}
+    - {form: enmity, instead: énmòti, why: y is never a vowel}
     - {form: envy, instead: envi, why: y is never a vowel}
-    - {form: espesially, instead: espesialli, why: y is never a vowel}
-    - {form: every, instead: everi, why: y is never a vowel}
-    - {form: everywhere, instead: everiwhere, why: y is never a vowel}
-    - {form: familiarity, instead: familiariti, why: y is never a vowel}
-    - {form: family, instead: famili, why: y is never a vowel}
+    - {form: espesially, instead: òspeshli, why: y is never a vowel}
+    - {form: every, instead: évòri, why: y is never a vowel}
+    - {form: everywhere, instead: évriwer, why: y is never a vowel}
+    - {form: familiarity, instead: fòmìlyéròti, why: y is never a vowel}
+    - {form: family, instead: fà́mòli, why: y is never a vowel}
     - {form: forty, instead: forti, why: y is never a vowel}
-    - {form: gladly, instead: gladli, why: y is never a vowel}
-    - {form: granary, instead: granari, why: y is never a vowel}
-    - {form: heavy, instead: heavi, why: y is never a vowel}
+    - {form: gladly, instead: glàdli, why: y is never a vowel}
+    - {form: granary, instead: gréinòri, why: y is never a vowel}
+    - {form: heavy, instead: hevi, why: y is never a vowel}
     - {form: hildwyn, instead: hildwiin, why: y is never a vowel}
-    - {form: humility, instead: humiliti, why: y is never a vowel}
-    - {form: hungry, instead: hungri, why: y is never a vowel}
-    - {form: jealousy, instead: jealousi, why: y is never a vowel}
-    - {form: kaptivity, instead: kaptiviti, why: y is never a vowel}
-    - {form: karry, instead: karri, why: y is never a vowel}
-    - {form: kloudy, instead: kloudi, why: y is never a vowel}
-    - {form: kontrary, instead: kontrari, why: y is never a vowel}
-    - {form: kountry, instead: kountri, why: y is never a vowel}
-    - {form: kry, instead: kri, why: y is never a vowel}
+    - {form: humility, instead: hyumì́lìti, why: y is never a vowel}
+    - {form: hungry, instead: hònggri, why: y is never a vowel}
+    - {form: jealousy, instead: jélòsi, why: y is never a vowel}
+    - {form: kaptivity, instead: kàptì́vòti, why: y is never a vowel}
+    - {form: karry, instead: kàri, why: y is never a vowel}
+    - {form: kloudy, instead: klaudi, why: y is never a vowel}
+    - {form: kontrary, instead: kóntreri, why: y is never a vowel}
+    - {form: kountry, instead: kòntri, why: y is never a vowel}
+    - {form: kry, instead: krai, why: y is never a vowel}
     - {form: liberty, instead: liberti, why: y is never a vowel}
-    - {form: likely, instead: likeli, why: y is never a vowel}
-    - {form: marry, instead: marri, why: y is never a vowel}
-    - {form: mighty, instead: mighti, why: y is never a vowel}
-    - {form: my, instead: mi, why: y is never a vowel}
-    - {form: myself, instead: miself, why: y is never a vowel}
-    - {form: namely, instead: nameli, why: y is never a vowel}
-    - {form: nesessary, instead: nesessari, why: y is never a vowel}
+    - {form: likely, instead: laikli, why: y is never a vowel}
+    - {form: marry, instead: màri, why: y is never a vowel}
+    - {form: mighty, instead: maiti, why: y is never a vowel}
+    - {form: my, instead: mai, why: y is never a vowel}
+    - {form: myself, instead: maisélf, why: y is never a vowel}
+    - {form: namely, instead: neimli, why: y is never a vowel}
+    - {form: nesessary, instead: nésòseri, why: y is never a vowel}
     - {form: only, instead: onli, why: y is never a vowel}
-    - {form: palsy, instead: palsi, why: y is never a vowel}
-    - {form: perpleksity, instead: perpleksiti, why: y is never a vowel}
-    - {form: physik, instead: phisik, why: y is never a vowel}
-    - {form: pity, instead: piti, why: y is never a vowel}
-    - {form: poverty, instead: poverti, why: y is never a vowel}
-    - {form: presisely, instead: presiseli, why: y is never a vowel}
-    - {form: privy, instead: privi, why: y is never a vowel}
-    - {form: quantity, instead: quantiti, why: y is never a vowel}
-    - {form: safety, instead: safeti, why: y is never a vowel}
-    - {form: signify, instead: signifi, why: y is never a vowel}
+    - {form: palsy, instead: paalzi, why: y is never a vowel}
+    - {form: perpleksity, instead: pòrpléksòti, why: y is never a vowel}
+    - {form: physik, instead: fìzìk, why: y is never a vowel}
+    - {form: pity, instead: pìti, why: y is never a vowel}
+    - {form: poverty, instead: póvòrti, why: y is never a vowel}
+    - {form: presisely, instead: prìsaisli, why: y is never a vowel}
+    - {form: privy, instead: prìvi, why: y is never a vowel}
+    - {form: quantity, instead: kwántòti, why: y is never a vowel}
+    - {form: safety, instead: seifti, why: y is never a vowel}
+    - {form: signify, instead: sì́gnòfai, why: y is never a vowel}
     - {form: softly, instead: softli, why: y is never a vowel}
-    - {form: somebody, instead: somebodi, why: y is never a vowel}
-    - {form: sorry, instead: sorri, why: y is never a vowel}
-    - {form: tally, instead: talli, why: y is never a vowel}
-    - {form: tarry, instead: tarri, why: y is never a vowel}
-    - {form: thirsty, instead: thirsti, why: y is never a vowel}
+    - {form: somebody, instead: sò́mbodi, why: y is never a vowel}
+    - {form: sorry, instead: sori, why: y is never a vowel}
+    - {form: tally, instead: tàli, why: y is never a vowel}
+    - {form: tarry, instead: tàri, why: y is never a vowel}
+    - {form: thirsty, instead: thùrsti, why: y is never a vowel}
     - {form: thy, instead: dhai, why: "y is never a vowel; th as in this is dh; the vowel of time"}
     - form: thyself
       instead: dhaisélf
       why: "y is never a vowel; th as in this is dh; the vowel of time"
-    - {form: truly, instead: truli, why: y is never a vowel}
-    - {form: try, instead: tri, why: y is never a vowel}
+    - {form: truly, instead: truuli, why: y is never a vowel}
+    - {form: try, instead: trai, why: y is never a vowel}
     - {form: twenty, instead: twenti, why: y is never a vowel}
     - {form: very, instead: veri, why: y is never a vowel}
-    - {form: weary, instead: weari, why: y is never a vowel}
-    - {form: why, instead: whi, why: y is never a vowel}
+    - {form: weary, instead: wìri, why: y is never a vowel}
+    - {form: why, instead: hwai, why: y is never a vowel}
     - {form: sky, instead: skai, why: y is never a vowel}
     - {form: wyn, instead: wiin, why: y is never a vowel}
     - {form: hildwin, instead: hildwiin, why: y is never a vowel}
@@ -4838,7 +4789,7 @@ data:
       instead: leiìng
       why: "respelled to Pronouncing Thalorna: the short i of sit; the vowel of day"
     - form: singers
-      instead: sìngers
+      instead: sìngòrz
       why: "respelled to Pronouncing Thalorna: the short i of sit"
     - form: through
       instead: thruu
@@ -4882,23 +4833,20 @@ data:
     - {form: he, instead: hii, why: "respelled to Pronouncing Thalorna: the held ee of see"}
     - {form: she, instead: shii, why: "respelled to Pronouncing Thalorna: the held ee of see"}
     - {form: light, instead: lait, why: "respelled to Pronouncing Thalorna: the vowel of time"}
-    - {form: war, instead: waar, why: "respelled to Pronouncing Thalorna: the held ah of wall"}
-    - {form: wars, instead: waarz, why: "respelled to Pronouncing Thalorna: the held ah of wall"}
+    - {form: war, instead: wor, why: "respelled to Pronouncing Thalorna: the held ah of wall"}
+    - {form: wars, instead: worz, why: "respelled to Pronouncing Thalorna: the held ah of wall"}
     - {form: line, instead: lain, why: "respelled to Pronouncing Thalorna: the vowel of time"}
     - {form: sing, instead: sìng, why: "respelled to Pronouncing Thalorna: the short i of sit"}
     - {form: singen, instead: sìngen, why: "respelled to Pronouncing Thalorna: the short i of sit"}
     - {form: thikke, instead: thìk, why: "respelled to Pronouncing Thalorna: the short i of sit"}
     - {form: thin, instead: thìn, why: "respelled to Pronouncing Thalorna: the short i of sit"}
     - {form: write, instead: rait, why: "respelled to Pronouncing Thalorna: the vowel of time"}
-    - {form: dai, instead: dei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: dais, instead: deiz, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: dayes, instead: deiz, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: sai, instead: sei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: saist, instead: seist, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: saith, instead: seith, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: sayen, instead: seien, why: "respelled to Pronouncing Thalorna: the vowel of day"}
-    - {form: said, instead: sed, why: "respelled to Pronouncing Thalorna: the e of bed"}
-    - {form: mai, instead: mei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: maist, instead: meist, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: pai, instead: pei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: paid, instead: peid, why: "respelled to Pronouncing Thalorna: the vowel of day"}
@@ -4908,7 +4856,6 @@ data:
     - {form: buy, instead: bai, why: "respelled to Pronouncing Thalorna: the vowel of time"}
     - {form: hat, instead: hàt, why: "respelled to Pronouncing Thalorna: the short a of cat"}
     - {form: nai, instead: nei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
-    - {form: lai, instead: lei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: laid, instead: leid, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: slai, instead: slei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: stai, instead: stei, why: "respelled to Pronouncing Thalorna: the vowel of day"}
@@ -4933,91 +4880,4396 @@ data:
     - {form: knees, instead: kniiz, why: "respelled to Pronouncing Thalorna: the held ee of see"}
     - {form: freeze, instead: friiz, why: "respelled to Pronouncing Thalorna: the held ee of see"}
     - {form: kinges, instead: kìnges, why: "respelled to Pronouncing Thalorna: the short i of sit"}
-    - {form: kings, instead: kìngs, why: "respelled to Pronouncing Thalorna: the short i of sit"}
+    - {form: kings, instead: kìngz, why: "respelled to Pronouncing Thalorna: the short i of sit"}
     - {form: sunes, instead: sònes, why: "respelled to Pronouncing Thalorna: the vowel of cup"}
-    - {form: players, instead: pleiers, why: "respelled to Pronouncing Thalorna: the vowel of day"}
+    - {form: players, instead: pleiòrz, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: stayed, instead: steid, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: slain, instead: slein, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - {form: playen, instead: pleien, why: "respelled to Pronouncing Thalorna: the vowel of day"}
-    - {form: paiment, instead: peiment, why: "respelled to Pronouncing Thalorna: the vowel of day"}
+    - {form: paiment, instead: peimònt, why: "respelled to Pronouncing Thalorna: the vowel of day"}
     - form: meanest
       instead: miinest
       why: "respelled to Pronouncing Thalorna: the held ee of see"
-    - {form: player, instead: pleier, why: "respelled to Pronouncing Thalorna: the vowel of day"}
-    - {form: singer, instead: sìnger, why: "respelled to Pronouncing Thalorna: the short i of sit"}
+    - {form: player, instead: pleiòr, why: "respelled to Pronouncing Thalorna: the vowel of day"}
+    - {form: singer, instead: sìngòr, why: "respelled to Pronouncing Thalorna: the short i of sit"}
+    - form: pluk
+      instead: plòk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: saw
+      instead: saa
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sight
+      instead: sait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hear
+      instead: hiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: heard
+      instead: hùrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sound
+      instead: saund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: smell
+      instead: smel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: taste
+      instead: teist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: savour
+      instead: seivòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: touch
+      instead: tòch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: touched
+      instead: tòcht
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a touch
+      instead: ò tòch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: outward show
+      instead: autwòrd sho
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: visible
+      instead: vì́zòbòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: invisible
+      instead: ìnvì́zòbòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hearken
+      instead: harkòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: noise
+      instead: noiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: voise
+      instead: vois
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: loud
+      instead: laud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: louder
+      instead: laudòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: quiet
+      instead: kwaiòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sweet smelling
+      instead: swiit smelìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stinking
+      instead: stìngkìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sweet
+      instead: swiit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sour
+      instead: sauòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bitter
+      instead: bìtòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: salt
+      instead: saalt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feel
+      instead: fiil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feeling
+      instead: fiilìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: smooth
+      instead: smuudh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rough
+      instead: ròf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: marked
+      instead: markt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: perseive
+      instead: pòrsíiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kno again
+      instead: kno ògén
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seem
+      instead: siim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wrath
+      instead: ràth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hope
+      instead: hop
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kovetousness
+      instead: kò́vòtòsnòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: boasting
+      instead: bostìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pride
+      instead: praid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lust
+      instead: lòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: despair
+      instead: dìspér
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sorrow for a hope deseived
+      instead: soro for ò hop dìsíivd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: faith
+      instead: feith
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: happiness
+      instead: hà́pinòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pleasure
+      instead: plezhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kontentment
+      instead: kòntentmònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thankfulness
+      instead: thà́ngkfòlnes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: high regard
+      instead: hai rìgárd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: trust
+      instead: tròst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kourage
+      instead: kùròj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: anger
+      instead: ànggòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hatred
+      instead: heitròd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: jealousi
+      instead: jélòsi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fear
+      instead: fiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: terror
+      instead: teròr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sadness
+      instead: sàdnòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grief
+      instead: griif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shame
+      instead: sheim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: guilt
+      instead: gìlt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: repentanse
+      instead: rìpentòns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: humiliti
+      instead: hyumì́lìti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: konfidense
+      instead: kónfòdòns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shame before others
+      instead: sheim bìfór òdhòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kompassion
+      instead: kòmpàshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: piti
+      instead: pìti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sharing anotheres joi or grief
+      instead: sherìng ònò́dhòres joi or griif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ill will for a wrong
+      instead: ìl wìl for ò rong
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kontempt
+      instead: kòntémpt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forgiveness
+      instead: fòrgìvnòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: desire
+      instead: dìzaiòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: longing
+      instead: longìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kontent in a desire fulfilled
+      instead: kòntént ìn ò dìzaiòr fùlfì́ld
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: veksation at being hindered
+      instead: vekseishòn àt biiìng hìndòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: desire to kno
+      instead: dìzaiòr tuu kno
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: perpleksiti
+      instead: pòrpléksòti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: doubt
+      instead: daut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: assuranse
+      instead: òshùròns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wonder at the unekspekted
+      instead: wòndòr àt dhò ònìkspektìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: weariness of tedious business
+      instead: wì́rinòs òv tíidiòs bìznòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ekspektation
+      instead: ekspekteishòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: belief
+      instead: bìlíif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: reverense
+      instead: révòròns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: awe
+      instead: aa
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: loverses lòv
+      instead: lò́vòrzes lòv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lòv of friends
+      instead: lòv òv frendz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lòv of kindred
+      instead: lòv òv kìndrìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chariti toward all
+      instead: chérìti tòwórd aal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: affektion
+      instead: òfekshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the heartes drawing toward another
+      instead: dhò hartes draaìng tòwórd ònòdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: klose familiariti
+      instead: klos fòmìlyéròti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: devotion
+      instead: dìvoshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: faithfulness
+      instead: féithfòlnes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fellowship
+      instead: féloshìp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: enmiti
+      instead: énmòti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hair
+      instead: her
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fase
+      instead: feis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eye
+      instead: ai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eyes
+      instead: aiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ear
+      instead: iir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ears
+      instead: iirz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nose
+      instead: noz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mouth
+      instead: mauth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lip
+      instead: lìp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tooth
+      instead: tuuth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tongue
+      instead: tòng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shoulder
+      instead: sholdòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: arms
+      instead: armz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: elbow
+      instead: elbo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hand
+      instead: hànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hands
+      instead: hàndz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: finger
+      instead: fìnggòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fingernail
+      instead: fì́nggòrneil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: breast
+      instead: brest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: heart
+      instead: hart
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: belli
+      instead: beli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bak
+      instead: bàk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hip
+      instead: hìp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: foot
+      instead: fùt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feet
+      instead: fiit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: toe
+      instead: to
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: skin
+      instead: skìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bone
+      instead: bon
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: blood
+      instead: blòd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forehead
+      instead: forhed
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: jaw
+      instead: jaa
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chin
+      instead: chìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: cheek
+      instead: chiik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: throat
+      instead: throt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stomach
+      instead: stòmòk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: waist
+      instead: weist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bakbone
+      instead: bàkbon
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: buttok
+      instead: bòtòk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wrist
+      instead: rìst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: palm
+      instead: pam
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thumb
+      instead: thòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thigh
+      instead: thai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ankle
+      instead: àngkòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: heel
+      instead: hiil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sole
+      instead: sol
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nail of the toe
+      instead: neil òv dhò to
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: muskle
+      instead: mòsòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fat
+      instead: fàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sweat
+      instead: swet
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tears
+      instead: tiirz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: spittle
+      instead: spìtòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brain
+      instead: brein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lung
+      instead: lòng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: liver
+      instead: lìvòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kidnei
+      instead: kìdni
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gut
+      instead: gòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: privi parts
+      instead: prìvi parts
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: womb
+      instead: wuum
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the passage to a womanes womb
+      instead: dhò pàsòj tuu ò wù́mònes wuum
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stone
+      instead: ston
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stonees
+      instead: stones
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: food
+      instead: fuud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eat
+      instead: iit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ate
+      instead: eit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eaten
+      instead: iitòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a drink
+      instead: ò drìngk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drink
+      instead: drìngk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drinken
+      instead: drìngken
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drinketh
+      instead: drìngketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: water
+      instead: waatòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wateres
+      instead: wáatòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: air
+      instead: er
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: breath
+      instead: breth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: breathe
+      instead: briidh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sleep
+      instead: sliip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to sleep
+      instead: tuu sliip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sleepen
+      instead: sliipen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: urine
+      instead: yùròn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: meik water
+      instead: meik waatòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dung
+      instead: dòng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: void the bowels
+      instead: void dhò bauòlz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: warmth
+      instead: wormth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shelter
+      instead: sheltòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hunger
+      instead: hònggòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hungri
+      instead: hònggri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thirst
+      instead: thùrst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thirsti
+      instead: thùrsti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: draw breath
+      instead: draa breth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: breathe out
+      instead: briidh aut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: choke for want of breath
+      instead: chok for want òv breth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wake
+      instead: weik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: woke
+      instead: wok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: awake
+      instead: òwéik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dream
+      instead: driim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: weari
+      instead: wìri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to sweat
+      instead: tuu swet
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: heat
+      instead: hiit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the kold
+      instead: dhò kold
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: warm
+      instead: worm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kool
+      instead: kuul
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: burn
+      instead: bùrn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: burned
+      instead: bùrnd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: burnen
+      instead: bùrnen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: burneth
+      instead: bùrneth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: safeti
+      instead: seifti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: danger
+      instead: deinjòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: protektion
+      instead: pròtekshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karnal knowledge
+      instead: karnòl knolòj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: konseive
+      instead: kònsíiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: being with child
+      instead: biiìng wìdh chaild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: with child
+      instead: wìdh chaild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: birth
+      instead: bùrth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bring forth a child
+      instead: brìng forth ò chaild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: give suk
+      instead: gìv sòk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grow
+      instead: gro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grow old
+      instead: gro old
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: death
+      instead: deth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: deaths
+      instead: deths
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dead
+      instead: ded
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hale
+      instead: heil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sik
+      instead: sìk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wounded
+      instead: wuundìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stronger
+      instead: strongòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: weak
+      instead: wiik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: full fed
+      instead: fùl fed
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feverish
+      instead: fíivòrìsh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hurt
+      instead: hùrt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ache
+      instead: eik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: suffer
+      instead: sòfòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bleed
+      instead: bliid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: heal
+      instead: hiil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rekover
+      instead: rìkòvòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: blind
+      instead: blaind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: deaf
+      instead: def
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lame
+      instead: leim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: alive
+      instead: òláiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sensible of what is about one
+      instead: sénsòbòl òv hwòt ìz òbáut wòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: without sense
+      instead: wìtháut sens
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: young
+      instead: yòng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: older
+      instead: oldòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oldest
+      instead: oldòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: growing old
+      instead: groìng old
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feel pain
+      instead: fiil pein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mother
+      instead: mòdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: father
+      instead: fadhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: parent
+      instead: perònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: child
+      instead: chaild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: children
+      instead: chìldròn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: son
+      instead: sòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sons
+      instead: sònz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: daughter
+      instead: daatòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: daughters
+      instead: daatòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brother
+      instead: bròdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brothers
+      instead: bròdhòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sister
+      instead: sìstòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sisteres
+      instead: sì́stòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandmother
+      instead: grà́ndmòdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandfather
+      instead: grà́ndfadhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandfatheres
+      instead: grà́ndfadhòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandchild
+      instead: gràndchaild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unkle
+      instead: òngkòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unklees
+      instead: ò́ngkòles
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: aunt
+      instead: ànt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kousin
+      instead: kòzòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: husband
+      instead: hòzbònd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wife
+      instead: waif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ansestor
+      instead: à́nsestòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: offspring
+      instead: ofsprìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: orphan
+      instead: orfòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: widow
+      instead: wìdo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a fatheres or motheres parent
+      instead: ò fádhòres or mò́dhòres perònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nephew
+      instead: nefyu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: niese
+      instead: niis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wedded mate
+      instead: wedìd meit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: marriage
+      instead: màrìj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: marri
+      instead: màri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: famili
+      instead: fà́mòli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: families
+      instead: fà́mòliz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kin
+      instead: kìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lineage
+      instead: lì́niòj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: widower
+      instead: wì́doòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: friend
+      instead: frend
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: enemi
+      instead: énòmi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stranger
+      instead: streinjòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: neighbour
+      instead: neibòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: neighbours
+      instead: neibòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kompanion
+      instead: kòmpà́niòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: guest
+      instead: gest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leader
+      instead: liidòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: follower
+      instead: fóloòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: servant
+      instead: sùrvònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: master
+      instead: màstòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: masteres
+      instead: mà́stòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: teacher
+      instead: tiichòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: scholar
+      instead: skolòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chair
+      instead: cher
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: table
+      instead: teibòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: floor
+      instead: flor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: roof
+      instead: ruuf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: house
+      instead: haus
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fire
+      instead: faiòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fires
+      instead: faiòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hearth
+      instead: harth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: door
+      instead: dor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: doors
+      instead: dorz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: window
+      instead: wìndo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: windows
+      instead: wìndoz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shutters
+      instead: shòtòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kup
+      instead: kòp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bowl
+      instead: bol
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: knife
+      instead: knaif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: knifees
+      instead: knaifes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lamp
+      instead: làmp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: klothes
+      instead: klodhz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: room
+      instead: ruum
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seiling
+      instead: siilìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seat
+      instead: siit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bottle
+      instead: botòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: basket
+      instead: bàskòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bag
+      instead: bàg
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hammer
+      instead: hàmòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rope
+      instead: rop
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: needle
+      instead: niidòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: flame
+      instead: fleim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: smoke
+      instead: smok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ashes
+      instead: àshòz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: koal
+      instead: kol
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kandle
+      instead: kàndòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kandles
+      instead: kàndòlz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: garment
+      instead: garmònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shirt
+      instead: shùrt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kloak
+      instead: klok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shoe
+      instead: shuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: boot
+      instead: buut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gate
+      instead: geit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gatees
+      instead: geites
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wood
+      instead: wùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: woodes
+      instead: wùdes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: metal
+      instead: metòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leather
+      instead: ledhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wool
+      instead: wùl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thread
+      instead: thred
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: earth
+      instead: ùrth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sand
+      instead: sànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mud
+      instead: mòd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dust
+      instead: dòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: land
+      instead: lànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lands
+      instead: làndz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mountain
+      instead: mauntòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hill
+      instead: hìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hills
+      instead: hìlz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: vallei
+      instead: vàli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a plain
+      instead: ò plein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forest
+      instead: foròst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forestes
+      instead: fóròstes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: field
+      instead: fiild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kave
+      instead: keiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: river
+      instead: rìvòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stream
+      instead: striim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lake
+      instead: leik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sea
+      instead: sii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: osean
+      instead: oshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shore
+      instead: shor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rain
+      instead: rein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: snow
+      instead: sno
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ise
+      instead: ais
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: moon
+      instead: muun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kloud
+      instead: klaud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wind
+      instead: wìnd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thunder
+      instead: thòndòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lightning
+      instead: laitnìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: plant
+      instead: plànt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leaf
+      instead: liif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leaves
+      instead: liivz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: root
+      instead: ruut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: branch
+      instead: brànch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: flower
+      instead: flauòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fruit
+      instead: fruut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seed
+      instead: siid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grass
+      instead: gràs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: living kreature
+      instead: lìvìng kriichòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beast
+      instead: biist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beasts
+      instead: biists
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fish
+      instead: fìsh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: insekt
+      instead: ìnsekt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dri
+      instead: drai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bright
+      instead: brait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: klear
+      instead: kliir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kloudi
+      instead: klaudi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: south
+      instead: sauth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: east
+      instead: iist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: one
+      instead: wòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: two
+      instead: tuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: three
+      instead: thrii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: four
+      instead: for
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: five
+      instead: faiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: siks
+      instead: sìks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seven
+      instead: sevòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eight
+      instead: eit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nine
+      instead: nain
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hundred
+      instead: hòndròd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thousand
+      instead: thauzònd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: first
+      instead: fùrst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sekond
+      instead: sekònd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: third
+      instead: thùrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: half
+      instead: hàf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: few
+      instead: fyuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: none
+      instead: nòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: naught
+      instead: naat
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sipher
+      instead: saifòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fourth
+      instead: forth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: quarter
+      instead: kwortòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whole
+      instead: hol
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: all
+      instead: aal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: some
+      instead: sòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: much
+      instead: mòch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: little
+      instead: lìtòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: enough
+      instead: ìnò́f
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: more
+      instead: mor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: less
+      instead: les
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: least
+      instead: liist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: equal
+      instead: iikwòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: each
+      instead: iich
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: everi
+      instead: évòri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: either
+      instead: iidhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: neither
+      instead: niidhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: about
+      instead: òbáut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: almost
+      instead: aalmost
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: presiseli
+      instead: prìsaisli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: number
+      instead: nòmbòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: quantiti
+      instead: kwántòti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: measure
+      instead: mezhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kount
+      instead: kaunt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kounted
+      instead: kauntìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: blak
+      instead: blàk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: white
+      instead: hwait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: green
+      instead: griin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yellow
+      instead: yelo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: blue
+      instead: bluu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brown
+      instead: braun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lait of kolour
+      instead: lait òv kòlòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pale
+      instead: peil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: letting no lait thruu
+      instead: letìng no lait thruu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: transparent
+      instead: trànsperònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shining
+      instead: shainìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dull
+      instead: dòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: plain
+      instead: plein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: spotted
+      instead: spotìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: streaked
+      instead: striikt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: am
+      instead: àm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: is
+      instead: ìz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: was
+      instead: wòz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wert
+      instead: wùrt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: were
+      instead: wùr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: have
+      instead: hàv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hast
+      instead: hàst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hath
+      instead: hàth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: haven
+      instead: hàven
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: had
+      instead: hàd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gone
+      instead: gaan
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kome
+      instead: kòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: komest
+      instead: kòmest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kometh
+      instead: kòmeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: komen
+      instead: kòmen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kame
+      instead: keim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: give
+      instead: gìv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gave
+      instead: geiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: given
+      instead: gìvòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: giveth
+      instead: gìveth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: take
+      instead: teik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: taken
+      instead: teikòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: taketh
+      instead: teiketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: took
+      instead: tùk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: did
+      instead: dìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: speak
+      instead: spiik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: speakest
+      instead: spiikest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: speaketh
+      instead: spiiketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: speaken
+      instead: spiiken
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: spoke
+      instead: spok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: spoken
+      instead: spokòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: think
+      instead: thìngk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thought
+      instead: thaat
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to desire
+      instead: tuu dìzaiòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: live
+      instead: lìv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: die
+      instead: dai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: died
+      instead: daid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dieth
+      instead: daieth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: walk
+      instead: waak
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: walked
+      instead: waakt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: walkest
+      instead: waakest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: run
+      instead: ròn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ran
+      instead: ràn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: runneth
+      instead: ròneth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sat
+      instead: sàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stand
+      instead: stànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: standen
+      instead: stànden
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: standing
+      instead: stàndìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stood
+      instead: stùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lie down
+      instead: lai daun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bring
+      instead: brìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bringen
+      instead: brìngen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bringeth
+      instead: brìngeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brought
+      instead: braat
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: find
+      instead: faind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: found
+      instead: faund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lose
+      instead: luuz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: open
+      instead: opòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: opened
+      instead: opònd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shut
+      instead: shòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: begin
+      instead: bìgì́n
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: began
+      instead: bìgà́n
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to end
+      instead: tuu end
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: have being
+      instead: hàv biiìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: belong
+      instead: bìlóng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bekome
+      instead: bìkò́m
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: remain
+      instead: rìméin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leave
+      instead: liiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leaven
+      instead: liiven
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: arrive
+      instead: òráiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krawl
+      instead: kraal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: klimb
+      instead: klaim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: leap
+      instead: liip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fall
+      instead: faal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: falleth
+      instead: faaleth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rise
+      instead: raiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: risen
+      instead: rìzòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: riseth
+      instead: raizeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rising
+      instead: raizìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rose
+      instead: roz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: enter
+      instead: entòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: go out
+      instead: go aut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: return
+      instead: rìtù́rn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: follow
+      instead: folo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: following
+      instead: fóloìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lead
+      instead: liid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karri
+      instead: kàri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karriest
+      instead: kà́riest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karrieth
+      instead: kà́rieth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karryen
+      instead: kàryen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karried
+      instead: kàrid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karrying
+      instead: kà́riìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: move
+      instead: muuv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: moveth
+      instead: muuveth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: push
+      instead: pùsh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pushed
+      instead: pùsht
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pull
+      instead: pùl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pulled
+      instead: pùld
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lift
+      instead: lìft
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: throw
+      instead: thro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: katch
+      instead: kàch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: build
+      instead: bìld
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kreate
+      instead: kriéit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: break
+      instead: breik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: broke
+      instead: brok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: destroi
+      instead: dìstrói
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to change
+      instead: tuu cheinj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tell
+      instead: tel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: telling
+      instead: telìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ask
+      instead: àsk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: asked
+      instead: àskt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: asketh
+      instead: àsketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: asking
+      instead: àskìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: answer
+      instead: ànsòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: answered
+      instead: ànsòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: answeren
+      instead: à́nsòren
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kall
+      instead: kaal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kalled
+      instead: kaald
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kalleth
+      instead: kaaleth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kri aloud
+      instead: krai òláud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krying
+      instead: kraiìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whisper
+      instead: hwìspòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: meik plain
+      instead: meik plein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to name
+      instead: tuu neim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: naming
+      instead: neimìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: believe
+      instead: bìlíiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: understand
+      instead: òndòrstà́nd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: remember
+      instead: rìmembòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rememberen
+      instead: rìmémbòren
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forget
+      instead: fòrgét
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: learn
+      instead: lùrn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: teach
+      instead: tiich
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: taught
+      instead: taat
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: determine
+      instead: dòtùrmòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: imagine
+      instead: ìmàjòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: need
+      instead: niid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wish
+      instead: wìsh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to hope
+      instead: tuu hop
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: intend
+      instead: ìnténd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: choose
+      instead: chuuz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: like better
+      instead: laik betòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: attempt
+      instead: òtémpt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seek
+      instead: siik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: meet
+      instead: miit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: meeteth
+      instead: miiteth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: share
+      instead: sher
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: trade
+      instead: treid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sell
+      instead: sel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: promise
+      instead: promòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thank
+      instead: thàngk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forgive
+      instead: fòrgì́v
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: refuse
+      instead: ròfyúuz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: agree
+      instead: ògríi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fight
+      instead: fait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fighten
+      instead: faiten
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fighting
+      instead: faitìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: strike
+      instead: straik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: striketh
+      instead: straiketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: struk
+      instead: stròk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kill
+      instead: kìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: killed
+      instead: kìld
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: defend
+      instead: dìfénd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: assail
+      instead: òséil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: flee
+      instead: flii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: threaten
+      instead: thretòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sease
+      instead: siis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kontinue
+      instead: kòntì́niu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tarri
+      instead: tàri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kome to pass
+      instead: kòm tuu pàs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kneel
+      instead: kniil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kneeleth
+      instead: kniileth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lean
+      instead: liin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kover
+      instead: kòvòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unkover
+      instead: ònkòvòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hide
+      instead: haid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: reveal
+      instead: rìvíil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to lok
+      instead: tuu lok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unlok
+      instead: ònlók
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: here
+      instead: hiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: there
+      instead: dher
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: somewhere
+      instead: sòmwer
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nowhere
+      instead: nower
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: everiwhere
+      instead: évriwer
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: near
+      instead: niir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beside
+      instead: bìsáid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: between
+      instead: bìtwíin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: among
+      instead: òmò́ng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: above
+      instead: òbò́v
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: below
+      instead: bìló
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: under
+      instead: òndòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: over
+      instead: ovòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: within
+      instead: wìdhì́n
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: without
+      instead: wìtháut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beyond
+      instead: bìónd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: before
+      instead: bìfór
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: behind
+      instead: bìháind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the left hand
+      instead: dhò left hànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the rait hand
+      instead: dhò rait hànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: midst
+      instead: mìdst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: up
+      instead: òp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: down
+      instead: daun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forward
+      instead: forwòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bakward
+      instead: bàkwòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: toward
+      instead: tòwórd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: awai
+      instead: òwéi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: akross
+      instead: òkrós
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: round about
+      instead: raund òbáut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: in
+      instead: ìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: at
+      instead: àt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: from
+      instead: fròm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: plase
+      instead: pleis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: where a thing standeth
+      instead: hwer ò thìng stàndeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: which wei
+      instead: hwìch wei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: distanse
+      instead: dìstòns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: moment
+      instead: momònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: night
+      instead: nait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nights
+      instead: naits
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: morning
+      instead: mornìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: noon
+      instead: nuun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: evening
+      instead: iivnìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eveninges
+      instead: íivnìnges
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: midnight
+      instead: mìdnait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: then
+      instead: dhen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yesterdai
+      instead: yéstòrdei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tomorrow
+      instead: tòmoro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: taim past
+      instead: taim pàst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the present taim
+      instead: dhò prezònt taim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: taim to kome
+      instead: taim tuu kòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: after
+      instead: àftòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: during
+      instead: dùrìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: while
+      instead: hwail
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: until
+      instead: òntì́l
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sinse
+      instead: sìns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: alwais
+      instead: aalweiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: often
+      instead: ofòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sometimes
+      instead: sòmtaimz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seldom
+      instead: seldòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: never
+      instead: nevòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brief
+      instead: briif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lasting
+      instead: làstìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: again
+      instead: ògén
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: onse
+      instead: wòns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: twise
+      instead: twais
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: again and again
+      instead: ògén ànd ògén
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: alreadi
+      instead: alredi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: still
+      instead: stìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: soon
+      instead: suun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: afterward
+      instead: à́ftòrwòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: earli
+      instead: ùrli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: late
+      instead: leit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: first of all
+      instead: fùrst òv aal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: last
+      instead: làst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: at last
+      instead: àt làst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: season
+      instead: siizòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: year
+      instead: yiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: years
+      instead: yiirz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: month
+      instead: mònth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: daibreak
+      instead: deibreik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: twilight
+      instead: twailait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: I
+      instead: Ai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mi
+      instead: mai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ye
+      instead: yii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: you
+      instead: yuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: your
+      instead: yor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yours
+      instead: yorz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: him
+      instead: hìm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: it
+      instead: ìt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thei
+      instead: dhei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: them
+      instead: dhem
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: we
+      instead: wii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: us
+      instead: òs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: our
+      instead: aur
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ours
+      instead: aurz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: this
+      instead: dhìs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: that
+      instead: dhàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: those
+      instead: dhoz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: somebodi
+      instead: sò́mbodi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eni man
+      instead: eni màn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: everi one
+      instead: évòri wòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: no man
+      instead: no màn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: something
+      instead: sòmthìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: enithing
+      instead: énithìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: all things
+      instead: aal thìngz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oneself
+      instead: wònsélf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: miself
+      instead: maisélf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: himself
+      instead: hìmsélf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: herself
+      instead: hòrsélf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: itself
+      instead: ìtsélf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ourselves
+      instead: aursélvz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yourselves
+      instead: yorsélvz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: themselves
+      instead: dhemsélvz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: other
+      instead: òdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: another
+      instead: ònòdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: same
+      instead: seim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: different
+      instead: dì́fòrònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Who art dhau.
+      instead: Huu art dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: What is this.
+      instead: Hwòt ìz dhìs.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Which wilt dhau have.
+      instead: Hwìch wìlt dhau hàv.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Where art dhau.
+      instead: Hwer art dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: When wilt dhau kome.
+      instead: Hwen wìlt dhau kòm.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Wherefore weepest dhau.
+      instead: Hwerfór wiipest dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: How farest dhau.
+      instead: Hau ferest dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: How meni ben there.
+      instead: Hau meni ben dher.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: How much wilt dhau give.
+      instead: Hau mòch wìlt dhau gìv.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Whose house is this.
+      instead: Huuz haus ìz dhìs.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: To whom speakest dhau.
+      instead: Tuu huum spiikest dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Whense komest dhau.
+      instead: Hwens kòmest dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: To what end labourest dhau.
+      instead: Tuu hwòt end léibòrest dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Knoest dhau him.
+      instead: Knoest dhau hìm.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: What miinest dhau.
+      instead: Hwòt miinest dhau.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yea
+      instead: yei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: false
+      instead: faals
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: truth
+      instead: truuth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lie
+      instead: lai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: truli
+      instead: truuli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: indeed
+      instead: ìndíid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: assuredli
+      instead: òshù́ròdli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: perchanse
+      instead: pòrchà́ns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: belike
+      instead: bìláik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: not likeli
+      instead: not laikli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sure
+      instead: shùr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unsure
+      instead: ònshù́r
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Methinks
+      instead: Mithì́ngks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Meseems
+      instead: Misíimz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Mii likes
+      instead: Mii laiks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Mii lists
+      instead: Mii lìsts
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: as it seemeth
+      instead: àz ìt siimeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: as men seien
+      instead: àz men seien
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: in truth
+      instead: ìn truuth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to doubt
+      instead: tuu daut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: suspekt
+      instead: sòspékt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: guess
+      instead: ges
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: suppose
+      instead: sòpóz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: right
+      instead: rait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wrong
+      instead: rong
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: disagree
+      instead: dìsògríi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: falsehood
+      instead: folsùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: and
+      instead: ànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: but
+      instead: bòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bekause
+      instead: bìkáaz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: therefore
+      instead: dherfor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: if
+      instead: ìf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unless
+      instead: ònlés
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: otherwise
+      instead: ò́dhòrwaiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: although
+      instead: aaldhó
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nevertheless
+      instead: nevòrdhòlés
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: notwithstanding
+      instead: notwìthstàndìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: in its stead
+      instead: ìn ìts sted
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: so that
+      instead: so dhàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: like unto
+      instead: laik òntu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unlike
+      instead: ònláik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: as
+      instead: àz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: than
+      instead: dhàn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: either this or that
+      instead: iidhòr dhìs or dhàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: neither this nor that
+      instead: niidhòr dhìs nor dhàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: both this and that
+      instead: both dhìs ànd dhàt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whether
+      instead: hwedhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: that is
+      instead: dhàt ìz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nameli
+      instead: neimli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: for eksample
+      instead: for ìgzàmpòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ekssept
+      instead: ìksépt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: even
+      instead: iivìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: also
+      instead: aalso
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: espesialli
+      instead: òspeshli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: great
+      instead: greit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: small
+      instead: smaal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: veri little
+      instead: veri lìtòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: huge
+      instead: hyuuj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: high
+      instead: hai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: low
+      instead: lo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tall
+      instead: taal
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wide
+      instead: waid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: narrow
+      instead: nàro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: heavi
+      instead: hevi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: new
+      instead: nuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: swift
+      instead: swìft
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: slow
+      instead: slo
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: slower
+      instead: sloòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: easi
+      instead: iizi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: diffikult
+      instead: dì́fòkòlt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: good
+      instead: gùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bad
+      instead: bàd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: better
+      instead: betòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: worse
+      instead: wùrs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: worst
+      instead: wùrst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: of great moment
+      instead: òv greit momònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: of little moment
+      instead: òv lìtòl momònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nesessari
+      instead: nésòseri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: presious
+      instead: preshòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: worthless
+      instead: wùrthlòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: useful
+      instead: yuusfòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: of no use
+      instead: òv no yuus
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: broken
+      instead: brokòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: komplete
+      instead: kòmplíit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: not komplete
+      instead: not kòmplíit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: honest
+      instead: onòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dishonest
+      instead: dìsonòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eksseedingli
+      instead: ìksíidìngli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: somewhat
+      instead: sòmwòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a little
+      instead: ò lìtòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: skarse
+      instead: skers
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tuu much
+      instead: tuu mòch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tuu little
+      instead: tuu lìtòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: like
+      instead: laik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kontrari
+      instead: kóntreri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shall
+      instead: shàl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shalt
+      instead: shàlt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: will
+      instead: wìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wilt
+      instead: wìlt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: would
+      instead: wùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wouldst
+      instead: wùdst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: should
+      instead: shùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shouldst
+      instead: shùdst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kan
+      instead: kàn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kanst
+      instead: kànst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kould
+      instead: kùd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kannot
+      instead: kànot
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kanst not
+      instead: kànst not
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: possible
+      instead: pósòbòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: impossible
+      instead: ìmpósòbòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: might
+      instead: mait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mightst
+      instead: maitst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: must
+      instead: mòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: must not
+      instead: mòst not
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ought
+      instead: aat
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oughtest
+      instead: aatest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: required
+      instead: rikwaiòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: at dhai choise
+      instead: àt dhai chois
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: allowed
+      instead: òláud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forbidden
+      instead: fòrbìdòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: permit
+      instead: pòrmì́t
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forbid
+      instead: fòrbì́d
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: free
+      instead: frii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bound
+      instead: baund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: willing
+      instead: wìlìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unwilling
+      instead: ònwìlìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: intended
+      instead: ìntendìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bi chanse
+      instead: bai chàns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Good dei
+      instead: Gùd dei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Farewell
+      instead: Ferwél
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Welkome
+      instead: Welkòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: I prai dhii
+      instead: Ai prai dhii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: I thank dhii
+      instead: Ai thàngk dhii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: It is not worth thanks
+      instead: Ìt ìz not wùrth thàngks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Bi dhai leave
+      instead: Bai dhai liiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: I am sorri
+      instead: Ai àm sori
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Forgive mii
+      instead: Fòrgì́v mii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Whi yea
+      instead: Hwai yei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Kome hither
+      instead: Kòm hìdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Go hense
+      instead: Go hens
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: What.
+      instead: Hwòt.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Speak onse again
+      instead: Spiik wòns ògén
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Onse more
+      instead: Wòns mor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: I understand
+      instead: Ai òndòrstà́nd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: I understand not
+      instead: Ai òndòrstà́nd not
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: How seist dhau this in Eilwìthi.
+      instead: Hau seist dhau dhìs ìn Eilwìthi.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: What kallest dhau this.
+      instead: Hwòt kaalest dhau dhìs.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Is it so.
+      instead: Ìz ìt so.
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Not a whit
+      instead: Not ò hwìt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: person
+      instead: pùrsòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: people
+      instead: piipòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: man
+      instead: màn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: woman
+      instead: wùmòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: boyes
+      instead: boiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: girl
+      instead: gùrl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: one of full age
+      instead: wòn òv fùl eij
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: an aged person
+      instead: àn eijd pùrsòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: one person
+      instead: wòn pùrsòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kompani
+      instead: kò́mpòni
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krowd
+      instead: kraud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: klan
+      instead: klàn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tribe
+      instead: traib
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the people of a plase
+      instead: dhò piipòl òv ò pleis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ruler
+      instead: ruulòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: one that worketh
+      instead: wòn dhàt wùrketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kraftsman
+      instead: kràftsmòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: merchant
+      instead: mùrchònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: name
+      instead: neim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: names
+      instead: neimz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: title
+      instead: taitòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: degree
+      instead: dìgríi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kustom
+      instead: kòstòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tradition
+      instead: tròdìshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: law
+      instead: laa
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rule
+      instead: ruul
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: order
+      instead: ordòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kommand
+      instead: kòmà́nd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: obediense
+      instead: obíidiòns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: justise
+      instead: jòstòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: injustise
+      instead: ìnjòstìs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pease
+      instead: piiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: waar
+      instead: wor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: waarz
+      instead: worz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kaptiviti
+      instead: kàptì́vòti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gift
+      instead: gìft
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ekschange
+      instead: ìkschéinj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: debt
+      instead: det
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wealth
+      instead: welth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: poverti
+      instead: póvòrti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: that which is onees own
+      instead: dhàt hwìch ìz wònes on
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the rait of possession
+      instead: dhò rait òv pòzeshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: honour
+      instead: onòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sekret
+      instead: siikròt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: knowledge
+      instead: knolòj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thing
+      instead: thìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a thing that hath being
+      instead: ò thìng dhàt hàth biiìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: life
+      instead: laif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sourse
+      instead: sors
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beginning
+      instead: bìgìnìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: finishing
+      instead: fì́nìshìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: change
+      instead: cheinj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: transformation
+      instead: trànsfòrmeishòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kause
+      instead: kaaz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: effekt
+      instead: ìfékt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: reason
+      instead: riizòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: purpose
+      instead: pùrpòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kind
+      instead: kaind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: real
+      instead: riil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: not real
+      instead: not riil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: natural
+      instead: nà́chòròl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unnatural
+      instead: ònnà́chòròl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fifth
+      instead: fìfth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: siksth
+      instead: sìksth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seventh
+      instead: sevònth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eighth
+      instead: eitth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ninth
+      instead: nainth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eleventh
+      instead: ìlevònth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thirteenth
+      instead: thùrtiinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fourteenth
+      instead: fortiinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fifteenth
+      instead: fìftíinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: siksteenth
+      instead: sìkstíinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seventeenth
+      instead: sevòntíinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eighteenth
+      instead: eitíinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nineteenth
+      instead: naintiinth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: twentieth
+      instead: twéntiòth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thirtieth
+      instead: thù́rtiòth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fortieth
+      instead: fórtiìth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fiftieth
+      instead: fì́ftiìth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sikstieth
+      instead: sì́kstiìth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seventieth
+      instead: sévòntiìth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eightieth
+      instead: éitiìth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ninetieth
+      instead: náintiìth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hundredth
+      instead: hòndròdth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thousandth
+      instead: thauzòndth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: abide
+      instead: òbáid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: akorn
+      instead: eikorn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: akorns
+      instead: eikornz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: afraid
+      instead: òfréid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: against
+      instead: ògénst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ague
+      instead: eigyu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: alak
+      instead: òlàk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ale
+      instead: eil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: alone
+      instead: òlón
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: along
+      instead: òlóng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: apron
+      instead: eipròn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: arise
+      instead: òráiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: around
+      instead: òráund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ash
+      instead: àsh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ashamed
+      instead: òshéimd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: asleep
+      instead: òslíip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: autumn
+      instead: aatòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: aye
+      instead: ei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ban
+      instead: bàn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bans
+      instead: bànz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bank
+      instead: bàngk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: banks
+      instead: bàngks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: banner
+      instead: bànòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: barlei
+      instead: barli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: baron
+      instead: bàròn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: barons
+      instead: bàrònz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beam
+      instead: biim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beams
+      instead: biimz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beat
+      instead: biit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beer
+      instead: biir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: beneath
+      instead: bìníith
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: besom
+      instead: biizòm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: betwikst
+      instead: bitwì́kst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bid
+      instead: bìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: big
+      instead: bìg
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bill
+      instead: bìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bills
+      instead: bìlz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bit
+      instead: bìt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bits
+      instead: bìts
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: blade
+      instead: bleid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: board
+      instead: bord
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: boards
+      instead: bordz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: boast
+      instead: bost
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bolder
+      instead: boldòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: book
+      instead: bùk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: books
+      instead: bùks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bread
+      instead: bred
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: breed
+      instead: briid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brew
+      instead: bruu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: brewed
+      instead: bruud
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bride
+      instead: braid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bridge
+      instead: brìj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bridgees
+      instead: brìjes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: bundle
+      instead: bòndòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: buri
+      instead: beri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: buried
+      instead: berid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kalf
+      instead: kàf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kap
+      instead: kàp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kare
+      instead: ker
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karve
+      instead: karv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karved
+      instead: karvd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kast
+      instead: kàst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kasteth
+      instead: kàsteth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: champion
+      instead: chà́mpiòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: championes
+      instead: chà́mpiònes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chapel
+      instead: chàpòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: cheer
+      instead: chiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: cheereth
+      instead: chiireth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chill
+      instead: chìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chine
+      instead: chain
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: choke
+      instead: chok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: choked
+      instead: chokt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: koat
+      instead: kot
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kommon
+      instead: komòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: korse
+      instead: kors
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kountri
+      instead: kòntri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kourt
+      instead: kort
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kow
+      instead: kau
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kine
+      instead: kain
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kradle
+      instead: kreidòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kredit
+      instead: kredìt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kross
+      instead: kros
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krossed
+      instead: krost
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krossroad
+      instead: krosrod
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krossroads
+      instead: krosrodz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krown
+      instead: kraun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kunning
+      instead: kònìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kure
+      instead: kyùr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kut
+      instead: kòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dare
+      instead: der
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dareth
+      instead: dereth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dawn
+      instead: daan
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dear
+      instead: diir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: deep
+      instead: diip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: deer
+      instead: diir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: deeres
+      instead: diires
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: disease
+      instead: dìzíiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: doktor
+      instead: doktòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: draw
+      instead: draa
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drew
+      instead: druu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drive
+      instead: draiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drove
+      instead: drov
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drover
+      instead: drovòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: droveres
+      instead: dróvòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drovers
+      instead: drovòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drum
+      instead: dròm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: drums
+      instead: dròmz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: due
+      instead: duu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dun
+      instead: dòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dusk
+      instead: dòsk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dwell
+      instead: dwel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dwelleth
+      instead: dweleth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: edge
+      instead: ej
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: else
+      instead: els
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ere
+      instead: er
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ever
+      instead: evòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ewe
+      instead: yuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fair
+      instead: fer
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: farms
+      instead: farmz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fast
+      instead: fàst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feast
+      instead: fiist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fee
+      instead: fii
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: feed
+      instead: fiid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fell
+      instead: fel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fells
+      instead: felz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fifteen
+      instead: fìftíin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fill
+      instead: fìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fit
+      instead: fìt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fitted
+      instead: fìtòd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fleese
+      instead: fliis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: foal
+      instead: fol
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: foremost
+      instead: formost
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fourteen
+      instead: fortiin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: furrow
+      instead: fùro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gainsai
+      instead: geinsei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gap
+      instead: gàp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gentles
+      instead: jentòlz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: glad
+      instead: glàd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gladli
+      instead: glàdli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gout
+      instead: gaut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: gown
+      instead: gaun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: granari
+      instead: gréinòri
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grand
+      instead: grànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandsire
+      instead: gràndsaiòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandsirees
+      instead: gràndsaiòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandsires
+      instead: gràndsaiòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grandsireses
+      instead: gràndsaiòrzes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grave
+      instead: greiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: graze
+      instead: greiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grazed
+      instead: greizd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grazing
+      instead: greizìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grind
+      instead: graind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ground
+      instead: graund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: grove
+      instead: grov
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: growl
+      instead: graul
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: growling
+      instead: graulìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: harvest
+      instead: harvòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: haste
+      instead: heist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: health
+      instead: helth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: height
+      instead: hait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: herdsman
+      instead: hùrdzmòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hew
+      instead: hyuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: highland
+      instead: hailònd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hind
+      instead: haind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: his
+      instead: hìz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: home
+      instead: hom
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hook
+      instead: hùk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: horse
+      instead: hors
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: horsees
+      instead: horses
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: horseses
+      instead: hórsòzes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hound
+      instead: haund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hounds
+      instead: haundz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hour
+      instead: aur
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hours
+      instead: aurz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: household
+      instead: hausold
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: huntsman
+      instead: hòntsmòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: huzza
+      instead: hòzá
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: into
+      instead: ìntu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: jug
+      instead: jòg
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: keep
+      instead: kiip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: keepen
+      instead: kiipen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: keepeth
+      instead: kiipeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kindle
+      instead: kìndòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kindlest
+      instead: kì́ndòlest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kìngs
+      instead: kìngz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: knight
+      instead: knait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lak
+      instead: làk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: laketh
+      instead: làketh
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lad
+      instead: làd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lamb
+      instead: làm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lap
+      instead: làp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: laugh
+      instead: làf
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: laughed
+      instead: làft
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lawful
+      instead: laafòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lisense
+      instead: laisòns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: loaf
+      instead: lof
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lowland
+      instead: lolànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lowlands
+      instead: lolàndz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lubber
+      instead: lòbòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: luk
+      instead: lòk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mail
+      instead: meil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: manor
+      instead: mànòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mare
+      instead: mer
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: meat
+      instead: miit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: middle
+      instead: mìdòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: midwinter
+      instead: mì́dwìntòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mighti
+      instead: maiti
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: milk
+      instead: mìlk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: milking
+      instead: mìlkìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mind
+      instead: maind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: moor
+      instead: mùr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: moorland
+      instead: mùrlànd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: morrow
+      instead: moro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: moss
+      instead: mos
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: mould
+      instead: mold
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nettle
+      instead: netòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: nettles
+      instead: netòlz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: notch
+      instead: noch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oak
+      instead: ok
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oaks
+      instead: oks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: obstinate
+      instead: óbstònòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: off
+      instead: of
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: outlive
+      instead: autlì́v
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: outlived
+      instead: autlì́vd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: outside
+      instead: autsaid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: owe
+      instead: o
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: owed
+      instead: od
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: palsi
+      instead: paalzi
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pass
+      instead: pàs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: passes
+      instead: pàsòz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: path
+      instead: pàth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: paths
+      instead: pàdhz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: peiment
+      instead: peimònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: phisik
+      instead: fìzìk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: piese
+      instead: piis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pip
+      instead: pìp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pleier
+      instead: pleiòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pleiers
+      instead: pleiòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: plough
+      instead: plau
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: poor
+      instead: puur
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: portion
+      instead: porshòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pour
+      instead: por
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: poureth
+      instead: poreth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: priest
+      instead: priist
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: priests
+      instead: priists
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: purse
+      instead: pùrs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: purses
+      instead: pùrsìz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: raise
+      instead: reiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rat
+      instead: ràt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rats
+      instead: ràts
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: read
+      instead: riid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rekord
+      instead: rekòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rich
+      instead: rìch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ride
+      instead: raid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rode
+      instead: rod
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: ring
+      instead: rìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rite
+      instead: rait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: rites
+      instead: raits
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: road
+      instead: rod
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: roads
+      instead: rodz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: roast
+      instead: rost
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: roasted
+      instead: rostòd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: row
+      instead: ro
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: safe
+      instead: seif
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sake
+      instead: seik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: save
+      instead: seiv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: skore
+      instead: skor
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: skratch
+      instead: skràch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seize
+      instead: siiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: seizing
+      instead: siizìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sennight
+      instead: senait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shade
+      instead: sheid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shear
+      instead: shiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shield
+      instead: shiild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shiver
+      instead: shìvòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shout
+      instead: shaut
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: shouting
+      instead: shautìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: show
+      instead: sho
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: showed
+      instead: shod
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: side
+      instead: said
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sides
+      instead: saidz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sign
+      instead: sain
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: signifi
+      instead: sì́gnòfai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: signifieth
+      instead: sì́gnòfaieth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: silent
+      instead: sailònt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sill
+      instead: sìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sin
+      instead: sìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sang
+      instead: sàng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sung
+      instead: sòng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sir
+      instead: sùr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: slew
+      instead: sluu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sleet
+      instead: sliit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: spear
+      instead: spiir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: speech
+      instead: spiich
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: spring
+      instead: sprìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stake
+      instead: steik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: steading
+      instead: stedìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: steadings
+      instead: stedìngz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: steadingses
+      instead: stedìngzes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: steward
+      instead: stuuòrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stewardes
+      instead: stúuòrdes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stik
+      instead: stìk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stile
+      instead: stail
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stopped
+      instead: stopt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: stoppeth
+      instead: stopeth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: straight
+      instead: streit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: strange
+      instead: streinj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: straw
+      instead: straa
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: street
+      instead: striit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: strip
+      instead: strìp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: such
+      instead: sòch
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: summer
+      instead: sòmòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: summeres
+      instead: sò́mòres
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: swainmote
+      instead: sweinmot
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sweep
+      instead: swiip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sweeping
+      instead: swiipìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: swell
+      instead: swel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: swells
+      instead: swelz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sword
+      instead: sord
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tale
+      instead: teil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: talli
+      instead: tàli
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: temple
+      instead: tempòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: their
+      instead: dher
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: thereon
+      instead: dherón
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: though
+      instead: dho
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: till
+      instead: tìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: timber
+      instead: tìmbòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: together
+      instead: tògedhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: toll
+      instead: tol
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: town
+      instead: taun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: townes
+      instead: taunes
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: trak
+      instead: tràk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: traks
+      instead: tràks
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: trim
+      instead: trìm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: tri
+      instead: trai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: turn
+      instead: tùrn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: turned
+      instead: tùrnd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: turnen
+      instead: tùrnen
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: turnip
+      instead: tùrnòp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: twelve
+      instead: twelv
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: twin
+      instead: twìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: twins
+      instead: twìnz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: upon
+      instead: òpón
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: vain
+      instead: vein
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wade
+      instead: weid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: waded
+      instead: weidìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wait
+      instead: weit
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: waited
+      instead: weitìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: waiting
+      instead: weitìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wassail
+      instead: wasòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wear
+      instead: wer
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: weareth
+      instead: wereth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: weep
+      instead: wiip
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: well
+      instead: wel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wether
+      instead: wedhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whatever
+      instead: hwòtevòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whatsoever
+      instead: hwòtsoevòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wherever
+      instead: hwerevòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whither
+      instead: hwìdhòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whoever
+      instead: huevòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: winter
+      instead: wìntòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: winters
+      instead: wìntòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wise
+      instead: waiz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wisp
+      instead: wìsp
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: win
+      instead: wìn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: won
+      instead: wòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wooden
+      instead: wùdòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: word
+      instead: wùrd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: words
+      instead: wùrdz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wrote
+      instead: rot
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yew
+      instead: yuu
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yonder
+      instead: yondòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: getteth
+      instead: geteth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: burial
+      instead: bériòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: forester
+      instead: fóròstòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: inside
+      instead: ìnsáid
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sìnger
+      instead: sìngòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: sìngers
+      instead: sìngòrz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: verse
+      instead: vùrs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: village
+      instead: vìlòj
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: aching
+      instead: eikìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fattest
+      instead: fàtòst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hurts
+      instead: hùrts
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: learning
+      instead: lùrnìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a pale
+      instead: ò peil
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: a well
+      instead: ò wel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: the lait
+      instead: dhò lait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: safe and sound
+      instead: seif ànd saund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: straight ahead
+      instead: streit òhéd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: duu it kliin
+      instead: duu ìt kliin
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to dream
+      instead: tuu driim
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: dreamt
+      instead: dremt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to fase
+      instead: tuu feis
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fasing
+      instead: feisìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to klear
+      instead: tuu kliir
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kleared
+      instead: kliird
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to lait
+      instead: tuu lait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lit
+      instead: lìt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to like
+      instead: tuu laik
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: liken
+      instead: laiken
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to lie
+      instead: tuu lai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lien
+      instead: laien
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: lieth
+      instead: laieth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to bark
+      instead: tuu bark
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to boast
+      instead: tuu bost
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to krown
+      instead: tuu kraun
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krowned
+      instead: kraund
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to kure
+      instead: tuu kyùr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to fell
+      instead: tuu fel
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to fill
+      instead: tuu fìl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to mind
+      instead: tuu maind
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to pass
+      instead: tuu pàs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: passed
+      instead: pàst
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to plei
+      instead: tuu plei
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to step
+      instead: tuu step
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: to trim
+      instead: tuu trìm
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wikedness
+      instead: wì́kòdnòs
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: yield
+      instead: yiild
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oath
+      instead: oth
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: warn
+      instead: worn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: footing
+      instead: fùtìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: krossing
+      instead: krosìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: burden
+      instead: bùrdòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: saving
+      instead: seivìng
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: market
+      instead: markòt
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: wares
+      instead: werz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: deseived
+      instead: dìsíivd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kontent
+      instead: kòntént
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: fulfilled
+      instead: fùlfì́ld
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: veksation
+      instead: vekseishòn
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: unekspekted
+      instead: ònìkspektìd
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: klose
+      instead: klos
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: karnal
+      instead: karnòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: suk
+      instead: sòk
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kreature
+      instead: kriichòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kolour
+      instead: kòlòr
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kri
+      instead: krai
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: whense
+      instead: hwens
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: eksample
+      instead: ìgzàmpòl
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: choise
+      instead: chois
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: chanse
+      instead: chàns
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: hense
+      instead: hens
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kallest
+      instead: kaalest
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: kandlelight
+      instead: kà́ndòllait
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pine
+      instead: pain
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: pines
+      instead: painz
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: oer
+      instead: or
+      why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
   writing:
     paradigms:
-      - {verb: speak, I: speak, thou: speakest, heSheIt: speaketh, plural: speaken}
+      - {verb: spiik, I: spiik, thou: spiikest, heSheIt: spiiketh, plural: spiiken}
       - {verb: lòv, I: lòv, thou: lòvest, heSheIt: lòveth, plural: lòven}
-      - {verb: karri, I: karri, thou: karriest, heSheIt: karrieth, plural: karryen}
-      - {verb: bii, I: am, thou: art, heSheIt: is, plural: ben}
-      - {verb: have, I: have, thou: hast, heSheIt: hath, plural: haven}
+      - {verb: kàri, I: kàri, thou: kà́riest, heSheIt: kà́rieth, plural: kàryen}
+      - {verb: bii, I: àm, thou: art, heSheIt: ìz, plural: ben}
+      - {verb: hàv, I: hàv, thou: hàst, heSheIt: hàth, plural: hàven}
       - {verb: duu, I: duu, thou: dòst, heSheIt: dòth, plural: duuen}
       - {verb: go, I: go, thou: goest, heSheIt: goeth, plural: goen}
-      - {verb: kome, I: kome, thou: komest, heSheIt: kometh, plural: komen}
+      - {verb: kòm, I: kòm, thou: kòmest, heSheIt: kòmeth, plural: kòmen}
       - {verb: kno, I: kno, thou: knoest, heSheIt: knoeth, plural: knoen}
       - {verb: sei, I: sei, thou: seist, heSheIt: seith, plural: seien}
     examples:
-      - We haven kome
-      - we haven awaited
-      - thei will kome
-      - thei mei enter
-      - Kome hither
-      - Enter not
-      - we believen not
-      - thei komen not
-      - Haven ye siin him.
-      - Methinks we haven tarried too long.
-      - We haven biin waiting for dhii sinse morn.
-      - We ben merchants of the north and haven kome hither to sell our wares.
-      - Ye kannot enter till morn.
-      - We kannot abide here longer.
-      - Whither goest dhau.
-      - I go unto the market.
-      - Hast dhau koin enough.
-      - Nei but I have wares to sell.
-      - The knight sed I shall return ere night.
-      - Such wikedness have I never siin.
-      - Yield I shall not.
-      - Dhau shalt not enter. Not nau nor ever.
-      - I seek not dhai gold but dhai oath.
-      - Not for fear duu I kneel but for honour.
-      - I duu kno dhai purpose.
-      - I did warn dhii.
+      - Wii hàven kòm
+      - wii hàven òweitìd
+      - dhei wìl kòm
+      - dhei mei entòr
+      - Kòm hìdhòr
+      - Entòr not
+      - wii bìliiven not
+      - dhei kòmen not
+      - Hàven yii siin hìm.
+      - Mithì́ngks wii hàven tàrid tuu long.
+      - Wii hàven biin weitìng for dhii sìns morn.
+      - Wii ben mùrchònts òv dhò north ànd hàven kòm hìdhòr tuu sel aur werz.
+      - Yii kànot entòr tìl morn.
+      - Wii kànot òbáid hiir longgòr.
+      - Hwìdhòr goest dhau.
+      - Ai go òntu dhò markòt.
+      - Hàst dhau koin ìnò́f.
+      - Nei bòt Ai hàv werz tuu sel.
+      - Dhò knait sed Ai shàl rìtù́rn er nait.
+      - Sòch wì́kòdnòs hàv Ai nevòr siin.
+      - Yiild Ai shàl not.
+      - Dhau shàlt not entòr. Not nau nor evòr.
+      - Ai siik not dhai gold bòt dhai oth.
+      - Not for fiir duu Ai kniil bòt for onòr.
+      - Ai duu kno dhai pùrpòs.
+      - Ai dìd worn dhii.
     worked:
       - meaning: Where are you going? We have been waiting for you since morning. (One addressee.)
-        text: Whither goest dhau. We haven biin waiting for dhii sinse morn.
+        text: Hwìdhòr goest dhau. Wii hàven biin weitìng for dhii sìns morn.
       - meaning: Do not enter the forest after dark. Dangerous things live there.
-        text: Enter not the forest after nightfall. Perilous things dwellen therein.
+        text: Entòr not dhò foròst àftòr naitfaal. Péròlòs thìngz dwelen dherì́n.
       - meaning: I do not believe what you are saying. You have lied to us before. (One addressee.)
-        text: I believe not dhai words. Dhau hast lied unto us ere nau.
+        text: Ai bìlíiv not dhai wùrdz. Dhau hàst laid òntu òs er nau.
       - meaning: You all know what happened. We cannot stay here any longer.
-        text: Ye knoen what hath befallen. We kannot abide here longer.
+        text: Yii knoen hwòt hàth bìfaalòn. Wii kànot òbáid hiir longgòr.
       - meaning: The king has ruled that nobody may cross the river until the war ends.
-        text: The kìng hath dekríid that none mei kross the river till the waar is ended.
+        text: Dhò kìng hàth dekríid dhàt nòn mei kros dhò rìvòr tìl dhò wor ìz endòd.
     conversation:
-      - Who ben ye and whither goen ye.
-      - We ben merchants of the north and haven kome hither to sell our wares.
-      - The gates standen shut. Ye kannot enter till morn.
-      - Then we will bide here. Yet far haven we journeyed and weari ben we.
-      - Ye mei bide but stir no strife. The kaptain will kome at dawn.
+      - Huu ben yii ànd hwìdhòr goen yii.
+      - Wii ben mùrchònts òv dhò north ànd hàven kòm hìdhòr tuu sel aur werz.
+      - Dhò geits stànden shòt. Yii kànot entòr tìl morn.
+      - Dhen wii wìl baid hiir. Yet far hàven wii jùrnid ànd wìri ben wii.
+      - Yii mei baid bòt stùr no straif. Dhò kàptòn wìl kòm àt daan.
   samples:
     prose:
-      - Whither goest dhau stranger and what karriest dhau in dhai pàk. The fog lieth heavi on the water and the gate is shut ere dark. Tarri with us this night and we will ask dhii naught more.
-      - A word onse given is a stone leid in the waal. pluk it out and the whole house falleth.
+      - Hwìdhòr goest dhau streinjòr ànd hwòt kà́riest dhau ìn dhai pàk. Dhò fog laieth hevi on dhò waatòr ànd dhò geit ìz shòt er dark. Tàri wìdh òs dhìs nait ànd wii wìl àsk dhii naat mor.
+      - Ò wùrd wòns gìvòn ìz ò ston leid ìn dhò waal. plòk ìt aut ànd dhò hol haus faaleth.
     verse:
       - work: harvestsong
         lines:
-          - The wool is shorn the barlei bound
-          - The last of summeres gold is ground
-          - Fill high the kup and drink it deep
-          - And name the dead nau fast asleep.
+          - Dhò wùl ìz shorn dhò barli baund
+          - Dhò làst òv sò́mòres gold ìz graund
+          - Fìl hai dhò kòp ànd drìngk ìt diip
+          - Ànd neim dhò ded nau fàst òslíip.
       - work: crossroadscharm
         lines:
-          - Go softli dhau that walkest late
-          - And leave dhain ofrìng at the gate
-          - Who wàcheth bi the krossing wide
-          - Will let the kùrtyòs pass beside.
+          - Go softli dhau dhàt waakest leit
+          - Ànd liiv dhain ofrìng àt dhò geit
+          - Huu wàcheth bai dhò krosìng waid
+          - Wìl let dhò kùrtyòs pàs bìsáid.
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"
@@ -5072,11 +9324,20 @@ collisions, not pronunciation.
 ### English-derived words {#english-pronunciation}
 
 English supplies words and meanings; the guide supplies their Eilwìthi
-spelling. For English source spellings, write k or s in place of c outside
-ch, and ks, gz or z in place of x, according to the source consonant.
-These substitutions are part of respelling the whole word to the guide,
-as in _kìdni_. An English spelling is usable only where it already gives
-the intended reading under the guide.
+spelling. An English-derived word is respelled whole, by its sound, so that
+the guide reads it as the word is said, with the same syllables and the same
+stress: _kìdni_ for kidney, _spiik_ for speak, _hiir_ for hear. The short
+vowels of cat, sit, cup and put take the grave, as in _hànd_, _sìt_, _lòv_ and
+_pùt_. An unstressed vowel like the a of about is the _ò_ of cup, as in
+_òbáut_, and a syllable with no written vowel takes one, as in _botòl_ for
+bottle. The vowel of bird is a short vowel and _r_, as in _bùrd_. The vowel of
+law is the held _aa_, as in _laa_ and _waal_, and _o_ before _r_, as in _lord_.
+The _wh_ of whither is _hw_, as in _hwìdhòr_. A silent _k_ before _n_ stays written,
+as in _kno_ and _knait_, because the guide lets it go unsaid. An acute marks
+a stress the guide's rule would not choose, as in _bìgì́n_. English words that
+sound alike share one spelling, as _sòn_ for son and sun. An English spelling
+is usable only where it already gives the intended reading under the guide,
+as _bed_ and _hold_ do.
 
 Lookup ignores case, while spelling and encoding preserve it. Each word and
 name is recorded once rather than as separate capitalized copies. A word and
@@ -5091,7 +9352,7 @@ Coined words, names and naming elements follow the guide and the naming
 palette below. Eilwìthi has no _ny_, and no word closes on _ay_, _ey_ or _oy_, because _y_ is
 a consonant. A closing vowel is written by its sound: _ei_ for the vowel of
 _day_, _ai_ for the vowel of _time_ and _oi_ for the vowel of _boy_.
-English-shaped words such as _meni_ and _kompani_, and the element _stoni_,
+English-shaped words such as _meni_ and _kò́mpòni_, and the element _stoni_,
 end on _i_.
 
 ### Foreign words and names {#foreign-names}
@@ -5151,14 +9412,14 @@ Direct speech normally identifies its speaker without quotation marks.
 Verse boundaries are structural.
 
 The possessive is -es, added to the full stem without an apostrophe: kìnges
-from kìng, summeres from summer and stonees from stone. A plural stem likewise
-takes -es, as loverses from lovers.
-Other elisions omit the apostrophe: English o'er is Eilwìthi oer, without
-restoring the omitted v. Apostrophes are not Eilwìthi characters.
+from kìng, sò́mòres from sòmòr and stones from ston. A plural stem likewise
+takes -es, as lò́vòrzes from lòvòrz.
+Other elisions omit the apostrophe and spell what is said: English o'er is
+Eilwìthi or. Apostrophes are not Eilwìthi characters.
 
 There are no hyphenated words. An established joined form is written as one
-word, as kandlelight; descriptive combinations remain separate words, as
-sweet smelling, full fed and ale wife. The older register comes from sentence
+word, as kà́ndòllait; descriptive combinations remain separate words, as
+swiit smelìng, fùl fed and eil waif. The older register comes from sentence
 structure and familiar words. Avoid contracted negatives. Recorded vocabulary
 and explicit context notes take precedence for meanings and grammar;
 ordinary English supplies these where neither specifies otherwise.
@@ -5166,137 +9427,137 @@ ordinary English supplies these where neither specifies otherwise.
 #### Address and present verbs {#present-agreement}
 
 Number is mandatory, even in polite or formal address. One person is always
-dhau or dhii; several are ye or you. Courtesy does not change number.
+dhau or dhii; several are yii or yuu. Courtesy does not change number.
 
-| Use                    | Singular                                    | Plural     |
-| ---------------------- | ------------------------------------------- | ---------- |
-| Subject                | dhau                                        | ye         |
-| Object                 | dhii                                        | you        |
-| Possessive determiner  | dhai; dhain optionally before a vowel sound | your       |
-| Independent possessive | dhain                                       | yours      |
-| Reflexive              | dhaisélf                                    | yourselves |
+| Use                    | Singular                                    | Plural   |
+| ---------------------- | ------------------------------------------- | -------- |
+| Subject                | dhau                                        | yii      |
+| Object                 | dhii                                        | yuu      |
+| Possessive determiner  | dhai; dhain optionally before a vowel sound | yor      |
+| Independent possessive | dhain                                       | yorz     |
+| Reflexive              | dhaisélf                                    | yorsélvz |
 
 An ordinary finite present verb has a bare first singular, -est or -st
-with dhau, -eth or -th with hii, shii or it, and -en with every
-plural subject. Ordinary third singular -s is not an alternative. The table
-gives the regular patterns and the common exceptional forms; its plural column
-applies to we, ye and thei, as well as plural nouns.
+with dhau, -eth or -th with hii, shii or ìt, and -en with every
+plural subject. Ordinary third singular -s or -z is not an alternative. The
+table gives the regular patterns and the common exceptional forms; its plural
+column applies to wii, yii and dhei, as well as plural nouns.
 
-| Verb  | I     | Dhau     | Hii / shii / it | We / ye / thei |
-| ----- | ----- | -------- | --------------- | -------------- |
-| speak | speak | speakest | speaketh        | speaken        |
-| lòv   | lòv   | lòvest   | lòveth          | lòven          |
-| karri | karri | karriest | karrieth        | karryen        |
-| bii   | am    | art      | is              | ben            |
-| have  | have  | hast     | hath            | haven          |
-| duu   | duu   | dòst     | dòth            | duuen          |
-| go    | go    | goest    | goeth           | goen           |
-| kome  | kome  | komest   | kometh          | komen          |
-| kno   | kno   | knoest   | knoeth          | knoen          |
-| sei   | sei   | seist    | seith           | seien          |
+| Verb  | Ai    | Dhau     | Hii / shii / ìt | Wii / yii / dhei |
+| ----- | ----- | -------- | --------------- | ---------------- |
+| spiik | spiik | spiikest | spiiketh        | spiiken          |
+| lòv   | lòv   | lòvest   | lòveth          | lòven            |
+| kàri  | kàri  | kà́riest  | kà́rieth         | kàryen           |
+| bii   | àm    | art      | ìz              | ben              |
+| hàv   | hàv   | hàst     | hàth            | hàven            |
+| duu   | duu   | dòst     | dòth            | duuen            |
+| go    | go    | goest    | goeth           | goen             |
+| kòm   | kòm   | kòmest   | kòmeth          | kòmen            |
+| kno   | kno   | knoest   | knoeth          | knoen            |
+| sei   | sei   | seist    | seith           | seien            |
 
 An explicit form in the table takes precedence over the regular ending
 pattern. A variant listed in the lexicon is an attested form; the grammar
 and its context determine its use, rather than the list alone assigning
 a tense or person.
 
-Keep the word recognizable: a final e gives way before these endings,
-as in lòv, lòvest, lòveth, lòven. With consonant plus y, use -iest
-and -ieth in the singular, but keep y before plural -en: karriest,
-karrieth, karryen. These are the setting's readable patterns.
+The endings join the stem as it is spelled: lòv, lòvest, lòveth, lòven. A
+stem that closes on i keeps it before the singular endings and writes y
+before plural -en: kà́riest, kà́rieth, kàryen. These are the setting's
+readable patterns.
 
-Only the finite verb carries present agreement. We haven kome and we haven
-awaited retain their participles; thei will kome and thei mei enter retain
-bare verbs. Infinitives and commands also stay bare: to speak, Kome hither,
-Enter not, whether one person or several are addressed. Keep recognizable
-past forms such as kame, went, spoke, knuu and gave, with familiar
-dhau knuuest and dhau gavest where needed. Past plurals do not acquire
+Only the finite verb carries present agreement. Wii hàven kòm and wii hàven
+òweitìd retain their participles; dhei wìl kòm and dhei mei entòr retain
+bare verbs. Infinitives and commands also stay bare: tuu spiik, Kòm hìdhòr,
+Entòr not, whether one person or several are addressed. Keep recognizable
+past forms such as keim, went, spok, knuu and geiv, with familiar
+dhau knuuest and dhau geivest where needed. Past plurals do not acquire
 present -en.
 
 #### Modals, questions and negation {#modals-and-questions}
 
-Modals take no plural -en. Their second singular forms include wilt,
-shalt, kanst, meist, mightst, wouldst, shouldst and oughtest;
-dhau must stays must. The other persons use will, shall, kan, mei,
-might, would, should, ought and must. A following verb is bare,
-with to after ought.
+Modals take no plural -en. Their second singular forms include wìlt,
+shàlt, kànst, meist, maitst, wùdst, shùdst and aatest;
+dhau mòst stays mòst. The other persons use wìl, shàl, kàn, mei,
+mait, wùd, shùd, aat and mòst. A following verb is bare,
+with tuu after aat.
 
-| Modal        | Meaning in this register                   |
-| ------------ | ------------------------------------------ |
-| shall        | obligation, determination or future action |
-| will         | volition, intention or expectation         |
-| kan / kannot | ability / inability                        |
-| mei          | permission or possibility                  |
-| might        | possibility or conditional permission      |
-| must         | necessity                                  |
-| ought        | moral obligation                           |
-| would        | conditional action or volition             |
-| should       | expectation or obligation                  |
+| Modal       | Meaning in this register                   |
+| ----------- | ------------------------------------------ |
+| shàl        | obligation, determination or future action |
+| wìl         | volition, intention or expectation         |
+| kàn / kànot | ability / inability                        |
+| mei         | permission or possibility                  |
+| mait        | possibility or conditional permission      |
+| mòst        | necessity                                  |
+| aat         | moral obligation                           |
+| wùd         | conditional action or volition             |
+| shùd        | expectation or obligation                  |
 
-Thus Dhau shalt obey commands, Dhau wilt obey expresses will or expected
-action, Dhau must obey states necessity, and Dhau oughtest to obey states
-moral duty. Dhau meist depart grants permission. We kannot abide here
-longer states inability; mei not would change that meaning.
+Thus Dhau shàlt obéi commands, Dhau wìlt obéi expresses will or expected
+action, Dhau mòst obéi states necessity, and Dhau aatest tuu obéi states
+moral duty. Dhau meist dìpárt grants permission. Wii kànot òbáid hiir
+longgòr states inability; mei not would change that meaning.
 
-Prefer inversion to ask a question: `Knoest dhau him.`, `How farest dhau.`,
-`Wherefore weepest dhau.` and `Understanden thei.` An existing auxiliary inverts
-normally: `Wilt dhau kome.`, `Hast dhau siin him.` and `Haven ye siin him.`
-Use auxiliary do in questions or negatives only when needed to prevent
-ambiguity. Put not after the finite verb: I kno not, hii understandeth
-not, we believen not, thei komen not. Fear not and Enter not are
-negative commands. Use naught for nothing; none, no man, neither and
-nor retain their ordinary distinct uses. Ordinary speech uses not, without
-older alternative negative particles or contracted negatives.
+Prefer inversion to ask a question: `Knoest dhau hìm.`, `Hau ferest dhau.`,
+`Hwerfór wiipest dhau.` and `Òndòrstànden dhei.` An existing auxiliary
+inverts normally: `Wìlt dhau kòm.`, `Hàst dhau siin hìm.` and
+`Hàven yii siin hìm.` Use auxiliary duu in questions or negatives only when
+needed to prevent ambiguity. Put not after the finite verb: Ai kno not, hii
+òndòrstàndeth not, wii bìliiven not, dhei kòmen not. Fiir not and Entòr not
+are negative commands. Use naat for nothing; nòn, no màn, niidhòr and nor
+retain their ordinary distinct uses. Ordinary speech uses not, without older
+alternative negative particles or contracted negatives.
 
 #### Word order and familiar vocabulary {#vocabulary-and-meaning}
 
 Subject, verb, object is the default. Front a phrase for emphasis where it
-reads naturally: Such a thing have I never siin; Long haven we awaited dhai
-koming; Weari ben we. An adjective may follow its noun in a familiar title
-or emphatic phrase, such as a knight errant or the forest deep. These
+reads naturally: Sòch ò thìng hàv Ai nevòr siin; Long hàven wii òweitìd dhai
+kòmìng; Wìri ben wii. An adjective may follow its noun in a familiar title
+or emphatic phrase, such as ò knait erònt or dhò foròst diip. These
 orders are occasional choices. The fixed impersonals are limited to
-Methinks (it seems to me), Meseems (it appears to me), Mii likes (it
-pleases me) and Mii lists (I desire or am inclined). Keep these forms intact;
-their embedded clauses still agree: Methinks we haven tarried too long.
+Mithì́ngks (it seems to me), Misíimz (it appears to me), Mii laiks (it
+pleases me) and Mii lìsts (I desire or am inclined). Keep these forms intact;
+their embedded clauses still agree: Mithì́ngks wii hàven tàrid tuu long.
 
-Prefer plain familiar words. Abide or bide can mean stay, tarri delay or
-remain, deem judge, ken know, foe enemy, fellow companion, folk
-people, realm kingdom, might strength, strife conflict and toil effort.
-Beseech is an earnest entreaty, doom judgment or fate, troth a pledge of
-faith and wares merchandise. Keep ask, promise, properti or another
+Prefer plain familiar words. Òbáid or baid can mean stay, tàri delay or
+remain, diim judge, ken know, fo enemy, felo companion, fok
+people, relm kingdom, mait strength, straif conflict and toil effort.
+Bisíich is an earnest entreaty, duum judgment or fate, troth a pledge of
+faith and werz merchandise. Keep àsk, promòs, própòrti or another
 established word when the alternative would change the meaning. Prefer help,
-begin, end, freedom, kingli and holi over less familiar learned
+bìgì́n, end, friidòm, kìngli and holi over less familiar learned
 alternatives where their meanings fit; avoid forced compounds.
 
-Keep time, place and direction distinct. Ere means before in time;
-before the gate is spatial. Hither and thither mean toward here and
-there, hense and thense from here and there, whither toward where, and
-whense from where. Where asks location; wherefore asks why. Anon
-means soon, oft often, betwixt between, straightway immediately,
-erewhile previously, erstwhile formerly and till until. Use yea and
+Keep time, place and direction distinct. Er means before in time;
+bìfór dhò geit is spatial. Hìdhòr and dhìdhòr mean toward here and
+there, hens and dhens from here and there, hwìdhòr toward where, and
+hwens from where. Hwer asks location; hwerfór asks why. Ònón
+means soon, oft often, bitwì́kst between, streitwei immediately,
+erwail previously, ùrstwail formerly and tìl until. Use yei and
 nei for ordinary answers; yes and no remain available to distinguish
-responses to positive and negative questions. Use sertes, verili and
-forsooth sparingly.
+responses to positive and negative questions. Use sùrtiz, véròli and
+fòrsúuth sparingly.
 
 #### Everyday, formal and ceremonial speech {#register}
 
 Ordinary conversation stays brief:
 
 ::: {lang=aelw font=serif}
-Whither goest dhau.
+Hwìdhòr goest dhau.
 
-I go unto the market.
+Ai go òntu dhò markòt.
 
-Hast dhau koin enough.
+Hàst dhau koin ìnò́f.
 
-Nei but I have wares to sell.
+Nei bòt Ai hàv werz tuu sel.
 :::
 
-Formal speech can carry more emphasis: Mi lord long haven we awaited dhai
-kounsel. The folk growen weari and the winter draweth nigh. Ceremonial speech
-can add parallelism and repetition: Bi the troth of our fathers and the blood
-of our forebears we binden ourselves unto this oath. Neither sword nor flame
-shall turn us from our purpose. All three keep the same agreement rules.
+Formal speech can carry more emphasis: Mai lord long hàven wii òweitìd dhai
+kaunsòl. Dhò fok groen wìri ànd dhò wìntòr draaeth nai. Ceremonial speech
+can add parallelism and repetition: Bai dhò troth òv aur fadhòrz ànd dhò blòd
+òv aur forberz wii bainden aursélvz òntu dhìs oth. Niidhòr sord nor fleim
+shàl tùrn òs fròm aur pùrpòs. All three keep the same agreement rules.
 Verse keeps its meter and rhyme.
 
 #### Speech and emphasis {#speech-and-emphasis}
@@ -5307,7 +9568,7 @@ an attribution and the speech; the point does not itself introduce dialogue.
 Write possessives with -es.
 
 ::: {lang=aelw font=serif}
-The knight sed I shall return ere night.
+Dhò knait sed Ai shàl rìtù́rn er nait.
 :::
 
 Convey emphasis through word choice, order and inversion, repetition,
@@ -5315,19 +9576,19 @@ parallelism and antithesis. Eilwìthi passages use no bold, italics or underline
 Fronting can give prominence to an object or refusal:
 
 ::: {lang=aelw font=serif}
-Such wikedness have I never siin.
+Sòch wì́kòdnòs hàv Ai nevòr siin.
 
-Yield I shall not.
+Yiild Ai shàl not.
 :::
 
 Repetition and balanced clauses can strengthen a prohibition or a contrast:
 
 ::: {lang=aelw font=serif}
-Dhau shalt not enter. Not nau nor ever.
+Dhau shàlt not entòr. Not nau nor evòr.
 
-I seek not dhai gold but dhai oath.
+Ai siik not dhai gold bòt dhai oth.
 
-Not for fear duu I kneel but for honour.
+Not for fiir duu Ai kniil bòt for onòr.
 :::
 
 Affirmative emphatic do is permitted when the speaker stresses an assertion
@@ -5336,33 +9597,33 @@ Ordinary questions and negatives still prefer inversion and lexical negation,
 with do-support reserved for avoiding ambiguity.
 
 ::: {lang=aelw font=serif}
-I duu kno dhai purpose.
+Ai duu kno dhai pùrpòs.
 
-I did warn dhii.
+Ai dìd worn dhii.
 :::
 
 **Worked phrases.** These examples preserve number, tense and the intended
 meaning while applying the same grammar:
 
-| Meaning                                                                            | Eilwìthi                                                                    |
-| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| Where are you going? We have been waiting for you since morning. (One addressee.)  | Whither goest dhau. We haven biin waiting for dhii sinse morn.              |
-| Do not enter the forest after dark. Dangerous things live there.                   | Enter not the forest after nightfall. Perilous things dwellen therein.      |
-| I do not believe what you are saying. You have lied to us before. (One addressee.) | I believe not dhai words. Dhau hast lied unto us ere nau.                   |
-| You all know what happened. We cannot stay here any longer.                        | Ye knoen what hath befallen. We kannot abide here longer.                   |
-| The king has ruled that nobody may cross the river until the war ends.             | The kìng hath dekríid that none mei kross the river till the waar is ended. |
+| Meaning                                                                            | Eilwìthi                                                                |
+| ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Where are you going? We have been waiting for you since morning. (One addressee.)  | Hwìdhòr goest dhau. Wii hàven biin weitìng for dhii sìns morn.          |
+| Do not enter the forest after dark. Dangerous things live there.                   | Entòr not dhò foròst àftòr naitfaal. Péròlòs thìngz dwelen dherì́n.      |
+| I do not believe what you are saying. You have lied to us before. (One addressee.) | Ai bìlíiv not dhai wùrdz. Dhau hàst laid òntu òs er nau.                |
+| You all know what happened. We cannot stay here any longer.                        | Yii knoen hwòt hàth bìfaalòn. Wii kànot òbáid hiir longgòr.             |
+| The king has ruled that nobody may cross the river until the war ends.             | Dhò kìng hàth dekríid dhàt nòn mei kros dhò rìvòr tìl dhò wor ìz endòd. |
 
 A gate conversation, addressed to several merchants:
 
-Who ben ye and whither goen ye.
+Huu ben yii ànd hwìdhòr goen yii.
 
-We ben merchants of the north and haven kome hither to sell our wares.
+Wii ben mùrchònts òv dhò north ànd hàven kòm hìdhòr tuu sel aur werz.
 
-The gates standen shut. Ye kannot enter till morn.
+Dhò geits stànden shòt. Yii kànot entòr tìl morn.
 
-Then we will bide here. Yet far haven we journeyed and weari ben we.
+Dhen wii wìl baid hiir. Yet far hàven wii jùrnid ànd wìri ben wii.
 
-Ye mei bide but stir no strife. The kaptain will kome at dawn.
+Yii mei baid bòt stùr no straif. Dhò kàptòn wìl kòm àt daan.
 
 **Review a passage by meaning first.** Establish person, number and tense;
 choose the pronouns and finite verb; then check questions, negation and word
@@ -5376,11 +9637,11 @@ prose, as do descriptive notes throughout the setting.
 
 A harbor-gate greeting:
 
-> Whither goest dhau stranger and what karriest dhau in dhai pàk. The fog lieth heavi on the water and the gate is shut ere dark. Tarri with us this night and we will ask dhii naught more.
+> Hwìdhòr goest dhau streinjòr ànd hwòt kà́riest dhau ìn dhai pàk. Dhò fog laieth hevi on dhò waatòr ànd dhò geit ìz shòt er dark. Tàri wìdh òs dhìs nait ànd wii wìl àsk dhii naat mor.
 
 A saying of the manors:
 
-> A word onse given is a stone leid in the waal. pluk it out and the whole house falleth.
+> Ò wùrd wòns gìvòn ìz ò ston leid ìn dhò waal. plòk ìt aut ànd dhò hol haus faaleth.
 
 : A harvest song {#harvestsong}
 
@@ -5392,10 +9653,10 @@ And name the dead, now fast asleep.
 :::
 
 ::: {.verse form=song lang=aelw enc=aelwsemaronenc work=harvestsong}
-The wool is shorn the barlei bound/
-The last of summeres gold is ground/
-Fill high the kup and drink it deep/
-And name the dead nau fast asleep.
+Dhò wùl ìz shorn dhò barli baund/
+Dhò làst òv sò́mòres gold ìz graund/
+Fìl hai dhò kòp ànd drìngk ìt diip/
+Ànd neim dhò ded nau fàst òslíip.
 :::
 
 : A charm said at the crossroads {#crossroadscharm}
@@ -5408,13 +9669,13 @@ Will let the courteous pass by.
 :::
 
 ::: {.verse form=charm lang=aelw enc=aelwsemaronenc work=crossroadscharm}
-Go softli dhau that walkest late/
-And leave dhain ofrìng at the gate/
-Who wàcheth bi the krossing wide/
-Will let the kùrtyòs pass beside.
+Go softli dhau dhàt waakest leit/
+Ànd liiv dhain ofrìng àt dhò geit/
+Huu wàcheth bai dhò krosìng waid/
+Wìl let dhò kùrtyòs pàs bìsáid.
 :::
 
-_Who_ here means _whoever_.
+_Huu_ here means _whoever_.
 
 ### Verse forms {#verse-forms}
 
@@ -5459,34 +9720,34 @@ The elements are the island's own, and the pattern they make is what keeps a new
 
 The dictionary gives a word or a natural sequence of words for each meaning.
 Definitions use the reader's modern language. A phrase can express a concept without a
-separate abstract noun: _with child_ means pregnant, and _void the bowels_
-means defecate. _Spittle_, _yard_ and _stone_ have their bodily senses stated
+separate abstract noun: _wìdh chaild_ means pregnant, and _void dhò bauòlz_
+means defecate. _Spìtòl_, _yard_ and _ston_ have their bodily senses stated
 explicitly; the last also names a piece of rock.
 
-A verb is normally cited bare; _to hope_ and similar entries make an
+A verb is normally cited bare; _tuu hop_ and similar entries make an
 infinitive explicit beside a noun of the same spelling. Class abbreviations
 name the cited use: _n_ noun, _v_ verb, _adj_ adjective, _adv_ adverb,
 _pron_ pronoun, _num_ numeral, _dem_ demonstrative and _conj_ conjunction.
 _Part_ includes prepositions and other connecting expressions; _call_ marks
 a complete greeting, question, request or response. Numbered senses distinguish
-uses of one expression. _Before_ can refer to space or time, and _then_ can
+uses of one expression. _Bìfór_ can refer to space or time, and _dhen_ can
 name a time or introduce the consequence of a condition.
 
-_loverses lòv_, _lòv of friends_, _lòv of kindred_ and _chariti toward all_
-distinguish romantic, friendly, familial and selfless universal love. _Lust_
-names sexual desire. _Truth_ concerns what is so; _assurance_ concerns how
-certain someone feels. _Hurt_ causes pain or injury; _feel pain_ describes the
+_lò́vòrzes lòv_, _lòv òv frendz_, _lòv òv kìndrìd_ and _chérìti tòwórd aal_
+distinguish romantic, friendly, familial and selfless universal love. _Lòst_
+names sexual desire. _Truuth_ concerns what is so; _òshùròns_ concerns how
+certain someone feels. _Hùrt_ causes pain or injury; _fiil pein_ describes the
 sufferer's experience.
 
-Questions are given as usable utterances. _Who art dhau._ asks for identity;
-_Whense komest dhau._ asks for origin. _Knoest dhau him._ asks for a yes or
-no answer. _What miinest dhau._ asks for clarification, while _Speak onse again_
-asks for repetition. _I prai dhii_ introduces a courteous request;
-_It is not worth thanks_ answers gratitude.
+Questions are given as usable utterances. _Huu art dhau._ asks for identity;
+_Hwens kòmest dhau._ asks for origin. _Knoest dhau hìm._ asks for a yes or
+no answer. _Hwòt miinest dhau._ asks for clarification, while _Spiik wòns ògén_
+asks for repetition. _Ai prai dhii_ introduces a courteous request;
+_Ìt ìz not wùrth thàngks_ answers gratitude.
 
-Ordinal counting continues _fourth_, _fifth_, _sixth_ and onward. It gives
-_the fourth man_, _the twentieth day_, _the one and twentieth_ and
-_the two hundred and fourth_. The last part carries the ordinal in a compound
+Ordinal counting continues _forth_, _fìfth_, _sìksth_ and onward. It gives
+_dhò forth màn_, _dhò twéntiòth dei_, _dhò wòn ànd twéntiòth_ and
+_dhò tuu hòndròd ànd forth_. The last part carries the ordinal in a compound
 number. These phrases use ordinary word order and the same numbers as other
 counting.
 

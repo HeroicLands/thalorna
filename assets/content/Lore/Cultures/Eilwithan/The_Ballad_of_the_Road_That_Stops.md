@@ -159,130 +159,130 @@ Nor what the laying cost.
 :::
 
 ::: {.verse form=ballad lang=aelw enc=aelwsemaronenc work=ballad}
-A droveres lad was Edwald young,/
-And drove his masteres kine/
-Down from the high grass to the fair/
-Bi moss and moor and pine.
+Ò dróvòres làd wòz Edwald yòng,/
+Ànd drov hìz mà́stòres kain/
+Daun fròm dhò hai gràs tuu dhò fer/
+Bai mos ànd mùr ànd pain.
 
-Up from the bog the fog kame forth,/
-As fog kometh from the west,/
-Till lost was the foremost of the kine,/
-And his hand upon his breast.
+Òp fròm dhò bog dhò fog keim forth,/
+Àz fog kòmeth fròm dhò west,/
+Tìl lost wòz dhò formost òv dhò kain,/
+Ànd hìz hànd òpón hìz brest.
 
-Then stone was under his left foot,/
-And stone beneath his rait,/
-So klose thei fitted that no knife/
-Kould find a gap of lait.
+Dhen ston wòz òndòr hìz left fùt,/
+Ànd ston bìníith hìz rait,/
+So klos dhei fìtòd dhàt no knaif/
+Kùd faind ò gàp òv lait.
 
-The krown road was it, the old road,/
-That runneth where no road should,/
-With oak on this hand, oak on that,/
-And oak, and oak, and wood.
+Dhò kraun rod wòz ìt, dhò old rod,/
+Dhàt ròneth hwer no rod shùd,/
+Wìdh ok on dhìs hànd, ok on dhàt,/
+Ànd ok, ànd ok, ànd wùd.
 
-When hii was small his grandsire sed,/
-«Take not the krown road south‼/
-For whither it goeth no man knoeth,/
-And it hath a stopped mouth.»
+Hwen hii wòz smaal hìz gràndsaiòr sed,/
+«Teik not dhò kraun rod sauth‼/
+For hwìdhòr ìt goeth no màn knoeth,/
+Ànd ìt hàth ò stopt mauth.»
 
-But thìk the fog and sure the stone,/
-And soft the kine went on,/
-As kine go home at milking taim/
-When the lait of dei is gone.
+Bòt thìk dhò fog ànd shùr dhò ston,/
+Ànd soft dhò kain went on,/
+Àz kain go hom àt mìlkìng taim/
+Hwen dhò lait òv dei ìz gaan.
 
-All the long dei hii drove them on,/
-With oaks on either hand,/
-And the least oak there was older yet/
-Than the oldest in the land.
+Aal dhò long dei hii drov dhem on,/
+Wìdh oks on iidhòr hànd,/
+Ànd dhò liist ok dher wòz oldòr yet/
+Dhàn dhò oldòst ìn dhò lànd.
 
-And when the fog was thìn at last/
-The lait was goìng low,/
-And oaks stood up akross the road,/
-A bank of them, a row.
+Ànd hwen dhò fog wòz thìn àt làst/
+Dhò lait wòz goìng lo,/
+Ànd oks stùd òp òkrós dhò rod,/
+Ò bàngk òv dhem, ò ro.
 
-No gate was there, no stile, no stone,/
-That eni man set bi./
-The road ran up unto the oaks/
-And stopped, as a man might die.
+No geit wòz dher, no stail, no ston,/
+Dhàt eni màn set bai./
+Dhò rod ràn òp òntu dhò oks/
+Ànd stopt, àz ò màn mait dai.
 
-And in among the oaks there stood/
-A tall one, grei and still,/
-That lùkt on Edwald and the kine/
-And spoke not, good nor ill.
+Ànd ìn òmò́ng dhò oks dher stùd/
+Ò taal wòn, grei ànd stìl,/
+Dhàt lùkt on Edwald ànd dhò kain/
+Ànd spok not, gùd nor ìl.
 
-Then Edwald took his kap in hand,/
-As hii was taught of old./
-«Good evening, sir. Who leid this road?/
-I prai dhii, bii it told.»
+Dhen Edwald tùk hìz kàp ìn hànd,/
+Àz hii wòz taat òv old./
+«Gùd iivnìng, sùr. Huu leid dhìs rod?/
+Ai prai dhii, bii ìt told.»
 
-The tall one lùkt along the road,/
-And lùkt upon the kine,/
-And not a word hii gave the lad,/
-Nor eni kind of sign.
+Dhò taal wòn lùkt òlóng dhò rod,/
+Ànd lùkt òpón dhò kain,/
+Ànd not ò wùrd hii geiv dhò làd,/
+Nor eni kaind òv sain.
 
-Then Edwald sed, «Good sir, good sir,/
-I ask of dhii no more/
-But whither goeth the old road/
-That stoppeth at dhai door?»
+Dhen Edwald sed, «Gùd sùr, gùd sùr,/
+Ai àsk òv dhii no mor/
+Bòt hwìdhòr goeth dhò old rod/
+Dhàt stopeth àt dhai dor?»
 
-Bak up the road the tall one lùkt,/
-To the north and to the west,/
-Where three hills stand in the highland grass/
-And the sòn goeth down to rest.
+Bàk òp dhò rod dhò taal wòn lùkt,/
+Tuu dhò north ànd tuu dhò west,/
+Hwer thrii hìlz stànd ìn dhò hailònd gràs/
+Ànd dhò sòn goeth daun tuu rest.
 
-Then bolder was young Edwald there/
-Than men more wise haven biin./
-«Then tell mii whi the road dòth stop,/
-And what the oaks duu miin‼»
+Dhen boldòr wòz yòng Edwald dher/
+Dhàn men mor waiz hàven biin./
+«Dhen tel mii hwai dhò rod dòth stop,/
+Ànd hwòt dhò oks duu miin‼»
 
-And at the word the oaks stood fast/
-As doors ben shut at night,/
-And down the fog kame on the road,/
-And Edwald lost his sight.
+Ànd àt dhò wùrd dhò oks stùd fàst/
+Àz dorz ben shòt àt nait,/
+Ànd daun dhò fog keim on dhò rod,/
+Ànd Edwald lost hìz sait.
 
-Hii woke upon the highland grass/
-Beneath three hills of stone,/
-And there his masteres kine were all,/
-And grazing, everi one.
+Hii wok òpón dhò hailònd gràs/
+Bìníith thrii hìlz òv ston,/
+Ànd dher hìz mà́stòres kain wùr aal,/
+Ànd greizìng, évòri wòn.
 
-No oak was there, no road was there,/
-No bank of standing triiz,/
-But a ring of grass more green than grass,/
-That kame up to his kniiz.
+No ok wòz dher, no rod wòz dher,/
+No bàngk òv stàndìng triiz,/
+Bòt ò rìng òv gràs mor griin dhàn gràs,/
+Dhàt keim òp tuu hìz kniiz.
 
-And never a beast of all the kine/
-Would set her foot thereon./
-Thei grazed about it as thei went,/
-And left it, and were gone.
+Ànd nevòr ò biist òv aal dhò kain/
+Wùd set hùr fùt dherón./
+Dhei greizd òbáut ìt àz dhei went,/
+Ànd left ìt, ànd wùr gaan.
 
-A sennight late hii kame home/
-Along the kommon wei./
-His grandsire met him at the gate./
-«Where hast dhau biin? Nau sei‼»
+Ò senait leit hii keim hom/
+Òlóng dhò komòn wei./
+Hìz gràndsaiòr met hìm àt dhò geit./
+«Hwer hàst dhau biin? Nau sei‼»
 
-«I took the krown road south, grandsire,/
-The road betwikst the oaks,/
-And hii that keepeth it I saw,/
-And never word hii spoke.»
+«Ai tùk dhò kraun rod sauth, gràndsaiòr,/
+Dhò rod bitwì́kst dhò oks,/
+Ànd hii dhàt kiipeth ìt Ai saa,/
+Ànd nevòr wùrd hii spok.»
 
-«And who did lei the old road, lad,/
-And whi is it stopped?» sed hii./
-«Thei leid it, grandsire, and thei stopped./
-No more was told to mii.»
+«Ànd huu dìd lei dhò old rod, làd,/
+Ànd hwai ìz ìt stopt?» sed hii./
+«Dhei leid ìt, gràndsaiòr, ànd dhei stopt./
+No mor wòz told tuu mii.»
 
-And when the great snow fell that year,/
-And everi drove road was lost,/
-And the beasts must kome from the high grass down/
-Or die there in the frost,
+Ànd hwen dhò greit sno fel dhàt yiir,/
+Ànd évòri drov rod wòz lost,/
+Ànd dhò biists mòst kòm fròm dhò hai gràs daun/
+Or dai dher ìn dhò frost,
 
-Then Edwald drove them bi the stone,/
-Where none but hii would go,/
-And the oaks along it kept the wei/
-Akross the blind white snow.
+Dhen Edwald drov dhem bai dhò ston,/
+Hwer nòn bòt hii wùd go,/
+Ànd dhò oks òlóng ìt kept dhò wei/
+Òkrós dhò blaind hwait sno.
 
-Hii brought them down, both kow and kalf,/
-And not a beast was lost,/
-And no man knoeth who leid the road,/
-Nor what the leiìng kost.
+Hii braat dhem daun, both kau ànd kàf,/
+Ànd not ò biist wòz lost,/
+Ànd no màn knoeth huu leid dhò rod,/
+Nor hwòt dhò leiìng kost.
 :::
 
 ## See Also

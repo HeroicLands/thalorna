@@ -39,10 +39,10 @@ And the night it is long, and the night it is chill.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=coming}
-Here ben we kome to the door of the haal,/
-The hind and the herdsman, the widow and all./
-We haven waded the snow from the foot of the hill,/
-And the night it is long, and the night it is chill.
+Hiir ben wii kòm tuu dhò dor òv dhò haal,/
+Dhò haind ànd dhò hùrdzmòn, dhò wìdo ànd aal./
+Wii hàven weidìd dhò sno fròm dhò fùt òv dhò hìl,/
+Ànd dhò nait ìt ìz long, ànd dhò nait ìt ìz chìl.
 :::
 
 : The Burden {#burden}
@@ -55,10 +55,10 @@ And a fire in the hollow for thee and for me.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=burden}
-Wassail, wassail, and open the door‼/
-The kìng hath the forest, the hollow is poor./
-Then wassail the kìng, and wassail the trii,/
-And a fire in the hollow for dhii and for mii‼
+Wasòl, wasòl, ànd opòn dhò dor‼/
+Dhò kìng hàth dhò foròst, dhò holo ìz puur./
+Dhen wasòl dhò kìng, ànd wasòl dhò trii,/
+Ànd ò faiòr ìn dhò holo for dhii ànd for mii‼
 :::
 
 : The Bowl {#bowl}
@@ -71,16 +71,16 @@ And we bring it thee now, as our grandsires did too.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=bowl}
-Our bowl it is turned of an ash the wind thruu,/
-For the wind hath a lisense the hollow never knuu./
-Our ale it is brewed of the barlei we gruu,/
-And we bring it dhii nau, as our grandsires did tuu.
+Aur bol ìt ìz tùrnd òv àn àsh dhò wìnd thruu,/
+For dhò wìnd hàth ò laisòns dhò holo nevòr knuu./
+Aur eil ìt ìz bruud òv dhò barli wii gruu,/
+Ànd wii brìng ìt dhii nau, àz aur gràndsaiòrz dìd tuu.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Greeting {#greeting}
@@ -93,16 +93,16 @@ And we sang at his door, and he looked in our face.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=greeting}
-Good kìng in dhai chair, we haven knon dhii of old,/
-Dhai haal and dhai chapel, dhai kin in the mould./
-Dhai grandsirees grandsire was krowned in this plase,/
-And we sang at his door, and hii lùkt in our fase.
+Gùd kìng ìn dhai cher, wii hàven knon dhii òv old,/
+Dhai haal ànd dhai chàpòl, dhai kìn ìn dhò mold./
+Dhai gràndsaiòres gràndsaiòr wòz kraund ìn dhìs pleis,/
+Ànd wii sàng àt hìz dor, ànd hii lùkt ìn aur feis.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Return from Dunmere {#return}
@@ -115,16 +115,16 @@ And the hollow was here ere the king had a hall.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=return}
-Dhau art kome from Dunmere with a lord at each hand,/
-And the lake town is rich, and the lake town is grand,/
-But the hollow is older than eni townes waal,/
-And the hollow was here ere the kìng had a haal.
+Dhau art kòm fròm Dunmere wìdh ò lord àt iich hànd,/
+Ànd dhò leik taun ìz rìch, ànd dhò leik taun ìz grànd,/
+Bòt dhò holo ìz oldòr dhàn eni taunes waal,/
+Ànd dhò holo wòz hiir er dhò kìng hàd ò haal.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Gift {#gift}
@@ -137,16 +137,16 @@ That could ride all his land ere the sun went to rest.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=gift}
-There was never a krown but was given bi hands,/
-And dhain bi the barons that holden their lands./
-Thei set it on Drethar, a lord like the rest,/
-That kould ride all his land ere the sòn went to rest.
+Dher wòz nevòr ò kraun bòt wòz gìvòn bai hàndz,/
+Ànd dhain bai dhò bàrònz dhàt holden dher làndz./
+Dhei set ìt on Drethar, ò lord laik dhò rest,/
+Dhàt kùd raid aal hìz lànd er dhò sòn went tuu rest.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Tree for the Gift {#treegift}
@@ -159,16 +159,16 @@ And Drethar gave fire to the hollow, 'tis said.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=treegift}
-A gift asketh gift, so the old saw dòth dekríi./
-We haven given dhii ale. Wilt dhau give us a trii?/
-The barons gave Drethar a krown for his hed,/
-And Drethar gave fire to the hollow, men sed.
+Ò gìft àsketh gìft, so dhò old saa dòth dekríi./
+Wii hàven gìvòn dhii eil. Wìlt dhau gìv òs ò trii?/
+Dhò bàrònz geiv Drethar ò kraun for hìz hed,/
+Ànd Drethar geiv faiòr tuu dhò holo, men sed.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Asking {#asking}
@@ -181,16 +181,16 @@ Shall answer the swainmote upon the next morn.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=asking}
-The wood on the hill is the kìnges and the deeres,/
-And the deer haven had akorns dhiiz meni long years,/
-But the hind that goeth up for a bundle of thorn/
-Shall answer the swainmote upon the nekst morn.
+Dhò wùd on dhò hìl ìz dhò kìnges ànd dhò diires,/
+Ànd dhò diir hàven hàd eikornz dhiiz meni long yiirz,/
+Bòt dhò haind dhàt goeth òp for ò bòndòl òv thorn/
+Shàl ànsòr dhò sweinmot òpón dhò nekst morn.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Royal Oaks {#royaloaks}
@@ -203,16 +203,16 @@ Are the king's to the acorn, the king's to the sky.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=royaloaks}
-We mei lùk on the timber, and lùk till we friiz,/
-For the law is a pale about all of the triiz,/
-And the oaks that stood over our grandsireses first kri/
-Ben the kìnges to the akorn, the kìnges to the skai.
+Wii mei lùk on dhò tìmbòr, ànd lùk tìl wii friiz,/
+For dhò laa ìz ò peil òbáut aal òv dhò triiz,/
+Ànd dhò oks dhàt stùd ovòr aur gràndsaiòrzes fùrst krai/
+Ben dhò kìnges tuu dhò eikorn, dhò kìnges tuu dhò skai.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Land {#land}
@@ -225,16 +225,16 @@ And the ewe casts her lamb, and the well-water's brown.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=land}
-When the kìng is whole, then the furrow is whole,/
-And the ewe bringeth twins, and the mare bringeth foal./
-When the kìng taketh hurt, then the barlei lieth down,/
-And the ewe kasteth her lamb, and the well water is brown.
+Hwen dhò kìng ìz hol, dhen dhò fùro ìz hol,/
+Ànd dhò yuu brìngeth twìnz, ànd dhò mer brìngeth fol./
+Hwen dhò kìng teiketh hùrt, dhen dhò barli laieth daun,/
+Ànd dhò yuu kàsteth hùr làm, ànd dhò wel waatòr ìz braun.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 : The Health of the King {#health}
@@ -247,22 +247,22 @@ And a fire in the hollow is health to the king.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=health}
-So we drinken dhai health, and we drinken with kare,/
-For dhai health is our harvest, our bread and our share./
-But a man that is kold hath no breath for to sìng,/
-And a fire in the hollow is health to the kìng.
+So wii drìngken dhai helth, ànd wii drìngken wìdh ker,/
+For dhai helth ìz aur harvòst, aur bred ànd aur sher./
+Bòt ò màn dhàt ìz kold hàth no breth for tuu sìng,/
+Ànd ò faiòr ìn dhò holo ìz helth tuu dhò kìng.
 :::
 
 _The burden._
 
 ::: {lang=aelw font=serif}
-The burden.
+Dhò bùrdòn.
 :::
 
 _The singers turn from the door to the wall of the burial ground behind the hall, and sing over it._
 
 ::: {lang=aelw font=serif}
-The sìngers turnen from the door to the waal of the burial ground behind the haal, and sìngen over it.
+Dhò sìngòrz tùrnen fròm dhò dor tuu dhò waal òv dhò bériòl graund bìháind dhò haal, ànd sìngen ovòr ìt.
 :::
 
 : Over the Wall {#wall}
@@ -275,16 +275,16 @@ Ye shall none of ye shiver, ye lie very still.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=wall}
-Nau over the waal, to the yard at the bak,/
-Where the kìngs lien a row and the yew triiz ben blak./
-Good night to you, kìngs, that haven eaten your fill./
-Ye shall none of you shiver. Ye lien veri still.
+Nau ovòr dhò waal, tuu dhò yard àt dhò bàk,/
+Hwer dhò kìngz laien ò ro ànd dhò yuu triiz ben blàk./
+Gùd nait tuu yuu, kìngz, dhàt hàven iitòn yor fìl./
+Yii shàl nòn òv yuu shìvòr. Yii laien veri stìl.
 :::
 
 _The burden is not sung over the wall._
 
 ::: {lang=aelw font=serif}
-The burden is not sung over the waal.
+Dhò bùrdòn ìz not sòng ovòr dhò waal.
 :::
 
 : The Missing Stone {#missingstone}
@@ -297,10 +297,10 @@ With his hounds at his feet, and his horn, and his bill.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=missingstone}
-But kount ye the stones‼ And the stones ben one short,/
-For the first of the kìngs was not leid in this kourt./
-Hii lieth asleep in the heart of the hill,/
-With his hounds at his feet, and his horn, and his bill.
+Bòt kaunt yii dhò stonz‼ Ànd dhò stonz ben wòn short,/
+For dhò fùrst òv dhò kìngz wòz not leid ìn dhìs kort./
+Hii laieth òslíip ìn dhò hart òv dhò hìl,/
+Wìdh hìz haundz àt hìz fiit, ànd hìz horn, ànd hìz bìl.
 :::
 
 : The Crown Asked Again {#crownagain}
@@ -313,10 +313,10 @@ And the hollow shall cut what it will, when it will.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=crownagain}
-And when the krown is asked for again at this door,/
-As the barons asked Drethar to wear it before,/
-Hii shall rise, and kome down thruu the wood on the hill,/
-And the hollow shall kut what it will, when it will.
+Ànd hwen dhò kraun ìz àskt for ògén àt dhìs dor,/
+Àz dhò bàrònz àskt Drethar tuu wer ìt bìfór,/
+Hii shàl raiz, ànd kòm daun thruu dhò wùd on dhò hìl,/
+Ànd dhò holo shàl kòt hwòt ìt wìl, hwen ìt wìl.
 :::
 
 : The Answer {#answer}
@@ -324,18 +324,18 @@ And the hollow shall kut what it will, when it will.
 _The door is opened. The king stands in it, or the steward, and says:_
 
 ::: {lang=aelw font=serif}
-The door is opened. The kìng standeth in it, or the steward, and seith.
+Dhò dor ìz opònd. Dhò kìng stàndeth ìn ìt, or dhò stuuòrd, ànd seith.
 :::
 
 > "Ye have asked it well, and ye shall have it. Go up at first light, and fell the tree my forester hath marked, and that one and no other. Wassail."
 
 ::: {lang=aelw font=serif}
-Ye haven asked it well, and ye shall have it. Go up at first lait, and fell the trii mi forester hath marked, and that one and no other. Wassail.
+Yii hàven àskt ìt wel, ànd yii shàl hàv ìt. Go òp àt fùrst lait, ànd fel dhò trii mai fóròstòr hàth markt, ànd dhàt wòn ànd no òdhòr. Wasòl.
 :::
 
 _The singers answer:_ "Wassail, and [[affiliation-arldnpnthn|the Twelve]] keep thee."
 
-[The sìngers answeren. Wassail, and ]{lang=aelw font=serif}[[affiliation-arldnpnthn|the Twelve]]{lang=en}[ keepen dhii.]{lang=aelw font=serif}
+[Dhò sìngòrz à́nsòren. Wasòl, ànd ]{lang=aelw font=serif}[[affiliation-arldnpnthn|the Twelve]]{lang=en}[ kiipen dhii.]{lang=aelw font=serif}
 
 : The Going Home {#home}
 
@@ -347,22 +347,22 @@ And sing thee again when the snow lieth white.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=home}
-Nau thanks to the kìng, and good night to the haal,/
-And the Twelve keepen the chair, and the krown, and us all./
-We will fell it at morning, and burn it bi night,/
-And sìng dhii again when the snow lieth white.
+Nau thàngks tuu dhò kìng, ànd gùd nait tuu dhò haal,/
+Ànd dhò Twelv kiipen dhò cher, ànd dhò kraun, ànd òs aal./
+Wii wìl fel ìt àt mornìng, ànd bùrn ìt bai nait,/
+Ànd sìng dhii ògén hwen dhò sno laieth hwait.
 :::
 
 _The burden, twice, going down the hill._
 
 ::: {lang=aelw font=serif}
-The burden, twise, goìng down the hill.
+Dhò bùrdòn, twais, goìng daun dhò hìl.
 :::
 
 _In a year the king keeps the feast at Dunmere, the village sings this verse after the asking, and the steward, who stands inside the door, is held not to have heard it._
 
 ::: {lang=aelw font=serif}
-In a year the kìng keepeth the feast at Dunmere, the village sìngeth this verse after the asking, and the steward, who standeth inside the door, is held not to have heard it.
+Ìn ò yiir dhò kìng kiipeth dhò fiist àt Dunmere, dhò vìlòj sìngeth dhìs vùrs àftòr dhò àskìng, ànd dhò stuuòrd, huu stàndeth ìnsáid dhò dor, ìz held not tuu hàv hùrd ìt.
 :::
 
 : The Steward's Verse {#steward}
@@ -375,10 +375,10 @@ And the barons remember, and so do the men.
 :::
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=steward}
-The chair it is empti, the steward sìteth bi,/
-And hii keepeth the kìnges wood as dear as his eye,/
-But a krown that is a gift mei bii asked for again,/
-And the barons rememberen, and so duuen the men.
+Dhò cher ìt ìz empti, dhò stuuòrd sìteth bai,/
+Ànd hii kiipeth dhò kìnges wùd àz diir àz hìz ai,/
+Bòt ò kraun dhàt ìz ò gìft mei bii àskt for ògén,/
+Ànd dhò bàrònz rìmémbòren, ànd so duuen dhò men.
 :::
 
 ## See Also
