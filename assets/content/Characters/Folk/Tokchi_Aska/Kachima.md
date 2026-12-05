@@ -46,7 +46,7 @@ Kachima is a knower (_iklilo_) of [[place-ishochi|Ash]], the largest swamp-edge 
 
 The Keepers of the Fire distrust the knowers, because a knower who can bargain with the Water Panther can also send it, and every accusation of witchcraft in the One Fire falls on a knower first. The Keepers have tried twice to have Kachima put out. Both times the swamp towns refused to hand her over. The Keepers hold that there is no such stone.
 
-She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Great Sun, and she has been asked more often than any. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
+She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Great Sun, and she has been asked more often than any. Whatever she answers, a knower who speaks of the Great Sun's following gives the Keepers the accusation they have waited for, and she has not yet decided whether a frightened household's question is worth that. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
 
 What she wants is the knowers left to work the swamp without the Keepers' leave.
 

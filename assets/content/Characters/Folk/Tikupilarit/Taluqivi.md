@@ -94,7 +94,7 @@ None is named.
 
 ## Plot Hooks
 
-1. **A winter's shares.** A party that winters at Weir Place eats from shares Taluqivi has counted.
+1. **A winter's shares.** A party that winters at Weir Place eats from shares Taluqivi has counted. When the fish run thin she means to take the caches as she did in the hungry winter, and two houses that have done well this year refuse to give theirs up. She asks the party, as guests who eat from the shares, to stand beside her when she counts them, and the houses ask it to say that a guest has no voice in the village's caches.
 2. **A seam that holds.** A party that needs a parka, a boot or a boat cover sewn to keep out the sea has nobody better to ask than Taluqivi.
 3. **The Feast of the Dead.** The families Taluqivi fed in the hungry winter come back from all along the river for the Feast of the Dead at Weir Place. She asks the party to help feed them.
 4. **What the forest hunters eat.** Taluqivi asks the party to go up the river with [[being-qalaktayu|Qalaktayu]] and to bring back what the forest hunters eat in a hungry winter.
