@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Mahetua Avonithei is a 53-year-old man who stands 5'7" tall with a medium build. He has brown, smooth skin, black hair tied back, and brown eyes in a oval face. A belt of brass measures hangs at his waist and clinks as he crosses the market ground.
+Mahetua Avonithei is a 53-year-old man who stands 5'7" tall with a medium build. He has brown, smooth skin, black hair tied back, and brown eyes in an oval face. A belt of brass measures hangs at his waist and clinks as he crosses the market ground.
 
 # Dossier {#dossier}
 
-**Age 53. Market-Warden of Silumanu. Wants every load handed over by its true measure and no pass lineage short-changed.****
+**Age 53. Market-Warden of Silumanu. Wants every load handed over by its true measure and no pass lineage short-changed.**
 
 Mahetua Avonithei is the Market-Warden of [Silumanu]{.name data-type="place/settlement"}, where the Cloud Pass road comes down into the terraces, in the district of [[affiliation-morakaan|Morakaan]]. He keeps the measures and the market days, and he settles disputes on the market ground. The town's delegates named him at Dry-Turn for one year.
 

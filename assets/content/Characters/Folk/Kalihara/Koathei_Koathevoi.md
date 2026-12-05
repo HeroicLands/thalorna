@@ -43,7 +43,7 @@ Koathei Koathevoi is a 43-year-old man who stands 5'8" tall with a medium build.
 
 # Dossier {#dossier}
 
-**Age 43. Delegate of the Koathevoi. Wants the Elder's count of the terraces heard in the hall as the Master's is.****
+**Age 43. Delegate of the Koathevoi. Wants the Elder's count of the terraces heard in the hall as the Master's is.**
 
 Koathei Koathevoi sits in the assembly of [[affiliation-kulanoa|Kulanoa]] for the [Koathevoi]{.name data-type="affiliation/lineage"}, the lineage of the lake shore and of the oldest granary. The Elder named him, and the households assent to him for as long as they choose. He speaks for the village and agrees to a matter, or holds out against it, for the households who sent him.
 

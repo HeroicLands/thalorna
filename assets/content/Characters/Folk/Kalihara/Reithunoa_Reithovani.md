@@ -43,7 +43,7 @@ Reithunoa Reithovani is a 60-year-old woman who stands 5'1" tall with a light bu
 
 # Dossier {#dossier}
 
-**Age 60. Keeper of the Agreements of Luanoa. Wants every agreement of the assembly recited true, her own village's included.****
+**Age 60. Keeper of the Agreements of Luanoa. Wants every agreement of the assembly recited true, her own village's included.**
 
 Reithunoa Reithovani is the Keeper of the Agreements of [[affiliation-luanoa|Luanoa]]. The assembly named her by agreement and keeps her until it names another. She holds every agreement word for word and recites it when it is questioned, and at each Dry-Turn she recites the oldest before new business is heard. She does not argue a matter, and she does not decide one.
 

@@ -42,11 +42,11 @@ data:
 
 # Appearance {#appearance}
 
-Avolitha Avothani is a 55-year-old woman who stands 5'6" tall with a medium build. She has brown, weathered skin, black hair braided, and dark brown eyes in a angular face. A mason's square has scarred the heel of her left hand, and she measures a room by pacing it.
+Avolitha Avothani is a 55-year-old woman who stands 5'6" tall with a medium build. She has brown, weathered skin, black hair braided, and dark brown eyes in an angular face. A mason's square has scarred the heel of her left hand, and she measures a room by pacing it.
 
 # Dossier {#dossier}
 
-**Age 55. Speaker of Thuari. Wants every town of the south sending labor up the crest before the next Deepwater.****
+**Age 55. Speaker of Thuari. Wants every town of the south sending labor up the crest before the next Deepwater.**
 
 Avolitha Avothani presides over the assembly of [[affiliation-thuari|Thuari]] at [[place-siravao|Siravao]]. The delegates of the town whose year it is named her at Dry-Turn, from among the assembly, for one year. She carries the district's agreements to the others and speaks for the south at the Meeting of Speakers, where she brings the storms and the lake's rise.
 

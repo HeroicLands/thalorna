@@ -43,7 +43,7 @@ Thuanei Kuethori is a 36-year-old man who stands 5'9" tall with a heavy build. H
 
 # Dossier {#dossier}
 
-**Age 36. Delegate of Runavao. Wants the ford open to every lineage while the lake stands high.****
+**Age 36. Delegate of Runavao. Wants the ford open to every lineage while the lake stands high.**
 
 Thuanei Kuethori is one of the two delegates of [Runavao]{.name data-type="place/settlement"} in the assembly of [[affiliation-thuari|Thuari]]. The town's households named him at Dry-Turn for one year. He speaks for the town and its ferry, where the lineages of the Gap and the ledge path bring their goods to cross.
 

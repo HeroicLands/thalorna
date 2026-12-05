@@ -43,7 +43,7 @@ Luavethei Kuathivel is a 30-year-old woman who stands 5'3" tall with a light bui
 
 # Dossier {#dossier}
 
-**Age 30. Delegate of the Hamlets of Nalusari. Wants the clearing farms counted as farms and not as part of the forest.****
+**Age 30. Delegate of the Hamlets of Nalusari. Wants the clearing farms counted as farms and not as part of the forest.**
 
 Luavethei Kuathivel speaks in the assembly of [[affiliation-luorei|Luorei]] for the hamlets and farms that bring their goods to [Nalusari]{.name data-type="place/settlement"}. The hamlets named her in turn for one year. She carries what the clearing farms agree among themselves into a hall that has more to say about the forest.
 

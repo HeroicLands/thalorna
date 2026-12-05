@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Marivano Luanithei is a 38-year-old man who stands 5'8" tall with a medium build. He has brown, smooth skin, dark brown hair cut short, and brown eyes in a oval face. A fine grey dust stays in the creases of his hands however often he washes.
+Marivano Luanithei is a 38-year-old man who stands 5'8" tall with a medium build. He has brown, smooth skin, dark brown hair cut short, and brown eyes in an oval face. A fine grey dust stays in the creases of his hands however often he washes.
 
 # Dossier {#dossier}
 
-**Age 38. Delegate of Sorinei. Wants the river lineages to keep selling in the town and not at the bars.****
+**Age 38. Delegate of Sorinei. Wants the river lineages to keep selling in the town and not at the bars.**
 
 Marivano Luanithei is one of the two delegates of [[place-sorinei|Sorinei]] in the assembly of [[affiliation-luanoa|Luanoa]]. The town's households named him at Dry-Turn for one year, and he speaks for the town and its market. He sits beside the other delegate and does not always agree with her.
 

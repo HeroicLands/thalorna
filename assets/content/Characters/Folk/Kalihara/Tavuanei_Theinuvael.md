@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Tavuanei Theinuvael is a 44-year-old man who stands 5'10" tall with a medium build. He has brown, weathered skin, black hair tied back, and brown eyes in a angular face. His walking-staff is worn pale at the grip, and he never sets it down in the hall.
+Tavuanei Theinuvael is a 44-year-old man who stands 5'10" tall with a medium build. He has brown, weathered skin, black hair tied back, and brown eyes in an angular face. His walking-staff is worn pale at the grip, and he never sets it down in the hall.
 
 # Dossier {#dossier}
 
-**Age 44. Delegate of the Theinuvael. Wants the saddle road and its stone kept as they are while everything else moves.****
+**Age 44. Delegate of the Theinuvael. Wants the saddle road and its stone kept as they are while everything else moves.**
 
 Tavuanei Theinuvael sits in the assembly of [[affiliation-theivao|Theivao]] for the [Theinuvael]{.name data-type="affiliation/lineage"}, the households of the Western Saddle. His Elder named him, and the households assent to him for as long as they choose. He speaks for the road from the western coast to the crest past [[place-thalari|Thal-ari]], and for the saddle's wind-stone that the lineage walks with its custodians.
 

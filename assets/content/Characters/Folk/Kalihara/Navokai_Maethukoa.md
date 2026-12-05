@@ -43,7 +43,7 @@ Navokai Maethukoa is a 36-year-old man who stands 5'10" tall with a medium build
 
 # Dossier {#dossier}
 
-**Age 36. Delegate of Ilorei. Wants the guides to decide who is led and the assembly to keep its hands from the choice.****
+**Age 36. Delegate of Ilorei. Wants the guides to decide who is led and the assembly to keep its hands from the choice.**
 
 Navokai Maethukoa is one of the two delegates of [Ilorei]{.name data-type="place/settlement"} in the assembly of [[affiliation-luorei|Luorei]]. The town's households named him at Dry-Turn for one year. He speaks for the town at the forest's edge, the door into the Deep Forest.
 

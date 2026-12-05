@@ -43,11 +43,11 @@ data:
 
 # Appearance {#appearance}
 
-Tavaelith Thavurithei is a 52-year-old woman who stands 5'4" tall with a light build. She has brown, weathered skin, graying black hair tied back, and brown eyes in a oval face. A string of small pool-shells hangs at her wrist, and she counts them when a debate runs long.
+Tavaelith Thavurithei is a 52-year-old woman who stands 5'4" tall with a light build. She has brown, weathered skin, graying black hair tied back, and brown eyes in an oval face. A string of small pool-shells hangs at her wrist, and she counts them when a debate runs long.
 
 # Dossier {#dossier}
 
-**Age 52. Speaker of Luanoa. Wants no quarrel between coastal lineages to reach a boat before it reaches the assembly.****
+**Age 52. Speaker of Luanoa. Wants no quarrel between coastal lineages to reach a boat before it reaches the assembly.**
 
 Tavaelith Thavurithei presides over the assembly of [[affiliation-luanoa|Luanoa]] in the market hall of [[place-manoroa|Manoroa]]. The delegates of her town named her at Dry-Turn for one year, and the office passes on at the next. She carries the assembly's agreements to the other districts and speaks for the east coast at the Meeting of Speakers at [[place-ithorianu|Ithorinu]]. She commands no one, and she is careful that nobody hears her as if she did.
 

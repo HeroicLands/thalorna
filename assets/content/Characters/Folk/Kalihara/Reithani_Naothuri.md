@@ -43,7 +43,7 @@ Reithani Naothuri is a 31-year-old woman who stands 5'4" tall with a medium buil
 
 # Dossier {#dossier}
 
-**Age 31. Delegate of the Hamlets of Kalorakaan. Wants the timber farms heard where fishers are heard first.****
+**Age 31. Delegate of the Hamlets of Kalorakaan. Wants the timber farms heard where fishers are heard first.**
 
 Reithani Naothuri speaks in the assembly of [[affiliation-theivao|Theivao]] for the hamlets and farms that bring their goods to [[place-kalorakaan|Kalorakaan]]. The hamlets named her in turn for one year. She carries what the charcoal and timber hamlets agree among themselves into a hall that has more to say about the reef.
 

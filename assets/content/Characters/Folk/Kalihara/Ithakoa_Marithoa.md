@@ -43,7 +43,7 @@ Ithakoa Marithoa is a 67-year-old man who stands 5'9" tall with a light build. H
 
 # Dossier {#dossier}
 
-**Age 67. Keeper of the Agreements of Morakaan. Wants the oldest agreements on grain heard whole before any ration is set.****
+**Age 67. Keeper of the Agreements of Morakaan. Wants the oldest agreements on grain heard whole before any ration is set.**
 
 Ithakoa Marithoa is the Keeper of the Agreements of [[affiliation-morakaan|Morakaan]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word and recites it when it is questioned, and the district, which has the most to recite, keeps him busier than any other Keeper on the island.
 

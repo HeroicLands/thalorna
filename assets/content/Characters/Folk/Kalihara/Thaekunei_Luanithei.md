@@ -43,7 +43,7 @@ Thaekunei Luanithei is a 29-year-old woman who stands 5'5" tall with a medium bu
 
 # Dossier {#dossier}
 
-**Age 29. Delegate of the Hamlets of Manoroa. Wants the unnamed farms heard in a hall that counts only named villages.****
+**Age 29. Delegate of the Hamlets of Manoroa. Wants the unnamed farms heard in a hall that counts only named villages.**
 
 Thaekunei Luanithei is the delegate of the hamlets and farms that bring their goods to [[place-manoroa|Manoroa]], in the assembly of [[affiliation-luanoa|Luanoa]]. The hamlets name one of their own in turn each year, and her year is this one. She speaks for farms nobody lists, and the hall hears her for as long as it takes her to cross the floor.
 

@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Veithanu Luanithei is a 32-year-old man who stands 5'6" tall with a light build. He has tawny, sun-kissed skin, black hair tied back, and brown eyes in a oval face. His legs are pale to the knee from standing in water, and he keeps his hems rolled even in the hall.
+Veithanu Luanithei is a 32-year-old man who stands 5'6" tall with a light build. He has tawny, sun-kissed skin, black hair tied back, and brown eyes in an oval face. His legs are pale to the knee from standing in water, and he keeps his hems rolled even in the hall.
 
 # Dossier {#dossier}
 
-**Age 32. Delegate of the Hamlets of Noloa. Wants the drowned hamlets' households given ground before they are given grain.****
+**Age 32. Delegate of the Hamlets of Noloa. Wants the drowned hamlets' households given ground before they are given grain.**
 
 Veithanu Luanithei speaks in the assembly of [[affiliation-kulanoa|Kulanoa]] for the hamlets and farms that bring their goods to [Noloa]{.name data-type="place/settlement"}. The hamlets named him in turn for one year. He carries what the shore farms agree among themselves into a hall that reads the lake from its landing steps.
 

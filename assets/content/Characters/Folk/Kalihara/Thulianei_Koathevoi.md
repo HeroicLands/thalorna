@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Thulianei Koathevoi is a 54-year-old woman who stands 5'5" tall with a medium build. She has brown, smooth skin, graying black hair braided, and dark brown eyes in a oval face. Her sleeves are stained with damp, and she wears them to the hall in every weather.
+Thulianei Koathevoi is a 54-year-old woman who stands 5'5" tall with a medium build. She has brown, smooth skin, graying black hair braided, and dark brown eyes in an oval face. Her sleeves are stained with damp, and she wears them to the hall in every weather.
 
 # Dossier {#dossier}
 
-**Age 54. Speaker of Kulanoa. Wants the drowned terraces' households fed and the lake's rise counted without blame.****
+**Age 54. Speaker of Kulanoa. Wants the drowned terraces' households fed and the lake's rise counted without blame.**
 
 Thulianei Koathevoi presides over the assembly of [[affiliation-kulanoa|Kulanoa]] at [[place-koathevoi|Koathevoi]]. The delegates of the town whose year it is named her at Dry-Turn for one year, and the office passes on at the next. She carries the district's agreements to the other districts and speaks for the southern lake shore at the Meeting of Speakers, where she brings the lake.
 

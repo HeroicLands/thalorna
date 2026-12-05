@@ -46,7 +46,7 @@ Tavikoa Naothuri is a 68-year-old man who stands 5'9" tall with a light build. H
 
 # Dossier {#dossier}
 
-**Age 68. Voice of the Works of Luorei. Wants the procedures kept to the letter, the springs answered, and no petition ignored in silence.****
+**Age 68. Voice of the Works of Luorei. Wants the procedures kept to the letter, the springs answered, and no petition ignored in silence.**
 
 Tavikoa Naothuri is the Voice of the Works for [[affiliation-luorei|Luorei]], sent by the custodians who tend the district's works. He is a kaan-vaar and sits with the assembly, heard first on any matter that touches a work, and he takes no part in the agreement. The works themselves stay the faith's, and no district decides a procedure.
 

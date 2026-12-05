@@ -43,7 +43,7 @@ Renukai Avoluthei is a 48-year-old man who stands 6'0" tall with a heavy build. 
 
 # Dossier {#dossier}
 
-**Age 48. Delegate of the Avoluthei. Wants the pass held and the ports blamed, and the stone left alone.****
+**Age 48. Delegate of the Avoluthei. Wants the pass held and the ports blamed, and the stone left alone.**
 
 Renukai Avoluthei sits in the assembly of [[affiliation-morakaan|Morakaan]] for the [Avoluthei]{.name data-type="affiliation/lineage"}, who hold the Cloud Pass. His Elder named him, and the households assent to him for as long as they choose. He speaks for the pass and its gate, and he agrees to a matter or holds out against it for the households who keep the road.
 

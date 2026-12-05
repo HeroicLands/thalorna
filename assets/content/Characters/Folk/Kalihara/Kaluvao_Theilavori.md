@@ -43,7 +43,7 @@ Kaluvao Theilavori is a 61-year-old man who stands 5'6" tall with a light build.
 
 # Dossier {#dossier}
 
-**Age 61. Keeper of the Agreements of Kulanoa. Wants each landing-step count of the lake recited in its place, and none dropped.****
+**Age 61. Keeper of the Agreements of Kulanoa. Wants each landing-step count of the lake recited in its place, and none dropped.**
 
 Kaluvao Theilavori is the Keeper of the Agreements of [[affiliation-kulanoa|Kulanoa]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word and recites it when it is questioned, and since the water began to rise he recites with each agreement the landing-step counts that were heard when it was made.
 

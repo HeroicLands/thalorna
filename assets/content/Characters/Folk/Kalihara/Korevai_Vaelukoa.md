@@ -43,7 +43,7 @@ Korevai Vaelukoa is a 45-year-old man who stands 5'9" tall with a medium build. 
 
 # Dossier {#dossier}
 
-**Age 45. Delegate of Vaelukoa. Wants the assembly to put the lost ship to the stone and not to the pilot.****
+**Age 45. Delegate of Vaelukoa. Wants the assembly to put the lost ship to the stone and not to the pilot.**
 
 Korevai Vaelukoa sits in the assembly of [[affiliation-luanoa|Luanoa]] for [[place-vaelukoa|Vaelukoa]], the reef village of the pilots. His Elder named him, and the households of the village assent to him for as long as they choose. He speaks for the village and agrees to a matter, or holds out against it, for the households who sent him.
 

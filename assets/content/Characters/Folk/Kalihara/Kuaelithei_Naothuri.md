@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Kuaelithei Naothuri is a 33-year-old woman who stands 5'3" tall with a light build. She has tawny, sun-kissed skin, black hair tied back, and brown eyes in a oval face. Her fingers are stained green from the herb beds, and she carries a pinch of dried leaf to chew in the long debates.
+Kuaelithei Naothuri is a 33-year-old woman who stands 5'3" tall with a light build. She has tawny, sun-kissed skin, black hair tied back, and brown eyes in an oval face. Her fingers are stained green from the herb beds, and she carries a pinch of dried leaf to chew in the long debates.
 
 # Dossier {#dossier}
 
-**Age 33. Delegate of the Hamlets of Siravao. Wants the foot of the stair to hold more than its hamlets can carry.****
+**Age 33. Delegate of the Hamlets of Siravao. Wants the foot of the stair to hold more than its hamlets can carry.**
 
 Kuaelithei Naothuri speaks in the assembly of [[affiliation-thuari|Thuari]] for the hamlets and farms that bring their goods to [[place-siravao|Siravao]]. The hamlets named her in turn for one year. She carries what the unnamed farms agree among themselves into a hall that lists only villages.
 

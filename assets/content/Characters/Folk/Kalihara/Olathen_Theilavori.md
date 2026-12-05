@@ -43,7 +43,7 @@ Olathen Theilavori is a 39-year-old man who stands 5'11" tall with a heavy build
 
 # Dossier {#dossier}
 
-**Age 39. Delegate of Kovaloa. Wants the watch on the open sea reported whole and not trimmed to please anyone.****
+**Age 39. Delegate of Kovaloa. Wants the watch on the open sea reported whole and not trimmed to please anyone.**
 
 Olathen Theilavori is one of the two delegates of [Kovaloa]{.name data-type="place/settlement"} in the assembly of [[affiliation-theivao|Theivao]]. The town's households named him at Dry-Turn for one year. He speaks for the town and its stone-dressers, and he stands the watch on the open western sea each turning in the hall with his report.
 

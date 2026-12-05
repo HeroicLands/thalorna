@@ -43,7 +43,7 @@ Koatheni Koaluthei is a 41-year-old woman who stands 5'5" tall with a light buil
 
 # Dossier {#dossier}
 
-**Age 41. Delegate of Mavuranu. Wants the return of the rains kept on its day as always, in a dry year as in a wet.****
+**Age 41. Delegate of Mavuranu. Wants the return of the rains kept on its day as always, in a dry year as in a wet.**
 
 Koatheni Koaluthei is one of the two delegates of [Mavuranu]{.name data-type="place/settlement"} in the assembly of [[affiliation-morakaan|Morakaan]]. The town's households named her at Dry-Turn for one year. She speaks for the town in Mirthaan's valley, where the households keep the return of the rains at Wet-Turn.
 

@@ -43,7 +43,7 @@ Reithavao Kuomanei is a 42-year-old man who stands 5'7" tall with a heavy build.
 
 # Dossier {#dossier}
 
-**Age 42. Delegate of Kuomethei. Wants the fallen walls rebuilt before the lineage is asked to say why they fell.****
+**Age 42. Delegate of Kuomethei. Wants the fallen walls rebuilt before the lineage is asked to say why they fell.**
 
 Reithavao Kuomanei sits in the assembly of [[affiliation-thuari|Thuari]] for [[place-kuomethei|Kuomethei]], whose lineage keeps the crest paths of the south. His Elder named him, and the households assent to him for as long as they choose. He speaks for the walls and the paths, and he agrees to a labor-gang or holds out against one for the households who bear it.
 

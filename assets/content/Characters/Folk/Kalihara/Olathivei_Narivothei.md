@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Olathivei Narivothei is a 40-year-old woman who stands 5'4" tall with a light build. She has brown, clear skin, black hair tied back, and brown eyes in a oval face. A small earthen cup hangs from a cord at her waist, and she dips it in any water she passes.
+Olathivei Narivothei is a 40-year-old woman who stands 5'4" tall with a light build. She has brown, clear skin, black hair tied back, and brown eyes in an oval face. A small earthen cup hangs from a cord at her waist, and she dips it in any water she passes.
 
 # Dossier {#dossier}
 
-**Age 40. Delegate of Narivothei. Wants a custodian sent to the spring, and not grain only.****
+**Age 40. Delegate of Narivothei. Wants a custodian sent to the spring, and not grain only.**
 
 Olathivei Narivothei sits in the assembly of [[affiliation-luorei|Luorei]] for [[place-narivothei|Narivothei]]. Her Elder named her, and the households assent to her for as long as they choose. She speaks for the village in the spring valleys of the inner Ring, whose spring-stone has gone bone-white and whose spring runs brown after rain.
 

@@ -48,7 +48,7 @@ Aneithovai Koathevoi is a 66-year-old woman who stands 5'3" tall with a light bu
 
 # Dossier {#dossier}
 
-**Age 66. Voice of the Works of Kulanoa. Wants the procedure kept to the letter, and the water given no say over it.****
+**Age 66. Voice of the Works of Kulanoa. Wants the procedure kept to the letter, and the water given no say over it.**
 
 Aneithovai Koathevoi is the Voice of the Works for [[affiliation-kulanoa|Kulanoa]], sent by the custodians who tend the district's works. She is a kaan-vaar and sits with the assembly, heard first on any matter that touches a work, and she takes no part in the agreement. The works themselves stay the faith's, and no district decides a procedure.
 

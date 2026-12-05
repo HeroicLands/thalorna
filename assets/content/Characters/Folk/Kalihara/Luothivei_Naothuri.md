@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Luothivei Naothuri is a 37-year-old woman who stands 5'7" tall with a medium build. She has dark brown, scarred skin, black hair braided, and dark brown eyes in a angular face. A half-healed gash crosses the back of her right hand, and she keeps it uncovered.
+Luothivei Naothuri is a 37-year-old woman who stands 5'7" tall with a medium build. She has dark brown, scarred skin, black hair braided, and dark brown eyes in an angular face. A half-healed gash crosses the back of her right hand, and she keeps it uncovered.
 
 # Dossier {#dossier}
 
-**Age 37. Delegate of Soravari. Wants the shore towns' labor to arrive before the walls are down and not after.****
+**Age 37. Delegate of Soravari. Wants the shore towns' labor to arrive before the walls are down and not after.**
 
 Luothivei Naothuri is one of the two delegates of [Soravari]{.name data-type="place/settlement"} in the assembly of [[affiliation-kulanoa|Kulanoa]]. The town's households named her at Dry-Turn for one year. She speaks for the town on the inner face of the southern Ring, which sends labor up the walls after each storm.
 

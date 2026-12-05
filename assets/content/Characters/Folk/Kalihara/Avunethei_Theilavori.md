@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Avunethei Theilavori is a 62-year-old man who stands 5'8" tall with a light build. He has tawny, smooth and wrinkled skin, gray hair cut short, and dark brown eyes in a oval face. He closes his eyes before he begins to recite and opens them at the last word.
+Avunethei Theilavori is a 62-year-old man who stands 5'8" tall with a light build. He has tawny, smooth and wrinkled skin, gray hair cut short, and dark brown eyes in an oval face. He closes his eyes before he begins to recite and opens them at the last word.
 
 # Dossier {#dossier}
 
-**Age 62. Keeper of the Agreements of Theivao. Wants the grounds settled each turning kept as exactly as the permanent agreements.****
+**Age 62. Keeper of the Agreements of Theivao. Wants the grounds settled each turning kept as exactly as the permanent agreements.**
 
 Avunethei Theilavori is the Keeper of the Agreements of [[affiliation-theivao|Theivao]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word, and because the district settles its fishing grounds anew each turning, the greater part of what he holds is an agreement that lasted half a year.
 

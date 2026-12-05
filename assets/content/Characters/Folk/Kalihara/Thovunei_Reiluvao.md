@@ -43,7 +43,7 @@ Thovunei Reiluvao is a 34-year-old man who stands 5'8" tall with a medium build.
 
 # Dossier {#dossier}
 
-**Age 34. Delegate of the Hamlets of Mavuranu. Wants the farms of the valley counted among the households who draw from the granaries.****
+**Age 34. Delegate of the Hamlets of Mavuranu. Wants the farms of the valley counted among the households who draw from the granaries.**
 
 Thovunei Reiluvao speaks in the assembly of [[affiliation-morakaan|Morakaan]] for the hamlets and farms that bring their goods to [Mavuranu]{.name data-type="place/settlement"}. The hamlets named him in turn for one year. He carries what the valley farms agree among themselves into a hall that has granaries for villages.
 

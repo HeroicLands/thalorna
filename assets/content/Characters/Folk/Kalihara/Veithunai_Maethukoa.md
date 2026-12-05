@@ -41,11 +41,11 @@ data:
 
 # Appearance {#appearance}
 
-Veithunai Maethukoa is a 57-year-old woman who stands 5'6" tall with a medium build. She has tawny, weathered skin, graying black hair braided, and brown eyes in a angular face. A green-dyed cord of knots hangs at her wrist, one for each reach of forest she has led through.
+Veithunai Maethukoa is a 57-year-old woman who stands 5'6" tall with a medium build. She has tawny, weathered skin, graying black hair braided, and brown eyes in an angular face. A green-dyed cord of knots hangs at her wrist, one for each reach of forest she has led through.
 
 # Dossier {#dossier}
 
-**Age 57. Speaker of Luorei. Wants the guides' lineages and the lake villages to agree on what only the assembly can decide.****
+**Age 57. Speaker of Luorei. Wants the guides' lineages and the lake villages to agree on what only the assembly can decide.**
 
 Veithunai Maethukoa presides over the assembly of [[affiliation-luorei|Luorei]] at [[place-narukaan|Narukaan]]. The delegates of the town whose year it is named her at Dry-Turn for one year, and the office passes on at the next. She carries the district's agreements to the other districts and speaks for the west shore, the northern inner Ring and the Deep Forest at the Meeting of Speakers.
 

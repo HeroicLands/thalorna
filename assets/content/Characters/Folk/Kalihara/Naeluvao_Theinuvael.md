@@ -43,7 +43,7 @@ Naeluvao Theinuvael is a 58-year-old woman who stands 5'6" tall with a medium bu
 
 # Dossier {#dossier}
 
-**Age 58. Speaker of Theivao. Wants a coast that agrees each turning on grounds the water will not hold for a year.****
+**Age 58. Speaker of Theivao. Wants a coast that agrees each turning on grounds the water will not hold for a year.**
 
 Naeluvao Theinuvael presides over the assembly of [[affiliation-theivao|Theivao]] at [[place-kalorakaan|Kalorakaan]]. The delegates of her town named her at Dry-Turn for one year, and the office passes on at the next. She carries the district's agreements to the others and speaks for the west and the north coast at the Meeting of Speakers, where the shifting water is her matter.
 

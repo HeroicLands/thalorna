@@ -43,7 +43,7 @@ Ithunei Kuethori is a 63-year-old man who stands 5'10" tall with a light build. 
 
 # Dossier {#dossier}
 
-**Age 63. Keeper of the Agreements of Thuari. Wants the record true, and the oldest agreement on the river heard whole.****
+**Age 63. Keeper of the Agreements of Thuari. Wants the record true, and the oldest agreement on the river heard whole.**
 
 Ithunei Kuethori is the Keeper of the Agreements of [[affiliation-thuari|Thuari]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word and recites it when it is questioned, and he is the one person in the hall the Kuethori and the Avothani both accept as exact.
 

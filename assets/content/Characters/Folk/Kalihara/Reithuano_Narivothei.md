@@ -43,7 +43,7 @@ Reithuano Narivothei is a 65-year-old man who stands 5'7" tall with a light buil
 
 # Dossier {#dossier}
 
-**Age 65. Keeper of the Agreements of Luorei. Wants the record true, and his own village's share recited like any other.****
+**Age 65. Keeper of the Agreements of Luorei. Wants the record true, and his own village's share recited like any other.**
 
 Reithuano Narivothei is the Keeper of the Agreements of [[affiliation-luorei|Luorei]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word and recites it when it is questioned, and he is of the village of [[place-narivothei|Narivothei]], whose stone has gone white.
 

@@ -42,11 +42,11 @@ data:
 
 # Appearance {#appearance}
 
-Maelithoa Ithevanoa is a 56-year-old woman who stands 5'5" tall with a medium build. She has brown, weathered skin, graying black hair pinned up, and dark brown eyes in a oval face. Earth lies in the creases of her knuckles, and she tests the hall's floor with her heel as she crosses it.
+Maelithoa Ithevanoa is a 56-year-old woman who stands 5'5" tall with a medium build. She has brown, weathered skin, graying black hair pinned up, and dark brown eyes in an oval face. Earth lies in the creases of her knuckles, and she tests the hall's floor with her heel as she crosses it.
 
 # Dossier {#dossier}
 
-**Age 56. Speaker of Morakaan. Wants grain from the other districts before the next Wet-Turn fails.****
+**Age 56. Speaker of Morakaan. Wants grain from the other districts before the next Wet-Turn fails.**
 
 Maelithoa Ithevanoa presides over the assembly of [[affiliation-morakaan|Morakaan]] at [[place-ithorianu|Ithorinu]]. The delegates of the town whose year it is named her at Dry-Turn for one year, and the office passes on at the next. She carries the district's agreements to the other districts and speaks for the terraces and the Massif at the Meeting of Speakers.
 
