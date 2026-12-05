@@ -13,7 +13,7 @@ data:
   lore: []
   culture: velanthclt
   homes: [brlvsh]
-  affiliations: {lizelas: {rank: 2, office: Priest}}
+  affiliations: {lizelas: {rank: 3, office: Sarnor}}
   gender: male
   species: humanflk
   born: "680.250"
@@ -90,7 +90,7 @@ He is reluctant to take a side in a village quarrel, and his silence is often ta
 
 ### Affiliations
 
-- **[[affiliation-lizelas|Faith of Lizelas]]**: Priest of the harvest.
+- **[[affiliation-lizelas|Faith of Lizelas]]**: Sarnor, the ordained priest of the harvest.
 
 ## Plot Hooks
 
