@@ -119,4 +119,4 @@ Toward [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]] the branch has an unusual and
 
 ## The Present {#present}
 
-The road priests carry the slow post of [[place-chumishlan|the Speaking Road]] from shrine to shrine for anyone who pays, and the sun's branch holds the fast net beside it. The two nets are one body with two masters, and the road priests guard their open post against every attempt to close it. Where a Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] tries to run messengers of his own, the road shrines are where the attempt is noticed first.
+The road priests carry the slow post of [[affiliation-chumishlan|the Speaking Road]] from shrine to shrine for anyone who pays, and the sun's branch holds the fast net beside it. The two nets are one body with two masters, and the road priests guard their open post against every attempt to close it. Where a Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] tries to run messengers of his own, the road shrines are where the attempt is noticed first.

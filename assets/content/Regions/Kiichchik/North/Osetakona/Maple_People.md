@@ -172,7 +172,7 @@ The great council names the Grove's delegates each spring: two speakers, one of 
 
 North and west of the Pine People's villages the far ridges belong, the Pine People say, to the tall people of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]]. The Grove sends nobody to them and asks nothing of them.
 
-The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to the southwest, with the One Fire, and each accuses the other of raiding there. The Grass People raid the Birch People's villages in the west. Two dangers fall on the Grove before anyone else. [[lore-nordheimnclt|Nordmen]] from the [[place-nrdlndsrgn|Nordlands]] have crossed the eastern ocean, and last summer they burned Tsiorhenten, a Dawn People village, and carried four of its people away; the Maple People have no name for them. And in the north, hunting bands driven out of the far woods by newcomers from the ice are moving into the Pine People's country.
+The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to the southwest, with the One Fire, and each accuses the other of raiding there. Two dangers fall on the Grove before anyone else. [[lore-nordheimnclt|Nordmen]] from the [[place-nrdlndsrgn|Nordlands]] have crossed the eastern ocean, and last summer they burned Tsiorhenten, a Dawn People village, and carried four of its people away; the Maple People have no name for them. And in the north, hunting bands driven out of the far woods by newcomers from the ice are moving into the Pine People's country.
 
 ## Trade
 

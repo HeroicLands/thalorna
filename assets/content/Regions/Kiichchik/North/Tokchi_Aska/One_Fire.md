@@ -206,7 +206,7 @@ The heartland's craftsmen work copper brought from the Maple People's lake count
 
 ## History {#history}
 
-The One Fire has gathered into a kingdom and scattered again more than once. At the end of the Second Gathering the Great Sun Lapali was buried with a hundred and eight, among them fifty-three young women sent up the river as tribute from the coast. The shell towns stopped paying, the eastern towns lit their fires from a rival, and within a generation the Second Gathering had scattered. The nation argues over the funerals and has always argued.
+The One Fire has gathered into a kingdom and scattered again more than once. The Second Gathering scattered within a generation of the Funeral of the Hundred. The Third began when Tamoska the Gatherer, a Sun of a minor line, and his mother Hoyani, the Sun Mother who chose him, built Hayo Pokta on a new site and won the coast back with the Shell Promise, and it has lasted five Great Suns. The nation argues over the funerals and has always argued.
 
 ## See Also {#see-also}
 
