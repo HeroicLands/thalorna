@@ -12,7 +12,7 @@ data:
   occupation: Delegate of Mavuranu
   lore: []
   culture: kaliharanclt
-  homes: [ithorianu]
+  homes: [klhrestrrc]
   affiliations: {morakaan: {rank: 1, office: Delegate of a Town}, kalihara: {rank: 2}}
   socialTies: {being-luoritheiluak: acquaintance}
   gender: female
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Mirthaan · Tending — The Song Unanswered._ A song of the valley that always brought an answer has stopped bringing one. Koatheni wants a listener who knows no lineage's songs to sit through it with her and say what changed.
+1. _Mavuranu · Tending — The Song Unanswered._ A song of the valley that always brought an answer has stopped bringing one. Koatheni wants a listener who knows no lineage's songs to sit through it with her and say what changed. [Nothing in the song has changed. The stone it is sung to has begun to work badly and answers at some dawns and not at others; a listener who stays three dawns hears it answered once.]{.secret}

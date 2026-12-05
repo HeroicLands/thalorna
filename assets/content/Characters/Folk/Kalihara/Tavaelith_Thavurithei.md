@@ -53,7 +53,7 @@ Tavaelith Thavurithei presides over the assembly of [[affiliation-luanoa|Luanoa]
 
 ## Background
 
-She was born at [[place-manoroa|Manoroa]] to a household of the [Thavurithei]{.name data-type="affiliation/lineage"}, the lineage that holds and tends the tide pools of the coast, and she learned to count a pool's tenants before she learned to count coin. At nineteen she married into a spice household of the town and has sat for it as a delegate three times. Her years of listening taught her which lineage will hold out on which matter, and for what.
+She was born at [[place-manoroa|Manoroa]] to a household of the [Thavurithei]{.name data-type="affiliation/lineage"}, the lineage that holds and tends the tide pools of the coast, and she learned to count a pool's tenants before she learned to count a load. At nineteen she married into a spice household of the town and has sat for it as a delegate three times. Her years of listening taught her which lineage will hold out on which matter, and for what.
 
 The failing reaches Luanoa from the sea. Foreign masters have begun to make landfall on the coast without a pilot, and the assembly can do nothing with that: what outsiders are told and where they land belong to the Council. Tavaelith has put it into her carrying-words for Stillwater and knows the Elders will carry it further than she can.
 
@@ -97,5 +97,5 @@ None. The Speaker answers to the delegates who named her, and to no Council.
 
 ## Plot Hooks
 
-1. _Manoroa · Order — The Empty Seat._ [[place-reithovani|Reithovani]] sent no delegate to the last Wet-Turn, and Tavaelith wants someone to walk down to the village and bring back whatever its households will say, without a word from the assembly in it.
-2. _Manoroa · Order — The Landfall._ Foreign masters have come ashore on the beaches of the east coast without a pilot. She wants the beaches named and the masters' business learned, so the Elders can carry it to the Council as a fact and not as a rumor.
+1. _Manoroa · Order — The Empty Seat._ [[place-reithovani|Reithovani]] sent no delegate to the last Wet-Turn, and Tavaelith wants someone to walk down to the village and bring back whatever its households will say, without a word from the assembly in it. [The households say the catch failed and the coasters stopped calling. They say nothing of their kaan-vaar, and they ask whether the assembly means to send a custodian.]{.secret}
+2. _Manoroa · Order — The Landfall._ Foreign masters have come ashore on the beaches of the east coast without a pilot. She wants the beaches named and the masters' business learned, so the Elders can carry it to the Council as a fact and not as a rumor. [The landings are on the beaches below Manoroa's valley and the turtle beaches south of [Nalivei]{.name data-type="place/settlement"}. One master sails for a factor of [[affiliation-housefactors|the House of Factors]] who means to bring him back with a full hold.]{.secret}

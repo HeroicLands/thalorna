@@ -12,7 +12,7 @@ data:
   occupation: Delegate of the Hamlets of Nalusari
   lore: []
   culture: kaliharanclt
-  homes: [narukaan]
+  homes: [klhrdpfrst]
   affiliations: {luorei: {rank: 1, office: Delegate of the Hamlets}, kalihara: {rank: 2}}
   socialTies: {being-veithunaimaet: acquaintance}
   gender: female
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Narukaan · Order — The Clearing Count._ Luavethei wants a tally of the clearings' yield made by someone the forest lineages will not turn away, so the agreement on taking by count can name them.
+1. _Nalusari · Order — The Clearing Count._ Luavethei wants a tally of the clearings' yield made by someone the forest lineages will not turn away, so the agreement on taking by count can name them. [The clearings yield about a third of what the forest lineages take from their reaches. Named in the agreement, they become a share that the timber count must make room for, and the lineages whose reaches border them speak against it.]{.secret}

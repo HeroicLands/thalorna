@@ -92,4 +92,4 @@ None.
 
 ## Plot Hooks
 
-1. _Kalorakaan · Order — The Line of the Water._ Avunethei has noticed that the grounds move in one direction year on year. He wants someone to plot them against the current-stones of [[place-thalari|Thal-ari]], to learn whether the water follows the stones.
+1. _Kalorakaan · Order — The Line of the Water._ Avunethei has noticed that the grounds move in one direction year on year. He wants someone to plot them against the current-stones of [[place-thalari|Thal-ari]], to learn whether the water follows the stones. [Plotted against the tending records of Thal-ari, the grounds move away from the current-stones that run intermittently and hold beside those that run true. The plot shows where the water goes and not why, and the custodians of Thal-ari will not hear it read in their hall.]{.secret}

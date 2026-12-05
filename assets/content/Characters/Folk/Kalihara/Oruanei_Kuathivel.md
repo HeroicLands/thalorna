@@ -51,7 +51,7 @@ Oruanei Kuathivel is the Market-Warden of [[place-narukaan|Narukaan]], the town 
 
 ## Background
 
-He was born to the [Kuathivel]{.name data-type="affiliation/lineage"}, the eldest of the forest lineages, which holds the oldest stand of [[place-klhrdpfrst|the Deep Forest]] and the ground under the town. He hunted the stand from boyhood and kept its account of what he took, and he came down to the landing to trade the stand's skins and stayed to keep the market. He still hunts in Stillwater, when the market is slow.
+He was born to the [Kuathivel]{.name data-type="affiliation/lineage"}, the eldest of the forest lineages, which holds the oldest stand of [[place-klhrdpfrst|the Deep Forest]] and the forest round the town. He hunted the stand from boyhood and kept its account of what he took, and he came down to the landing to trade the stand's skins and stayed to keep the market. He still hunts in Stillwater, when the market is slow.
 
 The lake stands higher than it did, and the landing floods in the rains. The harder matter is [[place-narivothei|Narivothei]], whose spring-stone has gone white. Two forest lineages speak against sharing grain with the village in Luorei's assembly and take its goods on the landing last or not at all. Oruanei trades with Narivothei's households in their turn like any others, and both lineages have said so to his Elder.
 
@@ -95,4 +95,4 @@ None. The two forest lineages who will not trade with Narivothei say he shames t
 ## Plot Hooks
 
 1. _Narukaan · Council — The Spring Village's Grain._ Oruanei means to carry grain to [[place-narivothei|Narivothei]] himself, on the path through two reaches whose lineages speak against it. He wants company on the path who are not of either lineage, so that the lineages must answer strangers if they turn the grain back.
-2. _Narukaan · Order — Ground in the Trees._ The households on the lowest posts of the town want to build again in the Kuathivel's stand, out of the risen water, and the lineage has not agreed to give the ground. Oruanei wants to know what the stand's account says the reach can spare before he puts the matter to his Elder.
+2. _Narukaan · Order — Ground in the Trees._ The households on the lowest posts of the town want to build again in the Kuathivel's stand, out of the risen water, and the lineage has not agreed to give the ground. Oruanei wants to know what the stand's account says the reach can spare before he puts the matter to his Elder. [The account says the stand can spare ground for a dozen households at the forest's edge and none among the old trees, and the Elder holds that a stand is never given, only lent from one Dry-Turn to the next.]{.secret}

@@ -61,7 +61,7 @@ Thulianei is composed, wary and good at waiting.
 
 ### Motivation
 
-She wants the households of the drowned terraces fed from the common granaries until they have ground again, and the dispute over the cause set aside until the walls stand.
+She wants the share of the common granaries that the assembly agreed for the households of the drowned terraces kept until they have ground again, and the dispute over the cause set aside until the walls stand.
 
 ### Strengths
 
@@ -93,5 +93,5 @@ None.
 
 ## Plot Hooks
 
-1. _Koathevoi · Order — The Two Counts._ Thulianei holds two counts of the drowned terraces and wants a third, taken from the water's own marks by someone neither the Master nor the Elder can call theirs.
+1. _Koathevoi · Order — The Two Counts._ Thulianei holds two counts of the drowned terraces and wants a third, taken from the water's own marks by someone neither the Master nor the Elder can call theirs. [Taken from the water's own marks, the third count lays the loss of the drowned terraces on the lake and the loss of the upper walls on the dry Wet-Turn, so it agrees wholly with neither count and in part with both.]{.secret}
 2. _Koathevoi · Order — The Damp Hall._ The oldest granary is damp at the base. She wants the grain in the lowest hall moved before the next rise, and a party to carry it that will not be asked by the villages of the shore where it is going.

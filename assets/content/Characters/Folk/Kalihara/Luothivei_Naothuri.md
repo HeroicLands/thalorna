@@ -12,7 +12,7 @@ data:
   occupation: Delegate of Soravari
   lore: []
   culture: kaliharanclt
-  homes: [vaanari]
+  homes: [klhrring]
   affiliations: {kulanoa: {rank: 1, office: Delegate of a Town}, kalihara: {rank: 2}}
   socialTies: {being-ilavoanikoath: friend}
   gender: female
@@ -49,7 +49,7 @@ Luothivei Naothuri is one of the two delegates of [Soravari]{.name data-type="pl
 
 ## Background
 
-She leads one of the town's wall-gangs and was named because she had the most wall to show for it. The assembly has agreed that the shore towns, whose own walls stand, send labor to the villages of Soravari in Deepwater. She counts the gangs that arrive.
+She leads one of the town's wall-gangs and was named because she had the most wall to show for it. The assembly has agreed that the shore towns, whose own walls stand, send labor to the villages of Soravari when Deepwater ends and the paths open. She counts the gangs that arrive.
 
 ## Psyche
 
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Vaanari · Order — The Late Gangs._ Soravari's gangs have waited two storms for the shore towns' labor to arrive. Luothivei wants someone to follow a promised gang from the shore to the wall and learn where it stops.
+1. _Soravari · Order — The Late Gangs._ Soravari's gangs have waited two storms for the shore towns' labor to arrive. Luothivei wants someone to follow a promised gang from the shore to the wall and learn where it stops. [The gangs stop at [Manavao]{.name data-type="place/settlement"}, at the Bowl head of the stair, where the Avothani's call for hands on the stair reaches them first and pays in credit that Soravari cannot match.]{.secret}

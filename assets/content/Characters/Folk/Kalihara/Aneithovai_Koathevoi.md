@@ -54,7 +54,7 @@ Aneithovai Koathevoi is the Voice of the Works for [[affiliation-kulanoa|Kulanoa
 
 ## Background
 
-She tends the works of the terraces at [[place-koathevoi|Koathevoi]], the drain-stones and the lake gates, by the procedures handed down. The water now stands three hands above the Kuethori's marks, and the lowest terraces of her own lineage lie in it. She has performed the tending-acts to the letter every season and has been asked whether they still serve.
+She tends the works of the terraces at [[place-koathevoi|Koathevoi]], the tending-stones of the shore walls, by the procedures handed down, and she knows the drains the lineage has cut beside them. The water now stands three hands above the Kuethori's marks, and the lowest terraces of her own lineage lie in it. She has performed the tending-acts to the letter every season and has been asked whether they still serve.
 
 ## Psyche
 
@@ -68,7 +68,7 @@ She wants the procedures kept to the letter while no one knows what else could b
 
 ### Strengths
 
-She knows the drains and gates of the shore by name and by fault.
+She knows the stones and drains of the shore by name and by fault.
 
 ### Weaknesses
 
@@ -96,4 +96,4 @@ None. The Voice answers to the custodians who sent her.
 
 ## Plot Hooks
 
-1. _Koathevoi · Tending — The Lake Gates._ A lake gate sticks after each rise. Aneithovai wants a hand to clear it without a custodian's tool, since a custodian may not alter the gate's mechanism, and she will not say why she needs it done.
+1. _Koathevoi · Tending — The Choked Drain._ The drain the lineage cut beside the lowest tending-stone of the shore chokes after each rise, and the water stands against the stone. Aneithovai puts no hand to anything at a work beyond its procedure, and she wants the drain cleared by hands that are not a custodian's and told what chokes it. [Weed of the lake, the same weed that grows thicker each year off Ithorinu, roots in the mouth of the drain after each rise. Clearing it holds for a turning; a drain cut higher up the wall holds longer, on ground the household above has not agreed to give.]{.secret}

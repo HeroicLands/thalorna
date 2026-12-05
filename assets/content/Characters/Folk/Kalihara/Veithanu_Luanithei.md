@@ -12,7 +12,7 @@ data:
   occupation: Delegate of the Hamlets of Noloa
   lore: []
   culture: kaliharanclt
-  homes: [vaanari]
+  homes: [klhrlake]
   affiliations: {kulanoa: {rank: 1, office: Delegate of the Hamlets}, kalihara: {rank: 2}}
   socialTies: {being-thulianeikoat: acquaintance}
   gender: male
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Koathevoi · Order — Ground to Plant._ Veithanu wants a map of the unclaimed ground above the lake's reach, made by someone the lineages will not suspect of wanting it.
+1. _Noloa · Order — Ground to Plant._ Veithanu wants a map of the unclaimed ground above the lake's reach, made by someone the lineages will not suspect of wanting it. [No ground above the lake's reach is unclaimed: every terrace and slope is held by a household of some lineage. The map shows which holdings lie idle, and that is a matter for the households that hold them and for the assembly.]{.secret}

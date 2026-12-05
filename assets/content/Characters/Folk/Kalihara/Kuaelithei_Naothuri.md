@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Siravao · Order — The Hamlets' Hands._ The hamlets have promised the Speaker more labor than their households hold. Kuaelithei wants someone to count who can actually go up the crest, so she can tell the hall the truth before it counts on them.
+1. _Siravao · Order — The Hamlets' Hands._ The hamlets have promised the Speaker more labor than their households hold. Kuaelithei wants someone to count who can actually go up the crest, so she can tell the hall the truth before it counts on them. [Counted house by house, the hamlets round Siravao can send about half the hands they promised without leaving their own walls unmended.]{.secret}

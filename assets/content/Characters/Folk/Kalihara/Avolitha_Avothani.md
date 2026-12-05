@@ -96,5 +96,5 @@ None. The Speaker answers to the delegates who named her.
 
 ## Plot Hooks
 
-1. _Siravao · Order — The Crest Gangs._ Avolitha has promised labor to the Kuomanei walls from every town and wants someone to walk the crest path in Deepwater and count who arrives, so the next Wet-Turn's agreement is made on what came and not on what was promised.
-2. _Siravao · Order — The Lake's Count._ She carries the lake's rise to Stillwater and wants a second count of it, made by someone who is neither a Kuethori nor a Koathevoi, so that neither lineage can say the number is theirs.
+1. _Siravao · Order — The Crest Gangs._ Avolitha has promised labor to the Kuomanei walls from every town and wants someone to walk the crest path when Deepwater ends and count who arrives, so the next Wet-Turn's agreement is made on what came and not on what was promised. [Every town sends its gang. Thurinoa's comes at half strength, because its own walls are down, and the gangs from the coast arrive after the first storm, because the stair is shut and they go round by the crest path from the Gap.]{.secret}
+2. _Siravao · Order — The Lake's Count._ She carries the lake's rise to Stillwater and wants a second count of it, made by someone who is neither a Kuethori nor a Koathevoi, so that neither lineage can say the number is theirs. [A stranger's count agrees with the Kuethori's marks: the lake stands three hands above them and rises by about a finger each turning.]{.secret}

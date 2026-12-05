@@ -92,4 +92,4 @@ None.
 
 ## Plot Hooks
 
-1. _Siravao · Order — The Shares of the River._ The oldest agreement divides the river's water between the Gap and the coast, and the lake's rise has made its words disputable. Ithunei wants someone to walk the river from the sill to the coast and note where each share is taken, so the assembly can see what the words now mean.
+1. _Siravao · Order — The Shares of the River._ The oldest agreement divides the river's water between the Gap and the coast, and the lake's rise has made its words disputable. Ithunei wants someone to walk the river from the sill to the coast and note where each share is taken, so the assembly can see what the words now mean. [The shares are taken where they always were. The river below the sill runs about a hand higher in every season than the words assume, as the ferrymen at Runavao know, and the coast's share, set in the words as the water above a mark on the bank, now takes more than the Gap lineages hold it should.]{.secret}

@@ -94,4 +94,4 @@ None.
 ## Plot Hooks
 
 1. _Kalorakaan · Order — The Shifting Grounds._ The reef grounds off [Liruvao]{.name data-type="place/settlement"} moved again between turnings. Naeluvao wants someone to dive them with a diver of the town and a fisher of [Ruvakaan]{.name data-type="place/settlement"} together, so both lineages see the same water.
-2. _Kalorakaan · Order — The Western Watch._ The watch at [Kovaloa]{.name data-type="place/settlement"} reports a sail it cannot name. Naeluvao wants it identified before the assembly hears it as a rumor and the Council hears it as a fear.
+2. _Kalorakaan · Order — The Western Watch._ The watch at [Kovaloa]{.name data-type="place/settlement"} reports a sail it cannot name. Naeluvao wants it identified before the assembly hears it as a rumor and the Council hears it as a fear. [The sail is a trader of the [[place-midhalnrgn|Midhalión Region]] blown west of its course and short of water. Its master is looking for a landing on a coast with no port, and the reefs off Kovaloa are where he means to try.]{.secret}

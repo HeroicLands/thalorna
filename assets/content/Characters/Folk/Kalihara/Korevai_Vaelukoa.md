@@ -90,4 +90,4 @@ None. The delegate answers to the Elder of his village and its households.
 
 ## Plot Hooks
 
-1. _Vaelukoa · Order — The Lost Ship._ Korevai wants a witness who sailed the channel that day to say the water set wrongly, and he will pay in the village's goods for one who is not a pilot.
+1. _Vaelukoa · Order — The Lost Ship._ Korevai wants a witness who sailed the channel that day to say the water set wrongly, and he will pay in the village's goods for one who is not a pilot. [The one witness who is not a pilot is a fisher of [Thuanalu]{.name data-type="place/settlement"} who was netting at the channel's mouth that afternoon. He saw the set turn across the reef in the space of a breath, and he says so in the hall only if his own lineage's delegate agrees to hear it.]{.secret}

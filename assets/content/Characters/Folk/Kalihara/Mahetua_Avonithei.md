@@ -12,7 +12,7 @@ data:
   occupation: Market-Warden
   lore: []
   culture: kaliharanclt
-  homes: [ithorianu]
+  homes: [klhrestrrc]
   affiliations: {morakaan: {rank: 1, office: Market-Warden}, kalihara: {rank: 2}}
   socialTies: {being-kulaneiavolut: acquaintance}
   gender: male
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Ithorinu · Order — The Short Loads._ The loads from the pass have grown lighter than the agreed weight. Mahetua wants someone to walk the pass road with a load and weigh it at each village, to find where the weight is lost.
+1. _Silumanu · Order — The Short Loads._ The loads from the pass have grown lighter than the agreed weight. Mahetua wants someone to walk the pass road with a load and weigh it at each village, to find where the weight is lost. [The weight is lost at the Avoluthei's gate. The lineage takes a share of each load as the price of the road and calls it the road's keeping, and no agreement of the assembly allows it.]{.secret}

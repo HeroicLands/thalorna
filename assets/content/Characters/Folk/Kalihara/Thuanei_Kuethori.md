@@ -12,7 +12,7 @@ data:
   occupation: Delegate of Runavao
   lore: []
   culture: kaliharanclt
-  homes: [kuethori]
+  homes: [klhrkthrgap]
   affiliations: {thuari: {rank: 1, office: Delegate of a Town}, kalihara: {rank: 2}}
   socialTies: {being-ithuneikuetho: friend}
   gender: male
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Kuethori · Order — The High Ford._ The ford at the town is a hand deeper than it was, and the ferry will soon not cross at the old landing. Thuanei wants a new landing marked by someone who can read the river's height against the sill.
+1. _Runavao · Order — The High Ford._ The ford at the town is a hand deeper than it was, and the ferry will soon not cross at the old landing. Thuanei wants a new landing marked by someone who can read the river's height against the sill. [Read against the sill, the river at the ford stands a hand above its old line for the three hands the lake stands above the Kuethori's marks. A landing marked to that line holds until the lake rises again.]{.secret}

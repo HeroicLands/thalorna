@@ -12,7 +12,7 @@ data:
   occupation: Delegate of Ilorei
   lore: []
   culture: kaliharanclt
-  homes: [narukaan]
+  homes: [klhrdpfrst]
   affiliations: {luorei: {rank: 1, office: Delegate of a Town}, kalihara: {rank: 2}}
   socialTies: {being-oruaneikuath: friend}
   gender: male
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Narukaan · Order — The Unguided Party._ A party of strangers has entered the forest at [Ilorei]{.name data-type="place/settlement"} without a guide. Navokai wants them found before the forest lineages find them, and he will not say what the lineages would do.
+1. _Ilorei · Order — The Unguided Party._ A party of strangers has entered the forest at [Ilorei]{.name data-type="place/settlement"} without a guide. Navokai wants them found before the forest lineages find them, and he will not say what the lineages would do. [A forest lineage that finds strangers in its reach without a guide walks them back to the forest's edge and turns them out at Ilorei, and the lineage whose guide should have led them answers for it in the assembly.]{.secret}

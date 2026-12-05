@@ -49,7 +49,7 @@ Olathivei Narivothei sits in the assembly of [[affiliation-luorei|Luorei]] for [
 
 ## Background
 
-She tends the village's spring-basins and has watched the brown run in after every rain since the stone changed. She carried the Elder's petition to the Council to Narukaan and has watched the assembly agree to everything but the custodian. She sits in the hall as a woman might sit with a guest who has declined her food.
+She tends the village's spring-basins and has watched the brown run in after every rain since the stone changed. She carried the Elder's petition to the Council to Narukaan and has watched the assembly hear it at every turning without agreeing to anything. She sits in the hall as a woman might sit with a guest who has declined her food.
 
 ## Psyche
 
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Narivothei · Tending — The Brown Water._ Olathivei wants water from the spring carried to a custodian of [[place-mirthaan|Mirthaan]], by someone who will give it into the custodian's own hands and report the answer exactly.
+1. _Narivothei · Tending — The Brown Water._ Olathivei wants water from the spring carried to a custodian of [[place-mirthaan|Mirthaan]], by someone who will give it into the custodian's own hands and report the answer exactly. [The custodian tastes it and says that the brown comes with the rain off the slope above the spring, which the stone kept clear while it worked. The custodian says no more without the Convener's leave, and [[being-luoritheiluak|the Convener]] has given none.]{.secret}

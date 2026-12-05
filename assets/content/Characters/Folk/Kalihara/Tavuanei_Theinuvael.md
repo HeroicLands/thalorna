@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Thal-ari · Tending — The Walk Unchanged._ Tavuanei wants someone to walk the saddle with the lineage through a full round of the Walk and note each place the stone answers, since he suspects the stone answers the walkers and not the road.
+1. _Thal-ari · Tending — The Walk Unchanged._ Tavuanei wants someone to walk the saddle with the lineage through a full round of the lineage's walk of the stone and note each place the stone answers, since he suspects the stone answers the walkers and not the road. [The stone answers several of the walkers, at the same places on each round, and none of the custodians who tend it. Whether the walking keeps it working, the round cannot show.]{.secret}

@@ -53,7 +53,7 @@ Veithunai Maethukoa presides over the assembly of [[affiliation-luorei|Luorei]] 
 
 She is of the [Maethukoa]{.name data-type="affiliation/lineage"}, a forest lineage that holds a reach of the Deep Forest between the Kuathivel's stand and the Ring, and she led travelers through it from the age of fifteen. She came to the assembly as her lineage's delegate and has been named Speaker when her town's year came round.
 
-The failing has reached the forest's edge. At [[place-narivothei|Narivothei]] the spring-stone has gone bone-white and the spring runs brown after rain, and the lineages round the village reckon it poorer. The assembly can send grain and labor and has. It cannot send a custodian, which is what the Elder's petition asked, and the Council has sent none.
+The failing has reached the forest's edge. At [[place-narivothei|Narivothei]] the spring-stone has gone bone-white and the spring runs brown after rain, and the lineages round the village reckon it poorer. Its delegate has asked the assembly for grain and labor, and two forest lineages speak against it, so no agreement has formed. The assembly cannot send a custodian in any case, which is what the Elder's petition asked, and the Council has sent none.
 
 ## Psyche
 
@@ -94,5 +94,5 @@ None.
 
 ## Plot Hooks
 
-1. _Narukaan · Order — The Brown Spring._ Veithunai wants the spring at [[place-narivothei|Narivothei]] traced to its source by a guide of the forest and a stranger together, so the Council hears a count the assembly can vouch for.
-2. _Narukaan · Order — The Guides' Silence._ Two guide lineages have stopped bringing a traveler through the reach between them, and neither will say why. She wants the reach walked and the reason learned without the assembly being named as asking.
+1. _Narukaan · Order — The Brown Spring._ Veithunai wants the spring at [[place-narivothei|Narivothei]] traced to its source by a guide of the forest and a stranger together, so the Council hears a count the assembly can vouch for. [The spring rises on the slope above the white stone and runs clear to the stone's foot. It browns below the stone, where the rain off the bare slope comes in with it.]{.secret}
+2. _Narukaan · Order — The Guides' Silence._ Two guide lineages have stopped bringing a traveler through the reach between them, and neither will say why. She wants the reach walked and the reason learned without the assembly being named as asking. [A traveler brought through at the last Stillwater cut a mark on a tree of the reach, and each lineage holds the other's guide answerable. Neither brings another traveler through until the assembly hears the matter, and neither will bring it.]{.secret}

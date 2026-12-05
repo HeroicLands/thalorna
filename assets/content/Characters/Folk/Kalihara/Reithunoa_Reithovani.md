@@ -93,5 +93,5 @@ None.
 
 ## Plot Hooks
 
-1. _Manoroa · Order — The Word Not Recited._ A delegate from the hills says the agreement on the share of river water has a clause the Keeper does not recite. Reithunoa wants the delegate heard out and the clause traced to its turning, so the record can be corrected or the claim withdrawn.
-2. _Reithovani · Order — The Letters Unanswered._ Kuethani writes to her from the village and she cannot answer. She wants someone to carry a spoken message to the kaan-vaar that holds no word of the assembly's in it.
+1. _Manoroa · Order — The Word Not Recited._ A delegate from the hills says the agreement on the share of river water has a clause the Keeper does not recite. Reithunoa wants the delegate heard out and the clause traced to its turning, so the record can be corrected or the claim withdrawn. [The clause is real. The hill villages still sing it, and the Keeper before Reithunoa left it out of the recitation when the river it names moved its bed.]{.secret}
+2. _Reithovani · Order — The Letters Unanswered._ Kuethani writes to her from the village to ask what the hall says of Reithovani, and a Keeper recites the assembly's business in the hall and nowhere else. She wants someone to carry a spoken message to the kaan-vaar that holds no word of the assembly's in it. [Kuethani asks because she fears that a custodian is coming to inquire. Her answer, carried back, asks Reithunoa to tell the hall that the catch failed and nothing more.]{.secret}

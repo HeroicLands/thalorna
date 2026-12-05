@@ -12,7 +12,7 @@ data:
   occupation: Delegate of the Hamlets of Mavuranu
   lore: []
   culture: kaliharanclt
-  homes: [mirthaan]
+  homes: [klhrestrrc]
   affiliations: {morakaan: {rank: 1, office: Delegate of the Hamlets}, kalihara: {rank: 2}}
   socialTies: {being-maelithoaithe: acquaintance}
   gender: male
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Mirthaan · Order — The Valley's Stores._ Thovunei wants someone to walk the valley's farms with him and tally what each holds, quietly, so the hamlets are not shamed into saying they have more than they do.
+1. _Mavuranu · Order — The Valley's Stores._ Thovunei wants someone to walk the valley's farms with him and tally what each holds, quietly, so the hamlets are not shamed into saying they have more than they do. [The hamlets of the valley hold less than a season's grain between them, and the farms nearest Mirthaan hold the least, because they feed the custodians' guests.]{.secret}

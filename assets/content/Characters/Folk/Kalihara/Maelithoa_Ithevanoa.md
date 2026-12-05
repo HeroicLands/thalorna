@@ -96,5 +96,5 @@ None. The Speaker answers to the delegates who named her.
 
 ## Plot Hooks
 
-1. _Ithorinu · Order — The Counted Grain._ Maelithoa wants the common granaries of [Silumanu]{.name data-type="place/settlement"} counted by someone whom neither the pass lineages nor the terrace villages will call a rival, so the ration is set on the grain that is there.
+1. _Ithorinu · Order — The Counted Grain._ Maelithoa wants the common granaries of [Silumanu]{.name data-type="place/settlement"} counted by someone whom neither the pass lineages nor the terrace villages will call a rival, so the ration is set on the grain that is there. [The granaries of Silumanu hold grain for one more dry Wet-Turn and not two, and the pass lineages have drawn more than their share.]{.secret}
 2. _Ithorinu · Order — The Dry Wet-Turn._ She has told the Meeting of Speakers what grain Morakaan may ask for. She wants a hand to carry a sample of the dry terraces' soil to the other districts, so the Speakers see the failure in a handful and not in a figure.

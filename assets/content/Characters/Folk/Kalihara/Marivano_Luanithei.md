@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Sorinei · Order — The Quiet Bar._ A river lineage has stopped bringing its stones to the town, and Marivano wants someone to learn at the bar what it is selling and to whom, without being taken for a buyer.
+1. _Sorinei · Order — The Quiet Bar._ A river lineage has stopped bringing its stones to the town, and Marivano wants someone to learn at the bar what it is selling and to whom, without being taken for a buyer. [It sells at its own bar to the port Kaliharans sent by Nalurithan's merchant houses, for foreign cloth and iron, at a better rate than Sorinei's gravel gives.]{.secret}

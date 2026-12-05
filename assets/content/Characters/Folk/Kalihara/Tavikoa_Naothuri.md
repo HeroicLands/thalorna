@@ -62,7 +62,7 @@ Tavikoa is mild, formal and burdened.
 
 ### Motivation
 
-He wants a custodian sent to the white spring and the procedure that fits it found.
+He wants a custodian sent to the white spring and the Rite of Last Tending said over it, since a dead work has no other office.
 
 ### Strengths
 
@@ -94,4 +94,4 @@ None.
 
 ## Plot Hooks
 
-1. _Narivothei · Tending — The Unanswered Petition._ Tavikoa wants the Elder's petition carried in person to the Convener at [[place-mirthaan|Mirthaan]], by someone who will wait for the answer and not accept a courtesy in its place.
+1. _Narivothei · Tending — The Unanswered Petition._ Tavikoa wants the Elder's petition carried in person to the Convener at [[place-mirthaan|Mirthaan]], by someone who will wait for the answer and not accept a courtesy in its place. [The Convener has had the petition since the second year after the stone went white and has kept it from the Council. She receives it again with every courtesy and gives no answer, and a party that waits long enough learns from her household that she has read it before.]{.secret}

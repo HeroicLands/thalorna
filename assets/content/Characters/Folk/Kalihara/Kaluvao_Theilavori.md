@@ -92,4 +92,4 @@ None.
 
 ## Plot Hooks
 
-1. _Koathevoi · Order — The Rising Line._ Kaluvao holds the lake's rise as a list of counts, and the list rises faster than the lineages say. He wants someone to take the list to the sill and set it beside the Kuethori's marks.
+1. _Koathevoi · Order — The Rising Line._ Kaluvao holds the lake's rise as a list of counts, and the list rises faster than the lineages say. He wants someone to take the list to the sill and set it beside the Kuethori's marks. [Set beside the marks, the list agrees with them to the finger until the last two turnings, when the landing-step counts run ahead by half a hand: the steps at Noloa have settled into the mud, and the lake rises as fast as the Kuethori say and no faster.]{.secret}

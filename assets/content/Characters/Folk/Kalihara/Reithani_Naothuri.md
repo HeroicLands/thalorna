@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Kalorakaan · Order — The Cut Wood._ A burner has taken more timber than the count allows, and the hamlets will not name him. Reithani wants someone to read the stumps and tell her which pit the extra wood fed.
+1. _Kalorakaan · Order — The Cut Wood._ A burner has taken more timber than the count allows, and the hamlets will not name him. Reithani wants someone to read the stumps and tell her which pit the extra wood fed. [The stumps were cut by a narrow axe of the pits above [Oravei]{.name data-type="place/settlement"}, and the extra wood fed the pit of a burner whose household lost its boat on the north coast and burns to pay its credit.]{.secret}

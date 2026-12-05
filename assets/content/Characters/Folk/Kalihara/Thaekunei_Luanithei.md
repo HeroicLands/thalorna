@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Manoroa · Order — The Hamlets' Granary._ The hamlets above the town have no granary of their own and are not counted in the common one. Thaekunei wants a tally of what the hamlets hold, made by someone the hall will believe.
+1. _Manoroa · Order — The Hamlets' Granary._ The hamlets above the town have no granary of their own and are not counted in the common one. Thaekunei wants a tally of what the hamlets hold, made by someone the hall will believe. [The hamlets above Manoroa hold grain for about a month of the dry season beyond their own harvest, and in a lean year they draw on kin in the town, which the common granary never counts.]{.secret}

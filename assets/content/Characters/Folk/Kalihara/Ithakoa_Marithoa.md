@@ -93,4 +93,4 @@ None.
 
 ## Plot Hooks
 
-1. _Ithorinu · Order — The Granary Clause._ Ithakoa has found a clause of the granary agreement that says nothing about two failed turnings running. He wants someone to ask the oldest households of the terraces what their grandparents did, and to bring their answers to the hall.
+1. _Ithorinu · Order — The Granary Clause._ Ithakoa has found a clause of the granary agreement that says nothing about two failed turnings running. He wants someone to ask the oldest households of the terraces what their grandparents did, and to bring their answers to the hall. [The oldest households remember a lean run in their grandparents' time when the terraces under the pass sent their old people and children to kin in the southern valleys and drew no grain at all. The hall can make that an agreement only if the households of the south agree to take them in.]{.secret}

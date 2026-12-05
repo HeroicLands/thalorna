@@ -12,7 +12,7 @@ data:
   occupation: Delegate of Kovaloa
   lore: []
   culture: kaliharanclt
-  homes: [kalorakaan]
+  homes: [kaliharargn]
   affiliations: {theivao: {rank: 1, office: Delegate of a Town}, kalihara: {rank: 2}}
   socialTies: {being-naeluvaothein: acquaintance}
   gender: male
@@ -45,7 +45,7 @@ Olathen Theilavori is a 39-year-old man who stands 5'11" tall with a heavy build
 
 **Age 39. Delegate of Kovaloa. Wants the watch on the open sea reported whole and not trimmed to please anyone.**
 
-Olathen Theilavori is one of the two delegates of [Kovaloa]{.name data-type="place/settlement"} in the assembly of [[affiliation-theivao|Theivao]]. The town's households named him at Dry-Turn for one year. He speaks for the town and its stone-dressers, and he stands the watch on the open western sea each turning in the hall with his report.
+Olathen Theilavori is one of the two delegates of [Kovaloa]{.name data-type="place/settlement"} in the assembly of [[affiliation-theivao|Theivao]]. The town's households named him at Dry-Turn for one year. He speaks for the town and its stone-dressers, and he brings the report of the watch on the open western sea to the hall each turning.
 
 ## Background
 
@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Kalorakaan · Order — The Unnamed Sail._ The watch has seen a hull with no pilot rounding the western headlands. Olathen wants a boat-wise witness to read its rigging and report whose it is, before the assembly hears the count and takes it for an invasion.
+1. _Kovaloa · Order — The Unnamed Sail._ The watch has seen a foreign hull rounding the western headlands, where no pilot goes. Olathen wants a boat-wise witness to read its rigging and report whose it is, before the assembly hears the count and takes it for an invasion. [It is the same sail the Speaker of Theivao wants named: a trader of the [[place-midhalnrgn|Midhalión Region]] blown west of its course and short of water, looking for a landing on the reefs off Kovaloa.]{.secret}

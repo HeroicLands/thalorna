@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Koathevoi · Order — The Leaking Wall._ A wall above the water is wet at the base though no rain has fallen. Koathei wants someone to dig behind it and say whether the lake is rising through the ground.
+1. _Koathevoi · Order — The Leaking Wall._ A wall above the water is wet at the base though no rain has fallen. Koathei wants someone to dig behind it and say whether the lake is rising through the ground. [It is. Water stands in the ground behind the wall at the lake's own level, and every wall of the shore below that level wets and slumps in its turn.]{.secret}
