@@ -3,7 +3,7 @@ shortcode: princesfort
 name: {full: The Prince's Fort, en: [The Shared Fort], varo: [theodburg]}
 type: lore
 subType: history
-description: "About 590 AF a Velanthian river-prince raised a fort on the Thornwald frontier for his soldiers and the Varokh war-bands to hold together against the Grukar; within a generation he asked tribute for it, Thornhaven's Other Chief refused to witness the bargain, the war-bands walked out, and the fort was left half-burned."
+description: "About 590 AF a Velanthian river-prince raised a fort on the Thornwald frontier for his soldiers and the Varokh war-bands to hold together against the Grukar; a generation later his son asked tribute for it, Thornhaven's Other Chief refused to witness the bargain, the war-bands walked out, and the fort was left half-burned."
 tags: [history]
 data:
   culture: varokhiclt
@@ -17,7 +17,7 @@ data:
       stated: {calendar: wintertally, text: "251 SR"}
       sources: [place-thornwald, place-thornhaven, place-velanthrgn, place-grkrhlmrgn]
       summary: >-
-        A Velanthian river-prince offers the frontier villages of Thornwald a shared fort against the Grukar, Theodburg, with his soldiers and their war-bands under one roof. Within a generation he asks tribute to keep it. Hródara ira Vandwald wur Thornhaven, its Other Chief, refuses to witness the bargain, the war-bands walk out, and the prince, who cannot hold the fort alone, abandons it half-burned.
+        A Velanthian river-prince offers the frontier villages of Thornwald a shared fort against the Grukar, Theodburg, with his soldiers and their war-bands under one roof. A generation later the prince's son asks the villages for tribute to keep it. Hródara ira Vandwald wur Thornhaven, Thornhaven's Other Chief, refuses to witness the bargain, the war-bands walk out, and the prince's garrison, which cannot hold the fort alone, abandons it half-burned.
       standing: attested
       names: [{name: the Prince's Fort, by: lore-varokhiclt}]
       where:

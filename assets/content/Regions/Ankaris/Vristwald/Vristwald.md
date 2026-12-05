@@ -83,7 +83,7 @@ The Varkhad drove out the Pelwar who would not stay, and the Varokh are the chil
 
 ## History {#history}
 
-The Varokh keep no written history, and they count time by winters from the last thing every hearth remembers; [[lore-wintertally|the Tally of Winters]] sets out that count and the seven ages it divides into. The forest's past in brief:
+The Varokh keep no written history, and they count time by winters from the last thing every hearth remembers; [[lore-wintertally|the Tally of Winters]] sets out that count and the seven ages it divides into, and [[lore-hstryvrystwld|The History of Vristwald]] tells the ages as one account. The forest's past in brief:
 
 - **[[lore-takingwood|The Taking of the Wood]] (~1250 BF).** The mixed Varkhad–Pelwar host came in from the east and the Pelwar who would not stay were driven west along the bay ([[lore-takingwood|The Taking of the Wood]]).
 - **[The Mound Centuries]{.name data-type="lore/calendar"}.** Twelve centuries of villages, totems and mounds, the custom of splitting at five hundred, and the first meeting with the [[lore-grukarfolk|Grukar]] in the country that has been called Skathwald since.
@@ -390,6 +390,9 @@ The forest holds its villages one by one, each under its own three seats, and no
 
 [[lore-wintertally|The Tally of Winters]]
 : how the forest counts time, and its ages
+
+[[lore-hstryvrystwld|The History of Vristwald]]
+: the forest's ages told as one account
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
