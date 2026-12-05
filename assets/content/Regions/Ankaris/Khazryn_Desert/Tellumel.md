@@ -7,7 +7,7 @@ description: "The irrigated strip along the north foot of the Grazian Mountainsâ
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore: [humanflk, khzrnclndr]
   parents: [khzryndsrtrgn]
   borders: [{to: dkrqrrgn, bearing: N}, {to: graznmntns, bearing: S}]
   population: {actual: 1800000}

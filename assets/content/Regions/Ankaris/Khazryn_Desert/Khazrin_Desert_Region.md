@@ -7,7 +7,7 @@ description: The largest and emptiest country of Ankaris—desert and dry grassl
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore: [humanflk, swdsclndr]
   parents: [ankrscntnnt]
   borders:
     - {to: velanthrgn, bearing: W}
