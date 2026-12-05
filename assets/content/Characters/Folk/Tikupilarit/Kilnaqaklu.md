@@ -78,6 +78,8 @@ He has never said in the men's house what he thinks of the Taking, and his silen
 
 His crew of eight, and the families of the second men's house.
 
+[[being-nagaqkali|Nagaqkali]], the widow, whom his silent house has not shunned and who, like him, wants Whale Point's boats kept from taking more in the east; and [[being-kavrukali|Kavrukali]] of Walrus Place, who wants the answer his gift east would give.
+
 ### Patrons
 
 No one; the leading man of the second house stands on his own boat.
@@ -95,3 +97,4 @@ No one; the leading man of the second house stands on his own boat.
 1. **Those Who Give Way.** A party that has traveled east along the northern ice, or met the people the coast calls Those Who Give Way, is someone Kilnaqaklu will feed and question for a week.
 2. **A gift sent east.** Kilnaqaklu asks the party to carry a gift east from his own boat to whatever is left of the people his great-grandfather came from.
 3. **The silent house.** At the Asking the second men's house is silent while the first sings. Kilnaqaklu asks the party to sit with the silent house, and to say afterward what it saw.
+4. **The widow's road.** Kilnaqaklu asks the party to persuade [[being-nagaqkali|Nagaqkali]], who knows the eastern points, to guide his gift east, which she will do only for a reason she believes.

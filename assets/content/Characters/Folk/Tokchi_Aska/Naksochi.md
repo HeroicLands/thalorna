@@ -90,6 +90,8 @@ He presses for war before the Great Sun dies, and a rival the coast calls its ow
 
 The falcon dancers and the warriors of Falcon Mound.
 
+[[being-ipasho|Ipasho]], the Eldest Keeper, who favors him openly and counts the Shell Chiefs his enemies; [[being-liyahi|Liyahi]], whose war parties go up the Maple People's valleys on his orders; and his mother's brother [[being-opahiko|Opahiko]], the dying Great Sun.
+
 ### Patrons
 
 The Keepers of the Fire, and his mother the Sun Mother.
@@ -107,6 +109,7 @@ The Keepers of the Fire, and his mother the Sun Mother.
 1. **A war west.** Naksochi raises warriors at Falcon Mound and offers the party places among them, with a share of whatever comes home.
 2. **The falcon dancers.** A member of the party is invited to train with the falcon dancers, and Naksochi watches.
 3. **The heir's rival.** Naksochi asks the party what it knows of Sohiyo, and pays for anything true.
+4. **The landing.** Naksochi asks the party to carry his orders to [[being-liyahi|Liyahi]] at Two Rivers and to tell him whether Liyahi carries them out.
 
 :::secret {title="The Falcon Chief's war"}
 

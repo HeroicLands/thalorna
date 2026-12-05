@@ -78,6 +78,8 @@ Fear drives him to name a cause for the drought, and his search would fall on th
 
 The bear doctors, and the chambers whose rites he orders.
 
+[[being-huvowesa|Huvowesa]], the oldest bear doctor, whom he asked to lead the search, and [[being-lumawesa|Lumawesa]], the runner of his Cloud clan, who carried him word of the war party and carries his word to the dry towns.
+
 ### Patrons
 
 No one above him; his sister keeps the corn that feeds his rites.
@@ -95,3 +97,4 @@ No one above him; his sister keeps the corn that feeds his rites.
 1. **Watched.** A party at the canyon feast is watched by Waimahalu's bear doctors, and strangers who eat from the canyon's corn in a dry year are the first thing they look at.
 2. **The clowns' corn.** Waimahalu has not sent the clowns' chamber its corn since the turkey feather. A member of the chamber asks the party to carry a gift to him that might end it.
 3. **Who comes down the roads.** Waimahalu asks the party to go up the roads to the dry towns and learn who is coming to the Door House, and why.
+4. **The eastern hill.** At the canyon feast Waimahalu names a work party for the eastern hill at Turquoise Hill, and wants the dry hearts found; he asks the party to see who of [[being-teyukwa|Teyukwa]]'s camp goes down the pits with it.

@@ -80,7 +80,7 @@ The kinsmen she sends to the Grandmother House for corn, and the families fed at
 
 ### Patrons
 
-No one; she asks the Grandmother House for corn.
+[[being-yalutseya|Yalutseya]], the house head of the Grandmother House, whose house has twice given the Door House corn, and who swore her oath in its doorway.
 
 ### Enemies
 
@@ -95,3 +95,4 @@ No one; she asks the Grandmother House for corn.
 1. **Fed at the door.** A party that arrives hungry at the Door House is fed without being asked where it came from.
 2. **Corn for the storerooms.** A party that brings corn to the Door House is welcome beyond anything it expects, and Teyuhesi asks it to bring more.
 3. **Standing with the house.** Teyuhesi asks the party to stand with the Door House at the canyon feast, when the two houses meet over the Dry Search.
+4. **The oldest bear doctor.** Teyuhesi asks the party to learn whether [[being-huvowesa|Huvowesa]] will lead the Dry Search, since it would fall on the families fed at her door.

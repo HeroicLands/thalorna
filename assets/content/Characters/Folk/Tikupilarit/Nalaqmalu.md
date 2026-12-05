@@ -78,9 +78,13 @@ He has spoken against his own speaker in the men's house, which a youth does not
 
 The other youths of the men's house at Walrus Place.
 
+His friend [[being-tikukuvla|Tikukuvla]], of the same men's house and on the other side of the quarrel, who asks after armor while Nalaqmalu calls the quarrel foolish.
+
 ### Patrons
 
 [[being-kavrukali|Kavrukali]], whose invitations he carries.
+
+He has spoken against Kavrukali in the men's house, which a youth does not do.
 
 ### Enemies
 
@@ -95,3 +99,4 @@ None is named.
 1. **Travel with a messenger.** A party traveling the coast can travel with Nalaqmalu, who is welcome everywhere he goes and fed in every men's house.
 2. **A message between villages.** A party that carries a message between Walrus Place and Whale Point that neither speaker can be seen to send is doing something Nalaqmalu would like to do himself.
 3. **The list of requests.** Nalaqmalu brings back from a village a list of things its guests want at the Messenger Feast that Walrus Place cannot find. He asks the party to help him find them.
+4. **The foolish quarrel.** Nalaqmalu asks the party to talk [[being-tikukuvla|Tikukuvla]] out of the bone armor before a Walrus Place hunting party and a Whale Point crew meet on the disputed ice.

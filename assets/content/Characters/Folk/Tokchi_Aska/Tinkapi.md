@@ -103,6 +103,7 @@ The river's men who meddle in the hills.
 1. **A safe road east.** A party that needs the hills' help, salt, mica, skins or a safe road east, gets it through Tinkapi or not at all.
 2. **A hill quarrel.** The river's men come into the hills to settle a quarrel between two hill clans, and Tinkapi asks the party to see it settled in the hills before they arrive.
 3. **The walking coal.** At the New Fire the Other Fire's Keeper carries the town's coal home from the great mound on foot. Tinkapi asks the party to walk with him.
+4. **A word from the Great Sun.** A party that carries [[being-opahiko|Opahiko]]'s last message to the Eastern Mothers is received by Tinkapi, who asks what the Great Sun wants of her house before she lets it leave.
 
 :::secret {title="The fire in the hills"}
 

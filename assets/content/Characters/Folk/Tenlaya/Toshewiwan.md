@@ -95,3 +95,4 @@ The bands that named him hunt chief at the summer gathering.
 1. **Which of the two.** A party in the valley below Thunder Cliff is asked by Toshewiwan which of the two it believes, the bundle keeper or the hunt chief.
 2. **Find the herd.** A party that can find where the herd has gone has found what both Toshewiwan and Mahintayu need.
 3. **The societies.** The warrior societies police the drive. One of them means to drive without the bundle opened, and Toshewiwan asks the party to learn whether it will wait for his word.
+4. **Which way he meant it.** [[being-kuntonsawi|Kuntonsawi]], the young contrary, said loudly that the drive would certainly succeed, and both Toshewiwan and [[being-mahintayu|Mahintayu]] read it for their side; Toshewiwan asks the party to learn which way round he meant it.

@@ -88,6 +88,8 @@ She cannot be hurried, and she shows a stranger the town slowly.
 
 The clan mothers of Ash.
 
+[[being-kachima|Kachima]], the knower of Ash, whom the swamp towns twice refused to hand to the Keepers and whom Kelkawa shelters.
+
 ### Patrons
 
 The old families of Ash, who descend from the coast women.
@@ -95,6 +97,8 @@ The old families of Ash, who descend from the coast women.
 ### Enemies
 
 The Keepers of the Fire and their men.
+
+[[being-ipasho|Ipasho]], the Eldest Keeper, whose men she keeps out of Ash and whose put-out households she shelters.
 
 ### Affiliations
 
@@ -105,6 +109,7 @@ The Keepers of the Fire and their men.
 1. **A place in the swamp.** A party fleeing the heartland asks Kelkawa for a place in the swamp, and she asks hard questions before she gives one.
 2. **The coast women's story.** At the New Fire Kelkawa tells the story of the coast women who founded Ash, and the shell towns send a canoe to hear it. The party arrives with the canoe.
 3. **The Keepers' men.** The Keepers send men to Ash to look for something, and Kelkawa asks the party to show them round courteously and slowly.
+4. **The put-out household.** A household the Keepers have put out reaches Ash, and Kelkawa asks the party to carry the news to [[being-kachima|Kachima]] before the Keepers' men learn the household is there.
 
 :::secret {title="Pakalo's grave"}
 

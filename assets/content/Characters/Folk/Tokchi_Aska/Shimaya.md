@@ -84,6 +84,8 @@ Each candidate's friends tell her what the other's choice would cost, and either
 
 The Suns' households of the great mound.
 
+Her brother [[being-opahiko|Opahiko]], the Great Sun; her son [[being-naksochi|Naksochi]], the Falcon Chief; and her sister's son [[being-sohiyo|Sohiyo]], the two Suns she may choose between.
+
 ### Patrons
 
 No one; she chooses the Great Sun.
@@ -101,3 +103,4 @@ None is named.
 1. **True news.** Shimaya hears a party that brings her true news from the coast, the plains or the north, and asks for more.
 2. **A message for a candidate.** A party asked to carry a message to the Sun Mother for either candidate learns that she does not hear such a party again.
 3. **Every town's coal.** Shimaya asks the party whether it believes every town would take the coal from her son, and sends it to find out.
+4. **Son and sister's son.** Shimaya asks the party what each of the two candidates would cost the nation, [[being-naksochi|Naksochi]] and [[being-sohiyo|Sohiyo]], and does not say which she hopes to hear.

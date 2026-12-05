@@ -78,6 +78,8 @@ She let her own grandchildren go hungry rather than open the jars, and she will 
 
 Her grandchildren and the women of the Corn clan.
 
+[[being-lumawesa|Lumawesa]], the runner of her canyon town, whom the towns name with her for what a man should be and who also meets a dry year by refusing help.
+
 ### Patrons
 
 The Corn clan, which entrusts its seed to her.
@@ -95,3 +97,4 @@ None is named.
 1. **Seed from another country.** A party that brings seed from another country is the most interesting thing Tseyahesi has seen in years.
 2. **Open the jars.** A party asked by a hungry family to persuade Tseyahesi to open the seed jars to anyone outside her clan is refused, politely, every time.
 3. **A dry spring's corn.** Tseyahesi asks the party to bring her seed of the southern corn the desert traders carry, so she can learn whether it comes up in a dry spring.
+4. **The mesa-top ground.** [[being-lumawesa|Lumawesa]] offers his knowledge of planting the mesa top in a dry year for a few of her seeds, and Tseyahesi asks the party what it thinks the exchange is worth.

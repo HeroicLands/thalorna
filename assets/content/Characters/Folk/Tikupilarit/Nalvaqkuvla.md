@@ -82,9 +82,11 @@ His crew, who share his catch.
 
 [[being-tikumalu|Tikumalu]], who sends him east every spring.
 
+He sleeps in Tikumalu's men's house and sails east on his word.
+
 ### Enemies
 
-The speaker of Walrus Place, who calls the Taking a gift not answered.
+[[being-kavrukali|Kavrukali]], the speaker of Walrus Place, who calls the Taking a gift not answered; [[being-tikukuvla|Tikukuvla]], the Walrus Place youth who answers the insult with a feud; and [[being-nagaqkali|Nagaqkali]], whose account of the east is the one thing that empties his crew benches.
 
 ### Affiliations
 
@@ -95,3 +97,4 @@ The speaker of Walrus Place, who calls the Taking a gift not answered.
 1. **East along the ice.** A party that wants to go east along the northern ice can ship in Nalvaqkuvla's boat, and finds out on the way what he means to do when he gets there.
 2. **A full boat.** Nalvaqkuvla comes home with a full boat and stories of a coast of good points and few people, and asks the party to winter with him in the east.
 3. **A gift received.** Nalvaqkuvla says the Taking was a gift received, and asks the party, as strangers, to say so at Walrus Place.
+4. **The widow's account.** [[being-nagaqkali|Nagaqkali]]'s account of the east keeps men off his crew benches, and Nalvaqkuvla asks the party to learn what she tells the young men and to say something else.

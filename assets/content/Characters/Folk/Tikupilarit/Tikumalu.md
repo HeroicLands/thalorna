@@ -76,13 +76,15 @@ He cannot imagine that the whales' word might go against him, and he will not as
 
 The two crews he sends east each spring.
 
+[[being-nalvaqkuvla|Nalvaqkuvla]], whom he chose to command one of the two boats, and [[being-pinaqaklu|Pinaqaklu]], the shaman, whom he sent for to ask the whales.
+
 ### Patrons
 
 The boat-holders of the first men's house.
 
 ### Enemies
 
-The speaker of Walrus Place, who calls the Taking a gift not answered.
+[[being-kavrukali|Kavrukali]], the speaker of Walrus Place, who calls the Taking a gift not answered, so that Whale Point has sent no bladders to the Walrus Place ice hole since; [[being-kilnaqaklu|Kilnaqaklu]], the leading man of the second men's house, who sits silent when Tikumalu's house dances the mask of the Taking; and [[being-nagaqkali|Nagaqkali]], who speaks against his voyages at the Feast of the Dead.
 
 ### Affiliations
 
@@ -93,3 +95,4 @@ The speaker of Walrus Place, who calls the Taking a gift not answered.
 1. **The whales' word.** Tikumalu wants the whales' word, said aloud, that his great-grandfather did no wrong. He asks the party to persuade Walrus Place to share the benches.
 2. **Two boats east.** Tikumalu sends two boats east every spring and needs crew. He asks the party to sign on.
 3. **The widow's words.** Tikumalu asks the party to persuade the widow Nagaqkali to stop speaking against the voyages east.
+4. **The silent house.** At the Asking Tikumalu's house dances the mask of the Taking and [[being-kilnaqaklu|Kilnaqaklu]]'s sits silent, and Tikumalu asks the party to learn why that house sends no boats east.

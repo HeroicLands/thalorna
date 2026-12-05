@@ -78,9 +78,11 @@ He talks very little and accepts help from no one, which leaves him alone when a
 
 The other runners who carry word between the great houses.
 
+His friend [[being-tseyahesi|Tseyahesi]] of the same canyon town, and his kin of the Cloud clan, [[being-waimahalu|Waimahalu]] and [[being-yalutseya|Yalutseya]].
+
 ### Patrons
 
-The rain chief of the Canyon of Houses, to whom he carried the word of the war party.
+[[being-waimahalu|Waimahalu]], the rain chief, to whom he carried the word of the war party and who sends him to the dry towns with his word.
 
 ### Enemies
 
@@ -95,3 +97,4 @@ None is named.
 1. **Word carried exactly.** A party that needs word carried fast and exactly along the straight roads asks for Lumawesa.
 2. **To the desert's edge.** A party that wants a guide to the desert's edge, or to the Old Houses beyond it, finds that Lumawesa leaves cornmeal at every one.
 3. **Deep corn.** Lumawesa's neighbors want to learn how he plants on the mesa top in a dry year, and he will teach nobody who has not waited for corn. He asks the party to wait with him.
+4. **Seed for a dry spring.** Lumawesa wants seed that comes up in a dry spring, which [[being-tseyahesi|Tseyahesi]] knows and will not open outside the Corn clan, and he asks the party to broker a trade of her seed for his knowledge of the mesa-top ground.

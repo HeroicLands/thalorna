@@ -52,6 +52,8 @@ The Shell Chiefs mean to make [[being-sohiyo|Sohiyo]], the pledge raised in the 
 
 What he wants is a lighter tribute for the coast, and a Great Sun of the coast's own choosing to grant it.
 
+He needs the captain who found the road, [[being-chasise|Chasise]], to swear to it before the Sun Mother's messenger, and Chasise does not know that his road is to be offered.
+
 :::
 
 :::secret {title="The bell"}
@@ -92,6 +94,8 @@ He recites the promise louder than any Shell Chief, and the Keepers hear the sou
 
 The Shell Chiefs of the smaller towns that pay him tribute.
 
+[[being-tiloho|Tiloho]], the Shell Chief of Last Shore, and [[being-sohiyo|Sohiyo]], the coast's pledge among the Suns, whom the Shell Chiefs call their own.
+
 ### Patrons
 
 The families of the coast, whose tribute he sends up the river in part.
@@ -99,6 +103,8 @@ The families of the coast, whose tribute he sends up the river in part.
 ### Enemies
 
 The Keepers of the Fire who want a following at the funeral.
+
+[[being-ipasho|Ipasho]], the Eldest Keeper, who stands beside him at every New Fire while he recites the Shell Promise.
 
 ### Affiliations
 
@@ -109,6 +115,7 @@ The Keepers of the Fire who want a following at the funeral.
 1. **The Shell Fair.** A party at the Shell Fair deals with Otoki's people, and Otoki recites the Shell Promise for it word for word.
 2. **Up the river.** A party that wants anything carried up the river to the great mound can send it with Otoki's tribute canoes, and Otoki asks it to carry a message in return.
 3. **Thirty towns.** One of the smaller towns that sends tribute to the Great Shell has fallen behind. Otoki asks the party to learn why before he must answer for it at Sun Mound.
+4. **The coastal attendant.** Otoki asks the party to find out, before the New Fire, whether the Keepers mean to ask for one coastal attendant to go with the Great Sun, since he will say the Shell Promise forbids it with Ipasho beside him.
 
 :::secret {title="The coast's candidate"}
 

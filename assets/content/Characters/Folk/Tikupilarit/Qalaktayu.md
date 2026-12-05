@@ -80,7 +80,7 @@ The forest hunters who come down at spring, whom she meets at the fire.
 
 ### Patrons
 
-No one; her husband and the oldest woman of the village are her critics.
+No one; her husband and [[being-taluqivi|Taluqivi]], the oldest woman of the village, who taught her to cut a seal and sew a seam, are her critics.
 
 ### Enemies
 
@@ -95,3 +95,4 @@ None is named.
 1. **Met at the fire.** A party coming down the river from the forest is met at the trading fire by Qalaktayu first.
 2. **The signs.** A party going up the river needs someone who can make the forest hunters' signs, and Qalaktayu has been waiting years for a reason to go.
 3. **Three names.** One of the forest hunters whose names Qalaktayu knows does not come down to the trade this spring. She asks the party to go upriver with her and learn why.
+4. **Before Taluqivi.** Qalaktayu asks the party to tell [[being-taluqivi|Taluqivi]] the three names before she does, to learn whether the old woman thinks giving them away is a betrayal.

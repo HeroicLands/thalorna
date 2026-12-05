@@ -76,9 +76,13 @@ She has bound her answer to a meeting neither village will ask for.
 
 The carvers of Cliff Place, whose masks follow her descriptions.
 
+[[being-aliqkalvi|Aliqkalvi]], the mask maker, who carves every mask to her description.
+
 ### Patrons
 
 The villages that send men across the ice to see the Asking.
+
+[[being-tikumalu|Tikumalu]], who sent for her to ask the whales and who hears what they said only at a Telling of both villages.
 
 ### Enemies
 
@@ -93,3 +97,4 @@ None is named.
 1. **The Asking.** A party that crosses the ice in late winter to see the Asking danced at Napamiq sees the dancers come down the ladders from the cliff in the dark carrying lamps.
 2. **A Telling.** A party with a breach it cannot mend asks Pinaqaklu for a Telling, and she asks what the party will confess on the benches.
 3. **One set of benches.** Pinaqaklu asks the party to bring Whale Point and Walrus Place to one men's house, to hear what the whales said together.
+4. **A fuller description.** [[being-aliqkalvi|Aliqkalvi]] asks Pinaqaklu for a fuller description of a mask, and Pinaqaklu asks the party to bring Aliqkalvi to the Telling she holds for Whale Point and Walrus Place.

@@ -78,6 +78,8 @@ The first men's house has not forgiven her, and a widow's share is the only supp
 
 Her two children.
 
+[[being-kilnaqaklu|Kilnaqaklu]] and the silent second men's house, the only one at Whale Point that has not shunned her.
+
 ### Patrons
 
 The village, which feeds her from the first shares of every catch.
@@ -85,6 +87,8 @@ The village, which feeds her from the first shares of every catch.
 ### Enemies
 
 [[being-tikumalu|Tikumalu]], who sends crews east.
+
+[[being-nalvaqkuvla|Nalvaqkuvla]], who means to take a point in the east whoever hunts from it, while she says the whales chose nothing. Her husband drowned in the east on a voyage Tikumalu sent, and Tikumalu's men's house has not forgiven her for speaking against his voyages at the Feast of the Dead.
 
 ### Affiliations
 
@@ -95,3 +99,4 @@ The village, which feeds her from the first shares of every catch.
 1. **What the east is like.** A party that wants to know what the east is really like should ask Nagaqkali before it ships with anyone.
 2. **Going back.** Nagaqkali knows the eastern points, the leads and the camps, and can be persuaded to go back only for a reason she believes.
 3. **Her husband's grave.** Nagaqkali asks the party, if it goes east, to find her husband's grave among the East People and leave something there.
+4. **A reason she believes.** [[being-kilnaqaklu|Kilnaqaklu]] asks her to guide a gift east, and she asks the party whether his reason is one she can believe.
