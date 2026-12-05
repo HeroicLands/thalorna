@@ -62,11 +62,11 @@ A valley village above Oak Place at dusk, smoke from the acorn-leaching pits, an
 
 **Situation.** A village of the Oak Valleys in early winter, acorns stored, the watch fire on the ridge cold until spring.
 
-**NPCs.** Ayulkal, small and bent. Hiluqyush, who comes down from the ridge to see who has arrived. The dead girl's mother, who will speak to strangers when Ayulkal will not.
+**NPCs.** Ayulkal, small and bent. Hiluqyush, who comes down from the ridge to see who has arrived, and who speaks to strangers when Ayulkal will not. The dead girl's mother keeps to her house and sends word through him.
 
-**Player choices.** Ask the village what it wants, hear the dead girl's mother, or ask Ayulkal what she would need to give the drink more safely.
+**Player choices.** Ask the village what it wants, ask Hiluqyush what the dead girl's mother wants, or ask Ayulkal what she would need to give the drink more safely.
 
-**Clues and rewards.** The dead girl's mother wants no other child to die and does not want the priests in the valley. Ayulkal says the priests weigh the drink to the child, and that she has always weighed it by eye. Hiluqyush says the valleys would take the priests' cup from a priest who came up the river on foot and sat at a valley fire.
+**Clues and rewards.** Hiluqyush carries the dead girl's mother's answer: she wants no other child to die and does not want the priests in the valley. Ayulkal says the priests weigh the drink to the child, and that she has always weighed it by eye. Hiluqyush says the valleys would take the priests' cup from a priest who came up the river on foot and sat at a valley fire.
 
 **Consequences.** A party that persuades Ayulkal to learn the priests' weighing has found an answer the priests can refuse only by admitting it is the beads they want.
 

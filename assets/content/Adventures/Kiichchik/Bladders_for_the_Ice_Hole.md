@@ -92,7 +92,7 @@ The men's house of Walrus Place in the dark of the year, its benches full, lamps
 
 **Situation.** Napamiq, the island village of stilt houses on a cliff, where the Asking is danced in the men's house and the masks are left to the wind.
 
-**NPCs.** Pinaqaklu, held the strongest shaman alive. The island's mask carver.
+**NPCs.** Pinaqaklu, held the strongest shaman alive.
 
 **Player choices.** Ask Pinaqaklu what the whales said, ask her what she needs, or offer to bring the villages to her.
 
