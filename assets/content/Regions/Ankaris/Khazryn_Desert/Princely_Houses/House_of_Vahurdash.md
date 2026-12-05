@@ -40,7 +40,7 @@ data:
       Keeper of the Channel: >-
         Held by an Elder of the House. Counts the days the water runs, shares the flow between the stretches, and says which household clears which.
   seat: vahurdash
-  population: {actual: null}
+  population: {actual: 400}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]
