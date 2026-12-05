@@ -3,7 +3,7 @@ shortcode: ravenswood
 name: {full: Ravenswood}
 type: place
 subType: feature
-description: "An oak-and-holly wood astride Bizaria's eastern trade routes, through which the main wagon road east runs, home ground of the Ravenswood Brigands, who demand tribute from the caravans that pass, and hunted after dark by a spirit that kills only brigands."
+description: "An oak-and-holly wood astride Bizaria's eastern trade routes, through which the main wagon road east runs, home ground of the Ravenswood Brigands, who demand tribute from the caravans that pass, and hunted after dark by a spirit the teamsters say kills only brigands."
 tags: []
 data:
   demonym: null
@@ -25,12 +25,12 @@ The wood is oaks and holly, with gullies and thickets on either side of the road
 
 - **The teamsters and the caravans** of the eastern routes, out of [[place-chrysamar|Krisamar]] and the other eastern towns, who set the brigands' tribute against the price of going around by the hills and pay or go around as the load requires.
 - **The Ravenswood Brigands**, who hold the stretch of road between the wood's edge and their camp farther in. Sentries stand on the road at the wood's edge, and the camp lies along the road with a great fire burning day and night and sentries posted in pairs with their backs to it.
-- **The [[being-shdwstlk|Shadowstalker]]**, a spirit that hunts the brigands in the deep wood after dark and never leaves the wood.
+- **The [[being-shdwstlk|Shadowstalker]]**, a spirit that the teamsters say hunts the brigands in the deep wood after dark and never leaves the wood.
 
 ## Dangers {#dangers}
 
 - **The tribute.** A load that does not pay is a loss to be taken, and the band pursues a teamster who refuses it for as long as he drives the road.
-- **The spirit.** The Shadowstalker takes a sentry here and a straggler there, never two in a night, most often in the dark of the moon and on overcast nights. It has never touched a caravan or a teamster, and it does not go onto the open road in daylight.
+- **The spirit.** The Shadowstalker takes a sentry here and a straggler there, never two in a night, most often in the dark of the moon and on overcast nights. The teamsters who cross the wood at night report that nothing has touched them, and that the spirit does not go onto the open road in daylight.
 - **The hills.** The way around climbs into the hills, where marauder bands from the mountains test the wagons on the hill roads.
 
 ## What Is Told {#what-is-told}

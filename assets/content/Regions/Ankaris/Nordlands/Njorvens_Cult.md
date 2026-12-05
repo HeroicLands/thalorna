@@ -39,7 +39,7 @@ sohl: {system: {commonSkills: []}}
 
 ## What the Cult Wants
 
-Njorven was overthrown long ago—by Thrunvald, according to the tellings—and put into a watery prison beneath the northern seas, and it is stirring now. The cult's aim is to see it loose, which puts the cult in direct opposition to [[lore-njordurritlbinding|the Ritual of Binding]]: the rite needs a specific hidden coastal temple, a long working, and an invoker who cannot defend themselves while they work it, and those are three things a faction that wants the prison open has every reason to attack.
+Njorven was overthrown long ago—by Thrunvald, according to the tellings—and put into a watery prison beneath the northern seas, and it is stirring now. The cult's aim is to see it loose, which puts the cult in direct opposition to [[lore-njordurritlbinding|the Ritual of Binding]], the rite that would seal Njorven away again.
 
 ## How It Spreads
 
@@ -51,7 +51,11 @@ The cult's tellings of its god are the most confident anyone gathers and the lea
 
 ## What It Wants Now {#present}
 
-The cult is at work on the coast now. Some coastal clans have turned from the [[affiliation-thrunvald|Faith of Thrunvald]] and stopped asking for a fair wind. They work against [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]], and they press on the three things [[lore-njordurritlbinding|the Ritual of Binding]] needs: its hidden temple, its long working and an invoker who cannot defend themselves while they work it.
+The cult is at work on the coast now. Some coastal clans have turned from the [[affiliation-thrunvald|Faith of Thrunvald]] and stopped asking for a fair wind. They work against [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]], and they stand against [[lore-njordurritlbinding|the Ritual of Binding]].
+
+:::secret {title="The cult's plan"}
+The cult presses on the three things the Ritual of Binding needs: its hidden temple, its long working and an invoker who cannot defend themselves while they work it.
+:::
 
 ## See Also {#see-also}
 

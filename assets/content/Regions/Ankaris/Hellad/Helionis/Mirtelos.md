@@ -44,3 +44,6 @@ Mirtelos lies in the land of Kostaros, so its past is the past of the city-state
 
 [[scenario-mptyhldkstrs|The Empty Hold]]{.show}
 : the adventure of the late grain ship and the stopped quays
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

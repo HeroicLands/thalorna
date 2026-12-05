@@ -74,7 +74,11 @@ On the western rim the younger horde cuts salt beside the [[affiliation-khldrtrb
 
 A dovaq of the northern steppe is gathering tribes by victory and by marriage, and the three hordes are three answers. Mirjoltoliz will not swear, and has said so at Voyer. Orqazjilaq wants the younger horde under the man's banner before the Khilodur think of it, with the western rim promised to it. The middle horde waits to see which of the two the speaker favors.
 
-The rim is the younger horde's secret. This season a salt-cutter's son of the younger horde put his pick through the crust on a canal bank and broke into a dry stair going down. The horde's elders have told no one outside, and Orqazjilaq means the stair to be a gift worth the western rim when the gathering man's riders come. Now a younger-horde rider has been found dead on the western rim with salt in his mouth, and the younger horde says only the Khilodur kill that way.
+The younger horde keeps something about the western rim to itself. A younger-horde rider has been found dead on the western rim with salt in his mouth, and the younger horde says only the Khilodur kill that way.
+
+:::secret {title="The stair"}
+This season a salt-cutter's son of the younger horde put his pick through the crust on a canal bank and broke into a dry stair going down. The horde's elders have told no one outside, and Orqazjilaq means the stair to be a gift worth the western rim when the gathering man's riders come.
+:::
 
 ## Where They Come From {#history}
 

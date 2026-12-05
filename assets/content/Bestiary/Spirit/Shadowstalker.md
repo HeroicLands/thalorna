@@ -410,7 +410,7 @@ Ravenswood lies along Bizaria's eastern trade routes, and the Ravenswood Brigand
 
 ## Key Behaviors
 
-A shadowstalker stalks a target for a long time before it strikes, learning his routines and his weaknesses and waiting for the moment he is alone. It prefers isolated victims and never fights fairly if it can avoid it. It kills with one strike from darkness when it can, and leaves. The one in Ravenswood kills brigands, and it seems to take some pleasure in the hunt: it takes a sentry here and a straggler there, never two in a night, and it has never touched a caravan or a teamster. The teamsters say it is the spirit of a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all.
+A shadowstalker stalks a target for a long time before it strikes, learning his routines and his weaknesses and waiting for the moment he is alone. It prefers isolated victims and never fights fairly if it can avoid it. It kills with one strike from darkness when it can, and leaves. The one in Ravenswood kills brigands, and it seems to take some pleasure in the hunt: it takes a sentry here and a straggler there, never two in a night, and the teamsters who cross the wood report that it has not touched them. The teamsters say it is the spirit of a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all.
 
 ## What the Road Does
 

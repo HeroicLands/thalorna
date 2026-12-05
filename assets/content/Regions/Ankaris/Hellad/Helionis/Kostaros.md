@@ -63,3 +63,6 @@ Kostaros joined the Games later than the other six city-states, and its place in
 
 [[scenario-mptyhldkstrs|The Empty Hold]]{.show}
 : the adventure of the late grain ship and the assembly's vote on the grain contract
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

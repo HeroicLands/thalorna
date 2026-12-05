@@ -141,41 +141,31 @@ The stone lifted comes first, because the frame begins at the door. The quay run
 - The Convener does not call the council for the work at the Gap, and the petition from Narivothei stays unanswered.
 - The Avoluthei keep the gate shut a little longer each year, and no outsider is walked inland.
 
-:::secret {title="Without the Party"}
+### Without the Party
 
 The Warden goes on telling the Council that the approaches hold, and the Harbor-Warden enters unpiloted landfalls as piloted. The Keeper's count stays at Kuomethei, and nobody carries it to the Speaker. The Bearer answers every question about the Warm with the procedure. The Council decides what outsiders may be told without hearing what the custodians know.
 
-:::
-
 ## The Secret {#the-secret}
 
-:::secret {title="How Far the Failing Has Gone"}
+### How Far the Failing Has Gone
 
 Every lineage knows its own stone and the stones within sight of it. The island's whole tally rests at Kuomethei, kept by the custodians of dark works under the Keeper of the Failing Works, and the silkan carry the count. The senior custodians know how far the failing has gone and keep it secret: from the lineages, from the quay, and from the Council in its sittings. The count is not given out, and a Counter of the White who walks out to see a work reported dead carries what the walk showed back to the House.
 
-:::
-
-:::secret {title="The Office Nobody Made"}
+### The Office Nobody Made
 
 The Keeper of the Failing Works is an office the Council has never admitted to. The record at Ithorinu holds no decision that made it, the Keeper's House holds no seat in the Council, and the Council does not name the House among its bodies. Theimanu wants the count carried to the Speaker by hand, so that the Council cannot say it was never told, and he cannot carry it himself, because the Keeper of an office the Council does not admit has no way into the Council's house. Thaelani has noticed the silence in the record, and she wants someone with no lineage on the island to walk to Kuomethei and learn who gave the office its charge.
 
-:::
-
-:::secret {title="What the Warden and the Bearer Feel"}
+### What the Warden and the Bearer Feel
 
 The Telvari Stone answers Luathen, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all, and he has begun to blame his pilots for what he will not blame on the stone. Ithovali, who counts the ships that reach the coast without a pilot, enters some of them in the register as piloted.
 
 The Bearer's rod is cooler in Reivano's hand than the archive's oldest account of the Warm, and the account is the archive's oldest object and may itself be wrong. Reivano has told nobody, and the Council decides what outsiders may be told while the Councilor who sits for the Warm keeps this from it.
 
-:::
-
-:::secret {title="The Keystone"}
+### The Keystone
 
 The Sílhari Circle calls the Telvari Stone the keystone. The circle fears that once it goes, the approaches go with it and the island's door stands open to every hull. That is the circle's fear, and nothing shows what follows a work's failing. The Game Master decides whether the Telvari Stone stops or goes white within the campaign, and when, and nothing the party or anyone else does decides it. A stopped work cannot be told from a living one until somebody needs it; a white one can be told at a glance by the first pilot who rounds the islet.
 
 This frame says nothing of what any work is for, who made the works, or why their makers left. [[doc-itharigm|The Ithari (GM)]] keeps those questions open, and a campaign answers none of them.
-
-:::
 
 ## The Hooks It Gathers {#hooks}
 
@@ -221,7 +211,7 @@ This frame says nothing of what any work is for, who made the works, or why thei
 [[being-naometheinariv|Naomethei Narivothei]]
 : _Mud_ and _The Poorer Village_.
 
-:::secret {title="The Hooks Behind the Secrets"}
+### The Hooks Behind the Secrets
 
 Thaelani Ithorinu
 : _The Silence in the Record_.
@@ -264,8 +254,6 @@ Kuethani Reithovani
 
 Naomethei Narivothei
 : _The First to Know_.
-
-:::
 
 ### The Frame's Own Seeds
 

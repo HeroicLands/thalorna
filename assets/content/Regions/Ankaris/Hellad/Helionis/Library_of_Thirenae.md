@@ -75,3 +75,6 @@ What the commissioners carried out of the college's rooms that month is unresolv
 
 [[scenario-scndwtnsthrn|The Second Witness]]{.show}
 : the adventure of a codex that goes missing from the library before a student's find in it can be witnessed
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

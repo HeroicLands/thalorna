@@ -50,3 +50,6 @@ The temple keeps the town's law, and the town holds two hinterland towns. [[plac
 
 [[being-dumarsrfrs|Dumares Rafiros]]
 : High Judge of the Temple of Árdavon
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

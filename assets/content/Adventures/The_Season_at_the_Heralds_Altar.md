@@ -104,7 +104,7 @@ Each arc moves the year whether or not the party finishes it, and each ends with
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-:::secret {title="The year without the party"}
+### The year without the party
 
 - The bench gives its finding on the priests' account: the herald was poisoned by a hired hand it cannot name, and it names no one who paid. The altar stays stained.
 - The envoys of Kostaros are blamed in every camp, and at the closing the heralds leave without swearing the truce.
@@ -113,19 +113,17 @@ Each arc moves the year whether or not the party finishes it, and each ends with
 - In Thirenae the codex leaves the town, the student is sent down, and the presses of arcane theory are closed to readers without the chapter's leave.
 - The next meeting at the Sanctuary opens with seven delegations that suspect one another, and the bench is asked for its finding on this year's death before it is asked for anything else.
 
-:::
-
 ## The Secret {#the-secret}
 
-:::secret {title="Who killed the herald"}
-The herald was poisoned in the portico on the night before the Games by a hired hand he took for a pilgrim keeping a vigil. A partisan of one of the two principal rivals paid the hand and let it in with a lamp-tally borrowed from a servant of his own delegation's train. Which rival he serves, and whether he acts for himself, for a patron family or on his city-state's orders, is the Game Master's choice. His city-state claims the other rival's oath-tablet is forged, and he fears the inspection finds it true. The herald was the inspection's witness, and his death on the altar steps stops the inspection and leaves the claim hanging. The partisan has the hand follow the herald out before dawn and, once the herald has fallen, leave a dedication bearing the other rival's mark beside the body, and he lets it be known that the Kostaran envoys were out of their camp that night, which is true and innocent. The lamp ledger records his own city-state's device, and nobody arranged for it to be found. Nothing in the frame names the hand or the partisan, and the bench names the hand only as a hired hand.
-:::
+### Who killed the herald
 
-:::secret {title="What the year turns on"}
+The herald was poisoned in the portico on the night before the Games by a hired hand he took for a pilgrim keeping a vigil. A partisan of one of the two principal rivals paid the hand and let it in with a lamp-tally borrowed from a servant of his own delegation's train. Which rival he serves, and whether he acts for himself, for a patron family or on his city-state's orders, is the Game Master's choice. His city-state claims the other rival's oath-tablet is forged, and he fears the inspection finds it true. The herald was the inspection's witness, and his death on the altar steps stops the inspection and leaves the claim hanging. The partisan has the hand follow the herald out before dawn and, once the herald has fallen, leave a dedication bearing the other rival's mark beside the body, and he lets it be known that the Kostaran envoys were out of their camp that night, which is true and innocent. The lamp ledger records his own city-state's device, and nobody arranged for it to be found. Nothing in the frame names the hand or the partisan, and the bench names the hand only as a hired hand.
+
+### What the year turns on
+
 The finding at the closing decides how far the truth carries through the year. A partisan his city-state gives up is in the bench's hands, and the account stands in every city-state. A partisan disowned is at home and out of reach, and the account stands at the Sanctuary and nowhere else. A partisan defended leaves the account standing at the bench and denied in his city-state, and the two rivals take that into the season between the Games. A rival that gave up or disowned its partisan leaves the Sanctuary in order. A rival that defended him leaves in a standoff, and the two principal rivals stop speaking at the altar. If the party cleared Kostaros at the Sanctuary, its envoys owe the party a hearing, and the party comes to Kostaros known. If Kostaros was blamed, the party comes to a city still sore from it. Whether the disputed tablet is in truth forged is left to the Game Master: if the altar is cleansed, the priests inspect it on the morning after the closing, and either answer shames one of the two rivals at the altar.
 
 The frame ties no strand to another's culprit. The late ship at Kostaros is the work of a house inside Kostaros, and the codex at Thirenae is taken for the Order's clerk; neither is the partisan's doing. A party that suspects one hand behind all three is following a connection the notes do not hold, and the Game Master can let that suspicion cost it time.
-:::
 
 ## The Hooks It Gathers {#hooks}
 
