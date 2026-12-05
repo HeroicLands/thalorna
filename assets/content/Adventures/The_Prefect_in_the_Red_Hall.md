@@ -4,7 +4,7 @@ name: {full: The Prefect in the Red Hall}
 type: scenario
 subType: adventure
 description: "Rinjai Hoja keeps a Tantsou prefect as a guest in his red hall, and the court wants the man returned, Shuiwojai Henzo wants him ransomed and a war junk lies off the coves, while Hoja holds the one oath and the one prisoner he cannot give to both."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [lengwou, rinwu, rinjai, easternstrt]

@@ -4,7 +4,7 @@ name: {full: The Web of Deceit}
 type: scenario
 subType: adventure
 description: "The letter from the outlaws' cave leads to a scholar of Torvila Keravel, a grove near Ilovren at the new moon and the lord of Ilovren's dealings with the Black Flame, and Kilan turns the Marshal against the party before it can prove them."
-tags: [blood-and-ashes-in-ceravel-vale]
+tags: [blood-and-ashes-in-ceravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [ilovren, caerceravel, belsaren]

@@ -4,7 +4,7 @@ name: {full: The Last Ice at Grimhreth}
 type: scenario
 subType: adventure
 description: "At the end of winter a Varokh fur hunter needs carriers to bring a season's furs out of the Grukar-infested margin of the Drowned Country across the cause-walk at Grimhreth before the thaw closes it, and the night watcher at Hildholt has heard a step on the logs."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [hildholt, grimhreth, skathengrund]

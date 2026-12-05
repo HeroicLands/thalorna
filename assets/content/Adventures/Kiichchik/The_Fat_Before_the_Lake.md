@@ -4,7 +4,7 @@ name: {full: The Fat Before the Lake}
 type: scenario
 subType: adventure
 description: "A starving family from beyond the treeline has wintered at Loon Lake on the lake keeper's stores, the Loon band's lodge-shaker wants them given the hot fat before the whole summer gathering, the lake keeper says that names them starving spirits without a hearing, and nobody has asked the strangers anything."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [kawiskakrgn]

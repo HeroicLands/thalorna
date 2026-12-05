@@ -4,7 +4,7 @@ name: {full: The Season Over the Bar}
 type: scenario
 subType: adventure
 description: "A campaign frame for one sailing season out of Chendramukhva and Nilatir, with the galley hire unsettled, the fleet's commander unconfirmed, a deep-water hull half built and the long passage priced in Khelathi hands."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [chandrmukha, nilatir, chendrapur2, naughat, meghrsmdra, surtasamdra, surtaislnds]

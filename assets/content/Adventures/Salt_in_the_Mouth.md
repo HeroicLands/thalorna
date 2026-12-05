@@ -4,7 +4,7 @@ name: {full: Salt in the Mouth}
 type: scenario
 subType: adventure
 description: "A rider of the Mirjolur's younger horde lies dead on the western rim of the dead lake Evod with salt in his mouth, his horde calls for Khilodur blood, and the stair his horde found under the crust is what both tribes are really fighting over."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [ewod, hskrrgn, qisomrktcmp]

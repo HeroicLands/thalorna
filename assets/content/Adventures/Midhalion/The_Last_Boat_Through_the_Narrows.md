@@ -4,7 +4,7 @@ name: {full: The Last Boat Through the Narrows}
 type: scenario
 subType: adventure
 description: "In the last days before Taruzel's Fleet Review the veterans plow the plots they were promised, crates of the empire's crossbows lie under a cooper's floor, a League galley waits off the cape, and the man every side wants at the head of the rising answers nobody."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [yamuzel2, khamisar, straitfortress, taruzelrgn]

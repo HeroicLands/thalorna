@@ -4,7 +4,7 @@ name: {full: Who Goes Up with the Sun}
 type: scenario
 subType: adventure
 description: "The Great Sun of the One Fire is dying, the Keepers of the Fire want him buried with a full following, the Shell Chiefs say one coastal death breaks the Shell Promise, and the Sun Mother has not named the heir each side is counting on."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [hayopokta, koyohasko, kiyopokta, koyalolint, tokchihinch, ishochi, tokchiaskargn]

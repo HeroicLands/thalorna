@@ -4,7 +4,7 @@ name: {full: The Gatehouse at Theodburg}
 type: scenario
 subType: adventure
 description: "The heir of Brevavesh wants the half-burned fort at Theodburg held again by his men and a forest war-band together, and he has begun asking which village would send one; at Thornhaven, the village he asks, no prince's agent has asked the Other Chief to witness a bargain in a century."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [brvvsh, thornwald, thornhaven]

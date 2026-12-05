@@ -4,7 +4,7 @@ name: {full: The Pits at the Forks}
 type: scenario
 subType: adventure
 description: "The bands are coming in to the river villages for the autumn trading, the Forks means to shut its cache pits against the Coyote band whose raid brought the One Fire down on it, and the keeper of the Corn Pipe has one answer to give that both sides must live under."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [henushewan, tansheyawa, watotenlargn, tenlayargn]

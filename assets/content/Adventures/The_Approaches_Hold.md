@@ -4,7 +4,7 @@ name: {full: The Approaches Hold}
 type: scenario
 subType: campaign
 description: "The campaign frame for Kalihara, from the pilots' islet of Telvari to the Gap, the crest and the Massif, while the Telvari Stone runs badly, foreign hulls begin to land without a pilot, and every body on the island wants something different from a failing it cannot mend."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations:

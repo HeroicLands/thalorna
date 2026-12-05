@@ -4,7 +4,7 @@ name: {full: A Search at the Canyon Feast}
 type: scenario
 subType: adventure
 description: "A third short summer has come to the Canyon of Houses, the rain chief of the Grandmother House wants the bear doctors to search every town for dry hearts at the canyon feast, and the Door House across the canyon is feeding every hungry family that comes down the roads."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [yaahosa, hepuhosa, hosaoyalargn, teyupotama, wahaulahuvorgn]

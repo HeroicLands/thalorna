@@ -4,7 +4,7 @@ name: {full: A Letter for Hawu}
 type: scenario
 subType: adventure
 description: "The Emperor's sealed answer to the petition of Shuiwojai Henzo must cross Muwojai's ferry at Zuju on its way to Hawu, and the lord who keeps the road and the lord who wrote the petition each ask a party for a different kind of help."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [kowu, zujufrry, zijai, hawu, lengwou]

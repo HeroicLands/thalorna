@@ -4,7 +4,7 @@ name: {full: The Prince's Summer}
 type: scenario
 subType: adventure
 description: "The heir to the crown means to ride to Ésalosa and ask the Wardens for leave to walk the Silver Forests, his friends at the University mean to bring back a living cutting from the Waking Stand, and the queen cannot ask anyone to stop either."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [beravel, eshalshldg, silvrfrsts, wkngstnd]

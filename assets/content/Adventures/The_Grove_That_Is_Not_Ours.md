@@ -4,7 +4,7 @@ name: {full: The Grove That Is Not Ours}
 type: scenario
 subType: adventure
 description: "A license-holder's cutters have felled an oak ring at the margin of Siralonke, a grove-elder swears it is a Council grove and the Wardens say it is Áelendan ground, and the Wardens act at the dark of the moon."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [liranel, lirve, cardeth, wrghthllw]

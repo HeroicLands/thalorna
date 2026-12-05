@@ -4,7 +4,7 @@ name: {full: A Song Written in Wax}
 type: scenario
 subType: adventure
 description: "An Order scholar waits on the ridge above the Singing Tarn for a still night, with a clerk who writes music and wax for his guards' ears, while below him a mother sits at the shore for a son the Wardens say is not dead."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [sngngtrn, drenavrspn, eshalshldg]

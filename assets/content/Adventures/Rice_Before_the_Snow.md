@@ -4,7 +4,7 @@ name: {full: Rice Before the Snow}
 type: scenario
 subType: adventure
 description: "Zenjai Tsuiwo will put his 1,500 spears behind whichever bloc fills the granaries of the north before the first snow, and the Strait and the loyalists have each promised rice that a party hired to carry or count it may find is not there."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [buiwu, zenjai, hawu, yanwu]

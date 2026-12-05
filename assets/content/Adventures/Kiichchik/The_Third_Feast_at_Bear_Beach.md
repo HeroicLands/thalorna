@@ -4,7 +4,7 @@ name: {full: The Third Feast at Bear Beach}
 type: scenario
 subType: adventure
 description: "The Bear House gives its third great feast of the winter at Bear Beach, the Eagle House has one season to answer it or lose the first seat on the Cedar coast, and every house that eats at either fire is choosing a side in a quarrel nobody will name aloud: where the Bear House's wealth comes from."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [lamekis, tsilkasis, malkisis, gwemlasis, yumisrgn, kelwanukrgn, tikoqhipay]

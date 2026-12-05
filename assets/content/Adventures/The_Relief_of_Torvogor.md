@@ -4,7 +4,7 @@ name: {full: The Relief of Torvogor}
 type: scenario
 subType: adventure
 description: "The quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes, and a Host scout has found a track at the marsh edge that stops at a bank with no crossing."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [trvgrfrt, zvekbregad]

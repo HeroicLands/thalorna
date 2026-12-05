@@ -4,7 +4,7 @@ name: {full: Plumes Before the New Fire}
 type: scenario
 subType: adventure
 description: "The round of fifty-two years is near its turning, the heartland's four realms are spending what each holds to change or keep the choice of the next Q'emul Tq'an, and a Sun Lord of Kul'taq'an needs feathers that the river towns of Shelem have not decided to sell him."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:

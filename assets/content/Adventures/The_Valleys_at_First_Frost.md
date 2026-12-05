@@ -4,7 +4,7 @@ name: {full: The Valleys at First Frost}
 type: scenario
 subType: adventure
 description: "At the first frost the Ghotakur men go north to mend the wall in the forest, and a starving Savaghur camp comes to the mouth of a Ghotakur valley that the two tribes have fought over for three generations."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [hskrrgn, gwtkrrgn]

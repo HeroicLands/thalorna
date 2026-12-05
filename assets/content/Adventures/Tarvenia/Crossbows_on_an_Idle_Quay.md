@@ -4,7 +4,7 @@ name: {full: Crossbows on an Idle Quay}
 type: scenario
 subType: adventure
 description: "A company from the High King's own valley waits on Valthari's idle quay for a ship the seamen's strike will not sail, and the forfeit on its contract is the day a Valthari house calls a note on the old king's house."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [valthari, charterhall, vlthrshpyrds]

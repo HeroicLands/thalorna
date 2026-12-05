@@ -4,7 +4,7 @@ name: {full: The Roof Beneath the Ice}
 type: scenario
 subType: adventure
 description: "A day north of the last burned farm the ice at a lake's heart will not melt, and whatever lies under it is looking up."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [dvilgvatan, driskborg]

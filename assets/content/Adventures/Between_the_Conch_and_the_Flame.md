@@ -4,7 +4,7 @@ name: {full: Between the Conch and the Flame}
 type: scenario
 subType: adventure
 description: "At a river burning-stair the urns come home too light, and the dead stand in the shallows at dusk waiting for a conch that is late."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [dahanaghat, naughat]

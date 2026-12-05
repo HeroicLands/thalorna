@@ -4,7 +4,7 @@ name: {full: The Harvest Pay}
 type: scenario
 subType: campaign
 description: "A campaign frame for the season from the late rain to the snow on the passes, when a short harvest leaves the Hosts' pay in doubt, every prince fears that a Host will change sides, and the barns, the ledgers and the forts of Velanthia are all part of the reckoning."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [velanthrgn, zhtvsh, frrygrnry, tvskvsh, brlvsh, brvvsh, bnnrfld]

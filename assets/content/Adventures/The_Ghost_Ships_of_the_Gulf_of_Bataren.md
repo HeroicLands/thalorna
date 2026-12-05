@@ -4,7 +4,7 @@ name: {full: The Ghost Ships of the Gulf of Bataren}
 type: scenario
 subType: adventure
 description: "The hulls without lights that stop ships in the Gulf of Bataren belong to an underwriter whose house insures both the Élavendren and the Provénzian fleets, and the masters they search keep silent because the searchers found what they were carrying."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [batarengulf, batarencity]

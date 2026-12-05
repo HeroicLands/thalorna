@@ -4,7 +4,7 @@ name: {full: The Curse of Mount Hidraven}
 type: scenario
 subType: adventure
 description: "The foothill villages under Mount Hidraven dream badly and their flocks sicken, because a survey the crown sealed in secret went up the Áelendan mountain as pilgrims, fouled the great spring and left a dead man in the ice with the great seal in his satchel."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [hydravenmnt, batarencity]

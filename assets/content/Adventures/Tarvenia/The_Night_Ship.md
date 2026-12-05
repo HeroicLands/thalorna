@@ -4,7 +4,7 @@ name: {full: The Night Ship}
 type: scenario
 subType: adventure
 description: "A ship from Threskon sells salt to Durvolka's curing houses outside the bay at night, and the silver it earns is buying the herring crews' votes for a seat at the Long Table that would cut the crown's price and the crown's purse."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [durvolka, threskon]

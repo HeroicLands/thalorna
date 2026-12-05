@@ -4,7 +4,7 @@ name: {full: The Siege of Válaren}
 type: scenario
 subType: adventure
 description: "Three hulls without colors off Válaren have frozen the city's credit so that no house can lend to the crown, and the merchant who hired them is a client of the First Peer, whose Council the crown must then ask for a levy."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [valarencity, kalveza]

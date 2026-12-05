@@ -4,7 +4,7 @@ name: {full: The Rite Before the Wedding}
 type: scenario
 subType: adventure
 description: "In Hilen the heir of Olkassa wants the field where legion killed legion settled by Sélmoros's rite before he marries the Grain House's daughter, and the Grain House has sold the field's next three harvests to the throne."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [olcassafld, hylen, aravantia, messora, polthara]

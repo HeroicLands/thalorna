@@ -4,7 +4,7 @@ name: {full: A Lamp Offered by Dry Hands}
 type: scenario
 subType: adventure
 description: "A causeway of steady lamps runs into a forest city at dusk, and the courteous dead who tend them hold out a flame to every traveler."
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: [sorhupur, bharavaban]
