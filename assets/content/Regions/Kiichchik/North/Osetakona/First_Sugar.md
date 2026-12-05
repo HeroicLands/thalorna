@@ -56,5 +56,5 @@ The Rapids People are the Grove's second nation, and they are tired of being sec
 [[lore-osetakonaclt|Osetakona]]
 : the culture, and the story of the first sugar
 
-[[scenario-coppersouth|Copper Going South]]
+[[scenario-coppersouth|Copper Going South]]{.show}
 : a scenario set here

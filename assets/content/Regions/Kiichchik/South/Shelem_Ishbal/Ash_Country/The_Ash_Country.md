@@ -94,5 +94,5 @@ The Ash Country quarrels over what comes out of it. The keepers of the storehous
 [[place-thethirst|The Thirst]]
 : the desert to the south-west
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

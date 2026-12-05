@@ -50,4 +50,4 @@ The two lives of the town have begun to meet. This summer the villas on the ridg
 ## See Also {#see-also}
 
 - [[place-thuravelhills|Túravel Hills]] · [[place-provenzrgn|Provénzia Region]]
-- [[scenario-frgtnshrnthrvlhls|The Forgotten Shrine of the Túravel Hills]]
+- [[scenario-frgtnshrnthrvlhls|The Forgotten Shrine of the Túravel Hills]]{.show}

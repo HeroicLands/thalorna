@@ -68,5 +68,5 @@ The last Tellumi rising began in the Shirvan district about 706. A Zhudek acclai
 
 [[place-vurinkarvem|Vurinkarvem]]
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

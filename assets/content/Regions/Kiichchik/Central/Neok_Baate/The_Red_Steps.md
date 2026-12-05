@@ -71,7 +71,7 @@ By the eastern trail from the highland valleys toward the coast, which climbs th
 
 ## See Also {#see-also}
 
-[[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]
+[[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]{.show}
 : a scenario set here
 
 [[place-neokbaatergn|Ne'ok Ba'ate Region]]

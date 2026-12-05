@@ -427,6 +427,6 @@ The date on his tablet is known to everyone who buys from him, and he has nothin
 
 ## Plot Hooks
 
-1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]: his classification runs out at sunset on the fourth day with his goods still in a warehouse, and he asks the people the law can see to help him.
+1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}: his classification runs out at sunset on the fourth day with his goods still in a warehouse, and he asks the people the law can see to help him.
 2. **The buyer's price.** The Shwonong factor [[being-shwnngfctrwng|First Daughter of the Grain-Factor of the Clan of Scales at the Open Door, near Wongsen]] offers less each day, and the merchant wants a party to find a second buyer before the date.
 3. **The extension.** The Warden's office has taken his request for an extension, and he wants a party to learn which desk of the commercial administration holds it.

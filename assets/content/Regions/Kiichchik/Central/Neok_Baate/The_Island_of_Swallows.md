@@ -59,5 +59,5 @@ The war canoes carry more than escorts. Sealed gourds come out to the island fro
 [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]]
 : the goddess of the island's spring
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

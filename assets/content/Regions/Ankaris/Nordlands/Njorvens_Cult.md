@@ -61,5 +61,5 @@ The cult is at work on the coast now. Some coastal clans have turned from the [[
 [[lore-njordurritlbinding|The Ritual of Binding]]
 : the rite the cult stands against
 
-[[scenario-groascmpgn|Tvarninda's Campaign]]
+[[scenario-groascmpgn|Tvarninda's Campaign]]{.show}
 : the campaign in which the cult is an active faction

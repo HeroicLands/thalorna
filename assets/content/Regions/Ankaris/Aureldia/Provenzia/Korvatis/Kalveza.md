@@ -49,4 +49,4 @@ Kalveza is busy on Válaren's fear. With hulls without colors seen off the south
 
 ## See Also {#see-also}
 
-- [[place-jalnazdal|Jalnasdal]] · [[place-valarencity|Válaren City]] · [[skill-provnzlng|Provenzal]] · [[scenario-siegevalrn|The Siege of Válaren]]
+- [[place-jalnazdal|Jalnasdal]] · [[place-valarencity|Válaren City]] · [[skill-provnzlng|Provenzal]] · [[scenario-siegevalrn|The Siege of Válaren]]{.show}

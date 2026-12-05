@@ -97,5 +97,5 @@ An Order fellow at Liranel is hiring guards to go to the Wrought Hollow on a moo
 ## See Also {#see-also}
 
 - [[place-elavendre|Élavendre]] · [[lore-flksenali|Senali]] · [[lore-aralwen|Araelwen]] · [[place-darvenaroad|The Darvena Road]]
-- [[scenario-crpntrsnght|The Carpenters' Night]], a scenario set here
-- [[scenario-grvthtsntrs|The Grove That Is Not Ours]], a scenario set here
+- [[scenario-crpntrsnght|The Carpenters' Night]]{.show}, a scenario set here
+- [[scenario-grvthtsntrs|The Grove That Is Not Ours]]{.show}, a scenario set here

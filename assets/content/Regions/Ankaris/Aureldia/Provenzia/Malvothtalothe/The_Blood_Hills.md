@@ -28,7 +28,7 @@ East of [[place-belsaren|Belsaren]], the hills rise in long bare ridges grazed b
 
 The **Blood Hills** are a [[lore-bloodfield|blood-field]] made by [[lore-bloodhillsbtl|the battle]] in which the [Cohorts of Gashang]{.name data-type="affiliation"} of [[affiliation-blackflame|the Black Flame]] and the [Knights of the Sacred Forge]{.name data-type="affiliation/order"} destroyed each other about 248 AF. Its kind is a **dread**: the field returns what was felt on it, and what was felt on these slopes was the unease of a line that knew it was losing and could not leave.
 
-The field is moderately thin. A traveler who lingers on the ridges feels ranks drawn up on the slope above him and does not see them, and by dusk the feeling has become a conviction that the line will break in his direction. On the slope the legend gives the [[scenario-maulgashng|maul]], ember-lights show after dark, flickering where nothing burns. Around the cave shrine, where the Flame still keeps the night of the battle, the field is thin enough that the lights have been followed.
+The field is moderately thin. A traveler who lingers on the ridges feels ranks drawn up on the slope above him and does not see them, and by dusk the feeling has become a conviction that the line will break in his direction. On the slope the legend gives the [[scenario-maulgashng|maul]]{.show}, ember-lights show after dark, flickering where nothing burns. Around the cave shrine, where the Flame still keeps the night of the battle, the field is thin enough that the lights have been followed.
 
 ## How the Place Is Treated
 
@@ -47,17 +47,17 @@ The hills have more visitors than they want. The outlaws of Keravel Vale shelter
 ## Hooks {#hooks}
 
 - **The bandits' ground.** The outlaws of Keravel Vale shelter in the hills. A party sent after them must decide whether to follow.
-- **The map.** A party carrying the lord of Ilovren's map climbs into the field toward the shrine ([[scenario-firsbldhls|The Fires of the Blood Hills]]).
-- **The shrine.** The cave's gate, its fire pits, its altar and its guardian stand between a seeker and the maul ([[scenario-maulgashng|Maul of Gashang]]).
-- **The campaign.** The hills are the end of the vale's raiding season ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]).
+- **The map.** A party carrying the lord of Ilovren's map climbs into the field toward the shrine ([[scenario-firsbldhls|The Fires of the Blood Hills]]{.show}).
+- **The shrine.** The cave's gate, its fire pits, its altar and its guardian stand between a seeker and the maul ([[scenario-maulgashng|Maul of Gashang]]{.show}).
+- **The campaign.** The hills are the end of the vale's raiding season ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}).
 - **The second vigil.** A Forge knight keeping the battle-night vigil is joined by something that keeps it with him. He asks for another knight to stand beside him.
 - **The maul.** Someone has found a way through the cave's traps without the blood the first gate demands.
 
 ## See Also {#see-also}
 
 - [[lore-bloodhillsbtl|The Battle of the Blood Hills]]—the battle that made it
-- [[weapongear-gashangmaul|The Maul of Gashang]]—the relic the cave keeps, and [[scenario-maulgashng|the adventure at its shrine]]
+- [[weapongear-gashangmaul|The Maul of Gashang]]—the relic the cave keeps, and [[scenario-maulgashng|the adventure at its shrine]]{.show}
 - [[place-ceravelvale|Keravel Vale]]
 - [[lore-bloodfield|Blood-fields]]—what a dread is
-- [[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]—a scenario set here
-- [[scenario-firsbldhls|The Fires of the Blood Hills]]—a scenario set here
+- [[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}—a scenario set here
+- [[scenario-firsbldhls|The Fires of the Blood Hills]]{.show}—a scenario set here

@@ -41,5 +41,5 @@ The War Chief answers the Velanthian river-princes' agents directly, because the
 [[place-thornwald|Thornwald]]
 : The Velanthian reach it stands in
 
-[[scenario-gthsthdbrg|The Gatehouse at Theodburg]]
+[[scenario-gthsthdbrg|The Gatehouse at Theodburg]]{.show}
 : a scenario: the heir of Brevavesh's bid to hold the shared fort at Theodburg again with a forest war-band

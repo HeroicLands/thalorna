@@ -109,7 +109,7 @@ The brigands did not take the House Valdris convoy, and they did not see where i
 ## Hooks {#hooks}
 
 - **The tribute.** A merchant hires a party to drive or guard a load through Ravenswood. The brigands will stop it at the wood's edge, and the sum is double if Órashkar's mark is on the wagons. The party can pay, go round by the hills, or fight a camp whose sentries are nervous and whose fire never goes out.
-- **Órashkar's road.** Órashkar Naulakit asks a party to ride the eastern road with him after the vanished convoy, and the brigands hear of it before the party reaches the wood ([[scenario-vldrscrvn|The Valdris Caravan]]).
+- **Órashkar's road.** Órashkar Naulakit asks a party to ride the eastern road with him after the vanished convoy, and the brigands hear of it before the party reaches the wood ([[scenario-vldrscrvn|The Valdris Caravan]]{.show}).
 - **The guards' contract.** The factor of House Valdris hires a party to ride with the armed men who go into the wood, or to hold them back. Armed men who ride into a wood to take goods back risk the house's charter, because a Bizarian charter does not survive private revenge, and an arbitrator judges how the ride was made and against whom.
 - **The thing in the wood.** The priests of the Aureldian faiths offer for a fee to try to settle what the spirit is. The brigands have not accepted.
 
@@ -124,7 +124,7 @@ The brigands did not take the House Valdris convoy, and they did not see where i
 [[being-shdwstlk|Shadowstalker]]
 : the spirit that hunts the wood's sentries
 
-[[scenario-vldrscrvn|The Valdris Caravan]]
+[[scenario-vldrscrvn|The Valdris Caravan]]{.show}
 : the adventure of the shipment that vanished in the wood
 
 [[place-byzariargn|Bizaria]]

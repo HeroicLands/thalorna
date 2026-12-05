@@ -81,5 +81,5 @@ The gallery lies below the level of the lower basin, at the foot of an old pilgr
 [[lore-theshadow|The Shadow]]
 : the chaos from outside creation
 
-[[scenario-drywellshirvn|The Well That Reads]]
+[[scenario-drywellshirvn|The Well That Reads]]{.show}
 : a scenario set here

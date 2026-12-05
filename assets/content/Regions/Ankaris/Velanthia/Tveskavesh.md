@@ -73,8 +73,8 @@ The town grew from a stable at the foot of the range where the drovers' escorts 
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]
+[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]{.show}
 : a scenario: the last wagon trains of a short harvest, over a pass where the Host's riders are owed their pay
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt

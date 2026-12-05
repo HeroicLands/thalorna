@@ -46,10 +46,10 @@ Four centuries ago a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Ban
 [[place-dunharargn|Dunhara]]
 : what it goes to
 
-[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]
+[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]{.show}
 : a scenario set here
 
-[[scenario-roadroundwall|The Road Round the Wall]]
+[[scenario-roadroundwall|The Road Round the Wall]]{.show}
 : a scenario set here
 
 [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}

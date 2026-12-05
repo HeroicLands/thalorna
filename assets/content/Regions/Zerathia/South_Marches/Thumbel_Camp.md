@@ -38,5 +38,5 @@ The clan set aside its share of the tribute in a pen beside the cistern, and the
 [[place-longwells|The Long Wells]]
 : the wells the western clans water at
 
-[[scenario-trbtftrdrv|The Tribute After the Drive]]
+[[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}
 : a scenario: the clan's tribute share is gone from its pen, and the party reads the ground at the cistern

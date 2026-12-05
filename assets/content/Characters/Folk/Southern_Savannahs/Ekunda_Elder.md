@@ -420,4 +420,4 @@ The elder sits with the other elders and with [[being-ndowelaeknd|Ndowela nu Ék
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: the elders run the village, refuse both clans' messengers and refuse to say more.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: the elders run the village, refuse both clans' messengers and refuse to say more.

@@ -89,7 +89,7 @@ The holy city of Nartun is the kingdom's one city. Its other people live in temp
 [[place-nartum|Nartun]]
 : the holy city, its seat
 
-[[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]
+[[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]{.show}
 : a scenario set here
 
 # The Truth of the Withering {#truth .secret}

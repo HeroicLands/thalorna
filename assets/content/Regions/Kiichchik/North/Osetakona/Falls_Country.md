@@ -67,5 +67,5 @@ The Falls People host the council and feed it, and they say so. The other nation
 [[place-kahnionrgn|Western Lakes]]
 : the copper country beyond the falls
 
-[[scenario-coppersouth|Copper Going South]]
+[[scenario-coppersouth|Copper Going South]]{.show}
 : a scenario set here

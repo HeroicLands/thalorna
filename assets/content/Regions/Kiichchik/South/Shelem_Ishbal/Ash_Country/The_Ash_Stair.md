@@ -42,7 +42,7 @@ More parties turn back on the Stair than anywhere else in the waste. A party see
 [[place-boilingground|The Boiling Ground]]
 : the next landmark, two days south
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
 
 # The Truth of the Ash Stair {#truth .secret}

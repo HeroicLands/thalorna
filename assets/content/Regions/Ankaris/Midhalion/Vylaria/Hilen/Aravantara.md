@@ -116,7 +116,7 @@ The houses of the province took the war as a family's worst memory. The Praise o
 [[place-granaria|Kelborara]]
 : the grain-market of central Hilen, on the road past the legion's camp
 
-[[scenario-rtbfrwddng|The Rite Before the Wedding]]
+[[scenario-rtbfrwddng|The Rite Before the Wedding]]{.show}
 : a scenario set here
 
 # The Truth of Aravantara {#truth .secret}

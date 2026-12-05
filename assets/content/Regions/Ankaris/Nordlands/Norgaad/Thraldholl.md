@@ -69,5 +69,5 @@ Ashore, the cape works on the people of [[place-vrathavan|Vrathavan]]. Crews cal
 [[lore-theshadow|The Shadow]]
 : what binds the drowned
 
-[[scenario-drownedhallthrld|The Oarsmen of the Lowest Ebb]]
+[[scenario-drownedhallthrld|The Oarsmen of the Lowest Ebb]]{.show}
 : a scenario set here

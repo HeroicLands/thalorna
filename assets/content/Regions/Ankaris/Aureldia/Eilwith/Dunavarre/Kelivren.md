@@ -66,5 +66,5 @@ A hall, a chapel, stables for three hundred horses, an armory and the roll-room,
 [[place-teilvari|Teilvari]]
 : the forest the Order's road goes into
 
-[[scenario-seilvririte|Three Nights for the Hushwood]]
+[[scenario-seilvririte|Three Nights for the Hushwood]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood

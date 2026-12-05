@@ -47,5 +47,5 @@ Traders and families cross the frontier at the landings and villages, and a Varo
 [[being-thrnwldlndng|Landing Trader of Thornwald]]
 : the landing families who trade and marry across the frontier
 
-[[scenario-gthsthdbrg|The Gatehouse at Theodburg]]
+[[scenario-gthsthdbrg|The Gatehouse at Theodburg]]{.show}
 : a scenario: the heir of Brevavesh's bid to hold the shared fort at Theodburg again with a forest war-band

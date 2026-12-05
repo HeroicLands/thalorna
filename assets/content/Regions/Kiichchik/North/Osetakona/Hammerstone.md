@@ -60,5 +60,5 @@ The River People want the copper trade with the [[affiliation-tokchiaska|One Fir
 [[place-tionhsekargn|Southern Rivers]]
 : the River People, who want the copper kept from the One Fire
 
-[[scenario-coppersouth|Copper Going South]]
+[[scenario-coppersouth|Copper Going South]]{.show}
 : a scenario set here

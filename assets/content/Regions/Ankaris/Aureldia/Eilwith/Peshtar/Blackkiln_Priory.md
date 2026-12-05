@@ -60,5 +60,5 @@ The clearing lies a day's walk into the pines from the Ondarethan border posts, 
 [[lore-theshadow|The Shadow]]
 : the danger named in the priory’s darkest tales
 
-[[scenario-blackfireblkkln|Cinders in the Dead Pines]]
+[[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}
 : a scenario: a black fire in a ruined priory and the dead who kneel at its door

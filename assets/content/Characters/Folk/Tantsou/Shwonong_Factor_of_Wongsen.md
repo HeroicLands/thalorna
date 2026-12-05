@@ -429,6 +429,6 @@ Her house's bargains depend on the date, and a merchant who finds a second buyer
 
 ## Plot Hooks
 
-1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]: she names a price for a foreign merchant's goods that is lower than what he owes, and lower each day.
+1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}: she names a price for a foreign merchant's goods that is lower than what he owes, and lower each day.
 2. **The mismatched marks.** A cargo in a warehouse of the quarter carries tax marks that do not match its tally, and she wants a party to learn which clerk of the Warden's office wrote them before her house pays for it.
 3. **The rice barges.** A string of her house's rice barges waits at the quays for a seal, and she wants a party to carry the paper that releases them.

@@ -64,5 +64,5 @@ What the deck gives, it gives only afloat. A sailor who takes his pay and stays 
 [[place-easternstrt|The Eastern Strait]]
 : the strait between Tantsou and the archipelago
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

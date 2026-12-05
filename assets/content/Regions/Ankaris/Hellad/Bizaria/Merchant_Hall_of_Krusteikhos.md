@@ -26,7 +26,7 @@ The floor is the exchange, and it is also where the League council sits. Krustei
 - **The clerks of the Hall**, who know the old text of the Compact well enough to hear a clause go by that is not in it, and who teach the apprentices at the [Dedication of the Apprentice]{.name data-type="lore/custom"}. They hold that a bond sealed twice is closed twice.
 - **The bankers of Krusteikhos**, who sit in the Hall and hold the grain contracts with [[place-velanthrgn|Velanthia]], so that the council's votes on tolls, forts and the joint army are taken where the city's loans are written.
 - **The Warden of the Weights** of Krusteikhos, who keeps the city's standard.
-- **Petitioners at the door.** A matter that will not go away is brought to the Hall's door, and the council has sent an official across the League to be rid of one ([[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]).
+- **Petitioners at the door.** A matter that will not go away is brought to the Hall's door, and the council has sent an official across the League to be rid of one ([[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]{.show}).
 
 ## The Present {#present}
 

@@ -77,5 +77,5 @@ He cannot make a remote post self-sufficient; relief and supplies must still com
 3. Kaerwiind needs the garrison’s accounts and daybook carried down before snow.
 
 :::secret {title="The adventure’s truth"}
-The Hangman takes Hardwik while he writes the daybook. He remains alive in the tower’s roof-room, roped under the arms above his own table. The drip through the ceiling comes from his watering. He knows that the pay-vault door is a dry-set slab beside the mason’s mark. A party reaching him early earns the revelation that the hung are alive. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]].
+The Hangman takes Hardwik while he writes the daybook. He remains alive in the tower’s roof-room, roped under the arms above his own table. The drip through the ceiling comes from his watering. He knows that the pay-vault door is a dry-set slab beside the mason’s mark. A party reaching him early earns the revelation that the hung are alive. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}.
 :::

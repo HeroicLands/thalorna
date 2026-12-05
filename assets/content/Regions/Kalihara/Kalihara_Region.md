@@ -76,7 +76,7 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 
 [[place-vaelukoa|Vaelukoa]]
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here
 
 [[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|the Ankarian Trade at the Ports]]

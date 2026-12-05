@@ -63,8 +63,8 @@ The palace keeps a failing old man and the whole court's attention. [[being-zrml
 [[place-aulpnpstmm|Ombalon]]
 : the Epistémion's inner seat, sharing the hill
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here

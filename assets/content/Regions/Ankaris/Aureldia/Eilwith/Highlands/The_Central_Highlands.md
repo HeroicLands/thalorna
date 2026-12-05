@@ -70,4 +70,4 @@ The rest of the Highlands' people live on scattered steadings and in hamlets of 
 - [[place-stonyford|Stoniford]] · [[place-koldmere|Koldmere]]
 - [[place-eilissa|Lake Eilìssa]]—the great central lake at the Highlands' eastern edge
 - [[place-threesisters|The Three Sisters]]
-- [[scenario-durraskcount|Forty Mares and One Name]]
+- [[scenario-durraskcount|Forty Mares and One Name]]{.show}

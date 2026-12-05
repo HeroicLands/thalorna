@@ -77,5 +77,5 @@ The sick come from the border steadings, while the neighboring shamans refuse he
 3. A former buyer wants Brodet to explain the terms of a bargain before another relative accepts one.
 
 :::secret {title="The adventure’s truth"}
-Ten years ago Gorlen asked Brodet to bind the clan’s dead for his feud. She takes years from buyers to sustain the rooted dead, and the Shadow now feeds through the binding. She cannot release them by her own command. The names woven into her cloth record the buyers; Gorlen’s is first. She fears the opening in the oldest oak. Her cat carries her calls to the grove; use [[being-cat|Cat]] for the animal. The price, the Rooted Chief and the ways to free the dead are in [[scenario-yearsinoaks|Ten Winters in the Bark]].
+Ten years ago Gorlen asked Brodet to bind the clan’s dead for his feud. She takes years from buyers to sustain the rooted dead, and the Shadow now feeds through the binding. She cannot release them by her own command. The names woven into her cloth record the buyers; Gorlen’s is first. She fears the opening in the oldest oak. Her cat carries her calls to the grove; use [[being-cat|Cat]] for the animal. The price, the Rooted Chief and the ways to free the dead are in [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}.
 :::

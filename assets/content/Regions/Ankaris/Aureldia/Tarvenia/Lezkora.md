@@ -68,5 +68,5 @@ Lezkora is older than anything written about it, and its name is a word of the o
 - [[place-horngorge|The Horn Gorge]]—the gorge below the plateau
 - [[place-harkatalor|Harkatalor]]—the castle of the kings of Asturath at the city's north end
 - [[place-thumbalero|Thumbalero]]—the pilgrims' path to the temple's fire
-- [[scenario-trmsnwrtng|The Terms in Writing]]—a scenario: the terms of the crown copied fair and carried to Lezkora
-- [[scenario-whlhrthbrns|While the Hearth Burns]]—the campaign frame: the season before the next High King is elected
+- [[scenario-trmsnwrtng|The Terms in Writing]]{.show}—a scenario: the terms of the crown copied fair and carried to Lezkora
+- [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}—the campaign frame: the season before the next High King is elected

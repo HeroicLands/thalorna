@@ -105,13 +105,13 @@ Pashinar's main street is the foot of the old military road over Qalirel's pass,
 [[affiliation-ashanpnthn|Ashaian Pantheon]]
 : the eastern religious tradition
 
-[[scenario-frmnspttn|The Freeman's Petition]]
+[[scenario-frmnspttn|The Freeman's Petition]]{.show}
 : a scenario set here
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : a scenario set here
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here
 
 # The Truth of the Forgetting {#truth .secret}

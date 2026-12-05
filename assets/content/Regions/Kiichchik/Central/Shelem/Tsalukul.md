@@ -52,5 +52,5 @@ The runners of the relay station are paid by the merchant families. A master mer
 [[place-xelemrgn|Shelem Region]]
 : the river-bound jungle
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

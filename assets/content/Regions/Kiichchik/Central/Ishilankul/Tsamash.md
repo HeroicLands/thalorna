@@ -52,5 +52,5 @@ False cacao is moving through the market in quantity. It is made in a workshop i
 [[place-ixilankulrgn|Ish'ilankul Region]]
 : the plateau and its cities
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

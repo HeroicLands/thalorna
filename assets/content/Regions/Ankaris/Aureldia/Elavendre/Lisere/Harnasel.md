@@ -77,5 +77,5 @@ Harnasel is five days' walk from Hendrel along the road, and the road is good un
 [[affiliation-beaconfamlys|The Beacon Families]]
 : the families that keep the lamps
 
-[[scenario-brdfrthdr|Bread for the Door]]
+[[scenario-brdfrthdr|Bread for the Door]]{.show}
 : a scenario set here

@@ -394,10 +394,10 @@ Feels overshadowed by [[being-toradhtaravren|Dame Torad Taravren]], whose distin
 ## Plot Hooks
 
 The names
-: At [[place-zhowen|Zhowen]], a permission to cross names the petitioner and two attendants. Arren claims the place behind the ambassador and resents any suggestion that Torad should have it, and the party can settle the list with him, Torad and the translator ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+: At [[place-zhowen|Zhowen]], a permission to cross names the petitioner and two attendants. Arren claims the place behind the ambassador and resents any suggestion that Torad should have it, and the party can settle the list with him, Torad and the translator ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 
 The bridge foot
-: On the morning of the hearing, Arren means to stand behind the ambassador whether the list names him or not. An unnamed member who follows onto the bridge is shot by the archers on the wall, so someone must warn Torad or hold him back before he crosses ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+: On the morning of the hearing, Arren means to stand behind the ambassador whether the list names him or not. An unnamed member who follows onto the bridge is shot by the archers on the wall, so someone must warn Torad or hold him back before he crosses ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 
 The margin
-: A quarrel at the mark-stones of [[place-ukuaraelwen|Úkua-Araelwen]] can become a chance for the ambassador’s guard to show courage. A fight at the boundary damages the embassy’s standing whether or not the Heart is found ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+: A quarrel at the mark-stones of [[place-ukuaraelwen|Úkua-Araelwen]] can become a chance for the ambassador’s guard to show courage. A fight at the boundary damages the embassy’s standing whether or not the Heart is found ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).

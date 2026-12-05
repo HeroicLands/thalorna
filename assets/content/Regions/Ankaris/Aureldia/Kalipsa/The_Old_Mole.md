@@ -62,8 +62,8 @@ The inner face of the mole is a working quay: deep-sea hulls berthed two deep, p
 [[place-lantrnklps|The Lantern of Kalipsa]]
 : the light on the headland across the harbor mouth
 
-[[scenario-oldmoleface|Before the Stone Is Covered]]
+[[scenario-oldmoleface|Before the Stone Is Covered]]{.show}
 : a scenario: a carving laid bare below the harbor stonework, to be copied before the repairs bury it
 
-[[scenario-kalipsahulls|The Third Night and the Spring Count]]
+[[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
 : a scenario: three lost hulls, a disputed pilot roster and a census before the Sea-Law Hall

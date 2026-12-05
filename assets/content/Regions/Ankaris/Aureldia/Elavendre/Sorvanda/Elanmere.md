@@ -61,4 +61,4 @@ The fair itself carries the kingdom's argument up the valley. [[affiliation-clgl
 ## See Also {#see-also}
 
 - [[place-sorvanda|Sórvanda]] · [[place-ellive|Éllive]] · [[affiliation-clgwoodsng|The College of the Wood-Song]] · [[place-kngscut|The King's Cut]]
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here

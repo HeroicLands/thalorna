@@ -54,5 +54,5 @@ The failing comes to Veshvaan as questions for its archive. The silkan convene h
 [[place-thalari|Thal-ari]] and [[place-mirthaan|Mirthaan]]
 : two other sanctuaries of the island
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

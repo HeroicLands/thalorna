@@ -83,7 +83,7 @@ It does not act as a creature acts. It wakes, slowly, and as it wakes the sea an
 
 [[affiliation-njorvencult|Njorven's Cult]] venerates the Sea Wraith and means to see it free. It is an active faction in the campaign, and its interest runs directly against the rite: the Ritual requires the hidden coastal temple, a long working, and an invoker who cannot defend himself while working it.
 
-The rite needs all three regalia and will not proceed on two: the Spear of Skraldthira, [[miscgear-crwnwyrm|the Crown of the Wyrm]] and [[miscgear-hornnjordur|the Horn of Hafvald]]. It needs the hidden coastal temple. It needs spiritual and material preparation, and the spiritual half falls on the invoker personally. Then it needs holding. The climax of [[scenario-groascmpgn|Tvarninda's Campaign]] is a defense, not a duel: the party protects someone deliberately helpless while Njorven's minions, the rival factions and the foreign invaders all arrive at once. A party that has the regalia and no allies does not finish it, because the temple cannot be held by a party alone; the sealing turns on having brought Malagna's fractured clans far enough together that the ground can be held at all.
+The rite needs all three regalia and will not proceed on two: the Spear of Skraldthira, [[miscgear-crwnwyrm|the Crown of the Wyrm]] and [[miscgear-hornnjordur|the Horn of Hafvald]]. It needs the hidden coastal temple. It needs spiritual and material preparation, and the spiritual half falls on the invoker personally. Then it needs holding. The climax of [[scenario-groascmpgn|Tvarninda's Campaign]]{.show} is a defense, not a duel: the party protects someone deliberately helpless while Njorven's minions, the rival factions and the foreign invaders all arrive at once. A party that has the regalia and no allies does not finish it, because the temple cannot be held by a party alone; the sealing turns on having brought Malagna's fractured clans far enough together that the ground can be held at all.
 
 And what it buys is a reprieve of the same kind the last one bought. Everyone who works the rite knows that.
 
@@ -126,5 +126,5 @@ Creativity
 [[miscgear-sprsigrid|The Spear of Skraldthira]] · [[miscgear-crwnwyrm|the Crown of the Wyrm]] · [[miscgear-hornnjordur|the Horn of Hafvald]]
 : the three regalia
 
-[[scenario-groascmpgn|Tvarninda's Campaign]]
+[[scenario-groascmpgn|Tvarninda's Campaign]]{.show}
 : the campaign that ends at the coastal temple

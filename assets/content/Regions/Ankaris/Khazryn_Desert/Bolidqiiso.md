@@ -100,7 +100,7 @@ This season the doorway stands clear to its sill, and the street will close agai
 [[lore-roadnights|The Nights of the Road]]
 : Uruvolun's tale of the street sold twice
 
-[[scenario-wludwtchmn|The Watchman beneath Vulud]]
+[[scenario-wludwtchmn|The Watchman beneath Vulud]]{.show}
 : a scenario set here
 
 # The Truth of Bolidqiiso {#truth .secret}

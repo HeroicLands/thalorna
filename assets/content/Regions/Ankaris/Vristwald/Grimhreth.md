@@ -63,5 +63,5 @@ The Skathwald villages spend on their walls and stand their watches whether or n
 [[place-grimak|Grimak]]
 : a nest the Skathwald villages burned
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw

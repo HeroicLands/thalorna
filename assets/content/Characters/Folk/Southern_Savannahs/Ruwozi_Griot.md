@@ -423,4 +423,4 @@ The griot attends the paramount, [[being-nzoburwz|Nzobu Ruwozi]], and answers a 
 
 ## Plot Hooks
 
-1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: the griot sits near Nzobu at the sitting and answers what the record holds.
+1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: the griot sits near Nzobu at the sitting and answers what the record holds.

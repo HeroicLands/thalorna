@@ -87,7 +87,7 @@ At Herthema the company's quarrels go on without it. The Keeper of the Roll of t
 
 - **The coast company in the March.** Prámiza Mozkarreta hires a party to ride the March's valleys ahead of the season and tell her what her baron's neighbors think of her contract.
 - **The struck file-leader.** Prámiza wants to know who in the Council of Herthema arranged the striking, and what they gain.
-- **The war pass.** [[scenario-greenbough|The Green Bough]] turns in part on what Kraveldo's contract with its baron says.
+- **The war pass.** [[scenario-greenbough|The Green Bough]]{.show} turns in part on what Kraveldo's contract with its baron says.
 
 ## See Also {#see-also}
 

@@ -62,5 +62,5 @@ The village lies a day's climb east of the head of [[place-klhrsthstr|the Southe
 [[place-mirthaan|Mirthaan]]
 : the sanctuary that trains the wind-stone custodians
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

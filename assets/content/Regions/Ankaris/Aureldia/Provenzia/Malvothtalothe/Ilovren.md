@@ -35,15 +35,15 @@ Kilan is a secret devotee of [[affiliation-blackflame|the Black Flame]]. The gro
 
 ## Hooks {#hooks}
 
-- **The grove at the new moon.** A letter from the outlaws' cave names a meeting in the grove near Ilovren ([[scenario-webdeceit|The Web of Deceit]]).
+- **The grove at the new moon.** A letter from the outlaws' cave names a meeting in the grove near Ilovren ([[scenario-webdeceit|The Web of Deceit]]{.show}).
 - **The late patrol.** An archer of Kilan's household asks a party to ride the Belsaren road on a night she knows the patrol will be sent late.
 
 ## See Also {#see-also}
 
-[[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]
+[[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}
 : the campaign that sets the lordship in its vale
 
-[[scenario-webdeceit|The Web of Deceit]]
+[[scenario-webdeceit|The Web of Deceit]]{.show}
 : the adventure's part that confronts Kilan
 
 [[place-belsaren|Belsaren]]

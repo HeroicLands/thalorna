@@ -53,4 +53,4 @@ imagines a lasting peace would be good news.
 ## See Also {#see-also}
 
 - [[place-tiravellake|Lake Tiravel]] · [[place-provenzrgn|Provénzia Region]]
-- [[scenario-hndsrdngssn|Hands for the Raiding Season]]
+- [[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}

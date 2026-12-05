@@ -57,5 +57,5 @@ Beit-Shofár waits on an old man, a young woman and a rumor from the north. The 
 [[affiliation-ashanpnthn|Ashaian Pantheon]]
 : the gods Ataros stands among
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

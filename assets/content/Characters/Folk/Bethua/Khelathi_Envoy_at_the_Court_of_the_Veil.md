@@ -430,5 +430,5 @@ In Bethura he is a guest of the Court of the Veil and sits beside [[being-aselia
 :::secret {title="The mediators' errand"}
 **For the GM:** The mediators of the [[affiliation-genzetpalu|Genzet'Palu]] sent him, and the bureaus did not. He has two errands: to learn whether the Metrissa means to sell, which decides whether the private lots go on, and to see that nobody at the Court learns of them first. He serves the mediators and reports to them.
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: he asks for the audience, and he is the man whose master the Court wants named.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: he asks for the audience, and he is the man whose master the Court wants named.
    :::

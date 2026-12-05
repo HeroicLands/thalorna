@@ -90,7 +90,7 @@ Between about 418 and 425 the Orzas Arzanas founded [[affiliation-tevran|the Tev
 [[affiliation-vylarinmpr|Vilérian Empire]]
 : the empire whose Orzas grants the charter
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
 # The Truth of Elissara {#truth .secret}

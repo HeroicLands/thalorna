@@ -42,7 +42,7 @@ The trail is a mule's width, marked by cairns above the tree line and by blazes 
 
 Nobody taxes the pass. The Princess of Gefavel's writ runs to the last valley farm and no further. Above it the mountain is the ground of the [[affiliation-aelndntrbs|Áelendan Tribes]], and the tribes' watchers see who comes up. They let shepherds and pilgrims by, and they turn back anyone with instruments or with an interest in the springs. On the far side the [[affiliation-alndnwrdns|Áelendan Wardens]] keep the way down into Sórvanda.
 
-This season the tribes have set a closer watch on the paths up to the springs. The shepherds tell of bad dreams on the high ground, two flocks have sickened, and a pilgrim who went up came down without speaking ([[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]).
+This season the tribes have set a closer watch on the paths up to the springs. The shepherds tell of bad dreams on the high ground, two flocks have sickened, and a pilgrim who went up came down without speaking ([[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]{.show}).
 
 ## Dangers {#dangers}
 

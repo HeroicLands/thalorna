@@ -72,5 +72,5 @@ The Racecourse is where the city shouts, and every claimant to the next reign wa
 [[affiliation-ethloi|Ethloi]]
 : the Golds, the Gilded houses' faction
 
-[[scenario-hlfwrdshrt|Half a Ward Short]]
+[[scenario-hlfwrdshrt|Half a Ward Short]]{.show}
 : a scenario set here

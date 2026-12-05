@@ -53,5 +53,5 @@ What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Kh
 [[place-sandvsmdr|The Sandva-samedra]]
 : the western sea
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

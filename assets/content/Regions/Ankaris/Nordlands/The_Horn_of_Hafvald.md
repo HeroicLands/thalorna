@@ -32,5 +32,5 @@ Binding actually invokes.
 
 ## See Also
 
-- [[scenario-groascmpgn|Tvarninda's Campaign]] · [[being-njorven|Njorven]]
+- [[scenario-groascmpgn|Tvarninda's Campaign]]{.show} · [[being-njorven|Njorven]]
 - [[lore-njordurritlbinding|The Ritual of Binding]]

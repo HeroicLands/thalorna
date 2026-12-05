@@ -64,8 +64,8 @@ A stranger may come in and listen to any hearing, and a stranger who has a dispu
 [[affiliation-bondsyndcts|The Bond Syndicates]]
 : the syndicates whose bonds come before it
 
-[[scenario-kalipsahulls|The Third Night and the Spring Count]]
+[[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
 : a scenario: three lost hulls, a disputed pilot roster and a census before the Sea-Law Hall
 
-[[scenario-sprngsttng|The Spring Sitting of 720]]
+[[scenario-sprngsttng|The Spring Sitting of 720]]{.show}
 : a scenario set here

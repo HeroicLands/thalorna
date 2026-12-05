@@ -41,5 +41,5 @@ There is no garrison and no armory. The janpoda has kept no soldiers since the d
 [[place-rajepurjnpd|Rajepur Janpoda]]
 : the land
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

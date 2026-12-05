@@ -104,8 +104,8 @@ The legions took the southern coast about 140 AF and made Valthari an imperial p
 [[affiliation-kngdmstrth|Kingdom of Asturath]]
 : the mountain lords who distrust it
 
-[[scenario-crssbwsndlqy|Crossbows on an Idle Quay]]
+[[scenario-crssbwsndlqy|Crossbows on an Idle Quay]]{.show}
 : a scenario: a crossbow company waiting on Valthari's idle quay
 
-[[scenario-whlhrthbrns|While the Hearth Burns]]
+[[scenario-whlhrthbrns|While the Hearth Burns]]{.show}
 : the campaign frame: the season before the next High King is elected

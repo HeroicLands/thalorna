@@ -424,4 +424,4 @@ The Elder sits in the elders' circle with Headman [[being-mbareloddrmb|Mbarelo o
 
 ## Plot Hooks
 
-1. [[scenario-trbtftrdrv|The Tribute After the Drive]]: the Elder gives a stranger leave to water, doubts the herders' tale and says so.
+1. [[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}: the Elder gives a stranger leave to water, doubts the herders' tale and says so.

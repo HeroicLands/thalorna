@@ -76,10 +76,10 @@ The fire in Kudumel's oldest temple was burning before the empire came to the is
 
 ## See Also {#see-also}
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : the campaign frame of the veterans and the summer session
 
-[[scenario-clsdroll|The Closed Roll]]
+[[scenario-clsdroll|The Closed Roll]]{.show}
 : the proposed hereditary council roll
 
 [[affiliation-qudumel|Kudumel]]
@@ -106,7 +106,7 @@ The fire in Kudumel's oldest temple was burning before the empire came to the is
 [[affiliation-tribestrzd|Tribes of Atarzád]] and [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the two peoples of the Khazrin caravan courts
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a campaign frame for a caravan season from the strait to Kethramír
 
 [[place-taruzelrgn|Taruzel Region]]

@@ -77,5 +77,5 @@ He serves the Faith of Sélmoros and spends his days within hearing of [[being-g
 3. He wants an escort out of the priory when a relief finally comes.
 
 :::secret {title="The adventure’s truth"}
-His record also identifies the officials who paid for the cell. Tamsen feeds the black fire small offerings of his own blood to quiet the dead. It has begun to answer him. He conceals this from visitors and his faith. Patient questioning or the marks of his offerings can expose it; he then asks to be taken out. He has the crypt key and knows that the fire answers to Sarne’s name. If abandoned, he is taken by the fire in the coming autumn. See [[scenario-blackfireblkkln|Cinders in the Dead Pines]].
+His record also identifies the officials who paid for the cell. Tamsen feeds the black fire small offerings of his own blood to quiet the dead. It has begun to answer him. He conceals this from visitors and his faith. Patient questioning or the marks of his offerings can expose it; he then asks to be taken out. He has the crypt key and knows that the fire answers to Sarne’s name. If abandoned, he is taken by the fire in the coming autumn. See [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}.
 :::

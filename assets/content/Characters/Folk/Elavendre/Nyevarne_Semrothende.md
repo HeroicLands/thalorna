@@ -87,7 +87,7 @@ The noble houses whose sons the Order hires, who want the courts to hear their g
 2. **A magistrate who heard it.** A magistrate in a Lirve town has heard a complaint against a Warden and found for the complainant. The Justiciar wants the record brought to Péravel before the tribes hear of it.
 
 :::secret {title="The poacher"}
-A poacher who killed a Warden on Warden ground is a matter the courts must decide not to hear ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]).
+A poacher who killed a Warden on Warden ground is a matter the courts must decide not to hear ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}).
 
 **Hook: the poacher.** A poacher who killed a Warden on Warden ground has come down to the lowland. The Justiciar will not hear the case, and wants the party to understand why before they bring him to her door.
 :::

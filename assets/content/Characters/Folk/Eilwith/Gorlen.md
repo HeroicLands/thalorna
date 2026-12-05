@@ -77,5 +77,5 @@ His daughter seeks a cure for her mother at the hollow. His warriors respect the
 3. The shamans ask travelers to carry an account of the hollow to their gathering.
 
 :::secret {title="The adventure’s truth"}
-Gorlen commissioned the binding of his own clan’s dead to win a feud ten years ago. He knows what Brodet does and conceals his part when he hires the party. He follows them to the cottage with six warriors. The cloth on her loom names him as the first buyer; shamans who hear that evidence cast him out. He pays to recover the cloth and sends warriors after anyone who keeps it. See [[scenario-yearsinoaks|Ten Winters in the Bark]].
+Gorlen commissioned the binding of his own clan’s dead to win a feud ten years ago. He knows what Brodet does and conceals his part when he hires the party. He follows them to the cottage with six warriors. The cloth on her loom names him as the first buyer; shamans who hear that evidence cast him out. He pays to recover the cloth and sends warriors after anyone who keeps it. See [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}.
 :::

@@ -164,5 +164,5 @@ In the free oases the economy is the oasis economy it has always been: dates, pa
 
 [[place-velkunar|Veshkun]]
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

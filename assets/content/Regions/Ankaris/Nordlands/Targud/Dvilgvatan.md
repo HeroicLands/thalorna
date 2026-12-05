@@ -66,5 +66,5 @@ The kingdom does not act on it. The wardens of [[place-driskborg|Draskborg]] see
 [[lore-burningeast|The Burning of the East]]
 : the war that made the ground
 
-[[scenario-lakelooksback|The Roof Beneath the Ice]]
+[[scenario-lakelooksback|The Roof Beneath the Ice]]{.show}
 : a scenario set here

@@ -53,8 +53,8 @@ Beyond the cities there are giant camel spiders at every well, bone scorpions in
 - An Uruvol band has found that a street of Vulud has opened this season and is selling the news to two buyers at once.
 - A salt-cutter's son broke through the crust at Evod and found a dry stair going down. His father wants to know whether he was lying.
 - The tribe that holds Kelod wants it cleared, and nobody of theirs will go down.
-- A caravan cut off in the Long Dry reaches an owned spring whose well is chained shut, and something under the stone is winding up a rope: [[scenario-weightwell|The Weight upon the Well]].
-- A sandstorm drives treasure hunters into a counting-house of Vulud, where the stone watchman is closing the house: [[scenario-wludwtchmn|The Watchman beneath Vulud]].
+- A caravan cut off in the Long Dry reaches an owned spring whose well is chained shut, and something under the stone is winding up a rope: [[scenario-weightwell|The Weight upon the Well]]{.show}.
+- A sandstorm drives treasure hunters into a counting-house of Vulud, where the stone watchman is closing the house: [[scenario-wludwtchmn|The Watchman beneath Vulud]]{.show}.
 
 ## See Also {#see-also}
 
@@ -85,8 +85,8 @@ Beyond the cities there are giant camel spiders at every well, bone scorpions in
 [[place-bolidqiso|Bolidqiiso]]
 : a counting-house tower of Vulud
 
-[[scenario-sltnthmth|Salt in the Mouth]]
+[[scenario-sltnthmth|Salt in the Mouth]]{.show}
 : a scenario set here
 
-[[scenario-vllysfrstfrst|The Valleys at First Frost]]
+[[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}
 : a scenario set here

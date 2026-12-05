@@ -438,5 +438,5 @@ He is old, and the young riders of his line want horses and a banner.
 3. **The young riders.** His grandsons want to ride with the dovaq this spring, and he wants someone to show them what a union costs.
 
 :::secret {title="What the fifth line saw"}
-The fifth line did not ride on the first raid of this spring, and its white-beards know the four lines drove the March's herd through the Bujalur winter ground on purpose. He will say before the League's captain that the four lines rode and the Bujalur did not, if the League promises the fifth line its spring grass: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+The fifth line did not ride on the first raid of this spring, and its white-beards know the four lines drove the March's herd through the Bujalur winter ground on purpose. He will say before the League's captain that the four lines rode and the Bujalur did not, if the League promises the fifth line its spring grass: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 :::

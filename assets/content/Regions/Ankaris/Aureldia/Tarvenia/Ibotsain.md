@@ -37,8 +37,8 @@ The elders of the village's clans settle what the young dispute, from their memo
 [[affiliation-eskrthsprts|The Spirits of Eskarath]]
 : the faith its shrine belongs to
 
-[[scenario-gftfrldrs|A Gift for the Elders]]
+[[scenario-gftfrldrs|A Gift for the Elders]]{.show}
 : a scenario: a factor's gift and a toll-road over Leparrun's pass
 
-[[scenario-whlhrthbrns|While the Hearth Burns]]
+[[scenario-whlhrthbrns|While the Hearth Burns]]{.show}
 : the campaign frame: the season before the next High King is elected

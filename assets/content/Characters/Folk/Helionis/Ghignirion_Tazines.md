@@ -86,5 +86,5 @@ The older six of the [[affiliation-ctysttshlns|City-States of Helionis]], who ke
 3. **Athletes for the Games.** Kostaros competes at the Games without a voice on the bench, and Ghígnirion wants a victory that the older six cannot ignore. He pays well for an athlete or a trainer who can win one.
 
 :::secret {title="The arsir's seal"}
-In [[scenario-mptyhldkstrs|The Empty Hold]], the arsir is the magistrate who can seal an undertaking that no officer of the city touches the late grain ship before the assembly rules. Ghígnirion is that arsir, and he seals it for any citizen who asks in time, because a bread riot in his year is worse for his seat on the bench than any patron family's anger.
+In [[scenario-mptyhldkstrs|The Empty Hold]]{.show}, the arsir is the magistrate who can seal an undertaking that no officer of the city touches the late grain ship before the assembly rules. Ghígnirion is that arsir, and he seals it for any citizen who asks in time, because a bread riot in his year is worse for his seat on the bench than any patron family's anger.
 :::

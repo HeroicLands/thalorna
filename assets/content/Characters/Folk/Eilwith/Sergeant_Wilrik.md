@@ -77,5 +77,5 @@ His patrol relieves Captain [[being-aldmundhardwik|Aldmund Hardwik]]’s post.
 3. The patrol needs a guide to bring its wounded back through the gorge.
 
 :::secret {title="The adventure’s truth"}
-The relief is taken shortly before the adventurers arrive. Wilrik hangs alive in the cistern with three of his men and two of the garrison. A patrolman in the pine calls for him, and his answer proves the voices belong to living people. Once lowered, he identifies the survivors. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]].
+The relief is taken shortly before the adventurers arrive. Wilrik hangs alive in the cistern with three of his men and two of the garrison. A patrolman in the pine calls for him, and his answer proves the voices belong to living people. Once lowered, he identifies the survivors. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}.
 :::

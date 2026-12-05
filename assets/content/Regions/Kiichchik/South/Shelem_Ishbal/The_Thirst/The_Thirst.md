@@ -89,5 +89,5 @@ The Thirst quarrels over its springs. A party crosses it from spring to spring, 
 [[place-longwinter|The Long Winter]]
 : the frozen south beyond it
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

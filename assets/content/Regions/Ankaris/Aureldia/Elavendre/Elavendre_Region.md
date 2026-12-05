@@ -230,7 +230,7 @@ The Áelendan reckon themselves from the band that came over the eastern pass in
 
 - **The guard's choice.** An Order scholar at [[place-beravel|Péravel]] hires the party to keep him alive for a season in the interior, and the ground he means to reach is an [[lore-aralwen|Araelwen]].
 - **A watch left short.** The Warden watch at [[place-fndr|the Fen Door]] in Lísere is down to one keeper since midwinter, and no relief can come down before the passes open.
-- **The season.** [[scenario-smmrpsttrln|The Summer Past the Tree Line]] gathers the Order's hired guards, the heir's ride to Ésalosa and the Elanmere fair into one season.
+- **The season.** [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show} gathers the Order's hired guards, the heir's ride to Ésalosa and the Elanmere fair into one season.
 - **The Heart.** The Royal Loremaster [[being-aelithraenewyn|Áelithra Énevin]] wants a party to go into Úkua-Araelwen for the [[miscgear-heartofdhirikri|Heart of Dirikri]], and the Wardens know it.
 
 ## See Also {#see-also}
@@ -265,5 +265,5 @@ The Áelendan reckon themselves from the band that came over the eastern pass in
 [[lore-flkkhazar|Khazari]]
 : The second elder race (no known presence in Élavendre)
 
-[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]
+[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario set here

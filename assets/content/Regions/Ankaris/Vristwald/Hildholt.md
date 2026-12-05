@@ -45,5 +45,5 @@ The refuge is the village's open argument. The Other Chief has promised neighbor
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]
 : the wider web of independent villages
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw

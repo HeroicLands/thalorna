@@ -51,5 +51,5 @@ The Cave Mesas are the Turquoise People's frontier with the mountains and the pl
 [[affiliation-tenlaya|Tenlaya]]
 : the Grass People, who come to the eastern mesas to trade
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

@@ -80,6 +80,6 @@ The Order's parties and the lowland lord who would have the tribal ground opened
 
 ## Plot Hooks
 
-1. **The overdue casket.** An envoy bearing a sealed casket for the great council is missing on the road, and the Lodge would welcome it found ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]). Úlmera has not asked for help, and has let it be known that a hand offered in the right way would not be refused.
+1. **The overdue casket.** An envoy bearing a sealed casket for the great council is missing on the road, and the Lodge would welcome it found ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}). Úlmera has not asked for help, and has let it be known that a hand offered in the right way would not be refused.
 2. **An invitation.** A scholar of high reputation, or a party that has earned Áelendan trust, is invited up as a guest, and the invitation says nothing of the terms. Úlmera asks a party to carry it.
 3. **The word from the Door.** The lone Warden at the Fen Door has sent a message by the beacon families of Lísere, and nobody can carry it up to the Lodge before the passes open. Úlmera asks a party to learn what it says.

@@ -65,5 +65,5 @@ Two Shell Chiefs have already sent canoes down the gulf coast, farther than any 
 [[place-hanalxilanrgn|Ha'nal Shi'lan]]
 : the frontier the One Fire contests to the northeast
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

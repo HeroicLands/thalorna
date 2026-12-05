@@ -62,5 +62,5 @@ The houses face the surf behind a bank of driftwood logs that breaks the winter 
 [[lore-nakpulalas|Meeting]]
 : the faith, and the Wild One of Malkisis
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

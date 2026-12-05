@@ -426,4 +426,4 @@ He sits among the elders of the Dorumbe and answers to Headman [[being-mbarelodd
 
 ## Plot Hooks
 
-1. [[scenario-trbtftrdrv|The Tribute After the Drive]]: he receives the party at the cistern, shows the empty pen and wants someone to blame.
+1. [[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}: he receives the party at the cistern, shows the empty pen and wants someone to blame.

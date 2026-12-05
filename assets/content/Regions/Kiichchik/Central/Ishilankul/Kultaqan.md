@@ -70,5 +70,5 @@ The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-its
 [[place-ixilankulrgn|Ish'ilankul Region]]
 : the plateau and its cities
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

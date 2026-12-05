@@ -60,5 +60,5 @@ The Grandmother House kept its ladders up through all nine years of the [Year of
 [[lore-lumaponu|Rain Road]]
 : the faith of the chambers, and the Dry Search
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

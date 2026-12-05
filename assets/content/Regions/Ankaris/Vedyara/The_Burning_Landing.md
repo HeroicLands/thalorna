@@ -58,7 +58,7 @@ A road runs upriver from Naughat along the north bank, a mile of packed earth be
 - **The cell.** The Sabhra of the shrena wants a Chinnasutra cell removed and cannot be seen to, and the cell has chosen the one place nobody searches.
 - **The ember.** A Jvelita has been asked to purge the Landing and arrives to find the pyre-keeper's family watching him from the gallery.
 
-[[scenario-ashthatwouldnottake|Between the Conch and the Flame]] gives these as a five-scene adventure.
+[[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -66,4 +66,4 @@ A road runs upriver from Naughat along the north bank, a mile of packed earth be
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-thresholdkeepers|the Threshold-keepers]]—the passage, and the gap before the pyre
 - [[affiliation-adanshreni|The Adanshreni]] · [[affiliation-twilighths|the Twilight House]]
 - [[place-naughat|Naughat]] · [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]
-- [[scenario-ashthatwouldnottake|Between the Conch and the Flame]]—a scenario set here
+- [[scenario-ashthatwouldnottake|Between the Conch and the Flame]]{.show}—a scenario set here

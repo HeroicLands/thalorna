@@ -57,7 +57,7 @@ them. Nobody has ever taken Válaren by assault.
 first, then credit, then the arrangements that hold the merchant houses to one another. It has happened
 before, and the last time forces unknown held the roads and the water for a quarter of a year, the
 damage done to Válaren's standing outlasted the siege by a generation. See
-[[scenario-siegevalrn|The Siege of Válaren]].
+[[scenario-siegevalrn|The Siege of Válaren]]{.show}.
 
 ## History {#history}
 
@@ -68,5 +68,5 @@ The last blockade is the event the city dates itself by. For a quarter of a year
 ## See Also {#see-also}
 
 - [[place-provenzrgn|Provénzia Region]] · [[place-vylarianse|Vilérian Sea]]
-- [[scenario-siegevalrn|The Siege of Válaren]] · [[scenario-pechszrvln|The Peaches of Zuravlen]]
+- [[scenario-siegevalrn|The Siege of Válaren]]{.show} · [[scenario-pechszrvln|The Peaches of Zuravlen]]{.show}
 - [[affiliation-crownships|The Crown's Ships]], which the Admiral commands from the city

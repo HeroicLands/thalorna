@@ -42,5 +42,5 @@ Mirtelos lies in the land of Kostaros, so its past is the past of the city-state
 [[being-mrtlshrbrcpt|Captain of the Mirtelos Harbor Watch]], [[being-mrtlsqyprtr|Mirtelos Quay Porter]]
 : the watch and the porters of the quays
 
-[[scenario-mptyhldkstrs|The Empty Hold]]
+[[scenario-mptyhldkstrs|The Empty Hold]]{.show}
 : the adventure of the late grain ship and the stopped quays

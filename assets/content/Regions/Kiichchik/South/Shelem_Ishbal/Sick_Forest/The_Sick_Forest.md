@@ -64,5 +64,5 @@ The Sick Forest quarrels over what may leave it. The priests of [[place-xelemcha
 [[place-deadwater|The Dead Water]]
 : the swamps to the south
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

@@ -50,8 +50,8 @@ The [[affiliation-tantsouempr|Empire of Tantsou]] holds that the Vedyari shrenis
 [[doc-tantsouadvguide|Tantsou Adventurer's Guide]]
 : the guide, which opens at the station
 
-[[scenario-doornvrexst|A Door That Has Never Existed]]
+[[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 : a scenario in which a party passes the Scholars' Door into Tantsou
 
-[[scenario-pgrgstrhld|A Page the Register Can Hold]]
+[[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show}
 : an adventure in which the registrar's daughter must hold an account of a party with no caste before it goes down the valley

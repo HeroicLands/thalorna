@@ -92,5 +92,5 @@ Geography sets Salkalon's pattern: two great cities and a working coast of fishi
 [[place-mercavia|Delalara]]
 : the provincial capital
 
-[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]
+[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here

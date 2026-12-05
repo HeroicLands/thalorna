@@ -424,4 +424,4 @@ The Keeper answers to the Ékunda elders and works with [[being-ndowelaeknd|Ndow
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: the Keeper keeps the separate watering days and answers each clan's messengers.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: the Keeper keeps the separate watering days and answers each clan's messengers.

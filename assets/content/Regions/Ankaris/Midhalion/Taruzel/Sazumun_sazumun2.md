@@ -106,13 +106,13 @@ Sazumun's name is the toll's, and the town has always lived by what passes its q
 [[skill-taruzelilng|Taruzeli]]
 : the language and naming tradition
 
-[[scenario-clsdroll|The Closed Roll]]
+[[scenario-clsdroll|The Closed Roll]]{.show}
 : a scenario set here
 
-[[scenario-frmnspttn|The Freeman's Petition]]
+[[scenario-frmnspttn|The Freeman's Petition]]{.show}
 : a scenario set here
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : a scenario set here
 
 # The Truth of the Keel Timber {#truth .secret}

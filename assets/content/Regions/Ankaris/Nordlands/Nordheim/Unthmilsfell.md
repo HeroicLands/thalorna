@@ -82,5 +82,5 @@ The wider north leaves it where it lies. The velvur of [[place-horgsvangur|Horgs
 [[affiliation-nalok|Nalok]]
 : the hidden order that sets the glass
 
-[[scenario-gravealeunthmyl|The Cup for the Empty Chair]]
+[[scenario-gravealeunthmyl|The Cup for the Empty Chair]]{.show}
 : a scenario set here

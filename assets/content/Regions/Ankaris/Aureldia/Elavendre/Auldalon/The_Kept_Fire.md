@@ -59,7 +59,7 @@ The fold lies a day's walk south of the last Áuldalon drove road, where the pon
 
 ## See Also {#see-also}
 
-- [[scenario-drkptfr|The Roll Beneath the Hill]]—a scenario set here
+- [[scenario-drkptfr|The Roll Beneath the Hill]]{.show}—a scenario set here
 - [[lore-elvtribute|The Tribute of Élavendre]]—the war the cohort fought in
 - [[place-auldalon|Áuldalon]] · [[place-valdun|Valdun]] · [[place-beravel|Péravel]]
 - [[affiliation-vylarinmpr|Vilérian Empire]] · [[affiliation-bardicolgs|the Bardic Colleges]]

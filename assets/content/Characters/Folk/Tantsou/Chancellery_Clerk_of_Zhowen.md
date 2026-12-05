@@ -420,6 +420,6 @@ The clerk answers to the scholars of one hall of the chancellery.
 
 ## Plot Hooks
 
-1. [[scenario-flngnwrgn|A Filing in the New Reign]]: two clerks come to the gate of the Dúnavarre embassy's compound for its papers, each for a different hall.
+1. [[scenario-flngnwrgn|A Filing in the New Reign]]{.show}: two clerks come to the gate of the Dúnavarre embassy's compound for its papers, each for a different hall.
 2. **A paper in the wrong hall.** A merchant's filing has gone into the cross-referencing of the old reign, and a clerk offers to find it again for a fee.
 3. **The copy for a fee.** A clerk offers a foreigner a fair copy of a paper in the forms of the chancellery, and the date on the copy matters more than its wording.

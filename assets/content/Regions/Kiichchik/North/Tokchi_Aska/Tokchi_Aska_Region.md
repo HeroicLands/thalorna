@@ -79,5 +79,5 @@ To the north the valley opens into [[place-hanalxilanrgn|Ha'nal Shi'lan]], the w
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

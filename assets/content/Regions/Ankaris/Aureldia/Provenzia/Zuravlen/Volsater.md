@@ -74,4 +74,4 @@ The town has never had so much money or so many enemies. In harvest the boats sa
 ## See Also {#see-also}
 
 - [[place-zuravlenrgn|Zuravlen Region]] · [[place-elthrembis|Eltrembis]]
-- [[scenario-pechszrvln|The Peaches of Zuravlen]]
+- [[scenario-pechszrvln|The Peaches of Zuravlen]]{.show}

@@ -45,4 +45,4 @@ The vale's lords want men from the uplands for the Wiindmarch's levy, and the up
 ## See Also {#see-also}
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-brynhallow|Brinhallow]] · [[place-ashford|Ashford]]
-- [[being-brnwldtnnt|Lake-Shore Tenant of Brinwold]] · [[scenario-reedgillnets|Nets from Both Shores]]
+- [[being-brnwldtnnt|Lake-Shore Tenant of Brinwold]] · [[scenario-reedgillnets|Nets from Both Shores]]{.show}

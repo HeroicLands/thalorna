@@ -41,9 +41,9 @@ A Vilérian collector at Péravel pays for a cohort's standard and does not ask 
 
 ## Hooks {#hooks}
 
-- **The collector.** A Vilérian collector in Péravel pays well for the standard of the cohort lost in the war at Valdun, and says the old soldiers who guard it are the only difficulty ([[scenario-drkptfr|The Roll Beneath the Hill]]).
+- **The collector.** A Vilérian collector in Péravel pays well for the standard of the cohort lost in the war at Valdun, and says the old soldiers who guard it are the only difficulty ([[scenario-drkptfr|The Roll Beneath the Hill]]{.show}).
 
 ## See Also {#see-also}
 
-- [[place-kptfr|The Kept Fire]] · [[being-solkimoslsr|Solkimos]] · [[scenario-drkptfr|The Roll Beneath the Hill]]
+- [[place-kptfr|The Kept Fire]] · [[being-solkimoslsr|Solkimos]] · [[scenario-drkptfr|The Roll Beneath the Hill]]{.show}
 - [[affiliation-vylrnmltry|Vilérian Military]] · [[lore-elvtribute|The Tribute of Élavendre]]

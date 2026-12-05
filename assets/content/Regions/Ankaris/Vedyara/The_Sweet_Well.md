@@ -57,7 +57,7 @@ A track leaves the march road at the wells above [[place-ashvapada|Ashvapada]] a
 - **The bond-market.** A mother arrives at the fort looking for a son sold into its household three dry seasons ago. The Samonta says the boy left.
 - **The Samonta's request.** A messenger from the fort carries the Samonta's letter to a ranking Ritrija of the Maharava's court, asking for a priest to assist with a purgation he does not describe.
 
-[[scenario-sweetwellmadu|A Cup Before Questions]] gives these as a five-scene adventure.
+[[scenario-sweetwellmadu|A Cup Before Questions]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -65,4 +65,4 @@ A track leaves the march road at the wells above [[place-ashvapada|Ashvapada]] a
 - [[affiliation-bhumipal|Bhumipal]]—the kingdom whose Maharava the Samonta serves
 - [[lore-theshadow|The Shadow]]—the chaos from which the thing below came
 - [[place-marchroad|The march road]] · [[place-ashvapada|Ashvapada]]
-- [[scenario-sweetwellmadu|A Cup Before Questions]]—a scenario set here
+- [[scenario-sweetwellmadu|A Cup Before Questions]]{.show}—a scenario set here

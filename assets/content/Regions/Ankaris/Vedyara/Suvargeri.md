@@ -41,5 +41,5 @@ Its masters buy their stones by the year and sell their work through [[affiliati
 [[place-suvargerijnpd|Suvargeri Janpoda]]
 : the land
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

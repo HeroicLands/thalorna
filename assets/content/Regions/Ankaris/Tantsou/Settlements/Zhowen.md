@@ -40,7 +40,7 @@ The four Princes stand in no fixed order. The Prince of [[affiliation-wongsenprv
 
 None of these positions holds for long. In Zhowen a rumor, a shaming or a misfiled petition does as much harm as an army, or more, and a reading of the stars by the right [[lore-tanchei|Tanchei]] can raise a family or destroy it. The rise of a gifted Wandwo, or of a group of them, can tip the balance between the Princes in a season.
 
-When the embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] reaches Zhowen asking for direct relations with the Empire, the Prince of Doulwen takes it up first and openly, for the foreign weight it adds to his hold on the Emperor's ear. The court reads the request as a breach of the Speaker's protocol, since a foreigner reaches the Emperor only through the Speaker, and direct relations ask for a door that has never existed. Granting it would shift power among the Princes, so the game decides the question, not the Emperor. The other three Princes each read the embassy as a move against them, and each works to turn it against its sponsor ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+When the embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] reaches Zhowen asking for direct relations with the Empire, the Prince of Doulwen takes it up first and openly, for the foreign weight it adds to his hold on the Emperor's ear. The court reads the request as a breach of the Speaker's protocol, since a foreigner reaches the Emperor only through the Speaker, and direct relations ask for a door that has never existed. Granting it would shift power among the Princes, so the game decides the question, not the Emperor. The other three Princes each read the embassy as a move against them, and each works to turn it against its sponsor ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 
 In the city the game shows as price and paper. The price of rice in the markets of both shores follows the granaries of Wongsen. The offices on the shores are still at the work of the new reign: each Emperor's reign is its own era of the calendar, and the scholars of the chancellery cross-reference every filing of the old era to the new one ([[lore-clndrstrlgy|Calendar and Astrology]]). A filing that waits in that work can wait a year, and a player in the game can lose by the delay. Rice from Wongsen reaches the city in barges that the Governor's officers hold at the canal locks until the seals are checked, and a barge held there moves the price of rice on both shores.
 
@@ -94,7 +94,7 @@ Zhowen is the capital of the present dynasty. The court reckons the city's years
 
 ## Hooks {#hooks}
 
-- **The petition.** When the Dúnavarre embassy arrives, the Prince of Doulwen's officers need its papers filed in the right office ahead of the cross-referencing that would hold them for a year. Three other households want the papers misfiled, and the clerks of the chancellery are for sale ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+- **The petition.** When the Dúnavarre embassy arrives, the Prince of Doulwen's officers need its papers filed in the right office ahead of the cross-referencing that would hold them for a year. Three other households want the papers misfiled, and the clerks of the chancellery are for sale ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 - **The list.** A servant of a foreign merchant has vanished from the traders' compound, and the merchant believes he was sent to the bridge with a forged permission to be shot. The officers at the bridge foot keep the list.
 - **The rice.** A string of rice barges from Wongsen lies at a canal lock above the city, held by the Governor's officers on a question of seals while the price of rice rises on both shores. Wongsen's factor wants the barges released; a grain merchant who stands to gain from every day they wait wants them held.
 
@@ -121,11 +121,11 @@ Zhowen is the capital of the present dynasty. The court reckons the city's years
 [[lore-castelaws|Caste Laws]]
 : the registry, the classification tablet and the classification of foreigners
 
-[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]
+[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario whose embassy seeks direct relations with the court
 
-[[scenario-flngnwrgn|A Filing in the New Reign]]
+[[scenario-flngnwrgn|A Filing in the New Reign]]{.show}
 : a scenario in which the embassy's papers must reach the right hall of the chancellery before the Speaker's roll closes
 
-[[scenario-doornvrexst|A Door That Has Never Existed]]
+[[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 : a scenario in which a party passes the Scholars' Door into Tantsou

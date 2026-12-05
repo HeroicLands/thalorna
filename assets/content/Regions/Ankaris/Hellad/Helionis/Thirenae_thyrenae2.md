@@ -71,5 +71,5 @@ Thirenae holds three hinterland towns. [[place-khasidon|Khasidon]] sends iron, a
 [[being-thrnrdrclrk|Clerk of the Thordimalon at Thirenae]]
 : the Order's scribe and reader in the town
 
-[[scenario-scndwtnsthrn|The Second Witness]]
+[[scenario-scndwtnsthrn|The Second Witness]]{.show}
 : the adventure of a codex that goes missing from the library before a student's find in it can be witnessed

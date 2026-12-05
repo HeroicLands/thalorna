@@ -38,7 +38,7 @@ It carries the boy's name. The settlers who keep the gate say that the knocker i
 
 ## Hooks {#hooks}
 
-- Khorsád-Vahur pays a party to end the knocking, and the song is all the party has to go on ([[scenario-knockvelkun|The Voice at the Barred Gate]]).
+- Khorsád-Vahur pays a party to end the knocking, and the song is all the party has to go on ([[scenario-knockvelkun|The Voice at the Barred Gate]]{.show}).
 - A cloth-teller of Kethramír sings that the household showed Bernirai the shield on his deathbed, and a party that asks which household is sent from door to door.
 
 :::secret {title="Where the shield lies"}
@@ -53,5 +53,5 @@ The shield never left the gate-court. It lies under the floor of the guard-bench
 [[lore-velkunsong|The Song of the Lost Town]]
 : the boy, the oath and the shield
 
-[[scenario-knockvelkun|The Voice at the Barred Gate]]
+[[scenario-knockvelkun|The Voice at the Barred Gate]]{.show}
 : the night the knocking ends

@@ -121,5 +121,5 @@ Each winter band of the Spruce People holds its own ground, and each comes down 
 [[lore-ostinak|Givers]]
 : the faith: the animals that give themselves, the shaking lodge and the ice in the heart
 
-[[scenario-fatbeforelake|The Fat Before the Lake]]
+[[scenario-fatbeforelake|The Fat Before the Lake]]{.show}
 : a scenario set here

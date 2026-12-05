@@ -58,5 +58,5 @@ This year's feast carries a quarrel the whole north is talking about. The rain c
 [[lore-lumaponu|Rain Road]]
 : the faith whose rites the canyon keeps
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

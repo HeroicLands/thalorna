@@ -71,7 +71,7 @@ Messora has three inns, all on the square's corners. Out of season a party has i
 [[affiliation-olvenia|Faith of Olvenia]]
 : the faith whose shrine the tenants visit at the settling
 
-[[scenario-rtbfrwddng|The Rite Before the Wedding]]
+[[scenario-rtbfrwddng|The Rite Before the Wedding]]{.show}
 : a scenario set here
 
 # The Truth of Messora {#truth .secret}

@@ -72,5 +72,5 @@ Kethramír is the fourth of the seven cities in order of founding, and its wells
 [[place-qudumel2|Kudumel]]
 : the Taruzelian port across the strait where the city's goods are sold
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a campaign frame for a caravan season from the strait to Kethramír

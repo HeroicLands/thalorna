@@ -155,10 +155,10 @@ Velanthia lies on the southeastern side of the thickest Grukar country, which ov
 [[being-skgrdbrshv|Sokogor Dobrashov]]
 : the Host rider who tracks for Sedrovod Fort
 
-[[scenario-rlftrvgr|The Relief of Torvogor]]
+[[scenario-rlftrvgr|The Relief of Torvogor]]{.show}
 : the quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw
 
 [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] and [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]]

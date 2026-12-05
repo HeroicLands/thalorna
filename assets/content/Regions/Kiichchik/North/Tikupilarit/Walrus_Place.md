@@ -47,5 +47,5 @@ Kavrumiq hosts more Messenger Feasts than any other village, and guests come to 
 [[place-tikumanikrgn|Ice Coast]]
 : the coast, the ice edge and the islands
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

@@ -45,5 +45,5 @@ The four realms quarrel over who stands first among them, and the quarrel comes 
 [[place-northkiichchik|Northern Kì'ìch'chik]], [[place-southkiichchik|Southern Kì'ìch'chik]]
 : the northern and southern reaches
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

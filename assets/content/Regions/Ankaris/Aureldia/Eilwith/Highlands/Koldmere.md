@@ -57,5 +57,5 @@ A track runs to Koldmere from Stoniford across the open grazing, a long day on f
 [[place-brynwold|Brinwold]]
 : the Aldorathi hills across the reed-beds
 
-[[scenario-reedgillnets|Nets from Both Shores]]
+[[scenario-reedgillnets|Nets from Both Shores]]{.show}
 : a scenario: a missing boat and the nets two shores cut from one another

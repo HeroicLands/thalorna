@@ -35,4 +35,4 @@ hers—it merely holds the weapon.
 
 ## See Also
 
-- [[scenario-groascmpgn|Tvarninda's Campaign]] · [[lore-njordurritlbinding|the Ritual of Binding]]
+- [[scenario-groascmpgn|Tvarninda's Campaign]]{.show} · [[lore-njordurritlbinding|the Ritual of Binding]]

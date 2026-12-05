@@ -63,7 +63,7 @@ The valley has its own telling. The district calls the jarl Brildorv the Ashen J
 
 ## See Also {#see-also}
 
-[[scenario-furnaceashnjarl|The Furnace of the Ashen Jarl]]
+[[scenario-furnaceashnjarl|The Furnace of the Ashen Jarl]]{.show}
 : a scenario set here
 
 [[place-norgaad|Norgaad]]

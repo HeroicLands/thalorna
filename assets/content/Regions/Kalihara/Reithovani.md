@@ -54,5 +54,5 @@ Reithovani lies along the coast path south of Ilovanu, half a day's walk through
 [[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
 : a scenario set here
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

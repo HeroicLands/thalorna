@@ -66,7 +66,7 @@ The guesthouse takes in every party that comes down off the passes in bad weathe
 [[affiliation-blckpnwlvs|Blackpine Wolves]]
 : the road bandits who turn back at the gorge
 
-[[scenario-guesthouseblkpn|The Guesthouse in the Black Pines]]
+[[scenario-guesthouseblkpn|The Guesthouse in the Black Pines]]{.show}
 : an adventure set here
 
 # The Truth of Dunkelholt {#truth .secret}

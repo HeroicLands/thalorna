@@ -69,5 +69,5 @@ The bands trade with the villages above all: meat, fat, robes and hides for corn
 [[place-tansheyawa|Tanshe Yawa]]
 : the largest of the river villages, where the herds ford the river
 
-[[scenario-pitsatforks|The Pits at the Forks]]
+[[scenario-pitsatforks|The Pits at the Forks]]{.show}
 : a scenario set here

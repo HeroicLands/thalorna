@@ -91,5 +91,5 @@ This winter the watch at the Door is down to one Warden, and no relief can come 
 - [[place-liserebay|Lísere Bay]] · [[place-vrystwald|Vristwald]] · [[affiliation-calypsa|Kalipsa]]
 - [[place-fndr|The Fen Door]] · [[place-dskfrd|The Dusk Ford]] · [[lore-aralwen|Araelwen]]
 - [[place-elavendre|Élavendre]]
-- [[scenario-brdfrthdr|Bread for the Door]], a scenario set here
-- [[scenario-tlldskfrd|The Toll You Will Not Miss]], a scenario set here
+- [[scenario-brdfrthdr|Bread for the Door]]{.show}, a scenario set here
+- [[scenario-tlldskfrd|The Toll You Will Not Miss]]{.show}, a scenario set here

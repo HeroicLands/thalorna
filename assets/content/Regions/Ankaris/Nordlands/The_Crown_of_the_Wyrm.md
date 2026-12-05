@@ -30,5 +30,5 @@ whatever the carrier intends by it.
 
 ## See Also
 
-- [[scenario-groascmpgn|Tvarninda's Campaign]] · [[lore-njordurritlbinding|the Ritual of Binding]]
+- [[scenario-groascmpgn|Tvarninda's Campaign]]{.show} · [[lore-njordurritlbinding|the Ritual of Binding]]
 - [[miscgear-hornnjordur|The Horn of Hafvald]] · [[miscgear-sprsigrid|the Spear of Skraldthira]]

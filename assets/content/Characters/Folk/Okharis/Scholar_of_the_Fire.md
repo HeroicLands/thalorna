@@ -433,5 +433,5 @@ A Scholar of the Fire answers to the senior priests of the temple and serves the
 3. **Ashmarks in a feud season.** A Scholar of the Fire sent to give the ashmark at a remote clan's passages wants an escort across grazing that two clans are disputing.
 
 :::secret {title="The registers and the fire"}
-**For the GM:** In [[scenario-shuremisadv|The Hearth Without Light]], the Scholar of the Fire put out of the Flame found in the temple's records the order that sealed the shurem in the Ash-Fold's pens, said so aloud in the moot-hall and was put out of the Flame for it. The Scholar feeds the lightless fire beneath the granary and believes it will be the shurem's hearth.
+**For the GM:** In [[scenario-shuremisadv|The Hearth Without Light]]{.show}, the Scholar of the Fire put out of the Flame found in the temple's records the order that sealed the shurem in the Ash-Fold's pens, said so aloud in the moot-hall and was put out of the Flame for it. The Scholar feeds the lightless fire beneath the granary and believes it will be the shurem's hearth.
 :::

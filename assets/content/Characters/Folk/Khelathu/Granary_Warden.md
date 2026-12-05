@@ -414,4 +414,4 @@ A warden answers to the Halzi'a of his selat.
 
 ## Plot Hooks
 
-1. [[scenario-rndrgorge|The Render of the Gorge]]: Zahura's wardens stand on the granary row when the party asks him to open the domes.
+1. [[scenario-rndrgorge|The Render of the Gorge]]{.show}: Zahura's wardens stand on the granary row when the party asks him to open the domes.

@@ -53,5 +53,5 @@ Lady Áulirane has begun seeking out [[being-belrkflwyn|Melrik Salvin]], the alc
 [[place-lirve|Lirve]]
 : the district the seat stands in
 
-[[scenario-grvthtsntrs|The Grove That Is Not Ours]]
+[[scenario-grvthtsntrs|The Grove That Is Not Ours]]{.show}
 : a scenario set here

@@ -144,7 +144,7 @@ Campaigns start well from a debt. A house calls in a loan from a captain who can
 :::
 
 :::secret {title="How the ways in fit together"}
-**For the GM:** These ways in are written as scenarios. [[scenario-mnthbfrrvw|The Month Before the Review]] is the campaign frame for the month before the Fleet Review, and it gathers four: [[scenario-lstbtnrrws|The Last Boat Through the Narrows]] for the Review and the rising, [[scenario-frmnspttn|The Freeman's Petition]] for a Free Captain's claim carried into the Grand Council Hall, [[scenario-clsdroll|The Closed Roll]] for the Qizikuni's letters and the treasury's audit, and [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] for the strait seen from the Vilérian side. Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the frame in the capital of the empire Taruzel left.
+**For the GM:** These ways in are written as scenarios. [[scenario-mnthbfrrvw|The Month Before the Review]]{.show} is the campaign frame for the month before the Fleet Review, and it gathers four: [[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show} for the Review and the rising, [[scenario-frmnspttn|The Freeman's Petition]]{.show} for a Free Captain's claim carried into the Grand Council Hall, [[scenario-clsdroll|The Closed Roll]]{.show} for the Qizikuni's letters and the treasury's audit, and [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show} for the strait seen from the Vilérian side. Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show} is the frame in the capital of the empire Taruzel left.
 :::
 
 ## Where to Read Next

@@ -70,7 +70,7 @@ The clan has had one mountain-war in living memory. In the autumn of 694 a baron
 - **The herder at the cairn.** Térgadan Mirindi wants Kaldro Kanarris's herder brought up to answer at the cairn before the summer move, and needs someone the baron will listen to.
 - **The tracks below the grove.** Térgadan wants to know whose men have been up the shepherds' way and why they did not come to the door.
 - **The young men's spears.** Rándira Mirindi has held the young men back once. She asks a party to carry the clan's word to the barons before she has to hold them back again.
-- **The war pass.** [[scenario-greenbough|The Green Bough]] begins in the weeks when the snow goes off the high pasture and the saddle at once.
+- **The war pass.** [[scenario-greenbough|The Green Bough]]{.show} begins in the weeks when the snow goes off the high pasture and the saddle at once.
 
 ## See Also {#see-also}
 
@@ -89,5 +89,5 @@ The clan has had one mountain-war in living memory. In the autumn of 694 a baron
 [[place-alndntrblnds#the-tarvenan-diaspora|The Tarvenan Diaspora]]
 : the Áelendan of the Toravar and the northern uplands
 
-[[scenario-greenbough|The Green Bough]]
+[[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March and the Mirindi's ground

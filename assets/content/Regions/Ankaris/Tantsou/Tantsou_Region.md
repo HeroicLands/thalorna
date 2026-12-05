@@ -68,7 +68,7 @@ No serious threat has ever reached the Empire from the west. Its worst enemies h
 
 ## Current Situation {#present}
 
-The Emperor on the throne at [[place-zhowen|Zhowen]], [[being-tengrauemp|Tengrau]], is young and newly crowned, and the Retired Emperor, [[being-yanzhortrd|Yanzho]], lives in the background of the court. The young Emperor's chief counselor is the Caste-Registrar, [[being-cstrgstrtnts|Third Son of the Archivist of the Clan of Lanterns Along the Bank]], and the four Princes each mean to be the one who shapes him: [[being-rinzhowngsn|Rinzho]] of Wongsen, the strongest and the most feared; [[being-chengzhodlwn|Chengzho]] of Doulwen, younger, rising fast, a reformer with the young Emperor's ear; and [[being-hozhomwnou|Hozho]] of Mwonou and [[being-tuizhokwzng|Tuizho]] of Kwozheng, bitter rivals of each other. The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] asks for direct relations with the Empire, which the court reads as a breach of the Speaker's protocol; Chengzho takes it up, and the court's game decides it ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]).
+The Emperor on the throne at [[place-zhowen|Zhowen]], [[being-tengrauemp|Tengrau]], is young and newly crowned, and the Retired Emperor, [[being-yanzhortrd|Yanzho]], lives in the background of the court. The young Emperor's chief counselor is the Caste-Registrar, [[being-cstrgstrtnts|Third Son of the Archivist of the Clan of Lanterns Along the Bank]], and the four Princes each mean to be the one who shapes him: [[being-rinzhowngsn|Rinzho]] of Wongsen, the strongest and the most feared; [[being-chengzhodlwn|Chengzho]] of Doulwen, younger, rising fast, a reformer with the young Emperor's ear; and [[being-hozhomwnou|Hozho]] of Mwonou and [[being-tuizhokwzng|Tuizho]] of Kwozheng, bitter rivals of each other. The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] asks for direct relations with the Empire, which the court reads as a breach of the Speaker's protocol; Chengzho takes it up, and the court's game decides it ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]{.show}).
 
 The rain has failed in the south. The southern rice harvests have failed several years running, smaller rivers are dry in their beds, and in some districts the hungry [[lore-nouwen|Nouwen]] have risen against their lords and the magistrates who collect the tribute. The delta is the exception: the water-gifted Wandwo of the Prince of [[affiliation-wongsenprv|Wongsen Province]] bring rain to it, and the dry provinces buy his rice at the price he names. Some at court say his sorcerers are behind the drought, and nobody has proven it.
 
@@ -164,17 +164,17 @@ To the north, the frontier toward the far-northern [[lore-grukarfolk|Grukar]] ne
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
 
-[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]
+[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario set here
 
-[[scenario-flngnwrgn|A Filing in the New Reign]]
+[[scenario-flngnwrgn|A Filing in the New Reign]]{.show}
 : a scenario in which the embassy's papers must reach the right hall of the chancellery before the Speaker's roll closes
 
-[[scenario-doornvrexst|A Door That Has Never Existed]]
+[[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 : a scenario in which a party passes the Scholars' Door into Tantsou
 
-[[scenario-pgrgstrhld|A Page the Register Can Hold]]
+[[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show}
 : an adventure in which weather shuts the col and the registrar's daughter opens a fresh page
 
-[[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]
+[[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}
 : an adventure in the foreign quarter of Wongsen, where a merchant's classification runs out

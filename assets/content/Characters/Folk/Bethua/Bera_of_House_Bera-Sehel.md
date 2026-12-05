@@ -437,5 +437,5 @@ She answers to the [[affiliation-councilmatriarchs|Council of Matriarchs]] as th
 :::secret {title="The granary count"}
 **For the GM:** In her own reckoning she breaks no law of the realm: the grain is her House's, and the horses her transports carry are real. What she evades is the toll at the bond, the count that both pillars of Bethua argue from, and the Metrissa's choice. Her carters unload at the House's yards and not at the bond, and the transports sail at night. Her House's letters of credit have grown strong in a year when Viléria is squeezing the Houses' paper, and Aselia has seen her account at Gar-Anlaghet swell. A count that sets the bond's receipts beside the gate-rolls exposes her.
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: the seller behind the night transports, whose factors learn within days who hired the party.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: the seller behind the night transports, whose factors learn within days who hired the party.
    :::

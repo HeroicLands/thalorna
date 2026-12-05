@@ -424,6 +424,6 @@ He answers to the [[affiliation-jenchaiempr|Jenchai Empire]] and to [[being-weil
 
 ## Plot Hooks
 
-1. [[scenario-ltrforhawu|A Letter for Hawu]]: a guardsman carries the Emperor's sealed answer over [[place-zujufrry|The Zuju Ferry]] to [[place-hawu|Hawu]].
-2. [[scenario-prfctrdhll|The Prefect in the Red Hall]]: a guardsman stands at the audience the throne grants a mainland envoy, and carries the court's request to [[place-rinwu|Rinwu]] when no one else does.
+1. [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: a guardsman carries the Emperor's sealed answer over [[place-zujufrry|The Zuju Ferry]] to [[place-hawu|Hawu]].
+2. [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: a guardsman stands at the audience the throne grants a mainland envoy, and carries the court's request to [[place-rinwu|Rinwu]] when no one else does.
 3. **The receipt.** A guardsman is back from a lord's hall without the receipt he was sent to bring, and the throne wants to know whose hall kept it.

@@ -49,4 +49,4 @@ The field is being noticed. A factor from the southern ports has begun asking wh
 ## See Also {#see-also}
 
 - [[lore-bloodfields|The Blood-fields of Provénzia]] · [[place-kyvarel|Kivarel]] · [[place-zuravlenrgn|Zuravlen Region]]
-- [[scenario-kvrlfld|The Field at Kivarel]]
+- [[scenario-kvrlfld|The Field at Kivarel]]{.show}

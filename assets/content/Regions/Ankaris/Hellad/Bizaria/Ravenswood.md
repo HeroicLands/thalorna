@@ -43,10 +43,10 @@ The teamsters say the spirit is a driver the brigands murdered on the road, hunt
 
 A shipment of [Merchant House Valdris]{.name data-type="affiliation/venture"}, eight wagons on a road Órashkar has driven safely a hundred times, went into Ravenswood and never came out the other side. Nobody has found a wheel, a body or a broken harness. The house blames the brigands, means to name them before an arbitrator at Krisamar so that the loss is shared, and has hired armed men to go into the wood and take its goods back. A Bizarian charter does not survive private revenge, and the arbitrator judges how such a ride was made and against whom.
 
-The brigands are fewer and more nervous than they were. Bands that have lost men to the spirit have left the wood for the hills, the camp burns its fire all night, and some teamsters pay a little less than they did. What the brigands want is to be left alone in their wood and paid by the teamsters who pay. What they fear is the house's armed men and the thing that takes their sentries. What took the convoy is a question nobody on the road can answer ([[scenario-vldrscrvn|The Valdris Caravan]]).
+The brigands are fewer and more nervous than they were. Bands that have lost men to the spirit have left the wood for the hills, the camp burns its fire all night, and some teamsters pay a little less than they did. What the brigands want is to be left alone in their wood and paid by the teamsters who pay. What they fear is the house's armed men and the thing that takes their sentries. What took the convoy is a question nobody on the road can answer ([[scenario-vldrscrvn|The Valdris Caravan]]{.show}).
 
 :::secret {title="Where the convoy went"}
-The convoy left the road inside the wood. The brigands' sentries at the wood's edge saw it go in about midday, and it never passed their camp, farther along the road. That night was the dark of the moon, when the brigands keep to their fires. Between the wood's edge and the camp a gully track runs off the road through the holly, brush was cut and dragged across its mouth behind the last wagon, and the wagons' ruts climb the gully toward the hills, where the track forks. The brigands did not take the convoy and did not see where it went, and the Shadowstalker is not the cause. What put the convoy on the track is the Game Master's to choose ([[scenario-vldrscrvn|The Valdris Caravan]]).
+The convoy left the road inside the wood. The brigands' sentries at the wood's edge saw it go in about midday, and it never passed their camp, farther along the road. That night was the dark of the moon, when the brigands keep to their fires. Between the wood's edge and the camp a gully track runs off the road through the holly, brush was cut and dragged across its mouth behind the last wagon, and the wagons' ruts climb the gully toward the hills, where the track forks. The brigands did not take the convoy and did not see where it went, and the Shadowstalker is not the cause. What put the convoy on the track is the Game Master's to choose ([[scenario-vldrscrvn|The Valdris Caravan]]{.show}).
 :::
 
 ## History {#history}
@@ -73,5 +73,5 @@ The beginnings of the brigands' confederation are not recorded, and the teamster
 [[being-orshkrnlkt|Órashkar Naulakit]]
 : the teamster the brigands pursue
 
-[[scenario-vldrscrvn|The Valdris Caravan]]
+[[scenario-vldrscrvn|The Valdris Caravan]]{.show}
 : the adventure of the shipment that vanished in the wood

@@ -429,7 +429,7 @@ She answers to the Metrissa, and [[affiliation-bthntrdhss|The Bethuan Trade-Hous
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: her count is one of the two rolls the Metrissa lays side by side.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: her count is one of the two rolls the Metrissa lays side by side.
 
 :::secret {title="The bond receipts"}
 **For the GM:** Her count is honest and stands on what the bond sees. The bond records only what is unloaded at the bond, so grain that a House carries past it is missing from her roll without any clerk's fault.

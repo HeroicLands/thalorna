@@ -58,7 +58,7 @@ From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station
 - **The felling crew.** An estate loses a crew's worth of timber-men to a road of dressed stone in the felling-line, one at a time, over a month.
 - **The hearth-town.** A gathering group asks for armed help to bring its dead home from a place it names and will not describe.
 
-[[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]] gives these as a five-scene adventure.
+[[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show} gives these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -66,4 +66,4 @@ From the pilgrim road along [[place-bharavarivr|the Bharava]], an estate station
 - [[affiliation-bhrvdvbhon|The Bharava-Devabhona]]—the estates that strike it from the survey
 - [[lore-bloodfield|Blood-fields]]—what ground the unburned dead make
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-agmipantra|Agmi-pantra]]
-- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]—a scenario set here
+- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}—a scenario set here

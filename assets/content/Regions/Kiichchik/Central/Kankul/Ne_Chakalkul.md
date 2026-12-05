@@ -55,5 +55,5 @@ A Ts'enmah rules Ne' Ch'akalkul by descent and names his heir in a public rite w
 [[place-kankulrgn|K'ankul Region]]
 : the limestone lowlands and their sacred pools
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

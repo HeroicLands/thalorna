@@ -37,7 +37,7 @@ It is a word, if it is anything. The Tellumi keep their names, debts and treatie
 
 ## Hooks {#hooks}
 
-- The way down to the archive runs under the gate the town bars every night, and the House of Vahurdash pays to have the knocking ended ([[scenario-knockvelkun|The Voice at the Barred Gate]]).
+- The way down to the archive runs under the gate the town bars every night, and the House of Vahurdash pays to have the knocking ended ([[scenario-knockvelkun|The Voice at the Barred Gate]]{.show}).
 - A rival house in Amradad pays a party to bring out the prince's tablet unread and sealed, and pays more if the House of Vahurdash never learns it was found.
 
 :::secret {title="What the line says"}
@@ -55,5 +55,5 @@ The tablet is there, laid on a desk in a room without a door, the last in the ar
 [[place-velkunvartun|Veshkunvartun]]
 : the gate over the cellars
 
-[[scenario-knockvelkun|The Voice at the Barred Gate]]
+[[scenario-knockvelkun|The Voice at the Barred Gate]]{.show}
 : the night the archive opens

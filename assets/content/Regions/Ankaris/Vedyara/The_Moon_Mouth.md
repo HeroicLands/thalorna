@@ -66,8 +66,8 @@ What the town does not have is any way for a man to stay. A deck is a place to b
 [[place-meghrsmdra|The Meghra-samedra]]
 : the sea outside the bar
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

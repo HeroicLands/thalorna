@@ -42,7 +42,7 @@ The woodcutters say that stems found felled and stacked overnight in the deep wo
 
 ## Converging Interests {#present}
 
-An Order fellow, [[being-ivelinnareth|Ivelin Nareth]], is hiring sellswords at Liranel for a night in Siralonke and a second made thing that still walks ([[scenario-crpntrsnght|The Carpenter's Night]]). A licensed block at the margin has been cut down to a ring of great oaks that a grove-elder of the Council, [[being-evranetolsel|Evrane Tolsel]], swears was a Council grove, and the Wardens have turned the cutters' carts back once ([[scenario-grvthtsntrs|The Grove That Is Not Ours]]). The forest court wants its licenses honored, the Wardens want the interior left alone, and the inns of Liranel are full of guards waiting for a scholar who names no destination.
+An Order fellow, [[being-ivelinnareth|Ivelin Nareth]], is hiring sellswords at Liranel for a night in Siralonke and a second made thing that still walks ([[scenario-crpntrsnght|The Carpenter's Night]]{.show}). A licensed block at the margin has been cut down to a ring of great oaks that a grove-elder of the Council, [[being-evranetolsel|Evrane Tolsel]], swears was a Council grove, and the Wardens have turned the cutters' carts back once ([[scenario-grvthtsntrs|The Grove That Is Not Ours]]{.show}). The forest court wants its licenses honored, the Wardens want the interior left alone, and the inns of Liranel are full of guards waiting for a scholar who names no destination.
 
 ## Hooks {#hooks}
 

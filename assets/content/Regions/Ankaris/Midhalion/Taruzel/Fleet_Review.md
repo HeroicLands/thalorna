@@ -87,7 +87,7 @@ Every year since the outlawing, after the last of the veterans' boats has passed
 [[lore-paidattheshoals|What Was Paid at the Shoals]]
 : the song the veterans sing on the Review night
 
-[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]
+[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show}
 : a scenario of the Review and the rising
 
 # The Truth of the Last Boat {#truth .secret}

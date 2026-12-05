@@ -206,5 +206,5 @@ The company accepts contracts that it understands to be syndicate-funded through
 [[being-irnwlvsswrn|Iron Wolves Sworn Member]], [[being-irnwlvsffcr|Iron Wolves Officer]]
 : the company's sworn members and officers
 
-[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]
+[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]{.show}
 : the adventure of an old herdswoman who sits at the company's gate naming the people of Trianthion while a League official hears her claim in Veridon
