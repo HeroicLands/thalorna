@@ -23,7 +23,7 @@ data:
 
 ## Overview {#overview}
 
-**Hildholt** (250 people) occupies the battle copse in [[place-skathwald|Skathwald]]. A ring of short trees hides a refuge beside a narrow stream. The Other Chief has promised neighboring villages room inside its palisade during a Grukar alarm, though there are stores for only two hundred and fifty residents. The War Chief wants to close the gate after the first warning horn. Families who sheltered here last winter remember the promise and have begun bringing food in advance, making the refuge a test of whose word binds the village.
+**Hildholt** (250 people) occupies the battle copse in [[place-skathwald|Skathwald]]. A ring of short trees hides a refuge beside a narrow stream, and one horn from its palisade brings the neighboring villages to its gate. Whether the refuge holds them is a test of whose word binds the village.
 
 The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-crowttm|crow]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path. Past the copse the forest runs out into alder and reed at the marsh edge, where the paths toward the cause-walk at [[place-grimhreth|Grimhreth]] begin, and the palisade's night watch listens toward them.
 
@@ -45,5 +45,5 @@ The refuge is the village's open argument. The Other Chief has promised neighbor
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]
 : the wider web of independent villages
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw
