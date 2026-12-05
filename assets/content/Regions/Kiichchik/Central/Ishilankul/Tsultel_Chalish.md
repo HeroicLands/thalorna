@@ -4,7 +4,7 @@ name: {full: "Ts'ultel Ch'alish"}
 type: place
 subType: structure
 description: "The Sacred Mountain: the nine-tiered pyramid at the heart of Kul'taq'an, raised over a volcanic vent whose warm breath comes out of its summit, and climbed only by the highest priests."
-tags: [draft, temple, pyramid]
+tags: [temple, pyramid]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -46,6 +46,16 @@ At the foot of the stair, in the court, stands the hearth of the precinct. After
 :::secret {title="The mountain inside the mountain"}
 The Ts'ultel Ch'alish is a casing. The builder-priests' register counts four older pyramids inside it, each built over the one before, and the innermost is a shrine of three small tiers raised directly over the mouth of the vent, with the shaft for the breath running up through all five. A passage from the third tier of the outer casing, closed by a slab cut with the builder's glyph, leads to the stair of the second pyramid, and from there a crawlway reaches the innermost shrine's summit. The builders open the slab once in every round, on the day after the Living Flame, to inspect the shaft, and they let no one else through it.
 :::
+
+## Current Situation {#present}
+
+The Living Flame falls at the winter solstice of 722, and the Sacred Mountain is being made ready for it. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] have the scaffolds up on this year's tier, and they mean to finish before the pilgrims fill the court. On the night of the Living Flame every fire of the city goes out, the coals of the new fire of every city come up the white roads to the hearth at the foot of the stair, and the Presiding Ch'alish Tq'an chosen as Q'emul Tq'an lays his own coal on it first. Every realm of the heartland is spending what it holds to change or keep that choice, and the column of breath over the summit is read every morning by priests who know which way each of them wants it to lean.
+
+## Hooks {#hooks}
+
+- **The scaffold crew.** The builder-priests are short of hands for this year's tier and hire laborers from the pilgrim hostels to carry plaster up the poles. A party that takes the work spends a month on the outside of the holiest pyramid on the continent, under builders who say very little about what they are plastering over.
+- **A priest's first climb.** A young Ch'alishbal raised this year will climb the stair for the first time at the next great rite, and his mother, who has counted how many young priests the creator has taken to himself at the summit, wants someone to learn what the senior priests do there that the young ones do not.
+- **The leaning column.** A Presiding Ch'alish Tq'an on his way to the conclave wants to know who reads the breath on the morning of the choice, and whether that reader has ever called a bending plume straight.
 
 ## See Also {#see-also}
 

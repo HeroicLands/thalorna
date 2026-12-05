@@ -53,6 +53,10 @@ The great towns of the One Fire are its mound towns, and each country has its ow
 
 To the north the valley opens into [[place-hanalxilanrgn|Ha'nal Shi'lan]], the wooded river frontier the One Fire contests with the [[affiliation-osetakona|Maple People]]. To the west, across the river, the land rises into the grasslands of the [[affiliation-tenlaya|Grass People]], whose bands raid the western towns. Shell from the coast goes up the river to the heartland's engravers, copper comes down from the Maple People's lake country in trade and in plunder, and the few southern goods that reach the region come overland through the [[affiliation-teyumi|Turquoise People]].
 
+## Current Situation {#present}
+
+The One Fire contests [[place-hanalxilanrgn|Ha'nal Shi'lan]] with the Maple People to the north, and the Grass People's bands raid its western towns from across the river. Shell comes up the river from the coast to the heartland's engravers, and copper comes down from the north. Each country keeps its mound towns, and the summer floods and the late-summer gulf storms set the year's work.
+
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]
@@ -79,5 +83,5 @@ To the north the valley opens into [[place-hanalxilanrgn|Ha'nal Shi'lan]], the w
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

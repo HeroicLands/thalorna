@@ -45,7 +45,7 @@ Medicinal and psychoactive plants are harvested according to ancient protocols k
 
 Cacao grown in Shelem's highland regions is of exceptional quality, and the chocolate prepared from Shelem beans is prized by the wealthy and noble throughout the northern city-states. Exotic woods—hardwoods for tool-making, aromatic woods for incense and perfume production—are harvested from the jungle and shipped northward in logs or carved into finished items. Rubber, a substance wholly unknown in the central heartland until Shelem traders began importing it, is slowly becoming appreciated for waterproofing and other applications, though its true potential remains largely unexplored.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 Shelem quarrels with the north over who buys at the forest's edge. [[affiliation-riverhouses|The River Houses]], the merchant families who govern the river towns, buy what the jungle sells at their own landings and carry it north in their own dugouts, so the price the north pays is set on the landings. The plateau's traders want to buy upriver, where the forest traders come in, and the families keep the rivers closed to them: a northern caravan that hires its own canoes finds that no forest trader sells to it twice. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches the river towns only because the families pay its stations, and the families mean their payments to buy something. Shelem's allegiance to the north is renewed every year with its trade agreements, and every year the families decide what the north's goodwill is worth.
 

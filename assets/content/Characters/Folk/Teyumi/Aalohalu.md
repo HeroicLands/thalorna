@@ -4,7 +4,7 @@ name: {full: Aalohalu}
 type: being
 subType: npc
 description: The Keeper of the South Road at the South House, who receives everyone who comes out of the desert and decides what goes north, and whose hold on the trade has a crack in it.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [kwatuhosa]
-  affiliations: {teyumi: {rank: 3}}
+  affiliations: {teyumi: {rank: 3, office: kwatuyo}}
   gender: male
   species: humanflk
   born: "674.280"
@@ -50,7 +50,49 @@ This winter his hold on the trade has a crack in it. A southern trader came up o
 
 He is forty-five, sleek, courteous and quick, and he wears more southern copper than any man in the north. A party that comes up out of the desert meets him first, and a party that can tell him who uses the western route, and when, can name its price.
 
+He can fight the western route, and every trader who hears of the quarrel learns that the Canal House feeds strangers; or he can ask the Canal House to send its southern guests on to him, and admit in front of the canyons that the South House is no longer the only door.
+
 What he wants is every trader out of the desert brought to the South House, and to no other door.
+
+## Background
+
+He was born into the great-house kin of the South House and spent his youth as a runner on the straight roads south, where he picked up the southern tongue. He was given the Keeper's office when his predecessor stepped down, and has received every caravan out of the desert since.
+
+## Psyche
+
+### Personality
+
+Sleek, courteous and quick, a listener who weighs every guest by what he carries.
+
+### Motivation
+
+He wants every trader out of the desert brought to the South House, and to no other door.
+
+### Strengths
+
+He speaks the southern tongue well enough to bargain in it, and he hears first when a southern expedition is on the way.
+
+### Weaknesses
+
+His hold on the trade has a crack in it, and he is too proud to admit that the western route works.
+
+## Social
+
+### Companions
+
+The house's great-house kin and the runners who bring him word of the south.
+
+### Patrons
+
+The house head of the South House, whose storerooms his trade fills.
+
+### Enemies
+
+[[being-kenuvawesa|Kenuvawesa]], whose Canal House feeds the southern traders that bypass him.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Aalohalu is the Keeper of the South Road and decides what goes north and at what price.
 
 ## Plot Hooks
 

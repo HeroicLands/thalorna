@@ -35,13 +35,17 @@ Inside the wall the town is built close. The houses of the lords stand on low pl
 
 ## Who Governs
 
-Ts'okilkul has its own Ts'enmah, who rules by descent and names his heir as a child in the manner of every city of K'ankul, but the harbor belongs to the Ilkanmah, the lord of the shore, who holds it for him. The present Ilkanmah is [Tsul Q'aptel Shelem]{.name data-type="being/npc"}, a broad, cheerful man of forty who was a canoe-master himself and who takes the lord's share of every cargo landed on the beach.
+Ts'okilkul has its own Ts'enmah, who rules by descent and names his heir as a child in the manner of every city of K'ankul, but the harbor belongs to the Ilkanmah, the lord of the shore, who holds it for him. The present Ilkanmah is [[being-tslqptlshlm|Tsul Q'aptel Shelem]], a broad, cheerful man of forty who was a canoe-master himself and who takes the lord's share of every cargo landed on the beach.
 
 Ts'okilkul is one of the two harbors through which most of K'ankul's sea trade passes. The other is [[place-tzililnetzik|the Island of Swallows]] (Ts'ilil Ne'ts'ik), a port that the realm of [[affiliation-neokbaate|Ne'ok Ba'ate]] holds, and the two compete for every K'ankul cargo. The Ilkanmah would like all of it.
 
 :::secret {title="The third window"}
 The temple on the cliff has a third window, low in its northern wall and shuttered by day. A lamp set in it lines up with the lamp in the upper seaward window at a point a few hundred paces north of the true gap, where the reef lies just under the surface. Twice in the past two years, on moonless nights, the Ilkanmah has had the true lamps covered and the third window lit when a canoe of Ts'ilil Ne'ts'ik was expected, and both canoes broke on the reef. The cargo that washed ashore is in his storehouses. One of the lamp-keepers took his share and the other refused it, and the one who refused has asked to be sent to another temple.
 :::
+
+## The Present {#present}
+
+The Ilkanmah, Tsul Q'aptel Shelem, holds the harbor for the Ts'enmah and takes the lord's share of every cargo landed on the beach. Ts'okilkul and [[place-tzililnetzik|the Island of Swallows]] compete for every K'ankul cargo, and the Ilkanmah would like all of it. Two lamps burn behind the temple's seaward windows each night, and a canoe-master lines them up to steer through the gap in the reef.
 
 ## See Also {#see-also}
 

@@ -19,6 +19,10 @@ data:
 
 The pilgrims smell the precinct before they reach its gate. A faint warm breath, damp and sharp like struck flint, drifts down the streets of [[place-kultaqan|Kul'taq'an]] on still mornings, and the crowd moving toward the center of the city goes quiet when it meets it. Ts'omal Ch'alish, the Sacred Foundation, is the walled precinct at the heart of Kul'taq'an in [[affiliation-ixilankul|Ish'ilankul]], built around an ancient volcanic vent from which warm, mineral-laden vapor still rises. It is the holiest site on the [[place-kiichchik|Kì'ìch'chik Continent]] and the supreme destination of its pilgrims. The priesthood teaches that the vapor is the living breath of [[lore-piqalkulqatdty|P'iqal Kul'qat]], the creator, who first breathed the world into existence here at the dawn of the [First Age]{.name data-type="lore/cosmology"}.
 
+## History {#history}
+
+The faith teaches that the vent is the place where [[lore-piqalkulqatdty|P'iqal Kul'qat]] first breathed the world into being at the dawn of the First Age, and that its warm vapor is the creator's breath still rising. After each Living Flame the Presiding Ch'alish Tq'an chosen as Q'emul Tq'an lays the coal of his own city's new fire on the hearth of the precinct, and the others lay theirs on top of it. The last to do so did it at the flame of 670 AF ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+
 ## Inside the Wall
 
 The precinct wall is plastered white and painted along its top with a band of red, and it is broken by four gates, one to each of the city's quarters. Inside lies a paved court large enough to hold a city's whole levy, with the [[place-tsultelchalish|Ts'ultel Ch'alish]], the Sacred Mountain, rising in nine tiers at its center over the vent. The court around it holds the temples of the Ten, each on its own platform and each kept by its own branch of the priesthood; the house of the Q'emul Tq'an, a long, low palace of plain stone set against the western wall; and, at the foot of the great stair, the hearth of the precinct, on which the coals of every city's new fire are laid after each [[lore-itsaniclndr#round|Living Flame]].
@@ -41,6 +45,10 @@ The great festivals of the calendar fill Kul'taq'an to the horizon, and the Livi
 The estates of the Sacred Foundation cannot feed the pilgrims of 722. The Steward has known it since he counted the hostels he needs. He has bought the maize he lacks from the trading houses of [[place-tsamash|Tsa'mash]], on credit, to be paid from the offerings the pilgrims bring, and the knotted cords that record the debt are held by [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], eldest of the merchant guild's elders there. If the pilgrims bring less than he expects, the holiest precinct on the continent owes its maize to a merchant of Tsa'mash. The Q'emul Tq'an has not been told.
 :::
 
+## What Is There Now {#present}
+
+The precinct is the seat of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], and the Q'emul Tq'an lives within its walls. The Steward of the Sacred Foundation keeps the estates, the hostels and the storehouses, owes nothing to the city's Ts'enmah, and feeds every pilgrim for three days. The Living Flame falls at the winter solstice of 722, and the Steward is raising new hostels on the lower slopes for the hundreds of thousands of pilgrims expected. Only the Q'emul Tq'an, the Ch'alish Tq'an of the great temples and the most senior Ch'alishbal climb the Sacred Mountain.
+
 ## See Also {#see-also}
 
 [[place-kultaqan|Kul'taq'an]]
@@ -57,3 +65,6 @@ The estates of the Sacred Foundation cannot feed the pilgrims of 722. The Stewar
 
 [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]]
 : the creator's faith
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
+: a scenario set here

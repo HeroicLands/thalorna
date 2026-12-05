@@ -29,7 +29,7 @@ The town is two halves, as every town of the realm is. The upper half holds the 
 
 ## Who Governs
 
-Each half has its own lord, its own kin groups and its own wharves. The lord of the upper half, the Ts'ikmah, takes precedence and speaks first at the rites, and his kin groups are mostly highlanders who load and drive the trains. The lord of the lower half, the Ch'almah, leads the kin groups of the river, who crew the canoes and work the downriver wharves. The present Ch'almah is [K'ushi Ts'alam]{.name data-type="being/npc"}, a broad-shouldered woman who was a canoe-steerer before she was raised, and who still takes a paddle on the river at the great festivals.
+Each half has its own lord, its own kin groups and its own wharves. The lord of the upper half, the Ts'ikmah, takes precedence and speaks first at the rites, and his kin groups are mostly highlanders who load and drive the trains. The lord of the lower half, the Ch'almah, leads the kin groups of the river, who crew the canoes and work the downriver wharves. The present Ch'almah is [[being-kushitsalam|K'ushi Ts'alam]], a broad-shouldered woman who was a canoe-steerer before she was raised, and who still takes a paddle on the river at the great festivals.
 
 The town's wealth is the toll. Every cargo that passes the junction pays a share of itself, counted out in kind on the wharf where it lands: a share for the temples, a share for the Ts'enmah's storehouse, and a share for the half that owns the wharf. The priestly assessors stand on every wharf and value each load, and the cord-keepers knot every cargo, its owner and its toll into the town's _k'otsel_. The inspectors sent by the Ts'enmah read those cords against the storehouses, and a half whose cords and stores disagree loses its lord.
 
@@ -42,6 +42,10 @@ A cargo pays its wharf's half, so the two halves compete for every load. A highl
 Ne' P'ashel is the most mixed town of the south. Highlanders, river people and coastal traders live side by side, many speak three or four tongues, and a merchant's skill and credit count for more on the middle terraces than his birth does. The priesthood still takes its levy from every transaction, and no large sale is made without an assessor present.
 
 The road priests are the town's busiest clergy. They call the day, bless every canoe that leaves, and keep the shrines on the river trail down to the coast. Travelers on the rivers make offerings to Shilan Ish'lan at the wharf shrine before they push off, and canoe crews who reach Ne' P'ashel on a closed day tie up at the town's edge and wait there for the next opened one.
+
+## The Present {#present}
+
+The wharf quarrel is the town's politics. A cargo pays its wharf's half, so the Ts'ikmah's upper half and the Ch'almah's lower half compete for every load, and their boatmen meet the trains and canoes at the edge of town with offers. Every cargo pays a share to the temples, the Ts'enmah's storehouse and the half that owns the wharf, and the assessors value each load. A road priest calls the day each morning, and on a closed day nobody launches and the cargo waits in the warehouses at a fee.
 
 ## See Also {#see-also}
 

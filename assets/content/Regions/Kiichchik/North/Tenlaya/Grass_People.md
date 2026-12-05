@@ -137,13 +137,17 @@ The delegates are chosen at the summer gatherings of the [[place-watotenlargn|Lo
 
 Raiding is how a young man of the plains makes a name, and a raiding party on foot may walk for a month. Parties cross the grass to take food, robes, captives and goods from the One Fire's western towns, the Maple People's western villages and other bands of their own people. A captive child is usually adopted. The other nations of the compact value the Grass People as scouts and fighters who move faster than any town can muster, and complain of them as neighbors. The towns they raid strike back at the river villages, which cannot move, and the villages' lodge owners say so at every autumn trading.
 
-## This Year
+## Current Situation {#present}
 
 Three troubles press on the Grass People at once. Last winter the One Fire burned a third of the lodges of the Forks and took thirty-one of its people, in answer to the Coyote band's raids, and the lodge owners of the Forks have said that they will not open their cache pits to the Coyote band at the autumn trading; the bundle keeper of Tanshe Yawa, who keeps the Corn Pipe, has not said whether the pipe allows it. The herds have been thin on the Cairn Plain for three summers, and its bands are hungry while the herds feed the raiders of the Long Grass. At Thunder Cliff, where half of last year's kill rotted below the drop, the bundle keeper of the Cairn band will not open the bundle for this autumn's drive until the bands give away what they wasted.
 
 ## Trade
 
 Meat, fat, robes and hides go from the bands to the villages and on to the other nations; corn, beans, squash, sunflower cakes and the tobacco the village old men grow for every pipe on the plains go back. The bands trade with the Turquoise People for cotton cloth, turquoise and pottery, and through them reach the occasional southern good, a macaw feather or a copper bell, which a war leader wears and then gives away. Over the western mountains the bands trade robes to the Cedar People's summer traders for shell and dried salmon. Southern steel almost never reaches the plains.
+
+## History {#history}
+
+Nobody on the plains is born to an office, and the bands have always risen by having a name. Last winter a war party of the One Fire burned a third of the lodges of the Forks in answer to the Coyote band's raids on its western towns ([[lore-forksburnng|The Burning of the Forks]]). Three years ago, when a southern war party was seen at the edge of the desert, the Turquoise People sent their pipe to the Grass People as to every nation.
 
 ## See Also {#see-also}
 

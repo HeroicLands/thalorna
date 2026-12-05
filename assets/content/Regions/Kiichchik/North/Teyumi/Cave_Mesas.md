@@ -37,6 +37,10 @@ The cliff towns explain the move in different ways. Their elders say the alcoves
 
 The Cave Mesas are the Turquoise People's frontier with the mountains and the plains. The bands of the [[affiliation-tenlaya|Grass People]] come to the eastern mesas in autumn to trade meat and hides for corn and cloth, and a few of their young men winter in the cliff towns as guests. The mesas send their corn, their pottery and their black-on-white painted mugs south to the canyon on the roads, and the signal fire on the Moon Door can call the whole north to arms in an evening.
 
+## Current Situation {#present}
+
+Three short summers have left the mesa-top towns short of corn, and most towns now live in the alcoves, which their elders call warmer and their young men call easier to hold. Storerooms have been raided, and a granary in a side canyon was burned last winter. The Grass People's bands come to the eastern mesas in autumn to trade meat and hides for corn and cloth, and a few of their young men winter in the cliff towns as guests. The mesas send corn, pottery and painted mugs south.
+
 ## See Also {#see-also}
 
 [[place-teyumirgn|Teyumi Region]]
@@ -51,5 +55,5 @@ The Cave Mesas are the Turquoise People's frontier with the mountains and the pl
 [[affiliation-tenlaya|Tenlaya]]
 : the Grass People, who come to the eastern mesas to trade
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

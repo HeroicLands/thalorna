@@ -4,7 +4,7 @@ name: {full: Shiyawliq}
 type: being
 subType: npc
 description: The fifteen-year-old chief of Shuqwil on Bead Island, whose beads her counter held for her through three winters and whose canoe masters test her every spring.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -14,6 +14,7 @@ data:
   culture: shuqashclt
   homes: [shuqwil]
   affiliations: {shuqash: {rank: 3}}
+  socialTies: {being-ayulnush: friend}
   gender: female
   species: humanflk
   born: "704.55"
@@ -50,8 +51,50 @@ A party that can paddle, or that owns a canoe outside the brotherhood's reach, i
 
 What she wants is to be a chief the canoe masters stop testing.
 
+## Background
+
+She is the daughter of the chief of Bead Place and became chief at nine, when a coughing sickness took her father. She grew up under Ayulchim's count, learning at the town's doorways what a strand and a cargo should weigh, and she has answered the canoe masters' tests every spring since.
+
+## Psyche
+
+### Personality
+
+Quick, watchful and careful with what she says, a chief who has learned early that a town reads her silences.
+
+### Motivation
+
+She wants to be a chief the canoe masters stop testing.
+
+### Strengths
+
+She answers each test as it comes, and she has the counter Ayulchim's faithful accounting behind her.
+
+### Weaknesses
+
+She is fifteen, and a man who does not respect her youth is not afraid of her; she cannot say so to anyone of the Canoe Kin.
+
+## Social
+
+### Companions
+
+[[being-ayulchim|Ayulchim]], the town's counter, who held her beads for three winters.
+
+- [[being-ayulnush|Ayulnush]]: a young paddler of Shiyawlesh's crew who has said in the brotherhood's hearing that the crossing costs the town too much, and who knows the channel well enough to paddle another way across.
+
+### Patrons
+
+[[being-shuqkanan|Shuqkanan]], the chief of Kulaiwil, to whom she has gone twice and whose favor she owes.
+
+### Enemies
+
+The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh]], who tests her every spring. She has twice gone over his head to Shuqkanan and won.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Shiyawliq is the chief of Bead Place, the town where most of the people's beads are drilled.
+
 ## Plot Hooks
 
-1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms.
-2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it, and Shiyawliq asks the party to help her pay it.
-3. **The spring test.** A canoe master tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms.
+1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms. The party needs someone who knows the channel, and Ayulnush of the Canoe Kin is the one who might paddle it, at the cost of his oath.
+2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it: bring the headman of Oak Place, Ayullesh, to her fire. Shiyawliq asks the party to help her pay it.
+3. **The spring test.** Shiyawlesh tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms, and Ayulchim counts the cargo beside her.

@@ -17,6 +17,10 @@ data:
 
 The Pale City, Kulal Ch'upul, lies deep in [[place-sickforest|the Sick Forest]] of [[place-xelemixbalrgn|Shelem Ish'bal Region]], on a low rise where the great fungi thin out and the trees stand back. It is a city of stone: broad plazas, raised causeways running between them, terraced platforms, and at its center a stepped pyramid of six tiers with a temple on top. Every stone of it is wrapped in white. A thick, soft growth of fungus covers the whole city like felt, smoothing every edge, so that the pyramid looks like a hill of snow and the causeways like paths through snow running off into the green.
 
+## History {#history}
+
+The city is plazas, raised causeways and terraced platforms of carved stone, with a stepped pyramid of six tiers at its center. Where the fungus has torn, the walls show rows of figures with tall feathered backs, coiled shapes and blocks of inscription. Nobody names who raised it. The temple on the top of the pyramid is the one room with no felt in it, and the felt stops at its doorway.
+
 ## The City
 
 Under the white, the stone is carved. Where the felt has torn, or been cut away, the walls show rows of figures with tall feathered backs, coiled shapes, and blocks of interlocking squares. The felt grows over the carving so closely that its shapes show through it, softened, the way a body shows under a sheet, and on a still day the whole city looks carved of something pale and soft.
@@ -34,6 +38,10 @@ The felt also grows. It grows fast enough that a party's tracks across a plaza a
 The temple on the top of the pyramid is the one room in the city with no felt in it. Its walls are bare carved stone, gray and dry, and the felt stops at its doorway as if at a line drawn on the floor. Inside lie plates of a pale green stone, carved with figures and pierced to hang, and cups and bowls of a dull gray metal that has not tarnished in the wet. Returners who have reached the temple bring out what they carry, and the gate's storehouses buy it before it reaches a northern market.
 
 The returners say the temple is the only place in the Sick Forest where a party can sleep safely. They also say it is a long way down the stair in the morning, and that a party should mark its causeway before it climbs.
+
+## Current Situation {#present}
+
+The felt grows fast enough that a party's tracks across a plaza are gone by morning, and the four causeways look alike under it. The felt releases its spores when cut or trodden hard. The temple at the top of the pyramid is the one room with no felt in it, and its plates of pale green stone and cups of untarnished gray metal are what returners carry out. The returners say it is the only safe place to sleep in the Sick Forest, and that a party should mark its causeway before it climbs.
 
 ## See Also {#see-also}
 

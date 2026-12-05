@@ -4,7 +4,7 @@ name: {full: Kalgaqmalu}
 type: being
 subType: npc
 description: A hunter of Trading Shore who bargains with the Cedar People's canoes at the midsummer trade and keeps his bone armor oiled for the summers they come at night.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,48 @@ He is fifty, gray at the temples, patient, and he trusts the Cedar leader who co
 
 What he wants is a midsummer trade that never turns into a raid, and seven names he can give to children again.
 
+## Background
+
+He was born at Trading Shore and first stood on the beach at the midsummer trade as a boy carrying boxes for his father. He learned the Cedar speech a word at a time at each trade and from the ransoming, and the village has put him forward at the trade since the last raid.
+
+## Psyche
+
+### Personality
+
+Patient, gray at the temples and wary of every canoe that comes by sea.
+
+### Motivation
+
+He wants a midsummer trade that never turns into a raid, and seven names he can give to children again.
+
+### Strengths
+
+He bargains with signs and a few dozen words of the Cedar tongue, and he has ransomed captives before.
+
+### Weaknesses
+
+He trusts no one who comes by sea, however long he has known him.
+
+## Social
+
+### Companions
+
+The men of Trading Shore, each of whom keeps armor and a sinew-backed bow.
+
+### Patrons
+
+The village, which puts him forward at the midsummer trade.
+
+### Enemies
+
+The Cedar warriors who raid every few years.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Kalgaqmalu is a hunter of Trading Shore and bargains at the midsummer trade.
+
 ## Plot Hooks
 
 1. **On the beach.** A party that comes north with the Cedar canoes is met on the beach by Kalgaqmalu and watched until it leaves.
-2. **Seven names.** Kalgaqmalu asks a party going south to the Cedar beaches to look for any of the seven people the last raid took.
+2. **Seven names.** Kalgaqmalu asks a party going south to the Cedar beaches to look for any of the seven people the last raid took. He gives the party their names only once it has agreed to go, and asks it to say them to nobody else. A dozen winters is long enough for a captive to have children on a Cedar beach, and if one of the seven will not come home, he has to decide whether that name can go to a child of the village again.
 3. **A canoe at night.** A canoe comes into the bay at night out of season, and Kalgaqmalu puts on his armor and asks the party to stand with the village on the beach.

@@ -4,7 +4,7 @@ name: {full: Teyuhesi}
 type: being
 subType: npc
 description: The house head of the Door House, of the line of the woman who opened her storerooms in the Year of Shut Doors, who feeds every family that comes down the roads from the dry towns.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,49 @@ She is tall, tired and stubborn, and she does not ask the people at her door whe
 
 What she wants is to keep the Door House's door open through another short summer without the canyon turning on the people inside it.
 
+## Background
+
+She was raised in the Door House among the kin of Hepuluma, who tell the story of the Year of Shut Doors from the women who heard it first. She became house head when the head before her died, and swore the oath of the house heads in the doorway her kin cut in the outer wall.
+
+## Psyche
+
+### Personality
+
+Tall, tired and stubborn, and she does not ask where anyone came from.
+
+### Motivation
+
+She wants to keep the Door House's door open through another short summer without the canyon turning on the people inside it.
+
+### Strengths
+
+She keeps to the oath her line swore, and she answers an accusation with an open storeroom.
+
+### Weaknesses
+
+Her storerooms are half empty in autumn, and she asks no questions that would let her refuse anyone.
+
+## Social
+
+### Companions
+
+The kinsmen she sends to the Grandmother House for corn, and the families fed at her door.
+
+### Patrons
+
+[[being-yalutseya|Yalutseya]], the house head of the Grandmother House, whose house has twice given the Door House corn, and who swore her oath in its doorway.
+
+### Enemies
+
+[[being-waimahalu|Waimahalu]], the rain chief, who says she gathers every dry heart in the north.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Teyuhesi is the house head of the Door House.
+
 ## Plot Hooks
 
 1. **Fed at the door.** A party that arrives hungry at the Door House is fed without being asked where it came from.
 2. **Corn for the storerooms.** A party that brings corn to the Door House is welcome beyond anything it expects, and Teyuhesi asks it to bring more.
 3. **Standing with the house.** Teyuhesi asks the party to stand with the Door House at the canyon feast, when the two houses meet over the Dry Search.
+4. **The oldest bear doctor.** Teyuhesi asks the party to learn whether [[being-huvowesa|Huvowesa]] will lead the Dry Search, since it would fall on the families fed at her door.

@@ -73,6 +73,7 @@ data:
       Keeper of the First Codex: >-
         Holds the doctrine that all human calendars are imperfect copies of the goddess's original, and the record of every correction made toward it.
   seat: null
+  range: [centralkiichchik, southkiichchik]
   population: {actual: null}
   economy: []
   lore: [ixilanchalixdty, itsaniclndr]
@@ -110,6 +111,8 @@ Unique among the Itsani gods, Ish'ilan Ch'alish is sometimes understood to know 
 
 Because the branch trains the only people on the continent who can reliably compute, its members are found far outside the observatories. Temple treasuries, royal surveys, the laying-out of the white roads and the assessment of tribute all pass through astronomer-scribes seconded from Ish'ilan Ch'alish's service, and they remain the goddess's priests while doing it. City-states compete to retain them; a Ts'enmah who mistreats a seconded astronomer finds his successor slow to arrive.
 
+The branch keeps one house of its own. [[affiliation-ishilanshulum|The Star House]] at K'ankul computes the day-tables for every city the cords reach, and the astronomers of the branch train in its arithmetic before they are given an observatory.
+
 ## Relations
 
 With [[affiliation-tzenultqan|Ts'en'ul Tq'an]] the branch is indispensable and resented in equal measure. The solstice hours and the fifty-two-year realignment come from the observatories, yet the solar priesthood claims to guard the knowledge of the age's ending which the goddess is held actually to possess. Predictions have been ordered suppressed, and the astronomers have made sure it was known they were overruled.
@@ -119,3 +122,7 @@ The serpent-keepers of [[affiliation-puqilchaqun|P'uqil Ch'akun]] take the branc
 Toward [[affiliation-piqalkulqat|P'iqal Kul'qat]] the relationship is warm, since both branches advance by demonstrated competence and both are staffed largely by people of ordinary birth. Observatories are built to astronomer's specification by builder-priests, and the alignment of a new sighting-stone is a joint rite of the two branches.
 
 The road priests of [[affiliation-xilanixlan|Shilan Ish'lan]] carry the branch's corrections and observations between cities, and the branch in turn surveys their causeways; the white roads run straight for hundreds of miles because astronomers laid the lines. The dream-keepers of [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] are the branch's one real intellectual rival, and the rivalry is amiable: both maintain vast classified archives of recorded phenomena, and they argue endlessly about whether a pattern found in dreams is knowledge of the same kind as a pattern found in the sky.
+
+## The Present {#present}
+
+The court reckoners of [[place-nechakalkul|Ne' Ch'akalkul]] keep the most exact count on the continent of the bright star [K'inish'ilan]{.name data-type="place/celestial"}, and every city of K'ankul measures its reign by the calculations it announces. Each new count the reckoners publish is checked against the branch's own tables, and the serpent-keepers ask whether it touches the calculations of the age's ending that they keep sealed. The branch answers that it cannot say without reading what the serpent-keepers will not show it.

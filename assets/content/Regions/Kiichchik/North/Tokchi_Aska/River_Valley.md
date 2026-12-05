@@ -43,6 +43,10 @@ The river is the valley's road, and almost nothing moves overland that can go by
 
 The spring flood is the valley's gift and its fear. A town is sited where the old people say the water has never reached, and in a high year the mounds are the last dry ground, with families camped on their flanks among the graves. The year of a great flood is the year a town learns whether its Mound Chief kept the granary full. The Keepers read a high flood as a sign that the fire was badly kept, and the commoners notice that a flood fills the Keepers' storehouses with offerings.
 
+## Current Situation {#present}
+
+The western towns on the river's far bank build double palisades, keep their granaries inside them and send their young men to the muster at [[place-kiyopokta|Kiyo Pokta]], because the Grass People's bands raid them. The river carries the valley's trade: maize goes to Hayo Pokta as tribute and returns as gifts, copper comes down from the north, and shell comes up from the [[place-koyalorgn|Shell Coast]]. In a high flood the mounds are the last dry ground, and the year of a great flood shows whether a Mound Chief kept the granary full.
+
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]

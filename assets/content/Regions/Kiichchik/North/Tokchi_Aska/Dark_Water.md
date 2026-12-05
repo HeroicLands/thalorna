@@ -39,6 +39,10 @@ The largest swamp-edge town is [[place-ishochi|Ishochi]], Ash, and it is the tow
 
 Very little crosses the Dark Water. A few traders go down the black-water rivers from the Old Ranges to the eastern ocean shore for shell and the holly leaves of the black drink, and come back with tales of the sea. The swamp towns' canoes know hidden channels from one river to the next, and they sell that knowledge to nobody. Fugitives come the other way, from the ranges and the valley into the swamp, and the towns ask them no questions until the next New Fire.
 
+## Current Situation {#present}
+
+The swamp-edge towns farm a little, hunt and fish a great deal, and trade margrush hides, alligator teeth, cypress wood and carved posts and masks. Very little crosses the Dark Water. A few traders go down the black-water rivers to the eastern ocean shore for shell and the holly leaves of the black drink, and fugitives come in from the ranges and the towns. A household whose fire has been put out, which no town in the nation may give a coal, goes to [[place-ishochi|Ishochi]], and Ishochi takes it in.
+
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]

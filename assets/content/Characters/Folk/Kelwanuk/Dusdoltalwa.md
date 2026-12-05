@@ -4,7 +4,7 @@ name: {full: Dusdoltalwa}
 type: being
 subType: npc
 description: The chief of the Thunderbird House at Gwemlasis, who sells war canoes to any house that pays and is selling the most of them to the Bear House.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,63 @@ He is fifty-two, heavy and genial, a generous host and a slow payer. His master 
 
 What he wants is the Thunderbird House first on the coast again, whichever house has to fall to put it there.
 
+## Background
+
+Dusdoltalwa was raised as heir of the Thunderbird House at Thunderbird Beach, whose poles are the oldest on the coast, and grew up among its cedars and canoe sheds on the island. He succeeded to the chief's name when his house was already second to the Eagle House, and he has spent his chieftainship selling the hulls his master builder makes and trading canoes for grease in the lean years.
+
+He knows that his house sold the Eagle House the canoes it climbed on, and he has turned the lesson into a trade in which the Thunderbird House rises whichever house buys.
+
+## Psyche
+
+### Personality
+
+Dusdoltalwa is heavy, genial and generous at his own fire. He slows his payments and speeds his talk, and he tells a visitor the truth about a rival when it hurts the rival. He holds his house's old claim without bitterness and with long patience.
+
+### Motivation
+
+He wants the Thunderbird House first on the coast again, whichever house has to fall to put it there. Selling canoes to every house is how he keeps each of them depending on him.
+
+### Strengths
+
+The best hulls on the coast
+: His master builder's war canoes are painted black and red with a thunderbird on the bow, and every house wants one.
+
+A host
+: Guests leave his fire well fed, and he is slow to anger.
+
+Patience
+: He plans in generations and has said nothing about his intentions toward the Bear House.
+
+### Weaknesses
+
+A slow payer
+: His trade debts are old, and the Wolf House has noticed that a canoe for grease is the best price he pays.
+
+No eulachon river
+: His village buys its grease from the inlets, and a bad salmon year leaves him dependent on houses he does not control.
+
+Neglect of his builder
+: Kelwatsuma has never sat at his feasts, and a rival chief who seats him wins the best canoes.
+
+## Social
+
+### Companions
+
+- [[being-kelwatsuma|Kelwatsuma]]: The master canoe builder is his commoner, and the price of every canoe Kelwatsuma builds goes into his chief's boxes. He has never sat at his chief's feasts.
+- [[being-yaldukita|Yaldukita]]: Dusdoltalwa has sold the Bear House six war canoes in five years, more than to any other house, and has not said whether he means it to climb or to climb and fall.
+
+### Enemies
+
+- [[being-lukwahakwa|Lukwahakwa]]: The Eagle House climbed past the Thunderbird House on canoes it sold, and Dusdoltalwa wants his house first on the coast again.
+
+### Affiliations
+
+- [[affiliation-kelwanuk|Cedar People]]: He is the chief of the Thunderbird House, whose poles are the oldest on the coast.
+
 ## Plot Hooks
 
 1. **Who is buying.** A house that has lost a canoe to raiders wants to know who bought the hull. Dusdoltalwa tells the party, because the answer weakens a rival.
 2. **A winter's grease.** The salmon run fails, and Dusdoltalwa sends the party up the Long Inlets with a war canoe to trade for a winter's grease, at a price the Wolf House sets.
 3. **A canoe of one's own.** The party wants a canoe. Dusdoltalwa sells one at a fair price and asks, as part of it, that the party paddle it past Eagle Beach on the day the Eagle House gives its answering feast.
+4. **The builder's seat.** A rival chief who seats Kelwatsuma at a feast wins the Thunderbird House's best canoes from under Dusdoltalwa, and a party that carries the idea to that chief earns his enmity.
+5. **The Eagle House's feast.** Dusdoltalwa asks the party to paddle past Eagle Beach on the day the Eagle House gives its answering feast.

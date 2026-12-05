@@ -4,7 +4,7 @@ name: {full: Ha'nal Shi'lan}
 type: place
 subType: settlement
 description: "The trading settlement of the contested river frontier, where the goods of the Maple People, the One Fire and the plains change hands."
-tags: [town, draft]
+tags: [town]
 data:
   demonym: null
   lore: []
@@ -27,6 +27,10 @@ Canoes of the Maple People come down the rivers with copper, furs, maple sugar a
 ## The Valley
 
 The floods leave rich silt on the bottomlands, and in spring the bottoms become shallow swamps thick with waterfowl and fish. In summer and autumn the water recedes and leaves open meadow and maize fields. The spawning runs bring people from every direction, and the war parties of both claimants come with them.
+
+## The Present {#present}
+
+Neither the Maple People nor the One Fire holds Ha'nal Shi'lan, and the spawning runs bring the war parties of both claimants to the valley along with the traders. The Market Council, its trading families and the elders of its quarters, keeps the settlement by making it useful to everyone: it feeds the canoes, stores their goods, brokers their bargains and takes a share, and a rare southern good that reaches it fetches more here than anywhere else in the east.
 
 ## See Also {#see-also}
 

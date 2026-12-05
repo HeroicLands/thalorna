@@ -4,7 +4,7 @@ name: {full: "Q'o Kul'qat"}
 type: place
 subType: settlement
 description: "The Twin Pyramid: the independent city of Ne'ok Ba'ate whose two pyramids stand side by side, one a hand's width higher, whose carvers cut the finest stones on the continent, and whose jade comes out of the mountains behind it."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: [kiichchikclt]
@@ -41,9 +41,15 @@ The mountains behind the city hold the green stone that makes Q'o Kul'qat rich. 
 The great vein behind the city is nearly worked out. The miners have followed it so far into the mountain that the last face yields a few boulders a year, and the green of the newer stone is paler. For several years the Ts'enmah has been buying jade quietly from the highland villages of the interior and from traders who carry it up from the south, and sending it out as the green of Q'o Kul'qat. The head of the house of the second pyramid has found out.
 :::
 
-## Who Governs
+## Politics {#present}
 
 A Ts'enmah rules the city by descent, and names his heir in a public rite while the heir is still a child. Q'o Kul'qat pays tribute to [[affiliation-ixilankul|Ish'ilankul]], in jade, on its own day and by its own envoy, and it admits no steward from any other city to count it. It makes its own wars and its own peace. Its chosen enemy is Kul'taq'an. In the war month the war-leaders of Kul'taq'an come down off the plateau to take captives in the city's fields, and the captive-takers of the second pyramid go up to take theirs, and each city tries to ransom its nobles from the other and is refused.
+
+## History {#history}
+
+The first pyramid was raised by the royal house and the second, beside it on the same platform, by the lord-house whose head sits at the left hand of the Ts'enmah. One of the two stands a hand's width higher than the other, and the city has made that hand's width its pride. The Kulumbal of Q'o Kul'qat have raised a new stone at every turn of the count, and the carvers' ward has taught carvers from the other cities of the realm and from K'ankul everything except how it sharpens its chisels.
+
+The first pyramid on the platform was raised by the royal house, and the second beside it by the lord-house that stands a hand's width higher. The keepers of the stones raise a new carved stone at every turn of the count, and the carved record of the city's Ts'enmah and his ancestors grows by one each turn. The city pays its tribute to Ish'ilankul in jade, on its own day and by its own envoy.
 
 ## See Also {#see-also}
 

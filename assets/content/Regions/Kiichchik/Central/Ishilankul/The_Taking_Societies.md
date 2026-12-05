@@ -112,6 +112,10 @@ The Elder of the Patterned Cloaks is [[being-penqalneok|P'enqal Ne'ok]], a broad
 - **Walk a treaty field.** Two cities that distrust each other's Marshals sometimes ask an outsider to walk the field with them as a witness, and a party known to neither city may be asked.
 - **Ransom a captive.** A house whose son was taken needs someone to reach the taker before the Dedicator assigns him, and to agree a price.
 
+## The Present {#present}
+
+The societies quarrel over captives. A Red Cord with three knots wants his fourth, and in a hunt the Red Cords crowd forward to take before the Patterned Cloaks reach the man, so the Marshals spend half of every treaty-hunt keeping the two societies off each other's captives. [[affiliation-tsumulob|The Blood-Workers]] recruit their Takers from the hunts and take the cleanest takers of the societies, who become priests and leave the societies' tables for good. The Elders call this the priesthood harvesting their field, and the Master of Ishtal'hun calls it the field's purpose. Captains who fight the peoples beyond the frontiers, who fight to kill, learn to kill back, and their men come home with no captives and no knots. The societies will not admit a man who learned his war there until he has taken a captive in a hunt, and they say so to the captains' faces. Every Sun Lord's war depends on his takers, and the Ts'enmah of Ishtal'hun lends the best of them to other cities as captains for their campaigns. [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]], Ts'enmah of [[place-kultaqan|Kul'taq'an]], belongs to the societies as a Patterned Cloak.
+
 ## See Also {#see-also}
 
 [[place-ishtalhun|Ishtal'hun]]

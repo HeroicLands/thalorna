@@ -17,6 +17,10 @@ data:
 
 The Written Wall, Sh'ulak P'ilam, is the southern cliff of a lone mesa in the western badlands of [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]. From a day away it looks like any red cliff with a pale band across it. Closer, the band is writing: the whole face of the cliff, a quarter of a mile long and taller than a temple, is cut with signs in straight rows from the scree at its foot to the rim. A stair cut into the rock climbs the cliff at its eastern end, and on the mesa top stands a roofless hall of fallen slabs.
 
+## History {#history}
+
+The whole face of the cliff, a quarter of a mile long, is cut with signs in straight rows from the scree to the rim, each in its own square hollow a hand deep, with a deeper groove between every few dozen. A stair cut into the rock climbs the eastern end, and a roofless hall of fallen slabs stands on the mesa top. No scribe can read the signs, and the scribes and priests of the south pay well for careful copies of them.
+
 ## The Signs
 
 Each sign sits in its own square hollow cut a hand deep into the rock, and the hollows stand in rows as even as a scribe's ruled lines, with a deeper groove between every few dozen. The signs are made of short straight cuts and small round drillings, some no more than a few strokes, some crowded, and many of them come again and again along a row. No sign is a picture. The scribes of the south who have copied them say they are not glyphs of any kind they know, and that they cannot tell where a word begins or which way a row is read.
@@ -36,6 +40,10 @@ The stair is the second danger, and a fall from it is a fall of the whole height
 ## What Is Found There
 
 The signs themselves are the treasure. Scribes and priests of the south pay well for careful copies on bark paper, and a copy of a whole row is worth a porter's load of cacao in the markets of the south. The painted pots in the hall are whole often enough to be worth carrying. Some of the guides of the badlands say a party should copy only from the ground, by day, and touch nothing.
+
+## What Is There Now {#present}
+
+The cliff is cut with its rows of signs from foot to rim, and no scribe reads them. Scorpions fill nearly every hollow and cover the cliff at dusk. The stair at the eastern end is the only way up, and the roofless hall on the mesa top lies in fallen slabs among painted pots. Scribes and priests of the south pay for careful copies on bark paper, and the guides of the badlands advise copying from the ground, by day.
 
 ## See Also {#see-also}
 

@@ -47,6 +47,7 @@ data:
       tiyup tahai: >-
         Sky Elder: the eldest astronomer-priest, who sits at Kulaiwil, keeps the Measure and hears the quarrels between towns and between chiefs and priests at the Holding of the Sun.
   seat: null
+  range: [shuqhalaqrgn, tulishlumuqrgn]
   population: {actual: 350000}
   territorial_population: {actual: 350000}
   settlements:
@@ -135,6 +136,14 @@ No council binds the towns. What holds them is marriage between chiefly houses, 
 The Cedar People are the coast's best customers and its worst danger. Their trading canoes come south every autumn for beads and leave grease, copper and cedar boxes, and their war canoes come south in the summers for slaves. Every spring the chiefs of the northern towns, led by the chief of [[place-tikoqhipay|Tikoq Hipai]], send north a cargo of beads, the Northern Strand, and the war canoes leave the coast towns alone. The raids fall on the Oak Valleys instead, as they have since the [Pointing]{.name data-type="lore/history"}, the arrangement the culture note tells.
 
 The Turquoise People court the coast for its beads and its shell. Their traders, who come over the mountains in summer, press the chiefs to join the [[affiliation-redstncmpct|Red Stone Compact]], because pipe kin of the compact owe each other safe passage and the Cedar People sit in it. The chiefs have not joined. The compact would ask them for warriors against the south, and the Northern Strand costs them less than warriors. The Cedar People, who would lose both the Strand and the slaves, say nothing about it in the Turquoise People's hearing.
+
+## Current Situation {#present}
+
+The towns are courted and none belongs to anyone. Each spring the chiefs of the northern towns, led by the chief of [[place-tikoqhipay|Tikoq Hipai]], send north the Northern Strand, a cargo of beads, so that the Cedar People's war canoes leave the coast towns alone, and the raids fall on the Oak Valleys instead. The [[affiliation-bearhouse|Bear House]] receives the Strand and gives it away at its feasts, and [[being-sitiqnush|Sitiqnush]] of the Canoe Kin buys back the captives it sells. The Turquoise People's traders press the chiefs to join the [[affiliation-redstncmpct|Red Stone Compact]], because pipe kin owe each other safe passage. The chiefs have not joined, since the compact would ask warriors of them against the south and the Strand costs less. The Cedar People, who would lose both the Strand and the slaves, say nothing of it in the Turquoise People's hearing. No council binds the towns, and the Sky Elder at Kulaiwil hears the quarrels they cannot settle at the Holding of the Sun. The [[affiliation-canoekin|Canoe Kin]] answer to no chief, and a chief who presses them too hard finds that no canoe lands on his beach that spring.
+
+## History {#history}
+
+The Canoe Kin are descended from [Shiyawkal]{.name data-type="being/npc"}, who sewed the first plank canoe. The coast has more beads than it had a generation ago, and each strand buys a little less. The Sky Elder, Tiyupliq, has held the post of the astronomer-priests for nineteen winters. The Cedar People are the coast's best customers and its worst danger: their trading canoes come south every autumn, and their war canoes come in the summer.
 
 ## See Also {#see-also}
 

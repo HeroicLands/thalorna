@@ -41,6 +41,10 @@ A party bound south arrives in Q'aptel'ul Ne'ok from the north with an oath, a p
 
 The town is plain and quiet. There is little music, little painted stone and almost no luxury. A party coming back from the south passes through the town on its way north, and the town turns out to watch it come up the road: the people count the returners and say nothing until they have passed.
 
+## The Present {#present}
+
+[[being-tsulishkul|Tsul Ishkul]] is the Sh'ukelmah and walks every storehouse monthly. [[affiliation-tsumulob|The Blood-Workers]] keep their southern garrison in a compound against the east wall, and the secular companies are the Sh'ukelmah's, filled out with men from everywhere, including the Spent whom the Blood-Workers have expelled. Nobody in the secular companies asks where a man has come from. The town outfits every expedition south, and the merchants who sell to them are its richest people.
+
 ## See Also {#see-also}
 
 [[affiliation-kuxiixbal|K'ushi Ish'bal]]
@@ -55,5 +59,5 @@ The town is plain and quiet. There is little music, little painted stone and alm
 [[affiliation-tsumulob|The Blood-Workers]]
 : the order that keeps its southern garrison here
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

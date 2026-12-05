@@ -93,6 +93,10 @@ Every spring, when the winter storms end, the Canoe Kin open the sea road at the
 - **A voyage north.** A party that wants to reach the Cedar People's beaches by sea needs a canoe master willing to take it, and Sitiqnush is the one who goes.
 - **A canoe.** Only by buying one, from a canoe master, at his price. Nobody outside the brotherhood is taught to build one, and a party that tries to learn is in more danger than one that steals.
 
+## The Present Quarrel {#present}
+
+The brotherhood is wanted by every chief and answers to none. Each chief wants more of every cargo and a lower price for every canoe, and the Canoe Kin sell to all and belong to none, so a chief who presses them too hard finds that no canoe lands on his beach that spring. The chief of Kulaiwil takes a bead in ten of every cargo that lands on her beach, and the canoe masters land there anyway because Kulaiwil buys more than anywhere else. The [[affiliation-kelwanuk|Cedar People]]'s war canoes come south in the summers for slaves, and their trading canoes come in the autumn for beads. The brotherhood carries the coast's beads north as the Northern Strand, and [[being-sitiqnush|Sitiqnush]] of [[place-tikoqhipay|North Door]] sails north three times a year to buy captives back from the [[affiliation-bearhouse|Bear House]] at [[place-lamekis|Bear Beach]]. A man outside the brotherhood who builds a plank canoe has it broken up on the beach, and no chief stops the brotherhood's men. Every spring the Canoe Kin open the sea road at the First Crossing and race to Bead Island, and the winning crew takes a strand from every chief.
+
 ## See Also {#see-also}
 
 [[affiliation-shuqash|Shuqash]]

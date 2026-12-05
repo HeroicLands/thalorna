@@ -4,7 +4,7 @@ name: {full: Kelkawa}
 type: being
 subType: npc
 description: The eldest woman of the largest clan of Ash, who decides which households put out of their towns may stay in the swamp.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -60,11 +60,56 @@ She is sixty-nine, deaf in one ear and impossible to hurry. A party fleeing the 
 
 What she wants is Ash kept a refuge, and the Keepers' men kept out of it.
 
+## Background
+
+She was born in the oldest family of Ash and learned the story of the town's founding from her grandmother, whose place she took at the New Fire. Her clan, then the largest, came to her for its quarrels, and the town found it easier to bring the rest.
+
+## Psyche
+
+### Personality
+
+Deaf in one ear, impossible to hurry and hard in her questions.
+
+### Motivation
+
+She wants Ash kept a refuge, and the Keepers' men kept out of it.
+
+### Strengths
+
+She decides which put-out households stay, and her clan is the oldest in the town.
+
+### Weaknesses
+
+She cannot be hurried, and she shows a stranger the town slowly.
+
+## Social
+
+### Companions
+
+The clan mothers of Ash.
+
+[[being-kachima|Kachima]], the knower of Ash, whom the swamp towns twice refused to hand to the Keepers and whom Kelkawa shelters.
+
+### Patrons
+
+The old families of Ash, who descend from the coast women.
+
+### Enemies
+
+The Keepers of the Fire and their men.
+
+[[being-ipasho|Ipasho]], the Eldest Keeper, whose men she keeps out of Ash and whose put-out households she shelters.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Kelkawa is the eldest woman of the largest clan of Ash.
+
 ## Plot Hooks
 
 1. **A place in the swamp.** A party fleeing the heartland asks Kelkawa for a place in the swamp, and she asks hard questions before she gives one.
 2. **The coast women's story.** At the New Fire Kelkawa tells the story of the coast women who founded Ash, and the shell towns send a canoe to hear it. The party arrives with the canoe.
 3. **The Keepers' men.** The Keepers send men to Ash to look for something, and Kelkawa asks the party to show them round courteously and slowly.
+4. **The put-out household.** A household the Keepers have put out reaches Ash, and Kelkawa asks the party to carry the news to [[being-kachima|Kachima]] before the Keepers' men learn the household is there.
 
 :::secret {title="Pakalo's grave"}
 

@@ -28,6 +28,10 @@ The basin's floor is ordinary desert, gravel and brush and a dry wash or two, an
 
 The returners' accounts say the basin is safe to cross for a party that is not bleeding. They do not camp in it, because a traveler who sleeps under the purple sky wakes not knowing how long he has slept, and because the voices of other parties come across the basin at night, very clear, saying ordinary things.
 
+## Converging Interests {#present}
+
+The sky over the basin is purple at every hour, shadows fall inward, voices carry wrong and wounds stay open until the wounded man leaves. The returners cross it only when no one in the party is bleeding, and they do not camp in it. A party that sleeps under the purple sky wakes not knowing how long it slept.
+
 ## See Also {#see-also}
 
 [[place-thethirst|The Thirst]]

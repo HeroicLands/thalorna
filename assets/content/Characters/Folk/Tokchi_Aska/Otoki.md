@@ -4,7 +4,7 @@ name: {full: Otoki}
 type: being
 subType: npc
 description: The Shell Chief of the Great Shell, the leading shell town of the One Fire, who recites the Shell Promise louder than any chief on the coast.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tokchiliclt
   homes: [koyohasko]
-  affiliations: {tokchiaska: {rank: 3}}
+  affiliations: {tokchiaska: {rank: 3, office: Koyo Imala}}
   gender: male
   species: humanflk
   born: "669.10"
@@ -52,6 +52,8 @@ The Shell Chiefs mean to make [[being-sohiyo|Sohiyo]], the pledge raised in the 
 
 What he wants is a lighter tribute for the coast, and a Great Sun of the coast's own choosing to grant it.
 
+He needs the captain who found the road, [[being-chasise|Chasise]], to swear to it before the Sun Mother's messenger, and Chasise does not know that his road is to be offered.
+
 :::
 
 :::secret {title="The bell"}
@@ -64,11 +66,56 @@ A party at the Shell Fair deals with his people, and a party that wants anything
 
 What he wants is the Shell Promise kept to the letter at the Great Sun's funeral.
 
+## Background
+
+He was born in the summit house of Great Shell, where his family has held the chiefship for as long as the coast remembers, and he learned the Shell Promise by heart as a boy. He took his father's place when his father died, and he has recited it at each New Fire since.
+
+## Psyche
+
+### Personality
+
+Broad, slow-spoken and loud only when he recites the promise.
+
+### Motivation
+
+He wants the Shell Promise kept to the letter at the Great Sun's funeral.
+
+### Strengths
+
+His family has held the summit house as long as the coast remembers, and thirty towns send him tribute.
+
+### Weaknesses
+
+He recites the promise louder than any Shell Chief, and the Keepers hear the sound.
+
+## Social
+
+### Companions
+
+The Shell Chiefs of the smaller towns that pay him tribute.
+
+[[being-tiloho|Tiloho]], the Shell Chief of Last Shore, and [[being-sohiyo|Sohiyo]], the coast's pledge among the Suns, whom the Shell Chiefs call their own.
+
+### Patrons
+
+The families of the coast, whose tribute he sends up the river in part.
+
+### Enemies
+
+The Keepers of the Fire who want a following at the funeral.
+
+[[being-ipasho|Ipasho]], the Eldest Keeper, who stands beside him at every New Fire while he recites the Shell Promise.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Otoki is the Shell Chief of Great Shell, the largest of the shell towns.
+
 ## Plot Hooks
 
 1. **The Shell Fair.** A party at the Shell Fair deals with Otoki's people, and Otoki recites the Shell Promise for it word for word.
 2. **Up the river.** A party that wants anything carried up the river to the great mound can send it with Otoki's tribute canoes, and Otoki asks it to carry a message in return.
 3. **Thirty towns.** One of the smaller towns that sends tribute to the Great Shell has fallen behind. Otoki asks the party to learn why before he must answer for it at Sun Mound.
+4. **The coastal attendant.** Otoki asks the party to find out, before the New Fire, whether the Keepers mean to ask for one coastal attendant to go with the Great Sun, since he will say the Shell Promise forbids it with Ipasho beside him.
 
 :::secret {title="The coast's candidate"}
 
