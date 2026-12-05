@@ -423,4 +423,4 @@ She answers to the Order, and the Dómissa's steward is her counterpart at the g
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: the Hiora is exact about the gate-roll and quarrels with the steward over whose word the gate answers to.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: the Hiora is exact about the gate-roll and quarrels with the steward over whose word the gate answers to.

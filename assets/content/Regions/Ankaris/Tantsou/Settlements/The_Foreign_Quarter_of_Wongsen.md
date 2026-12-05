@@ -73,8 +73,8 @@ A foreigner without classification has no standing at all: he cannot own propert
 [[doc-tantsouadvguide|Tantsou Adventurer's Guide]]
 : the foreigner's place outside the sorted world
 
-[[scenario-doornvrexst|A Door That Has Never Existed]]
+[[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 : a scenario in which a party passes the Scholars' Door into Tantsou
 
-[[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]
+[[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}
 : an adventure in which a foreign merchant's classification runs out and a tablet is offered behind the warehouses

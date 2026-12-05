@@ -79,4 +79,4 @@ others of their kind have ever tried.
 
 - [[place-eilwith|Eilwìth]] · [[place-vorgald|Vorgald]] · [[place-sunderfells|the Sunderfells]]
 - [[place-sunderwynd|Sunderwiind]]—the watch-post above the gorge on the southern approach to the eastern pass
-- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]—a scenario set at Sunderwiind
+- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}—a scenario set at Sunderwiind

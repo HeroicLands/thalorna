@@ -79,5 +79,5 @@ The coves were fished before the city was a city, and the shore's families count
 [[affiliation-calypsa|Kalipsa]]
 : the city-state that governs the shore
 
-[[scenario-vrellnesspring|The Key Above the Dye Vats]]
+[[scenario-vrellnesspring|The Key Above the Dye Vats]]{.show}
 : a scenario: a locked spring-house and the question of who owns the water

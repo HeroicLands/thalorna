@@ -4,7 +4,7 @@ name: {full: The Curse of Yarvalen Henge}
 type: scenario
 subType: adventure
 description: "The withering at Yarvalen is spreading because a respected chandler of Bataren leads the Black Flame's working at the broken henge every new moon, and the Sacred Forge wants him caught by witnesses who are not its own, so that the charge can be carried up to a Flame earl nobody can touch."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [yharvalenhenge, bldfldyharvalen, batarencity]

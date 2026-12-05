@@ -176,8 +176,8 @@ All three tribes have a War-Leader, which the oldest shamans cannot remember hap
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
 
-[[scenario-blackfireblkkln|Cinders in the Dead Pines]]
+[[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}
 : a scenario: a black fire in a ruined priory and the dead who kneel at its door
 
-[[scenario-yearsinoaks|Ten Winters in the Bark]]
+[[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}
 : a scenario: a witch whose cures are paid for in years, and the oaks around her hollow

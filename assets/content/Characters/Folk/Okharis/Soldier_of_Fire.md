@@ -417,4 +417,4 @@ A Soldier of Fire answers to the Tribute-Warden he escorts and to the Warden of 
 
 ## Plot Hooks
 
-1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]: a file of Soldiers of Fire rides to the Magara fold with the Tribute-Warden and finds a Khelathi envoy under the tribe's hospitality.
+1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}: a file of Soldiers of Fire rides to the Magara fold with the Tribute-Warden and finds a Khelathi envoy under the tribe's hospitality.

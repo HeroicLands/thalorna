@@ -90,7 +90,7 @@ The lower town has three taverns with beds, and the best of them is the [Gold Ba
 [[place-vandgrund|Vandgrund]]
 : a Vandstein village under the truce
 
-[[scenario-lttrnbdypnd|The Letter Nobody Opened]]
+[[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}
 : a scenario set here
 
 # The Truth of Dolvar {#truth .secret}

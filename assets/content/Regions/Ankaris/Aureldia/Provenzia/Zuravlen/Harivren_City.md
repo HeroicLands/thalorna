@@ -89,4 +89,4 @@ After [[lore-charterwar|the War of the Charter]] the kingdom made the west a mar
 ## See Also {#see-also}
 
 - [[place-zuravlenrgn|Zuravlen Region]] · [[place-provenzrgn|Provénzia Region]]
-- [[affiliation-blackflame|The Black Flame]] · [[scenario-prvnzngrndgms|The Provénzian Grand Games]]
+- [[affiliation-blackflame|The Black Flame]] · [[scenario-prvnzngrndgms|The Provénzian Grand Games]]{.show}

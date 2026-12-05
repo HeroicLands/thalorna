@@ -4,7 +4,7 @@ name: {full: The Games Season at the Sanctuary}
 type: scenario
 subType: adventure
 description: "At dawn on the opening day of the Games the herald chosen to speak the season's truce words is found dead at the heralds' altar, every city-state at the Sanctuary suspects another, and the bench of arbiters must name the guilty before the Games close."
-tags: []
+tags: [gm]
 data:
   parents: [ssnhrldsltr]
   locations: [gamessanct]

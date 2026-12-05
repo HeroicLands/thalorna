@@ -52,5 +52,5 @@ The dry landing wants the hand that cut the channel found and named. The reach a
 [[place-hetolubemo|Heto Lubemo]]
 : the enclosure where the sitting hears the war
 
-[[scenario-cnvnrspkslst|The Convener Speaks Last]]
+[[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}
 : a scenario: the party stands witness at the reading of the channel

@@ -85,7 +85,7 @@ The Toll-Keeper favors the oldest line of Hendrel, and its kin cross the Ford fr
 
 He crosses the Ford free and holds names that command strong men. His line does not know what he does, and the Toll-Keeper does. He lost a name of his own in his youth, and he would give a great deal to have it back. The Forfeit-Men whose cords he holds are his only company, and they are not company. His enemies are his cousin Taldor, if he ever learns of the satchel, and the Bardic Colleges, whose student found out too much.
 
-**Hook: the satchel.** At the near end of the causeway a man with a lamp and a leather satchel waits for the party coming back across the Ford, and bargains before he sends the Forfeit-Men ([[scenario-tlldskfrd|The Toll You Will Not Miss]]).
+**Hook: the satchel.** At the near end of the causeway a man with a lamp and a leather satchel waits for the party coming back across the Ford, and bargains before he sends the Forfeit-Men ([[scenario-tlldskfrd|The Toll You Will Not Miss]]{.show}).
 :::
 
 :::secret {title="His own forfeit"}

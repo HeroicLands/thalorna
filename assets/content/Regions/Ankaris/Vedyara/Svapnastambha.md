@@ -39,5 +39,5 @@ The tower has room for nine of the sect and about thirty guests. Petitioners sle
 [[place-bhumipalland|Bhumipal]]
 : the land
 
-[[scenario-roadroundwall|The Road Round the Wall]]
+[[scenario-roadroundwall|The Road Round the Wall]]{.show}
 : a scenario set here

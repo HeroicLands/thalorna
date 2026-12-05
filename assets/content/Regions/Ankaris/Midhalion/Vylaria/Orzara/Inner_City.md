@@ -84,5 +84,5 @@ When the Orzas [Barnakis]{.name data-type="being/npc"} died in 389 with no heir 
 - [[place-orzara|Orzara]]—the city of which this is the citadel
 - [[place-palvar|Palvar]] · [[affiliation-seldan|Seldan]] · [[place-thaurzurgalis|Thaurzurgalis]] · [[place-pnthnrldnm|Sarkena Dorekis]]
 - [[affiliation-vylarinmpr|Vilérian Empire]] · [[affiliation-ordoarcanis|Thordimalon]] · [[affiliation-panepistmm|Epistémion]]
-- [[scenario-hlfwrdshrt|Half a Ward Short]]—a scenario set here
-- [[scenario-prmsndcoin|The Promise and the Coin]]—a scenario set here
+- [[scenario-hlfwrdshrt|Half a Ward Short]]{.show}—a scenario set here
+- [[scenario-prmsndcoin|The Promise and the Coin]]{.show}—a scenario set here

@@ -4,7 +4,7 @@ name: {full: Hands for the Raiding Season}
 type: scenario
 subType: adventure
 description: "A border family of the Talote hires hands to hold its high pastures through the raiding season against the family across the pass, which is coming down this summer with more riders than ever to take back the son the Talotis hold, and with the Talotis daughter who married into it riding at their head."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [talothe, pirnebris, durvalis]

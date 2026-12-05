@@ -420,15 +420,15 @@ Each agent serves one house. The same template serves for a house's agent at [[p
 
 ## Plot Hooks
 
-1. [[scenario-ltrforhawu|A Letter for Hawu]]: an agent has been asking at the Zuju landing which parties came through this month.
-2. [[scenario-rcbfrsnw|Rice Before the Snow]]: an envoy in Yanwu sends word to [[place-hawu|Hawu]] after every tremor of the mountain.
-3. [[scenario-prfctrdhll|The Prefect in the Red Hall]]: a liaison stands by the door of the red hall and reminds a raider lord whose oath he swore.
+1. [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: an agent has been asking at the Zuju landing which parties came through this month.
+2. [[scenario-rcbfrsnw|Rice Before the Snow]]{.show}: an envoy in Yanwu sends word to [[place-hawu|Hawu]] after every tremor of the mountain.
+3. [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: a liaison stands by the door of the red hall and reminds a raider lord whose oath he swore.
 
 :::secret {title="What the agents are sent to do"}
 A house's agent waits on the far bank at Zuju for the throne's courier, and the Game Master chooses whose. He knows the courier's name and the hour he crossed, which only the roll can tell. Henzo's agent offers to take the letter on to Hawu in the courier's place and to pay for the favor. Another house's agent offers to look at the seal and promises to put it back as he found it.
 
 The Shuiwojai envoy in Yanwu reports to Hawu what the granary above the town holds, and the Strait learns of any shortfall from him whether or not anyone else tells it.
 
-1. [[scenario-ltrforhawu|A Letter for Hawu]]: a house's agent waits on the far bank for the throne's courier and asks for the letter.
+1. [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: a house's agent waits on the far bank for the throne's courier and asks for the letter.
 
 :::

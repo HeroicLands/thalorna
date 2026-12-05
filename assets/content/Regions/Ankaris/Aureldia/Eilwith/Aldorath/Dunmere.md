@@ -84,4 +84,4 @@ The cathedral below the castle is dedicated to the Aureldian Pantheon. The court
 ## See Also {#see-also}
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-eilwith|Eilwìth]] · [[place-eilissa|Lake Eilìssa]] · [[place-kingsholow|Kingshollow]]
-- [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]
+- [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}

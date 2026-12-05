@@ -43,5 +43,5 @@ The four wells are the crown's and the water is sold, which is the practice of t
 - [[place-marchroad|The march road]] · [[place-ashvapada|Ashvapada]] · [[place-sandyapur|Sandyapur]]
 - [[affiliation-bhumipal|Bhumipal]]—the kingdom
 - [[place-dunharargn|Dunhara]]—the desert west of the last well
-- [[scenario-roadroundwall|The Road Round the Wall]]—a scenario set here
+- [[scenario-roadroundwall|The Road Round the Wall]]{.show}—a scenario set here
 - [[being-rakshavandur|Rakshavan Durgesh]]—the commander of the crown's post

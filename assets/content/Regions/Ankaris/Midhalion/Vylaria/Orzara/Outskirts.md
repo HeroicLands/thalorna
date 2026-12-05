@@ -100,7 +100,7 @@ The outskirts fear a bad year, and this one is lean. When the grain comes short 
 [[place-alyssa|Alessa]]
 : the land around the capital
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
 # The Truth of the Steel Town {#truth .secret}

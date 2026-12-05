@@ -77,5 +77,5 @@ Captain Hardwik commands him. Kaerwiind sends relief and supplies to the post.
 3. The garrison needs its men brought down before the pass closes.
 
 :::secret {title="The adventure’s truth"}
-Kenrik survives three nights in the open yard after the Hangman takes his captain. He honestly mistakes the living captives’ voices for mimicry and has refused to answer the captain. He knows the creature stays overhead, but not why it dips captives. When the captain answers a new question, Kenrik wants to climb to him at once. Keep his error sincere. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]].
+Kenrik survives three nights in the open yard after the Hangman takes his captain. He honestly mistakes the living captives’ voices for mimicry and has refused to answer the captain. He knows the creature stays overhead, but not why it dips captives. When the captain answers a new question, Kenrik wants to climb to him at once. Keep his error sincere. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}.
 :::

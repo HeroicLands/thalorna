@@ -53,4 +53,4 @@ Ships lie in an open roadstead behind the spit with their cables ready and a man
 - [[place-bhumipalland|Bhumipal]]—the land
 - [[place-marchroad|The march road]] · [[place-ashvapada|Ashvapada]] · [[place-marukupa|Marukupa]]
 - [[place-sandvsmdr|The Sandva-samedra]]—the sea off the roadstead
-- [[scenario-roadroundwall|The Road Round the Wall]]—a scenario set here
+- [[scenario-roadroundwall|The Road Round the Wall]]{.show}—a scenario set here

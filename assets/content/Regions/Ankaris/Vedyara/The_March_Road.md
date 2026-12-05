@@ -50,10 +50,10 @@ The road is the oldest trade route Vedyara has and the one that moves in bulk: g
 [[place-dunharargn|Dunhara]]
 : what it goes to
 
-[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]
+[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]{.show}
 : a scenario set here
 
-[[scenario-roadroundwall|The Road Round the Wall]]
+[[scenario-roadroundwall|The Road Round the Wall]]{.show}
 : a scenario set here
 
 [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}

@@ -80,7 +80,7 @@ The house's clients reach the coast. [[being-lrrmtlms|Lorrame Tulemis]] of [[pla
 **The deposed house.** The heir of the Tanevar house of Belsaren, [[being-diravekldrm|Dirave al Kaldremis]], leads the vale's outlaws against the Pélanvri who took his lordship, and he says the treason charge that deposed his house was a lie.
 
 :::secret {title="The Belsaren charge"}
-The treason charge against Dirave's house was fabricated. The Marshal brought it to put Belsaren's timber and ore in Pélanvri hands, and it would not survive an honest hearing ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]).
+The treason charge against Dirave's house was fabricated. The Marshal brought it to put Belsaren's timber and ore in Pélanvri hands, and it would not survive an honest hearing ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}).
 :::
 
 ## History as Told {#history}

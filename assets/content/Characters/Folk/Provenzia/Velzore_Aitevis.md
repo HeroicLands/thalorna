@@ -87,5 +87,5 @@ Kralen Lédravren keeps him in office because he is useful, and both of them kno
 3. **One more voice.** The First Peer is chosen again at the Council's first sitting of the year. Velzore needs one more Peer's voice to deny it to Rutal Pélanvri, and the one Peer who has not declared is the Earl of Hárivren.
 
 :::secret {title="The seal on the Hidraven survey"}
-Velzore sealed the crown's oversight of the Order's survey of [[place-hydravenmnt|Mount Hidraven]], which went up the mountain last spring disguised as pilgrims. The writ under the great seal lies in a dead surveyor's satchel in the ice above the great spring, and whoever brings the satchel down holds the Chancellor's good name ([[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]).
+Velzore sealed the crown's oversight of the Order's survey of [[place-hydravenmnt|Mount Hidraven]], which went up the mountain last spring disguised as pilgrims. The writ under the great seal lies in a dead surveyor's satchel in the ice above the great spring, and whoever brings the satchel down holds the Chancellor's good name ([[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]{.show}).
 :::

@@ -28,8 +28,8 @@ The Biltzarrath has met in the high meadow for as long as the clans' custom reac
 [[place-eskarath|Eskarath]]
 : the highlands it lies in
 
-[[scenario-gftfrldrs|A Gift for the Elders]]
+[[scenario-gftfrldrs|A Gift for the Elders]]{.show}
 : a scenario: a factor's gift and a toll-road over Leparrun's pass
 
-[[scenario-whlhrthbrns|While the Hearth Burns]]
+[[scenario-whlhrthbrns|While the Hearth Burns]]{.show}
 : the campaign frame: the season before the next High King is elected

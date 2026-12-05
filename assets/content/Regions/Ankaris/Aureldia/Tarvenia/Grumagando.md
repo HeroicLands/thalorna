@@ -91,5 +91,5 @@ Mórezan, the second High King, led the first host down the pass about 556 AF, a
 [[lore-summerwar|The Summer War]]
 : the war that uses it
 
-[[scenario-greenbough|The Green Bough]]
+[[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March at the thaw

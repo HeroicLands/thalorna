@@ -425,4 +425,4 @@ The Water-Warden answers to the Keeper of the Spring.
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: the Water-Warden watches the pools by night and tells the Keeper who has watered.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: the Water-Warden watches the pools by night and tells the Keeper who has watered.

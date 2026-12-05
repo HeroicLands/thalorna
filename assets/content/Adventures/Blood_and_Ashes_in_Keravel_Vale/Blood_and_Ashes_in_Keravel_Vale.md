@@ -4,7 +4,7 @@ name: {full: Blood and Ashes in Keravel Vale}
 type: scenario
 subType: campaign
 description: "A campaign frame for a raiding season in Keravel Vale, where a deposed Tanevar heir leads the outlaws against the lord who took his lordship, a neighboring lord feeds both for his own ends, and the road runs on into the Blood Hills and the Black Flame's lost maul."
-tags: [blood-and-ashes-in-ceravel-vale]
+tags: [blood-and-ashes-in-ceravel-vale, gm]
 data:
   parents: []
   locations: [ceravelvale, belsaren, ilovren, caerceravel, bloodhills]

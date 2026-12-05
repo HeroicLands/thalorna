@@ -4,7 +4,7 @@ name: {full: A Harvest Counted Twice}
 type: scenario
 subType: adventure
 description: "The Metrissa of Bethua, pressed by the Council of Houses to sell the aqueduct grain to the Khelathi patron and by the Sacred College to keep it, wants a count that both pillars must accept, and hires strangers to make it before she chooses."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [bethura, sehela]

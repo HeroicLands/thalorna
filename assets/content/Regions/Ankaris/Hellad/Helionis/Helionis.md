@@ -188,3 +188,6 @@ Of its 1.2 million people, about 300,000 live in [[place-khaddaria|Khaddaria]], 
 
 [[place-hrldsstone|Heralds' Stone]]
 : where the heralds exchanged the dead and touch the stone before each war season
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

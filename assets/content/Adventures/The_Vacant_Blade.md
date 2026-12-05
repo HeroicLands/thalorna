@@ -4,7 +4,7 @@ name: {full: The Vacant Blade}
 type: scenario
 subType: campaign
 description: "A campaign frame for the winter between the first frost and the Dawn Rite, when the office of Teng Ja stands vacant, the Strait bloc and the loyalists bid for the two independent houses that can break the balance, and every road, ledger and bell in the Nine Mountains is part of the contest."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:

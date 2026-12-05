@@ -399,7 +399,7 @@ The boundary report
 : The embassy needs a reliable account of the [[affiliation-alndnwrdns|Áelendan Wardens]]’ position before its guards accompany an expedition into [[place-ukuaraelwen|Úkua-Araelwen]]. Marrik asks travelers to bring back their exact words and compare them with the advice already reaching the ambassador.
 
 The walk to the bridge
-: At [[place-zhowen|Zhowen]], Marrik wants the embassy's walk from its compound to the bridge foot planned before its hearing, and every member to know the archers' rule ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+: At [[place-zhowen|Zhowen]], Marrik wants the embassy's walk from its compound to the bridge foot planned before its hearing, and every member to know the archers' rule ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 
 The road watch
 : Between [[place-beravel|Péravel]] and the high forest, Marrik wants the embassy's camps scouted a day ahead, and he asks for riders who know the country.

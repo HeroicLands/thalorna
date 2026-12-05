@@ -4,7 +4,7 @@ name: {full: The Closed Roll}
 type: scenario
 subType: adventure
 description: "The head of Besikar's oldest bank floats council seats that pass from a head to an heir, and the party carrying her sealed letters to the other houses learns why she also wants the treasury audited, and what the audit would find."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [besikar2, grandcnclhall, khamisar, sazumun2, qudumel2]

@@ -60,5 +60,5 @@ A hirvman of the king keeps the tower, and every bundi of Targud stands his week
 [[place-tvalgard|Tvalgard]]
 : the seat the beacon warns
 
-[[scenario-lakelooksback|The Roof Beneath the Ice]]
+[[scenario-lakelooksback|The Roof Beneath the Ice]]{.show}
 : a scenario set here

@@ -78,11 +78,11 @@ Selvin was a hill of gardens while the [Vilérian Republic]{.name data-type="aff
 [[place-orzara|Orzara]]
 : the city
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
-[[scenario-sndbnthcrst|The Sand Beneath the Crust]]
+[[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}
 : a scenario set here

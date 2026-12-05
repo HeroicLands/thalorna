@@ -431,5 +431,5 @@ He leads his household's herders, and his lineage answers at Heto Lubemo for wha
 :::secret {title="The household's turn"}
 **For the GM:** He has heard that a Kolembozi household waters on the day after his, and he means to stay past his turn and meet it at the pools. To him every Kolembozi household is the one that killed his brother, and a Kolembozi household's lost water does not occur to him until he is told. He is not a villain.
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: he waits in the reeds below the third pool for the Kolembozi household's first light.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: he waits in the reeds below the third pool for the Kolembozi household's first light.
    :::

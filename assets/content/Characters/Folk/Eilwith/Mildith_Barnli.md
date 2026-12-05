@@ -77,5 +77,5 @@ The Silent Watch is her order. She knows the teachings about keepers and the dea
 3. A family asks the novice to attend to a missing traveler’s possessions.
 
 :::secret {title="The adventure’s truth"}
-She has survived four days in Threnhallow’s bell-loft and draws up its ladder. Her tally distinguishes bell-rings from the drowned’s trips below, but she does not know that they work the gates. She knows the warning not to answer them and can speak the true rite. Do not let her explain the sluice before the party sees it. See [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]].
+She has survived four days in Threnhallow’s bell-loft and draws up its ladder. Her tally distinguishes bell-rings from the drowned’s trips below, but she does not know that they work the gates. She knows the warning not to answer them and can speak the true rite. Do not let her explain the sluice before the party sees it. See [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}.
 :::

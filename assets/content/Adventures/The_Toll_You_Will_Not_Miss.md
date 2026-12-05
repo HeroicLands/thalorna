@@ -4,7 +4,7 @@ name: {full: The Toll You Will Not Miss}
 type: scenario
 subType: adventure
 description: "A ford rises only for the length of a dusk, and its keeper asks each traveler for something they will not miss until they reach the far bank."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [dskfrd, lisere, hendrel]

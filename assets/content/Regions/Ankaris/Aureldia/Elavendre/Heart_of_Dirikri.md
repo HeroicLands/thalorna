@@ -31,7 +31,7 @@ Growth quickens near it, and time within its Araelwen runs slow. The [[miscgear-
 
 ## Who Wants It {#who-wants-it}
 
-The Royal Loremaster wants a party sent into Úkua-Araelwen to retrieve it, and at a party at Péravel in honor of the ambassador of Dúnavarre she has proposed exactly that ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]). The [[affiliation-ordoarcanis|Order]] would study it. The Wardens forbid the Araelwen to every outsider, and a device of the art carried inside one counts with them as a working, and a working there as desecration.
+The Royal Loremaster wants a party sent into Úkua-Araelwen to retrieve it, and at a party at Péravel in honor of the ambassador of Dúnavarre she has proposed exactly that ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}). The [[affiliation-ordoarcanis|Order]] would study it. The Wardens forbid the Araelwen to every outsider, and a device of the art carried inside one counts with them as a working, and a working there as desecration.
 
 ## See Also {#see-also}
 

@@ -37,5 +37,5 @@ No pass is needed here, and a caravan crosses with a drover who has been that wa
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]]
 - [[place-dunharargn|Dunhara]] · [[place-khzryndsrtrgn|Khazrin Desert]] · [[place-drenavrspn|the Drenavar Spine]]
-- [[scenario-roadroundwall|The Road Round the Wall]]
-- [[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+- [[scenario-roadroundwall|The Road Round the Wall]]{.show}
+- [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}

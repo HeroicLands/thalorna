@@ -100,7 +100,7 @@ Between about 418 and 425 the Orzas [Arzanas]{.name data-type="being/npc"} const
 [[place-corvinus|Korvenara]]
 : the camp of the province's legion
 
-[[scenario-rdtsrks|The Road to Soraks]]
+[[scenario-rdtsrks|The Road to Soraks]]{.show}
 : a scenario set here
 
 # The Truth of Alessar {#truth .secret}

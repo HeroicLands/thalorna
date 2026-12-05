@@ -69,7 +69,7 @@ Ashkarad is the second of the seven cities in order of founding, after [[place-o
 
 [[place-talbemsirvel|Tashbemsirvesh]]
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here
 
 [[scenario-emptytowerdead|The Bearers of the Dark Moon]]{.show}

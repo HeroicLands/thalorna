@@ -419,6 +419,6 @@ The carter answers to the House's yard-mistress, and on the road to the House's 
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: carters wait on the road north and unload at their House's yards.
-2. [[scenario-nxtwllst|The Next Well East]]: carters drive a House's carts east down the Marches Road and know which riders have camped behind the train.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: carters wait on the road north and unload at their House's yards.
+2. [[scenario-nxtwllst|The Next Well East]]{.show}: carters drive a House's carts east down the Marches Road and know which riders have camped behind the train.
 3. **A team lame on the road.** A carter whose team has gone lame between two villages wants help to get the House's load in before the yard-mistress counts it.

@@ -90,7 +90,7 @@ None he names.
 
 ## Plot Hooks
 
-1. **The shortfall.** At [[place-beravel|Péravel]], Baridan finds the embassy's chest short of the sum the accounts give and asks the party to go through the accounts with Larad before anyone is accused. An unexplained shortage is a question for the accounts, not proof of anyone's guilt ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The shortfall.** At [[place-beravel|Péravel]], Baridan finds the embassy's chest short of the sum the accounts give and asks the party to go through the accounts with Larad before anyone is accused. An unexplained shortage is a question for the accounts, not proof of anyone's guilt ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 2. **The exchange.** At the Provénzian frontier the embassy's coin has to be changed, and the moneychanger offers a rate Larad calls robbery. He asks the party to find a better one by morning.
 
 :::secret {title="What the Game Master knows"}

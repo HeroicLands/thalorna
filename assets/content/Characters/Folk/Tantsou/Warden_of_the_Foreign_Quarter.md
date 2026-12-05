@@ -434,6 +434,6 @@ He answers to the Prince, and what happens at his gates is read in Wongsen as th
 
 ## Plot Hooks
 
-1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]: a foreign merchant's classification runs out at the gate at sunset on the fourth day, and the Warden's officers come for the tablet.
+1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}: a foreign merchant's classification runs out at the gate at sunset on the fourth day, and the Warden's officers come for the tablet.
 2. **The embassy's party.** A party of the Dúnavarre embassy has come to the quarter on the strength of its tablets, and the Warden wants to know what it came for.
 3. **The officer across the strait.** A coastal magistrate wants a captured officer back from the Jenchai houses across the strait, and wants the offer carried by a foreigner of the quarter, whom the Warden's officers must let through the gates.

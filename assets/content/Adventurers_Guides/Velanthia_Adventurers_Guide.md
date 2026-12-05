@@ -184,7 +184,7 @@ On the Grukarholm side a party is hired by the margin, never by the nests. A fur
 
 Two adventures begin on the margin:
 
-- [[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]: at the end of winter a Varokh fur hunter needs carriers to bring a season's furs out across the cause-walk before the thaw closes it, and the night watcher at Hildholt has heard a step on the logs.
+- [[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}: at the end of winter a Varokh fur hunter needs carriers to bring a season's furs out across the cause-walk before the thaw closes it, and the night watcher at Hildholt has heard a step on the logs.
 - [[scenario-rlftrvgr|The Relief of Torvogor]]{.show}: the quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes, and a Host scout has found a track that stops at a bank with no crossing.
 
 ## Where to Read Next

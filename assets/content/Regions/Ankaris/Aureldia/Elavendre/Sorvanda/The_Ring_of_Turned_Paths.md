@@ -61,7 +61,7 @@ The ring is in sacred territory, and the Wardens turn back everyone who enters w
 
 ## See Also {#see-also}
 
-- [[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]—a scenario set here
+- [[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]{.show}—a scenario set here
 - [[lore-blacksnow|The Black Snow]]—the birch law and the Felled Stand
 - [[lore-theasking|The Asking]]—how the wood is asked to keep what it keeps
 - [[place-silvrfrsts|The Silver Forests]] · [[place-aelirosse|Aelirosse]] · [[place-sourimael|Sóurimel]]

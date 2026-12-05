@@ -115,16 +115,16 @@ To the east, across the strait, lies the Kingdom of Amradad. Taruzel keeps cordi
 [[affiliation-crimsnldgr|The Crimson Ledger]]
 : the counting houses of the financial underworld
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : the campaign frame of the veterans and the summer session
 
-[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]
+[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show}
 : the last crossing before the Fleet Review
 
-[[scenario-frmnspttn|The Freeman's Petition]]
+[[scenario-frmnspttn|The Freeman's Petition]]{.show}
 : the veterans’ petition before the Grand Council
 
-[[scenario-clsdroll|The Closed Roll]]
+[[scenario-clsdroll|The Closed Roll]]{.show}
 : the proposed hereditary council roll
 
 [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]

@@ -420,6 +420,6 @@ He serves the Empire of Tantsou. His attendants carry his word where he cannot g
 
 ## Plot Hooks
 
-1. [[scenario-prfctrdhll|The Prefect in the Red Hall]]: the envoy asks at the Dawn Court for the prefect, and the throne wants to learn what he would give if goodwill were not enough.
+1. [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: the envoy asks at the Dawn Court for the prefect, and the throne wants to learn what he would give if goodwill were not enough.
 2. **The envoy's agent.** The envoy hires a party to carry his agent across the strait to Rinwu.
 3. **The passage home.** The envoy wants a hull for the return crossing that neither the Shuiwojai toll-boats nor the Rinjai raiders will stop.

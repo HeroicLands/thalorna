@@ -102,5 +102,5 @@ She also knows of a sanctum where a conclave of Helionite fire-mages kept resear
 
 The house's factors hold a second debt, a note against the temple stipends of House Varkalenis, to be forgiven when the Varkalenis heir marries a Thalurates daughter.
 
-**Hook: the cut page.** In [[scenario-rdtsrks|The Road to Soraks]], a clerk of Soraks has cut the registry page. A party that finds the page holds the name of the buyer, and if Kalestratos learns who bought his house, he has a quarrel with House Thalurates and a reason to want the masks back before Ilthere names her price.
+**Hook: the cut page.** In [[scenario-rdtsrks|The Road to Soraks]]{.show}, a clerk of Soraks has cut the registry page. A party that finds the page holds the name of the buyer, and if Kalestratos learns who bought his house, he has a quarrel with House Thalurates and a reason to want the masks back before Ilthere names her price.
 :::

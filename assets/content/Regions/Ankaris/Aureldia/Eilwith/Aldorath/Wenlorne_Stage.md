@@ -64,5 +64,5 @@ From Dunmere the old road starts at a ford below the last foresters' lodge and r
 [[lore-theshadow|The Shadow]]
 : the dread named in stories of the stage
 
-[[scenario-lampswenlorne|Pale Lamps on the Crown Road]]
+[[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}
 : a scenario: pale lamps that light a relay house on the old road south of Dunmere

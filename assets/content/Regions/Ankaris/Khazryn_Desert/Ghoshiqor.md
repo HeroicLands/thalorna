@@ -37,7 +37,7 @@ Among them live the **[[affiliation-rwlstrb|Uruvolur]]**, "the water people", sm
 
 ## Current Situation {#present}
 
-The tribes of the sands hold the dearest wells on the road and keep its strictest custom, and this season the sands are giving things up. A street of [[place-wilud|Vulud]] stands open, and the Uruvolur have sold the news of it twice. A salt-cutter's son has broken into a stair under the crust at [[place-ewod|Evod]], and his tribe's elders have told no one outside. At [[place-qelodwatri|Kelodvotri]] the Kuuyoyur have chained a new stone over the well, and their water-warden is not with them. At [[place-qisomrktcmp|Qiiso]] the factors of both ends of the road ask what a union rising among the northern tribes would make of the market.
+The tribes of the sands hold the dearest wells on the road and keep its strictest custom, and this season the sands are giving things up. A street of [[place-wilud|Vulud]] stands open, and the Uruvolur have sold the news of it twice. Word goes round the rim of [[place-ewod|Evod]] that something has been found under the crust, and the tribe that cuts there says nothing about it. At [[place-qelodwatri|Kelodvotri]] the Kuuyoyur have chained a new stone over the well, and their water-warden is not with them. At [[place-qisomrktcmp|Qiiso]] the factors of both ends of the road ask what a union rising among the northern tribes would make of the market.
 
 ## Dangers {#dangers}
 
@@ -62,7 +62,7 @@ The sands hold the oldest layers of the Khazrin, and nobody alive can name the p
 
 - A Bizarian factor will pay a fortune for one lens of tower-glass from [[place-jilaq|Jilaq]], the clearest anyone has seen, and the road bends three days round it for a reason.
 - An Uruvol band has found that a street of Vulud has opened this season and is selling the news to two buyers at once.
-- A salt-cutter's son broke through the crust at Evod and found a dry stair going down. His father wants to know whether he was lying.
+- A buyer at Qiiso pays well for anyone who can reach what the rumor says lies under the crust at Evod before the tribe that found it opens it to others.
 - The tribe that holds Kelod wants it cleared, and nobody of theirs will go down.
 - A caravan cut off in the Long Dry reaches an owned spring whose well is chained shut, and something under the stone is winding up a rope: [[scenario-weightwell|The Weight upon the Well]]{.show}.
 - A sandstorm drives treasure hunters into a counting-house of Vulud, where the stone watchman is closing the house: [[scenario-wludwtchmn|The Watchman beneath Vulud]]{.show}.

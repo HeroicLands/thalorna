@@ -60,5 +60,5 @@ Telvari is reached by sea, and the stone is a walk across the islet from the tow
 [[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
 : a scenario set here
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

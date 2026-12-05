@@ -4,7 +4,7 @@ name: {full: The Fires of the Blood Hills}
 type: scenario
 subType: adventure
 description: "With Kilan's map the party goes into the Blood Hills, a blood-field that returns the dread of a losing line, with the Black Flame lord of Leravren's soldiers behind it and the Forge's knights keeping the battle-night vigil below."
-tags: [blood-and-ashes-in-ceravel-vale]
+tags: [blood-and-ashes-in-ceravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [bloodhills, belsaren]

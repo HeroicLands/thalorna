@@ -57,5 +57,5 @@ The village is two days' climb from the valleys behind [[place-ilovanu|Ilovanu]]
 [[place-ilovanu|Ilovanu]]
 : the port below the outer face
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

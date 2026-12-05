@@ -87,7 +87,7 @@ The Grand Market fears two prices, bread and paper, and both are in question. Br
 [[place-wharvesorz|Wharves]]
 : the river port the market's goods come up from
 
-[[scenario-sndbnthcrst|The Sand Beneath the Crust]]
+[[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}
 : a scenario set here
 
 # The Truth of the Grand Market {#truth .secret}

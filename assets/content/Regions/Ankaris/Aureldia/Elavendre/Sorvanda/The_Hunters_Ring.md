@@ -79,7 +79,7 @@ The ring lies a day's walk along the envoys' road from the last lowland steading
 
 ## See Also {#see-also}
 
-- [[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]—a scenario set here
+- [[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}—a scenario set here
 - [[place-silvrfrsts|The Silver Forests]] · [[place-sourimael|Sóurimel]] · [[place-eshalshldg|Ésalosa Lodge]]
 - [[affiliation-alndnwrdns|Áelendan Wardens]]—who walk the ring's outside
 - [[lore-faecourts|The Fae Courts]] · [[lore-theasking|The Asking]]

@@ -90,7 +90,7 @@ Among the old families, House Zarkedis fell within living memory. Three generati
 [[place-vylariargn|Viléria]]
 : the empire's heartland
 
-[[scenario-rdtsrks|The Road to Soraks]]
+[[scenario-rdtsrks|The Road to Soraks]]{.show}
 : a scenario of the north road and the Northern Bench
 
 # The Truth of Soraks {#truth .secret}

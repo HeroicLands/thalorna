@@ -179,5 +179,5 @@ Mernagord and Ushtra-ber stay under their own princes. In the generations after 
 
 [[place-velkunar|Veshkun]]
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

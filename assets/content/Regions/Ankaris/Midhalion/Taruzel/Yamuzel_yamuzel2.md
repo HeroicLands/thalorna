@@ -68,10 +68,10 @@ Yamuzel's yards built the fleet that won the war of independence. The legions' a
 
 ## See Also {#see-also}
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : the campaign frame of the veterans and the summer session
 
-[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]
+[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show}
 : the last crossing before the Fleet Review
 
 [[affiliation-yamuzel|Yamuzel]]
@@ -95,7 +95,7 @@ Yamuzel's yards built the fleet that won the war of independence. The legions' a
 [[place-zupumun|Zupumun]]
 : the narrows and the channels
 
-[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]
+[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here
 
 # The Truth of Yamuzel {#truth .secret}

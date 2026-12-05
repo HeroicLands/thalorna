@@ -415,4 +415,4 @@ He heads the Faith of Uqa'a at [[place-yathtelgu|Yath-Telgu]], and the keeper of
 
 ## Plot Hooks
 
-1. [[scenario-nightbfrrdng|The Night Before the Reading]]: he proclaims the number the carrier brings to the forecourt at dawn.
+1. [[scenario-nightbfrrdng|The Night Before the Reading]]{.show}: he proclaims the number the carrier brings to the forecourt at dawn.

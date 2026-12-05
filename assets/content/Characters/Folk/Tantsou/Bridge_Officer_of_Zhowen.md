@@ -425,6 +425,6 @@ The officer answers to the [[being-gvrnrzhowen|Governor of Zhowen]], whose offic
 
 ## Plot Hooks
 
-1. [[scenario-flngnwrgn|A Filing in the New Reign]]: the officer reads the Dúnavarre embassy's permission against the day's list on the morning of its hearing.
+1. [[scenario-flngnwrgn|A Filing in the New Reign]]{.show}: the officer reads the Dúnavarre embassy's permission against the day's list on the morning of its hearing.
 2. **The servant who did not come back.** A foreign merchant wants to know whether a missing servant's name was on a day's list, and the officer keeps the lists.
 3. **A name entered wrong.** A petitioner's name on the list is written otherwise than on the permission, and the officer lets nobody cross until the two agree.

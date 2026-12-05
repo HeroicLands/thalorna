@@ -4,7 +4,7 @@ name: {full: Cave Outline}
 type: scenario
 subType: adventure
 description: "The assault on the outlaws' cave below the ridge south of Belsaren, where the deposed heir Dirave al Kaldremis makes his stand and the party finds flame emblems and a letter that point past him."
-tags: [blood-and-ashes-in-ceravel-vale]
+tags: [blood-and-ashes-in-ceravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [belsaren]

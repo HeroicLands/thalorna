@@ -89,10 +89,10 @@ The Platan fears the noon proclamations, and all three it dreads are close. A sh
 [[place-grandmarketorz|Grand Market]]
 : the commercial heart, below the Velmiros
 
-[[scenario-hlfwrdshrt|Half a Ward Short]]
+[[scenario-hlfwrdshrt|Half a Ward Short]]{.show}
 : a scenario set here
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
 # The Truth of the Platan {#truth .secret}

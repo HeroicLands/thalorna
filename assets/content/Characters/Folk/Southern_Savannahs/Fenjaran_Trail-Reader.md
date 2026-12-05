@@ -426,4 +426,4 @@ The trail-reader answers to [[being-mbadekofnjr|Mbadeko nu Fénjara]] and walks 
 
 ## Plot Hooks
 
-1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: the trail-reader reads the channel for the party and says what was found and where, and nothing about what it means.
+1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: the trail-reader reads the channel for the party and says what was found and where, and nothing about what it means.

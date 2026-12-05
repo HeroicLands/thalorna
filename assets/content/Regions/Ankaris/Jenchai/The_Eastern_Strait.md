@@ -75,8 +75,8 @@ The Shuiwojai and Rinjai fleets make the strait pay: tolls and ransoms on its wa
 [[lore-straitverse|A Verse of the Eastern Strait]]
 : a counted verse of the crossing in the Month of Winds
 
-[[scenario-prfctrdhll|The Prefect in the Red Hall]]
+[[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}
 : a scenario: a Tantsou prefect held by Rinjai's raiders, claimed by the court, the Strait and the mainland
 
-[[scenario-vcntbld|The Vacant Blade]]
+[[scenario-vcntbld|The Vacant Blade]]{.show}
 : a campaign frame: the contest for the vacant office of Teng Ja, from the first frost to the Dawn Rite

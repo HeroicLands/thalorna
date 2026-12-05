@@ -89,5 +89,5 @@ The Marshal, whom he flatters and means to use.
 :::secret {title="Kilan's game"}
 Kilan is a secret devotee of [[affiliation-blackflame|the Black Flame]]; the scar on his wrist is the mark of its first ordeal. He has been feeding the outlaw [[being-diravekldrm|Dirave al Kaldremis]] supplies and false word of the Belsaren escorts through go-betweens, enough to keep the raids going and never enough to let them grow, so that the Marshal loses patience with Tarlas and gives Belsaren to the man who can restore order. Dirave does not know where the help comes from.
 
-Kaldin of Leravren has lent him Black Flame soldiers, who serve in his household as his own men, and Kaldin's branch of the Zuravel clan has promised him a high place in the faith if he delivers the [[scenario-maulgashng|Maul of Gashang]] from its shrine in the Blood Hills. Belsaren's road into the hills is the road to it, and Kilan has begun to believe the promises the Black Flame makes him.
+Kaldin of Leravren has lent him Black Flame soldiers, who serve in his household as his own men, and Kaldin's branch of the Zuravel clan has promised him a high place in the faith if he delivers the [[scenario-maulgashng|Maul of Gashang]]{.show} from its shrine in the Blood Hills. Belsaren's road into the hills is the road to it, and Kilan has begun to believe the promises the Black Flame makes him.
 :::

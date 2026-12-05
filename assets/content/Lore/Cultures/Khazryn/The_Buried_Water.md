@@ -617,7 +617,7 @@ zilich khacham khodir sovoz.
 : the lake people, and the question the song does not answer
 
 [[place-ewod|Evod]]
-: the salt bed, the mounds and the stair under the crust
+: the salt bed, the mounds and the canal banks under the crust
 
 [[place-qelod|Kelod]]
 : the stepped well, the offerings and what lies in the drain

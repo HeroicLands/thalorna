@@ -87,7 +87,7 @@ Other troubles are already moving in the desert:
 - [[scenario-kprdrystr|A Stair of Veiled Women]]{.show} opens when the wind bares the vault of [[place-mezhvadez|Mezhvadez]], the Dry Stair.
 - [[affiliation-strmcltsbzhrms|The Storm Cults]] come to the season-turn with the Wind-Readers and the Lightning-Marked at odds, while the northern chieftains want a [[lore-sowidesclt|Sovidur]] storm-shaman who preaches in their camps summoned to the [[place-stoneofranaz|Stone of Ranaz]].
 
-A campaign among the cities and the caravan road of Amradad runs on [[scenario-sprngbfrbnnr|The Spring Before the Banner]], one spring in which a steppe dovaq gathers tribes under his banner. It lands at [[place-valmakhend|Valmakhend]] and [[place-tahrodan|Tahrodan]], and the exile houses, whose courts sit in [[place-shebarakhend|Shebarakhend]], take their part in it. At Tahrodan, [[scenario-undrtmplsl|What Passes Under the Seal]] puts a caravan under a fire-temple's seal and a scribe of the High Shekhul in the toll-house.
+A campaign among the cities and the caravan road of Amradad runs on [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}, one spring in which a steppe dovaq gathers tribes under his banner. It lands at [[place-valmakhend|Valmakhend]] and [[place-tahrodan|Tahrodan]], and the exile houses, whose courts sit in [[place-shebarakhend|Shebarakhend]], take their part in it. At Tahrodan, [[scenario-undrtmplsl|What Passes Under the Seal]]{.show} puts a caravan under a fire-temple's seal and a scribe of the High Shekhul in the toll-house.
 
 ## Where to Read Next
 

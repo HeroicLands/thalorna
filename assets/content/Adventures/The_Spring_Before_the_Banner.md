@@ -4,7 +4,7 @@ name: {full: The Spring Before the Banner}
 type: scenario
 subType: campaign
 description: "A campaign frame for one spring on the caravan road from the Zupumun strait to Kethramír, when a dovaq of the northern steppe gathers tribes under his banner, every tribe, oasis and caravan on the road must choose what to say to him, and nobody knows whether he will rise."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:

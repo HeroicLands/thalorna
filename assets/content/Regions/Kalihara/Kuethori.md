@@ -59,5 +59,5 @@ The village is a day along the southern shore from the terrace country, and no r
 [[place-vashuran|Vashurán]]
 : the port at the foot of the gorge
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

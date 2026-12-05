@@ -75,5 +75,5 @@ The Order scholar's guards mean to keep the Warden away from the mound while he 
 
 - [[lore-aralwen|Araelwen]] · [[place-lisere|Lísere]] · [[place-dskfrd|The Dusk Ford]]
 - [[affiliation-alndnwrdns|Áelendan Wardens]] · [[lore-blacksnow|The Black Snow]]
-- [[scenario-brdfrthdr|Bread for the Door]], a scenario set here
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
+- [[scenario-brdfrthdr|Bread for the Door]]{.show}, a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here

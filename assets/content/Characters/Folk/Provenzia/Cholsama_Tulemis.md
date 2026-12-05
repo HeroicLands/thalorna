@@ -84,7 +84,7 @@ Whoever paid for the copies of the account of Sirmenne, whom she has not found.
 
 ## Plot Hooks
 
-1. **The factor.** Cholsama hires a party to find the factor who paid for the copies of the account of Sirmenne, and to learn whom he paid for ([[scenario-engmsrmnn|The Enigma of Sirmenne]]).
+1. **The factor.** Cholsama hires a party to find the factor who paid for the copies of the account of Sirmenne, and to learn whom he paid for ([[scenario-engmsrmnn|The Enigma of Sirmenne]]{.show}).
 2. **The copies for both sides.** A clerk of the scriptorium has been offered silver for a sight of the crown's copies before the Peers' lawyers collect theirs. Cholsama wants to know who offered it.
 
 :::secret {title="The factor's client"}

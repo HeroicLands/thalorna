@@ -4,7 +4,7 @@ name: {full: The Next Well East}
 type: scenario
 subType: adventure
 description: "A Bethuan caravan stands at Hasembe Camp with no riders for the eastern stages of the Marches Road, a Jackal riding-party has followed it from the west to sell it an escort, and the headman of the Hasembe wants strangers to take the contract first."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [sthmrchsrgn, hasembecamp, marchesroad, longwells, khuqetzalu]

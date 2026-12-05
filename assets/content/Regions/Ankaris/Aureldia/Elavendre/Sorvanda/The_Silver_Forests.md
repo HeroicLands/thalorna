@@ -98,14 +98,14 @@ In rare cases, the Áelendan have escorted specific individuals into outer porti
 [[affiliation-mtslvrfrsts|The Moot of the Silver Forests]]
 : The gathering of the shamen whose tribes touch the forest
 
-[[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]
+[[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}
 : A scenario set at the Hunter's Ring
 
-[[scenario-thprncssmmr|The Prince's Summer]]
+[[scenario-thprncssmmr|The Prince's Summer]]{.show}
 : a scenario set here
 
-[[scenario-smmrpsttrln|The Summer Past the Tree Line]]
+[[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}
 : a scenario set here
 
-[[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]
+[[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]{.show}
 : a scenario set here

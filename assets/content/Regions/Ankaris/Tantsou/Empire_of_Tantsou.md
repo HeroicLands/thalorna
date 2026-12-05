@@ -199,7 +199,7 @@ Every frontier is pressed at once. The steppe warlord [[being-wogenhenzhuo|Wogen
 The new head of Yanchai Zhau has staked what is left of the house's standing on a secret alliance with the [[affiliation-haluozhao|Ha Lwo Zhau]], the Black Lotus Society, and most of his own council does not know of it.
 :::
 
-The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] asks for direct relations with the Empire. The court reads the request as a breach of the Speaker's protocol, since a foreigner reaches the Emperor only through the Speaker; the Prince of Doulwen takes it up, and the game, not the Emperor, decides it ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]).
+The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] asks for direct relations with the Empire. The court reads the request as a breach of the Speaker's protocol, since a foreigner reaches the Emperor only through the Speaker; the Prince of Doulwen takes it up, and the game, not the Emperor, decides it ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]{.show}).
 
 ## The Capital and the Provinces {#holdings}
 

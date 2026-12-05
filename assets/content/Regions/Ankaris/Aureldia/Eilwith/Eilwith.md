@@ -383,7 +383,7 @@ than a king of seventy-five thousand who has all of his. Every ruler on the isla
 [[lore-flkkhazar|Khazari]]
 : Elder race, whose one hold on the island is Vorgald
 
-[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]
+[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario set here
 
 [[place-nethermootholw|Nethermoot Hollow]]

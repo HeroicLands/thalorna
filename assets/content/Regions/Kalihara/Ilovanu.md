@@ -77,5 +77,5 @@ The island's quarrels reach the city from inland. The Avoluthei, who hold the ro
 [[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
 : a scenario set here
 
-[[scenario-apprchshold|The Approaches Hold]]
+[[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

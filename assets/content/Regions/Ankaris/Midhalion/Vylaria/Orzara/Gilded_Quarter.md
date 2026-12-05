@@ -82,7 +82,7 @@ The Gilded Quarter fears the fall of a house, and with the succession open every
 [[doc-vylrnctznshp|Vilérian Citizenship]]
 : the right of residence and the waivers it rests on
 
-[[scenario-sndbnthcrst|The Sand Beneath the Crust]]
+[[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}
 : a scenario set here
 
 # The Truth of the Gilded Quarter {#truth .secret}

@@ -79,7 +79,7 @@ The march companies of [[affiliation-bhumipal|Bhumipal]] say the name Lantustal 
 - **The orghunoq's dead.** A Khazrin noble house asks leave to bring its own rites to the field for the steppe dead. Settling half the field might quiet it or might wake it. The Bhumipal court must decide whether ending the curse is worth losing its most useful weapon against raiders, and the companies have made their view plain.
 - **The rider who came back.** A company rider missing past the stones for three nights walks into the post at dawn and will not say where he has been. The dream-readers at Ashvapada want him brought to them before he sleeps.
 
-[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]] gives the first of these as a five-scene adventure.
+[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]{.show} gives the first of these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -87,8 +87,8 @@ The march companies of [[affiliation-bhumipal|Bhumipal]] say the name Lantustal 
 - [[place-ludrapur|Ludrapur]]—the capital the host burned after it
 - [[lore-bloodfield|Blood-fields]]—what a _shorukshetra_ is, and why a thin one kills
 - [[place-marchroad|The march road]] · [[place-ashvapada|Ashvapada]] · [[affiliation-bhumipal|Bhumipal]]
-- [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]—a scenario set here
-- [[scenario-roadroundwall|The Road Round the Wall]]—a scenario set here
+- [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]{.show}—a scenario set here
+- [[scenario-roadroundwall|The Road Round the Wall]]{.show}—a scenario set here
 
 # The Truth of Lantustal {#truth .secret}
 

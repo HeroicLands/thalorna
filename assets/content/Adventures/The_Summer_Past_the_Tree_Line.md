@@ -4,7 +4,7 @@ name: {full: The Summer Past the Tree Line}
 type: scenario
 subType: campaign
 description: "A campaign frame for the season from the thaw to the autumn fair, when the Order sends its scholars past the crown's guides with hired guards, the heir means to ride to Ésalosa, and every Araelwen the Wardens keep has someone camped below it."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:

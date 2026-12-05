@@ -422,4 +422,4 @@ He answers to the Reach-Elder and to the Master of the Canoes through the age-se
 
 ## Plot Hooks
 
-1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: canoe parties of the reach above watch strangers who cross, and a stranger crosses as a guest or not at all.
+1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: canoe parties of the reach above watch strangers who cross, and a stranger crosses as a guest or not at all.

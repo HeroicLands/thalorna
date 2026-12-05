@@ -425,13 +425,13 @@ Each steward serves one house and the lord or regent who holds its keys. The sam
 
 ## Plot Hooks
 
-1. [[scenario-rcbfrsnw|Rice Before the Snow]]: two stewards stand at opposite ends of a hall's terrace in the north, each with a price in rice and a deadline.
+1. [[scenario-rcbfrsnw|Rice Before the Snow]]{.show}: two stewards stand at opposite ends of a hall's terrace in the north, each with a price in rice and a deadline.
 2. **The granary count.** A steward asks a party to count a granary with him before the roads close.
 3. **The stipend roll.** The stipends paid from a granary exceed what the roll of villages delivers, and the steward wants the count checked before his lord asks.
 
 :::secret {title="The figure he has not been shown"}
 [[being-reweihojujai|Hojujai Rewei]], who holds the keys of the granary above [[place-yanwu|Yanwu]] for her son, has named a price in rice to Zenjai and has not shown her own steward the figure. The granary holds less than she named, and her steward finds the gap before she admits it.
 
-1. [[scenario-rcbfrsnw|Rice Before the Snow]]: a regent's steward asks a party to learn what figure she named before the granary is asked to meet it.
+1. [[scenario-rcbfrsnw|Rice Before the Snow]]{.show}: a regent's steward asks a party to learn what figure she named before the granary is asked to meet it.
 
 :::

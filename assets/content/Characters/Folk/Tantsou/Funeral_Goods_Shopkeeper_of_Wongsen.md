@@ -437,6 +437,6 @@ She sells on credit to sailors who may not come back.
 
 ## Plot Hooks
 
-1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]: the party meets her among the people of the port while it follows a tablet offered behind the warehouses.
+1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}: the party meets her among the people of the port while it follows a tablet offered behind the warehouses.
 2. **The offerings for a lost crew.** A ship of the quarter's trade is overdue, and its sailors' households want a party to carry the funeral offerings to the quay.
 3. **The paper for the dead.** A sailor of the quarter needs spirit paper for a shipmate who has no household to burn it, and the shop is the only one that sells on credit.

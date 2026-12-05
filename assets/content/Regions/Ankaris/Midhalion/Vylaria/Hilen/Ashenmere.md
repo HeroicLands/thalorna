@@ -77,7 +77,7 @@ The inns of Ashenmere stand inside the gate along the road, and each favors one 
 [[affiliation-sacredforge|The Sacred Forge]]
 : the faith whose forge-shrine stands on the Hilen bank
 
-[[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]
+[[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]{.show}
 : a scenario set here
 
 # The Truth of Ashenmere {#truth .secret}

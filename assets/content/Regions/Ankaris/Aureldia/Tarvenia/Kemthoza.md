@@ -56,5 +56,5 @@ The fort watches the saddle for the snow's going, because the first host over Gr
 [[place-mirgonlodge|Mirgon Lodge]]
 : the Áelendan lodge a day's climb above the valley
 
-[[scenario-greenbough|The Green Bough]]
+[[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March at the thaw

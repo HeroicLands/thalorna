@@ -418,4 +418,4 @@ He serves [[being-bonzimbelbwz|Bonzimbe of the Lobwezi]] on the road and at the 
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: each apprentice holds part of what the old griot holds, and the road to the spring is long for a blind man.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: each apprentice holds part of what the old griot holds, and the road to the spring is long for a blind man.

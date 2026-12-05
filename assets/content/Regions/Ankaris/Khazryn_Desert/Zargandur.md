@@ -69,7 +69,7 @@ Outside the northern wall, past the last irrigated plot, lies the [[place-henhul
 [[being-nushirnrsf|Nushir Narsafi]]
 : a chandler of Zargandur
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here
 
 [[scenario-trenchprinces|Masks in the Dry Wash]]{.show}

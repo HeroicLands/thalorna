@@ -49,3 +49,6 @@ The town's standing rests on the two hinterland towns it holds. [[place-rakiria|
 
 [[lore-helioniteclt|Helionite]]
 : the culture
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

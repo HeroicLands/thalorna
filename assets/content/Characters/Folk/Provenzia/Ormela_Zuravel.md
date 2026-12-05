@@ -89,5 +89,5 @@ Avaarl Zilavren, the Earl of Hárivren, whom the order's petition would unseat. 
 
 ## Plot Hooks
 
-1. **The letter to Jalnasdal.** The earl's factor at [[place-elthrembis|Eltrembis]] has written to the earl's secretary at Jalnasdal about the field at Kivarel and her brother's patronage of the order ([[scenario-kvrlfld|The Field at Kivarel]]). Ormela wants the letter before it is read in Council.
+1. **The letter to Jalnasdal.** The earl's factor at [[place-elthrembis|Eltrembis]] has written to the earl's secretary at Jalnasdal about the field at Kivarel and her brother's patronage of the order ([[scenario-kvrlfld|The Field at Kivarel]]{.show}). Ormela wants the letter before it is read in Council.
 2. **Who rides to Leravren.** Ormela wants to know who visits Kaldin's hall, and she cannot send a Zuravel to find out.

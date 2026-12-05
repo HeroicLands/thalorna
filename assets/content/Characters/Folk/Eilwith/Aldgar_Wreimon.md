@@ -77,5 +77,5 @@ His son rows passengers too. Aldgar deals with the other fowlers and the househo
 3. A dispute over the lower grazing needs someone who knows where the water stood in the bad years.
 
 :::secret {title="The adventure’s truth"}
-His son is among the drowned at Threnhallow. Aldgar believes the dead once worked the gates but now only hunt; he does not know that they still work every ebb. His grumble about the dry grazing is a clue, not an explanation. He wants his son’s body brought home after the truth is found. See [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]].
+His son is among the drowned at Threnhallow. Aldgar believes the dead once worked the gates but now only hunt; he does not know that they still work every ebb. His grumble about the dry grazing is a clue, not an explanation. He wants his son’s body brought home after the truth is found. See [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}.
 :::

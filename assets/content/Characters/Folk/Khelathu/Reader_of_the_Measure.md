@@ -418,4 +418,4 @@ The Reader reports to the Thaz'Lekhau and depends on the keeper's apprentices at
 
 ## Plot Hooks
 
-1. [[scenario-nightbfrrdng|The Night Before the Reading]]: before dawn on the day of the crest the Reader is too sick to go down the stair.
+1. [[scenario-nightbfrrdng|The Night Before the Reading]]{.show}: before dawn on the day of the crest the Reader is too sick to go down the stair.

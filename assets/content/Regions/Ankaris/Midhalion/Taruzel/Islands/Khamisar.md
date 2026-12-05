@@ -80,13 +80,13 @@ Khamisar is a navy's island waiting for its festival with a quarrel on its south
 [[place-tamzirshoals|Tamzir Shoals]]
 : the shoals off the western shore
 
-[[scenario-clsdroll|The Closed Roll]]
+[[scenario-clsdroll|The Closed Roll]]{.show}
 : a scenario set here
 
-[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]
+[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show}
 : a scenario set here
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : a scenario set here
 
 # The Truth of the South Slope {#truth .secret}

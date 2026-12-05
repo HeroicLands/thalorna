@@ -40,8 +40,8 @@ The Marshal's command is stretched between two enemies. The raiding season has h
 
 ## Hooks {#hooks}
 
-- **The scholar over the chandler's shop.** A copyist below the castle knows more of the Black Flame's history in the vale than anyone, and the Marshal's audience is where a lord's word is weighed against a stranger's ([[scenario-webdeceit|The Web of Deceit]]).
-- **Clear the road.** The Marshal wants the outlaws of the vale broken before the Council sits ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]).
+- **The scholar over the chandler's shop.** A copyist below the castle knows more of the Black Flame's history in the vale than anyone, and the Marshal's audience is where a lord's word is weighed against a stranger's ([[scenario-webdeceit|The Web of Deceit]]{.show}).
+- **Clear the road.** The Marshal wants the outlaws of the vale broken before the Council sits ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}).
 
 ## See Also {#see-also}
 
@@ -54,8 +54,8 @@ The Marshal's command is stretched between two enemies. The raiding season has h
 [[affiliation-kngdmprvnz|Kingdom of Provénzia]]
 : the kingdom the Marshal serves, its magnates and its feuds
 
-[[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]
+[[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}
 : a scenario set here
 
-[[scenario-webdeceit|The Web of Deceit]]
+[[scenario-webdeceit|The Web of Deceit]]{.show}
 : a scenario set here

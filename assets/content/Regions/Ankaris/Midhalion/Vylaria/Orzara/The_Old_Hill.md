@@ -52,5 +52,5 @@ The Old Hill is let by the room and asked about by the curious. The [[affiliatio
 [[lore-greatburnng|The Great Burning]]
 : the fire that emptied it
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here

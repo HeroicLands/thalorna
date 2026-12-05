@@ -57,8 +57,8 @@ Gar-Anlaghet is the capital of [[affiliation-selatgrnlght|the Selat of Gar-Anlag
 [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]
 : Chief trading partner
 
-[[scenario-rndrgorge|The Render of the Gorge]]
+[[scenario-rndrgorge|The Render of the Gorge]]{.show}
 : a scenario: the Overseer of the Granaries finds a figure in the year's reckoning he cannot account for, and hires strangers before he signs
 
-[[scenario-fldthrn|The Flood and the Throne]]
+[[scenario-fldthrn|The Flood and the Throne]]{.show}
 : a campaign frame: a third low flood, renders held back, the succession asked aloud, and the grain of Bethua and the horsemen of Okharis courted by the factions
