@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [smkrv, krdshv]
-  cast: [byknsmkrv, blknkldv, grnrrdr, rdrsvrthst]
+  cast: [byknsmkrv, blknkldv, grnrrdr, rdrsvrthst, vrnshsqrtr, khlvnsqrtr, grvnlrvch]
   factions: [sqrtrtrb, hstkhrd, vrkrtrb, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [courtier, warrior, scholar, skirmisher]}
@@ -59,7 +59,7 @@ The shore at Semukarov in the morning, with the nets drying on their stakes and 
 
 **Situation.** The landing at the river bend. The Host's rider and the river-warden both wait for Beyukan's answer, and the village watches from the net-stakes.
 
-**NPCs and threats.** Beyukan, calm, wry and stubborn, who tells both collectors that the village pays for protection and pays whoever gives it. The Host's rider, young and certain of his orders, run as [[being-rdrsvrthst|Rider of the Sevret Host]], a stock Host rider. The river-warden, older, who has sat beside the headman for years and does not like being made to choose in public.
+**NPCs and threats.** Beyukan, calm, wry and stubborn, who tells both collectors that the village pays for protection and pays whoever gives it. The Host's rider, young and certain of his orders, run as [[being-rdrsvrthst|Rider of the Sevret Host]], a stock Host rider. [[being-vrnshsqrtr|Vorneshai Soqritur]], the river-warden, older, who has sat beside the headman for years and does not like being made to choose in public.
 
 **Player choices.** Stand beside Beyukan, speak for the Host, speak for the tribe, or ask each collector what he does if the village refuses him.
 
@@ -75,7 +75,7 @@ The shore at Semukarov in the morning, with the nets drying on their stakes and 
 
 **Situation.** The headman's house, where Beyukan and the river-warden sit with the tally-staff of the river law between them. The boy's household waits outside, and the rider who killed him sits under guard of his own people.
 
-**NPCs and threats.** The boy's mother, who wants the death-price and the rider's name spoken at the feast of the first fish as a man who owes it. The rider, who says he answered a drawn knife. The river-warden, who cannot judge a Soqritur by the river law alone. Beyukan, who cannot judge him at all without the warden.
+**NPCs and threats.** [[being-grvnlrvch|Gorvena Lerovich]], the boy's mother, who wants the death-price and the rider's name spoken at the feast of the first fish as a man who owes it. [[being-khlvnsqrtr|Khelvun Soqritur]], the rider, who says he answered a drawn knife. The river-warden, who cannot judge a Soqritur by the river law alone. Beyukan, who cannot judge him at all without the warden.
 
 **Player choices.** Hear the witnesses, walk the mooring and the net-stakes, propose a verdict that both laws can accept, or advise one judge to give way.
 
