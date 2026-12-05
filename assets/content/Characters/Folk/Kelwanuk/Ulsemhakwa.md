@@ -54,8 +54,59 @@ What he wants is a seat near the Bear House's fire when its feasts are given, wh
 
 Ulsemhakwa was born to the Wolf House at Wolf Beach, at the head of the longest of the Long Inlets, and grew up among the rendering pits and the carriers. He took the chief's name when his house already held the Grease Trail, and he has kept it by staying on good terms with every house that might sit above his.
 
+He took the chief's name when the Wolf House already held the trail, and he has kept the house's place by never being the last to ask what a richer house wants.
+
+## Psyche
+
+### Personality
+
+Ulsemhakwa is fifty-six, careful and affable. He is warm to guests and attentive to the house that sits above his, and he does not ask what he does not want to hear. His village smells of rendered fish an hour before a canoe reaches it, and he knows it.
+
+### Motivation
+
+He wants a seat near the Bear House's fire when its feasts are given, whatever it asks of him for one. Sending the captive girl over the trail was the price.
+
+### Strengths
+
+The trail
+: His house owns the Grease Trail, and every box in ten comes to him.
+
+Good terms with everyone
+: He stays on good terms with every house that might sit above him.
+
+Wealth under the smell
+: His house renders the eulachon grease every feast must give and is richer than it seems.
+
+### Weaknesses
+
+Did not ask
+: He has not asked what the Grass People will make of a Cedar house selling a child at their falls.
+
+A carrier who disagrees
+: Melumniksala will not carry the girl back, and he has not asked what she intends.
+
+Eager to please
+: A party that wants a favor from the Bear House finds him ready to carry any message, in the words that flatter Yaldukita most.
+
+## Social
+
+### Companions
+
+- [[being-melumniksala|Melumniksala]]: His carrier leads the grease carriers and took the Bear House's girl over the pass. He has not asked what she means to do if nobody buys her.
+- [[being-dimasnilkwa|Dimasnilkwa]]: His house's healer charges him what she charges every chief, and he pays it without remark.
+
+### Patrons
+
+- [[being-yaldukita|Yaldukita]]: He wants a seat near the Bear House's fire and sent its captive girl over his trail to get one.
+
+### Affiliations
+
+- [[affiliation-kelwanuk|Cedar People]]: He is the chief of the Wolf House.
+
 ## Plot Hooks
 
 1. **The box in ten.** A party that wants to walk the Grease Trail pays Ulsemhakwa his box in ten or its value, and he names the value himself.
 2. **A message to the Bear House.** A party that wants a favor from the Bear House finds Ulsemhakwa eager to carry the message, and he carries it in the words that flatter Yaldukita most.
 3. **The Grass People's answer.** Word comes over the pass that the Grass People at Falling Water took the Cedar captive amiss. Ulsemhakwa asks the party to cross the mountains and learn whether the summer trade will still be welcome.
+4. **The robes for the girl.** Yaldukita asks for the twenty robes the captive girl is meant to fetch, and Ulsemhakwa sends the party to collect them at Falling Water.
+5. **A healer who will not come.** A chief who cannot persuade Dimasnilkwa to come sends a party up the inlet, and Ulsemhakwa offers to carry the request for a favor.

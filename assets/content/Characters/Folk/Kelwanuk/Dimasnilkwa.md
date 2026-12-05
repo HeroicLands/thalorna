@@ -56,8 +56,54 @@ What she wants is to be owed nothing by any chief and to owe none of them anythi
 
 Dimasnilkwa is a woman of the Wolf House at Wolf Beach, where the inlets end and the grease is rendered, and the Thunderbird took her in a fever at fifteen and taught her to go to the Village of the Dead. She learned the healers' ways from the older healers of the inlets, and the northern houses have sent for her since she brought back the souls they could not, while she keeps her own house at the head of the longest inlet.
 
+She learned that the dead keep accounts as well, and she treats a soul's passage as owed to no chief and to no house.
+
+## Psyche
+
+### Personality
+
+Dimasnilkwa is broad-handed, brusque and impatient with ceremony she has no part in. She is exact about her fees and speaks to the dead with more courtesy than to the living. She keeps her own house at the head of the inlet and does not like to leave it for anyone who has not earned the trip.
+
+### Motivation
+
+She wants to be owed nothing by any chief and to owe none of them anything. The flat fee she charges every chief is how she keeps that balance.
+
+### Strengths
+
+Bow of the canoe
+: She stands in the bow where the soul is caught and has more canoes to her name than any healer of the inlets.
+
+Visions from the Thunderbird
+: Her power came in a fever at fifteen and has not failed.
+
+Even-handed
+: She charges every chief exactly the same, and none can say she favors a rival.
+
+### Weaknesses
+
+Pride at a price
+: A chief who feels insulted by her fee may stop sending for her, and she will not mind.
+
+Short with the living
+: Patients and their families find her harsh and are sometimes afraid to ask what they need to know.
+
+An unasked question
+: Nobody on the coast has asked her what she would charge for a slave's soul, and she has not decided what she would answer.
+
+## Social
+
+### Companions
+
+- [[being-ulsemhakwa|Ulsemhakwa]]: The chief of the Wolf House is her own house's chief, and she charges him what she charges every chief. He pays it without remark.
+
+### Affiliations
+
+- [[affiliation-kelwanuk|Cedar People]]: She is the healer the northern inlets send for.
+
 ## Plot Hooks
 
 1. **A canoe of the dead.** A chief of the inlets wants a stolen soul brought back and has sent for Dimasnilkwa twice. She has not come. He asks the party to go up the inlet and learn what she wants, since it is not his blankets.
 2. **A sickness from away.** A member of the party falls ill of a fever from another country. Dimasnilkwa agrees to try, charges the party what she charges every chief, and asks it to tell her everything about the land the fever came from.
 3. **The price for a slave.** A commoner of Wolf Beach asks the party to carry a question to Dimasnilkwa that no one on the coast has put to her: what she would ask to go to the Village of the Dead for a slave, and from whom.
+4. **The favor for the chief.** A chief who cannot persuade her to come sends a party up the inlet, and Ulsemhakwa offers to carry the request for a favor from the sender.
+5. **Gunistalwa's question.** The Keeper of the Masks at Orca Beach asks the party to go up the inlet and learn what Dimasnilkwa would ask for the soul of a slave, a question nobody on the coast has put to her.

@@ -64,14 +64,71 @@ What he wants is the Orca House's feasts remembered on every beach, and the fift
 
 Kwemulkita was raised in the Orca House at Orca Beach as heir to the name of a chief whose feast is still remembered on the coast. He took the name as the fifth to hold it, with the Keeper of the Count at his shoulder, and he gives his feasts in the house of the first Kwemulkita, under the mortuary pole where the first lies in his box.
 
+He sits in the house of the first Kwemulkita and gives his feasts under the pole where the first lies in his box, and the choice of what he gives there is the choice of what name he will have.
+
+## Psyche
+
+### Personality
+
+Kwemulkita is quiet at his own fire and patient at other men's. He says nothing after the Eagle House walks out and does not answer insult with insult. He listens to his Keeper and to his Keeper of the Masks and is slow to say what he has decided.
+
+### Motivation
+
+He wants the Orca House's feasts remembered on every beach, and the fifth Kwemulkita's name remembered apart from the first's. He leads a slave to the front of the house at his feasts because he intends the giving to be seen.
+
+### Strengths
+
+Patience
+: He sits through an insult and the walkout that follows and does not respond.
+
+A chief who listens
+: He heeded his Keeper's warning that the count could not pay a feast, and he did not give it.
+
+Quiet authority
+: His house gives freed slaves before the guests, and the guests see a chief who does not hurry.
+
+### Weaknesses
+
+Uncertain of his reasons
+: He does not say why the slave boy of the house is not freed, and his silence leaves the question open.
+
+Leaves the Eagle House unanswered
+: Twice the guests have walked out before the blankets, and he has not said what he intends to do next.
+
+Bound to two voices
+: In winter he sits where Gunistalwa tells him, and in summer his Keeper of the Count states what the house can pay, and neither leaves him much room.
+
+## Social
+
+### Companions
+
+- [[being-kalunukwas|Kalunukwas]]: His Keeper of the Count stands behind him at every feast and counts each freed slave aloud as a gift given. Three winters ago she told him before his whole house that the count could not pay a feast, and he did not give it.
+
+### Patrons
+
+- [[being-gunistalwa|Gunistalwa]]: For half the year the chief sits where the Keeper of the Masks tells him. Gunistalwa sang the slave boy back, and Kwemulkita has not freed him and has not said why.
+
+### Enemies
+
+- [[being-yaldukita|Yaldukita]]: The Bear House's feasts are the greatest on the coast and the coast talks of them more than of the Orca House's. Kwemulkita goes to the third feast at Bear Beach as a guest and means to free a slave there.
+- [[affiliation-eaglehouse|Eagle House]]: Its guests have twice walked out before the blankets rather than accept a freed slave.
+
+### Affiliations
+
+- [[affiliation-kelwanuk|Cedar People]]: He is the fifth chief of the Orca House to hold the name.
+
 ## Plot Hooks
 
 1. **Witnesses for a gift.** Kwemulkita seats the party as witnesses at his feast, because a chief who frees a slave before the Eagle House wants the act remembered on every beach.
 2. **The boy with a winter name.** The slave boy whom Gunistalwa sang back from the Hungry Power asks the party why the chief has not freed him. The party can carry the question to Kwemulkita.
 3. **The first chief's box.** Children of the village dare the party to climb to the mortuary pole where the first Kwemulkita lies. The fifth wants to know who sent them, and why anyone would disturb that box now.
+4. **The third feast.** Kwemulkita attends the third feast at Bear Beach as a guest and means to free a slave there before the Eagle House. Yaldukita needs the feast to be his alone, and the party is seated between them.
+5. **The boy's question.** The slave boy asks the party why the chief has not freed him, and Gunistalwa wants the answer carried to the feast.
 
 :::secret {title="Why the fifth Kwemulkita frees slaves"}
 
 Kwemulkita believes he frees slaves to shame the Eagle House out of the first seat, and Kalunukwas believes the first Kalunukwas was right. A party that learns both reasons can tell either of them the other's, and the Orca House's feasts change with whichever reason wins.
+
+At Bear Beach he means to take the first seat from the Eagle House by a gift it will not take, while Yaldukita means to take it by a feast the Eagle House cannot answer. Only one house can be seated first.
 
 :::

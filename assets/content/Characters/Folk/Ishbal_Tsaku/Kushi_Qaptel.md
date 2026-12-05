@@ -52,8 +52,54 @@ He holds that the cords of [[being-chakulish|Ch'akul Ish]], the Ne'kalmah, are n
 
 K'ushi Q'aptel came to the storm god's temple at Ts'alam Ne' as a boy of the harbor, set to the war canoes first as a paddler and then as a steersman, and took the priesthood of the Faith of P'uqil Ch'akun while still on the water. The cords of the sea levy were his schooling: he learned to read them in the temple's counting rooms, and the temple's Ch'alish Tq'an named him Captain of the Storm Fleet once he could steer the coast and tally its cargo with equal certainty.
 
+He has seen the storm god's levy argued over more than once, and he holds that a temple that cannot read the cords of its own sea is a temple that is being robbed.
+
+## Psyche
+
+### Personality
+
+K'ushi Q'aptel is slow to speak and slow to change an opinion. He sits through a long account without interrupting and then asks the one question the speaker hoped to avoid. His priesthood shows as patience and a sense that things worth counting are worth counting twice, and his steering hand on a war canoe is as steady as his reading of a cord.
+
+### Motivation
+
+He wants the temple's account of the sea levy to be true, because the temple is only as strong as its count. He believes the Ne'kalmah's second set of cords is a leak in that count and means to stop it.
+
+### Strengths
+
+A reader of cords
+: He finds the one ship in a hundred whose cords do not match the waterline, and says so in the temple's counting rooms with the evidence in his hand.
+
+Steersman of the coast
+: He has steered the coast from end to end and knows the harbors, shoals and shrines at each stop.
+
+Respect of the temple
+: The temple's Ch'alish Tq'an named him Captain on his cords and his seamanship together.
+
+### Weaknesses
+
+A single quarry
+: His long watch on the Ne'kalmah makes him slow to look at anything else, and a cargo that does not touch Ch'akul Ish gets less of his attention than it deserves.
+
+Stubbornness
+: He keeps an accusation open long after the evidence has gone quiet, and the temple's counting rooms have heard the same account more than once.
+
+Dependence on informers
+: What he pays for is only as good as the sailors who sell it, and a captain who wants the Ne'kalmah ruined can sell him a false cargo.
+
+## Social
+
+### Enemies
+
+- [[being-chakulish|Ch'akul Ish]]: The Ne'kalmah keeps the city's fleet and a second set of cords the temple never sees. K'ushi Q'aptel pays for proof of any uncounted cargo, and best for one of the Ne'kalmah's, and their two fleets share one harbor.
+
+### Affiliations
+
+- [[affiliation-stormfleet|The Storm Fleet]]: He is its Captain, steering the war canoes of the storm god's temple at Ts'alam Ne'.
+- [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]: He is a Ch'alish of the faith, named by the temple's Ch'alish Tq'an.
+
 ## Plot Hooks
 
 1. **Proof in the harbor.** K'ushi Q'aptel pays for proof of any cargo that came into the harbor uncounted, and pays best for proof of one of the Ne'kalmah's.
 2. **The sea levy.** K'ushi Q'aptel presents the account of the sea levy to the temple at each month's close, and a ship's cords do not match what he saw. He asks the party to find the ship.
 3. **A war canoe's crew.** The Storm Fleet needs paddlers for a voyage down the coast, and K'ushi Q'aptel takes the party aboard without asking whose it is.
+4. **The Ne'kalmah's ship.** A ship in the harbor carries a cargo that the Ne'kalmah's cords do not show, and K'ushi Q'aptel asks the party to find the master before Ch'akul Ish reaches him.

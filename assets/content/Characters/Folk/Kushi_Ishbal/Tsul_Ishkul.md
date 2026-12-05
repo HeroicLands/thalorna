@@ -52,8 +52,58 @@ He is a heavy, unhurried man who has walked every storehouse at least once a mon
 
 Tsul Ishkul is one of the Sun's kin of K'ushi Ish'bal and was named Sh'ukelmah of Q'aptel'ul Ne'ok after years in the garrison, where he learned to count what a town holds. He has stayed because the last cord of the Speaking Road is read at his town, and every expedition south must pass through his storehouses first.
 
+He counts everything he is responsible for, and the habit is why the expeditions leave his town fully outfitted.
+
+## Psyche
+
+### Personality
+
+Tsul Ishkul is heavy, unhurried and accurate. He recites what a storehouse holds before he answers a request and refuses one only with the number that shows why. He does not argue and does not forget.
+
+### Motivation
+
+He wants no expedition to leave his town short of what it needs. The shortage this season is the first threat to that, and he means to answer it with a count rather than a complaint.
+
+### Strengths
+
+A count in his head
+: He can say how many cloaks are in each storehouse from memory.
+
+The last cord
+: The Speaking Road's last cord is read at his town, so he knows what the north is sending south.
+
+Unhurried steadiness
+: He does not alarm the town or the brothers.
+
+### Weaknesses
+
+A herd he cannot get
+: The temples took their share of the plateau's herds first, and he depends on the lake temples to give him one.
+
+Rules over custom
+: His count of the brothers conflicts with the town's custom that nobody in the secular companies asks where a man came from.
+
+Takes a share
+: He keeps a share of every sale the outfitters make, and a merchant who resents it has no recourse.
+
+## Social
+
+### Companions
+
+- [[being-shlmishtmtsl|Shelem Ishtem Tsul]]: The First of the Wall of the Wall-Sworn guides every expedition across the flats, and the Wall-Sworn are the sworn brotherhood of the garrison companies he commands.
+
+### Patrons
+
+- [[being-nelushishtem|Nelush Ishtem]]: The Ch'alish Tq'an of the lake temples holds the herds the garrison needs. Tsul means to ask him for one, with his count of cloaks to show that he asks for no more than he needs.
+
+### Affiliations
+
+- [[affiliation-kuxiixbal|K'ushi Ish'bal]]: He holds the town for its Ts'enmah as Sh'ukelmah.
+- [[affiliation-wallsworn|The Wall-Sworn]]: The garrison companies are the brotherhood he counts.
+
 ## Plot Hooks
 
 1. **Outfitted.** A party leaving for the south from Q'aptel'ul Ne'ok is outfitted from Tsul Ishkul's storehouses, and he takes his share of every sale.
 2. **A herd from the temples.** Tsul Ishkul asks the party to carry his count of cloaks to the lake temples of Ishkul Ch'alish and bring back a herd.
 3. **Counting the brothers.** Tsul Ishkul counts the Wall-Sworn like his cloaks, and one brother is missing from his count. He asks the party to learn where.
+4. **A brother named.** A Severer has named one of the Wall-Sworn as a fugitive priest of the north. Tsul Ishkul must choose between his count and the town's custom, and asks the party to learn the brother's set-aside name before Shelem does.

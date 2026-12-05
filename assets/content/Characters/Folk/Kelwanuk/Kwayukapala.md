@@ -54,8 +54,60 @@ What she wants is a road to the north that only the Eagle House can paddle.
 
 Kwayukapala is a noble of the Eagle House at Eagle Beach, born to a house that sits first on the coast, and she went north as a girl in one of its few trade canoes. She learned the signs and the few dozen words the Ice-Edge People use at Trading Shore from the older canoe leaders, took the lead of the northern canoes when none of the others could make the bargain, and has gone every midsummer since.
 
+She has learned the Ice-Edge People's speech the way the traders learn a new road, one word at a time, and she is better at it than any other noble of the Cedar People.
+
+## Psyche
+
+### Personality
+
+Kwayukapala is thirty-five, weather-burned and impatient with her chief's feasts. She is plainspoken and practical, and she likes a bargain that is settled in three days over one that takes a season of courtesy. She trusts what she can count in a canoe.
+
+### Motivation
+
+She wants a road to the north that only the Eagle House can paddle. She believes that ivory buys more for the house than another broken copper does.
+
+### Strengths
+
+The northern bargain
+: She knows more of the Ice-Edge People's speech and customs than any other Cedar noble.
+
+A leader of canoes
+: Her paddlers keep to their own side of the beach and bring the trade home.
+
+A steady hand
+: She lands where she is expected and does not give the headland watch a reason to doubt her.
+
+### Weaknesses
+
+Impatient with the feasts
+: She thinks little of the broken coppers and says so to a chief who needs them.
+
+A narrow road
+: The Eagle House depends on her for the northern trade, and the loss of her canoes would be a loss of the ivory it needs.
+
+Mistrusted at the headland
+: The watch at Trading Shore looks for Cedar war canoes and has reason to, so every landing begins under suspicion.
+
+## Social
+
+### Companions
+
+- [[being-tuklaskapala|Tuklaskapala]]: The Seat Holder of the Eagle House travels east to the Red Quarry as she travels north to Trading Shore. They are the house's two young nobles who travel for it, and each would answer the Bear House otherwise than the chief does.
+- [[being-kalgaqmalu|Kalgaqmalu]]: The Ice-Edge People's trader at Trading Shore trusts her as far as he trusts anyone who comes by sea.
+
+### Patrons
+
+- [[being-lukwahakwa|Lukwahakwa]]: The chief of the Eagle House needs every tusk and fur she brings to answer the Bear House. She thinks ivory is worth more to the house than another broken copper.
+
+### Affiliations
+
+- [[affiliation-eaglehouse|Eagle House]]: She is a noble of the house and leads its northern canoes.
+- [[affiliation-kelwanuk|Cedar People]]: She is one of its nobles.
+
 ## Plot Hooks
 
 1. **Passage north.** The party needs to reach the Ice Coast. Kwayukapala takes passengers who can paddle, lands under the headland at Trading Shore where she is expected, and keeps every paddler on the Cedar side of the beach.
 2. **Words for the trade.** Kwayukapala wants someone who can learn the Ice-Edge People's speech faster than she has, and offers the party a share of the ivory if it stays a winter at Trading Shore and comes home with words.
 3. **Every tusk.** Lukwahakwa needs every tusk Kwayukapala brings for the answering feast, and a storm has kept her canoes on a beach in the north past their time. The Eagle House sends the party to find them.
+4. **A word to the other traveler.** At midsummer Kwayukapala is away and asks the party to carry word to Tuklaskapala. He asks the party to see her seated beside him when he speaks at the feast.
+5. **Ivory for a copper.** Kwayukapala asks the party to persuade Lukwahakwa to give the ivory rather than break another copper, and Lukwahakwa asks the party to paddle north with her and see that the canoes come home full.

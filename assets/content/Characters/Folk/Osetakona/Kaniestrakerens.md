@@ -54,8 +54,53 @@ What she wants is to see her son's truce with the grass outlive her.
 
 Kaniestrakerens was born into the Elk clan of Birches, on the last edge of the Grove where the grass begins, and became a clan mother as she grew. She adopted a Grass People boy brought home from a mourning war in place of a son who had drowned, and she is the clan mother the village asks first.
 
+She trusted the boy before the village did, and she holds that a clan mother's judgment is the one a village follows when no one else is willing to give it.
+
+## Psyche
+
+### Personality
+
+Kaniestrakerens is seventy-five, nearly deaf and sharper than people half her age. She sits by the fire and listens with her whole face. She answers a question after a long pause and with only the part that is needed.
+
+### Motivation
+
+She wants to see her son's truce with the grass outlive her. She is the only person in Birches who could take back his title, and she means to leave him in it.
+
+### Strengths
+
+First asked
+: The clan mothers of the village ask her first.
+
+Trusted her own judgment
+: She adopted a Grass People boy and named him her clan's speaker, and the village followed.
+
+Sharp
+: She hears what matters in what she cannot hear.
+
+### Weaknesses
+
+Deaf
+: She misses what is said across the room, and her son must repeat it.
+
+A boy she must not favor
+: Half of Birches doubts him, and her protection could be read as blindness.
+
+Short of years
+: She wants the truce to outlive her and cannot arrange it.
+
+## Social
+
+### Companions
+
+- [[being-skahniotiaro|Skahniotiaro]]: She adopted him at nine in place of her drowned son and named him her clan's speaker. He is her son in full and hunts for her longhouse.
+
+### Affiliations
+
+- [[affiliation-osetakona|Maple People]]: She is an Elk clan mother of Birches and holds the office of kontiesa.
+
 ## Plot Hooks
 
 1. **A word for the grass.** A party that wants the Birch People's help on the grass, or a word carried to the Grass People's camps, asks Skahniotiaro, and finds that his mother has already heard about it.
 2. **The two hostages.** The two sons of Skahniotiaro's birth band who are raised in Birches as Elk kin want to visit their birth camp. Kaniestrakerens asks the party to take them and bring them back.
 3. **The title.** The half of Birches that doubts Skahniotiaro asks Kaniestrakerens to take back his title. She asks the party to go out on the grass and learn why the raid came from his band.
+4. **The delegates' landing.** The One Fire's delegates to the Red Stone Compact set out from Liyahi's landing, where Liyahi buys news of the Maple People's councils. He is told that Skahniotiaro adds nothing to the council's word at the Red Quarry, and Kaniestrakerens asks the party what the One Fire says of her son.
