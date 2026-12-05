@@ -56,7 +56,7 @@ What he wants is to be named the Great Sun's heir, with a victory to show for it
 
 :::secret {title="Raiding under the pipe"}
 
-The war parties of Two Rivers go up the valleys on Naksochi's orders while their pipe kinship with the Maple People still runs.
+The war parties of Two Rivers go up the Maple People's valleys on Naksochi's orders while their pipe kinship with the Maple People still runs. Liyahi sends them.
 
 :::
 
@@ -90,7 +90,7 @@ He presses for war before the Great Sun dies, and a rival the coast calls its ow
 
 The falcon dancers and the warriors of Falcon Mound.
 
-[[being-ipasho|Ipasho]], the Eldest Keeper, who favors him openly and counts the Shell Chiefs his enemies; [[being-liyahi|Liyahi]], whose war parties go up the Maple People's valleys on his orders; and his mother's brother [[being-opahiko|Opahiko]], the dying Great Sun.
+[[being-ipasho|Ipasho]], the Eldest Keeper, who favors him openly and counts the Shell Chiefs his enemies; [[being-liyahi|Liyahi]], the Mound Chief of Two Rivers, who raises that town's warriors when the Falcon Chief calls a war; and his mother's brother [[being-opahiko|Opahiko]], the dying Great Sun.
 
 ### Patrons
 
