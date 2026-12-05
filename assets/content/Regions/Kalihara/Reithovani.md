@@ -22,7 +22,7 @@ data:
 
 ## Overview {#overview}
 
-Reithovani is a fishing village on the eastern coast of [[place-klhrcntnnt|Kalihara]], a half-day south of [[place-ilovanu|Ilovanu]], where a beach of black volcanic sand runs between two headlands and the ridgeline comes down almost to the water. The Kaliharans call the sand _reithovani_ (black sand), and the lineage [Reithovani]{.name data-type="affiliation/lineage"} that holds the beach and the reef is named for it. The village lies in a belt of palms behind the beach, its boats drawn up on the sand in the open.
+Reithovani is a fishing village on the eastern coast of [[place-klhrcntnnt|Kalihara]], a half-day south of [[place-ilovanu|Ilovanu]], where a beach of black volcanic sand runs between two headlands and the ridgeline comes down almost to the water. The Kaliharans call the sand _reithovani_ (black sand), and the lineage [Reithovani]{.name data-type="affiliation/lineage"} that holds the beach and the reef is named for it. The village lies in a belt of palms behind the beach, its boats drawn up on the sand in the open. The village belongs to the district of [[affiliation-luanoa|Luanoa]], and its market is [Ilunoa]{.name data-type="place/settlement"}, the coasters' town south of [[place-ilovanu|Ilovanu]].
 
 ## The Holding {#the-holding}
 

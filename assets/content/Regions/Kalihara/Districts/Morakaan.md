@@ -545,7 +545,7 @@ At [Mavuranu]{.name data-type="place/settlement"}, in Mirthaan's valley, the hou
 
 ## The Market Towns {#holdings}
 
-Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+Each market town is larger than any village, and the district names it among its own. Its households hold it, except Ithorinu, which the lineage it is named for holds. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
 
 [[place-ithorianu|Ithorinu]]
 : on the northern reach of the eastern lake shore, with the Elders' inland houses and the island's record of Council decisions; the seat of the assembly and the meeting place of the Speakers

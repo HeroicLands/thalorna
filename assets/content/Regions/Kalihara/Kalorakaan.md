@@ -27,7 +27,7 @@ Kalorakaan is the town of the harder coast. It stands on the west of [[affiliati
 
 ## Arriving {#arriving}
 
-No foreign hull comes to the west coast: it has no port, the reefs run the whole length of it, and the island lets the world touch it only on the east. You reach Kalorakaan on foot, along the coast paths from the fishing villages of the north or down the saddle road from the crest, and the [Theinuvael]{.name data-type="affiliation/lineage"} who keep the road ask your lineage before you are off the slopes.
+No foreign hull comes to the west coast: it has no port, the reefs run the whole length of it, and the island lets the world touch it only at its ports. You reach Kalorakaan on foot, along the coast paths from the fishing villages of the north or down the saddle road from the crest, and the [Theinuvael]{.name data-type="affiliation/lineage"} who keep the road ask your lineage before you are off the slopes.
 
 The town climbs from the cove in tiers of black stone houses roofed with slab and turf against the western weather, every one with its door set away from the sea. The mist comes up off the ocean most mornings and lies on the town until noon. The hearth stands on the widest tier, open on all four sides, and its smoke is the first sign of the town from the slopes. The first thing a local tells a newcomer is to bring wood: every household that comes to the hearth brings a load, a stranger included, and a stranger who warms himself at it with empty hands has taken a share of every household's wood.
 
@@ -49,9 +49,9 @@ The sea and the slopes feed Kalorakaan. The cove lineages fish inside the reef a
 
 What the west coast makes stays mostly on the west coast. Little of it crosses the saddle, since no road crosses [[place-klhrdpfrst|the Deep Forest]] beyond it, and none of it goes to a port by sea.
 
-## Faith and Festivals {#faith-and-festivals}
+## Faith and Observance {#faith-and-festivals}
 
-The custodians of Thal-ari go up and down the saddle road more than anyone, and they come down to Kalorakaan to tend the current-stones of the coast. The hearth is the town's Recitation: at the first rain of Wet-Turn the households of the district who have come in for the assembly recite the rainfall of the year round the fire, and they keep it lit from that night until the rains end. The Kaliharans of the west coast hold that a hearth kept through the rains is one part of the Whole tended, as a terrace or a spring is.
+The custodians of Thal-ari go up and down the saddle road more than anyone, and they come down to Kalorakaan to tend the current-stones of the coast. The hearth is the town's gathering: at the first rain of Wet-Turn the households of the district who have come in for the assembly sit round the fire to compare what each has seen and settle the season's work, as every household on the island does with its neighbors that week, and they keep it lit from that night until the rains end. The Kaliharans of the west coast hold that a hearth kept through the rains is one part of the Whole tended, as a terrace or a spring is.
 
 ## History {#history}
 

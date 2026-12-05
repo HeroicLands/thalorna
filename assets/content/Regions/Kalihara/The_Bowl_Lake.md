@@ -22,7 +22,7 @@ The Bowl Lake fills the middle of [[place-klhrbowl|the Great Bowl]]. Its water i
 
 The lake is reached from the west only through [[place-klhrdpfrst|the Deep Forest]]: from [[place-klhrwstsddl|the Western Saddle]] the forest lineages' paths come down to the lakeshore in three or four days on foot. The river out of the lake leaves the Bowl through [[place-klhrkthrgap|the Kuethori Gap]].
 
-The market towns of the lake stand on its shores: [[place-ithorianu|Ithorinu]] and [[place-koathevoi|Koathevoi]] on the eastern shore, where the terraces come down to the water, and [[place-narukaan|Narukaan]] on the northern shore beside the Kuathivel's oldest stand, the hunters' market of the forest lineages.
+The greatest market towns of the lake stand on its shores: [[place-ithorianu|Ithorinu]] and [[place-koathevoi|Koathevoi]] on the eastern shore, where the terraces come down to the water, and [[place-narukaan|Narukaan]] on the northern shore beside the Kuathivel's oldest stand, the hunters' market of the forest lineages.
 
 ## Converging Interests {#present}
 

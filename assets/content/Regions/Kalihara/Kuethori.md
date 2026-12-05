@@ -24,7 +24,7 @@ data:
 
 ## Overview {#overview}
 
-Kuethori is the village at the head of [[place-klhrkthrgap|the Kuethori Gap]], where the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. It stands on the southern lakeshore at the lip of the gorge, a line of stone houses on pilings along the last quiet water, with the gorge wall closing the view at the far end. [[affiliation-lineagekuethori|The lineage Kuethori]] (swift current) that holds the gap lives here, and the village carries the lineage's name.
+Kuethori is the village at the head of [[place-klhrkthrgap|the Kuethori Gap]], where the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. It stands on the southern lakeshore at the lip of the gorge, a line of stone houses on pilings along the last quiet water, with the gorge wall closing the view at the far end. [[affiliation-lineagekuethori|The lineage Kuethori]] (swift current) that holds the gap lives here, and the village carries the lineage's name. The village belongs to the district of [[affiliation-thuari|Thuari]], and its market is [Runavao]{.name data-type="place/settlement"}, the ford town below the gorge.
 
 ## The Holding {#the-holding}
 

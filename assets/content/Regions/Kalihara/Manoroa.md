@@ -35,7 +35,7 @@ What you see first is the market ground: a long terrace cut into the valley floo
 
 Manoroa lives on the loads that come down the Cloud Pass, and fewer come each year. The terraces under the inner face of the pass have had a dry [[lore-walksreckon|Wet-Turn]], and they send less spice over the crest than they did. The Avoluthei, who hold the road, lay the failing at the door of the port below and its foreign hulls, and they keep their gate shut a little longer each year, so the loads that the terraces do send wait at the crest for the gate to open. [[affiliation-housefactors|The House of Factors]] at Ilovanu wants more spice for the foreign hulls, and its buyers press the households of Manoroa for the loads that never come.
 
-The town is caught between the two. The Market-Warden of Manoroa, [[being-inovarithav|Inovari Thavurithei]], has set the market days later each turning to wait on the pass, and the reef and cloth lineages who walk in on the old days and find no spice on the ground have begun to say so in the assembly. Since the current-stones of the eastern approaches began to run badly, foreign crews have come ashore without a pilot on the beaches below the valley, and porters have met them on the coast path; the assembly may not treat with any foreigner, and it has carried word of the landings to [[affiliation-councilisland|the Council]] at Ilovanu, which has not answered.
+The town is caught between the two. The Market-Warden of Manoroa, [[being-inovarithav|Inovari Thavurithei]], has set the market days later each turning to wait on the pass, and the reef and cloth lineages who walk in on the old days and find no spice on the ground have begun to say so in the assembly. Since the current-stones of the eastern approaches began to run badly, foreign crews have come ashore without a pilot on the beaches below the valley, and porters have met them on the coast path; the assembly may not treat with any foreigner, and the Elders of the lineages whose beaches the crews came to have carried word of the landings to [[affiliation-councilisland|the Council]] at Ilovanu, which has not answered.
 
 ## Order and Law {#order-and-law}
 
@@ -49,9 +49,9 @@ The market is the town's living. On a market day the eastern shore brings everyt
 
 What goes down to the ports goes from here. Porters of the valley lineages carry the loads that are sold abroad down to Ilovanu's quays, and the merchant houses of the port buy them there, never on Manoroa's ground. That distance is deliberate: the households of Manoroa decide among themselves what the eastern shore sells to the world before any foreign buyer sees it, and the House of Factors buys what they bring down.
 
-## Faith and Festivals {#faith-and-festivals}
+## Faith and Observance {#faith-and-festivals}
 
-The town keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thári-vaan]] like any household of the island, and its households hold the Seasonal Recitations at their own thresholds. The market hall holds the largest Recitation on the eastern shore at Wet-Turn, when the lineages who have come in for the assembly stay to recite the rainfall of the year together. Custodians come down the road from [[place-mirthaan|Mirthaan]] to tend the wind-stone of the pass with the Avoluthei, and they rest at Manoroa on the way.
+The town keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thári-vaan]] like any household of the island, and its households hold the Seasonal Recitations at their own thresholds. The market hall holds the largest recitation on the eastern shore at Dry-Turn, when the lineages who have come in for the assembly stay to recite the rainfall of the year just ended together. Custodians come down the road from [[place-mirthaan|Mirthaan]] to tend the wind-stone of the pass with the Avoluthei, and they rest at Manoroa on the way.
 
 ## Where a Party Lodges {#lodging}
 

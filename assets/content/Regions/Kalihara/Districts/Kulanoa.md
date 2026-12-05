@@ -521,19 +521,19 @@ The Speaker of the District presides, carries the assembly's agreements to the o
 
 The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuethori's marks, the lowest terraces of Koathevoi stand in it, and the oldest granary, lowest of the halls, is damp at the base. The lineages of Noloa read the rise on their landing steps, and each turning the assembly hears where it has reached. The Master of the Terraces and the Elder of the [Koathevoi]{.name data-type="affiliation/lineage"} have each counted the loss and do not agree on its cause, and the assembly has heard both counts and settled neither.
 
-Under the southern crest the storms come over whole, and [Soravari]{.name data-type="place/settlement"} sends labor up the walls after each one. The assembly has agreed that the shore towns, whose own walls stand, send labor to Soravari's villages in Deepwater; and it has agreed that the households of the drowned terraces take a share of the common granaries until they have ground again.
+Under the southern crest the storms come over whole, and [Soravari]{.name data-type="place/settlement"} sends labor up the walls after each one. The assembly has agreed that the shore towns, whose own walls stand, send labor to Soravari's villages when Deepwater ends and the paths open; and it has agreed that the households of the drowned terraces take a share of the common granaries until they have ground again.
 
-The work that keeps the lake to its level stands at the head of the Gap, and the lineage that holds it is in [[affiliation-thuari|Thuari]]. Kulanoa's Speaker brings the lake to the Meeting of Speakers each Stillwater, and the assembly has no say over the work itself.
+The work that the Kuethori hold keeps the lake to its level stands at the head of the Gap, and the lineage that holds it is in [[affiliation-thuari|Thuari]]. Kulanoa's Speaker brings the lake to the Meeting of Speakers each Stillwater, and the assembly has no say over the work itself.
 
 ## The Market Towns {#holdings}
 
-Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+Each market town is larger than any village, and the district names it among its own. Its households hold it, except Koathevoi, which the lineage it is named for holds. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
 
 [[place-koathevoi|Koathevoi]]
 : on the southern reach of the eastern lake shore, with the granaries and the house of the Master of the Terraces; the seat of the assembly
 
 [[place-vaanari|Vaanari]]
-: the terraces' gathering town of Thári-vaan, where the lineages of the southern shore recite the year aloud together at each turning
+: the terraces' gathering town of Thári-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn
 
 [Noloa]{.name data-type="place/settlement"}
 : on the southern lake shore where the water turns toward the Gap, the boat market whose lineages read the lake's rise on their landing steps

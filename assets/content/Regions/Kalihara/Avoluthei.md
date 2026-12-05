@@ -25,7 +25,7 @@ data:
 
 ## Overview {#overview}
 
-Avoluthei is the village in the notch of [[place-klhrcldpss|the Cloud Pass]], on the saddle between the outer and the inner faces of [[place-klhrring|the Ring]]. [[affiliation-lineageavoluthei|The lineage Avoluthei]] that holds the pass takes its name from it (_avoluthei_, cloud pass), and the village gives its name back to the lineage's whole country on either side of the crest. It stands in cloud for most of the year, a double row of low stone houses with turf roofs along the road, built close against the wind.
+Avoluthei is the village in the notch of [[place-klhrcldpss|the Cloud Pass]], on the saddle between the outer and the inner faces of [[place-klhrring|the Ring]]. [[affiliation-lineageavoluthei|The lineage Avoluthei]] that holds the pass takes its name from it (_avoluthei_, cloud pass), and the village gives its name back to the lineage's whole country on either side of the crest. It stands in cloud for most of the year, a double row of low stone houses with turf roofs along the road, built close against the wind. The village belongs to the district of [[affiliation-morakaan|Morakaan]], and its market is [Silumanu]{.name data-type="place/settlement"}, where the pass road comes down into the terraces.
 
 ## The Holding {#the-holding}
 

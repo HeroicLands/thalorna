@@ -164,7 +164,7 @@ data:
       holder: the lineage Kalaritha
       population: {actual: 800}
       market: local
-      notes: "Warm River. A village of the coast outside the Ring holding a reach of the warm river it is named for. It keeps the banks and the weirs, and lives by the fields the river floods. Its market is Sorinei."
+      notes: "Warm River. A village of the coast outside the Ring holding a reach of the warm river it is named for. It keeps the banks and the weirs, and lives by the fields the river floods. Its stone has gone white. Its market is Sorinei."
     - settlement: Kalamural
       polity: affiliation-luanoa
       location: place-kaliharargn
