@@ -18,6 +18,7 @@ data:
     being-luoritheiluak: acquaintance
     being-ithakoamarith: friend
     being-kulaneiavolut: rival
+    being-thovuneireilu: acquaintance
   gender: female
   species: humanflk
   born: "663.150"
@@ -80,6 +81,7 @@ She rations what she has and understates what she needs, and the other Speakers 
 
 - [[being-luoritheiluak|Luorithei Luakovan]]: the custodian of [[place-mirthaan|Mirthaan]] who sits as the Voice of the Works and who reads the rain.
 - [[being-ithakoamarith|Ithakoa Marithoa]]: the Keeper, who recites the oldest agreement on the granaries before she sets a ration.
+- [[being-thovuneireilu|Thovunei Reiluvao]]: the delegate of the hamlets of Mavuranu, whose cheer suits her, because it makes the valley sound less hungry than it is.
 
 ### Patrons
 

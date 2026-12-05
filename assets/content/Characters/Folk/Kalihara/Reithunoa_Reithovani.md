@@ -76,7 +76,7 @@ She will not say what happened at [[place-reithovani|Reithovani]], even to prote
 ### Companions
 
 - [[being-tavaeliththav|Tavaelith Thavurithei]]: the Speaker, to whom she recites before each turning.
-- [[being-kuethanireith|Kuethani Reithovani]]: the kaan-vaar of her own village, who writes to her and receives no word back.
+- [[being-kuethanireith|Kuethani Reithovani]]: the kaan-vaar of her own village, who sends her word by any reciter going down to Manoroa and receives no word back.
 
 ### Patrons
 
@@ -94,4 +94,4 @@ None.
 ## Plot Hooks
 
 1. _Manoroa · Order — The Word Not Recited._ A delegate from the hills says the agreement on the share of river water has a clause the Keeper does not recite. Reithunoa wants the delegate heard out and the clause traced to its turning, so the record can be corrected or the claim withdrawn. [The clause is real. The hill villages still sing it, and the Keeper before Reithunoa left it out of the recitation when the river it names moved its bed.]{.secret}
-2. _Reithovani · Order — The Letters Unanswered._ Kuethani writes to her from the village to ask what the hall says of Reithovani, and a Keeper recites the assembly's business in the hall and nowhere else. She wants someone to carry a spoken message to the kaan-vaar that holds no word of the assembly's in it. [Kuethani asks because she fears that a custodian is coming to inquire. Her answer, carried back, asks Reithunoa to tell the hall that the catch failed and nothing more.]{.secret}
+2. _Reithovani · Order — The Word Unanswered._ Kuethani sends word from the village by any reciter going down to Manoroa, asking what the hall says of Reithovani, and a Keeper recites the assembly's business in the hall and nowhere else. Reithunoa wants someone to carry a spoken message to the kaan-vaar that holds no word of the assembly's in it, and she settles its exact words with the carrier, because a carried message is repeated word for word in every market on the way. [Kuethani asks because she fears that a custodian is coming to inquire, and each reciter who carried her question repeated it on the road, so the coast already knows she asked. Her answer, carried back, asks Reithunoa to tell the hall that the catch failed and nothing more, and the carrier chooses the words that bring it back.]{.secret}

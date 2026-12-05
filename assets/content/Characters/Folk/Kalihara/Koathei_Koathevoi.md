@@ -14,7 +14,7 @@ data:
   culture: kaliharanclt
   homes: [koathevoi]
   affiliations: {kulanoa: {rank: 1, office: Delegate of a Lineage}, kalihara: {rank: 2}}
-  socialTies: {being-ithavaokoath: rival}
+  socialTies: {being-ithavaokoath: rival, being-veithanuluani: acquaintance}
   gender: male
   species: humanflk
   born: "676.30"
@@ -74,6 +74,7 @@ He holds to the Elder's cause and does not look at the Master's with fairness.
 ### Companions
 
 - [[being-ithavaokoath|Ithavao Koathevoi]]: the Master of the Terraces, whose count he answers.
+- [[being-veithanuluani|Veithanu Luanithei]]: the delegate of the hamlets of Noloa, who wants ground for the drowned households.
 
 ### Patrons
 
@@ -90,4 +91,4 @@ None.
 
 ## Plot Hooks
 
-1. _Koathevoi · Order — The Leaking Wall._ A wall above the water is wet at the base though no rain has fallen. Koathei wants someone to dig behind it and say whether the lake is rising through the ground. [It is. Water stands in the ground behind the wall at the lake's own level, and every wall of the shore below that level wets and slumps in its turn.]{.secret}
+1. _Koathevoi · Order — The Leaking Wall._ A wall above the water is wet at the base though no rain has fallen. Koathei wants someone to dig behind it and say whether the lake is rising through the ground. [It is. Water stands in the ground behind the wall at the lake's own level, and every wall of the shore below that level wets and slumps in its turn. The finding gives the Elder's count new weight in the hall, and Koathei must decide whether to say there that it settles only the walls below the lake's level.]{.secret}

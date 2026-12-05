@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Mavuranu · Order — The Valley's Stores._ Thovunei wants someone to walk the valley's farms with him and tally what each holds, quietly, so the hamlets are not shamed into saying they have more than they do. [The hamlets of the valley hold less than a season's grain between them, and the farms nearest Mirthaan hold the least, because they feed the custodians' guests.]{.secret}
+1. _Mavuranu · Order — The Valley's Stores._ Thovunei wants someone to walk the valley's farms with him and tally what each holds, quietly, so the hamlets are not shamed into saying they have more than they do. [The hamlets of the valley hold less than a season's grain between them, and the farms nearest Mirthaan hold the least, because they feed the custodians' guests. His own farm holds least of all, and the tally shames him in the hall if he recites it whole.]{.secret}

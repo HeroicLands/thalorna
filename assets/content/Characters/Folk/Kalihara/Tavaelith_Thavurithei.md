@@ -18,6 +18,7 @@ data:
     being-inovarithav: friend
     being-reithunoareit: acquaintance
     being-veitharikuet: rival
+    being-thaekuneiluan: acquaintance
   gender: female
   species: humanflk
   born: "667.88"
@@ -81,6 +82,7 @@ She takes a hold-out for a delay and not a refusal, so she goes on asking lineag
 
 - [[being-inovarithav|Inovari Thavurithei]]: the Market-Warden of Manoroa and a kinswoman of her lineage, who keeps the measures the assembly's agreements rest on.
 - [[being-reithunoareit|Reithunoa Reithovani]]: the Keeper of the Agreements, who recites her own agreements back to her before each turning.
+- [[being-thaekuneiluan|Thaekunei Luanithei]]: the delegate of the hamlets of Manoroa, who asks for the hamlets' road work to be counted as work.
 
 ### Patrons
 

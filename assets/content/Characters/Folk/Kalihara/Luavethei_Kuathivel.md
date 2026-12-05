@@ -59,7 +59,7 @@ Luavethei is bright, sharp and quick to laugh.
 
 ### Motivation
 
-She wants the clearings named in the agreement on taking from the forest by count.
+She wants the clearings named in the agreement on taking from the forest by count, though her own lineage holds reaches that border them and would give up part of its count to make room.
 
 ### Strengths
 

@@ -14,7 +14,10 @@ data:
   culture: kaliharanclt
   homes: [koathevoi]
   affiliations: {kulanoa: {rank: 2, office: Speaker of the District}, kalihara: {rank: 2}}
-  socialTies: {being-ilavoanikoath: friend, being-ithavaokoath: acquaintance}
+  socialTies:
+    being-ilavoanikoath: friend
+    being-ithavaokoath: acquaintance
+    being-veithanuluani: acquaintance
   gender: female
   species: humanflk
   born: "665.10"
@@ -77,6 +80,7 @@ She refuses to name the cause herself, and so a matter that needs one waits on t
 
 - [[being-ilavoanikoath|Ilavoani Koathevoi]]: the Market-Warden of Vaanari and a kinswoman, who keeps the measures the common granary is shared by.
 - [[being-ithavaokoath|Ithavao Koathevoi]]: the Master of the Terraces, whose count of the drowned terraces she holds beside the Elder's.
+- [[being-veithanuluani|Veithanu Luanithei]]: the delegate of the hamlets of Noloa, whose drowned households draw on the granary share she keeps.
 
 ### Patrons
 
@@ -93,5 +97,5 @@ None.
 
 ## Plot Hooks
 
-1. _Koathevoi · Order — The Two Counts._ Thulianei holds two counts of the drowned terraces and wants a third, taken from the water's own marks by someone neither the Master nor the Elder can call theirs. [Taken from the water's own marks, the third count lays the loss of the drowned terraces on the lake and the loss of the upper walls on the dry Wet-Turn, so it agrees wholly with neither count and in part with both.]{.secret}
+1. _Koathevoi · Order — The Two Counts._ Thulianei holds two counts of the drowned terraces and wants a third, taken from the water's own marks by someone neither the Master nor the Elder can call theirs. [Taken from the water's own marks, the third count places the lake's reach exactly: the terraces below the marks are drowned, and their loss is the lake's. The marks say nothing of the storm breaches high on the crest side or of the thin yield of terraces whose walls stand dry, so it agrees wholly with neither count and leaves the Master's case for the wind-stones where it stood.]{.secret}
 2. _Koathevoi · Order — The Damp Hall._ The oldest granary is damp at the base. She wants the grain in the lowest hall moved before the next rise, and a party to carry it that will not be asked by the villages of the shore where it is going.

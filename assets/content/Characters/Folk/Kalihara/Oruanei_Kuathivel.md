@@ -94,5 +94,5 @@ None. The two forest lineages who will not trade with Narivothei say he shames t
 
 ## Plot Hooks
 
-1. _Narukaan · Council — The Spring Village's Grain._ Oruanei means to carry grain to [[place-narivothei|Narivothei]] himself, on the path through two reaches whose lineages speak against it. He wants company on the path who are not of either lineage, so that the lineages must answer strangers if they turn the grain back.
+1. _Narukaan · Council — The Spring Village's Grain._ Oruanei means to carry his own household's grain to [[place-narivothei|Narivothei]] himself, as a gift and not as the district's sharing, on the path through two reaches whose lineages speak against it. He wants company on the path who are not of either lineage, so that the lineages must answer strangers if they turn the grain back.
 2. _Narukaan · Order — Ground in the Trees._ The households on the lowest posts of the town want to build again in the Kuathivel's stand, out of the risen water, and the lineage has not agreed to give the ground. Oruanei wants to know what the stand's account says the reach can spare before he puts the matter to his Elder. [The account says the stand can spare ground for a dozen households at the forest's edge and none among the old trees, and the Elder holds that a stand is never given, only lent from one Dry-Turn to the next.]{.secret}

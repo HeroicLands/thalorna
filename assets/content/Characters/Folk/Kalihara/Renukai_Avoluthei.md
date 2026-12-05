@@ -90,4 +90,4 @@ He cannot say that the stone is failing, though he has stood below it and heard 
 
 ## Plot Hooks
 
-1. _Avoluthei · Order — The Gate and the Stone._ Renukai wants a witness with no tie to the ports to stand below the pass-stone for a night and report what it does, so the Elder's word can be set beside it. [Through the night the cloud goes over the crest without breaking at some hours and breaks at others, and the stone shows nothing at all. [[being-kulaneiavolut|The Elder]] already knows what the witness reports.]{.secret}
+1. _Avoluthei · Order — The Gate and the Stone._ Renukai wants a witness with no tie to the ports to stand below the pass-stone for a night and report what it does, so the Elder's word can be set beside it. [Through the night the cloud goes over the crest without breaking at some hours and breaks at others, and the stone shows nothing at all. [[being-kulaneiavolut|The Elder]] already knows what the witness reports, and Renukai must choose whether to repeat it in the hall against his Elder's word.]{.secret}

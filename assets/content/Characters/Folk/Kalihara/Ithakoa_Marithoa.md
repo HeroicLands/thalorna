@@ -69,7 +69,7 @@ He holds more agreements than the Keeper of any other district, and the Council'
 
 ### Weaknesses
 
-He avoids saying where an agreement does not reach, and the hall has to find the gap for itself.
+He avoids saying where an agreement does not reach, because a Keeper who names a gap is asked to fill it, and the hall has to find the gap for itself.
 
 ## Social
 

@@ -14,7 +14,10 @@ data:
   culture: kaliharanclt
   homes: [kalorakaan]
   affiliations: {theivao: {rank: 2, office: Speaker of the District}, kalihara: {rank: 2}}
-  socialTies: {being-vaeluanithein: friend, being-arovaelthein: acquaintance}
+  socialTies:
+    being-vaeluanithein: friend
+    being-arovaelthein: acquaintance
+    being-reithaninaoth: acquaintance
   gender: female
   species: humanflk
   born: "661.15"
@@ -77,6 +80,7 @@ She holds her patience as a virtue, and she lets a quarrel run longer than it sh
 
 - [[being-vaeluanithein|Vaeluani Theinuvael]]: the Market-Warden of Kalorakaan and a kinswoman, who keeps the measures she rules by.
 - [[being-arovaelthein|Arovael Theinuvael]]: the custodian who sits as the Voice of the Works, heard first on any matter touching a work.
+- [[being-reithaninaoth|Reithani Naothuri]]: the delegate of the hamlets of Kalorakaan, whom she gives the floor when the charcoal runs short.
 
 ### Patrons
 

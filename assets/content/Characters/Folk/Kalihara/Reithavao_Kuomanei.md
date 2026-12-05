@@ -14,7 +14,7 @@ data:
   culture: kaliharanclt
   homes: [kuomethei]
   affiliations: {thuari: {rank: 1, office: Delegate of a Lineage}, kalihara: {rank: 2}}
-  socialTies: {being-theimanukuom: friend}
+  socialTies: {being-theimanukuom: friend, being-kuaelitheinao: acquaintance}
   gender: male
   species: humanflk
   born: "677.20"
@@ -74,6 +74,7 @@ He will not hear that a wall might be left to fall, and he keeps mending where t
 ### Companions
 
 - [[being-theimanukuom|Theimanu Kuomanei]]: the Keeper of the Failing Works of his own village, who counts the white stones.
+- [[being-kuaelitheinao|Kuaelithei Naothuri]]: the delegate of the hamlets of Siravao, who promised his wall hands her hamlets have not agreed to send.
 
 ### Patrons
 

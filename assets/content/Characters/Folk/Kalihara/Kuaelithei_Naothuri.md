@@ -14,7 +14,7 @@ data:
   culture: kaliharanclt
   homes: [siravao]
   affiliations: {thuari: {rank: 1, office: Delegate of the Hamlets}, kalihara: {rank: 2}}
-  socialTies: {being-avolithaavoth: acquaintance}
+  socialTies: {being-avolithaavoth: acquaintance, being-reithavaokuom: acquaintance}
   gender: female
   species: humanflk
   born: "686.45"
@@ -74,6 +74,7 @@ She promises the hall labor the hamlets have not yet agreed to give.
 ### Companions
 
 - [[being-avolithaavoth|Avolitha Avothani]]: the Speaker, who asks her how many hands the hamlets can send.
+- [[being-reithavaokuom|Reithavao Kuomanei]]: the wall-mender of the Kuomanei, who waits for the hands she promised.
 
 ### Patrons
 
@@ -91,3 +92,4 @@ None.
 ## Plot Hooks
 
 1. _Siravao · Order — The Hamlets' Hands._ The hamlets have promised the Speaker more labor than their households hold. Kuaelithei wants someone to count who can actually go up the crest, so she can tell the hall the truth before it counts on them. [Counted house by house, the hamlets round Siravao can send about half the hands they promised without leaving their own walls unmended.]{.secret}
+2. _Siravao · Order — Which Roof Waits._ When the hamlets' count reaches the hall, [[being-reithavaokuom|Reithavao Kuomanei]], who mends the Kuomanei walls the gangs are promised to, asks Kuaelithei, in front of the Speaker, [[being-avolithaavoth|Avolitha Avothani]], which of the hamlets' roofs is to go unmended so that his wall can rise. Kuaelithei wants someone to stand with her while she offers him a smaller gang now or the full gang at a later turn, and to bring the hamlets' households to agree to whichever he takes. [Reithavao takes the smaller gang if it comes before the first storm, because his wall falls again without a drain cut above it; the full gang later is worth nothing to him unless the drain is cut first.]{.secret}

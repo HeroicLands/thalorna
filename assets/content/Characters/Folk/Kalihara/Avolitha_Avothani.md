@@ -18,6 +18,7 @@ data:
     being-thavokaiavoth: friend
     being-theimanukuom: acquaintance
     being-avaelithkueth: rival
+    being-kuaelitheinao: acquaintance
   gender: female
   species: humanflk
   born: "664.60"
@@ -80,6 +81,7 @@ She treats a matter as settled when the labor is promised, and she is slow to se
 
 - [[being-thavokaiavoth|Thavokai Avothani]]: the Market-Warden of Siravao and a kinsman, who keeps the measures she builds against.
 - [[being-theimanukuom|Theimanu Kuomanei]]: the custodian who sits as the Voice of the Works, heard first on any matter touching a work.
+- [[being-kuaelitheinao|Kuaelithei Naothuri]]: the delegate of the hamlets of Siravao, whose count of hands Avolitha has taken at its word.
 
 ### Patrons
 

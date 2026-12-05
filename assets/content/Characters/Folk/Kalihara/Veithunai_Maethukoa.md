@@ -14,7 +14,7 @@ data:
   culture: kaliharanclt
   homes: [narukaan]
   affiliations: {luorei: {rank: 2, office: Speaker of the District}, kalihara: {rank: 2}}
-  socialTies: {being-oruaneikuath: friend}
+  socialTies: {being-oruaneikuath: friend, being-luavetheikuat: acquaintance}
   gender: female
   species: humanflk
   born: "662.70"
@@ -78,6 +78,7 @@ She keeps from the hall what the forest lineages agree among themselves, and the
 ### Companions
 
 - [[being-oruaneikuath|Oruanei Kuathivel]]: the Market-Warden of Narukaan and a guide of the forest, who keeps the market's measures.
+- [[being-luavetheikuat|Luavethei Kuathivel]]: the delegate of the hamlets of Nalusari, who asks each turning for the clearings to be named in the agreement on taking by count.
 
 ### Patrons
 

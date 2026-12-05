@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Mavuranu · Tending — The Song Unanswered._ A song of the valley that always brought an answer has stopped bringing one. Koatheni wants a listener who knows no lineage's songs to sit through it with her and say what changed. [Nothing in the song has changed. The stone it is sung to has begun to work badly and answers at some dawns and not at others; a listener who stays three dawns hears it answered once.]{.secret}
+1. _Mavuranu · Tending — The Song Unanswered._ A song of the valley that always brought an answer has stopped bringing one. Koatheni wants a listener who knows no lineage's songs to sit through it with her and say what changed. [Nothing in the song has changed. The stone it is sung to has begun to work badly and answers at some dawns and not at others; a listener who stays three dawns hears it answered once. The town keeps the rains on one dawn only, and singing on three is a change Koatheni has always refused.]{.secret}

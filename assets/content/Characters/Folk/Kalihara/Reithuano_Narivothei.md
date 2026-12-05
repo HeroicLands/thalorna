@@ -51,7 +51,7 @@ Reithuano Narivothei is the Keeper of the Agreements of [[affiliation-luorei|Luo
 
 He was born in the spring valleys of the northern inner Ring and went down to the lake shore to learn the agreements. He has been Keeper for twenty years, and in all that time he has recited his own village's name among the lineages many times and heard it counted with the rest.
 
-Narivothei still sends its delegate to [[place-narukaan|Narukaan]], and the assembly hears the delegate with courtesy. The village has lost its standing among the lineages round it, and Reithuano recites the agreement on the road work and its share of labor and grain in exactly the voice he uses for every other. He has not told anyone what it costs him.
+Narivothei still sends its delegate to [[place-narukaan|Narukaan]], and the assembly hears the delegate with courtesy. The village has lost its standing among the lineages round it, and Reithuano recites what the record holds for it in exactly the voice he uses for every other. The standing agreement on the valley road holds as it always has: Narivothei sends its turn of labor to the road and draws its ordinary measure from the common granary at [Valoranu]{.name data-type="place/settlement"}, as every village of the spring valleys does. The sharing of labor and grain after a failure, which its delegate has asked for, is not agreed, because two forest lineages speak against it. He has not told anyone what it costs him to recite the second half.
 
 ## Psyche
 
@@ -93,4 +93,4 @@ None.
 
 ## Plot Hooks
 
-1. _Narukaan · Order — The Village's Share._ Reithuano wants someone to carry a spoken answer to the Elder of [[place-narivothei|Narivothei]] that the assembly's agreement stands, and to bring back what the village needs, so the record can name it.
+1. _Narukaan · Order — The Village's Share._ Reithuano wants someone of no Luorei lineage to carry the record's exact words to the Elder of [[place-narivothei|Narivothei]]: the road agreement stands, and the village's ordinary measure from the granary at Valoranu is owed as it always was; the sharing its delegate asked for is not agreed, and nobody may promise it. The carriers may promise the ordinary measure and nothing beyond it. He wants them to bring back, counted, what the village needs beyond that measure, so the record can name it at the next turning. [The ordinary measure is a village's share of a normal year and falls short while the spring runs brown. If [[being-oruaneikuath|Oruanei Kuathivel]]'s sacks have reached the village first, the Elder takes them as a gift between households and asks the carriers to say so before the assembly, so that nobody recites them as the district's sharing and closes the matter.]{.secret}

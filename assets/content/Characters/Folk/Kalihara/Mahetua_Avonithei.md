@@ -90,4 +90,4 @@ None.
 
 ## Plot Hooks
 
-1. _Silumanu · Order — The Short Loads._ The loads from the pass have grown lighter than the agreed weight. Mahetua wants someone to walk the pass road with a load and weigh it at each village, to find where the weight is lost. [The weight is lost at the Avoluthei's gate. The lineage takes a share of each load as the price of the road and calls it the road's keeping, and no agreement of the assembly allows it.]{.secret}
+1. _Silumanu · Order — The Short Loads._ The loads from the pass have grown lighter than the agreed weight. Mahetua wants someone to walk the pass road with a load and weigh it at each village, to find where the weight is lost. [The weight is lost at the Avoluthei's gate. The lineage takes a share of each load as the price of the road and calls it the road's keeping, and no agreement of the assembly allows it. Mahetua can rule the levy unlawful on the market floor, and the gate shuts on the next day's loads, or carry it to the assembly, which hears it at the next turning.]{.secret}
