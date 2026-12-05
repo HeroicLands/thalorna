@@ -35,12 +35,16 @@ The [[affiliation-jenchaiempr|Jenchai Empire]] is a realm in which the title is 
 The eight domains are the great lords' own. Their castle towns and the capital are the only towns:
 
 ```sql
-WITH RECURSIVE jenchai(place) AS (
+WITH RECURSIVE edges(parent, place) AS (
+  SELECT unnest(n.data.parents), n.address.canonical
+  FROM notes n
+),
+jenchai(place) AS (
   SELECT 'thalorna-note-place-jenchairgn'
   UNION
-  SELECT n.address.canonical
-  FROM notes n, jenchai r
-  WHERE list_contains(n.data.parents, r.place)
+  SELECT e.place
+  FROM edges e
+  JOIN jenchai r ON e.parent = r.place
 )
 SELECT address.slug AS _ref,
        name.full AS "Town",

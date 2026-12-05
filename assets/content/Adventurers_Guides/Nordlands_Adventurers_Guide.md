@@ -33,12 +33,16 @@ Five kingdoms share this coast, one tongue, one pantheon and one assembly. No em
 Between Nordheim and Vithgard lies [[place-hringstead|Hringstead]], neutral ground guaranteed by all five crowns. The mercenary compact of the [[affiliation-malldbndlg|Málalidabandalag]] keeps its Hall there, and the first thing a stranger hears at the gate is the [Hall's Truce]{.name data-type="lore/custom"}: on that ground, killing even your worst enemy is beyond any atonement. Men who have hunted one another across three kingdoms drink at the same board there with their hands on the table.
 
 ```sql
-WITH RECURSIVE nordlands(place) AS (
+WITH RECURSIVE edges(parent, place) AS (
+  SELECT unnest(n.data.parents), n.address.canonical
+  FROM notes n
+),
+nordlands(place) AS (
   SELECT 'thalorna-note-place-nrdlndsrgn'
   UNION
-  SELECT n.address.canonical
-  FROM notes n, nordlands r
-  WHERE list_contains(n.data.parents, r.place)
+  SELECT e.place
+  FROM edges e
+  JOIN nordlands r ON e.parent = r.place
 )
 SELECT address.slug AS _ref,
        name.full AS "Settlement",

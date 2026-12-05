@@ -112,15 +112,19 @@ Relations with Tarvénia are the opposite in every respect: competitive, mistrus
 ## Polities
 
 ```sql
-WITH RECURSIVE lands(addr) AS (
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place'
+),
+lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
   WHERE r.type = 'place' AND r.shortcode = 'provenzrgn'
   UNION
-  SELECT c.address.canonical
-  FROM notes c
-  JOIN lands ON list_contains(c.data.parents, lands.addr)
-  WHERE c.type = 'place'
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
 )
 SELECT p.address.slug AS _ref,
        p.name.full    AS "Polity",

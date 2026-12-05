@@ -32,15 +32,19 @@ Climate varies correspondingly: cool and rain-washed in the north and west, temp
 The table lists the sovereign polities, those that answer to no liege. The polities that hold under them are listed with their own lands.
 
 ```sql
-WITH RECURSIVE lands(addr) AS (
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place'
+),
+lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
   WHERE r.type = 'place' AND r.shortcode = 'aureldirgn'
   UNION
-  SELECT c.address.canonical
-  FROM notes c
-  JOIN lands ON list_contains(c.data.parents, lands.addr)
-  WHERE c.type = 'place'
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
 )
 SELECT p.address.slug AS _ref,
        p.name.full    AS "Polity",

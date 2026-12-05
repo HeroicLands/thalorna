@@ -86,12 +86,16 @@ The empire writes everything down, and its best-known works are written the way 
 The empire is the throne's own basins around Zhowen and four provinces, each held by a Prince from a seat of his own: the rich delta and coasts of Wongsen, the terraced uplands of Mwonou in the southwest, the western basins of Doulwen where the caravan road comes in, and the cold north of Kwozheng behind its marches. Its cities and towns:
 
 ```sql
-WITH RECURSIVE tantsou(place) AS (
+WITH RECURSIVE edges(parent, place) AS (
+  SELECT unnest(n.data.parents), n.address.canonical
+  FROM notes n
+),
+tantsou(place) AS (
   SELECT 'thalorna-note-place-tantsouregin'
   UNION
-  SELECT n.address.canonical
-  FROM notes n, tantsou r
-  WHERE list_contains(n.data.parents, r.place)
+  SELECT e.place
+  FROM edges e
+  JOIN tantsou r ON e.parent = r.place
 )
 SELECT address.slug AS _ref,
        name.full AS "Town",
