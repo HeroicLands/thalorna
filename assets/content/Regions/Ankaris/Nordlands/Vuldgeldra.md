@@ -4,7 +4,7 @@ name: {full: Vuldgeldra, en: [The Grain-Praise]}
 type: lore
 subType: literature
 description: "The Skalds' Circle's repertoire text of Hliskvir's praise-poem for a jarl's failed winter, taught at the Skaldating with a master's gloss of its kennings."
-tags: [draft, nordlands]
+tags: [nordlands]
 data:
   packFolder: nordlands
   culture: nordheimnclt

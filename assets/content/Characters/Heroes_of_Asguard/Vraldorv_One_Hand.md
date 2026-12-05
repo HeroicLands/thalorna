@@ -3,6 +3,7 @@ shortcode: vrldrvonhnd
 name: {full: Vraldorv One-Hand, given: Vraldorv, en: [One-Hand]}
 type: being
 subType: character
+description: "A one-handed warrior and judge who challenges an unjust jarl to trial by combat in Eidgar's name."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

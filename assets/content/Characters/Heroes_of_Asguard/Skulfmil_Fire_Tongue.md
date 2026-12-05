@@ -3,6 +3,7 @@ shortcode: sklfmylfrtng
 name: {full: Skulfmil Fire-Tongue, given: Skulfmil, en: [Fire-Tongue]}
 type: being
 subType: character
+description: "An agitator and orator who brings the city of Tvurnholm to its knees with stories."
 tags: [hero, heroes-of-asguard, underworld]
 data:
   icon: icon-person

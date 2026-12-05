@@ -4,7 +4,7 @@ name: {full: Gnirthann Veturdomur}
 type: being
 subType: npc
 description: "The senior evening and night watch commander of the Knalthstead harbor, fair with the merchant captains who trade there and the trainer of its younger guards."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
@@ -403,7 +403,7 @@ Gnirthann sits between two worlds in Knalthstead society—too much a man of the
 
 ### Patrons
 
-**Harbor-reeve [Hvalgthann Hnirvendik]{.name data-type="being/npc"}**—The harbor-reeve who tolls the Knalthstead wharves and runs the harbor. Hvalgthann is aging and has come to rely on Gnirthann absolutely for the actual working of the port's watch. He has explicitly protected Gnirthann from the new directives coming down from the king's hall, allowing him to continue managing the watch according to his own methods rather than the stricter enforcement the hall wants.
+**Harbor-reeve [[being-hvlgthnhnrvndk|Hvalgthann Hnirvendik]]**—The harbor-reeve who tolls the Knalthstead wharves and runs the harbor. Hvalgthann is aging and has come to rely on Gnirthann absolutely for the actual working of the port's watch. He has explicitly protected Gnirthann from the new directives coming down from the king's hall, allowing him to continue managing the watch according to his own methods rather than the stricter enforcement the hall wants.
 
 ### Enemies
 
@@ -425,5 +425,5 @@ Proof Against Two Captains
 : Gnirthann finds solid, prosecutable proof that Svaltharuk runs a slave-trading operation through Knalthstead. The same evidence shows that [[being-anthyndathra|Anthinda Thraskaruk]], a captain he respects, is entangled in it through partnerships she did not know were connected to slavery. He can prosecute both or bury the evidence against her while he moves against Svaltharuk alone.
 
 The Harbor-reeve's Confession
-: Dying, Hvalgthann tells Gnirthann that he has known of Svaltharuk's operation for years and let it run, because Svaltharuk carries refugees fleeing persecution under cover of the slave trade. The network has saved hundreds of lives, and Hvalgthann asks Gnirthann to protect it after his death, which makes Gnirthann complicit in slavery while saving the refugees.
+: Dying, Hvalgthann tells Gnirthann that he has known of Svaltharuk's cargo for years and let it run, because the tolls of Svaltharuk's lawful trade paid for the harbor's chain, quays and watch. He asks Gnirthann to keep the harbor solvent after his death, and the only purse that can do it is the one Gnirthann has spent a year trying to open.
 :::

@@ -4,12 +4,12 @@ name: {full: Logstead}
 type: place
 subType: settlement
 description: "The law-stead of Vithgard, where the kingdom's ting sits, Eidgar's hov keeps its oaths, and the Order of the Sworn Hand keeps its mother-hall."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
   parents: [vithgard]
-  population: {actual: null}
+  population: {actual: 700}
   government: kngdmvthgrd
   packFolder: vithgard
   notes: "The law-stead of Vithgard, where the kingdom's ting sits, Eidgar's hov keeps its oaths, and the Order of the Sworn Hand keeps its mother-hall."
@@ -48,6 +48,12 @@ Logstead is the place where the kingdom's ting sits and where an oath is sworn b
 
 The Hofgudi of Logstead binds the oaths that rulings rest on, and the knights of [[affiliation-eidhond|the Order of the Sworn Hand]] ride out to enforce those rulings where the ting cannot reach. The Voice of Logstead, [Knilthvir Logstadar]{.name data-type="being/npc"}, carries a wand wrapped in black leather, and a black-wrapped wand at a ting marks the order's highest authority in person. Between sittings the talk at the hearth turns on precedent.
 
+## Hooks {#hooks}
+
+- **An oath before the hov.** An oath sworn before the hov of Eidgar is gravely held, and the north counts its breaking the worst offense of its faith. A party asked to swear something here weighs the words first.
+- **The Council of Hands.** The Council meets each quarter, examines candidates in a final interview and tries a Hand accused of a broken ruling. A party with a grievance against a Sworn Hand brings it to the quarter's sitting.
+- **When the ting sits.** The stead fills with claimants, witnesses and their kin, and every bench is spoken for. A party that arrives in sitting time finds lodging by precedent or not at all.
+
 ## See Also {#see-also}
 
 [[place-vithgard|Vithgard]]
@@ -58,3 +64,6 @@ The Hofgudi of Logstead binds the oaths that rulings rest on, and the knights of
 
 [[lore-eidgardty|Eidgar]]
 : the god whose hov keeps the oaths
+
+[[being-lgvldhrthtndr|Logvelda Hearthtender]]
+: keeper of the hov's hearth

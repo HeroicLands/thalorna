@@ -43,6 +43,12 @@ Ruled by
 Known for
 : its garrison, its fair markets and its contracts.
 
+## History {#history}
+
+Hrandstead is the one province of Vithgard with a ting of its own, held under the [Bjarnaett]{.name data-type="affiliation/lineage"} jarls. About 630 a sickness went up [[place-isdal|Isdal]] in the winter dark and killed every household but one child, and the Hrandstead ting has held the empty farms for the dead since, on a Sworn Hand's word, until their last owner is laid ([[lore-vthgdhstry|Histories and Legends of Vithgard]]).
+
+When King Tvarnthann died in 694 the ting acclaimed Glirvorv, whom the Bjarnaett jarls had fostered, in the dark before the roads opened, and the province fought seven summers for him against his elder brother Snirvmil at [[place-thrunborg|Thrunborg]]. In 701 the truce sworn at [[place-logstead|Logstead]] left Glirvorv the district as its jarl for his life, with his own ting and no voice in the succession ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
+
 ## The Present {#present}
 
 Hrandstead runs on its garrison and its contracts. Stalls trade under terms read aloud before signing and read back by the clerk, the jarl of the [Bjarnaett]{.name data-type="affiliation/lineage"} holds court in the hall and settles the province's disputes, and the garrison enforces what is written without the capricious cruelty of some northern strongholds. The workshops, tanneries and smithies keep the tools of war in repair, and the settlement serves as the mustering point for the province in a defense and as a refuge in a harsh winter.

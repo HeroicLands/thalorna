@@ -4,7 +4,7 @@ name: {full: Hvurnvir Stormrót}
 type: being
 subType: npc
 description: "An aging fisher of Nalthmark who fishes the cold water below the settlement and teaches the younger fishers what he knows of the sea."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hvurnvir Stormrót is a 54-year-old man who stands 5'10" tall and is broad and solidly built. He has an oval face with defined cheekbones, a lined forehead, and a square jaw that leads to a square chin. His gray eyes sit beneath straight brows and look to the weather before they look to anything else. He has a broad nose and firm lips. He has light skin with a fair complexion. His red hair is thick and unkempt. He has crow's feet at the corners of his sharp eyes.
+Hvurnvir Stormrót is a 53-year-old man who stands 5'10" tall and is broad and solidly built. He has an oval face with defined cheekbones, a lined forehead, and a square jaw that leads to a square chin. His gray eyes sit beneath straight brows and look to the weather before they look to anything else. He has a broad nose and firm lips. He has light skin with a fair complexion. His red hair is thick and unkempt. He has crow's feet at the corners of his sharp eyes.
 
 # Dossier {#dossier}
 

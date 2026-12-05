@@ -3,6 +3,7 @@ shortcode: krldthnshldbr
 name: {full: Krildthann Shieldbearer, given: Krildthann, en: [Shieldbearer]}
 type: being
 subType: character
+description: "A warrior and defender who answers a mercenary captain's siege with a duel at his clan's gate."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person

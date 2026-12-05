@@ -4,7 +4,7 @@ name: {full: Hvilgthann Glarvidrok}
 type: being
 subType: npc
 description: The hersvald of Glarvei, a careful steward of what he can afford, whose roofs are his pride, named in Hrandrinna Drekanótt and Glarvei.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [glarvey]
-  affiliations: {}
+  affiliations: {kingdomlgn: {rank: 5, office: Hersvald}}
   gender: male
   species: humanflk
   born: "669.186"
@@ -38,8 +38,14 @@ data:
 
 # Appearance {#appearance}
 
-Hvilgthann Glarvidrok is a 50-year-old man who stands 5'8" tall with a medium build. He has fair skin, weathered complexion, dark blonde hair, and blue eyes.
+Hvilgthann Glarvidrok is a 50-year-old man of medium build who stands 5'8" tall and weighs 155 pounds. His skin is fair and weathered, and his curly dark blonde hair is cut short. Blue eyes look out from a square face with a straight nose, bushy brows and a wide mouth.
 
 # Dossier {#dossier}
 
-Hvilgthann Glarvidrok is the hersvald of [[place-glarvey|Glarvei]], a careful steward of what he can afford, whose roofs are his pride. He has engaged [[being-hrndrndrknt|Hrandrinna]] for all his holdings' thatching work for the past decade. Hvilgthann Glarvidrok is named in Hrandrinna Drekanótt and Glarvei.
+Hvilgthann Glarvidrok is the [[lore-hersvaldrnk|hersvald]] of [[place-glarvey|Glarvei]], an island holding of [[place-malagna|Malagna]]. He holds the island and the steadings around it for the king and leads its men to the muster. He is a careful steward of what he can afford, and his roofs are his pride.
+
+Hvilgthann answers for Glarvei as Hersvald of the [[affiliation-kingdomlgn|Kingdom of Malagna]], leading its men to the muster and speaking for them at the ting.
+
+For the past decade he has engaged [[being-hrndrndrknt|Hrandrinna Drekanótt]], a master thatcher of [[place-hvalgvik|Hvalgvík]], for all the thatching on his holdings. He values the quality of her work and her willingness to work within what he can pay, and he counts her among his most reliable people. She crosses to the island each season.
+
+Nothing on Glarvei comes from the mainland quickly, so a roof that holds through a Malagna winter is worth more here than ashore. A hersvald who spends his silver on roofs spends it where the winter would otherwise take it back. His men muster under him for the king, and the hall that houses them stands under thatch he has paid for.

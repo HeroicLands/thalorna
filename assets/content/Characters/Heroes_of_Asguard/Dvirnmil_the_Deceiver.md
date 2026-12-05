@@ -3,6 +3,7 @@ shortcode: dvrnmyldcvr
 name: {full: Dvirnmil the Deceiver, given: Dvirnmil, en: [the Deceiver]}
 type: being
 subType: character
+description: "A thief and con artist of the slums who robs Jarl Snarvthann by posing as a disgraced nobleman."
 tags: [hero, heroes-of-asguard, unguilded, underworld]
 data:
   icon: icon-person

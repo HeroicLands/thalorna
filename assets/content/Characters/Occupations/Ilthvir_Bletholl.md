@@ -4,7 +4,7 @@ name: {full: Ilthvir Bletholl}
 type: being
 subType: npc
 description: "A yeoman archer of Raltholm, one of the bundi who owe the fort-watch, who scouts and shoots for the local lord."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ilthvir Bletholl is a 32-year-old man who stands 6'1" tall and is of moderate build. He has an oval face with prominent cheekbones, a broad forehead, and a strong jaw that leads to a broad chin. His sharp hazel eyes sit beneath heavy brows and give him an incisive gaze. He has a prominent nose and thin lips. He has fair skin weathered by scouting for the fort-watch. His dark blonde hair is pulled back in a warrior's knot.
+Ilthvir Bletholl is a 31-year-old man who stands 6'1" tall and is of moderate build. He has an oval face with prominent cheekbones, a broad forehead, and a strong jaw that leads to a broad chin. His sharp hazel eyes sit beneath heavy brows and give him an incisive gaze. He has a prominent nose and thin lips. He has fair skin weathered by scouting for the fort-watch. His dark blonde hair is pulled back in a warrior's knot.
 
 # Dossier {#dossier}
 

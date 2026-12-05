@@ -4,7 +4,7 @@ name: {full: Knurvthann Hafringur}
 type: being
 subType: npc
 description: "A veteran Nordheimn longshoreman of the Knalthstead quays known for his knowledge of loading and safety rules and for mentoring younger workers."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

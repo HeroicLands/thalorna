@@ -4,7 +4,7 @@ name: {full: Gnúmborinn, en: [The Clay-Born]}
 type: lore
 subType: theology
 description: "How Mótefnir pressed the first two people out of the cut world's clay, what the other gods gave them, and the three accounts of how death came in."
-tags: [asguardian, draft]
+tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 

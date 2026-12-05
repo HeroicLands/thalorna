@@ -4,12 +4,12 @@ name: {full: Thraskvík}
 type: place
 subType: settlement
 description: "A port town of Norgaad and one of its most vital coastal towns, home to shipwright families who build the kingdom's longships."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
   parents: [norgaad]
-  population: {actual: null}
+  population: {actual: 900}
   government: kingdmnrgd
   packFolder: norgaad
   notes: "A port town of Norgaad and one of its most vital coastal towns, home to shipwright families who build the kingdom's longships."
@@ -30,6 +30,11 @@ The town's standing rests on those families, and a renowned yard passes its craf
 The yards of Thraskvík are the town. Each renowned shipwright family builds on the strand and passes the craft to its children, who learn to shape a strake before they learn their letters, and the hulls the yards launch are the longships the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] is known for. A yard measures its pride in the hulls it built that are still sailing.
 
 Not every child works the adze. [[being-vrthmylfrhr|Vrathmil Firehair]], the son of one of the renowned yards, follows the arcane and not the family craft, and the yard keeps its pride in its trade.
+
+## Hooks {#hooks}
+
+- **A hull for hire.** A party that needs a longship deals with the renowned yards, and each yard names its price in the hulls it built that are still sailing.
+- **The shipwright's son.** Vrathmil Firehair left his family's yard for the arcane. A party that carries word of him to Thraskvík is received with the pride of a yard that keeps its trade.
 
 ## See Also {#see-also}
 

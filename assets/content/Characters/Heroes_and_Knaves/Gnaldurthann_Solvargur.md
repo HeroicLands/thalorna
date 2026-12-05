@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [hvalgvik]
-  affiliations: {kingdomlgn: {rank: 3}, thrunvald: {rank: 1}}
+  affiliations: {kingdomlgn: {rank: 4, office: Hirvman}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
   born: 678.58
@@ -449,6 +449,8 @@ Gnaldurthann stands 6'3" tall with a heavy build. He has tanned weathered skin, 
 # Dossier {#dossier}
 
 ## Background
+
+Gnaldurthann is a Hirvman of the king's household, a sworn man fed at the king's table and raised by his oath to the standing of a hringberi.
 
 ### The Making of a Warrior
 

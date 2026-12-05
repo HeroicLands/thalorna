@@ -3,6 +3,7 @@ shortcode: tvlgrvrfrgd
 name: {full: Tvilgorv the Reforged, given: Tvilgorv, en: [the Reforged]}
 type: being
 subType: character
+description: "A champion remade from a dying warrior into something part monster, whose saga names the god Mótefnir as his maker, and who struggles to keep his humanity against the power in him."
 tags: [demigod, heroes-of-asguard, soldiery]
 data:
   icon: icon-person
@@ -379,7 +380,7 @@ Tvilgorv is haunted and conflicted, a man trapped between two natures that war c
 
 ### Motivation
 
-Tvilgorv seeks to understand what he has become and whether his humanity can be preserved. He hopes to find a way to stabilize his transformation so that the monstrous aspects of his nature serve him rather than consume him. He also searches for Mótefnir's purpose in remaking him—whether the god saw something special in Tvilgorv or merely used him as raw material for another experiment.
+Tvilgorv seeks to understand what he has become and whether his humanity can be preserved. He hopes to find a way to stabilize his transformation so that the monstrous aspects of his nature serve him rather than consume him. He also searches for the purpose of his remaking, and for whether the god his saga names, Mótefnir, saw something special in Tvilgorv or merely used him as raw material for another experiment.
 
 ### Strengths
 

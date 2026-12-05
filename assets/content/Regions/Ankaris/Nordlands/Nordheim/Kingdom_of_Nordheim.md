@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy whose king holds his hall at Knalthstead and convenes the septennial ting on Domsei.
     ranks:
       - level: 0
         title: Niding
@@ -54,12 +54,14 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
       Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
       Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
-      Hirvstjori: The king's marshal, commander of his household men and master of the muster.
+      Hirvstjori: The king's marshal at Knalthstead, commander of his household men and master of the muster that sails for Domsei.
       Buvordur: >-
         Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.
       Hringvordur: Keeper of the rings the king gives, his tribute and the silver of his hall.
@@ -121,7 +123,7 @@ The crown has stayed in one clan since the acclamations: the [Knalthidrok]{.name
 - [Bruldmil]{.name data-type="being/npc"}, about 503 to 519, king of [[lore-threewinters|the Three Winters]], who swore the door-seat oath at the sitting of 518.
 - [Thraskmil]{.name data-type="being/npc"}, 519 to 549, who sent the hulls south ([[lore-southrnfleets|The Southern Fleets]]).
 - [Vruthorv]{.name data-type="being/npc"}, about 650 to 689, who sent three kingdoms' fleets to [[place-eilwith|Eilwìth]] ([[lore-stormveldtkn|The Taking of Stormveld]]).
-- [Hvarnorv]{.name data-type="being/npc"}, king since 689.
+- [[being-hvrnrvknlthdrk|Hvarnorv Knalthidrok]], king since 689.
 
 Hvarnorv is old. He has grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the sixty-third sitting, and each knows which seats those are.
 
@@ -161,11 +163,19 @@ Nordheim strikes no coin. Where a deal is made in money, the money is [[lore-vyl
 
 ## Current Situation {#present}
 
-The succession is the kingdom's open question. [Hvarnorv]{.name data-type="being/npc"} is old, has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the next sitting on [[place-domsey|Domsei]], and each knows which seats those are.
+The succession is the kingdom's open question. Hvarnorv is old, has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the next sitting on [[place-domsey|Domsei]], and each knows which seats those are.
 
 The edges of the kingdom press as well. Inland, the blight from [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds. To the south, [[place-hrindstead|Hrindstead]] stands in an oak grove the [[lore-varokhiclt|Varokh]] claim as their own, and the forests of [[place-vrystwald|Vristwald]] remain ground where Nordheim's settlers and the Varokh tribes compete. [[affiliation-kingdomlgn|Malagna]] stays the rival for leadership of the Nordmen, and the landvordur ride the dues circuit through halls that weigh each season whether the king is still worth what they pay.
 
 Through all of it the longship fleets sail, the court at Knalthstead names its nidings and reckons its wergilds, and the king keeps his realm for as long as the ting keeps handing back his arm-ring.
+
+## History {#history}
+
+Nordheim's crown comes from the acclamations of the generation around 260 to 290, when the district tings of the five old land-names each chose a king. Nordheim acclaimed first, about 270, and chose Svalthorv of the Knalthidrok ([[lore-nordfirstsit|The First Sitting on Domsei]]). At Somarmál of 287 Svalthorv landed on [[place-domsey|Domsei]] with the other four kings for the first common assembly and was killed in the afternoon's fighting on the strand. The survivors gave the island to Nordheim's keeping as the wergild nobody else could pay, and his son Snilthorv, who reigned from 287 to 318, convened the sittings from then on.
+
+From 420 to 471 Nordheim and [[affiliation-kingdomlgn|Malagna]] fought over the first place in the north. In 466 Thrildorv held the far shore of [[place-skalfvatan|Skalfvatan]] while Malagna's host went through the ice, and the peace brokered at [[place-asgarthul|Asgarthul]] in 471 left Nordheim the island and the first seat ([[lore-nordkinwars|The Kin-Wars]]). Three winters of failed thaw, 512 to 514, emptied the byres and sent the old of the poorest halls over the death-fell, and King Bruldmil swore the door-seat oath at the sitting of 518 ([[lore-threewinters|The Three Winters]]).
+
+From 519 King Thraskmil sent the fleets south every summer for eleven years, and the southern silver they brought home filled the royal howes ([[lore-southrnfleets|The Southern Fleets]]). About 560 the captains of the free companies signed the Compact at Hringstead ([[lore-compactsignd|The Signing of the Compact]]). In 660 King Vruthorv sent the fleets of Nordheim, Norgaad and Vithgard to the north of Eilwìth and took the plain of Stormveld ([[lore-stormveldtkn|The Taking of Stormveld]]). In 708 settlers from halls with more sons than land planted their hall-posts at Hrindstead ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). Hvarnorv has held the crown since 689. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the tellings that no sitting has settled.
 
 ## See Also
 

@@ -3,6 +3,7 @@ shortcode: brldsldsnsblsng
 name: {full: Brildselda Sun-Blessed, given: Brildselda, en: [Sun-Blessed]}
 type: being
 subType: character
+description: "A priest of Frodvin born under a solar eclipse, who climbs Frodfjall to heal a land blighted by war."
 tags: [paragon, heroes-of-asguard, clergy]
 data:
   icon: icon-person
