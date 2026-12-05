@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [rdvsh, brlvsh]
-  cast: [tvsknkrdgrch, trvkmvrnch]
+  cast: [tvsknkrdgrch, trvkmvrnch, hlvrnrdrwthwrthrnwld, dvrkbrlvch, skthrkrvndvth]
   factions: [mrchnthsrvr, prncdmbrlvsh, vrystwldtrbs]
   follows: []
   party: {size: standard, archetypes: [trader, infiltrator, mariner, guildsperson]}
@@ -57,7 +57,7 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **Situation.** The fur sheds and the boats on the bank. The boatwoman's partner has come back up from the port with more silver than she had.
 
-**NPCs and threats.** The boatwoman, a broad, gray-braided mistress of a fur boat, who is not sure she has been cheated and does not want to be made a fool. Tveskan, cheerful, round-voiced and generous with ale, who remembers the name of every boatwoman's children.
+**NPCs and threats.** [[being-hlvrnrdrwthwrthrnwld|Hilvrun ira Dorwith wur Thornwald]], the boatwoman, a broad, gray-braided mistress of a fur boat, who is not sure she has been cheated and does not want to be made a fool. Tveskan, cheerful, round-voiced and generous with ale, who remembers the name of every boatwoman's children.
 
 **Player choices.** Watch Tveskan grade a bale, ask the boatwoman's partner what the port paid, ask Tveskan directly, or take a bale to the port to be graded.
 
@@ -73,7 +73,7 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **Situation.** The best stool in the sheds, an evening of ale, and a bale of winter pelts laid out on the table.
 
-**NPCs and threats.** Tveskan, who offers to value the fur hunter's bale himself and does it honestly. His friends among the landing's inns and tanners, who vouch for him.
+**NPCs and threats.** Tveskan, who offers to value the bale of the fur hunter [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] himself and does it honestly. His friends among the landing's inns and tanners, who vouch for him.
 
 **Player choices.** Accept the valuation, compare it with the boatwoman's grade, ask Tveskan to grade a bale he thinks belongs to a boatwoman, or slip a known pelt into a boatwoman's bale.
 
@@ -89,7 +89,7 @@ The landing at Radavesh on a cold morning, the fur boats nosed against the bank 
 
 **Situation.** The fur quays of Brelavesh, where the port's graders work under the landing clerks, and the port-warden's office above them.
 
-**NPCs and threats.** The grader, a young man with a new coat, who confirms whatever grade the sheds at Radavesh send down. Torvik, neat, patient and fair-spoken, who writes down everything said to him and has no soldiers.
+**NPCs and threats.** [[being-dvrkbrlvch|Devrek Brelovich]], the grader, a young man with a new coat, who confirms whatever grade the sheds at Radavesh send down. Torvik, neat, patient and fair-spoken, who writes down everything said to him and has no soldiers.
 
 **Player choices.** Watch the grader, follow him to the inn where he is paid, take the matter to Torvik, or offer the grader more than Tveskan does.
 
