@@ -44,7 +44,7 @@ Ts'ultel Ne' is a 48-year-old man who stands 5'5" tall with a light build. He ha
 
 Ts'ultel Ne' is the Ch'alish Tq'an of the fortress-temple of [[place-xelemchalix|Shelem Ch'alish]], the gate through which every party bound for the wastes goes out. He rules the court in the name of the Q'aptelmah of [[affiliation-qapteltzakl|Q'aptel Tsa'kul]], who sets the fee at the realm's seat. His priests read each day from the last table to reach the fortress, question every traveler who comes back through the south gate, and give each returner a _tq'anil_, the gate-name.
 
-He is a lean, soft-spoken man. He has never been through the south gate himself, and he says so to every captain who asks. Toward the camp of the Blood-Denied outside the north wall he keeps a silence: he does not forbid its people to go out on a morning of their own choosing, and he does not name the gods for them when they do. A woman of that camp went out alone and came back a season later. [[affiliation-shaqalob|The Severers]] hold that her sentence still stands, and whether the gate gives her a gate-name is his to decide. He has not decided.
+He is a lean, soft-spoken man. He has never been through the south gate himself, and he says so to every captain who asks. Toward the camp of the Blood-Denied outside the north wall he keeps a silence: he does not forbid its people to go out on a morning of their own choosing, and he does not name the gods for them when they do. A woman of that camp, [[being-ulmishtm|Ulom Ishtem]], went out alone and came back a season later. [[affiliation-shaqalob|The Severers]] hold that her sentence still stands, and whether the gate gives her a gate-name is his to decide. He has not decided.
 
 **Motivation:** to keep the gate's rites whole and to give no ruling the gate cannot take back.
 
@@ -87,6 +87,8 @@ Never gone out
 
 The priests of the court of Shelem Ch'alish, who read each day from the last table to reach the fortress, and the returners to whom they give the _tq'anil_.
 
+[[being-ulmishtm|Ulom Ishtem]], the Blood-Denied woman who came back through the south gate, waits on his ruling. She asks for her knot on the gate's cord and nothing else, and she refuses any help that comes in a priest's cloth, his included.
+
 ### Patrons
 
 The Q'aptelmah of Q'aptel Tsa'kul, in whose name he rules the court and who sets the fee at the realm's seat.
@@ -102,5 +104,5 @@ None declared. [[affiliation-shaqalob|The Severers]] hold that the sentence on t
 ## Plot Hooks
 
 1. **The gate's accounts.** A party waiting at the gate asks Ts'ultel Ne' for the returners' accounts, and he shares them only with the worthy and the desperate.
-2. **A gate-name.** A woman of the Blood-Denied camp came back from the waste, and Ts'ultel Ne' asks the party what its own people do with someone who earns a name the law denies.
+2. **A gate-name.** Ulom Ishtem of the Blood-Denied camp came back from the waste, and Ts'ultel Ne' asks the party what its own people do with someone who earns a name the law denies.
 3. **Never through the gate.** Ts'ultel Ne' has never been through the south gate himself. A captain asks the party to persuade him to come to the guides' turning-place once.

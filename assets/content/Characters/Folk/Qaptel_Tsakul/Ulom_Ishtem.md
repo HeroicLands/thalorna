@@ -76,7 +76,7 @@ The people of the north-wall camp, who share their fires with her and do not ask
 
 ### Patrons
 
-None.
+None. Whether the gate knots her account rests with [[being-tsultelne|Ts'ultel Ne']], the Ch'alish Tq'an, who has not decided, and she will not ask him in person.
 
 ### Enemies
 
