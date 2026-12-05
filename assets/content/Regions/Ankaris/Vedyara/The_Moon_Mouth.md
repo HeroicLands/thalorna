@@ -7,7 +7,7 @@ description: "The deep-water port at the Chandramahi's mouth—the bar, the road
 tags: [town, port, coastal, naval, trading]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [chendrapurland, chandrmahi]
   population: {actual: 16000}
   type: town
@@ -16,6 +16,7 @@ data:
     - {to: chendrapur2, bearing: N, mode: boat, days: 1, terrain: [river]}
     - {to: aukhelathrgq, bearing: SW, mode: ship, days: 30}
     - {to: bharanya, bearing: E, mode: ship, days: 5, terrain: [coast]}
+  culture: vedyariclt
   packFolder: vedyara
   government: chendrapur
   notes: "The deep-water port at the Chandramahi's mouth—the bar, the roadstead, the yards that build Chendrapur's galleys, and the one place in Vedyara the Thordimalon is licensed to stand."
@@ -49,6 +50,10 @@ The town keeps the coast's habit of ignoring station, and keeps it more thorough
 
 What the town does not have is any way for a man to stay. A deck is a place to be, not a place to belong. A runaway who reaches Chendramukhva is safe until the season ends and is safe afterward only if he sails.
 
+## The Present {#present}
+
+Everything is handled twice, since a deep-water hull cannot cross the bar and a river craft cannot cross the open water, and the handling is the town's whole life. [[affiliation-nshrnchmk|The pilots' shrena]] surveys the bar's channel after every monsoon, and its charts are not sold. A master who comes in without a pilot pays the same fee and takes the same risk, and most take the pilot. When the rains come the roadstead is untenable and every hull that can leave has left. The war-galleys of [[affiliation-chendrapur|Chendrapur]] are built and laid up in crown yards on the east side of the channel, the one considerable thing in the land that does not belong to a House, while the merchant houses build their hulls on the west side in yards they own. The Khelathi factors keep a street of their own, walled and gated, with their own well and weights. [[lore-tantsouclt|Tantsou]] [[doc-vesseljunks|junks]] lie outside the bar rather than take a pilot, which the pilots regard as an insult. The [[affiliation-ordoarcanis|Thordimalon]] keeps one licensed factor here, licensed to trade and carry letters and not to teach, examine or hold a working, and the Council renews his license yearly in a ceremony designed to make the yearly part conspicuous. A crew signs on at the quay and nobody asks to see a wrist. A runaway is safe until the season ends and afterward only if he sails.
+
 ## See Also {#see-also}
 
 [[affiliation-chendrapur|Chendrapur]]
@@ -66,8 +71,8 @@ What the town does not have is any way for a man to stay. A deck is a place to b
 [[place-meghrsmdra|The Meghra-samedra]]
 : the sea outside the bar
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

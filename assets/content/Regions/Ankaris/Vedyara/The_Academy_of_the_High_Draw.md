@@ -29,6 +29,10 @@ What a graduate takes away, besides the bow, is the academy's mark on the grip a
 
 The High Draw holds the senior of the four reserved academy seats on the sabhra, which the other three dispute at intervals and have never carried. Its master sits with the other three at every formal session and speaks first on military questions by a convention nobody has written down.
 
+## The Present {#present}
+
+A new student is handed a bow he cannot yet pull and is expected to keep pulling it, and a quarter of each intake goes home in the first year. A graduate leaves with the academy's mark on the grip and a place in a hiring queue that four kingdoms keep open, and serves behind a line of infantry, shooting over it. The hall holds the senior of the four reserved seats on the sabhra. The other three academies dispute the seniority and have never carried the point, and its master speaks first on military questions by a convention nobody has written down.
+
 ## See Also {#see-also}
 
 - [[place-bowfort|The Bow-Fort]] · [[place-danurkot|Danurkot]]

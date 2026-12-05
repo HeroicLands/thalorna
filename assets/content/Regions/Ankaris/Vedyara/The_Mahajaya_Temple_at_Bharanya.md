@@ -29,6 +29,10 @@ The temple keeps the standard Mahajaya devotional cycle and adds the flood-rites
 
 Pilgrims come the year round and in their thousands after the fall of the water. The temple feeds them from its own granary for three days apiece, which is the outer limit of its charity and is enforced by men at the gate with a tally.
 
+## The Present {#present}
+
+The temple governs nothing, holds no roll and speaks for no circuit, and its senior priest holds the voice on [The Council of Three]{.name data-type="affiliation/governmental"} that has no assembly behind it. What it has is a million devotees on one river. Pilgrims come the year round and in their thousands after the fall of the water, and the temple feeds each of them from its own granary for three days, the limit of its charity, enforced by men at the gate with a tally. The flood-rites are kept twice, when the river begins to rise and when it has gone down and the reach can be walked again. At the second the priests read out what the water took, village by village, and the reading is a legal record as well as a rite.
+
 ## See Also {#see-also}
 
 [[place-bharanya|Bharanya]]

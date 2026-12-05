@@ -4,7 +4,7 @@ name: {full: Sarveda Mouth Janpoda}
 type: affiliation
 subType: polity
 description: "The janpoda at the mouth of the Sarveda, whose sabhra shares the anchorage dues of Naughat with the temple."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -61,6 +61,7 @@ data:
       Senoni: >-
         Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
   seat: null
+  range: [naughat]
   population: {actual: null}
   territorial_population: {actual: 1600}
   economy: []
@@ -74,6 +75,14 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 The **Sarveda Mouth Janpoda** is the janpoda in which [[place-naughat|Naughat]] sits. The landing is held by the temple of [[affiliation-mahajaya|Mahajaya]] at the town and by the sabhra of the janpoda, and the anchorage dues are the sabhra's largest single revenue.
 
 The janpoda burns its dead at [[place-dahanaghat|Dahanaghat]], the stair on the north bank a mile above the town.
+
+## Current Situation {#present}
+
+The anchorage dues at Naughat are the sabhra's largest revenue, and the temple of Mahajaya, which holds the landing with the sabhra, has asked for a larger share. The agreement that divides them lies among the temple's records, and the sabhra's convening priest has not found it. A master pays the dues on arrival and argues about them afterward, and when the rains close the bar a ship may be left inside it.
+
+## History {#history}
+
+The landing at Naughat is held jointly by the temple of Mahajaya and the sabhra of the janpoda, and the terms of the division are kept in the temple's records. The janpoda burns its dead at Dahanaghat, the stair on the north bank a mile above the town.
 
 ## Hooks
 

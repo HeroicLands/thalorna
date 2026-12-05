@@ -4,7 +4,7 @@ name: {full: The Recall}
 type: lore
 subType: literature
 description: "The verse dialogue read at Danurkot's Festival of the Returning: two bowmen of one kulpa in Daunapur's pay argue through the night the four masters' recall reaches the camp, and one of them stands on each side of the gorge at Sharamukha."
-tags: [draft]
+tags: []
 data:
   culture: vedyariclt
   form: dialogue

@@ -26,6 +26,10 @@ The town of [[place-danurkot|Danurkot]] stands on a low fortified hill where the
 
 The fort's name has always been Danurkot, and what the word means is disputed. Some scholars derive _danur_ from the bow that has been the janpoda's emblem since before recorded history. Others derive it from a much older root meaning a bend in a river, which is the likelier account: the bow came to the name after the academies were founded, and nothing will get it out again.
 
+## Current Situation {#present}
+
+Almost every village supplies something the bowyers, the fletchers or the academies need, and the rest feed and clothe the people who work them: [[place-veniban|Veniban]] grows the bamboo staves, [[place-shiraban|Shiraban]] cuts and fletches the reed shafts, [[place-vishanagram|Vishanagram]] supplies horn and sinew, [[place-madupada|Madupada]] sends wax, and [[place-ashvatir|Ashvatir]] keeps the horses of [[place-swifthand|the Swift Hand]]. [[place-taranaghat|Taranaghat]] holds the crossing and its toll, and [[place-virastal|Virastal]] sends more men to the muster than any other village. The villages live as well as any in inland Vedyara and no better, and the janpoda's wealth gathers in the town and the temple. The academies bring in the least direct revenue of the janpoda's three supports and the most of everything else: the pilgrim traffic of aspirants and their families, steady payments from patron kingdoms for graduate services, and donations to the Mahajaya temple. The bowyer and fletcher families' work is sold across Vedyara, and agriculture leaves a modest export surplus.
+
 ## Settlements {#settlements}
 
 ```sql

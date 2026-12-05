@@ -27,6 +27,10 @@ Its lower valley carries the gem-road, the traffic of worked stone, gold and fin
 
 The river is one of the four pilgrim-circuits by which the janpodas are seated at the great assembly. A janpoda of the Chandramahi circuit speaks at the gathering through the circuit's speaker, unless it is one of the forty that hold a seat in their own right. Which circuit a border janpoda belongs to is a question that has gone to litigation, in one case for two hundred and ten years.
 
+## Converging Interests {#present}
+
+Boats work the river from the delta up to the last of the terraces below the highland kingdom, and above that it carries only log-rafts. The lower valley's gem-road traffic of worked stone, gold and finished metal supports a fleet, a customs regime and a permanent argument about both. The river floods on snowmelt first and the monsoon second, and a warm spring on [[place-sthrnwall|the Southern Wall]] puts the rise three weeks early, so the janpodas of the middle valley plant by the temple almanac and not by the water. A janpoda of this circuit speaks at the great assembly through the circuit's speaker, unless it is one of the forty that hold a seat in their own right, and which circuit a border janpoda belongs to has gone to litigation, in one case for two hundred and ten years.
+
 ## See Also {#see-also}
 
 - [[place-chandrprbh|Chandraprabhava]] · [[place-sthrnwall|the Southern Wall]] · [[place-vedyarargn|Vedyara Region]]

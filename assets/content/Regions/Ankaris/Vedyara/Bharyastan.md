@@ -7,11 +7,12 @@ description: "The one town of the mountain kingdom of Bharyastan—a palace, a h
 tags: [town, capital, mountain, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 3000}
   type: town
   market: local
+  culture: vedyariclt
   packFolder: vedyara
   government: bharyastan
   notes: "The one town of the mountain kingdom of Bharyastan—a palace, a horse-ground and a market week, on the shelf where the eight valleys meet."
@@ -26,6 +27,10 @@ The town is the palace, the horse-ground below it, a temple of [[affiliation-mah
 The four hundred horse of the kingdom are mustered here twice a year and quartered here through the winter. The muster is the town's largest event and its largest single piece of trade, and the grain for it is bought a season ahead from the plain.
 
 Market week follows the spring muster. Walnut timber, hill barley, hides, a little iron and the coarse woolens the upper valleys weave come down to it, and salt, cotton cloth, oil and the manufactured goods of the river country come up. A trader who wants anything finer than that orders it and waits until autumn.
+
+## The Present {#present}
+
+The kingdom's horse are mustered in the town twice a year and quartered there through the winter, and the muster is the town's largest event and its largest piece of trade, with the grain for it bought a season ahead from the plain. Market week follows the spring muster, when walnut timber, hill barley, hides, a little iron and coarse upper-valley woolens come down and salt, cotton cloth, oil and the goods of the river country go up. A trader who wants anything finer orders it and waits until autumn. The palace is built of local gray stone and its fortifications, serious three centuries ago, are not kept up. The town is the palace, the horse-ground, a temple of [[affiliation-mahajaya|Mahajaya]] and four streets of people who supply them.
 
 ## See Also {#see-also}
 

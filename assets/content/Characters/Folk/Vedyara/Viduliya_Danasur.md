@@ -3,6 +3,7 @@ shortcode: viduliyadan
 name: {full: Viduliya Danasur, en: [High Priestess Viduliya]}
 type: being
 subType: npc
+description: "High Priestess of the temple of Jnanasura at Suryagarha, on the last terrace above the citadel, with its door facing up the pass."
 tags: [clergy]
 data:
   icon: icon-person
@@ -13,7 +14,7 @@ data:
   culture: vedyariclt
   homes: [suryagarha]
   affiliations:
-    shikhalaya: {rank: 5}
+    shikhalaya: {rank: 5, office: Rajagorva}
     vrnkpnthn: {rank: 3}
     vyalendravada: {rank: 4}
     jnanasura: {rank: 2}

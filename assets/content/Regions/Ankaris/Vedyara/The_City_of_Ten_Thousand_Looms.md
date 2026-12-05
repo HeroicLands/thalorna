@@ -7,11 +7,12 @@ description: "The City of Ten Thousand Looms and the capital of the Vyalendra ci
 tags: [city, capital, river, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vyalendraland]
   population: {actual: 80000}
   market: international
   type: city
+  culture: vedyariclt
   packFolder: vedyara
   government: vyalendra2
   notes: "The City of Ten Thousand Looms and the capital of the Vyalendra city-state—a shrena republic in the street-plan of a kingdom, where the Loom-Council sits in the last Maharava's audience hall."
@@ -49,6 +50,14 @@ The watch is two thousand men and is commanded by a graduate of the [[affiliatio
 
 [[place-sandyagrha|Sandyagriha]] stands in the palace quarter, four streets from the Council's hall, and is the principal house of [[affiliation-twilighths|the Twilight House]]. It was a royal foundation and it outlived the court that founded it. Every Loom-Master of consequence is a client; every Loom-Master of consequence knows what that means; and the Council does its serious business in the cloth-court in the mornings for that reason.
 
+## Politics {#present}
+
+The [Loom-Council]{.name data-type="affiliation/governmental"} sits in the audience hall of the kings with sixty-one seats set in a ring where the dais was, one to each chartered shrena, and a Speaker addresses it from beside the step the dais stood on. The Council does its serious business in the cloth-court in the mornings, because every Loom-Master of consequence is a client of [[place-sandyagrha|Sandyagriha]] and knows what that means. The temples sanction the Council's acts, and a decision they will not sanction does not take effect. The watch is two thousand men commanded by a graduate of the [[affiliation-dnrktjnpd|Danurkot academies]] who is never a Vyalendri, and as often of the serving tarona as not, so he outranks **Sentijas** of the loom households, who will not salute him. A statue of a flame-priest of the [[affiliation-agmipantra|Agmi-pantra]] stands in the cloth-court, though an Agmi-pantra priest in the city is still watched. Eleven thousand looms are chartered within the walls, and the count is the number every argument in the city is eventually conducted in. No dye-house may stand above another's intake, the rule the Council enforces most severely. A pattern drawn for a hall is not drawn anywhere else while the master who set it lives.
+
+## History {#history}
+
+Vyalendra was a cloth city before it had a crown. About 125 BF Nilapati, a master of the indigo valleys, took it and was crowned in it ([[lore-vylndrcrwn|the Raising of the Vyalendri Crown]]); his line laid out the palace quarter, the audience hall and the street-plan the city still lives in, and lasted eleven reigns. By tradition about 150 AF the eleventh and last Maharava's line ended, and the Loom-Council took the kings' audience hall and has governed from it since ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). The hall was built for a throne and holds sixty-one seats, one to each chartered shrena. About 560 AF the Agmi-pantra scoured the sanctuary of Mahajaya, first of the city's temples, and the Loom-Council banned the sect; a generation later it set up the statue of the banned priest in the cloth-court ([[lore-agmipartng|the Three Partings of the Agmi-pantra]]). The Twilight House's principal house, Sandyagriha, was a royal foundation that outlived the court that founded it.
+
 ## See Also {#see-also}
 
 [[affiliation-vyalendra2|Vyalendra]]
@@ -69,5 +78,5 @@ The watch is two thousand men and is commanded by a graduate of the [[affiliatio
 [[affiliation-dnrktjnpd|Danurkot Janpoda]]
 : where the watch commander is found
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

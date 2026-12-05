@@ -7,11 +7,12 @@ description: "An oxbow town of the Rajepur Janpoda that the Mahanodi left on dry
 tags: [village, river, inland]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 620}
   market: local
   type: village
+  culture: vedyariclt
   packFolder: vedyara
   government: rajeprjnpd
   notes: "An oxbow town of the Rajepur Janpoda that the Mahanodi left on dry ground: a river-town of six hundred whose ghat-steps lead down to a field, whose landings are threshing floors, and which still keeps a boat-shreni with no boats."
@@ -36,6 +37,10 @@ Below the stairs the old channel runs off in both directions as a long crescent 
 ## What a Party Finds Here
 
 The village is quiet, prosperous and welcoming, and it asks visitors the same question first: "Did you come up from the water?" A traveler who did is given the stranger's place on the top step and the best of the evening.
+
+## The Present {#present}
+
+The ghats are the finest stonework in the village and the best kept, and the village uses them every day: the lowest platforms are threshing floors where the millet is beaten out on the stone, the middle courses are the market on the fourth day of the week, and the top step is where the sabhra's delegate reads out what the janpoda has decided. A cultivator here plows a riverbed. The boat-shreni of nineteen households keeps its hall, register and seat in the village assembly and has no boats, and once a year it carries a boat down the steps, sets it on the field, and the priest blesses it as though it floated. Funerals go down to the lowest step and a pot of water fetched from the Mahanodi that morning is poured on the stone. A line cut in the temple wall marks the highest water the town has seen, and every year in the rains somebody walks down to see whether the river is coming back. The village is quiet, prosperous and welcoming, and it asks visitors first: "Did you come up from the water?"
 
 ## Hooks {#hooks}
 

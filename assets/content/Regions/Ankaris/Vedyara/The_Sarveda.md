@@ -29,6 +29,10 @@ The Sarveda is the gentlest of the four. It rises slowly, spreads where the othe
 
 Boats work it for nine hundred miles. Its river trade is small craft and short hops, where the other three carry long haulage.
 
+## Converging Interests {#present}
+
+A dozen janpodas along two hundred miles of the middle river keep scriptoria that take commissions from temples, courts and academies the length of the subcontinent. The scribal households have a standing and a rate of literacy found nowhere else outside a city. The valley speaks a regional dialect with an unusually conservative grammar, its **Karmija** cultivators can read and are therefore not quite what their station says, and it keeps the best-documented land-tenure record in the world. Boats work the river for nine hundred miles in small craft and short hops. It leaves silt instead of taking fields, so the villages sit on the flood-plain itself, which nobody does on [[place-mahanodi|the Mahanodi]] and lives. The upper valley holds the bow-fort janpoda that trains half the archers in [[place-vedyarargn|Vedyara]].
+
 ## See Also {#see-also}
 
 - [[place-sarvaprbhv|Sarvaprabhava]] · [[place-sthrnwall|the Southern Wall]] · [[place-vedyarargn|Vedyara Region]]

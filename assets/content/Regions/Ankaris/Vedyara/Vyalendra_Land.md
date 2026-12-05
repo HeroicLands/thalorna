@@ -24,6 +24,10 @@ The land is _held_, and it is held by the loom. A village belongs to the house o
 
 The arrangement is not an assembly-republic and should not be mistaken for one. A Vyalendri village has no turn in any sabhra and no voice of its own; what it has is a master, and what the master has is a seat. The cultivators of the cotton land hold use-rights and nothing more, exactly as they would in a janpoda, and the difference they feel is whose door they go to.
 
+## Current Situation {#present}
+
+A village belongs to the house of the **Loom-Master** whose shrena has carded, spun or dyed there since anyone can name, and the holding passes down the craft-line with the dye-books and the pattern-books. The [Loom-Council]{.name data-type="affiliation/governmental"} is the only body that can take a holding away. A village has no turn in any sabhra and no voice of its own, and the cultivators hold use-rights and nothing more, the difference being whose door they go to. The valleys grow the long-staple cotton the city's finest work requires, the dye-villages hold the indigo vats and the mordant recipes, and the loom villages weave the plain goods and send the difficult patterns into the city's halls. Silk comes in by trade and is worked here and not grown here. What leaves is cloth, by the river road to [[place-nilatir|Nilatir]], through the yards there, and the season in which the bales move is argued out every year with [[affiliation-chendrapur|Chendrapur]], whose galleys carry them beyond the coast. The indigo stains the air and the water well before the first village.
+
 ## Settlements {#settlements}
 
 ```sql

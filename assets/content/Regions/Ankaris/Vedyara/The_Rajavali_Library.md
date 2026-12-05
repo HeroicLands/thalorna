@@ -35,6 +35,10 @@ Historians come from across the region and are admitted. The question they ask a
 
 What a visiting scholar is not shown without the Memory-Keeper's word is the correspondence shelf in [[place-shitakoshta|Shitakoshta]], which holds letters to and from janpodas and kingdoms about the dissolution and about whether it should be repeated elsewhere. Some of that correspondence is sixty years old and some of it arrived this year.
 
+## The Present {#present}
+
+The **Memory-Keeper** keeps the library as one of the four duties his family holds. The office is consultative and ceremonial and carries no vote. The temple scriptoria recopy the palm-leaf on a thirty-year cycle, two readers check each page against its source before the old leaf is burned, and the manuscript trade the town lives on is the same men selling their spare capacity. Historians come from across the region and are admitted. The correspondence shelf in [[place-shitakoshta|Shitakoshta]] is shown only with the Memory-Keeper's word: it holds letters to and from janpodas and kingdoms about the dissolution and about whether it should be repeated elsewhere, some of it sixty years old and some of it arrived this year.
+
 ## See Also {#see-also}
 
 [[place-rajepur|Rajepur]]
