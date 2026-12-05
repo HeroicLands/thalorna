@@ -83,8 +83,8 @@ Silence
 
 ## Plot Hooks
 
-The Tenth
-: The disputed tenth of the water has been argued three days and the gate is not yet opened. Dvaravit asks the party to carry a measure of the channel to the reckoner and the priest and bring back their agreement.
+A Week's Loan
+: The disputed tenth has been argued three days, and the lowest village's seedbeds will die before the division is set. Dvaravit means to open that village's channel for a week out of order and take the water back from the disputed tenth once the division is set. Neither the reckoner nor the priest has allowed it, and opening the gate unbidden is the one thing his office forbids. He asks the party to put the loan to both before dawn and to stand witness at the gate whichever way they answer, because he will open it either way and wants the repayment counted.
 
 A Beam Cut Through
 : A beam of the head-gate has been cut partway in the night. Dvaravit asks the party to find who wanted the gate to fail before the division.

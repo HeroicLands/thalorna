@@ -3,7 +3,7 @@ shortcode: harindipanva
 name: {full: Harindi Panvaran, en: [Headwoman Harindi]}
 type: being
 subType: npc
-description: "The headwoman of Haritagram and the head of one of the twenty-eight panning families."
+description: "The headwoman of Haritagram, who carries the village's take to the quarterly meeting of the Twenty-Eight while her brother holds the family's seat."
 tags: []
 data:
   icon: icon-person
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [haritagram]
-  affiliations: {suvrgrjnpd: {rank: 3, office: The Twenty-Eight}}
+  affiliations: {suvrgrjnpd: {rank: 3}}
   gender: female
   species: humanflk
   born: "678.050"
@@ -31,7 +31,7 @@ Harindi Panvaran is a small, spare woman of forty-two with cold-reddened hands, 
 
 # Dossier {#dossier}
 
-Harindi belongs to one of the twenty-eight hereditary panning families and pans the northern stream with her brother. She keeps the village's record of the take and delivers every ounce to the weighing-station the same day. She does not talk about gold and refuses to be asked.
+Harindi is the headwoman of a two-family panning village. She does not talk about gold and refuses to be asked.
 
 Harindi lives at [[place-haritagram|Haritagram]], in the [[place-suvargerijnpd|Suvargeri Janpoda]].
 
@@ -39,7 +39,7 @@ Harindi lives at [[place-haritagram|Haritagram]], in the [[place-suvargerijnpd|S
 
 Harindi belongs to one of the twenty-eight hereditary panning families of the Gold Mountain janpoda and pans the northern stream with her brother. When the village's elders could not agree, she was named headwoman of [[place-haritagram|Haritagram]], a small terrace village with two panning families and no other trade.
 
-She keeps the village's record of the take and delivers every ounce to the weighing-station the same day.
+She keeps the village's record of the take and delivers every ounce to the weighing-station the same day. At the quarterly meeting of the Twenty-Eight she stands as the village's witness and reads its take aloud. She has no seat there. Her elder brother holds the family's seat and casts its vote, as a man of the family always has.
 
 ## Psyche
 
@@ -49,7 +49,7 @@ Harindi is reserved, careful and unwilling to discuss gold. She answers a questi
 
 ### Motivation
 
-She wants every ounce weighed honestly and the family's seat among the twenty-eight kept without reproach.
+She wants every ounce weighed honestly and the family's seat among the twenty-eight kept without reproach, whoever sits in it.
 
 ### Strengths
 
@@ -75,7 +75,7 @@ Her Brother
 : Headwoman.
 
 [[affiliation-suvrgrjnpd|The Janpoda of the Gold Mountain]]
-: One of the twenty-eight panning families, whose heads sit at the table of the Twenty-Eight.
+: Of one of the twenty-eight panning families. Her brother sits at the table of the Twenty-Eight; she speaks before it as Haritagram's witness.
 
 ## Plot Hooks
 
@@ -83,7 +83,7 @@ A Light Moon
 : Last moon's gold read lighter than the panning families' own count. Harindi asks the party to witness her weighing at the station so that her figures are not blamed.
 
 The Family Seat
-: A household of the twenty-eight proposes that a woman take the family's seat. Harindi is asked for her view and asks the party to carry her answer to the quarterly meeting.
+: No woman has sat at the table of the Twenty-Eight, and a household of the twenty-eight proposes that one take its family's seat. Harindi has read the take before that table for years without a seat of her own. She asks the party to stand with her when she speaks for the proposal at the quarterly meeting, knowing her brother may vote against it.
 
 The Northern Stream
 : The northern stream has changed its bed. She asks the party to survey the new channel before the families dispute it.

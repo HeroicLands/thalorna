@@ -457,3 +457,9 @@ Where the Money Went
 
 The Fleet's Candidate
 : The Nine press three candidates for the Nau-senapavi's post. He asks the party to learn which his neighbor backs.
+
+:::secret {title="What the house is paid for"}
+The Khelathi factors' street pays Sumeran's house a share of every bale it buys at the bar, and has for three generations. A Vedyari hull selling cloth at the delta on its own account would end it, and so would a fleet under [[being-vjrtnsrntk|Vajratan Sirnataka]]. Sumeran's steward started the rumor that [[being-priturajasam|Prituraja Samudraya]]'s coasters are uninsured. The clerk with the charter chest stands surety for the house's petition asking the Purohata to have wrists read at the quay. The house's candidate for the fleet is Sumeran's sister's son, a galley captain under Vajratan.
+
+Sumeran asks the party which candidate his neighbor backs because he wants to know whether the neighbor has guessed. Confronted, he does not deny the share. He says every house at court takes one from somebody, offers the party a share of next season's bales for silence, and asks that his nephew be left out of it.
+:::

@@ -464,8 +464,8 @@ The Bowman's Priest
 
 ## Plot Hooks
 
-The Academies' Case
-: Danurmoya asks the party to carry a question of war to each of the four academies and to bring back each reply sealed.
+The Favorite's Dissent
+: The master Danurmoya trusts most has answered the question of war alone and in public, against the other three academies. Danurmoya asks the party to bring that master to the temple before the others hear of it. There he must decide whether to seat a divided answer, which no patron kingdom will heed, or to put his friend out of the council.
 
 The Academies' Case
 : Danurmoya asks the party to carry a question of war to each of the four academies and bring back each master's answer in writing.

@@ -454,4 +454,4 @@ Read Short
 : A village of the reach says the second flood-rite read its losses short last year. Ankuravit asks the party to walk the reach with its headman and count before this year's reading, with her chain and her figures to hand.
 
 The Fifth Landing
-: The river has taken Bharanya's landing for the fifth time, and the janpoda and the temple disagree where to rebuild it. Ankuravit asks the party to carry her survey of the channel to [[being-kevatintara|Kevatin Taraman]]'s shrena and to the temple on the same day.
+: The river has taken Bharanya's landing for the fifth time, and her chain puts the best site at the foot of the east mound, under three households' house-plots. Ankuravit asks the party to walk the plots with her and hear the households before she reads her survey to the temple, because she will not read it with figures alone.

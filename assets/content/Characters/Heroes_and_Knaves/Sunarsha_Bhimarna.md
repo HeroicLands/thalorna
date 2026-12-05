@@ -433,7 +433,7 @@ He has been doing the arithmetic for thirty years, and he has done it in front o
 
 ## The Next Succession
 
-The Maharava of Bharyastan, [Pritivita]{.name data-type="being/npc"}, is old, and his heir, the **Yuvarava** [Kritakana]{.name data-type="being/npc"}, has never ridden the tribute road. The treaty is renewed at every succession on either side, and the next renewal is coming.
+The Maharava of Bharyastan, [[being-pritivita|Pritivita]], is old, and his heir, the **Yuvarava** [[being-kritakana|Kritakana]], has never ridden the tribute road. The treaty is renewed at every succession on either side, and the next renewal is coming.
 
 Sunarsha wants the gold tribute's weight raised at the next succession, or the treaty let lapse. He has said the second half of that aloud only once, round a fire on the tribute road a day above [[place-raiderscairn|the Raiders' Cairn]], and it has been repeated in every valley since. There are buyers for four hundred horse: the patron kingdoms of the plain, Chendrapur's houses, and [[affiliation-mrchntclctvvdyr|the Merchant Collective]], whose factors have no standing to weigh the tribute and would like to.
 

@@ -1,6 +1,6 @@
 ---
-shortcode: korvatvalaka
-name: {full: Korvathan Valaka}
+shortcode: pritivita
+name: {full: Pritivita}
 type: being
 subType: npc
 description: "Maharava of Bharyastan, who wants the treaty renewed at the succession with the escort riding as it always has."
@@ -397,19 +397,19 @@ sohl:
 
 # Appearance {#appearance}
 
-Korvathan is a middle-sized man of 72, 5' 9", with tawny skin, white hair and gray eyes. He wears a plain horseman's coat with a gold ring at the breast and gets down from the saddle with care.
+Pritivita is a middle-sized man of 72, 5' 9", with tawny skin, white hair and gray eyes. He wears a plain horseman's coat with a gold ring at the breast and gets down from the saddle with care.
 
 # Dossier {#dossier}
 
 ## The Maharava
 
-Korvathan holds the office of **Maharava** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
+Pritivita holds the office of **Maharava** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
 
 ## Background
 
 ### A Highland King's Youth
 
-Korvathan was born to the royal house of [[place-bharyastan2|Bharyastan]], the small mountain kingdom of eight valleys with a fort above each, and rode the tribute road to Suvargeri as a young man. He knows the escort's pace and the weather on the pass.
+Pritivita was born to the royal house of [[place-bharyastan2|Bharyastan]], the small mountain kingdom of eight valleys with a fort above each, and rode the tribute road to Suvargeri as a young man. He knows the escort's pace and the weather on the pass.
 
 ### The Treaty Renewals
 
@@ -417,17 +417,17 @@ He took the crown at the rites of the Varnuka ushtakas and has renewed the treat
 
 ### Present Circumstances
 
-He is old, and the treaty is renewed at every succession. The heir has never ridden the tribute road, and [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise or the treaty lapse. He wants the treaty renewed with the escort riding as it always has.
+He is old, and the treaty is renewed at every succession. His son and heir, the Yuvarava [[being-kritakana|Kritakana]], has never ridden the tribute road, and [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise or the treaty lapse. He wants the treaty renewed with the escort riding as it always has.
 
 ## Psyche
 
 ### Personality
 
-Korvathan is gruff, old and fond of the tribute road.
+Pritivita is gruff, old and fond of the tribute road.
 
 ### Motivation
 
-Korvathan wants the treaty renewed at the succession with the escort riding as it always has.
+Pritivita wants the treaty renewed at the succession with the escort riding as it always has.
 
 ### Strengths
 
@@ -441,6 +441,11 @@ The Old Man's Fear
 
 ## Social
 
+### Family
+
+- [[being-kritakana|Kritakana]]: His son, the Yuvarava. He loves him and does not yet trust him on a horse.
+- [[being-padmasuri|Padmasuri]]: His wife, the Rojni, whose hall feeds the escort. He leaves the stores to her and the council to himself.
+
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
@@ -452,13 +457,13 @@ The Old Man's Fear
 ## Plot Hooks
 
 The Spring Escort
-: Korvathan asks the party to ride in the tribute escort and to watch his heir's conduct without being seen to.
+: Pritivita asks the party to ride in the tribute escort and to watch his heir's conduct without being seen to.
 
 The Escort's Account
-: The escort split at a washed-out ford two springs ago and a mule and its load went missing from the Suvargeri bank. Korvathan asks the party to ride this spring's escort and bring him the escort's own account of the ford before the renewal.
+: The escort split at a washed-out ford two springs ago and a mule and its load went missing from the Suvargeri bank. Pritivita asks the party to ride this spring's escort and bring him the escort's own account of the ford before the renewal.
 
 The Heir Unseen
-: The martial council has passed over an heir once for staying home. Korvathan asks the party to ride beside the Yuvarava and report to him, without being seen to, what the troopers say of the heir.
+: The martial council has passed over an heir once for staying home. Pritivita asks the party to ride beside the Yuvarava and report to him, without being seen to, what the troopers say of the heir.
 
 Four Hundred Horse
-: There are buyers for four hundred horse on the plain and in Chendrapur. Korvathan asks the party to learn which Samonta with plain estates has been approached.
+: There are buyers for four hundred horse on the plain and in Chendrapur. Pritivita asks the party to learn which Samonta with plain estates has been approached.

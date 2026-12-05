@@ -457,3 +457,15 @@ The Four Letters
 
 The Early Crossing
 : A caravan that crossed early has claimed the date on its token was sold. Pravesh asks the party to learn who sold it.
+
+:::secret {title="The road he bought"}
+Pravesh paid the lowlander who learned the sixth road from [[being-nshng|Nushang]] of [[place-tsokhar|Tsokhar]]. The man works under him as a clerk in the customs-house at Suryagarha, under the name he gave at Tsokhar, dating pass-tokens. The crown cannot tax a road it says does not exist, and Pravesh means to hand whoever reigns next a road already learned: its stages, its shelves and the guides who walk it. [[being-vkrbrvrjyr|Vikrabir Virajyara]] does not know. The payment is in the treasury's own book, in Pravesh's hand, counted twice.
+
+Faced with a witness, Pravesh does not deny the payment. He opens the book and argues that a road nobody taxes belongs to whoever sells it, that a guide-mother sold it before he bought it, and that he bought it for the crown and kept none of it. If the witness will not be argued round, he offers the clerk up as a man who exceeded his orders and moves him down the mountain before the hearing sits. If the clerk is already in the party's hands, Pravesh asks that the matter go to the king alone, because before either council it costs Vikrabir his acclamation.
+
+The Clerk's Hand
+: Pravesh asks the party to escort a customs clerk down to the plain before the thaw, on treasury business. The clerk is the man Nushang wants found.
+
+The Second Count
+: Pravesh asks the party to witness his count of the season's revenue. One line in the book is a payment to a clerk for a survey of a road the crown says does not exist.
+:::

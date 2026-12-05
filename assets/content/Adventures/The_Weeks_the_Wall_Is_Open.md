@@ -28,6 +28,7 @@ data:
     - tarvikatamrak
     - dlzhvrstn
     - viduliyadan
+    - pravessumara
   factions: [shikhalaya, osketguides, hvarnguides, janpdsvdyr, mrchntclctvvdyr]
   follows: []
   party: {size: standard, archetypes: [warrior, woodsman, trader, scholar]}
@@ -98,7 +99,7 @@ The bodies
 
 ## The Secret
 
-The man Nushang showed the road was paid by the **Koshadyoksha** of Shikhalaya, the minister who answers for the kingdom's revenue. The crown cannot tax a road it says does not exist, and the Koshadyoksha means to hand whoever reigns next a road already learned: its stages, its shelves and the guides who walk it. The man lodges at Suryagarha under the name he gave Nushang and works as a clerk in the customs-house, among the men who date the tokens.
+The man Nushang showed the road was paid by the **Koshadyoksha** of Shikhalaya, [[being-pravessumara|Pravesh Sumaran]], the minister who answers for the kingdom's revenue. The crown cannot tax a road it says does not exist, and the Koshadyoksha means to hand whoever reigns next a road already learned: its stages, its shelves and the guides who walk it. The man lodges at Suryagarha under the name he gave Nushang and works as a clerk in the customs-house, among the men who date the tokens.
 
 Vikrabir does not know. He has kept the crown's position on the sixth road as the three reigns before him did, and he needs the clan-chieftains, who would read a crown that holds the Guides' Road as a crown reaching for the whole wall. A party that learns the truth has three people to tell, and each telling ends differently. Nushang settles it in the Osket way. Vikrabir must choose between his acclamation and a road worth more than Suryadvar. The Martial Council hears it as proof that the crown means to take everything the wardens hold.
 

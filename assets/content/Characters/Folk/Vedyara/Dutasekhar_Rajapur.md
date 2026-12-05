@@ -443,8 +443,8 @@ The Unspoken Indictment
 
 ## Plot Hooks
 
-The Upper-River Villages
-: Dutasekhar asks the party to carry the sabhra's invitation to the upper-river villages and to report how it is received.
+The Question in Session
+: At the anniversary session a delegate means to ask Dutasekhar, before the whole janpoda, why its answer to the upper-river villages goes by envoy and never by him. He asks the party to learn which delegate it is and what answer would satisfy the upper villages, knowing he will have to give it in his own voice.
 
 The Upper-River Villages
 : The upper-river villages send no delegate to any sabhra on the anniversary of the Unburned Ford, and a session the whole janpoda must attend falls on that day this year. Dutasekhar asks the party to carry the sabhra's proposal upriver and report how it is received.

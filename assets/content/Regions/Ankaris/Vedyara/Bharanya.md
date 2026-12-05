@@ -41,7 +41,14 @@ The rest is river work: grain out of the reach behind the town, the ferry across
 
 ## The Present {#present}
 
-The town is a pilgrim trade. Lodging-houses line both causeways, and the town keeps garland-makers, sellers of lamp-oil and of the coarse red cloth the [[affiliation-mahajaya|Mahajaya]] observance uses, and a shrena of boatmen who bring worshippers down from the upstream reaches and take them back. Most households live off some part of that traffic, and the rest work the river: grain out of the reach behind the town, the ferry, which the temple owns and lets by the year, and the yards that build the flat-bottomed craft of the lower river. In a bad year the causeways go under and the town becomes four islands for a month, which the townspeople treat as weather. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}, and what it has instead is the temple's standing, which is greater than the janpoda's.
+This year the river has taken the landing a fifth time, in the same flood that put the causeways under, and a thousand pilgrims wait on the wrong mound. Where to rebuild is argued in one room of the temple's guest-hall, and each of the four people in it wants something the others cannot give:
+
+- [[being-kevatintara|Kevatin Taraman]] wants the landing where his poled boats can reach it at low water, and his shrena will not carry pilgrims to any other site.
+- The Ganoka, [[being-ankurahastim|Ankuravit Hastimal]], has chained the reach, and her best ground is the foot of the east mound, where three households have their house-plots. She has not yet said aloud that her reading would move them.
+- The Koshadyoksha, [[being-dravinsutram|Dravinesh Sutramal]], has grain for the stranded pilgrims for nine days, and none for a landing crew besides.
+- The Senoni, [[being-senopaghatak|Senoparan Ghatakin]], has the militia out on the causeways and must send it home before the harvest, landing or no landing.
+
+The three households on the east mound can refuse Kevatin's boats and pole their own, which would leave his shrena carrying nobody from that mound for a generation. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}, and what it has instead is the temple's standing, which is greater than the janpoda's.
 
 ## See Also {#see-also}
 

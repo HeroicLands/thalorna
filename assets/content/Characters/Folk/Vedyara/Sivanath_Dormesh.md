@@ -456,4 +456,4 @@ Said at a Fire
 : A Samonta has said that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur. He asks a party to learn whether the Samonta has written to any of them.
 
 The Heir's Ride
-: The Yuvarava means to ride this spring's escort and be seen come back with its respect. Sivanath asks the party to ride beside him and keep a written account for the martial council.
+: The Yuvarava [[being-kritakana|Kritakana]] means to ride this spring's escort and be seen come back with its respect. Sivanath asks the party to ride beside him and keep a written account for the martial council.

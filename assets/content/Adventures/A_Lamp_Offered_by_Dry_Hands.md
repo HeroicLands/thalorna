@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [sorhupur, bharavaban, bharavarivr]
-  cast: [vlsi, dhndsa, styrva, bhrjvrmdbd, orgha, tereb, damut]
+  cast: [vlsi, dhndsa, styrva, bhrjvrmdbd, orgha, tereb, damut, gapwolf]
   factions: [adanshreni, agmipantra]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, woodsman, cleric]}
@@ -109,9 +109,11 @@ Something is taking the dead out of the villages at the edge of the forest, and 
 
 **Clues and rewards.** The Mother's account of the flood is the city's true story. The Standing are the sect's lamp-tenders, set to keep the flames; the Seated are its first families. She has never allowed the arch to be closed, for it is cold and her dead are cold with it.
 
-**Consequences.** If the lamps are released and the Mother is not, the arch stays open. If both are ended and the arch is not closed, something comes through.
+**The arch.** The Mother's own flame keeps the arch open and keeps what waits beyond it on the far side. Nothing else holds it, and it never closes by itself. Only the conch and coin sounded at the arch, or a Jvelita's ember kindled in it, close it (Scene Five).
 
-**If bypassed.** A party that comes to the dome from the Tank stair meets the Mother in her own chamber before the Standing can warn her.
+**Consequences.** If the lamps are released and the Mother is not, she goes on holding the arch open and the far side back, and the party leaves with the arch open. When the Mother's flame goes out, by fire, conch, parley or steel, the far side is no longer held. Frost spreads across the Hearth's floor from the arch, and when it reaches the dome's door, about an hour later, the [[being-gapwolf|gap-wolf]] is through. Until then the party can still close the arch.
+
+**If bypassed.** A party that comes to the dome from the Tank stair meets the Mother in her own chamber before the Standing can warn her. A party that never reaches the Hearth leaves her flame burning and the arch open.
 
 ## Scene Five: What the Arch Keeps
 
@@ -119,7 +121,7 @@ Something is taking the dead out of the villages at the edge of the forest, and 
 
 **Situation.** The lamps go out, one after another, down the causeway and across the terraces, and each time a faint shape rises from the bowl and goes away through the trees toward the east. It takes a long time. When the Mother's flame goes out, the arch starts to breathe.
 
-**NPCs and threats.** What comes through the arch is not one of the dead. It is a **gap-wolf**, long, gray and indifferent, a thing of the Shadow that has been waiting at the arch since the first lamp was lit. It does not hunt the living. It feeds on whatever holds a gap open, and when the lamps are gone it feeds on the city. It has no face, and it moves only in the dark the lamps leave behind. The Hearth is the one place that holds it back.
+**NPCs and threats.** What comes through the arch is not one of the dead. It is a [[being-gapwolf|gap-wolf]], long, gray and indifferent, a thing of the Shadow that has been waiting at the arch since the first lamp was lit. It does not hunt the living. It feeds on whatever holds a gap open, and when the lamps are gone it feeds on the city. It has no face, and it moves only in the dark the lamps leave behind. The Hearth is the one place that holds it back.
 
 **Player choices.**
 
@@ -132,7 +134,7 @@ Something is taking the dead out of the villages at the edge of the forest, and 
 
 **Consequences.** What the party carries out is a debt, a flame, a name or a warning, depending on what they did in the dark.
 
-**If bypassed.** The arch closes by itself with the last lamp, and the forest moves back over the stone.
+**If bypassed.** A party that leaves the Hearth without closing the arch has chosen _Run_: the arch stays open, the gap-wolf is loose in the city once the frost reaches the door, and the outcome is the arch left open.
 
 ## Aftermath {#aftermath}
 

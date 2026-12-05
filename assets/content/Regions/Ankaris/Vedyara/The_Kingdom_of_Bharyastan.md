@@ -95,7 +95,7 @@ Succession is hereditary and is confirmed by the council, as it is in the larger
 
 ## Current Situation {#present}
 
-The treaty is renewed at every succession, and the next succession is near. The Maharava is old, and his heir, the **Yuvarava**, has never ridden the tribute road. The martial council has passed over an heir once before for staying home, so the Yuvarava means to ride this spring's escort and be seen come back with its respect.
+The treaty is renewed at every succession, and the next succession is near. The Maharava [[being-pritivita|Pritivita]] is old, and his heir, the **Yuvarava** [[being-kritakana|Kritakana]], has never ridden the tribute road. The martial council has passed over an heir once before for staying home, so the Yuvarava means to ride this spring's escort and be seen come back with its respect.
 
 The tribute is in question. Sunarsha Bhimarna has said at a fire that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur; Suvargeri's convening priest wants to know whether he has written to any of them. The escort that carries the gold up each spring split at a washed-out ford two springs ago, and a mule and its load went missing from the Suvargeri bank. That loss is argued before each renewal. The Assembly of the Compact raises the gold's passage outside the Gold Constitution's reach and does not raise it twice in a decade.
 
@@ -123,7 +123,7 @@ A person placed outside the tarona, by transgression or by birth, is excluded fr
 
 - **The mule in the stream.** [[being-vrnntklnt|Vrinnati Kalanat]] wants to know who moved a pack-mule and its load away from the Suvargeri bank two springs ago, the night the tribute escort split at a washed-out ford. She asks the party to ride this spring's escort and find out before the treaty's renewal is argued.
 - **Said at a fire.** [[being-snrshbhmrn|Sunarsha Bhimarna]] has said that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur. Suvargeri's convening priest asks the party to learn whether he has written to any of them.
-- **The heir who has not ridden.** The Maharava is old, and his heir, the **Yuvarava** Kritakana, has never ridden the tribute road. The council has passed over an heir once before for staying home. Kritakana asks the party to ride the road with him this spring and see him come back with the escort's respect.
+- **The heir who has not ridden.** The Maharava is old, and his heir, the **Yuvarava** [[being-kritakana|Kritakana]], has never ridden the tribute road. The council has passed over an heir once before for staying home. Kritakana asks the party to ride the road with him this spring and see him come back with the escort's respect.
 
 ## See Also
 

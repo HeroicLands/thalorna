@@ -8,7 +8,16 @@ tags: [gm]
 data:
   parents: []
   locations: [chandrmukha, nilatir, chendrapur2, naughat, meghrsmdra, surtasamdra, surtaislnds]
-  cast: [vjrtnsrntk, priturajasam, senpvvkrmd, darmejadar, garunyataray, samuratrat, jslvrdb]
+  cast:
+    - vjrtnsrntk
+    - priturajasam
+    - senpvvkrmd
+    - darmejadar
+    - garunyataray
+    - samuratrat
+    - jslvrdb
+    - sumerakulava
+    - veshansurtas
   factions: [chendrapur, vyalendra2, nshrnchmk, mrchntclctvvdyr, empireakhlth, srvdmthjnpd]
   follows: []
   party: {size: standard, archetypes: [mariner, trader, courtier, warrior]}
@@ -72,9 +81,16 @@ The bodies
 
 ## The Secret
 
-The Khelathi factors' street pays one of the Nine Houses a share of every bale it buys at the bar. The arrangement is old, unwritten and the whole reason that house has prospered for three generations. A Vedyari hull that sells cloth at the delta on its own account would end it, and so would a fleet commanded by a man who has fought the galleys through two seasons on the Khelathi passage and owes the house nothing.
+The Khelathi factors' street pays the house of [[being-sumerakulava|Sumeran Kulavardhan]], one of the Nine Houses, a share of every bale it buys at the bar. The arrangement is old, unwritten and the whole reason that house has prospered for three generations. A Vedyari hull that sells cloth at the delta on its own account would end it, and so would a fleet commanded by a man who has fought the galleys through two seasons on the Khelathi passage and owes the house nothing.
 
-That house started the rumor that Prituraja's coasters are uninsured. It is the house with a candidate for the fleet and the house that asked the Purohata to have wrists read at the quay. A party that traces any one of the three to it has a lever on all three, and on the street of the factors who pay for them.
+Sumeran's house started the rumor that Prituraja's coasters are uninsured. Its candidate for the fleet is Sumeran's sister's son, who has captained a galley under Vajratan for two seasons. It is also the house that asked the Purohata, [[being-veshansurtas|Veshantar Surtasavan]], to have wrists read at the quay.
+
+**The evidence.** Two things tie the house to what it has done, and a party can find either in a scene it is already playing:
+
+- _The rumor's source._ The Collective's factor at the bar, asked why the yard letter is being called in, names the man who told him: Sumeran's steward, at Sumeran's own table, with the house's color at his collar. The factor will repeat it before the Maharava's harbor officers if the Collective is not named as the house that acted on it.
+- _The petition's surety._ A petition to the Purohata is entered with a guarantor who answers for its costs. The quay petition's guarantor is the clerk who carries Sumeran's charter chest, sealed with the house's seal. The temple's petition roll is open to anyone who pays the copying fee.
+
+**What exposure changes.** A party that brings the factor's word to Prituraja and the Collective gets the yard letter stood over to the end of the season: the Collective will not be seen to foreclose on a rumor a Kulena started. A party that brings the surety to the Purohata gets the inspection withdrawn, because Veshantar will not rule for a house that hid behind its clerk. Either one puts Sumeran's candidate out of the running and his charter's confirmation in doubt, and he offers the party a share of next season's bales to keep the other piece quiet. The Khelathi factors' street, which pays him, stops paying the day the house is named.
 
 ## The Hooks It Gathers
 

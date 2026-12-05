@@ -474,7 +474,7 @@ The Spring Rite
 : Vrishabhar asks the party to carry a consecrated lamp up to the first ford to be lit before the escort crosses.
 
 The Heir's Ride
-: The heir means to ride this spring's escort. He asks a party to ride behind the heir and carry the blessing to the farthest fort.
+: The heir, [[being-kritakana|Kritakana]], means to ride this spring's escort. He asks a party to ride behind the heir and carry the blessing to the farthest fort.
 
 The Council's Question
 : The martial council has asked whether the escort should go at a different hour. He asks a party to carry his written answer to the council's meeting.

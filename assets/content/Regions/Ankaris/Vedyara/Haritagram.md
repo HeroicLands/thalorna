@@ -32,7 +32,7 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the stream and the pannin
 
 ## Who Leads It {#who-leads}
 
-[[being-harindipanva|Harindi Panvaran]] speaks for the village and for the panning families at the quarterly meeting of the Twenty-Eight. She delivers the take and signs the weighing-book.
+[[being-harindipanva|Harindi Panvaran]] speaks for the village at the quarterly meeting of the Twenty-Eight, where she reads its take as a witness; her brother holds their family's seat and casts its vote. She delivers the take and signs the weighing-book.
 
 ## The Present {#present}
 

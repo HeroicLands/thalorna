@@ -76,7 +76,7 @@ The Low Tank
 : Sarovan asks the party to take the gauge-book to the sabhra and stay while it is read.
 
 The Offered Gifts
-: One of the six villages has sent a gift with a headman. Sarovan asks a party to carry it back and to say why.
+: The headman of the highest of the six villages, who stood beside Sarovan at his wedding, has sent him a gift of cloth. Sarovan asks a party to carry it back and to say why, in front of the village, so that the headman cannot say it was accepted.
 
 The Night Sluice
-: A sluice has been found open in the night. Sarovan asks the party to learn who held the second key.
+: A sluice was opened in the night, and a week's water ran to the highest village while the lowest went short. Sarovan keeps the record of who signs for the second key, and the last name in it is his old friend the headman's son. He asks the party to prove the opening before the sabhra sits, because he means to bring the charge himself and wants it to stand.

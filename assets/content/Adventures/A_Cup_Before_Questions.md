@@ -42,7 +42,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 
 **Clues and rewards.** Every servant wears a token stamped with a ring and a line, the well and its stair. None of them wears gray hair. Nili's cord is knotted, and the knot is a count of dry seasons.
 
-**Consequences.** A guest who drinks is among the Samonta's sleepers by morning unless a companion wakes him. A guest who refuses is marked, and the household watches him.
+**Consequences.** A guest who drinks walks with the household's sleepers that night (Scene Three). A guest who refuses is marked, and the household watches him.
 
 **If bypassed.** A party that enters over the wall lands in the horse-lines in the middle of the feast and meets the Samonta unannounced.
 
@@ -62,7 +62,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 - _Question the priest._ The Purohata says the stair is a rite of the household. He says it carefully.
 - _Be quiet._ A party that eats and watches sees the servants refill the Samonta's cup from a different jar than the guests'.
 
-**Clues and rewards.** The fort sends down one a season, always a servant bought in the dry months, never a member of the household. The Samonta's grandfather wrote an oath into the first page of the ledger, a _kortu_, naming a debt to the well, and under it the name of the one the oath was sworn to: **Jalkini**, the Well-Mother's own name. Nobody in the household has spoken it since. The Samonta is a man trying to break the oath.
+**Clues and rewards.** The well calls once each dry season and keeps one, and the fort makes sure the one is a servant bought in the dry months, never a member of the household. The Samonta's grandfather wrote an oath into the first page of the ledger, a _kortu_, naming a debt to the well, and under it the name of the one the oath was sworn to: **Jalkini**, the Well-Mother's own name. Nobody in the household has spoken it since. The Samonta is a man trying to break the oath.
 
 **Consequences.** A party that reads the ledger is trusted by Olgupal and watched by Sundeli. A party that confronts the Samonta openly loses the household's goodwill and hears nothing more.
 
@@ -70,11 +70,13 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 
 ## Scene Three: The Walking Hour
 
-**Purpose.** A setback: the water takes some of the party.
+**Purpose.** A setback: the water calls everyone who drank it, and keeps one.
 
 **Situation.** Deep in the night, the courtyard fills with soft footsteps. Those who drank at the gate, and the sleepers among the household, are walking out into the dark with their eyes open and their faces smooth, in single file, toward the well. The Samonta is watching from the wall, and he does not move.
 
 **NPCs and threats.** The walking are the household's bound servants, a dozen men and women and a handful of the party if any drank. They do not hurry. They descend the stair one by one, and the cold at the curb is like a hand on the neck. The **gate-ward** Kavrapal is among them, still asleep in his own hall. Anyone who wakes a walker finds the walker waking terrified and aware, the stair beneath them. The fort has its own watch, and the watch does not interfere.
+
+**Who the well keeps.** The walkers go down in single file, led by the servant whose bond-token is newest, which is how the household chooses the dry season's one. The well keeps the walker at the head of the file: the first to step off the stair onto a ledge of the lower room. Every other walker stands at the stair's foot in the cold until dawn, then climbs back up still asleep and wakes in bed with cold feet and the stair in memory. A walker can be woken anywhere from the courtyard to the stair's foot. Once on a ledge, the walker sleeps until the oath is settled or the Well-Mother's hold ends. Each walker woken or held moves the next in line to the head of the file, so a party that wakes the servants ahead of a sleeping companion puts that companion first.
 
 **Player choices.**
 
@@ -82,13 +84,13 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 - _Follow._ A sleepwalking party member may be shadowed down the stair, and the follower sees where the others go.
 - _Block the curb._ A line of the bold at the curb stops the walkers physically. The cold at the shaft's mouth drains them.
 - _Confront the Samonta._ He is on the wall and says nothing for a long minute. Then he asks for help.
-- _Let it happen._ A party that does nothing finds the household reduced by one, and its guest or guide among them.
+- _Let it happen._ A party that does nothing loses the walker at the head of the file to the lower room, the newest-bonded servant unless the party has changed the order, and gets the rest back at dawn.
 
 **Clues and rewards.** The sleepers walk with their eyes open to the dead end of a shaft where nobody has ever found a floor. Olgupal's ledger names the chamber at the bottom: _the lower room_. A walker who is woken tells the party what they saw: a woman made of water, smiling, in a room of sleepers.
 
-**Consequences.** Every sleeper not woken goes down. The Samonta's confession, if the party earns it, is a plea.
+**Consequences.** Every walker not woken goes down the stair, and the one at the head of the file is kept on a ledge; the others come back at dawn. The Samonta's confession, if the party earns it, is a plea.
 
-**If bypassed.** A party that is away from the courtyard during the hour comes back to find the household one short and the stair still warm.
+**If bypassed.** A party that is away from the courtyard during the hour comes back to find the newest-bonded servant gone to the lower room, any sleeping companion back in bed with cold feet, and the stair still warm.
 
 ## Scene Four: The Lower Room
 
@@ -106,7 +108,7 @@ In a drought year, [[place-madukupa|Madukupa]] is the only place in the foothill
 - _Pay the debt._ The Samonta may descend himself. The oath is satisfied by the line's own blood and not by servants. He was always willing, and was always afraid.
 - _Ask her name._ She has one, and has not heard it in an age. It is Jalkini, written under the oath on the ledger's first page. A party that reads it there and speaks it gives her a reason to listen, and she hears a bargain or the Samonta's offer from someone who has named her.
 
-**Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again; the line has kept the oath and never the thing it was made with. While the oath stands as it was sworn, she holds every sleeper on the ledges and releases none. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper go, the oldest with the newest. Her death or the purge ends her hold, and the sleepers wake then too. Talking with her is how a party brings her to settle; talk alone frees nobody.
+**Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again; the line has kept the oath and never the thing it was made with. While the oath stands as it was sworn, she holds every sleeper on the ledges, the one kept tonight included, and releases none. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper go, the oldest with the newest. Her death or the purge ends her hold, and the sleepers wake then too. Talking with her is how a party brings her to settle; talk alone frees nobody.
 
 **Consequences.** Kill her and the seam fails, and the fort and three other wells go dry. Bargain, and the fort keeps its water at a price it can afford. Leave the oath unsettled, and the sleepers stay on the ledges.
 

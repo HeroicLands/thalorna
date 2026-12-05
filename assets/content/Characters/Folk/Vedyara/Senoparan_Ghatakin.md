@@ -484,4 +484,4 @@ The Read Loss
 : At the second flood-rite the priests read out what the water took, and a village that thinks its loss was read short has no remedy. He asks a party to survey a village's flooded fields before the reading.
 
 The Landing
-: The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times. He asks the party to escort the temple's surveyors and the sabhra's reckoner on the same day.
+: The landing argument keeps the militia on the causeways, and the harvest will not wait for it. Senoparan means to send the men home at the new moon whatever is decided, and asks the party to hold the east mound's causeway for the last week in their place.

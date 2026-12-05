@@ -109,7 +109,7 @@ Vedyari jurists have written around the Osket position for eight centuries, and 
 
 ## Hooks {#hooks}
 
-- **The man who was shown the road.** [[being-nshng|Nushang]], guide-mother of the hearth of Shomber at [[place-tsokhar|Tsokhar]], wants a lowlander dead before the window opens. She cannot go below the last Pass-Shrine in the closed months, and she asks the party to find him in the town he went down to, from a name that is not his and a face she can describe.
+- **A face below the shrines.** [[being-nshng|Nushang]], guide-mother of the hearth of Shomber at [[place-tsokhar|Tsokhar]], wants a lowlander found before the window opens. She cannot go below the last Pass-Shrine in the closed months, and she asks the party to find him in the town he went down to, from a name that is not his and a face she can describe. She does not say why.
 - **Owed at Oskhelt.** A caravan master borrowed at [[place-oskhelt|Oskhelt]] against last season's crossing and has not come back up. The lineage that lent to him asks the party to find him below the shrines and collect, in the months when no Osket goes down.
 - **A summons up the mountain.** A court at [[place-suryagarha|Suryagarha]] has summoned an Osket guide-mother to answer for a party lost on her road. The order of stations has never placed the Osket and no court has tested it, and the Dandanayeka who issued the summons asks the party to carry it up to her and bring back whatever she sends down.
 

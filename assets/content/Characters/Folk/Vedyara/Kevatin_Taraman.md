@@ -84,7 +84,7 @@ Discipline
 ## Plot Hooks
 
 The Fifth Landing
-: The river has taken the landing for the fifth time and the janpoda and the temple disagree where to rebuild. Kevatin asks the party to sound the new channel and carry the soundings to both.
+: The river has taken the landing for the fifth time, and the Ganoka's best site is one his boats cannot reach at low water. Kevatin refuses to carry pilgrims to it. He asks the party to sound a channel to the site he wants before the temple decides, knowing the soundings may prove him wrong.
 
 Four Islands
 : The causeways are under and a thousand pilgrims are on the wrong mound. Kevatin asks the party to bring boats down from the upstream boatmen before the temple's three days of charity run out.

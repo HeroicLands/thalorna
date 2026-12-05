@@ -471,8 +471,8 @@ The Hot Pride
 
 ## Plot Hooks
 
-The Ford Washout
-: Dhanurvel asks the party to trace what happened when the tribute escort split at the washed-out ford.
+A Mule or an Heir
+: The martial council asks Dhanurvel whether the loss at the ford two springs ago was one trooper's failing or proof that an escort with no royal rider grows slack. Blaming the trooper costs a man his place in the four hundred; blaming the custom puts the Yuvarava's absence before the council. Dhanurvel asks the party to find the trooper who held the Suvargeri bank that night before he answers.
 
 The Ford Washout
 : The escort split at a washed-out ford two springs ago and a mule and its load vanished. Dhanurvel asks the party to ride this spring's escort and watch the ford.
@@ -481,4 +481,4 @@ Four Hundred for Sale
 : [[being-snrshbhmrn|Sunarsha Bhimarna]] has said at a fire that the tribute must rise, and there are buyers for four hundred horse on the plain. Dhanurvel asks the party to learn whether a trooper has been approached.
 
 The Heir's Ride
-: The Yuvarava means to ride the escort. Dhanurvel asks the party to ride beside him and learn what the troopers say of the heir.
+: The Yuvarava [[being-kritakana|Kritakana]] means to ride the escort. Dhanurvel asks the party to ride beside him and learn what the troopers say of the heir.

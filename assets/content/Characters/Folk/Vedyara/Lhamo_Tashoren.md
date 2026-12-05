@@ -488,7 +488,7 @@ The Stranger at the Door
 : Lhamo asks the party to carry a load of wood to the hearth before a snowstorm.
 
 A Stranger Welcomed
-: A man arrives at the door in the closed months and says he was shown the road. Lhamo asks the party to learn who he is before [[being-nshng|Nushang]] learns he is there.
+: A lowlander arrives at the door in the closed months by a way up no lowlander should know. Lhamo has fed him, as the rule requires, and asks the party to learn who he is before the other hearths learn he is there.
 
 The Winter Count
 : The stores are short. Lhamo asks the party to bring grain from the lowlands before the pass closes, without telling the hearths how short.

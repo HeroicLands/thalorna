@@ -1,6 +1,6 @@
 ---
-shortcode: padmasvalaka
-name: {full: Padmasuri Valaka}
+shortcode: padmasuri
+name: {full: Padmasuri}
 type: being
 subType: npc
 description: "Rojni of Bharyastan, who wants the household's stores intact through every spring's escort."
@@ -409,7 +409,7 @@ Padmasuri holds the office of **Rojni** in [[affiliation-bharyastan|the Kingdom 
 
 ### The Present
 
-She is sixty-five and keeps the hall's keys at her belt. The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her son is the Yuvarava, and she watches every muster as a mother and as the Rojni.
+She is sixty-five and keeps the hall's keys at her belt. The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster as a mother and as the Rojni.
 
 ## Psyche
 
@@ -438,6 +438,11 @@ The Washed-Out Ford
 : She cannot hear the loss at the ford two springs ago named without a sharpness that reveals how much she fears the loss will be set against her son.
 
 ## Social
+
+### Family
+
+- [[being-pritivita|Pritivita]]: Her husband, the Maharava.
+- [[being-kritakana|Kritakana]]: Her son, the Yuvarava, whom she shields from the martial council.
 
 ### Affiliations
 

@@ -1,6 +1,6 @@
 ---
-shortcode: hemavivalaka
-name: {full: Hemavir Valaka}
+shortcode: kritakana
+name: {full: Kritakana}
 type: being
 subType: npc
 description: "Yuvarava of Bharyastan, who wants the tribute road ridden and the martial council shown that he can come back from it."
@@ -397,19 +397,19 @@ sohl:
 
 # Appearance {#appearance}
 
-Hemavir is a middle-sized man of 29, 5' 7", with medium skin, black hair and brown eyes. He wears a trooper's jacket that still fits stiffly and sits a horse like a man who learned to ride late.
+Kritakana is a middle-sized man of 29, 5' 7", with medium skin, black hair and brown eyes. He wears a trooper's jacket that still fits stiffly and sits a horse like a man who learned to ride late.
 
 # Dossier {#dossier}
 
 ## The Yuvarava
 
-Hemavir holds the office of **Yuvarava** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The designated heir, commonly given a province to govern as his apprenticeship.
+Kritakana holds the office of **Yuvarava** in [[affiliation-bharyastan|The Kingdom of Bharyastan]]. Its own account of the office: The designated heir, commonly given a province to govern as his apprenticeship.
 
 ## Background
 
 ### The Heir at Home
 
-Hemavir was named Yuvarava as a boy and has been governed by the council's suspicion since. The martial council passed over an heir once before for staying home, and he has never ridden the tribute road to [[place-suvargeri|Suvargeri]].
+Kritakana, the son of the Maharava [[being-pritivita|Pritivita]] and the Rojni [[being-padmasuri|Padmasuri]], was named Yuvarava as a boy and has been governed by the council's suspicion since. The martial council passed over an heir once before for staying home, and he has never ridden the tribute road to [[place-suvargeri|Suvargeri]].
 
 ### The Ride
 
@@ -417,17 +417,17 @@ He means to ride this spring's escort and to be seen come back with its respect.
 
 ### Present Circumstances
 
-The Maharava is old, the treaty is renewed at the succession and [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise. Hemavir needs the council's regard before the renewal.
+The Maharava is old, the treaty is renewed at the succession and [[being-snrshbhmrn|Sunarsha Bhimarna]] has said the tribute must rise. Kritakana needs the council's regard before the renewal.
 
 ## Psyche
 
 ### Personality
 
-Hemavir is earnest, bookish and anxious to be seen to ride.
+Kritakana is earnest, bookish and anxious to be seen to ride.
 
 ### Motivation
 
-Hemavir wants the tribute road ridden and the martial council shown that he can come back from it.
+Kritakana wants the tribute road ridden and the martial council shown that he can come back from it.
 
 ### Strengths
 
@@ -441,6 +441,15 @@ The Stay-at-Home
 
 ## Social
 
+### Family
+
+- [[being-pritivita|Pritivita]]: His father, the Maharava. Kritakana wants his father's good opinion more than the council's.
+- [[being-padmasuri|Padmasuri]]: His mother, the Rojni. She shields him from the council, and he wishes she would stop.
+
+### Others
+
+- [[being-ashokatamrak|Ashokan Tamrakar]]: His tutor, who writes to him on the road.
+
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
@@ -452,10 +461,10 @@ The Stay-at-Home
 ## Plot Hooks
 
 The Heir's Road
-: Hemavir asks the party to ride the tribute road ahead of the escort and to tell him what is wrong with it.
+: Kritakana asks the party to ride the tribute road ahead of the escort and to tell him what is wrong with it.
 
 The Mule in the Stream
-: [[being-vrnntklnt|Vrinnati Kalanat]] wants to know who moved a pack-mule and its load from the Suvargeri bank the night the escort split at a washed-out ford. Hemavir asks the party to learn it on the road before the renewal.
+: [[being-vrnntklnt|Vrinnati Kalanat]] wants to know who moved a pack-mule and its load from the Suvargeri bank the night the escort split at a washed-out ford. Kritakana asks the party to learn it on the road before the renewal.
 
 The Council's Count
-: Hemavir asks the party to learn, from the Samontas with estates on the plain, how the martial council would vote if the heir were put to it.
+: Kritakana asks the party to learn, from the Samontas with estates on the plain, how the martial council would vote if the heir were put to it.

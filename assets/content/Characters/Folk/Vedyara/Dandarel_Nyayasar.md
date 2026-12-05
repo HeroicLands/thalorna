@@ -443,8 +443,8 @@ The Weary Magistrate
 
 ## Plot Hooks
 
-The Cheated Master
-: Dandarel asks the party to find a customs-clerk who has been taking a second fee at the gate.
+The Guide-Mother's Answer
+: The Osket guide-mother sends word that she will answer for the lost party only before her own lineages, above the last Pass-Shrine. If Dandarel tries her in her absence, the Osket will never honor his court again; if he lets it go, the caravan master takes the suit to the Maharava. He asks the party to carry up an offer she can accept without coming down, and to tell him honestly whether she will.
 
 The Cheated Master
 : Dandarel asks the party to find a customs clerk who has been taking more than the date on the pass-token allows.

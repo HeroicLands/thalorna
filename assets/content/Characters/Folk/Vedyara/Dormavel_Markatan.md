@@ -457,8 +457,8 @@ The Forgettable Man
 
 ## Plot Hooks
 
-The Introduction
-: Dormavel asks the party to act as a witness to an introduction and to leave without remembering the faces.
+The Witness Who Remembered
+: A witness Dormavel hired last season remembers a face and is offering it for sale. Dormavel asks the party to buy the memory back before either principal learns it was sold, and pays for it out of his own fee.
 
 The Introduction
 : Dormavel asks the party to witness an introduction and leave without remembering the faces.
