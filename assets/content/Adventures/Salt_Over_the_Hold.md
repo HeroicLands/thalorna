@@ -8,7 +8,14 @@ tags: [gm]
 data:
   parents: []
   locations: [knalthstead]
-  cast: [hvalgmylsval, anthyndathra, gnrthnvtrdmr, knrvthnhfrngr, hrndmylsnrvrkh, holdcrewman]
+  cast:
+    - hvalgmylsval
+    - anthyndathra
+    - gnrthnvtrdmr
+    - hvlgthnhnrvndk
+    - knrvthnhfrngr
+    - hrndmylsnrvrkh
+    - holdcrewman
   factions: [kngdmnrdhm]
   follows: []
   party: {size: standard, archetypes: [mariner, skirmisher, warrior, trader]}
@@ -29,7 +36,7 @@ Knalthstead is the seat of [[affiliation-kngdmnrdhm|Nordheim]], and the harbor s
 
 **The partner.** [[being-anthyndathra|Anthinda Thraskaruk]] is a merchant captain whom Gnirthann respects. She is entangled with Hvalgmil's operation through her trading partnerships and does not know that those partnerships carry slavery. Her ship's papers name the same factor who stamps Hvalgmil's, and her good name is the cover he has borrowed.
 
-**The watch.** Gnirthann cannot open a hold without a finding from the harbor-reeve. The reeve, [Hvalgthann Hnirvendik]{.name data-type="being/npc"}, is an aging man who leaves the working of the watch to Gnirthann and shields him from the king's hall, but a finding to open a hold is his alone, and his harbor is paid by the tolls Hvalgmil's lawful cargo brings. Gnirthann has asked twice. The reeve told him that the book does not move on a commander's weight.
+**The watch.** Gnirthann cannot open a hold without a finding from the harbor-reeve. The reeve, [[being-hvlgthnhnrvndk|Hvalgthann Hnirvendik]], is an aging man who leaves the working of the watch to Gnirthann and shields him from the king's hall, but a finding to open a hold is his alone, and his harbor is paid by the tolls Hvalgmil's lawful cargo brings. Gnirthann has asked twice. The reeve told him that the book does not move on a commander's weight.
 
 **The weight.** [[being-knrvthnhfrngr|Knurvthann Hafringur]], the longshoreman who has loaded the quays for most of his life, has felt the barrels. He knows the weight of salt fish, and he says the third berth's barrels are wrong in a way that matters. He has not told the watch because the foreman's silver bought his silence.
 
@@ -62,7 +69,7 @@ The party reaches the quay at the end of the day's loading. Read or paraphrase:
 
 **Situation.** The quay at the end of the day, with the caulking sheds and the salting houses behind and the ship's gangway down. Barrels roll on a plank under the foreman's eye.
 
-**NPCs and threats.** [[being-knrvthnhfrngr|Knurvthann Hafringur]], who does not meet a stranger's eye. The foreman, who counts barrels and the party. A [[being-holdcrewman|deckhand of the ship]]{.show} who sits on the hatch.
+**NPCs and threats.** [[being-knrvthnhfrngr|Knurvthann Hafringur]], who does not meet a stranger's eye. The foreman, the senior [[being-holdcrewman|hand of the ship]]{.show}, who counts barrels and the party. A [[being-holdcrewman|deckhand of the ship]]{.show} who sits on the hatch.
 
 **Player choices.** Ask Knurvthann, watch the barrels, climb aboard, test a stave or talk to the deckhand.
 
@@ -126,7 +133,7 @@ The party reaches the quay at the end of the day's loading. Read or paraphrase:
 
 **Situation.** The hall at Knalthstead, where the ting hears a charge of enslaving the freeborn and the reeve rules on a hold.
 
-**NPCs and threats.** The reeve, who does not want his tolls disturbed. [[being-hrndmylsnrvrkh|Hrundmil Snarvaruk]], who will not lock a freed captive in a cell. Hvalgmil, who has papers and a story.
+**NPCs and threats.** [[being-hvlgthnhnrvndk|Hvalgthann Hnirvendik]], the reeve, who does not want his tolls disturbed. [[being-hrndmylsnrvrkh|Hrundmil Snarvaruk]], who will not lock a freed captive in a cell. Hvalgmil, who has papers and a story.
 
 **Player choices.** Bring the captives to the ting, ask Anthinda to speak, find a house that will shelter them or leave them to the reeve's mercy.
 

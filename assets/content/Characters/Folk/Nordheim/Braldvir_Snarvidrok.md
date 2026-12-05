@@ -68,11 +68,15 @@ He wants his people fed and housed by their own work. Charity from a fortress th
 
 ### Strengths
 
-He knows the ice of the lake, the safe track across it and the cut where the stair begins. The camp listens to him.
+He knows the ice of the lake and the safe track across it. The camp listens to him.
 
 ### Weaknesses
 
-He does not ask questions of those who took him in. Once he learns what the work is for, he cannot unlearn it.
+He does not ask questions of those who took him in.
+
+:::secret {title="Weaknesses"}
+He knows the cut in the ice where the stair down to the hidden hov begins, and not what the hov does with the shards the camp carries. Once he learns what the work is for, he cannot unlearn it.
+:::
 
 ## Social
 
@@ -86,6 +90,10 @@ He does not ask questions of those who took him in. Once he learns what the work
 
 ## Plot Hooks
 
-1. **The guide.** He knows the cut in the ice where the stair begins, and he guides anyone who tells him the truth about the shards.
-2. **The sons' graves.** He asks a party bound east to say his sons' names at the burned farm where he buried them.
-3. **The camp's winter.** The camp's stores will not last the dark months. He asks a party to carry a load of furs to Draskborg and trade them for grain without saying where they came from.
+1. **The sons' graves.** He asks a party bound east to say his sons' names at the burned farm where he buried them.
+2. **The camp's winter.** The camp's stores will not last the dark months. He asks a party to carry a load of furs to Draskborg and trade them for grain without saying where they came from.
+
+:::secret {title="Further hooks"}
+
+- **The guide.** He guides anyone who tells him the truth about the shards to the cut in the ice where the stair begins.
+  :::

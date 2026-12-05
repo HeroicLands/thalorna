@@ -51,3 +51,37 @@ He is intelligent and careful. He recognizes the harbor watch commander as the p
 :::secret {title="Dossier"}
 His merchant trade covers a slave-trading operation run through Knalthstead. Captains such as [[being-anthyndathra|Anthinda Thraskaruk]] are entangled in it through partnerships without knowing what the partnerships serve.
 :::
+
+## Psyche
+
+### Personality
+
+He is smooth, patient and watchful, with a merchant's manners on the quay and a raider's calm at sea.
+
+### Motivation
+
+He wants his trade to run without a finding against it, and he wants the watch to stay a watch that writes and does not act.
+
+### Strengths
+
+He is a skilled fighter with a loyal crew, his papers are bought and stamped and true, and he knows exactly how far the harbor's law reaches.
+
+### Weaknesses
+
+He trusts papers more than people. A witness from his own quay, or a captain whose good name he has borrowed, can undo what the papers cover.
+
+## Social
+
+### Patrons and Allies
+
+- The factor whose stamp is on his papers.
+- The crew of his ship at the third berth.
+
+### Enemies
+
+- [[being-gnrthnvtrdmr|Gnirthann Veturdomur]]: the harbor watch commander who documents his cargo.
+
+## Plot Hooks
+
+1. **The slow unloading.** A ship's hand hired at the third berth is told to unload only by day and never to touch the hatch.
+2. **The implied threat.** Men a party has reason to think are his follow the watch commander's family home from the market.

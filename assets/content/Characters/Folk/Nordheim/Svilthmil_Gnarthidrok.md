@@ -84,7 +84,11 @@ He calls the drowned by the names cut on the cape's stones, and the drowned of t
 
 ### Weaknesses
 
-His grief is the whole of him. A person who speaks his sons' names truthfully reaches him where nothing else does.
+His grief is the whole of him.
+
+:::secret {title="Weaknesses"}
+A person who speaks his sons' names truthfully reaches him where nothing else does, and his sons freed from the oars break his craft.
+:::
 
 ## Social
 

@@ -8,7 +8,14 @@ tags: [gm]
 data:
   parents: []
   locations: [tvurnholm]
-  cast: [hvlgthrdvrnmk, knrvrvskldrk, hlrthrvsldr, hnrvnnsklmndk, brldvrvrlmrk, brnvldgtwtch]
+  cast:
+    - hvlgthrdvrnmk
+    - knrvrvskldrk
+    - hlrthrvsldr
+    - hnrvnnsklmndk
+    - brldvrvrlmrk
+    - brnvldgtwtch
+    - tvurnwatchman
   factions: []
   follows: []
   party: {size: standard, archetypes: [entertainer, scholar, infiltrator, courtier]}
@@ -33,7 +40,7 @@ This year a cooper's journeyman tells the old stories in the lanes after the wat
 
 **The reading.** The registrar reads the bounty aloud at the turn of the year before the council and as many citizens as the hall holds. If she reads the sum without comment the city hears a promise that nobody can keep. If she reads the count she has found, the council hears that it cannot pay and the city hears what has been done in its name.
 
-**The cast and the subject.** The playable cast is the registrar, the marshal, the journeyman and the people of the gate: the captain, her clerk and the gate-guard. [[being-sklfmylfrtng|Skulfmil Fire-Tongue]] is the historical subject of the bounty and never appears in a scene; the party meets his story and his bounty, not the man.
+**The cast and the subject.** The playable cast is the registrar, the marshal, the journeyman and the people of the gate: the captain, her clerk and the gate-guard, and the men of the marshal's watch. [[being-sklfmylfrtng|Skulfmil Fire-Tongue]] is the historical subject of the bounty and never appears in a scene; the party meets his story and his bounty, not the man.
 
 > [!IMPORTANT]
 > Skulfmil is not in the city, and the scenario does not say where he is. The song sets the riots in the Age of Halls, and the council keeps the bounty in its rolls as it keeps the rest. The scenario turns on a registrar who wants the rolls to be true and a city that has forgotten how.
@@ -47,7 +54,7 @@ This year a cooper's journeyman tells the old stories in the lanes after the wat
 
 ## The Opening {#opening}
 
-The party reaches the gate at dusk on the last day of the old year. Read or paraphrase:
+The party reaches the gate at dusk three days before the turn of the year. Read or paraphrase:
 
 > The gate is open and the guards at it stand in two files, spear-butts down. The captain looks at your lute, your satchel, your face, and then at your lute again. "Name and trade," she says. Behind her the lanes are lit and nobody is singing.
 
@@ -78,7 +85,7 @@ The party reaches the gate at dusk on the last day of the old year. Read or para
 
 **Situation.** The lower town after the watch has passed, where a ring of lane-folk sits on barrels around a lamp. Hlurthorv stands on a cask and tells the riot as if it were a story about a cooper's apprentice.
 
-**NPCs and threats.** [[being-hlrthrvsldr|Hlurthorv Iseldur]], who tells it well. Two men of the marshal's watch who have not yet decided to stop him.
+**NPCs and threats.** [[being-hlrthrvsldr|Hlurthorv Iseldur]], who tells it well. Two [[being-tvurnwatchman|men of the marshal's watch]]{.show} who have not yet decided to stop him.
 
 **Player choices.** Listen, join, warn him, take him away or tell the watch.
 
@@ -102,7 +109,7 @@ The party reaches the gate at dusk on the last day of the old year. Read or para
 
 **Consequences.** A party that carries the count to the council is a party the council has to hear. A party that keeps it is a party the registrar has to trust.
 
-**If bypassed.** The registrar reads the bounty without comment and the count is lost.
+**If bypassed.** The registrar keeps her silence. She reads the count at the reading only if the sheet is put before the council or the marshal; without it she reads the bounty without comment.
 
 ### Scene Four: The Marshal's Night
 
@@ -110,7 +117,7 @@ The party reaches the gate at dusk on the last day of the old year. Read or para
 
 **Situation.** The night before the turn of the year, when the marshal's watch sweeps the lanes for the voice that has been telling the story.
 
-**NPCs and threats.** [[being-knrvrvskldrk|Knurvorv Skalfaruk]], with two files of the watch and a roll of names. He is not cruel. He wants no riot in his time.
+**NPCs and threats.** [[being-knrvrvskldrk|Knurvorv Skalfaruk]], with two files of [[being-tvurnwatchman|the watch]]{.show} and a roll of names. He is not cruel. He wants no riot in his time.
 
 **Player choices.** Hide the journeyman, give him up, talk to the marshal or lead the watch away.
 

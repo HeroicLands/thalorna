@@ -68,22 +68,26 @@ She was in the deepest gallery on the night of the firing. When she came up the 
 
 ### Personality
 
-She is quick, blunt and watchful, and she shades her lamp before she rounds a corner. Her anger at the jarl is the one thing she says without fear.
+She is quick, blunt and watchful, and she shades her lamp before she rounds a corner.
 
 ### Motivation
 
-She wants her kin carried out through the wall and buried as the rite requires, and she wants out of the mountain.
+She wants her kin buried as the rite requires.
+
+:::secret {title="Motivation"}
+She wants her kin carried out through the wall, and she wants out of the mountain. Her anger at the jarl is the one thing she says without fear.
+:::
 
 ### Strengths
 
-She knows every gallery, hoist and haulage tunnel under the fortress, and the cold places where the heat cannot follow. She is honest about what she has seen.
+She knows every gallery, hoist and haulage tunnel under the fortress. She is honest about what she has seen.
 
 ### Weaknesses
 
-She is sure of something that is wrong.
+She is frightened, and she watches a stranger for a long while before she speaks.
 
 :::secret {title="What she has wrong"}
-She believes the jarl burned his household on purpose. Everything she has seen with her own eyes is so, and the one wrong thing she tells a party is the only thing that rests on her word alone.
+She knows the cold places where the heat cannot follow. She believes the jarl burned his household on purpose. Everything she has seen with her own eyes is so, and the one wrong thing she tells a party is the only thing that rests on her word alone.
 :::
 
 ## Social
@@ -103,8 +107,13 @@ She believes the jarl burned his household on purpose. Everything she has seen w
 
 ## Plot Hooks
 
-1. **The knock.** A party that knocks on the timbers of the old haulage tunnel in the miners' way is answered from somewhere deep in the mountain.
-2. **The miners' rule.** A party that has to work a gallery under the fortress needs someone who knows which seams are cold and which shafts still carry the hammer.
+1. **Word of the miners.** The miners of the valley have heard nothing from the Vruthborg workings since the winter the household was last seen, and pay a party to go up the pass and bring back word of the miners there.
+
+:::secret {title="Further hooks"}
+
+- **The knock.** A party that knocks on the timbers of the old haulage tunnel in the miners' way is answered from somewhere deep in the mountain.
+- **The miners' rule.** A party that has to work a gallery under the fortress needs someone who knows which seams are cold and which shafts still carry the hammer.
+  :::
 
 :::secret {title="Further hooks"}
 

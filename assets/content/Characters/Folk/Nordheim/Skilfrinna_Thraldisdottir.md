@@ -64,7 +64,7 @@ She sits at the third oar of the ship in the sea-cave of [[place-thraldholl|Thra
 
 ### Personality
 
-She is flat-voiced, patient and plain, and she speaks as a person speaks underwater: slowly, with long pauses between sentences.
+She is flat-voiced, patient and plain.
 
 ### Motivation
 
@@ -72,32 +72,38 @@ She wants her name spoken at her mother's hearth and her grave-ale drunk. A name
 
 ### Strengths
 
-She knows the sea-cave, the stair and the Reeve's habits better than any of the drowned, and she is the only one of them who can still be asked a question.
+She keeps a tally and hauls a line as well as anyone on the Vrathavan quay, and her voice carries across a deck in any weather.
 
 ### Weaknesses
 
-She cannot leave her oar of her own will, and she speaks only when a living voice is near enough to hear her. A party that shouts to her makes the jarl's lamps flare.
+She cannot rest until her name is spoken at her mother's hearth.
+
+:::secret {title="What the Game Master knows"}
+She speaks as a person speaks underwater: slowly, with long pauses between sentences. She knows the sea-cave, the stair and the Reeve's habits better than any of the drowned, and she is the only one of them who can still be asked a question. She cannot leave her oar of her own will, and she speaks only when a living voice is near enough to hear her. A party that shouts to her makes the jarl's lamps flare.
+:::
 
 ## Social
-
-### Companions
-
-- The drowned at the oars of the ship, whom she cannot warn and who do not answer her.
 
 ### Patrons
 
 - Her mother, whose hearth is the one place her name is owed.
 
-### Enemies
-
-- [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]], whose calling by stones holds the other drowned and whom she cannot answer.
-
 ### Affiliations
 
 - The shipmasters of Vrathavan, her father's trade.
 
+:::secret {title="What the Game Master knows"}
+
+- **Companions.** The drowned at the oars of the ship, whom she cannot warn and who do not answer her.
+- **Enemies.** [[being-svlthmylgnrthdrk|Svilthmil Gnarthidrok]], whose calling by stones holds the other drowned and whom she cannot answer.
+  :::
+
 ## Plot Hooks
 
-1. **A name at the hearth.** She asks a party to carry her name to her mother's hearth in Vrathavan and to drink her grave-ale.
-2. **The stair.** She tells a party that the stair behind the high seat leads to the headland and the jarl's rooms, and she says when the Reeve comes.
-3. **The stoneless.** She explains that those without stones are the ones the jarl cannot call, and asks a party to bring one.
+1. **A name at the hearth.** Her mother in Vrathavan has not spoken her name since the autumn, and a party that carries it to the hearth and drinks her grave-ale gives her the rite her family never had.
+
+:::secret {title="Further hooks"}
+
+- **The stair.** She tells a party that the stair behind the high seat leads to the headland and the jarl's rooms, and she says when the Reeve comes.
+- **The stoneless.** She explains that those without stones are the ones the jarl cannot call, and asks a party to bring one.
+  :::

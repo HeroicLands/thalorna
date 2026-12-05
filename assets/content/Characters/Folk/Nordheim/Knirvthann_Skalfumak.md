@@ -80,11 +80,15 @@ He wants the dead given the rest he believes they are owed, and he holds that on
 
 ### Strengths
 
-He is trusted, exact and hard to suspect. A clerk is expected to climb to the steads in every season, and nobody counts where he goes.
+He is trusted and exact, and a clerk is expected to climb to the steads in every season.
 
 ### Weaknesses
 
-He cannot fight and does not try. He is afraid of his superiors in the order, and a threat to his standing with them moves him more than a blade.
+He cannot fight and does not try.
+
+:::secret {title="Weaknesses"}
+Nobody counts where he goes, and that makes him hard to suspect. He is afraid of his superiors in the order, and a threat to his standing with them moves him more than a blade.
+:::
 
 ## Social
 

@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [vruthborg]
-  cast: [brldrvbrldndk, krldndvrthdrk, damut]
+  cast: [brldrvbrldndk, krldndvrthdrk, vruthcaptive, damut]
   factions: [nghtwghtcncl]
   follows: []
   party: {size: standard, archetypes: [warrior, artisan, infiltrator, scholar]}
@@ -187,7 +187,7 @@ Then the voice from the foundry calls Krildinda. See How the reveal lands for ea
 
 > The foundry is a high stone hall, red-lit and roaring. In the middle stands the furnace, taller than three men, its iron doors shut, a water-wheel's shaft turning its great bellows. Dead men work at it without a word. From inside the furnace, through the doors, comes the hammer, and after it a voice: "Welcome, guests. You come early. Stay, and warm yourselves; my people will be up by morning."
 
-**Situation.** Six dead stokers work at their stations: two at the feed-chute, two at the bellows, two at the doors. Under the furnace, reached by a stair behind it, is the binding chamber, iron-lined, its doors cut with runes, and in it a living man is chained to a ring. Above the foundry, on the wall-walk, stands the quench-dam, a stone cistern of snowmelt with a sluice that opens onto the casting floor.
+**Situation.** Six dead stokers work at their stations: two at the feed-chute, two at the bellows, two at the doors. Under the furnace, reached by a stair behind it, is the binding chamber, iron-lined, its doors cut with runes, and in it a [[being-vruthcaptive|living traveler]]{.show} is chained to a ring. Above the foundry, on the wall-walk, stands the quench-dam, a stone cistern of snowmelt with a sluice that opens onto the casting floor.
 
 Each hammer stroke comes from inside the furnace. Jarl Brildorv is there, in the heart of the fire, at an anvil the guest set in it, striking.
 

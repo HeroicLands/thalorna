@@ -36,7 +36,7 @@ A broad deckhand of about thirty in a salt-stiff jerkin and sea-boots, with a sh
 
 # Dossier {#dossier}
 
-The crew of [[being-hvalgmylsval|Hvalgmil Svaltharuk]]'s ship are a dozen hands who sail under his merchant colors out of [[place-knalthstead|Knalthstead]]. They roll barrels by day under the foreman's eye, sit on the hatch while the ship is in port, and at night carry the captives from the false deck into the salting house at the head of the third berth.
+The crew of [[being-hvalgmylsval|Hvalgmil Svaltharuk]]'s ship are a dozen hands who sail under his merchant colors out of [[place-knalthstead|Knalthstead]]. They roll barrels by day under the eye of their foreman, the senior hand among them, sit on the hatch while the ship is in port, and at night carry the captives from the false deck into the salting house at the head of the third berth.
 
 ## Background
 

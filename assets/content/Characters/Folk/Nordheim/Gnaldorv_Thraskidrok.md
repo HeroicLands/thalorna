@@ -68,17 +68,19 @@ He is watchful, spare of words and courteous in the manner of a man who is measu
 
 ### Motivation
 
-He wants his lord's name held high and his own oath kept whole. His lord's wish is his errand, whether or not it is spoken as an order.
+He wants his lord's name held high and his own oath kept whole.
 
 ### Strengths
 
-He is a hard rider, a good tracker and a skilled sword. He is patient and does not act in front of witnesses.
+He is a hard rider, a good tracker and a skilled sword, and he is patient.
 
 ### Weaknesses
 
-He reads his lord's wishes too readily and acts on them without asking.
+He is loyal past the point of judgment.
 
 :::secret {title="The ring"}
+His lord's wish is his errand, whether or not it is spoken as an order. He reads his lord's wishes too readily, acts on them without asking, and does not act in front of witnesses.
+
 He keeps the dead skald's ring because he cannot bring himself to throw a skald's ring away, and it is the one piece of proof that turns an apprentice's word into the Hall's finding.
 :::
 
@@ -94,6 +96,10 @@ He keeps the dead skald's ring because he cannot bring himself to throw a skald'
 
 ## Plot Hooks
 
-1. **The road.** A traveler on the Rilthheim road meets a rider who offers company and asks which way the skalds went.
-2. **The jarl's purse.** Gnaldorv carries the jarl's purse to a party at the Skaldating feast and offers it for a small service that he describes with care.
-3. **The watched table.** At the feast-nights he watches one table all evening, and a party that sits at it is followed back to its lodging.
+1. **The jarl's purse.** Gnaldorv carries the jarl's purse to a party at the Skaldating feast and offers it for a small service that he describes with care.
+2. **The watched table.** At the feast-nights he watches one table all evening, and a party that sits at it is followed back to its lodging.
+
+:::secret {title="Further hooks"}
+
+- **The road.** A traveler on the Rilthheim road meets a rider who offers company and asks which way the skalds went.
+  :::

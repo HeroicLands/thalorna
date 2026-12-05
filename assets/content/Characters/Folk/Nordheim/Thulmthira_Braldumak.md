@@ -84,7 +84,11 @@ The camp is loyal to her to a person. She knows the ice, the track across it and
 
 ### Weaknesses
 
-Her gratitude is her blind spot. A word that the fortress would have kept her husband's name reaches her where an argument does not.
+Her gratitude is her blind spot.
+
+:::secret {title="Weaknesses"}
+A word that the fortress would have kept her husband's name reaches her where an argument does not.
+:::
 
 ## Social
 

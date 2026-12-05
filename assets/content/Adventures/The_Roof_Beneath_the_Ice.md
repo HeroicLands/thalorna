@@ -76,7 +76,7 @@ The party reaches the last burned farm at dusk. Read or paraphrase:
 
 **Situation.** On a stone shoal at the lake's edge stands a camp of low turf huts. A dozen people live there: bundi and thralls from the burned east, a few Draskborg runaways, a hunter with a frostbitten hand. They carry out the hov's work in a dull, sad silence and share a kettle. They are **Her Offerers**, [[being-shoalofferer|shoal offerers]]{.show}, and the hidden hov has asked nothing of them yet but labor.
 
-**NPCs and threats.** [[being-brldvrsnrvdrk|Braldvir Snarvidrok]], the camp's elder, is a bundi who lost his farm and sons to the [[lore-grukarfolk|Grukar]] and was turned away from the fortress for want of room. He is polite, tired, and unafraid. He does not know what the hov does with the shards. The Drottmadur who runs the camp, [Hrundinda]{.name data-type="being/npc"}, is a lean woman who watches the party and does not speak. The hunter has the beginnings of the black in his hand.
+**NPCs and threats.** [[being-brldvrsnrvdrk|Braldvir Snarvidrok]], the camp's elder, is a bundi who lost his farm and sons to the [[lore-grukarfolk|Grukar]] and was turned away from the fortress for want of room. He is polite, tired, and unafraid. He does not know what the hov does with the shards. The Drottmadur who runs the camp, [Hrundinda]{.name data-type="being/npc"}, is a lean woman who watches the party and does not speak, and who fights as a [[being-shoalofferer|shoal offerer]]{.show} if the camp is seized. The hunter has the beginnings of the black in his hand.
 
 **Player choices.** Force: seize the camp, which the people fight with whatever they hold. Stealth: pass the huts at night while they sleep. Guile: pose as new offerers who have lost their farms, which is nearly true. Parley: tell Braldvir the truth about the shards, and the Ginnborn, and what happens to the dead at the lake.
 
@@ -141,7 +141,7 @@ The black spreads a hand's breadth in a night and the Ginnborn on the ice multip
 ## Aftermath {#aftermath}
 
 - **If the altar was broken and the hov burned.** The leak does not close, but it stops spreading. The wardens of Draskborg set a watch on the north shore and light the beacon toward the lake as well as the river.
-- **If Thulmthira was persuaded.** She leaves the lake and walks into Draskborg, where the gate-warden opens the gate for her as he opens it for all of them.
+- **If Thulmthira was persuaded.** She leaves the lake and walks into Draskborg, where the gate-warden, who has learned what the lake does to the ones the fortress turns away, opens the gate for her.
 - **If the tally-sticks were taken.** The [[affiliation-ravenguard|Raven Guard]] learn where the shards lie, and the work of cleansing the howes begins.
 - **If the party failed.** The black spreads, and Draskborg takes in a new kind of refugee: the ones who walked out of the north with ice in their limbs.
 

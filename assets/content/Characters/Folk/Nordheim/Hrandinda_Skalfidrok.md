@@ -64,7 +64,7 @@ She is plain-spoken, steady and short with boasting. She pays what she promises 
 
 ### Motivation
 
-She wants every howe in her charge warded before the longest night, and she wants the Guard to have the warriors to keep them. She does not know how many howes the black glass has reached, and she says so.
+She wants every howe in her charge warded before the longest night, and she wants the Guard to have the warriors to keep them.
 
 ### Strengths
 
@@ -87,5 +87,10 @@ She is one warrior with a purse. A ward she cannot reach goes unset, and she tak
 ## Plot Hooks
 
 1. **The ward.** She needs strong backs to carry her ward-stones up a fell and hold the road behind her until dawn.
-2. **The count of the howes.** She hires a party to walk a pass and count the howes along it, and to mark any with black glass in the mound.
-3. **A tally for the Guard.** She pays for any hazel tally-stick a party brings her, and asks where it was found.
+
+:::secret {title="Further hooks"}
+She does not know how many howes the black glass has reached, and she says so.
+
+- **The count of the howes.** She hires a party to walk a pass and count the howes along it, and to mark any with black glass in the mound.
+- **A tally for the Guard.** She pays for any hazel tally-stick a party brings her, and asks where it was found.
+  :::

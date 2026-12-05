@@ -51,3 +51,33 @@ She trades by sea and works through partnerships with other captains and merchan
 :::secret {title="Dossier"}
 Anthinda is entangled with [[being-hvalgmylsval|Hvalgmil Svaltharuk]]'s operation through her trading partnerships. She does not know that those partnerships are connected to slavery.
 :::
+
+## Psyche
+
+### Personality
+
+She is brisk, plain-spoken and proud of a clean manifest, and she works her own deck.
+
+### Motivation
+
+She wants her ship paid for, her crew fed and her name on the quay kept good.
+
+### Strengths
+
+She knows the trade of the northern coast and its captains, and her word is taken on the quay and before the ting.
+
+### Weaknesses
+
+She trusts her partners' papers because her own are honest.
+
+## Social
+
+### Patrons and Allies
+
+- [[being-gnrthnvtrdmr|Gnirthann Veturdomur]]: the watch commander, who respects her.
+- The merchant houses and captains she trades with in partnership.
+
+## Plot Hooks
+
+1. **The slow cargo.** She hires a ship's hand and wants to know why her partner's cargo is slow in the unloading.
+2. **The ledger.** She will read her own papers aloud to anyone who asks her plainly, and they carry a factor's stamp she has never questioned.

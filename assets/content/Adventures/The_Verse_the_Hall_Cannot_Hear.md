@@ -47,12 +47,12 @@ The party arrives as witnesses, hirelings or travelers who stop at the long benc
 
 ## The Opening {#opening}
 
-The party arrives at the Hall as the first snow dusts the long bench. Read or paraphrase:
+The party comes up the road three days below Rilthheim as the first snow dusts the birches. Read or paraphrase:
 
-> The Hall is a long house with its door propped open and its benches full. A young woman with red hair stands at the foot of the speaker's stone with a lute held against her chest like a shield, and the whole room is looking at her. Nobody is speaking. Somewhere behind her an older man stops mid-word and sits down.
+> Beside the road stands a fresh cairn of road-stones, and an open lute-case lies at its foot with snow gathering in it. A young woman with red hair sits against the stones with a lute held against her chest like a shield. She watches you come and does not get up. "If you are going to the Hall," she says, "you can help me raise his stone first."
 
 > [!TIP]
-> Let the party see the silence before anyone explains it. The room is deciding whether to hear her.
+> Let the party look at the cairn before anyone explains it. She is deciding whether to trust them.
 
 ## Scenes {#scenes}
 

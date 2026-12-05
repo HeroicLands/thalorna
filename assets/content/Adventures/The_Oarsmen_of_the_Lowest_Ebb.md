@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [thraldholl]
-  cast: [svlthmylgnrthdrk, skilfrnnthrl, tereb, damut]
+  cast: [svlthmylgnrthdrk, skilfrnnthrl, headlandthrall, tereb, damut]
   factions: [nghtwghtcncl]
   follows: []
   party: {size: standard, archetypes: [mariner, warrior, cleric, skirmisher]}
@@ -60,7 +60,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Situation.** The cape is a ridge of black rock crowned with a hundred carved stones. At the lowest ebb a mouth clears the water below the cliff, and a skiff pulls out from it with two rowers. On the cape the stones stand in rows with a name at each foot, and a few have been defaced by kin. The mouth stays open for an hour.
 
-**NPCs and threats.** The two rowers are **hafnár**, the drowned dead, [[being-damut|Damut]] of the sea, with their eyes open and the water running out of them when they turn their heads. They row and do not speak. The ebb is the other guardian: after the hour the vault fills to the roof, and the sea does not care for anyone inside it.
+**NPCs and threats.** The two rowers are **hafnár**, the drowned dead, [[being-damut|Damut]] of the sea, with their eyes open and the water running out of them when they turn their heads. They row and do not speak. The ebb is the other guardian: after the hour the sea closes the mouth and floods the floor of the vault to the oar-benches, and the sea does not care for anyone caught on it.
 
 **Player choices.** Force: kill the rowers at the mouth and take their skiff, which alerts the cave. Stealth: climb down the gully behind the stones to the ledge above the mouth, and drop in at the ebb. Guile: wait with a lamp in the doorway of a boat and make the rowers think the party are their own dead. Parley: read a name off the nearest stone and say it to the rower. The hafnár answer to names.
 
@@ -76,7 +76,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Situation.** The great vault is lined with lamps. The ship on its whale-rib cradle stands in the middle, with its oars manned by the drowned, who sit stiff and wet with their eyes open. There are more than thirty. A woman at the third oar turns her head as the party passes. Her name is [[being-skilfrnnthrl|Skilfrinna Thraldisdottir]], and she is a Vrathavan shipmaster's daughter, drowned in the autumn. She has kept more of herself than the others, because her stone was never raised.
 
-**NPCs and threats.** The hafnár do not move against the party while the jarl is at his table. [[being-skilfrnnthrl|Skilfrinna]] speaks in the voice of a person underwater. She tells the party that the jarl calls them by their stones and that the ones with no stones, the stoneless, are the ones he cannot call, so they are the ones who can still speak. She wants someone to speak her name at her mother's hearth. The jarl's living servants, six thralls from a failed stead, bring the lamp-oil and keep their eyes down.
+**NPCs and threats.** The hafnár do not move against the party while the jarl is at his table. [[being-skilfrnnthrl|Skilfrinna]] speaks in the voice of a person underwater. She tells the party that the jarl calls them by their stones and that the ones with no stones, the stoneless, are the ones he cannot call, so they are the ones who can still speak. She wants someone to speak her name at her mother's hearth. The jarl's living servants, six [[being-headlandthrall|thralls]]{.show} from a failed stead, bring the lamp-oil and keep their eyes down.
 
 **Player choices.** Force: attack the oars and break the crew's bond to the ship, which costs the party hurt and wakes the jarl. Stealth: move among the dead without speaking to them, and reach the stair. Guile: call a drowned man by a name from the stones, and ask him to row for the party. Parley: promise Skilfrinna her grave-ale and ask her to open the way.
 
@@ -98,7 +98,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Clues and rewards.** The thralls tell the party that the jarl has not eaten at his own table in three winters, and that the Reeve is expected on the longest night. One of them carries a key to the jarl's strongroom.
 
-**Consequences.** A party that stays in the vault drowns. A party that climbs arrives at the jarl's rooms exhausted.
+**Consequences.** A party that stays on the vault floor drowns. A party that climbs arrives at the jarl's rooms exhausted.
 
 **If bypassed.** A party that leaves the cave by the sea-door before the tide turns comes back on the next ebb, and the jarl has had time to prepare.
 
@@ -106,7 +106,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Purpose.** The confrontation with the sorcerer-jarl and the Helspawn lord.
 
-**Situation.** On the longest night of Jel, a ship with no sail comes into the cave on the flood and the Reeve of Quiet walks across its gunwale into the hall. Thilmorv looks like a courteous old steward in a gray cloak, with his hands folded and his eyes lowered, and the cloak of his living face frays in the lamp-light. The jarl rises from his high seat. Behind him, at the oars, the drowned stir.
+**Situation.** On the longest night of Jel, a ship with no sail rises through the drowned mouth on the flood and lies alongside the jarl's ship, and the Reeve of Quiet walks across its gunwale to the high seat. Thilmorv looks like a courteous old steward in a gray cloak, with his hands folded and his eyes lowered, and the cloak of his living face frays in the lamp-light. The jarl rises from his high seat. Behind him, at the oars, the drowned stir.
 
 **NPCs and threats.** Svilthmil is a tall cold man the color of tallow with a jarl's ring-mail rusted to him. He is not mad. He is a father, and he is willing to pay any price for the dead he has. Thilmorv is the Reeve of Quiet, a [[being-tereb|tereb]] of the Council, polite as a clerk and without mercy. He holds a ledger of hazel tally-sticks. He needs the drowned of the cave for the Council's debt, and he is willing to leave the jarl alive to be useful or kill him to be tidy.
 
