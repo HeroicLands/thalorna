@@ -48,6 +48,8 @@ Ch'akul Ne' Shelem is the head of the family with the most dugouts on the rivers
 
 His rival on the council is [[being-nelushpuqem|Nelush Puq'em]]. He has heard that feathers of the river are being sold in [[place-tsamash|Tsa'mash]] below every landing's price, and he wants to know whose feathers they are.
 
+His own landing has the most dugouts on the river and the most to lose if the price is ever set anywhere but the landings. As speaker he also owes the town a bargain with the envoys, and a speaker who closes the rivers to the north brings the council nothing to show for his year.
+
 **Motivation:** to keep the rivers closed to the north, so that the price is set on the landings.
 
 ## Background

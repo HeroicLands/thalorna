@@ -105,4 +105,4 @@ None declared. His clan mothers are not his enemies, but they point out that his
 
 1. **The easiest man to approach.** A party at the great council finds Taroskwakerens the easiest man there to talk to and the hardest to bargain with, because nobody can order him to agree.
 2. **A pipe in a war year.** Taroskwakerens is asked to carry a pipe across the grass again, in a year when the bands are fighting. He asks the party to come, because it took a deed of that size to seat him.
-3. **A seat to pass on.** The Crane clan of the Falls People asks the party to find a way for Taroskwakerens's seat to outlive him, in a council where a sapling's seat dies with its holder.
+3. **A seat to pass on.** The Crane clan of the Falls People asks the party to find a way for Taroskwakerens's seat to outlive him, in a council where a sapling's seat dies with its holder. The one road the council will consider is to make the seat a line's title, held at a clan mother's word, and a titled speaker may no longer say what he thinks. He has to decide whether the clan's seat is worth his own voice.

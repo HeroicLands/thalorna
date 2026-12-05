@@ -115,7 +115,7 @@ None declared. [[being-ohnakensakwenta|Ohnakensakwenta]] of First Sugar is a riv
 ## Plot Hooks
 
 1. **An old agreement.** A party on council business at the Dawn Place finds Tsihkwakariote the one who can say what any old agreement of the Grove says, and who was there when it was made.
-2. **Purple shell.** Tsihkwakariote is a quiet, generous buyer of purple shell, the hardest bead to come by on the Dawn Shore, and asks the party to bring her all it can find.
+2. **Purple shell.** Tsihkwakariote is a quiet, generous buyer of purple shell, the hardest bead to come by on the Dawn Shore, and asks the party to bring her all it can find. She buys more than a rememberer needs for mending, and a party that says so aloud at the village fire is not the first to wonder what she is making.
 3. **Across the sea.** A party that has been across the sea, or means to go, finds Tsihkwakariote asking it, very carefully, what the people there keep on their shelves, and is sent on to Atoniatienha, who asks the same of every traveler for another reason.
 4. **The blind rememberer.** Tsihkwakariote asks the party to learn whether Ohnakensakwenta of First Sugar will walk to the next great council, which he has not done in six years.
 

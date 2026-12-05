@@ -48,6 +48,8 @@ Osetarahion has offered First Sugar, which stands between the two, beside the st
 
 She is sixty-two, warm, patient and relentless. Her village's rememberer, [[being-ohnakensakwenta|Ohnakensakwenta]], is the best in the Grove, and she makes sure every clan mother knows it. A party carrying word between the Grove's nations is useful to her, and a party that brings a Falls clan mother's answer, either way, is welcome at her fire for as long as it likes.
 
+She is pressing the old rememberer to take a Rapids child as his third apprentice, because a Rapids rememberer would keep the Founding at First Sugar for another lifetime. He has buried two apprentices and would choose the third himself, and she knows that the man who is her best argument counts her pressure against her.
+
 What she wants is the great council's Kettle at First Sugar, beside the trees where the Grove began.
 
 ## Background

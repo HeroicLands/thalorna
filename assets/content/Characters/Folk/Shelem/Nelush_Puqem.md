@@ -46,6 +46,8 @@ Nelush Puq'em is the P'ik'ulmah, the head, of one of [[affiliation-riverhouses|T
 
 She is the council rival of [[being-chakulneshlm|Ch'akul Ne' Shelem]], this year's speaker of the town. A family of Ts'alukul holds its seat by its canoes and its trade, and one that loses its fleet loses its seat, so hers holds by what her factor sends home from the north.
 
+She chose one good man in the market over a fleet she could not afford, because she believes the river's price will one day be set in Tsa'mash and not on the landings. If the feathers sold below price prove to be her factor's, she has to decide whether to deny him in council or to say openly that the landings' price is already lost.
+
 **Motivation:** to make her house the greatest on the river without the dugouts the others count by.
 
 ## Background

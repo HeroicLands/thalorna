@@ -46,6 +46,8 @@ Ish'bal Ne'ok K'ushi is the Ish'kanmah of [[place-tzililnetzik|The Island of Swa
 
 She is a square, weathered woman who paddled in the war canoes as a girl and still goes out with them to inspect the archipelago. They are the only war fleet in the realm, and they answer to her and no one else. The island competes with [[place-tzokilkul|The Walled City]] for every cargo of K'ankul, and the priestesses of the island's spring have noticed that her canoes go out on nights when there is nothing to escort.
 
+She holds the island for her daughters as it was held for her, and she knows that the day her canoes answer to the Ts'enmah, the island's line rules a port and no longer a fleet.
+
 **Motivation:** that her canoes go where she sends them and answer to no one else.
 
 ## Background
@@ -99,6 +101,6 @@ Tribute and an envoy
 ## Plot Hooks
 
 1. **War canoes.** A party that needs to reach the archipelago finds that only Ish'bal Ne'ok K'ushi's war canoes go there, and that they go where she sends them.
-2. **Nights with nothing to escort.** The priestesses of the island's spring ask the party to learn where the canoes go on nights when there is nothing to escort.
+2. **Nights with nothing to escort.** The priestesses of the island's spring ask the party to learn where the canoes go on nights when there is nothing to escort. Ish'bal Ne'ok K'ushi, once she knows the party is asking, offers it more to stop than the priestesses can pay, and she cannot afford to quarrel with the women who keep the island's spring.
 3. **A cargo of K'ankul.** Ish'bal Ne'ok K'ushi hires the party to win a cargo of K'ankul away from the Walled City.
 4. **A gourd for the Ts'enmah.** Ishkul Ne'ok Ts'ultel asks the party to carry a gourd that Ish'bal Ne'ok K'ushi's canoes take on from the island, and the priestesses' question about where the canoes go on empty nights may lead to the same gourd.

@@ -100,5 +100,5 @@ An empty chest
 
 1. **The Red Steps.** A party hired to guard a Warden's household on the road finds itself at the Red Steps with Ish'mel Ts'uma Ch'upul, a boy attendant, two guards and porters with an empty chest.
 2. **The Storm's Eye.** Ish'mel Ts'uma Ch'upul's branch wants the Storm's Eye presented at the next inspection of the seals, and she asks the party to help her bring it out.
-3. **The register.** The Warden of the Ruins' register records the temple's guardian as failed. Ish'mel Ts'uma Ch'upul asks the party to learn who last checked it.
+3. **The register.** The Warden of the Ruins' register records the temple's guardian as failed. Ish'mel Ts'uma Ch'upul asks the party to learn who last checked it. If nobody has, she has to choose between turning back without the Storm's Eye, which shames her branch, and taking a boy attendant and porters who never agreed to the risk into a temple whose guardian may still work.
 4. **What Ne' Ch'akalkul's reckoners found.** Ne' Ish Q'emul's count of the bright star may bear on the calculations of the age's ending that the Wardens keep sealed. Ish'mel asks the party to learn whether it does, and what the court reckoners are saying.
