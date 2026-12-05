@@ -4,7 +4,7 @@ name: {full: Anlaghur}
 type: being
 subType: npc
 description: "The Gar-Au's nephew and an Iru'palu, whose blood places him near the succession and whose temperament places him some way from it"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

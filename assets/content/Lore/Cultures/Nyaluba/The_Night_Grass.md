@@ -4,7 +4,7 @@ name: {full: The Night Grass}
 type: lore
 subType: literature
 description: "The Sengala memory-song of the Night Grass, the regiment that followed a slaving party north from the leopard's edge, lay three nights in the grass and struck when the ropes were loose, sung at each Sengala initiation: the waiting, the strike, the girl who did not come home, and the taken asked their names and given them back."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   culture: nyalubaclt
   packFolder: settinglore

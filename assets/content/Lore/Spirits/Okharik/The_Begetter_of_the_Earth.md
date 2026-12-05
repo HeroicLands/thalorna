@@ -4,7 +4,7 @@ name: {full: The Begetter of the Earth, okha: [Pemburari Khutheling]}
 type: lore
 subType: spirit
 description: "Zohira of fertility—of the field, the herd and the birthing-house alike, and the most constantly attended of the zohira."
-tags: [draft, nkaruthar]
+tags: [nkaruthar]
 data: {packFolder: lorespiritsokharic, culture: okharinclt}
 ---
 

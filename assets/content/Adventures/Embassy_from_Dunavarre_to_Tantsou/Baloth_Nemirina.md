@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Baloth Nemirina was a 46-year-old man when he died, who stood 5'10" tall and was of medium build. He had light, weathered skin, short dark brown hair and grey eyes, and a long scar crossed the back of his right hand from a cut taken in the levy. He dressed as a senator of the Republic in the Ondarethan manner: sober cloth, a plain clasp at the shoulder, and the bearing of a landed citizen who had also served in the field.
+Baloth Nemirina was a 46-year-old man when he died, who stood 5'10" tall and was of medium build. He had light, weathered skin, short dark brown hair and gray eyes, and a long scar crossed the back of his right hand from a cut taken in the levy. He dressed as a senator of the Republic in the Ondarethan manner: sober cloth, a plain clasp at the shoulder, and the bearing of a landed citizen who had also served in the field.
 
 # Dossier {#dossier}
 

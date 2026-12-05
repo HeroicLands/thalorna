@@ -81,7 +81,7 @@ Whoever pried the silver from the stones.
 
 ## Plot Hooks
 
-1. **A companion for one night.** At dusk on the envoys' road a Warden steps out of the trees, looks at a traveler for a long moment, and asks for company for one night ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]).
+1. **A companion for one night.** At dusk on the envoys' road a Warden steps out of the trees, looks at a traveler for a long moment, and asks for company for one night ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}).
 2. **The price of the song.** Sírgana sings the ring's song for the truth of why each of the party is there, and she can tell when she is lied to.
 
 :::secret {title="The law of the ring"}

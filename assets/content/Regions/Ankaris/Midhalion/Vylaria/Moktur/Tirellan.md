@@ -117,7 +117,7 @@ The Keep was a legion's camp when the empire first came north, and the city grew
 [[being-korvathosvol|Korvathos Volkemates]]
 : a border lord with a tower in the city
 
-[[scenario-lttrnbdypnd|The Letter Nobody Opened]]
+[[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}
 : a scenario of the pay chest and the capital's road
 
 # The Truth of Tirellan {#truth .secret}

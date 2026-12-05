@@ -4,7 +4,7 @@ name: {full: The Sayings of the First Warden, en: [The Warden's Instruction]}
 type: lore
 subType: literature
 description: "The instruction the counting-houses of the League copy out for every apprentice, said to be what Dokharash Harmodakit, the first Warden of the Weights, told his son on the morning he was indentured: sayings on weights, terms, the defect declared, the guest, the master, the road, the arbitrator, the dead and the gods, in the order the copies keep, with the clauses that cannot be his left in."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore
@@ -20,7 +20,7 @@ data:
 # terran_analog: "The instruction literature of the ancient Near East, a father's sayings to a son entering his office; the Byzantine Strategikon and the merchant manuals of the eastern Mediterranean for advice given as clauses; and the proverb collections that gather sayings under a famous name whether or not he said them."
 ---
 
-**The Sayings of the First Warden** are the instruction every counting-house of the [[affiliation-byzarianlg|Bizarian League]] has an apprentice copy out in his first month, and every master expects him to know without the copy by his examination. They are said to be what [Dokharash Harmodakit]{.name data-type="being/npc"}, the city weigher of [[place-khryshteikhos2|Krusteikhos]] who weighed the tax-farmers' brass standard against the city's in the [Merchant Hall]{.name data-type="place/structure"} and was named the first Warden of the Weights for it ([[lore-heladweighing|The Weighing at Krusteikhos]]), told his son on the morning the boy was indentured. The copies open on that morning and close on the boy's answer, and between the two they keep the sayings in groups under heads, as a ledger keeps its accounts.
+**The Sayings of the First Warden** are the instruction every counting-house of the [[affiliation-byzarianlg|Bizarian League]] has an apprentice copy out in his first month, and every master expects him to know without the copy by his examination. They are said to be what [Dokharash Harmodakit]{.name data-type="being/npc"}, the city weigher of [[place-khryshteikhos2|Krusteikhos]] who weighed the tax-farmers' brass standard against the city's in the [[place-merchanthall|Merchant Hall of Krusteikhos]] and was named the first Warden of the Weights for it ([[lore-heladweighing|The Weighing at Krusteikhos]]), told his son on the morning the boy was indentured. The copies open on that morning and close on the boy's answer, and between the two they keep the sayings in groups under heads, as a ledger keeps its accounts.
 
 Some of the sayings cannot be his, and the copies keep them anyway. The group on the arbitrator speaks of the arbiter both sides name and the guilds' enforcement, which the League council made an ordinance of about 584 ([[lore-heladordinance|The Ordinance of Arbiters]]), more than a century after the Weighing. The monks who copy the sayings for the merchant houses mark that group as later; the clerks of the Merchant Hall hold that a Warden would have known the rule before the council wrote it, since it was the custom before it was the law. The sayings quote two proverbs of the bazaar in the bazaar's own Bizarian, the speech the counting-house writes, and answer one of them. The son is not named in any copy.
 

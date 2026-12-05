@@ -4,7 +4,7 @@ name: {full: Charzilina Zigakit, en: [Lady Charzilina Zigakit]}
 type: being
 subType: npc
 description: Mother of Agélara Stetes, who stays close to her daughter though Agélara is estranged from her father.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Noblewoman
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [thalassos]
   affiliations: {}
   gender: female
   species: humanflk

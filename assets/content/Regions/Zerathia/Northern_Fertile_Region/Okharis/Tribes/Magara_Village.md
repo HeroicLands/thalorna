@@ -27,8 +27,8 @@ Its paddocks run out onto the grassland, and buyers from the temple-cities come 
 
 ## See Also {#see-also}
 
-[[scenario-gftmgrflds|A Gift for the Magara Folds]]
+[[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}
 : a scenario: a Khelathi envoy the King cannot answer rides on to the Magara folds to name a price for their horsemen
 
-[[scenario-fldthrn|The Flood and the Throne]]
+[[scenario-fldthrn|The Flood and the Throne]]{.show}
 : a campaign frame: a third low flood, renders held back, the succession asked aloud, and the grain of Bethua and the horsemen of Okharis courted by the factions

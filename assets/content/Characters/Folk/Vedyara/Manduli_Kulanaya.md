@@ -3,6 +3,7 @@ shortcode: mandulikulan
 name: {full: Manduli Kulanaya, en: [Priestess Manduli]}
 type: being
 subType: npc
+description: "Achorya of Rasikara's form at the great temple of Rajepur, who tends the fire that is never let out and leads the god's feast at the turn of the dry season."
 tags: [clergy]
 data:
   icon: icon-person
@@ -14,8 +15,8 @@ data:
   homes: [rajepur]
   affiliations:
     rajeprjnpd: {rank: 5}
-    vrnkpnthn: {rank: 3}
-    triyangasampradeya: {rank: 3}
+    vrnkpnthn: {rank: 3, office: Achorya}
+    triyangasampradeya: {rank: 3, office: Achorya of a Form}
     rasikara: {rank: 2}
   gender: female
   species: humanflk

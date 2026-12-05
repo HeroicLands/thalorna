@@ -97,5 +97,5 @@ Hilen is a country of estates and market-towns: great aristocratic domains, each
 [[place-lindenwalk|The Linden Walk]]
 : a roofed walk of living lindens in the imperial game-forest
 
-[[scenario-rtbfrwddng|The Rite Before the Wedding]]
+[[scenario-rtbfrwddng|The Rite Before the Wedding]]{.show}
 : a scenario set here

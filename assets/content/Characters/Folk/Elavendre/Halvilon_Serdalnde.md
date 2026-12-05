@@ -43,7 +43,7 @@ Hálvilon Sérdalnde is the Chancellor of the [[affiliation-kngdmlvndr|Kingdom o
 
 He believes the crown governs by paper, and that a thing written down and sealed is a thing the crown can answer for. A leave to survey names a district and a season, and the chancery seals it when the forms are right. The chancery does not ask where a survey goes once it has passed the crown's guides at [[place-liranel|Liranel]], and the Chancellor has never thought that the chancery's business.
 
-This year a leave sealed in his household names the outer margin of [[place-silvrfrsts|the Silver Forests]], and the Order fellow who carried it has not come out ([[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]).
+This year a leave sealed in his household names the outer margin of [[place-silvrfrsts|the Silver Forests]], and the Order fellow who carried it has not come out ([[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]{.show}).
 
 ## Psyche
 

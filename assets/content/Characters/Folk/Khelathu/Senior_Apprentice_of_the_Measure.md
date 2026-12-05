@@ -417,4 +417,4 @@ He answers to the keeper of the Measure and to the priests of the [[affiliation-
 
 ## Plot Hooks
 
-1. [[scenario-nightbfrrdng|The Night Before the Reading]]: on the morning of the crest the keeper sends him down the stair with the Reader's tally-board.
+1. [[scenario-nightbfrrdng|The Night Before the Reading]]{.show}: on the morning of the crest the keeper sends him down the stair with the Reader's tally-board.

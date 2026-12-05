@@ -4,7 +4,7 @@ name: {full: Nulthinda Eldskari}
 type: being
 subType: npc
 description: "A farm laborer of Raltholm who works the inland fields each summer and is known for her strength and reliability."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Nulthinda Eldskari is a 28-year-old woman who stands 6'0" tall and is of moderate build. She has a long face with wide-set cheekbones, a prominent forehead, and a heavy jaw that leads to a strong chin. Her wide-set green eyes sit beneath straight brows, lending her an open gaze. A straight nose and expressive lips complete her features. She has pale skin weathered by summers in the inland fields. Her dark brown hair is braided and coiled at the nape.
+Nulthinda Eldskari is a 27-year-old woman who stands 6'0" tall and is of moderate build. She has a long face with wide-set cheekbones, a prominent forehead, and a heavy jaw that leads to a strong chin. Her wide-set green eyes sit beneath straight brows, lending her an open gaze. A straight nose and expressive lips complete her features. She has pale skin weathered by summers in the inland fields. Her dark brown hair is braided and coiled at the nape.
 
 # Dossier {#dossier}
 

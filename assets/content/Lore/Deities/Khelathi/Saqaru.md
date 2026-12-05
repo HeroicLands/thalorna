@@ -3,7 +3,7 @@ shortcode: psaqarudty
 name: {full: Saq'aru}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

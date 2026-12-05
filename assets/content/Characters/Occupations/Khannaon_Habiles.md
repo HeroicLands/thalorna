@@ -4,7 +4,7 @@ name: {full: Khánnaon Habiles}
 type: being
 subType: npc
 description: "A Helionite timberwright of Thirenae with three decades of work in beams for houses, bridges and ships, who tells stories as well as he joins wood."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -421,7 +421,7 @@ Vast experience, skilled in traditional techniques, good teacher.
 
 ## Social
 
-Khánnaon is affiliated with the [Timberwrights' Guild]{.name data-type="affiliation/guild"}.
+Khánnaon is affiliated with the timberwrights' guild.
 
 As a Helionite timberwright, Khánnaon occupies a recognized social niche within Helionis society.
 

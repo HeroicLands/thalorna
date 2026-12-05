@@ -8171,6 +8171,7 @@ data:
     - {name: lefta ez iqeru, tongue: khelathi}
     - {name: legir'el'retha, tongue: khelathi}
     - {name: legir'uzner, tongue: khelathi}
+    - {name: lehbet ez galezkara, tongue: khelathi}
     - {name: lemjen ez galezkara, tongue: khelathi}
     - {name: maqi reth'el'qetu, tongue: khelathi}
     - {name: qedut ez gar-legulu, tongue: khelathi}

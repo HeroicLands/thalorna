@@ -4,7 +4,7 @@ name: {full: Coin for the Ford}
 type: scenario
 subType: adventure
 description: "A village under Sedrovod Fort has raised the ransom for the man a war-band took from its watch, and at the ford of Yaravesh the war-band's go-between asks a warden's price for him."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [sdrvdfrt, brvvsh]
@@ -21,7 +21,7 @@ data:
     - ldrfrybnd
   factions: [prncdmbrvvsh, vrystwldtrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, trader, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -69,7 +69,7 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Situation.** The village lies under the stone wall of Sedrovod Fort on the forest road, with its bell and signal fire on the hill. The war-band crossed the edge at the end of the night, took the man on the path below the hill before he reached the bell and went back into the trees without touching a house. The captive's mother has given her cow's price to the purse, and the headwoman has written every household's share on a tally-stick in front of the village.
 
-**NPCs and threats.** The headwoman, who is exact and frightened. Teshvan, who counts the coin, does not offer comfort and asks only whether the village wants him to ride. The warden of the fort, who is tired and says that the man was on the watch. Sokogor, a rider of the [[affiliation-hsttrvl|Tarvál Host]] lent to the fort as a tracker, who has walked the trail at first light.
+**NPCs and threats.** The [[being-hdwmnbnthsdrvd|Headwoman beneath Sedrovod]], who is exact and frightened. Teshvan, who counts the coin, does not offer comfort and asks only whether the village wants him to ride. The [[being-wrdnsdrvdfrt|Warden of Sedrovod Fort]], who is tired and says that the man was on the watch. Sokogor, a rider of the [[affiliation-hsttrvl|Tarvál Host]] lent to the fort as a tracker, who has walked the trail at first light.
 
 **Player choices.** Take Teshvan's commission, take the village's, read the trail with Sokogor, or ask the warden why a villager was wearing the fort's coat.
 
@@ -85,7 +85,7 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Situation.** Two days down the river road from the forest edge to the ford, past the posts of the paid wardens, who know Teshvan's face and let him through at any hour, since it is in no warden's interest to stop a ransom. Beyond the last post the road runs between the river and the trees.
 
-**NPCs and threats.** Teshvan, who is soft-spoken and exact, and who will tell the party how a ransom is carried and nothing about how it is paid. A second band from the forest, not the one that holds the captive, has heard that a broker rides with a purse and waits at a ferry where the road crosses a side-stream. The peace of the ford holds at the ford and not on the road.
+**NPCs and threats.** Teshvan, who is soft-spoken and exact, and who will tell the party how a ransom is carried and nothing about how it is paid. A second band from the forest, not the one that holds the captive, led by the [[being-ldrfrybnd|Leader of the Ferry Band]], has heard that a broker rides with a purse and waits at a ferry where the road crosses a side-stream. The peace of the ford holds at the ford and not on the road.
 
 **Player choices.** Fight at the ferry, ford the stream higher up, let Teshvan talk, or send for a warden's escort and let the posts know the purse is passing.
 
@@ -101,11 +101,11 @@ The yard of the headwoman's house beneath Sedrovod Fort, in the gray hour before
 
 **Situation.** Yaravesh is a small town of the prince's at the ford, and the counting is done on the gravel bank below it, in sight of both shores. The go-between waits on the far side with the captive beside her, his hands untied, in the fort's coat. She names the price once. It is a warden's price.
 
-**NPCs and threats.** The go-between, a broad, gray-haired woman of a forest landing with a set of scales, who keeps the custom of the ford and is not in a hurry. Two riders of the war-band behind her. Teshvan, who opens the purse, counts it out on a cloth and begins to lower the price as he has lowered every price before.
+**NPCs and threats.** The [[being-gbtwnyrvsh|Go-Between of Yaravesh]], a broad, gray-haired woman of a forest landing with a set of scales, who keeps the custom of the ford and is not in a hurry. Two riders of the war-band behind her, each run as a [[being-frstwrbndrdr|Forest War-Band Rider]]. The [[being-cptvbllhll|Captive of the Bell Hill]], who answers when she asks what his household sows. Teshvan, who opens the purse, counts it out on a cloth and begins to lower the price as he has lowered every price before.
 
 **Player choices.** Let Teshvan bargain, set the village's tally beside his count, tell the go-between that the captive is a villager, ask her who told the war-band which post to take, or ask for time before the ice.
 
-**Clues and rewards.** Set against the village's tally-stick, the purse is short by a tenth, and Teshvan does not deny it once it is counted in front of him. The go-between asks a warden's price because the man wore the coat and stood a warden's post. She lowers it to a family's price only if someone convinces her that he is a villager. Asked who chose the post, she says that the war-band watched it for three nights and saw one man on it each night. She gives time until the first ice, and not a day past it.
+**Clues and rewards.** Set against the village's tally-stick, the purse is short by a tenth, and Teshvan does not deny it once it is counted in front of him. The go-between asks a warden's price because the man wore the coat and stood a warden's post. She lowers it to a family's price only if someone convinces her that he is a villager: the headwoman's tally-stick, with the captive's household share notched on it, convinces her, and so does the captive's own answer when she asks him in front of the party what his household sows. A warden's word, or Teshvan's, does not. Asked who chose the post, she says that the war-band watched it for three nights and saw one man on it each night. She gives time until the first ice, and not a day past it.
 
 **Consequences.** The party knows the price, the reason for it and the broker's tenth. The go-between knows whatever the party has told her about the forts.
 

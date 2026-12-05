@@ -4,7 +4,7 @@ name: {full: Yéshiro Tribe}
 type: affiliation
 subType: polity
 description: A forest tribe of the Okharis that tans hides with acacia bark.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

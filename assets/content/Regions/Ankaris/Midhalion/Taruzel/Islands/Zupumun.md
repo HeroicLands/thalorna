@@ -68,7 +68,7 @@ Every party on the coast wants a hand on the water this year. [[being-dlzrtndn|D
 [[place-nishurel|Nishurel]], [[place-qalirel|Qalirel]], [[place-khamisar|Khamisar]], [[place-visizel|Visizel]], [[place-milazun|Milazun]], [[place-tashilar|Tashilar]]
 : the islands the waters run between
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here
 
 # The Truth of the Lantern {#truth .secret}

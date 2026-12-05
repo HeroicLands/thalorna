@@ -47,7 +47,7 @@ In return, Ish'ilankul imports rare woods from the southern jungles, aromatic in
 
 The most prestigious trade good, however, is neither practical nor abundant: the feathers of the quetzal bird, whose iridescent green plumage adorns the headdresses of the highest nobles and whose plumes are among the few items considered more precious than jade or gold. The rarest quetzal plumes come from Shelem's deepest jungles, but Ish'ilankul's merchants have established trading networks that ensure a steady if limited supply, making the city-states custodians of one of the most sacred symbols of divine authority and rank.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The plateau quarrels over what a war is for. Its cities fight the captive-hunt, the _ch'utik'at_, and [[affiliation-takingsocs|The Taking Societies]] of Ishtal'hun hold that a captive taken alive is the only victory there is. [[affiliation-tsumulob|The Blood-Workers]] train on the same field below Ishtal'hun and take the cleanest takers of the societies into the priesthood, and the societies' Elders call it the priesthood harvesting their field. The captains who come home from the frontiers, where the peoples beyond fight to kill, have learned to kill back, and their men come home with no captives at all. The societies will not admit any of them until he has taken a captive in a hunt. Each side holds that the others are wasting the plateau's warriors: the priests by taking the best of them, the societies by refusing the hardened, and the captains by spilling on the ground the blood the altars need.
 

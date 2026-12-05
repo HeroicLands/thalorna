@@ -4,7 +4,7 @@ name: {full: Zahura Anlaghet'Zaru, en: [Lord Commander Zahura]}
 type: being
 subType: npc
 description: "The Halzi'a of Anlagh-Zetun, a soldier-lord of house Anlaghet'Zaru, involved in the scandal of Thamiyra Geza'Uzu and openly resentful of her continued elevation."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -57,3 +57,5 @@ Zahura Anlaghet'Zaru is a 51-year-old man who stands 6'0" tall with a medium bui
 Zahura Anlaghet'Zaru is a lord commander, the military officer involved in the scandal of [[being-thamiyragezz|Thamiyra Geza'Uzu]]. He is now openly resentful of her continued elevation while his own advancement stalled after the incident; he spreads rumors about her whenever possible and has hired informants to discover new scandals he might use against her.
 
 He is the Halzi'a of [[affiliation-selatnlghztn|The Selat of Anlagh-Zetun]] and head of [[affiliation-anlaghetzaru|Anlaghet'Zaru]], the house that keeps [[place-eleventhgran|The Eleventh Granary]] shut. He keeps court at [[place-anlaghzetun|Anlagh-Zetun]] as a land-proud soldier whose advancement at the capital has stalled since the scandal.
+
+He wants the standing he lost in the scandal restored at the capital, and the Eleventh Granary kept shut.

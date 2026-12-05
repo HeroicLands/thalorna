@@ -6,7 +6,6 @@ subType: site
 description: "The second Khazari hold cut outside Khazartúrn, where the first forge outside the city was lit; sealed and in good order."
 tags: [mountain]
 data:
-  pack: gm-journals
   demonym: null
   lore: [flkkhazar]
   parents: [ankrscntnnt]

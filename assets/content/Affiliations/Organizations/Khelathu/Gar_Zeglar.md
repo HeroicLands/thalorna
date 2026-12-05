@@ -4,7 +4,7 @@ name: {full: Gar-Zeglar, en: [The Bureaucratic Ministry]}
 type: affiliation
 subType: governmental
 description: The empire's administrative arm, whose ministers hold the paperwork of the realm and dislike anyone who exposes what is in it
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -27,11 +27,11 @@ data:
     offices:
       Zeglar: >-
         Chief minister and supreme judge, who heads the ministry and runs the civil administration of the empire.
-  seat: null
+  seat: garmedjatozo
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---
@@ -42,7 +42,7 @@ The **Zeglar**, chief minister and supreme judge, runs the civil administration 
 
 ## Character
 
-A temple scribe who has spent a morning at the Ministry's counter will tell you the secret of dealing with it: bring a copy of what you are asking for, and expect the original to be somewhere else.
+The secret of dealing with the Ministry is learned at its counter: bring a copy of what you are asking for, and expect the original to be somewhere else.
 
 Gar-Zeglar is secretive and slow, and it is the institution that holds the realm's paper. Its ministers decide what of the records is found, and they dislike anyone who exposes what the files contain. Ask for a land grant and you get a clerk; ask why the grant reads two ways and you get a longer wait.
 
@@ -58,7 +58,7 @@ A record entered at a temple archive can be read back for a fee. A record in the
 
 ## The Order Now {#present}
 
-The Zeglar runs the ministry, and its ministers hold the realm's records in the bureaus at [[place-garmedjatozo|Gar-Medjatozo]]: tax rolls, land grants and appointments. Each minister holds a portion of those records. Through the year the ministry files them, retrieves them for those who petition and decides what is found. A petitioner brings a copy of what is asked for and waits, because the ministry is slow and does not welcome anyone who exposes what its files contain.
+The Zeglar, [[being-lemenkhgzdg|Lemenkhons Gezedu'Garu]], runs the ministry, and its ministers hold the realm's records in the bureaus at [[place-garmedjatozo|Gar-Medjatozo]]: tax rolls, land grants and appointments. Each minister holds a portion of those records. Through the year the ministry files them, retrieves them for those who petition and decides what is found. A petitioner brings a copy of what is asked for and waits, because the ministry is slow and does not welcome anyone who exposes what its files contain.
 
 ## See Also {#see-also}
 

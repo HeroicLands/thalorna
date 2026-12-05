@@ -30,14 +30,14 @@ The western border with [[place-provenzrgn|Provénzia]] is fought over every sum
 
 ## Ways In
 
-- **A company on an idle quay.** A crossbow company from the High King's own valley has sworn you on at its stone, and it waits on Valthari's quay for a ship the striking seamen will not sail, while a day named in its contract passes ([[scenario-crssbwsndlqy|Crossbows on an Idle Quay]]).
-- **Salt at night.** On the [[place-galvaren|Galvaren]] coast a ship sells salt outside [[place-durvolka|Durvolka]]'s bay after dark, and the king, the curing-house mistresses and the Reeve of [[place-threskon|Threskon]] each want it named ([[scenario-nghtshp|The Night Ship]]).
-- **The terms in writing.** Lowland lords are climbing to Lezkora with the terms of the crown copied fair, and a clerk who copied them needs to reach an old king who has not left his rooms in a month ([[scenario-trmsnwrtng|The Terms in Writing]]).
-- **A gift for the elders.** A factor of Lyenrik brings the elders of [[place-ibotsain|Ibotsain]] a gift and asks them for a toll-road over [[place-leparrun|Leparrun]]'s pass ([[scenario-gftfrldrs|A Gift for the Elders]]).
+- **A company on an idle quay.** A crossbow company from the High King's own valley has sworn you on at its stone, and it waits on Valthari's quay for a ship the striking seamen will not sail, while a day named in its contract passes ([[scenario-crssbwsndlqy|Crossbows on an Idle Quay]]{.show}).
+- **Salt at night.** On the [[place-galvaren|Galvaren]] coast a ship sells salt outside [[place-durvolka|Durvolka]]'s bay after dark, and the king, the curing-house mistresses and the Reeve of [[place-threskon|Threskon]] each want it named ([[scenario-nghtshp|The Night Ship]]{.show}).
+- **The terms in writing.** Lowland lords are climbing to Lezkora with the terms of the crown copied fair, and a clerk who copied them needs to reach an old king who has not left his rooms in a month ([[scenario-trmsnwrtng|The Terms in Writing]]{.show}).
+- **A gift for the elders.** A factor of Lyenrik brings the elders of [[place-ibotsain|Ibotsain]] a gift and asks them for a toll-road over [[place-leparrun|Leparrun]]'s pass ([[scenario-gftfrldrs|A Gift for the Elders]]{.show}).
 - **A hearing.** A brother of the Sealed Word needs riders to bring an oath-breaker to a hearing, and the oath-breaker is a baron with friends in the hills around [[place-olvestria|Ólvestra]].
 - **A letter east.** The lady of [[place-enthara|Enthara]], [[being-atsekavolke|Átseka Volkemis]], has run her husband's town for the six years he has served abroad, and she wants a letter carried to him and his answer brought home.
 
-All of these meet in [[scenario-whlhrthbrns|While the Hearth Burns]], the season before the next High King is elected.
+All of these meet in [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}, the season before the next High King is elected.
 
 ## What the Valleys Sing
 

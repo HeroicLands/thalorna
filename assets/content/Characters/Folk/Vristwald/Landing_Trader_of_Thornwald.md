@@ -450,7 +450,7 @@ Her trade depends on staying friendly with both sides, and she takes neither sid
 3. **The late cargo.** A landing trader whose boat is overdue from the river markets hires a party to go down the water and find it before the war-bands' raiding season begins.
 
 :::secret {title="The night passages"}
-Landing boats that run past the forest posts of the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]] at night pay the wardens for the passage, as the fur hunters do. A landing trader knows which posts are manned on a given night and which stand empty, and she takes the empty ones for a cheaper passage without asking where the wardens are. She says nothing of this to a prince's man, because the passage is cheap only while no one counts. Why the posts stand empty is the captain's business and not hers; see [[being-vrklrvgrch|Ovrik Lervogorich]] and [[scenario-gthsthdbrg|The Gatehouse at Theodburg]].
+Landing boats that run past the forest posts of the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]] at night pay the wardens for the passage, as the fur hunters do. A landing trader knows which posts are manned on a given night and which stand empty, and she takes the empty ones for a cheaper passage without asking where the wardens are. She says nothing of this to a prince's man, because the passage is cheap only while no one counts. Why the posts stand empty is the captain's business and not hers; see [[being-vrklrvgrch|Ovrik Lervogorich]] and [[scenario-gthsthdbrg|The Gatehouse at Theodburg]]{.show}.
 
 **Hook: the empty post.** A landing trader who comes to trust the heir's companions tells them which posts she passes without paying, and asks them to keep it from the captain of the forts.
 :::

@@ -4,7 +4,7 @@ name: {full: Baleneri Mesheget, khel: [bale]}
 type: being
 subType: npc
 description: "A noble of considerable wealth, whose patronage is sought and whose conditions are onerous"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

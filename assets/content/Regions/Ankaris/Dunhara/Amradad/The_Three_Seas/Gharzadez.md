@@ -38,5 +38,5 @@ The kinless of the desert raid the last stage of the March Road, where the train
 [[place-marchroad|The March Road]]
 : the road from Vedyara that ends at the gate
 
-[[scenario-trnbtwnshks|The Train Between Two Sheikhs]]
+[[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}
 : a scenario: a grain train stranded at the handover well while two chieftains dispute the last stage

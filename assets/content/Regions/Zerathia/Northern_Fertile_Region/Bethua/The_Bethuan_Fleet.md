@@ -52,6 +52,7 @@ data:
       Prize-Court Assessor: >-
         Judge of what a privateer took and whether the taking was lawful under the warrant.
   seat: null
+  range: [bethura, vylarianse]
   population: {actual: null}
   economy: []
   lore: []

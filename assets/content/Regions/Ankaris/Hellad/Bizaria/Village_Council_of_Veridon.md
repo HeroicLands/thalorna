@@ -4,7 +4,7 @@ name: {full: Village Council of Veridon}
 type: affiliation
 subType: polity
 description: "The governing council of the company village of Veridon in the Bizarian hinterland."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -23,7 +23,8 @@ data:
         title: Resident
         description: >-
           Lives in Veridon under its council.
-    offices: {}
+    offices:
+      "Village Councilor": "Member of the village council, held by a Resident; the councilors govern the village together, with no single head."
   seat: veridon
   population: {actual: null}
   territorial_population: {actual: 600}
@@ -35,7 +36,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Village Council of Veridon** governs the village of [[place-veridon|Veridon]] in the hinterland of [[place-byzariargn|Bizaria]], which lives off the fortified compound of [[affiliation-irnwlvscmpny|the Iron Wolves Company]] outside its walls.
+The **Village Council of Veridon** governs the village of [[place-veridon|Veridon]] in the hinterland of [[place-byzariargn|Bizaria]], which lives off the fortified compound of [[affiliation-irnwlvscmpny|the Iron Wolves Company]] outside its walls. Its councilors govern the village together, with no single head.
 
 ## History {#history}
 

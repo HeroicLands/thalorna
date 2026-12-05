@@ -22,7 +22,12 @@ data:
         title: Resident
         description: >-
           Lives and trades in Thálassos under its magistrate.
-    offices: {}
+      - level: 2
+        title: Bonded Merchant
+        description: >-
+          One of the handful of bonded merchants to whom the magistrate leaves the harbor dues.
+    offices:
+      Magistrate: "Head of the town, held by a Resident; keeps minimal customs authority at the harbor and leaves the harbor dues to the bonded merchants."
   seat: thalassos
   population: {actual: null}
   territorial_population: {actual: 4000}

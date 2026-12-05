@@ -5,7 +5,62 @@ type: lore
 subType: history
 description: "Bethua from its planting as a Helonik daughter-colony about 650 BF, through twelve centuries under the council of Pelagora, to the war of separation about 615 AF and the Khelathi machinery the free Matriarchy runs on."
 tags: [history, bethua]
-data: {packFolder: bethua, culture: bethuanclt}
+data:
+  packFolder: bethua
+  culture: bethuanclt
+  events:
+    - id: planting
+      when: ~-650
+      kind: founding
+      depth: region
+      sources: [lore-daughtercts, affiliation-pelagora, place-bethuargn]
+      summary: >-
+        Pelagora plants Bethua on the southern shore of the Vilérian Sea and governs it through a council in Pelagora, which appoints the officers who keep its harbor and collect its dues. The colonists bring the Helonik tongue and the faiths of the Aureldian Pantheon.
+      standing: attested
+      where:
+        locus: [place-bethuargn]
+        reach:
+          - place: place-bethuargn
+            how: the matriarchal traditions, the Aureldian worship and the Helonik-descended language of the Matriarchy all date to these years
+            knowledge: named
+      who: [{ref: affiliation-pelagora, role: actor}]
+      unresolved: ["the exact year of the planting, which the record gives as about 650 BF"]
+    - id: allied
+      when: -314
+      kind: treaty
+      depth: region
+      sources: [lore-heladpelagtrty, affiliation-pelagora, place-bethuargn]
+      summary: >-
+        Pelagora's assembly votes to treat alone with the Vilérian Republic, and the city keeps its fleet, its walls and its overseas daughter-cities. Bethua stays Pelagora's, as an allied city's colony, through the imperial age.
+      standing: attested
+      where: {locus: [place-bethuargn]}
+      who: [{ref: affiliation-pelagora, role: signatory}]
+      follows:
+        - event: "lore-daughtercts"
+          how: enabled
+          note: the colony the treaty leaves in Pelagora's hands is the one planted in the sending out
+    - id: separation
+      when: ~615
+      kind: secession
+      depth: region
+      sources: [lore-bethuasep, affiliation-mtrrchybth, affiliation-empireakhlth, place-bethura]
+      summary: >-
+        Bethua fights a war of separation from Pelagora and wins it with Khelathi gold, engineers and loans under the queen Meqes XI. The war ends the colony and begins a patronage that the court at Galezkara keeps up with subsidy and loans.
+      standing: attested
+      where:
+        locus: [place-bethuargn]
+        reach:
+          - place: place-bethura
+            how: the Helonik core of the realm stays beside the Khelathi offices
+            knowledge: named
+      who:
+        - {ref: affiliation-mtrrchybth, role: actor}
+        - {ref: affiliation-empireakhlth, role: instrument}
+      follows:
+        - event: "lore-heladpelagtrty"
+          how: enabled
+          note: the colony the war ends is the one Pelagora kept under its treaty
+      unresolved: [how long the war ran]
 ---
 
 Bethua has two histories, one before 615 AF and one after, and the second is built from the first.

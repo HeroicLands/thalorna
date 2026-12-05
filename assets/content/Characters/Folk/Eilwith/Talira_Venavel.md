@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Talira Venavel is a 37-year-old woman of 5'9" and medium build, with tanned, weathered skin, chestnut hair tied back and brown eyes. A rope-burn scar circles her left wrist. She wears a sea-coat over the Synod's grey, and she boards every ship she inspects herself.
+Talira Venavel is a 37-year-old woman of 5'9" and medium build, with tanned, weathered skin, chestnut hair tied back and brown eyes. A rope-burn scar circles her left wrist. She wears a sea-coat over the Synod's gray, and she boards every ship she inspects herself.
 
 # Dossier {#dossier}
 

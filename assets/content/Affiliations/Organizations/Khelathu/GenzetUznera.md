@@ -4,7 +4,7 @@ name: {full: Genzet'Uzn'era, en: [The Temple Council of Uzn'era]}
 type: affiliation
 subType: governmental
 description: The council governing the holdings and the observances of Uzn'era's temple
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The governing council of the temple of Uzn'era, drawn from its senior priestesses and the few men raised high enough to sit beside them. It administers the temple's holdings and sets the calendar of observances.
+      The governing council of the temple of Uzn'era, drawn from its senior priestesses and the few men raised high enough to sit beside them, with the temple's Thaz'Lekhau presiding. It administers the temple's holdings and sets the calendar of observances.
     ranks:
       - level: 0
         title: Put Out of the Council
@@ -24,12 +24,15 @@ data:
         title: Councilor
         description: >-
           A senior priestess, or one of the few men raised high enough, seated in the council.
-    offices: {}
+    offices:
+      Thaz'Lekhau: >-
+        The temple's High Priestess, who presides over the council and manages the temple's holdings.
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [uzneradty]
-  parents: []
+  parents: [lutuznera]
   relations: {}
   packFolder: regkhaff
 ---
@@ -56,7 +59,7 @@ Plan a wedding, a naming or an inheritance with the calendar in hand. The temple
 
 ## The Order Now {#present}
 
-The council is led by the senior priestesses of [[affiliation-lutuznera|Lut-Uzn'era]], with the few men raised high enough in the priesthood seated beside them. Each season it administers the temple's holdings and sets the calendar of observances for fertility, marriage and birth. A couple asking when they may marry, a family planning a naming or an inheritance, and a local priest asked to perform a rite all work from that calendar. The temple's date is the one that places the rite on the temple's record; a rite held outside it is a family gathering.
+The council is led by the senior priestesses of [[affiliation-lutuznera|Lut-Uzn'era]], with the few men raised high enough in the priesthood seated beside them. Each season it administers the temple's holdings and sets the calendar of observances for fertility, marriage and birth. A couple asking when they may marry, a family planning a naming or an inheritance, and a local priest asked to perform a rite all work from that calendar. The temple's date is the one that places the rite on the temple's record; a rite held outside it is a family gathering. The temple's Thaz'Lekhau, [[being-amqelinamkl|Amqelina Meku'Lefru]], presides over the council.
 
 ## See Also {#see-also}
 

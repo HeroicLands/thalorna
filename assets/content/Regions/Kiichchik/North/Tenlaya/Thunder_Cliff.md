@@ -4,7 +4,7 @@ name: {full: Thunder Cliff, tenl: [kunton toshe]}
 type: place
 subType: settlement
 description: "Thunder Cliff: the greatest drive on the Cairn Plain, where four lanes of cairns meet at one sandstone cliff and several bands drive and butcher together each autumn, and where last year's meat rotted below the drop."
-tags: [town, draft]
+tags: [town]
 data:
   culture: tenlayaclt
   demonym: null
@@ -36,7 +36,7 @@ Thunder Cliff belongs to no band. The bands that want to drive here agree at the
 
 The warrior societies of every band at the drive take turns policing it. While the herd is in the basin, nobody hunts, and a man caught stalking a bison for his own lodge has his bow broken on the spot.
 
-## Last Autumn's Drive
+## The Present {#present}
 
 Last autumn the drive here went too well. The herd that came into the basin was the largest anyone could remember, the hunt chief let too much of it into the lanes, and well over a thousand animals went over the cliff in one run. The bands could not butcher them all before the weather turned warm again, and for a week the valley below the cliff stank of rotting meat, which the wolves and the ravens took. The year-robe keepers of three bands painted the winter as the [Winter the Meat Spoiled]{.name data-type="lore/history"}.
 

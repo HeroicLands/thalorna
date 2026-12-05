@@ -78,7 +78,7 @@ Her own good sense, which told her not to go.
 
 ## Plot Hooks
 
-1. **The charcoal-burner's daughter.** Alena's mother asks a party to find her in the Silver Forests, where the Wardens will not escort a search ([[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]).
+1. **The charcoal-burner's daughter.** Alena's mother asks a party to find her in the Silver Forests, where the Wardens will not escort a search ([[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]{.show}).
 
 :::secret {title="The cold hearth"}
 Alena was paid in silver to take Denrik Rénkaris's party to a hollow she knew to avoid, and she took them. She says so, and she does not forgive herself or ask anyone else to.

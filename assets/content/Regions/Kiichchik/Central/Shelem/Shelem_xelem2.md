@@ -40,13 +40,21 @@ The priests of Shelem keep the [[affiliation-itzanpnthn|Itsani Pantheon]] rites 
 
 ## Who Governs
 
-Most of Shelem's river towns are governed by councils of merchant families and priests, as [[place-tsalukul|Ts'alukul]] and [[place-chalpuuts|Ch'al Pu'uts]] are. The seat is one of the few ruled by a Ts'enmah. He rules by descent, names his heir in a public rite, and holds the palace, the temple and the city's levy. The present one is [Ne' Puq'em Q'emul]{.name data-type="being/npc"}, a stout, cautious man of forty who has never left the city except by canoe. The heads of the city's merchant families, the P'ik'ulmah, own the canoes, the macaw yards and the trade, and he can do nothing that touches the trade without them.
+Most of Shelem's river towns are governed by councils of merchant families and priests, as [[place-tsalukul|Ts'alukul]] and [[place-chalpuuts|Ch'al Pu'uts]] are. The seat is one of the few ruled by a Ts'enmah. He rules by descent, names his heir in a public rite, and holds the palace, the temple and the city's levy. The present one is [[being-nepuqemqemul|Ne' Puq'em Q'emul]], a stout, cautious man of forty who has never left the city except by canoe. The heads of the city's merchant families, the P'ik'ulmah, own the canoes, the macaw yards and the trade, and he can do nothing that touches the trade without them.
 
 Each year, when the trade agreements and the gifts with the north are renewed, the Ts'enmah and the P'ik'ulmah sit together with the envoys of Ish'ilankul and K'ankul, and the city's allegiance is bargained over again with its feathers. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches the city by river from the coast, three or four days from Ish'ilankul by way of K'ankul's coastal stations, and goes on upriver to Ts'alukul.
 
 :::secret {title="The cedar chests"}
 Every city on the continent wants new feather regalia for the [[lore-itsaniclndr#round|Living Flame]] of 722, and the price of plumes is already rising. The P'ik'ulmah have agreed among themselves, with the Ts'enmah's knowledge, to hold back a third of this year's plucking and the best of the quetzal feathers. The plumes are packed in sealed cedar chests in a storehouse on stilts at the downstream end of the ridge, to be sold in the last months before the fire at three times the present price. The storehouse has a leaking roof that nobody has noticed, and the chests at the bottom are already damp.
 :::
+
+## Politics {#present}
+
+Ne' Puq'em Q'emul is the Ts'enmah, and the P'ik'ulmah, the heads of the merchant families who own the canoes, the macaw yards and the trade, bind his hand: he can do nothing that touches trade without them. Each year, when the trade agreements and gifts with the north are renewed, the Ts'enmah and the P'ik'ulmah sit together with the envoys of [[affiliation-ixilankul|Ish'ilankul]] and [[affiliation-kankul|K'ankul]], and the city's allegiance is bargained again with its feathers.
+
+## History {#history}
+
+The seat is one of the few cities of the river realm ruled by a Ts'enmah, who rules by descent and names his heir in a public rite. The peoples of the river lived here before the Itsani faith rose, and the city's priests keep the Pantheon's rites and the count of days together with the honors to the river spirits: the dolphins that guide canoes through bad water, and the first fish of a catch left for them. The feather-working wards have kept the macaw yards on the slopes below the temples long enough to raise the birds from the egg.
 
 ## See Also {#see-also}
 

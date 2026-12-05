@@ -4,7 +4,7 @@ name: {full: Gar-Let'Gerau, en: [The Let'Gerau Craftsman Lineage]}
 type: affiliation
 subType: lineage
 description: A hereditary line of craftsmen whose name carries weight in the guild halls, and whose members are expected to hold to standards the wider trade finds inconvenient
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -29,6 +29,7 @@ data:
         description: >-
           Keeps the line's techniques and answers for the work done under its name.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

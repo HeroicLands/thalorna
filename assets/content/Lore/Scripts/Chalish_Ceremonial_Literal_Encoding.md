@@ -12,4 +12,4 @@ data:
   accepts: []
 ---
 
-This encoding writes literal glyph codes in chalish-pilam-ceremonial. Glyph names inside `⟦` and `⟧` are the selected font’s codes. Word spaces are retained and occupy blank cells in vertical scrolls.
+This encoding writes literal glyph codes in chalish-pilam-ceremonial. Glyph names inside `⟦` and `⟧` are the selected font’s codes. Word spaces are retained and occupy blank cells in vertical scrolls. The encoding writes each sound as a literal code point, and so round-trips exactly by construction.

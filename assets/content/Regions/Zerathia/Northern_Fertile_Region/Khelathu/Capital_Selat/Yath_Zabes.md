@@ -4,7 +4,7 @@ name: {full: Yath-Zabes}
 type: place
 subType: settlement
 description: "One of the farm-and-market villages of the Capital Selat, of about 450 people, feeding the capital's granaries and drawing its living from the same traffic"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

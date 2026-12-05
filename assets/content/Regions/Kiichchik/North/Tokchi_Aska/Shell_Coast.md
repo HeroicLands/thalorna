@@ -41,6 +41,10 @@ The coast has some fifty shell towns of a few hundred to a few thousand people, 
 
 The coast's canoes are its roads. Heavy dugouts, some lashed in pairs under a platform, carry dried fish, shell and carved wood between the towns, and the larger ones go up the delta and the great river to the heartland. Whelk and conch shell is the coast's great export: the heartland's engravers cut it into gorgets and cups, and a Noble's chest is measured in it. In late winter the heartland's traders come down the river with maize, copper and pottery to the Shell Fair. The south lies far down the gulf beyond the Last Shore, and the coast's captains argue over how far.
 
+## Current Situation {#present}
+
+Some fifty shell towns stand on the coast, each under its Shell Chief, and the greater chiefs collect tribute from the lesser. The chiefs meet at the Shell Fair at [[place-koyohasko|Koyo Hasko]] every late winter. Heavy dugouts carry dried fish, shell and carved wood between the towns, and the larger ones go up the delta and the great river to the heartland, whose engravers cut whelk and conch into gorgets and cups. In late summer the gulf storms can flatten a town in a night.
+
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]

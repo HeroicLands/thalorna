@@ -4,7 +4,7 @@ name: {full: River-keepers, ekpe: [Luwando]}
 type: lore
 subType: culture
 description: "The river-keepers of the central Zerathian forest: fishers, foragers and hosts along the great rivers, and the forest's door for northern trade."
-tags: [draft]
+tags: []
 data:
   lang: ekpe
   appearanceProfile:

@@ -22,6 +22,10 @@ A carter on the terrace road, setting a first-time passenger down at the foot of
 
 Shikhalaya is the land of the highland kingdom of [[affiliation-shikhalaya|Shikhalaya]], the northern passes of [[place-vedyarargn|Vedyara]] through [[place-graznmntns|the Grazian Mountains]]. The southern Vedyari kingdoms are river valleys, tropical ports and the slow rhythms of farming and craft. Shikhalaya is pine-clad ridges, snow-fed rivers, and stone fortresses built into the passes themselves.
 
+## Current Situation {#present}
+
+The kingdom's wealth rides on the pass-roads. Caravans carrying cotton, silk, spice and worked metal climb north out of the Vedyari plains to the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin]] or by the longer eastern branch into the western marches of [[place-tantsouregin|Tantsou]], and return with salt, horses, lapis, amber and the rarer goods of the eastern steppes. Every caravan using [[place-suryadvar|Suryadvar]] goes beneath the walls of [[place-suryagarha|Suryagarha]], and the terrace road below the city is the only way anything reaches the capital from inside the kingdom. The crown's writ runs along the roads and not much beyond them, and out in the side valleys clan-chieftains govern. Hereditary smithing clans work mountain mines of copper, tin and iron in modest but steady quantity, and Shikhalayan steel is serviceable, cheap and reliably supplied, which suits the mercenary companies of [[affiliation-bhumipal|Bhumipal]] that buy arms by the wagonload. The pass-shrines keep their register of crossings apart from the customs-house, and the clans of [[place-slvrgorges|the Silver Gorges]] hold their workings by prerogatives older than the charter.
+
 ## Settlements {#settlements}
 
 ```sql

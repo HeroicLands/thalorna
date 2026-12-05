@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: A sekeros (inquirer) and aggressive marendos (master) who has filed an official inquiry into whether Fodios Rores is an unlicensed magical practitioner.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   occupation: Sekeros Marendos
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

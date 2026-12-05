@@ -4,7 +4,7 @@ name: {full: Valhamin Goravan, en: [Merchant Lord Valhamin]}
 type: being
 subType: npc
 description: "A merchant lord of Dorvakhend and one of the great trading masters of the Kingdom, who makes up the westbound loads from Bizaria and the Khazrin road and keeps Farazun Afrun on his best wagons."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

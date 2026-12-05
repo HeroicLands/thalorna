@@ -4,7 +4,7 @@ name: {full: Ghodia Elaiakit, en: [Lady Ghodia Elaiakit]}
 type: being
 subType: npc
 description: A wealthy widow and patron of the arts who is Kreneze Vokoghis's most consistent and generous patron.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Patron of the Arts
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: female
   species: humanflk

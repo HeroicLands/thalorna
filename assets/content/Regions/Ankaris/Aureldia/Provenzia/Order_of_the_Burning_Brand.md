@@ -66,7 +66,7 @@ Master of the Brand
 
 **The baron's position.** The order's firmest backer holds his barony of the earl it wants removed. Selvare's fruit pays the earl's tolls on its way south, and earl and baron are civil in public. The order needs the baron's line to stay its friend without the baron's overlord making him pay for it.
 
-**Kivarel.** The baron's best land, the [[place-bldfldkyvarel|Blood-field of Kivarel]], is a quickening its tenants will not let the priests settle. A Burning Brand baron whose best fruit grows on a blood-field would answer the Forge's charges against the earl with laughter, and the earl's people mean to see that the field's name reaches Jalnasdal ([[scenario-kvrlfld|The Field at Kivarel]]).
+**Kivarel.** The baron's best land, the [[place-bldfldkyvarel|Blood-field of Kivarel]], is a quickening its tenants will not let the priests settle. A Burning Brand baron whose best fruit grows on a blood-field would answer the Forge's charges against the earl with laughter, and the earl's people mean to see that the field's name reaches Jalnasdal ([[scenario-kvrlfld|The Field at Kivarel]]{.show}).
 
 **Leravren.** Kaldin of Leravren keeps the Flame openly on the road the march needs, and he is the baron's kinsman. The order would rather the Marshal dealt with Leravren than that its own knights did.
 

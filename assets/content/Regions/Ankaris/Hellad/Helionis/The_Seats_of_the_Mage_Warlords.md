@@ -38,7 +38,7 @@ The seats stand roofless and unrepaired. [[affiliation-ordoarcanis|The Order]] a
 ## Hooks {#hooks}
 
 - **The bricked cellar.** At one seat the cellar was bricked up from the inside, and the mortar is the same age as the walls.
-- **The numbers.** The factor who buys rubbings of the numbers above the empty racks of Theradon's seat says only that his principal collects, and anyone who sells him a copy is working a seat the Order may arrest him at.
+- **The numbers.** The factor who buys rubbings of the numbers above the empty racks of Theradon's seat says only that his principal collects, and selling him a copy is an offense the Order arrests for at the seat.
 
 ## See Also {#see-also}
 

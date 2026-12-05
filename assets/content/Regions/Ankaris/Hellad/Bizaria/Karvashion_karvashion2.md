@@ -36,7 +36,7 @@ Karvashion has a stronger eastern character than the other League seats. [[affil
 
 ## Current Situation {#present}
 
-The caravansary masters pay tolls and gifts to the lord of the [[place-southrnmrch|Southern March]] to keep the Dunhara road open and its wells clean.
+The caravansary masters pay tolls to the village councils of the [[place-southrnmrch|Southern March]] and gifts to the landed lord [[being-vaskan|Vaskan]] to keep the Dunhara road open and its wells clean.
 
 ## See Also {#see-also}
 

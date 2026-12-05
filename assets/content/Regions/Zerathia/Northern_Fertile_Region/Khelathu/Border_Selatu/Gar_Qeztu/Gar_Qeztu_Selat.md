@@ -23,6 +23,10 @@ data:
 
 A cadet sent to the officer schools sees the selat's purpose in a morning: carts of grain going in toward the drill-grounds, chariots coming back out of them, and the schools on the ground between. Behind that stands the ordinary [[lore-khelathiclt|Khelathi]] country of villages, estates and temple lands, where farmers owe a share of the harvest and labor on the canals and the scribes are the one reliable ladder out of the fields. Here the grain they owe has an obvious customer.
 
+## Current Situation {#present}
+
+The drill-grounds and officer schools set the selat's season. Fodder for the chariot horses is short with the valley's grain, so the Halzi'a trims the drill-grounds' rolls before the schools', and the selat's tax stays in the selat to pay the instructors. The villages and temple estates still owe their share of the harvest, and the grain they owe has the garrison for its customer. The Halzi'a reads the letters that reach his graduates from court and lets them take the posts without saying whose they are. Word comes that Okharik horsemen are being courted, and the masters of the schools hold that riders bred for the saddle serve better than chariots.
+
 ## Settlements {#settlements}
 
 [[place-garqeztu|Gar-Qeztu]] (~4,900)

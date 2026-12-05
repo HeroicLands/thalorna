@@ -4,7 +4,7 @@ name: {full: Mesheget}
 type: being
 subType: npc
 description: "A politically astute Zabet, wife to a commander, who advances her family's interests through work of her own"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

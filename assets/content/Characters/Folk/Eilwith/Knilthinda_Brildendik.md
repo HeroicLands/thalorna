@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Knilthinda Brildendik is a 62-year-old woman of 5'5" and light build, with pale, wrinkled skin, long white hair worn loose and grey eyes. She sits very still when she recites and walks with a staff carved with the notches of the years she has spoken.
+Knilthinda Brildendik is a 62-year-old woman of 5'5" and light build, with pale, wrinkled skin, long white hair worn loose and gray eyes. She sits very still when she recites and walks with a staff carved with the notches of the years she has spoken.
 
 # Dossier {#dossier}
 

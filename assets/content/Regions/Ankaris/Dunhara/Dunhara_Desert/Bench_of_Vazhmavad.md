@@ -4,7 +4,7 @@ name: {full: Bench of Vazhmavad, en: [The Weighing-Bench]}
 type: affiliation
 subType: polity
 description: "The judging poets of the weighing-place, whose benches once weighed the tribes' disputes and whose oasis is now held by the poet Melkhur."
-tags: [draft]
+tags: []
 data:
   culture: dunhariclt
   templatePriority: null
@@ -35,6 +35,7 @@ data:
         Holder of the peace over the oasis in the season of a hearing, under the Dunhara Tribes' law; the warden's staff stands planted at the oasis edge, and its peace holds whether or not a warden stands beside it.
   seat: vzhmvd
   population: {actual: null}
+  territorial_population: {actual: 300}
   economy: []
   lore: [humanflk]
   parents: []
@@ -44,6 +45,8 @@ sohl: {system: {commonSkills: [dunharlng]}}
 ---
 
 The **Bench of Vazhmavad** is the company of judging poets at [[place-vzhmvd|Vazhmavad]], the weighing-place, an oasis of date palms on the southern circuit of the [[place-dunhardsrtrgn|Dunhara Desert]]. When two tribes of the [[affiliation-dunhartrbs|Dunhara Tribes]] bring their recitations in dispute, the poets of a third tribe sit on the low stone benches under the largest palm and weigh which memory is sound. The bench is the only body the oasis has, and it is held now by one of its own poets, [[being-mlkhr|Melkhur]].
+
+The three hundred counted at the oasis are the gathering at its peak, in the season of a hearing.
 
 ## Who Decides {#present}
 
@@ -59,7 +62,7 @@ A party comes to Vazhmavad as guests. The poets do not stop reciting to greet th
 
 The bench is as old as the custom it serves. The Dunhari keep their law in memory, and when two tribes' recitations disagreed, the poets of a third tribe sat under the great palm at Vazhmavad and weighed which memory was sound; the poets' own account of the custom has no beginning. Tribes sent their apprentices to the oasis to learn every tribe's recitations by listening, and the bench was held in common by the judging poets who sat on it, under the Truce-Warden's peace in the season of a hearing.
 
-Melkhur was one of those poets. He came to hold the oasis himself, its wells, its palms and its benches, and the poets who sit with him have recited other people's lines and weighed nothing since. Disputants who went to the bench after that, Torvash Shiradar's poets among them, came back empty or did not come back, and the tribes stopped bringing cases.
+Melkhur was one of those poets. He came to hold the oasis himself, its wells, its palms and its benches, and the poets who sit with him have recited other people's lines and weighed nothing since. Disputants who went to the bench after that, [[being-trvshshrdr|Torvash Shiradar]]'s poets among them, came back empty or did not come back, and the tribes stopped bringing cases.
 
 ## Hook
 

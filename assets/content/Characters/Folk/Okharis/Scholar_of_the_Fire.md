@@ -428,10 +428,10 @@ A Scholar of the Fire answers to the senior priests of the temple and serves the
 
 ## Plot Hooks
 
-1. [[scenario-shuremisadv|The Hearth Without Light]]: a Scholar of the Fire who has been put out of the Flame is at the Ash-Fold, the struck temple estate east of the First Flame.
+1. [[scenario-shuremisadv|The Hearth Without Light]]{.show}: a Scholar of the Fire who has been put out of the Flame is at the Ash-Fold, the struck temple estate east of the First Flame.
 2. **Two counts of one draw.** A Scholar of the Fire finds that the temple's register and a tribe's own tally of its dues differ, and wants strangers to carry the question to the tribe before the court hears of it.
 3. **Ashmarks in a feud season.** A Scholar of the Fire sent to give the ashmark at a remote clan's passages wants an escort across grazing that two clans are disputing.
 
 :::secret {title="The registers and the fire"}
-**For the GM:** In [[scenario-shuremisadv|The Hearth Without Light]], the Scholar of the Fire put out of the Flame found in the temple's records the order that sealed the shurem in the Ash-Fold's pens, said so aloud in the moot-hall and was put out of the Flame for it. The Scholar feeds the lightless fire beneath the granary and believes it will be the shurem's hearth.
+**For the GM:** In [[scenario-shuremisadv|The Hearth Without Light]]{.show}, the Scholar of the Fire put out of the Flame found in the temple's records the order that sealed the shurem in the Ash-Fold's pens, said so aloud in the moot-hall and was put out of the Flame for it. The Scholar feeds the lightless fire beneath the granary and believes it will be the shurem's hearth.
 :::

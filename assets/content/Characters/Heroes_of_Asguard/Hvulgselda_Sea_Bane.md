@@ -3,6 +3,7 @@ shortcode: hvlgsldsbn
 name: {full: Hvulgselda Sea-Bane, given: Hvulgselda, en: [Sea-Bane]}
 type: being
 subType: character
+description: "A sailor and warrior, a shipbuilder's daughter, who sails to win back the Ship of Thunder from sea giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, thrunvald: {rank: 1}}
   gender: female
   species: humanflk
-  born: 690.174
+  born: unknown
   height: 5' 10"
   weight: 150 lbs
   frame: heavy

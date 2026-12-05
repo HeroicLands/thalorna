@@ -23,7 +23,7 @@ The Pelwar no longer exist as a unified people. The name survives primarily as a
 and the earlier movement was not flight.
 
 The [[lore-flkkhazar|Khazari]] have never been able to feed themselves—a hold grows nothing and will
-not depend on an outside larder—so wherever they settled they needed farmers at the gate, and the
+not be supplied by strangers—so wherever they settled they needed farmers at the gate, and the
 Pelwar were the people they took. Peaceful, agricultural, patient and numerous, Pelwar communities were
 **brought** to hold-country across Ankaris and beyond it, to work land for lords who did not farm.
 

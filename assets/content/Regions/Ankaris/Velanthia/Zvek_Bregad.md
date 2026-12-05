@@ -35,8 +35,12 @@ The landing lies some hours' travel from the fort that watches it, and the bell 
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - Canoes come down the river at dusk and the one man on the watch at the landing sees them but is hours from the hill, so the bell and the fire are not yet lit, and the village is at its own work.
 - A fur hunter coming out of the margin by the river must pass the landing, and the canoes of a raiding party lie on the bank.
+
+:::
 
 ## See Also {#see-also}
 
@@ -58,5 +62,5 @@ The landing lies some hours' travel from the fort that watches it, and the bell 
 [[place-velanthrgn|Velanthia Region]]
 : the land the bank belongs to
 
-[[scenario-rlftrvgr|The Relief of Torvogor]]
+[[scenario-rlftrvgr|The Relief of Torvogor]]{.show}
 : a scenario: the quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes

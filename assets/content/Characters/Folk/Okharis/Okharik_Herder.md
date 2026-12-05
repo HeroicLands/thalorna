@@ -428,6 +428,6 @@ A herder answers to the household and the lineage, and through them to the clan'
 
 ## Plot Hooks
 
-1. [[scenario-shuremisadv|The Hearth Without Light]]: a young herder who has lost a household's cattle to the ash-ground at the Ash-Fold watches from the wall at noon and guides strangers across the cattle-ground for a share.
+1. [[scenario-shuremisadv|The Hearth Without Light]]{.show}: a young herder who has lost a household's cattle to the ash-ground at the Ash-Fold watches from the wall at noon and guides strangers across the cattle-ground for a share.
 2. **First on the valley.** Two herders of neighboring clans meet in a valley that each says is its clan's for the season, and one asks strangers to stand witness to which herd came first.
 3. **The tribute count.** A herder of an eastern clan drives the cattle the clan owes Bethua for grazing its grandfathers held free, and wants company on the road to the Bethuan posts, where the count is taken head by head.

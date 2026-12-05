@@ -4,7 +4,7 @@ name: {full: Kpalula Tribe, en: [The Kpalula]}
 type: affiliation
 subType: polity
 description: "The tribe of the Leopard King's Court, a large tribe by the forest's measure, whose leader is recognized by fear for as long as its neighbors' gifts keep coming."
-tags: [tribe, court, leopard-court, draft]
+tags: [tribe, court, leopard-court]
 data:
   templatePriority: null
   culture: bikoclt

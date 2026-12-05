@@ -83,16 +83,16 @@ The Wharves fear a low river and a burned granary, and the quarrel on the quays 
 [[affiliation-tolvan|Tolvan]]
 : the tax administration, whose customs-men keep the water-stairs
 
-[[scenario-sndbnthcrst|The Sand Beneath the Crust]]
+[[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}
 : a scenario of the granaries on the River Circle
 
-[[scenario-hlfwrdshrt|Half a Ward Short]]
+[[scenario-hlfwrdshrt|Half a Ward Short]]{.show}
 : a scenario set here
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
 # The Truth of the Wharves {#truth .secret}

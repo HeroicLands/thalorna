@@ -116,7 +116,7 @@ A silver casket sent up for the council is overdue, and its envoy with it. The L
 
 ## Hooks {#hooks}
 
-- **The overdue casket.** An envoy bearing a sealed casket for the great council is missing on the road, and the Lodge would welcome it found ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]).
+- **The overdue casket.** An envoy bearing a sealed casket for the great council is missing on the road, and the Lodge would welcome it found ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}).
 - **An invitation.** A scholar of high reputation, or a party that has earned Áelendan trust, is invited up as a guest, and the invitation says nothing of the terms.
 - **The cutter.** The Wardens at the Lodge want to know who cut the birch at the Felled Stand, and they want it asked outside the Lodge.
 - **The word from the Door.** The lone Warden at the Fen Door has sent a message by the beacon families of Lísere, and nobody who can carry it up to the Lodge before the passes open.
@@ -144,14 +144,14 @@ A silver casket sent up for the council is overdue, and its envoy with it. The L
 [[place-talve|Talve]]
 : The fog-hollow within sound of the Lodge
 
-[[scenario-sngwrttnnwx|A Song Written in Wax]]
+[[scenario-sngwrttnnwx|A Song Written in Wax]]{.show}
 : a scenario set here
 
-[[scenario-thprncssmmr|The Prince's Summer]]
+[[scenario-thprncssmmr|The Prince's Summer]]{.show}
 : a scenario set here
 
-[[scenario-smmrpsttrln|The Summer Past the Tree Line]]
+[[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}
 : a scenario set here
 
-[[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]
+[[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}
 : a scenario set here

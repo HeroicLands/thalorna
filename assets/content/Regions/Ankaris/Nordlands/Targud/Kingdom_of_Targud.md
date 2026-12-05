@@ -54,6 +54,8 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
@@ -110,7 +112,7 @@ Targud's kings come from the [Driskaruk]{.name data-type="affiliation/lineage"},
 - [Braldmil I]{.name data-type="being/npc"}, about 630 to 658, raised [[place-driskborg|Draskborg]] and the beacon line on the burned ground.
 - [Skruldmil III]{.name data-type="being/npc"}, about 686 to 700.
 - [Thraldvir]{.name data-type="being/npc"}, about 700 to 707, whose reign was the shortest in the line.
-- [Braldmil II]{.name data-type="being/npc"}, king since 707.
+- [[being-brldmldrskrk|Braldmil Driskaruk]], king since 707.
 
 Three kings in a generation is a hard run for a kingdom with three seats on Domsei, and the court at Tvalgard has learned to watch the men who stand closest to the present king. Braldmil II takes advice from his jester and denies it in public.
 
@@ -134,9 +136,17 @@ Targud strikes no coin. Where a deal is made in money, the money is [[lore-vylrn
 
 Targud is a kingdom on the wall. Raids from the Grukar come with the seasons, the frontier forts are manned by warriors on rotating duty mustered through [[place-tvalgard|Tvalgard]], and every free farmer takes his turn and goes home to land his neighbors have minded. Nobody in the kingdom reaches middle age without having stood the wall.
 
-The crown has changed hands often of late, a hard run for a kingdom with three seats on [[place-domsey|Domsei]]. [Braldmil II]{.name data-type="being/npc"} holds it now, and the court at Tvalgard watches the men who stand closest to him. He takes advice from his jester and denies it in public.
+The crown has changed hands often of late, a hard run for a kingdom with three seats on [[place-domsey|Domsei]]. Braldmil II holds it now, and the court at Tvalgard watches the men who stand closest to him. He takes advice from his jester and denies it in public.
 
 The watch holds knowledge of the Grukar that comes from patrols and survivors, and a border lord has no peace to buy from a nest or ransom to pay for a person taken in a raid. With the other four kingdoms Targud deals as an equal at the table on Domsei, and the one enemy it keeps is the one on its own border.
+
+## History {#history}
+
+Targud acclaimed its king in the generation of the acclamations, around 260 to 290, and the [Driskaruk]{.name data-type="affiliation/lineage"} kings held their hall at [[place-nulthgard|Nulthgard]] from then until 613. Skruldmil I, about 528 to 556, raised the first eastern watchtowers.
+
+In 604 a Grukar tribe in the marsh country raised a horde and drove it at the eastern farms, and in 613 the horde reached Nulthgard. The king's hirv and the bundi of the eastern districts held the ford at [[place-dvulgvangur|Dvulgvangur]] for three days so that the steadings behind them could empty west, and about eight hundred of them died there ([[lore-burningeast|The Burning of the East]]). Skruldmil II, about 604 to 630, moved the hall to [[place-tvalgard|Tvalgard]] and ordered every bundi onto the wall in turn, which is the fort-rotation the kingdom keeps. About 640 Braldmil I raised the fort at [[place-driskborg|Draskborg]] and a line of beacons across the burned ground, so that a raid seen on the frontier is known at Tvalgard the same night. The sword Vrellbrandur is said to predate the burning and to hang bound behind the king's seat at Tvalgard ([[lore-trgdahstry|Histories and Legends of Targud]]).
+
+Braldmil II has held the crown since 707, after the short reign of Thraldvir.
 
 ## See Also
 

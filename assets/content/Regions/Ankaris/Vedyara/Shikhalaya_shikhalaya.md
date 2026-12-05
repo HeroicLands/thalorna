@@ -112,6 +112,14 @@ Succession is hereditary and contested. The Maharava's eldest son is the presump
 
 The rest of the crown's household is the ordinary one of a Vedyari kingdom: the **Rojni** with her own revenues and voice, the **Yuvarava** given a province to learn on, **Montrins** who actually run the kingdom, the **Purohata** and the **Rajagorva**, the **Senapavi** of the host, **Dandanayekas** who keep the king's justice in the districts, the **Koshadyoksha** of the treasury, the **Dutsa** and the **Ganoka**.
 
+## Current Situation {#present}
+
+The crown's first concern is the next acclamation. The **Martial Council** and the **Priestly Court** do not agree who is to be acclaimed after the present Maharava, and each argues from the reign of Jvalasundi. The Council reads it as proof that acclamation is the Council's to give; the Court reads it as proof that the Council acts in the open season while the far chieftains can outvote the near ones. Both councils can sit together only in the open season, so the quarrel is fought over timing. The **Ganoka**'s hour for the heir's acclamation falls in the closed season by the computed year and a day into the open season by the sighted one, and whichever reckoning the crown takes decides which council sits.
+
+The crown still sells the date on the pass-token. A caravan crossing early profits and one crossing late waits a year, and the customs-house at Suryagarha is the kingdom's chief revenue. Beneath it the old quarrel over the rock is unsettled: the smithing clans lease silver and lapis from [[place-slvrgorges|the Silver Gorges]] straight to [[affiliation-mrchntclctvvdyr|the Merchant Collective]], and the Collective's foreman there has warned in writing, four times, that the new faces below the water-line are unsafe. A lease that falls due while the question of liability stands open leaves the clans holding the rock and not the risk.
+
+The Janpodas' garrison at [[place-sangrafort|the Sangra-fort]] is raised at every gathering and not acted on. Above the last shrine the guide-lineages of the Osket and the Hvarn keep their roads, and a warden who overrules a guide-mother does so once.
+
 ## Above the Shrines
 
 The crown does not govern above the last [[place-pssshrines|Pass-Shrine]]. The cols belong to [[affiliation-osketguides|the Osket]] and, on the eastern crossings, to [[affiliation-hvarnguides|the Hvarn]]. The guide-lineages hold their roads by descent, take roughly half the value of everything that crosses, and answer to no Shikhalayan warden on a question of weather. The clan-wardens of Suryadvar hold the warden-right by inheritance and answer to the Maharava in theory. In practice a warden who overrules a guide-mother does it exactly once.
@@ -125,6 +133,16 @@ Shikhalaya taxes every bale on entry and again on exit. The customs revenue keep
 What the customs-house at Suryagarha actually sells is the season. The pass is open for weeks and shut for months, everything that crosses in a year crosses in the same few weeks, and the token a caravan needs is cheap while the date written on it is at the crown's discretion. Early in the season is a profit and late in the season is a year's wait, and the kingdom's revenue is smaller than the value of that decision.
 
 The rock is another matter. Silver and lapis out of [[place-slvrgorges|the Silver Gorges]] go out under leases the hereditary smithing clans make directly with [[affiliation-mrchntclctvvdyr|the Merchant Collective]], on prerogatives the clans hold to be older than the royal charter. The crown's position is that the ore is the crown's and the arrangement a courtesy; the clans' position is that the crown was given the road on the understanding that the rock on either side of it was not part of the gift. Neither position has been tested, because a test would cost whichever side lost more than the quarrel is worth. So the crown collects on the road and not on the rock, and has for four generations. The charter is [[lore-passcharter|the Charter of the Pass-Road]], about 60 AF.
+
+## History {#history}
+
+The kingdom is the clans' creation. About 60 AF the clans of the northern highlands and the line of the Pass-Shrines chartered a king, Himabira, a chieftain of one of the clans, to stand at the throat of [[place-suryadvar|Suryadvar]] ([[lore-passcharter|the Charter of the Pass-Road]]). He was given the road, the duty of building a citadel across it, and the customs of the traffic. The hall of the Martial Council was raised beside the citadel, and the succession has needed the Council's acclamation from the first.
+
+The smithing clans of the Silver Gorges were working the rock before the charter, and they hold that the king was given the road and not the ore. The crown holds that the leases are a courtesy. The charter's wording has never been tested, and the crown has collected on the road and not the rock for four generations.
+
+About 260 the ushtakas of the great temple-complexes won a voice the charter had not given them, and the Priestly Court got its hall forty paces from the Martial Council's door. In the same years the Council acclaimed a younger brother over the expected heir, the first of the acclamations the kingdom remembers.
+
+About 590 a Maharava died suddenly in the open season, leaving a child son. The Priestly Court put forward a kinsman as regent, the Martial Council refused him and acclaimed the widow Jvalasundi, and she reigned in her own right until her son came of age and for some years after ([[lore-widowaccl|the Widow's Acclamation]]). Three reigns since have kept the present policy on [[place-gudesroad|the Guides' Road]]. The conch-door adventurer of about 320 ([[lore-conchdoor|the Conch-Door Incursion]]) came in over a col the kingdom does not hold.
 
 ## Relations
 

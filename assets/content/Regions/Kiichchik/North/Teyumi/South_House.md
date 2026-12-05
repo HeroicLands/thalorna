@@ -4,7 +4,7 @@ name: {full: South House, teyu: [kwatuhosa]}
 type: place
 subType: settlement
 description: "The South House: the great house at the mouth of a desert wash where every trader out of the south arrives first, and where the Keeper of the South Road decides what goes north."
-tags: [town, draft]
+tags: [town]
 data:
   culture: teyumiclt
   demonym: null
@@ -33,6 +33,8 @@ On the mesa above the house a signal fire stands ready. When a southern war part
 The Keeper of the South Road (_kwatuyo_) lives here, a man of the house's great-house kin. Every trader and pilgrim out of the desert is brought to him, fed once, and asked what he carries. The Keeper decides what goes north and at what price. Cacao, macaw feathers and copper bells go north from this house, and turquoise goes south. The Keeper speaks enough of the southern tongue to bargain in it, and the traders learn only the few words of the Teyumi Language that the house teaches them.
 
 What the traders say of the south is carried north along the roads, and the house hears first when a southern expedition is on the way. The other towns say that the South House has heard the south for so long that it has begun to sound like it. The house's own people say that somebody has to listen.
+
+## The Present {#present}
 
 This winter the Keeper's monopoly has a crack in it. A southern trader came up out of the desert by a western route to [[place-kenuvahosa|Kenuvahosa]], the Canal House on the lowland canals, sold his cacao and copper bells there, and went home with turquoise without ever coming to the South House. The Keeper has sent a runner (_ponuyo_) to the Canal House to ask why, and the canal chief has answered that a guest who comes to the door is fed.
 

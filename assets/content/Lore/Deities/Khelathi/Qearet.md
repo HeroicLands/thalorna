@@ -3,7 +3,7 @@ shortcode: qearetdty
 name: {full: Qe'aret}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

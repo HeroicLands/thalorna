@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Godstan Hardli is a 49-year-old man of 6'1" and heavy build, with light, weathered skin, greying black hair cropped to the scalp and grey eyes. He walks with a stiff left knee and wears his armor more often than his mantle.
+Godstan Hardli is a 49-year-old man of 6'1" and heavy build, with light, weathered skin, graying black hair cropped to the scalp and gray eyes. He walks with a stiff left knee and wears his armor more often than his mantle.
 
 # Dossier {#dossier}
 

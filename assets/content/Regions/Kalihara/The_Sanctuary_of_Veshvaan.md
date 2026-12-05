@@ -9,7 +9,10 @@ data:
   demonym: null
   lore: []
   parents: [klhrmassif]
-  population: {actual: null}
+  population: {actual: 900}
+  market: local
+  type: village
+  holder: the Ithakan
   packFolder: kalihara
   government: kalihara
   culture: kaliharanclt
@@ -18,9 +21,9 @@ data:
 
 ## Overview {#overview}
 
-Veshvaan is the oldest and largest of the sanctuaries of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[place-klhrcntnnt|Kalihara]]. It stands on a shoulder of [[place-klhrmassif|the Massif]], the mount in the middle of [[place-klhrlake|the Bowl Lake]], below the summit where [[place-sulvaan|the Warm]] stands. Like every sanctuary it is seminary, archive, workshop and working site at once, and it holds the most extensive archives of inherited procedure on the island. Its deepest rooms hold the oldest of the first records: the carved slabs and inscribed plaques that bear the island's first stone marks, each a sign that calls up, for a keeper who knows it, what the people had been given and the keepers recite. Only the silkan and the most senior kaan-thari see them.
+Veshvaan is the oldest and largest of the sanctuaries of the [[affiliation-tharivaan#the-ithakan|Ithakan]], the custodians of [[place-klhrcntnnt|Kalihara]]. It stands on a shoulder of [[place-klhrmassif|the Massif]], the mount in the middle of [[place-klhrlake|the Bowl Lake]], below the summit where [[place-sulvaan|the Warm]] stands. Like every sanctuary it is seminary, archive, workshop and working site at once, and it holds the most extensive archives of inherited procedure on the island. Its deepest rooms hold the oldest of the first records: the carved slabs and inscribed plaques that bear the island's first stone marks, each a sign that calls up, for a keeper who knows it, what the people had been given and the keepers recite. Only the silkan and the most senior kaan-thari see them.
 
-Veshvaan also keeps the island's count of years. Each sanctuary counts in [Tenth-Year Walk]{.name data-type="lore/custom"}s, and the custodians' count since the makers of the works departed is kept here.
+Veshvaan also keeps the island's count of years. Each sanctuary counts in [Tenth-Year Walk]{.name data-type="lore/custom"}s, and the custodians' count since, as the custodians reckon, their teachers departed is kept here.
 
 ## The Holding
 
@@ -34,6 +37,12 @@ From the sanctuary's terraces the whole of [[place-klhrbowl|the Bowl]] lies roun
 
 Veshvaan is reached only by water, half a day by boat from the eastern shore, and the boats are the Marivoel's. Nobody lands without the custodians' leave, and the custodians give it for teaching, for the councils they convene and for little else. No foreigner has visited Veshvaan, and most Kaliharans see it only across the water.
 
+## The Present {#present}
+
+The failing comes to Veshvaan as questions for its archive. The silkan convene here the councils that decide whether an inherited procedure may be adjusted against a work that is failing, and the kaan-thari are asked, more often each Walk, about works failing in ways no living kaan-vaar has seen. The Ring has trembled in each of the last two [Tenth-Year Walk]{.name data-type="lore/custom"}s, and the archive, which keeps the whole count of years, records no tremor in all its length.
+
+[[affiliation-silharicircle|The Sílhari Circle]] wants the slabs whose procedures have been lost read, and Veshvaan's deepest rooms hold the oldest of them, seen only by the silkan and the most senior kaan-thari. The rest of the custodianship holds that the procedures are to be kept as they were handed down, and Veshvaan keeps them, and keeps the slabs, exactly.
+
 ## See Also {#see-also}
 
 [[place-klhrmassif|The Massif]]
@@ -44,3 +53,6 @@ Veshvaan is reached only by water, half a day by boat from the eastern shore, an
 
 [[place-thalari|Thal-ari]] and [[place-mirthaan|Mirthaan]]
 : two other sanctuaries of the island
+
+[[scenario-apprchshold|The Approaches Hold]]{.show}
+: the campaign frame that reaches here

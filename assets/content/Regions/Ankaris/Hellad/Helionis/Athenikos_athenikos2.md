@@ -4,7 +4,7 @@ name: {full: Athenikos}
 type: place
 subType: settlement
 description: "A Helionite town in which each year is named for its Arsir and the assembly of citizens stays sovereign over the wealthy families who hold it."
-tags: [city-state, town, draft]
+tags: [city-state, town]
 data:
   demonym: null
   lore: []
@@ -49,3 +49,6 @@ The town's standing rests on the two hinterland towns it holds. [[place-rakiria|
 
 [[lore-helioniteclt|Helionite]]
 : the culture
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

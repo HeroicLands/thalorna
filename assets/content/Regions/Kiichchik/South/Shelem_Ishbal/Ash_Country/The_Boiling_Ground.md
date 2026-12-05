@@ -27,6 +27,10 @@ The geysers do not keep to their places. A vent that has thrown water every hour
 
 The crust at the edges of the basin holds crystals of yellow sulfur and pale salts, and returners bring them out by the sackful. The gate's storehouses buy them for the reagent-makers of the north, who grind them into powders for workings and medicines. A party that loads itself with crystals crosses the rest of the waste heavier than it should.
 
+## Converging Interests {#present}
+
+The basin boils as it always does, and the vents still open without warning. Every party bound deeper into the waste crosses it or pays four days to go around, and the returners cross in the hour after dawn, roped together and probing with staffs. Sulfur and salts come out of its edges by the sackful for the gate's storehouses, and the reagent-makers of the north buy them.
+
 ## See Also {#see-also}
 
 [[place-ashcountry|The Ash Country]]

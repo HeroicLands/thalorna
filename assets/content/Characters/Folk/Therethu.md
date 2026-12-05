@@ -4,7 +4,7 @@ name: {full: Therethu}
 type: being
 subType: npc
 description: "Master of Gar-Qelti, who buys timber exclusively from one supplier and has publicly defended her expertise against skeptics"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

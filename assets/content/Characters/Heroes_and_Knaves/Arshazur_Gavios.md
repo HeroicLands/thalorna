@@ -521,7 +521,7 @@ Lord Commander Mazitos of the Eastern March
 Lady Merchant [[being-mazhrelenaol|Mazhrelena Olkadakit]]
 : A wealthy merchant widow who provides supplies to the garrison and has developed a private relationship with Árshazur. She offers both material support and emotional companionship.
 
-A monastery of the eastern rite
+A monastery of the [[affiliation-eastrnrite|Eastern Rite]]
 : A brotherhood that provides counsel and spiritual support to soldiers scarred by war. Árshazur attends irregularly but finds their refusal to judge helpful.
 
 ### Enemies

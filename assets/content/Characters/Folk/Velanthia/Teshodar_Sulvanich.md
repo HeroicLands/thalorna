@@ -90,7 +90,7 @@ He knows what every house owes and is owed, and both sides trust his arithmetic.
 
 ### Weaknesses
 
-Both sides watch for the day he favors the other, and his own house's paper makes him a party.
+Both sides watch for the day he favors the other, and his own house trades on both sides of the quarrel he presides over.
 
 ## Social
 

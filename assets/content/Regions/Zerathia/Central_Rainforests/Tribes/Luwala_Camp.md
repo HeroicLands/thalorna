@@ -4,7 +4,7 @@ name: {full: Luwala Camp}
 type: place
 subType: settlement
 description: "The last river camp on the Dark River below the drowned plain, where the bark boats of the dead are launched and every boat bound upriver is stopped."
-tags: [camp, rainforest, draft]
+tags: [camp, rainforest]
 data:
   demonym: null
   lore: []

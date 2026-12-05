@@ -23,6 +23,10 @@ data:
 
 This is the country of the southern gold-road, and everything on it is arranged around the road. The mines feed it, the caravan-stations are strung along it, and the tribute-collectors work from it. Beside it the ordinary [[lore-khelathiclt|Khelathi]] villages, estates and temple lands raise what the road's traffic eats, and the farmers owe their share of the harvest and labor on the canals as they do anywhere in the empire; the difference is that here the nearest customer is a caravan.
 
+## Current Situation {#present}
+
+The gold-road is counted, taxed and escorted, and the counting is where the selat's quiet resistance lives. Every load is weighed at the seat, the Halzi'a's share and the crown's in the same house, and the figure sent north is low for the road's traffic. When the capital's clerks remark on it, the Halzi'a answers with the garrison's weights. The temple of Saq'aru keeps the assayers' ledger. The caravans still arrive, escorted, because gold is what the factions at court want most.
+
 ## Settlements {#settlements}
 
 [[place-wagaru|Wagaru]] (~5,100)

@@ -115,6 +115,8 @@ The secretary of a Nartunese priest-noble, briefing a visiting Vilérian envoy b
 
 Its people practice the Aureldian faiths with an intensity that makes even Vilérian priests uncomfortable, and they regard the kingdom as the true spiritual heir of Vilérian civilization, purified of the empire's corruption. They speak an archaic dialect of [[skill-vylarilng|Vilari]], and every rite in the kingdom is said in the kingdom's older ritual dialect, which keeps sounds the empire's speech has lost. Every dedication on a temple wall is cut in the runes of [[skill-thrvrknscrpt|Tharavarkon]], and a priest who cannot read them cannot serve.
 
+The holy city of Nartun holds about 2.4 percent of the kingdom's two and a half million people. The empire's urban share is about 6 percent with Orzara counted, and the kingdom stays below it because nearly everyone else lives in villages and on the temple estates of the forest, where the temples hold the land through their priors.
+
 ### The Holy Mother and the King
 
 The kingdom has two heads, and the higher one wears no crown. The Holy Mother is the high priestess of Nartun, chosen for life by the high priests of the holy city from among themselves and always a woman, because the kingdom holds that a sovereign is born to the throne from a mother's hand. She sits in the [Mother's Hall]{.name data-type="place/structure"} at the top of the holy city. The king's hall stands on the terrace below it, and the whole kingdom reads that arrangement as a statement of rank.

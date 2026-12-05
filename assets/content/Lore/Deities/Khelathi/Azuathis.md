@@ -3,7 +3,8 @@ shortcode: azuathisdty
 name: {full: Azu'athis}
 type: lore
 subType: deity
-tags: [draft]
+description: "The Devouring Shadow, the primordial chaos the Khelathi fear, propitiate and ward against, thrown down by the sun each night."
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

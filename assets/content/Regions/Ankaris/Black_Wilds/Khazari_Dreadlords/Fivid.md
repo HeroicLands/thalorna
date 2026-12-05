@@ -6,7 +6,6 @@ subType: npc
 description: "A Khazár woman of Clan Lummáv, archivist of the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [scholar]

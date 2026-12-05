@@ -4,7 +4,7 @@ name: {full: Veridon}
 type: place
 subType: settlement
 description: "A small village of the Bizarian hinterland that lives off the fortified compound of the Iron Wolves Company just outside it."
-tags: [village, draft]
+tags: [village]
 data:
   demonym: null
   lore: []
@@ -36,5 +36,5 @@ The company is the village's employer, its customer and its protection, and it i
 [[being-trvrnrvrdn|Taverner of Veridon]], [[being-irnwlvsswrn|Iron Wolves Sworn Member]], [[being-irnwlvsffcr|Iron Wolves Officer]]
 : the keeper of the house where the company drinks, and the company's members and officers
 
-[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]
+[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]{.show}
 : the adventure of an old herdswoman who sits at the company's gate naming the people of Trianthion while a League official hears her claim in the village

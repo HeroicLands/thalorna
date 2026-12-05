@@ -91,5 +91,5 @@ The war began with Mórezan's raid about 556 AF ([[lore-malnebris|The First Grea
 [[affiliation-kraveldo|Kraveldo]]
 : a coast company under contract to a baron of the March this season
 
-[[scenario-greenbough|The Green Bough]]
+[[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March at the thaw

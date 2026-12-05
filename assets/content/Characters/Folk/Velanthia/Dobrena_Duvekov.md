@@ -54,7 +54,7 @@ Dobrena Duvekov is a 37-year-old woman who stands 5' 7" tall and is of heavy bui
 
 # Dossier {#dossier}
 
-**Age 37. Miller of [[place-dbrvsh|Dobravesh]]. Wants her stones dressed before the harvest rush.**
+**Age 37. Miller of [[place-dbrvsh|Dobravesh]]. Wants a sound runner stone before the harvest rush.**
 
 Dobrena Duvekov runs the mill on the river below Dobravesh and grinds for the growers of the villages around it. She weighs each sack before it goes under the stone and again when the flour comes out, and writes both numbers on a tally-stick in front of the grower.
 

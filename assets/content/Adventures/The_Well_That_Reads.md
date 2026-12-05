@@ -4,14 +4,14 @@ name: {full: The Well That Reads}
 type: scenario
 subType: adventure
 description: "Beneath a desert cliff a dry well answers any question for a price paid in blood, and someone in the city has been listening."
-tags: []
+tags: [gm]
 data:
   parents: []
-  locations: [peldenderal]
-  cast: []
+  locations: [peldenderal, oasishirvn]
+  cast: [nurmelul, qeshumor, yelune]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -19,7 +19,7 @@ Something at the bottom of a shaft trades secrets for blood, and the hidden prie
 
 ## Overview {#overview}
 
-Under the cliff of [[place-oasishirvn|Shirvan]], the dry well of [[place-peldenderal|Peshdenderat]] answers questions for blood. The thing that answers, the [Tally]{.name data-type="being/creature"}, is a seam of [[lore-theshadow|the Shadow]] that rose through a hundred and forty fathoms of rock to the surface of a burned archive and learned to read. It sells what it reads. [Nurmelul]{.name data-type="being/npc"}, the hidden Shekhul, buys the quarter's safety from it. [Qeshumor]{.name data-type="being/npc"}, a fire-warden of the [Ozhmarod]{.name data-type="affiliation/polity"}, buys the Tellumi's secrets from it, without knowing that his supplier sells to the other side as well. Neither knows the other comes to the well.
+Under the cliff of [[place-oasishirvn|Shirvan]], the dry well of [[place-peldenderal|Peshdenderat]] answers questions for blood. The thing that answers, the [Tally]{.name data-type="being/creature"}, is a seam of [[lore-theshadow|the Shadow]] that rose through a hundred and forty fathoms of rock to the surface of a burned archive and learned to read. It sells what it reads. [[being-nurmelul|Nurmelul]], the hidden Shekhul, buys the quarter's safety from it. [[being-qeshumor|Qeshumor]], a fire-warden of the [Ozhmarod]{.name data-type="affiliation/polity"}, buys the Tellumi's secrets from it, without knowing that his supplier sells to the other side as well. Neither knows the other comes to the well.
 
 The adventure runs over two days and a night. The first day is the quarter and the stair, the night is the descent, and the second day is the vault and the reckoning in the market. The rain in the uplands sets a clock on the lower galleries. The bypass notes carry play on when the party skips a scene or takes a shortcut.
 
@@ -27,14 +27,14 @@ The adventure runs over two days and a night. The first day is the quarter and t
 
 - **The thief.** A water-master of the Tellumi quarter, a dry man with ink under his nails and a habit of looking over his shoulder at doorways, offers a contract to burgle the lower gallery. It is the only place in the city the Ozhmarod do not search, and he wants a ledger taken from it. He does not say whose, and he pays half in advance in a coin that is warm from his hand.
 - **The mercenary or common soldier.** An Ozhmarod captain hires a party to guard a fire-warden on a night watch, without telling them it is a descent into the cliff. He gives each hireling a lamp, a cloak and a short oath to the Flame, and tells them that the warden has been robbed. The warden, when they meet him, says nothing of the sort.
-- **The leader.** An envoy of the [House of Shirvan]{.name data-type="affiliation/lineage"} in the [[place-amradadrgn|Amradad Region]] needs a captain to find who sells the quarter's secrets and, if possible, to stop him. The envoy is a plump, tired man who has already lost two couriers on the road. He has a theory, and the theory is wrong in an interesting way.
+- **The leader.** An envoy of the [[affiliation-hseshirvan|House of Shirvan]] in the [[place-amradadrgn|Amradad Region]] needs a captain to find who sells the quarter's secrets and, if possible, to stop him. The envoy is a plump, tired man who has already lost two couriers on the road. He has a theory, and the theory is wrong in an interesting way.
 - **The lone wanderer.** The wanderer's own secret, a name, a crime or a debt, is known to a stranger in the market, who names the price of silence in drops of blood. The stranger is a dark-haired woman with a clean cloth tied round her left hand. She says it is a courtesy and that the price is the same for everyone.
 
 ## Scene One: The Pilgrim Stair
 
 **Purpose.** Get the party into the cliff, and show the quarter's discipline.
 
-**Situation.** The old stair begins in a Tellumi courtyard behind a water-gate. The courtyard is small, swept and shaded by a single date palm, and the air beyond the gate is cooler than the street by a visible margin. The gate is locked and guarded by [Yelune]{.name data-type="being/npc"}, a water-master in her fifties with a keyring at her belt and a cousin on the Ozhmarod payroll. She says the stair is closed for repairs. Beyond her, the steps descend into dark that smells of wet limestone and old lamp-smoke. It has rained in the uplands, and from the throat of the stair comes the low note of water finding its way into the lower bays.
+**Situation.** The old stair begins in a Tellumi courtyard behind a water-gate. The courtyard is small, swept and shaded by a single date palm, and the air beyond the gate is cooler than the street by a visible margin. The gate is locked and guarded by [[being-yelune|Yelune]], a water-master in her fifties with a keyring at her belt and a cousin on the Ozhmarod payroll. She says the stair is closed for repairs. Beyond her, the steps descend into dark that smells of wet limestone and old lamp-smoke. It has rained in the uplands, and from the throat of the stair comes the low note of water finding its way into the lower bays.
 
 **NPCs and threats.** Yelune is stubborn and afraid. She protects the priest because her husband gave blood to the well and she cannot bear to learn what it cost. She does not hide her fear; her hand goes to the keyring whenever the party moves, and she keeps the key to the third bay on a separate cord inside her dress. Behind her stand four men of the quarter with clubs, who are not soldiers. They are ferrymen, drovers and a barber, and they would rather be anywhere else, but each has a household on the ledger. The flood is the other guardian: after rain the lower galleries fill in the time it takes to climb out of one, and the water comes in black and without a sound.
 

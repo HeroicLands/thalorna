@@ -6,7 +6,6 @@ subType: settlement
 description: "The sealed city of the Khazari, cut into the cliff of a mountain valley around seven spurs finished as towers, intact, in good order and the tomb of the thirty thousand who died in it."
 tags: [mountain, sacred]
 data:
-  pack: gm-journals
   demonym: null
   lore: [flkkhazar]
   parents: [ankrscntnnt]
@@ -37,7 +36,7 @@ From the valley floor the city is a cliff. The seven towers read as seven ribs o
 Every Khazari hold knows where the city stands and keeps it from everyone outside the rock. Each keeps the account of the fall in its working archive and reads it in the deep at intervals, and none speaks of the city to an outsider: pressed, a Khazár declines to answer, and none has ever said it did not happen. The holds' doctrine is that the city is not to be disturbed, ever, and that anyone who finds it, speaks credibly of having found it, or gathers the means to open it is a problem the Deep Folk solve quietly and completely.
 :::
 
-The Senali saw the city while it lived, and their songs carry pieces of it at three and four removes into human hands. The Osket of the western and central crossings know nothing of it. No register of [[place-pssshrines|the Pass-Shrines]] and no Vedyari temple record names it.
+The Senali saw the city while it lived, and their songs carry pieces of it at three and four removes into human hands. No human register names it.
 
 ## The Present {#present}
 

@@ -46,4 +46,5 @@ The sanctuary is the seat of the [[affiliation-ctysttshlns|City-States of Helion
 - [[lore-firstgames|The First Games]]—the meeting that made the sanctuary
 - [[affiliation-ctysttshlns|City-States of Helionis]]—the offices and the herald
 - [[place-helionis|Helionis]]
-- [[scenario-gmssnsnctry|The Games Season at the Sanctuary]]—the herald chosen to speak the truce words is found dead at the altar on the morning the Games open
+- [[scenario-gmssnsnctry|The Games Season at the Sanctuary]]{.show}—the herald chosen to speak the truce words is found dead at the altar on the morning the Games open
+- [[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}—the campaign frame for the year that follows that death, from the Games to the closing of the sea lanes

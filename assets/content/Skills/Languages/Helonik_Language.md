@@ -6173,6 +6173,13 @@ data:
     - {name: Thérisira, tongue: bethuan, built: [théris-, -ira]}
     - {name: Ághrira, tongue: bethuan, built: [ághr-, -ira]}
     - {name: Ghimarira, tongue: bethuan, built: [ghimar-, -ira]}
+    - {name: Ghánadis Basiros, tongue: helonic}
+    - {name: Thábilos Yássiros, tongue: helonic}
+    - {name: Ághranes Ramikos, tongue: helonic}
+    - {name: Namidrós Afiros, tongue: helonic}
+    - {name: Kumethis Agóranides, tongue: helonic}
+    - {name: Ghígnirion Tázines, tongue: helonic}
+    - {name: Órasima Khalivras, tongue: helonic}
   retired:
     - {form: Altinkale, instead: Krusteikhos, why: a town named with an Earth phrase}
     - {form: Altinkalan, instead: Krustéikhian, why: the demonym of a retired name}

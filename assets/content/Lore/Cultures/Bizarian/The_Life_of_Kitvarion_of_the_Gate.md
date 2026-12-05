@@ -4,7 +4,7 @@ name: {full: The Life of Kitvarion of the Gate}
 type: lore
 subType: literature
 description: "The Life the monks of Argirteikhos read on the day of their gate-stander: a muleteer's son who counted the trains, the ledger he kept at the east gate, the true count of the grain through the Two Winters, the names of the second winter's dead written into a book the house keeps sealed, the clause he read aloud at the foot of the Vilérian Steps, and the garrison that bought his keeping."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore
@@ -22,7 +22,7 @@ data:
 # terran_analog: "Byzantine saints' lives in the elevated style, with the hagiographer's prologue of unworthiness, the sign in childhood, the ascetic feat and the miracles at the tomb; the stylites and the desert fathers, for endurance as the saint's victory; and the monastic chronicle of a frontier house that records what crosses the border."
 ---
 
-**The Life of Kitvarion of the Gate** is the Life the monks of the eastern rite at [[place-argyrteikhos2|Argirteikhos]] read aloud in their refectory on the day their gate-stander died, and lend, with the house's seal, to any monastery of the rite that asks to copy it. It is a Life in the high style, written in the long sentences of the rite's chroniclers by a monk of the house who did not know the saint, and it says so; he wrote it from the gate-book [Kitvarion of the Gate]{.name data-type="being/npc"} kept, from what the house remembered, and from what the garrison told. It is the house's account of [[lore-heladcitadel|the Siege of the Silver Citadel]] (the Two Winters), when the Silver Citadel held against the legions, and of the man the house holds to have outlasted them.
+**The Life of Kitvarion of the Gate** is the Life the monks of the [[place-eastgatehse|House of the East Gate]], a monastery of the [[affiliation-eastrnrite|Eastern Rite]] at [[place-argyrteikhos2|Argirteikhos]], read aloud in their refectory on the day their gate-stander died, and lend, with the house's seal, to any monastery of the rite that asks to copy it. It is a Life in the high style, written in the long sentences of the rite's chroniclers by a monk of the house who did not know the saint, and it says so; he wrote it from the gate-book [Kitvarion of the Gate]{.name data-type="being/npc"} kept, from what the house remembered, and from what the garrison told. It is the house's account of [[lore-heladcitadel|the Siege of the Silver Citadel]] (the Two Winters), when the Silver Citadel held against the legions, and of the man the house holds to have outlasted them.
 
 The house keeps the gate-book still, in the cell above the east gate where it was written, and keeps beside it a second book that it does not open, which the Life describes and does not quote. **Kitvarion** is the name the house gave him at his taking-in: _kitvar_ is a ledger, and the name says what the brothers already called him. The name his mother gave him is in the city's register, and the Life does not use it. The legate who took the city and the prefect who first sat with its council are left unnamed, as the house leaves them. The Life calls the commander of the Citadel by his name, [Mathirkar Gheranikot]{.name data-type="being/npc"}, and calls the steppe peoples beyond the pass only that, since it names no one it cannot place.
 
@@ -98,7 +98,7 @@ The book of the second winter's dead is the second book in his cell. He sealed i
 
 At the end of the second winter the commander sent down to the legions to ask for terms, and the legate gave terms, and the commander sent the terms down again to be written fair and sealed. The legate's scribes wrote in the tongue of the [[affiliation-vylarinmpr|empire]] and the city's in its own, and the commander asked the house for a reader who could read both aloud before the seals went down, as a scribe reads a bond aloud before it is sealed, so that no man sealed what he had not heard. The abbot sent Kitvarion, who had learned the imperial letters from the papers of the western merchants that crossed the gate before the war.
 
-He went down the ramp the legions had built, which the children of the city now call the [Vilérian Steps]{.name data-type="place/site"} and play on, and into the legate's camp, with the commander's envoy and two soldiers of the garrison, and was given the two copies, and read them aloud: first the city's, in its own tongue, and then the legate's, in the empire's, clause by clause, to the legate and the envoy and the officers of both sides, standing.
+He went down the ramp the legions had built, which the children of the city now call the [[place-vilerianstps|Vilérian Steps]] and play on, and into the legate's camp, with the commander's envoy and two soldiers of the garrison, and was given the two copies, and read them aloud: first the city's, in its own tongue, and then the legate's, in the empire's, clause by clause, to the legate and the envoy and the officers of both sides, standing.
 
 The city's copy said that the city kept its walls and its own garrison. The legate's copy said that the city kept its walls and a garrison.
 
@@ -158,6 +158,9 @@ Here ends the Life of Kitvarion of the Gate, the exact, the gate-stander, the on
 
 [[place-nykhtion|Nikhtion]]
 : the city of the dead, where the garrison keeps his chamber
+
+[[place-eastgatehse|House of the East Gate]]
+: the house that keeps the gate-book and reads the Life
 
 [[lore-byzarianclt|Bizarian]]
 : the account settled aloud on the bed, and the dread of the account no one keeps

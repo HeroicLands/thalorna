@@ -75,7 +75,7 @@ The decline is written in the same stones ([[lore-empirdclne|The Decline of the 
 [[place-alyssar|Alessar]]
 : where Lentora's appeals are heard
 
-[[scenario-rdtsrks|The Road to Soraks]]
+[[scenario-rdtsrks|The Road to Soraks]]{.show}
 : a scenario set here
 
 # The Truth of Lentora {#truth .secret}

@@ -4,7 +4,7 @@ name: {full: Chelvazeon Pedinikot, en: [Elder Chelvazeon Pedinikot]}
 type: being
 subType: npc
 description: The respected elder of Samarina Oreinikot's herding commune and unofficial keeper of pastoral traditions.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Commune Elder
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: male
   species: humanflk

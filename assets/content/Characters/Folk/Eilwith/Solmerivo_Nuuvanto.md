@@ -35,7 +35,7 @@ data:
 # Appearance {#appearance}
 
 Solmerivo Nuuvanto is a man of 928 years who stands 6'2" tall and is of medium build, broad in the
-shoulder for a Senalo. His black hair is tied up out of the way, his eyes are grey, and his light skin
+shoulder for a Senalo. His black hair is tied up out of the way, his eyes are gray, and his light skin
 is smooth, though his hands are stained green-brown to the wrist from bark and sap. He wears a leather
 apron over plain wool, and he smells of cut wood.
 

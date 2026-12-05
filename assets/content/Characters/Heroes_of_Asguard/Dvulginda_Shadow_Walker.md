@@ -3,6 +3,7 @@ shortcode: dvlgyndshdwwlkr
 name: {full: Dvulginda Shadow-Walker, given: Dvulginda, en: [Shadow-Walker]}
 type: being
 subType: character
+description: "A thief and spy who steals the Crown of Ages from a jarl's vault."
 tags: [hero, heroes-of-asguard, unguilded, underworld]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, velgrimur: {rank: 1}}
   gender: female
   species: humanflk
-  born: "692.80"
+  born: unknown
   height: 5' 2"
   weight: 132 lbs
   frame: light

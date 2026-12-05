@@ -298,7 +298,7 @@ Beyond the Clearance, along the River Vilaris and well apart from the Necropolis
 
 A short way beyond the city, set apart from the living on the open plain, sprawls the [[place-necropolisorzara|Necropolis]]—a vast city of the dead that has grown for as long as Orzara itself. A metropolis of nearly a million souls produces a great many corpses, and the Necropolis is the answer to them: mile upon mile of tombs, mausolea, grave-terraces, and memorial avenues, ranked by wealth from the marble house-tombs of the senatorial families down to the pauper-trenches of the destitute, with Orzoi entombed in monuments visible from the city's edge.
 
-It is tended jointly by two priesthoods that, anywhere else, would have little to say to one another: the Aureldian clergy of the [[affiliation-selmoros|Faith of Sélmoros]], who serve [[lore-selmorosdty|Sélmoros]], the Silent Judge, and the Asguardian clergy of [[affiliation-nahild|Nahild]]. Their shared custody of the dead is the root of the surprising power of Nahild's faith in the capital. The Necropolis is a city in its own right—with its own watch, its own quiet economy of funerary trades, and its own silent avenues—and the rumors of what the Náhild-priests keep, and tend, in its deeper vaults are enough that even bold Orzarans speak of the place with lowered voices.
+It is tended jointly by two priesthoods that, anywhere else, would have little to say to one another: the Aureldian clergy of the [[affiliation-selmoros|Faith of Sélmoros]], who serve [[lore-selmorosdty|Sélmoros]], the Silent Judge, and the Asguardian clergy of [[affiliation-nahild|Nahild]]. Their shared custody of the dead is the root of the surprising power of Nahild's faith in the capital. The Necropolis is a city in its own right—with its own watch, its own quiet economy of funerary trades, and its own silent avenues—and the rumors of what the Nahild-priests keep, and tend, in its deeper vaults are enough that even bold Orzarans speak of the place with lowered voices.
 
 ## At a Glance
 
@@ -358,5 +358,5 @@ The city began on [[place-antel|Antel]], the Old Hill, where the [Vilérian Repu
 - [[affiliation-ordoarcanis|Thordimalon]]—the arcane order on display here
 - [[place-midhalnrgn|Midhalión]]—the region
 - [[place-worldthlrn|The World of Thalorna]]
-- [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]—the campaign frame of the debt and the succession
-- [[scenario-sndbnthcrst|The Sand Beneath the Crust]]—a scenario set here
+- [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}—the campaign frame of the debt and the succession
+- [[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}—a scenario set here

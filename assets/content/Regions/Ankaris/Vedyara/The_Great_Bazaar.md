@@ -30,6 +30,10 @@ The Bazaar's second rule is that a trade done under the roof is done in the open
 
 The open floor also makes the Bazaar the best place in southern Vedyara to hear something. Every Kulena keeps a man there who buys nothing.
 
+## The Present {#present}
+
+The crown holds the Bazaar as the tenth district and is not a bidder: it takes the market dues and the assay fee, checks its weights aloud against the standard at the turn of every season, and assays every parcel of rough stone before it may be offered. The assay is recorded, and the record is what the buyer is buying. The [Nine Houses]{.name data-type="affiliation"} buy and bid against each other here and carry what they buy home to cut. Prices are cried and every trade is done within hearing of anyone standing under the roof, so a foreign factor with no house, quarter or charter may buy on the floor exactly as a **Kulena** may. Every Kulena keeps a man there who buys nothing, and the floor is the best place in southern Vedyara to hear something.
+
 ## See Also {#see-also}
 
 [[place-chendrapur2|Chendrapur]]

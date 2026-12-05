@@ -4,7 +4,7 @@ name: {full: Chirnaleon Validek, en: [Captain Chirnaleon Validek, Captain Chirna
 type: being
 subType: npc
 description: Captain and leader of a slavering organization operating throughout the Bizarian League, who has marked Fileze Stenikot for death.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Trafficking Syndicate Captain
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

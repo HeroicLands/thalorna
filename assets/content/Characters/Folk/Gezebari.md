@@ -4,7 +4,7 @@ name: {full: Gezebari, khel: [geze]}
 type: being
 subType: npc
 description: "A merchant-prince dealing in fine goods, whose caravans move what the capital's houses want and cannot get elsewhere"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

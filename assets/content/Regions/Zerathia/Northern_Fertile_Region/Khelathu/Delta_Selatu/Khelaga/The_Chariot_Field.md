@@ -43,6 +43,10 @@ A Reading held at the edge for the unnamed quiets the field for the night it is 
 
 The chariot corps broke here against a Vilérian army in 2487 ST (377 AF), and the field is the third blood-field in Khelathi memory and the only thin one ([[lore-vylconquest|the Vilérian Conquest]], [[lore-akhpriestthr|The Priests' Thrones]]).
 
+## What Is There Now {#present}
+
+Boatmen do not moor on the western shore of the western channel. On the anniversary and on any night when the water stands, the hunters cross into the world and kill, and a body found at the edge in the morning is something the town has seen. Each year the chariot families set lamps afloat at dusk along the channel for their dead, and the Vilérian pit lies on the same bank under the mound the reeds have taken. Vilérian envoys ask leave to visit their own dead, and the court treats the request as a lever. A Reading held at the edge quiets the field for the night it is held and no longer.
+
 ## Hooks {#hooks}
 
 - **The Vilérian request.** An embassy wants its dead raised for an honorable burial, and the court wants the price to be [[affiliation-mtrrchybth|Bethua]]. The priests of [[affiliation-selmoros|Sélmoros]] who would place the dead in the god's keeping would quiet one bank, and not the other.

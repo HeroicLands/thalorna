@@ -4,7 +4,7 @@ name: {full: Morola Tribe, en: [The Morola]}
 type: affiliation
 subType: polity
 description: "A gorge-folk tribe that holds the landings where the Old River cuts through the highland spurs, and carries canoes and cargo around the rapids for a share."
-tags: [tribe, gorge-folk, portage, draft]
+tags: [tribe, gorge-folk, portage]
 data:
   templatePriority: null
   culture: gorgfolkclt

@@ -7,12 +7,13 @@ description: "The largest of the copying towns of the middle Sarveda, whose Scri
 tags: [town, river, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 4200}
   market: local
   type: town
   government: mddlsrvdjnpd
+  culture: vedyariclt
   packFolder: vedyara
   notes: "The largest of the copying towns of the middle Sarveda, whose Scribes' Shrena sets the rate for a finished page across the subcontinent."
 ---
@@ -31,6 +32,14 @@ Its standing quarrel is over illumination. The older masters hold that a commiss
 
 Palm-leaf comes up from the forest country in bundles of five hundred. Lamp-black, orpiment, lac and gall come in by river, and the ink-makers' street is the worst-smelling in the town. What goes out is books, and a little of the cotton the surrounding villages grow.
 
+## Who Leads It {#who-leads}
+
+[[being-lipivanpatr|Lipivan Patrasen]] is a senior master of the Scribes' Shrena and its strictest examiner. He leads the older masters in the quarrel over illumination.
+
+## The Present {#present}
+
+The Scribes' Shrena takes commissions from temples, courts and academies the length of the subcontinent and sets the rate for a finished palm-leaf page in four hands and two scripts. It examines its own masters and licenses nobody else to teach, and a copyist who works outside it is not stopped and is not paid the shrena rate. About one adult in five can read. The shrena's standing quarrel is over illumination: the older masters hold that a hand drawing attention to itself has failed at the work, and the younger take illuminated commissions anyway, because a court pays four times the plain rate and will wait two years for one. Palm-leaf comes up from the forest country in bundles of five hundred, lamp-black, orpiment, lac and gall come in by river, and the ink-makers' street is the worst-smelling in the town. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}.
+
 ## See Also {#see-also}
 
 [[place-vedyarargn|Vedyara]]
@@ -39,5 +48,8 @@ Palm-leaf comes up from the forest country in bundles of five hundred. Lamp-blac
 [[place-sarvedarivr|The Sarveda]]
 : the river of the copying country
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here
+
+[[being-lipivanpatr|Lipivan Patrasen]]
+: a senior master of the Scribes' Shrena

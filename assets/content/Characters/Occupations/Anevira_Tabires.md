@@ -4,7 +4,7 @@ name: {full: Ánevira Tabires}
 type: being
 subType: npc
 description: "A tentmaker of Thirenae who stitches decorative tents for farmers, merchants and travelers in her late father's shop."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

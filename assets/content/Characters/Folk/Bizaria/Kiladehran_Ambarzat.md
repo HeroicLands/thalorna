@@ -4,7 +4,7 @@ name: {full: Kiladehran Ambarzát, en: [Lady Kiladehran Ambarzát]}
 type: being
 subType: npc
 description: A lady of House Genumáhr who has become something of a mentor to Ghofa Kepikot.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant-princess
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [argyrteikhos2]
   affiliations: {}
   gender: female
   species: humanflk
@@ -42,4 +42,4 @@ Kiladehran Ambarzát is a 60-year-old woman who stands 5'10" tall with a heavy b
 
 # Dossier {#dossier}
 
-Kiladehran Ambarzát is a lady of [House Ambarzát]{.name data-type="affiliation/lineage"}, a prominent merchant-prince family of the [[affiliation-byzarianlg|Bizarian League]]. She has become something of a mentor to [[being-zenskpkt|Ghofa Kepikot]], whom the family employs regularly to train and maintain its falconry birds.
+Kiladehran Ambarzát is a lady of House Ambarzát, a prominent merchant-prince family of the [[affiliation-byzarianlg|Bizarian League]]. She has become something of a mentor to [[being-zenskpkt|Ghofa Kepikot]], whom the family employs regularly to train and maintain its falconry birds.

@@ -247,7 +247,7 @@ Dusk Swifts feed in the forest by day, over the canopy and along the terrace mar
 
 ## Key Behaviors
 
-Through the day the birds scatter to feed on the insects of the forest. In the last of the light each flock gathers at a landmark ridge and flies down to its gardens as one body, so tight that it shows as a single dark streamer. A flock that is disturbed on the way home thickens and swerves round the danger, and a flock that is attacked in numbers goes for the eyes.
+Through the day the birds scatter to feed on the insects of the forest. In the last of the light each flock gathers at a landmark ridge and flies down to its gardens as one body, so tight that it shows as a single dark streamer. A flock that is disturbed on the way home thickens and swerves around the danger, and a flock that is attacked in numbers goes for the eyes.
 
 ## What the Islanders Do
 
@@ -278,7 +278,7 @@ A quick peck at an eye or an ear. A flock makes many at once.
 
 ### Flock Cohesion
 
-A flock moves as one body and turns on a single signal, so that a hundred birds fly round an obstacle together. Against a flock a target cannot defend every side at once.
+A flock moves as one body and turns on a single signal, so that a hundred birds fly around an obstacle together. Against a flock a target cannot defend every side at once.
 
 ### Dusk Return
 

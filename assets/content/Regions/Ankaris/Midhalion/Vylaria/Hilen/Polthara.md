@@ -76,7 +76,7 @@ The inns of Polthara line the road into the square and are full the night before
 [[being-lrdmlnvsbr|Lord Aimilon Visbari]]
 : the herald whose country house stands outside the town
 
-[[scenario-rtbfrwddng|The Rite Before the Wedding]]
+[[scenario-rtbfrwddng|The Rite Before the Wedding]]{.show}
 : a scenario set here
 
 # The Truth of Polthara {#truth .secret}

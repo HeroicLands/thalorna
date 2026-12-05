@@ -16,7 +16,7 @@ data:
   affiliations:
     hseshirvan: {rank: 2, office: [Heir-in-Exile of Shirvan, Keeper of the Case]}
     cnclprinces: {rank: 2, office: First of the Seven}
-    khzrncnfdrtn: {rank: 6, office: Heir-in-Exile}
+    khzrncnfdrtn: {rank: 6, office: [Heir-in-Exile, First of the Seven]}
     ahurdaen: {rank: 1}
   socialTies:
     being-hemvanaymern: rival
@@ -97,7 +97,7 @@ She has no army and no money beyond the court's revenues and the copies she sell
 - **[[affiliation-hseshirvan|House of Shirvan]]**: heir-in-exile and head of the house, and its own Keeper of the Case.
 - **[[affiliation-cnclprinces|Council of the Princes]]**: a seated prince, and First of the Seven.
 - **[[affiliation-khzrncnfdrtn|Tellumi Confederation]]**: prince of a house in exile.
-- **[[affiliation-ahurdaen|Faith of Ahurdaen]]**: one of the faithful, who keeps the weekly observance at the Great Fire-Temple of Amradad.
+- **[[affiliation-ahurdaen|Faith of Ahurdaen]]**: one of the faithful, who keeps the weekly observance at the [[place-grtfiretmpl|Great Fire-Temple of Amradad]].
 
 ## Plot Hooks
 

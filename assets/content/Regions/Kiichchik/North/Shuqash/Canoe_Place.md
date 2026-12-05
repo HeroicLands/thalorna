@@ -4,7 +4,7 @@ name: {full: Canoe Place, shuq: [kulaiwil]}
 type: place
 subType: settlement
 description: "Canoe Place: the greatest harbor of the Bead Coast, where the Canoe Kin keep their house and their yard, the Sky Elder keeps the Measure, and the chiefs gather at midwinter."
-tags: [town, draft]
+tags: [town]
 data:
   culture: shuqashclt
   demonym: null
@@ -28,7 +28,7 @@ The beach is the town's workshop. At its east end stands the house of the [[affi
 
 Every canoe that lands here pays the chief a bead in ten of its cargo, and the chief's counter stands on the beach to count it. Kulaiwil sees more cargo than any other beach on the coast, and its chief is the richest on the coast for that reason.
 
-## The Chief and the Sky Elder
+## The Present {#present}
 
 The chief is [[being-shuqkanan|Shuqkanan]], Bright Bead, a woman of about fifty whose own marriage and her five daughters' marriages tie Kulaiwil to six other towns. Her storehouse beside her house holds more beads than some islands, and her midwinter feasts feed the chiefs of half the coast. She has never joined a quarrel between towns, and every quarrel on the coast comes to her house sooner or later.
 
@@ -52,5 +52,5 @@ At midwinter the chiefs of many towns paddle or walk to Kulaiwil for the [Holdin
 [[place-shuqwil|Shuqwil]]
 : Bead Place, across the channel on Bead Island
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
 : a scenario set here

@@ -4,7 +4,7 @@ name: {full: Gbulu Lihola}
 type: being
 subType: npc
 description: "Leader of the Lihola, a river-keeper named by the elders at the landing whose tribe's metal is running thin."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

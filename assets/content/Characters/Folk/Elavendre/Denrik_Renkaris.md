@@ -82,7 +82,7 @@ The [[affiliation-alndnwrdns|Áelendan Wardens]], whose sacred ground lies acros
 
 ## Plot Hooks
 
-1. **The lost survey.** A party that goes looking for the Order's lost expedition in the Silver Forests finds the only line in the wood that does not bend ([[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]).
+1. **The lost survey.** A party that goes looking for the Order's lost expedition in the Silver Forests finds the only line in the wood that does not bend ([[scenario-pggdmnbrchrng|Eight Birches Wound in Silver]]{.show}).
 
 :::secret {title="The working"}
 Denrik came into the Silver Forests to prove that the Senali paths can be bound straight by metal. In a hollow ringed by eight living birch he drove thirty-one silver pegs, strung silver wire between them and worked a Straight Road upon it. The working took. Every straight line in the hollow now ends at the ring, and each dusk the working takes the footing of another walker ([[place-rngtrndpths#history|what was done at the Ring of Turned Paths]]).

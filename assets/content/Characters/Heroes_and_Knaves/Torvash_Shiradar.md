@@ -491,8 +491,8 @@ Threat to Stability
 
 ### Patrons
 
-[The council of the Tribe of Tevrazavad]{.name data-type="affiliation/governmental"}
-: Shares the leadership with Torvash and gives his rule its legitimacy.
+[[affiliation-trbtvrzvd|The Tribe of Tevrazavad]]
+: Shares the leadership with Torvash through its council and gives his rule its legitimacy.
 
 [[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]]
 : The wind-reader of his camp gives a reading before the herds move, and Torvash weighs it with the rest of his counsel.
@@ -513,8 +513,8 @@ The garrison of the empire of Au'Khelathu at [[place-khuqetmiglet|Khuqet-Miglet]
 [[affiliation-dunhartrbs|The Dunhara Tribes]]
 : His primary affiliation and the source of his standing among the sheikhs.
 
-The council of the Tribe of Tevrazavad
-: The body through which the tribe governs itself and hears the quarrels other sheikhs send to its spring.
+[[affiliation-trbtvrzvd|The Tribe of Tevrazavad]]
+: The tribe he leads, which governs itself through its council and hears the quarrels other sheikhs send to its spring.
 
 [[affiliation-zurathra|Faith of Zúrathra]]
 : He keeps its observances for the sake of his tribe's herds and harvests.

@@ -14,51 +14,46 @@ data:
   governance:
     model: stratocracy
     summary: >-
-      A company bound by its articles, its members sharing in what it takes and its officers holding by consent.
+      A warband held together by one warlord's will, with no council and no succession; every officer holds her place at Argirira's sufferance.
     ranks:
       - level: 0
-        title: Discharged in Disgrace
+        title: Turned Out
         description: >-
-          Put out with the share forfeit and the name published, so that no other company will take them.
+          Driven from the band for breaking faith with the Jackal, and named at every well of the Marches so that no company takes them in.
       - level: 1
-        title: Servant
+        title: Camp-Follower
         description: >-
-          Attached to the company for its baggage, its cooking, its animals; not sworn and not shared with.
+          Tends the band's baggage, animals and cooking fires; not sworn, and given nothing from what the band takes.
       - level: 2
-        title: Hand
-        description: Taken on for a season or a voyage, paid a wage, and holding no share of the undertaking.
+        title: Hired Rider
+        description: >-
+          A marcher man hired for a season and paid in loot, outside the Houseless brotherhood and the first to be spent or to scatter.
       - level: 3
-        title: Sworn Member
+        title: Houseless
         description: >-
-          Sworn to the company's articles, entitled to a share of what it takes and bound by what it agrees.
+          Sworn to Argirira after giving up a House, by choice or by force, sharing in what the band takes and with nowhere else to go.
       - level: 4
-        title: Veteran
+        title: Old Houseless
         description: >-
-          Of proven service across several undertakings, drawing a larger share and consulted before the company commits.
+          Has ridden several seasons with the band and is heard by the Jackal's lieutenants before a riding-party is sent out.
       - level: 5
-        title: Officer
-        description: Holding a charge in the company—its stores, its scouts, its accounts, its discipline.
+        title: Rider-Leader
+        description: >-
+          Leads a riding-party or holds a stage of the Marches Road, answering to a lieutenant.
       - level: 6
         title: Lieutenant
-        description: Second in the company, commanding in the captain's absence and detached with a part of it.
-      - level: 7
-        title: Captain
-        description: Commanding the company, holding its articles and negotiating its contracts.
-      - level: 8
-        title: Master of the Company
         description: >-
-          Where a company outlives its captains: the standing head who holds the name, the charter and the contracts between them.
+          One of Argirira's trusted Spadai or exiled women, commanding part of the band in her name for as long as she allows it.
+      - level: 7
+        title: The Jackal
+        description: >-
+          The warlord, whose will is the band's only law; when she falls, the band has nothing to pass on.
     offices:
-      Master of the Company: Standing head of a company that outlives its captains, holding the name and the contracts.
-      Captain: Commander of the company, holder of its articles and negotiator of its contracts.
-      Lieutenant: Second in command, holding the company in the captain's absence.
-      Quartermaster: Keeper of the company's stores, its baggage and the division of what it takes.
-      Purser: Keeper of the accounts—wages, shares, debts and the contract's terms.
-      Navigator: Holder of the routes, whether by chart at sea or by memory overland.
-      Bosun: Master of the working of the ship or the ordering of the march.
-      Master-at-Arms: Keeper of the company's discipline and of its weapons.
-      Surgeon: Keeper of the company's wounded, and commonly the only lettered member besides the purser.
-      Standard-Bearer: Carrier of the company's banner, by which it is known and hired.
+      Warlord: Head of the band, holder of its feuds and its contracts, answering to no House and no clan.
+      Lieutenant: Commander of part of the band and of a riding-party in the warlord's name.
+      Rider-Leader: Leader of a riding-party on the open marches or on a stage of the road.
+      Well-Warden: Holder of one of the walled wells of Khuqet-Zalu and of the passage dues charged there.
+      Quartermaster: Keeper of the band's stores and of the division of loot between the Houseless and the hired riders.
   range: [sthmrchsrgn]
   seat: null
   population: {actual: null}

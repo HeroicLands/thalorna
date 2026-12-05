@@ -3,6 +3,7 @@ shortcode: krldthnshldbr
 name: {full: Krildthann Shieldbearer, given: Krildthann, en: [Shieldbearer]}
 type: being
 subType: character
+description: "A warrior and defender who answers a mercenary captain's siege with a duel at his clan's gate."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, eidgar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 681.79
+  born: unknown
   height: 5' 10"
   weight: 214 lbs
   frame: heavy

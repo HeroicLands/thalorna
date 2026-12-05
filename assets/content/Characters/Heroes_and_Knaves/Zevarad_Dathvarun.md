@@ -4,7 +4,7 @@ name: {full: Zevarad Dathvarun, given: Zevarad, clan: Dathvarun}
 type: being
 subType: character
 description: "The Tellumi elder who keeps the shrine of the Faith of Zúrathra at the seep outside Kethramír and its teaching, and who says openly that he has not taught all of it to anyone."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,8 @@ data:
   lore: []
   culture: khazrynclt
   homes: [kethramir]
-  affiliations: {}
+  affiliations: {zurathra: {rank: 3, office: Delkoshekh}, khzrncnfdrtn: {rank: 1}}
+  socialTies: {being-rznshmrvrn: dependent}
   gender: "male"
   species: humanflk
   born: "648.019"

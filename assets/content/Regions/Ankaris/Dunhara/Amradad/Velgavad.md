@@ -26,6 +26,4 @@ data:
 
 Its wells water the caravans of the Khazrin road and of the road from Bizaria that joins it at [[place-dorvakhend|Dorvakhend]], and the town sells water by the skin and fodder by the load. Villages along a short wadi to the south grow barley and keep goats, and a caravan carrying grain east leaves some of it here in exchange for water.
 
-## The Present {#present}
-
 In a dry year Khazrin steppe bands ride this far west, and the garrison patrols the road a day's ride either side of the town. The wells are the Kingdom's, and the _tagemader_ raises the price of water in a dry season, which the caravan-masters protest to Tahrodan.

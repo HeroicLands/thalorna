@@ -4,7 +4,7 @@ name: {full: Lut-Anpuqa}
 type: place
 subType: feature
 description: "A village of the Khelzuret pilgrim-road, farming the river-margin and lodging those who come to bury or to visit their buried"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

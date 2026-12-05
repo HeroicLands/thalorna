@@ -4,7 +4,7 @@ name: {full: The Measures of the Terraces, en: [The Measures]}
 type: lore
 subType: literature
 description: "The highland poet Órasis's poem to his brother: the Unmeasured before the world, the Twelve's first assembly and the eleven stones cast for measure, the stone the Wild Beast threw that is falling still, the threads of mortals spun last and given a length and a voice, and then the year of the olive terrace, the wall, the press and the sailing season, ending on a question about the world's end that the poet declines to answer."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore
@@ -27,7 +27,7 @@ data:
 
 It is two poems joined at a seam. The first tells how the world came to be measured: before it was the [Unmeasured]{.name data-type="lore/cosmology"}, which had no length, no weight and no hour, and the Twelve of the [[affiliation-arldnpnthn|Aureldian pantheon]] held the first assembly in it, argued and voted with stones, and eleven stones were cast for measure. [[lore-karnavosdty|Karnavos]], the Wild Beast, threw his stone into the Unmeasured and it has not landed. The second poem is addressed to the poet's brother [Euthalos]{.name data-type="being/npc"}, who took their father's terraces to law and lost them to the advocates, and it gives him the year of the terrace instead: the wall, the harvest, the press, the season when the sea may be sailed and the season when it may not.
 
-The schools have argued with the first half since there have been schools. Its gods quarrel, bargain and cast stones like citizens, and the [[affiliation-cllgofethcs|College of Ethics]] at [[place-thyrenae2|Thirenae]] opens its first course by reading the assembly of the gods aloud and asking the students what is wrong with it. The second half no one argues with. The poem's account of the gods' assembly answers to the eastern rite's account of the gods' first terms, in which eleven gods seal the book of the world and the Wild Beast leaves his place empty, and each land holds the other's version a misreading of its own.
+The schools have argued with the first half since there have been schools. Its gods quarrel, bargain and cast stones like citizens, and the [[affiliation-cllgofethcs|College of Ethics]] at [[place-thyrenae2|Thirenae]] opens its first course by reading the assembly of the gods aloud and asking the students what is wrong with it. The second half no one argues with. The poem's account of the gods' assembly answers to the [[affiliation-eastrnrite|Eastern Rite]]'s account of the gods' first terms, in which eleven gods seal the book of the world and the Wild Beast leaves his place empty, and each land holds the other's version a misreading of its own.
 
 : The Measures of the Terraces {#poem}
 

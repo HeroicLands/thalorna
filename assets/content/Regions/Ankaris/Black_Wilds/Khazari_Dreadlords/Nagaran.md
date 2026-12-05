@@ -6,7 +6,6 @@ subType: npc
 description: "A Khazár of Clan Gurráz, guardian of the gates of the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]

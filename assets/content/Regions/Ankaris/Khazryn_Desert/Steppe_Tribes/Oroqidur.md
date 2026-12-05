@@ -49,7 +49,8 @@ data:
         Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
       Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 200}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -76,7 +77,7 @@ The Oroqidur are known for their rangers, who patrol the tribe's waters on foot 
 
 ## The Dovaq
 
-The dovaq is [Evurlun Oroqidur]{.name data-type="being/npc"}, whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line. The tribe has a handful of lineages and a moot that fits round one fire, and Evurlun speaks last at it as every dovaq does.
+The dovaq is [[being-evurlunrqdr|Evurlun Oroqidur]], whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line. The tribe has a handful of lineages and a moot that fits round one fire, and Evurlun speaks last at it as every dovaq does.
 
 ## Current Situation {#present}
 

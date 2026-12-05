@@ -40,7 +40,7 @@ data:
 
 # Appearance {#appearance}
 
-Edrin Talvavel is a 49-year-old man of 5'9" and medium build, with fair skin, brown hair going grey and brown eyes. He wears the robes of a priest of Árdavon with the god's two-faced mask on his breast, and he has a fine, carrying voice.
+Edrin Talvavel is a 49-year-old man of 5'9" and medium build, with fair skin, brown hair going gray and brown eyes. He wears the robes of a priest of Árdavon with the god's two-faced mask on his breast, and he has a fine, carrying voice.
 
 # Dossier {#dossier}
 

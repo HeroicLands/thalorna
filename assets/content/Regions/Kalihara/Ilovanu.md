@@ -8,6 +8,14 @@ tags: [port, settlement]
 data:
   demonym: null
   lore: []
+  routes:
+    - {to: reithovani, bearing: S, mode: land, days: 1, terrain: [coast]}
+    - {to: nalurithan, bearing: N, mode: ship, days: 1, terrain: [coast]}
+    - {to: vashuran, bearing: S, mode: ship, days: 2, terrain: [coast]}
+    - {to: telvari, bearing: E, mode: ship, days: 1, terrain: [coast]}
+    - {to: avoluthei, bearing: W, mode: land, days: 2, terrain: [jungle, mountains]}
+    - {to: kaljekor, bearing: E, mode: ship, days: 10, terrain: [open-sea]}
+    - {to: valarencity, bearing: E, mode: ship, days: 10, terrain: [open-sea]}
   parents: [kaliharargn]
   population: {actual: 18000}
   market: international
@@ -37,6 +45,12 @@ The population of the quarter is as mixed as any port on the Vilérian Sea: nati
 - **There is no one to bribe for the interior.** The port has no guide inland to sell, and a merchant who asks for one has told the wardens something about himself.
 - **Ilovanu has no enemies to be neutral between.** There is one power on the island and never has been another; the city's peace is the island's, and the quarrels of the realms across the water stop at the breakwater.
 
+## The Present {#present}
+
+Ilovanu's trade is good and its approaches are less certain than they were. The current-stones have run intermittently for a generation, the pilots recut their tally-cords more often, and some foreign masters have begun to make landfall on the eastern coast without one. The House of Factors wants more hulls and lower pilot fees, profits whichever way the approaches go, and sends its views to the Council through the Councilor of the ports. The Warden of the Approaches tells the Council, sitting in the same city, that the approaches hold.
+
+The island's quarrels reach the city from inland. The Avoluthei, who hold the road over [[place-klhrcldpss|the Cloud Pass]] behind the city, blame the failing on the ports and the foreign hulls they bring in, and keep their gate shut a little longer each year. [[place-reithovani|Reithovani]], a fishing village whose catch the coasters carried, has sent no word to Ilovanu for months. A dock-hand of the port is answered by a current-stone he has never seen. [[place-nalurithan|Nalurithan]]'s merchant houses hold that the gem trade is theirs by right of the rivers behind them, and the wardens of both ports keep the quarrel to prices and letters.
+
 ## See Also {#see-also}
 
 [[affiliation-kalihara|Kalihara]]
@@ -60,5 +74,8 @@ The population of the quarter is as mixed as any port on the Vilérian Sea: nati
 [[skill-valtarlng|Valtari]]
 : the harbor pidgin of the quay
 
-[[scenario-klhrdvntrs|Kalihara Adventures]]
+[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
 : a scenario set here
+
+[[scenario-apprchshold|The Approaches Hold]]{.show}
+: the campaign frame that reaches here

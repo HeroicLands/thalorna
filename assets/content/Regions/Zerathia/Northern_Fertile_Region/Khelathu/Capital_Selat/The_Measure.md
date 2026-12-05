@@ -50,8 +50,8 @@ A Gar-Au once bent the number. The last of [[affiliation-garzinelrelu|Gar-Zin'el
 [[lore-azletssn|Azlet]]
 : the Inundation it measures
 
-[[scenario-nightbfrrdng|The Night Before the Reading]]
+[[scenario-nightbfrrdng|The Night Before the Reading]]{.show}
 : a scenario: on the eve of the crest the Gar-Au sends strangers to stand at the Measure, and the old Reader is too sick to go down the stair
 
-[[scenario-fldthrn|The Flood and the Throne]]
+[[scenario-fldthrn|The Flood and the Throne]]{.show}
 : a campaign frame: a third low flood, renders held back, the succession asked aloud, and the grain of Bethua and the horsemen of Okharis courted by the factions

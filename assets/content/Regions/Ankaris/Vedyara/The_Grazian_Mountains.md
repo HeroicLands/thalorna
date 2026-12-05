@@ -3,6 +3,7 @@ shortcode: graznmntns
 name: {full: The Grazian Mountains, en: [The Grazian Range, The Grazian Wall]}
 type: place
 subType: region
+description: "The unaligned wall of snow and glacier north of the Vedyari subcontinent, crossed by six guided roads that open briefly in late summer."
 data:
   demonym: null
   lore: []
@@ -111,6 +112,32 @@ On the Vedyari side the trade is governed as well as taxed. The kingdom of [[aff
 ## The Drenavar Confusion
 
 Vedyari and Tellumi folk-tradition sometimes confuses the Grazian Mountains with [[place-drenavrspn|the Drenavar Spine]] of [[place-elavendre|Élavendre]], a range half a continent away in the western Aureldian world. The two share no geology, no culture and no mythology. The Tellumi name for the Western Descent, [[place-wstrndscnt|Dranavár]], is close enough to the Áelendan name for the Drenavar that travelers mistake one for the other in stories, and the two ranges are entirely separate.
+
+## Peaks and Passes
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Place",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND subType = 'feature'
+  AND list_contains(data.parents, 'thalorna-note-place-graznmntns')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Sites
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Site",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND subType = 'site'
+  AND list_contains(data.parents, 'thalorna-note-place-graznmntns')
+ORDER BY name.full COLLATE NOCASE
+```
 
 ## See Also {#see-also}
 

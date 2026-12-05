@@ -4,7 +4,7 @@ name: {full: The Ghosts of Tiravlen}
 type: scenario
 subType: adventure
 description: "A fisherman's son on Lake Tiravel watched the 9 Karnavar recurrence from the water and came back speaking the last Tanevar king's orders, and a Tanevar cause, a priest of Sélmoros and a scholar of the Order each want him before the anniversary, when only the lake's own custom can bring him home."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [tiravellake, bldfldtiravlen]

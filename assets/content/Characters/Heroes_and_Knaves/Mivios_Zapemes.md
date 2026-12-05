@@ -510,7 +510,7 @@ Dangerous Amorality
 Lord [[being-belzurionvug|Belzurion Vughash]] of the frontier
 : A regional noble who maintains vast estates and regularly contracts Mivios to eliminate predators threatening livestock and hunting preserves; their relationship is one of business but carries unusual mutual respect.
 
-[The Kozna Collective of Woodsmen]{.name data-type="affiliation"}
+Trappers and hunters
 : A loose association of trappers and hunters who, while maintaining distance from Mivios, regularly defer difficult contracts to him and pay extraordinary rates for his skill.
 
 Brother [[being-lifizinkrego|Lifizin Kregokhash]] of the monastery of the [[affiliation-marendas|Faith of Marendas]]
@@ -521,7 +521,7 @@ Brother [[being-lifizinkrego|Lifizin Kregokhash]] of the monastery of the [[affi
 Provincial Warden [Tevik]{.name data-type="being/npc"}
 : An official tasked with enforcing hunting regulations and game laws, Tevik views Mivios's disregard for these restrictions as insufferable and has made his arrest a personal mission despite the political complications his capture would create.
 
-[The Poacher's Syndicate]{.name data-type="affiliation"}
+The commercial poachers
 : A criminal organization that controls illegal hunting operations and views Mivios as a threat to their profits; they have attempted to eliminate him multiple times.
 
 Merchant-Lord [[being-pazhurikospl|Pazhurikos Plekolidek]]

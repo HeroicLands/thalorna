@@ -6,7 +6,6 @@ subType: polity
 description: "The Senali enclave at the head of the hollow the hostel-keepers of the upper Bharava call the Hermits' Hollow, which feeds the renunciants who sit at its edge and had never spoken to one until this spring."
 tags: [gm]
 data:
-  pack: gm-items
   templatePriority: null
   demonym: null
   epithet: null

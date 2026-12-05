@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Taskain is a 29-year-old woman of 5'7" and light build, with tanned, weathered skin, dark brown hair cropped short and green eyes. A burn scar runs across her left forearm. She wears a deerskin jerkin and a grey wool mantle the color of the moor, and carries a hunting bow and a spear.
+Taskain is a 29-year-old woman of 5'7" and light build, with tanned, weathered skin, dark brown hair cropped short and green eyes. A burn scar runs across her left forearm. She wears a deerskin jerkin and a gray wool mantle the color of the moor, and carries a hunting bow and a spear.
 
 # Dossier {#dossier}
 

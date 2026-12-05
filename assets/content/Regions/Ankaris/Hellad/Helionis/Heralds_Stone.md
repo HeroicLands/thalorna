@@ -57,3 +57,6 @@ Where the dead were exchanged after the last battle is unresolved. The Pelagoran
 
 [[place-sourplain|The Sour Plain]]
 : the one battlefield where no herald could cross
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

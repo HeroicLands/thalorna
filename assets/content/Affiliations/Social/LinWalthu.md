@@ -4,7 +4,7 @@ name: {full: Lin'Walthu, en: [The Wanderers' Fellowship]}
 type: affiliation
 subType: fellowship
 description: A loose company of traveling performers and itinerants who keep membership more as a courtesy than an obligation, and appear at gatherings when it suits them
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -25,6 +25,7 @@ data:
         description: >-
           A traveling performer or itinerant who extends the fellowship's courtesy on the road.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

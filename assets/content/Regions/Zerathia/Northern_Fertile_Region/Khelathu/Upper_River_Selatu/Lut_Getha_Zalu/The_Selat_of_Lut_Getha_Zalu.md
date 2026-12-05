@@ -93,6 +93,10 @@ Lut-Getha-Zalu forges the bronze and gold of the nobility's ceremonial arms, and
 
 Lut-Getha-Zalu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The chapter of Gar-Hálzi at the chief temple attests the weight-pieces and holds the granary accounts, and the selat's gold and bronze pass through its pans. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Lut-Getha-Zalu** is one of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara.
+
 ## See Also {#see-also}
 
 [[affiliation-upperrivrslt|The Upper River Selatu]]

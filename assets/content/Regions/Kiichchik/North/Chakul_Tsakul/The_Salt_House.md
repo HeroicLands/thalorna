@@ -17,6 +17,10 @@ data:
 
 The Salt House, Sh'ulum Ne'shik, stands on an island of dark rock two days out on the salt flats of southern [[place-chakultzklrgn|Ch'akul Tsa'kul Region]]. From the shore of the flat it is a white glitter on the horizon, shaking in the heat. Closer, it is a building of three broad terraces climbing the island's back, each terrace a row of rooms, and every wall, step and lintel is grown over with salt crystal, white and glittering, so that the whole house looks carved out of salt.
 
+## History {#history}
+
+The house is three broad terraces of small square rooms on an island of dark rock, and the salt has grown over every wall, step and lintel. It keeps what the salt found: cloth that has held its color, baskets and cord like nothing woven in the south, and seated dead. Somebody has broken the crust on a seated body and taken its ornaments, and the empty space on the wall beside it shows where the next body sat. Nobody names the people who built it.
+
 ## The Crossing
 
 The flat around the island is a white crust over brine mud, and the crossing is the worst of the Salt House. The crust holds a walker on some ground and breaks under him on other ground that looks the same, and the mud beneath it is soft, deep and bitter. The glare off the salt blinds a traveler who walks it with his eyes uncovered, and the heat comes up from below as well as down from the sun. There is no shade between the shore and the island, and no water that is not brine.
@@ -34,6 +38,10 @@ The flat is the great danger, going and coming. The house adds its brine: the fl
 ## What Is Found There
 
 What the salt keeps is the treasure. Cloth that has kept its color sells in the south as a wonder, and the baskets, bowls and cord are like nothing woven in [[place-kiichchik|Kì'ìch'chik Continent]]. The traders who know the house carry out what they can, and take nothing from the seated dead; they leave the ornaments where the salt has grown over them.
+
+## What Is There Now {#present}
+
+The house stands white on its island two days out on the flat, every wall grown over with salt, and its rooms keep their cloth, baskets and cord under a skin of crystal. The seated dead sit along the walls of the inner rooms of the top terrace. The traders who know the house carry out cloth, baskets, bowls and cord, and they leave the dead and their ornaments alone. The brine pools in the lower rooms and the crust on the flat are the dangers of the visit.
 
 ## See Also {#see-also}
 

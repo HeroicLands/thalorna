@@ -44,8 +44,10 @@
  * `see-also-not-last` finding is an error in every land. The
  * registry's `lands` map names each land's regions, and a note is in a land
  * when any branch of its `data.parents`, a being's `data.homes`, or an
- * affiliation's `data.seat` (or its seatless `data.range`) reaches one. A
- * reference is a bare shortcode or a full address.
+ * affiliation's `data.seat` (or its seatless `data.range`) reaches one. A lore
+ * note also reaches every place whose `data.lore` lists it, since a lore note's
+ * own `data.parents` name only lore. A reference is a bare shortcode or a full
+ * address.
  */
 
 import fs from "node:fs";
@@ -245,11 +247,33 @@ export function missingBacklinks(index, root = ".") {
     return missing;
 }
 
+/** Per index, each lore note's address to the places whose `data.lore` list it. */
+const listingPlaces = new WeakMap();
+
+/** The places whose `data.lore` lists the lore note `fm`. */
+function placesListing(index, fm) {
+    if (!listingPlaces.has(index)) {
+        const byLore = new Map();
+        for (const place of index.frontmatter.values()) {
+            if (place.type !== "place" || !Array.isArray(place.data?.lore)) continue;
+            for (const r of place.data.lore) {
+                const lore = resolveRef(index, r, ["lore"]);
+                if (!lore) continue;
+                const key = `lore-${lore.shortcode}`;
+                if (!byLore.has(key)) byLore.set(key, []);
+                byLore.get(key).push(place);
+            }
+        }
+        listingPlaces.set(index, byLore);
+    }
+    return listingPlaces.get(index).get(`lore-${fm.shortcode}`) ?? [];
+}
+
 /**
  * The ids of the lands a note is in: every branch of `data.parents` (and, for a
- * being, `data.homes`, or an affiliation, its seat or seatless range) is
- * followed upward, cycle-safely. The nearest note along it that a land names
- * puts the note in that land.
+ * being, `data.homes`, an affiliation, its seat or seatless range, or a lore
+ * note, the places whose `data.lore` list it) is followed upward, cycle-safely.
+ * The nearest note along it that a land names puts the note in that land.
  */
 export function landsOf(index, fm, lands) {
     const owner = new Map();
@@ -276,6 +300,7 @@ export function landsOf(index, fm, lands) {
                 : []
                 ).map((r) => resolveRef(index, r, ["place"]))
             :   []),
+            ...(note.type === "lore" ? placesListing(index, note) : []),
             ...(note.type === "being" ?
                 (Array.isArray(note.data?.homes) ? note.data.homes : []).map((r) =>
                     resolveRef(index, r, ["place"]),

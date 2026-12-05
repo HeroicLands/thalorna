@@ -4,7 +4,7 @@ name: {full: Lenni Thoten'Ralu, en: [Merchant-Lord Lenni Thoten'Ralu, Merchant-L
 type: being
 subType: npc
 description: "The Halzi'a of the southern gold-road, a merchant-lord whose logging and mining in the borderlands have destroyed significant forest."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -55,3 +55,5 @@ Lenni Thoten'Ralu is a 51-year-old man who stands 5'10" tall with a medium build
 Lenni Thoten'Ralu is a merchant-lord whose logging and mining operations in the borderlands have destroyed significant portions of the ancestral lands of [[being-qelathmlkhlr|Qelatha Melu'Khelariu]]. He has reason to suspect she has been sabotaging his operations and has hired mercenaries to track and eliminate her.
 
 He holds [[affiliation-selatwagaru|The Selat of Wagaru]] as its Halzi'a and works the gold-road, its mines and its caravan-stations from [[place-wagaru|Wagaru]], collecting the tribute that comes in over it.
+
+He wants the gold-road kept safe and its weights his own business, whoever holds the throne.

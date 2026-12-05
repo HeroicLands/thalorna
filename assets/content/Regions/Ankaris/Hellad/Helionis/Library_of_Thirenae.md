@@ -73,5 +73,8 @@ What the commissioners carried out of the college's rooms that month is unresolv
 [[being-hdlbrrnthrn|Head Librarian of Thirenae]], [[being-thrnlbrcpyst|Copyist of the Library of Thirenae]]
 : the keeper of the library and the copyists who keep its desk
 
-[[scenario-scndwtnsthrn|The Second Witness]]
+[[scenario-scndwtnsthrn|The Second Witness]]{.show}
 : the adventure of a codex that goes missing from the library before a student's find in it can be witnessed
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

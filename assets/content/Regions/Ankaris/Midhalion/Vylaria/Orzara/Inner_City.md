@@ -4,7 +4,7 @@ name: {full: Inner City, en: [Eagle City], vyl: [Arvon]}
 type: place
 subType: settlement
 description: "Arvon, the Eagle City—the walled citadel atop Arvel at the heart of Orzara, the sacred and administrative core of the Vilérian Empire, holding the Temple District, the Palace District, the Senate, the imperial guard, the Imperial Offices, the inner Epistémion, and the Grand Palace."
-tags: [settlement, vylaria, imperial, orzara, citadel]
+tags: [settlement, city, vylaria, imperial, orzara, citadel]
 data:
   demonym: null
   lore: []
@@ -84,5 +84,5 @@ When the Orzas [Barnakis]{.name data-type="being/npc"} died in 389 with no heir 
 - [[place-orzara|Orzara]]—the city of which this is the citadel
 - [[place-palvar|Palvar]] · [[affiliation-seldan|Seldan]] · [[place-thaurzurgalis|Thaurzurgalis]] · [[place-pnthnrldnm|Sarkena Dorekis]]
 - [[affiliation-vylarinmpr|Vilérian Empire]] · [[affiliation-ordoarcanis|Thordimalon]] · [[affiliation-panepistmm|Epistémion]]
-- [[scenario-hlfwrdshrt|Half a Ward Short]]—a scenario set here
-- [[scenario-prmsndcoin|The Promise and the Coin]]—a scenario set here
+- [[scenario-hlfwrdshrt|Half a Ward Short]]{.show}—a scenario set here
+- [[scenario-prmsndcoin|The Promise and the Coin]]{.show}—a scenario set here

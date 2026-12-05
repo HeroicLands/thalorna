@@ -4,7 +4,7 @@ name: {full: The Provénzian Grand Games}
 type: scenario
 subType: adventure
 description: "At the Lordeme in Hárivren the Earl of Degavel and the Count of Atavel bid for the Flame earl's vote while the Forge preaches against the fire ceremonies, and a Válaren wagerer who is the Earl of Degavel's client has bought a cupbearer to dose Hárivren's champion on the final day."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [harivrencity]

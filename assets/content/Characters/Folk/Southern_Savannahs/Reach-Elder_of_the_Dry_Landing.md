@@ -423,4 +423,4 @@ She answers to the paramount [[being-nyabesnklm|Nyabesa nu Kolembozi]] and to th
 
 ## Plot Hooks
 
-1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: she wants the hand that cut the channel found and named, and she stands with the party at the reading.
+1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: she wants the hand that cut the channel found and named, and she stands with the party at the reading.

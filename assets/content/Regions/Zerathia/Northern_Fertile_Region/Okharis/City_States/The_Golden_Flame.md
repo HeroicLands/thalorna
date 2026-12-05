@@ -14,6 +14,7 @@ data:
     - {to: provenzrgn, bearing: N, mode: ship, days: 2, terrain: [open-sea]}
     - {to: tarvenirgn, bearing: NE, mode: ship, days: 5, terrain: [open-sea]}
     - {to: bethura, bearing: E, mode: land, days: 20, terrain: [road]}
+    - {to: ilovanu, bearing: W, mode: ship, days: 10, terrain: [open-sea]}
   population: {actual: 35000}
   market: international
   type: city

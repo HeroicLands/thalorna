@@ -149,6 +149,26 @@ data:
       population: {actual: 400}
       market: subsistence
       notes: "A border village that keeps aurochs and sells hides to the hunters."
+    - settlement: Torovesh
+      polity: affiliation-prncdmbrvvsh
+      location: place-velanthrgn
+      type: village
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-prncdmbrvvsh
+      population: {actual: 500}
+      market: subsistence
+      notes: "A village of woodcutters beneath a watchtower."
+    - settlement: Dukashov
+      polity: affiliation-prncdmbrvvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrvvsh
+      population: {actual: 400}
+      market: subsistence
+      notes: "A hamlet-sized village of herders on the forest edge."
   economy: []
   lore: [humanflk, princesfort, thrallrivers, northernwar]
   parents: []

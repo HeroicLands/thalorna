@@ -17,16 +17,17 @@ data:
   socialTies: {being-haldrekvane: patron}
   gender: male
   species: humanflk
-  born: null
+  born: "691.180"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 11"
+  weight: 165 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: blue
+    hair_color: dark_blonde
+    skin_color: fair
+    complexion: [weathered]
+    hair_style: braided
     extra_features: []
   packFolder: aureldiaaelwyth
   items:
@@ -406,7 +407,7 @@ sohl:
 
 # Appearance {#appearance}
 
-A Warrior of the Nine Fords is a lean, weathered forest clansman in mail and plaid, with a spear, a round shield and a long knife, who walks the trackstone paths in single file behind his war-chief.
+A Warrior of the Nine Fords is a lean, weathered forest clansman of about twenty-eight, 5'11" and medium build, with fair skin, braided dark blond hair and blue eyes, in mail and plaid, with a spear, a round shield and a long knife, who walks the trackstone paths in single file behind his war-chief.
 
 # Dossier {#dossier}
 
@@ -452,7 +453,7 @@ He does what the war-chief asks without asking why, and he does not enter the ho
 2. **No one goes down.** A warrior waiting at the rim with a sick kinsman on a litter pays strangers to carry the litter down into the dell, because the war-chief's company goes no closer than the north side.
 
 :::secret {title="What the older warriors saw"}
-The warriors who are old enough fought in Gorlen's feud with a rival clan ten winters ago. In its last fight gray figures in the mail and plaid of an older clan stood in their line and did not fall, and the rival clan broke. None of them speaks of it, and the war-chief's order to leave the hollow alone keeps them from looking at the faces in the bark. Gorlen commissioned the binding of the clan's dead from [[being-nanwithkrake|Brodet]], and the cloth on her loom names him as its first buyer; whether a given warrior knows that much, or only what he saw, is the Game Master's choice for the table. See [[scenario-yearsinoaks|Ten Winters in the Bark]].
+The warriors who are old enough fought in Gorlen's feud with a rival clan ten winters ago. In its last fight gray figures in the mail and plaid of an older clan stood in their line and did not fall, and the rival clan broke. None of them speaks of it, and the war-chief's order to leave the hollow alone keeps them from looking at the faces in the bark. Gorlen commissioned the binding of the clan's dead from [[being-nanwithkrake|Brodet]], and the cloth on her loom names him as its first buyer; whether a given warrior knows that much, or only what he saw, is the Game Master's choice for the table. See [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}.
 
 **Hook: the face in the bark.** A warrior recognizes his dead brother's face in an oak at the rim, and asks a party what the witch charges to let a dead man go.
 

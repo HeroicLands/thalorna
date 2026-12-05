@@ -37,7 +37,7 @@ data:
 
 # Appearance {#appearance}
 
-Nerise Kavalren is a 39-year-old woman of 5'5" and medium build, with fair, freckled skin, auburn hair pinned up and green eyes. She wears the Synod's grey with the sleeves rolled, and she is usually followed by a student carrying her books.
+Nerise Kavalren is a 39-year-old woman of 5'5" and medium build, with fair, freckled skin, auburn hair pinned up and green eyes. She wears the Synod's gray with the sleeves rolled, and she is usually followed by a student carrying her books.
 
 # Dossier {#dossier}
 

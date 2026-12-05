@@ -41,6 +41,10 @@ The coast trades with itself first. Fish, seal meat, shell, tar and beads move b
 
 The danger comes from the north. The Cedar People's war canoes come down the coast in summer, and watchers on the headlands send up smoke when they are sighted. The northern towns pay the Northern Strand every spring, and the war canoes pass the coast by.
 
+## Current Situation {#present}
+
+The coast trades with itself first. Beads, fish, seal meat, shell and tar move between the towns by canoe, and beads, dried fish and shell go over the passes to the Oak Valleys for acorns, seeds, deer meat and baskets. The danger comes from the north. The [[affiliation-kelwanuk|Cedar People]]'s war canoes come down the coast in summer, and watchers on the headlands send up smoke when they are sighted. The northern towns pay the Northern Strand every spring, and the war canoes pass them by.
+
 ## See Also {#see-also}
 
 [[affiliation-shuqash|Shuqash]]
@@ -67,5 +71,5 @@ The danger comes from the north. The Cedar People's war canoes come down the coa
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
 : a scenario set here

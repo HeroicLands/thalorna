@@ -4,7 +4,7 @@ name: {full: Vokhiásh Loridek, en: [Guild Master Vokhiásh Loridek]}
 type: being
 subType: npc
 description: The current head of the shipwrights' guild of Krisamar, who acts as a political buffer between Trufios Veghekos and the harbor consortia.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

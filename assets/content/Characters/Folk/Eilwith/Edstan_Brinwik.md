@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Edstan Brinwik is a 50-year-old man of 5'7" and heavy build, with light, ruddy, weathered skin, grey hair and beard cut short and blue eyes, and a gold ring in his left ear. He walks like a man on a deck.
+Edstan Brinwik is a 50-year-old man of 5'7" and heavy build, with light, ruddy, weathered skin, gray hair and beard cut short and blue eyes, and a gold ring in his left ear. He walks like a man on a deck.
 
 # Dossier {#dossier}
 

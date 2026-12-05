@@ -4,7 +4,7 @@ name: {full: Kostaros}
 type: place
 subType: settlement
 description: "Port Town"
-tags: [port, town, draft]
+tags: [port, town]
 data:
   demonym: null
   lore: []
@@ -31,7 +31,7 @@ The two Kostaroses are taken for one another, and a traveler who asks the way to
 
 ## Who Comes from Kostaros
 
-- [[being-fylzstnkt|Fileze Stenikot]] is a mercenary whom the [Village Council of Marshfeld]{.name data-type="affiliation/governmental"} hires every year against bandits and raiders.
+- [[being-fylzstnkt|Fileze Stenikot]] is a mercenary whom the [[affiliation-vllgcnclmrshfld|Village Council of Marshfeld]] hires every year against bandits and raiders.
 - [[being-nmshrprklvs|Nomasáhr Paraklavos]] is a litigant in the League's commercial courts.
 - [[being-agapevrzns|Agápeia Varzanes]] is a miner.
 
@@ -46,8 +46,8 @@ The two Kostaroses are taken for one another, and a traveler who asks the way to
 [[place-chrysamar|Krisamar]], [[place-thalassos|Thálassos]]
 : the neighboring harbors of the coast
 
-[[scenario-mptyhldkstrs|The Empty Hold]]
+[[scenario-mptyhldkstrs|The Empty Hold]]{.show}
 : the adventure of a late grain ship of the Helionite mother city and its assembly's vote on the grain contract
 
-[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]
+[[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]{.show}
 : the adventure of an old herdswoman who names the people of Trianthion at the Iron Wolves' gate in Veridon

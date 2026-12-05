@@ -29,6 +29,10 @@ The returners have three rules for it, and they knot all three into the account 
 
 The salt is littered with the gear of parties that kept walking: water jars, a litter, a dead man sitting up with his eyes open, all of it bleached white.
 
+## Converging Interests {#present}
+
+The salt is as bright and flat as ever, and the far mountain stays as far. Most parties crossing the Thirst cross the Flat, and the gear of those who kept walking lies bleached on it. The returners' three rules stand, and a party that has not reached the far shore by the third dusk turns back with the water to go home.
+
 ## See Also {#see-also}
 
 [[place-thethirst|The Thirst]]

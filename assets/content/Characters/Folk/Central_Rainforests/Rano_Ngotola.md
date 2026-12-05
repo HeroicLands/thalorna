@@ -4,7 +4,7 @@ name: {full: Rano Ngotola}
 type: being
 subType: npc
 description: "The leader at whose fire the bands of the Ngotola camp at the honey gatherings, a man who has never been named leader."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

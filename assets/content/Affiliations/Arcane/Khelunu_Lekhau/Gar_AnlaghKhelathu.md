@@ -3,6 +3,7 @@ shortcode: garnlghkhlth
 name: {full: Gar-Anlagh'Khelathu, en: [House of the Black Land, The House of River]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Black Land, the Khelathi arcane tradition of the flood, water, growth and healing, and the most publicly useful of the eight Houses."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

@@ -4,7 +4,7 @@ name: {full: Lion Spirit, en: [The Lion Guide, Lion of the Ruwozi]}
 type: lore
 subType: spirit
 description: "The lion-guide of the Ruwozi as a being—the witness of the Long Pact, who is met in the open and never from cover."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 

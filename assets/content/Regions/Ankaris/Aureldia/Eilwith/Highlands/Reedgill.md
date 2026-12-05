@@ -66,5 +66,5 @@ Cut nets, Koldmere's and Brinwold's both, line the dens. A party that finds them
 [[being-stillwader|Stillwader]]
 : the Sha of the nest
 
-[[scenario-reedgillnets|Nets from Both Shores]]
+[[scenario-reedgillnets|Nets from Both Shores]]{.show}
 : a scenario: a missing boat and the nets two shores cut from one another

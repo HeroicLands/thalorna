@@ -4,7 +4,7 @@ name: {full: Zulet'Qar, en: [The Truce Wells]}
 type: place
 subType: feature
 description: "The largest wells on the desert road through Khuqet-Miglet, and the ground on which the garrison and the tribes meet"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

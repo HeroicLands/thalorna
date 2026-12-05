@@ -41,14 +41,14 @@ The house's claim is pressed by the steward of the present countess, [[being-kir
 
 ## Hooks {#hooks}
 
-- **The three plans.** The third plan is in the archive of the house of Lizelas at Kalveza, a long way south, and every party in Bataren wants it ([[scenario-lstrlcmnvrby|The Lost Relic of Ménavar Abbey]]).
+- **The three plans.** The third plan is in the archive of the house of Lizelas at Kalveza, a long way south, and every party in Bataren wants it ([[scenario-lstrlcmnvrby|The Lost Relic of Ménavar Abbey]]{.show}).
 
 ## See Also {#see-also}
 
 [[place-menavarabbey|Ménavar Abbey]]
 : the ruined house and its brothers
 
-[[scenario-lstrlcmnvrby|The Lost Relic of Ménavar Abbey]]
+[[scenario-lstrlcmnvrby|The Lost Relic of Ménavar Abbey]]{.show}
 : the search, and whose hands it ends in
 
 [[affiliation-lizelas|Faith of Lizelas]]

@@ -4,7 +4,7 @@ name: {full: Khamunda Tribe}
 type: affiliation
 subType: polity
 description: A tribe of the Okharis that digs clay and fires the storage jars of the temple granaries.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

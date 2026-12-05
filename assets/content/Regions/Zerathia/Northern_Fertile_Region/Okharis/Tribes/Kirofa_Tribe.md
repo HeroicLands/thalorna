@@ -4,7 +4,7 @@ name: {full: Kirofa Tribe}
 type: affiliation
 subType: polity
 description: A river tribe of the Okharis that tends date palms and fig orchards along the banks.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

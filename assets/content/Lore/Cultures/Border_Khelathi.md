@@ -4,7 +4,7 @@ name: {full: Border Khelathi}
 type: lore
 subType: culture
 description: "The Khelathi of the frontier provinces: soldiers, miners and caravan-folk of the southern cataracts, the eastern hills and the western grazing country."
-tags: [draft]
+tags: []
 data:
   parents: [khelathiclt]
   appearanceProfile:

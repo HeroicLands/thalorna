@@ -4,7 +4,7 @@ name: {full: Lin'Rethu elu Galezkara, en: [The Scholars' Circle of Galezkara]}
 type: affiliation
 subType: guild
 description: The learned of Galezkara—open-minded scholars, liberal merchants and teachers—who commission lectures and seminars and recognize value where the temples do not
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

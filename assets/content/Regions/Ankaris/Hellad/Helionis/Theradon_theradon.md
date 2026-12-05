@@ -55,7 +55,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 820}
       market: local
       notes: "Hill Bloom. A village of terraced olive groves and vineyards in the Theradon interior."
@@ -65,7 +64,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 670}
       market: local
       notes: "Reaping Hill. A village of barley and wheat terraces whose harvest goes to the market of Theradon."
@@ -75,7 +73,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 590}
       market: local
       notes: "New Hill. A village of grain terraces on a hill of the Theradon interior."
@@ -85,7 +82,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 470}
       market: local
       notes: "Silver Spring. A palisaded village by a spring near Nafrithos, whose men work the lead and silver galleries."
@@ -95,7 +91,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-theradon
       population: {actual: 360}
       market: local
       notes: "Sand Place. A palisaded village in the gorges near Tumaron, which washes tin from the gravels."
@@ -122,9 +117,12 @@ Government
 Seat
 : the town of [[place-theradon2|Theradon]]
 
+Arsir
+: [[being-nmdrsafrs|Namidrós Afiros]]
+
 ## Who Decides
 
-The constitution is oligarchic, and it works inside the forms the seven city-states share: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. What sets Theradon apart is who it admits to the work. The wealthiest and most educated citizens run the city-state, and they treat government as a branch of philosophy.
+The constitution is oligarchic, and it works inside the forms the seven city-states share: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. What sets Theradon apart is who it admits to the work. The wealthiest and most educated citizens run the city-state, and they treat government as a branch of philosophy. This year's arsir is one of them, [[being-nmdrsafrs|Namidrós Afiros]], a philosopher of the colonnades who has the roads of three hinterland towns in his keeping.
 
 The result is real intellectual achievement beside real arrogance. A student from abroad who has been called a barbarian in Theradon describes it this way: "They call everyone beyond the last olive terrace a barbarian, and they say it so kindly that you cannot even be offended properly." The citizens' disdain for the "barbarous" lands beyond [[place-helionis|Helionis]] is barely concealed, yet their philosophers have taken the hard questions of justice, knowledge and the good life seriously, and their work is argued over throughout the civilized world.
 

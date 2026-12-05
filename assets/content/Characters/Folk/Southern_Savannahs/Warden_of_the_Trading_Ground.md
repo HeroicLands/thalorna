@@ -425,4 +425,4 @@ The Warden answers to the Ã‰kunda elders and to [[being-ndowelaeknd|Ndowela nu Ã
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: the Warden keeps the trading ground through the dry week and wants an outsider on watch beside the Warden.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: the Warden keeps the trading ground through the dry week and wants an outsider on watch beside the Warden.

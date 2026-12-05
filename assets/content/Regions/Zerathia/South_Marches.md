@@ -190,8 +190,8 @@ The strain falls first on [[place-marchesroad|the Marches Road]]. The [[affiliat
 [[doc-sthmrchsadvguide|South Marches Adventurer's Guide]]
 : a player's introduction to the Marches
 
-[[scenario-nxtwllst|The Next Well East]]
+[[scenario-nxtwllst|The Next Well East]]{.show}
 : a scenario: a Bethuan caravan at Hasembe Camp needs an escort past the eastern stages before the Jackals sell it one
 
-[[scenario-fldthrn|The Flood and the Throne]]
+[[scenario-fldthrn|The Flood and the Throne]]{.show}
 : a campaign frame: a third low flood, renders held back, the succession asked aloud, and the grain of Bethua and the horsemen of Okharis courted by the factions

@@ -43,15 +43,15 @@ Nine more towns of 2,500 to 4,500 people stand in the country between the coast 
 
 ## The Marches
 
-The five city-states govern themselves and their hinterlands. The League as a body governs only three districts directly, and they are the ones nobody else wants: the border country. Each is a march—a frontier district outside any city-state's charter, held by a lord commissioned by the League council and answerable to it for the paying and staffing of the garrison, which is drawn from the joint army the city-states raise by conscription, paid for from the common treasury and the silver of Argirteikhos. Imperial officers hold the passes, the tariffs and the muster in law.
+The five city-states govern themselves and their hinterlands. The League as a body governs only three districts directly, and they are the ones nobody else wants: the border country. Each is a march—a frontier district outside any city-state's charter. The Eastern and Northern marches are held by lords commissioned by the League council and answerable to it for the paying and staffing of the garrison; the Southern March is held in common by its village councils. Each garrison is drawn from the joint army the city-states raise by conscription, paid for from the common treasury and the silver of Argirteikhos. Imperial officers hold the passes, the tariffs and the muster in law.
 
 - The [[place-eastrnmrch|Eastern March]] lies beyond and around the passes of Argirteikhos, facing the Khazrin steppe and, to the south-east, past [[place-halzikos|Halzikos]] to [[place-bittersea|the Bitter Sea]] and the northern edge of the [[affiliation-kngdmmrdd|Kingdom of Amradad]]. It is the League's shield, and its Lord Commander is the senior soldier of the League.
-- The [[place-southrnmrch|Southern March]] is the dry pastoral upland south and east of Karvashion, through which the caravan road runs to [[place-dunharargn|Dunhara]]. It is hunting and herding country, held by a landed lord rather than a soldier.
+- The [[place-southrnmrch|Southern March]] is the dry pastoral upland south and east of Karvashion, through which the caravan road runs to [[place-dunharargn|Dunhara]]. It is hunting and herding country, held in common by its village councils rather than by a lord or a soldier; Lord [[being-vaskan|Vaskan]] is a landed lord with an estate there.
 - The [[place-northrnmrch|Northern March]] is the upland frontier toward Velanthia, along which the grain that feeds the coastal towns and cities comes down. It is the quietest of the three and the one the council thinks about least.
 
-The eastern hinterland is the dangerous part of the region. Marauder bands from the steppe and the mountains test the supply wagons and the pass roads, and the garrisons of the march towns cannot reach all of them. [[affiliation-blackflame|The Black Flame]] has a strong presence in the hinterland towns of the Eastern March, where garrison families keep its rites under the commandants' watch, and it is practiced openly in the Vezhnur holds of the high passes.
+The eastern hinterland is the dangerous part of the region. Marauder bands from the steppe and the mountains test the supply wagons and the pass roads, and the garrisons of the march towns cannot reach all of them. [[affiliation-blackflame|The Black Flame]] has a strong presence in the hinterland towns of the Eastern March, where garrison families keep its rites under the commandants' watch, and it is practiced openly in the [[place-vezhnrholds|Vezhnur Holds]] of the high passes.
 
-The marches exist because the city-states distrust one another: a frontier held by Argirteikhos alone would make Argirteikhos the master of the League's eastern trade, and a frontier held by Krusteikhos would make Krusteikhos's bankers the masters of everything. A frontier held by the council, under a lord the council can dismiss, is the compromise every city-state can live with.
+The marches exist because the city-states distrust one another: a frontier held by Argirteikhos alone would make Argirteikhos the master of the League's eastern trade, and a frontier held by Krusteikhos would make Krusteikhos's bankers the masters of everything. A frontier held by the council's commissioned lords, or by its own villages in common, is the compromise every city-state can live with.
 
 ## Peoples and Culture
 
@@ -73,17 +73,17 @@ Bizarian culture is the culture of the bargain. Its language has more words for 
 
 ## Religion
 
-The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are the civic religious traditions, practiced in a distinctly eastern rite: mystical, contemplative and elaborate, served by monks rather than priests. The monasteries of the eastern rite are the region's chroniclers, healers and manuscript houses, and those of Argirteikhos double as diplomatic intermediaries with the peoples beyond the passes. Nikhtion, with its temples and its hereditary tomb-keepers, is the rite's greatest sanctuary and a power in League politics in its own right.
+The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are the civic religious traditions, practiced in the [[affiliation-eastrnrite|Eastern Rite]]: mystical, contemplative and elaborate, served by monks rather than priests. The monasteries of the eastern rite are the region's chroniclers, healers and manuscript houses, and those of Argirteikhos double as diplomatic intermediaries with the peoples beyond the passes. Nikhtion, with its temples and its hereditary tomb-keepers, is the rite's greatest sanctuary and a power in League politics in its own right.
 
 The [[affiliation-ashanpnthn|Ashaian Pantheon]] has a substantial following among the eastern merchant communities and along the caravan roads, and small temples of it stand openly in every League city and in the larger League towns. Bizarian tolerance is practical: a faith forbidden costs more in lost trade than orthodoxy could recover.
 
 ## Politics and Power
 
-The League is a commercial pact, not a state. Each city-state keeps its own council, its own coin-standard, its own courts and its own guard; the League council that meets in Krusteikhos's [Merchant Hall]{.name data-type="place/structure"} sets the common tolls and settles the pay of the forts, the joint fleet and army, the marches, and disputes between city-states, and nothing else. Krusteikhos's bankers dominate the council by weight of money, Nesthiros's admiralty by weight of ships, and Argirteikhos's military governor by the plain fact that the League's prosperity rests on his garrison.
+The League is a commercial pact, not a state. Each city-state keeps its own council, its own coin-standard, its own courts and its own guard; the League council that meets in the [[place-merchanthall|Merchant Hall of Krusteikhos]] sets the common tolls and settles the pay of the forts, the joint fleet and army, the marches, and disputes between city-states, and nothing else. Krusteikhos's bankers dominate the council by weight of money, Nesthiros's admiralty by weight of ships, and Argirteikhos's military governor by the plain fact that the League's prosperity rests on his garrison.
 
 The [[affiliation-vylarinmpr|empire]] annexed the League as a province in [[lore-heladeastwar|the Eastern War]], about 209 AF. [[lore-heladcompact|The Compact]] that bound the five cities was dissolved by edict, and the cities kept their councils while the passes, the tariffs and the muster passed to imperial officers.
 
-The League's neutrality is its foreign policy. The [[affiliation-vylarinmpr|Vilérian Empire]] holds it in law and keeps its passes, tariffs and muster through imperial officers, while its city-states keep their own councils; the Taruzelian guilds would dominate its trade, and the Ashaian powers to the east regard it as a useful but unreliable partner; the League survives by being indispensable to all of them. Its wars are border wars—against desert raiders, steppe tribes and the occasional eastern warlord—fought by conscripts under the march lords and by mercenary companies contracted when the frontier turns dangerous.
+The League's neutrality is its foreign policy. The [[affiliation-vylarinmpr|Vilérian Empire]] holds it in law and keeps its passes, tariffs and muster through imperial officers, while its city-states keep their own councils; the Taruzelian guilds would dominate its trade, and the Ashaian powers to the east regard it as a useful but unreliable partner; the League survives by being indispensable to all of them. Its wars are border wars—against desert raiders, steppe tribes and the occasional eastern warlord—fought by conscripts under the lords of the Eastern and Northern marches and by mercenary companies contracted when the frontier turns dangerous.
 
 ## Trade
 
@@ -137,6 +137,15 @@ The eastern hinterland is the region's open danger, and [[affiliation-blackflame
 
 [[affiliation-rvnswdbrgnds|Ravenswood Brigands]]
 : the bandits who take tribute on the eastern routes
+
+[[place-vezhnrholds|Vezhnur Holds]]
+: the clan-country of the high passes
+
+[[place-crtgrphcarch|Cartographic Archive]]
+: the Cartographers' Guild's repository of sealed maps
+
+[[affiliation-eastrnrite|Eastern Rite]]
+: the League's way of keeping the Aureldian faiths, and its monasteries
 
 [[skill-byzarnlng|Bizarian Language]]
 : the trade tongue

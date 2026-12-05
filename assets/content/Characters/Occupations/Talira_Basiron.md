@@ -4,7 +4,7 @@ name: {full: Talira Basiron}
 type: being
 subType: npc
 description: "A freeman alchemist of Thirenae, trusted for herbal remedies and discretion, who keeps a shop called The Argonaut."
-tags: [draft, mages]
+tags: [mages]
 data:
   icon: icon-person
   templatePriority: null
@@ -408,7 +408,7 @@ Talira possessed the kind of aptitude examiners sought: quick reasoning (inherit
 
 She apprenticed under the alchemist [Momes Frekhezon]{.name data-type="being/npc"} in Thirenae's scholar quarter, a man of Order-adjacent standing. For fifteen years she built her practice, establishing herself as the most reliable source of herbal remedies, tinctures and medicinals in the town. She became known among the philosophers of [[affiliation-panepistmm|The Academy]] and the poorer quarters alike, neutral ground in a town of competing interests.
 
-Now at 34, Talira runs her shop, "[The Argonaut]{.name data-type="affiliation/venture"}," named for the ancient voyagers, with expertise and a reputation for both efficacy and discretion. She moves carefully in Helionite society, neither seeking advancement nor hiding her competence. She understands heraldry and mercantilism because one cannot survive as a freeman in Thirenae without understanding the structures of power. Her friendship with [Kalliope Argyros]{.name data-type="being/npc"}, a scholar of natural philosophy at the Academy, provides her with the intellectual stimulation she needs, and her relationship with Captain [[being-bakionjamiro|Bákion Jamiros]] of Pelagora, who brings her rare herbs from coastal expeditions, gives her access to ingredients and information most alchemists never dream of.
+Now at 34, Talira runs her shop, "The Argonaut," named for the ancient voyagers, with expertise and a reputation for both efficacy and discretion. She moves carefully in Helionite society, neither seeking advancement nor hiding her competence. She understands heraldry and mercantilism because one cannot survive as a freeman in Thirenae without understanding the structures of power. Her friendship with [Kalliope Argyros]{.name data-type="being/npc"}, a scholar of natural philosophy at the Academy, provides her with the intellectual stimulation she needs, and her relationship with Captain [[being-bakionjamiro|Bákion Jamiros]] of Pelagora, who brings her rare herbs from coastal expeditions, gives her access to ingredients and information most alchemists never dream of.
 
 :::secret {title="What the Game Master knows"}
 At seventeen Talira witnessed something she should not have: a catastrophic failure during a Fire Theory demonstration that killed two other students and left her with the scar behind her ear. The Order hierarchy moved swiftly to conceal not only the tragedy but evidence of what had caused it, a theoretical disagreement about the stability of certain compound structures that had been summarily suppressed. The Order offered her silence, a generous stipend, and the quiet suggestion that she pursue alchemy, a gilded exile. She accepted because she chose not to become the Order's enemy; her family was not wealthy, and the Order's wealth and reach were absolute.
@@ -448,7 +448,7 @@ The Order watches her with the attention of people who have made an arrangement 
 
 ### Patrons and Allies
 
-- **Kalliope Argyros:** A scholar at the Academy, specializing in the natural philosophy of botanical and mineral applications. Ten years Talira's junior, Kalliope's curiosity and rigorous methodology have made her Talira's closest intellectual companion. They meet monthly in a discreet corner of the [Peacock Gardens]{.name data-type="place/site"} to discuss theory and exchange findings.
+- **Kalliope Argyros:** A scholar at the Academy, specializing in the natural philosophy of botanical and mineral applications. Ten years Talira's junior, Kalliope's curiosity and rigorous methodology have made her Talira's closest intellectual companion. They meet monthly in a discreet corner of the Peacock Gardens to discuss theory and exchange findings.
 - **Captain Bákion of Pelagora:** A seagoing merchant and explorer who brings rare herbs and unusual specimens back from trading expeditions beyond the known coasts. He contracts with Talira for custom remedies, and she provides him with counsel on substances that aid long voyages and combat shipboard illness. He owes her a life once, when a fever nearly took him, and he pays that debt in loyalty and silence.
 
 :::secret {title="What the Game Master knows"}

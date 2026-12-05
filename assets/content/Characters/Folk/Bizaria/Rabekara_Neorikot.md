@@ -4,7 +4,7 @@ name: {full: Rabekara Neorikot, en: [Consortium Head Rabekara Neorikot]}
 type: being
 subType: npc
 description: The head of one of the harbor consortia of Krisamar, who guards Sedikon Manedes jealously.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

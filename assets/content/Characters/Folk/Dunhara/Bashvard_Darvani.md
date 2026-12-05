@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: "The commander of the garrison at Gharzadez, called Fortress Commander by his men, a veteran of sixty-one who holds the barred fort on the March Road and relies on Delanash Ferudan above every other officer."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -91,5 +91,5 @@ He is aging, and he has let the fort's business gather round one officer.
 :::secret {title="Bashvard's unsent letter"}
 Bashvard has drafted a letter to the Vashkader of the army recommending Delanash Ferudan as his successor. It would be the first such recommendation for a woman of the desert, and he has not sent it, for fear that naming her will end her chance before the Shebarader's grant can be won. He keeps it in the cover of the garrison ledger.
 
-**Hook: the ledger.** Anyone who reads the garrison ledger finds the letter. Whoever carries it to the tagemader, or to Zarvash Kaveran, decides whether Delanash Ferudan wins or loses the command.
+**Hook: the ledger.** Anyone who reads the garrison ledger finds the letter. Whoever carries it to the tagemader, or to [[being-zarvashkaver|Zarvash Kaveran]], decides whether Delanash Ferudan wins or loses the command.
 :::

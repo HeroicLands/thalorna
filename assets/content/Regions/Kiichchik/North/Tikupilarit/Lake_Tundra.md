@@ -37,6 +37,10 @@ A river village stands on the highest bank of its channel, a men's house and a r
 
 The river villages trade dried fish, bird skins, caribou hides and grass mats down to the coast at the Messenger Feast, for seal oil, ivory and walrus hide, without which a river household cannot light its lamps or make its boat lines. In spring the forest hunters bring caribou hides, wolverine and marten fur and birch bark up to the edge of the tundra and trade them for oil and dried fish. Neither side speaks the other's tongue, and the trade is done with signs.
 
+## Current Situation {#present}
+
+The river villages trade dried fish, bird skins and caribou hides down to the coast at the Messenger Feast for seal oil, ivory and walrus hide, without which a river household cannot light its lamps or make its boat lines. In spring the forest hunters bring caribou hides, wolverine and marten fur and birch bark up to the edge of the tundra and trade them for oil. In summer most families move to fish camps along the river and come back when the ice forms.
+
 ## See Also {#see-also}
 
 [[affiliation-tikupilarit|Tikupilarit]]

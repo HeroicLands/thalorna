@@ -4,7 +4,7 @@ name: {full: Khelityu Menkathi}
 type: being
 subType: npc
 description: "Master of the Zeghet'Nelgu, whose pronouncements have grown difficult to parse"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

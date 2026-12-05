@@ -4,7 +4,7 @@ name: {full: Dókhares Fadiros, en: [Merchant Lord Dókhares Fadiros]}
 type: being
 subType: npc
 description: A wealthy merchant engaged in systematic fraud within the agorin marketplace, named in Gáberos Khaddaris.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant Lord
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [athenikos2]
   affiliations: {}
   gender: male
   species: humanflk

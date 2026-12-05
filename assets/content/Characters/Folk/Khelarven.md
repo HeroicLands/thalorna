@@ -4,7 +4,7 @@ name: {full: Khelarven}
 type: being
 subType: npc
 description: "An animal trainer who works by domination and fear, and who has sabotaged commissions, poisoned beasts in his care, and found darker patrons of late"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

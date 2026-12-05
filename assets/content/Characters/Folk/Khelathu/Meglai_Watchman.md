@@ -415,4 +415,4 @@ A watchman answers to the Captain of the [[affiliation-meglai|The Meglai]].
 
 ## Plot Hooks
 
-1. [[scenario-rndrgorge|The Render of the Gorge]]: the Meglai hold the gates of the capital's granary where the credited sacks lie.
+1. [[scenario-rndrgorge|The Render of the Gorge]]{.show}: the Meglai hold the gates of the capital's granary where the credited sacks lie.

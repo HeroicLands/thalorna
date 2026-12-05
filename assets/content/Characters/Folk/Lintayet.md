@@ -4,7 +4,7 @@ name: {full: Lintayet}
 type: being
 subType: npc
 description: "A priestess of Thuba'i, who reads the river's rise and is believed when she says what the year will bring"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,6 @@
 
 **Places**
 
-- Hvolvern, the Hermits' Hollow and the Standing Lights now state their populations.
 - Hvolvern gains a history section.
 
 **Lore**

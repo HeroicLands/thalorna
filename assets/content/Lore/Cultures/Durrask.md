@@ -44,17 +44,17 @@ Memory outranks wealth, the stead outranks the self, and the courage that matter
 
 ## Those Who Are Remembered
 
-**The admired man** is the spear who settles the count. He rides out every autumn for twenty years, takes cattle, brings his companions home, and when a death of his own stead stands on the count he goes into the realm that owes it and comes back having paid it. He does not boast; the Grey Heads speak for him at the autumn fire.
+**The admired man** is the spear who settles the count. He rides out every autumn for twenty years, takes cattle, brings his companions home, and when a death of his own stead stands on the count he goes into the realm that owes it and comes back having paid it. He does not boast; the Gray Heads speak for him at the autumn fire.
 
-**The admired woman** is the Grey Head who keeps the count without error. She can recite three generations of the dead, by name, by stead and by realm, and say which of them has been settled and by whom. Many Grey Heads are women, because women live longer in the Thornwold, and a Grey Head's word at the autumn fire is law to the spears. Women ride with the raiders as spears like any man, and many Grey Heads rode in their youth.
+**The admired woman** is the Gray Head who keeps the count without error. She can recite three generations of the dead, by name, by stead and by realm, and say which of them has been settled and by whom. Many Gray Heads are women, because women live longer in the Thornwold, and a Gray Head's word at the autumn fire is law to the spears. Women ride with the raiders as spears like any man, and many Gray Heads rode in their youth.
 
 ## The Count
 
-The **count** is the Durrask's one great work: every Durrask killed by a lowlander, by name, by stead and by the realm that owes the death. It is not written; the Grey Heads keep it in memory and recite it at the autumn fire. A death comes off the count only when a death of that realm's people is set against it, and the count has never stood at nothing. The steads' dead to the [[lore-grukaraelwyth|Grukar]], to sickness and to age go on no count, because no realm owes them.
+The **count** is the Durrask's one great work: every Durrask killed by a lowlander, by name, by stead and by the realm that owes the death. It is not written; the Gray Heads keep it in memory and recite it at the autumn fire. A death comes off the count only when a death of that realm's people is set against it, and the count has never stood at nothing. The steads' dead to the [[lore-grukaraelwyth|Grukar]], to sickness and to age go on no count, because no realm owes them.
 
 ## The Autumn Fire
 
-The **autumn fire** burns on the largest of the hill ramparts, the ring of earth banks on the Thornwold's highest ridge, from dusk until the count has been recited. It is the one great gathering of the Durrask year. The spears swear to a **War-Leader** for the year's raiding, the Grey Heads recite the count, the settled deaths are named, and the young who have ridden on their first raid are made spears.
+The **autumn fire** burns on the largest of the hill ramparts, the ring of earth banks on the Thornwold's highest ridge, from dusk until the count has been recited. It is the one great gathering of the Durrask year. The spears swear to a **War-Leader** for the year's raiding, the Gray Heads recite the count, the settled deaths are named, and the young who have ridden on their first raid are made spears.
 
 A War-Leader takes a blue line tattooed across the cheekbones for each year the spears swear to them, so the lines are rare, and a face with three of them is known in every stead.
 
@@ -62,25 +62,25 @@ The pig-killing at midwinter feeds the steads through the dark, and the spring b
 
 ## Remembrance and the Uncounted
 
-Reward is remembrance. The Grey Heads name a spear's deeds at the autumn fire, and a settled death is named with the name of the spear who settled it. Punishment runs, in order, from a share of the stead's stores withheld, through the loss of a place at the autumn fire, to being struck from the stead's spears, and to being cast out as **Uncounted**: a Durrask whose death goes into no one's count and is owed by no one.
+Reward is remembrance. The Gray Heads name a spear's deeds at the autumn fire, and a settled death is named with the name of the spear who settled it. Punishment runs, in order, from a share of the stead's stores withheld, through the loss of a place at the autumn fire, to being struck from the stead's spears, and to being cast out as **Uncounted**: a Durrask whose death goes into no one's count and is owed by no one.
 
-## Stead-Head, War-Leader and Grey Heads
+## Stead-Head, War-Leader and Gray Heads
 
-The Durrask have no shamans. Each stead is ruled by its **stead-head**, who keeps its stores, answers for its spears and judges quarrels within its walls. The **War-Leader**, sworn by the spears at the autumn fire, leads the raiding for one year and is sworn to again only if the year went well. The **Grey Heads**, the old of the steads, keep the count and judge quarrels between steads, and a quarrel between a stead-head and the War-Leader goes to them. They hold no stores and lead no raid, and their authority rests only on the count, which nobody else can recite.
+The Durrask have no shamans. Each stead is ruled by its **stead-head**, who keeps its stores, answers for its spears and judges quarrels within its walls. The **War-Leader**, sworn by the spears at the autumn fire, leads the raiding for one year and is sworn to again only if the year went well. The **Gray Heads**, the old of the steads, keep the count and judge quarrels between steads, and a quarrel between a stead-head and the War-Leader goes to them. They hold no stores and lead no raid, and their authority rests only on the count, which nobody else can recite.
 
 ## The Empty Place
 
-A Durrask who dies of age, sickness or the Grukar is buried at the foot of the stead's rampart and goes into the earth, at rest. A Durrask killed by a lowlander does not rest. The counted dead wait at the autumn fire, each year, until a death is set against theirs; then the Grey Heads name the settlement, and the dead goes into the earth with the others.
+A Durrask who dies of age, sickness or the Grukar is buried at the foot of the stead's rampart and goes into the earth, at rest. A Durrask killed by a lowlander does not rest. The counted dead wait at the autumn fire, each year, until a death is set against theirs; then the Gray Heads name the settlement, and the dead goes into the earth with the others.
 
 Every stead is shaped by it. A counted dead's spear hangs over the stead's door, and their place at the stead's fire is left empty, until the death is settled. Their kin owe them, and the spears of that stead ride with that realm's name in their mouths. A child grows up eating beside an empty place, and knows whose it is and which realm owes for it. A stead with three spears over its door rides every autumn whatever the year.
 
-The living settle the dead only by settling the count. The Grey Heads charge nothing; the price is paid in the lowlands.
+The living settle the dead only by settling the count. The Gray Heads charge nothing; the price is paid in the lowlands.
 
 ## The Stead's Duty
 
 A Durrask owes the stead their work and their share of its stores, their spear in the autumn raiding, and the settling of any death of their own blood. The stead owes every Durrask food from its stores, the protection of its walls, vengeance if they are killed, and a place on the count.
 
-The weak eat from the stead's stores as of right. Widows and orphans of the counted dead are fed first, because their dead are not at rest and the stead owes them twice. A spear crippled in the raiding keeps the stead's gate and tends its pigs, and is fed for life; an old spear who can no longer ride learns the count from the Grey Heads, and many become Grey Heads in turn. A stead that cannot feed its own sends them to the next stead, which takes them in.
+The weak eat from the stead's stores as of right. Widows and orphans of the counted dead are fed first, because their dead are not at rest and the stead owes them twice. A spear crippled in the raiding keeps the stead's gate and tends its pigs, and is fed for life; an old spear who can no longer ride learns the count from the Gray Heads, and many become Gray Heads in turn. A stead that cannot feed its own sends them to the next stead, which takes them in.
 
 The stead is the unit: a few households of one blood, with their stores held in common under the stead-head. A Durrask marries into another stead and goes to live in it, and the stead that receives them owes their old stead a raid's worth of cattle.
 
@@ -88,7 +88,7 @@ A child is **of a stead**, fed from its stores and avenged by its fighters. At a
 
 ## A Fire That Eats Its Wood
 
-The count can never be settled. Every death the Durrask set against a realm is answered with hangings and burnings, and every hanging goes onto the count. The Grey Heads know it and recite it anyway, and some of them have said at the autumn fire that the count is a fire that eats its own wood. The spears have never sworn to a War-Leader who said so.
+The count can never be settled. Every death the Durrask set against a realm is answered with hangings and burnings, and every hanging goes onto the count. The Gray Heads know it and recite it anyway, and some of them have said at the autumn fire that the count is a fire that eats its own wood. The spears have never sworn to a War-Leader who said so.
 
 The count is owed by a realm, and so the Durrask settle it on whoever of that realm they can reach. The Order's knights who hanged five Durrask raiders on a western estate are not the people who die for it; the tenants of the western estates are. The steads hold that this is how the count works, and do not call it a wrong.
 

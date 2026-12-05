@@ -3,6 +3,7 @@ shortcode: knrvthyrgldnhr
 name: {full: Knirvthira Goldenhair, given: Knirvthira, en: [Goldenhair]}
 type: being
 subType: character
+description: "A courtesan and power broker who rises from a brothel to the city's elite."
 tags: [hero, heroes-of-asguard, administration]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, solrun: {rank: 1}}
   gender: female
   species: humanflk
-  born: 689.301
+  born: unknown
   height: 5' 5"
   weight: 106 lbs
   frame: light

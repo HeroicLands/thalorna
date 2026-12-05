@@ -53,7 +53,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Shebazet"
+      holder: affiliation-shebazet
       population: {actual: 680}
       market: local
       notes: "Estate of the Reed-Cutter. A village of reed-cutters on the marsh estates of the chief temple of Shebazet, who pole out to the papyrus beds and bring the stems back for the estate-towns to press."
@@ -106,6 +106,10 @@ The Halzi'a cultivates the complaint, because a complaint about sheets is the on
 ## Commerce and Currency {#commerce}
 
 Gar-Shebazet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of [[affiliation-garhalzi|Gar-Hálzi]] attached to the chief temple attests the weight-pieces and holds the granary accounts, so a papyrus-cutter paid for a season's stems is paid in pieces the temple has already vouched for. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
+
+## History {#history}
+
+**The Selat of Gar-Shebazet** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
 
 ## See Also {#see-also}
 

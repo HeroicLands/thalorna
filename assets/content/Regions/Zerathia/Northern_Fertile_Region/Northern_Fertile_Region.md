@@ -82,6 +82,18 @@ To the **south** lies the Central Rainforests, whose tribes trade cautiously wit
 
 Far to the **south**—beyond the Central Rainforests, across an expanse none of the three regional civilizations has meaningfully explored—lie the [[place-sthrnsvnhs|Southern Savannahs]]. The region's knowledge of the deep south is filtered through the rainforest peoples who trade, intermittently, with savannah herders; no northern power has ever sent an expedition to the southern savanna that returned with reliable reports.
 
+## Current Situation {#present}
+
+The Khelathi flood has come low two years running, and the three polities feel it differently.
+
+[[affiliation-empireakhlth|Au'Khelathu]] feels it most. Its canal-heads run dry early, its state granaries are drawn down, and Galezkara suspects its Halzi'a of holding tribute back. The [[lore-garauu|Gar-Au]] is 46 and in her twelfth year, and the court asks the question of the succession.
+
+[[affiliation-mtrrchybth|Bethua]] profits from it. Its aqueduct-fed strips stay green, so its grain is the one reliable surplus on the shore. The Council of Houses presses the Metrissa to sell it to the Khelathi patron, the Sacred College presses her to keep it in the cisterns, and the tribute of the South Marches is late.
+
+[[affiliation-okharis|Okharis]] has rain-fed harvests and no hunger, and it is divided along the line of the Three-Flame Settlement. The tribes pay late, and the King cannot call the Host while the Oracle is silent. Khelathi houses court the Okharik horsemen, and their offers go past the temple-cities to the chieftains, who take them and commit to none.
+
+What Bethua decides about its grain sets the price of bread in the Khelathi ports, and the riders of Okharis are what the factions of the empire want.
+
 ## See Also {#see-also}
 
 [[place-xerathia|Zerathia Continent]]

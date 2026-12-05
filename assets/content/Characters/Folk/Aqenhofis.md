@@ -4,7 +4,7 @@ name: {full: Aqenhofis, khel: [aqe]}
 type: being
 subType: npc
 description: "A famed advocate, once Thotkar Let'Gerau's mentor, whose return to the city unsettles the pupil more than the pupil admits"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

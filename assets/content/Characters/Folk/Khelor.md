@@ -4,7 +4,7 @@ name: {full: Khelor}
 type: being
 subType: npc
 description: "A younger brother, dead, whose loss his sister has never come to terms with and has poured into her work instead"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

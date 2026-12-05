@@ -4,7 +4,7 @@ name: {full: Canal House, teyu: [kenuvahosa]}
 type: place
 subType: settlement
 description: "The Canal House: the largest town of the Turquoise People, at the head of the lowland canals, where the canal chief allots the water, the young men play the southern ball game, and the trading party sets out west for the Bead Coast."
-tags: [town, draft]
+tags: [town]
 data:
   culture: teyumiclt
   demonym: null
@@ -40,7 +40,7 @@ Each spring, before the head gate is opened, the canal chief and the chamber eld
 
 North of the mound lies a long oval court sunk a man's height into the ground, with sloping earth banks on either side for the watchers. On feast days the young men of the town play a game there with a heavy ball of southern gum, striking it with their hips and never with their hands. The ball comes across the desert with the traders, and so does the game, by every account but the lowlanders' own. The canyon elders call it a southern thing. The lowlanders say their grandfathers played it, and that the canyon elders have never seen it played well.
 
-## The Western Trail
+## The Present {#present}
 
 Every summer a trading party leaves the Canal House for the west, over the mountains and along a trail of desert springs to the [[affiliation-shuqash|Shell-Bead People]] of the coast. It carries turquoise and cotton cloth and comes back with shell beads and abalone shell, which the cloud dancers wear beside the macaw feathers. The party is the Canal House's own, and the lowland towns take their shell from it before the canyon sees any.
 

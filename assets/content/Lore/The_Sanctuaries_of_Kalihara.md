@@ -12,11 +12,11 @@ The Sanctuaries of Kalihara are kept by the custodians of [[place-klhrcntnnt|Kal
 
 ## The Three Greater Sanctuaries
 
-| Sanctuary                    | Where                                                       | Works in its charge                                                                                                          | What it keeps                                                                |
-| ---------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [[place-veshvaan\|Veshvaan]] | A shoulder of [[place-klhrmassif\|the Massif]], in the lake | [[place-sulvaan\|The Warm]], on the summit above                                                                             | The deepest archives of procedure, the first records, and the count of years |
-| [[place-mirthaan\|Mirthaan]] | An eastern river valley, among the terraces                 | The tending-stones of the terraces, [[place-windstones\|the Wind-Stones]] and [[place-stillwatersill\|the Still-Water Sill]] | The custodians who serve the Master of the Terraces                          |
-| [[place-thalari\|Thal-ari]]  | The western slopes of the Ring, below the Western Saddle    | The current-stones of the reefs and islets, and [[place-telvaristone\|the Telvari Stone]]                                    | The custodians of the coast, who seldom see the Bowl                         |
+| Sanctuary                    | Where                                                                           | Works in its charge                                                                                                          | What it keeps                                                                |
+| ---------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| [[place-veshvaan\|Veshvaan]] | A shoulder of [[place-klhrmassif\|the Massif]], in the lake                     | [[place-sulvaan\|The Warm]], on the summit above                                                                             | The deepest archives of procedure, the first records, and the count of years |
+| [[place-mirthaan\|Mirthaan]] | An eastern river valley, among the terraces                                     | The tending-stones of the terraces, [[place-windstones\|the Wind-Stones]] and [[place-stillwatersill\|the Still-Water Sill]] | The custodians who serve the Master of the Terraces                          |
+| [[place-thalari\|Thal-ari]]  | The western slopes of the Ring, below [[place-klhrwstsddl\|the Western Saddle]] | The current-stones of the reefs and islets, and [[place-telvaristone\|the Telvari Stone]]                                    | The custodians of the coast, who seldom see the Bowl                         |
 
 [[place-veshvaan|Veshvaan]] is the oldest and the largest. Its deepest rooms hold the carved slabs and inscribed plaques bearing the few stone marks that call up, for a keeper who knows them, what the earliest Kaliharans had been given, and only the silkan and the most senior kaan-thari see them. The island counts its years in [Tenth-Year Walks]{.name data-type="lore/gathering"} at each sanctuary. Veshvaan keeps the count from the departure of the teachers, as the custodians' account dates it.
 
@@ -32,7 +32,7 @@ The lesser sanctuaries stand in their own country of the interior, each beside t
 | [[place-stillwatersill\|The Still-Water Sill]] | Custodians of Mirthaan        | The lineage Kuethori, which holds the sill                              |
 | [[lore-sarisul\|The tending-stones]]           | The lineage of each village   | The village's kaan-vaar, and on the terraces the custodians of Mirthaan |
 
-The custodians of [[place-windstones|the wind-stones]] winter at [[place-kuomethei|Kuomethei]], high on the southern crest, while [Deepwater]{.name data-type="lore/calendar"} closes the high paths. The custodians of dark works live there too, under the Keeper of the Failing Works, with no work left to tend and the count of the white ones to keep.
+The custodians of [[place-windstones|the wind-stones]] winter at [[place-kuomethei|Kuomethei]], high on the southern crest, while [[lore-walksreckon|Deepwater]] closes the high paths. The custodians of dark works live there too, under the Keeper of the Failing Works, with no work left to tend and the count of the white ones to keep.
 
 ## The Walks
 

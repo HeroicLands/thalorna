@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Lady Ilara Lúavel is an 18-year-old woman who stands 5'4" tall and is of light build. She has light, freckled skin, brown hair worn in a braid and grey eyes. She dresses as a noble's daughter on a long journey: a good traveling gown, a cloak lined against the cold, and little jewelry. She keeps close to her father, and she watches strangers before she speaks to them.
+Lady Ilara Lúavel is an 18-year-old woman who stands 5'4" tall and is of light build. She has light, freckled skin, brown hair worn in a braid and gray eyes. She dresses as a noble's daughter on a long journey: a good traveling gown, a cloak lined against the cold, and little jewelry. She keeps close to her father, and she watches strangers before she speaks to them.
 
 # Dossier {#dossier}
 

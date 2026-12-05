@@ -4,7 +4,7 @@ name: {full: Yath-Khelunu}
 type: place
 subType: settlement
 description: "A farm village of Gar-Reth'Sa'ar within reach of Khelunu, lodging pupils' families and drawing its trade from the schools"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

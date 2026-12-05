@@ -10076,6 +10076,7 @@ data:
     - {name: Sirethara, tongue: vylari, built: ["sireth-", "-ara"], gloss: river town}
     - {name: Kedrelara, tongue: vylari, built: ["kedrel-", "-ara"], gloss: wool town}
     - {name: Komrelenna, tongue: vylari, built: ["komrel-", "-enna"], gloss: villa estate}
+    - {name: Kalmethenna, tongue: vylari, built: ["kalmeth-", "-enna"], gloss: estate village}
     - {name: Nebralenna, tongue: vylari, built: ["nebral-", "-enna"], gloss: valley village}
     - {name: Gulmenna, tongue: vylari, built: ["gulm-", "-enna"], gloss: horse village}
     - {name: Thorgilenna, tongue: vylari, built: ["thorgil-", "-enna"], gloss: tower village}

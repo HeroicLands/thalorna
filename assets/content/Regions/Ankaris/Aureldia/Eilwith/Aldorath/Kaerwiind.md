@@ -56,4 +56,4 @@ universal in practice.
 ## See Also {#see-also}
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-pshtrwldrns|Peshtar Wilderness]]
-- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]
+- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}

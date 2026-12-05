@@ -50,6 +50,7 @@ data:
       High Flame-Warden of Viléria: >-
         Held by a Flame-Warden. Oversees the faith's registered temples in the Vilérian Empire from the Ashen Temple in Orzara and keeps order among their Flame-Wardens by the weight of his own standing, not by any rank above theirs.
   seat: null
+  range: [aureldirgn, orzara, sarkenaelzen]
   population: {actual: null}
   economy: []
   lore: [ustarondty]
@@ -118,6 +119,8 @@ Across most of western Ankaris the Black Flame's politics are those of a hunted 
 The faith's reach makes proscription very difficult for any Orzas, and the one kingdom that demands it, [[place-nartum|Nartun]], broke with the Empire over it ([[lore-nartumrefuse|Nartun Refuses the Empire]]). The quarrel with the Sacred Forge in the capital is fought with votes and counter-sermons, because the Vanor's law punishes open conflict between faiths without mercy, and [[being-ankhelossath|Ankelos Satheris]] of the Sacred Forge presses the city's magistrates against the preaching. Torzemos holds his office by strength, and a provincial Flame-Warden is on the road to Orzara with his Scorchmasters, to pray or to challenge.
 
 Beyond the Empire the faith fights. [[affiliation-sonsmuspell|The Sons of Eldheim]] campaign out of Stormveld against the Varokhi villages of Vristwald.
+
+In the delta ports of [[affiliation-empireakhlth|Au'Khelathu]], rumor puts the faith's cells among the foreign traders. It is rumor only.
 
 :::secret {title="The Flame-Warden's sack"}
 On the Night of Ashes Torzemos's Scorchmasters take the written grievances of officers, senators' clients, clerks of the Offices and men of the Watch out of the crowd's hands, and he reads them afterward. A grievance from last spring's sack told him that a claimant's house had sent a priest of the Sacred Forge up the holy road to Nartun. He has let every claimant's household know, privately, that a claimant who promises to proscribe the faith loses its officers, its patrons and its preachers before he is adopted.

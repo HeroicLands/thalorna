@@ -28,6 +28,9 @@ data:
         title: Captain of the Meglai
         description: >-
           Commander of the standing city guard of Galezkara.
+    offices:
+      Captain of the Meglai: >-
+        Commands the standing city guard of Galezkara as an officer of the Capital Selat. Held by a Zabu at the rank of Captain of the Meglai.
   seat: galezkara
   population: {actual: null}
   economy: []
@@ -44,7 +47,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Who Sits {#who-sits}
 
-The Captain of the Meglai commands the standing city guard of Galezkara and is an officer of [[affiliation-capitalselat|the Capital Selat]], held by a Zabu. The word names two separate bodies. The hereditary hunter-wardens of the upper river, a noble caste whose sacred duty is the ritual hunt of [[affiliation-zeghetnelgu|the Zeghet'Nelgu]], are known as Meglai and hold ancient charters of their own; they are not the city guard. The frontier command at [[place-khuqetmiglet|Khuqet-Miglet]], the Gar-Meglai, carries the same word.
+The Captain of the Meglai commands the standing city guard of Galezkara and is an officer of [[affiliation-capitalselat|the Capital Selat]], held by a Zabu. The present Captain is [[being-geshetzinlp|Geshet Zin'Lepau]]. The word names two separate bodies. The hereditary hunter-wardens of the upper river, a noble caste whose sacred duty is the ritual hunt of [[affiliation-zeghetnelgu|the Zeghet'Nelgu]], are known as Meglai and hold ancient charters of their own; they are not the city guard. The frontier command at [[place-khuqetmiglet|Khuqet-Miglet]], the Gar-Meglai, carries the same word.
 
 ## How It Decides {#how-it-decides}
 

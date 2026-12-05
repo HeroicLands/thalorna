@@ -4,7 +4,7 @@ name: {full: The Unwritten Vault}
 type: scenario
 subType: adventure
 description: "In a rock-cut tomb that no temple roll mentions, the dead rise at dusk to haul stone, and none of them was ever spoken over."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [clublstvlt]
@@ -35,6 +35,15 @@ Read [[place-clublstvlt|the Burial Club's Last Vault]] first. The adventure assu
 - **The soldier or the deserter.** A soldier in flight from the [[affiliation-meglai|Meglai]] hears that the margin is empty. A mercenary hears on the caravan road that three watch-priests walked west and did not return, and that no one above their captain will order a search. Either way the one place with a roof and a door is the vault.
 - **The leader.** A herder-chieftain of the western margin holds grazing under arrangement with the Halzi'a, and three of his men have gone to the red hills in a season. Word comes down the caravan road that he offers pasture-rights for the matter closed, because he cannot pay in anything else.
 - **The wanderer.** A [[being-clubwidow|Burial Club Widow]] in a river town holds her husband's dues receipt in a clay jar and has been refused the rite at two temples, because the club's roll is not in the temples' hands. She asks to be taken to his niche.
+
+## The Opening {#opening}
+
+Read or paraphrase this as the party reaches the quarry floor toward evening:
+
+> A dressed ramp climbs the red hillside from the quarry floor, wide enough for a sledge, to a door that has been walled up with fresh mortar over old. Three marks are cut deep in its jamb. Stone blocks stand along the ramp where someone left them, half hauled. The light goes orange, then gray. As the sun touches the hills, the mortar shifts, and the walling swings inward like a gate. Six figures in brown linen come out in step with a sledge-rope over their shoulders, their lips moving on a song nobody sings.
+
+> [!TIP]
+> Let the gang pass close enough to see the rotted hems and the moving lips before anyone acts. The opening teaches the rule of dusk, and a party that watches the gang work learns that the dead strike whoever breaks the line and ignore whoever keeps it.
 
 ## Scenes {#scenes}
 

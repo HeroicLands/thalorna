@@ -4,7 +4,7 @@ name: {full: Thérores Safithos, en: [Arsir Thérores Safithos]}
 type: being
 subType: npc
 description: Arsir of the Council of Korinthea, the primary political support of Dumares Rafiros.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -42,4 +42,4 @@ Thérores Safithos is a 61-year-old man who stands 6'6" tall with a heavy build.
 
 # Dossier {#dossier}
 
-Thérores Safithos is the Arsir of the [Council of Korinthea]{.name data-type="affiliation/governmental"} and the primary political support of [[being-dumarsrfrs|Dumares Rafiros]].
+Thérores Safithos is the Arsir of the [[affiliation-korinthea|Council of Korinthea]] and the primary political support of [[being-dumarsrfrs|Dumares Rafiros]].

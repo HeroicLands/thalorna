@@ -67,6 +67,36 @@ data:
       population: {actual: 600}
       market: subsistence
       notes: "A honey-and-barley village on the pass road."
+    - settlement: Sevreshov
+      polity: affiliation-hstsvrt
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hstsvrt
+      population: {actual: 800}
+      market: local
+      notes: "A village of barley farmers on the foothill terraces."
+    - settlement: Teshashov
+      polity: affiliation-hstsvrt
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hstsvrt
+      population: {actual: 700}
+      market: subsistence
+      notes: "A village of shepherds below the pass road."
+    - settlement: Svelashov
+      polity: affiliation-hstsvrt
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hstsvrt
+      population: {actual: 600}
+      market: subsistence
+      notes: "A village of woodcutters at the edge of the foothill forest."
   economy: []
   lore: [humanflk, hostsforpay]
   parents: [prncdmzhtvsh]

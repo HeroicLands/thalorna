@@ -4,7 +4,7 @@ name: {full: The Keeper of the Spring}
 type: lore
 subType: literature
 description: "An Ékunda story of the drought-war, told at the spring to whoever is camped there: the year the spring ran thin, the herd-boy with his mother's last cattle, the regiment hunting the hungry, the hungry themselves, and the keeper who asked their names. It ends on a question, and the fire answers it."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   culture: nyalubaclt
   packFolder: settinglore

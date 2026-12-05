@@ -4,7 +4,7 @@ name: {full: Zezabu Gasezabu}
 type: being
 subType: npc
 description: "A lady and scholar who served the empire on diplomatic missions to neighboring realms, and raised a daughter to do the same"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

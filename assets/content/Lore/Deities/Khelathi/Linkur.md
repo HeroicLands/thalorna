@@ -3,7 +3,8 @@ shortcode: linkurdty
 name: {full: Linkur}
 type: lore
 subType: deity
-tags: [draft]
+description: "The Khelathi god of the clean kill, who watches the act of the hunt as Linhur watches the hunter."
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

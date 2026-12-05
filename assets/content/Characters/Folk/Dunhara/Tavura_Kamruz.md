@@ -4,7 +4,7 @@ name: {full: Tavura Kamruz, en: [Shaman Tavura]}
 type: being
 subType: npc
 description: "The old shaman of Ghavulavad and mother of Shadezan Kamruz, who blessed him with the rites of Bazhrámish, the god of storms, and still reads the wind for his camp."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

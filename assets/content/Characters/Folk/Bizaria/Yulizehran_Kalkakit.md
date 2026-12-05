@@ -4,7 +4,7 @@ name: {full: Yulizehran Kalkakit, en: [Admiral Yulizehran Kalkakit]}
 type: being
 subType: npc
 description: Admiral of the League's joint fleet and supreme naval commander of the Bizarian League, named in Trufios Veghekos.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

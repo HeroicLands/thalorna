@@ -3,7 +3,7 @@ shortcode: gewaatisdty
 name: {full: Gewa'atis}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

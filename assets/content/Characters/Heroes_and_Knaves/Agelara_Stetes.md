@@ -470,7 +470,7 @@ Agélara stands 5'7" tall with a light build. She has olive skin, dark brown hai
 
 ### A Merchant's Daughter
 
-Agélara was born the youngest of five daughters to **Merchant-Prince [[being-selvazhikonz|Selvazhikon Zigakit]]**, a wealthy trader in the [[affiliation-byzarianlg|Bizarian League]] whose fortune came from controlling spice routes. Her childhood was one of abundance and expectation—she was educated in languages, music, and the arts of hospitality, groomed to become a merchant's wife in an advantageous alliance. Her father had already begun negotiations with three different families when Agélara, at seventeen, politely but firmly declined all offers and requested instead to be sent to apprentice with Maestra [Melanthehran Vuzigazur]{.name data-type="being/npc"}, proprietor of the famous [Gilded Gryphon Inn]{.name data-type="place/structure"}.
+Agélara was born the youngest of five daughters to **Merchant-Prince [[being-selvazhikonz|Selvazhikon Zigakit]]**, a wealthy trader in the [[affiliation-byzarianlg|Bizarian League]] whose fortune came from controlling spice routes. Her childhood was one of abundance and expectation—she was educated in languages, music, and the arts of hospitality, groomed to become a merchant's wife in an advantageous alliance. Her father had already begun negotiations with three different families when Agélara, at seventeen, politely but firmly declined all offers and requested instead to be sent to apprentice with Maestra [Melanthehran Vuzigazur]{.name data-type="being/npc"}, proprietor of the famous Gilded Gryphon Inn.
 
 ### The Making of an Innkeeper
 

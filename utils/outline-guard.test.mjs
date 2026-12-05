@@ -296,6 +296,25 @@ test("an affiliation's place seat locates it and its political children", () => 
         assert.deepEqual(landsOf(index, note, LANDS), ["the-reach"], note.shortcode);
 });
 
+test("a lore note is in the land of a place whose data.lore lists it", () => {
+    const root = tree();
+    const notes = [
+        { type: "place", shortcode: "oasis", data: { parents: ["reach"], lore: ["reckoning"] } },
+        { type: "lore", shortcode: "reckoning", data: { parents: [] } },
+        { type: "lore", shortcode: "month", data: { parents: ["lore-reckoning"] } },
+        { type: "lore", shortcode: "unlisted", data: { parents: [] } },
+    ];
+    for (const note of notes)
+        fs.writeFileSync(
+            path.join(root, "assets/content", `${note.type}-${note.shortcode}.md`),
+            `---\n${YAML.stringify(note)}---\n`,
+        );
+    const index = treeIndex(root);
+    assert.deepEqual(landsOf(index, notes[1], LANDS), ["the-reach"]);
+    assert.deepEqual(landsOf(index, notes[2], LANDS), ["the-reach"]);
+    assert.deepEqual(landsOf(index, notes[3], LANDS), []);
+});
+
 test("an affiliation and its place seat may share a shortcode", () => {
     const root = tree();
     const notes = [

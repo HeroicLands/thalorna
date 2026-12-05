@@ -7,7 +7,7 @@ description: "Sergeant-at-Arms of Dúnavarre’s embassy to Tantsou, responsible
 tags: [embassy-to-tantsou]
 data:
   templatePriority: null
-  archetypes: [warrior, infiltrator]
+  archetypes: [warrior]
   occupation: Sergeant-at-Arms
   lore: []
   culture: aelwythanclt
@@ -15,6 +15,18 @@ data:
   affiliations: {kingdmdnvr: {rank: 2}}
   gender: male
   species: humanflk
+  born: "678.090"
+  died: null
+  height: 5' 11"
+  weight: 185 lbs
+  frame: heavy
+  appearance:
+    eye_color: hazel
+    hair_color: dark_brown
+    skin_color: fair
+    complexion: [weathered]
+    hair_style: cropped
+    extra_features: []
   packFolder: adventures
 sohl:
   items:
@@ -375,7 +387,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Marrik Háravrel is a soldier in a sergeant's plain mail, with a short blade worn where his hand falls to it without thought. He stands at the edge of every group and watches the guards at their posts.
+Marrik Háravrel is a 41-year-old man of 5'11" and heavy build, with weathered, fair skin, cropped dark brown hair and hazel eyes, a soldier in a sergeant's plain mail, with a short blade worn where his hand falls to it without thought. He stands at the edge of every group and watches the guards at their posts.
 
 # Dossier {#dossier}
 
@@ -387,13 +399,13 @@ The boundary report
 : The embassy needs a reliable account of the [[affiliation-alndnwrdns|Áelendan Wardens]]’ position before its guards accompany an expedition into [[place-ukuaraelwen|Úkua-Araelwen]]. Marrik asks travelers to bring back their exact words and compare them with the advice already reaching the ambassador.
 
 The walk to the bridge
-: At [[place-zhowen|Zhowen]], Marrik wants the embassy's walk from its compound to the bridge foot planned before its hearing, and every member to know the archers' rule ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+: At [[place-zhowen|Zhowen]], Marrik wants the embassy's walk from its compound to the bridge foot planned before its hearing, and every member to know the archers' rule ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 
 The road watch
 : Between [[place-beravel|Péravel]] and the high forest, Marrik wants the embassy's camps scouted a day ahead, and he asks for riders who know the country.
 
-:::secret {title="Further hooks"}
+:::secret {title="What he is really doing"}
 He secretly gathers intelligence. The retinue knows him as Sergeant-at-Arms; he deliberately confides his office as Spymaster only to [[being-arancelavren|Aran Kélavren]].
 
-Unaware that [[being-loristaravel|Loris Taravel]] knows his secret role, and is being fed false intelligence by him. His information is vital and he underestimates the subtlety the work requires.
+He does not know that [[being-loristaravel|Loris Taravel]] has learned his secret role and feeds him false intelligence. His information is vital and he underestimates the subtlety the work requires.
 :::

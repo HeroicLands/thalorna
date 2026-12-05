@@ -4,7 +4,7 @@ name: {full: The Peaches of Zuravlen}
 type: scenario
 subType: adventure
 description: "Zuravlen peaches under the first mark sickened a Válaren merchant's table and killed an old man, and the baron's steward, who wants every basket graded before it reaches the harbor, knows exactly how the poison got into them."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [elthrembis, volsather, valarencity]

@@ -4,7 +4,7 @@ name: {full: Zefura Zet'Maathu, en: [Master Zefura]}
 type: being
 subType: npc
 description: A master perfumer of considerable reputation, father of Gatnefur Zet'Maathu and a demanding teacher.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

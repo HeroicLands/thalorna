@@ -39,7 +39,8 @@ data:
       Shaman: Keeper of the storm rites and the weather-reading, who says when the camps scatter and when they gather.
       War Captain: Leader of a raid, held by whoever the riders follow.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 1500}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -60,7 +61,7 @@ No branch of [[lore-celestialroad|the Celestial Road]] crosses the Savaghur gras
 
 The Savaghur are a summer tribe and a winter scatter. From the first frost to the thaw each camp lives alone in its valley under its own head, who rules it without answer to anyone. At the thaw the camps come together at Bovi, the moot chooses or keeps the dovaq, and for the summer the dovaq speaks for the whole tribe. A camp head who has lost his herds in the winter has lost his seat by the summer.
 
-The dovaq is [Savaghbiiloq Savaghur]{.name data-type="being/npc"}, "moon-banner", a man of about forty-five who was chosen at Bovi this spring, after the winter killed the old dovaq's herds and the moot put him out.
+The dovaq is [[being-savaghbiiloqsvghr|Savaghbiiloq Savaghur]], "moon-banner", a man of about forty-five who was chosen at Bovi this spring, after the winter killed the old dovaq's herds and the moot put him out.
 
 ## The Ice Winter
 
@@ -84,8 +85,8 @@ The Savaghur have held the northern grass at the forest's edge as long as their 
 
 ## Hooks {#hooks}
 
-- Savaghbiiloq wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the Savaghur shaman read the ice winter wrong.
-- A Savaghur camp with too few beasts to winter on its own valley has come to the mouth of a Ghotakur valley the week the Ghotakur men left for the north, and its camp head cannot ask for what he came for: [[scenario-vllysfrstfrst|The Valleys at First Frost]].
+- Savaghbiiloq wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the camps hold that the Savaghur shaman read the ice winter wrong.
+- A Savaghur camp with too few beasts to winter on its own valley has come to the mouth of a Ghotakur valley the week the Ghotakur men left for the north, and its camp head cannot ask for what he came for: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 - A Savaghur raiding party has taken a Jobizur horse herd by mistake in the dark, and the Savaghur families living among the Jobizur want it returned before anyone counts it.
 
 ## See Also {#see-also}

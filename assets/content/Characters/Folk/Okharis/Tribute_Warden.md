@@ -418,4 +418,4 @@ He answers to the Warden of the Flame. At the folds he meets the tribe's chiefta
 
 ## Plot Hooks
 
-1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]: he rides for the Magara folds with a file of Soldiers of Fire to collect the draw.
+1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}: he rides for the Magara folds with a file of Soldiers of Fire to collect the draw.

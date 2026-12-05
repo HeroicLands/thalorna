@@ -43,6 +43,10 @@ The town's labor turn is paid in metal and stone, not in field work. Each kin gr
 
 The obsidian cutters of Ne' Ki'ahkul make mirrors as well as blades. A good one is polished until a face in it is clearer than a face in still water, and the warriors of the south buy them, saying a mirror from Ne' Ki'ahkul shows a man his true face. The priests of [[place-ixkulchalix|Ishkul Ch'alish]] buy them by the dozen to set along the causeways of the sacred lake at dusk.
 
+## The Present {#present}
+
+The forges are lit from the fire on the temple of [[lore-kayikchalixdty|K'ayik Ch'alish]], and the fire-keepers read the mountain's smoke each dawn. The town's work divides between its halves: the upper half works gold, silver and obsidian mostly for the temples, and the lower half works iron and steel mostly for the Ts'enmah. Each kin group owes a set weight of steel or number of blades each year, and the inspectors weigh it against the cords. Six kin groups hold the secrets of the steel and do not teach them outside their number.
+
 ## See Also {#see-also}
 
 [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]

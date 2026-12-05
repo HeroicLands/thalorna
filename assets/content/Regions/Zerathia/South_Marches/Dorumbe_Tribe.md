@@ -4,7 +4,7 @@ name: {full: Dorumbe Tribe, en: [The Dorumbe]}
 type: affiliation
 subType: polity
 description: The western herding tribe of the South Marches, whose wells lie nearest Bethua and whose headman carries the tribute to the frontier posts.
-tags: [tribe, marcher, south-marches, draft]
+tags: [tribe, marcher, south-marches]
 data:
   templatePriority: null
   demonym: Dorumbe
@@ -67,7 +67,7 @@ data:
       population: {actual: 450}
       market: subsistence
       notes: A small camp on the streambed grass, held by one clan's households.
-  population: {actual: null}
+  population: {actual: 280000}
   territorial_population: {actual: 280000}
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]

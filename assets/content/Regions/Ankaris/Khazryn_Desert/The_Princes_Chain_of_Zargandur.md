@@ -10,6 +10,7 @@ data:
   templatePriority: null
   packFolder: khazryndesert
   unique: true
+  parents: [place-relvanvesul]
 sohl: {system: {weightBase: 2, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
 ---
 
@@ -19,7 +20,7 @@ The chain of office of the princes of [[affiliation-hsezargandur|the House of Za
 
 ## Who Holds It {#who-holds-it}
 
-The dead do. The chain went into the trench with the household and the gold of the palace shrines, and the [Zhoqarod]{.name data-type="affiliation/polity"} who filled the trench took none of it. A band of grave-robbers under the Sovidur rider [Hosikqenod]{.name data-type="being/npc"} has cut into the trench for a season and has not found it. Since they cut in, the thing that stands up in the wash on a dark night wears a prince's chain across its chest and a cracked gold mask where its face should be.
+The dead do. The chain went into the trench with the household and the gold of the palace shrines, and the [Zhoqarod]{.name data-type="affiliation/polity"} who filled the trench took none of it. A band of grave-robbers under the Sovidur rider [[being-hosikqenod|Hosikqenod]] has cut into the trench for a season and has not found it. Since they cut in, the thing that stands up in the wash on a dark night wears a prince's chain across its chest and a cracked gold mask where its face should be.
 
 ## Its Story {#its-story}
 
@@ -40,12 +41,12 @@ The chain does nothing a goldsmith could not make. Its worth is the name on its 
 
 ## Hooks {#hooks}
 
-- Hosikqenod hires guards and diggers at a share of the gold and tells each new hand that the Zhoqarod poisoned the grave ([[scenario-trenchprinces|Masks in the Dry Wash]]).
+- Hosikqenod hires guards and diggers at a share of the gold and tells each new hand that the Zhoqarod poisoned the grave ([[scenario-trenchprinces|Masks in the Dry Wash]]{.show}).
 - The broker in the quarter pays for any seal out of the wash, no questions, and lets a party understand that the chain is the piece he truly wants.
 - A Zhoqarod Delkoshekh on picket above the wash lends a party a fire-pot and a lamp kindled at the temple altar, on terms, and asks for nothing gold in return.
 
 :::secret {title="The name on the tag"}
-The name cut on the face of the tag is the prince's who rode out of the north gate and died on [[place-henhulpedin|Henhutpedin]]. When word of the riders reached the palace, the household took the chain from its chest and put it on the youngest boy of the line, seven or eight years old, as the last prince in the palace, and scratched his name on the underside of the tag. He went into the trench wearing it, in the third layer, under more gold than anyone near him.
+The name cut on the face of the tag is [Garmeshai]{.name data-type="being/npc"}, the prince who rode out of the north gate and died on [[place-henhulpedin|Henhutpedin]]. When word of the riders reached the palace, the household took the chain from its chest and put it on the youngest boy of the line, seven or eight years old, as the last prince in the palace, and scratched his name, [Tenhurai]{.name data-type="being/npc"}, on the underside of the tag. He went into the trench wearing it, in the third layer, under more gold than anyone near him.
 
 [[lore-theshadow|The Shadow]] wears his body as the Gold Mask. Read over it, the boy's name from the underside of the tag stops it, and the mask falls and shows the child's face. Read over the trench with the rest of the household's names, it quiets the dead rank by rank.
 :::
@@ -58,7 +59,7 @@ The name cut on the face of the tag is the prince's who rode out of the north ga
 [[affiliation-hsezargandur|House of Zargandur]]
 : the house whose princes wore it
 
-[[scenario-trenchprinces|Masks in the Dry Wash]]
+[[scenario-trenchprinces|Masks in the Dry Wash]]{.show}
 : the night the dead come up for it
 
 [[lore-zargandfall|The Fall of Zargandur]]

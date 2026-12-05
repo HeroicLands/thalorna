@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: [grukarfolk]
   parents: [teilvari]
-  population: {actual: null}
+  population: {actual: 0}
   packFolder: eilwith
 ---
 

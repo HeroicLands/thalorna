@@ -4,7 +4,7 @@ name: {full: Balira Sa'Gathau}
 type: being
 subType: npc
 description: "The Halzi'a of the calendar-keepers, who defers to the astronomers on when the river should rise."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Balira Sa'Gathau is a 47-year-old man who stands 6'0" tall with a heavy build. H
 # Dossier {#dossier}
 
 Balira Sa'Gathau is the Halzi'a of [[affiliation-selatgekhenu|The Selat of Gekhenu]]. He keeps his court at [[place-gekhenu|Gekhenu]] beside the library-temple of the [[affiliation-rethsaar|Faith of Reth'Sa'ar]] and defers to its astronomers on when the river should rise. His steward holds the revenue and the granaries, and Balira signs for the tax rolls, the stores and the calendar alike.
+
+He wants the library-temple's readings of the river to reach the capital the day they are made, so that no one can call the selat's count a lie.

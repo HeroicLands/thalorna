@@ -3,7 +3,7 @@ shortcode: ghzrnmzhn
 name: {full: Ghezrun Mazhen, en: [The Tagemader of Tahrodan]}
 type: being
 subType: npc
-description: "The polished governor of Tahrodan, who plays the toll-house against the temples and the great powers against each other, and who pays a thief to bring the king's signet out of the Dry Stair."
+description: "The polished governor of Tahrodan, who plays the toll-house against the temples and the great powers against each other, and whose table is where a delayed caravan is forgiven."
 tags: []
 data:
   icon: icon-person
@@ -46,7 +46,11 @@ Ghezrun Mazhen is the Tagemader of [[place-tahrodan|Tahrodan]], the governor who
 
 The two quarrels he has to manage are the sealed bales and the handover. The fire-temples hold estates in the oases round the city, and a load that comes in under a temple's seal pays no toll, so a priest will lend his seal to a bale for a share of its price. Ghezrun wants the seals opened and checked at the gate, and the priests call that sacrilege. At a well a day out, tribal escorts hand the desert caravans to the city's riders, and one tribe holds a blood-debt against a family in the garrison and refuses to hand over to any troop with that family's men in it. He must choose between moving the men and moving the well.
 
-He is courteous, generous with his table and quick to say what a guest wants to hear. He hungers for the king's signet that lies in the vault the tribes call the Dry Stair, and he pays well for it and says he does not care how it is taken. He knows that the governor of [[place-qarvelakhend|Qarvelakhend]] pays guides and thieves to dig at the Stair, and he means to have the signet in his own hand before anyone that governor hires brings it up.
+He is courteous, generous with his table and quick to say what a guest wants to hear.
+
+:::secret {title="The king's signet"}
+Ghezrun hungers for the king's signet that lies in the vault the tribes call the Dry Stair, and he pays well for it and says he does not care how it is taken. It is the one ambition he keeps from the court. He knows that the governor of [[place-qarvelakhend|Qarvelakhend]] pays guides and thieves to dig at the Stair, and he means to have the signet in his own hand before anyone that governor hires brings it up.
+:::
 
 ## Background
 
@@ -54,7 +58,7 @@ He is courteous, generous with his table and quick to say what a guest wants to 
 
 **The road.** He entered the Shebarader's service as a clerk of the Yorvabun, auditing the toll ledgers that came up from Tahrodan, and then rode for ten years as an envoy to the caravan-masters and the tribal escorts. He learned there what a delay costs a caravan and what a gift of grain buys at a well, and he learned to price a man's goodwill to the coin.
 
-**The city.** The Shebarader gave him Tahrodan when the governor before him was recalled over a shortfall in the toll. He has held it since by keeping the toll silver flowing north, the audit clean and the temples and the garrison each in need of him. The sealed bales and the handover well are the two quarrels he has not settled, and the signet is the one ambition he keeps from the court.
+**The city.** The Shebarader gave him Tahrodan when the governor before him was recalled over a shortfall in the toll. He has held it since by keeping the toll silver flowing north, the audit clean and the temples and the garrison each in need of him. The sealed bales and the handover well are the two quarrels he has not settled.
 
 ## Psyche
 
@@ -95,7 +99,7 @@ The priests of the fire-temples who lend their seals, and the tribe that holds t
 
 ## Plot Hooks
 
-1. **The thief.** Ghezrun hires a party to bring the king's signet out of the vault of [[place-mezhvadez|the Dry Stair]] ([[scenario-kprdrystr|A Stair of Veiled Women]]). He pays in advance, asks no questions and does not care how it is taken.
+1. **The thief.** Ghezrun hires a party to bring the king's signet out of the vault of [[place-mezhvadez|the Dry Stair]] ([[scenario-kprdrystr|A Stair of Veiled Women]]{.show}). He pays in advance, asks no questions and does not care how it is taken.
 2. **The sealed bales.** The toll-house's clerk believes a priest has lent his temple's seal to a whole caravan, and Ghezrun cannot open the bales without the priests' consent. He wants strangers to travel with the caravan to the coast and learn what was under the seal and who sold it.
 3. **The handover well.** A tribal escort reaches the handover well and finds only the troop's horses and nobody to hand the caravan to. Ghezrun wants a party to carry his word to the tribe that keeps the blood-debt, and to bring back whether it will treat.
 

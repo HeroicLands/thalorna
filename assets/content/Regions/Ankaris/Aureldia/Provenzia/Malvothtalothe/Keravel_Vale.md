@@ -27,7 +27,7 @@ The vale's people are divided the way the kingdom is: a Tanevar peasantry who re
 
 ## The Roads and the Hills
 
-Bandits have harried the roads of Keravel Vale for years, striking caravans and travelers throughout the vale and worst of all around Belsaren, and lately they strike with a precision that suggests someone is organizing them. East of Belsaren rise [[place-bloodhills|the Blood Hills]], where [[lore-bloodhillsbtl|the Battle of Keravel's Blood Hills]] was fought about 248 AF between the [Cohorts of Gashang]{.name data-type="affiliation"} of [[affiliation-blackflame|the Black Flame]] and the [Knights of the Sacred Forge]{.name data-type="affiliation/order"}, and where the [[scenario-maulgashng|Maul of Gashang]] is rumored to lie hidden still. The kingdom's great civil war, [[lore-warprinces|the War of the Princes]], is remembered here as the **Kéravian Rebellion**, and the vale was its battleground.
+Bandits have harried the roads of Keravel Vale for years, striking caravans and travelers throughout the vale and worst of all around Belsaren, and lately they strike with a precision that suggests someone is organizing them. East of Belsaren rise [[place-bloodhills|the Blood Hills]], where [[lore-bloodhillsbtl|the Battle of Keravel's Blood Hills]] was fought about 248 AF between the [Cohorts of Gashang]{.name data-type="affiliation"} of [[affiliation-blackflame|the Black Flame]] and the [Knights of the Sacred Forge]{.name data-type="affiliation/order"}, and where the [[scenario-maulgashng|Maul of Gashang]]{.show} is rumored to lie hidden still. The kingdom's great civil war, [[lore-warprinces|the War of the Princes]], is remembered here as the **Kéravian Rebellion**, and the vale was its battleground.
 
 ## House Dorgal's Seat
 
@@ -45,12 +45,12 @@ The vale is losing a war it has not declared. The bandits strike the Belsaren ro
 
 ## Hooks {#hooks}
 
-- **The raiding season.** The new lord of Belsaren hires strangers to break the outlaws, and the trail runs from his village to the lord of Ilovren and on into the Blood Hills ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]).
+- **The raiding season.** The new lord of Belsaren hires strangers to break the outlaws, and the trail runs from his village to the lord of Ilovren and on into the Blood Hills ([[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}).
 - **The Dorgal cellar.** A lord who wants the disputed Dorgal lands settled pays a party to search the burned manor's cellar before the rival house's bailiff hears of it.
 
 ## See Also {#see-also}
 
-[[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]
+[[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}
 : the adventure set in the vale
 
 [[place-talothe|Talote]]

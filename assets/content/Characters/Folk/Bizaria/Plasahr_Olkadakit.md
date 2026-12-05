@@ -4,7 +4,7 @@ name: {full: Plasáhr Olkadakit, en: [Merchant-Lord Plasáhr Olkadakit]}
 type: being
 subType: npc
 description: A rival merchant-broker operating in the Bizarian League's central territories, named in Fibakon Siderakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant-Broker
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [thalassos]
   affiliations: {}
   gender: male
   species: humanflk

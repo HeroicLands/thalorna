@@ -26,7 +26,7 @@ A military governor and a council of merchant-princes govern [[affiliation-argyr
 
 ## Character
 
-The town is more austere than the other League seats: less ornate, more functional, with the disciplined air of a garrison. The silver mines in the surrounding peaks fund the League's collective defense and give the town a political weight beyond its size, and the mines support a community of skilled engineers and metalworkers. The monasteries of the eastern rite are especially influential here. Their monks are the town's chroniclers and healers and its occasional diplomatic intermediaries with the peoples beyond the passes.
+The town is more austere than the other League seats: less ornate, more functional, with the disciplined air of a garrison. The silver mines in the surrounding peaks fund the League's collective defense and give the town a political weight beyond its size, and the mines support a community of skilled engineers and metalworkers. The monasteries of the [[affiliation-eastrnrite|Eastern Rite]] are especially influential here, and the [[place-eastgatehse|House of the East Gate]] keeps the book of everything that crosses the pass. Their monks are the town's chroniclers and healers and its occasional diplomatic intermediaries with the peoples beyond the passes.
 
 The pass has no farmland, so the garrison and the miners eat bread carried up from the plateau villages, and the town pays for it with silver from the peaks. Its granaries are kept full against a siege like the one of 212 AF.
 
@@ -51,3 +51,9 @@ The citadel's silver pays the League's way-forts through the common treasury, an
 
 [[affiliation-byzarianlg|Bizarian League]]
 : the confederation its silver defends
+
+[[place-vilerianstps|Vilérian Steps]]
+: the legions' siege ramp below the walls, where the garrison drills
+
+[[place-eastgatehse|House of the East Gate]]
+: the monastery that keeps the gate-book of the pass

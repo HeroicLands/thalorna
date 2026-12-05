@@ -4,7 +4,7 @@ name: {full: Dagbe Kpalula}
 type: being
 subType: npc
 description: "The Speaker of the Court, a calm gray-haired woman who gives the Leopard King's judgments in his name and chooses what she tells."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

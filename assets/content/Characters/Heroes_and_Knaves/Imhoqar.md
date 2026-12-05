@@ -4,7 +4,7 @@ name: {full: Imhoqar, given: Imhoqar}
 type: being
 subType: character
 description: "The Imperial treasurer, whose hands are on the empire's accounts and whose patronage is worth more than most titles"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

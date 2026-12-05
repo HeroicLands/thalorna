@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Ardel Voranvel is a 55-year-old man of 5'11" and medium build, with light, lined skin, white hair cropped close and grey eyes. He wears the black of a temple judge of Árdavon with the god's two-faced mask on a chain, and he sits very still on the bench.
+Ardel Voranvel is a 55-year-old man of 5'11" and medium build, with light, lined skin, white hair cropped close and gray eyes. He wears the black of a temple judge of Árdavon with the god's two-faced mask on a chain, and he sits very still on the bench.
 
 # Dossier {#dossier}
 

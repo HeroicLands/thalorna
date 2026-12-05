@@ -94,7 +94,7 @@ Nobody outside the houses addresses the Council. A petition reaches it through a
 
 ## See Also {#see-also}
 
-[[scenario-sprngsttng|The Spring Sitting of 720]]
+[[scenario-sprngsttng|The Spring Sitting of 720]]{.show}
 : the campaign frame for the election
 
 [[affiliation-calypsa|Kalipsa]]

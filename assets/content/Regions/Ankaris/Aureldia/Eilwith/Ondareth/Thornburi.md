@@ -75,5 +75,5 @@ The First Senator, [[being-harwingrymr|Harwin Greimore]], holds the chair for on
 ## See Also {#see-also}
 
 - [[affiliation-repblcndrth|Republic of Ondareth]] · [[affiliation-senatondrth|Senate of Ondareth]] · [[place-ondareth|Ondareth]] · [[place-eilwith|Eilwìth]]
-- [[scenario-blackfireblkkln|Cinders in the Dead Pines]]
-- [[scenario-yearsinoaks|Ten Winters in the Bark]]
+- [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}
+- [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}

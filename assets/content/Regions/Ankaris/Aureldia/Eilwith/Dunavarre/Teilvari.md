@@ -46,5 +46,5 @@ A stranger in Teilvari is taken for the Order's scout by the Seilvri and for a S
 [[place-staghall|Staghall]]
 : the Grukar nest on the ridge above the valley heads
 
-[[scenario-seilvririte|Three Nights for the Hushwood]]
+[[scenario-seilvririte|Three Nights for the Hushwood]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood

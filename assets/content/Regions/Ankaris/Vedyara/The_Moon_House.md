@@ -30,6 +30,10 @@ The rule against rebuilding the old court is the crown's argument for itself in 
 
 The temples make a different claim, and make it at an accession: the rites are performed in the old court, by the **Purohata** with the [[affiliation-vrnkpnthn|Varnuka ushtakas]], and the man is not king until they are done. The building the crown uses to say it does not change is also the room in which the priesthood says the crown is theirs to give.
 
+## The Present {#present}
+
+The Maharava sits one stair tread above his court, and nine seats of identical height, stone and distance from the dais hold the [Nine Houses]{.name data-type="affiliation"}. A **Kulena** takes his seat by his house's charter and the crown's confirmation, and the crown has twice refused a confirmation and has never explained either refusal. The oldest court remains unrebuilt, and the rule against rebuilding it is the crown's argument for itself: the Houses rise and fall and the crown does not move. At an accession the rites are performed in that court by the **Purohata** with the [[affiliation-vrnkpnthn|Varnuka ushtakas]], and the man is not king until they are done. Visiting envoys from the kingdoms find the low dais charming or insolent depending on what they came to ask for.
+
 ## See Also {#see-also}
 
 [[place-chendrapur2|Chendrapur]]

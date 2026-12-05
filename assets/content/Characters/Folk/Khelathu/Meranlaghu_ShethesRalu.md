@@ -4,7 +4,7 @@ name: {full: Meranlaghu Shethes'Ralu}
 type: being
 subType: npc
 description: "The Halzi'a of a half-empty temple-city that is still lived in."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Meranlaghu Shethes'Ralu is a 42-year-old man who stands 5'10" tall with a medium
 # Dossier {#dossier}
 
 Meranlaghu Shethes'Ralu is the Halzi'a of [[affiliation-selatmaguthn|The Selat of Magu-Thelqen]], which holds the planned temple-city of a zealous dynasty, half empty and still inhabited. He keeps the occupied quarter of [[place-maguathen|Magu-Thelqen]] in repair and the abandoned half closed, and he charges nothing to anyone who asks to live in the empty streets.
+
+He wants the half-empty temple-city kept inhabited, with the families from the dry villages fed.

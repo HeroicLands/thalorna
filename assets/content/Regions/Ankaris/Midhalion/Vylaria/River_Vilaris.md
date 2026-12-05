@@ -77,7 +77,7 @@ The river carries the capital's bread, and the capital has about a week of it in
 [[place-vylariargn|Viléria Region]]
 : the land it names
 
-[[scenario-sndbnthcrst|The Sand Beneath the Crust]]
+[[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}
 : a scenario set here
 
 # The Truth of the River {#truth .secret}

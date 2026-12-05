@@ -27,6 +27,10 @@ Nothing in the teaching is about volume of shooting; everything is about the one
 
 A Patient Eye student spends more time still than drawing. The academy holds that a man who cannot lie in wet grass from dark to noon has nothing to shoot at, and its aspirants are tested on that before they are tested on a bow.
 
+## The Present {#present}
+
+A student stands at a distance the master names, shoots one arrow, and is passed or is not; one who is not may stand the examination again in a year. Aspirants are tested on lying still in wet grass from dark to noon before they are tested on a bow. The graduates are slow by any battlefield standard and are hired anyway, as scouts, hunters, fortress sharpshooters and the personal bowmen of Vedyari nobility. Its lane along the [[place-sarvedarivr|Sarveda bank]] runs six hundred paces, the longest range of the four halls.
+
 ## See Also {#see-also}
 
 - [[place-bowfort|The Bow-Fort]] · [[place-danurkot|Danurkot]]

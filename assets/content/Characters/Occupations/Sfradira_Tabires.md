@@ -3,7 +3,8 @@ shortcode: sphrdrtbrs
 name: {full: Sfradira Tabires}
 type: being
 subType: npc
-tags: [draft, tradesfolk]
+description: "A scribe of Pelagora, daughter of a shipowning house, who holds a seal registered with the Imperial Scribal Guild and writes for the town shipowners."
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

@@ -20,11 +20,11 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "667.200"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 8"
+  weight: 165 lbs
+  frame: heavy
   appearance:
     eye_color: null
     hair_color: null
@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Bera of House Bera-Sehel walks the horse-yards behind the quay at [[place-bethura|Bethura]] in a silk cloak over a silk shirt, with her House's seal on a cord at her belt. Grooms and carters step aside for her without being told, and she looks at a stall before she looks at the person who keeps it.
+Bera of House Bera-Sehel is a 52-year-old woman who stands 5'8" tall and is of heavy build. She walks the horse-yards behind the quay at [[place-bethura|Bethura]] in a silk cloak over a silk shirt, with her House's seal on a cord at her belt. Grooms and carters step aside for her without being told, and she looks at a stall before she looks at the person who keeps it.
 
 # Dossier {#dossier}
 
@@ -437,5 +437,5 @@ She answers to the [[affiliation-councilmatriarchs|Council of Matriarchs]] as th
 :::secret {title="The granary count"}
 **For the GM:** In her own reckoning she breaks no law of the realm: the grain is her House's, and the horses her transports carry are real. What she evades is the toll at the bond, the count that both pillars of Bethua argue from, and the Metrissa's choice. Her carters unload at the House's yards and not at the bond, and the transports sail at night. Her House's letters of credit have grown strong in a year when Viléria is squeezing the Houses' paper, and Aselia has seen her account at Gar-Anlaghet swell. A count that sets the bond's receipts beside the gate-rolls exposes her.
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: the seller behind the night transports, whose factors learn within days who hired the party.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: the seller behind the night transports, whose factors learn within days who hired the party.
    :::

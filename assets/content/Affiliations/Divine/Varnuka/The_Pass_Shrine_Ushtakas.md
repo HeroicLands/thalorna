@@ -100,7 +100,15 @@ The shrines also refuse to bless certain days that no almanac marks, and they wi
 
 Their orthodoxy is exact and their practice is not. A great deal of what is done at a Pass-Shrine has no warrant in any text a lowland academy would accept—the fire-watch through the closed months, the count of the dead kept by name on the cistern wall, the refusals. The [Council of the Triyacharyas]{.name data-type="affiliation/governmental"} ([[affiliation-triyangasampradeya|Triyanga-sampradeya]]) has never pressed the point, and the reason is the reason it always is: these are the only priests willing to do the job.
 
-### See Also
+## Politics {#present}
+
+The line has no superior below the cols and no seat in the lowlands. The **Keepers of the Col** of the five shrines settle between them what is settled at all, and the arrangement holds because nobody else will do the work. The Council of the Triyacharyas has never pressed the point of their unwarranted practice.
+
+Three disputes run through the shrines' standing. The **Register-writer** at each shrine keeps the crossing-register, the only written account of traffic on the wall that is not a customs document, and it does not always agree with the tally of the Shikhalayan customs-house; a clerk whose ledger is set beside a register and found short does not get a second posting. The Ganoka-shalda objects that the days the shrines refuse to bless are not in the tables, and the shrines answer that the tables were not computed on the col. The refusal itself, which cannot be appealed to any court below the cols, closes a road to a caravan in practice, because the Osket and the Hvarn will not take a caravan that has gone down unblessed.
+
+The crown of Shikhalaya does not govern above the last shrine, and the Osket and the Hvarn hold the roads there. The Pass-Shrine line is aligned with the Triyanga-sampradeya and the Threshold-keepers.
+
+## See Also {#see-also}
 
 [[place-pssshrines|The Pass-Shrines]]
 : the five temples themselves

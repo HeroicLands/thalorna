@@ -66,3 +66,6 @@ At the [Feast of Thresholds]{.name data-type="lore/gathering"}, Árdavon's festi
 
 [[place-sourplain|The Sour Plain]]
 : the ground whose ring the temple's judge walks
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

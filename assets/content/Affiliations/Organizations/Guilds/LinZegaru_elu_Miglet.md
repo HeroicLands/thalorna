@@ -4,7 +4,7 @@ name: {full: Lin'Zegaru elu Miglet, en: [The Farmers' Cooperative of the Lower D
 type: affiliation
 subType: guild
 description: The farming households of the northern selats, banded to bring their grain to market on their own terms rather than a factor's
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

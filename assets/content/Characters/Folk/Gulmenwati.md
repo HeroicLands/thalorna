@@ -4,7 +4,7 @@ name: {full: Gulmenwati, khel: [gulme]}
 type: being
 subType: npc
 description: "A junior priest at the temple of Qe'aret, young enough to still believe the order works as it is described"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

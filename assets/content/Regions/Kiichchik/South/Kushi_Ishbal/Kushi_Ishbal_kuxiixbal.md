@@ -132,6 +132,14 @@ The sacred lake belongs to the priesthood alone. Small ceremonial boats and pilg
 
 The passes and highland routes between the plateau's towns are disputed among their lords from time to time, and the priesthood's ruling usually settles the matter. The garrison towns are held by lords of the Sun's kin, named by the Ts'enmah, and settled by whole kin groups sent up from the valleys of the north, who keep their own dress and their own shrines on the plateau.
 
+## Current Situation {#present}
+
+The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. The temples take the largest share of the herds and harvests, and what remains goes to the storehouses that outfit the expeditions bound south. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The garrison towns are settled by whole kin groups sent from the valleys of the north, who keep their own dress and shrines and answer to a lord of the Sun's kin. The lords of the passes dispute them from time to time, and the priesthood rules between them. The sacred lake belongs to the priesthood alone, with its boats and its closed southern shore. The Speaking Road thins at the plateau and falls silent beyond it, so the outpost towns learn the north's news days late. The Ts'enmah sends nobody to the Senali of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]] in the swamp east of the rim.
+
+## History {#history}
+
+The realm is the southern frontier of Kì'ìch'chik civilization, a cold plateau between the valleys of Ish'bal Tsa'ku and the poisoned threshold of Q'aptel Tsa'kul. The priesthood claims large portions of its herds and grain as tribute or tithe, and the sacred lake belongs to the priesthood alone. Messages from Ish'ilankul that reach K'ankul in two days take five or six to reach its outposts.
+
 ## See Also {#see-also}
 
 [[place-kuxiixbalrgn|K'ushi Ish'bal Region]]

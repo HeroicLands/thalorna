@@ -4,7 +4,7 @@ name: {full: Hands That Never Stop Turning}
 type: scenario
 subType: adventure
 description: "In a temple drowned beneath the forest, withered hands turn bronze prayer-wheels without rest, and the water around them keeps rising."
-tags: [draft, central-rainforests]
+tags: [gm, central-rainforests]
 data:
   parents: []
   locations: [drwndzgrt]
@@ -19,6 +19,21 @@ data:
 
 A serpent-cult died in the deep forest and its priests did not. At [[place-drwndzgrt|the Drowned Ziggurat]], mummified hands turn bronze prayer-wheels without rest, and [[lore-theshadow|the Shadow]] that keeps them turning has begun to want more than hands. The party must cross a flooded temple, survive its rising water, and decide what to do with the wheels. Victory here is partial at best: the wheels can be stopped, but the thing they hold shut does not stay shut.
 
+## What Is Really Happening {#what-is-really-happening}
+
+### The adventure’s truth
+
+**The cult.** The Ziggurat began as the spirit-place of a [[lore-kubindoclt|Kubindo]] court bound to a great river-serpent. Its keeper made himself the tribe's leader and took helpers, the helpers built the serpent a house of stone, and the serpent died of it. The priesthood bound the helpers into the wheels as the Wheel-Keepers, [[being-damut|damutu]] each given one task, to turn the patron's worship forever, because a patron worshipped forever is a spirit that cannot fade. The cult's priests also found the wound at [[place-slntclrng|the Silent Clearing]], and they set the wheels to hold it shut with prayer.
+
+**What came through.** The binding opened a door, and [[lore-theshadow|the Shadow]] came through it. The patron went mad first. The Shadow keeps the wheels turning for its own purposes, not the cult's, and it has rewritten the prayer on the bark-scrolls: the Keepers' hands no longer turn the plea the cult wrote for them.
+
+**The Serpent's Bride.** The cult's last high priestess is a [[being-tereb|tereb]], and the Shadow looks out of her eyes. She wants the great wheel turned until the patron wakes, and she believes it will wake whole and sane. It will not. Her binding is anchored to the great wheel, so she cannot leave the sanctum, and she offers the truth to any visitor who promises to turn the wheel for her. Old Coil, the python at the stair-foot, is believed to be the last living remnant of the patron. The Shadow has not touched it, only left it hungry.
+
+**The cost of winning.** Stopping the great wheel ends the binding on the Keepers and the Bride together. It also stops what the wheels were holding shut, and the wound's pull runs free: the [Quiet Dead]{.name data-type="being/creature"} walk farther from the Clearing than they did.
+
+> [!IMPORTANT]
+> The party can learn the cost before it acts. One old scroll in the Hall of Wheels still carries the cult's plea that the turning keep the silent circle shut, and the Bride's truth, traded for a promise, names what the wheels hold. A party that stops the wheel without either finds out afterward, from the map and the last bark-book in the alcove.
+
 ## Hooks {#hooks}
 
 Offer the entry that suits the hero.
@@ -27,6 +42,15 @@ Offer the entry that suits the hero.
 - **The mercenary or soldier: the third crew.** A [[lore-khelathiclt|Khelathi]] salt-factor who lost two salvage crews to the Ziggurat is sending a third, and its boss, a [[being-portsalvager|River-Port Salvager]], hires guards for it. The pay is good and the reasons are thin.
 - **The leader: the bar on the black water.** [[being-siniluwala|Sini Luwala]], leader of the [[affiliation-luwalatribe|Luwala Tribe]] at the last camp on the Dark River, has watched dead fish come down from the drowned plain and the black water darken. The tribe's eldest says the serpent-patron is troubled. Sini needs someone to go upriver who is not of the tribe, because no one of the tribe can break the bar on the water above the camp.
 - **The lone wanderer: the wheel in the fever-dream.** The wanderer has a fever-dream of a bronze wheel turning, and has dreamed it for a month. A River-Port Salvager who knows the way owes the wanderer a life and offers to repay it by taking the wanderer there.
+
+## The Opening {#opening}
+
+Read or paraphrase this as the dugout reaches the end of the old channel, in the gray before dawn:
+
+> The flooded trunks open, and the water goes still and black. Ahead, terraces of stone furred with moss climb out of the river, strangler figs knotted over them like rope over a bale. A causeway of roots runs from a bank of dry ground to the lowest terrace, and the stair beyond it rises into the dark. From somewhere inside comes a creak, and a pause, and the creak again, slow and even as breathing. It has carried across the drowned forest all night.
+
+> [!TIP]
+> Let the players count the creaks before anyone steps onto the causeway. The rhythm is the Ziggurat's first rule, and a party that knows it in the opening knows what to keep in the Hall of Wheels.
 
 ## Scenes {#scenes}
 
@@ -71,7 +95,7 @@ Offer the entry that suits the hero.
 - _Guile:_ the door answers to the pattern of the wheels. Counting the turns, a party member notices that every ninth turn the hands pause for one beat, and that the door's serpent-ring ticks open on the pause.
 - _Parley:_ an elder who speaks the old river-prayers can answer the wheels' bark-scrolls. The prayers on them ask the patron to stay.
 
-**Clues and rewards.** The prayers on the scrolls are the cult's last plea, and they reveal that the wheels were meant to hold a spirit in the world. A careful reader learns that the Keepers' hands have not turned the same prayer for some time. The Shadow rewrote it.
+**Clues and rewards.** The prayers on the scrolls are the cult's last plea, and they reveal that the wheels were meant to hold a spirit in the world. A careful reader learns that the Keepers' hands have not turned the same prayer for some time. The Shadow rewrote it. One scroll, cracked and older than the rest, still carries a line the Shadow left alone: a plea that the turning keep the silent circle shut and its dead inside it. A reader who finds it knows the wheels hold back more than a fading patron.
 
 **Consequences.** Breaking the rhythm brings Keepers in numbers. Stopping a single wheel alerts the sanctum above.
 
@@ -116,7 +140,7 @@ Offer the entry that suits the hero.
 - _Force:_ fight her and the Keepers. The Bride is hard to harm while she sits at the wheel.
 - _Stealth:_ reach the wheel's spindle from behind the throne and jam it with a bronze wedge or a spear.
 - _Guile:_ lie to her. Tell her the patron is awake in the river. Her attention turns to the water long enough to act.
-- _Parley:_ listen. She offers truth in exchange for the party's promise to turn the wheel for her. The truth is real.
+- _Parley:_ listen. She offers truth in exchange for the party's promise to turn the wheel for her. The truth is real, and she tells it without care for what it costs: the wheels hold the silent circle shut, and if they stop, its dead walk farther than they do now.
 
 **Clues and rewards.** Stopping the great wheel ends the binding on the Keepers and the Bride together, and the sanctum begins to settle. The Bride's throne bears a jade serpent-signet.
 
@@ -144,6 +168,10 @@ Offer the entry that suits the hero.
 **Consequences.** The twist: the Ziggurat's cult did not only seek to keep a patron alive. Its priests found the Clearing's wound and tried to bind it with prayer. They failed in the way the Shadow makes everything fail. Stopping the wheels frees the wound's pull.
 
 **If bypassed.** A party that leaves without reading the alcove learns of the Clearing from a river-tribe elder a season later.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The wheels go on turning, and the Bride waits at the great wheel for hands that will turn it for her. The salt-factor sends another crew, and it does not come back. Dead fish keep coming down to the [[affiliation-luwalatribe|Luwala Tribe]]'s camp on the Dark River, and the black water darkens another stretch downstream.
 
 ## Aftermath {#aftermath}
 

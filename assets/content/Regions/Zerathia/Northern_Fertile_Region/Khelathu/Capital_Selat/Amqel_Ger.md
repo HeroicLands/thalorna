@@ -4,7 +4,7 @@ name: {full: Amqel-Ger}
 type: place
 subType: site
 description: "The working riverfront of Galezkara downstream of Qelt-Ge—docks, warehouses, the Gar-Hálzi banking-houses, the Zebeku'Zut merchant halls"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

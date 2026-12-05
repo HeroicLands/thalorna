@@ -73,4 +73,4 @@ The yards are emptier than they should be at harvest, and the town knows why. Ev
 ## See Also {#see-also}
 
 - [[place-zuravlenrgn|Zuravlen Region]] · [[affiliation-kngdmprvnz|Kingdom of Provénzia]]
-- [[scenario-pechszrvln|The Peaches of Zuravlen]] · [[scenario-kvrlfld|The Field at Kivarel]]
+- [[scenario-pechszrvln|The Peaches of Zuravlen]]{.show} · [[scenario-kvrlfld|The Field at Kivarel]]{.show}

@@ -9,10 +9,9 @@ environment variable is required.
 
 ## What is built from it
 
-| Surface                                                                 | Built by                  | Output                                |
-| ----------------------------------------------------------------------- | ------------------------- | ------------------------------------- |
-| Items, Actors, and Journals compendiums                                 | `npm run build:compiledb` | `build/stage/packs/<name>/` (LevelDB) |
-| GM Items, GM Actors and GM Journals compendiums, visible only to the GM | `npm run build:compiledb` | `build/stage/packs/<name>/` (LevelDB) |
+| Surface                                 | Built by                  | Output                                |
+| --------------------------------------- | ------------------------- | ------------------------------------- |
+| Items, Actors, and Journals compendiums | `npm run build:compiledb` | `build/stage/packs/<name>/` (LevelDB) |
 
 Build artifacts under `build/` are gitignored. Nothing compiled is committed.
 
@@ -34,47 +33,13 @@ An unknown folder shortcode fails the build.
 
 ## GM-only notes
 
-Two controls decide who sees a note, and they are independent. The `gm` tag
-keeps the note's page out of the site, the book and every public compendium.
-`data.pack` routes the note's own Foundry document, which depends on the note's
-type: the Actor of a being, the Item of an affiliation or an affliction, the
-journal of a note that compiles to nothing else.
-
-A note tagged `gm` compiles only into the private packs, and its prose lands in
-GM Journals.
-
-A GM-only being with a `sohl:` block also compiles to an actor, and it declares
-`pack: gm-actors` in `data`. Without it the actor routes to the public Actors
-pack, which skips GM-only notes, and the actor is dropped without an error.
-`utils/pack-routing.test.mjs` fails on any `gm`-tagged statted being whose actor
-does not land in a private pack:
+The `gm` tag marks a note as GM material. The site publishes the note with a
+banner that says so, and the note's Foundry documents land in the ordinary
+journals, actors and items compendiums like any other note's. A `gm` note needs
+no `data.pack`.
 
 ```yaml
 tags: [gm]
-data:
-  pack: gm-actors
-```
-
-A GM-only affiliation with a `sohl:` block compiles to an item, and it declares
-`pack: gm-items` in `data`. Without it the item is dropped from the public Items
-pack, and every actor whose `affiliations` names it fails to compile with
-"no predefined item". Its prose still lands in GM Journals. The same test checks
-the hold affiliations and the public Items default:
-
-```yaml
-tags: [gm]
-data:
-  pack: gm-items
-```
-
-A public page can keep its Foundry document private. A note without the `gm` tag
-that declares a private pack publishes its page on the site and in the book, and
-its Actor, Item or journal lands in the private pack. A public being whose
-statistics are for the GM alone declares the Actor pack while its page stays open:
-
-```yaml
-data:
-  pack: gm-actors
 ```
 
 ## Event metadata

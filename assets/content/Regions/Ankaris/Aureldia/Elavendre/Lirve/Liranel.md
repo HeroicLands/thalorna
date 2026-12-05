@@ -56,7 +56,7 @@ The town's magistrates take a dim public view and a pragmatic private one.
 
 Liranel is busy with the wrong kind of hiring. An [[affiliation-ordoarcanis|Order]] fellow is taking on guards for a moonlit night at [[place-wrghthllw|the Wrought Hollow]] with nets and a cart, and the crown's guide [[being-lenirasrdln|Lénira Sérdalnde]], who has brought every party she led home alive, will not go with him. The hired guide [[being-berinsalth|Berin Salthar]] took a second party past the margin and has not come back, and his wife [[being-sedrasalth|Sedra Salthar]] waits for him on the bench in the herb garden of the temple of [[affiliation-lizelas|Lizelas]], where the priestess [[being-delithakelva|Délitha Kélvasende]] has no answer for the families who wait.
 
-The forest court has a quarrel of its own. A ring of old oak inside the block that the timber factor [[being-garrelpelth|Garrel Pelthal]] holds under license has been felled, the grove-elder [[being-evranetolsel|Evrane Tolsel]] says it stood inside her grove's bounds, and the Wardens say it was Áelendan ground and that someone moved the bounds on the tally-house roll ([[scenario-grvthtsntrs|The Grove That Is Not Ours]]).
+The forest court has a quarrel of its own. A ring of old oak inside the block that the timber factor [[being-garrelpelth|Garrel Pelthal]] holds under license has been felled, the grove-elder [[being-evranetolsel|Evrane Tolsel]] says it stood inside her grove's bounds, and the Wardens say it was Áelendan ground and that someone moved the bounds on the tally-house roll ([[scenario-grvthtsntrs|The Grove That Is Not Ours]]{.show}).
 
 ## Hooks {#hooks}
 
@@ -68,6 +68,6 @@ The forest court has a quarrel of its own. A ring of old oak inside the block th
 
 - [[place-lirve|Lirve]] · [[lore-flksenali|Senali]] · [[place-portaelion|Port Aelion]] · [[affiliation-clgtongues|The College of Tongues]]
 - [[place-darvenaroad|The Darvena Road]] · [[place-batarencity|Bataren City]]
-- [[scenario-crpntrsnght|The Carpenters' Night]], a scenario set here
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
-- [[scenario-grvthtsntrs|The Grove That Is Not Ours]], a scenario set here
+- [[scenario-crpntrsnght|The Carpenters' Night]]{.show}, a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here
+- [[scenario-grvthtsntrs|The Grove That Is Not Ours]]{.show}, a scenario set here

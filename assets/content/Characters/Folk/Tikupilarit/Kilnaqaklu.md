@@ -4,7 +4,7 @@ name: {full: Kilnaqaklu}
 type: being
 subType: npc
 description: A boat-holder of Whale Point's second men's house, a descendant of the children brought back from the east after the Taking, whose house is silent while the other dances its mask.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [imlakkagaq]
-  affiliations: {tikupilarit: {rank: 3}}
+  affiliations: {tikupilarit: {rank: 3, office: kalviaqtiq}}
   gender: male
   species: humanflk
   born: "674.290"
@@ -50,8 +50,51 @@ He is forty-five, deliberate, broad in the shoulder from twenty springs at the p
 
 What he wants is a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
 
+## Background
+
+He was raised in the second men's house of Whale Point among the descendants of the eastern camp's children, and he learned the silence of that house at the Asking before he learned to paddle. He built his boat's crew from his own house, and has outfitted it for twenty springs.
+
+## Psyche
+
+### Personality
+
+Deliberate and broad-shouldered, with a boat-holder's weight and a private mind.
+
+### Motivation
+
+He wants a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
+
+### Strengths
+
+He owns a skin boat and outfits its crew of eight, and the second men's house follows him.
+
+### Weaknesses
+
+He has never said in the men's house what he thinks of the Taking, and his silence is read as agreement.
+
+## Social
+
+### Companions
+
+His crew of eight, and the families of the second men's house.
+
+[[being-nagaqkali|Nagaqkali]], the widow, whom his silent house has not shunned and who, like him, wants Whale Point's boats kept from taking more in the east; and [[being-kavrukali|Kavrukali]] of Walrus Place, who wants the answer his gift east would give.
+
+### Patrons
+
+No one; the leading man of the second house stands on his own boat.
+
+### Enemies
+
+[[being-tikumalu|Tikumalu]], who sends two boats east every spring.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Kilnaqaklu is a boat-holder and the leading man of the second men's house of Whale Point.
+
 ## Plot Hooks
 
 1. **Those Who Give Way.** A party that has traveled east along the northern ice, or met the people the coast calls Those Who Give Way, is someone Kilnaqaklu will feed and question for a week.
 2. **A gift sent east.** Kilnaqaklu asks the party to carry a gift east from his own boat to whatever is left of the people his great-grandfather came from.
 3. **The silent house.** At the Asking the second men's house is silent while the first sings. Kilnaqaklu asks the party to sit with the silent house, and to say afterward what it saw.
+4. **The widow's road.** Kilnaqaklu asks the party to persuade [[being-nagaqkali|Nagaqkali]], who knows the eastern points, to guide his gift east, which she will do only for a reason she believes.

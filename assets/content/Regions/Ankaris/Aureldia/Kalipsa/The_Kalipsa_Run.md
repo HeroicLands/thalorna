@@ -93,8 +93,8 @@ Hulls have crossed between the bay and the island for as long as there has been 
 [[place-coastroad|The Coast Road]]
 : the shore road the Run's cargoes reach Sarmelis by
 
-[[scenario-kalipsahulls|The Third Night and the Spring Count]]
+[[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
 : a scenario: three lost hulls, a disputed pilot roster and a census before the Sea-Law Hall
 
-[[scenario-sprngsttng|The Spring Sitting of 720]]
+[[scenario-sprngsttng|The Spring Sitting of 720]]{.show}
 : a scenario set here

@@ -14,7 +14,7 @@ data:
   governance:
     model: autocracy
     summary: >-
-      The master designer at the head of the house holds its drawings, its loft and its name, and decides with the masters of his blood. Kin draw its lines and build to them; hired draughtsmen and shipwrights work in its loft without the name.
+      The master designer at the head of the house holds its drawings, its loft and its name, and decides with the masters of his blood. Kin draw its lines and build to them; hired draftsmen and shipwrights work in its loft without the name.
     ranks:
       - level: 0
         title: Struck from the House
@@ -23,7 +23,7 @@ data:
       - level: 1
         title: Hand of the Loft
         description: >-
-          A hired draughtsman, model-maker or shipwright who works in the house's loft and on its slipways, paid by the house and sworn to keep its drawings.
+          A hired draftsman, model-maker or shipwright who works in the house's loft and on its slipways, paid by the house and sworn to keep its drawings.
       - level: 2
         title: Kin of the House
         description: >-
@@ -47,7 +47,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The loft of the Rusakuni is the long whitewashed room above the slipways of the [[place-designyards|Design Yards]] of [[place-bazunel2|Bazunel]], and its floor is the largest drawing in Taruzel. A new hull is drawn there full size in chalk, every rib and every curve of it, by draughtsmen on their knees with lengths of cord and pegs. The walls carry the sail-plans, the shelves carry half-models of every hull the house has drawn, and in the afternoons visitors climb up from the [[place-paintedharbor|Painted Harbor]] to watch the draughtsmen work and buy a painted model to take home.
+The loft of the Rusakuni is the long whitewashed room above the slipways of the [[place-designyards|Design Yards]] of [[place-bazunel2|Bazunel]], and its floor is the largest drawing in Taruzel. A new hull is drawn there full size in chalk, every rib and every curve of it, by draftsmen on their knees with lengths of cord and pegs. The walls carry the sail-plans, the shelves carry half-models of every hull the house has drawn, and in the afternoons visitors climb up from the [[place-paintedharbor|Painted Harbor]] to watch the draftsmen work and buy a painted model to take home.
 
 The Rusakuni (from _rusak-_, to rig, which gives _rusakush_, a rope) are the company of the rigging. A hull drawn in Bazunel is known on any sea by its long lines and its clever rigging, and a large share of the hulls drawn in Bazunel are drawn in this loft.
 
@@ -71,7 +71,7 @@ The house's masters are also the heart of the [Taruzelian Shipwrights' Guild]{.n
 
 ## Abarash Rusakuni
 
-The master designer is a lean, bright-eyed man of sixty-six who wears silk spattered with chalk and paint and has not drawn a line on paper in ten years: he draws on the loft floor, on his knees, with the young draughtsmen. He sits for the shipwrights on the council of Bazunel, where a master shipwright's vote carries real weight, and he is the city's most generous patron of its theaters. He talks about hulls with more warmth than about anything else alive, and about the League as he talks about bad weather.
+The master designer is a lean, bright-eyed man of sixty-six who wears silk spattered with chalk and paint and has not drawn a line on paper in ten years: he draws on the loft floor, on his knees, with the young draftsmen. He sits for the shipwrights on the council of Bazunel, where a master shipwright's vote carries real weight, and he is the city's most generous patron of its theaters. He talks about hulls with more warmth than about anything else alive, and about the League as he talks about bad weather.
 
 ## Debt and Appetite {#present}
 

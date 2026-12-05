@@ -65,7 +65,7 @@ The Orzas [Karomfos]{.name data-type="being/npc"} reigned over the [[affiliation
 
 ## The Edict
 
-The Orzas annexed the League as a province by edict. The edict dissolved [[lore-heladcompact|the Compact]]. The cities kept their councils, as Helionis's cities had kept theirs after the conquest, and lost the passes, the tariffs and the muster to imperial officers. The League's council in the [Merchant Hall]{.name data-type="place/structure"} of [[place-khryshteikhos2|Krusteikhos]] ceased to meet.
+The Orzas annexed the League as a province by edict. The edict dissolved [[lore-heladcompact|the Compact]]. The cities kept their councils, as Helionis's cities had kept theirs after the conquest, and lost the passes, the tariffs and the muster to imperial officers. The League's council in the [[place-merchanthall|Merchant Hall of Krusteikhos]] ceased to meet.
 
 [[place-argyrteikhos2|Argirteikhos]], the Silver Citadel, held for two years behind its walls before it surrendered on terms, and [[lore-heladcitadel|its siege]] is the longest part of the war.
 

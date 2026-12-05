@@ -52,7 +52,7 @@ data:
         - whether the text read aloud at each session of the council is the original or a copy that has been corrected since
 ---
 
-The chair of the [[affiliation-byzarianlg|League council]] opens each session by reading the Compact aloud, and the clerks of the [Merchant Hall]{.name data-type="place/structure"} know the old text well enough to hear a clause go by that is not in it.
+The chair of the [[affiliation-byzarianlg|League council]] opens each session by reading the Compact aloud, and the clerks of the [[place-merchanthall|Merchant Hall of Krusteikhos]] know the old text well enough to hear a clause go by that is not in it.
 
 ## The Meeting
 

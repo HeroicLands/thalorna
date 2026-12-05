@@ -4,7 +4,7 @@ name: {full: Ghorigios Pedinikot}
 type: being
 subType: npc
 description: "A quiet, unremarkable-looking officer of the evening bazaar patrol of Karvashion who reads trouble in a crowd before it starts."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

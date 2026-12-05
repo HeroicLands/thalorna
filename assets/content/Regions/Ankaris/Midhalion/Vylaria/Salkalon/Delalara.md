@@ -122,10 +122,10 @@ The war that cost the city most was Taruzel's. The islands rose in 707 ([[lore-t
 [[being-nebralenelth|Nebralen Elthezis]]
 : a merchant captain of the city
 
-[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]
+[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here
 
 # The Truth of Delalara {#truth .secret}

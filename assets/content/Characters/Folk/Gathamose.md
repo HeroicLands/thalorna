@@ -4,7 +4,7 @@ name: {full: Gathamose, khel: [gatha]}
 type: being
 subType: npc
 description: "An influential critic of the theater, whose notices can make or unmake a season and who knows it"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

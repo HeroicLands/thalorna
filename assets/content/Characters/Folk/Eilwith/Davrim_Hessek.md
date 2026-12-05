@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Davrim Hessek is a 64-year-old man of 5'9" and medium build, with fair, weathered skin, white hair cut close and grey eyes. A tally-notch is tattooed on each knuckle of his right hand, the mark of a Vargate factor family. He dresses in good plain wool and wears a factor's brass weights on a cord at his neck.
+Davrim Hessek is a 64-year-old man of 5'9" and medium build, with fair, weathered skin, white hair cut close and gray eyes. A tally-notch is tattooed on each knuckle of his right hand, the mark of a Vargate factor family. He dresses in good plain wool and wears a factor's brass weights on a cord at his neck.
 
 # Dossier {#dossier}
 

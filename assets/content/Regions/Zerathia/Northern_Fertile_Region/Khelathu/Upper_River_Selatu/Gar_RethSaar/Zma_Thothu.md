@@ -4,7 +4,7 @@ name: {full: Zma-Thothu}
 type: place
 subType: settlement
 description: "A school-and-farm village of Gar-Reth'Sa'ar, its fields worked and its rooms let to the households of those studying at Khelunu"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

@@ -16,50 +16,43 @@ data:
       - level: 0
         title: Struck from the Roll
         description: >-
-          Expelled from the city's register: no charter, no protection, no standing in its courts, and every contract void.
+          Expelled from Argirteikhos's register, with no protection behind its walls, no standing in its courts and every contract void.
       - level: 1
         title: Unfree
-        description: Bound in service or debt-bondage, holding neither property nor the right to contract.
+        description: >-
+          Bound in service or debt, holding no property and no right to contract.
       - level: 2
         title: Resident
         description: >-
-          Dwelling and laboring in the city under its protection, without its freedom or a vote in it.
+          Lives and labors under the city-state's protection, in the town, the garrison's streets or the mining villages of the peaks, without its freedom or a vote.
       - level: 3
-        title: Freeman of the City
-        description: Enrolled in the city's register, entitled to trade in its markets and plead in its courts.
+        title: Freeman of Argirteikhos
+        description: >-
+          Enrolled in the city-state's register, trading in its markets and pleading in its courts.
       - level: 4
         title: Guild Master
         description: >-
-          Head of a chartered trade, speaking for it before the Council and answerable for its members' conduct.
+          Head of a chartered trade, speaking for it before the council.
       - level: 5
         title: House Factor
         description: >-
-          Managing the affairs of one of the great houses—its warehouses, its ships, its correspondents abroad.
+          Runs a great house's trade, the garrison contracts among it.
       - level: 6
         title: House Head
-        description: Master of a merchant house, its capital and its name, and an elector of the Council.
+        description: >-
+          Masters a merchant house and its name, and helps elect the council.
       - level: 7
         title: Councilor
-        description: Sitting on the Council that governs the city, by weight of the house behind him.
-      - level: 8
-        title: First of the Council
-        description: Presiding over the Council for a term, and holding the city's seal while he does.
+        description: >-
+          Sits on the council of merchant-princes, which governs beside the military governor.
     offices:
-      First of the Council: >-
-        Presiding officer of the governing council, elected by it for a fixed term and holding the city's seal.
-      Councilor: Member of the governing council, seated by the standing of the house he heads.
-      Chancellor: Keeper of the city's charters, treaties and correspondence.
-      Treasurer: >-
-        Keeper of the city's revenue—its customs, its tolls, and the loans it raises against them.
-      Harbormaster: Warden of the port, its pilots, its wharves and the dues levied on every hull that enters.
-      Master of the Mint: Keeper of the coin struck in the city's name and of the standard it is struck to.
-      Consul Abroad: The city's resident agent in a foreign port, holding its seal for trade disputes there.
-      Captain of the Watch: Commander of the city's guard and of the militia its guilds are bound to raise.
-      Warden of the Weights: >-
-        Inspector of measures, coin and quality in the markets—the office that makes the city's word good.
-      Guild Master: Head of a chartered trade, speaking for it before the Council.
-      Arbitrator: >-
-        Professional settler of disputes between houses under the commercial custom, whose rulings the Council enforces.
+      "First of the Council": "Presiding officer of the city-state's council, held by a Councilor; elected by the council for a fixed term and holding the city-state's seal."
+      "Military Governor": "Commander of the walls and of the city-state's own garrison, held by a Councilor, since he sits with the council; keeps the principal eastern pass and the seat on the League council reserved for him. The office descends from the imperial usos of the pass that the Citadel accepted when it surrendered."
+      Councilor: "Member of the council of merchant-princes, held by a Councilor."
+      Commandant: "Officer who runs a garrison town Argirteikhos holds and answers to the military governor; held separately in each such town."
+      "Toll Warden": "Keeper of a gatehouse toll in a town Argirteikhos holds, answering to the military governor; held separately in each such town."
+      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality in the markets."
+      "Master of the Mint": "Keeper of the coin struck from the silver of the peaks in the city-state's name, and of the standard it is struck to."
   seat: argyrteikhos2
   population: {actual: 190000}
   territorial_population: {actual: 190000}
@@ -103,17 +96,17 @@ The smallest of the five [[affiliation-byzarianlg|League seats]] pays for the Le
 
 ## Who Decides
 
-A military governor and a council of merchant-princes govern the city-state. The governor sits on the League council beside the merchant-princes, and his seat there is a reminder of whose garrison the League's prosperity rests on. The city-state's own council elects a First of the Council for a fixed term, who holds the city-state's seal.
+A military governor and a council of merchant-princes govern the city-state. The governor, [[being-borazurdalve|Borazur Dalveshzát]], sits on the League council beside the merchant-princes, and his seat there is a reminder of whose garrison the League's prosperity rests on. The city-state's own council elects a First of the Council for a fixed term, who holds the city-state's seal; [[being-soladeargira|Solade Argirakit]] holds the office. The towns Argirteikhos holds answer to the governor: a commandant runs [[place-parzhenar|Parzhenar]], and a toll warden sits in the gatehouse of [[place-tolzur|Tolzur]].
 
 The garrison's work is deterrence. It keeps the mountain routes open for trade and keeps eastern warlords, desert raiders and bandits from testing them, and its visible readiness to fight is meant to make fighting unnecessary. The command beyond the pass is a separate one. The Lord Commander of the [[place-eastrnmrch|Eastern March]] answers to the League council, not to the governor, and the two commands are meant to check each other; because they face the same country they cooperate closely, with a mounted reserve at Argirteikhos able to reach any post on the March within two days.
 
 ## The Monasteries
 
-The monasteries of the eastern rite are especially influential here, and they are the town's chroniclers and healers and its go-betweens with the peoples beyond the passes. One monk of Argirteikhos describes the arrangement to a visitor from the coast: "The garrison keeps the pass. We keep the record of what crosses it, and we are the ones the other side will speak to." The monastic tradition of chronicling here is the most serious in the region, and its ascetic discipline shapes the town's whole austere character.
+The monasteries of the [[affiliation-eastrnrite|Eastern Rite]] are especially influential here, and they are the town's chroniclers and healers and its go-betweens with the peoples beyond the passes. One monk of Argirteikhos describes the arrangement to a visitor from the coast: "The garrison keeps the pass. We keep the record of what crosses it, and we are the ones the other side will speak to." The monastic tradition of chronicling here is the most serious in the region, and its ascetic discipline shapes the town's whole austere character.
 
 ## Standing
 
-Argirteikhos keeps the League's ladder of standing. The freeman is enrolled in the city-state's register, trades in its markets and pleads in its courts; the resident lives and labors under its protection without its freedom or a vote. Above the freeman stand the guild master, the house factor, the house head and the councillor, and the military governor holds a place on the League council that no rung of the ladder describes: he is there for the garrison.
+Standing in Argirteikhos runs from the register outward. The freeman is enrolled in the city-state's register, trades in its markets and pleads in its courts; the resident lives and labors under its protection, in the town, the garrison's streets or the mining villages, without its freedom or a vote. Above the freeman stand the guild master, the house factor, the house head and the councilor. The military governor sits with the council, and his seat on the League council comes from no house: he is there for the garrison.
 
 ## Relations
 

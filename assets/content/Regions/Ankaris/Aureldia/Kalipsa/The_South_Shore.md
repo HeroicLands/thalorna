@@ -39,7 +39,7 @@ The villages are older than most of the city's houses, and they speak the city's
 
 Each village chooses its own elder by custom, at a meeting of the boat-owners after the autumn fishing, and the elder keeps the key of the spring-house, settles quarrels over boat-places and nets, and speaks for the village to the city. The city's customs officers take a tithe of the fish and the dye at the carts, the Master of the Watch keeps a post at Dvonvík, and a case worth more than a boat goes over the ridge to the city's courts. The villages owe the city crews for the navy in time of war, and nothing else by law.
 
-The elders of the four great villages are [[being-brildmdvrn|Brildmil Dvurnumak]] of Dvonvík, [[being-hvurnvrthm|Hvurnrinna Vrathumak]] of Vrellnes and [[being-thruldsklf|Thruldmil Skulfendik]] of Glervhavan, and Hvelmnes's headland lookout is kept by [[being-gnaldrdrsk|Gnaldrinna Driskumak]].
+The elders of three of the four great villages are [[being-brildmdvrn|Brildmil Dvurnumak]] of Dvonvík, [[being-hvurnvrthm|Hvurnrinna Vrathumak]] of Vrellnes and [[being-thruldsklf|Thruldmil Skulfendik]] of Glervhavan, and Hvelmnes's headland lookout is kept by [[being-gnaldrdrsk|Gnaldrinna Driskumak]].
 
 ## The Failing {#present}
 
@@ -54,6 +54,8 @@ The cart road from the city climbs over the shoulder of Hlomfell and comes down 
 ## The Villages {#settlements}
 
 [Dvonvík]{.name data-type="place/settlement"}, about 900, is the largest, in a deep cove at the island's southern point where the seals haul out on the skerries, and it has the shore's one stone quay. [Vrellnes]{.name data-type="place/settlement"}, about 800, stands on the black headland west of it, where the dye-shellfish are gathered from the rocks and the vats stain the slipway the color of old blood. [Hvelmnes]{.name data-type="place/settlement"}, about 700, is the whale-watchers' village on the next headland east, and [Glervhavan]{.name data-type="place/settlement"}, about 600, is the rendering village at the mouth of the shore's one sheltered inlet, where fish and seal are boiled down for lamp oil. The smaller coves between them and the upland steadings hold the other 14,000.
+
+The smaller coves are a dozen villages of four to six hundred people each, among them [Thresknes]{.name data-type="place/settlement"}, where the shore's boats are built and tarred, [Flomvík]{.name data-type="place/settlement"}, facing the seal skerries, and [Skipvík]{.name data-type="place/settlement"}, where the city's hulls put in each spring for crews. Above them the steadings stand in clusters on the turf below Hlomfell, from [Hrimstead]{.name data-type="place/settlement"} high under the bare ground to [Frildstead]{.name data-type="place/settlement"}, whose families hold their turf outright and graze no house's ground on shares.
 
 The houses are low, of gray stone, roofed with turf or slate weighted against the westerlies, and each one has a cistern under its floor. Every village has a spring-house, a stone hut over its spring with a door that locks.
 
@@ -77,5 +79,5 @@ The coves were fished before the city was a city, and the shore's families count
 [[affiliation-calypsa|Kalipsa]]
 : the city-state that governs the shore
 
-[[scenario-vrellnesspring|The Key Above the Dye Vats]]
+[[scenario-vrellnesspring|The Key Above the Dye Vats]]{.show}
 : a scenario: a locked spring-house and the question of who owns the water

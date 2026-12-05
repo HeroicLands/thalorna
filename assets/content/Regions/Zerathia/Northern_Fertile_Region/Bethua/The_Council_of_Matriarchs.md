@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The matriarchs of the Great Houses meet twice a year to set the federation's credit protocols, and choose a Speaker by consensus each session.
+      The matriarchs of the Great Houses meet twice a year to set the federation's credit protocols, and choose a Speaker by consensus each session. The office rotates, and the federation has no standing head.
     ranks:
       - level: 0
         title: Expelled House
@@ -48,7 +48,7 @@ Each session the Council chooses a Speaker of the Council by consensus from the 
 
 ## The Present {#present}
 
-The credit the federation rests on is under pressure. Viléria has persuaded enough of the Danvar to stop honoring the letters of credit of a major House, and the House is bleeding. The Houses that profited from the privateers and the Houses that carry the ledgers disagree about how hard to press the Purple Warrant, and the matriarchs are courted by the reformist priestesses of the [[affiliation-courtveil|Court of the Veil]].
+The credit the federation rests on is under pressure. Viléria has persuaded enough of the Danvar to stop honoring the letters of credit of a major House, and the House is bleeding. The Houses that profited from the privateers and the Houses that carry the ledgers disagree about how hard to press the [Purple Warrant]{.name data-type="lore/law"}, and the matriarchs are courted by the reformist priestesses of the [[affiliation-courtveil|Court of the Veil]].
 
 ## How a Party Meets It {#how-a-party-meets-it}
 

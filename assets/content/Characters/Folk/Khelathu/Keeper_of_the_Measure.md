@@ -414,4 +414,4 @@ He keeps the Measure for the priests of the [[affiliation-uqaa|Faith of Uqa'a]].
 
 ## Plot Hooks
 
-1. [[scenario-nightbfrrdng|The Night Before the Reading]]: on the eve of the crest the keeper takes on extra hands to keep the curious off the stair head, and at dawn he sends his senior apprentice down with the tally-board.
+1. [[scenario-nightbfrrdng|The Night Before the Reading]]{.show}: on the eve of the crest the keeper takes on extra hands to keep the curious off the stair head, and at dawn he sends his senior apprentice down with the tally-board.

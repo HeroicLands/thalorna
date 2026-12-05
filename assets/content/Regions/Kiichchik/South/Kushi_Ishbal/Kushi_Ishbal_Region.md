@@ -47,7 +47,7 @@ Trade in K'ushi Ish'bal flows primarily north and south along the sacred roads, 
 
 The main trade goods flowing through K'ushi Ish'bal are provisions for travelers heading to and from the far south—dried meats, cold-weather cloaks, strong cords, and the dried leaf that climbers and travelers at altitude chew to breathe more easily. The great fortress-city of [[place-qptlulneok|Q'aptel'ul Ne'ok]] stands as the primary staging point for expeditions into the wastes, and merchants there profit enormously from outfitting southern-bound adventurers, priests, and warriors.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 K'ushi Ish'bal quarrels over what the temples keep. The priesthood's word prevails over the Ts'enmah's wherever the two differ, and the temples take the largest share of the plateau's herds and harvests into their treasuries and their rites. The Ts'enmah answers for the garrison towns and the expeditions, and the storehouses that outfit them are filled with what the temples leave. The temples keep the lake's secrets as well. Its southern shore has turned bitter over a long reach, the priests have closed it, and what the water priestesses report of it each month goes to the Ch'alish Tq'an of the lake temples and no farther. The kin groups settled in the garrison towns from the northern valleys ask whether the bitter ground is spreading, and nobody answers them. On the southern lip the quarrel is over men. [[affiliation-wallsworn|The Wall-Sworn]] take the Blood-Denied onto the walls under wall-names, and [[affiliation-shaqalob|The Severers]] at the gate of Q'aptel'ul Ne'ok hold that the sentence still stands on every one of them.
 

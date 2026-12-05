@@ -65,5 +65,5 @@ The campaign season is at its height and the town is full. The levy is out along
 ## See Also {#see-also}
 
 - [[place-pirnebris|Pirnebris]] · [[place-tiravellake|Lake Tiravel]] · [[place-tarvenirgn|Tarvénia Region]]
-- [[scenario-hndsrdngssn|Hands for the Raiding Season]]
-- [[scenario-greenbough|The Green Bough]]—an adventure: the green bough on trial at the thaw
+- [[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}
+- [[scenario-greenbough|The Green Bough]]{.show}—an adventure: the green bough on trial at the thaw

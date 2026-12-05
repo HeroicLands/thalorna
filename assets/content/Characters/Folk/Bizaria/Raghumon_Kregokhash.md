@@ -4,7 +4,7 @@ name: {full: Raghumon Kregokhash, en: [Marendos Raghumon Kregokhash]}
 type: being
 subType: npc
 description: A conservative member of the Zulen Fisera, allied with the conservatives of the chapterhouse, named in Dókhehran Fefes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Marendos of the Zulen Fisera
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: male
   species: humanflk

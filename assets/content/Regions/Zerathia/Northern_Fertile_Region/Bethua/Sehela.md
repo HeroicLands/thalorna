@@ -4,13 +4,14 @@ name: {full: Sehela}
 type: place
 subType: settlement
 description: "A small grain-village of Bethua's dry southern interior, kept alive by one of the longest lines of the engineer-priestesses' tunnel-wells and held by House Khalithon."
-tags: [village, draft]
+tags: [village]
 data:
   demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 650}
   type: village
+  holder: being-tazithakhlthn
   market: local
   culture: bethuanclt
   government: mtrrchybth
@@ -64,8 +65,8 @@ Sehela lies a few days' ride south of [[place-bethura|Bethura]] by the road to t
 [[place-sthmrchsrgn|South Marches]]
 : The drylands beyond the frontier posts
 
-[[scenario-hrvstcntdtwc|A Harvest Counted Twice]]
+[[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}
 : a scenario: the Metrissa wants a count of the realm's grain that both pillars must accept before she chooses
 
-[[scenario-trbtftrdrv|The Tribute After the Drive]]
+[[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}
 : a scenario: the Marches' tribute is late, and the village levy holds the frontier posts while it waits

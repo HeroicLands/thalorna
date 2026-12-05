@@ -95,7 +95,7 @@ The second is in 708. The islands of Taruzel rose in 707 ([[lore-taruzelwar|The 
 [[affiliation-vylarinmpr|Vilérian Empire]]
 : imperial overview
 
-[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]
+[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario of the war-port and the strait
 
 # The Truth of Kastamar {#truth .secret}

@@ -4,7 +4,7 @@ name: {full: The Hush at the Heart of the Wood}
 type: scenario
 subType: adventure
 description: "Deep in the forest lies a circle where nothing grows and no bird calls, and at dusk the forest's dead walk out of its silence."
-tags: [draft, central-rainforests]
+tags: [gm, central-rainforests]
 data:
   parents: []
   locations: [slntclrng]
@@ -19,6 +19,21 @@ data:
 
 In the deep forest there is a circle where nothing grows and no bird calls, and the forest's dead come out of it at dusk. The party must cross [[place-slntclrng|the Silent Clearing]], reach its heart, and face what sits there. The wound cannot be closed. It can only be held, and the cost of holding it is paid by someone.
 
+## What Is Really Happening {#what-is-really-happening}
+
+### The adventure’s truth
+
+**The wound.** The Clearing is where [[lore-theshadow|the Shadow]] touched the world, and the forest around it has not healed. The Quiet Dead are [[being-damut|damutu]] bound by the Shadow. They rise from the gray soil at dusk, walk outward along the game trails until the sun puts them down, and turn back toward the center as the night deepens, because whatever sits at the heart is calling them in.
+
+**The Listener.** At the center sits [[being-tereb|a tereb]] who sat down at the wound long ago and listened to the void until he became more of it than of himself. Whether he was a priest or a sorcerer, no living person knows. He keeps the wound and is not the wound. He speaks without sound, in the party's own voices, and offers bargains that tie whoever takes them to the Shadow. Killing him ends the Rising for a season and does not close the wound.
+
+**The truth he tells.** The wound grows by a hand's breadth a year, and the ring of bells would not hold it for another generation. It cannot be closed, only held, and the [[being-ashwarden|Ash-Warden]] who keeps the rim and the hunters of [[place-lpdkngcrt|the Leopard King's Court]] who patrol it pay for the holding. This wound is the one the forest tribes know. It is not the first, and it is not the largest. The serpent-cult of [[place-drwndzgrt|the Drowned Ziggurat]] tried to bind it with prayer, and failed in the way the Shadow makes everything fail.
+
+**The black stone.** The flat black stone at the heart of the Listener's cairn is a shard of the wound itself. It confers no power, a sorcerer would give a great deal for it, and it draws the dead to whoever carries it.
+
+> [!IMPORTANT]
+> No scene ends the wound. What the party decides is who pays for holding it: the Warden alone, the Court's hunters or the party. Killing the Listener buys one season without a Rising. A bargain with him buys only what the bargainer asks for, such as a lost child, a dead partner's name or knowledge of the Shadow; it holds nothing back, and its price is that the Shadow binds the bargainer and follows them out of the forest.
+
 ## Hooks {#hooks}
 
 Offer the entry that suits the hero.
@@ -27,6 +42,15 @@ Offer the entry that suits the hero.
 - **The mercenary or soldier: three lost camps.** A deep-forest tribe has lost three camps to the [Quiet Dead]{.name data-type="being/creature"}, and word reaches the river landings that its war-leader pays spears who go to the source and come back to say what they found. The pay is in dyes, hardwood and a promise of tribute.
 - **The leader: the scouts who came back silent.** The party's chieftain sent scouts who came back silent: they could speak but not hear, and they cannot say what they saw. The chieftain must decide whether to take the party's counsel or the shamans'.
 - **The lone wanderer: the silence on no map.** The wanderer has walked a ten-day trail toward a silence no map shows. Behind them a forest tribe has been moved on by something at night.
+
+## The Opening {#opening}
+
+Read or paraphrase this as the party nears the rim, late in the day:
+
+> The birds stop first. A few paces on, the insects stop too, and the only sound left is your own breathing and the leaf-litter under your feet, and then there is no leaf-litter. Between the bare trees ahead stands a post of dark wood with a bronze bell hanging from it. The bell has no clapper. Beyond it is a band of scorched earth, and beyond that, gray ground with nothing growing on it at all. A gaunt figure streaked with soot stands by the post with a club in one hand and watches you come.
+
+> [!TIP]
+> Play the Ash-Warden's silence before his club. He answers a gesture sooner than a word and strikes first at a party that comes on loudly. A party that signs honestly in the opening has found the way to parley with him.
 
 ## Scenes {#scenes}
 

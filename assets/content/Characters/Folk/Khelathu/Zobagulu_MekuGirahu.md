@@ -4,7 +4,7 @@ name: {full: Zobagulu Meku'Girahu}
 type: being
 subType: npc
 description: "The Halzi'a of the eastern marsh, who judges between the crocodile temples and the river-beast hunters."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Zobagulu Meku'Girahu is a 46-year-old man who stands 5'8" tall with a light buil
 # Dossier {#dossier}
 
 Zobagulu Meku'Girahu is the Halzi'a of [[affiliation-selatltchlsr|The Selat of Lut-Chelsur]], an eastern marsh of crocodile temples and river-beast hunters. At [[place-lutchelsur|Lut-Chelsur]] he settles the quarrels between the temple that keeps the sacred animals and the hunters who kill the ones that are not sacred.
+
+He wants the marsh villages protected from the river-beasts without the temple's quarrel with the hunters breaking out.

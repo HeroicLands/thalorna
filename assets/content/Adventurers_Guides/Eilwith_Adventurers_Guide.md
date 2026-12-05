@@ -49,15 +49,15 @@ The king who asks his barons for an heir, the Prime who presides over a Synod di
 
 ## Ways In
 
-- **A kiln that stays hot.** Border farms need the abandoned works of [[place-blackkilnpriory|Blackkiln Priory]] investigated. [[scenario-blackfireblkkln|Cinders in the Dead Pines]] begins with the smell of hot iron among dead trees.
-- **Lamps on an empty road.** A free bed beckons from [[place-wenlornestage|Wenlorne Stage]], down the old road from Dunmere. [[scenario-lampswenlorne|Pale Lamps on the Crown Road]] asks what a guest owes a host.
-- **A cure with a price.** A war-chief seeks help at [[place-nethermootholw|Nethermoot Hollow]], where the witch names her charges in years. [[scenario-yearsinoaks|Ten Winters in the Bark]] puts the bargain before the party.
-- **A bell beneath the tide.** The commission wants its chest from [[place-threnhallow|Threnhallow]], and a pilot wants his missing son. [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]] follows the causeway out at low water.
-- **No signal from the pass.** A relief patrol climbs to [[place-sunderwynd|Sunderwiind]]. [[scenario-hangingdead|The Hanging Dead of the Ironfells]] begins when the road closes behind it.
-- **Three nights in the wood.** [[being-neilwa|Neilwa]] asks for passage to her people’s dead; the Order posts the paths. [[scenario-seilvririte|Three Nights for the Hushwood]] can begin among the Seilvri or with a commission from the Order.
-- **A boat and two cutters.** [[being-elfithwgdn|Elfith Wigden]] wants an account of Koldmere’s missing people and equipment. [[scenario-reedgillnets|Nets from Both Shores]] takes the party onto disputed reed-beds below [[place-reedgill|Reedgill]].
-- **Horses for a name.** The highland breeders want their mares back, and [[being-kadrum|Kadrum]] wants the names of his brother’s killers. [[scenario-durraskcount|Forty Mares and One Name]] carries those offers between [[place-stonyford|Stoniford]] and the Thornwold.
-- **Service beyond the island.** The Synod needs staff for a diplomatic mission. [[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]] opens its mainland adventures with a commission at [[place-beravel|Péravel]].
+- **A kiln that stays hot.** Border farms need the abandoned works of [[place-blackkilnpriory|Blackkiln Priory]] investigated. [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show} begins with the smell of hot iron among dead trees.
+- **Lamps on an empty road.** A free bed beckons from [[place-wenlornestage|Wenlorne Stage]], down the old road from Dunmere. [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show} asks what a guest owes a host.
+- **A cure with a price.** A war-chief seeks help at [[place-nethermootholw|Nethermoot Hollow]], where the witch names her charges in years. [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show} puts the bargain before the party.
+- **A bell beneath the tide.** The commission wants its chest from [[place-threnhallow|Threnhallow]], and a pilot wants his missing son. [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show} follows the causeway out at low water.
+- **No signal from the pass.** A relief patrol climbs to [[place-sunderwynd|Sunderwiind]]. [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show} begins when the road closes behind it.
+- **Three nights in the wood.** [[being-neilwa|Neilwa]] asks for passage to her people’s dead; the Order posts the paths. [[scenario-seilvririte|Three Nights for the Hushwood]]{.show} can begin among the Seilvri or with a commission from the Order.
+- **A boat and two cutters.** [[being-elfithwgdn|Elfith Wigden]] wants an account of Koldmere’s missing people and equipment. [[scenario-reedgillnets|Nets from Both Shores]]{.show} takes the party onto disputed reed-beds below [[place-reedgill|Reedgill]].
+- **Horses for a name.** The highland breeders want their mares back, and [[being-kadrum|Kadrum]] wants the names of his brother’s killers. [[scenario-durraskcount|Forty Mares and One Name]]{.show} carries those offers between [[place-stonyford|Stoniford]] and the Thornwold.
+- **Service beyond the island.** The Synod needs staff for a diplomatic mission. [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show} opens its mainland adventures with a commission at [[place-beravel|Péravel]].
 
 ## An Eilwìth Campaign {#campaign}
 

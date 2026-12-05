@@ -4,7 +4,7 @@ name: {full: Cliff Place, tiku: [napamiq]}
 type: place
 subType: settlement
 description: "Cliff Place: a village of houses on stilts up the face of a rock island off the Ice Coast, home of the coast's best walrus hunters, ivory carvers and mask makers."
-tags: [village, draft]
+tags: [village]
 data:
   culture: tikupilaritclt
   demonym: null
@@ -30,6 +30,10 @@ Every autumn walrus haul out in thousands on the island's rocks, and the men of 
 
 Napamiq's shaman, [[being-pinaqaklu|Pinaqaklu]], Wind Diving, is a woman, and the coast holds her the strongest shaman alive. Villages send men across the ice in late winter to see the Asking danced in Napamiq's men's house, where the masks are carved by the island's carvers to her description and the dancers come down the ladders from the cliff in the dark carrying lamps. After the Asking the masks are carried to the top of the island and left to the wind.
 
+## The Failing or the Quarrel {#present}
+
+Napamiq lives by one animal and buys the rest. The island has little besides walrus, so a poor autumn on the rocks leaves the village trading carved ivory and hide for food it cannot take from the sea, and every winter it waits for the ice to bear its people across to the mainland. Its standing on the coast rests on [[being-pinaqaklu|Pinaqaklu]], whose Asking draws men from other villages across the ice each late winter, and the island's carvers work to her description.
+
 ## See Also {#see-also}
 
 [[affiliation-tikupilarit|Tikupilarit]]
@@ -41,5 +45,5 @@ Napamiq's shaman, [[being-pinaqaklu|Pinaqaklu]], Wind Diving, is a woman, and th
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and its islands
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

@@ -4,7 +4,7 @@ name: {full: Letmiya}
 type: being
 subType: npc
 description: "Head of a major trading concern, whose discretion is worth as much to her clients as her prices"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

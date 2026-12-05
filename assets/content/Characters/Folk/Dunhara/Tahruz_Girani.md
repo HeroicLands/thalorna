@@ -4,7 +4,7 @@ name: {full: Tahruz Girani, en: [Captain Tahruz the Venerable, Captain Tahruz]}
 type: being
 subType: npc
 description: "An aging merchant captain of Valmakhend, called the Venerable, who has crossed the strait for fifty years and is the closest friend of the pilot Venrad Azardan."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

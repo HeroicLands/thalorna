@@ -3,105 +3,260 @@ shortcode: klhrdvntrs
 name: {full: Kalihara Adventures}
 type: scenario
 subType: adventure
+description: "A foreign hull lies off Telvari waiting for a pilot who does not come, because the pilots' households have lost the held stone of the Telvari Stone, and the party lands on Kalihara's eastern coast with the island's door in an uproar behind it."
 tags: [draft, gm]
 data:
-  parents: []
-  locations: [ilovanu]
-  cast: []
-  factions: []
+  parents: [apprchshold]
+  locations: [telvari, telvaristone, reithovani, ilovanu]
+  cast: [korevanivaeluk, luathenvaeluk, ithovalimarth, kuethanireith, mahituatheil, thaelaniithr]
+  factions: [wardensapproaches, housefactors, councilisland, silharicircle, tharivaan, kalihara]
   follows: []
-  party: {size: null, archetypes: []}
-  pack: gm-journals
+  party: {size: standard, archetypes: [mariner, trader, scholar, warrior]}
   packFolder: adventureskalihara
 ---
 
-> **GM-only adventure material.** The factions’ fears and proposed remedies do not establish the works’ purpose or the teachers’ fate. The open questions belong to [[doc-itharigm|The Ithari (GM)]].
+## Overview {#overview}
 
-Five adventure seeds and one campaign begin on the Kaliharan coast. Each seed runs on its own as a single adventure, and together they form the opening arc of the campaign. Each asks something different of a party: a wilderness expedition, a quiet investigation, a heist, an extraction and a negotiation.
+Every foreign ship bound for [[affiliation-kalihara|Kalihara]] heaves to off [[place-telvari|Telvari]], the pilots' islet at the head of the eastern approaches, and waits for a pilot of [[affiliation-wardensapproaches|The Wardens of the Approaches]] to come out to her. The party's ship has been waiting since dawn, and no pilot comes. Boats move along the islet's shore and put in and out of its harbor all morning, and none of them comes near the anchored hulls.
 
-## Seed 1—The Starfall Quarry
+The pilots' households of Telvari keep [[miscgear-telvaristoneheld|The Telvari Stone's Held Stone]], a palm-sized disc of the gray substance of the works that belongs to [[place-telvaristone|The Telvari Stone]], the greatest of the current-stones. Someone with no right to it has lifted it out of their keeping, and the pilots are searching the islet for it. The party's master has a letter from [[affiliation-housefactors|The House of Factors]] in his chest and a full hold, and he is not inclined to wait.
 
-_Flavor: wilderness expedition / site clearance._
+This is the first adventure of the campaign frame [[scenario-apprchshold|The Approaches Hold]]. It runs along the eastern coast between Telvari, the black-sand fishing village of [[place-reithovani|Reithovani]] and the port of [[place-ilovanu|Ilovanu]], where [[affiliation-councilisland|The Council of the Island]] sits. The party never goes inland, and no foreigner is taken across Telvari to see the stone.
 
-An [[place-ilovanu|Ilovanu]] intermediary named [Dessama]{.name data-type="being/npc"} (a fixer who works out of a trading-house in the cosmopolitan quarter) commissions the party to travel to a specific impact site in the highland ridges of [[place-midhalnrgn|Midhalión]], where a meteor fell within the last decade. A small crew of six miners was sent to extract a specific volume of meteoric iron two seasons ago; they have not returned, and their last signal-fires stopped weeks before they were expected to reappear. The party is asked to find out what happened, recover any workable metal, and bring it back. The pay is extraordinary. The purpose is not explained.
+### The coast
 
-What actually went wrong: the meteoric iron in this site has properties that destabilize something dormant beneath the impact crater—a pre-human ruin, a bound spirit of the local land, or a seam of some mineral that reacts dangerously to the star-metal's presence. The miners are dead or worse. Recovering the metal requires resolving whatever killed them. The clever adventuring question is how much iron to take—the more, the greater the intermediary's satisfaction, but also the greater the disturbance to whatever is down there.
+| Stage          | Where                           | What happens                                                                                   | What escalates                                                |
+| -------------- | ------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Off Telvari    | The anchorage                   | No pilot comes, and the master opens the House's letter (Scene One).                           | The pilots search the islet and send nobody out.              |
+| The approaches | Between the islet and the coast | The ship goes in with a pilot or without one (Scene Two).                                      | A hull that comes in unpiloted has landed uninvited.          |
+| The black sand | Reithovani                      | A silent village, a white stone on the reef and a pilot who should not be there (Scene Three). | Everyone looking for the held stone is a half-day away.       |
+| The quay       | Ilovanu                         | The Harbor-Warden holds the ship and its cargo for inquiry (Scene Four).                       | He must enter the landfall in the register as piloted or not. |
+| The coast path | Between Reithovani and Ilovanu  | Four parties want the held stone, and each wants it somewhere different (Scene Five).          | The Council sits.                                             |
+| The Council    | Ilovanu                         | The held stone is laid in the Speaker's hand, or it is not (Scene Six).                        | What the Council hears is what the Council tells outsiders.   |
 
-Stakes: nothing world-shaking. But the intermediary is willing to pay enough that the party's curiosity about _why_ can become the hook for Seed 3 or the campaign proper. And the iron, once delivered, will be used—somewhere, somehow, by someone.
+## What Is Really Happening {#what-is-really-happening}
 
-## Seed 2—The Silent Village
+The held stone of the Telvari Stone is warm in the hand while the Telvari Stone is tended, and cooler than it should be while the work runs badly. Whoever holds it holds something that a person the stone does not answer can feel. That makes it worth taking, and it makes it worth hiding.
 
-_Flavor: investigation / quiet horror._
+### Who Lifted the Stone
 
-A minor official in Ilovanu (not the port council proper—someone adjacent, a harbor-warden or a customs scribe) engages the party under unusual circumstances: the commission comes through back channels, and the official is anxious about being seen to issue it. A coastal village half a day's ride from the port has gone silent. No trade, no messenger, no response. The official wants the party to investigate and report back. They are emphatically not to contact anyone else about what they find.
+[[being-korevanivaeluk|Korevani Vaelukoa]], a pilot of [[place-vaelukoa|Vaelukoa]], took the held stone from the pilots' households of Telvari. She lost a ship in a channel she had taken a hundred times, and she has heard that the Warden means to strike her off the roll at the end of the season so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. She means to put the held stone in the hand of the Speaker for the Island when the Council sits, and to ask the Council to send for a woman of the pilots' households to say how warm it should be.
 
-What actually went wrong: the village's tended structure stopped responding to its custodian's procedures three months ago. The local [Ithakan]{.name data-type="affiliation/order"} elder, unable to admit this to the orthodox hierarchy in the interior, tried something—a foreign ritual, a bargain with a minor undead entity, or a half-remembered fragment of old lore—and it has taken the village over. The survivors, if any, are not quite themselves. The elder is alive but will beg the party not to report what they find: to do so is to expose the whole decay problem in a way that will fracture Kaliharan society.
+She crossed to the coast by night and went south of Ilovanu to Reithovani, where the coasters no longer call and the village talks to nobody. She is proud, plain and stubborn, she does not frighten, and she takes the blame for the ship in front of anyone who asks without believing it. She does not think of the held stone as stolen, and the pilots' households do.
 
-Stakes: the party has to decide whether to report honestly (which damages the Ithakan and accelerates the schism) or lie by omission (which protects orthodoxy but leaves the actual problem in place). Either way, they now _know_ something that most people in [[place-worldthlrn|Thalorna]] do not. That knowledge is worth money, and it is also dangerous to possess.
+### What the Warden Feels
 
-## Seed 3—The Obsidian Consignment
+The Telvari Stone answers [[being-luathenvaeluk|Luathen Vaelukoa]], the Warden of the Approaches, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, and he tells the Council that the approaches hold. A held stone in the Speaker's hand, with a woman of the pilots' households beside it to say that it should be warmer, says otherwise in front of every Councilor. Luathen wants it back in the households' keeping before the Council sits, without a word said about where it went, and he wants Korevani to answer for the ship.
 
-_Flavor: heist / escort under hostile surveillance._
+### The Captain Paid to Come Back
 
-The party is hired to escort a large, discreet shipment of an obscure volcanic obsidian from a specific quarry on the [[place-ankrscntnnt|Ankarian coast]] to a warehouse in Ilovanu. The shipment is large enough to be conspicuous, but the buyer has paid for it to travel inconspicuously. Three separate parties are trying to intercept it: a rival port-city faction from [[place-nalurithan|Nalurithan]] (who want to know what Ilovanu is up to), a [[lore-byzarianclt|Bizarian]] merchant house that has figured out the strategic significance (and wants leverage, not the obsidian), and a small band of [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) scholars who have concluded that they need a sample for their own research.
+The party's master, a captain from the [[place-midhalnrgn|Midhalión Region]], has made landfall on this coast once before, at Reithovani, with no pilot aboard, and he tells anyone in the quarter at Ilovanu that the currents were ordinary. [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden of Ilovanu, entered that landfall as piloted. [[being-mahituatheil|Mahitua Theiluori]], the Eldest Factor of the House of Factors, now pays the captain to do it again with a full hold, so that the House can lay the voyage before the Council as proof that the approaches are open and the pilots' fees can come down. The captain wants witnesses aboard who can swear to the passage, and that is why he hired the party.
 
-What actually matters: getting the obsidian to the warehouse is only the start. The party discovers—through an accident, a leak, or a moment of curiosity at the warehouse—that the shipment is meant to be taken further, into the interior, past the boundary where foreigners are not permitted. The buyer asks them to continue. This is the first time the party is asked to set foot in [[affiliation-kalihara|Kalihara]] proper. The pay doubles. The legal risk is enormous. And if they take the job, they meet someone on the other end who is waiting for them.
+### Reithovani
 
-Stakes: this is the seed that most naturally opens into the campaign. The person waiting on the other end is a key figure in what comes later.
+The fishing-stone of Reithovani has gone bone-white and hard. When it went, [[being-kuethanireith|Kuethani Reithovani]], the village's kaan-vaar, performed over it, dawn after dawn for a season, the procedure of a current-stone she learned as a custodian of the coast. Kaan-vaar forbids it: a procedure belongs to its work. The stone did not change, the fish left the reef, and the village holds that she drove them off. Kuethani shelters Korevani because a pilot hiding from the Wardens keeps the village's silence as well as the village does. She has asked to hold the living held stone at dawn beside her white one, and Korevani has not yet refused her.
 
-## Seed 4—The Defector
+### What the Stone Shows
 
-_Flavor: extraction / moral ambiguity._
+The held stone is cooler in the hand than it should be. The pilots' households know how warm it should be, and nobody else does: to the Speaker's hand, or any hand outside those households, it is a gray disc that is a little cool, and a little cool proves nothing. Only a woman or man of the pilots' households who has held it daily can say before the Council that it is cooler than it has ever been, and a member of the households asked that question by the Council answers it truthfully. Luathen could say the same and does not. Nothing about it shows how long the Telvari Stone has, and nothing done with it changes the Telvari Stone in any way. Carried, hidden, laid on a white stone or put in the Speaker's hand, it stays in step with the work it belongs to, and the Telvari Stone goes on working badly whoever holds it.
 
-_Marendos_ (master) [Velaro Thessan]{.name data-type="being/npc"}, a senior Thordimalon scholar who has spent eleven years quietly studying Kalihara from Ilovanu, has achieved a breakthrough. Using some combination of arcane observation, patient cultivation of the right people, and an unwise amount of personal risk, he has taken measurements of a failing Kaliharan work at close range—closer than any outsider in living memory. He has notes. He has diagrams. He believes he has a theoretical basis for replicating observed [[lore-itharisul|ithasul]] effects using Arcane Order techniques. He has not demonstrated that claim.
+> [!IMPORTANT]
+> The scene the party must reach is the held stone in somebody's hand when the Council sits. Who holds it, and whether anyone of the pilots' households is there to say how warm it should be, decides what the Council tells the island and the quay.
 
-He is now being hunted. Not by official Kaliharan forces (Kalihara does not officially have foreign-facing enforcement), but by a small group of port-city operatives working for a faction that regards what he has done as an unforgivable violation. The Arcane Order wants him extracted alive with his notes intact. The party is hired.
+> [!WARNING]
+> No outsider sees the Telvari Stone. The party may row to Telvari's harbor, and nobody takes it across the islet.
 
-Complication: Thessan is not entirely trustworthy. His stated intention is scholarly publication, but the party will discover evidence—a letter, a conversation overheard, a secondary buyer quietly contacted—that he intends to sell his findings to one of the great Ankarian powers. His work could genuinely help Kalihara if shared back. It could also give a foreign power leverage over the custodians whose work he observed. The party decides whether to deliver him intact, deliver him minus his notes, kill him, or turn him over to the Kaliharans—each of which has a different buyer willing to reward them and a different long-term consequence.
+## What the Party Can Learn {#what-the-party-can-learn}
 
-Stakes: whatever the party does, a copy of Thessan's work (full, partial, or corrupted) reaches some faction in Thalorna. The ithasul problem becomes slightly less Kalihara's exclusive concern.
+| Clue                                                                    | From whom or where                               | Scene       | What it shows                                                     |
+| ----------------------------------------------------------------------- | ------------------------------------------------ | ----------- | ----------------------------------------------------------------- |
+| The pilots are searching the islet and send nobody out                  | the boats along Telvari's shore, the boat harbor | One         | Something on Telvari matters more than the anchored hulls         |
+| The master holds a letter from the House and means to go in             | the master                                       | One         | The House wants this ship in without a pilot                      |
+| The water off the coast runs ordinary, or it runs wrong                 | the passage                                      | Two         | The approaches cannot be counted on either way                    |
+| The village keeps its shutters closed and its boats ashore              | Reithovani                                       | Three       | The village is hiding something of its own                        |
+| A pilot of Vaelukoa is in the village with something wrapped in a cloth | Kuethani, the children, the pilot                | Three       | The held stone is half a day from the Council                     |
+| Only the pilots' households know how warm the held stone should be      | Korevani, any pilot of Telvari                   | Three, Five | A stranger's hand on the stone proves nothing without one of them |
+| The Harbor-Warden asks whether the ship came in piloted                 | Ithovali                                         | Four        | The register's entry is a decision, not a record                  |
+| Pilots, factors, a custodian and a stranger walk the coast path         | the coast path                                   | Five        | Everyone who wants the stone wants something different from it    |
 
-## Seed 5—The Pilgrim's Request
+## What the Game Master Decides {#what-the-game-master-decides}
 
-_Flavor: diplomatic / exploratory / slow-burn._
+- **The water.** Whether the currents run ordinary or wrong on the day the ship goes in unpiloted. The Telvari Stone runs intermittently, and a channel that held for a year sets differently in the next. A ship that goes onto a reef keeps its crew and loses what the Game Master decides.
+- **The pilot.** Whether a pilot comes out late, and who. The Wardens are short of boats while they search, and a pilot sent out late takes the ship to Ilovanu and nowhere else.
+- **The Council's day.** When the Council sits. The Recorder carries its decisions inland to [[place-ithorianu|Ithorinu]], and the party never sees that.
+- **Kuethani's dawn.** Whether Korevani lets Kuethani hold the held stone at the white stone. It changes nothing in the stone or the reef, and the village watches it.
+- **The Telvari Stone.** It works badly through the whole adventure. Whether it stops, or goes white, later in the campaign is for the frame and the Game Master, and nothing in this adventure decides it.
 
-A Kaliharan woman seeks out the party at a tavern, mercenary guild hall or scholar's hostel in [[place-ilovanu|Ilovanu]]. She is unaccompanied, travel-worn, and utterly calm. She asks for the party by reputation. She will not give her name, but she offers credentials: she claims to be Ithakan, and when pressed she produces a held stone the size of a knuckle—bone-white, hard as bone is hard, with none of the give a living work has under the hand. Only a custodian would have one, and handling a work teaches at a touch what it is. She asks the party to carry a specific object—a sealed lacquered case about the size of a child's hand—to a Senalian enclave, and to deliver it with a specific spoken message, in a language she will teach them phonetically, to whichever Senalo receives them.
+## Hooks {#hooks}
 
-She cannot go herself. To leave Kalihara, she says, would be to sever something she is not willing to sever. She cannot send another Kaliharan, for reasons she does not explain but which the party can infer: this errand is heretical, and if she is seen to send a Kaliharan the schism becomes visible.
+- **The mariner: the passage.** The master wants someone aboard who can tell a reef from a shoal when the water runs wrong, and who will swear afterward that the ship came in without a pilot.
+- **The trader: the cargo.** The House's bales in the hold are worth the voyage only if they reach the quay at Ilovanu, and the Harbor-Warden holds cargo for inquiry.
+- **The scholar: the stone.** A stranger in the quarter at Ilovanu wants to know what the pilots of Telvari lost, and will pay for a description of it.
+- **The warrior: the coast path.** Someone has to walk a pilot and a cloth bundle half a day north to Ilovanu with pilots, factors and a custodian on the same path.
 
-Complications are layered. Finding a Senalian enclave requires being _permitted_ to find one, which means either having prior connections to the [[lore-flksenali|Senali]] or finding a way to be interesting enough that the Senali allow themselves to be found. The orthodox Ithakan, if they learn of her commission, will treat her as a heretic; she will be killed or vanished, and anyone in contact with her will be suspect. She calls the object a _key_, but will not say to what. And the message, once the party learns the phonetics, turns out to carry a specific name—a name the Senali are likely to recognize, though the party will not know why.
+## The Opening {#opening}
 
-Stakes: this seed, if successfully completed, initiates a relationship between the party and a faction of the Ithakan that will shape everything afterward. The Senali, once contacted on these terms, remember.
+Read or paraphrase:
 
----
+> Telvari lies low on the water off the bow, palm thatch and whitewashed stone around a boat harbor, and the reef shows as a line of broken water between the islet and the green coast behind it. You have been at anchor since first light. Boats have been putting in and out of the harbor all morning, rowing along the islet's shore and back, and not one of them has come out to the hulls lying off.
+>
+> At noon the master comes up from his cabin with a folded letter in his hand and the look of a man who has made up his mind. "They are not coming," he says. "They have lost something over there. We go in."
 
-## The Campaign—_The Fading Lights_
+## Scenes {#scenes}
 
-A multi-year arc in five acts. The shape is: the party begins as outsiders hired for discrete jobs, gradually discovers the pattern those jobs belong to, becomes deeply entangled in Kaliharan factional struggle, and is eventually asked to make a civilizational choice that no Kaliharan can make and remain Kaliharan.
+### Scene One: Off Telvari
 
-**Act I—The Commissions.** The party accepts several of the seeds above (or functional equivalents) across a span of months. No single job tells them much. But they begin to notice a pattern: the same Ilovanu intermediaries, the same extraordinary gold, the same specific kinds of material and information being sought. The repeated commissions give the party reason to question its employers. The climax of the act is the moment when those questions are answered by someone—a handler, a mentor, a defeated foe, the woman from Seed 5—and the party is told, plainly, what has been happening: the structures are failing, a faction within Kalihara is trying to save them, and the party has been working for that faction whether they knew it or not.
+**Purpose.** Meet the rule that every foreign hull waits for a pilot, and break it or keep it.
 
-**Act II—The Reformers.** The party is invited into the confidence of the reformist faction, the Ithakan who have concluded that orthodoxy alone cannot save the island. They meet named figures on both sides: an elder reformer, a severe orthodox custodian, a port-city councilor playing both against the middle. They begin to understand the shape of the schism and the cost of keeping it hidden. Their work in this act is more intimate: protecting reformers from orthodox sanction, moving people rather than materials, carrying messages whose meaning they are allowed to know. They see Kalihara from inside for the first time. They meet a Kaliharan child being trained in the custodial disciplines and understand, in a way outsiders rarely do, what this civilization has been preserving. The act closes with a disaster: one of the major structures fails, and a storm strikes a coastal district. Thousands die. The sequence does not prove that the work controlled the storm. Orthodoxy blames the reformers for their interference; the reformers blame orthodoxy for its inflexibility. The faction war goes hot.
+**Situation.** The ship lies off Telvari with two other foreign hulls. The pilots' boats are busy along the islet's shore and in the boat harbor, and none comes out. The master holds a letter from the House of Factors and a hold full of goods consigned to its houses on the quay.
 
-**Act III—The Keystone.** The reformers single out a failing work they call the keystone. They fear that losing it will make the other failures impossible to manage, but cannot establish what it was built to do or how it relates to the other works. Their available iron and obsidian have not restored its response to tending. They dispatch the party to seek help, observations and records beyond the island. The expedition can follow three paths:
+**NPCs and threats.** The master, who wants witnesses; his crew, who have heard about the last time; the watchers on Telvari's shore, who see every sail.
 
-- _The Khazárian branch._ The party seeks out the [[lore-flkkhazar|Khazari]], breaking the island's long non-contact. Its commission is to obtain skilled help and ask whether anything in Khazari practice bears on the material the custodians handle. Assistance comes with conditions; an agreement need not include an account of the works' origin.
+**Player choices.** Wait for a pilot, row the ship's boat to Telvari to ask, read the master's letter, or go in.
 
-- _The Senali branch._ After Seed 5 or its equivalent, the party asks what the [[lore-flksenali|Senali]] remember of the Earlier Strangers and the works they received. The Senali can share their own limited testimony, or refuse it. Their account supplies no destination for the Kaliharan teachers and no answer to why they left.
+**Clues and rewards.** A boat rowed to the harbor is met at the mouth by a pilot who says the anchorage waits and turns it back. Nobody on the water says what is lost. A party that reads the letter learns that the House pays the master for a passage without a pilot and wants it sworn to.
 
-- _The distant-works branch._ A fragment in Thessan's notes or a Thordimalon manuscript leads the party to another site whose appearance interests the scholars. The people beside it know their own place and their own stories. The party must earn access and record what it can observe; resemblance does not establish common makers or purpose. A reported white, cracked work offers a practical lead for the custodians seeking held stones, without settling those questions.
+**Consequences.** A ship that waits gets a pilot late in the day, or the next morning, and goes to Ilovanu. A ship that goes in without one has landed uninvited on Kalihara, and the Wardens learn it from their watchers before the anchor is down.
 
-Each branch changes the final act. A rich campaign will touch all three.
+**If bypassed.** The master goes in on the evening tide.
 
-**Act IV—The Choice.** Whatever the party has found in Act III, it produces an option—or several options—none of them clean. Possibilities include:
+### Scene Two: The Approaches
 
-- Obtaining a held stone from a distant work. [[affiliation-councilisland|The Council of the Island]] wants material for the custodians' attempts at tending. Nothing is taken from a living work; only a white, cracked work has ever given up a piece. The place the party reaches is sacred to its neighbors, who hold that it keeps something away from them. The party cannot settle that belief by declaring the work dead. Permission, theft and refusal each carry a cost, and bringing a stone home does not guarantee a repair.
-- Opening the records. A faction offers to share its observations with foreign scholars and craftspeople in return for sustained help. Doing so surrenders control of knowledge the custodians have kept for generations. The party must negotiate what is shared, who may see it and what protection the custodians receive.
-- A Khazárian partnership. Skilled assistance may cost access to the Kaliharan sites, an exchange of cultural knowledge or a concession the custodians find humiliating. The bargain concerns present work and obligations; it supplies no secret account of the ancient makers.
-- Changing custodial authority. The reformers seek permission to alter the inherited tending and admit helpers whom orthodoxy excludes. The party can support them, defend the existing custodians' control or broker a narrower trial. Nobody can promise that a change will restore a failing work, and those asked to bear the risk have their own interests.
+**Purpose.** Cross the water the current-stones keep, and learn what it costs.
 
-**Act V—The Consequences.** Whatever the party chooses, consequences cascade. The ten-thousand-year silence between Kalihara and the rest of Thalorna ends, in one direction or another. The Ithakan fracture or reconstitute. The port cities gain or lose standing. The Senali acknowledge something. The Khazari are changed by the event, or unchanged in a way that is itself shattering. The party is now known—to every faction in the setting—as the people who were at the heart of the Kaliharan question. That reputation is an asset and a target for the rest of their careers. What the party has changed is the custody of knowledge and the lives bound to it. The identity and purposes of the teachers remain unresolved.
+**Situation.** Between Telvari and the coast the reefs show nothing on the surface, and the currents set across the wind for anyone who does not know them. With a pilot aboard, the passage takes three hours of a silent Kaliharan at the helm. Without one, the master steers for the black beach where he landed before.
 
----
+**NPCs and threats.** The master; a pilot, if one came out; the reef.
 
-The thematic point to keep firm across the whole structure: every path to saving Kalihara costs Kalihara something of what makes it worth saving. There is no clean outcome. The campaign is interesting precisely because the players cannot "win" it in the sense they win most campaigns—they can only choose what kind of Kalihara survives, if any, and at what cost to themselves and to the rest of Thalorna.
+**Player choices.** Read the water, take soundings, argue the master off his course, or hold him to it.
+
+**Clues and rewards.** On some days the water runs exactly as a foreign chart expects, and on others it slides sideways over a reef nobody can see. A pilot aboard says nothing about which this is. A party that keeps a careful log of the passage holds the only account of an unpiloted landfall that is not the master's.
+
+**Consequences.** A piloted ship goes to Ilovanu's quay and Scene Four. An unpiloted ship that keeps off the reef lands its boats on the black sand at Reithovani and Scene Three. One that goes onto the reef keeps its crew and comes ashore at Reithovani in its boats.
+
+**If bypassed.** The ship comes in at Reithovani on the master's reckoning.
+
+### Scene Three: The Black Sand
+
+**Purpose.** Find the held stone where nobody looks for anything.
+
+**Situation.** Reithovani lies in a belt of palms behind a beach of black volcanic sand between two headlands, its boats drawn up and not going out. On the reef side of the beach stands the village's fishing-stone, bone-white and bright against the dark sand. The shutters of the houses are closed by day, and the children will not go near the reef.
+
+**NPCs and threats.** [[being-kuethanireith|Kuethani Reithovani]], the kaan-vaar of the village, who answers a question about the stone with the procedure for the stone; the households of the lineage [Reithovani]{.name data-type="affiliation/lineage"}, who talk to strangers and not to custodians; [[being-korevanivaeluk|Korevani Vaelukoa]], a pilot in the village who is not of it.
+
+**Player choices.** Ask the village what happened to the reef, watch Kuethani walk out to the white stone at dawn, find the pilot, or ask her what she carries.
+
+**Clues and rewards.** The village does not say what Kuethani did, and the households say the reef gives nothing to anyone. Kuethani walks out every morning at the hour of the old tending, stands beside the white stone and walks back. A party that finds Korevani finds a pilot who keeps a cloth bundle against her ribs and wants passage north to Ilovanu before the Council sits.
+
+**Consequences.** A party that helps Korevani has the held stone in its company and every pursuer of Scene Five on its trail. A party that turns her over to the Wardens takes the held stone back to Telvari and Korevani to the Warden. A party that tells the village's story to anyone outside it has told the custodians.
+
+**If bypassed.** Korevani walks north alone the morning after the party's landfall, and the pursuers of Scene Five meet her on the path.
+
+> [!TIP]
+> Play Reithovani quiet, not menacing. Nothing in the village is dangerous: a reef that gives nothing, a white stone and people ashamed of something.
+
+### Scene Four: Held for Inquiry
+
+**Purpose.** Meet the Harbor-Warden, and the register he keeps.
+
+**Situation.** The quay at Ilovanu: whitewashed warehouses, merchant palaces with carved balconies above them and the foreign quarter behind. [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden, holds the party's ship and its cargo for inquiry. The bales belong to a house the Eldest Factor favors, and the Harbor-Warden must enter in the register whether the ship came in piloted.
+
+**NPCs and threats.** Ithovali, a master pilot, careful and in no hurry; the House's factors, who want the bales released; the master, who wants his passage sworn to.
+
+**Player choices.** Swear to the passage as it happened, keep silent, ask what is lost on Telvari, or offer the Harbor-Warden what the party saw at Reithovani.
+
+**Clues and rewards.** Ithovali asks every question twice and answers none. He has had no word from Reithovani for months, and a party that came ashore there has news he wants. If the party arrived piloted, he wants it to walk the coast path south and learn why the boats do not go out, and he wants nobody else told he asked.
+
+**Consequences.** What the party swears to is what the master carries to the House, and what the Harbor-Warden writes is what the Council reads. A party that tells him about the pilot at Reithovani has told the Wardens.
+
+**If bypassed.** He holds the ship until the Council sits, and the master swears alone.
+
+### Scene Five: The Coast Path
+
+**Purpose.** Carry the held stone half a day north with everyone who wants it close behind.
+
+**Situation.** The coast path runs north from Reithovani to Ilovanu through palm and mangrove, half a day's walk. Four parties are on it or near it.
+
+**NPCs and threats.**
+
+Pilots of Telvari
+: Luathen's, sent quietly. They want the held stone back in the households' keeping and the pilot who took it brought to the Warden, with nothing said on the quay.
+
+Factors of the House
+: Mahitua's. They want the held stone in the Council's sight, because a cool stone is the House's argument that the approaches open of themselves.
+
+A custodian of Thal-ari
+: A kaan-thari of [[place-thalari|The Sanctuary of Thal-ari]] coming down the coast to inquire why Reithovani is silent. A living held stone belongs in the keeping of the households of its work, and he wants it there.
+
+A stranger of the Sílhari Circle
+: A custodian of [[affiliation-silharicircle|The Sílhari Circle]], which holds that kaan-vaar has failed. He wants the held stone laid before the Council for the circle's reason, which is the opposite of the House's.
+
+**Player choices.** Outpace them, bargain with one against the others, hide the bundle, or hand it to whoever offers most.
+
+**Clues and rewards.** Every party on the path wants the held stone somewhere different, and none of them wants it harmed. The pilots know the path better than anyone; the factors carry coin; the custodian carries the standing of [[affiliation-tharivaan|The Living Whole]]; the stranger carries nothing and asks for nothing but the Council's hearing.
+
+**Consequences.** Whoever has the held stone at Ilovanu decides what the Council hears. The party that gave it up has a friend in whoever took it and an enemy in the rest.
+
+**If bypassed.** The pilots reach Korevani first, and the held stone goes back to Telvari.
+
+### Scene Six: The Council Sits
+
+**Purpose.** Put the held stone in front of the Council, or keep it away.
+
+**Situation.** The Council sits at Ilovanu. [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, presides; the Elders sit for their lineages and the custodians for the works in their charge; the Councilor of the ports sits beside them, and the Warden of the Approaches comes to say that the approaches hold. A party of outsiders reaches the Council only through a Kaliharan who carries the bundle in for it.
+
+**NPCs and threats.** Thaelani; [[being-luathenvaeluk|Luathen Vaelukoa]]; Korevani, if she is free; the Councilor of the ports, who carries the House's views; the custodian of Thal-ari.
+
+**Player choices.** Give the held stone to Korevani to carry in, give it to the custodian, to the House or to the Warden, or keep it.
+
+**Clues and rewards.** The Speaker holds the disc in her hand and says it is a little cool. Luathen says a held stone is cool on a cool morning, and the Council does not set the Speaker's hand against the Warden's word. Korevani, or whoever carried the bundle in if the party has told them to, asks the Council to send for a woman of the pilots' households who has held it every day of her life. The Council sends a boat to Telvari and sits again the next morning, and the woman it brings says before the Councilors that the held stone is cooler than she has ever known it. If nobody asks, the Council does not send. A party that hears what the Council decides learns it at second hand, from whoever carried the bundle in.
+
+**Consequences.** The Council decides what it tells the island and the quay. What it decides is the frame's starting point.
+
+**If bypassed.** The Council sits without the held stone and hears from the Warden that the approaches hold.
+
+## Endings {#endings}
+
+- **Felt.** The held stone reaches the Speaker's hand, and a woman of the pilots' households says before the Council that it is cooler than she has ever known it. The Council has heard what the pilots' households know, and every Councilor in the room carries it home. Korevani is heard before she is struck off, and Luathen has a reason to remember the party.
+- **Doubted.** The held stone reaches the Speaker's hand and nobody asks for a witness of the pilots' households. The Council takes the Warden's word over the Speaker's impression, hears that the approaches hold, and sends the held stone back to Telvari. The Speaker remembers that it was cool, Korevani answers for the ship, and Luathen knows who carried the stone in.
+- **Returned.** The held stone goes back to the pilots' households of Telvari with nothing said. The Council hears that the approaches hold, Korevani answers for the ship, and the Wardens owe the party a quiet favor.
+- **Sold.** The held stone leaves the island in a foreign hold or in the quarter's trade. The pilots' households have lost it, the Wardens are looking for whoever sold it, and the party has made enemies on Telvari for the rest of its time on this coast.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The ship waits off Telvari until a pilot comes out late and takes it to Ilovanu, where the Harbor-Warden holds its cargo for inquiry and releases it after the Council sits.
+
+Luathen's pilots find Korevani on the coast path north of Reithovani and take the held stone back to Telvari. The Council sits without it and hears from the Warden that the approaches hold. Korevani is struck off the roll at the end of the season, and the corps and the Council hear that a pilot lost the ship. The House pays the master again, and the second unpiloted landfall goes into the register as piloted.
+
+## Aftermath {#aftermath}
+
+Whatever the ending, carry four things forward: where the held stone is, whether a witness of the pilots' households confirmed it before the Council, what the Harbor-Warden entered in the register for the party's landfall, and whether Korevani is still on the roll. A party that landed unpiloted is a party the Wardens know by sight. A party that helped Korevani has a pilot who owes it a passage. The frame [[scenario-apprchshold|The Approaches Hold]] runs on from here.
+
+## See Also {#see-also}
+
+[[scenario-apprchshold|The Approaches Hold]]
+: the campaign frame this adventure opens
+
+[[place-telvari|Telvari]]
+: the pilots' islet where foreign hulls wait
+
+[[place-telvaristone|The Telvari Stone]]
+: the greatest of the current-stones, on the far side of the islet
+
+[[miscgear-telvaristoneheld|The Telvari Stone's Held Stone]]
+: the stone lifted from the pilots' households
+
+[[place-reithovani|Reithovani]]
+: the silent fishing village on the black sand
+
+[[place-ilovanu|Ilovanu]]
+: the port, its quay and the Council
+
+[[affiliation-wardensapproaches|The Wardens of the Approaches]]
+: the pilots, the watchers and the harbor-wardens
+
+[[affiliation-housefactors|The House of Factors]]
+: the port's merchant council, which pays for the passage
+
+[[doc-kaliharaadvguide|Kalihara Adventurer's Guide]]
+: the island as a foreigner meets it

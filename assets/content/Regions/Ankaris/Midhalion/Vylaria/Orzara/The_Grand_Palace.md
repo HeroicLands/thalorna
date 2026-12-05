@@ -4,7 +4,7 @@ name: {full: The Grand Palace, vyl: [Palvar]}
 type: place
 subType: settlement
 description: "The Palvar, the Grand Palace of Orzara—the largest single structure in the known western world, a city of marble within the Inner City: terraced halls, throne rooms, hanging gardens, and private baths rising over the crown of Arvel, and the stage on which the Thordimalon is permitted to show off."
-tags: [settlement, vylaria, imperial, orzara, palace, district]
+tags: [settlement, town, vylaria, imperial, orzara, palace, district]
 data:
   demonym: null
   lore: []
@@ -63,8 +63,8 @@ The palace keeps a failing old man and the whole court's attention. [[being-zrml
 [[place-aulpnpstmm|Ombalon]]
 : the Epistémion's inner seat, sharing the hill
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here

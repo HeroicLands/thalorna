@@ -420,4 +420,4 @@ He serves the Khelathi envoy and keeps his roll for the envoy's house.
 
 ## Plot Hooks
 
-1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]: his roll holds the terms of the gift, and the party can learn what he enters before the chieftain's fire.
+1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}: his roll holds the terms of the gift, and the party can learn what he enters before the chieftain's fire.

@@ -110,6 +110,10 @@ Behind the desert march of Khuqet-Miglet, the garrison of Iaqet-Leqa keeps the w
 
 Iaqet-Leqa uses the [[lore-aukhlthcrncy|Au'Khelathu currency]]. The [[affiliation-garhalzi|Gar-Hálzi]] chapter attached to the chief temple attests the weight-pieces and keeps the granary accounts. See the currency note for the full system.
 
+## History {#history}
+
+**The Selat of Iaqet-Leqa** is one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]].
+
 ## See Also {#see-also}
 
 [[affiliation-borderselatu|The Border Selatu]]

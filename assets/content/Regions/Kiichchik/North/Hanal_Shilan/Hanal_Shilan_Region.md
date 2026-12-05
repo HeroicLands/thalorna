@@ -33,6 +33,10 @@ Ha'nal Shi'lan is the oldest grievance in the [[affiliation-redstncmpct|Red Ston
 
 The fighting does not stop the trade. Copper, furs and dried fish come down from the Maple People, and shell, engraved copper and fine pottery come up from the One Fire; Grass People traders bring hides and robes from the west. The trading posts on the rivers, the largest of them the settlement that gives the region its name, are where the goods of the east change hands.
 
+## Current Situation {#present}
+
+Both nations claim the land and neither holds it. The Maple People's villages push down the valleys from the north, the One Fire's nobles push up them from the south, and each side's war parties burn the other's new villages and take captives. Each accuses the other of raiding under cover of pipe kinship, and the council at the quarry hears the complaints every summer. The fighting does not stop the trade: copper, furs and dried fish come down, shell, engraved copper and fine pottery go up, and Grass People traders bring hides and robes from the west.
+
 ## See Also {#see-also}
 
 [[place-northkiichchik|Northern Kì'ìch'chik]]

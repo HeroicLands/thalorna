@@ -4,7 +4,7 @@ name: {full: Tálumeng Tribe}
 type: affiliation
 subType: polity
 description: A cattle-herding tribe of the open Okharis plains, the largest of the village tribes.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

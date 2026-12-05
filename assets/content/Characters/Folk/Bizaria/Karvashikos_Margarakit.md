@@ -4,7 +4,7 @@ name: {full: Karvashikos Margarakit, en: [Lord Karvashikos Margarakit]}
 type: being
 subType: npc
 description: Patriarch of a house that has commissioned multiple high-speed merchant vessels and naval support ships, named in Trufios Veghekos.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Patriarch of House Margarakit
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk
@@ -42,4 +42,4 @@ Karvashikos Margarakit is a 55-year-old man who stands 5'10" tall with a heavy b
 
 # Dossier {#dossier}
 
-Karvashikos Margarakit is the patriarch of [House Margarakit]{.name data-type="affiliation/lineage"}, a wealthy merchant dynasty that has commissioned multiple high-speed merchant vessels and naval support ships. He personally negotiates with [[being-grgrsfthympls|Trufios Veghekos]] and values his counsel on maritime matters.
+Karvashikos Margarakit is the patriarch of House Margarakit, a wealthy merchant dynasty that has commissioned multiple high-speed merchant vessels and naval support ships. He personally negotiates with [[being-grgrsfthympls|Trufios Veghekos]] and values his counsel on maritime matters.

@@ -4,7 +4,7 @@ name: {full: Qelt-Ge}
 type: place
 subType: site
 description: "The monumental plaza at the head of the Bridge of the Coming-Forth in Galezkara, where the Sun's Road meets the river facing the island"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []
@@ -24,7 +24,7 @@ The plaza lies where the Sun's Road meets the river. The first Gar-Au of the hou
 
 ## See Also {#see-also}
 
-[[scenario-nightbfrrdng|The Night Before the Reading]]
+[[scenario-nightbfrrdng|The Night Before the Reading]]{.show}
 : a scenario: the plaza where the city argues about the number on the eve of the crest
 
 [[place-galezkara|Galezkara]]

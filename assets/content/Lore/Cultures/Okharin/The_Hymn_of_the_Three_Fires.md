@@ -4,7 +4,7 @@ name: {full: The Hymn of the Three Fires, okha: [zhebolu ngen nkaring]}
 type: lore
 subType: literature
 description: "The Okharik creation hymn chanted by senior clergy at the Rite of Three Fires: the one fire before all things, the white fire that looks, the gold fire that feeds, the red fire that eats, and the lamp of three wicks, with the strophe of the Scales that only Kaljekor's written copy keeps."
-tags: [draft, okharis]
+tags: [okharis]
 data:
   packFolder: settinglore
   culture: okharinclt

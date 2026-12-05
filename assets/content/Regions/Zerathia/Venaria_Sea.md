@@ -4,7 +4,7 @@ name: {full: Venaria Sea}
 type: place
 subType: feature
 description: "A sea crossed on the pilgrim road to the ancient astrological sites sacred to Au'Khelathu's early astrologers."
-tags: [draft]
+tags: []
 data: {demonym: null, lore: [], parents: [xerathia], population: {actual: 0}, packFolder: xerathia}
 ---
 

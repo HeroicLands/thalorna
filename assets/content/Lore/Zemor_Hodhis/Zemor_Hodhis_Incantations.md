@@ -3,7 +3,7 @@ shortcode: zmrhdhsncnttns
 name: {full: Zemor Hodhis Incantations}
 type: lore
 subType: arcana
-description: "A catalogue of the incantations of the Six Ways, grouped by the six currents of the arcane and the central mastery of Kentra, with their levels and effects."
+description: "A catalog of the incantations of the Six Ways, grouped by the six currents of the arcane and the central mastery of Kentra, with their levels and effects."
 tags: [lore, arcane, zemor-hodhis]
 data: {packFolder: affiliationszemorhodhis, culture: vylarianclt}
 ---

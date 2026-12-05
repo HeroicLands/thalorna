@@ -29,7 +29,7 @@ Merchant factories from the [[affiliation-cnfdrtntrzlnstts|Confederation of Taru
 
 ## Politics {#present}
 
-The empire's sea-gate is where it finds out how much grain the world will sell it. The Halzi'a, first of the delta and the wealthiest noble in the empire outside the royal house, sends the throne the customs duty that the Overseer of the Sea-Gate collects and keeps the selat's own harbor fees. The factors of the Taruzelian houses hold grain and ask their prices, and the merchant families who run the selat buy and sell on both sides. The Halzi'a lends the throne silver at interest and sends his tribute as loans. Through the Gar-Hálzi correspondents he presses the Bethuan Trade-Houses to sell the surplus that their aqueducts yield, and the price he can get decides whether [[place-galezkara|Galezkara]] is fed. In the capital the delta is suspected of being a bad harvest away from selling the realm for a good freight-rate.
+The empire's sea-gate is where it finds out how much grain the world will sell it. The Halzi'a, first of the delta and the wealthiest noble in the empire outside the royal house, sends the throne the customs duty that the Overseer of the Sea-Gate collects and keeps the selat's own harbor fees. The factors of the Taruzelian houses hold grain and ask their prices, and the merchant families who run the selat buy and sell on both sides. The Halzi'a lends the throne silver at interest and sends his tribute as loans. Through the Gar-Hálzi correspondents he presses the Bethuan Trade-Houses to sell the surplus that their aqueducts yield, and the price he can get decides whether [[place-galezkara|Galezkara]] is fed. In the capital the delta is suspected of being a bad harvest away from selling the realm for a good freight-rate. Rumor on the quays, and no more than rumor, puts cells of [[affiliation-blackflame|the Black Flame]] among the foreign traders of the delta ports.
 
 ## Order and Law {#order-and-law}
 
@@ -57,8 +57,8 @@ Gar-Anlaghet is the capital of [[affiliation-selatgrnlght|the Selat of Gar-Anlag
 [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]
 : Chief trading partner
 
-[[scenario-rndrgorge|The Render of the Gorge]]
+[[scenario-rndrgorge|The Render of the Gorge]]{.show}
 : a scenario: the Overseer of the Granaries finds a figure in the year's reckoning he cannot account for, and hires strangers before he signs
 
-[[scenario-fldthrn|The Flood and the Throne]]
+[[scenario-fldthrn|The Flood and the Throne]]{.show}
 : a campaign frame: a third low flood, renders held back, the succession asked aloud, and the grain of Bethua and the horsemen of Okharis courted by the factions

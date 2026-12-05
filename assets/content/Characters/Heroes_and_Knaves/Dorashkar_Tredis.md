@@ -463,7 +463,7 @@ Dorashkar was born in a small village on the margins of the [[affiliation-byzari
 
 ### Training and Apprenticeship
 
-At fourteen, Dorashkar was contracted as a kitchen assistant to Master Chef [Valisar]{.name data-type="being/npc"}, one of the best known cooks in the Bizarian League's greatest city. Valisar was a harsh but magnificent teacher who believed that cooking was a form of alchemy and that every student must understand both the philosophy and the mechanics of their craft. For twenty years, Dorashkar worked under Valisar's exacting eye, rising from chopping vegetables to planning entire feasts for the city's elite. Valisar taught him that true mastery came not from endless complexity but from perfect execution of fundamental technique and deep understanding of ingredients. When Valisar passed into age and retirement, he recommended Dorashkar to the proprietor of the [Copper Kettle Tavern]{.name data-type="place/structure"}, a tavern in a major trading city, where Dorashkar has now established himself for the past several years.
+At fourteen, Dorashkar was contracted as a kitchen assistant to Master Chef [Valisar]{.name data-type="being/npc"}, one of the best known cooks in the Bizarian League's greatest city. Valisar was a harsh but magnificent teacher who believed that cooking was a form of alchemy and that every student must understand both the philosophy and the mechanics of their craft. For twenty years, Dorashkar worked under Valisar's exacting eye, rising from chopping vegetables to planning entire feasts for the city's elite. Valisar taught him that true mastery came not from endless complexity but from perfect execution of fundamental technique and deep understanding of ingredients. When Valisar passed into age and retirement, he recommended Dorashkar to the proprietor of the Copper Kettle Tavern, a tavern in a major trading city, where Dorashkar has now established himself for the past several years.
 
 ### Current Situation
 
@@ -531,7 +531,7 @@ Wealthy Merchant Families
 Scholarly Community
 : Academics and philosophers who gather in the tavern's back room have become devoted to his meals and often engage him in discussions about the philosophy of cooking.
 
-[Guild of Farmers and Growers]{.name data-type="affiliation/guild"}
+The farmers' guild
 : Local farmers view him as a patron of quality and a customer who truly values their best work, making him central to their business success.
 
 ### Enemies
@@ -539,7 +539,7 @@ Scholarly Community
 The Merchant Prince [Varkus]{.name data-type="being/npc"}
 : A wealthy entrepreneur who once offered Dorashkar an enormous sum to work exclusively for his household. When Dorashkar declined, Varkus took it as a personal insult and has since worked to undermine the **Copper Kettle's** reputation through rumor and sabotage.
 
-[The Synthetic Food Consortium]{.name data-type="affiliation/venture"}
+Makers of cheap food substitutes
 : A merchant group promoting cheaper, magically-created food substitutes views Dorashkar's commitment to traditional cooking as an obstacle to their profits and spreads propaganda against his work.
 
 ### Affiliations
@@ -556,7 +556,7 @@ Bread Short on the Waterfront
 : The fortress isle of [[place-nesthiros2|Nesthiros]] buys its bread, and a Velanthian grain shipment is delayed on the lowland road. The Copper Kettle's regular merchants and scholars still expect a full table, and Dorashkar must stretch what the market provides without lowering a standard he never compromises.
 
 A League Chef's Post He Is Afraid to Compete For
-: The [Council of the Bizarian League]{.name data-type="affiliation/governmental"} announces a grand culinary competition to be held in the League's greatest city, with the winner being named the League's official chef and receiving a massive stipend. Dorashkar's friends and the tavern proprietor urge him to enter, but he is paralyzed by self-doubt and fear of traveling to that city. If he competes, he must journey away from his comfortable kitchen and face other masters of the craft—potentially to his humiliation, or potentially to a triumph that would change everything.
+: The [[affiliation-byzarianlg|Council of the Bizarian League]] announces a grand culinary competition to be held in the League's greatest city, with the winner being named the League's official chef and receiving a massive stipend. Dorashkar's friends and the tavern proprietor urge him to enter, but he is paralyzed by self-doubt and fear of traveling to that city. If he competes, he must journey away from his comfortable kitchen and face other masters of the craft—potentially to his humiliation, or potentially to a triumph that would change everything.
 
 Whispers Against Traditional Cooking
 : A merchant group promoting cheaper, magically made food substitutes spreads word against Dorashkar's traditional cooking among the tavern's merchant patrons. The proprietor of the Copper Kettle asks him to cut costs or answer the claim, and he is quick to blame himself for any imperfection.

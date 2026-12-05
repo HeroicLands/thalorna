@@ -3,6 +3,7 @@ shortcode: hnirvmylwise
 name: {full: Hnirmil the Wise, given: Hnirmil, en: [the Wise]}
 type: being
 subType: character
+description: "A seer and runemaster of Odvar who stops a war between two jarls with a single rune."
 tags: [paragon, heroes-of-asguard, mages]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, odvar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 662.245
+  born: unknown
   height: 6' 1"
   weight: 218 lbs
   frame: heavy

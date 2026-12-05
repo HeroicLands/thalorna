@@ -4,7 +4,7 @@ name: {full: Lahmes}
 type: being
 subType: npc
 description: "A merchant of Galezkara who funds the theater and guides the spiritual side of the work he pays for, which the players tolerate because his money is good and his advice occasionally is"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

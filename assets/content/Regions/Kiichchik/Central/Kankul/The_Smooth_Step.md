@@ -20,6 +20,10 @@ The eastern stair of the westernmost pyramid of [[place-nechakalkul|Ne' Ch'akalk
 
 The Step is one piece, with no seam, no joint and no crack. Its top swells and hollows in long true runs, like the back of a great shell, and there is no straight edge anywhere on it. It is a smooth, even gray, unlike the pale limestone around it, and cool to the hand at noon. It gives a little under a palm and comes back. Nothing is written on it.
 
+## History {#history}
+
+The Smooth Step is the one step in the city that no mason laid. The eastern stair of the westernmost pyramid begins on it instead of on the plaza. The court reckoners hold that it was laid down for the bright star to be watched from, and no reckoner of the city has taken the dawn sight from any other place. The present court reckoner has stood on it at the dawn of the star's season for thirty years.
+
 ## The Reckoners' Place
 
 The court reckoners of the city take the dawn sight of the bright star [K'inish'ilan]{.name data-type="place/celestial"} standing on the crown of the Smooth Step. From there the star clears the horizon above a carved post on the far side of the field of pools, and the reckoner calls the moment to a scribe on the stair behind her. The present court reckoner, [[being-neishqemul|Ne' Ish Q'emul]], has stood there on every dawn of the star's season for thirty years.
@@ -29,6 +33,10 @@ The stone of the city is laid to the Step's shape because there was no choice. T
 ## What the City Holds
 
 The court reckoners hold that the Smooth Step is the star's own threshold, laid down for K'inish'ilan to be watched from, and that a sight taken on it cannot err. No reckoner of the city takes the star's dawn sight from anywhere else, and none would let a stranger take one there. The city's other priests honor the Step as part of the pyramid and leave it to the reckoners.
+
+## What Is There Now {#present}
+
+The court reckoners of the city take the dawn sight of the star on the crown of the Step and from nowhere else, and none lets a stranger take one there. The Step is gray, seamless and cool at noon, and it gives a little under a palm and comes back. [[affiliation-ishilanshulum|The Star House]]'s Warden of the Sighting Stones has sent a sighter to check it, and no peg will go into it. The court reckoner will not let the sighter stand on it.
 
 ## Hooks {#hooks}
 
@@ -46,6 +54,9 @@ The court reckoners hold that the Smooth Step is the star's own threshold, laid 
 
 [[place-kankulrgn|K'ankul Region]]
 : the limestone lowlands
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
+: a scenario set here
 
 # The Truth of the Smooth Step {#truth .secret}
 

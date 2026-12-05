@@ -4,7 +4,7 @@ name: {full: Lenuta Shaleth'Ulu}
 type: being
 subType: npc
 description: "The warden of the graded burial-fields of Khelaut-Ithnet, who keeps the plots and the roll of those who lie in them."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

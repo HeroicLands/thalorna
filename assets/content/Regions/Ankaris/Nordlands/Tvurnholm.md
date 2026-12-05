@@ -4,15 +4,17 @@ name: {full: Tvurnholm}
 type: place
 subType: settlement
 description: "A Nordlands city of strict laws and rigid order, brought to riot by Skulfmil Fire-Tongue, whose ruling council has put the largest bounty in northern history on his head."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 1200}
   packFolder: nordlands
   notes: "A Nordlands city of strict laws and rigid order, brought to riot by Skulfmil Fire-Tongue, whose ruling council has put the largest bounty in northern history on his head."
 ---
+
+## Overview {#overview}
 
 A bard who walks through the gates of Tvurnholm is looked at twice. The city of the [[place-nrdlndsrgn|Nordlands]] is known for its strict laws and its rigid social order. Everyone in Tvurnholm knows their place, and the city's rulers have long held that order to be its greatest strength.
 
@@ -30,10 +32,21 @@ The name is a reckoner's word: _tvurn-_ is two things that must be counted as on
 
 Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The Rulers of Tvurnholm govern it as a council, and at every new year they read the bounty on Skulfmil Fire-Tongue into their rolls. A bard who passes the gates is looked at twice.
 
+## Hooks {#hooks}
+
+- **The bounty.** The Rulers of Tvurnholm read the bounty on Skulfmil Fire-Tongue into their rolls at every new year. A party that carries news of him, or brings a bard of his stamp, finds the roll waiting.
+- **A bard at the gate.** A bard through the gates is looked at twice. A party with a skald among it needs a patron in the city before it needs a lodging.
+
 ## See Also {#see-also}
+
+[[scenario-bntyrllnwyr|The Bounty in the Roll]]
+: a scenario set here
 
 [[being-sklfmylfrtng|Skulfmil Fire-Tongue]]
 : the bard who set the city rioting
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region the city stands in
+
+[[being-brnvldgtwtch|Brenvald Gatewatch]]
+: the gate-guard

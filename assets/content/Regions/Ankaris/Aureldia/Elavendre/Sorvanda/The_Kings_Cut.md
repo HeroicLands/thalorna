@@ -81,4 +81,4 @@ The deepest adit is also where the best silver is. Opening it for ore is the des
 - [[lore-sorvandaclose|The Sórvanda Closing]] · [[lore-roadsendlmnt|The Lament at the Road's End]]
 - [[place-sorvanda|Sórvanda]] · [[place-elanmere|Elanmere]] · [[place-drenavrspn|The Drenavar Spine]]
 - [[affiliation-alndnwrdns|The Áelendan Wardens]]
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here

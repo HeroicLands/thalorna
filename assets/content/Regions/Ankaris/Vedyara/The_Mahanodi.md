@@ -27,6 +27,10 @@ Nobody builds on the flood-plain proper. The villages sit on the old levees and 
 
 Where the Mahanodi takes its greatest tributary the ground is flat, broad and dry for eleven months, and it is there that the twelve-yearly assembly of the janpodas meets. A quarter of a million people gather on a plain that holds nobody at all in the intervening years, the whole business of the confederation is done in ten days, and the river's behavior in the season before decides where on the plain it can be done.
 
+## Converging Interests {#present}
+
+More people live within a day's walk of the water than in any kingdom on the continent. Nobody builds on the flood-plain proper: villages sit on the old levees and on artificial mounds, and a village's mound is older than its temple and is treated with more care. The fishermen of the reach above the drowned royal seat still foul their nets on its masonry. At the confluence with the greatest tributary the ground is flat and dry for eleven months, a quarter of a million people gather there every twelve years, and the river's behavior in the season before decides where on the plain the assembly can be held. The business of the confederation is done in ten days, and the plain holds nobody in the years between.
+
 ## See Also {#see-also}
 
 - [[place-mahaprbhva|Mahaprabhava]] · [[place-vedyarargn|Vedyara Region]] · [[affiliation-janpdsvdyr|Janpodas of Vedyara]]

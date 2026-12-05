@@ -3,6 +3,7 @@ shortcode: knlthnlwgvr
 name: {full: Knalthann Lawgiver, given: Knalthann, en: [Lawgiver]}
 type: being
 subType: character
+description: "A judge and lawman who hears the trial of a hersvald accused of treason at Logthul."
 tags: [paragon, heroes-of-asguard, administration]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, eidgar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 665.238
+  born: unknown
   height: 5' 11"
   weight: 201 lbs
   frame: heavy

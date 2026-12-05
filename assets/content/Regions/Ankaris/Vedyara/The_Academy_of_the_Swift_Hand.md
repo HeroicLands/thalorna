@@ -29,6 +29,10 @@ The academy knows the contradiction. Its answer is that it has asked the sabhra 
 
 Swift Hand graduates serve in the horse of the western kingdoms and on the desert frontier. The [[place-dunharargn|Dunhara tribes]] there ride better than anybody the academy trains, and the academy says so in its own teaching.
 
+## The Present {#present}
+
+The first question put to an aspirant is about his horse. The academy supplies none, so the Swift Hand has the smallest intake of the four halls and the best born, whatever the janpoda's rules about station say. The sabhra has twice refused its request for a stable on the common charge, and the refusals are in the record. Every Vedyari kingdom that fields cavalry sends its riders here, and graduates serve in the horse of the western kingdoms and on the desert frontier.
+
 ## See Also {#see-also}
 
 - [[place-bowfort|The Bow-Fort]] · [[place-danurkot|Danurkot]]

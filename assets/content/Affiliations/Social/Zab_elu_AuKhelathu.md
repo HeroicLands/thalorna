@@ -4,7 +4,7 @@ name: {full: Zab elu Au'Khelathu, en: [The Nobles of Au'Khelathu]}
 type: affiliation
 subType: fellowship
 description: The titled families of the empire, who hold land, office and the ear of the court, and who close ranks against outsiders with unusual speed
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -33,6 +33,7 @@ data:
         Master or mistress of an estate, holding a manor, its lands and its attached village. Held by a Zabu.
       Halzi'a: >-
         Governs a selat, commanding its levies, collecting its taxes and dispensing its justice. Held by a Zabu.
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -57,6 +58,10 @@ The ladder runs in two rungs above the roll. A Zabu is anyone born or married in
 ## Which House Speaks for You
 
 If you are asked which house speaks for you, answer with the house that holds your entry. A house name is a claim to land, a shrine or a descent, and wearing one you cannot show is fraud.
+
+## The Families Now {#present}
+
+The titled families hold most of the land, office and access to the court of [[place-aukhelathrgq|Au'Khelathu]], and they keep it through marriage alliance and inherited appointment. A Legha'lutu or Zabet'lutu runs each estate with its manor, lands and village, and each Halzi'a governs a selat and sits in [[affiliation-genzethalzia|Genzet'Halzi'a]]. The houses close ranks quickly against outsiders, and a marriage joins a person to one house and not to the nobility at large. A house name is a claim to land, a shrine or a descent, and it is made only where it can be shown.
 
 ## See Also {#see-also}
 

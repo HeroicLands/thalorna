@@ -3,7 +3,8 @@ shortcode: nevarnhbls
 name: {full: Nevarina Habiles}
 type: being
 subType: npc
-tags: [draft, underworld]
+description: "A young widow of Theradon who keeps herself and her two children by selling her company."
+tags: [underworld]
 data:
   icon: icon-person
   templatePriority: null

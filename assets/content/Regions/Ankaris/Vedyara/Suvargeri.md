@@ -7,11 +7,12 @@ description: "The temple-seat of the Suvargeri Janpoda, in three parts on the st
 tags: [town, mountain, sacred, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 2400}
   market: local
   type: town
+  culture: vedyariclt
   packFolder: vedyara
   government: suvrgrjnpd
   notes: "The temple-seat of the Suvargeri Janpoda, in three parts on the streams of the gold mountain, holding the weighing-station and the jewelers' quarter."
@@ -33,6 +34,10 @@ Lower Suvargeri holds the jewelers: some four hundred households of goldsmiths, 
 
 Its masters buy their stones by the year and sell their work through [[affiliation-mrchntclctvvdyr|Collective factors]] who come no further up the valley than the bridge at [[place-kanakasetu|Kanakasetu]]. The iron-smelters of [[place-tamraban|Tamraban]] work a mile upstream, and the two trades share a charcoal supply and a long quarrel over it.
 
+## The Present {#present}
+
+The seat of government moves from part to part with the year's rotation of the sabhra's meeting-place, so each of the three parts holds it in turn and each keeps its own market, tank and quarter of priests' houses. The weighing-station at Middle Suvargeri does not rotate. Some four hundred households of goldsmiths, gem-setters and enamelers work the mountain's gold in Lower Suvargeri against stones bought from [[place-chendrapur2|Chendrapur]], and their reputation on the continent is second to Chendrapur's and to nobody else's. They sell through [[affiliation-mrchntclctvvdyr|Collective factors]] who come no further up the valley than the bridge at [[place-kanakasetu|Kanakasetu]]. The iron-smelters of [[place-tamraban|Tamraban]] work a mile upstream, and the two trades share a charcoal supply and a long quarrel over it.
+
 ## See Also {#see-also}
 
 [[affiliation-suvrgrjnpd|Suvargeri Janpoda]]
@@ -41,5 +46,5 @@ Its masters buy their stones by the year and sell their work through [[affiliati
 [[place-suvargerijnpd|Suvargeri Janpoda]]
 : the land
 
-[[scenario-lastmelka|The Last Melka of Mahaprasoda]]
+[[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}
 : a scenario set here

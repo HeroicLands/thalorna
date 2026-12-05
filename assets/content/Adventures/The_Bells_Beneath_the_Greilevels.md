@@ -4,7 +4,7 @@ name: {full: The Bells Beneath the Greilevels}
 type: scenario
 subType: adventure
 description: The tide cuts off a ruined house of the Silent Judge on the Greilevels, a bell rings beneath the water, and the drowned dead of the house come up with the tide to take the living into their keeping.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [threnhallow, greylevels, greywater]

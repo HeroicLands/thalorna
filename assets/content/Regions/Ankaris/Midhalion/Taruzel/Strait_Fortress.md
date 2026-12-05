@@ -62,13 +62,13 @@ Vilérian engineers built the fortress to close the narrows to the empire's enem
 [[affiliation-corsairleg|Corsair League]]
 : the guild whose galleys take the convoys through
 
-[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]
+[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here
 
-[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]
+[[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show}
 : a scenario set here
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : a scenario set here
 
 # The Truth of the Fortress {#truth .secret}

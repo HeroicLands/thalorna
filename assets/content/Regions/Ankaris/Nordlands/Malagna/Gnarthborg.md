@@ -27,6 +27,12 @@ The jaw that will not open cuts both ways. Gnarthborg's shipwrights guard their 
 
 The killing that began the [[place-malstead|Málstead]] wergild happened in a Gnarthborg shipyard, three generations ago, between a [[affiliation-hrafanvar|Hrafanvar]] shipwright and a [[affiliation-grimvar|Grimvar]] boy. [[lore-mlgnahstry|Histories and Legends of Malagna]] tells what followed.
 
+## History {#history}
+
+Gnarthborg's yards build the hulls of Malagna's western trade, and the town is the kingdom's seat. In 466 King Gnirthorv led the host from the Malagnan shore across [[place-skalfvatan|Skalfvatan]] and did not return, and the crown passed to the line that names itself from Hlurthann I, who reigned from about 480 to 523 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]). From 519 its yards built the hulls of the fleets that went south for eleven years, and the yards grew rich on the work ([[lore-southrnfleets|The Southern Fleets]]).
+
+About 645 a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg shipyard, and the quarrel that began there split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]).
+
 ## The Present {#present}
 
 Gnarthborg's wharves are busy with western trade. Élavendrian and Eilwìthan traders deal with its merchant households under standing arrangements, and the hersvaldar and harbor-reeves spend much of their time brokering toll disputes with foreign factors. In the yards the shipwrights keep their craft to themselves. King Hlurthann III holds his hall in the town and does not lean on the clans that work the yards, because a strike by shipwrights is the one pressure a levy cannot answer.

@@ -422,4 +422,4 @@ She answers to the House's yard-mistress.
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: the House's guard-women watch the yards at night and are no one to cross in the dark.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: the House's guard-women watch the yards at night and are no one to cross in the dark.

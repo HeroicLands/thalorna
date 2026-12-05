@@ -4,7 +4,7 @@ name: {full: Bruzanaz Ghigidek, en: [Lady Merchant Bruzanaz Ghigidek]}
 type: being
 subType: npc
 description: A younger merchant whose family was personally helped by Órashkar Naulakit in her youth.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: female
   species: humanflk

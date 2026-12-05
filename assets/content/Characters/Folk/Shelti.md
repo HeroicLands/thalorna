@@ -4,7 +4,7 @@ name: {full: Shelti}
 type: being
 subType: npc
 description: "An alchemist and rival who works to restrict a competitor's access to rare ingredients, and has the connections to do it"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

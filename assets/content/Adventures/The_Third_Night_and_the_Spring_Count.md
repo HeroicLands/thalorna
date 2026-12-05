@@ -4,7 +4,7 @@ name: {full: The Third Night and the Spring Count}
 type: scenario
 subType: adventure
 description: Three lost hulls, a disputed pilot roster and an approaching census bring strangers before the Sea-Law Hall.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [sealawhall, calypsacity, oldmole, lantrnklps, kalipsarun]

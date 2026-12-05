@@ -4,7 +4,7 @@ name: {full: The Enigma of Sirmenne}
 type: scenario
 subType: adventure
 description: "Treasure-seekers with crown permits crowd the woods around Sirmenne because the Order let a scholar's account circulate to cover its own night entry, and the stone its men carried out has broken the old restraint between the Áelendan and the Senali."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [sirmenne]

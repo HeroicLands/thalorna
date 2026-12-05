@@ -62,7 +62,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Uzn'era"
+      holder: affiliation-uznera
       population: {actual: 760}
       market: local
       notes: "Estate of the Grain Measure. A farm village on the estates of the chief temple of Uzn'era, whose grain goes to the temple granaries that feed the pilgrims."
@@ -97,6 +97,10 @@ The Halzi'a keeps the offered grain. He has no army and no ambition, and he hope
 ## Commerce and Currency {#commerce}
 
 Selat-Leteru uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of [[affiliation-garhalzi|Gar-Hálzi]] attached to the chief temple attests the weight-pieces and holds the granary accounts, and a pilgrim who pays a boatman in copper pays in a piece the chapter has attested. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
+
+## History {#history}
+
+**The Selat of Selat-Leteru** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
 
 ## See Also {#see-also}
 

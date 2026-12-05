@@ -3,10 +3,9 @@ shortcode: valadrmksmd
 name: {full: Valad Ramk-sumád}
 type: being
 subType: npc
-description: "Elder of the house of the raising of the course and Speaker at the Gate of Magar-thubád Hold, who hears the Pewaye of the gate and holds that the tie with them is the hold's first work."
+description: "Elder of the house of the raising of the course and Speaker at the Gate of Magar-thubád Hold, who hears the people of the gate and holds that the tie with them is the hold's first work."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, scholar]
@@ -386,9 +385,9 @@ Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of about four h
 
 # Dossier {#dossier}
 
-**Speaker at the Gate of [[affiliation-mgrthbdhld|Magar-thubád Hold]]. Wants the gardens at the gate fed with water and iron, the gorge kept, and the tie between the hold and the [[lore-pewayeclt|Edge-people]] of the gate, the Pewaye, kept as the record keeps it.**
+**Speaker at the Gate of [[affiliation-mgrthbdhld|Magar-thubád Hold]]. Wants the gardens at the gate fed with water and iron, the gorge kept, and the tie between the hold and the people of the gate kept as the record keeps it.**
 
-Valad is an elder of the house of [Ramk-sumád]{.name data-type="affiliation/lineage"}, the raising of the course, and sits for it at the council of Magar-thubád Hold, where no elder sits first. The council sends her to the gate as its Speaker, to hear the eldest of the Pewaye of the gate and to give the hold's answer. Her given name is built on the binding of a bond, with the vowel of the work as it stands, the plainest charge.
+Valad is an elder of the house of [Ramk-sumád]{.name data-type="affiliation/lineage"}, the raising of the course, and sits for it at the council of Magar-thubád Hold, where no elder sits first. The council sends her to the gate as its Speaker, to hear the eldest of the people of the gate and to give the hold's answer. Her given name is built on the binding of a bond, with the vowel of the work as it stands, the plainest charge.
 
 ## Background
 
@@ -400,7 +399,7 @@ Her house keeps the hold's account of the year its water failed, when the timber
 
 ### Personality
 
-Valad is warm at the gate and curt at the council, patient with the Pewaye and short with any elder who speaks of the gate as a supply.
+Valad is warm at the gate and curt at the council, patient with the people of the gate and short with any elder who speaks of the gate as a supply.
 
 ### Motivation
 
@@ -408,7 +407,7 @@ She wants the gate's gardens to outlast every flood, and she wants the hold to g
 
 ### Strengths
 
-She knows the families of the gate, their gardens and their quarrels, and the eldest of the Pewaye brings her the community's word before it brings it anywhere else.
+She knows the families of the gate, their gardens and their quarrels, and the eldest of them brings her the community's word before it brings it anywhere else.
 
 ### Weaknesses
 

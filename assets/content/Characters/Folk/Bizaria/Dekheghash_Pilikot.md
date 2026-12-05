@@ -4,7 +4,7 @@ name: {full: Dekheghash Pilikot, en: [Merchant-Prince Dekheghash Pilikot]}
 type: being
 subType: npc
 description: An aging but still-powerful aristocrat who employs Lofáhr Vuzaghios for sensitive security work.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant-Prince
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

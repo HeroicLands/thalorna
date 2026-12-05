@@ -4,7 +4,7 @@ name: {full: Qeltiri}
 type: being
 subType: npc
 description: "A secular courtier who holds influence without holding office, and whose pronouncements serve local interests more often than the goddess's truth"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

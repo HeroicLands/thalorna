@@ -4,7 +4,7 @@ name: {full: Zinuri Les'Leretu}
 type: being
 subType: npc
 description: "The Overseer of the Granaries at Anlagh-Zetun, who reckons what each of the eighteen upper selatu owes the throne."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

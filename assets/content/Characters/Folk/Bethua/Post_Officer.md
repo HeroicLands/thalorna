@@ -425,4 +425,4 @@ She answers to the Hégissa of the southern cantons and reports to the Sisterhoo
 
 ## Plot Hooks
 
-1. [[scenario-trbtftrdrv|The Tribute After the Drive]]: she lays out the patrol list and says that no company of hers has been south of the wall since spring.
+1. [[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}: she lays out the patrol list and says that no company of hers has been south of the wall since spring.

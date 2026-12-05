@@ -4,7 +4,7 @@ name: {full: Gar-Ger}
 type: place
 subType: settlement
 description: "A hinterland village of the Capital Selat"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

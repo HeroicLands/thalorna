@@ -41,7 +41,8 @@ data:
       War Captain: Leader of the warband, chosen by the dovaq.
       Escort: Rider sent with a caravan on the southern spur that has bought the tribe's escort.
   seat: null
-  population: {actual: null}
+  range: [dkrqrrgn]
+  population: {actual: 1400}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -64,7 +65,7 @@ The families who herd for the Qodirur are upland kin of no great tribe, too poor
 
 ## How the Tribe Is Led
 
-The dovaq is [Diqkhunlun Qodirur]{.name data-type="being/npc"}, "red", a woman of about fifty who holds the ring, the store and the clients, and who rules all three. The moot sits inside the ring and gives its counsel, and she takes it when she chooses. It is more than any other Sovidur moot accepts, and the Qodirur accept it because the ring has never fallen.
+The dovaq is [[being-diqkhunlunqdrr|Diqkhunlun Qodirur]], "red", a woman of about fifty who holds the ring, the store and the clients, and who rules all three. The moot sits inside the ring and gives its counsel, and she takes it when she chooses. It is more than any other Sovidur moot accepts, and the Qodirur accept it because the ring has never fallen.
 
 The Qodirur hire out as escorts on the southern spur, as the plateau tribes do, and an escorted string waters at the ring once on its way down to the [[place-swoasisbelt|Tellumel]].
 

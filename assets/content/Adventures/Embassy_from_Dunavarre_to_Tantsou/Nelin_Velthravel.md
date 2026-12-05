@@ -86,7 +86,7 @@ None.
 
 ## Plot Hooks
 
-1. **The slow pulse.** Nelin asks a party going into Úkua-Araelwen to count its pulses and its meals by its own reckoning, and to let him examine it the hour it comes out ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The slow pulse.** Nelin asks a party going into Úkua-Araelwen to count its pulses and its meals by its own reckoning, and to let him examine it the hour it comes out ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 2. **The fever at the inn.** A fever runs through the inn where the embassy lodges on the road, and Nelin wants the sick kept apart from the household. The innkeeper will not turn away paying guests, and Nelin asks the party to persuade him.
 
 :::secret {title="What the Game Master knows"}

@@ -37,7 +37,7 @@ data:
 
 # Appearance {#appearance}
 
-Larad Lúavel is a 44-year-old man who stands 5'9" tall and is of medium build. He has light, clear skin, short brown hair and grey eyes. He wears the dark, plain cloth of a steward and carries a ring of keys and a purse-book at his belt. He is exact in his movements and quick to count what lies before him, whether coin, sacks or people.
+Larad Lúavel is a 44-year-old man who stands 5'9" tall and is of medium build. He has light, clear skin, short brown hair and gray eyes. He wears the dark, plain cloth of a steward and carries a ring of keys and a purse-book at his belt. He is exact in his movements and quick to count what lies before him, whether coin, sacks or people.
 
 # Dossier {#dossier}
 
@@ -90,7 +90,7 @@ None he names.
 
 ## Plot Hooks
 
-1. **The shortfall.** At [[place-beravel|Péravel]], Baridan finds the embassy's chest short of the sum the accounts give and asks the party to go through the accounts with Larad before anyone is accused. An unexplained shortage is a question for the accounts, not proof of Vilérian interference ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The shortfall.** At [[place-beravel|Péravel]], Baridan finds the embassy's chest short of the sum the accounts give and asks the party to go through the accounts with Larad before anyone is accused. An unexplained shortage is a question for the accounts, not proof of anyone's guilt ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 2. **The exchange.** At the Provénzian frontier the embassy's coin has to be changed, and the moneychanger offers a rate Larad calls robbery. He asks the party to find a better one by morning.
 
 :::secret {title="What the Game Master knows"}

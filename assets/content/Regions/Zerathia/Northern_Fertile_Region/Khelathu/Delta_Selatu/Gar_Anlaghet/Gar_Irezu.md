@@ -4,7 +4,7 @@ name: {full: Gar-Irezu}
 type: place
 subType: settlement
 description: "A channel village of the Gar-Anlaghet marshes, of about 520 people, working the water and the ferry-traffic the harbor cannot be bothered with"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

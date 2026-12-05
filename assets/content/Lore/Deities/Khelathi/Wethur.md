@@ -3,7 +3,7 @@ shortcode: wethurdty
 name: {full: Weth'ur}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

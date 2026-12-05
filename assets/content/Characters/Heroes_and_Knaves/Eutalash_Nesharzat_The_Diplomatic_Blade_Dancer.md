@@ -17,7 +17,7 @@ data:
   lore: []
   culture: byzarianclt
   homes: [orashion2]
-  affiliations: {byzarianlg: {rank: 6}, blackflame: {rank: 1}}
+  affiliations: {byzarianlg: {rank: 5}, blackflame: {rank: 1}}
   gender: male
   species: humanflk
   born: 692.286
@@ -481,7 +481,7 @@ Eutalash stands 6'0" tall with a light build. He has dark skin, black hair, and 
 
 # Dossier {#dossier}
 
-Eutalash Nesharzát was born to a merchant-diplomat house of [[place-orashion2|Órashion]], in the mountainous interior of [[place-byzariargn|Bizaria]], whose trade runs up into the [Vezhnur holds]{.name data-type="place/region"} in the high passes above the town, where [[affiliation-blackflame|the Black Flame]] burns openly. His family brokers between the [[affiliation-byzarianlg|Bizarian League]] and the holds, and Eutalash grew up on the Black Flame’s teachings—that strength is virtue, that the strong shape the world, and that fire is the truest expression of [[lore-ustarondty|Ústaron]]’s will. For Eutalash, the faith is not merely spiritual; it is a practical philosophy that governs how he conducts business, forges alliances, and reads the intentions of others.
+Eutalash Nesharzát was born to a merchant-diplomat house of [[place-orashion2|Órashion]], in the mountainous interior of [[place-byzariargn|Bizaria]], whose trade runs up into the [[place-vezhnrholds|Vezhnur Holds]] in the high passes above the town, where [[affiliation-blackflame|the Black Flame]] burns openly. His family brokers between the [[affiliation-byzarianlg|Bizarian League]] and the holds, and Eutalash grew up on the Black Flame’s teachings—that strength is virtue, that the strong shape the world, and that fire is the truest expression of [[lore-ustarondty|Ústaron]]’s will. For Eutalash, the faith is not merely spiritual; it is a practical philosophy that governs how he conducts business, forges alliances, and reads the intentions of others.
 
 Eutalash met [[being-klstrtsxrchds|Kalestratos]] during a diplomatic mission in [[place-velysara|Velisara]], where he immediately recognized a kindred spirit in the young mage. Eutalash was drawn to Kalestratos’s fiery ambition and saw in him Ústaron’s power at work—a man capable of wielding fire to shape the future. Eager to expand his own influence and advance the Black Flame’s reach, Eutalash offered his services as a diplomat and political advisor, knowing that Kalestratos’s rise would serve both their ambitions and the faith.
 
@@ -566,7 +566,7 @@ His family’s merchant-diplomat house in Órashion brokers trade between the Bi
 
 ### Enemies
 
-[Ponakar Drachenos]{.name data-type="being/npc"}, a rival diplomat working against Kalestratos, competes for the same noble support. [The Guilded Talon]{.name data-type="affiliation"} obstructs Kalestratos’s research and spreads rumors against his circle.
+[Ponakar Drachenos]{.name data-type="being/npc"}, a rival diplomat working against Kalestratos, competes for the same noble support. The Guilded Talon obstructs Kalestratos’s research and spreads rumors against his circle.
 
 ## Plot Hooks
 
@@ -577,7 +577,7 @@ Defuse the Situation
 : Using his silver tongue, Eutalash must calm the situation and prevent an all-out conflict. He’ll need to handle the complex politics of Viléria, using his diplomatic skills to clear Kalestratos’ name.
 
 Uncovering the True Culprit
-: Through negotiation and investigation, Eutalash uncovers that the real insurgents are agents of the [Ashen Circle]{.name data-type="affiliation"}, trying to turn the rival house against Kalestratos. He must use this information carefully, deciding whether to expose the Ashen Circle or manipulate events to secure the house’s loyalty.
+: Through negotiation and investigation, Eutalash uncovers that the real insurgents are agents of the Ashen Circle, trying to turn the rival house against Kalestratos. He must use this information carefully, deciding whether to expose the Ashen Circle or manipulate events to secure the house’s loyalty.
 
 Negotiating a Truce
 : Once the truth is revealed, Eutalash must broker a truce between the rival house and Kalestratos, turning what could have been a deadly conflict into a political victory.
@@ -585,7 +585,7 @@ Negotiating a Truce
 The [[place-khzryndsrtrgn|Khazrin Desert]]: Lost Relics of Ústaron
 : Word reaches Eutalash that a powerful relic of Ústaron—the [Torch of Fury]{.name data-type="miscgear"}, said to grant its wielder immense destructive power—has been discovered in the **Khazrin Desert**. The relic is a sacred object tied to both the worship of Ústaron and the political power of desert tribes. Recovering it could rally the desert lords behind Kalestratos, strengthening his position.
 
-However, several factions are also interested in the relic, including rival desert lords and [The Guilded Talon]{.name data-type="affiliation"}. Eutalash could help secure it.
+However, several factions are also interested in the relic, including rival desert lords and The Guilded Talon. Eutalash could help secure it.
 
 Negotiating with Tribes
 : Eutalash must handle the complex relationships between the desert tribes, using his diplomacy to secure their loyalty or at least permission to seek the relic.

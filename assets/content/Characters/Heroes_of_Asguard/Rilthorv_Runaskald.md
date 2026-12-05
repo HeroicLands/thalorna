@@ -3,6 +3,7 @@ shortcode: rlthrvrnskld
 name: {full: Rilthorv Runaskald, given: Rilthorv, nord: [runaskald]}
 type: being
 subType: character
+description: "A wandering skald and runemaster who lifts a blight from Flurnheim with his voice and a single rune."
 tags: [paragon, heroes-of-asguard, mages]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, odvar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 679.341
+  born: unknown
   height: 6' 2"
   weight: 231 lbs
   frame: massive

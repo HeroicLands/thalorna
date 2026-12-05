@@ -82,7 +82,7 @@ Every king since has been anointed and crowned in the Mother's Hall at the summi
 [[place-ashenmere|Ashenmere]]
 : the Hilen march-town at the foot of the holy road
 
-[[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]
+[[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]{.show}
 : a scenario of the judgment on the king
 
 # The Truth of Nartun {#truth .secret}

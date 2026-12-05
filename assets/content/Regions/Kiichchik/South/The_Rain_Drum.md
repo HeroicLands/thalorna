@@ -19,6 +19,10 @@ Below the eastern wall of [[place-tzalamtzltl|Ts'alam Ts'ultel]] the mountain fa
 
 It is a disc two paces across that rises out of the shrine floor. It is not set into the floor. The gray runs on under the flagstones as part of one body, and the disc is the part of it that shows: a shallow dome with no seam and no rim, smooth and even gray, with no vein or figure in it. It is cool to the hand in the warmest month and gives a little under a palm, and comes back.
 
+## History {#history}
+
+Nothing else touches the disc. It has never been marked by the mallet, cracked by frost or moved, and two generations of the families have tried to lift it out to see what lies beneath. It does not come up. The shrine's walls are scratched with the names of those who struck it and the counts of their harvests. The fortress's cords cover four centuries, and every terraced slope within a day's walk of the pass has slid at least once in them. The eastern slope below the shrine never has.
+
 ## The Note
 
 At every planting the eldest of the terrace families climbs to the shrine at dawn and strikes the disc once with a wooden mallet. It gives one flat note with no echo, a sound more felt in the chest than heard, and the families plant that day. The note has always been the same. For the last two plantings it has not: it is duller, shorter and harder to feel, though the disc looks and feels exactly as it always has.
@@ -30,6 +34,10 @@ Nothing else touches it. It has never been marked by the mallet, cracked by fros
 The shrine belongs to the kin groups of the fortress's lower half, who hold the eastern terraces in the realm's name and farm them in their labor turn. A shrine-keeper from among them sweeps it and keeps the mallet, and the terrace families decide together who strikes the disc. The fortress's priests count the Rain-Drum a custom of the terraces and send nobody to it.
 
 The terrace families hold that the note calls the rain. In their account, the first planting on the eastern slope was made in a drought, and the rain came on the afternoon of the first stroke and has come every planting since. A dull note, to them, means a dry year, and the last two have frightened them more than any raid.
+
+## What Is There Now {#present}
+
+The terrace families strike the disc at every planting, and for the last two plantings the note has been duller and shorter. The shrine-keeper means to have a disc of steel cast at [[place-nekiahkul|Ne' Ki'ahkul]] and laid over the Rain-Drum to be beaten instead. The terrace families want nothing laid on it, and each side names the year that proves its point. To the families a dull note means a dry year, and the last two have frightened them more than any raid.
 
 ## Hooks {#hooks}
 

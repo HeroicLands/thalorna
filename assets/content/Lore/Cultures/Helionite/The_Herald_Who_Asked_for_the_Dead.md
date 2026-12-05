@@ -4,7 +4,7 @@ name: {full: The Herald Who Asked for the Dead, en: [The First Asking]}
 type: lore
 subType: literature
 description: "The legend the priests of the Sanctuary of the Games tell at the heralds' altar before every meeting: the herald Agelis, whose city's levy lay on a hillside after a fight over flocks in the years after the First Games, who walked out alone with the staff he had carried at the altar and asked the victor for the dead in the words heralds still use, was refused twice and answered three times, and found his son among the dead he carried home."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore

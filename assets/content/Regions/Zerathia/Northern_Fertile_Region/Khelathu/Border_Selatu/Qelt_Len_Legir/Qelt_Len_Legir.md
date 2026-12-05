@@ -23,6 +23,10 @@ data:
 
 The forts stand beyond the first cataract and the fortress of [[place-balehen|Balehen]], and an officer sent here has been sent as far from the heartland as the empire reaches. Among them lie the ordinary [[lore-khelathiclt|Khelathi]] villages, estates and temple lands, worked by farmers who owe a share of the harvest and labor on the canals; they are the people the forts exist to cover.
 
+## Current Situation {#present}
+
+The forts stand upriver of everything, so their garrisons see each flood begin before the empire does, and the rises have been short. Supplies come up from the valley in smaller convoys each season, and the forts hold on what arrives. The Halzi'a sends a short render a season late and enters the difference as the forts' stores. His officers hold that a throne that cannot keep the river should keep the garrisons at the cataract fed, and he words that sentence for the capital as a request.
+
 ## Settlements {#settlements}
 
 [[place-qeltlen|Qelt-Len]] (~5,300)

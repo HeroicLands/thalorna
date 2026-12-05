@@ -28,7 +28,9 @@ data:
         title: Hetairin
         description: >-
           A graduate licensed at twenty as a companion, of higher standing than most of the nobility she serves. She is never called a courtesan in Kalidria, and she keeps in touch with the other graduates.
-    offices: {}
+    offices:
+      Headmistress: >-
+        Held by a Hetairin. Leads the Academy and, with its teachers, hears each year's Lessons from the students at the year's end.
   seat: kalydria2
   population: {actual: null}
   economy: []
@@ -63,7 +65,7 @@ The first graduates were placed as companions in the households of the Republic'
 
 ## Masters
 
-The Academy's founder is [Lékhisira Kálides]{.name data-type="being/npc"}. A living headmistress leads it, and its teachers hear each year's Lessons. Whether the founder wrote the first rule herself or only signed it is not settled.
+The Academy's founder is [Lékhisira Kálides]{.name data-type="being/npc"}. Its headmistress, [[being-orsmkhlvrs|Órasima Khalivras]], leads it, and she and its teachers hear each year's Lessons. Whether the founder wrote the first rule herself or only signed it is not settled.
 
 A graduate, [Sothamira Thelkhides]{.name data-type="being/npc"}, came to the Games as the companion of a Kalidrian herald, spoke at the heralds' altar after the War of the Harbors, and proposed that the cities write down what they had done in the war and keep to it ([[lore-heladtruce|the Truce of the Games]]). The Academy has kept the reputation of a broker among the cities since.
 
@@ -97,6 +99,9 @@ The Academy protects its graduates, and the two accounts of what it is for do no
 
 [[lore-helioniteclt|Helionite]]
 : the place of the hetairin in the culture
+
+[[being-orsmkhlvrs|Órasima Khalivras]]
+: the headmistress
 
 [[being-slvrvlhtrn|Hetairin of the Silver Veil]]
 : a licensed companion of the Academy

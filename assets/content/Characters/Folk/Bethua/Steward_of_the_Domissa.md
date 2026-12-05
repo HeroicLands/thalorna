@@ -422,4 +422,4 @@ She answers to Tázitha and quarrels with the Hiora of the Head Gate.
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: the steward keeps the tenants' roll and quarrels with the Hiora over whose word a gate answers to.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: the steward keeps the tenants' roll and quarrels with the Hiora over whose word a gate answers to.

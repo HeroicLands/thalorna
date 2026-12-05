@@ -227,6 +227,8 @@ Moktur is the wild end of the empire: mountains, forested hills, fast cold river
 
 Power belongs to the military _therkoi_ and the border lords, some little better than warlords, and their loyalty to Orzara is a matter of convenience. A settlement here is walled, watchful, and loyal first to whoever can defend it.
 
+Tirellan and the mining and march towns hold only about 2.2 percent of the province's two million people. The empire's urban share is about 6 percent with Orzara counted, and Moktur stays below it because most of its people live in valley villages, watchtower-villages of the march and mining and stone-cutting camps.
+
 Trouble in Moktur is frontier trouble: raids and reprisals across the Vristwald march, feuds between border lords, contested mining claims, smuggling over the passes, monsters and Varokh war-bands in the high country, and the murky politics of a half-Vilérian, half-Varokh borderland. Where the Varokh tribes themselves are meant, rather than the communities inside the border, see [[affiliation-vrystwldtrbs|the tribes of Vristwald]].
 
 What is abundant is metal, timber, game and danger. What is scarce is imperial authority, soft living and trust.

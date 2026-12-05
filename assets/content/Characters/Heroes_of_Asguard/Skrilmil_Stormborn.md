@@ -3,6 +3,7 @@ shortcode: skrldmylstrmbrn
 name: {full: Skrilmil Stormborn, given: Skrilmil, en: [Stormborn]}
 type: being
 subType: character
+description: "A warrior and clan leader who keeps his village's faith in Thrunvald through a winter of storms."
 tags: [paragon, heroes-of-asguard, administration]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 5}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
-  born: "674.6"
+  born: unknown
   height: 5' 11"
   weight: 227 lbs
   frame: heavy

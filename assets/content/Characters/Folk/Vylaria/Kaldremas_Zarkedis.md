@@ -67,7 +67,7 @@ The freedwoman who refuses to leave is the household that remains to Kaldremas. 
 ## Plot Hooks
 
 1. **The masks.** The party comes to negotiate for the masks on Kalestratos’s behalf. Kaldremas can explain what each return would mean to the house, but cannot make the buyer name a price.
-2. **The missing page.** The creditors’ sale record lacks the page naming the buyer. Kaldremas asks the party to establish who handles the book before approaching the provincial administration; the clerk who cuts the page remains in its service.
+2. **The missing page.** The creditors’ sale record lacks the page naming the buyer. Kaldremas asks the party to establish who handles the book before approaching the provincial administration; the clerk who cut the page is still in its service.
 3. **The petitioner’s fee.** Kaldremas has a petition ready but cannot afford to submit it. He asks the party to help him obtain a hearing about the masks without pledging his son’s next remittance, and offers his knowledge of provincial procedure in return.
 
 :::secret {title="The concealed purchaser"}

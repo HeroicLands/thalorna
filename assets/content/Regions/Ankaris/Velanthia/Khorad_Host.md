@@ -67,6 +67,36 @@ data:
       population: {actual: 500}
       market: subsistence
       notes: "A well village on the grass."
+    - settlement: Kelovesh
+      polity: affiliation-hstkhrd
+      location: place-velanthrgn
+      type: town
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-hstkhrd
+      population: {actual: 2000}
+      market: local
+      notes: "A horse-breeding town where the Host keeps its mares."
+    - settlement: Belashov
+      polity: affiliation-hstkhrd
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hstkhrd
+      population: {actual: 600}
+      market: subsistence
+      notes: "A village of hay-makers on the grass."
+    - settlement: Orvashov
+      polity: affiliation-hstkhrd
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-hstkhrd
+      population: {actual: 500}
+      market: subsistence
+      notes: "A village of herders by a spring."
   economy: []
   lore: [humanflk, thrdorqwnq, hostsforpay]
   parents: [prncdmzhtvsh]

@@ -4,7 +4,7 @@ name: {full: Luyat Gar'Raku, en: [Captain Luyat]}
 type: being
 subType: npc
 description: The militia commander who employs Qelatha Melu'Khelariu and has developed real respect for her skills.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

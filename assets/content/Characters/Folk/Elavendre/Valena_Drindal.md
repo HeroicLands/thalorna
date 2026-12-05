@@ -79,7 +79,7 @@ None that she knows of.
 
 ## Plot Hooks
 
-1. **The missing student.** The Master of the College of the Wood-Song pays a patron's debt to anyone who brings back his student, who crossed the Dusk Ford three nights ago ([[scenario-tlldskfrd|The Toll You Will Not Miss]]).
+1. **The missing student.** The Master of the College of the Wood-Song pays a patron's debt to anyone who brings back his student, who crossed the Dusk Ford three nights ago ([[scenario-tlldskfrd|The Toll You Will Not Miss]]{.show}).
 
 :::secret {title="The tally-house"}
 At the first stone the Toll-Keeper asked Válena what she would give that she would not miss until she was across. She gave the memory of the verse she was looking for, and with it she lost the memory of who she is.

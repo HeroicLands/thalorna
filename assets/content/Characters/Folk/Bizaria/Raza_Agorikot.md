@@ -4,7 +4,7 @@ name: {full: Raza Agorikot, en: [Elder Magistrate Raza, Magistrate Raza]}
 type: being
 subType: npc
 description: The senior figure of the Marshfeld council, an elder magistrate who mentors Fileze Stenikot.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: byzarianclt
   homes: [marshfeld]
-  affiliations: {}
+  affiliations: {vllgcnclmrshfld: {rank: 1, office: Elder Magistrate}}
   gender: female
   species: humanflk
   born: "655.50"

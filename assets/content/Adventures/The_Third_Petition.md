@@ -4,7 +4,7 @@ name: {full: The Third Petition}
 type: scenario
 subType: adventure
 description: "The chieftain of a beaten clan brings a widow to the Stone of Ranaz to ask the Warrior's Circle to act against Shadezan Kamruz, who drew on Dunhari while an outside enemy walked the desert, at the season-turn when the Circle needs him to lead it."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [parzavad, stoneofranaz]
@@ -61,7 +61,7 @@ The stone pens of Parzavad at the spring fair, thick with dust and the noise of 
 
 **Purpose.** Meet the petitioner and the witness, and see what the petition is worth to each side.
 
-**Situation.** [[place-parzavad|Parzavad]], a walled oasis town on the open plain of the Three Seas, at the spring fair, when the stone pens hold more beasts than the town holds people. The town holds more armed herders than garrison.
+**Situation.** [[place-parzavad|Parzavad]], a walled oasis town on the open plain of the [[place-threeseas|Three Seas]], at the spring fair, when the stone pens hold more beasts than the town holds people. The town holds more armed herders than garrison.
 
 **NPCs and threats.** [[being-mahvaradparv|Mahvarad Parvaran]], proud, patient and bitter, who tells a grievance as if it were a prophecy. Layah, who speaks little and exactly. Two Kamruz riders at the horse lines, who watch her and buy nothing.
 
@@ -93,7 +93,7 @@ The stone pens of Parzavad at the spring fair, thick with dust and the noise of 
 
 **Purpose.** The fullest shrine in years, and a member to carry the case.
 
-**Situation.** The [[place-stoneofranaz|Stone of Ranaz]] at the eve of the season-turn. The petitioners' camp below the shrine holds the southern tribes with their case against the Unrecited and the herders from the edge of the Pale Floor. The storm cults' [Council of Elders]{.name data-type="affiliation/governmental"} sits on the same days, and it is deadlocked. Foreigners who arrive uninvited are received with courtesy and sent away with nothing.
+**Situation.** The [[place-stoneofranaz|Stone of Ranaz]] at the eve of the season-turn. The petitioners' camp below the shrine holds the southern tribes with their case against the Unrecited and the herders from the edge of the [[place-palefloor|Pale Floor]]. The storm cults' [Council of Elders]{.name data-type="affiliation/governmental"} sits on the same days, and it is deadlocked. Foreigners who arrive uninvited are received with courtesy and sent away with nothing.
 
 **NPCs and threats.** [Nevaran]{.name data-type="being/npc"}, an old warrior of humble birth, one of the Council of Scars, who says the Circle owes nobody a third refusal. A petition must be put by a member, and he is the one who might put it. [[being-tavurakamruz|Tavura Kamruz]], Shadezan's mother, seventy-eight, who reads the wind for his camp. Shadezan himself, arriving with his riders, greeted by every member he passes.
 

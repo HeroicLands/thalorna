@@ -429,6 +429,6 @@ He knows the sailors of the quarter and nobody else by name.
 
 ## Plot Hooks
 
-1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]: he offers the party a tablet behind the warehouses, and a buyer who is found with it is a forger.
+1. [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}: he offers the party a tablet behind the warehouses, and a buyer who is found with it is a forger.
 2. **The wrapped cloth.** A foreign merchant has seen a man with a cloth in the back court and wants a party to learn what is in it before he does anything he cannot undo.
 3. **The saying.** A sailor of the quarter says a tablet can be bought behind the warehouses, and a party that asks who sells it finds a man who will not give his name.

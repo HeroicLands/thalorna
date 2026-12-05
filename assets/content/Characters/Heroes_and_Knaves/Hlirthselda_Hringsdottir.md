@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [vrathavan]
-  affiliations: {kingdmnrgd: {rank: 4}, thrunvald: {rank: 1}}
+  affiliations: {kingdmnrgd: {rank: 4, office: Hirvman}, thrunvald: {rank: 1}}
   gender: female
   species: humanflk
   born: 694.218
@@ -457,6 +457,8 @@ Hlirthselda is 5’10" with a strong, athletic build, weighing about 180 pounds.
 # Dossier {#dossier}
 
 Hlirthselda is a fierce warrior from [[place-vrathavan|Vrathavan]], Norgaad's principal port, a fortified town known for its warlike traditions, its garrison and its ships of raiders. Born into a warrior clan, Hlirthselda was trained from childhood in the use of weapons, particularly the spear and shield. Her clan holds the duty of protecting [[place-norgaad|Norgaad]]’s coastlines from invaders and raiders. Hlirthselda first encountered [[being-grosdrnrgd|Tvarninda]] during a battle with raiders from the [[affiliation-kingdmtrgd|Kingdom of Targud]]. [[being-grosdrnrgd|Tvarninda]]’s strange powers and ability to foresee the movements of the enemy saved Hlirthselda’s warband and won her respect.
+
+Hlirthselda is a Hirvman of the king's household, a sworn woman fed at the king's table and bound to his person.
 
 ## Background
 

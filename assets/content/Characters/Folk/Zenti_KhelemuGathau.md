@@ -4,7 +4,7 @@ name: {full: Zenti Khelemu'Gathau}
 type: being
 subType: npc
 description: "A High Scribe who holds the drafting of treaties and trade agreements, and who believes his protégée is the key to expanding his influence"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

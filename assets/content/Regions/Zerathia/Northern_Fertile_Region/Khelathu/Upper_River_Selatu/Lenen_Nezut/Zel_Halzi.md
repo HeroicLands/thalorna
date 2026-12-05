@@ -48,6 +48,10 @@ The Halzi'a house of [[affiliation-thaulgau|Tha'Ulgau]], the kin of the conquero
 
 The hill-nomads of the western margins destroyed the last Galezkara army here in the season of emergence of 1612 ST (499 BF), and the field is the first blood-field in Khelathi memory ([[lore-thaulgau|the Coming of the Tha'Ulgau]]).
 
+## What Is There Now {#present}
+
+The field is worst in the weeks after the flood goes down in Gelet, when the ground is wet and the planted fields run to its edge. The army is heard on it then: the scream of men at their last work, a column calling a road home. The surveyors of Lenen-Nezut, who walk every other field in the selat each spring, do not walk it, and a survey rod staked on it overnight is found moved in the morning. A priest of Hezmu'iri holds a Reading at its edge each Gelet, and the field is as it was the morning after. The house of Tha'Ulgau makes its yearly offering, and the villages on its edge shut their doors on the field's side after dark. Nobody farms it, and its render stays remitted.
+
 ## Hooks {#hooks}
 
 - **The boundary suit.** Two estates on either side of the field go to law over a line that only the field itself can settle. The court needs someone to measure it, and the only season in which it can be measured is Gelet, when it is worst.

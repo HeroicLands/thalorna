@@ -6,7 +6,6 @@ subType: npc
 description: "A lord and singer of the Senali enclave at the head of the valley the upper Bharava calls the Hermits' Hollow, who wants the hollow closed to everyone until the crowd waiting at the hostel has gone home."
 tags: [gm]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [entertainer, courtier]

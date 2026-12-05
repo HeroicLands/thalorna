@@ -17,6 +17,10 @@ data:
 
 The Sleeping Pyramid, Kul'qat Ishan, lies in the sand seas of northern [[place-chakultzklrgn|Ch'akul Tsa'kul Region]], under a dune. Most years nothing of it shows but a small square shrine of white stone sitting on a dune crest, with a doorway on each side, like a hut someone built on the sand. In some years the dune moves off it, and a pyramid of five smooth tiers stands in a hollow of the sand, plastered white and banded with red, with the shrine on its top. No two years show the same part of it.
 
+## History {#history}
+
+The pyramid is five smooth tiers of steep plastered sides, painted white and banded with red, with a stair on its north face and a small square shrine on top. The dunes bury it and uncover it, and no two years show the same part of it. A winter of hard west winds strips it to its third tier or lower, and the first spring storm from the east begins to bury it again. Painted jars stand along the walls of its cleared rooms, some of them full of dust that was once grain. Nobody names the people who built it.
+
 ## The Pyramid
 
 When the sand is off it, the pyramid is a broad, low building, wider than it is tall, with steep plastered sides and a stair on its north face. Each tier has a row of doorways along its foot, square and low, opening into rooms. The plaster is whole wherever the sand has kept it and gone wherever the wind has reached it, and where it is whole it is painted: bands of red and black, and between them processions of figures in long cloaks walking toward the stair, carrying bowls, birds and bundles. The sand has polished the faces of the figures away.
@@ -32,6 +36,10 @@ The sand seas themselves are the first danger: a week of dunes with no water, un
 The clear rooms hold what the sand has kept. Jars of painted clay stand along the walls, some empty and some full of dust that was once grain. There are mirrors of polished black stone the size of a hand, small figures of fired clay, and spindle whorls, and in one room a pile of seashells, though the nearest sea is weeks away. The northern traders who find the pyramid uncovered take what they can carry, and most of what reaches the markets of the north from the desert's ruins comes from its rooms.
 
 The traders say the pyramid shows itself after a winter of hard west winds, and that a party should leave it before the wind turns.
+
+## Current Situation {#present}
+
+Most years only the small white shrine shows on the dune crest. After a winter of hard west winds the dune moves off and the five painted tiers stand clear, and the northern traders who find it uncovered take what they can carry from the clear rooms. The rooms of the lower tiers are full of sand to the ceiling, and a party that digs into one brings the sand above it down on its own heads. The traders say to leave before the wind turns.
 
 ## See Also {#see-also}
 

@@ -4,7 +4,7 @@ name: {full: Amqelzinet Zu'Gathau}
 type: being
 subType: npc
 description: "The Halzi'a of the healing-temples and birth-shrines of the mother-goddess."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Amqelzinet Zu'Gathau is a 40-year-old man who stands 5'8" tall with a light buil
 # Dossier {#dossier}
 
 Amqelzinet Zu'Gathau is the Halzi'a of [[affiliation-selatiuthnet|The Selat of Iuthnet]], home of the great cult of the mother-goddess. From [[place-iuthnet|Iuthnet]] he pays the healing-temples' physicians out of the selat's revenue and keeps the birth-shrines' register, which the temples cite whenever they ask the throne for grain.
+
+He wants the birth-shrines fed and every birth entered in the temple's rolls.

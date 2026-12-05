@@ -41,7 +41,7 @@ The beacon families say that on a dark night something comes out of Olvalonke to
 
 ## Converging Interests {#present}
 
-This winter the watch at the Door is down to one Warden, [[being-keldiradhar|Kéldira]] of the Dhárgandi, and no relief can come down before the passes open. An [[affiliation-ordoarcanis|Order]] scholar has hired guards on the quay at [[place-sarmelis|Sarmelis]] to camp at the Door through the dark nights and see what comes through ([[scenario-brdfrthdr|Bread for the Door]]). Harnasel's beacon keeper, [[being-solmerekalme|Sólmere Kálmereth]], keeps the village's lamps lit every night and the watch's bread baked, and wants to know what the scholar's guards mean to do at the wood's edge.
+This winter the watch at the Door is down to one Warden, [[being-keldiradhar|Kéldira]] of the Dhárgandi, and no relief can come down before the passes open. An [[affiliation-ordoarcanis|Order]] scholar has hired guards on the quay at [[place-sarmelis|Sarmelis]] to camp at the Door through the dark nights and see what comes through ([[scenario-brdfrthdr|Bread for the Door]]{.show}). Harnasel's beacon keeper, [[being-solmerekalme|Sólmere Kálmereth]], keeps the village's lamps lit every night and the watch's bread baked, and wants to know what the scholar's guards mean to do at the wood's edge.
 
 ## Hooks {#hooks}
 

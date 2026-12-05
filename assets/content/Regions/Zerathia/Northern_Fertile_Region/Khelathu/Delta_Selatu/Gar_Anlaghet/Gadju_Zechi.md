@@ -4,7 +4,7 @@ name: {full: Gadju-Zechi}
 type: place
 subType: settlement
 description: "A marsh-channel village near Gar-Anlaghet, living by net and ferry among the waterways that thread the delta port"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

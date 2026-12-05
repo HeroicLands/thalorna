@@ -71,7 +71,7 @@ Vennara has one inn, on the fountain square, and in winter it has every room fre
 [[place-alyssar|Alessar]]
 : the provincial capital the _therkos_ governs from
 
-[[scenario-rdtsrks|The Road to Soraks]]
+[[scenario-rdtsrks|The Road to Soraks]]{.show}
 : a scenario set here
 
 # The Truth of Vennara {#truth .secret}

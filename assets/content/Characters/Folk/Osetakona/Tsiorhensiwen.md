@@ -4,7 +4,7 @@ name: {full: Tsiorhensiwen}
 type: being
 subType: npc
 description: The Loon clan mother of Tsiorhenten, who refused a mourning war after raiders from the sea and moved her village inland.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -56,14 +56,66 @@ The raiders also took the Dawn People's joining belt, the memory belt that recor
 
 What she wants is the four taken people brought home, or a true word that they are dead.
 
+## Background
+
+She grew up in the Loon clan's longhouse in the old village above the cove, where the sun came up out of the water, and the women of her line gave her the clan mother's title. She chose the spruce hills for the new village herself, a year before the fields gave out.
+
+## Psyche
+
+### Personality
+
+Tsiorhensiwen is firm, unhurried and willing to be thought cold. She refused a mourning war when the young men demanded it, raised two of the six names onto children, and moved the village a day inland a year before its fields gave out. She does not defend any of it twice.
+
+### Motivation
+
+She wants the four taken people brought home, or a true word that they are dead. Until then she holds their names neither lying down nor given, a thing no clan mother of the Grove has had to manage before.
+
+### Strengths
+
+Judgment
+: She moved the village before its fields gave out and saw the war would only add dead.
+
+Holding names
+: She keeps four names open and has shown the Dawn People that a name can wait.
+
+Standing with women
+: The women of the Dawn People hold her up as what a woman should be.
+
+### Weaknesses
+
+The young men
+: They call her old and cold, and her longhouses are short of hands.
+
+Four open names
+: She cannot let the four rest, and a clan mother who holds a name open has no one to teach her how long it may be held.
+
+## Social
+
+### Companions
+
+The women of the Dawn People and the people who followed her to the spruce hills. [[being-tsihkwakariote|Tsihkwakariote]], the rememberer, is a friend and her closest ally, of the Loon clan like her. [[being-atoniatienha|Atoniatienha]], the young men's war leader, is her client: she refused the mourning war, and he has promised to wait one more year. She would trade the end of his promise for a true word of the four. [[being-otsitsentiotenha|Otsitsentiotenha]] of New Clearing is a friend at a distance, since both clan mothers refused a mourning war.
+
+### Patrons
+
+The women of the Loon clan, who gave her the clan mother's title.
+
+### Enemies
+
+[[being-osetarahion|Osetarahion]], clan mother of First Sugar, is a rival: the Dawn People want the next Kettle by the sea and Osetarahion wants it at First Sugar. The young men of the Dawn Place call her cold but are not her enemies.
+
+### Affiliations
+
+- **[[affiliation-osetakona|Maple People]]**: Tsiorhensiwen of the Loon clan is the clan mother of the Dawn Place and its first voice.
+
 ## Plot Hooks
 
 1. **The four names.** Tsiorhensiwen holds four names open for the people carried over the sea, neither lying down nor given. She asks the party for any word of where they are.
 2. **The Feast of Bones.** The old village's dead are still in the ground by the sea. Tsiorhensiwen asks the party to stand guard at the old site while the clan mothers decide where to hold the feast.
-3. **The young men's canoe.** Atoniatienha's year of waiting is nearly over. Tsiorhensiwen asks the party to go with the canoe if it goes, and to bring the young men home.
+3. **The young men's canoe.** Atoniatienha's year of waiting is nearly over. Tsiorhensiwen asks the party to go with the canoe if it goes, and to bring the young men home. She would trade the end of his promise for a true word of the four.
+4. **The Kettle by the sea.** Osetarahion puts the Dawn People's offer to the party, and Tsiorhensiwen asks what the Rapids People would trade for the Dawn People's support.
 
 :::secret {title="The belt over the sea"}
 
-The men from the water also took the Dawn People's joining belt. Tsiorhensiwen and the rememberer Tsihkwakariote are making a new one in secret, which the Grove counts as witchcraft. A party that brings back the old belt from across the sea ends the secret, and with it the risk that the copy is found out.
+The men from the water also took the Dawn People's joining belt. Tsiorhensiwen and the rememberer Tsihkwakariote are making a new one in secret, which the Grove counts as witchcraft. A party that brings back the old belt from across the sea ends the secret, and with it the risk that the copy is found out. Tsiorhensiwen asks the party to keep the closed longhouse from the young men's notice.
 
 :::

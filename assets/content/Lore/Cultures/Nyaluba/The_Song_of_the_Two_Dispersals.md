@@ -4,7 +4,7 @@ name: {full: The Song of the Two Dispersals}
 type: lore
 subType: literature
 description: "The Lobwezi memory-song of the two villages whose baobabs died, Bwelende before the five were five and Shendala in the Pact's time, sung at Lombesa when a child of either line is named: the trees, the households and where they went, the griots who carried the dead, and the woman who stayed."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   culture: nyalubaclt
   packFolder: settinglore

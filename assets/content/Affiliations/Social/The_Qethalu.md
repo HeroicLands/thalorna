@@ -4,7 +4,7 @@ name: {full: The Qethalu, en: [The Temple Traditionalists]}
 type: affiliation
 subType: fellowship
 description: Conservative priests within Qe'aret's own order who hold that political entanglement corrupts the goddess's purpose, and that her high priest should be something other than a courtier
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -26,10 +26,11 @@ data:
           "Servant of the God"—an ordained priest of Qe'aret who holds with the Qethalu.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [qearetdty]
-  parents: []
+  parents: [lutqearet]
   relations: {}
   packFolder: regkhaff
 ---
@@ -43,6 +44,10 @@ A senior priest of [[affiliation-lutqearet|Qe'aret's temple]], instructing a you
 ## What a Young Priest Takes On
 
 A young priest who joins the Qethalu takes on no business and no fortune. He takes on a cause: that the one who judges for the goddess should not owe anything to a throne.
+
+## The Priests Now {#present}
+
+The Qethalu are ordained Lem'Nelgir of [[affiliation-lutqearet|Qe'aret's temple]] who hold that the goddess's high priest should be a judge and a servant of her order, not a courtier. They organize inside the temple's own ranks against the renewal of a high priest who leans toward the court. A priest who holds with them opposes a particular renewal and stays in the order. The cause they carry is that the one who judges for the goddess owes nothing to a throne.
 
 ## See Also {#see-also}
 

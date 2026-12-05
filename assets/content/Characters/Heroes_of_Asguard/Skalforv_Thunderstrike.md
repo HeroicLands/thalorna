@@ -3,6 +3,7 @@ shortcode: sklfrvthndrstrk
 name: {full: Skalforv Thunderstrike, given: Skalforv, en: [Thunderstrike]}
 type: being
 subType: character
+description: "A champion of Thrunvald, whose saga calls him the storm-god's blessed, who fights the sea serpent Heimsormur from a small boat."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
-  born: 683.362
+  born: unknown
   height: 5' 9"
   weight: 181 lbs
   frame: medium

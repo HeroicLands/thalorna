@@ -4,7 +4,7 @@ name: {full: The Qethar'lemu, en: [Religious Fundamentalists]}
 type: affiliation
 subType: fellowship
 description: Priests of the stricter observances who hold that the old forms are the only forms, and who treat any accommodation of scholarship or novelty as an injury to the gods
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -25,6 +25,7 @@ data:
         description: >-
           "Servant of the God"—an ordained priest who holds with the Qethar'lemu against novelty in ritual.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -43,6 +44,10 @@ The Qethar'lemu are priests of the stricter observances across [[place-aukhelath
 ## Putting a New Reading Before Them
 
 A scholar who wants a reinterpretation heard should expect the objection and prepare for it: bring the oldest text that supports the reading, and have it read in the form the Qethar'lemu would call original.
+
+## The Priests Now {#present}
+
+The Qethar'lemu are Lem'Nelgir of the stricter observances in temples across [[place-aukhelathrgq|Au'Khelathu]], and they hold the old forms of worship as the whole of their duty. When a temple council takes up a scholar's reinterpretation of a rite, members from several temples object in step before the revision reaches ordinary worshippers. They treat accommodation of novelty in ritual as an injury to the gods. A scholar who wants a hearing brings the oldest supporting text, read in the form they call original.
 
 ## See Also {#see-also}
 

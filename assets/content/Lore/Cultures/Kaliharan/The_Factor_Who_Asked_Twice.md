@@ -39,7 +39,7 @@ And the factor thought: well, then. If they don't lie, I only have to ask the ri
 
 He was very pleased with this. He told the captain about it at supper, the night before they raised the Ring. The captain had been to Ilovanu eleven times, and he said, ask once, and the factor laughed and said he would ask as many times as it took.
 
-So he lands. The pilot brings him in off Telvari, the warden's clerk comes aboard and counts the cargo, and he's put in the foreign quarter like you've been, and on the second morning he goes to the warden's hall. You'll go there tomorrow. You'll see the bench. He sat on the bench all morning, and in the afternoon the Harbor-Warden saw him, and he asked his question.
+So he lands. The pilot brings him in off [[place-telvari|Telvari]], the warden's clerk comes aboard and counts the cargo, and he's put in the foreign quarter like you've been, and on the second morning he goes to the warden's hall. You'll go there tomorrow. You'll see the bench. He sat on the bench all morning, and in the afternoon the Harbor-Warden saw him, and he asked his question.
 
 He said: Warden, where do the colored stones come from?
 
@@ -109,7 +109,7 @@ His cargo was held through Dry-Turn, and into Stillwater. He couldn't sell, and 
 
 At first he sat there because he had nowhere else to sit. After a while he sat there because it was the only thing left to do. And then, because he was clever, and because he was exact, and because there was nothing else, he began to look.
 
-He looked at the coasters coming in. He saw which ones came from Nalurithan, because they came in round the north breakwater and their crews tied up with a different knot. He saw what came off them. Baskets, mostly. Spice. Bark. And now and then, maybe one coaster in eight, a small box carried by two men, and taken straight up the steps to the arcades, and never put down on the quay.
+He looked at the coasters coming in. He saw which ones came from Nalurithan, because they came in around the north breakwater and their crews tied up with a different knot. He saw what came off them. Baskets, mostly. Spice. Bark. And now and then, maybe one coaster in eight, a small box carried by two men, and taken straight up the steps to the arcades, and never put down on the quay.
 
 He began to count. He'd no papers, his papers were in the held cargo, so he counted in his head, the way they do here. He counted the boxes. He counted the coasters. He counted which days they came, and he noticed something.
 

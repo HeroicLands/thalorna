@@ -4,7 +4,7 @@ name: {full: Lin'Melnu elu Galezkara, en: [The Blacksmiths' Guild of Galezkara]}
 type: affiliation
 subType: guild
 description: The smiths of Galezkara, distinct from the imperial guild and answering to their own masters and to the city
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

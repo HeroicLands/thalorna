@@ -4,7 +4,7 @@ name: {full: Otsitsentiotenha}
 type: being
 subType: npc
 description: The Sturgeon clan mother of New Clearing, who refuses to consent to a mourning war for the village the One Fire burned.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -60,14 +60,72 @@ She is fifty-eight, tall and grave, and she speaks less in council than any clan
 
 What she wants is no mourning war, and New Clearing left standing on its own ground.
 
-## Plot Hooks
+## Background
 
-1. **The refusal.** Tiahwentahkon asks the party to persuade Otsitsentiotenha to consent to the mourning war. She answers that the village came too far south.
-2. **The village's ground.** The One Fire's traders tell the party that New Clearing stands on One Fire land. Otsitsentiotenha asks the party to learn whose land the rememberers say it is.
-3. **A small thing to carry.** A party traveling south from New Clearing into the One Fire's country is asked to carry something small for her, a belt or a pair of moccasins, to a household she names only once the party agrees.
+She was a clan mother of the Sturgeon clan when the clan mothers of the River People walked the bottomlands and chose the bend of the river for its black soil, and she was one of those who chose it. She buried the Sturgeon clan's dead in the rebuilt village after the raid, and she has held her tongue in council since.
+
+## Psyche
+
+### Personality
+
+Otsitsentiotenha is tall, grave and sparing with speech. She speaks less in council than any clan mother of the River People, and when she speaks her sentences are short. She is not cold. She gives one reason for her refusal and does not add another.
+
+### Motivation
+
+She wants no mourning war, and New Clearing left standing on its own ground. Everything she says in council is shaped to keep both.
+
+### Strengths
+
+Silence
+: She does not argue the point. She states the village came too far south and lets the council sit with it.
+
+Standing
+: Without her consent no mourning war goes out, and she is the one clan mother whose consent is needed.
+
+Care for the dead
+: She buried the Sturgeon clan's dead in the rebuilt village, and the village believes she grieves.
+
+### Weaknesses
+
+The refusal
+: She gives the council one reason for refusing and no other, and Tiahwentahkon suspects there is more.
+
+The village's site
+: She chose the bend for its black soil with the other clan mothers, and she is blamed for the site by those who will not blame themselves.
+
+## Social
+
+### Companions
+
+The Sturgeon clan of New Clearing, and the women who rebuilt the village behind its double palisade. [[being-tsiorhensiwen|Tsiorhensiwen]], clan mother of the Dawn Place, is a friend at a distance: both clan mothers refused a mourning war after a raid.
 
 :::secret {title="The third captive"}
 
-The household is the one at the One Fire's northern landing that took in Otsitsentiotenha's sister's daughter, the third captive of New Clearing, who would not come home. A party that delivers the gift meets the girl, and knows why the clan mother refuses the war.
+- [[being-ehtsiratahkon|Ehtsiratahkon]]: her sister's daughter, the third captive of New Clearing, who lives as a daughter of a trading household at Two Rivers and will not come home. Otsitsentiotenha holds the girl's name, neither lying down nor given.
+
+:::
+
+### Patrons
+
+The River People's council, where her consent is the one a mourning war needs.
+
+### Enemies
+
+[[being-tiahwentahkon|Tiahwentahkon]], the war leader, is her rival: she refuses his mourning war, and each says the other chose the village's site.
+
+### Affiliations
+
+- **[[affiliation-osetakona|Maple People]]**: Otsitsentiotenha is the clan mother of the Sturgeon clan at New Clearing.
+
+## Plot Hooks
+
+1. **The refusal.** Tiahwentahkon asks the party to persuade Otsitsentiotenha to consent to the mourning war. She answers that the village came too far south. He brought back two of the three captives, and asks the party to learn what became of the third.
+2. **The village's ground.** The One Fire's traders tell the party that New Clearing stands on One Fire land. Otsitsentiotenha asks the party to learn whose land the rememberers say it is.
+3. **A small thing to carry.** A party traveling south from New Clearing into the One Fire's country is asked to carry something small for her, a belt or a pair of moccasins, to a household she names only once the party agrees.
+4. **A word to the Dawn Place.** Otsitsentiotenha asks the party to carry a word to Tsiorhensiwen, the Dawn Place's clan mother, on how a clan mother manages names held neither lying down nor given.
+
+:::secret {title="The third captive"}
+
+The household is the one at the One Fire's northern landing that took in Otsitsentiotenha's sister's daughter, the third captive of New Clearing, who would not come home. A party that delivers the gift meets the girl, [[being-ehtsiratahkon|Ehtsiratahkon]], and knows why the clan mother refuses the war. The girl asks the party to tell the Kettle nothing, and to ask her aunt whether the Sturgeon clan will keep her name for her. Tsiorhensiwen of the Dawn Place is the one other clan mother who refused a mourning war, and she too keeps a secret that a war would expose. Otsitsentiotenha asks the party to carry her word on managing names, because the Dawn Place's clan mother is the only one who might understand a name that is held and not given.
 
 :::

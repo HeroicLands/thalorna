@@ -3,6 +3,7 @@ shortcode: darmejadar
 name: {full: Darmeja Daranir, en: [Captain Darmeja]}
 type: being
 subType: npc
+description: "Master of the Crimson Sail, the deep-water merchant hull from the Moon-Mouth whose red mainsail is the only one on the coast."
 tags: [tradesfolk]
 data:
   icon: icon-person

@@ -4,7 +4,7 @@ name: {full: Legirha}
 type: being
 subType: npc
 description: "A mage of Khelzuret around whom rumor places a circle of mages"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

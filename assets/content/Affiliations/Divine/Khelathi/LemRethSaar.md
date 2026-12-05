@@ -4,7 +4,7 @@ name: {full: Lem'Reth'Sa'ar, en: [The Order of Reth'Sa'ar]}
 type: affiliation
 subType: order
 description: The priesthood serving Reth'Sa'ar, keeping the archives and the disciplines of the written hand
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

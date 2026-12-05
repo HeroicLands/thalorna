@@ -7,7 +7,7 @@ name:
 type: lore
 subType: spirit
 description: "The leopard-guide of the Sengala as a being—solitary, unseen, and the one guide that travels."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 

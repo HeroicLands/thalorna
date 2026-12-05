@@ -4,7 +4,7 @@ name: {full: The Loom of the World}
 type: lore
 subType: literature
 description: "The hymn the Parthenai of Lusinia sing in two half-choirs in the communal gardens at the Festival of First Growth: the heap before the world, the gods who brought the wool, the rain, the bronze and the purple and did not sit down, the warp set and the three weights hung, the cloth of the world woven to the line where the water stops and left bare beyond it for the daughters, every life a thread tied off into the row, the knife the Weaver will hand her daughter at the end, and the gardeners' answer from the field."
-tags: [draft, bethua]
+tags: [bethua]
 data:
   culture: bethuanclt
   packFolder: settinglore

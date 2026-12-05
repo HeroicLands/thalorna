@@ -112,9 +112,12 @@ Government
 Seat
 : the town of [[place-athenikos2|Athenikos]]
 
+Arsir
+: [[being-ghnadsbsrs|Ghánadis Basiros]]
+
 ## Who Decides
 
-The patron families hold the city-state, and they hold it inside the forms the seven city-states share. The assembly of citizens stays sovereign. A council chosen by lot prepares its business and changes every year. The strátimor, the one officer the citizens elect, commands the city-state's forces. The arsir presides for a year and lends it his name, so every record in Athenikos is dated by whoever held the office.
+The patron families hold the city-state, and they hold it inside the forms the seven city-states share. The assembly of citizens stays sovereign. A council chosen by lot prepares its business and changes every year. The strátimor, the one officer the citizens elect, commands the city-state's forces. The arsir presides for a year and lends it his name, so every record in Athenikos is dated by whoever held the office. This year's arsir is [[being-ghnadsbsrs|Ghánadis Basiros]], of a patron family, who means his year to put Rakiria's gold into the fleet and the mint.
 
 ## Standing and Relations
 

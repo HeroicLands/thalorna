@@ -4,7 +4,7 @@ name: {full: Khelansi Sa'Gathau}
 type: being
 subType: npc
 description: "The Gar-Au's appointed Halzi'a of the Capital Selat, who keeps the granaries, canals and guard of Galezkara while the river comes in low."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

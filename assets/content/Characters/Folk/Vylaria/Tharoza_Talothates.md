@@ -86,5 +86,5 @@ She serves a governor the capital neither commands nor replaces, and her office 
 4. **The letter from Kezrora.** A guard of the prison is selling a letter smuggled out of it. Zerofon wants the guard named, and Tharoza lends a party her authority to name him.
 
 :::secret {title="The Keep's peace"}
-In [[scenario-lttrnbdypnd|The Letter Nobody Opened]], Tharoza keeps the peace of the Keep while the _therkos_'s recall lies unopened in his strongroom. She has not been told of the letter. If it is read aloud in the forum, her cohorts are the one armed force in the city that might stand for either the capital or the _therkos_, and she has decided nothing. The auxiliaries would fight for the _therkos_ against anyone, and she knows she could not stop them.
+In [[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}, Tharoza keeps the peace of the Keep while the _therkos_'s recall lies unopened in his strongroom. She has not been told of the letter. If it is read aloud in the forum, her cohorts are the one armed force in the city that might stand for either the capital or the _therkos_, and she has decided nothing. The auxiliaries would fight for the _therkos_ against anyone, and she knows she could not stop them.
 :::

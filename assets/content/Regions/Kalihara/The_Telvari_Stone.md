@@ -3,7 +3,7 @@ shortcode: telvaristone
 name: {full: The Telvari Stone}
 type: place
 subType: structure
-description: "The greatest of the current-stones on the reefs and islets round Kalihara, standing on the far side of the pilots' islet of Telvari from its town; near it the sea runs wrong for anyone who does not know it."
+description: "The greatest of the current-stones on the reefs and islets around Kalihara, standing on the far side of the pilots' islet of Telvari from its town; near it the sea runs wrong for anyone who does not know it."
 tags: [ithari-work, island, coastal]
 data:
   demonym: null
@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-The Telvari Stone stands on the islet of [[place-telvari|Telvari]], off the eastern approaches to [[place-klhrcntnnt|Kalihara]], on the side of the islet away from the town and its boat harbor. It is the greatest of the current-stones, the inherited works that stand on the reefs and islets round the island, and it is [[lore-itharisul|ithasul]] like every work: one gray body that gives under the hand. The pilots' town is built beside it, and no foreigner is told so.
+The Telvari Stone stands on the islet of [[place-telvari|Telvari]], off the eastern approaches to [[place-klhrcntnnt|Kalihara]], on the side of the islet away from the town and its boat harbor. It is the greatest of the current-stones, the inherited works that stand on the reefs and islets around the island, and it is [[lore-itharisul|ithasul]] like every work: one gray body that gives under the hand. The pilots' town is built beside it, and no foreigner is told so.
 
 ## What It Does
 
@@ -26,7 +26,7 @@ Near the current-stones the currents set across the wind and run wrong for anyon
 
 Custodians formed at [[place-thalari|Thal-ari]] tend the stone, as they tend the current-stones of every coast. The pilots who keep their boats on Telvari answer to the Warden of the Approaches. A foreign ship waits for her pilot off the town, with the islet between her and the stone.
 
-## The Failing
+## The Failing {#present}
 
 The current-stones have run intermittently for a generation, the Telvari Stone with them, and foreign captains have begun to make landfall on the eastern coast without a pilot. At [[place-vaelukoa|Vaelukoa]] a channel that held for a year sets differently in the next, and a pilot of the village lost a ship in a channel she had taken a hundred times.
 
@@ -56,3 +56,9 @@ Telvari is reached by sea, and the stone is a walk across the islet from the tow
 
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
+
+[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+: a scenario set here
+
+[[scenario-apprchshold|The Approaches Hold]]{.show}
+: the campaign frame that reaches here

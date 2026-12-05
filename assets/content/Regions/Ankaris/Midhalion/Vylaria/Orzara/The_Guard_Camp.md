@@ -4,7 +4,7 @@ name: {full: The Guard Camp, vyl: [Thaurzurgalis]}
 type: place
 subType: settlement
 description: "The Thaurzurgalis, fortified barracks of the Sorvan—the imperial guard—set on the palace hill within Arvon; the armed heart from which the throne enforces its grip on its own capital, and the one fortress inside the Inner Wall."
-tags: [settlement, vylaria, imperial, orzara, military, fortress]
+tags: [settlement, town, vylaria, imperial, orzara, military, fortress]
 data:
   demonym: null
   lore: []
@@ -51,5 +51,5 @@ The Guard Camp expects a donative, and the throne has no cash. The old Orzas, [[
 - [[affiliation-vylrnmltry|The Vilérian Military]]—the line legions, kept apart from the guard
 - [[affiliation-citywatchorz|The City Watch]]—the legions' branch that polices the city below the hill
 - [[place-orzara|Orzara]]
-- [[scenario-prmsndcoin|The Promise and the Coin]]—a scenario of the donative and the watch-captains
-- [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]—a scenario set here
+- [[scenario-prmsndcoin|The Promise and the Coin]]{.show}—a scenario of the donative and the watch-captains
+- [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}—a scenario set here

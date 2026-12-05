@@ -3,6 +3,7 @@ shortcode: glrvsldslvrhnd
 name: {full: Glurvselda Silverhand, given: Glurvselda, en: [Silverhand]}
 type: being
 subType: character
+description: "A merchant and diplomat who bargains with a dragon for a share of its hoard."
 tags: [hero, heroes-of-asguard, tradesfolk]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, solrun: {rank: 1}}
   gender: female
   species: humanflk
-  born: 678.249
+  born: unknown
   height: 5' 3"
   weight: 123 lbs
   frame: light

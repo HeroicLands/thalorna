@@ -427,5 +427,5 @@ He answers to the [[being-thumbelhead|Clan Head of Thumbel]] and to the herders 
 :::secret {title="What he saw"}
 **For the GM:** He remembers that one rider called another "sister" in Bethuan and that none of the riders wore a House's ornament.
 
-1. [[scenario-trbtftrdrv|The Tribute After the Drive]]: the boy is the one who can be asked about the riders, and he remembers the two things that turn the herders' tale.
+1. [[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}: the boy is the one who can be asked about the riders, and he remembers the two things that turn the herders' tale.
    :::

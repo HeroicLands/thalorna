@@ -460,7 +460,7 @@ Her chance came with a runaway bound-man, a House servant who had struck his mis
 
 ### Current Mission
 
-Lámbira is on the trail of [[being-rshrhssfrn|Rashira of House Safiron]], a former senior **Grammatissa** of the Naukrátissa's office in [[affiliation-bethuanflt|the Bethuan Fleet]] and a keeper of the sealed rolls of the [Purple Warrant]{.name data-type="miscgear"}. Rashira has fled with one roll, written on crown purple vellum under unforgeable seals. Lámbira does not discuss who hired her.
+Lámbira is on the trail of [[being-rshrhssfrn|Rashira of House Safiron]], a former senior **Grammatissa** of the Naukrátissa's office in [[affiliation-bethuanflt|the Bethuan Fleet]] and a keeper of the sealed rolls of the [Purple Warrant]{.name data-type="lore/law"}. Rashira has fled with one roll, written on crown purple vellum under unforgeable seals. Lámbira does not discuss who hired her.
 
 :::secret {title="The Veil's commission"}
 Through the discreet intermediaries of the [[affiliation-courtveil|Court of the Veil]], the household of Metrissa [[being-amithenakrvn|Amithena of House Kervanion]] herself has set Lámbira after Rashira. The stolen register lays bare the truth of the deniable war on [[place-vylarianse|Vilérian]] shipping: most of its "patriot privateers" are common criminals, the Great Houses and the Metrissa herself grow rich on the plunder with no real benefit to the realm, and the matriarchy has been secretly preying on its own patron, the [[affiliation-empireakhlth|Empire of Au'Khelathu]], fencing grave-goods robbed from the [[lore-khelathiclt|Khelathi]] dead. That single roll is incontrovertible, and in the wrong hands it could cost Bethua the patron on whom its freedom depends.

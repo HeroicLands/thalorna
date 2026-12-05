@@ -85,7 +85,7 @@ The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] hold t
 
 The waste has a long coast on both oceans and no harbor on either. No Kì'ìch'chik vessel sails past the threshold, the coast offers no water and no anchorage, and the southern coast at [[place-iceshore|the Ice Shore]] is ice. Nothing lands on the waste from the sea, and nothing leaves it.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 No one lives in the waste to quarrel over it, and the bodies that send people into it quarrel in its place. [[affiliation-tsumulob|The Blood-Workers]] go south with the expeditions from their garrison at [[place-qptlulneok|Q'aptel'ul Ne'ok]], and beyond the cords their Bearer of the Tables reads days the Star House will not vouch for, and the band speaks its workings on them at its own risk. The Severers wait at the gate for every band's field ledger, and hold that a working spoken on a closed day is a closed-day working however far from home it was spoken. The Blood-Workers answer that a band in the waste works on its best reckoning or dies. The returners are the second quarrel. The gate gives each one a _tq'anil_, the southern cities raise him high or keep him at the edges, and the Severers look hardest at the returners who went out of the Blood-Denied camp with no priest to name the gods. The accounts the returners give at the gate belong to the gate, which shares them only with the worthy and the desperate, and every party bound south wants them.
 
@@ -124,5 +124,5 @@ No one lives in the waste to quarrel over it, and the bodies that send people in
 [[place-xelemixbal2|The Dead Jaguar]]
 : the place the waste is named for
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

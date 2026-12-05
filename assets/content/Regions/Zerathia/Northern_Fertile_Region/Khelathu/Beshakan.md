@@ -4,7 +4,7 @@ name: {full: Beshakan}
 type: place
 subType: feature
 description: "Deserts holding ruins where the earliest astronomers of Au'Khelathu carved star maps into the stones."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []

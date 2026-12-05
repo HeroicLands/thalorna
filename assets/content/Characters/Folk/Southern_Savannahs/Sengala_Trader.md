@@ -424,4 +424,4 @@ The trader answers to a trading house of the Sengala.
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: Sengala traders with bundles of rainforest goods see everything at the trading ground and say nothing.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: Sengala traders with bundles of rainforest goods see everything at the trading ground and say nothing.

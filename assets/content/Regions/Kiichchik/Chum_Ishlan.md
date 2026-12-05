@@ -118,6 +118,10 @@ The Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] try from time to time to 
 - **Ask a station keeper the news.** A keeper knows which roads are cut and which runners came through in a hurry, and he is not forbidden to say so. What the cords said he does not know.
 - **Carry a cord beyond the end of the Road.** The dispatch pays travelers bound south of Q'aptel'ul Ne'ok to carry its cords to garrisons and expeditions where no runner goes, and a party that carries one comes back owed a favor by the priests of Kul'taq'an.
 
+## What It Wants Now {#present}
+
+The Road wants to keep its monopoly, and its neighbors try to break it. The Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] try from time to time to run messengers of their own, and the priesthood breaks each attempt. [[affiliation-riverhouses|The River Houses]] of Shelem keep canoe-men faster on the rivers than any runner and pay the Road's relay stations there, and the Road's law says no runner may be delayed while the landings say the Road is very far from Kul'taq'an. The sun's branch owns the runners once they are ordained, the road branch trains and posts them, and both remember it when they quarrel. Beyond [[place-qptlulneok|Q'aptel'ul Ne'ok]] the Road does not go, and south of it a message travels with whoever is brave enough to carry it, with no mandate and no law to protect him. The Road is thinnest at the edges of the realm: a message that reaches [[affiliation-kankul|K'ankul]] in two days takes five or six to the plateau's outpost towns. No Ts'enmah receives intelligence from the Road except through the priesthood's hands, so every rebellion and alliance in the continent is known to the Presiding Ch'alish Tq'an of Kul'taq'an before it is known to anyone it threatens.
+
 ## See Also {#see-also}
 
 [[affiliation-itsanihierarchy|The Itsani Hierarchy]]

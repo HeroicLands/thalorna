@@ -23,6 +23,8 @@ data:
 # terran_analog: Equatorial African interior (Congo basin)
 ---
 
+The Central Rainforests are a country of small tribes, each a few bands under one leader with nothing above it, who live along the rivers of a jungle no empire has ruled and keep spirit-traditions that outsiders have categorized only poorly.
+
 The Central Rainforests are the vast equatorial heart of [[place-xerathia|Zerathia]]—a band of dense, trackless jungle that stretches across the continent between the fertile northern crescent and the open savannahs of the deep south. For the civilizations of the north and for the nomads of the south, the forests are the continent's great barrier: a green immensity where no empire has ever projected lasting authority and where outsiders who venture in without local guides seldom come back. On Ankarian maps the interior appears as unbroken green, with a few rivers drawn in by guesswork and the occasional labeled clearing where a settled tribe has consented to be found.
 
 Within the forests live peoples, traditions, and life-forms that the settled empires of the northern crescent have categorized only poorly, and that the west has hardly categorized at all.
@@ -31,7 +33,7 @@ Within the forests live peoples, traditions, and life-forms that the settled emp
 
 The rainforests occupy an enormous equatorial belt—wider east-to-west than either [[place-aureldirgn|Aureldia Region]] or [[place-midhalnrgn|Midhalión Region]], and deeper north-to-south than most Ankarian cartographers are prepared to admit. The canopy is continuous for hundreds of miles at a time, closing over rivers, clearings, and the handful of ancient trails that thread through the interior.
 
-Several great rivers drain the region. Most flow north toward the [[place-vylarianse|Vilérian Sea]], cutting gorges through the highland spurs that descend from the northern crescent; others flow south into seasonally flooded wetlands that eventually give way to the savannah. These rivers are the region's highways—such highways as exist—and the river tribes cluster along them. The interior between the rivers is effectively unmapped.
+Several great rivers drain the region. Most flow north toward the [[place-vylarianse|Vilérian Sea]], cutting gorges through [[place-nrthrnsprs|the highland spurs]] that descend from the northern crescent; others flow south into seasonally flooded wetlands that eventually give way to the savannah. These rivers are the region's highways—such highways as exist—and the river tribes cluster along them. The interior between the rivers is effectively unmapped.
 
 The climate is wet and warm year-round, with a rhythm of alternating dry and rainy seasons rather than true summer and winter. Daily afternoon thunderstorms are the norm through most of the year. Fog and mist are constant in the interior, and the air is thick with the smell of decay and growth happening simultaneously.
 

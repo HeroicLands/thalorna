@@ -4,7 +4,7 @@ name: {full: Tikumalu}
 type: being
 subType: npc
 description: The leading boat-holder of Whale Point, great-grandson of Imlakaklu, who holds that the Taking was the whales' choice.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -48,8 +48,51 @@ He holds, with the other boat-holders of Whale Point, that the whales chose the 
 
 What he wants is the whales' word, said aloud, that his great-grandfather did no wrong.
 
+## Background
+
+He grew up in the first men's house of Whale Point, where his great-grandfather's mask is danced at every Asking. He inherited his father's boat and the leading place among the boat-holders, and has sent two boats east at each spring since.
+
+## Psyche
+
+### Personality
+
+Confident, proud of his descent and certain of the whales' choice.
+
+### Motivation
+
+He wants the whales' word, said aloud, that his great-grandfather did no wrong.
+
+### Strengths
+
+He is the leading boat-holder of the point, and the Asking of his men's house dances the mask of the Taking.
+
+### Weaknesses
+
+He cannot imagine that the whales' word might go against him, and he will not ask Walrus Place to the Telling.
+
+## Social
+
+### Companions
+
+The two crews he sends east each spring.
+
+[[being-nalvaqkuvla|Nalvaqkuvla]], whom he chose to command one of the two boats, and [[being-pinaqaklu|Pinaqaklu]], the shaman, whom he sent for to ask the whales.
+
+### Patrons
+
+The boat-holders of the first men's house.
+
+### Enemies
+
+[[being-kavrukali|Kavrukali]], the speaker of Walrus Place, who calls the Taking a gift not answered, so that Whale Point has sent no bladders to the Walrus Place ice hole since; [[being-kilnaqaklu|Kilnaqaklu]], the leading man of the second men's house, who sits silent when Tikumalu's house dances the mask of the Taking; and [[being-nagaqkali|Nagaqkali]], who speaks against his voyages at the Feast of the Dead.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Tikumalu is the leading boat-holder of Whale Point.
+
 ## Plot Hooks
 
 1. **The whales' word.** Tikumalu wants the whales' word, said aloud, that his great-grandfather did no wrong. He asks the party to persuade Walrus Place to share the benches.
 2. **Two boats east.** Tikumalu sends two boats east every spring and needs crew. He asks the party to sign on.
 3. **The widow's words.** Tikumalu asks the party to persuade the widow Nagaqkali to stop speaking against the voyages east.
+4. **The silent house.** At the Asking Tikumalu's house dances the mask of the Taking and [[being-kilnaqaklu|Kilnaqaklu]]'s sits silent, and Tikumalu asks the party to learn why that house sends no boats east.

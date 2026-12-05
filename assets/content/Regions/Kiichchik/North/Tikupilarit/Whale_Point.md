@@ -4,7 +4,7 @@ name: {full: Whale Point, tiku: [imlak kagaq]}
 type: place
 subType: settlement
 description: "Whale Point: the whaling village at the northern tip of the Ice Coast, of houses roofed with whale bone, whose skin boat crews hunt the great whales and go east along the ice."
-tags: [village, draft]
+tags: [village]
 data:
   culture: tikupilaritclt
   demonym: null
@@ -28,7 +28,7 @@ In spring, when leads open in the ice off the point, the great whales pass north
 
 The boat-holders (_kalviaqtiq_) of Whale Point are the richest men on the coast, and the men's houses here are each the house of a few of them and their crews. The talk in them is less equal than anywhere else on the coast.
 
-## The East
+## The Failing or the Quarrel {#present}
 
 Whale Point is where the East People came from. Its crews have followed the whales east along the northern ice every spring for three generations, and many have not come home: they winter in the east and stay. The village's boat-holders count it a blessing, proof that the whales chose them. Its leading boat-holder, [[being-tikumalu|Tikumalu]], Ice Running, is a great-grandson of [Imlakaklu]{.name data-type="being/npc"}, Whale Diving, the boat-holder of the [Taking]{.name data-type="lore/history"}. He sends two boats east every spring, and the Asking of his men's house dances Imlakaklu's mask.
 
@@ -45,5 +45,5 @@ The descendants of the two children [Kilnaqivi]{.name data-type="being/npc"}, St
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and the ice edge
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

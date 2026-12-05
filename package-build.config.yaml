@@ -90,9 +90,6 @@ packs:
     - { name: items, label: Items, type: Item, system: sohl, default: true }
     - { name: journals, label: Journals, type: JournalEntry, default: true }
     - { name: actors, label: Actors, type: Actor, system: sohl, default: true }
-    - { name: gm-journals, label: GM Journals, type: JournalEntry, private: true }
-    - { name: gm-actors, label: GM Actors, type: Actor, system: sohl, private: true }
-    - { name: gm-items, label: GM Items, type: Item, system: sohl, private: true }
 
 publish:
     # This package's content is its site, so it mounts at the package root and
@@ -255,8 +252,8 @@ pdf:
                 contents:
                     - filter: type = 'lore' AND data.culture = 'thalorna-note-lore-elavendriclt'
         - id: taruzel
-          title: Tarûzel
-          abbreviation: "Tarûz."
+          title: Taruzel
+          abbreviation: "Taruz."
           subtitle: A Gazetteer of Thalorna
           contents:
               - sectionName: Introduction
@@ -751,9 +748,6 @@ packageBuild:
                   - items
                   - journals
                   - actors
-                  - gm-journals
-                  - gm-actors
-                  - gm-items
         media:
             - type: setup
               url: modules/thalorna/assets/images/media/thalornasetup.webp
@@ -771,8 +765,6 @@ packageBuild:
         - address: affiliation-besikar
           reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Besikar is a capital with the Grand Harbor and an international port, so its urban share exceeds the ceiling.
         - address: affiliation-bjlrtrb
-          reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-        - address: affiliation-bnchvzhmvd
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-bodekrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
@@ -805,6 +797,9 @@ packageBuild:
           reason: The population is unknown because no register covers the Black Wilds.
         - address: affiliation-jbzrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-kalihara
+          scope: urban-share
+          reason: The island's market towns and ports hold the urban share, and the unnamed hamlets and farms of its districts stand in their territorial totals.
         - address: affiliation-khldrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-khqdrtrb
@@ -818,6 +813,14 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-ksrrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-kulanoa
+          reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 440,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
+        - address: affiliation-luanoa
+          reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 510,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
+        - address: affiliation-luorei
+          reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 350,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
+        - address: affiliation-morakaan
+          reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 460,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
         - address: affiliation-morthalwtch
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-mrjlrtrb
@@ -848,6 +851,10 @@ packageBuild:
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-svghrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+        - address: affiliation-theivao
+          reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 310,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
+        - address: affiliation-thuari
+          reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 370,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
         - address: affiliation-tjdrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-tribestrzd
@@ -900,6 +907,9 @@ packageBuild:
           reason: territory is a single settlement; the polity above it carries the urban share
         - address: affiliation-srvdmthjnpd
           reason: territory is a single settlement; the polity above it carries the urban share
+        - address: affiliation-cnclhtsl
+          scope: urban-share
+          reason: territory is a single settlement; the polity above it carries the urban share
         # Provisional: each polity below is a single town or city with no polity above it. The
         # entries stand until the package rule for single-settlement polities lands.
         - address: affiliation-freeveldareth
@@ -914,6 +924,7 @@ packageBuild:
           reason: an independent town or city; its feeding countryside lies in neighboring polities
         - address: affiliation-calypsa
           reason: an island port that feeds itself through trade and maritime goods
+          scope: urban-share
         - address: affiliation-brdrmltia
           reason: a garrison force attached to the kingdom's town of Valdun, with no territory of its own and so no territorial population or settlement table
 

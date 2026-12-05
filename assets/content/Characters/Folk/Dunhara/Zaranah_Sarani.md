@@ -4,7 +4,7 @@ name: {full: Zaranah Sarani, en: [Lady Zaranah Sarani, Lady Zaranah]}
 type: being
 subType: npc
 description: "A wealthy horse-dealer and landholder of Parzavad, styled Lady, who has bought the care of her stud from Rudavah Farrud since Rudavah was a girl in Velkash's yard and shields the ostler from the officials her stubbornness offends."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

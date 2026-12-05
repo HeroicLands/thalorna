@@ -49,7 +49,8 @@ data:
         Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
       Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 6000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -99,7 +100,7 @@ The Jobizur have held the northern grass and the wells round Ekon as long as the
 ## Hooks {#hooks}
 
 - Khilodlun wants a witness from outside the steppe to the spoken terms of the Koserur protection, because the Koserur trust no witness from another tribe. A witness who hears the terms becomes a party to them, and the Koserur warband will want to know what was said.
-- Khilodlun wants her offer carried to a starving Savaghur camp at the mouth of a Ghotakur valley before the snow, by someone who belongs to neither tribe: [[scenario-vllysfrstfrst|The Valleys at First Frost]].
+- Khilodlun wants her offer carried to a starving Savaghur camp at the mouth of a Ghotakur valley before the snow, by someone who belongs to neither tribe: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 - The Jobizur fur party that went north to the forest bands this summer is a month overdue. Its leader carried the tribe's salt and the dovaq's gift to a band that has never failed to send the party home.
 
 ## See Also {#see-also}

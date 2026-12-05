@@ -4,7 +4,7 @@ name: {full: Lin'Zethu elu Reth'Sa'ar, en: [The Scribal Schools]}
 type: affiliation
 subType: governmental
 description: "The empire's meritocratic engine: the schools where scribes are made, which take pupils on ability and produce the administrators the state runs on"
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   governance:
     model: meritocracy
     summary: >-
-      The scribal schools under Reth'Sa'ar's patronage, taking pupils on ability rather than birth and producing the administrators the imperial state runs on.
+      The scribal schools under Reth'Sa'ar's patronage, taking pupils on ability rather than birth and producing the administrators the imperial state runs on. The schools have no single head: each is taught by priests of Reth'Sa'ar under the faith's patronage.
     ranks:
       - level: 0
         title: Dismissed
@@ -30,10 +30,11 @@ data:
           A priest of Reth'Sa'ar training the pupils in the schools.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [rethsaardty]
-  parents: []
+  parents: [rethsaar]
   relations: {}
   packFolder: regkhaff
 ---

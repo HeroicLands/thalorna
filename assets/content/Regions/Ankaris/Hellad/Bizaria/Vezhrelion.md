@@ -23,7 +23,7 @@ data:
 
 ## Arriving {#arriving}
 
-The road climbs steadily for two days after Órashion, and the last mile is a stair of paving stones. The gate is shut at dusk and opened at dawn by the gatekeepers, and a stranger who arrives after the bell sleeps outside the wall with the muleteers. Above the town the slopes belong to the [Vezhnur holds]{.name data-type="place/region"}.
+The road climbs steadily for two days after Órashion, and the last mile is a stair of paving stones. The gate is shut at dusk and opened at dawn by the gatekeepers, and a stranger who arrives after the bell sleeps outside the wall with the muleteers. Above the town the slopes belong to the [[place-vezhnrholds|Vezhnur Holds]].
 
 ## What the Town Lives By {#what-the-town-lives-by}
 

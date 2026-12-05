@@ -4,7 +4,7 @@ name: {full: Ganomu Balehfardu}
 type: being
 subType: npc
 description: "A commoner woman of the delta in the Zeghet'Nelgu, not of the Meglai, and never allowed by the others to forget either"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

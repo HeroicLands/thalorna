@@ -3,6 +3,7 @@ shortcode: svlthsldashnmdn
 name: {full: Svilthselda Ashenmaiden, given: Svilthselda, en: [Ashenmaiden]}
 type: being
 subType: character
+description: "A priest and warrior of Svartbrandur who leads a band into a volcano for the Ember of Eternity."
 tags: [paragon, heroes-of-asguard, clergy]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, svartbrandur: {rank: 3}}
   gender: female
   species: humanflk
-  born: "691.130"
+  born: unknown
   height: 5' 1"
   weight: 115 lbs
   frame: light

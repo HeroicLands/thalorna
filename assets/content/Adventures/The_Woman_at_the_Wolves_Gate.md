@@ -4,7 +4,7 @@ name: {full: The Woman at the Wolves' Gate}
 type: scenario
 subType: adventure
 description: "An old herdswoman sits at the gate of the Iron Wolves' compound outside Veridon naming the people of Trianthion, a League official from Krusteikhos sits eight days in the company village to hear her, and the company decides what the official is allowed to hear."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [veridon, trianthion, kostaros]
@@ -24,7 +24,7 @@ data:
   packFolder: adventures
 ---
 
-An old herdswoman from the pastures above [[place-selimara|Selímara]] has sat for a month at the gate of the fortified compound that [[affiliation-irnwlvscmpny|the Iron Wolves Company]] keeps outside [[place-veridon|Veridon]]. Every morning she names the people of [[place-trianthion|Trianthion]], one by one, to the sentries on the gate. Before that she stood at the door of the Merchant Hall in [[place-khryshteikhos2|Krusteikhos]] until the council of the [[affiliation-byzarianlg|Bizarian League]], to be rid of her in public, sent an official to Veridon to hear her claim and report. The official has come. He sits in the council house of Veridon for eight days, takes any testimony brought to him under seal, and rides back to Krusteikhos at dawn on the ninth day with what he has sealed. The company says the woman saw nothing, and the village says nothing at all.
+An old herdswoman from the pastures above [[place-selimara|Selímara]] has sat for a month at the gate of the fortified compound that [[affiliation-irnwlvscmpny|the Iron Wolves Company]] keeps outside [[place-veridon|Veridon]]. Every morning she names the people of [[place-trianthion|Trianthion]], one by one, to the sentries on the gate. Before that she stood at the door of the [[place-merchanthall|Merchant Hall of Krusteikhos]] until the council of the [[affiliation-byzarianlg|Bizarian League]], to be rid of her in public, sent an official to Veridon to hear her claim and report. The official has come. He sits in the council house of Veridon for eight days, takes any testimony brought to him under seal, and rides back to Krusteikhos at dawn on the ninth day with what he has sealed. The company says the woman saw nothing, and the village says nothing at all.
 
 ## Overview {#overview}
 

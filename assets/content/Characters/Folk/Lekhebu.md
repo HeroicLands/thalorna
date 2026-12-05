@@ -4,7 +4,7 @@ name: {full: Lekhebu}
 type: being
 subType: npc
 description: "A merchant-prince dealing in fine furnishings, supplying the houses that want to be seen to have the best"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

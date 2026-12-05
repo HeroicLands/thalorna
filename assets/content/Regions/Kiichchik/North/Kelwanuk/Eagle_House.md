@@ -74,7 +74,7 @@ The chief of the house that sits first holds the first seat (_kenwatukwa_): he s
 
 ## Rivals
 
-**The Bear House.** The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not yet given. If he cannot answer, the next feast of the coast seats the Bear House first.
+**The Bear House.** The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already, and his commoners have worked two summers at the weir and the rendering pits for the feast he gives this winter. If he cannot answer, the next feast of the coast seats the Bear House first.
 
 **The Thunderbird House.** The house of [[place-gwemlasis|Thunderbird Beach]] sat first on the coast before the Eagle House climbed past it, and it sold the Eagle House the war canoes for the raids that made it rich. It sells them to the Bear House now.
 
@@ -87,6 +87,10 @@ The chief of the house that sits first holds the first seat (_kenwatukwa_): he s
 - **Paid witness.** Every feast pays its witnesses (_nilkwamis_) to see and remember, and a party paid by the house to witness its feast has accepted its claim.
 - **The road north.** The midsummer canoes to Trading Shore take a few passengers who can paddle.
 - **A word at the compact.** The Seat Holder can promise nothing the first seat has not agreed, and he carries questions home faithfully.
+
+## Quarrels and Debts {#present}
+
+The Eagle House is the house that must answer. The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched and gives a third this winter. The Bear House's chief has already broken one copper, and his commoners have worked two summers at the weir and the rendering pits for the feast he gives this winter, and if he cannot answer, the next feast of the coast seats the Bear House first. The house of [[place-gwemlasis|Thunderbird Beach]] sat first before the Eagle House climbed past it and sells the war canoes it once sold to the Eagle House to the Bear House now. The chief of [[place-malkisis|Orca Beach]] frees slaves at his feasts and calls each one a gift, and the Eagle House's guests have twice walked out before the blankets rather than accept one. The house keeps the coast's seat at the compact while it sits first, and its canoes go north each midsummer to the Ice-Edge People's Trading Shore for the ivory and furs that go into its feasts.
 
 ## See Also {#see-also}
 

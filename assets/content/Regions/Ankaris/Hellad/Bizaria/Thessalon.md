@@ -4,7 +4,7 @@ name: {full: Thessalon}
 type: place
 subType: settlement
 description: "A Bizarian harbor whose Harbor Master steers ship-repair contracts toward the seamen whose judgment of a hull he trusts."
-tags: [port, town, draft]
+tags: [port, town]
 data:
   demonym: null
   lore: []

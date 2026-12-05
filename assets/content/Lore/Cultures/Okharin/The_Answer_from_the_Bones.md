@@ -4,7 +4,7 @@ name: {full: The Answer from the Bones, okha: [zhepulu ntayi ngorun zhepom]}
 type: lore
 subType: literature
 description: "A Shókuma household telling for the Night of Ashes: a woman put out of the Flame for a downriver god, the Bone-Reader's reading of her and the temple's refusal of her, her brother's journey to the Oracle of Bones with one question, the one-word answer he brought home, and why the household feeds her at the river cairn and not at the hearth."
-tags: [draft, okharis]
+tags: [okharis]
 data:
   packFolder: settinglore
   culture: okharinclt
@@ -138,7 +138,7 @@ No.
 
 That is the answer from the bones. One word.
 
-He came home. It took him the rest of the year. He came home on foot, without the horse, which he never found again, and with his left hand that would not close all the way, from the snow, and he came up from the river to the village at the beginning of the rains with his hair gone grey, and he went to his hut and sat by his hearth, which was reckoned, and did not say anything for three days.
+He came home. It took him the rest of the year. He came home on foot, without the horse, which he never found again, and with his left hand that would not close all the way, from the snow, and he came up from the river to the village at the beginning of the rains with his hair gone gray, and he went to his hut and sat by his hearth, which was reckoned, and did not say anything for three days.
 
 On the fourth day he went to his sister's hut. Her children were living with his wife by then, so the hut was empty. Her fire had gone out when she died, the fire she lit from her hands. He sat down in the cold hut and stayed there all day. In the evening he came out and called the lineage together, and he told them what he had asked and what he had been answered. Then he said what he thought it meant.
 

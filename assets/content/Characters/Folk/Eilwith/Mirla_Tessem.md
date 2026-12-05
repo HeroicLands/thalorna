@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Mirla Tessem is a 69-year-old woman of 5'2" and light build, stooped from fifty years of digging, with pale, deeply wrinkled skin, white hair under a dark hood and grey eyes. She wears undyed grey and carries a spade as other old women carry a staff.
+Mirla Tessem is a 69-year-old woman of 5'2" and light build, stooped from fifty years of digging, with pale, deeply wrinkled skin, white hair under a dark hood and gray eyes. She wears undyed gray and carries a spade as other old women carry a staff.
 
 # Dossier {#dossier}
 
@@ -83,4 +83,4 @@ None living.
 
 1. **The old names.** Mirla wants someone to write down the names of the plain's villages from her before she dies, and she will tell them anything they ask in return.
 2. **A grave on the plain.** Mirla's grandmother's sister is buried at a steading of the Stormplain, and Mirla wants the stone that marks her grave brought up to Threndale.
-3. **The stage's ledger.** Mirla wants the ledger of [[place-wenlornestage|Wenlorne Stage]] on the old Crown Road, which the Khazari say lists the Vardain who passed its gate in the last year of the war, so that every name on it is kept at Threndale with the valleys' dead ([[scenario-lampswenlorne|Pale Lamps on the Crown Road]]).
+3. **The stage's ledger.** Mirla wants the ledger of [[place-wenlornestage|Wenlorne Stage]] on the old Crown Road, which the Khazari say lists the Vardain who passed its gate in the last year of the war, so that every name on it is kept at Threndale with the valleys' dead ([[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}).

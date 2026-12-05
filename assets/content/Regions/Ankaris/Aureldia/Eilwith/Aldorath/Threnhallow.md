@@ -71,7 +71,7 @@ The causeway runs out from the end of a sewer-bank, a long half-hour's walk acro
 
 ## See Also {#see-also}
 
-- [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]—a scenario set here
+- [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}—a scenario set here
 - [[place-greylevels|The Greilevels]] · [[place-greywater|Greiwater]]
 - [[affiliation-selmoros|Faith of Sélmoros]]—the faith the house was built to serve
 - [[lore-undead|Undead]] · [[lore-theshadow|the Shadow]]

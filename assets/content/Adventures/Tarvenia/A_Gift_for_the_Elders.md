@@ -4,7 +4,7 @@ name: {full: A Gift for the Elders}
 type: scenario
 subType: adventure
 description: "A Tarvenan factor brings the elders of Ibotsain a gift and a request for a toll-road over Leparrun's pass, a herald of the crown follows with a greeting from the High King, and the old arrangement is tested at the summer solstice on a quarrel over a spring."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [ibotsain, leparrun, gaztorai]

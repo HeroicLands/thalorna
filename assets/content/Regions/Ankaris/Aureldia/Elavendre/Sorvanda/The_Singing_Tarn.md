@@ -74,5 +74,5 @@ The counter-song does not drive the singers off. It gives the tarn a song it has
 
 - [[lore-aralwen|Araelwen]] · [[place-drenavrspn|The Drenavar Spine]]
 - [[affiliation-alndnwrdns|Áelendan Wardens]] · [[lore-thekindred|The Kindred]]
-- [[scenario-sngwrttnnwx|A Song Written in Wax]], a scenario set here
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
+- [[scenario-sngwrttnnwx|A Song Written in Wax]]{.show}, a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here

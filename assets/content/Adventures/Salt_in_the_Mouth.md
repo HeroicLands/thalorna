@@ -4,14 +4,14 @@ name: {full: Salt in the Mouth}
 type: scenario
 subType: adventure
 description: "A rider of the Mirjolur's younger horde lies dead on the western rim of the dead lake Evod with salt in his mouth, his horde calls for Khilodur blood, and the stair his horde found under the crust is what both tribes are really fighting over."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [ewod, hskrrgn, qisomrktcmp]
-  cast: []
+  cast: [orqazjilaq, orqazdovaq, iqodlunkhil, mirjoltoliz, kodubeyukmrjlr, voghaljilaqkhldr]
   factions: [mrjlrtrb, khldrtrb]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
@@ -19,27 +19,27 @@ At dawn a rider of the [[affiliation-mrjlrtrb|Mirjolur]]'s younger horde is foun
 
 ## Overview {#overview}
 
-The adventure runs over three days on the rim of Evod, in the [[place-hskrrgn|Ghoshiqor]], from the morning the body is found to the moot at which the Mirjolur speaker hears the case. Its clock is the banner: the gathering man's riders are expected at the younger horde's camp on the third evening, and [Orqazjilaq Mirjolur]{.name data-type="being/npc"}, head of the younger horde, means to meet them with the Khilodur driven off the western rim and the stair his to give.
+The adventure runs over three days on the rim of Evod, in the [[place-hskrrgn|Ghoshiqor]], from the morning the body is found to the moot at which the Mirjolur speaker hears the case. Its clock is the banner: the gathering man's riders are expected at the younger horde's camp on the third evening, and [[being-orqazjilaq|Orqazjilaq Mirjolur]], head of the younger horde, means to meet them with the Khilodur driven off the western rim and the stair his to give.
 
 This is a quarrel between two tribes and three hordes, not a murder with a culprit to unmask. The party can find out how the rider died, and finding out does not end the quarrel. Every faction has something it wants that the truth helps or hurts, and the moot on the third day decides what is done with it.
 
 **The essential clues**, and where each can be found:
 
-| Clue                                        | Sources                                                                                                 |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| he drowned in brine, and nobody struck him  | the body (Scene One); the Khilodur lot-keeper (Scene Two)                                               |
-| he was carried to the cutting from the flat | the drag marks and the dry cutting (Scene One); the salt-cutter's son (Scene Three)                     |
-| he went to the stair at night               | the broken crust and the lamp at the stair mouth (Scene Four); the salt-cutter's son (Scene Three)      |
-| someone went with him and came back         | the second track (Scene Four); [Orqazdovaq Mirjolur]{.name data-type="being/npc"}'s hands (Scene Three) |
-| the companion is Orqazjilaq's son           | Orqazdovaq himself (Scene Three or Five); his mother's silence (Scene Three)                            |
+| Clue                                        | Sources                                                                                            |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| he drowned in brine, and nobody struck him  | the body (Scene One); the Khilodur lot-keeper (Scene Two)                                          |
+| he was carried to the cutting from the flat | the drag marks and the dry cutting (Scene One); the salt-cutter's son (Scene Three)                |
+| he went to the stair at night               | the broken crust and the lamp at the stair mouth (Scene Four); the salt-cutter's son (Scene Three) |
+| someone went with him and came back         | the second track (Scene Four); [[being-orqazdovaq\|Orqazdovaq Mirjolur]]'s hands (Scene Three)     |
+| the companion is Orqazjilaq's son           | Orqazdovaq himself (Scene Three or Five); his mother's silence (Scene Three)                       |
 
 ## What Is Really Happening {#what-is-really-happening}
 
 Ten days ago a salt-cutter's son of the younger horde put his pick through the crust on a canal bank and broke into a dry stair going down. The horde's elders told no one outside and forbade anyone to go near it until Orqazjilaq decided what to do with it. Orqazjilaq has decided: the stair is a gift for the gathering man, worth the whole western rim to the horde that gives it.
 
-Two young riders could not wait. Two nights ago [Yovaqtoliz Mirjolur]{.name data-type="being/npc"} and Orqazdovaq, Orqazjilaq's son, made the salt-cutter's son take them to the foot of the canal bank by dark. The boy would go no farther, and the two followed the bank out onto the flat with a lamp to see the stair and bring something up from it. Short of the stair mouth Yovaqtoliz stepped off the canal bank onto crust laid over brine and mud, broke through and went under. Orqazdovaq dragged him out dead, his mouth and throat full of brine that dried to salt by morning, and hauled him back along the bank in the dark. By daylight he could not have found the place again, and the boy is still the only one who can. Afraid to say where they had been, he roped the body to his horse, dragged it off the flat to the nearest cutting, which the Khilodur salt-lot gave to a Khilodur household three springs ago, and left it there.
+Two young riders could not wait. Two nights ago [Yovaqtoliz Mirjolur]{.name data-type="being/npc"} and Orqazdovaq, Orqazjilaq's son, made the salt-cutter's son take them to the foot of the canal bank by dark. The boy would go no farther, and the two followed the bank out onto the flat with a lamp to see the stair and bring something up from it. Short of the stair mouth Yovaqtoliz stepped off the canal bank onto crust laid over brine and mud, broke through and went under. Orqazdovaq dragged him out dead, his mouth and throat full of brine that dried to salt by morning, and hauled him back along the bank in the dark. By daylight he could not have found the place again, and the boy is still the only one who can. Afraid to say where they had been, he roped the body to his horse, dragged it off the flat to the nearest cutting, which the Khilodur salt-lot gave to a Khilodur household last spring and to no household this spring, and left it there.
 
-Orqazjilaq does not know his son was on the flat. He knows that a dead rider at a Khilodur cutting gives him a feud, and that a feud gives him the western rim. Mirjoltoliz, the dovaq and head of the elder horde, wants no feud and no banner, and suspects the younger horde of wanting both. [Iqodlun Khilodur]{.name data-type="being/npc"}, the Khilodur dovaq, wants her tribe out of the quarrel and into the union before it is decided without them.
+Orqazjilaq does not know his son was on the flat. He knows that a dead rider at a Khilodur cutting gives him a feud, and that a feud gives him the western rim. [[being-mirjoltoliz|Mirjoltoliz Mirjolur]], the dovaq and head of the elder horde, wants no feud and no banner, and suspects the younger horde of wanting both. [[being-iqodlunkhil|Iqodlun Khilodur]], the Khilodur dovaq, wants her tribe out of the quarrel and into the union before it is decided without them.
 
 > [!IMPORTANT]
 > The death is an accident and a lie, and the lie is a frightened boy's, not a plot. Play Orqazdovaq as a young man who could not bring himself to say where he had been, and whose silence has grown into a feud he cannot stop. His father's case is honest, and wrong.
@@ -127,20 +127,20 @@ Read or paraphrase:
 **NPCs and threats.**
 
 - **Iqodlun Khilodur**, the dovaq, a woman in her thirties, the youngest dovaq on the central sands. She says that her tribe killed no one, that her tribe is blamed for everything on the rim, and that a quarrel with the Mirjolur is the quarrel the Khilodur cannot afford.
-- **The lot-keeper**, an old woman who draws the salt-lot each spring. She has the year's lot by heart.
+- **[[being-voghaljilaqkhldr|Voghaljilaq Khilodur]]**, the lot-keeper, a pale, white-haired man who draws the salt-lot each spring. He has the year's lot by heart.
 - **The elders**, who want to stay silent and give the Mirjolur nothing.
 
 **Player choices.**
 
 - _Parley:_ ask for the salt-lot; ask why the Khilodur are said to kill that way.
-- _Cleverness:_ ask the lot-keeper how a drowned man looks. She has pulled cutters out of the brine pans and knows.
+- _Cleverness:_ ask the lot-keeper how a drowned man looks. He has pulled cutters out of the brine pans and knows.
 - _Force or threat:_ carry the younger horde's demand as given. The moot hears it in silence and gives the party a guest's meal before an answer.
 
-**Clues and rewards.** The lot-keeper says the cutting where the body lay fell to no Khilodur household this spring, and nobody of hers has been near it. Asked about a man with brine in him, she says the brine dries white on the skin and fills the mouth like salt, and that the mud of the flat is black. Iqodlun's offer: if the party can show the moot what happened, the Khilodur speak for the party at Qiiso for as long as she is dovaq.
+**Clues and rewards.** The lot-keeper says the cutting where the body lay fell to no Khilodur household this spring, and nobody of the tribe has been near it. Asked about a man with brine in him, he says the brine dries white on the skin and fills the mouth like salt, and that the mud of the flat is black. Iqodlun's offer: if the party can show the moot what happened, the Khilodur speak for the party at Qiiso for as long as she is dovaq.
 
 **Consequences.** The Khilodur refuse the demand. Iqodlun sends two riders north to look for the gathering man's camp, and the elders do not stop her.
 
-**If bypassed, failed or cut short.** A party that never comes to Iqod meets the lot-keeper at the moot in Scene Five, where she says what she knows in front of everyone.
+**If bypassed, failed or cut short.** A party that never comes to Iqod meets the lot-keeper at the moot in Scene Five, where he says what he knows in front of everyone.
 
 ## Scene Three: The Younger Horde's Camp
 
@@ -199,7 +199,7 @@ Read or paraphrase:
 
 **Purpose.** The decision. Bring every faction to one place and make the party choose what is said there.
 
-**Situation.** On the third day the speaker of the Mirjolur, [Kodubeyuk Mirjolur]{.name data-type="being/npc"}, hears the younger horde's case on the rim above the cutting, with Mirjoltoliz and the heads of the three hordes seated and the Khilodur under Iqodlun across the cutting. The gathering man's riders are a dust cloud to the north by noon.
+**Situation.** On the third day the speaker of the Mirjolur, [[being-kodubeyukmrjlr|Kodubeyuk Mirjolur]], hears the younger horde's case on the rim above the cutting, with Mirjoltoliz and the heads of the three hordes seated and the Khilodur under Iqodlun across the cutting. The gathering man's riders are a dust cloud to the north by noon.
 
 **NPCs and threats.**
 

@@ -423,8 +423,8 @@ Each Tanchei serves the summit shrine of one mountain, and through it the domain
 
 ## Plot Hooks
 
-1. [[scenario-prfctrdhll|The Prefect in the Red Hall]]: a shrine Tanchei of [[place-rinjai|Rinjai]] brings a reading of the mountain that favors [[being-henzoshuiwo|Shuiwojai Henzo]]'s claim, and the lord wants to know who paid for it.
-2. [[scenario-rcbfrsnw|Rice Before the Snow]]: the Tanchei of [[place-hojai|Hojai]] are asked what the mountain says about the ash-soil terraces before the carts set out.
+1. [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: a shrine Tanchei of [[place-rinjai|Rinjai]] brings a reading of the mountain that favors [[being-henzoshuiwo|Shuiwojai Henzo]]'s claim, and the lord wants to know who paid for it.
+2. [[scenario-rcbfrsnw|Rice Before the Snow]]{.show}: the Tanchei of [[place-hojai|Hojai]] are asked what the mountain says about the ash-soil terraces before the carts set out.
 3. **The record read aloud.** A domain asks for the mountain record of a disputed year to be read aloud, and two houses send witnesses.
 
 :::secret {title="Whose silver bought the reading"}

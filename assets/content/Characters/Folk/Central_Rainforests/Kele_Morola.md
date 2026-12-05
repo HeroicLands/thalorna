@@ -4,7 +4,7 @@ name: {full: Kele Morola}
 type: being
 subType: npc
 description: "Leader of the Morola, a gorge-folk man who has run the fairest portage in the gorge for a few seasons."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -426,6 +426,6 @@ A salvager answers to the crew's boss and, through the boss, to the factor who p
 
 ## Plot Hooks
 
-1. [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]: salvagers of the river-ports are already in the Drowned Ziggurat, some the ragged survivors of a lost crew and some come in by the back channel with a rope.
+1. [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]{.show}: salvagers of the river-ports are already in the Drowned Ziggurat, some the ragged survivors of a lost crew and some come in by the back channel with a rope.
 2. **Iron for a guide.** A crew bound up the Dark River needs a guide past the landing of the [[affiliation-luwalatribe|Luwala Tribe]] and has iron to pay for one.
 3. **The crew that stayed upriver.** A salvager who came home alone wants a party to tell the factor what happened, so that the factor pays the families of the rest.

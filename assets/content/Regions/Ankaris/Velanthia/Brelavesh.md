@@ -9,6 +9,9 @@ data:
   demonym: null
   lore: []
   parents: [velanthrgn]
+  routes:
+    - {to: velbargerun, bearing: W, mode: boat, days: 3, terrain: [river]}
+    - {to: velriverroad, bearing: NW, mode: land, days: 5, terrain: [plain, road]}
   population: {actual: 20000}
   government: prncdmbrlvsh
   type: city
@@ -62,6 +65,12 @@ The port grew where three trades met: the grain barges of the lowlands, the fur 
 [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]]
 : the princedom whose seat it is
 
+[[place-velbargerun|The Barge Run]]
+: the river passage the grain barges come down by
+
+[[place-velriverroad|The River Road]]
+: the road up the river to the frontier forts
+
 [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]]
 : the houses of its quays
 
@@ -86,5 +95,14 @@ The port grew where three trades met: the grain barges of the lowlands, the fur 
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt
+
+[[scenario-frstshfhrsks|The First Sheaf at Horse Oaks]]{.show}
+: a scenario: the prince's mill-wrights want the oldest oaks of the grove upstream
+
+[[scenario-shrtblrdvsh|A Short Bale at Radavesh]]{.show}
+: a scenario: a boatwoman wants to know why the port paid more for the same pelts
+
+[[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]]{.show}
+: a scenario: a caravan carries a letter under the prince's seal that excuses its toll

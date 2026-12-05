@@ -112,7 +112,7 @@ The Free Captains mean to be on the water when the halls rise at the [[lore-flee
 [[lore-taruzelbetrayal|The Betrayal of the Revolution]]
 : the outlawing that made them
 
-[[scenario-frmnspttn|The Freeman's Petition]]
+[[scenario-frmnspttn|The Freeman's Petition]]{.show}
 : a scenario of the receipts and the Grand Council
 
 # The Truth of the Free Captains {#truth .secret}

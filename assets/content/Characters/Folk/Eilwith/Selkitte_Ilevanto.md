@@ -38,7 +38,7 @@ data:
 # Appearance {#appearance}
 
 Selkitte Ilevanto is a woman of 2,168 years who stands 6'0" tall and is of light build. Her blonde
-hair is braided tight to the head, her eyes are grey, and her fair skin is smooth, with a long pale
+hair is braided tight to the head, her eyes are gray, and her fair skin is smooth, with a long pale
 scar down the outside of her right forearm. She dresses in gray and brown that vanish under the
 trees, and carries a longbow and a quiver of gray-fletched arrows.
 

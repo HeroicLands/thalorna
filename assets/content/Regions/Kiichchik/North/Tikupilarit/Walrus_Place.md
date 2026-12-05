@@ -4,7 +4,7 @@ name: {full: Walrus Place, tiku: [kavrumiq]}
 type: place
 subType: settlement
 description: "Walrus Place: the largest village of the Ice Coast, on a cape above a walrus beach, whose men's house is the greatest on the coast and the birthplace of the Messenger Feast."
-tags: [village, draft]
+tags: [village]
 data:
   culture: tikupilaritclt
   demonym: null
@@ -36,6 +36,10 @@ The speaker of the men's house is the oldest man of the village and the most lis
 
 Kavrumiq hosts more Messenger Feasts than any other village, and guests come to it from the river villages and the islands. It gives walrus hide for boat covers, oil and ivory, and takes dried fish, caribou skins, wood and bird skins in return.
 
+## The Failing or the Quarrel {#present}
+
+Whale Point has not sent its bladders to Kavrumiq's ice hole since the Bladder Feast four winters ago, when the speaker of the men's house said that the Taking was a gift taken and not answered. Kavrumiq hosts more Messenger Feasts than any other village, and every one is held with that silence in the hall. The provider [[being-kavrukuvla|Kavrukuvla]] sits nearest the elders, and the orphans of the village eat from his catch first.
+
 ## See Also {#see-also}
 
 [[affiliation-tikupilarit|Tikupilarit]]
@@ -47,5 +51,5 @@ Kavrumiq hosts more Messenger Feasts than any other village, and guests come to 
 [[place-tikumanikrgn|Ice Coast]]
 : the coast, the ice edge and the islands
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]
+[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
 : a scenario set here

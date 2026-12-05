@@ -3,6 +3,7 @@ shortcode: gargezrulutu
 name: {full: Gar-Gezru'lutu, en: [House of the Red Land, The House of Desert]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Red Land, the Khelathi arcane tradition of fire, drought, storm and plague, whose commonest work keeps people alive on the desert roads."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

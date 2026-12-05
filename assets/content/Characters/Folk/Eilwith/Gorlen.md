@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "670.300"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 6' 0"
+  weight: 185 lbs
+  frame: heavy
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: blue
+    hair_color: greying_brown
+    skin_color: fair
+    complexion: [weathered, ruddy]
+    hair_style: long
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Gorlen travels with a small company in the mail and plaid of the forest clans. He speaks for the company at the trackstones and expects his companions to wait while he finishes.
+Gorlen is a 49-year-old man of 6'0" and heavy build, with weathered, ruddy skin, long brown hair going gray and blue eyes. He travels with a small company in the mail and plaid of the forest clans. He speaks for the company at the trackstones and expects his companions to wait while he finishes.
 
 # Dossier {#dossier}
 
@@ -76,5 +77,5 @@ His daughter seeks a cure for her mother at the hollow. His warriors respect the
 3. The shamans ask travelers to carry an account of the hollow to their gathering.
 
 :::secret {title="The adventure’s truth"}
-Gorlen commissioned the binding of his own clan’s dead to win a feud ten years ago. He knows what Brodet does and conceals his part when he hires the party. He follows them to the cottage with six warriors. The cloth on her loom names him as the first buyer; shamans who hear that evidence cast him out. He pays to recover the cloth and sends warriors after anyone who keeps it. See [[scenario-yearsinoaks|Ten Winters in the Bark]].
+Gorlen commissioned the binding of his own clan’s dead to win a feud ten years ago. He knows what Brodet does and conceals his part when he hires the party. He follows them to the cottage with six warriors. The cloth on her loom names him as the first buyer; shamans who hear that evidence cast him out. He pays to recover the cloth and sends warriors after anyone who keeps it. See [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}.
 :::

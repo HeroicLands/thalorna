@@ -17,7 +17,7 @@ data:
 
 The Northern March is the frontier district of the [[affiliation-byzarianlg|Bizarian League]] on the landward, northern rim of [[place-byzariargn|Bizaria]], where the plateau climbs into rough uplands and descends on their far side into the black-earth grain country of [[place-velanthrgn|Velanthia]]. It is the quietest of the League's three marches and the one the council in [[place-khryshteikhos2|Krusteikhos]] thinks about least—which is the highest compliment a border can be paid. Nothing comes over it that the League does not want, and what the League wants most is grain.
 
-Like the [[place-eastrnmrch|Eastern March]] and [[place-southrnmrch|Southern March]] it is common territory outside any city-state's charter, governed by a lord commissioned by the League council and answerable to it for paying and staffing a small detachment of the joint army, while imperial officers hold the passes, the tariff and the muster in law. The office is styled Lord of the Northern March. It is by custom given to a member of a Krustéikhian house—the capital lies nearest, and its bankers finance the grain trade the March exists to protect—and it is regarded in Krusteikhos as an honorable posting for a younger son rather than a command for a soldier.
+Like the [[place-eastrnmrch|Eastern March]] it is common territory outside any city-state's charter, governed by a lord commissioned by the League council and answerable to it for paying and staffing a small detachment of the joint army, while imperial officers hold the passes, the tariff and the muster in law. The office is styled Lord of the Northern March. It is by custom given to a member of a Krustéikhian house—the capital lies nearest, and its bankers finance the grain trade the March exists to protect—and it is regarded in Krusteikhos as an honorable posting for a younger son rather than a command for a soldier.
 
 ## Geography
 
@@ -39,7 +39,7 @@ The March's relationship to the capital is that of a country estate to a great h
 
 ## Peoples {#peoples}
 
-The uplanders of the Northern March are Bizarian hill-farmers of Helonik stock, worshippers of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the eastern rite, plain-spoken and clannish, with a reputation in the coastal towns and cities for stubbornness and honesty in roughly equal measure. Along the frontier they have intermarried with Velanthian drovers for generations, and the border villages speak a dialect of [[skill-byzarnlng|Bizarian]] thick with Velanthian loanwords. A few small monasteries of the eastern rite stand in the high valleys, chroniclers and hospitallers for the road; the [[affiliation-ashanpnthn|Ashaian shrines]] of the other marches are absent here.
+The uplanders of the Northern March are Bizarian hill-farmers of Helonik stock, worshippers of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the [[affiliation-eastrnrite|Eastern Rite]], plain-spoken and clannish, with a reputation in the coastal towns and cities for stubbornness and honesty in roughly equal measure. Along the frontier they have intermarried with Velanthian drovers for generations, and the border villages speak a dialect of [[skill-byzarnlng|Bizarian]] thick with Velanthian loanwords. A few small monasteries of the eastern rite stand in the high valleys, chroniclers and hospitallers for the road; the [[affiliation-ashanpnthn|Ashaian shrines]] of the other marches are absent here.
 
 ## Economy
 

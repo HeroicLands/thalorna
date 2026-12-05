@@ -74,8 +74,8 @@ Not every House of Bethura holds great estates. The city's lettered Houses suppl
 
 Lámbira works out of Bethura, hiring her tracking, her blade and her Kharessa to the Houses, the Trade-Houses, the cantonal governesses and the agents of the capital itself. In the circles that know of such work she is called the **Hound of Bethura**.
 
-:::secret
-**For the GM:** The Court of the Veil has set Lámbira after Rashira. The roll Rashira carries shows that most of the Purple Warrant's privateers are common criminals, that the Great Houses and the Metrissa profit from the plunder, and that Bethua has been fencing grave-goods robbed from the Khelathi dead. Rashira is making for Au'Khelathu through the [[place-sthmrchsrgn|South Marches]]; Lámbira has been ordered never to read the roll or let Rashira speak.
+:::secret {title="What the roll shows"}
+The Court of the Veil has set Lámbira after Rashira. The roll Rashira carries shows that most of the Purple Warrant's privateers are common criminals, that the Great Houses and the Metrissa profit from the plunder, and that Bethua has been fencing grave-goods robbed from the Khelathi dead. Rashira is making for Au'Khelathu through the [[place-sthmrchsrgn|South Marches]]; Lámbira has been ordered never to read the roll or let Rashira speak.
 :::
 
 ## The Present {#present}
@@ -104,8 +104,8 @@ Bethura rebuilt its treasury and water corps on Khelathi models after the separa
 [[affiliation-bethuanflt|The Bethuan Fleet]]
 : the navy, based in the fortified harbors of the coast
 
-[[scenario-hrvstcntdtwc|A Harvest Counted Twice]]
+[[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}
 : a scenario: the Metrissa wants a count of the realm's grain that both pillars must accept before she chooses
 
-[[scenario-fldthrn|The Flood and the Throne]]
+[[scenario-fldthrn|The Flood and the Throne]]{.show}
 : a campaign frame: a third low flood, renders held back, the succession asked aloud, and the grain of Bethua and the horsemen of Okharis courted by the factions

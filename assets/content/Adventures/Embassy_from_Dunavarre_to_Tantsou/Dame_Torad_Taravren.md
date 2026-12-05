@@ -398,10 +398,10 @@ Secretly despises that crusade, holding it contrary to the true principles of th
 ## Plot Hooks
 
 The warning
-: Torad asks the party to hear the [[affiliation-alndnwrdns|Áelendan Wardens]]’ position directly before anyone acts in the embassy’s name. She has reason to distrust a commission that treats sacred ground as empty country ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+: Torad asks the party to hear the [[affiliation-alndnwrdns|Áelendan Wardens]]’ position directly before anyone acts in the embassy’s name. She has reason to distrust a commission that treats sacred ground as empty country ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 
 The compound gate
-: At [[place-zhowen|Zhowen]], Torad asks the party to receive the chancellery’s clerks at the gate in the ambassador’s name, and to let no paper leave without her word ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+: At [[place-zhowen|Zhowen]], Torad asks the party to receive the chancellery’s clerks at the gate in the ambassador’s name, and to let no paper leave without her word ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 
 The way down
-: At [[place-kwisen|Kwisen]], Torad asks the party to bring the embassy to the place where the escort waits, with the Reach-guide’s leave, and to keep the ambassador from waiting on a thaw ([[scenario-pgrgstrhld|A Page the Register Can Hold]]).
+: At [[place-kwisen|Kwisen]], Torad asks the party to bring the embassy to the place where the escort waits, with the Reach-guide’s leave, and to keep the ambassador from waiting on a thaw ([[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show}).

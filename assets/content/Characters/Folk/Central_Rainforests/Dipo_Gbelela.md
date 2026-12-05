@@ -4,7 +4,7 @@ name: {full: Dipo Gbelela}
 type: being
 subType: npc
 description: "Leader of the Gbelela, a Kubindo man whom the spirit of the great tree answered, with hardwood buyers at his door."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

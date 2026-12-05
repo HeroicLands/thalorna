@@ -4,7 +4,7 @@ name: {full: Selvazhikon Zigakit, en: [Merchant-Prince Selvazhikon Zigakit]}
 type: being
 subType: npc
 description: A wealthy trader in the Bizarian League and father of Agélara Stetes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

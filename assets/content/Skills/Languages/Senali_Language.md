@@ -7918,6 +7918,22 @@ data:
     - {name: The Place of the Smell of Rain, tongue: translation}
     - {name: The Place of the Low Fog, tongue: translation}
     - {name: The Place of Leaves, tongue: translation}
+    - {name: solmerinno, tongue: senali, built: [solmeri, -nno]}
+    - {name: talvenno, tongue: senali, built: [talve, -nno]}
+    - {name: tellakila hummarinto, tongue: senali, built: [tellaki, -la, hummari, -nto]}
+    - {name: ilevatti solmerinto, tongue: senali, built: [ileva, -tti, solmeri, -nto]}
+    - {name: kinsavo tolkunto, tongue: senali, built: [kinsa, -vo, tolku, -nto]}
+    - {name: lonkula lapurinto, tongue: senali, built: [lonku, -la, lapuri, -nto]}
+    - {name: sulmetta kossanto, tongue: senali, built: [sulme, -tta, kossa, -nto]}
+    - {name: olmarnala talvento, tongue: senali, built: [olmarna, -la, talve, -nto]}
+    - {name: ressitti pelvainto, tongue: senali, built: [ressi, -tti, pelvai, -nto]}
+    - {name: lonkutti nurellanto, tongue: senali, built: [lonku, -tti, nurella, -nto]}
+    - {name: talvela sìllente, tongue: senali, built: [talve, -la, sìlle, -nte]}
+    - {name: hwomala liserinto, tongue: senali, built: [hwoma, -la, liseri, -nto]}
+    - {name: Enclave of Solmeristo, tongue: translation}
+    - {name: The Keeper of the Smell of Rain, tongue: translation}
+    - {name: Enclave of Talvesto, tongue: translation}
+    - {name: The Keeper of the Low Fog, tongue: translation}
     - {name: ilevanto, tongue: senali, built: [ileva, -nto]}
   negation: {particle: ahi, mutation: wearing}
   naming: {shapes: [{of: given, syllables: {min: 2, max: 4}}]}

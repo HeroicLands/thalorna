@@ -4,7 +4,7 @@ name: {full: Dumares Rafiros}
 type: being
 subType: npc
 description: "A high-born priest and one of the chief judges of the Temple of Árdavon in Korinthea, famed duelist, tournament champion and founder of the Refuge of Árdavon, with a reputation for eloquence and inexorable judgment."
-tags: [draft, clergy]
+tags: [clergy]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [korinthea2]
-  affiliations: {korinthea: {rank: 4}, ardavon: {rank: 4}}
+  affiliations: {korinthea: {rank: 6, office: High Judge of the Temple}, ardavon: {rank: 4}}
   gender: male
   species: humanflk
   born: 684.164
@@ -411,7 +411,7 @@ His education in the Temple proved transformative. Dumares excelled in theologic
 
 By his early thirties, Dumares had become one of the Temple's chief judges, settling disputes between merchants and nobility alike, and serving as the ceremonial commander of the Temple's guard-knights. His record of judgment was swift and decisive, his duels during honor-trials famous throughout Korinthea. He began to participate in the great tournaments—not merely as a priest seeking martial excellence, but as a fundraiser for the Temple's charity works. That Dumares was invariably victorious in these competitions, and that substantial amounts of tournament prize money made their way into the Temple's coffers, only increased his prestige.
 
-Now at thirty-five, Dumares stands at the apex of secular influence for a priest of his age. He is consulted by the [Council of Korinthea]{.name data-type="affiliation/governmental"} on matters of law and civic honor. He has established the [Refuge of Árdavon]{.name data-type="affiliation"}, an institution purportedly devoted to sheltering refugees and victims of injustice. He is spoken of as the priest who might one day be given the ancient honorary title of Patriarch of the temple, a title no one now holds. His charisma and eloquence are nearly legendary; people listen to him with the attention usually reserved for philosophers and oracles.
+Now at thirty-five, Dumares stands at the apex of secular influence for a priest of his age. He is consulted by the [[affiliation-korinthea|Council of Korinthea]] on matters of law and civic honor. He has established a refuge in the name of [[affiliation-ardavon|Árdavon]], an institution purportedly devoted to sheltering refugees and victims of injustice. He is spoken of as the priest who might one day be given the ancient honorary title of Patriarch of the temple, a title no one now holds. His charisma and eloquence are nearly legendary; people listen to him with the attention usually reserved for philosophers and oracles.
 
 Yet there are cracks in this gleaming facade. Those who work closely with Dumares—his younger priests, the scribes in his chambers, the refuge workers—describe a man of brilliant conviction but limited empathy. He judges the poor harshly, always finding moral failing beneath the surface of material deprivation. He establishes rules in his refuge and pursues them rigidly, content if 80% of his charges emerge "reformed" by his standards, indifferent to those who remain broken. He is capable of extraordinary kindness toward those he considers worthy—fellow nobles, persons of learning, those who share his intellectual framework—and shocking coldness toward those he judges insufficient. The charitable works he champions are real, but they carry an edge of condescension, a sense that those he helps are elevated by his notice rather than elevated by their own inherent worth.
 

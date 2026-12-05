@@ -150,7 +150,7 @@ With my mistress, Júbenos said. Where else would it be?
 
 And the captain went red all the way down into his beard, and went in at the door of House Habines, and found Krenania at her table with her clerk, and said she had his money.
 
-And Krenania looked at him over her tablet. She was a small woman, Krenania, and grey, and she had buried a husband and two daughters and kept three vineyards through a drought, and a northern captain was nothing to her. She said:
+And Krenania looked at him over her tablet. She was a small woman, Krenania, and gray, and she had buried a husband and two daughters and kept three vineyards through a drought, and a northern captain was nothing to her. She said:
 
 I have made no bargain with you, captain. Show me my _kathur_ on it.
 

@@ -4,7 +4,7 @@ name: {full: Shókuma Tribe}
 type: affiliation
 subType: polity
 description: A forest and river tribe of the Okharis that gathers wild honey and beeswax and keeps a tradition of spirit communion.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

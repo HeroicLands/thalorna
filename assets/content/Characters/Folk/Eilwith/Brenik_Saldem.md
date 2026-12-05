@@ -40,7 +40,7 @@ Brenik Saldem is a 29-year-old man of 5'11" and heavy build, with fair, ruddy sk
 
 **Age 29. Smith of Vellik. Wants to make one piece the Khazari would sign.**
 
-Brenik is a smith of [[place-vellick|Vellik]], the smiths' village of [[place-vardainvalleys|the Vardain Valleys]], whose people are the only humans anywhere taught anything of Khazari technique and are forbidden to teach it onward. He makes the tools, wire and fittings that go down the mountain from [[place-vargate|Vargate]] as Vardain work, and some of them are.
+Brenik is a smith of [[place-vellick|Vellik]], the smiths' village of [[place-vardainvalleys|the Vardain Valleys]], whose people are the only humans anywhere taught the Khazari forge craft and are forbidden to teach it onward. He makes the tools, wire and fittings that go down the mountain from [[place-vargate|Vargate]] as Vardain work, and some of them are.
 
 In the autumn a smith from [[place-ashford|Ashford]] came up with the caravan, watched Brenik's forge for a day from the road, and offered him a house, a forge and a fortune to come down and work in the lowlands.
 

@@ -130,7 +130,7 @@ This makes memory a contested field. Two tribes in dispute produce two recitatio
 
 The works the tribes call for most, and quote most:
 
-- [[lore-blackstonesode|The Ode of the Black Stones]] is the ode called for first when the poets contend at Ghavulavad: an empty camp, a night crossing of the Pale Floor, and the boast of a grandfather who killed his last camel for a guest of the tribe at feud with his own.
+- [[lore-blackstonesode|The Ode of the Black Stones]] is the ode called for first when the poets contend at Ghavulavad: an empty camp, a night crossing of the [[place-palefloor|Pale Floor]], and the boast of a grandfather who killed his last camel for a guest of the tribe at feud with his own.
 - [[lore-twomouthsweighing|The Weighing at the Well of Two Mouths]] is the weighing an apprentice learns first at Vazhmavad, where a judging poet hears that one line of a tribe's recitation was made in the cities and strikes it.
 - [[lore-hadushantelling|The Telling of Hadushan the Kinless]] is the northern circuit's winter telling of a man cast out by his own kin, who held a widow's salt against raiders and was claimed at the price of the herd he saved.
 - [[lore-dervunlament|The Lament of Dervun]] is raised at the Festival of the Departed for a brother whose blood was paid in camels, and it keeps the settlement and counts the camels, and asks for nothing.

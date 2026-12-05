@@ -16,50 +16,43 @@ data:
       - level: 0
         title: Struck from the Roll
         description: >-
-          Expelled from the city's register: no charter, no protection, no standing in its courts, and every contract void.
+          Expelled from Krusteikhos's register: no court of the city-state will hear him, and every contract he holds is void.
       - level: 1
         title: Unfree
-        description: Bound in service or debt-bondage, holding neither property nor the right to contract.
+        description: >-
+          Bound in service or in debt to a house, holding no property and no right to contract.
       - level: 2
         title: Resident
         description: >-
-          Dwelling and laboring in the city under its protection, without its freedom or a vote in it.
+          Lives and works in Krusteikhos under its protection, unenrolled, without a vote or the freedom of its markets.
       - level: 3
-        title: Freeman of the City
-        description: Enrolled in the city's register, entitled to trade in its markets and plead in its courts.
+        title: Freeman of Krusteikhos
+        description: >-
+          Enrolled in the city-state's register, trading in its markets and pleading in its courts.
       - level: 4
         title: Guild Master
         description: >-
-          Head of a chartered trade, speaking for it before the Council and answerable for its members' conduct.
+          Head of a chartered trade, who speaks for it before the council and answers for its members' conduct.
       - level: 5
         title: House Factor
         description: >-
-          Managing the affairs of one of the great houses—its warehouses, its ships, its correspondents abroad.
+          Runs a great house's warehouses, ships and agents abroad.
       - level: 6
         title: House Head
-        description: Master of a merchant house, its capital and its name, and an elector of the Council.
+        description: >-
+          Masters a merchant house, its capital and its name, and helps elect the council.
       - level: 7
-        title: Councilor
-        description: Sitting on the Council that governs the city, by weight of the house behind him.
-      - level: 8
-        title: First of the Council
-        description: Presiding over the Council for a term, and holding the city's seal while he does.
+        title: Merchant-Prince
+        description: >-
+          Sits on the council by the weight of his house, in a seat the same families have held for generations.
     offices:
-      First of the Council: >-
-        Presiding officer of the governing council, elected by it for a fixed term and holding the city's seal.
-      Councilor: Member of the governing council, seated by the standing of the house he heads.
-      Chancellor: Keeper of the city's charters, treaties and correspondence.
-      Treasurer: >-
-        Keeper of the city's revenue—its customs, its tolls, and the loans it raises against them.
-      Harbormaster: Warden of the port, its pilots, its wharves and the dues levied on every hull that enters.
-      Master of the Mint: Keeper of the coin struck in the city's name and of the standard it is struck to.
-      Consul Abroad: The city's resident agent in a foreign port, holding its seal for trade disputes there.
-      Captain of the Watch: Commander of the city's guard and of the militia its guilds are bound to raise.
-      Warden of the Weights: >-
-        Inspector of measures, coin and quality in the markets—the office that makes the city's word good.
-      Guild Master: Head of a chartered trade, speaking for it before the Council.
-      Arbitrator: >-
-        Professional settler of disputes between houses under the commercial custom, whose rulings the Council enforces.
+      "First of the Council": "Presiding officer of the council, held by a Merchant-Prince; elected by the council for a fixed term and holding the city-state's seal while he presides."
+      Councilor: "Member of the council, held by a Merchant-Prince, whose seat is weighed by the house behind him."
+      Treasurer: "Keeper of the customs, the tolls and the loans raised against them, held by a Merchant-Prince."
+      Chancellor: "Keeper of the charters, treaties and correspondence on which the city-state's loans rest."
+      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality in the markets; the highest civic honor in the League."
+      "Master of the Mint": "Keeper of the coin Krusteikhos strikes in its own name and of the standard it is struck to."
+      "Captain of the Watch": "Commander of the city guard and of the militia the guilds are bound to raise."
   seat: khryshteikhos2
   population: {actual: 300000}
   territorial_population: {actual: 300000}
@@ -117,19 +110,19 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-Do not mistake the council that meets in [[place-khryshteikhos2|Krusteikhos]] for the council of Krusteikhos. The first belongs to the whole [[affiliation-byzarianlg|Bizarian League]]: it sits in the [Merchant Hall]{.name data-type="place/structure"}, a vast, ornate building that is parliament and exchange at once, and it sets the common tolls and decides the pay of the forts, the joint fleet and army, the three marches and quarrels between city-states. The second belongs to the city-state alone, which governs about 300,000 people from Krusteikhos, the Golden Fortress on the edge of the plateau. Krusteikhos is the wealthiest and most influential of the five seats and the League's capital, because the League's council meets in its hall and its banking houses finance trade across half of [[place-ankrscntnnt|Ankaris]].
+Do not mistake the council that meets in [[place-khryshteikhos2|Krusteikhos]] for the council of Krusteikhos. The first belongs to the whole [[affiliation-byzarianlg|Bizarian League]]: it sits in the [[place-merchanthall|Merchant Hall]], a vast, ornate building that is parliament and exchange at once, and it sets the common tolls and decides the pay of the forts, the joint fleet and army, the three marches and quarrels between city-states. The second belongs to the city-state alone, which governs about 300,000 people from Krusteikhos, the Golden Fortress on the edge of the plateau. Krusteikhos is the wealthiest and most influential of the five seats and the League's capital, because the League's council meets in its hall and its banking houses finance trade across half of [[place-ankrscntnnt|Ankaris]].
 
 ## Who Decides
 
-A council of merchant-princes governs the city-state, and the same families have held their seats for generations. Seats are weighed by the house behind the councillor, so the first thing to learn in Krusteikhos is whose house stands behind whom; politics here is a long exchange of alliances, marriages and loans. The council elects its presiding officer, the First of the Council, for a fixed term, and he holds the city's seal while he presides.
+A council of merchant-princes governs the city-state, and the same families have held their seats for generations. Seats are weighed by the house behind the merchant-prince who holds one, so the first thing to learn in Krusteikhos is whose house stands behind whom; politics here is a long exchange of alliances, marriages and loans. The council elects its presiding officer, the First of the Council, for a fixed term, who holds the city's seal while presiding; [[being-ralenianomis|Ralenia Nomismakit]] holds the office.
 
-The offices are the ones every League city-state keeps, and in a city of bankers three of them matter to anyone doing business. The Treasurer keeps the customs, the tolls and the loans raised against them. The Chancellor keeps the charters, treaties and correspondence on which those loans rest. The Warden of the Weights inspects measures, coin and quality in the markets, and his is the office that makes the city's word good.
+The offices follow the banks, and in a city of bankers three of them matter to anyone doing business. The Treasurer keeps the customs, the tolls and the loans raised against them. The Chancellor keeps the charters, treaties and correspondence on which those loans rest. The Warden of the Weights inspects measures, coin and quality in the markets, and his is the office that makes the city's word good. The Master of the Mint keeps the coin Krusteikhos strikes in its own name, and the Captain of the Watch commands the city guard and the militia the guilds are bound to raise.
 
 ## Standing
 
 Standing in Krusteikhos runs outward from the city's register. Say a porter has worked the Merchant Hall's loading yards for twenty years without being enrolled: he is a resident, so the city protects him and does not count him, and he has no vote and no freedom of its markets. Enrolled, he would be a freeman, who trades in the markets and pleads in the courts. Below the resident are the unfree, bound by service or debt with no property and no right to contract, and below them the man struck from the roll, whose contracts are void and whom no court will hear.
 
-Above the freeman the rungs are earned by weight. A guild master speaks for a chartered trade before the council. A house factor runs a great house's warehouses, ships and agents abroad. A house head masters the house's capital and its name and helps elect the council. A councillor sits by the weight of his house, and the First of the Council presides over them all.
+Above the freeman the rungs are earned by weight. A guild master speaks for a chartered trade before the council. A house factor runs a great house's warehouses, ships and agents abroad. A house head masters the house's capital and its name and helps elect the council. A merchant-prince sits on the council by the weight of his house, and the First of the Council presides over them all.
 
 ## Relations
 

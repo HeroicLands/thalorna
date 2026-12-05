@@ -6,11 +6,10 @@ subType: site
 description: "The Grukar nest on a lake of black water deep in the western marsh of Skathengrund, the Drowned Country, east of Skathak, where the fur hunters of the margin see reed smoke rise."
 tags: [site, marsh, lake]
 data:
-  pack: gm-journals
   demonym: null
   lore: [grukarfolk]
   parents: [skathengrund, grkrhlmrgn]
-  population: {actual: null}
+  population: {actual: 450}
   packFolder: grukarholm
 ---
 

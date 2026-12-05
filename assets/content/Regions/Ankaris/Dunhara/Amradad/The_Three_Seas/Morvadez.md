@@ -26,6 +26,4 @@ data:
 
 Camel trains coming in from the [[place-khzryndsrtrgn|Khazrin]] pay their toll here and buy water, fodder and fresh beasts, and Khazrin horses, felt and hides are sold on the shore market. The town's grain comes east by caravan from [[place-dorvakhend|Dorvakhend]], its meat from the herders, and its fish from [[place-lemazakhend|Lemazakhend]] across the bay. The Shebarader pays its garrison, the largest in the Three Seas.
 
-## The Present {#present}
-
 Khazrin steppe bands raid the trains on the last days before the town and the flocks beyond its walls, and [[affiliation-blackflame|Black Flame]] warbands cross the border at the sea in summer. The _tagemader_ holds the road for a day's ride out and no farther, and a caravan-master who hires a Khazrin escort beyond that pays twice.

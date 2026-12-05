@@ -424,7 +424,7 @@ He wants a workshop with a name in the city and an apprentice to leave it to, an
 
 ### Strengths
 
-He is a fine carver and joiner, a good smith of small fittings, a careful draughtsman and a sharp-eyed worker who notices a crooked line at forty paces.
+He is a fine carver and joiner, a good smith of small fittings, a careful draftsman and a sharp-eyed worker who notices a crooked line at forty paces.
 
 ### Weaknesses
 

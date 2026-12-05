@@ -14,7 +14,7 @@ data:
   governance:
     model: meritocracy
     summary: >-
-      Walled steads of a few households, each under its stead-head. Each autumn the fighters of the steads swear to one War-Leader for the year's raiding, and the Grey Heads keep the count of what the lowlands owe.
+      Walled steads of a few households, each under its stead-head. Each autumn the fighters of the steads swear to one War-Leader for the year's raiding, and the Gray Heads keep the count of what the lowlands owe.
     ranks:
       - level: 0
         title: Uncounted
@@ -33,7 +33,7 @@ data:
         Sworn to by the spears at the autumn fire for one year's raiding, and sworn to again only if the year went well.
       Stead-Head: >-
         Rules a stead and its households, keeps its stores and answers at the autumn fire for its spears.
-      Grey Head: >-
+      Gray Head: >-
         One of the old of the steads, who keep the count of deaths owed and recite it at the autumn fire.
   seat: thornwold
   population: {actual: 9000}
@@ -79,6 +79,66 @@ data:
       population: {actual: 40}
       market: subsistence
       notes: "Pig stead. A stead near the old rampart of Gorsering, whose stead-head is burning the copses round the Grukar nest that takes its pigs."
+    - settlement: Dumrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 55}
+      market: subsistence
+      notes: "Count stead. A stead on the highest ridge, an hour's walk from the ring of banks where the count is recited at the autumn fire."
+    - settlement: Lugrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 20}
+      market: subsistence
+      notes: "Small stead. Three households behind a rampart on the northern ridges, above the south-western shore of Lake Eilìssa."
+    - settlement: Slagrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 50}
+      market: subsistence
+      notes: "Spear stead. A stead on the eastern ridges above Seirasto's northern edge, from which the spears ride east to Dúnavarre's western estates."
+    - settlement: Nokrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 45}
+      market: subsistence
+      notes: "Night stead. A stead on the north-western ridges above the bog, which keeps a fire-watch every night against the Grukar of Aldermire."
+    - settlement: Krosrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 40}
+      market: subsistence
+      notes: "Raid stead. A stead on the western ridges nearest the Central Highlands, set among oak folds with good grazing."
+    - settlement: Ardelrad
+      polity: affiliation-durrask
+      location: place-thornwold
+      type: hamlet
+      fortification: walled
+      stronghold: null
+      holder: "The stead"
+      population: {actual: 35}
+      market: subsistence
+      notes: "Deer stead. A stead in the southern folds near Seirasto's edge, which hunts the oakwoods and takes nothing from the forest beyond them."
   economy: []
   lore: [humanflk]
   parents: []
@@ -101,7 +161,7 @@ Each stead is ruled by its **stead-head**, who keeps its stores and its spears. 
 
 The War-Leader is [[being-kadrum|Kadrum]], sworn at the autumn fire of 719 for the third year running, which few War-Leaders reach.
 
-The **Grey Heads**, the old of the steads, keep **the count**: every Durrask killed by a lowlander, by name, by stead and by the realm that owes the death. They recite it at the autumn fire, and a death comes off the count only when a death of that realm's people is set against it. The realms answer raids with hangings and burnings, each answer adds to the count, and the count has never stood at nothing.
+The **Gray Heads**, the old of the steads, keep **the count**: every Durrask killed by a lowlander, by name, by stead and by the realm that owes the death. They recite it at the autumn fire, and a death comes off the count only when a death of that realm's people is set against it. The realms answer raids with hangings and burnings, each answer adds to the count, and the count has never stood at nothing.
 
 ## Range, Wells and Grounds {#range}
 
@@ -117,7 +177,7 @@ The Thornwold is gorse and thorn on the ridges, oak in the folds and bog in the 
 
 ## History {#history}
 
-The Durrask descend from Peshtar clans who went south into the Thornwold, and through them from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kingshollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Grey Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
+The Durrask descend from Peshtar clans who went south into the Thornwold, and through them from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kingshollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Gray Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
 
 Kadrum was first sworn War-Leader at the autumn fire of 717.
 
@@ -125,13 +185,13 @@ Kadrum was first sworn War-Leader at the autumn fire of 717.
 
 Kadrum's spears are raiding all three realms at once.
 
-- **Aldorath: the shore mills.** In the autumn of 719 Kadrum's raiders burned a mill on Aldorath's shore of Lake Eilìssa, a morning's ride from [[place-dunmere|Dunmere]], and drove off the plough-oxen of three manors. The barons of the shore have asked the king for men, and the king's men are on the Wiindmarch, short already.
-- **Dúnavarre: the five hanged men.** Knights of the Order of the Just Blade took five Durrask raiders on a western estate in the summer and hanged them at the roadside. The Grey Heads have entered five deaths against Dúnavarre, and Kadrum's spears have raided the western estates twice this winter.
+- **Aldorath: the shore mills.** In the autumn of 719 Kadrum's raiders burned a mill on Aldorath's shore of Lake Eilìssa, a morning's ride from [[place-dunmere|Dunmere]], and drove off the plow-oxen of three manors. The barons of the shore have asked the king for men, and the king's men are on the Wiindmarch, short already.
+- **Dúnavarre: the five hanged men.** Knights of the Order of the Just Blade took five Durrask raiders on a western estate in the summer and hanged them at the roadside. The Gray Heads have entered five deaths against Dúnavarre, and Kadrum's spears have raided the western estates twice this winter.
 - **Ondareth: the mares.** In the summer of 719 the Durrask drove forty brood mares off the southern grazing of [[place-cntrlhghlnds|the Central Highlands]], and the herdsmen who rode after them killed Kadrum's brother at a ford. The Senate's levy has taken the Highlands' young men north to the frontier, and the southern breeders say there is no one left to ride after the next raid.
 
 ## The Gathering Place {#gathering-place}
 
-The steads gather each autumn at the largest of the hill ramparts, a ring of earth banks on the Thornwold's highest ridge, around a fire that is lit at dusk and kept until the count has been recited. The spears swear to the War-Leader there, and the Grey Heads recite the count by the firelight.
+The steads gather each autumn at the largest of the hill ramparts, a ring of earth banks on the Thornwold's highest ridge, around a fire that is lit at dusk and kept until the count has been recited. The spears swear to the War-Leader there, and the Gray Heads recite the count by the firelight.
 
 ## The Names of the People
 
@@ -139,7 +199,7 @@ The Durrask speak the hardest way of [[skill-peshtarilng|Peshtari]], and no [[sk
 
 ## Hooks {#hooks}
 
-- **The count.** A Grey Head will take a stranger to the autumn fire to hear the count, and will name what any one death on it would cost to settle.
+- **The count.** A Gray Head will take a stranger to the autumn fire to hear the count, and will name what any one death on it would cost to settle.
 - **The mares.** A Stoniford breeder pays for the return of her brood mares and does not mind who she pays.
 - **The brother.** Kadrum wants the names of the herdsmen who killed his brother at the ford, and he knows they are on the southern grazing still.
 

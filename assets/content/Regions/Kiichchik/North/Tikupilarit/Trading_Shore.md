@@ -4,7 +4,7 @@ name: {full: Trading Shore, tiku: [simi manik]}
 type: place
 subType: settlement
 description: "Trading Shore: the southernmost village of the Ice Coast, where the Cedar People land every midsummer to trade, and where the watch on the headland looks for their war canoes."
-tags: [village, draft]
+tags: [village]
 data:
   culture: tikupilaritclt
   demonym: null
@@ -29,6 +29,10 @@ Every midsummer the [[affiliation-kelwanuk|Cedar People]] come north in a few la
 ## The Watch
 
 Every few years the canoes that come north carry warriors instead of goods, and they land at night to take slaves. Trading Shore is the only village on the coast that still keeps armor (_salaq_) of bone and ivory plates in use, and every man of the village owns a set and a sinew-backed bow. When the watcher sees canoes that do not come to the beach in daylight, the women and children go inland across the tundra to a camp among the lakes, and the men put on the armor. The last raid took nine people, a dozen winters ago. Two of them were ransomed at the next midsummer trade for ivory, and the village still speaks of the other seven by name, and has not given those names to any child.
+
+## The Failing or the Quarrel {#present}
+
+Trading Shore is the village the Cedar People reach first and the one their war canoes can reach first. Every midsummer the trade is done in three days with neither side sleeping in the other's camp, and every few years the canoes that come north carry warriors. The last raid was a dozen winters ago, and the watcher still looks at every canoe that does not come to the beach by daylight. Seven of the nine taken then are still spoken of by name and given to no child.
 
 ## See Also {#see-also}
 

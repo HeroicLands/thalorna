@@ -53,7 +53,7 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: "The chief temple of Thuba'i"
+      holder: affiliation-thubai
       population: {actual: 2300}
       market: local
       notes: "Sweet Estate. An estate-town of the palm country, on the estates of the chief temple of Thuba'i, which dries and presses the dates of its groves for the sweet wine."
@@ -63,7 +63,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Thuba'i"
+      holder: affiliation-thubai
       population: {actual: 540}
       market: local
       notes: "Rope Place. A village of palm-climbers on the temple's palm estates, who go up the trunks on a loop of rope to cut the clusters."

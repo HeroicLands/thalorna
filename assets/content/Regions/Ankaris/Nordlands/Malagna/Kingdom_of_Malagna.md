@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy in which the shipyards of Gnarthborg weigh as much as the levy, and the law reaches the farms through Málstead.
     ranks:
       - level: 0
         title: Niding
@@ -54,6 +54,8 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
@@ -68,9 +70,9 @@ data:
         Court poet, whose verse is the realm's memory and whose praise or scorn makes reputations; the standing behind the post belongs to the Skalds' Circle.
       Hirvman: >-
         Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi.
-      Landvordur: The king's reeve in a district, collecting his dues and holding his courts.
-      Skipstjori: Master of a ship, commanding her crew at sea and answering for her in the levy.
-      Harbor-reeve: Keeper of a haven, collecting its tolls and adjudicating disputes on its wharves.
+      Landvordur: The king's reeve in a district, collecting his dues and holding his courts, at Málstead's marked stone among them.
+      Skipstjori: Master of a ship from the Gnarthborg yards, commanding her crew at sea and answering for her in the levy.
+      Harbor-reeve: Keeper of a haven, collecting its tolls and brokering disputes with foreign factors on its wharves.
   seat: gnarthborg
   population: {actual: 340000}
   territorial_population: {actual: 340000}
@@ -138,6 +140,12 @@ Malagna strikes no coin. Where a deal is made in money, the money is [[lore-vylr
 The question of Malagna is who follows [[being-knghlrthni|King Hlurthann III]]. He is aging and has no acclaimed heir, the ting will choose among the [Hlurthidrok]{.name data-type="affiliation/lineage"} when he dies, and the [[affiliation-grimvar|Grimvar]] and the [[affiliation-hrafanvar|Hrafanvar]] each mean to be the clan whose candidate it chooses. The Málstead wergild still divides them, and the Grimvar's keeping of [[miscgear-crwnwyrm|the Crown of the Wyrm]] in the howe at [[place-braldheim|Braldheim]] feeds the argument.
 
 Meanwhile the ships go west. The yards at [[place-gnarthborg|Gnarthborg]] work for buyers from Élavendre, Eilwìth and Kalipsa and keep their hulls' lines to themselves, and the king does not try to rule Gnarthborg the way he rules the rest of the kingdom, because a crown that leans on one clan's yards risks a strike it cannot compel. The merchant households of the port towns keep standing arrangements with foreign traders. In the farms, disputes are heard at the marked stone in [[place-malstead|Málstead]] before whichever Lawspeaker is riding circuit, and Nordheim stays the sister kingdom Malagna competes with for leadership of the Nordmen.
+
+## History {#history}
+
+Malagna acclaimed its first king in the generation of the acclamations, around 260 to 290, and its king sat on [[place-domsey|Domsei]] in 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). From 420 to 471 the kingdom fought Nordheim for the first place in the north, and in 466 King Gnirthorv took his host across the frozen lake of [[place-skalfvatan|Skalfvatan]] and went through the ice with about eleven hundred men. His younger son's line, the Hlurthidrok, takes its name from Hlurthann I, who reigned from about 480 to 523 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]).
+
+From 519 the yards at [[place-gnarthborg|Gnarthborg]] built the hulls of the fleets that went south for eleven years ([[lore-southrnfleets|The Southern Fleets]]). About 645, in the reign of Gnaldrorv, a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg yard, and the quarrel that followed split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]). Hlurthann III has held the crown since about 686.
 
 ## See Also
 

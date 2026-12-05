@@ -4,7 +4,7 @@ name: {full: Khelosufu, khel: [khelo]}
 type: being
 subType: npc
 description: "A rival who feels the sting of public criticism and returns it where he can do most damage"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

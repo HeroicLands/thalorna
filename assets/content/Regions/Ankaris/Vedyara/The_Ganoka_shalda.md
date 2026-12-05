@@ -34,6 +34,10 @@ A day moves a [Mahva-Melka]{.name data-type="lore/gathering"}, a Weighing and a 
 
 Anybody may stand in the hall and listen, and the college charges nothing for it. A graduate gives a newcomer the same advice: "Come to the morning sitting, stand at the wall and say nothing. By noon you will know whether you can follow the tables, and nobody will have asked what you are." To hold a slate a candidate is examined on the tables in open hall by a board that publishes the question and the answer together. Nothing in the building is held by birth. That is the one thing about the place every orthodox temple in Vedyara finds difficult, and it is tolerated because the tables are correct and because the crown that houses the college needs them to be.
 
+## The Present {#present}
+
+The college computes the turn of the year, and its answer differs by a day from the one the orthodox priesthood sights and announces from [[place-surtatempl|the Surta temple]]. A day moves a [Mahva-Melka]{.name data-type="lore/gathering"}, a Weighing and a coronation, so each court in [[place-vedyarargn|Vedyara]] chooses which it keeps: most keep the temple's, and every **Koshadyoksha** keeps both and reconciles them quietly. The college does not campaign. It publishes annually, with the working. It sells the tide tables for the bar at [[place-chandrmukha|the Moon-Mouth]] to the pilots' shrena, and these are its steadiest revenue. It also computes the eclipse tables, the hour and day of the civil year, the date of a [Weighing]{.name data-type="lore/custom"}, and the accounts of about forty courts, kept by graduates who send their difficult questions back. Anybody may stand in the hall and listen without charge, and the slates are held by examination and never by birth.
+
 ## See Also {#see-also}
 
 [[place-chendrapur2|Chendrapur]]

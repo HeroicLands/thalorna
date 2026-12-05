@@ -4,7 +4,7 @@ name: {full: Zhíkande Tribe}
 type: affiliation
 subType: polity
 description: A river tribe of the Okharis that grows flax and weaves linen.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

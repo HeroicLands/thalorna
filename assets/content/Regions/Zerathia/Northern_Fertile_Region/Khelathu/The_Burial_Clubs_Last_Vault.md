@@ -3,8 +3,8 @@ shortcode: clublstvlt
 name: {full: The Burial Club's Last Vault, en: [The Quarrymen's Vault]}
 type: place
 subType: site
-description: "A rock-cut common tomb in the dry margin west of the river, where a quarrymen's burial club sealed its dead without a word of the rite, and where a struck Lekhau now works them at night."
-tags: [draft, vault, undead, necropolis]
+description: "A rock-cut common tomb in the dry margin west of the river, where a quarrymen's burial club sealed its dead without a word of the rite, and where the dead now haul stone at night."
+tags: [vault, undead, necropolis]
 data:
   demonym: null
   lore: []
@@ -30,9 +30,11 @@ That is the vault. The Khelathi poor have no dread greater than this one, and [[
 
 The gallery is worked at night. Quarrymen who have been dead for years haul cut stone down the passage on sledges, set it, dress it and go back for more, in rows, in silence, at the pace of a work-song nobody sings. At the first gray of morning they stop where they stand and do not move until dusk.
 
+:::secret {title="Who works them"}
 They are driven by a struck Lekhau, [Qeltzin]{.name data-type="being/npc"}, once of [[affiliation-garqeltnu|Gar-Qelt'nu]], the House of the Body. His working carries that House's marks for the made body, the [[affiliation-garithnetau|Gar-Ithnetáu]] sign for the waking, and the seal-mark of [[affiliation-garqarquzu|Gar-Qar'kuzu]] on the walled door, all cut in a hand that is good and getting worse. The House struck his name from its roll and could not strike the marks from his head.
 
 The dead are [[being-damut|damutu]] after a fashion, but they were bound without their Names, and the rite that binds a made servant relies on a Name to hold the thing together. Where the Name should be there is a gap, and [[lore-theshadow|the Shadow]] fills gaps. A dead quarryman a season into this work is less a man than he was, and a season after that he is not a man at all. The temples count a place where the unspoken dead lie as a blood-field of the thin kind, a _zelalgit_, the Devourer's place. Zel-Qedlu is becoming one.
+:::
 
 ## Who Knows of It and What They Say
 
@@ -72,5 +74,5 @@ The valley's guard, the [[affiliation-meglai|Meglai]], patrol only the river and
 [[place-zulaten|Zulaten]]
 : the realm the club's dead never reached
 
-[[scenario-clublstvltadv|The Unwritten Vault]]
+[[scenario-clublstvltadv|The Unwritten Vault]]{.show}
 : the adventure set here

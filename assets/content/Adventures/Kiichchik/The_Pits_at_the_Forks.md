@@ -4,14 +4,22 @@ name: {full: The Pits at the Forks}
 type: scenario
 subType: adventure
 description: "The bands are coming in to the river villages for the autumn trading, the Forks means to shut its cache pits against the Coyote band whose raid brought the One Fire down on it, and the keeper of the Corn Pipe has one answer to give that both sides must live under."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [henushewan, tansheyawa, watotenlargn, tenlayargn]
-  cast: [shewantiyu, hetanwinte, kohanipo, kanwewiwe, moshentiyu, keshunwinte]
+  cast:
+    - shewantiyu
+    - hetanwinte
+    - kohanipo
+    - kanwewiwe
+    - moshentiyu
+    - keshunwinte
+    - cytbndwrrr
+    - onefirewrrr
   factions: [tenlaya, tokchiaska]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [courtier, infiltrator, skirmisher, commoner]}
   packFolder: adventures
 ---
 
@@ -74,9 +82,9 @@ The Forks on a gray morning, smoke rising from the earth lodges that still stand
 
 **Purpose.** The band, and what its war leader wants.
 
-**Situation.** The Coyote band's camp on the grass, a few days out from the river, its lodges painted and its warriors' shields marked with coyotes. The robe of [Kanwesawi]{.name data-type="being/npc"}, with the hole in it, hangs in the war leader's lodge.
+**Situation.** The Coyote band's camp on the grass, a few days out from the river, its lodges painted and its warriors' shields marked with coyotes. The robe of [Kanwesawi]{.name data-type="being/npc"}, Kanwewiwe's mother's brother, killed at the Red Quarry by a One Fire noble, hangs in the war leader's lodge with the hole in it.
 
-**NPCs.** Kanwewiwe, tall, scarred and proud. The band's women, who will need corn whatever the men say.
+**NPCs.** Kanwewiwe, tall, scarred and proud. The band's women, who will need corn whatever the men say. Use [[being-cytbndwrrr|Warrior of the Coyote Band]] for Kanwewiwe's warriors, and [[being-onefirewrrr|Warrior of the One Fire]] for the One Fire's warriors met by a party that goes east with him.
 
 **Player choices.** Carry Hetanwinte's word to the band, ask Kanwewiwe to fetch the thirty-one, or ask the women what the band will do without the Forks' corn.
 
@@ -100,7 +108,7 @@ The Forks on a gray morning, smoke rising from the earth lodges that still stand
 
 **Consequences.** An answer the party proposes that both sides can accept, a payment from the Coyote band to the Forks under the pipe, a share of the corn held back until the band has given robes for the burned lodges, or a fetching of the captives with the bands' consent, becomes Kohanipo's answer if he judges it binds both.
 
-**If bypassed.** Kohanipo answers on what the runners told him.
+**If bypassed.** Kohanipo answers late, on what the runners told him, and his answer satisfies neither side.
 
 ### Scene Four: The Trading
 
@@ -108,11 +116,11 @@ The Forks on a gray morning, smoke rising from the earth lodges that still stand
 
 **Situation.** The trading ground below the Forks on the opening day, with the bands camped round it and the pits still closed.
 
-**NPCs.** Every lodge owner of the Forks, every band's speaker, Kanwewiwe and his warriors. [[being-keshunwinte|Keshunwinte]] of the Cairn band, whom the bands name when they say what a man should be, who has already given his robes away.
+**NPCs.** Every lodge owner of the Forks, every band's speaker, Kanwewiwe and his warriors. [[being-keshunwinte|Keshunwinte]] of the Cairn band, come down from the gathering below Thunder Cliff, whom the bands name when they say what a man should be, who has already given his robes away.
 
 **Player choices.** Stand as witnesses, carry Kohanipo's answer, or step between the Coyote warriors and the pits.
 
-**Clues and rewards.** Keshunwinte offers the Forks robes of his own on the Coyote band's behalf, which is a gift nobody can refuse without shame and nobody can accept without owing.
+**Clues and rewards.** Keshunwinte has no robes left, and offers the Forks his own hands on the burned lodges and his share of the next hunt on the Coyote band's behalf, which is a gift nobody can refuse without shame and nobody can accept without owing.
 
 **Consequences.** If the pipe is smoked under terms Kohanipo has made his answer, the pits open on those terms: the Coyote band pays the Forks under the pipe, or gives robes for the burned lodges before it receives its full share, or goes east with the bands' consent to fetch the captives. If the pipe is smoked and the pits opened to every band with no terms agreed, the Forks has given up its demand and its taken people stay in the east. If the pits stay shut against the Coyote band, the other bands watch and decide whether the pipe still binds them.
 
@@ -124,7 +132,7 @@ Kohanipo answers late, and his answer satisfies neither side. The Forks keeps it
 
 ## Aftermath {#aftermath}
 
-A party that found an answer both sides accepted has done the Corn Pipe a service the bundle keepers remember for a generation. One that rode east with Kanwewiwe may bring some of the thirty-one home, and the Forks will feed it for life, and the One Fire's western towns will know its faces.
+A party that found an answer both sides accepted has done the Corn Pipe a service the bundle keepers remember for a generation. One that went east with Kanwewiwe may bring some of the thirty-one home, and the Forks will feed it for life, and the One Fire's western towns will know its faces.
 
 If the pipe failed at the Forks, every village on the river trades a little more warily the next autumn, and the bands count which villages opened their pits.
 

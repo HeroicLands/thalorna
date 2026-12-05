@@ -41,7 +41,7 @@ data:
 
 # Appearance {#appearance}
 
-Harwin Greimore is a 60-year-old man of 5'8" and heavy build, with light, ruddy skin, white hair cut close and grey eyes in a heavy face. He wears the bordered mantle wherever he goes, a gold ring on every finger of his right hand, and walks with a cane he leans on only in the chamber.
+Harwin Greimore is a 60-year-old man of 5'8" and heavy build, with light, ruddy skin, white hair cut close and gray eyes in a heavy face. He wears the bordered mantle wherever he goes, a gold ring on every finger of his right hand, and walks with a cane he leans on only in the chamber.
 
 # Dossier {#dossier}
 

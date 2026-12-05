@@ -66,5 +66,5 @@ The Synod's posts stand on the paths from the estates, and the Order's patrols k
 [[lore-bloodfield|Blood-fields]]
 : what a blood-field is and what ends one
 
-[[scenario-seilvririte|Three Nights for the Hushwood]]
+[[scenario-seilvririte|Three Nights for the Hushwood]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood

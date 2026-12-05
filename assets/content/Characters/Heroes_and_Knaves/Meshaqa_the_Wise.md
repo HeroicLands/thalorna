@@ -19,6 +19,12 @@ data:
   packFolder: regkhhk
 ---
 
+# Appearance {#appearance}
+
+Meshaqa the Wise was a hard woman who lived to an extraordinary age and went out with the caravans until the last season her legs would carry her.
+
+# Dossier {#dossier}
+
 Meshaqa the Wise was an apothecary of [[place-anlaghzetun|Anlagh-Zetun]] who served the city's poor for decades and died at an extraordinary age. She was also, for as long as her legs would carry her, a caravan head scout—a hard woman who ranged as far as the [[place-nrdlndsrgn|Nordlands]] and taught wild-country craft to the porters and guards who showed a gift for it. Two of the most capable people in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] call her their teacher—[[being-shegasrethmg|Shegas Retha'Mogau]], who inherited her shop, and [[being-lintazuzerkt|Linta Zu'Zereketu]], who learned the road from her—and each of them knew a different half of her. She is dead.
 
 ## The Shop

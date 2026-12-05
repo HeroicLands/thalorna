@@ -4,7 +4,7 @@ name: {full: Wámbuchi Tribe}
 type: affiliation
 subType: polity
 description: A farming tribe of the Okharis plains that grows barley and sorghum.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null

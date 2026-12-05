@@ -55,6 +55,10 @@ The coast trades with itself first: grease, dried salmon, cedar boxes, blankets 
 
 To the north, beyond the last villages, the [[affiliation-tikupilarit|Ice-Edge People]] of the [[place-tikumanikrgn|Ice Coast]] trade ivory and the furs of animals unknown farther south, and bone carved in their own style, for cedar boxes and grease.
 
+## Current Situation {#present}
+
+The coast holds three countries, and the argument over slavery and war canoes runs through all of them. The Long Inlets, the Outer Beaches and the Outer Islands each hold their houses in their own villages, and the notes on each country carry what is in dispute there.
+
 ## See Also {#see-also}
 
 [[affiliation-kelwanuk|Kelwanuk]]
@@ -75,5 +79,5 @@ To the north, beyond the last villages, the [[affiliation-tikupilarit|Ice-Edge P
 [[place-yatsalargn|Outer Islands]]
 : the great islands across the strait
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

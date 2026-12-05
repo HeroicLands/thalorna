@@ -62,7 +62,7 @@ A _vrellvoll_, one of the [[lore-bloodfield|Blood-fields]], is ground where hund
 
 ## At the Table
 
-The Jel-Ride is lore, not a foe, and it has no game statistics. A party meets its signs and its consequences: the wind rising at Jel, a voice calling a name from outside, someone found frozen at dawn, someone back after years with no memory of them. The Ride carries no lanterns: in [[lore-storalddraskborg|Storald of Draskborg]] a gate-man takes lights on the winter ice for the Ride, and [Nalthvir]{.name data-type="being/npc"}, who has the keeping of [[place-driskborg|Draskborg]], answers that it carries none. An adventure uses it as a consequence: when the party fails in [[scenario-drownedhallthrld|The Oarsmen of the Lowest Ebb]], the Ride has more riders than the coast can name.
+The Jel-Ride is lore, not a foe, and it has no game statistics. A party meets its signs and its consequences: the wind rising at Jel, a voice calling a name from outside, someone found frozen at dawn, someone back after years with no memory of them. The Ride carries no lanterns: in [[lore-storalddraskborg|Storald of Draskborg]] a gate-man takes lights on the winter ice for the Ride, and [Nalthvir]{.name data-type="being/npc"}, who has the keeping of [[place-driskborg|Draskborg]], answers that it carries none. An adventure uses it as a consequence: when the party fails in [[scenario-drownedhallthrld|The Oarsmen of the Lowest Ebb]]{.show}, the Ride has more riders than the coast can name.
 
 ## See Also {#see-also}
 

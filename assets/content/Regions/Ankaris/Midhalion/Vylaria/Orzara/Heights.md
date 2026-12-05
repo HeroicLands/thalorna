@@ -83,13 +83,13 @@ The Heights fear a proscription, and the old Orzas, [[being-zrmlshlrkls|Zarmelas
 [[place-sixhillsvyl|Six Hills]]
 : the hills of the city
 
-[[scenario-hlfwrdshrt|Half a Ward Short]]
+[[scenario-hlfwrdshrt|Half a Ward Short]]{.show}
 : a scenario set here
 
-[[scenario-prmsndcoin|The Promise and the Coin]]
+[[scenario-prmsndcoin|The Promise and the Coin]]{.show}
 : a scenario set here
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
 # The Truth of the Heights {#truth .secret}

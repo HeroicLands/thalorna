@@ -4,7 +4,7 @@ name: {full: Baobab Spirit, en: [The Baobab Guide, Baobab of the Lobwezi]}
 type: lore
 subType: spirit
 description: "The baobab-guide of the Lobwezi as a being—rooted, immensely patient, and the only one of the five that can be visited."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 

@@ -4,7 +4,7 @@ name: {full: The Testimony of Rísakos}
 type: lore
 subType: literature
 description: "The dying testimony of a digger of the tunnel-wells, spoken to a priest of Sélmoros and kept under his own name, which the Order of the Waters reads aloud at the head of every new mother-well before the first spade goes in: the men from the delta, the lamp line, water stolen for his mother's field, a blow struck in a tunnel, the crack in the third shaft of the Sehela line that he did not report and the two men it killed, the wish he never said, the water coming out into Sehela's fields, his daughter in the Order, what he asks of the House that answers for him, and the note the engineer-priestess added to it."
-tags: [draft, bethua]
+tags: [bethua]
 data:
   culture: bethuanclt
   packFolder: settinglore

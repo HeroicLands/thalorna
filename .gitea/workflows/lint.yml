@@ -263,6 +263,11 @@ jobs:
               if: ${{ !cancelled() }}
               run: npm run lint:coverage
 
+            # Kalihara's names and mechanism-free vocabulary.
+            - name: Check Kalihara guards
+              if: ${{ !cancelled() }}
+              run: npm run lint:kalihara
+
             # The tree's own guards, the deployment headers among them. Two
             # pull requests that pass alone can fail together, and this catches
             # that before merge.

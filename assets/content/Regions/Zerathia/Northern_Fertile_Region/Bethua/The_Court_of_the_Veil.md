@@ -32,6 +32,11 @@ data:
         title: Metrissa
         description: >-
           The Veiled Mother, Queen and High Priestess of Bethua.
+    offices:
+      Metrissa: >-
+        The sovereign, whose word is the law of the realm and whose household the court is. Held at the rank of Metrissa.
+      Archivist: >-
+        Keeps the genealogies on which every House's standing rests.
   seat: bethura
   population: {actual: null}
   economy: []
@@ -52,7 +57,7 @@ The court is the sovereign's household and officers. The reigning Metrissa is [[
 
 ## How It Decides {#how-it-decides}
 
-The Metrissa's word is the law of the realm, and she rules through the Two Pillars, never above them. The court acts where neither the Sacred College nor the Council of Houses can: it watches the quays of the bay and the coast roads to the other orchard-ports most closely, and it commissions the fleet's privateers under the crown's Purple Warrant.
+The Metrissa's word is the law of the realm, and she rules through the Two Pillars, never above them. The court acts where neither the Sacred College nor the Council of Houses can: it watches the quays of the bay and the coast roads to the other orchard-ports most closely, and it commissions the fleet's privateers under the crown's [Purple Warrant]{.name data-type="lore/law"}.
 
 ## The Present {#present}
 

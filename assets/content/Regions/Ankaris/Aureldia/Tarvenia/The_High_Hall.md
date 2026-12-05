@@ -46,5 +46,5 @@ The ledge beside the High King's chair is narrower than it looks from the hall, 
 - [[affiliation-kingdmtrvn|Kingdom of Tarvénia]]—the crown and its election
 - [[place-horngorge|The Horn Gorge]]—the gorge below the ledge
 - [[affiliation-sacredforge|The Sacred Forge]]—the faith whose fire lights the hearth
-- [[scenario-trmsnwrtng|The Terms in Writing]]—a scenario: the terms of the crown copied fair and carried to Lezkora
-- [[scenario-whlhrthbrns|While the Hearth Burns]]—the campaign frame: the season before the next High King is elected
+- [[scenario-trmsnwrtng|The Terms in Writing]]{.show}—a scenario: the terms of the crown copied fair and carried to Lezkora
+- [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}—the campaign frame: the season before the next High King is elected

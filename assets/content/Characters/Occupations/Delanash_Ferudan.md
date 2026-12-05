@@ -4,7 +4,7 @@ name: {full: Delanash Ferudan}
 type: being
 subType: npc
 description: "A freckled officer of the barred fort at Gharzadez, born to the Dunhari tribes, who rose from volunteer to the commander's second by merit."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

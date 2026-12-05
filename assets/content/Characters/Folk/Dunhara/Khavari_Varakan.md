@@ -4,7 +4,7 @@ name: {full: Khavari Varakan, en: [Warlord Khavari the Sorcerer, Warlord Khavari
 type: being
 subType: npc
 description: "A chieftain of the desert edge south of the Mirror Sea, called the Sorcerer and styled Warlord, who fights with magic where Shadezan Kamruz fights with the lance and disputes with him the escort of the March Road."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

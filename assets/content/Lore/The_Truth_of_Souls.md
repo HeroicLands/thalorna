@@ -4,7 +4,7 @@ name: {full: The Truth of Souls, en: [Souls (GM), The Spirit Realm]}
 type: doc
 subType: concept
 tags: [souls, spirits, metaphysics, gm]
-data: {pack: gm-journals, packFolder: settinglore}
+data: {packFolder: settinglore}
 ---
 
 In the cosmology of [[place-worldthlrn|the World of Thalorna]] holds that the **soul** is the locus of identity and the connection between a being and the non-physical layer of reality. **Aura**, in game terms, is the measure of the soul's strength—its depth, coherence, and capacity to engage with the formless arcane potential.

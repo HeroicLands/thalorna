@@ -4,7 +4,7 @@ name: {full: Nagaqkali}
 type: being
 subType: npc
 description: A widow of Whale Point who went east with her husband's boat, buried him among the East People, and came home to speak against sending the boats east.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,53 @@ She is thirty-six, sharp-tongued and unafraid of the boat-holders. A party that 
 
 What she wants is Whale Point's boats kept home in spring, so that no other wife buries a husband in the east.
 
+## Background
+
+She was born at Whale Point and married into a boat-holder's crew. She went east with it in the year Tikumalu sent two boats, buried her husband from the east, and came home with her children to live on a widow's shares and her own sharp tongue.
+
+## Psyche
+
+### Personality
+
+Sharp-tongued and unafraid of the boat-holders.
+
+### Motivation
+
+She wants Whale Point's boats kept home in spring, so that no other wife buries a husband in the east.
+
+### Strengths
+
+She knows the eastern points, the leads and the camps, and she may speak at the Feast of the Dead.
+
+### Weaknesses
+
+The first men's house has not forgiven her, and a widow's share is the only support she has.
+
+## Social
+
+### Companions
+
+Her two children.
+
+[[being-kilnaqaklu|Kilnaqaklu]] and the silent second men's house, the only one at Whale Point that has not shunned her.
+
+### Patrons
+
+The village, which feeds her from the first shares of every catch.
+
+### Enemies
+
+[[being-tikumalu|Tikumalu]], who sends crews east.
+
+[[being-nalvaqkuvla|Nalvaqkuvla]], who means to take a point in the east whoever hunts from it, while she says the whales chose nothing. Her husband drowned in the east on a voyage Tikumalu sent, and Tikumalu's men's house has not forgiven her for speaking against his voyages at the Feast of the Dead.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Nagaqkali is a widow of Whale Point and is fed by right from the first shares of every catch.
+
 ## Plot Hooks
 
 1. **What the east is like.** A party that wants to know what the east is really like should ask Nagaqkali before it ships with anyone.
 2. **Going back.** Nagaqkali knows the eastern points, the leads and the camps, and can be persuaded to go back only for a reason she believes.
 3. **Her husband's grave.** Nagaqkali asks the party, if it goes east, to find her husband's grave among the East People and leave something there.
+4. **A reason she believes.** [[being-kilnaqaklu|Kilnaqaklu]] asks her to guide a gift east, and she asks the party whether his reason is one she can believe.

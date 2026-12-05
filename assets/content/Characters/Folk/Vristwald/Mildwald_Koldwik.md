@@ -4,7 +4,7 @@ name: {full: Mildwald Koldwik, en: [Captain Mildwald Koldwik, Captain Mildwald]}
 type: being
 subType: npc
 description: A captain of one of the realms south of Vristwald, who leads destructive expeditions into Vristwald territory.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

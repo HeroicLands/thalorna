@@ -418,4 +418,4 @@ He serves the chieftain [[being-omilotarombu|Omilo Tárombu]] and leads the ride
 
 ## Plot Hooks
 
-1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]: his riders outnumber the Tribute-Warden's Soldiers of Fire at the fold, and they would be the company the envoy asks for.
+1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}: his riders outnumber the Tribute-Warden's Soldiers of Fire at the fold, and they would be the company the envoy asks for.

@@ -423,5 +423,5 @@ The Delegate answers to the elders and to [[being-ndowelaeknd|Ndowela nu Ékunda
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: the Delegate needs a trusted traveler to carry the elders' brief to Heto Lubemo and speaks for the open water at the sitting.
-2. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: the Delegate may speak for the tribe at the sitting and binds it only with the elders' agreement.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: the Delegate needs a trusted traveler to carry the elders' brief to Heto Lubemo and speaks for the open water at the sitting.
+2. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: the Delegate may speak for the tribe at the sitting and binds it only with the elders' agreement.

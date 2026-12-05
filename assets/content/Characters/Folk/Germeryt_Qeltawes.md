@@ -4,7 +4,7 @@ name: {full: Germeryt Qeltawes}
 type: being
 subType: npc
 description: "First Hunter of the Gar-Au and chair of the Council of the Long Spear, holding the licenses by which the empire's game is taken"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

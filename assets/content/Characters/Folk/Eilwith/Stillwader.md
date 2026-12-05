@@ -17,7 +17,7 @@ data:
   socialTies: {}
   gender: none
   species: grukarfolk
-  born: null
+  born: "715.200"
   died: null
   height: 5' 2"
   weight: 120 lbs
@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Stillwader is a [[being-grkrsh|Grukar-Sha]] of 5'2" and light build, thin through the body and long in the legs and arms, with oily olive skin, a black crest of bristles and yellow eyes. It holds its narrow head forward, and it stands for long stretches without moving, up to its knees in the shallows, with pale lake mud drying on its legs. It carries a cutter's reed-knife. Use the Grukar-Sha's statistics.
+Stillwader is a [[being-grkrsh|Grukar-Sha]] about four years out of the egg, 5'2" and light build, thin through the body and long in the legs and arms, with oily olive skin, a black crest of bristles and yellow eyes. It holds its narrow head forward, and it stands for long stretches without moving, up to its knees in the shallows, with pale lake mud drying on its legs. It carries a cutter's reed-knife. Use the Grukar-Sha's statistics.
 
 # Dossier {#dossier}
 

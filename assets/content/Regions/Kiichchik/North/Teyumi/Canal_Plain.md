@@ -39,6 +39,10 @@ The plain is the start of the western trail. Every summer a trading party goes w
 
 The desert begins at the last canal. Southern traders who cross it usually bear east to [[place-kwatuhosa|Kwatuhosa]], but the plain is close to the desert's western routes, and a trader who comes up out of the sand at a canal town is fed like any other guest. A southern war party could come the same way. The plain's towns have signal fires on the rocky hills between the rivers, and their great houses stand on their mounds with the ladders ready to draw up, but the households of the plain live spread out along the canals, far from their mounds.
 
+## Current Situation {#present}
+
+In a dry year the upstream towns take water first and the downstream towns wait, and the quarrels go to the chamber elders and then to the canyon feast. Every summer a trading party goes west from [[place-kenuvahosa|Kenuvahosa]] over the mountains and along the desert springs to the Shell-Bead People's coast, carrying turquoise and cotton cloth and bringing back shell. The plain grows more cotton than the rest of the nation together. The towns keep signal fires on the rocky hills between the rivers, and a trader who comes up out of the desert at a canal town is fed like any other guest.
+
 ## See Also {#see-also}
 
 [[place-teyumirgn|Teyumi Region]]

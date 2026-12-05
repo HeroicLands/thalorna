@@ -83,5 +83,5 @@ The ford was a market before the legions came, where the herdsmen of the hills m
 [[place-valthari|Valthari]]
 : the port that buys the fair's grain and cattle
 
-[[scenario-whlhrthbrns|While the Hearth Burns]]
+[[scenario-whlhrthbrns|While the Hearth Burns]]{.show}
 : the campaign frame: the season before the next High King is elected

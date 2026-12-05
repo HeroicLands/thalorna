@@ -44,6 +44,15 @@ The tribes of the margin sell passage at the edge of the March and carry the Vel
 
 Raiders test unescorted strings; a string with a rider of the right tribe is rarely touched, and a string with none is lawful prey. Dust storms blow up in midsummer and last three days. In Hek'ar, knights of [[affiliation-blackflame|the Black Flame]] hunt the [[miscgear-velokeye|Eye of Velok]] among the [[place-ruinsarkor|Ruins of Arkor]] and fight one another over how. A fort from the days of the [[affiliation-vylarinmpr|Vilérian Empire]], [[place-roqid|Oroqid]] ("the camp"), stands on a low ridge near the road with its cistern still filling, and the tribe that waters there charges for the water and for its silence.
 
+## History {#history}
+
+The margin has the shortest memory and the longest dealings with the settled lands.
+
+- **About 1000 BF to about 190 BF.** The westernmost city of [[lore-towercities|the Tower League]], at what is now the [[place-ruinsarkor|Ruins of Arkor]], stands nearest the Eastern March. The road reaches it first from the March side, and its tower is lit every night for eight centuries before the city is buried.
+- **158 BF.** A great host from the steppe comes over the eastern passes of Hellád in late summer and breaks itself on the spring-forts of the foothills ([[lore-heladwells|The Battle of the Wells]]). The eastern records name no khan.
+- **The Vilérian Empire's reach.** At its height the Empire drives a handful of forts into the western margin to watch the grass road east. [[place-roqid|Oroqid]] is one, and its cistern still fills. The tribes hold that the garrison was called away, not driven out, and keep the gate swept.
+- **About 548 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] overruns the eastern fringe of Velanthia, and the Hosts of the steppe margin retake their ground for the river-princes within two generations ([[lore-hostsforpay|The Hosts Take Pay]]).
+
 ## Hooks {#hooks}
 
 - The Black Flame faction in Hek'ar has run out of coin and offers a caravan master double rates to carry a sealed chest east, and will not say what is in it.
@@ -70,5 +79,5 @@ Raiders test unescorted strings; a string with a rider of the right tribe is rar
 [[lore-celestialroad|The Celestial Road]]
 : the caravan road to Tantsou
 
-[[scenario-trcecmpsmrch|The Truce Camps of the March]]
+[[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}
 : a scenario set here

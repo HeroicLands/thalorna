@@ -4,7 +4,7 @@ name: {full: Gar-Gul'Thakétu, en: [The House of Gul'Thaketu]}
 type: affiliation
 subType: lineage
 description: A noble house that commissions arms and armor from the finest smiths and vouches for their standards to impatient peers
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -29,6 +29,7 @@ data:
         description: >-
           Answers at law for the house, and for every smith it vouches for.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

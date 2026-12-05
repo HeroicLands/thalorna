@@ -59,7 +59,7 @@ The lineage's business is the lake. The Kuethori hold that the sill keeps the la
 
 Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]] are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has.
 
-The ledge road is the lineage's second charge. Nobody goes down the gorge without a Kuethori on the ledge, and in [Deepwater]{.name data-type="lore/calendar"} the lower ledge goes under and the gap is closed.
+The ledge road is the lineage's second charge. Nobody goes down the gorge without a Kuethori on the ledge, and in [[lore-walksreckon|Deepwater]] the lower ledge goes under and the gap is closed.
 
 ## Relations
 

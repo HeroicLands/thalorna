@@ -4,7 +4,7 @@ name: {full: Moshentiyu}
 type: being
 subType: npc
 description: A lodge owner of Bison Ford who raised her own earth lodge and opened her cache pits in midwinter to three starving bands.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,49 @@ She is forty-five, heavy-handed and warm, with a laugh that carries across the v
 
 What she wants is a winter in which no band comes to Bison Ford starving.
 
+## Background
+
+She is the daughter of a lodge of Bison Ford and raised her own earth lodge with her sisters, cutting and setting its four great posts, and she has quilled robes there through many winters. When the herds went west and three bands came starving, she opened her cache pits to them and planted the next spring from borrowed seed.
+
+## Psyche
+
+### Personality
+
+Warm, heavy-handed and openly generous, with a laugh that carries across the village.
+
+### Motivation
+
+She wants a winter in which no band comes to Bison Ford starving.
+
+### Strengths
+
+She raised her own lodge, quills the finest robes in the village, and is trusted by the hungry.
+
+### Weaknesses
+
+Her seed was borrowed after the starving winter, and some who ate from her pits have not repaid her.
+
+## Social
+
+### Companions
+
+Her sisters, who set the posts of her lodge with her. [[being-kohanipo|Kohanipo]], the bundle keeper, is a friend, since her winter feeding of three bands is the precedent he weighs in the quarrel at the Forks. [[being-shewantiyu|Shewantiyu]], the eldest lodge owner of the Forks, is a friend: Moshentiyu asks the party to carry corn to the Forks for the lodges still being roofed, and Shewantiyu's is one of them.
+
+### Patrons
+
+The council of Bison Ford, where she sits.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Moshentiyu is a lodge owner of Bison Ford and sits in the village's council.
+
 ## Plot Hooks
 
 1. **Fed first.** A party that comes to Bison Ford hungry is fed at Moshentiyu's lodge before anyone asks what it wants.
 2. **Quilled robes.** A party that wants robes quilled for a gift that must impress a chief brings them to Moshentiyu, and waits a winter.
-3. **Unpaid debts.** Some of the bands Moshentiyu fed four winters ago have not repaid her, and her daughters want the debt collected. Moshentiyu asks the party to remind the bands gently, and not to collect it.
+3. **Unpaid debts.** Some of the bands Moshentiyu fed four winters ago have not repaid her, and her daughters want the debt collected. Moshentiyu asks the party to remind the bands gently, and not to collect it. Kohanipo asks the same question first, before he answers the Forks.
+4. **Corn for the Forks.** Moshentiyu asks the party to carry corn to the Forks for the lodges still being roofed, Shewantiyu's among them.

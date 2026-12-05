@@ -39,7 +39,8 @@ data:
       Elder: Senior of a lineage, keeper of the count of the lines.
       Salt-Guide: Rider who takes the salt strings from the rim to Qiiso.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 300}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -62,7 +63,7 @@ Every householder sits at the Khilodur moot, which chooses the dovaq as every So
 
 No other tribe gives the Khilodur a daughter, so they marry within themselves, and the elders keep the count of every line so that no marriage joins close kin. A Khilodur who marries out leaves the tribe, and none has come back.
 
-The dovaq is [Iqodlun Khilodur]{.name data-type="being/npc"}, "white", a woman in her thirties, the youngest dovaq on the central sands.
+The dovaq is [[being-iqodlunkhil|Iqodlun Khilodur]], "white", a woman in her thirties, the youngest dovaq on the central sands.
 
 ## The Builders' Kin
 
@@ -85,7 +86,7 @@ The Khilodur hold that they have cut salt on the southern rim since before the f
 ## Hooks {#hooks}
 
 - Iqodlun wants an outsider to carry the Khilodur's offer to the gathering man, because she doubts the man's camp lets a Khilodur rider speak.
-- A Mirjolur rider has been found dead on the western rim with salt in his mouth, and the Mirjolur say only the Khilodur kill that way. The Khilodur say nobody does: [[scenario-sltnthmth|Salt in the Mouth]].
+- A Mirjolur rider has been found dead on the western rim with salt in his mouth, and the Mirjolur say only the Khilodur kill that way. The Khilodur say nobody does: [[scenario-sltnthmth|Salt in the Mouth]]{.show}.
 
 ## See Also {#see-also}
 

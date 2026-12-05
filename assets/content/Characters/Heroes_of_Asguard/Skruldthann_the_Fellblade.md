@@ -3,6 +3,7 @@ shortcode: skrldthnflbld
 name: {full: Skruldthann the Fellblade, given: Skruldthann, en: [the Fellblade]}
 type: being
 subType: character
+description: "A raider turned Helspawn warlord in Nahild's service who hunts a holy order of Eidgar."
 tags: [demigod, heroes-of-asguard, unguilded, soldiery]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 0}}
   gender: male
   species: humanflk
-  born: "679.290"
+  born: unknown
   height: 6'
   weight: 216 lbs
   frame: heavy

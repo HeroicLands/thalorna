@@ -4,7 +4,7 @@ name: {full: Zevidin Zhevranzát, en: [Marendos Zevidin Zhevranzát]}
 type: being
 subType: npc
 description: A marendos (master) of the Hidalis Zulen and scholar of theoretical thaumaturgy to whom Fodios Rores was apprenticed at fourteen.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Marendos of the Hidalis Zulen
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

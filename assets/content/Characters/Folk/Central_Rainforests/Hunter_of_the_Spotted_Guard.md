@@ -421,6 +421,6 @@ A hunter answers to the Leader of the Spotted Guard and, through the Guard, to t
 
 ## Plot Hooks
 
-1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]: hunters of the Spotted Guard watch the gift road from the trees, and one carries the Court's terms to a neighboring chieftain.
+1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}: hunters of the Spotted Guard watch the gift road from the trees, and one carries the Court's terms to a neighboring chieftain.
 2. **A spear across the trail.** A party crossing the Court's valley without a caravan finds a spear lying in its path, and the hunter above waits to see whether it steps over.
 3. **Oil for the rim patrol.** A hunter back from the rim of the Silent Clearing wants oil and torches carried up from the river landings before the next patrol goes out.

@@ -379,7 +379,7 @@ A Bailiff of Siderash is a Bizarian clerk of the capital in a good coat gone rus
 
 **Bailiff of the iron houses at Siderash. Sits in the gatehouse.**
 
-The Merchant Hall of [[affiliation-khryshteikhos|Krusteikhos]] farms the iron of [[place-siderash|Siderash]] to three houses that buy it at a fixed price each season. The Bailiff of Siderash is the man those houses choose to live in the town and sit in its gatehouse. He counts the bar iron, ingots and rough forgings that go down to [[place-khryshteikhos2|Krusteikhos]] in the empty grain wagons, and a squad of the city's guards keeps the road.
+The [[place-merchanthall|Merchant Hall of Krusteikhos]] farms the iron of [[place-siderash|Siderash]] to three houses that buy it at a fixed price each season. The Bailiff of Siderash is the man those houses choose to live in the town and sit in its gatehouse. He counts the bar iron, ingots and rough forgings that go down to [[place-khryshteikhos2|Krusteikhos]] in the empty grain wagons, and a squad of the city's guards keeps the road.
 
 ## Background
 

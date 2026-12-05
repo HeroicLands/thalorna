@@ -13,7 +13,10 @@ data:
   lore: []
   culture: vedyariclt
   homes: [suryagarha]
-  affiliations: {shikhalaya: {rank: 5}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    shikhalaya: {rank: 5, office: Ganoka}
+    vrnkpnthn: {rank: 1}
+    ganokashalda: {rank: 3, office: Court Ganoka}
   gender: female
   species: humanflk
   born: "683.77"

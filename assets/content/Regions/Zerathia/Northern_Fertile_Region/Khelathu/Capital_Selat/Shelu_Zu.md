@@ -4,7 +4,7 @@ name: {full: Shelu-Zu}
 type: place
 subType: settlement
 description: "A village of the market-belt around Galezkara, rendering its share of grain, beer and labor and living by the nearness of the city"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

@@ -36,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Torvin Asmavren is a 48-year-old man of 5'10" and light build, with olive skin, black hair going grey at the temples and dark brown eyes. The fingers of his right hand are stained with ink. He wears the Synod's grey in the hall and a merchant's brown in the harbor taverns, and he looks at home in both.
+Torvin Asmavren is a 48-year-old man of 5'10" and light build, with olive skin, black hair going gray at the temples and dark brown eyes. The fingers of his right hand are stained with ink. He wears the Synod's gray in the hall and a merchant's brown in the harbor taverns, and he looks at home in both.
 
 # Dossier {#dossier}
 

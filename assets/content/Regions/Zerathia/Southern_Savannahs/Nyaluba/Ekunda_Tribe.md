@@ -55,7 +55,7 @@ data:
         Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement.
       Envoy: Sent to treat with the clans and with settled powers, and protected by custom while carrying the word.
   seat: ekundavlg
-  population: {actual: null}
+  population: {actual: 400}
   territorial_population: {actual: 400}
   economy: []
   lore: [humanflk]

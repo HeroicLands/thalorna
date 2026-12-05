@@ -4,7 +4,7 @@ name: {full: Lin'Lagun elu Au'Khelathu, en: [The Timberwrights' Guild of Au'Khel
 type: affiliation
 subType: guild
 description: The chartered guild of the empire's timber-trade, at odds with itself over what standards of quality assessment should mean
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

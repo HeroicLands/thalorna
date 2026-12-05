@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Bronnakh is a 35-year-old man of 6'0" and heavy build, with fair, weathered and freckled skin, red hair worn long and braided at the temples, and grey eyes. His clan's cattle-mark is burned into the back of his left hand. He wears a checked wool mantle pinned with bronze, and carries a long knife and a short spear.
+Bronnakh is a 35-year-old man of 6'0" and heavy build, with fair, weathered and freckled skin, red hair worn long and braided at the temples, and gray eyes. His clan's cattle-mark is burned into the back of his left hand. He wears a checked wool mantle pinned with bronze, and carries a long knife and a short spear.
 
 # Dossier {#dossier}
 

@@ -507,7 +507,7 @@ Perfectionism That Borders on Obsession
 
 ### Patrons
 
-The [[affiliation-lutuznera|Lut-Uzn'era]], High Priestess [Amqelina]{.name data-type="being/npc"}
+The [[affiliation-lutuznera|Lut-Uzn'era]], High Priestess [[being-amqelinamkl|Amqelina Meku'Lefru]]
 : The great temple dedicated to the deity of fertility and renewal has commissioned Kuztar for all major thatching work for the past three decades. Amqelina views Kuztar's work as a reflection of divine craftsmanship and insists that none other touch the temple's iconic roof.
 
 [[affiliation-linzegarmglt|Lin'Zegaru elu Miglet]]

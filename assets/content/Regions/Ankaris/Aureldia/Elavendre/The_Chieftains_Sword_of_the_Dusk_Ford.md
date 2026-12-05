@@ -39,9 +39,9 @@ Smugglers of the Kalipsa run tell of it over wine and would like a tenth. The ch
 
 ## Hooks {#hooks}
 
-- **A hero's weapon.** A party that crosses the Ford for the hoard finds the sword the finest thing in it, and the Toll-Keeper tells anyone who asks exactly what its debt is ([[scenario-tlldskfrd|The Toll You Will Not Miss]]).
+- **A hero's weapon.** A party that crosses the Ford for the hoard finds the sword the finest thing in it, and the Toll-Keeper tells anyone who asks exactly what its debt is ([[scenario-tlldskfrd|The Toll You Will Not Miss]]{.show}).
 - **The name on the fuller.** A skald of the Nordlands will read the runes for a price, and the name is one the north still sings.
 
 ## See Also {#see-also}
 
-- [[place-dskfrd|The Dusk Ford]] · [[scenario-tlldskfrd|The Toll You Will Not Miss]]
+- [[place-dskfrd|The Dusk Ford]] · [[scenario-tlldskfrd|The Toll You Will Not Miss]]{.show}

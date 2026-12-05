@@ -6295,6 +6295,176 @@ data:
     - {name: Aneithovai Ithevanoa, tongue: kalihari}
     - {name: Avolitha Reiluvao, tongue: kalihari}
     - {name: Merchant Prince Veithari, tongue: translation}
+    - {name: Naomora, tongue: kalihari, gloss: green terrace}
+    - {name: Reimora, tongue: kalihari, gloss: old terrace}
+    - {name: Theimora, tongue: kalihari, gloss: bright terrace}
+    - {name: Luamora, tongue: kalihari, gloss: dawn terrace}
+    - {name: Kalamora, tongue: kalihari, gloss: warm terrace}
+    - {name: Naramural, tongue: kalihari, gloss: red clay}
+    - {name: Kalomural, tongue: kalihari, gloss: ember clay}
+    - {name: Reimural, tongue: kalihari, gloss: old clay}
+    - {name: Naomina, tongue: kalihari, gloss: green fruit}
+    - {name: Naratavo, tongue: kalihari, gloss: red path}
+    - {name: Reimina, tongue: kalihari, gloss: old fruit}
+    - {name: Theimina, tongue: kalihari, gloss: bright fruit}
+    - {name: Uramina, tongue: kalihari, gloss: high fruit}
+    - {name: Theiluvao, tongue: kalihari, built: [thei-, luvao-], gloss: bright vine}
+    - {name: Reimanu, tongue: kalihari, built: [rei-, manu-], gloss: old root}
+    - {name: Naomanu, tongue: kalihari, built: [nao-, manu-], gloss: green root}
+    - {name: Narathuri, tongue: kalihari, gloss: red wind}
+    - {name: Uramanu, tongue: kalihari, gloss: high root}
+    - {name: Itharithal, tongue: kalihari, gloss: still stream}
+    - {name: Luarithal, tongue: kalihari, gloss: dawn stream}
+    - {name: Naorithal, tongue: kalihari, gloss: green stream}
+    - {name: Nararithal, tongue: kalihari, gloss: red stream}
+    - {name: Reirithal, tongue: kalihari, gloss: old stream}
+    - {name: Theirithal, tongue: kalihari, gloss: bright stream}
+    - {name: Theiluorin, tongue: kalihari, gloss: bright seed}
+    - {name: Reiluorin, tongue: kalihari, gloss: old seed}
+    - {name: Theiritha, tongue: kalihari, gloss: bright river}
+    - {name: Naoritha, tongue: kalihari, gloss: green river}
+    - {name: Kalavanu, tongue: kalihari, gloss: warm water}
+    - {name: Theivanu, tongue: kalihari, built: [thei-, vanu-], gloss: bright water}
+    - {name: Uravanu, tongue: kalihari, gloss: high water}
+    - {name: Naovanu, tongue: kalihari, built: [nao-, vanu-], gloss: green water}
+    - {name: Naotavo, tongue: kalihari, gloss: green path}
+    - {name: Kalathuri, tongue: kalihari, gloss: warm wind}
+    - {name: Luathuri, tongue: kalihari, built: [lua-, thuri-], gloss: dawn wind}
+    - {name: Reiluore, tongue: kalihari, gloss: old leaf}
+    - {name: Theiluore, tongue: kalihari, gloss: bright leaf}
+    - {name: Naraluor, tongue: kalihari, gloss: red canopy}
+    - {name: Kalaluor, tongue: kalihari, gloss: warm canopy}
+    - {name: Kalokarun, tongue: kalihari, gloss: ember stone}
+    - {name: Narakarun, tongue: kalihari, gloss: red stone}
+    - {name: Naramina, tongue: kalihari, gloss: red fruit}
+    - {name: Kalomina, tongue: kalihari, gloss: ember fruit}
+    - {name: Theimural, tongue: kalihari, gloss: bright clay}
+    - {name: Luamural, tongue: kalihari, gloss: dawn clay}
+    - {name: Luamina, tongue: kalihari, gloss: dawn fruit}
+    - {name: Olimina, tongue: kalihari, gloss: star fruit}
+    - {name: Naramanu, tongue: kalihari, gloss: red root}
+    - {name: Kalomanu, tongue: kalihari, built: [kalo-, manu-], gloss: ember root}
+    - {name: Luamanu, tongue: kalihari, built: [lua-, manu-], gloss: dawn root}
+    - {name: Koavanul, tongue: kalihari, gloss: deep fish}
+    - {name: Ithavanul, tongue: kalihari, gloss: still fish}
+    - {name: Reivanul, tongue: kalihari, gloss: old fish}
+    - {name: Ithaliru, tongue: kalihari, built: [itha-, liru-], gloss: still reed}
+    - {name: Koaliru, tongue: kalihari, built: [koa-, liru-], gloss: deep reed}
+    - {name: Theiliru, tongue: kalihari, built: [thei-, liru-], gloss: bright reed}
+    - {name: Reiliru, tongue: kalihari, built: [rei-, liru-], gloss: old reed}
+    - {name: Kalaliru, tongue: kalihari, gloss: warm reed}
+    - {name: Ithamorun, tongue: kalihari, gloss: still sand}
+    - {name: Theimorun, tongue: kalihari, gloss: bright sand}
+    - {name: Luamorun, tongue: kalihari, gloss: dawn sand}
+    - {name: Koakarun, tongue: kalihari, gloss: deep stone}
+    - {name: Ithakarun, tongue: kalihari, gloss: still stone}
+    - {name: Ithamanu, tongue: kalihari, built: [itha-, manu-], gloss: still root}
+    - {name: Luavael, tongue: kalihari, built: [lua-, vael-], gloss: dawn gleam}
+    - {name: Ithavael, tongue: kalihari, built: [itha-, vael-], gloss: still gleam}
+    - {name: Koavael, tongue: kalihari, built: [koa-, vael-], gloss: deep gleam}
+    - {name: Ithanalu, tongue: kalihari, built: [itha-, nalu-], gloss: still river mouth}
+    - {name: Luanalu, tongue: kalihari, built: [lua-, nalu-], gloss: dawn river mouth}
+    - {name: Naraliru, tongue: kalihari, gloss: red reed}
+    - {name: Koaluor, tongue: kalihari, built: [koa-, luori-], gloss: deep canopy}
+    - {name: Reiluor, tongue: kalihari, built: [rei-, luori-], gloss: old canopy}
+    - {name: Naoluor, tongue: kalihari, built: [nao-, luori-], gloss: green canopy}
+    - {name: Theilithuri, tongue: kalihari, gloss: bright fern}
+    - {name: Reilithuri, tongue: kalihari, gloss: old fern}
+    - {name: Theisulavo, tongue: kalihari, gloss: bright bird}
+    - {name: Reisulavo, tongue: kalihari, gloss: old bird}
+    - {name: Theikaruar, tongue: kalihari, gloss: bright cave}
+    - {name: Reikaruar, tongue: kalihari, gloss: old cave}
+    - {name: Ithatavo, tongue: kalihari, gloss: still path}
+    - {name: Olivanu, tongue: kalihari, built: [oli-, vanu-], gloss: star water}
+    - {name: Theiluor, tongue: kalihari, built: [thei-, luori-], gloss: bright canopy}
+    - {name: Urathuri, tongue: kalihari, gloss: high wind}
+    - {name: Urathural, tongue: kalihari, gloss: high storm}
+    - {name: Reithural, tongue: kalihari, gloss: old storm}
+    - {name: Urathuron, tongue: kalihari, gloss: high thunder}
+    - {name: Koathuron, tongue: kalihari, gloss: deep thunder}
+    - {name: Reithuron, tongue: kalihari, gloss: old thunder}
+    - {name: Urakarun, tongue: kalihari, gloss: high stone}
+    - {name: Reikarun, tongue: kalihari, gloss: old stone}
+    - {name: Kalothuri, tongue: kalihari, built: [kalo-, thuri-], gloss: ember wind}
+    - {name: Reinuroa, tongue: kalihari, gloss: old cloud}
+    - {name: Olikarun, tongue: kalihari, gloss: star stone}
+    - {name: Vaelkarun, tongue: kalihari, gloss: gleaming stone}
+    - {name: Olimora, tongue: kalihari, gloss: star terrace}
+    - {name: Theikorua, tongue: kalihari, gloss: bright mountain}
+    - {name: Reikorua, tongue: kalihari, gloss: old mountain}
+    - {name: Uramora, tongue: kalihari, gloss: high terrace}
+    - {name: Olithural, tongue: kalihari, gloss: star storm}
+    - {name: Kalothural, tongue: kalihari, gloss: ember storm}
+    - {name: Uratavo, tongue: kalihari, gloss: high path}
+    - {name: Reitavo, tongue: kalihari, gloss: old path}
+    - {name: Thuarithan, tongue: kalihari, built: [thua-, rith-], gloss: swift flow}
+    - {name: Vaelrithan, tongue: kalihari, built: [vael-, rith-], gloss: gleaming flow}
+    - {name: Uraritha, tongue: kalihari, gloss: high river}
+    - {name: Luatavo, tongue: kalihari, gloss: dawn path}
+    - {name: Vaelthuri, tongue: kalihari, built: [vael-, thuri-], gloss: gleaming wind}
+    - {name: Theithuri, tongue: kalihari, built: [thei-, thuri-], gloss: bright wind}
+    - {name: Theitavo, tongue: kalihari, gloss: bright path}
+    - {name: Kalatavo, tongue: kalihari, gloss: warm path}
+    - {name: Theinuroa, tongue: kalihari, gloss: bright cloud}
+    - {name: Olitavo, tongue: kalihari, gloss: star path}
+    - {name: Vaeltavo, tongue: kalihari, gloss: gleaming path}
+    - {name: Uraluor, tongue: kalihari, gloss: high canopy}
+    - {name: Thuavanu, tongue: kalihari, built: [thua-, vanu-], gloss: swift water}
+    - {name: Thuarithal, tongue: kalihari, gloss: swift stream}
+    - {name: Thuaritha, tongue: kalihari, gloss: swift river}
+    - {name: Thuakarun, tongue: kalihari, gloss: swift stone}
+    - {name: Koanalu, tongue: kalihari, built: [koa-, nalu-], gloss: deep river mouth}
+    - {name: Reinalu, tongue: kalihari, built: [rei-, nalu-], gloss: old river mouth}
+    - {name: Theinalu, tongue: kalihari, built: [thei-, nalu-], gloss: bright river mouth}
+    - {name: Naonalu, tongue: kalihari, built: [nao-, nalu-], gloss: green river mouth}
+    - {name: Kalanalu, tongue: kalihari, gloss: warm river mouth}
+    - {name: Naranalu, tongue: kalihari, gloss: red river mouth}
+    - {name: Thuanalu, tongue: kalihari, built: [thua-, nalu-], gloss: swift river mouth}
+    - {name: Olinalu, tongue: kalihari, built: [oli-, nalu-], gloss: star river mouth}
+    - {name: Vaelnalu, tongue: kalihari, built: [vael-, nalu-], gloss: gleaming river mouth}
+    - {name: Naramorun, tongue: kalihari, gloss: red sand}
+    - {name: Kalamorun, tongue: kalihari, gloss: warm sand}
+    - {name: Reimorun, tongue: kalihari, gloss: old sand}
+    - {name: Olimorun, tongue: kalihari, gloss: star sand}
+    - {name: Vaelmorun, tongue: kalihari, gloss: gleaming sand}
+    - {name: Kalorithan, tongue: kalihari, built: [kalo-, rith-], gloss: ember flow}
+    - {name: Reivanu, tongue: kalihari, built: [rei-, vanu-], gloss: old water}
+    - {name: Naravanu, tongue: kalihari, gloss: red water}
+    - {name: Olivanul, tongue: kalihari, gloss: star fish}
+    - {name: Theivanul, tongue: kalihari, gloss: bright fish}
+    - {name: Naravanul, tongue: kalihari, gloss: red fish}
+    - {name: Vaelvanul, tongue: kalihari, gloss: gleaming fish}
+    - {name: Koaritha, tongue: kalihari, gloss: deep river}
+    - {name: Reiritha, tongue: kalihari, gloss: old river}
+    - {name: Luaritha, tongue: kalihari, gloss: dawn river}
+    - {name: Kalaritha, tongue: kalihari, gloss: warm river}
+    - {name: Nararitha, tongue: kalihari, gloss: red river}
+    - {name: Vaelritha, tongue: kalihari, gloss: gleaming river}
+    - {name: Oliritha, tongue: kalihari, gloss: star river}
+    - {name: Kalarithan, tongue: kalihari, gloss: warm flow}
+    - {name: Naorithan, tongue: kalihari, built: [nao-, rith-], gloss: green flow}
+    - {name: Reirithan, tongue: kalihari, built: [rei-, rith-], gloss: old flow}
+    - {name: Luarithan, tongue: kalihari, built: [lua-, rith-], gloss: dawn flow}
+    - {name: Theirithan, tongue: kalihari, built: [thei-, rith-], gloss: bright flow}
+    - {name: Vaelmanu, tongue: kalihari, built: [vael-, manu-], gloss: gleaming root}
+    - {name: Kalakarun, tongue: kalihari, gloss: warm stone}
+    - {name: Theikarun, tongue: kalihari, gloss: bright stone}
+    - {name: Naokarun, tongue: kalihari, gloss: green stone}
+    - {name: Luakarun, tongue: kalihari, gloss: dawn stone}
+    - {name: Theikalo, tongue: kalihari, built: [thei-, kalo-], gloss: bright ember}
+    - {name: Reikalo, tongue: kalihari, built: [rei-, kalo-], gloss: old ember}
+    - {name: Luakalo, tongue: kalihari, built: [lua-, kalo-], gloss: dawn ember}
+    - {name: Vaelkalo, tongue: kalihari, built: [vael-, kalo-], gloss: gleaming ember}
+    - {name: Olimanu, tongue: kalihari, built: [oli-, manu-], gloss: star root}
+    - {name: Narakalo, tongue: kalihari, gloss: red ember}
+    - {name: Kalamural, tongue: kalihari, gloss: warm clay}
+    - {name: Naramora, tongue: kalihari, gloss: red terrace}
+    - {name: Naravael, tongue: kalihari, gloss: red gleam}
+    - {name: Koarithan, tongue: kalihari, built: [koa-, rith-], gloss: deep flow}
+    - {name: Uravael, tongue: kalihari, gloss: high gleam}
+    - {name: Thuavael, tongue: kalihari, built: [thua-, vael-], gloss: swift gleam}
+    - {name: Reivael, tongue: kalihari, built: [rei-, vael-], gloss: old gleam}
+    - {name: Theivael, tongue: kalihari, built: [thei-, vael-], gloss: bright gleam}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}

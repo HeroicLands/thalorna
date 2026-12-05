@@ -422,4 +422,4 @@ She answers to the Reach-Elder of her landing and to the Kolembozi camp at Heto 
 
 ## Plot Hooks
 
-1. [[scenario-trnsatsprng|The Turns at the Spring]]: her household comes to the pools at first light on the Kolembozi day.
+1. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: her household comes to the pools at first light on the Kolembozi day.

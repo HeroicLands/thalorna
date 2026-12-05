@@ -7,7 +7,7 @@ description: The largest and emptiest country of Ankaris—desert and dry grassl
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore: [humanflk, swdsclndr]
   parents: [ankrscntnnt]
   borders:
     - {to: velanthrgn, bearing: W}
@@ -16,11 +16,13 @@ data:
     - {to: tantsouregin, bearing: E}
     - {to: byzariargn, bearing: W}
     - {to: amradadrgn, bearing: SW}
+    - {to: heladrgn, bearing: W}
   routes:
     - {to: meghadvar, bearing: S, mode: land, days: 30}
     - {to: gudesroad, bearing: S, mode: land, days: 45}
     - {to: suryadvar, bearing: S, mode: land, days: 30}
     - {to: tamradvar, bearing: S, mode: land, days: 30}
+    - {to: amradadrgn, bearing: SW, mode: land, days: 10, terrain: [desert, road]}
   population: {actual: 3000000}
   packFolder: khazryndesert
   government: null
@@ -132,6 +134,22 @@ To the **south** stands the Grazian wall and, below it, Vedyara. The frontier is
 To the **east** lie the passes to Tantsou, where the tribes of Idvaqor sell the last stage and the Empire has spent centuries treating its frontier with them as a standing problem. Tantsou's boundary is [[place-tantsouwall|the Palewall]]; its laws end there, and to the empire the desert beyond is barbarian land.
 
 To the **northwest**, beyond Velanthia, lies [[place-vrystwald|Vristwald]], nearly a thousand miles off. Contact is sparse, since the [[lore-varokhiclt|Varokhi]] forest tribes have little use for open steppe, but the few routes across Velanthia carry a trickle of furs, amber and Khazrin silver, with horses going the other way. The hunters of Ghotaqor and the northeastern Varokhi keep the only continuous contact between the two.
+
+## History {#history}
+
+The Khazrin's past comes in layers, and the oldest have no names. The tribes keep wells, feuds and a count of years from the last union to rise. The Tellumi keep tablets, most of them burned or scattered since the Breaking. The settled lands on the region's edges keep the rest.
+
+- **About 2600 BF.** A people with no name for themselves farm the shores of a great lake in the heart of the region, cut canals and dig stair-wells far below the water. The lake fails over some five centuries, from about 2200 BF to about 1700 BF, and the people fall with it ([[lore-basinbldrs|The Basin Builders]]).
+- **About 1000 BF.** [[lore-towercities|The Tower League]], a chain of caravan cities lit by towers, rises along the first road across the waste and digs the deep wells the road still drinks from.
+- **158 BF.** A great host from the steppe crosses the eastern passes of Hellád and dies on the spring-forts of the foothills ([[lore-heladwells|The Battle of the Wells]]).
+- **About 190 BF.** The steppe is forced together for the first time. [[lore-frstorqwnq|The First Orghunoq]] demands tribute of the league, kills Jilaq when it refuses, and ends the league. The wells pass to the tribes, and the steppe's count of years begins ([[lore-swdsclndr|The Sovidur Reckoning]]).
+- **About 312 to 315 AF.** The orghun who raises the second great union kills the last tribe that refuses his banner at the Green Oasis ([[lore-wemaqbattle|The Battle of Vomek]]). [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the western end of the Grazian wall, overruns Vedyara's northwestern march, crosses Dunhara to the walls of Amradad and breaks up on its orghun's death.
+- **About 548 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] kills everyone in Qiimod in the week of the autumn market and overruns the eastern fringe of Velanthia. The tribes hold that it is the last union to rise and expect a fourth.
+- **About 619 to 630 AF.** The Atarzád take four of the seven Tellumi cities in the war the Tellumi call the Breaking ([[lore-turembrkng|The Breaking]]), and the Tellumi princely houses of those cities go into exile in Amradad ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
+
+The Vilérian Empire at its height holds a handful of forts on the western margin. The Kingdom of Amradad and Tantsou deal with the region from its edges.
+
+Each region's own history is in its note: [[place-gwtkrrgn|Ghotaqor]], [[place-wlqtrrgn|Volketor]], [[place-hskrrgn|Ghoshiqor]], [[place-dkrqrrgn|Diqraqor]], [[place-idwkrrgn|Idvaqor]] and the [[place-swoasisbelt|Tellumel]].
 
 ## See Also {#see-also}
 

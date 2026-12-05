@@ -34,7 +34,13 @@ Most days the crest shows nothing but cloud. On a clear morning in the dry month
 
 ## The Cost of Crossing
 
-From the last coastal valley the climb to the crest takes two days and the descent to the terraces a third. The cloud wets everything, the steps are slick, and the crest is cold for people raised on the coast. In [Deepwater]{.name data-type="lore/calendar"} the road is closed, and the Avoluthei stay in their villages until the rains end.
+The last coastal valley lies directly behind Ilovanu. From it the climb to the crest takes two days and the descent to the terraces a third. The cloud wets everything, the steps are slick, and the crest is cold for people raised on the coast. In [[lore-walksreckon|Deepwater]] the road is closed, and the Avoluthei stay in their villages until the rains end.
+
+## Converging Interests {#present}
+
+The wind-stone at the crest is one of the two on the Ring that work badly. It looks as it always has, and the Avoluthei say it is well, and say it often, while the terraces beneath the inner face have had a dry [Wet-Turn]{.name data-type="lore/calendar"}. The custodians of Mirthaan tend it by the procedure as it was handed down. The lineage lays the failing at the door of the port below, whose foreign hulls, it holds, have drawn it in, and keeps the gate shut a little longer each year.
+
+The road joins the two parties to that quarrel. Ilovanu and [[affiliation-housefactors|the House of Factors]] want more hulls, and the Avoluthei want fewer. [[affiliation-silharicircle|The Sílhari Circle]] holds that the principles behind the works must be sought abroad and, if it comes to that, one outsider let in. An outsider comes inland only blindfolded over this pass, on the custodians' leave, and the lineage that would walk him is the one closing its gate.
 
 ## See Also {#see-also}
 

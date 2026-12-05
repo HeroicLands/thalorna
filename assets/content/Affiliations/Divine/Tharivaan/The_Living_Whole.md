@@ -81,7 +81,7 @@ The second is [vaan-ari]{.name data-type="lore/custom"}—"right tending." Every
 
 The third is [kaan-vaar]{.name data-type="lore/custom"}—"holding what was left." This is the observance most closely associated with the Ithakan, but in diluted form it is practiced by every Kaliharan. It consists of the preservation—through exact repetition, through careful teaching of the next generation, through refusal of improvisation in matters of significance—of inherited practice. A Kaliharan farmer plants according to patterns that their grandmother's grandmother planted. A Kaliharan fisher sets nets at depths and in sequences that have not changed in living memory. The underlying theory is simple: if the balance has held for ten thousand years, the practices that produced it are not to be lightly altered. Change is not forbidden—the Kaliharans are not fools—but it is treated as a weighty decision, to be undertaken only when the old way has demonstrably failed. The observance and the custodian who lives it share one word: a kaan-vaar of the Ithakan is the man or woman who has made kaan-vaar a life's work, and the Kaliharans hear no ambiguity in calling both by the same name.
 
-### The Ithakan
+### The Ithakan {#the-ithakan}
 
 The custodial priesthood, the **Ithakan** ("Keepers of What Was Left"), forms the spiritual and institutional heart of Kaliharan society. Their role is to preserve the knowledge and practices the island inherited, to maintain the ancient structures, and to keep the balance of Thári-vaan from being disrupted.
 
@@ -147,13 +147,13 @@ Kaliharans do not celebrate ceremonies in the festive, communal sense that chara
 
 ### The Reckoning by Walks
 
-The island counts its years in Walks. Each sanctuary keeps the count of its own Tenth-Year Walks, and the custodians' count of Walks since the makers of the works departed is kept at Veshvaan. A Kaliharan dates a thing to the year of a Walk or to so many years after one, so a spring that failed two Walks ago failed some twenty years back.
+The island counts its years in Walks, the decades between one Tenth-Year Walk and the next, and the count of the whole island is kept at Veshvaan. The count, the four turnings of the year and how a Kaliharan date is written are set out in [[lore-walksreckon|the Reckoning by Walks]].
 
 ### Seasonal Observances
 
 The island's year is marked by four turnings of the monsoon, and each is the occasion for a quiet, widely observed rhythm rather than a festival in the Ankarian sense.
 
-[Dry-Turn]{.name data-type="lore/calendar"} (the end of the wet season, roughly the fourth month of the Ankarian calendar) is the time of the first Seasonal Recitation. Households clean their thresholds, and in the evenings gather to recite the rainfall records of the year just ended. Children are given their first account to hold at the age of six or seven during this turn.
+[[lore-walksreckon|Dry-Turn]] (the end of the wet season, roughly the fourth month of the Ankarian calendar) is the time of the first Seasonal Recitation. Households clean their thresholds, and in the evenings gather to recite the rainfall records of the year just ended. Children are given their first account to hold at the age of six or seven during this turn.
 
 [Stillwater]{.name data-type="lore/calendar"} (the mid-dry month, the height of the sun's strength) is the occasion for the Tenth-Year Walks when the cycle falls in that year, and for the long survey-days when it does not. Kaliharans spend as much of the daylight hours as possible in silent observation of particular places—a practice that outsiders have sometimes mistaken for meditation, but which the Kaliharans describe in strictly practical terms as "looking properly while the light is good."
 
@@ -168,3 +168,11 @@ Thári-vaan has no counterpart in any other Thalorna tradition. It is not a pant
 The port cities of Kalihara (notably Ilovanu, [[place-vashuran|Vashurán]], [[place-nalurithan|Nalurithan]], and [[place-telvari|Telvari]]) host [[affiliation-arldnpnthn|Aureldian]] temples serving foreign merchants and the ports' mixed populations, but the interior follows Thári-vaan exclusively. Kaliharan merchants who have spent their adult lives in the ports occasionally take up Aureldian devotion in some form, and this is tolerated without comment by the interior; such people are regarded as already living in a different world, and the Ithakan see no profit in chastening them.
 
 The [[lore-flksenali|Senali]] who first sought settlement on Kalihara, and were refused it, reportedly recognized something familiar in Thári-vaan, though the nature of that recognition has never been recorded in any Kaliharan source. Whatever the Senali saw, it did not persuade the Ithakan to open their door any wider.
+
+## Politics {#present}
+
+The custodianship is divided on the one question kaan-vaar forbids: whether the procedures still keep the works. [[affiliation-silharicircle|The Sílhari circle]] holds that they do not, that the principles behind them must be sought, abroad if the island cannot supply them, and, if it comes to that, that one outsider must be let in. Its members keep every tending-act to the letter until something better is found, speak for what they have read in the first records in the councils of the custodians, and have already sent one of their number abroad. The rest of the Ithakan hold to the procedures as they were handed down, and a member heard to say that kaan-vaar has failed finds that nobody argues.
+
+The question reaches the island's bodies through the councils the silkan convene. Custodians sit in [[affiliation-councilisland|the Council of the Island]] for the works in their charge, and the Council decides what a procedure may become. At the Kuethori Gap the custodians of Mirthaan tend [[place-stillwatersill|the Still-Water Sill]] with the lake three hands above the Kuethori's marks, and they do not speak the Rite of Last Tending over a work that is still gray and giving. The Rite has been spoken more often in the last three generations than in the three centuries before them, and the custodians of dark works at [[place-kuomethei|Kuomethei]], with nothing left to tend, keep the count of the white ones and want something to tend.
+
+The failing also scrambles the answering, and with it the one road a bondservant's child has into the custodianship. A work working badly answers new people by no rule anyone has found, and the custodians take their kaan-sili from the children a work answers, so a fisher's child at [[place-reithovani|Reithovani]] whom the Telvari Stone answers is a child the custodians may send for. A dead work answers nobody, and a village whose stone has gone white can be a whole village of the unspoken.

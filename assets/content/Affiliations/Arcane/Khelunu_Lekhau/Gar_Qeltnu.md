@@ -3,6 +3,7 @@ shortcode: garqeltnu
 name: {full: Gar-Qelt'nu, en: [House of the Body, The House of Form]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Body, the Khelathi arcane tradition of correct form in stone and flesh, closest of the eight to ordinary craftsmen."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

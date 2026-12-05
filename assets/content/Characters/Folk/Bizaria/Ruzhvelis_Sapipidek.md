@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: A mercenary lord and rival who publicly challenges Fileze Stenikot to single combat.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   occupation: Mercenary Lord
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

@@ -4,7 +4,7 @@ name: {full: Pale Lamps on the Crown Road}
 type: scenario
 subType: adventure
 description: A line of pale lamps lights the old Crown Road at dusk to a relay house whose keeper feeds every guest.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [wenlornestage, crownroad, dunmere, thornwold, fernbank, threndale]
