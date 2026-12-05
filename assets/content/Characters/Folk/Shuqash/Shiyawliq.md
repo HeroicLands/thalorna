@@ -50,6 +50,10 @@ A party that can paddle, or that owns a canoe outside the brotherhood's reach, i
 
 What she wants is to be a chief the canoe masters stop testing.
 
+## Background
+
+She is the daughter of the chief of Bead Place and became chief at nine, when a coughing sickness took her father. She grew up under Ayulchim's count, learning at the town's doorways what a strand and a cargo should weigh, and she has answered the canoe masters' tests every spring since.
+
 ## Psyche
 
 ### Personality
@@ -80,7 +84,7 @@ She is fifteen, and a man who does not respect her youth is not afraid of her; s
 
 ### Enemies
 
-The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh]].
+The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh]], who tests her every spring. She has twice gone over his head to Shuqkanan and won.
 
 ### Affiliations
 
@@ -89,5 +93,5 @@ The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh
 ## Plot Hooks
 
 1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms.
-2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it, and Shiyawliq asks the party to help her pay it.
-3. **The spring test.** A canoe master tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms.
+2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it: bring the headman of Oak Place, Ayullesh, to her fire. Shiyawliq asks the party to help her pay it.
+3. **The spring test.** Shiyawlesh tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms, and Ayulchim counts the cargo beside her.

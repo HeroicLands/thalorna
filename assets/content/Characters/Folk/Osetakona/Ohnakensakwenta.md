@@ -50,8 +50,59 @@ He is seventy-eight. He has outlived two apprentices, and has not taken a third,
 
 What he wants is one young rememberer who can recite the Founding as he does, word for word, before he dies.
 
+## Background
+
+He is a Crane man of the Rapids People who learned the Founding as the apprentice of the rememberer of First Sugar, reciting it with him each spring under the oldest trees of the First Grove from the morning the sap ran. His blindness cost him no belt, because he reads the rows with his fingers. Two apprentices of his own died before him, and he has recited alone since.
+
+## Psyche
+
+### Personality
+
+Ohnakensakwenta is old, blind and exact. He answers a question with the whole answer, in the words in which the belt gives it, whether the asker wanted the whole answer or not. He is courteous and can be sharp when a recitation is wrong, and he does not say that a belt is false until he has read it twice.
+
+### Motivation
+
+He wants one young rememberer who can recite the Founding word for word before he dies. The Grove's agreements live only in what a rememberer keeps, and he has buried two apprentices who were to keep it after him.
+
+### Strengths
+
+The Founding
+: He recites the Founding under the oldest trees of the First Grove every spring, and the other rememberers come to First Sugar to check their recitations against his.
+
+Reading rows
+: He reads a belt with his fingers and tells a true one from a false one by the feel of the rows.
+
+Patience
+: He will go over a single agreement as many times as it takes to be right.
+
+### Weaknesses
+
+No third apprentice
+: He says nobody now alive has the patience to learn it right, and so far he has refused every child brought to him.
+
+Distance from council
+: He has not walked to a great council in six years, and the Grove's speakers go on quoting the agreements without him.
+
+## Social
+
+### Companions
+
+The other rememberers of the Grove, who come to First Sugar to check their recitations against his, and [[being-tsihkwakariote|Tsihkwakariote]], the rememberer of the Dawn Place, whose belts he reads as closely as his own.
+
+### Patrons
+
+[[being-osetarahion|Osetarahion]], clan mother of First Sugar, who tells every clan mother in the Grove that her village's rememberer is the best of them.
+
+### Enemies
+
+[[being-tsihkwakariote|Tsihkwakariote]] is a rival in the craft: the rememberers check their recitations against his, and she holds her own belts to the same standard.
+
+### Affiliations
+
+- **[[affiliation-osetakona|Maple People]]**: Ohnakensakwenta is the rememberer (_sakwentahen_) of First Sugar.
+
 ## Plot Hooks
 
 1. **What the Grove agreed.** A party that needs to know what the Grove agreed, and when, and in whose words, asks Ohnakensakwenta, and gets the whole answer.
 2. **A true belt.** A belt is brought to First Sugar that its owner swears is old. Ohnakensakwenta can tell a true belt from a false one by the feel of the rows, and the party is asked to carry his judgment back.
-3. **A third apprentice.** Ohnakensakwenta asks the party to find, anywhere in the Grove, one young person with the patience to learn the Founding word for word.
+3. **A third apprentice.** Ohnakensakwenta asks the party to find, anywhere in the Grove, one young person with the patience to learn the Founding word for word. Osetarahion wants the child to be a Rapids child, and presses the party to look in her own longhouses first.

@@ -48,6 +48,10 @@ Last autumn the drive at Thunder Cliff went too well: well over a thousand anima
 
 What she wants is the waste answered with a robe for every animal that rotted, so that the herds come back.
 
+## Background
+
+She learned the keeping of the bundle and the singing over it from the bundle keeper of the Cairn band before her. She opens the band's bundle at the top of Thunder Cliff on the morning of each drive, and she took the bison stone into her keeping with it.
+
 ## Psyche
 
 ### Personality
@@ -70,7 +74,7 @@ She will not open the bundle until she is paid, and the bands will not pay on he
 
 ### Companions
 
-The Cairn band, who keep the drive lanes at Thunder Cliff.
+The Cairn band, who keep the drive lanes at Thunder Cliff. [[being-keshunwinte|Keshunwinte]], twice the band's hunt chief, is a friend: her demand that the bands give away a robe for every animal that rotted is the giving he is named for.
 
 ### Patrons
 
@@ -78,7 +82,7 @@ The bundle keepers of the west, who share her teaching.
 
 ### Enemies
 
-[[being-toshewiwan|Toshewiwan]], the hunt chief, who says the dry summer is to blame.
+[[being-toshewiwan|Toshewiwan]], the hunt chief, who says the dry summer is to blame and that the bands should not pay for it.
 
 ### Affiliations
 
@@ -86,6 +90,6 @@ The bundle keepers of the west, who share her teaching.
 
 ## Plot Hooks
 
-1. **A robe for every animal.** Mahintayu asks the party to go to the bands that drove at Thunder Cliff last autumn and bring back their robes.
+1. **A robe for every animal.** Mahintayu asks the party to go to the bands that drove at Thunder Cliff last autumn and bring back their robes, and asks Keshunwinte to speak for them among the bands.
 2. **The silent stone.** The band's bison stone has not sung for three summers. Mahintayu asks the party, as strangers, whether its own country has stones that sing.
 3. **Where the herd went.** Mahintayu says the herd went back under the earth. She asks the party to go west and see what the bundle keepers of the west say of it.

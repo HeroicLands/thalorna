@@ -58,6 +58,10 @@ He is fifty-five, gray, courteous to grief and generous to the priests' house. A
 
 What he wants is the Crossing Shore as crowded with mourners in his grandchildren's time as in his own.
 
+## Background
+
+He grew up in a fishing town on the windward headland, where families from every town come to send their dead's names off the ledge, and he watched the chief before him greet each mourning family himself. When he became chief he took the keeping of the path, the pool and the ledge.
+
 ## Psyche
 
 ### Personality

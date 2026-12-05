@@ -50,6 +50,10 @@ A party that wants to reach Bead Island hires him or one of his brothers; he tak
 
 What he wants is a larger share of every cargo that crosses to Bead Island, and a chief who gives it without being pushed.
 
+## Background
+
+He is a Bead Island man who took the oath of the Canoe Kin as a youth and learned the crossings between the island and the mainland, carrying the wood, acorns and meat the town cannot grow. He rose to a plank canoe of his own and now carries more than any other master of the island.
+
 ## Psyche
 
 ### Personality
@@ -76,11 +80,11 @@ His brothers of the Canoe Kin, who crew the canoes he commands.
 
 ### Patrons
 
-The master sewers of the brotherhood, who back his claim to the island's cargoes.
+The master sewers of the brotherhood, who back his claim to the island's cargoes, [[being-kulaynush|Kulainush]] first among them: Kulainush keeps the brotherhood's store and sits in judgment of a brother.
 
 ### Enemies
 
-[[being-shiyawliq|Shiyawliq]], the young chief, whose complaints to Shuqkanan have cost him two cargoes, and [[being-ayulchim|Ayulchim]], who counts everything he lands.
+[[being-shiyawliq|Shiyawliq]], the young chief, whom he tests every spring and who has twice gone over his head to [[being-shuqkanan|Shuqkanan]] and won, and [[being-ayulchim|Ayulchim]], the counter, a rival who counts every cargo he lands and has never been caught out by him. He respects the young chief more for it and has not stopped. Shuqkanan's rulings for her have cost him two cargoes.
 
 ### Affiliations
 
@@ -90,5 +94,5 @@ The master sewers of the brotherhood, who back his claim to the island's cargoes
 ## Plot Hooks
 
 1. **Passage to Bead Island.** A party that wants to reach Bead Island hires Shiyawlesh or one of his brothers, and he decides who comes aboard.
-2. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went.
-3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first.
+2. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went. Ayulchim counted the cargo as it landed and asks the same, and Shiyawlesh hires a party of his own.
+3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first. He asks the brotherhood to judge whoever paddles it, and Kulainush must decide whether the oath reaches a stranger.

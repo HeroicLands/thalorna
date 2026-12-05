@@ -48,6 +48,57 @@ He is a lean, soft-spoken man. He has never been through the south gate himself,
 
 **Motivation:** to keep the gate's rites whole and to give no ruling the gate cannot take back.
 
+## Background
+
+He is a priest of the gate who served the court of Shelem Ch'alish, reading each day from the last table to reach the fortress and questioning the returners at the south gate before he was raised to Ch'alish Tq'an under the Q'aptelmah of Q'aptel Tsa'kul. He has recited the funeral of every member of every party that has gone out under his rule, and he has never gone through the south gate himself.
+
+## Psyche
+
+### Personality
+
+Ts'ultel Ne' is lean, soft-spoken and exact. He answers a captain's question with the table, not with an opinion, and he says plainly that he has never been through the south gate himself. He keeps the camp of the Blood-Denied at the same distance every day, neither welcoming nor driving it.
+
+### Motivation
+
+He wants to keep the gate's rites whole and to give no ruling the gate cannot take back. Every decision he makes is measured against whether it can be undone.
+
+### Strengths
+
+The gate's accounts
+: He reads each day from the last table to reach the fortress and questions every returner at the south gate, so he holds the fullest record of the waste there is.
+
+Restraint
+: He does not forbid the Blood-Denied to go out on a morning of their own choosing, and does not name the gods for them when they do.
+
+Candor
+: He tells every captain he has never been through the south gate, and the captains trust the admission.
+
+### Weaknesses
+
+The undecided gate-name
+: Whether the woman who came back from the waste receives a gate-name is his to decide, and he has not decided.
+
+Never gone out
+: He has recited every funeral of every party that went out under his rule and has not walked the road he sends others down.
+
+## Social
+
+### Companions
+
+The priests of the court of Shelem Ch'alish, who read each day from the last table to reach the fortress, and the returners to whom they give the _tq'anil_.
+
+### Patrons
+
+The Q'aptelmah of Q'aptel Tsa'kul, in whose name he rules the court and who sets the fee at the realm's seat.
+
+### Enemies
+
+None declared. [[affiliation-shaqalob|The Severers]] hold that the sentence on the Blood-Denied woman who came back still stands, and they would not accept a gate-name for her.
+
+### Affiliations
+
+- **[[affiliation-itsanihierarchy|The Itsani Hierarchy]]**: Ts'ultel Ne' is the Ch'alish Tq'an of Shelem Ch'alish.
+
 ## Plot Hooks
 
 1. **The gate's accounts.** A party waiting at the gate asks Ts'ultel Ne' for the returners' accounts, and he shares them only with the worthy and the desperate.

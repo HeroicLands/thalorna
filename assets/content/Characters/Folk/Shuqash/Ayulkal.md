@@ -50,8 +50,59 @@ She is sixty-eight, small and bent, and she does not explain herself to stranger
 
 What she wants is to give her grandchildren the sky's dreams with her own hands, whatever the priests or the dead girl's mother say.
 
+## Background
+
+She grew up in a valley village above Oak Place and learned the roots and the dream cup from the grandmother who raised her, in the valley way, by a night fire and without a priest. She has ground the root and given the cup to her grandchildren since, and she knows the valley's plants better than anyone in it.
+
+## Psyche
+
+### Personality
+
+Ayulkal is small, bent and stubborn. She does not explain herself to strangers and does not apologize to priests. She grieves the dead girl and grinds the root again, and neither fact softens the other.
+
+### Motivation
+
+She wants to give her grandchildren the sky's dreams with her own hands, whatever the priests or the dead girl's mother say. She holds that the cup belongs to the family and not to a price.
+
+### Strengths
+
+Plants
+: She knows the valley's plants better than anyone in it and can name a poison, break a fever or find a root.
+
+The whole village
+: A party sent to stop her finds the whole village between her house and the path.
+
+The cup
+: She has given it to thirty children and weighs it by eye.
+
+### Weaknesses
+
+The dead girl
+: The thirty-first child died of a cup too strong, and she cannot say what the right weight was.
+
+Weighing by eye
+: She has always weighed the cup by eye, and the priests weigh it to the child.
+
+## Social
+
+### Companions
+
+The grandmothers of the valley villages who give the cup to their own grandchildren, and her daughter, whose daughter died.
+
+### Patrons
+
+[[being-ayullesh|Ayullesh]], the headman of Oak Place, who refused to forbid the grandmothers' cup while the priests charge for theirs.
+
+### Enemies
+
+[[being-tiyupliq|Tiyupliq]], the Sky Elder, who asked the headmen to forbid the cup, and the astronomer-priests who send to stop her.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Ayulkal is a grandmother of a valley village above Oak Place.
+
 ## Plot Hooks
 
 1. **A poison named.** A party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask than Ayulkal.
-2. **The priests' errand.** A party sent by the priests to stop Ayulkal finds the whole village between her house and the path.
-3. **Weighing the cup.** Ayulkal asks the party how the priests weigh the dream drink to the child, because she has always weighed it by eye.
+2. **The priests' errand.** A party sent by the priests to stop Ayulkal answers to Ayullesh first, and finds the whole village between her house and the path.
+3. **Weighing the cup.** Ayulkal asks the party how the priests weigh the dream drink to the child, because she has always weighed it by eye. Ayullesh wants the answer carried to Kulaiwil with his words.

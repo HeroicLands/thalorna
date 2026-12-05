@@ -58,6 +58,10 @@ A party bringing its dead to the headland may be given her as its singer.
 
 What she wants is to give every family that asks for her the singing its dead are owed.
 
+## Background
+
+She is one of the chief's kin at Crossing Shore, and her family paid the society's entry for her. She learned the sky, the calendar and the singing in the astronomer-priests' house at the landward end of the path, and the families who bring their dead to the headland ask for her by name.
+
 ## Psyche
 
 ### Personality

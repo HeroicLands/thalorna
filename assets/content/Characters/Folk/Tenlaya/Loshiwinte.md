@@ -50,6 +50,10 @@ Flint Hill is also the last village up the river, and when the northern bands co
 
 What she wants is the bluff kept with the lodges that own it, and every band asking before it digs.
 
+## Background
+
+She received the largest stretch of the Flint Hill bluff with her mother's lodge, as the pits pass from mother to daughter, and learned the worth of flint by digging as a girl. She has married three times and outlived two of her husbands, and she speaks for the pits at the autumn trading.
+
 ## Psyche
 
 ### Personality

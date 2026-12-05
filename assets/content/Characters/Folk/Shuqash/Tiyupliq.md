@@ -48,6 +48,10 @@ The dream drink belongs to the priests by the society's oath, and in the [[place
 
 What she wants is the dream drink back in the priests' keeping, in the valleys as on the coast.
 
+## Background
+
+She is a woman of the chief's kin of Canoe Place whose family paid the society's entry, and she learned the sky in the astronomer-priests' house on the rise behind the town. The priests chose her Sky Elder from among themselves, and she has kept the Measure of Kulaiwil in the house since.
+
 ## Psyche
 
 ### Personality
@@ -70,7 +74,7 @@ She has pressed the valleys on the grandmothers' cup, and the headmen answer wit
 
 ### Companions
 
-The astronomer-priests of the house behind Canoe Place.
+The astronomer-priests of the house behind Canoe Place. [[being-ayulchim|Ayulchim]], the counter of Shuqwil, is a friend: her full-length strand is the coast's trusted measure, and Tiyupliq keeps the Measure every town's strands are checked against. [[being-shuqkanan|Shuqkanan]], the chief of Canoe Place, is of her kin, and the Holding of the Sun is held in her house.
 
 ### Patrons
 
@@ -78,7 +82,7 @@ The chiefs of the coast, who hear her at the Holding of the Sun.
 
 ### Enemies
 
-[[being-ayullesh|Ayullesh]], the headman of Tulishwil, who will not forbid the grandmothers' cup.
+[[being-ayullesh|Ayullesh]], the headman of Tulishwil, who will not forbid the grandmothers' cup, and [[being-ayulkal|Ayulkal]], the valley grandmother who grinds the root again.
 
 ### Affiliations
 
@@ -86,6 +90,6 @@ The chiefs of the coast, who hear her at the Holding of the Sun.
 
 ## Plot Hooks
 
-1. **The Measure.** A town's counter swears his strands match the Measure of Kulaiwil and another town's counter swears they do not. Tiyupliq unwraps the Measure before the party as witness.
+1. **The Measure.** A town's counter swears his strands match the Measure of Kulaiwil and another town's counter swears they do not. Tiyupliq unwraps the Measure before the party as witness. Ayulchim's word is at stake if the failing strand is Shuqwil's.
 2. **The grandmothers' cup.** Tiyupliq asks the party, as strangers no valley can call coast people, to carry her offer about the dream drink up the river.
 3. **The sun pole.** The sun pole is raised at midwinter on the sacred ground behind the priests' house, and Tiyupliq needs a new one cut. She asks the party to bring the tree she names.

@@ -50,8 +50,60 @@ He is fifty-one, lean, a good hunter and a better arguer, and he is the first ma
 
 What he wants is the dream drink given to valley children at a price a valley family can pay.
 
+## Background
+
+He grew up on the canyon slopes among his family's oak groves, hunting before he argued, and he learned the valley's grievance over the Pointing from the elders of the valley villages. He took the headman's place at Oak Place because his family's groves are the best in the valleys and because he speaks well at the Acorn Gathering.
+
+## Psyche
+
+### Personality
+
+Ayullesh is lean, a good hunter and a better arguer. He is the first man a stranger meets who comes up the river, and he tests each one before he trusts any. He speaks for the valley's memory of the Pointing and does not let the coast forget it.
+
+### Motivation
+
+He wants the dream drink given to valley children at a price a valley family can pay. He holds that the coast's priests take from the valleys what the valleys cannot refuse.
+
+### Strengths
+
+Argument
+: He speaks well at the Acorn Gathering and the valley headmen follow him.
+
+Groves
+: His family owns the best oak groves on the canyon slopes, and his storehouse is full of what the valleys need.
+
+The first man met
+: No stranger passes him on the river unseen.
+
+### Weaknesses
+
+Distrust of the coast
+: He trusts nobody who arrived in a coast canoe, and some who could help him do not get past it.
+
+A hard line
+: He said he would forbid the grandmothers' cup the year a priest gave the drink to a valley child for the price of a basket, and he has no way to keep faith with the dead girl's mother if the price does not move.
+
+## Social
+
+### Companions
+
+The headmen of the valley villages whom he speaks for at the Acorn Gathering, and the hunters of his family. [[being-ayulkal|Ayulkal]], the grandmother who grinds the root again, is under his protection: he refused to forbid the cup. [[being-hiluqyush|Hiluqyush]], the basket maker who keeps the watch fires, is under his protection too: he is headman of her town and speaks for the valley villages whose fires she keeps.
+
+### Patrons
+
+Nobody; the valley villages follow him and owe nothing to the coast.
+
+### Enemies
+
+[[being-tiyupliq|Tiyupliq]], the Sky Elder, who asked him to forbid the grandmothers' cup, is an adversary, and [[being-hiluqkanan|Hiluqkanan]], chief of North Door, is an enemy because the valley people remember what his great-grandfather's herald did in the Pointing.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Ayullesh is the headman of Oak Place.
+
 ## Plot Hooks
 
 1. **Up the river.** A party coming up the river into the valleys meets Ayullesh first, and he trusts nobody who arrived in a coast canoe.
 2. **Help against raiders.** A party that wants the valleys' help, against raiders or against the coast, has to persuade Ayullesh, and he asks what it will give the valleys in return.
-3. **The price of a basket.** Ayullesh asks the party to carry his words about the dream drink to the Holding of the Sun at Kulaiwil, exactly as he said them.
+3. **The price of a basket.** Ayullesh asks the party to carry his words about the dream drink to the Holding of the Sun at Kulaiwil, exactly as he said them. Shuqkanan wants him brought to her fire for the same Holding.
+4. **A party from the ridge.** Hiluqyush brings a party down from the ridge in summer, and Ayullesh decides whether it is raiders' scouts. His price for helping a coast party is that it says Hiluqchim's name aloud at North Door.

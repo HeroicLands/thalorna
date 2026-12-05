@@ -50,6 +50,57 @@ He is forty-five, lean from walking, and the best talker on the grass the Grove 
 
 What he wants is a seat the Crane clan can pass on to someone after him.
 
+## Background
+
+He was raised a Crane man of the Falls People at the Kettle, among kin who recite the Breaking at every Feast of Bones and keep the Island songs. He carried a pipe through the Grass People's country in a war year, and the great council gave him a sapling's seat for it. He has walked the grass many times since.
+
+## Psyche
+
+### Personality
+
+Taroskwakerens is lean from walking and the best talker on the grass the Grove has. He says what he thinks, because he speaks for no line, and he enjoys being the one man in council who cannot be ordered to agree. He is easy to approach and hard to move.
+
+### Motivation
+
+He wants a seat the Crane clan can pass on to someone after him. A sapling's seat dies with its holder, and he measures his deed against that fact.
+
+### Strengths
+
+Talk on the grass
+: He talks to the Grass People better than any titled speaker.
+
+Independence
+: No clan mother can unseat him and nobody can order him to agree.
+
+Endurance
+: He has walked the grass many times and is lean, strong and unhurried.
+
+### Weaknesses
+
+A seat that ends with him
+: He holds a seat the Crane clan cannot inherit, and his clan mothers remind him that it took a deed of that size to seat one Crane man.
+
+No line behind him
+: He speaks for nobody's line, so no village will back him in a quarrel.
+
+## Social
+
+### Companions
+
+The Crane clan of the Falls People at the Kettle, whose Island songs he keeps, and the other two saplings of the great council.
+
+### Patrons
+
+The great council that gave him his seat for carrying a pipe through the Grass People's country in a war year.
+
+### Enemies
+
+None declared. His clan mothers are not his enemies, but they point out that his seat can be left to no one.
+
+### Affiliations
+
+- **[[affiliation-osetakona|Maple People]]**: Taroskwakerens is a sapling (_tsiotsi okwaria_) of the great council.
+
 ## Plot Hooks
 
 1. **The easiest man to approach.** A party at the great council finds Taroskwakerens the easiest man there to talk to and the hardest to bargain with, because nobody can order him to agree.
