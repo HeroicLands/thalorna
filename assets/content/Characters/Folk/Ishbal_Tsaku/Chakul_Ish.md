@@ -48,11 +48,19 @@ He is a tall, cheerful man who has sailed every reach of the coast from shrine t
 
 **Motivation:** to keep his ships and his own counsel, whoever counts them.
 
+:::secret {title="The second cords"}
+
+The second set of cords exists, and Ch'akul Ish keeps it himself: no clerk of the harbor knots it or reads it. It counts the cargoes the capital's cords leave out, and it is how he keeps the tribute exact while deciding what else the port may do. A party that finds it holds the one thing that can end his command.
+
+Not every mismatch in the harbor is his. A master on the shrine-to-shrine runs who knotted his load at one harbor and gave offerings at the shrines on the way carries cords that no longer match his waterline, and has hidden nothing. A party sent after an uncounted cargo can find one of these, and has to decide what it reports and to whom.
+
+:::
+
 ## Background
 
 Ch'akul Ish was born to a ship-owning family of Ts'alam Ne' and went to sea as a boy on the coastal runs from shrine to shrine, learning each harbor and each shrine's tribute by heart before he learned the cords. The Ts'enmah of Ish'bal Tsa'ku named him lord of the sea because he could keep the port's fleet in order and its tribute paid, and he has run the harbor since as a man who counts ships both on the cords and by the waterline.
 
-Running the port has taught him that a fleet is two things, the ships a visitor can see and the count of them that the capital accepts, and he keeps the two close enough that the Ts'enmah's tribute never comes up short.
+Running the port has taught him that a fleet is two things, the ships a visitor can see and the count of them that the capital accepts, and that the Ts'enmah's tribute must never come up short.
 
 ## Psyche
 
@@ -77,11 +85,11 @@ Sailor's judgment
 
 ### Weaknesses
 
-Two sets of cords
-: The second count that the inspectors never see is a danger to him as much as a shelter, and he cannot let anyone near it, his own clerks included.
+The rumor
+: The harbor says he keeps a second count that the inspectors never see. He answers every question about it cheerfully, and every question is one more person looking at his cords.
 
 A rival in his own harbor
-: The Captain of the Storm Fleet pays for the proof he cannot afford to have found, and every uncounted cargo is now a debt that K'ushi Q'aptel may call.
+: The Captain of the Storm Fleet pays for proof of any uncounted cargo, and every one found in the harbor is laid at the Ne'kalmah's door, whoever shipped it.
 
 Cheer as a mask
 : Those who have known him longest take the laugh for ease and are surprised when he refuses a request outright.
