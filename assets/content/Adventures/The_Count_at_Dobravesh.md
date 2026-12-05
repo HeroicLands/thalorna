@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [dbrvsh]
-  cast: [lrvshvldgrch, dbrndvkv, dvkrdvdch]
+  cast: [lrvshvldgrch, dbrndvkv, dvkrdvdch, sdrntvskvch]
   factions: [grnrymnstrs, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [scholar, cleric, artisan, courtier]}
@@ -89,7 +89,7 @@ The market square of Dobravesh in the gray before the morning bell. A thin monk 
 
 **Situation.** Night at the guest barn. The village's families sleep in the straw, and Lervash brings sacks out of the side door of the main barn by lamplight, two at a time.
 
-**NPCs and threats.** Lervash, carrying sacks he cannot spare. The village's headwoman, who asks how long the house can feed them. A boy from the prince's granary across the square, sent to watch the side door.
+**NPCs and threats.** Lervash, carrying sacks he cannot spare. [[being-sdrntvskvch|Sedrena Tveskovich]], the village's headwoman, who asks how long the house can feed them. A boy from the prince's granary across the square, sent to watch the side door.
 
 **Player choices.** Help carry the sacks, keep the watcher away, ask Lervash why the bins he draws from are so light, or tell the prince's keeper what the side door is doing.
 
