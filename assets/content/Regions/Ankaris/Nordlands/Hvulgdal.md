@@ -10,6 +10,9 @@ data:
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 400}
+  type: village
+  market: local
+  government: jrldmfhvlgdl
   packFolder: nordlands
   notes: "A farming dale of the Nordlands under Jarl Hlaskinda, whose harvests Bruldorv Greenshield manages on her authority."
 ---

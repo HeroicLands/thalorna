@@ -3,15 +3,18 @@ shortcode: ralthvik
 name: {full: Ralthvík}
 type: place
 subType: settlement
-description: "A Nordlands fishing village saved from sea raiders by Skalforv Thunderstrike, whose richest fisherwoman keeps him supplied with a ship and crew."
+description: "A Nordlands fishing village that Skalforv Thunderstrike saved from sea raiders in the songs, and whose households keep the widow's keel fitted for a just quarrel against them."
 tags: []
 data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 200}
+  type: village
+  market: local
+  government: hshldsfrlthv
   packFolder: nordlands
-  notes: "A Nordlands fishing village saved from sea raiders by Skalforv Thunderstrike, whose richest fisherwoman keeps him supplied with a ship and crew."
+  notes: "A Nordlands fishing village that Skalforv Thunderstrike saved from sea raiders in the songs, and whose households keep the widow's keel fitted for a just quarrel against them."
 ---
 
 ## Overview {#overview}

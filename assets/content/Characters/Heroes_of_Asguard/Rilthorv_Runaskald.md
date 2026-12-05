@@ -393,7 +393,7 @@ Rilthorv's voice carries supernatural resonance when he sings the old sagas, cap
 
 ### Patrons
 
-[The Skalds' Hall of Rilthheim]{.name data-type="affiliation"}—This prestigious gathering of northern bards and loremasters in [[place-rilthheim|Rilthheim]] considers Rilthorv one of their finest, granting him the right to speak with their authority and access their archives of ancient sagas.
+The [[affiliation-skldshllfrlt|Skalds' Hall of Rilthheim]]—This prestigious gathering of northern bards and loremasters in [[place-rilthheim|Rilthheim]] considers Rilthorv one of their finest, granting him the right to speak with their authority and access their archives of ancient sagas.
 
 [Flurninda Flirnvirsdottir]{.name data-type="being/npc"}—A wealthy merchant's widow who funds Rilthorv's travels in exchange for first hearing of any new sagas he discovers. She harbors a quiet affection for the skald that he pretends not to notice.
 

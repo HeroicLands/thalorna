@@ -25,7 +25,7 @@ Thrulvira is a stately woman in her sixties with a deep voice, white-streaked br
 
 # Dossier {#dossier}
 
-Thrulvira Longbench is a loremaster of [[affiliation-skaldscrcl|the Skalds' Circle]] and of the Skalds' Hall of [[place-rilthheim|Rilthheim]]. She seats travelers who ask for a saga on the long bench, recites it herself and tells them the archive is read only by those the Hall has taken in.
+Thrulvira Longbench is a loremaster of [[affiliation-skaldscrcl|the Skalds' Circle]] and of the [[affiliation-skldshllfrlt|Skalds' Hall]] at [[place-rilthheim|Rilthheim]]. She seats travelers who ask for a saga on the long bench, recites it herself and tells them the archive is read only by those the Hall has taken in.
 
 She holds that a saga is heard before it is read. Her voice is the one visitors meet first, and her recitations set the standard the younger skalds of the Hall are measured by.
 

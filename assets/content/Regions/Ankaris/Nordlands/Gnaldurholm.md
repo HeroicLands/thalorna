@@ -10,6 +10,9 @@ data:
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 1800}
+  type: town
+  market: regional
+  government: pwrsfgnldrhl
   packFolder: nordlands
   notes: "A Nordlands port city of influential money and organized crime, home to the Gilded Cage salon and its enemies on the Morality Council."
 ---

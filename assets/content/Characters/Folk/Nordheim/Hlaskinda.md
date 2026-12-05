@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [hvulgdal]
-  affiliations: {}
+  affiliations: {jrldmfhvlgdl: {office: Jarl}}
   gender: female
   species: humanflk
   born: "664.93"

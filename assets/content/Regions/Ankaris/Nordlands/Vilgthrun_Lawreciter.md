@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [logthul]
-  affiliations: {skaldscrcl: {rank: 3, office: Logskáld}}
+  affiliations: {skaldscrcl: {rank: 3, office: Logskáld}, crtfjstctlgt: {office: Law-Reciter}}
   gender: female
   species: humanflk
   packFolder: nordlands
@@ -25,7 +25,7 @@ Vilgthrun is tall and gray-haired, with a carrying voice, a staff of ash she str
 
 # Dossier {#dossier}
 
-Vilgthrun Lawreciter serves the suitors who come to the Court of Justice at [[place-logthul|Logthul]]. She recites the principles of [[affiliation-eidgar|Eidgar]] that bear on a case and prepares each suitor's witnesses for the long wait before the Court takes the matter.
+Vilgthrun Lawreciter serves the suitors who come to the [[affiliation-crtfjstctlgt|Court of Justice]] at [[place-logthul|Logthul]]. She recites the principles of [[affiliation-eidgar|Eidgar]] that bear on a case and prepares each suitor's witnesses for the long wait before the Court takes the matter.
 
 Vilgthrun holds the Circle's standing as Logskáld, a skald specialized in the recitation of legal precedents and the witnessing of formal proceedings.
 

@@ -12,7 +12,7 @@ A captain who swears a company into [[affiliation-malldbndlg|the Compact]] at [[
 
 ## What This Standing Is
 
-A signed captain swears his company into the Compact before the [Council of the Hall]{.name data-type="affiliation/governmental"}, binding it to accept the Compact's rulings, honor sworn terms, declare any contract against another signed company, and pay the Hall's annual due. He wears the bandlagshringur, a bronze ring on the right thumb bearing the Compact's mark and his own sigil, awarded at the swearing.
+A signed captain swears his company into the Compact before the [[affiliation-cnclfthhll|Council of the Hall]], binding it to accept the Compact's rulings, honor sworn terms, declare any contract against another signed company, and pay the Hall's annual due. He wears the bandlagshringur, a bronze ring on the right thumb bearing the Compact's mark and his own sigil, awarded at the swearing.
 
 ## How the Law Treats a Person Here
 

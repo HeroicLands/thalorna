@@ -10,6 +10,9 @@ data:
   lore: []
   parents: [nordheim]
   population: {actual: 150}
+  type: village
+  market: local
+  government: kngdmnrdhm
   packFolder: nordheim
   notes: "A Nordheim settlement down the Nalthmark road, raised on old hall-posts in an oak grove the Varokhi Eichthúl clan claims as its own."
 ---

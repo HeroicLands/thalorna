@@ -77,7 +77,7 @@ Ask the Council what it does and you get a short answer. The Compact fields no t
 
 ## How a Company Signs
 
-You come to the Hall with your muster named and your oath ready. A company joins by its captain's oath and its named muster, sworn before the [Council of the Hall]{.name data-type="affiliation/governmental"}. The Council has nine seats: three held by the longest-standing signed companies, three rotating seats elected from the junior signed companies, and three reserved for retired captains of particular standing, the _grákappar_ (gray champions). It meets four times a year, at the Compact's gathering-feasts.
+You come to the Hall with your muster named and your oath ready. A company joins by its captain's oath and its named muster, sworn before the [[affiliation-cnclfthhll|Council of the Hall]]. The Council has nine seats: three held by the longest-standing signed companies, three rotating seats elected from the junior signed companies, and three reserved for retired captains of particular standing, the _grákappar_ (gray champions). It meets four times a year, at the Compact's gathering-feasts.
 
 The Compact confers three standings:
 

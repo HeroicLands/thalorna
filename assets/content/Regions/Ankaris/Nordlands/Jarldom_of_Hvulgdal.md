@@ -1,0 +1,56 @@
+---
+shortcode: jrldmfhvlgdl
+name: {full: Jarldom of Hvulgdal}
+type: affiliation
+subType: polity
+description: "The farming dale of Hvulgdal under Jarl Hlaskinda, whose harvests a steward manages on her authority."
+tags: []
+data:
+  templatePriority: null
+  demonym: null
+  epithet: null
+  symbol: null
+  governance:
+    model: autocracy
+    summary: >-
+      A jarl rules the dale, and a steward of harvests manages its harvests on her authority.
+    ranks:
+      - level: 0
+        title: Niding
+        description: >-
+          A Niding, a man outlawed at the ting, is one cast beyond the ting's protection for an offense no wergild settles, whom any may kill without penalty.
+      - level: 1
+        title: Farmer of Hvulgdal
+        description: >-
+          Works the dale's fields and takes a quarrel over seed-corn or a share of the threshing to the steward of harvests.
+    offices:
+      Jarl: >-
+        Held by [[being-hlaskynda|Hlaskinda]], the jarl of Hvulgdal, a ruler known for her wisdom.
+      Steward of Harvests: >-
+        Manages, on the jarl's authority, when the fields are sown, what is stored against the winter and what goes to market, and hears a quarrel over seed-corn or a share of the threshing before it reaches the jarl.
+  seat: hvulgdal
+  population: {actual: 400}
+  territorial_population: {actual: 400}
+  economy: []
+  lore: []
+  parents: []
+  relations: {}
+  packFolder: nordlands
+sohl: {system: {commonSkills: []}}
+---
+
+## Overview {#overview}
+
+The Jarldom of Hvulgdal is the dale of [[place-hvulgdal|Hvulgdal]] under **Jarl [[being-hlaskynda|Hlaskinda]]**, a farming dale of the [[place-nrdlndsrgn|Nordlands]].
+
+## How It Governs {#how-it-governs}
+
+The jarl rules the dale and gives a steward of harvests authority over the management of her lands' harvests. The dale accepts the steward's word on a quarrel over seed-corn or a share of the threshing, and a trader who wants more of the surplus bargains with the steward rather than the jarl.
+
+## See Also {#see-also}
+
+[[place-hvulgdal|Hvulgdal]]
+: the dale the jarl holds
+
+[[being-hlaskynda|Hlaskinda]]
+: the jarl

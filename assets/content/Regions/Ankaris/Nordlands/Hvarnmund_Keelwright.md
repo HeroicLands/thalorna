@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [ralthvik]
-  affiliations: {}
+  affiliations: {hshldsfrlthv: {rank: 1, office: Keeper of the Widow's Keel}}
   gender: male
   species: humanflk
   packFolder: nordlands
@@ -69,6 +69,7 @@ He is stubborn about what counts as a just quarrel. A petitioner whose grievance
 
 ### Affiliations
 
+- [[affiliation-hshldsfrlthv|Households of Ralthvík]]: keeper of the widow's keel, which the households furnish with a crew, provisions and gear.
 - [[place-nrdlndsrgn|The Nordlands]]: the coast whose inlet boats go out in every season the sea allows.
 
 ## Plot Hooks

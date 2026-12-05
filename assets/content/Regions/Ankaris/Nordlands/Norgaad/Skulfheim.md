@@ -10,6 +10,9 @@ data:
   lore: []
   parents: [norgaad]
   population: {actual: 400}
+  type: village
+  market: local
+  government: kingdmnrgd
   packFolder: norgaad
   notes: "A Norgaad mining place whose miners knock on their timber and listen for the thursar before entering a gallery."
 ---

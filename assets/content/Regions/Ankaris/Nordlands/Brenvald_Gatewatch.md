@@ -55,7 +55,7 @@ He cannot treat a bard as only a traveler. A harmless singer is questioned as ha
 
 ### Patrons
 
-- [The Rulers of Tvurnholm]{.name data-type="affiliation/governmental"}: the council that posts the watch and pays it. Brenvald answers to the watch-captain and through him to the council, and he does not think of the chain as anything but the city.
+- The [[affiliation-rlrsftvrnhlm|Rulers of Tvurnholm]]: the council that posts the watch and pays it. Brenvald answers to the watch-captain and through him to the council, and he does not think of the chain as anything but the city.
 
 ### Affiliations
 
