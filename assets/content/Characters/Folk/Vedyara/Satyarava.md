@@ -420,7 +420,7 @@ Satyarava is a precise, neat man of forty-five, 5'8", with tawny skin, black hai
 
 ## The Valuer
 
-An Arghakara of [[affiliation-adanshreni|the Adanshreni]] sets the price of goods in dispute between the guild's members, and Satyarava is the one the road-keepers send for when a thing has no price. He lays a bronze lamp on the table that burns without oil. A cell of the Chinnasutra carried it out of the forest and has not been able to sell it.
+An Arghakara of [[affiliation-adanshreni|the Adanshreni]] sets the price of goods in dispute between the guild's members, and Satyarava is the one the road-keepers send for when a thing has no price. He lays a bronze lamp on the table that burns without oil. A cell of the Chinnasutra carried it out of the forest, went back in for more and has not come back.
 
 He wants the cell found, and he wants the lamp's source known before the guild's buyers hear of it.
 

@@ -445,7 +445,7 @@ The River's Credit
 ### Weaknesses
 
 The Open Ledger
-: Everything he knows is spoken at the threshold, and what he knows could unseat the house.
+: What he carries in his head could unseat the house, and he has written little of it down.
 
 His Body
 : He is too frail to travel, to stand or to refuse a question.
@@ -464,8 +464,10 @@ The Sarveda Mouth sabhra
 
 ### Enemies
 
-Dakunata
-: Holds him at the threshold and asks his secrets for the Twilight House.
+:::secret {title="Who holds him"}
+[[being-dkunta|Dakunata]]
+: Holds him at the threshold and asks his secrets for [[affiliation-twilighths|the Twilight House]].
+:::
 
 ### Affiliations
 

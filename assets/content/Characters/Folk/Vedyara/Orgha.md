@@ -3,7 +3,7 @@ shortcode: orgha
 name: {full: Orgha}
 type: being
 subType: npc
-description: "A former appraiser with a precise hand, leader of the Chinnasutra cell that went into the lamp vault and is kept there among the gilded figures."
+description: "A former appraiser with a precise hand, who led a Chinnasutra cell into the forest after the gilded figures of a dead city and has not come back."
 tags: []
 data:
   icon: icon-person
@@ -410,31 +410,37 @@ sohl:
 
 # Appearance {#appearance}
 
-Orgha is a lean man of forty, 5'8", with brown skin, brown eyes and black hair. He sits on a shelf among the gilded figures with a lamp in his lap, and his dead face wears the look of a man pricing something.
+Orgha is a lean man of forty, 5'8", with brown skin, brown eyes and black hair. He has an appraiser's precise hands and a way of looking at any object as though pricing it, and he carries a leather satchel under his arm.
+
+:::secret {title="Where he sits"}
+He sits on a shelf of the lamp vault at [[place-sorhupur|Sorhupur]] among the gilded figures, a lamp in his lap, and his dead face still wears the look of a man pricing something.
+:::
 
 # Dossier {#dossier}
 
 ## The Cell Leader
 
-Orgha led a [Chinnasutra]{.name data-type="affiliation/criminal"} cell that went into the lamp vault of [[place-sorhupur|Sorhupur]] for the gilded figures and did not come out. He is one of the kept now, a soul bound to its figure by the lamps, and the rest of his cell stands along the wall wrapped in the sect's silk as [[being-damut|Damut]].
+Orgha led a [Chinnasutra]{.name data-type="affiliation/criminal"} cell into the forest toward [[place-sorhupur|Sorhupur]], after the gilded figures of its vaults. A bronze lamp that burns without oil came out of the forest, and the cell has not come back.
 
 :::secret {title="The roll"}
+The cell went into the lamp vault and did not come out. Orgha is one of the kept now, a soul bound to its figure by the lamps, and the rest of his cell stands along the wall wrapped in the sect's silk as [[being-damut|Damut]]. He cannot set his lamp down or leave the shelf until his name is read.
+
 Reading his name from the roll on the shelf frees Orgha. He is grateful and knows where the cell hid its coin before the lamps took them. His leather satchel, tucked under the shelf, holds a modest purse of chendra and tomra and a map drawn from the cell's three trips, which shows a hidden stair from the Tank to the Hearth.
 :::
 
 ## Background
 
-Orgha appraised estates for the sabhra of [[place-sorhupur|Sorhupur]] until the sect recruited him for his hand: he could price a household's goods in the time it took to cross a room. He led the cell into three vaults before the fourth kept it.
+Orgha appraised estates for a living until the Chinnasutra recruited him for his hand: he could price a household's goods in the time it took to cross a room. He led the cell on three trips into the forest.
 
 ## Psyche
 
 ### Personality
 
-Orgha is precise, cold and courteous, and he is still pricing things.
+Orgha is precise, cold and courteous, and he is always pricing things.
 
 ### Motivation
 
-He wants the cell's coin delivered to its families and his name read from the roll.
+He wants the cell's coin delivered to its families.
 
 ### Strengths
 
@@ -446,9 +452,6 @@ The Cell's Maps
 
 ### Weaknesses
 
-The Lamp
-: He cannot set the lamp down or leave the shelf until his name is read.
-
 His Debt
 : The shrena counts the cell's loss against him.
 
@@ -457,27 +460,27 @@ His Debt
 ### Companions
 
 The rest of his cell
-: Stands along the wall as Damut and attacks whoever carries another lamp out.
+: Went into the forest with him and has not come back.
 
 ### Patrons
 
 The [Chinnasutra]{.name data-type="affiliation/criminal"} sect
 : Gave the cell its cord and its rule.
 
-### Enemies
-
-The vault
-: Keeps him and every soul that entered carrying a lamp.
-
 ### Affiliations
 
 [[affiliation-adanshreni|The Adanshreni]]
-: Counts the cell's loss and the shrena's debt that a rescuer earns.
+: Counts the cell's loss and wants to know where the lamp came from.
 
 ## Plot Hooks
 
+The Missing Cell
+: [[being-styrva|Satyarava]], a valuer of the Adanshreni, wants to learn what became of Orgha's cell and whether more lamps lie where it went.
+
+:::secret {title="Hooks in the vault"}
 The Roll on the Shelf
 : Orgha asks a party that reads his name to carry his coin's whereabouts to his family.
 
 The Hidden Stair
 : His map shows a stair from the Tank to the Hearth, and a party that holds it can enter the vault unwatched.
+:::
