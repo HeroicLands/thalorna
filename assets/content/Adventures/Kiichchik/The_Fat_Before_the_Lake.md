@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [apowosipa, kawiskakrgn]
-  cast: [osipisa, yahkinisa, kitoskapo, ahpikapo]
+  cast: [osipisa, yahkinisa, kitoskapo, ahpikapo, aqtukuvla, nalikivi]
   factions: []
   follows: []
   party: {size: standard, archetypes: [woodsman, scholar, cleric, commoner]}
@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-Summer has come to the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], and the family bands of the [[lore-kawiskakclt|Spruce People]] are coming in from their winter grounds to fish its weirs and settle the year's quarrels. Last winter a family of the [Barren-Ground People]{.name data-type="lore/culture"} came south through the trees to the frozen lake, starving. A lodge-shaker of another band said they were _mohkisk_, the starving spirit in human bodies, and some of the young men wanted to drive them back onto the barrens. The lake keeper fed them from her own stores instead. They are still at the lake.
+Summer has come to the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], and the family bands of the [[lore-kawiskakclt|Spruce People]] are coming in from their winter grounds to fish its weirs and settle the year's quarrels. Last winter a family of the [[affiliation-tikupilarit|Ice-Edge People]], whom the forest bands call the Barren-Ground People, came south through the trees to the frozen lake, starving. A lodge-shaker of another band said they were _mohkisk_, the starving spirit in human bodies, and some of the young men wanted to drive them back onto the barrens. The lake keeper fed them from her own stores instead. They are still at the lake.
 
 Now the whole lake is gathering, and the lodge-shaker of the Loon band has a proposal: give the strangers the hot fat before everyone, so that all can see whether there is ice in them. The lake keeper has refused. The party arrives with the bands.
 
@@ -29,11 +29,11 @@ Now the whole lake is gathering, and the lodge-shaker of the Loon band has a pro
 
 **The lodge-shaker.** [[being-yahkinisa|Yahkinisa]] builds the shaking lodge for the Loon band, and the spirits answer the band's questions through her mouth. She is asked often. She says the fat never harmed anyone, and that a lake that will not look is a lake afraid of what it might see. She wants the strangers tested so that nobody need be afraid of them, or of the lake's old shame.
 
-**The bands.** Nobody gives orders in a band. Each trail-breaker leads for as long as his choices feed his people, and each band that meets the Barren-Ground People decides alone what they are. They are coming south again, pushed off their land. [[being-kitoskapo|Kitoskapo]], trail-breaker of the Beaver band, gave half his ground for a winter to a starving band of them two winters ago, and says nothing either way.
+**The bands.** Nobody gives orders in a band. Each trail-breaker leads for as long as his choices feed his people, and each band that meets the Barren-Ground People, as the forest bands call the Ice-Edge People of the tundra, decides alone what they are. They are coming south again, pushed off their land. [[being-kitoskapo|Kitoskapo]], trail-breaker of the Beaver band, gave half his ground for a winter to a starving band of them two winters ago, and says nothing either way.
 
-**The strangers.** The family has been asked nothing. Nobody at the lake speaks their tongue well, and they have watched every argument about them without understanding a word.
+**The strangers.** The family of [[being-aqtukuvla|Aqtukuvla]] and [[being-nalikivi|Nalikivi]] has been asked nothing. Nobody at the lake speaks their tongue well, and they have watched every argument about them without understanding a word.
 
-**The hunter.** The family's man hunts with [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, in whose camp the strangers' lodge stands. Early in the winter, when the herds did not come, the stranger showed him how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge, and the two go out together before dawn every few days. Ahpikapo brings the meat back and lets the band believe he found it alone. He has decided for himself that there is no ice in the stranger and does not say so, because his band would split on the day he did, and because a man who takes meat from a stranger and then speaks for him at the lake is a man bought.
+**The hunter.** The family's man, [[being-aqtukuvla|Aqtukuvla]], hunts with [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, in whose camp the strangers' lodge stands. Early in the winter, when the herds did not come, the stranger showed him how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge, and the two go out together before dawn every few days. Ahpikapo brings the meat back and lets the band believe he found it alone. He has decided for himself that there is no ice in the stranger and does not say so, because his band would split on the day he did, and because a man who takes meat from a stranger and then speaks for him at the lake is a man bought.
 
 > [!IMPORTANT]
 > Osipisa and Yahkinisa both want the lake free of the old shame, by opposite roads. The scenario does not decide what the strangers are. It decides whether the lake gives them a hearing, a test, or neither.
@@ -94,11 +94,11 @@ The Loon Lake at the first of the summer gathering, with birch-bark canoes comin
 
 **Situation.** The hide lodge at the edge of the camp, where the family keeps to itself.
 
-**NPCs.** The Barren-Ground family.
+**NPCs.** [[being-aqtukuvla|Aqtukuvla]], the family's hunter, and [[being-nalikivi|Nalikivi]], his wife. Their two children, who sit by the lodge.
 
 **Player choices.** Try to speak with them, bring them food, or tell them what the lake means to do.
 
-**Clues and rewards.** With any shared tongue or patient signs, the family can say where they came from, what drove them south, and that they know they are feared. The man, asked how the family has eaten since the winter, points to Ahpikapo's lodge.
+**Clues and rewards.** With any shared tongue or patient signs, the family can say where they came from, what drove them south, and that they know they are feared. Aqtukuvla, asked how the family has eaten since the winter, points to Ahpikapo's lodge.
 
 **Consequences.** A party that brings the strangers' own words to the gathering has made a hearing possible.
 
