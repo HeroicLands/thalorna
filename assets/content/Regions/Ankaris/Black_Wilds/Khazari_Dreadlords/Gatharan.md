@@ -63,7 +63,7 @@ He commands his host and, through the Harrowers (_Gazadir_) and the empty ones (
 
 ### Weaknesses
 
-His command rests on the fragment in his ring and ends when it is removed. The white artifact in the Wall, _Malz-bugán_ to the Khazari, nullifies the black on contact, which destroys the undead.
+His command rests on the shard in his ring and ends when it is removed. The white artifact in the Wall, _Malz-bugán_ to the Khazari, nullifies the black on contact, which destroys the undead.
 
 ## Social
 
@@ -76,4 +76,4 @@ His command rests on the fragment in his ring and ends when it is removed. The w
 
 1. **The ring.** A party that learns which hand wears the ring holds the one way to end his command, and has to reach him through his Host to use it.
 2. **What the lost carried.** A party lost in the north tells his Host what it knew, and any plan, password or cipher it carried is his to act on.
-3. **The senior Khazár.** Gatharan was senior of the Khazari on the council. A party that takes the fragment from his ring ends the command of the senior of the three living Khazari lords.
+3. **The senior Khazár.** Gatharan was senior of the Khazari on the council. A party that takes the shard from his ring ends the command of the senior of the three living Khazari lords.

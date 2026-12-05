@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-A dead man in the war-gear of a Tantsou champion, upright and unhurried, wearing a ring set with a splinter of black stone. Armed dead gather around him and move when he moves.
+A dead man in the war-gear of a Tantsou champion, upright and unhurried, wearing a ring set with a shard of black stone. Armed dead gather around him and move when he moves.
 
 # Dossier {#dossier}
 
@@ -46,7 +46,7 @@ Dou Tuijingwo was the Emperor's own champion and was never beaten. He led the lo
 He is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Dou Tuijingwo.
 
 :::secret {title="What binds the champion"}
-The fragment of Hagau, the court's term for the black artifact, is set in a ring. He serves [[being-nalduvorkas|Nalduvorkas]], whom the court of Tantsou calls Ha Chen, because there is no choice. Removing the fragment ends his command, and the Host answers to him no more.
+The shard of Hagau, the court's term for the black artifact, is set in a ring. He serves [[being-nalduvorkas|Nalduvorkas]], whom the court of Tantsou calls Ha Chen, because there is no choice. Removing the shard ends his command, and the Host answers to him no more.
 
 **What the fall cost.** The loss of the realm's undefeated champion was a catastrophe of morale: despair and anguish across the realm, as if the marshal who had led the realm's armies had gone over to the enemy in the middle of the war. It was also a catastrophe of knowledge. Everything he knew passed to the Sovereign: the dispositions of the Wall, its wards, the two stones, the court's politics, the passwords and ciphers in use. He uses what he knows to gain status under the Sovereign, and in doing so betrays the people he protected.
 :::
@@ -69,7 +69,7 @@ A commander of the first rank who knows how the empire fights beyond the Wall, b
 
 ### Weaknesses
 
-The fragment. A hand that removes it from his ring ends his command over the Host.
+The shard. A hand that removes it from his ring ends his command over the Host.
 :::
 
 ## Social
@@ -84,7 +84,7 @@ He serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are a
 
 :::secret {title="Plot hooks"}
 
-1. **The fragment.** A party that fights through to the lord of a Host can end the command by removing the fragment, if it can reach his ring.
+1. **The shard.** A party that fights through to the lord of a Host can end the command by removing the shard, if it can reach his ring.
 2. **What he knew.** A sortie fails because the enemy was waiting where only his old knowledge could send it. The party learns that every disposition, password and cipher he knew has to be changed wherever it stands.
 3. **Acting on the knowledge.** A living agent of the Sovereign works through the court to use something he carried north, and the party has to learn what it was before it is used.
 
