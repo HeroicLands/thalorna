@@ -58,6 +58,10 @@ He is tall, cheerful and sharp, and he makes strangers welcome on his landing be
 
 What he wants is his landing kept open.
 
+## Background
+
+He is a Noble of Two Rivers who spent his youth as a pipe-bearer and interpreter on the landing, where the Maple People's canoes put in. He learned their speech there, was made Mound Chief when the one before him died, and has kept the landing open since.
+
 ## Psyche
 
 ### Personality

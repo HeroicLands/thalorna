@@ -50,6 +50,10 @@ He is seventy, stooped, and gentle with the sick. He has cured more people in th
 
 What he wants is to learn, before he looks through his crystal at the canyon, whether his mother's heart was dry.
 
+## Background
+
+He was the boy carrying the meal at the Dry Search that named his mother, and he entered the Bear chamber not long after. He learned the crystal and the sucking cure from the bear doctors of his youth, and is the oldest of them now because the doctors who taught him have died.
+
 ## Psyche
 
 ### Personality

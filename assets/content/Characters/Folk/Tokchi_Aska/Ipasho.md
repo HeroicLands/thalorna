@@ -50,6 +50,10 @@ He is seventy, thin, and courteous in a way that makes most people uneasy. He di
 
 What he wants is Opahiko sent up to the sky with the full following the rites require.
 
+## Background
+
+He was born into the hereditary priesthood of the great mound and learned the line of the Suns as a boy from the Eldest Keeper before him. He fed the fire as a junior Keeper for decades, and became Eldest Keeper when his master died.
+
 ## Psyche
 
 ### Personality

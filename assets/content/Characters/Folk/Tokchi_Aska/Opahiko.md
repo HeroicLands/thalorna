@@ -62,6 +62,10 @@ Naksochi wants a war before the Great Sun dies, to win the choice and to give th
 
 What he wants is to die without his funeral breaking the Gathering.
 
+## Background
+
+He was born a Sun on the great mound and was chosen Great Sun by the Sun Mother of his day from among her sons and sisters' sons. He has held the fire on Sun Mound for many years and is old and dying.
+
 ## Psyche
 
 ### Personality

@@ -48,6 +48,10 @@ Last winter the boat-holders of [[place-imlakkagaq|Whale Point]] sent for her. T
 
 What she wants is Whale Point and Kavrumiq on one set of benches, to hear what the whales said together.
 
+## Background
+
+She was born at Cliff Place, and the nine days she was gone on the floe made the island's old shaman take her as a pupil. She learned to go beneath from him, and has been the island's shaman since he died.
+
 ## Psyche
 
 ### Personality

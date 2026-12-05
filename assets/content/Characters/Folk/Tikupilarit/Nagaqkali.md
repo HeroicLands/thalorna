@@ -50,6 +50,10 @@ She is thirty-six, sharp-tongued and unafraid of the boat-holders. A party that 
 
 What she wants is Whale Point's boats kept home in spring, so that no other wife buries a husband in the east.
 
+## Background
+
+She was born at Whale Point and married into a boat-holder's crew. She went east with it in the year Tikumalu sent two boats, buried her husband from the east, and came home with her children to live on a widow's shares and her own sharp tongue.
+
 ## Psyche
 
 ### Personality

@@ -50,6 +50,10 @@ He is thirty-five, wiry, and talks very little. A party that needs word carried 
 
 What he wants is his corn up on the mesa top in a dry year, and nobody's help in getting it there.
 
+## Background
+
+He is a son of a Cloud clan dry-farming family in a canyon town and learned to plant deep on the mesa top from his father. He joined the runners as a young man, and the dry spring when he carried word of the war party in two days and a night made him the runner the canyon towns ask for by name.
+
 ## Psyche
 
 ### Personality

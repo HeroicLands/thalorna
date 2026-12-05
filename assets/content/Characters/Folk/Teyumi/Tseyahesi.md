@@ -50,6 +50,10 @@ She is sixty-two, small and straight-backed, and she knows the corn of every cla
 
 What she wants is the Corn clan planting from its own seed in the first wet spring, whatever the dry years cost before it.
 
+## Background
+
+She learned the seed from her mother's mother, who kept the Corn clan's jars before her, and she has traded and tested seed from every clan of the canyons since she was a girl. She took the jars when her grandmother died, and no one else has held them open since.
+
 ## Psyche
 
 ### Personality

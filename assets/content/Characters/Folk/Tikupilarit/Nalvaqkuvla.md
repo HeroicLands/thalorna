@@ -50,6 +50,10 @@ He is thirty-eight, handsome, generous with his catch and well liked by his crew
 
 What he wants is a point of his own in the east, whoever hunts from it now.
 
+## Background
+
+He was born into the first men's house of Whale Point and paddled in a boat-holder's crew from boyhood. Tikumalu chose him to command one of the two boats sent east because he brought a full catch home from every season, and he has wintered twice in the east since.
+
 ## Psyche
 
 ### Personality

@@ -48,6 +48,10 @@ He is past forty now, and his catch feeds eleven houses. The first share of ever
 
 What he wants is a village where no child eats last, as he did.
 
+## Background
+
+The old women who fed him as an orphan are the reason he keeps the first share for the village's orphans and widows. He joined a kayak crew as its youngest member and took his first walrus at the ice edge, and the village has called him a provider since.
+
 ## Psyche
 
 ### Personality

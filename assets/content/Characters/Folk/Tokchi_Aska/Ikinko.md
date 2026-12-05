@@ -58,6 +58,10 @@ A party crossing between the One Fire and the grass passes his walls, and he can
 
 What he wants is the autumn trade with the plains bands kept, and no war west while he holds the mound.
 
+## Background
+
+He was born on the western bank and went on the spring raids against the plains bands as a young man until an arrow lamed him. He turned his long memory of the band leaders to trade, and the town made him Mound Chief of Falcon Mound for it.
+
 ## Psyche
 
 ### Personality

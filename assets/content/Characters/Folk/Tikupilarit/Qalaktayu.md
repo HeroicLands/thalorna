@@ -50,6 +50,10 @@ A party coming down the river from the forest is met at the fire by her first. A
 
 What she wants is to go up the river past the first spruce and see where the forest hunters live.
 
+## Background
+
+She was born at Weir Place and grew up on its weirs, gutting fish before she could carry a rack. Her mother's kin took her to the trade fire at twenty-one to learn the signs, and she has sat there every spring since.
+
 ## Psyche
 
 ### Personality

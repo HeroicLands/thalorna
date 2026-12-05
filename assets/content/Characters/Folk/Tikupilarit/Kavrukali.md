@@ -50,6 +50,10 @@ He is seventy-eight, bald, with a voice that fills the men's house without effor
 
 What he wants is the Taking answered before he dies, by Whale Point or by the coast for it.
 
+## Background
+
+He grew up on the benches of the men's house at Walrus Place, learning names, gifts and feuds from the speaker before him, who chose him for his memory. He became speaker when the old man died.
+
 ## Psyche
 
 ### Personality

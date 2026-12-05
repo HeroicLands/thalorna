@@ -50,6 +50,10 @@ She is forty, small, with ivory dust in the creases of her hands. Napamiq's carv
 
 What she wants is to carve one mask so true to what the shaman saw that the wind does not take it.
 
+## Background
+
+She was born at Cliff Place and learned carving from the island's old mask maker, first cutting needle cases and harpoon heads and then masks. She took the old carver's place when his hands failed, and carves to whatever the shaman Pinaqaklu describes.
+
 ## Psyche
 
 ### Personality

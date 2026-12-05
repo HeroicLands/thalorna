@@ -50,6 +50,10 @@ He is forty-five, deliberate, broad in the shoulder from twenty springs at the p
 
 What he wants is a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
 
+## Background
+
+He was raised in the second men's house of Whale Point among the descendants of the eastern camp's children, and he learned the silence of that house at the Asking before he learned to paddle. He built his boat's crew from his own house, and has outfitted it for twenty springs.
+
 ## Psyche
 
 ### Personality

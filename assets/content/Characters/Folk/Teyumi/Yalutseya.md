@@ -50,6 +50,10 @@ A party at the Grandmother House for the feast is fed from her storerooms, and a
 
 What she wants is the canyon feast ended without a Dry Search, and with every town fed.
 
+## Background
+
+She was born in the Grandmother House of the Cloud clan and learned the storerooms from the house head before her, counting jars as a girl. She became house head twenty years ago and swore her oath in the doorway of the Door House across the canyon.
+
 ## Psyche
 
 ### Personality

@@ -56,6 +56,10 @@ She is sixty-eight, small, sharp-eyed and very hard to read. A party that brings
 
 What she wants is an heir from whom every town of the nation takes the coal.
 
+## Background
+
+She was born on Sun Mound as a Sun's daughter and grew up in the Suns' houses among the sisters and cousins from whom the Great Suns are chosen. She became Sun Mother when the eldest woman before her died, and has advised her brother Opahiko since he took the fire.
+
 ## Psyche
 
 ### Personality

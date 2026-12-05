@@ -60,6 +60,10 @@ She is sixty-nine, deaf in one ear and impossible to hurry. A party fleeing the 
 
 What she wants is Ash kept a refuge, and the Keepers' men kept out of it.
 
+## Background
+
+She was born in the oldest family of Ash and learned the story of the town's founding from her grandmother, whose place she took at the New Fire. Her clan, then the largest, came to her for its quarrels, and the town found it easier to bring the rest.
+
 ## Psyche
 
 ### Personality

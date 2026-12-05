@@ -50,6 +50,10 @@ She is sixty, broad, slow-moving and amused by most things. Every knower in the 
 
 What she wants is the knowers left to work the swamp without the Keepers' leave.
 
+## Background
+
+She was born at Ash and trained among its knowers, first learning the swamp and its plants and then its bargains. The story of the Black Water made her name, and she has been the knower the swamp towns send for ever since.
+
 ## Psyche
 
 ### Personality

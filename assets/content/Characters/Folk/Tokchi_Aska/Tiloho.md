@@ -58,6 +58,10 @@ A party that wants to go south by sea, or to have a double canoe built, comes to
 
 What he wants is a Last Shore canoe under every chief on the gulf who can pay for one.
 
+## Background
+
+He was a captain of Last Shore until a shark took his hand, and he told the story so well that the town's chiefs remembered it. He was made Shell Chief when the chief before him died, and he has built dugouts and told tall stories ever since.
+
 ## Psyche
 
 ### Personality

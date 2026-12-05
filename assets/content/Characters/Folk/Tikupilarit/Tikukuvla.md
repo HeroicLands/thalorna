@@ -50,6 +50,10 @@ A party that wants a guide on the tundra, or a bow in a fight, finds him eager a
 
 What he wants is Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
 
+## Background
+
+He was born at Walrus Place and grew up on the benches listening to the old men tell of the armor years. His family has no kayak to spare, so he hunts on foot for his parents and his elders, and the bow is the thing he does best.
+
 ## Psyche
 
 ### Personality

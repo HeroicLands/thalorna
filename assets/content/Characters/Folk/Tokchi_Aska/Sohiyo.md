@@ -56,6 +56,10 @@ A party that comes up the river from the coast finds him an easy host and a curi
 
 What he wants is to be chosen Great Sun, and to keep the Shell Promise whole once he is.
 
+## Background
+
+He was seven when the Sun Mother sent him down to Great Shell as the coast's pledge, and twenty when he came back to Sun Mound speaking Tokchili with a salt accent. He has lived among the Suns for the ten years since, and the coast still calls him its own.
+
 ## Psyche
 
 ### Personality

@@ -50,6 +50,10 @@ This summer, on the last day of the rain dances, the clowns swept the plaza with
 
 What he wants is the dry hearts found and named at the canyon feast, so that the rain can find the canyon again.
 
+## Background
+
+He was born to the Cloud clan in the Grandmother House, five years younger than his sister Yalutseya, and entered a chamber as a boy. He rose by keeping the rain rites exactly, and became rain chief when the chief before him died.
+
 ## Psyche
 
 ### Personality

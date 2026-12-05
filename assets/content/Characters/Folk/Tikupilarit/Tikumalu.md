@@ -48,6 +48,10 @@ He holds, with the other boat-holders of Whale Point, that the whales chose the 
 
 What he wants is the whales' word, said aloud, that his great-grandfather did no wrong.
 
+## Background
+
+He grew up in the first men's house of Whale Point, where his great-grandfather's mask is danced at every Asking. He inherited his father's boat and the leading place among the boat-holders, and has sent two boats east at each spring since.
+
 ## Psyche
 
 ### Personality

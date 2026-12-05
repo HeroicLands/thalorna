@@ -50,6 +50,10 @@ She is seventy-six, nearly blind, and still sews. She sits by the racks in summe
 
 What she wants is to see the girls she taught give the seals their drink as well as she did, before she goes beneath.
 
+## Background
+
+She was born at Weir Place and learned from the old woman before her how to give the seal its drink at the door. She took that duty at twenty-six, and has taught every girl of the village to cut and sew since.
+
 ## Psyche
 
 ### Personality

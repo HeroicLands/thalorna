@@ -50,6 +50,10 @@ She is twenty-eight, small, quick and very funny, and off the plaza she is shy. 
 
 What she wants is to dance at the canyon feast and make the whole plaza laugh at the Dry Search before the bear doctors begin it.
 
+## Background
+
+She was raised in the Grandmother House and entered the clowns' chamber as a girl because she could make the old women laugh. She has been a clown for most of her adult life, and the plaza knows her only as the clown who names people aloud.
+
 ## Psyche
 
 ### Personality
