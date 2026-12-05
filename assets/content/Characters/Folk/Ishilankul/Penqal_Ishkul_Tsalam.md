@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    itsanihierarchy: {rank: 6, office: Steward of the Sacred Foundation}
-    itzanpnthn: {rank: 6, office: Steward of the Temple Estates}
+    itsanihierarchy: {rank: 3, office: [Ch'alish, Steward of the Sacred Foundation]}
+    itzanpnthn: {rank: 3, office: [Ch'alish, Steward of the Temple Estates]}
   gender: female
   species: humanflk
   born: "659.088"

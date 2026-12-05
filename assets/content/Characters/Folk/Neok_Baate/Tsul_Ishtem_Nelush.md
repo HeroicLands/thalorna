@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {naliktzuqal: {rank: 5, office: "Keeper of the Sleepers"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Keeper of the Sleepers}}
   gender: male
   species: humanflk
   born: "662.350"

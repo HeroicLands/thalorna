@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {kanixhakan: {rank: 6, office: "Speaker of the Sheaves"}}
+  affiliations: {kanixhakan: {rank: 3, office: [Ch'alish, Speaker of the Sheaves]}}
   gender: female
   species: humanflk
   born: "660.020"

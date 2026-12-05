@@ -33,29 +33,24 @@ data:
         description: >-
           Admitted to a cell and knows only the sender and recipient next to them in the chain.
       - level: 4
-        title: Archivist
-        description: >-
-          Guards one of the hidden libraries of suppressed magic, whose access follows seniority and need.
-      - level: 5
-        title: Liberator
-        description: >-
-          Extracts a Wandwo from a household, breaks the binding rituals and relocates them to a safe interstice.
-      - level: 6
-        title: Cell Leader
-        description: >-
-          Heads a cell and answers for its security, dissolving it when compromise is suspected.
-      - level: 7
         title: Elder
         description: >-
           One of the senior leadership, carrying a binding ritual that consumes them at the moment of capture.
     offices:
-      Elder: One of the few who lead the Sect and carry its whole picture.
-      Cell Leader: Head of a cell, answerable for its security and its dissolution.
-      Liberator: Rescuer of Wandwo from the households that own them.
-      Archivist: Keeper of a concealed library of suppressed magic.
-      Information Broker: Keeper of what the Sect knows of weak households, bribable magistrates and suborned clerks.
-      Embassy Liaison: Carrier of the arrangement with the Thordimalon embassy in the capital.
-      Keeper of Leverage: Head of the small unit that holds the blackmail on which the embassy arrangement rests.
+      Elder: >-
+        One of the few who lead the Sect and carry its whole picture. Held by an Elder.
+      Cell Leader: >-
+        Head of a cell, answerable for its security and its dissolution. Held by a Cell Member or an Elder.
+      Liberator: >-
+        Rescuer of Wandwo from the households that own them. Held by a Cell Member or an Elder.
+      Archivist: >-
+        Keeper of a concealed library of suppressed magic. Held by a Cell Member or an Elder.
+      Information Broker: >-
+        Keeper of what the Sect knows of weak households, bribable magistrates and suborned clerks. Held by a Cell Member or an Elder.
+      Embassy Liaison: >-
+        Carrier of the arrangement with the Thordimalon embassy in the capital. Held by a Cell Member or an Elder.
+      Keeper of Leverage: >-
+        Head of the small unit that holds the blackmail on which the embassy arrangement rests. Held by a Cell Member or an Elder.
   range: [tantsouregin]
   seat: null
   population: {actual: null}

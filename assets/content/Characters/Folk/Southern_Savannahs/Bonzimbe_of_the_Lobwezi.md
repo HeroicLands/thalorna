@@ -14,8 +14,8 @@ data:
   culture: nyalubaclt
   homes: [lombesavlg]
   affiliations:
-    lobwezi: {rank: 5, office: Senior Griot of the Long Pact}
-    nylbtrblntn: {rank: 6}
+    lobwezi: {rank: 4, office: Senior Griot of the Long Pact}
+    nylbtrblntn: {rank: 5, office: Senior Griot}
     greatlubemo: {rank: 2}
   gender: male
   species: humanflk

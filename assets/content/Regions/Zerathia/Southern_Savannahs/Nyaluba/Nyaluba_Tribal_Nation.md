@@ -41,17 +41,13 @@ data:
         title: Elder
         description: >-
           Keeper of the lineage's custom and the totemic law, who settles what the young dispute and feuds within the clan, in cattle.
-      - level: 6
-        title: Senior Griot
-        description: >-
-          Memory-bearer of the Long Pact and the genealogies, whose recital the paramounts hear at the Lubemo.
-      - level: 7
-        title: Paramount
-        description: >-
-          Head of a clan-nation by descent and consent together, who speaks for it at the Great Lubemo.
     offices:
       Convener: >-
-        Summons the Great Lubemo, keeps its order of speaking and speaks last; held by the Ruwozi paramount.
+        Summons the Great Lubemo, keeps its order of speaking and speaks last; by custom the Ruwozi paramount holds it. Held by an Elder.
+      Paramount: >-
+        Head of a clan-nation by descent and consent together, who speaks for it at the Great Lubemo. Held by an Elder.
+      Senior Griot: >-
+        Memory-bearer of the Long Pact and the genealogies, whose recital the paramounts hear at the Lubemo. Held by an Elder.
   seat: null
   range: [sthrnsvnhs]
   population: {actual: 2000000}

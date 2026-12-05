@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {ksrrtrb: {rank: 3}, tghsvrnksrr: {rank: 4, office: Second}}
+  affiliations: {ksrrtrb: {rank: 3}, tghsvrnksrr: {rank: 3, office: Second}}
   gender: male
   species: humanflk
   born: "682.210"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [vennara]
-  affiliations: {provinclys: {rank: 8, office: Therkos}, vylarinmpr: {rank: 6}}
+  affiliations: {provinclys: {rank: 5, office: Therkos}, vylarinmpr: {rank: 6}}
   socialTies: {being-nethoren: dependent}
   gender: male
   species: humanflk

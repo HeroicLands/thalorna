@@ -14,9 +14,9 @@ data:
   culture: kiichchikclt
   homes: [kankul2]
   affiliations:
-    ishilanshulum: {rank: 7, office: First of the Star House}
-    itsanihierarchy: {rank: 7, office: First of the Star House}
-    ixilanchalix: {rank: 7, office: Ish'tq'an}
+    ishilanshulum: {rank: 4, office: First of the Star House}
+    itsanihierarchy: {rank: 4, office: First of the Star House}
+    ixilanchalix: {rank: 4, office: Ish'tq'an}
   gender: female
   species: humanflk
   born: "666.300"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [kirofavlg]
-  affiliations: {kirofatrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {kirofatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: female
   species: humanflk
   born: "671.220"

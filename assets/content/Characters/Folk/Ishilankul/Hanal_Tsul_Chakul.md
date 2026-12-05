@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {shaqalob: {rank: 3, office: Examiner of Ledgers}}
+  affiliations: {shaqalob: {rank: 3, office: [Inspector, Examiner of Ledgers]}}
   gender: male
   species: humanflk
   born: "671.017"

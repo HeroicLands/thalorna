@@ -13,7 +13,7 @@ data:
   lore: []
   culture: bethuanclt
   homes: [khuqetzalu]
-  affiliations: {jcklsthmrchs: {rank: 6, office: Lieutenant}}
+  affiliations: {jcklsthmrchs: {rank: 4, office: Lieutenant}}
   socialTies: {}
   gender: female
   species: humanflk

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 5, office: Keeper of the Quarries}}
+  affiliations: {piqalkulqat: {rank: 3, office: Keeper of the Quarries}}
   gender: male
   species: humanflk
   born: "669.120"

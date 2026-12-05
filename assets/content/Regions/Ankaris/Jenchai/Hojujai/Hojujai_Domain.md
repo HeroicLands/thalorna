@@ -33,19 +33,18 @@ data:
         description: >-
           Holds one to three villages of the domain and owes the Dauzhwo men in war.
       - level: 4
-        title: Heir
-        description: >-
-          The Dauzhwo's named successor, who climbs the mountain for him when he cannot.
-      - level: 5
         title: Dauzhwo
         description: >-
           Holds Hojai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
       Dauzhwo: >-
         Great Lord of Hojai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and holds it from Yanwu, his mother governing as regent while he is a minor. Held by a Dauzhwo.
-      Judge: Appointed by the household from among its retainers to hear the cases of Yanwu.
+      Judge: >-
+        Appointed by the household from among its retainers to hear the cases of Yanwu. Held by a Retainer.
       Regent: >-
-        Governs the domain in the name of the Dauzhwo, who is a minor, with the keys of the castle and its granary; the Dauzhwo's mother holds the office.
+        Governs the domain in the name of the Dauzhwo, who is a minor, with the keys of the castle and its granary; the Dauzhwo's mother holds the office. Held by a Subject of the Dauzhwo's household.
+      Heir: >-
+        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
   seat: yanwu
   population: {actual: 92000}
   territorial_population: {actual: 92000}

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {kanixhakan: {rank: 6, office: "Warden of the Common Stores"}}
+  affiliations: {kanixhakan: {rank: 3, office: [Ch'alish, Warden of the Common Stores]}}
   gender: male
   species: humanflk
   born: "668.270"

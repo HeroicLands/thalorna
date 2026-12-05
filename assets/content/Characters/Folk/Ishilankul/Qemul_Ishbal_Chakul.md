@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    itzanpnthn: {rank: 6, office: "Master of the Living Flame"}
-    kayikchalix: {rank: 6, office: "Master of the Living Flame"}
+    itzanpnthn: {rank: 3, office: [Ch'alish, Master of the Living Flame]}
+    kayikchalix: {rank: 3, office: [Ch'alish, Master of the Living Flame]}
   gender: male
   species: humanflk
   born: "667.020"

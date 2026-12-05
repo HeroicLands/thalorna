@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {kanixhakan: {rank: 5, office: "Master of the Chuqtik"}}
+  affiliations: {kanixhakan: {rank: 3, office: Master of the Chuqtik}}
   gender: female
   species: humanflk
   born: "664.180"

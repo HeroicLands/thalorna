@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [sandyapur]
-  affiliations: {bhumipal: {rank: 6, office: Rojni}, vrnkpnthn: {rank: 1}}
+  affiliations: {bhumipal: {rank: 4, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "662.323"

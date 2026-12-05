@@ -35,74 +35,52 @@ data:
         description: >-
           A soldier of sixteen years or one the Vandraks recognizes, with extra pay, exemption from labor details and a voice in tribunal proceedings.
       - level: 4
-        title: Kelor
-        description: >-
-          Leader of a fire team of four.
-      - level: 5
-        title: Masar
-        description: >-
-          Leader of a squad of eight.
-      - level: 6
-        title: Nokar
-        description: >-
-          Watch officer and third in command of a century.
-      - level: 7
-        title: Sekor
-        description: >-
-          Deputy centurion and second in command of a century.
-      - level: 8
         title: Hundar
         description: >-
           Commander of a century.
-      - level: 9
-        title: Hundar Kerval
-        description: >-
-          Senior centurion of a cohort.
-      - level: 10
-        title: Hundar Maldor
-        description: >-
-          Senior centurion of the whole legion, the commoner track's summit.
-      - level: 11
+      - level: 5
         title: Kadel
         description: >-
           A noble cadet aged fifteen to seventeen, technically senior to every centurion and enlisted soldier and aide to a Vandraks or Lusar Maldor.
-      - level: 12
+      - level: 6
         title: Lusel
         description: >-
           A junior tribune holding a purchased commission, one of five to a legion.
-      - level: 13
+      - level: 7
         title: Lusar
         description: >-
           A tribune on a second commission, trusted to command in the field.
-      - level: 14
-        title: Vallar
-        description: >-
-          The camp prefect and third in command of a legion, the one rank reached from both tracks.
-      - level: 15
-        title: Lusar Maldor
-        description: >-
-          The senior tribune and second in command of a legion.
-      - level: 16
-        title: Vandraks
-        description: >-
-          Commander of a legion.
-      - level: 17
-        title: Bandren
-        description: >-
-          Commander of a field army raised for a campaign.
-      - level: 18
-        title: Kamdor
-        description: >-
-          Commander of a theater, chosen for capacity to fight a war.
     offices:
       Dukran: >-
-        Chief war-minister of the empire, a court appointee presiding over the war council.
+        Chief war-minister of the empire, a court appointee presiding over the war council. Held by a court appointee, who needs no rung of the army.
       Sodar Orzas: >-
-        Imperial companion and member of the war council, holding a nominal command title.
+        Imperial companion and member of the war council, holding a nominal command title. Held by an imperial companion, who needs no rung of the army.
       Parthan: >-
-        Commander of a cohort, confirming the promotion of squad leaders and watch officers.
+        Commander of a cohort, confirming the promotion of squad leaders and watch officers. Held by a Hundar.
       Gelmalor: >-
-        Prefect of the cavalry and specialist troops attached to a legion.
+        Prefect of the cavalry and specialist troops attached to a legion. Held by a Hundar or a Lusar.
+      Kelor: >-
+        Leader of a fire team of four. Held by a Vandor or an Antar.
+      Masar: >-
+        Leader of a squad of eight. Held by a Vandor or an Antar.
+      "Nokar": >-
+        Watch officer and third in command of a century. Held by an Antar.
+      Sekor: >-
+        Deputy centurion and second in command of a century. Held by an Antar.
+      Hundar Kerval: >-
+        Senior centurion of a cohort. Held by a Hundar.
+      Hundar Maldor: >-
+        Senior centurion of the whole legion, the commoner track's summit. Held by a Hundar.
+      Vallar: >-
+        The camp prefect and third in command of a legion, the one rank reached from both tracks. Held by a Hundar or a Lusar.
+      Lusar Maldor: >-
+        The senior tribune and second in command of a legion. Held by a Lusar.
+      Vandraks: >-
+        Commander of a legion. Held by a Lusar.
+      Bandren: >-
+        Commander of a field army raised for a campaign. Held by a Lusar.
+      Kamdor: >-
+        Commander of a theater, chosen for capacity to fight a war. Held by a Lusar.
   seat: orzara
   population: {actual: null}
   economy: [affiliation-tarmex, affiliation-danvar, lore-vylrncrncy]
@@ -176,6 +154,8 @@ The two careers run as one ladder of seniority, but each rank belongs to one tra
 | **Enlisted**       | **Antar**         | Veteran of privileged status        | Commoner—pure meritocracy       |
 | **Enlisted**       | **Vandor**        | Legionary; the common soldier       | Commoner—pure meritocracy       |
 | **Enlisted**       | **Yunar**         | Recruit, not yet sworn              | Commoner—pure meritocracy       |
+
+The table runs in the army's order of precedence, and only some of its rows are grades a soldier keeps for the rest of his service: Yunar, Vandor, Antar and Hundar on the commoner track, and Kadel, Lusel and Lusar on the noble one. The other rows are commands and posts. Each is held by a man of one of those grades, a commission to it is bought or granted for the post, and a man who leaves the post keeps his grade.
 
 A young aristocrat buys a Kadel commission at fifteen, serves under his Vandraks's mentorship for two years, buys a Lusel commission at seventeen or eighteen and joins a legion as a junior officer. A common-born youth presents himself at a recruiting station, takes the legion's oath as a Yunar, completes a year of training to become a Vandor and begins the slow climb through demonstrated capability. He takes the oath no earlier than his fifteenth birthday and serves a full term of twenty years, and the commoner who completes it is discharged a **citizen of the Empire**, with the standing that status carries and the dole, a pension for life graded by the rank he held when he left (see [[doc-vylrnctznshp|Vilérian Citizenship]]). The pension is the promise of the legion. However bad the service, at the end of it a veteran is taken care of for life and has a say as a citizen, and a legionary thinks of his twenty years as saving up for his retirement. The promise is much of what draws recruits to the stations, and it is why the throne can neither cut the pension nor quietly shrink it without breaking faith with every man under arms. The two careers run side by side through the same legion's barracks, mess halls and engagements. They meet formally only at the **Vallar** position.
 

@@ -13,7 +13,9 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [threskon]
-  affiliations: {frctyvlthr: {rank: 6, office: Reeve of Threskon}, pozeras: {rank: 1}}
+  affiliations:
+    frctyvlthr: {rank: 3, office: [House Head, Reeve of Threskon]}
+    pozeras: {rank: 1}
   gender: male
   species: humanflk
   born: "664.300"

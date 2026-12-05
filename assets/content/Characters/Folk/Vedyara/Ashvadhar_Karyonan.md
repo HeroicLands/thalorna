@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]
-  affiliations: {gomarga: {rank: 6, office: Senapavi}, vrnkpnthn: {rank: 1}}
+  affiliations: {gomarga: {rank: 4, office: [Samonta, Senapavi]}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "673.154"

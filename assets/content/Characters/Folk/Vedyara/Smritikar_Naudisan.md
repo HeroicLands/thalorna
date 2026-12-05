@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [naughat]
-  affiliations: {srvdmthjnpd: {rank: 6, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
+  affiliations: {srvdmthjnpd: {rank: 5, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "660.238"

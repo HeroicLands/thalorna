@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 6, office: "Master of the Liminal Days"}}
+  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Master of the Liminal Days]}}
   gender: female
   species: humanflk
   born: "668.100"

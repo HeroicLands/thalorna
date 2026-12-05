@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 5, office: Lightning-Marked}}
+  affiliations: {puqilchaqun: {rank: 3, office: Lightning-Marked}}
   gender: female
   species: humanflk
   born: "662.008"

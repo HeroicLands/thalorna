@@ -14,7 +14,7 @@ data:
   lore: []
   culture: taruzelianclt
   homes: [taruzelrgn]
-  affiliations: {thetamzir: {rank: 7, office: Captain}, cnfdrtntrzlnstts: {rank: 3}}
+  affiliations: {thetamzir: {rank: 4, office: Captain}, cnfdrtntrzlnstts: {rank: 3}}
   gender: male
   species: humanflk
   born: 685.191

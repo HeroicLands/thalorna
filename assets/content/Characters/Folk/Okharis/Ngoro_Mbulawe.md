@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [ngorashavlg]
-  affiliations: {ngorashatrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {ngorashatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "674.180"

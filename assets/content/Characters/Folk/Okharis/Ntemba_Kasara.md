@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [shokumavlg]
-  affiliations: {shokumatrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {shokumatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "669.50"

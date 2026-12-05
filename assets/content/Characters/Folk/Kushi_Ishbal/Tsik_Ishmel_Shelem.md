@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kuxiixbal2]
-  affiliations: {tzuqilixbal: {rank: 6, office: ["Ch'alish Pik'ob", Keeper of the Sacred Groves]}}
+  affiliations: {tzuqilixbal: {rank: 3, office: [Ch'alish Pik'ob, Keeper of the Sacred Groves]}}
   gender: female
   species: humanflk
   born: "666.289"

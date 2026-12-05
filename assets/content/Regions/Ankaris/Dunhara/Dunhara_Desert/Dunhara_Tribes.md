@@ -27,40 +27,37 @@ data:
           Sheltered by a household without being of its blood—a client, a widow's family, a taken-in stranger.
       - level: 3
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 4
         title: Householder
         description: >-
           Head of a tent or hall, holding its herds and its people and speaking for them at the moot.
       - level: 5
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 6
-        title: Chieftain
         description: >-
-          Leading a clan or tribe by descent and by consent together, and losing it when either fails.
-      - level: 7
-        title: Delegate
-        description: Sent by a tribe to the common council, empowered to argue and not to bind.
-      - level: 8
-        title: Speaker of the Council
-        description: >-
-          Presiding over the common council, holding the peace of its meeting and no authority beyond it.
+          Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Speaker of the Council: Presiding officer of the common council, keeper of its peace and of the order of speaking.
-      Chieftain: Head of a clan or tribe, holding by descent and consent together.
-      Elder: Senior of a lineage, whose recollection of custom settles disputes the young cannot.
+      Speaker of the Council: >-
+        Presiding officer of the common council, keeper of its peace and of the order of speaking. Held by an Elder.
+      Chieftain: >-
+        Head of a clan or tribe, holding by descent and consent together. Held by an Elder of the clan's leading lineage.
       Lawkeeper: >-
-        Keeper of the customs the tribes hold in common, and arbiter where two tribes' customs differ.
-      Host-Caller: Summoner of the common muster when a threat concerns every tribe.
-      Truce-Warden: Holder of the peace at the council and at the seasonal markets, empowered to enforce it.
+        Keeper of the customs the tribes hold in common, and arbiter where two tribes' customs differ. Held by an Elder.
+      Host-Caller: >-
+        Summoner of the common muster when a threat concerns every tribe. Held by an Elder who holds a chieftainship.
+      Truce-Warden: >-
+        Holder of the peace at the council and at the seasonal markets, empowered to enforce it. Held by an Elder.
       Water-Warden: >-
-        Keeper of the wells, springs or pastures the tribes share, and of the order in which they are used.
+        Keeper of the wells, springs or pastures the tribes share, and of the order in which they are used. Held by a Householder.
       Guide: >-
-        Holder of the routes—their water, their seasons and their dangers—and hired at a price accordingly.
-      Envoy: Sent to treat with a settled power, and protected by custom while he carries the word.
+        Holder of the routes—their water, their seasons and their dangers—and hired at a price accordingly. Held by a Kinsman.
+      Envoy: >-
+        Sent to treat with a settled power, and protected by custom while he carries the word. Held by an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by an Elder.
+      Delegate: >-
+        Sent by a tribe to the common council, empowered to argue and not to bind. Held by an Elder.
   seat: ghavulavad
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}

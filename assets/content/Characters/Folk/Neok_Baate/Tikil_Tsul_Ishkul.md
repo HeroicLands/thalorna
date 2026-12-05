@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 6, office: "Ch'alish Pu'itz"}}
+  affiliations: {piqalkulqat: {rank: 3, office: Ch'alish Pu'itz}}
   gender: male
   species: humanflk
   born: "658.090"

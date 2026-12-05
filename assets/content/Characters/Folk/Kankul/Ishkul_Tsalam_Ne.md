@@ -14,9 +14,9 @@ data:
   culture: kiichchikclt
   homes: [kankul2]
   affiliations:
-    ishilanshulum: {rank: 6, office: Keeper of the Great Tables}
-    itzanpnthn: {rank: 6, office: Reckoner of Conjunctions}
-    ixilanchalix: {rank: 6, office: Reckoner of Conjunctions}
+    ishilanshulum: {rank: 4, office: [Examiner of Predictions, Keeper of the Great Tables]}
+    itzanpnthn: {rank: 3, office: [Ch'alish, Reckoner of Conjunctions]}
+    ixilanchalix: {rank: 3, office: [Ch'alish, Reckoner of Conjunctions]}
   gender: male
   species: humanflk
   born: "657.140"

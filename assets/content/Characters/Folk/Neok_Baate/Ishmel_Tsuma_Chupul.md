@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 6, office: Warden of the Sealed Chambers}}
+  affiliations: {puqilchaqun: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}}
   socialTies: {being-ishtemtsab: dependent, being-tsililnalik: dependent}
   gender: female
   species: humanflk

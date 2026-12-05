@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [lishepikum]
-  affiliations: {pikultzumaq: {rank: 6, office: Shepherd of the Degrading}}
+  affiliations: {pikultzumaq: {rank: 5, office: Shepherd of the Degrading}}
   gender: male
   species: humanflk
   born: "652.164"

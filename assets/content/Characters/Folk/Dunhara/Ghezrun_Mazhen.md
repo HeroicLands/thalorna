@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [tahrodan]
-  affiliations: {kngdmmrdd: {rank: 5, office: Tagemader}, ahurdaen: {rank: 1}}
+  affiliations: {kngdmmrdd: {rank: 4, office: Tagemader}, ahurdaen: {rank: 1}}
   gender: male
   species: humanflk
   born: "671.220"

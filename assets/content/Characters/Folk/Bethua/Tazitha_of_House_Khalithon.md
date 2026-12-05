@@ -13,7 +13,7 @@ data:
   lore: []
   culture: bethuanclt
   homes: [sehela]
-  affiliations: {mtrrchybth: {rank: 6, office: Matriarch}, councilhouses: {rank: 1}}
+  affiliations: {mtrrchybth: {rank: 3, office: Matriarch}, councilhouses: {rank: 1}}
   gender: female
   species: humanflk
   born: "672.80"

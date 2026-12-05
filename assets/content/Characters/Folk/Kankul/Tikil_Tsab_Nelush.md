@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {pikob: {rank: 5, office: Warden of the Drifting}}
+  affiliations: {pikob: {rank: 3, office: [Master of the Platforms, Warden of the Drifting]}}
   gender: female
   species: humanflk
   born: "666.005"

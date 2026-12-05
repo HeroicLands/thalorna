@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {kayikchalix: {rank: 5, office: "Reckoner of the Feeding"}}
+  affiliations: {kayikchalix: {rank: 3, office: Reckoner of the Feeding}}
   gender: female
   species: humanflk
   born: "669.205"

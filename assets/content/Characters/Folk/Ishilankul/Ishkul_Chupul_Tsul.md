@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {xilanixlan: {rank: 5, office: [Warden of the White Roads, Master of the Fair]}}
+  affiliations: {xilanixlan: {rank: 3, office: [Warden of the White Roads, Master of the Fair]}}
   gender: female
   species: humanflk
   born: "670.156"

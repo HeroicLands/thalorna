@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {shaqalob: {rank: 4, office: Warden of the Severed}}
+  affiliations: {shaqalob: {rank: 3, office: Warden of the Severed}}
   gender: male
   species: humanflk
   born: "668.133"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tzililnetzik]
-  affiliations: {neokbaate: {rank: 7, office: Ish'kanmah}}
+  affiliations: {neokbaate: {rank: 6, office: Ish'kanmah}}
   gender: female
   species: humanflk
   born: "664.190"

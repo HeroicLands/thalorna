@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itsanihierarchy: {rank: 9, office: "Q'emul Tq'an"}}
+  affiliations: {itsanihierarchy: {rank: 4, office: Q'emul Tq'an}}
   gender: male
   species: humanflk
   born: "634.051"

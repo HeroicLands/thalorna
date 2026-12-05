@@ -15,7 +15,7 @@ data:
   homes: [kaljekor]
   affiliations:
     okharis: {rank: 4, office: Priest}
-    nkaruthar: {rank: 5, office: Ndumbari Zhabing}
+    nkaruthar: {rank: 3, office: Ndumbari Zhabing}
   gender: female
   species: humanflk
   born: "662.210"

@@ -35,16 +35,17 @@ data:
         title: Elder
         description: >-
           Senior of a clan, whose memory of well-rights and of blood owed and paid settles what the young dispute.
-      - level: 5
-        title: Headman
-        description: >-
-          Leading the tribe by descent and by consent together, and losing the place when either fails.
     offices:
-      Headman: Head of the tribe, holding by descent and consent together and losing it when either fails.
-      Elder of the Wells: Keeper of every claim to water in the tribe's country, who says which clan waters where and in what order.
-      Tribute-Bearer: The headman's deputy, who drives the tribute stock to the frontier posts and treats with the Hégissa for the grazing it buys.
-      Keeper of the Feud: Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned.
-      Master of Riders: Captain of the tribe's young horsemen when they ride together against raiders or for hire.
+      Headman: >-
+        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Herd-Master or an Elder.
+      Elder of the Wells: >-
+        Keeper of every claim to water in the tribe's country, who says which clan waters where and in what order. Held by an Elder.
+      Tribute-Bearer: >-
+        The headman's deputy, who drives the tribute stock to the frontier posts and treats with the Hégissa for the grazing it buys. Held by a Herd-Master or an Elder.
+      Keeper of the Feud: >-
+        Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Herd-Master or an Elder.
+      Master of Riders: >-
+        Captain of the tribe's young horsemen when they ride together against raiders or for hire. Held by a Rider or above.
   seat: dorumbecamp
   settlements:
     - settlement: Ngarali Well

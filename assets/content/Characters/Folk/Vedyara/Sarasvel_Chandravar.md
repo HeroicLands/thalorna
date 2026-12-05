@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]
-  affiliations: {chendrapur: {rank: 6, office: Yuvarava}, vrnkpnthn: {rank: 1}}
+  affiliations: {chendrapur: {rank: 4, office: Yuvarava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "696.307"

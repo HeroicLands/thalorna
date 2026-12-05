@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {shaqalob: {rank: 3, office: Inspector of the Chambers}}
+  affiliations: {shaqalob: {rank: 3, office: [Inspector, Inspector of the Chambers]}}
   gender: female
   species: humanflk
   born: "677.211"

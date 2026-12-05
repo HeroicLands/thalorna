@@ -40,17 +40,13 @@ data:
         title: Elder of the Lineage
         description: >-
           Senior of a lineage, whose memory of custom and of cattle owed and lent settles what the young dispute.
-      - level: 6
-        title: Nyoli Ruwozi
-        description: >-
-          Paramount of the clan, a daughter of the senior lineage, holding by descent and the elders' consent together.
     offices:
       Nyoli Ruwozi: >-
-        Held by a daughter of the senior lineage. Heads the clan, keeps the clan's personal relations with the dry-country chieftains, and as Convener summons the Great Lubemo and speaks last in it.
+        Heads the clan, keeps the clan's personal relations with the dry-country chieftains, and as Convener summons the Great Lubemo and speaks last in it. Held by an Elder of the Lineage who is a daughter of the senior lineage.
       Regiment-Caller: >-
         Held by an Elder of the Lineage. Calls the regiments of an age-cohort out when the paramount orders the clan to muster.
       Griot of the Ruwozi: >-
-        Keeps the lion genealogies, the memory-song of the swearing and the recital of the women who have borne the title.
+        Keeps the lion genealogies, the memory-song of the swearing and the recital of the women who have borne the title. Held by a Kinsman of the Lion or above.
   seat: mbolewevlg
   population: {actual: 800000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

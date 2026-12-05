@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {kankul: {rank: 7, office: "Ts'enilbal"}}
+  affiliations: {kankul: {rank: 6, office: Ts'enilbal}}
   gender: male
   species: humanflk
   born: "686.150"

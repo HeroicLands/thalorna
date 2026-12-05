@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [xelemchalix]
-  affiliations: {itsanihierarchy: {rank: 7}}
+  affiliations: {itsanihierarchy: {rank: 4}}
   gender: male
   species: humanflk
   born: "671.203"

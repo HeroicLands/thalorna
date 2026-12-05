@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {kayikchalix: {rank: 4, office: "Kindler"}}
+  affiliations: {kayikchalix: {rank: 2, office: Kindler}}
   gender: male
   species: humanflk
   born: "691.010"

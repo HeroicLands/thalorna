@@ -21,7 +21,8 @@ data:
           A Bihra—an outcaste, one outside the order—is put out of every order of the Maharava's kingdom, barred from the temples and owed no protection.
       - level: 1
         title: Bonded Servant
-        description: Bound by debt or birth to a household, owing labor and lacking the standing to hold land.
+        description: >-
+          Bound by debt or birth to a household, owing labor and lacking the standing to hold land.
       - level: 2
         title: Karmija
         description: >-
@@ -32,32 +33,37 @@ data:
           Born to the productive tarona—merchants, herders and landholders, whose wealth sustains the court and its temples.
       - level: 4
         title: Sentija
-        description: Born to the warrior tarona, bearing arms by right and owing service in the Maharava's host.
+        description: >-
+          Born to the warrior tarona, bearing arms by right and owing service in the Maharava's host.
       - level: 5
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no royal act is complete.
       - level: 6
-        title: Samonta
-        description: A clan-chieftain holding land of the Maharava and sitting on the martial council.
-      - level: 8
         title: Maharava
         description: >-
           The great king himself, in whom the martial council and the priestly court alike find their sanction.
     offices:
-      Maharava: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
-      Rojni: The chief queen, holding her own revenues, household and voice at court.
-      Yuvarava: The designated heir, commonly given a province to govern as his apprenticeship.
-      Montrin: Minister of the crown, one of the small council through which the kingdom is actually run.
-      Purohata: Royal chaplain, who performs the rites on which the king's legitimacy rests.
-      Rajagorva: The king's own teacher and spiritual authority, whose counsel outweighs any minister's.
-      Senapavi: Commander of the host, holding the martial council's confidence as well as the king's.
-      Dandanayeka: Magistrate and keeper of the king's justice within a district.
-      Koshadyoksha: Superintendent of the treasury, answerable for revenue, stores and the mint.
+      Yuvarava: >-
+        The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
+      Montrin: >-
+        Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
+      Purohata: >-
+        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
+      Rajagorva: >-
+        The king's own teacher and spiritual authority, whose counsel outweighs any minister's. Held by a Ritrija.
+      Senapavi: >-
+        Commander of the host, holding the martial council's confidence as well as the king's. Held by a Sentija.
+      Dandanayeka: >-
+        Magistrate and keeper of the king's justice within a district. Held by a Sentija or a Ritrija.
+      Koshadyoksha: >-
+        Superintendent of the treasury, answerable for revenue, stores and the mint. Held by a Danhija or a Ritrija.
       Samonta: >-
-        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion.
-      Dutsa: Envoy to a foreign court, whose person is protected by custom on both sides of the frontier.
-      Ganoka: Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations.
+        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion. Held by a Sentija.
+      Dutsa: >-
+        Envoy to a foreign court, whose person is protected by custom on both sides of the frontier. Held by a Ritrija or a Sentija.
+      Ganoka: >-
+        Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations. Held by a Ritrija.
   seat: sandyapur
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [ixkulchalix]
-  affiliations: {xaqikhanal: {rank: 4}}
+  affiliations: {xaqikhanal: {rank: 2}}
   socialTies: {being-nelushishtem: patron}
   gender: female
   species: humanflk

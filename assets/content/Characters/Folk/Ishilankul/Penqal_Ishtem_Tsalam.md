@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {shaqalob: {rank: 4, office: Keeper of the Burned}}
+  affiliations: {shaqalob: {rank: 3, office: Keeper of the Burned}}
   gender: female
   species: humanflk
   born: "655.244"

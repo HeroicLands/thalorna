@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {pikob: {rank: 4, office: Keeper of the Sacred Groves}}
+  affiliations: {pikob: {rank: 3, office: Keeper of the Sacred Groves}}
   gender: male
   species: humanflk
   born: "660.066"

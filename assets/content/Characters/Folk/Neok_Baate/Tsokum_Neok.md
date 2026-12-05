@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 2}}
+  affiliations: {puqilchaqun: {rank: 1}}
   gender: male
   species: humanflk
   born: "693.118"
@@ -42,7 +42,7 @@ Ts'okum Ne'ok is a 26-year-old man who stands 5'5" tall and is heavily built. He
 
 # Dossier {#dossier}
 
-Ts'okum Ne'ok is a guard of the household of the serpent-keepers of the [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] at [[place-netsumul|Ne' Ts'umul]]. The household's guards walk beside its Wardens when they travel to the shut binding temples of the isthmus, carry what the porters cannot, and keep the door while a Warden is inside. He is a Blood-Giver of the faith and does not ask what the Wardens do in the chambers they open.
+Ts'okum Ne'ok is a guard of the household of the serpent-keepers of the [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] at [[place-netsumul|Ne' Ts'umul]]. The household's guards walk beside its Wardens when they travel to the shut binding temples of the isthmus, carry what the porters cannot, and keep the door while a Warden is inside. He is one of the Water-Marked of the faith and does not ask what the Wardens do in the chambers they open.
 
 His branch sent him with [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]] to [[place-kulqattzumul|The Red Steps]], with a second guard, [[being-chimikhanal|Ch'imik Ha'nal]], a boy attendant and porters with an empty chest. His orders are to keep the red stair until the Warden comes down it, and he keeps orders.
 
@@ -88,7 +88,7 @@ None is named.
 
 ### Affiliations
 
-- **[[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]**: Ts'okum is a Blood-Giver and a guard of the serpent-keepers' household.
+- **[[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]**: Ts'okum is one of the Water-Marked and a guard of the serpent-keepers' household.
 
 ## Plot Hooks
 

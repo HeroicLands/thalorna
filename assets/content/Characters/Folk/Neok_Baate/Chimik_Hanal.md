@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 2}}
+  affiliations: {puqilchaqun: {rank: 1}}
   gender: male
   species: humanflk
   born: "690.301"
@@ -88,7 +88,7 @@ None is named.
 
 ### Affiliations
 
-- **[[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]**: Ch'imik is a Blood-Giver and a guard of the serpent-keepers' household.
+- **[[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]**: Ch'imik is one of the Water-Marked and a guard of the serpent-keepers' household.
 
 ## Plot Hooks
 

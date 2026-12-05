@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    shaqalob: {rank: 7, office: First Severer}
-    itsanihierarchy: {rank: 7, office: First Severer}
+    shaqalob: {rank: 3, office: First Severer}
+    itsanihierarchy: {rank: 4, office: First Severer}
   gender: male
   species: humanflk
   born: "658.222"

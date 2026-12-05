@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 5, office: Master of the Dedication}}
+  affiliations: {piqalkulqat: {rank: 3, office: Master of the Dedication}}
   gender: female
   species: humanflk
   born: "667.211"

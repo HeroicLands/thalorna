@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]
-  affiliations: {ganokashalda: {rank: 4, office: Reckoner of the Hall}, vrnkpnthn: {rank: 1}}
+  affiliations: {ganokashalda: {rank: 3, office: Reckoner of the Hall}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "665.68"

@@ -16,7 +16,7 @@ data:
   culture: tantsouclt
   homes: [wongsenfrgnqrtr]
   affiliations:
-    wongsenprv: {rank: 4, office: Warden of the Foreign Quarter}
+    wongsenprv: {rank: 2, office: Warden of the Foreign Quarter}
     tantsouempr: {rank: 5}
   socialTies: {}
   gender: male

@@ -15,7 +15,7 @@ data:
   homes: [hskrrgn]
   affiliations:
     ksrrtrb: {rank: 4, office: War Captain}
-    tghsvrnksrr: {rank: 5, office: War Captain}
+    tghsvrnksrr: {rank: 3, office: War Captain}
   gender: male
   species: humanflk
   born: "683.155"

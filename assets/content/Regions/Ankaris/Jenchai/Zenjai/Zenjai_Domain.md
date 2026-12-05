@@ -33,18 +33,18 @@ data:
         description: >-
           Holds one to three villages of the domain and owes the Dauzhwo men in war.
       - level: 4
-        title: Heir
-        description: >-
-          The Dauzhwo's named successor, who climbs the mountain for him when he cannot.
-      - level: 5
         title: Dauzhwo
         description: >-
           Holds Zenjai by the Emperor's patent, with his own army, justice and taxes.
     offices:
       Dauzhwo: >-
         Great Lord of Zenjai, who holds the mountain by the Emperor's patent with his own army, justice and taxes, and rules it from Buiwu. Held by a Dauzhwo.
-      Judge: Chosen from the Dauzhwo's retainers to hear the cases of the town in the hall at Buiwu.
-      Keeper of the Stables: Held by the Maiju, who keep the horse pastures of the domain and the roll of its mounts.
+      Judge: >-
+        Chosen from the Dauzhwo's retainers to hear the cases of the town in the hall at Buiwu. Held by a Retainer.
+      Keeper of the Stables: >-
+        The charge of the Maiju, who keep the horse pastures of the domain and the roll of its mounts. Held by a Retainer.
+      Heir: >-
+        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
   seat: buiwu
   population: {actual: 52000}
   territorial_population: {actual: 52000}

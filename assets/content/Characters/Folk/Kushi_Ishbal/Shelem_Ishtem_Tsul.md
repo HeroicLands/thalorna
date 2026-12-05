@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [qptlulneok]
-  affiliations: {wallsworn: {rank: 5, office: [First of the Wall, Guide of the Flats]}}
+  affiliations: {wallsworn: {rank: 2, office: [First of the Wall, Guide of the Flats]}}
   gender: male
   species: humanflk
   born: "669.095"

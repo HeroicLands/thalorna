@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [dongaruvlg]
-  affiliations: {dongarutrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {dongarutrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "681.150"

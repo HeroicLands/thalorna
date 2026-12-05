@@ -13,7 +13,7 @@ data:
   lore: []
   culture: provenzianclt
   homes: [jalnazdal]
-  affiliations: {kngdmprvnz: {rank: 8, office: King}}
+  affiliations: {kngdmprvnz: {rank: 8}}
   socialTies: {being-kralenldrvn: dependent, being-itrolaldrvn: rival}
   gender: male
   species: humanflk

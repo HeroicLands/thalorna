@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [talumengvlg]
-  affiliations: {talumengtrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {talumengtrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "665.10"

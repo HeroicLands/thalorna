@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 6, office: "Keeper of the Codices"}}
+  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Keeper of the Codices]}}
   gender: male
   species: humanflk
   born: "666.300"

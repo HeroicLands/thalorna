@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kuxiixbal2]
-  affiliations: {tzuqilixbal: {rank: 6, office: ["Ch'alish Ish'bal", Master of the Descent]}}
+  affiliations: {tzuqilixbal: {rank: 3, office: [Ch'alish Ish'bal, Master of the Descent]}}
   gender: male
   species: humanflk
   born: "660.072"

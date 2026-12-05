@@ -14,7 +14,9 @@ data:
   culture: kiichchikclt
   homes: [kankul2]
   affiliations:
-    xaqikhanal: {rank: 6, office: [Warden of the Sacred Pools, Keeper of the Healing Archives]}
+    xaqikhanal:
+      rank: 3
+      office: [Ch'alish, Warden of the Sacred Pools, Keeper of the Healing Archives]
   gender: female
   species: humanflk
   born: "667.300"

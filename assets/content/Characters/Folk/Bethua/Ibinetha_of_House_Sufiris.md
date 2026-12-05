@@ -13,7 +13,7 @@ data:
   lore: []
   culture: bethuanclt
   homes: [ashira]
-  affiliations: {mtrrchybth: {rank: 6, office: Hégissa}, councilhouses: {rank: 1}}
+  affiliations: {mtrrchybth: {rank: 3, office: [Matriarch, Hégissa]}, councilhouses: {rank: 1}}
   gender: female
   species: humanflk
   born: "676.250"

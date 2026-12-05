@@ -14,9 +14,9 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    itsanihierarchy: {rank: 6, office: Warden of the Sealed Chambers}
-    puqilchaqun: {rank: 6}
-    itzanpnthn: {rank: 6, office: Warden of the Sealed Chambers}
+    itsanihierarchy: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}
+    puqilchaqun: {rank: 3, office: Ch'alish}
+    itzanpnthn: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}
   gender: male
   species: humanflk
   born: "664.017"

@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [ishtalhun]
   affiliations:
-    tsumulob: {rank: 7, office: First of the Blood-Workers}
-    itsanihierarchy: {rank: 7, office: First of the Blood-Workers}
+    tsumulob: {rank: 3, office: First of the Blood-Workers}
+    itsanihierarchy: {rank: 4, office: First of the Blood-Workers}
   gender: male
   species: humanflk
   born: "669.010"

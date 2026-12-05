@@ -16,7 +16,7 @@ data:
   affiliations:
     mtrrchybth: {rank: 0}
     morvana: {rank: 1}
-    jcklsthmrchs: {rank: 7, office: Warlord}
+    jcklsthmrchs: {rank: 5, office: Warlord}
   gender: female
   species: humanflk
   born: "679.80"

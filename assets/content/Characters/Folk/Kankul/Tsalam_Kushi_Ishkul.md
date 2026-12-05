@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {ishilanshulum: {rank: 5, office: Master of the Cords}}
+  affiliations: {ishilanshulum: {rank: 4, office: [Table-Maker, Master of the Cords]}}
   gender: male
   species: humanflk
   born: "674.066"

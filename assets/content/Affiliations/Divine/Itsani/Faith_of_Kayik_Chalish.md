@@ -26,52 +26,40 @@ data:
         title: Water-Marked
         lore: childfaithrnk
         description: >-
-          Consecrated at birth with water on the lips and counted among the faithful, but not yet of an age to give blood or keep the fasts.
+          Consecrated at birth with water on the lips and counted among the faithful. From the age the calendar sets, pierces tongue or earlobe on the days it appoints and keeps its prohibitions without holding office in the temple, and may bind himself beyond what it requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
       - level: 2
-        title: Blood-Giver
-        description: >-
-          The lay faithful, who pierce tongue or earlobe on the days the calendar appoints and keep its prohibitions without holding office in the temple.
-      - level: 3
-        title: Debt-Bearer
-        description: >-
-          Bound by a debt pledged beyond what the calendar requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
-      - level: 4
         title: Tq'an'ik
         description: >-
           "Edge-Walker"—an initiate serving in the temples while learning the calendar, the sacred texts and the autosacrificial disciplines the priesthood demands of every member.
-      - level: 5
+      - level: 3
         title: Ch'alishbal
         description: >-
           "Sacred Servant"—an ordained priest, trained from childhood in mathematics, astronomy, writing and the reading of celestial signs, who keeps the daily rites and the codices.
-      - level: 6
-        title: Ch'alish
-        description: >-
-          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor.
-      - level: 7
+      - level: 4
         title: Ch'alish Tq'an
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
-      - level: 8
-        title: Presiding Ch'alish Tq'an
-        description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession.
     offices:
       Ch'alish Ch'ayik: >-
-        Keeper of the fire-keepers—head of the branch, and the priest who must find the expiation if an eternal flame goes out.
+        Keeper of the fire-keepers—head of the branch, and the priest who must find the expiation if an eternal flame goes out. Held by a Ch'alishbal.
       Warden of the Eternal Flame: >-
-        Answerable for one named fire and for nothing else; the watch is unbroken and the office is held until death or infirmity.
+        Answerable for one named fire and for nothing else; the watch is unbroken and the office is held until death or infirmity. Held by a Ch'alishbal.
       Master of the Woods: >-
-        Sources and seasons the copal resin, ceiba and mahogany, and judges which wood a given rite requires.
+        Sources and seasons the copal resin, ceiba and mahogany, and judges which wood a given rite requires. Held by a Ch'alishbal.
       Reckoner of the Feeding: >-
-        Fixes the hour at which each flame is fed, since the timing is prayer conducted through material action and an early feeding is a fault.
+        Fixes the hour at which each flame is fed, since the timing is prayer conducted through material action and an early feeding is a fault. Held by a Ch'alishbal.
       Keeper of the Ash: >-
-        Gathers and grades the ash—the most sacred substance the branch handles—and issues it to healers and to the painters of sacred pigment.
+        Gathers and grades the ash—the most sacred substance the branch handles—and issues it to healers and to the painters of sacred pigment. Held by a Ch'alishbal.
       Master of the Living Flame: >-
-        Holds the obsidian mirrors and polished jade with which the sun's rays are drawn into tinder at the fifty-two-year ceremony.
+        Holds the obsidian mirrors and polished jade with which the sun's rays are drawn into tinder at the fifty-two-year ceremony. Held by a Ch'alishbal.
       Kindler: >-
-        Runs the sacred fire from the pyramid to the hearths of the city when the new flame catches; the runners are chosen a year in advance.
+        Runs the sacred fire from the pyramid to the hearths of the city when the new flame catches; the runners are chosen a year in advance. Held by a Tq'an'ik or a Ch'alishbal.
       Master of the Scars: >-
-        Conducts the ritual burning by which initiates mark their forearms, and refuses those he judges to be seeking the scar rather than the service.
+        Conducts the ritual burning by which initiates mark their forearms, and refuses those he judges to be seeking the scar rather than the service. Held by a Ch'alishbal.
+      Ch'alish: >-
+        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an: >-
+        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
   seat: null
   population: {actual: null}
   economy: []

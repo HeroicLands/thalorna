@@ -29,52 +29,40 @@ data:
         title: Water-Marked
         lore: childfaithrnk
         description: >-
-          Consecrated at birth with water on the lips and counted among the faithful, but not yet of an age to give blood or keep the fasts.
+          Consecrated at birth with water on the lips and counted among the faithful. From the age the calendar sets, pierces tongue or earlobe on the days it appoints and keeps its prohibitions without holding office in the temple, and may bind himself beyond what it requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
       - level: 2
-        title: Blood-Giver
-        description: >-
-          The lay faithful, who pierce tongue or earlobe on the days the calendar appoints and keep its prohibitions without holding office in the temple.
-      - level: 3
-        title: Debt-Bearer
-        description: >-
-          Bound by a debt pledged beyond what the calendar requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
-      - level: 4
         title: Tq'an'ik
         description: >-
           "Edge-Walker"—an initiate serving in the temples while learning the calendar, the sacred texts and the autosacrificial disciplines the priesthood demands of every member.
-      - level: 5
+      - level: 3
         title: Ch'alishbal
         description: >-
           "Sacred Servant"—an ordained priest, trained from childhood in mathematics, astronomy, writing and the reading of celestial signs, who keeps the daily rites and the codices.
-      - level: 6
-        title: Ch'alish
-        description: >-
-          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor.
-      - level: 7
+      - level: 4
         title: Ch'alish Tq'an
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
-      - level: 8
-        title: Presiding Ch'alish Tq'an
-        description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession.
     offices:
       Ch'alish Ha'nal: >-
-        Keeper of Waters—head of the branch and chief healer of the city-state, consulted by the Ts'enmah on matters of sickness and water alike.
+        Keeper of Waters—head of the branch and chief healer of the city-state, consulted by the Ts'enmah on matters of sickness and water alike. Held by a Ch'alishbal.
       Ch'alishbal Ts'ab: >-
-        Birth priestess—attends the significant births of the city, and is understood at the bedside to be the goddess's own hands.
+        Birth priestess—attends the significant births of the city, and is understood at the bedside to be the goddess's own hands. Held by a Ch'alishbal.
       Ch'alishbal Pul'ik: >-
-        Healing priestess—treats the sick, and keeps the gardens of medicinal plants grown near the water sources.
+        Healing priestess—treats the sick, and keeps the gardens of medicinal plants grown near the water sources. Held by a Ch'alishbal.
       Warden of the Sacred Pools: >-
-        Guards the sinkholes against contamination, which is the branch's gravest sacrilege, and rules who may draw and who may bathe.
+        Guards the sinkholes against contamination, which is the branch's gravest sacrilege, and rules who may draw and who may bathe. Held by a Ch'alishbal.
       Master of the Moon Water: >-
-        Conducts Ts'uqal Ne' at the first full moon of the rains, when every water source in the city is blessed.
+        Conducts Ts'uqal Ne' at the first full moon of the rains, when every water source in the city is blessed. Held by a Ch'alishbal.
       Speaker of the First Water: >-
-        Sets the water on a newborn's lips before any food, consecrating the child to the goddess.
+        Sets the water on a newborn's lips before any food, consecrating the child to the goddess. Held by a Ch'alishbal.
       Keeper of the Physic Gardens: >-
-        Holds the medicinal plantings, their propagation and their preparation, and issues remedies to the healing priestesses.
+        Holds the medicinal plantings, their propagation and their preparation, and issues remedies to the healing priestesses. Held by a Ch'alishbal.
       Keeper of the Healing Archives: >-
-        Maintains the accumulated record of treatments and outcomes that makes this branch the most advanced practitioners of medicine on the continent.
+        Maintains the accumulated record of treatments and outcomes that makes this branch the most advanced practitioners of medicine on the continent. Held by a Ch'alishbal.
+      Ch'alish: >-
+        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an: >-
+        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
   seat: null
   population: {actual: null}
   economy: []

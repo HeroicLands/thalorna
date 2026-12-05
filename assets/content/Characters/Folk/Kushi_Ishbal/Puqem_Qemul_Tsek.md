@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kuxiixbal2]
-  affiliations: {tzuqilixbal: {rank: 6, office: Warden of the Threshold}}
+  affiliations: {tzuqilixbal: {rank: 3, office: [Ch'alish, Warden of the Threshold]}}
   gender: male
   species: humanflk
   born: "653.201"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [tyrellan]
-  affiliations: {provncmktr: {rank: 8, office: Therkos}}
+  affiliations: {provncmktr: {rank: 5, office: Therkos}}
   socialTies:
     being-sthrskrmrs: acquaintance
     being-knrvsldvrnrk: acquaintance

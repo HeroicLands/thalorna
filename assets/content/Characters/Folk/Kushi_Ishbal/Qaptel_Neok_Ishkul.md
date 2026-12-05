@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [qptlulneok]
-  affiliations: {wallsworn: {rank: 4, office: Captain of the Wall}}
+  affiliations: {wallsworn: {rank: 2, office: Captain of the Wall}}
   gender: male
   species: humanflk
   born: "671.200"

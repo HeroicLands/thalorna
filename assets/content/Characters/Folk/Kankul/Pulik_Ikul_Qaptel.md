@@ -13,8 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations:
-    xaqikhanal: {rank: 5, office: ["Ch'alishbal Pul'ik", Keeper of the Physic Gardens]}
+  affiliations: {xaqikhanal: {rank: 3, office: [Ch'alishbal Pul'ik, Keeper of the Physic Gardens]}}
   gender: female
   species: humanflk
   born: "672.205"

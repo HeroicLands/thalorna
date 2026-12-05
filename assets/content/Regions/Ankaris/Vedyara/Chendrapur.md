@@ -39,30 +39,24 @@ data:
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no royal act is complete.
       - level: 6
-        title: Kulena
-        description: >-
-          The head of one of the Nine Houses, holding his seat at court by his house's charter and the temples' confirmation rather than by any grant of land.
-      - level: 8
         title: Maharava
         description: >-
           The great king himself, raised by descent, confirmed by the temples, and seated at the head of the court the Nine Houses fill.
     offices:
-      Maharava: >-
-        The great king of the Moon House, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
-      Rojni: The chief queen, holding her own revenues, household and voice at court.
       Yuvarava: >-
-        The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship.
-      Purohata: Royal chaplain, who performs the rites on which the king's legitimacy rests.
+        The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship. Held by a Sentija of the royal line.
+      Purohata: >-
+        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the treasury, answerable for revenue, the gem-assay and the mint.
+        Superintendent of the treasury, answerable for revenue, the gem-assay and the mint. Held by a Danhija or a Ritrija.
       Dutsa: >-
-        Envoy to a foreign court, whose person is protected by custom on both sides of the passes.
+        Envoy to a foreign court, whose person is protected by custom on both sides of the passes. Held by a Ritrija or a Sentija.
       Ganoka: >-
-        Court astrologer, fixing the auspicious hour for sailings, marriages and coronations.
+        Court astrologer, fixing the auspicious hour for sailings, marriages and coronations. Held by a Ritrija.
       Kulena: >-
-        Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept.
+        Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept. Held by a Danhija.
       Nau-senapavi: >-
-        Commander of the fleet, who answers for the river mouth and the coast and lets the galleys out by the sailing season.
+        Commander of the fleet, who answers for the river mouth and the coast and lets the galleys out by the sailing season. Held by a Sentija. The Maharava may name a man of another rung, who holds it on the king's word alone while the temples withhold their confirmation.
   seat: chendrapur2
   population: {actual: 6000000}
   territorial_population: {actual: 6000000}

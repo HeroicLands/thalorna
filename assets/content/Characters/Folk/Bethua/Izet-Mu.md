@@ -16,7 +16,7 @@ data:
   affiliations:
     orderwaters: {rank: 2, office: Izet-Mu}
     sacredcollege: {rank: 3}
-    mtrrchybth: {rank: 7}
+    mtrrchybth: {rank: 6}
   socialTies: {}
   gender: female
   species: humanflk

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {xilanixlan: {rank: 6, office: ["Ch'alish Ish'lan", Reckoner of Distances]}}
+  affiliations: {xilanixlan: {rank: 3, office: [Ch'alish Ish'lan, Reckoner of Distances]}}
   gender: male
   species: humanflk
   born: "658.090"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 5, office: Master of the Rain-Calling}}
+  affiliations: {puqilchaqun: {rank: 3, office: Master of the Rain-Calling}}
   gender: male
   species: humanflk
   born: "668.140"

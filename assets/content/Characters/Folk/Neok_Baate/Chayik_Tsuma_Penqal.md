@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 6, office: "Ch'alish Ts'umaq'ob"}}
+  affiliations: {puqilchaqun: {rank: 3, office: Ch'alish Ts'umaq'ob}}
   gender: male
   species: humanflk
   born: "657.155"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {pikob: {rank: 5, office: Master of the Platforms}}
+  affiliations: {pikob: {rank: 3, office: Master of the Platforms}}
   gender: male
   species: humanflk
   born: "663.171"

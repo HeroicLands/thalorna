@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]
-  affiliations: {bharyastan: {rank: 6, office: Yuvarava}, vrnkpnthn: {rank: 1}}
+  affiliations: {bharyastan: {rank: 4, office: Yuvarava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "691.24"

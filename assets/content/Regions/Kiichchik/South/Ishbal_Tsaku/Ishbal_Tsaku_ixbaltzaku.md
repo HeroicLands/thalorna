@@ -47,25 +47,25 @@ data:
           Sun Lord: ordained a priest before he is raised, who holds every field and herd of the realm in the sun's name and lends them to the kin groups.
     offices:
       Ts'enmah: >-
-        Sun Lord: named by the last Sun Lord from among his sons, confirmed by the Presiding Ch'alish Tq'an and ordained a priest before he is raised. He holds every field and herd of the realm in the sun's name.
+        Sun Lord: named by the last Sun Lord from among his sons, confirmed by the Presiding Ch'alish Tq'an and ordained a priest before he is raised. He holds every field and herd of the realm in the sun's name. Held by a Ts'enmah.
       Ts'ikmah: >-
-        Lord of the upper half: every town is two halves, upper and lower, each with its own lord, kin groups and fields. The lord of the upper half takes precedence, leads in the rites and speaks first.
+        Lord of the upper half: every town is two halves, upper and lower, each with its own lord, kin groups and fields. The lord of the upper half takes precedence, leads in the rites and speaks first. Held by a Puq'em or a Ts'en Nalash.
       Ch'almah: >-
-        Lord of the lower half: rules the lower half of a town as the Ts'ikmah rules the upper, and leads its kin groups in the labor turn and in war.
+        Lord of the lower half: rules the lower half of a town as the Ts'ikmah rules the upper, and leads its kin groups in the labor turn and in war. Held by a Puq'em or a Ts'en Nalash.
       Nalashmah: >-
-        Head of a kin group: allots its fields each year by the size of each household, calls its members to the labor turn and answers for them.
+        Head of a kin group: allots its fields each year by the size of each household, calls its members to the labor turn and answers for them. Held by a Nalashbal.
       Ts'obmah: >-
-        Head of twenty households: chosen from among them, who counts them each year for the cord-keepers and leads them in the labor turn.
+        Head of twenty households: chosen from among them, who counts them each year for the cord-keepers and leads them in the labor turn. Held by a Nalashbal.
       Pel'ushmah: >-
-        Lord of four hundred households: a Puq'em who holds the office by inheritance, has twenty Ts'obmah under him, and answers to the Sun Lord for his valley's count and its labor.
+        Lord of four hundred households: a Puq'em who holds the office by inheritance, has twenty Ts'obmah under him, and answers to the Sun Lord for his valley's count and its labor. Held by a Puq'em.
       K'ayalbal: >-
-        Inspector: sent by the Sun Lord to walk a province without warning, count its storehouses against the cords, hear complaints against its lords, and put out of office a Pel'ushmah whose count is false.
+        Inspector: sent by the Sun Lord to walk a province without warning, count its storehouses against the cords, hear complaints against its lords, and put out of office a Pel'ushmah whose count is false. Held by a Puq'em or a Ts'en Nalash.
       K'otselbal: >-
-        Cord-keeper: knots a valley's households, harvests, herds and stores into the k'otsel, and reads them aloud to the inspector.
+        Cord-keeper: knots a valley's households, harvests, herds and stores into the k'otsel, and reads them aloud to the inspector. Held by a Nalashbal.
       Ts'opilbal: >-
-        Keeper of the storehouses: keeps the rows of storehouses above each town, the temple's, the Sun Lord's and the kin groups', and opens them in a bad year or to feed an army on the march.
+        Keeper of the storehouses: keeps the rows of storehouses above each town, the temple's, the Sun Lord's and the kin groups', and opens them in a bad year or to feed an army on the march. Held by a Nalashbal.
       Ne'kalmah: >-
-        Lord of the sea: rules a coastal city such as Ts'alam Ne' under the Ts'enmah, keeps its fleet, and pays its tribute in metal, cacao and feathers.
+        Lord of the sea: rules a coastal city such as Ts'alam Ne' under the Ts'enmah, keeps its fleet, and pays its tribute in metal, cacao and feathers. Held by a Puq'em or a Ts'en Nalash.
   seat: ixbaltzaku2
   population: {actual: null}
   territorial_population: {actual: 150000}

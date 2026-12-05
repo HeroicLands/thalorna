@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [naughat]
-  affiliations: {srvdmthjnpd: {rank: 7, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
+  affiliations: {srvdmthjnpd: {rank: 5, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "656.116"

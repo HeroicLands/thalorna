@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {ixilanchalix: {rank: 5, office: "Scribe-Master"}}
+  affiliations: {ixilanchalix: {rank: 3, office: Scribe-Master}}
   gender: female
   species: humanflk
   born: "665.145"

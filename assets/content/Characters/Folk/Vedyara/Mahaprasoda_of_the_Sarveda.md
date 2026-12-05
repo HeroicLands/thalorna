@@ -14,7 +14,7 @@ data:
   culture: vedyariclt
   homes: [sangema]
   affiliations:
-    janpdsvdyr: {rank: 7, office: [Sabhapavi of the Melka, The Council of Three]}
+    janpdsvdyr: {rank: 5, office: [Sabhapavi, Sabhapavi of the Melka, The Council of Three]}
     vrnkpnthn: {rank: 1}
   gender: male
   species: humanflk

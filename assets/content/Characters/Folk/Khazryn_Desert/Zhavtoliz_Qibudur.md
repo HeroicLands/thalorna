@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {qbdrtrb: {rank: 4, office: Elder}}
+  affiliations: {qbdrtrb: {rank: 4}}
   gender: male
   species: humanflk
   born: "654.327"

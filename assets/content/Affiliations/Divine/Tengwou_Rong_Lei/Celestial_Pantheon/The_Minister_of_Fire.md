@@ -32,45 +32,31 @@ data:
         title: Clerk
         description: >-
           The ordinary temple officer, and the tradition's plain description of its own clergy: not a pastor but a clerk who knows the correct forms, the correct seals and the correct bureau. Charges fees, because preparing a petition correctly is expertise.
-      - level: 4
-        title: Seal-Holder
-        description: >-
-          Holds a temple's seals and stamps. Nothing is transmitted without them, which makes this the office at which a petition is in practice granted or refused.
-      - level: 5
-        title: Registrar
-        description: >-
-          Keeps the region's ledgers and rules on whether a petition is correctly addressed, adequately supported by precedent, and free of conflict with standing allocations.
-      - level: 6
-        title: Intendant
-        description: >-
-          Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions.
-      - level: 7
-        title: Chief Intendant
-        description: >-
-          Senior mortal officer of a bureau's whole temple establishment, who signs what is transmitted upward to its Teng Gwi and answers for it if the bureau rejects it.
     offices:
       Zhinho, The Minister of Fire: >-
-        Teng Gwi of the Ho Sei, whose power is the authority of the office and not of their person, and who may be promoted, demoted, reassigned or dismissed.
+        Teng Gwi of the Ho Sei, whose power is the authority of the office and not of their person, and who may be promoted, demoted, reassigned or dismissed. Held by the god, never by a mortal member.
       Tsaiken: >-
-        The Hearth Monitor—a household spirit assigned to every family, who observes daily conduct and files annual reports to the Ministry of Final Account. Families make offerings to Tsaiken not out of devotion but to ensure favorable reports.
+        The Hearth Monitor—a household spirit assigned to every family, who observes daily conduct and files annual reports to the Ministry of Final Account. Families make offerings to Tsaiken not out of devotion but to ensure favorable reports. Held by a spirit of the celestial administration, never by a mortal member.
       Dauho Wo: >-
-        Wildfire Spirits, the enforcement arm for fire-related punitive action.
+        Wildfire Spirits, the enforcement arm for fire-related punitive action. Held by a spirit of the celestial administration, never by a mortal member.
       Chief Intendant: >-
-        Senior mortal officer of this bureau's temples, who signs what is transmitted upward.
+        Senior mortal officer of this bureau's temples, who signs what is transmitted upward. Held by a Clerk.
       Registrar: >-
-        Keeps the region's ledgers and rules whether a petition is correctly addressed and supported by precedent.
+        Keeps the region's ledgers and rules whether a petition is correctly addressed and supported by precedent. Held by a Clerk.
       Seal-Holder: >-
-        Holds the stamps this bureau requires; an unsealed petition is not a petition.
+        Holds the stamps this bureau requires; an unsealed petition is not a petition. Held by a Clerk.
       Master of Forms: >-
-        Holds the opening formulae and order of citation, and does not teach them outside the temple.
+        Holds the opening formulae and order of citation, and does not teach them outside the temple. Held by a Clerk.
       Illuminator: >-
-        Paints the scenes, creatures and divine symbolism a weighty petition carries, on which its reception measurably depends.
+        Paints the scenes, creatures and divine symbolism a weighty petition carries, on which its reception measurably depends. Held by a Clerk.
       Clerk of Transmission: >-
-        Conducts the burning that files a sealed petition. A petition burned at the wrong censer reaches the wrong bureau and is lost.
+        Conducts the burning that files a sealed petition. A petition burned at the wrong censer reaches the wrong bureau and is lost. Held by a Clerk.
       Receiver of Tribute: >-
-        Takes the sacrifice that pays a petition's carriage, and enters its value to the petitioner's credit.
+        Takes the sacrifice that pays a petition's carriage, and enters its value to the petitioner's credit. Held by a Clerk.
       Advocate: >-
-        Prosecutes appeals before the Supreme Administrative Court, citing precedent against a ruling. Most fail; the avenue exists.
+        Prosecutes appeals before the Supreme Administrative Court, citing precedent against a ruling. Most fail; the avenue exists. Held by a Clerk.
+      Intendant: >-
+        Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions. Held by a Clerk.
   seat: null
   population: {actual: null}
   economy: [lore-tantsoucrncy]

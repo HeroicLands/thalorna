@@ -6494,7 +6494,6 @@ data:
     - {name: vazhmader, tongue: dunhari, built: [vazhm-, -ader]}
     - {name: venrad, tongue: dunhari}
     - {name: venzelakhend, tongue: dunhari, built: [venzel-, -akhend]}
-    - {name: Vessel, tongue: translation}
     - {name: Vessel of Bazhrámish, tongue: translation}
     - {name: Water-Warden, tongue: translation}
     - {name: yorvabun, tongue: dunhari, built: [yorv-, -abun]}

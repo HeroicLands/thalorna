@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nyalubaclt
   homes: [ekundavlg]
-  affiliations: {ekunda: {rank: 5, office: Elder}}
+  affiliations: {ekunda: {rank: 5}}
   socialTies: {}
   gender: null
   species: humanflk

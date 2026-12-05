@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ishtalhun]
-  affiliations: {kanixhakan: {rank: 5, office: "Ul'omal"}}
+  affiliations: {kanixhakan: {rank: 3, office: Ul'omal}}
   gender: female
   species: humanflk
   born: "667.250"

@@ -49,10 +49,8 @@ data:
       - level: 8
         title: King
         description: >-
-          Holder of the crown of Lyenrik by descent, from which every place on the Roll derives, and a candidate in his own right for the elective High Kingship of Tarvénia above it.
+          Holder of the crown of Lyenrik by descent, from which every place on the Roll derives, and a candidate in his own right for the elective High Kingship of Tarvénia above it. The sovereign of Lyenrik, of the house of Oltris, holding the crown by descent to the eldest son and keeping his court in the king's hall at Torvaleth.
     offices:
-      King: >-
-        Held by a King. The sovereign of Lyenrik, of the house of Oltris, holding the crown by descent to the eldest son and keeping his court in the king's hall at Torvaleth.
       Heir of Lyenrik: >-
         Held by a Prince or Princess of Oltris. The king's eldest son, who sits in the Court of Pleas from his sixteenth year to learn the kingdom's law.
       Castellan of Ornetho: >-

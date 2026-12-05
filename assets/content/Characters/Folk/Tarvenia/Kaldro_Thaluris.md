@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [valthari]
-  affiliations: {frctyvlthr: {rank: 7, office: Treasurer}, consejarath: {rank: 2}}
+  affiliations: {frctyvlthr: {rank: 3, office: [Councilor, Treasurer]}, consejarath: {rank: 2}}
   socialTies: {being-orthemaiken: rival}
   gender: male
   species: humanflk

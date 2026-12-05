@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]
-  affiliations: {adanshreni: {rank: 6, office: Shroshtin}, vrnkpnthn: {rank: 1}}
+  affiliations: {adanshreni: {rank: 4, office: Shroshtin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "656.345"

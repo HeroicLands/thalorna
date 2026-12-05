@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {ishilanshulum: {rank: 6, office: "Envoy to Kul'taq'an"}}
+  affiliations: {ishilanshulum: {rank: 4, office: [Examiner of Predictions, Envoy to Kul'taq'an]}}
   gender: male
   species: humanflk
   born: "672.180"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 5, office: Master of the Foundation}}
+  affiliations: {piqalkulqat: {rank: 3, office: Master of the Foundation}}
   gender: male
   species: humanflk
   born: "665.030"

@@ -33,51 +33,37 @@ data:
         title: Clerk
         description: >-
           The ordinary temple officer, and the tradition's plain description of its own clergy: not a pastor but a clerk who knows the correct forms, the correct seals and the correct bureau. Charges fees, because preparing a petition correctly is expertise.
-      - level: 4
-        title: Seal-Holder
-        description: >-
-          Holds a temple's seals and stamps. Nothing is transmitted without them, which makes this the office at which a petition is in practice granted or refused.
-      - level: 5
-        title: Registrar
-        description: >-
-          Keeps the region's ledgers and rules on whether a petition is correctly addressed, adequately supported by precedent, and free of conflict with standing allocations.
-      - level: 6
-        title: Intendant
-        description: >-
-          Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions.
-      - level: 7
-        title: Chief Intendant
-        description: >-
-          Senior mortal officer of a bureau's whole temple establishment, who signs what is transmitted upward to its Teng Gwi and answers for it if the bureau rejects it.
     offices:
       Tanzho, the Celestial Dragon: >-
-        The First Classifier at the apex, who drew the Wo Chou and performed the Great Sorting, and who delegates rather than rules.
+        The First Classifier at the apex, who drew the Wo Chou and performed the Great Sorting, and who delegates rather than rules. Held by the god, never by a mortal member.
       Weizhwo Daunei, the Jade Sovereign: >-
-        Administers the whole on Tanzho's delegation, and the authority the eleven bureau overseers lobby for jurisdiction.
+        Administers the whole on Tanzho's delegation, and the authority the eleven bureau overseers lobby for jurisdiction. Held by the god, never by a mortal member.
       Teng Gwi: >-
-        "Celestial Minister"—Overseer of one of the eleven Spirit Bureaus, whose power is the authority of the office and not of their person; overseers are promoted, demoted, reassigned and dismissed.
+        "Celestial Minister"—Overseer of one of the eleven Spirit Bureaus, whose power is the authority of the office and not of their person; overseers are promoted, demoted, reassigned and dismissed. Held by a god of the pantheon, never by a mortal member.
       Wansou Zhwo: >-
-        Chief Auditor of the Ministry of Final Account, who reviews a moral ledger line by line at death.
+        Chief Auditor of the Ministry of Final Account, who reviews a moral ledger line by line at death. Held by a spirit of the celestial administration, never by a mortal member.
       Tsaiken: >-
-        Hearth Monitor—the household spirit that observes daily conduct and files the annual report on which a family's ledger stands.
+        Hearth Monitor—the household spirit that observes daily conduct and files the annual report on which a family's ledger stands. Held by a spirit of the celestial administration, never by a mortal member.
       Chief Intendant: >-
-        Senior mortal officer of a bureau's temples, who signs what is transmitted upward.
+        Senior mortal officer of a bureau's temples, who signs what is transmitted upward. Held by a Clerk.
       Registrar: >-
-        Keeper of a region's ledgers, and the ruling on whether a petition is correctly addressed.
+        Keeper of a region's ledgers, and the ruling on whether a petition is correctly addressed. Held by a Clerk.
       Seal-Holder: >-
-        Holder of the stamps without which nothing is transmitted at all.
+        Holder of the stamps without which nothing is transmitted at all. Held by a Clerk.
       Clerk of Transmission: >-
-        Conducts the burning by which a sealed petition is actually filed, fire being the medium of transmission between the mortal and celestial planes. A household keeps a small censer for minor filings—a domestic sacrifice, a report to its own Tsaiken—but anything of consequence must be taken to a shrine or a temple. A village temple has one censer; a great temple keeps many, one for each bureau it is licensed to address, and a petition burned at the wrong censer reaches the wrong bureau and is lost.
+        Conducts the burning by which a sealed petition is actually filed, fire being the medium of transmission between the mortal and celestial planes. A household keeps a small censer for minor filings—a domestic sacrifice, a report to its own Tsaiken—but anything of consequence must be taken to a shrine or a temple. A village temple has one censer; a great temple keeps many, one for each bureau it is licensed to address, and a petition burned at the wrong censer reaches the wrong bureau and is lost. Held by a Clerk.
       Advocate: >-
-        Prosecutes appeals before the Supreme Administrative Court, citing precedent against a ruling or a punishment order. Most such appeals fail; the avenue exists.
+        Prosecutes appeals before the Supreme Administrative Court, citing precedent against a ruling or a punishment order. Most such appeals fail; the avenue exists. Held by a Clerk.
       Receiver of Tribute: >-
-        Takes the sacrifices that accompany a petition—coin, grain, cloth, livestock, worked goods—and enters their value to the petitioner's celestial credit.
+        Takes the sacrifices that accompany a petition—coin, grain, cloth, livestock, worked goods—and enters their value to the petitioner's celestial credit. Held by a Clerk.
       Master of Forms: >-
-        Holds the correct opening formulae, addressing conventions and order of citation, and does not teach them outside the temple.
+        Holds the correct opening formulae, addressing conventions and order of citation, and does not teach them outside the temple. Held by a Clerk.
       Illuminator: >-
-        Paints the landscape scenes, creatures and divine symbolism a weighty petition carries; at the highest level the petition is an artwork that happens to carry text.
+        Paints the landscape scenes, creatures and divine symbolism a weighty petition carries; at the highest level the petition is an artwork that happens to carry text. Held by a Clerk.
       Assessor of Sacrifice: >-
-        Values tribute paid in kind against the temple's standing schedule, and rules on whether what has been offered supports the petition being asked for. A small sacrifice may be made at a home shrine and needs no assessor; a petition of any weight requires one.
+        Values tribute paid in kind against the temple's standing schedule, and rules on whether what has been offered supports the petition being asked for. A small sacrifice may be made at a home shrine and needs no assessor; a petition of any weight requires one. Held by a Clerk.
+      Intendant: >-
+        Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions. Held by a Clerk.
   seat: null
   population: {actual: null}
   economy: [lore-tantsoucrncy]

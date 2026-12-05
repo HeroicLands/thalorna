@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {xilanixlan: {rank: 5, office: Master of the Blessing}}
+  affiliations: {xilanixlan: {rank: 3, office: Master of the Blessing}}
   gender: male
   species: humanflk
   born: "675.233"

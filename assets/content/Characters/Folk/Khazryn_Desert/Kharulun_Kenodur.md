@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {kndrtrb: {rank: 5, office: Dovaq}}
+  affiliations: {kndrtrb: {rank: 4, office: Dovaq}}
   gender: female
   species: humanflk
   born: "657.236"

@@ -38,19 +38,15 @@ data:
         title: Master
         description: >-
           A master of one of the crafts, trusted with the whole of a work and with the knowledge of where it lies.
-      - level: 5
-        title: Headman
-        description: >-
-          The village governs itself through its headmen, who keep its own little courts and speak for the brotherhood to the mortuary priesthoods and the Halzi'a.
     offices:
       Headman: >-
-        One of the village's own governors, holding its little courts and speaking for the brotherhood outside the walls.
+        One of the village's own governors, holding its little courts and speaking for the brotherhood outside the walls. Held by a Master.
       Keeper of the Locations: >-
-        The brotherhood's real secret is not how the tombs are cut but where they are. The men of Zel-Qar know better than anyone where the dead and their treasures lie, which is what makes the village at once the most trusted and the most watched community in the selat.
+        The brotherhood's real secret is not how the tombs are cut but where they are. The men of Zel-Qar know better than anyone where the dead and their treasures lie, which is what makes the village at once the most trusted and the most watched community in the selat. Held by a Master.
       Master Draftsman: >-
-        Sets out the work the cutters and painters follow. Khelathi art is held to be a magical act rather than a depiction—a properly executed tomb painting is the afterlife, made real through correct form—so the draftsman's fidelity to the established form is a religious duty, not a matter of taste.
+        Sets out the work the cutters and painters follow. Khelathi art is held to be a magical act rather than a depiction—a properly executed tomb painting is the afterlife, made real through correct form—so the draftsman's fidelity to the established form is a religious duty, not a matter of taste. Held by a Master.
       Warden of the Shrines: >-
-        Keeps the village's own shrines, which it maintains apart from the great temples it works for.
+        Keeps the village's own shrines, which it maintains apart from the great temples it works for. Held by a Craftsman or a Master.
   seat: zelqar
   population: {actual: null}
   economy: []

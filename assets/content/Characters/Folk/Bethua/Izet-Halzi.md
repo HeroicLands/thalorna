@@ -13,7 +13,7 @@ data:
   lore: []
   culture: bethuanclt
   homes: [bethura]
-  affiliations: {mtrrchybth: {rank: 6, office: Treasuress}}
+  affiliations: {mtrrchybth: {rank: 3, office: [Matriarch, Treasuress]}}
   socialTies: {}
   gender: female
   species: humanflk

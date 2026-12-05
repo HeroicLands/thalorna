@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 7, office: "Master of the Sacrifice"}}
+  affiliations: {itzanpnthn: {rank: 4, office: Master of the Sacrifice}}
   gender: male
   species: humanflk
   born: "661.120"

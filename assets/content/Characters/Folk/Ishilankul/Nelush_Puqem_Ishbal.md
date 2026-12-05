@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {ixilankul: {rank: 9, office: Q'emulmah}}
+  affiliations: {ixilankul: {rank: 7, office: Q'emulmah}}
   gender: male
   species: humanflk
   born: "669.140"

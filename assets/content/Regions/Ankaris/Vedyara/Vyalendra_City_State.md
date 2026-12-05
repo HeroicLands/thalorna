@@ -42,23 +42,19 @@ data:
         title: Loom-Master
         description: >-
           A master of one of the chartered weaving shrenis, holding his craft-line's seat on the Loom-Council and the right to take apprentices in his own name.
-      - level: 7
-        title: Speaker of the Loom-Council
-        description: >-
-          The master the Council raises to put its questions and declare what it has agreed. He holds the office for a term and returns to his loom at the end of it.
     offices:
       Speaker of the Loom-Council: >-
-        The master who puts the Council's questions and declares what it has agreed, for a term and never for life.
+        The master who puts the Council's questions and declares what it has agreed, for a term and never for life. Held by a Loom-Master.
       Loom-Master: >-
-        A master of one of the chartered weaving shrenis, holding his craft-line's seat on the Council and the dye-books and pattern-books of his line.
+        A master of one of the chartered weaving shrenis, holding his craft-line's seat on the Council and the dye-books and pattern-books of his line. Held by a Loom-Master.
       Triyacharya: >-
-        Senior priest of the city's Triyanga temple, who keeps the rites of all three forms and whose sanction the Council's acts require.
+        Senior priest of the city's Triyanga temple, who keeps the rites of all three forms and whose sanction the Council's acts require. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the city treasury, answerable for the cloth-tax, the warehouse dues and the Council's reserve.
+        Superintendent of the city treasury, answerable for the cloth-tax, the warehouse dues and the Council's reserve. Held by a Danhija or a Ritrija.
       Dutsa: >-
-        Envoy to a foreign court or a neighboring council, whose person is protected by custom on both sides.
+        Envoy to a foreign court or a neighboring council, whose person is protected by custom on both sides. Held by a Danhija or a Loom-Master.
       Commander of the Watch: >-
-        Captain of the city watch, by long custom a graduate of the Danurkot academies and by as long a custom not a Vyalendri.
+        Captain of the city watch, by long custom a graduate of the Danurkot academies and by as long a custom not a Vyalendri. Held by a Sentija, by custom one born outside the city.
   seat: vyalendra3
   population: {actual: 6000000}
   territorial_population: {actual: 6000000}

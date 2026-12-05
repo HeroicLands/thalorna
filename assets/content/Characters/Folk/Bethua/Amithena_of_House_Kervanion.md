@@ -14,8 +14,8 @@ data:
   culture: bethuanclt
   homes: [bethura]
   affiliations:
-    mtrrchybth: {rank: 8, office: Metrissa}
-    sacredcollege: {rank: 5, office: First of the College}
+    mtrrchybth: {rank: 7, office: Metrissa}
+    sacredcollege: {rank: 4, office: First of the College}
     courtveil: {rank: 3, office: Metrissa}
     councilhouses: {rank: 2, office: First of the Houses}
   gender: female

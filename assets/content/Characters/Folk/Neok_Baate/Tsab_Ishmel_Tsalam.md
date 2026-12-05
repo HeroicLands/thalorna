@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {neokbaate: {rank: 7, office: Kulmah}}
+  affiliations: {neokbaate: {rank: 6, office: Kulmah}}
   gender: male
   species: humanflk
   born: "661.060"

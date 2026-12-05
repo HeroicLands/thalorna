@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]
-  affiliations: {twilighths: {rank: 3, office: Keeper of the Ledger}, vrnkpnthn: {rank: 1}}
+  affiliations: {twilighths: {rank: 4, office: Keeper of the Ledger}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "670.34"

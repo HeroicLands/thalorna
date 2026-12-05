@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 5, office: Master of Mortar}}
+  affiliations: {piqalkulqat: {rank: 3, office: Master of Mortar}}
   gender: female
   species: humanflk
   born: "683.075"

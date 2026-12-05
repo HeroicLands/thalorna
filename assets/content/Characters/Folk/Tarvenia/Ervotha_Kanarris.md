@@ -14,7 +14,7 @@ data:
   culture: tarvenanclt
   homes: [valthari]
   affiliations:
-    frctyvlthr: {rank: 7, office: Chancellor}
+    frctyvlthr: {rank: 3, office: [Councilor, Chancellor]}
     consejarath: {rank: 2, office: Keeper of the Roll}
   socialTies: {being-orthemaiken: friend}
   gender: female

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tsamash]
-  affiliations: {kanixhakan: {rank: 5, office: "Reckoner of the Harvest"}}
+  affiliations: {kanixhakan: {rank: 3, office: Reckoner of the Harvest}}
   gender: female
   species: humanflk
   born: "673.115"

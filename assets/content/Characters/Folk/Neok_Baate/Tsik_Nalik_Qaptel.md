@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {puqilchaqun: {rank: 5, office: Keeper of the Binding}}
+  affiliations: {puqilchaqun: {rank: 3, office: Keeper of the Binding}}
   gender: female
   species: humanflk
   born: "671.101"

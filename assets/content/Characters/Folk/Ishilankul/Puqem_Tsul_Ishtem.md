@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    chumishlan: {rank: 4, office: Master of Runners}
-    xilanixlan: {rank: 6, office: Master of Runners}
+    chumishlan: {office: Master of Runners}
+    xilanixlan: {rank: 3, office: [Ch'alish, Master of Runners]}
   gender: male
   species: humanflk
   born: "671.080"

@@ -36,34 +36,27 @@ data:
         title: Kin by Blood
         description: >-
           Of the house's descent, entitled to its protection, its quarrels and a share of its fortune.
-      - level: 5
-        title: Cadet Branch
-        lore: cadetlinernk
-        description: >-
-          Head of a junior line, holding lands or offices of its own and standing behind the senior line in every claim.
-      - level: 6
-        title: Elder
-        description: >-
-          Senior of the house, whose recollection of its obligations and its genealogies binds its head in practice.
-      - level: 7
-        title: Heir
-        description: Designated to succeed, and by that already a party to every negotiation the house enters.
-      - level: 8
-        title: Head of the House
-        description: >-
-          Holder of the name, the property and the house's voice at court, answerable for its standing to every member of it.
     offices:
       Head of the House: >-
-        Holder of the name, the property and the house's voice, answerable for its standing to all of it.
-      Heir: The designated successor, and already a party to the house's negotiations.
-      Elder: Senior kinsman whose memory of obligation and genealogy the head disregards at cost.
-      Steward: Administrator of the house's estates, revenues and debts.
+        Holder of the name, the property and the house's voice at court, answerable for its standing to all of it. Held by a Kin by Blood.
+      Heir: >-
+        The successor the head designates, and already a party to the house's negotiations. Held by a Kin by Blood.
+      Elder: >-
+        Senior kinsman whose memory of obligation and genealogy the head disregards at cost. Held by a Kin by Blood.
+      Steward: >-
+        Administrator of the house's estates, revenues and debts. Held by a Kin by Blood or a Kin by Marriage.
       Genealogist: >-
-        Keeper of the descent on which every member's standing rests, and of the marriages that alter it.
-      Keeper of the Hall: Warden of the house's seat, its treasures and its hospitality.
-      Marriage-Broker: Negotiator of the alliances by which a house rises or is absorbed.
-      Champion: The house's arm in matters settled by arms, whether duel, feud or war.
-      Agent at Court: The house's standing representative where the intrigue is conducted.
+        Keeper of the descent on which every member's standing rests, and of the marriages that alter it. Held by a Kin by Blood or a Kin by Marriage.
+      Keeper of the Hall: >-
+        Warden of the house's seat, its treasures and its hospitality. Held by a Kin by Blood or a Kin by Marriage.
+      Marriage-Broker: >-
+        Negotiator of the alliances by which a house rises or is absorbed. Held by a Kin by Blood or a Kin by Marriage.
+      Champion: >-
+        The house's arm in matters settled by arms, whether duel, feud or war. Held by a Kin by Blood or a Kin by Marriage.
+      Agent at Court: >-
+        The house's standing representative where the intrigue is conducted. Held by a Kin by Blood or a Kin by Marriage.
+      Head of a Cadet Branch: >-
+        Head of a junior line, holding lands or offices of its own and standing behind the senior line in every claim; see [[cadetlinernk|Cadet Line]]. Held by a Kin by Blood.
   seat: null
   range: [zhowen]
   population: {actual: null}

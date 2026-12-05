@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {tzenultqan: {rank: 5, office: Dedicator of Captives}}
+  affiliations: {tzenultqan: {rank: 3, office: Dedicator of Captives}}
   gender: male
   species: humanflk
   born: "673.047"

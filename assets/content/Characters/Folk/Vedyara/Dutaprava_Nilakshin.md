@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]
-  affiliations: {vyalendra2: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
+  affiliations: {vyalendra2: {rank: 3, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "674.340"

@@ -42,21 +42,17 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no act of the sabhra is complete.
-      - level: 6
-        title: Sabhasadaka
-        description: >-
-          A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him.
-      - level: 7
-        title: Sabhapavi
-        description: >-
-          The convening priest, who puts the sabhra's questions and declares what it has agreed. He presides and does not rule, and only the ordained may hold the office.
     offices:
       Sabhapavi of the Melka: >-
-        The senior priest of the temple at the Melka ground, who convenes the twelve-yearly gathering and puts the business of its last ten days.
+        The senior priest of the temple at the Melka ground, who convenes the twelve-yearly gathering and puts the business of its last ten days. Held by a Ritrija.
       The Council of Three: >-
-        The senior priests of the three great pilgrim-temples of central Vedyara, whose joint pronouncements carry across every janpoda and who insist they are not an executive.
+        The senior priests of the three great pilgrim-temples of central Vedyara, whose joint pronouncements carry across every janpoda and who insist they are not an executive. Held by a Ritrija.
       Circuit-Speaker: >-
-        The voice of one river-circuit's janpodas at the Melka, chosen by the circuit for the gathering and holding nothing between gatherings.
+        The voice of one river-circuit's janpodas at the Melka, chosen by the circuit for the gathering and holding nothing between gatherings. Held by a Karmija or above.
+      Sabhasadaka: >-
+        A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
+      Sabhapavi: >-
+        The convening priest, who puts the sabhra's questions and declares what it has agreed. He presides and does not rule, and only the ordained may hold the office. Held by a Ritrija.
   seat: null
   range: [vedyarargn]
   population: {actual: 84250000}

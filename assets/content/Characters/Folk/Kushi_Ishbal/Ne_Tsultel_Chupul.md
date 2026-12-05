@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kuxiixbal2]
-  affiliations: {tzuqilixbal: {rank: 5, office: Master of the Platforms}}
+  affiliations: {tzuqilixbal: {rank: 3, office: Master of the Platforms}}
   gender: male
   species: humanflk
   born: "681.120"

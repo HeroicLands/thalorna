@@ -34,25 +34,13 @@ data:
         title: Dasken
         description: >-
           Ordained teachers throughout the cities, who keep schools, mentor apprentices and research in their fields.
-      - level: 4
-        title: Daskeral
-        description: >-
-          Twenty or thirty senior scholars specializing in mathematics, medicine, philosophy, languages, craftsmanship and astronomy.
-      - level: 5
-        title: Mentara
-        description: >-
-          Master of Wisdom, chosen by vote of the senior scholars rather than by succession—this priesthood prioritizes scholarship over hierarchy.
     offices:
       Mentara: >-
-        Master of Wisdom, chosen by vote of the senior scholars rather than by succession—this priesthood prioritizes scholarship over hierarchy.
+        Master of Wisdom, chosen by vote of the senior scholars rather than by succession—this priesthood prioritizes scholarship over hierarchy. Held by a Dasken.
       Daskeral: >-
-        Twenty or thirty senior scholars specializing in mathematics, medicine, philosophy, languages, craftsmanship and astronomy.
-      Dasken: >-
-        Ordained teachers throughout the cities, who keep schools, mentor apprentices and research in their fields.
-      Lerin: >-
-        Students of the goddess, studying before they may teach.
-      Notral Maldor: >-
-        The great libraries the priesthood maintains and to which its scholars are attached.
+        Twenty or thirty senior scholars specializing in mathematics, medicine, philosophy, languages, craftsmanship and astronomy. Held by a Dasken.
+      "Notral Maldor": >-
+        The great libraries the priesthood maintains and to which its scholars are attached. Held by a Dasken attached to one of the libraries.
   seat: null
   range: [provenzrgn]
   population: {actual: null}

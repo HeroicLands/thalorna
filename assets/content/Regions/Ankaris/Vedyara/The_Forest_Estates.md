@@ -39,29 +39,21 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no felling season opens and no boundary is moved.
-      - level: 6
-        title: Shetrapalda
-        description: >-
-          The ordained holder of one estate—its forest, its licenses, its season and its tribute to the temple that endowed it.
-      - level: 7
-        title: Devapavi
-        description: >-
-          Senior priest of a mother-temple, who confirms the keepers of the estates endowed to it and answers for what those estates yield.
     offices:
       Devapavi: >-
-        Senior priest of a mother-temple on the river, holding the endowment itself and confirming the keeper of every estate cut out of it.
+        Senior priest of a mother-temple on the river, holding the endowment itself and confirming the keeper of every estate cut out of it. Held by a Ritrija.
       Shetrapalda: >-
-        The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute.
+        The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute. Held by a Ritrija.
       Vanapalda: >-
-        The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license.
+        The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. Held by a Karmija or above.
       Koshapala: >-
-        Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple.
+        Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple. Held by a Karmija or above.
       Smiritibhara: >-
-        The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask.
+        The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask. Held by a Ritrija.
       Ganoka: >-
-        The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood.
+        The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood. Held by a Ritrija.
       Dutsa: >-
-        The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber.
+        The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber. Held by a Ritrija or a Sentija.
   seat: null
   range: [bharavaban]
   population: {actual: 2400000}

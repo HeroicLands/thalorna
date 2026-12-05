@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [neokbaate2]
-  affiliations: {naliktzuqal: {rank: 6, office: "Ch'alish Ts'uqal"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Ch'alish Ts'uqal}}
   gender: female
   species: humanflk
   born: "657.190"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [nartum]
-  affiliations: {ardavon: {rank: 3, office: Volsar}}
+  affiliations: {ardavon: {rank: 3}}
   socialTies: {being-dmrthsvshrds: nemesis, being-kalmethartha: rival}
   gender: female
   species: humanflk

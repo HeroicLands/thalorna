@@ -14,8 +14,8 @@ data:
   culture: nyalubaclt
   homes: [lombesavlg]
   affiliations:
-    lobwezi: {rank: 6, office: Paramount of the Lobwezi}
-    nylbtrblntn: {rank: 7}
+    lobwezi: {rank: 4, office: Paramount of the Lobwezi}
+    nylbtrblntn: {rank: 5, office: Paramount}
     greatlubemo: {rank: 3}
   gender: male
   species: humanflk

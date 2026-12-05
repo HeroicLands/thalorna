@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {tzumaqkalanil: {rank: 7, office: Cell-Master}}
+  affiliations: {tzumaqkalanil: {rank: 4, office: Cell-Master}}
   gender: male
   species: humanflk
   born: "662.200"

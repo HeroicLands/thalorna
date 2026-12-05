@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [tzalamne]
-  affiliations: {stormfleet: {rank: 4, office: Keeper of the Sea Levy}}
+  affiliations: {stormfleet: {rank: 3, office: [Captain of the Canoe, Keeper of the Sea Levy]}}
   gender: female
   species: humanflk
   born: "673.200"
