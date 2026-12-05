@@ -54,7 +54,7 @@ data:
       First Senator: >-
         Elected by the Senate from among its members for three years, presiding over it and speaking first in it; the first office of the republic, held by precedence and not as a sovereign.
       Tavos: >-
-        Chief magistrate for the year, holding command in the field and presiding over the senate in the First Senator's absence.
+        One of the two chief magistrates for the year, who between them hold command in the field and preside over the senate in the First Senator's absence.
       Vornos: >-
         Magistrate of the courts, who declares the law for his year and hears what the lesser courts will not.
       Theronos: >-

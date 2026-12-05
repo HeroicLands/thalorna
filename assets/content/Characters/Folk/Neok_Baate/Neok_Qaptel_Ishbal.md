@@ -3,17 +3,17 @@ shortcode: nkqptlishb
 name: {full: "Ne'ok Q'aptel Ish'bal"}
 type: being
 subType: npc
-description: "The Ts'enilbal of Ne'ok Ba'ate, the Ts'enmah's brother, whom he named in a public rite to stand beside him at every rite after it."
+description: "The Ts'enmah's brother and first counselor at Ne'ok Ba'ate, who stood beside the throne as Ts'enilbal until the Ts'enmah named his own son heir in his place."
 tags: []
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, warrior]
-  occupation: "Ts'enilbal"
+  occupation: Counselor of the Ts'enmah
   lore: []
   culture: kiichchikclt
   homes: [neokbaate2]
-  affiliations: {neokbaate: {rank: 7, office: "Ts'enilbal"}}
+  affiliations: {neokbaate: {rank: 7}}
   gender: male
   species: humanflk
   born: "678.140"
@@ -43,13 +43,13 @@ Ne'ok Q'aptel Ish'bal is a 41-year-old man who stands 5'3" tall with a heavy bui
 
 # Dossier {#dossier}
 
-**Age 41. Ts'enilbal of Ne'ok Ba'ate. Wants a quieter hand on the tribute.**
+**Age 41. Brother and counselor of the Ts'enmah of Ne'ok Ba'ate. Wants a quieter hand on the tribute.**
 
-Ne'ok Q'aptel Ish'bal is the Ts'enilbal of [[affiliation-neokbaate|Ne'ok Ba'ate]], the brother of the Ts'enmah, [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]]. Named at [[place-neokbaate2|Ne'ok Ba'ate]] in a public rite, he stands beside the Ts'enmah at every rite after it.
+Ne'ok Q'aptel Ish'bal is the brother of the Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]], [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]], and the first voice in his council. He was the Ts'enilbal, the heir named in a public rite at [[place-neokbaate2|Ne'ok Ba'ate]], until the Ts'enmah named his son [[being-chyknkishkl|Ch'ayik Ne'ok Ishkul]] in his place at the turn of the last count. He still stands among the royal house at every rite, one step further from the throne.
 
 ## Background
 
-He has sat opposite his brother in every council since he was named and has argued against his temper in each. He holds that the tribute can be paid in coin and the pride kept in reserve.
+He has sat opposite his brother in every council since he was first named heir and has argued against his temper in each. He gave up the heir's place without a word in public. He holds that the tribute can be paid in coin and the pride kept in reserve.
 
 ## Psyche
 
@@ -73,7 +73,7 @@ He is too cautious and has been called timid.
 
 ### Companions
 
-- [[being-pqmkshshlm|Puq'em K'ushi Shelem]]: the Ch'umts'om, who carries his messages north..
+- [[being-pqmkshshlm|Puq'em K'ushi Shelem]]: a K'anulmah of the embassy at Ish'ilankul, who carries his messages north.
 
 ### Patrons
 
@@ -85,9 +85,9 @@ A war faction that wants his place.
 
 ### Affiliations
 
-- **[[affiliation-neokbaate|Ne'ok Ba'ate]]**: He is its Ts'enilbal.
+- **[[affiliation-neokbaate|Ne'ok Ba'ate]]**: A man of its royal house, the Ts'enmah's brother and counselor, and its Ts'enilbal until his nephew was named.
 
 ## Plot Hooks
 
-1. **The tribute.** The Ts'enmah wants to hold the tribute back, and the Ts'enilbal asks a party to carry a gentler message to Ish'ilankul.
-2. **A rival heir.** A faction has begun to call for another brother, and he asks a party to learn who.
+1. **The tribute.** The Ts'enmah wants to hold the tribute back, and Ne'ok Q'aptel asks a party to carry a gentler message to Ish'ilankul.
+2. **A rival heir.** A faction at court has begun to call for him in place of his nephew, and he asks a party to learn who leads it before the Ts'enmah hears of it.

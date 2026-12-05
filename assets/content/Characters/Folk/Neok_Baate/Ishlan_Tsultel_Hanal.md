@@ -74,6 +74,7 @@ He has been away from Ne'ok Ba'ate so long that he misjudges its mood, and his r
 ### Companions
 
 - A scribe of his household, who copies every letter in two hands.
+- [[being-pqmkshshlm|Puq'em K'ushi Shelem]]: the second of his embassy, who carries the royal house's private messages.
 
 ### Patrons
 

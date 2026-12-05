@@ -1,6 +1,6 @@
 ---
-shortcode: kshtsltnex
-name: {full: "K'ushi Ts'ultel Ne'"}
+shortcode: pnqlishtmshl
+name: {full: "P'enqal Ishtem Shelem"}
 type: being
 subType: npc
 description: "A seller of funeral cords at the river-junction market of Ne' P'ashel, who stands at the end of every funeral procession with a kind word and a price."
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-K'ushi Ts'ultel Ne' is a 41-year-old woman who stands 5' 5" tall with a medium build. She has tawny, clear skin, long black hair, and brown eyes under arched brows in a oval face. She has a bundle of mourning cords of every color over her shoulder.
+P'enqal Ishtem Shelem is a 41-year-old woman who stands 5' 5" tall with a medium build. She has tawny, clear skin, long black hair, and brown eyes under arched brows in a oval face. She has a bundle of mourning cords of every color over her shoulder.
 
 # Dossier {#dossier}
 
 **Age 41. Seller of funeral cords. Wants the grieving to ask what no priest will answer.**
 
-K'ushi Ts'ultel Ne' sells mourning cords in the market of [[place-nepaxel|Ne' P'ashel]], and she is at the edge of nearly every funeral that crosses it. She sells the cheap cords and the dear ones alike, and she tells a family that is buying the cheap one that it has bought what it could. The market thinks well of her. She is the only seller who stays with a family afterward.
+P'enqal Ishtem Shelem sells mourning cords in the market of [[place-nepaxel|Ne' P'ashel]], and she is at the edge of nearly every funeral that crosses it. She sells the cheap cords and the dear ones alike, and she tells a family that is buying the cheap one that it has bought what it could. The market thinks well of her. She is the only seller who stays with a family afterward.
 
 ## Background
 

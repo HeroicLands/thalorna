@@ -3,17 +3,17 @@ shortcode: pqmkshshlm
 name: {full: "Puq'em K'ushi Shelem"}
 type: being
 subType: npc
-description: "The Ch'umts'om of Ne'ok Ba'ate, a K'anulmah envoy kept at the court of Ish'ilankul who speaks for her Ts'enmah and is answered as if she were the Ts'enmah."
+description: "A K'anulmah of the embassy Ne'ok Ba'ate keeps at the court of Ish'ilankul, second to its Ch'umts'om, who carries the private messages of the Ts'enmah's house."
 tags: []
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]
-  occupation: "Ch'umts'om"
+  occupation: Envoy's second
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {neokbaate: {rank: 6, office: "Ch'umts'om"}}
+  affiliations: {neokbaate: {rank: 6}}
   gender: female
   species: humanflk
   born: "668.200"
@@ -43,9 +43,9 @@ Puq'em K'ushi Shelem is a 51-year-old woman who stands 5'5" tall with a light bu
 
 # Dossier {#dossier}
 
-**Age 51. Ch'umts'om of Ne'ok Ba'ate at Ish'ilankul. Wants her Ts'enmah heard.**
+**Age 51. Second of Ne'ok Ba'ate's embassy at Ish'ilankul. Wants her Ts'enmah heard.**
 
-Puq'em K'ushi Shelem is the Ch'umts'om, the envoy, of [[affiliation-neokbaate|Ne'ok Ba'ate]]. A K'anulmah, she lives at the court of [[place-ixilankul2|Ish'ilankul]] and speaks for her Ts'enmah there, and is answered as if she were the Ts'enmah himself.
+Puq'em K'ushi Shelem is a K'anulmah of the embassy [[affiliation-neokbaate|Ne'ok Ba'ate]] keeps at the court of [[place-ixilankul2|Ish'ilankul]], and second to its Ch'umts'om, [[being-ishlntsltlhn|Ish'lan Ts'ultel Ha'nal]]. The envoy speaks for the Ts'enmah in the great court. She carries what the royal house will not say there: the private messages of the Ts'enmah and his brother, and the answers that come back.
 
 ## Background
 
@@ -73,7 +73,8 @@ She is far from home and lonely.
 
 ### Companions
 
-- [[being-nkqptlishb|Ne'ok Q'aptel Ish'bal]]: the Ts'enilbal, whose messages she carries..
+- [[being-nkqptlishb|Ne'ok Q'aptel Ish'bal]]: the Ts'enmah's brother, whose messages she carries.
+- [[being-ishlntsltlhn|Ish'lan Ts'ultel Ha'nal]]: the Ch'umts'om, whose second she is.
 
 ### Patrons
 
@@ -85,7 +86,7 @@ A courtier who wants the isthmus trade.
 
 ### Affiliations
 
-- **[[affiliation-neokbaate|Ne'ok Ba'ate]]**: She is its Ch'umts'om.
+- **[[affiliation-neokbaate|Ne'ok Ba'ate]]**: She is the second of its embassy at Ish'ilankul.
 
 ## Plot Hooks
 
