@@ -50,6 +50,10 @@ She is sixty, broad and quiet, with burn scars on her hands from her girlhood at
 
 What she wants is a council answer that costs Hammerstone neither its copper nor its kin downriver.
 
+## Background
+
+Kenrisatsiotie grew up at the hearths of Hammerstone, the Copper People's chief village on the Copper Lake, where she tended the hearths as a girl and learned what the beaten metal is worth. She became a clan mother of the village and named its smith Tsikenhakahtiron her clan's speaker, with grandchildren married into River People longhouses.
+
 ## Plot Hooks
 
 1. **News from the south.** Kenrisatsiotie gives a hearing and a meal to a party that can tell her who carries Hammerstone's copper south and what it is used for.

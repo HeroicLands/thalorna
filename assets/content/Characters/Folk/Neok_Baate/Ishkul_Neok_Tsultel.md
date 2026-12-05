@@ -48,6 +48,10 @@ He keeps the forms of the [[affiliation-itzanpnthn|Itsani Pantheon]] with a loca
 
 **Motivation:** that the isthmus, and not the north, sets what the isthmus sends.
 
+## Background
+
+Ishkul Ne'ok Ts'ultel was born into the royal house of Ne'ok Ba'ate and learned the weighing of loads on the great plaza before he learned the forms of the Itsani Pantheon. The city made him Ts'enmah because he understood what crosses the isthmus and what it is worth.
+
 ## Plot Hooks
 
 1. **A sealed gourd.** Ishkul Ne'ok Ts'ultel trusts a sealed gourd carried by his own household more than any runner, and asks the party to carry one by road and by sea.

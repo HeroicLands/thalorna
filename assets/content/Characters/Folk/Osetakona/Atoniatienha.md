@@ -50,6 +50,10 @@ He has been asking every trader who comes to the [[place-tsiorhenrgn|Dawn Shore]
 
 What he wants is the men from the water found, and made to answer for the four.
 
+## Background
+
+Atoniatienha was born at Dawn Place in the village of the Dawn People and grew up between the cove and the longhouses, paddling and hunting with the young men. He was made war leader of the village's young men after the raid, because he was the one who kept them from going out without him, and he has held them since by keeping a promise.
+
 ## Plot Hooks
 
 1. **What lies across the sea.** Atoniatienha asks every trader on the Dawn Shore who builds boats that cross the sea. A party that has seen such a boat, or the country it came from, is questioned for a night and offered whatever the young men have.

@@ -50,6 +50,10 @@ He is forty-one, short, very strong, and patient on a trail. A party lost in the
 
 What he wants is every family that winters with him alive at the summer lake.
 
+## Background
+
+Kitoskapo was born into the Kopiskak, the Beaver band, at its summer lake and learned the forest from his mother's brothers, who ran the nets in winter and the weirs in spring. As a young man he followed the band's trail-breaker through hard winters and learned that moving early is cheaper than moving late, and when the old trail-breaker's judgment slowed, the band began to follow Kitoskapo instead.
+
 ## Plot Hooks
 
 1. **Lost in winter.** A party lost in the forest in winter is lucky to find Kitoskapo's band, and the band feeds it and asks nothing until spring.

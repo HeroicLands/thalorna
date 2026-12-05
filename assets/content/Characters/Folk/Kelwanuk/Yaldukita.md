@@ -56,6 +56,10 @@ She knows what he has not admitted. Each strand buys less every year, the debts 
 
 What he wants is the first seat on the coast, and his house remembered as the one that took it.
 
+## Background
+
+Yaldukita is the third of the Bear House of Bear Beach to hold its highest name, raised at the mouth of the South River where the Northern Strand arrives each spring. He took the name when the house was small among the coast's houses and has made it matter by giving feasts the Eagle House has not matched, and by selling captives to any house that can pay.
+
 ## Plot Hooks
 
 1. **Guests from far away.** Yaldukita invites the party to his feast as strangers, so that his gifts are remembered on beaches his canoes do not reach.

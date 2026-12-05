@@ -52,6 +52,10 @@ A party can be sent up the inlet by a chief who wants a soul brought back and ca
 
 What she wants is to be owed nothing by any chief and to owe none of them anything, whatever they pay.
 
+## Background
+
+Dimasnilkwa is a woman of the Wolf House at Wolf Beach, where the inlets end and the grease is rendered, and the Thunderbird took her in a fever at fifteen and taught her to go to the Village of the Dead. She learned the healers' ways from the older healers of the inlets, and the northern houses have sent for her since she brought back the souls they could not, while she keeps her own house at the head of the longest inlet.
+
 ## Plot Hooks
 
 1. **A canoe of the dead.** A chief of the inlets wants a stolen soul brought back and has sent for Dimasnilkwa twice. She has not come. He asks the party to go up the inlet and learn what she wants, since it is not his blankets.

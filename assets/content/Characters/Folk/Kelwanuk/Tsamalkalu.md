@@ -60,6 +60,10 @@ A party that trades in grease, copper or blankets at Lamekis deals with her in t
 
 What she wants is every gift counted right, at every feast, as she has counted them for thirty years.
 
+## Background
+
+Tsamalkalu is the mother's sister of the chief of the Bear House at Bear Beach and learned the house's count from the Keeper before her, sitting behind her at feasts until she could say each gift aloud. She has held the count for thirty years, since the Bear House began to grow rich, and the other Keepers of the coast treat her as an equal.
+
 ## Plot Hooks
 
 1. **Trade at Lamekis.** A party trading in grease, copper or blankets at Bear Beach deals with Tsamalkalu in the end, and finds that she pays fairly and remembers everything.

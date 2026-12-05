@@ -48,6 +48,10 @@ In K'ankul a city's new calculation is announced as its Ts'enmah's own, and the 
 
 **Motivation:** to see her count proved right before every city's envoys.
 
+## Background
+
+Ne' Ish Q'emul was born into a scribe's household of Ne' Ch'akalkul, the Great Water Seat, and was taught the cords and the reckoning of the sky in the royal house's school at the foot of the pyramid. She became a court reckoner by taking the dawn sight from the crown of the Smooth Step through every season of the bright star, until the city's count of K'inish'ilan was hers to keep.
+
 ## Plot Hooks
 
 1. **What she has found.** The Star House's Keeper of Errors asks the party to learn what Ne' Ish Q'emul has found.

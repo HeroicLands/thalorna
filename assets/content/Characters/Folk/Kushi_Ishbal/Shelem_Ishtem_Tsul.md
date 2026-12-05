@@ -48,6 +48,10 @@ He is a small, bow-legged man with a voice like gravel, and he has guided more e
 
 **Motivation:** that a brother's wall-name stands on him in place of whatever the north still holds against him.
 
+## Background
+
+Shelem Ishtem Tsul took the wall at Q'aptel'ul Ne'ok after a life before it that no brother of the Wall-Sworn can name, and the Keeper of the Wall-Names gave him the name he carries. He learned the flats of the Q'aptel Tsa'kul Region by guiding expeditions across them, and the order made him its First because no brother has crossed them oftener.
+
 ## Plot Hooks
 
 1. **Across the flats.** A party bound south across the flats of Q'aptel Tsa'kul can hire the Wall-Sworn as guides, and Shelem Ishtem Tsul guides it himself if it pays the garrison's storehouse.

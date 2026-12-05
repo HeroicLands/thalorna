@@ -50,6 +50,10 @@ He is fifty-two, heavy and genial, a generous host and a slow payer. His master 
 
 What he wants is the Thunderbird House first on the coast again, whichever house has to fall to put it there.
 
+## Background
+
+Dusdoltalwa was raised as heir of the Thunderbird House at Thunderbird Beach, whose poles are the oldest on the coast, and grew up among its cedars and canoe sheds on the island. He succeeded to the chief's name when his house was already second to the Eagle House, and he has spent his chieftainship selling the hulls his master builder makes and trading canoes for grease in the lean years.
+
 ## Plot Hooks
 
 1. **Who is buying.** A house that has lost a canoe to raiders wants to know who bought the hull. Dusdoltalwa tells the party, because the answer weakens a rival.

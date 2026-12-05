@@ -48,6 +48,10 @@ She is a square, weathered woman who paddled in the war canoes as a girl and sti
 
 **Motivation:** that her canoes go where she sends them and answer to no one else.
 
+## Background
+
+Ish'bal Ne'ok K'ushi was born to the royal line of the Island of Swallows, which passes through its daughters, and paddled in its war canoes as a girl. She took the island in her own right and has held it since, with her own fleet and the heads of the merchant families sitting at her court.
+
 ## Plot Hooks
 
 1. **War canoes.** A party that needs to reach the archipelago finds that only Ish'bal Ne'ok K'ushi's war canoes go there, and that they go where she sends them.

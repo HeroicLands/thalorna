@@ -50,6 +50,10 @@ The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has giv
 
 What he wants is a feast great enough to answer the Bear House, so that the first seat stays with the Eagle House.
 
+## Background
+
+Lukwahakwa was born into the Eagle House at Eagle Beach and was raised as a chief's heir among the posts of the largest of the twelve houses on the beach. He took the highest name of the house as the ninth to hold it, and with it the first seat on the coast of the Cedar People, which the house has held for four generations of chiefs.
+
 ## Plot Hooks
 
 1. **Gifts from far away.** Lukwahakwa asks the party what its own people give at a feast to shame a rival, and wants some of it brought to Eagle Beach before his answering feast.

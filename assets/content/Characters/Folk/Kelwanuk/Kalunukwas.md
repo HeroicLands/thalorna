@@ -56,6 +56,10 @@ Three winters ago Kwemulkita wanted to give a feast to shame a rival, and she to
 
 What she wants is a freed slave counted as a person on every beach of the coast.
 
+## Background
+
+Kalunukwas is the seventh woman of the Orca House to take the name, trained from girlhood by the sixth in the memory of every gift the house gives and receives. She sat behind her predecessor at the feasts for years, saying the counts under her breath, and the house gave her the name when she could say forty years of feasts without a mistake.
+
 ## Plot Hooks
 
 1. **An old debt.** Two houses dispute a gift given forty winters ago and send for Kalunukwas to say what was owed. One of them hires the party to make sure she arrives, and the other hires it to make sure she is late.

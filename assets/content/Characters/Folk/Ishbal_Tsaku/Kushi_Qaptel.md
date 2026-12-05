@@ -48,6 +48,10 @@ He holds that the cords of [[being-chakulish|Ch'akul Ish]], the Ne'kalmah, are n
 
 **Motivation:** to catch the lord of the sea with a cargo the temple never counted.
 
+## Background
+
+K'ushi Q'aptel came to the storm god's temple at Ts'alam Ne' as a boy of the harbor, set to the war canoes first as a paddler and then as a steersman, and took the priesthood of the Faith of P'uqil Ch'akun while still on the water. The cords of the sea levy were his schooling: he learned to read them in the temple's counting rooms, and the temple's Ch'alish Tq'an named him Captain of the Storm Fleet once he could steer the coast and tally its cargo with equal certainty.
+
 ## Plot Hooks
 
 1. **Proof in the harbor.** K'ushi Q'aptel pays for proof of any cargo that came into the harbor uncounted, and pays best for proof of one of the Ne'kalmah's.

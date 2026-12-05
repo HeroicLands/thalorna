@@ -48,6 +48,10 @@ He is a thin, nearsighted man. The court of [[place-ixilankul2|Ish'ilankul]] cal
 
 **Motivation:** to keep K'ankul a partner in the faith and never a tributary.
 
+## Background
+
+Ts'ultel Ishkul K'ushi was born into the royal house of K'ankul, the white city around the round tower, and was never meant to rule it. He trained as a reckoner among the scribes of the court and the Star House, and the work suited his poor eyes and his taste for figures, until his brother's death passed the city to him.
+
 ## Plot Hooks
 
 1. **Before the envoy arrives.** Ts'ultel Ishkul K'ushi asks the party to learn what Ish'ilankul's envoy means to ask before he reaches K'ankul.

@@ -50,6 +50,10 @@ The commoners of a house do the fishing, rendering, weaving and carving that mak
 
 What he wants is work done in the time the cedar gives it, whoever is waiting for it.
 
+## Background
+
+Kwemlatsuma was born a commoner of the Raven House at Eagle Beach and was set to the adze as a boy, learning from the master carver before him which cedars to ask and which to leave. He took the master carver's place when he was young and has stood poles before the doors of half the northern fjords' houses, though he has no seat at any of their feasts.
+
 ## Plot Hooks
 
 1. **A pole in a hurry.** A chief orders a crest pole from Kwemlatsuma for a feast this winter. Kwemlatsuma says the pole takes a year, and the chief asks the party to find him another carver.

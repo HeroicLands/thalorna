@@ -48,6 +48,10 @@ He is famous for his memory and for never raising his voice. The lake's southern
 
 **Motivation:** to keep the lake's secrets with the temples, beyond the Sun Lord's reach.
 
+## Background
+
+Nelush Ishtem was given to the temples of Ishkul Ch'alish as a child and learned the rites of the Faith of Ts'en'ul Tq'an among the lake priests. He rose by memory, never forgetting a name, a rite or a promise, until the priests of the lake named him Ch'alish Tq'an, with the city and its half-lords under him.
+
 ## Plot Hooks
 
 1. **The bitter shore.** The kin groups of the garrison towns ask whether the bitter ground of the lake is spreading, and hire the party to go and see what the priests have closed.

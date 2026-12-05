@@ -48,6 +48,10 @@ Her branch sent her to [[place-kulqattzumul|The Red Steps]] to bring back the te
 
 **Motivation:** to present the Storm's Eye at the next inspection, for her branch's standing.
 
+## Background
+
+Ish'mel Ts'uma Ch'upul was born in Ne' Ts'umul, the city above the great river, into a household that served the serpent-keepers of the Faith of P'uqil Ch'akun. She learned the binding temples from her branch's copy of the plans and rose to Warden of the Sealed Chambers while still young.
+
 ## Plot Hooks
 
 1. **The Red Steps.** A party hired to guard a Warden's household on the road finds itself at the Red Steps with Ish'mel Ts'uma Ch'upul, a boy attendant, two guards and porters with an empty chest.

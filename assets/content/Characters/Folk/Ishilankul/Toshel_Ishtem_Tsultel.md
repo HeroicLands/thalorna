@@ -48,6 +48,10 @@ He is a lean man who has led the city's captive-hunts against [[place-qokulqat|Q
 
 **Motivation:** to stand his warriors before the new fire dressed as no other city's are.
 
+## Background
+
+Toshel Ishtem Ts'ultel comes from the royal line of Kul'taq'an, the Seat of the Priests, and was trained from childhood in the warrior's duties that line owes the city. He joined the Patterned Cloaks of the Taking Societies and made his name in the captive-hunts against Q'o Kul'qat, and the four lords of the city's quarters chose him from the royal line as Ts'enmah, with the Presiding Ch'alish Tq'an confirming it.
+
 ## Plot Hooks
 
 1. **Plumes for the new fire.** Toshel Ishtem Ts'ultel hires the party to bring plumes from Shelem for his warriors before the Living Flame, below the price his steward was quoted.

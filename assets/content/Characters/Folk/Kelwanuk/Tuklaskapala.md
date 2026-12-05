@@ -48,6 +48,10 @@ At the last council the delegates of the [[affiliation-teyumi|Turquoise People]]
 
 What he wants is an answer to carry back to the compact, and a coast willing to give one.
 
+## Background
+
+Tuklaskapala is a nephew of the chief of the Eagle House at Eagle Beach and was raised among its posts and weirs as one of the house's young nobles. He walked the Grease Trail to the Red Quarry with a Speaker as a youth, and the house made him its Seat Holder because he could keep the coast's seat while promising nothing.
+
 ## Plot Hooks
 
 1. **The walk to the Quarry.** A party going east over the mountains can walk with Tuklaskapala and the grease carriers to the Red Quarry, and he is glad of company that knows what lies beyond the plains.

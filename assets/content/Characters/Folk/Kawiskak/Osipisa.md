@@ -50,6 +50,10 @@ The lodge-shaker of the [[affiliation-apowak|Apowak]], the Loon band, [[being-ya
 
 What she wants is a hearing for the strangers before anyone at the lake judges them.
 
+## Background
+
+Osipisa was born to the Apowak, the Loon band, and grew up at Apowosipa, where the eight bands of the north meet at the weirs each summer. As a girl she was set to mind the stories and the debts between bands by the lake keeper before her, and she succeeded to the keeping when she was the only one who could say every band's ground from memory.
+
 ## Plot Hooks
 
 1. **A hearing.** Osipisa asks the party to find someone who can speak with the Barren-Ground family at the lake, so that the lake can hear them before it judges them.

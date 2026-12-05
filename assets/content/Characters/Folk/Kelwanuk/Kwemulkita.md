@@ -60,6 +60,10 @@ Last winter the Hungry Power took a slave boy of his house into the forest, and 
 
 What he wants is the Orca House's feasts remembered on every beach, and the fifth Kwemulkita's name remembered apart from the first's.
 
+## Background
+
+Kwemulkita was raised in the Orca House at Orca Beach as heir to the name of a chief whose feast is still remembered on the coast. He took the name as the fifth to hold it, with the Keeper of the Count at his shoulder, and he gives his feasts in the house of the first Kwemulkita, under the mortuary pole where the first lies in his box.
+
 ## Plot Hooks
 
 1. **Witnesses for a gift.** Kwemulkita seats the party as witnesses at his feast, because a chief who frees a slave before the Eagle House wants the act remembered on every beach.

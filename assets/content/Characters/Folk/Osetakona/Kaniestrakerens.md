@@ -50,6 +50,10 @@ She is seventy-five, nearly deaf, and sharper than most people half her age. A c
 
 What she wants is to see her son's truce with the grass outlive her.
 
+## Background
+
+Kaniestrakerens was born into the Elk clan of Birches, on the last edge of the Grove where the grass begins, and became a clan mother as she grew. She adopted a Grass People boy brought home from a mourning war in place of a son who had drowned, and she is the clan mother the village asks first.
+
 ## Plot Hooks
 
 1. **A word for the grass.** A party that wants the Birch People's help on the grass, or a word carried to the Grass People's camps, asks Skahniotiaro, and finds that his mother has already heard about it.

@@ -50,6 +50,10 @@ This winter the Eagle House must answer the [[affiliation-bearhouse|Bear House]]
 
 What she wants is a road to the north that only the Eagle House can paddle.
 
+## Background
+
+Kwayukapala is a noble of the Eagle House at Eagle Beach, born to a house that sits first on the coast, and she went north as a girl in one of its few trade canoes. She learned the signs and the few dozen words the Ice-Edge People use at Trading Shore from the older canoe leaders, took the lead of the northern canoes when none of the others could make the bargain, and has gone every midsummer since.
+
 ## Plot Hooks
 
 1. **Passage north.** The party needs to reach the Ice Coast. Kwayukapala takes passengers who can paddle, lands under the headland at Trading Shore where she is expected, and keeps every paddler on the Cedar side of the beach.

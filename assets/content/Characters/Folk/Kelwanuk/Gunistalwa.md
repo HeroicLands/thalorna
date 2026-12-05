@@ -52,6 +52,10 @@ A party wintering at Malkisis lives under his order whether it likes it or not. 
 
 What he wants is the winter's order kept, so that what a power gives in the dance house no summer name can take back.
 
+## Background
+
+Gunistalwa was born a commoner of Orca Beach and was taken into the winter dance house as a boy, where the older keepers taught him the order of the dances and which of them may be watched. He took the title of Keeper of the Masks (gunismis) when his teacher died, and he has held it since, a man with no summer name who is obeyed all winter.
+
 ## Plot Hooks
 
 1. **A winter at Orca Beach.** A party wintering at Malkisis lives under Gunistalwa's order. He teaches it which dances may be watched, and expects it to keep to what it is told.

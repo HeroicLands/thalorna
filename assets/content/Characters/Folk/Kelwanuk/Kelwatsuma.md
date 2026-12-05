@@ -50,6 +50,10 @@ He knows every war canoe on the coast by the set of its bow, and he knows which 
 
 What he wants is a seat at a feast for the man who built the coast's canoes, before his hands give out.
 
+## Background
+
+Kelwatsuma was born a commoner of Thunderbird Beach and apprenticed as a boy to the master builder of the Thunderbird House, learning to read a standing cedar for the hull it holds. He took over the shed when his master's hands failed, and he has built the house's war canoes since, with burn scars from the steaming stones to show for it.
+
 ## Plot Hooks
 
 1. **The raiding canoe.** A party hunting the canoe that carried off a captive asks Kelwatsuma whose hull it was. He knows it by its bow, and he answers if the party tells him why it wants to know.

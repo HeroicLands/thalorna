@@ -48,6 +48,10 @@ He is a heavy, unhurried man who has walked every storehouse at least once a mon
 
 **Motivation:** that no expedition goes south from his town short of what it needs.
 
+## Background
+
+Tsul Ishkul is one of the Sun's kin of K'ushi Ish'bal and was named Sh'ukelmah of Q'aptel'ul Ne'ok after years in the garrison, where he learned to count what a town holds. He has stayed because the last cord of the Speaking Road is read at his town, and every expedition south must pass through his storehouses first.
+
 ## Plot Hooks
 
 1. **Outfitted.** A party leaving for the south from Q'aptel'ul Ne'ok is outfitted from Tsul Ishkul's storehouses, and he takes his share of every sale.

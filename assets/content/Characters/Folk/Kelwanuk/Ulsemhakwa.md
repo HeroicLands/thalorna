@@ -50,6 +50,10 @@ He is fifty-six, careful and affable, and he keeps on good terms with every hous
 
 What he wants is a seat near the Bear House's fire when its feasts are given, whatever it asks of him for one.
 
+## Background
+
+Ulsemhakwa was born to the Wolf House at Wolf Beach, at the head of the longest of the Long Inlets, and grew up among the rendering pits and the carriers. He took the chief's name when his house already held the Grease Trail, and he has kept it by staying on good terms with every house that might sit above his.
+
 ## Plot Hooks
 
 1. **The box in ten.** A party that wants to walk the Grease Trail pays Ulsemhakwa his box in ten or its value, and he names the value himself.

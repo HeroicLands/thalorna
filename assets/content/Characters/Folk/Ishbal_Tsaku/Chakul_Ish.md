@@ -48,6 +48,10 @@ He is a tall, cheerful man who has sailed every reach of the coast from shrine t
 
 **Motivation:** to keep his ships and his own counsel, whoever counts them.
 
+## Background
+
+Ch'akul Ish was born to a ship-owning family of Ts'alam Ne' and went to sea as a boy on the coastal runs from shrine to shrine, learning each harbor and each shrine's tribute by heart before he learned the cords. The Ts'enmah of Ish'bal Tsa'ku named him lord of the sea because he could keep the port's fleet in order and its tribute paid, and he has run the harbor since as a man who counts ships both on the cords and by the waterline.
+
 ## Plot Hooks
 
 1. **A cargo uncounted.** The Captain of the Storm Fleet pays for proof of a cargo that came into Ts'alam Ne' uncounted. Ch'akul Ish pays the party more to bring that proof to him first.

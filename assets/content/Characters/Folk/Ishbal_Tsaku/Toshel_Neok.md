@@ -50,6 +50,10 @@ Steel beyond the Ts'enmah's weight goes down to [[place-nepaxel|Ne' P'ashel]] st
 
 **Motivation:** to keep the making of the steel within the six kin groups, and every piece of it marked.
 
+## Background
+
+Toshel Ne'ok was born into the largest of the six steel kin groups of Ne' Ki'ahkul and was set to the forge on the flank of the smoking mountain as a girl. She learned the making of steel from the smiths of her own kin group, and the heads of the other five accepted her as their speaker because her kin group's breastplates are the ones the best warriors of Ish'bal Tsa'ku ask for.
+
 ## Plot Hooks
 
 1. **Unmarked steel.** Toshel Ne'ok wants the name of whoever sells unmarked steel in the market of Ne' P'ashel before the inspectors hear of it, and hires the party to find it.

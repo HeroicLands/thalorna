@@ -48,6 +48,10 @@ Every load that crosses the mountains is opened, named and knotted at his gates,
 
 **Motivation:** that no count of the pass is ever found false.
 
+## Background
+
+P'enqal Q'aptel is one of the Sun's kin of Ish'bal Tsa'ku and spent his youth in the garrison companies on the walls of the high pass, where he rose by knowing every gate, stair and watch of the fortress. The Ts'enmah named him Ts'ikmah of the upper half, and he has held it by walking both walls himself, twice a day, so that no officer can report what he has not seen.
+
 ## Plot Hooks
 
 1. **Lighter at the pass.** A merchant's loads were lighter at the pass than at the market below, and P'enqal Q'aptel hires the party to learn which count is false.

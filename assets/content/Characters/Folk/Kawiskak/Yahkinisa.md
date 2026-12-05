@@ -52,6 +52,10 @@ She is forty-three, thin, with a carrying voice and no patience with what she ca
 
 What she wants is the strangers tested in front of the whole lake, so that nobody need be afraid of them or of the lake's old shame.
 
+## Background
+
+Yahkinisa was born to the Apowak and was taken as a child to watch the lodge-shaker of the Loon band build a shaking lodge, where she found the voices spoke to her as well. She learned the work of the poles, the hides and the dusk from the old lodge-shaker, and the band has asked her for answers since the old one's voices began to fail.
+
 ## Plot Hooks
 
 1. **Witness to the fat.** Yahkinisa asks the party to stand witness at the summer gathering when the hot fat is given to the strangers.

@@ -48,6 +48,10 @@ The four lords of the city's quarters are heads of trading houses and Ch'eshmah 
 
 **Motivation:** to be owed by everyone who matters.
 
+## Background
+
+P'enqal Ts'alam K'ushi was born into a trading house of Tsa'mash, the Stone Heart, and learned the market by sitting at the foot of the great rock while her elders weighed cacao. She bought her first grove in the shaded ravines south of the city with her house's credit, added groves as other houses fell behind in their debts, and was seated among the Ch'eshmah of the merchant guild of Ish'ilankul as its eldest.
+
 ## Plot Hooks
 
 1. **Owed by everyone.** A party that does business in Tsa'mash finds, sooner or later, that it owes P'enqal Ts'alam K'ushi something.

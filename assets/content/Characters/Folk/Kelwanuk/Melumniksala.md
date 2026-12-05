@@ -52,6 +52,10 @@ She is forty-three, sun-dark from the dry country, and as sure-footed on the tra
 
 What she wants is the Grease Trail kept a road for grease, and never a road for slaves.
 
+## Background
+
+Melumniksala is a noble of the Wolf House at Wolf Beach, taken over the Grease Trail as a girl to carry a light box behind the carriers. She learned the pass, the camps and enough of the Grass People's tongue to bargain without signs, and the carriers chose her as their leader when the last leader's knees gave out.
+
 ## Plot Hooks
 
 1. **The summer crossing.** A party crossing the mountains in summer walks the Grease Trail with Melumniksala's carriers, and pays the Wolf House its box in ten.

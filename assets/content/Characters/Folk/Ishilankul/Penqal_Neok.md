@@ -50,6 +50,10 @@ The Master of Ishtal'hun is the officer of [[affiliation-tsumulob|The Blood-Work
 
 **Motivation:** to keep the best takers on the field and out of the priesthood.
 
+## Background
+
+P'enqal Ne'ok was born in a ward of Ishtal'hun, the Place of Obsidian Blood, and grew up under the ridge of volcanic glass where the city's blades and mirrors are made. He joined the Patterned Cloaks as a young warrior of the city's own wards, rose to Marshal of the Hunt by taking captives on the treaty fields, and was seated among the Elders of the societies when his cloak border had no room for more.
+
 ## Plot Hooks
 
 1. **The best young taker.** P'enqal Ne'ok asks the party to keep the season's best young taker out of the Blood-Workers' test, by any means the field allows.
