@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [netsumul]
-  affiliations: {}
+  affiliations: {neokbaate: {rank: 2}}
   gender: male
   species: humanflk
   born: "679.204"
@@ -84,7 +84,7 @@ None is named.
 
 ### Affiliations
 
-None.
+A Nal'ikbal, a freeman of [[affiliation-neokbaate|Ne'ok Ba'ate]], who owes the lord of his town tribute in cacao and labor on the temple platforms.
 
 ## Plot Hooks
 
