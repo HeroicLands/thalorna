@@ -50,8 +50,59 @@ She is sixty, broad and quiet, with burn scars on her hands from her girlhood at
 
 What she wants is a council answer that costs Hammerstone neither its copper nor its kin downriver.
 
+## Background
+
+Kenrisatsiotie grew up at the hearths of Hammerstone, the Copper People's chief village on the Copper Lake, where she tended the hearths as a girl and learned what the beaten metal is worth. She became a clan mother of the village and named its smith Tsikenhakahtiron her clan's speaker, with grandchildren married into River People longhouses.
+
+She came to the council as a woman who had learned the metal at the hearth, and she knows what Hammerstone's copper is worth because she has watched it hammered since she was a girl.
+
+## Psyche
+
+### Personality
+
+Kenrisatsiotie is sixty, broad and quiet. She listens and says little and lets a speaker discover what she thinks by watching which questions she asks. She keeps burn scars on her hands from her girlhood at the hearths and does not hide them.
+
+### Motivation
+
+She wants a council answer that costs Hammerstone neither its copper nor its kin downriver. She has not told her speaker which answer she wants, and she is still weighing it.
+
+### Strengths
+
+A hearing
+: She gives a hearing and a meal to anyone who has news.
+
+Both ways
+: Her grandchildren are in River People longhouses, and she sees what the copper costs.
+
+The title in her hand
+: She named her clan's speaker and can take the title back.
+
+### Weaknesses
+
+Torn
+: Hammerstone's copper headed the war clubs that burned New Clearing, and her grandchildren in River People longhouses are spoken against at their fires.
+
+Keeps her mind
+: Her speaker does not know which answer she wants, and his uncertainty weakens him at the council.
+
+Silent at home
+: Her grandchildren's trouble is something she cannot say aloud at Hammerstone.
+
+## Social
+
+### Companions
+
+- [[being-tsikenhakahtiron|Tsikenhakahtiron]]: She named the smith to speak for her clan and can take the title back. She has not told him which answer to give at the council.
+- [[being-liyahi|Liyahi]]: The Mound Chief of Two Rivers buys Hammerstone's copper at his landing. The copper going south is hers to keep or stop through her speaker.
+
+### Affiliations
+
+- [[affiliation-osetakona|Maple People]]: She is a clan mother of Hammerstone.
+
 ## Plot Hooks
 
 1. **News from the south.** Kenrisatsiotie gives a hearing and a meal to a party that can tell her who carries Hammerstone's copper south and what it is used for.
 2. **Another buyer.** Kenrisatsiotie asks the party what the One Fire would pay for copper elsewhere, and whether anyone else in the north would buy it.
 3. **Kin downriver.** Kenrisatsiotie's grandchildren in River People longhouses send word that they are spoken against at the River People's fires. She asks the party to carry her answer to them, and to say nothing of it at Hammerstone.
+4. **A buyer at Two Rivers.** Liyahi buys Hammerstone's copper at his landing and a war would close it. Kenrisatsiotie asks the party what the One Fire pays for copper elsewhere, and what Liyahi would lose if the council stopped the trade.
+5. **The sister's daughter.** Otsitsentiotenha's sister's daughter of New Clearing lives with a household of traders on Liyahi's copper landing, and Kenrisatsiotie asks the party to carry a word to her and to hear what the River People say of the copper.

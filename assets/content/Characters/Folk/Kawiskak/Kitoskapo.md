@@ -50,8 +50,53 @@ He is forty-one, short, very strong, and patient on a trail. A party lost in the
 
 What he wants is every family that winters with him alive at the summer lake.
 
+## Background
+
+Kitoskapo was born into the Kopiskak, the Beaver band, at its summer lake and learned the forest from his mother's brothers, who ran the nets in winter and the weirs in spring. As a young man he followed the band's trail-breaker through hard winters and learned that moving early is cheaper than moving late, and when the old trail-breaker's judgment slowed, the band began to follow Kitoskapo instead.
+
+He learned from the old trail-breaker's mistakes as much as from his successes, and what he took from them is that a band that moves late loses its weakest people first.
+
+## Psyche
+
+### Personality
+
+Kitoskapo is short, strong and patient, and he talks little. He decides a move by walking out alone to look at the hares, the fish and the sky before he says anything to the band. He does not argue for a choice once it is made, and the band follows because he has moved early before and been right.
+
+### Motivation
+
+He wants every family that winters with him alive at the summer lake. He feeds a hungry stranger when the band can afford it and says nothing either way about what the stranger is, because he thinks the question is for the band to settle by watching.
+
+### Strengths
+
+Moves early
+: He takes the band to the fish before the hares fail and before anyone is weak, and he has lost no one to hunger in eleven winters.
+
+Reads the ground
+: He knows where the beaver lodges, the nets and the fish runs are, and shows a stranger only as much of it as the stranger needs.
+
+Trusted by the band
+: Nobody gives orders in a band, and the trail-breaker leads for exactly as long as his choices feed it. His have.
+
+### Weaknesses
+
+Silent on contested questions
+: He fed the Barren-Ground People once and will not say what he thinks of those who refuse, which leaves the band's other trail-breakers guessing.
+
+Early moves cost goodwill
+: A family that does not see the danger resents leaving its ground before the failure comes.
+
+Carries every loss himself
+: He treats a single death as a failure of his judgment and does not ask the band to share it.
+
+## Social
+
+### Affiliations
+
+- [[affiliation-kopiskak|Kopiskak]]: He is the trail-breaker of the Beaver band.
+
 ## Plot Hooks
 
 1. **Lost in winter.** A party lost in the forest in winter is lucky to find Kitoskapo's band, and the band feeds it and asks nothing until spring.
 2. **To the treeline.** A party that wants a guide to the treeline, or to the copper trade beyond it, needs a trail-breaker who knows the barrens' people, and Kitoskapo has fed them.
 3. **Moving early.** The hares begin to fail, and Kitoskapo moves the band to the fish before anyone is weak. A family of the band will not move, and he asks the party to persuade them.
+4. **Ground to share.** A band of the Barren-Ground People pushed south asks the party whether the Kopiskak will share ground, and Kitoskapo asks the party to say what it saw of them on the road.

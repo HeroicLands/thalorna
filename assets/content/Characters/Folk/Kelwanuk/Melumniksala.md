@@ -52,8 +52,67 @@ She is forty-three, sun-dark from the dry country, and as sure-footed on the tra
 
 What she wants is the Grease Trail kept a road for grease, and never a road for slaves.
 
+## Background
+
+Melumniksala is a noble of the Wolf House at Wolf Beach, taken over the Grease Trail as a girl to carry a light box behind the carriers. She learned the pass, the camps and enough of the Grass People's tongue to bargain without signs, and the carriers chose her as their leader when the last leader's knees gave out.
+
+She learned the pass and the camps behind the carriers, and she holds that the Grease Trail is a road the Cedar People keep open only as long as what crosses it can be carried back.
+
+## Psyche
+
+### Personality
+
+Melumniksala is sun-dark, sure-footed and plain about what she thinks. She has walked the trail twenty-two times and does not exaggerate its dangers. She will not carry what she does not believe in, and she says so at the Wolf House's fire when the chief has already agreed.
+
+### Motivation
+
+She wants the Grease Trail kept a road for grease and never a road for slaves. The captive girl at Falling Water is the first slave over the trail, and she means there to be no second.
+
+### Strengths
+
+The trail
+: She knows the pass, the camps and the Grass People's tongue well enough to bargain without signs.
+
+Respected by the carriers
+: The carriers chose her as leader and follow her over twenty days of mountains.
+
+Plain dealing
+: The Grass People at the falls bargain with her without suspicion.
+
+### Weaknesses
+
+Obligation to her chief
+: She carried the girl over the pass because her chief agreed, and she cannot refuse him in public.
+
+A stranded girl
+: The girl's twenty-robe price is unpaid, and she will not carry her back, and she has said nothing of what she will do instead.
+
+Short on allies
+: A noble of the Wolf House who opposes the Bear House's trade has little to bargain with on the coast.
+
+## Social
+
+### Companions
+
+- [[being-tuklaskapala|Tuklaskapala]]: The Eagle House's Seat Holder walks over the mountains with her carriers each summer to hold the coast's seat at the Red Stone Compact.
+- [[being-tashusawi|Tashusawi]]: The head of the falls band is her partner among the Grass People, and she will not carry the captive girl back over the pass.
+
+### Patrons
+
+- [[being-ulsemhakwa|Ulsemhakwa]]: The chief of the Wolf House agreed to send the Bear House's captive girl over the trail and has not asked what she means to do if nobody buys her. They disagree about it and she carries what he orders.
+
+### Enemies
+
+- [[being-yaldukita|Yaldukita]]: She wants the Grease Trail never to be a road for slaves, and the Bear House's captive girl is the first over it.
+
+### Affiliations
+
+- [[affiliation-kelwanuk|Cedar People]]: She is a noble of the Wolf House.
+
 ## Plot Hooks
 
 1. **The summer crossing.** A party crossing the mountains in summer walks the Grease Trail with Melumniksala's carriers, and pays the Wolf House its box in ten.
 2. **The girl at the falls.** The captive girl Melumniksala carried to Falling Water has a price on her that nobody has paid, and the carriers turn for home soon. Melumniksala will not carry her back, and she asks the party, as strangers who owe the Wolf House nothing, to do what she cannot be seen to do.
 3. **A road for grease.** The Bear House sends a second captive up the inlets for the trail. Melumniksala asks the party to meet the canoe before it reaches Wolf Beach.
+4. **The carrier who will not carry.** Yaldukita's captive girl is at Falling Water, and the carrier he used will not carry her back. Ulsemhakwa asks the party to see that she is sold, and Melumniksala asks it to do the opposite.
+5. **A partner at the falls.** Tashusawi, whose band has the girl unsold in its camp, asks the party to learn whether Melumniksala will carry her home.

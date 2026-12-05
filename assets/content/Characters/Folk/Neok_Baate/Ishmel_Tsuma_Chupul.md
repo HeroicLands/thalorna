@@ -48,8 +48,57 @@ Her branch sent her to [[place-kulqattzumul|The Red Steps]] to bring back the te
 
 **Motivation:** to present the Storm's Eye at the next inspection, for her branch's standing.
 
+## Background
+
+Ish'mel Ts'uma Ch'upul was born in Ne' Ts'umul, the city above the great river, into a household that served the serpent-keepers of the Faith of P'uqil Ch'akun. She learned the binding temples from her branch's copy of the plans and rose to Warden of the Sealed Chambers while still young.
+
+Her branch trusts her copy of the plans, and the journey to the Red Steps is the first time she has had to find what the plans only name.
+
+## Psyche
+
+### Personality
+
+Ish'mel is proud and quick. She speaks to servants and guards with confidence and to her seniors with care. She trusts the register of the Warden of the Ruins because it is written.
+
+### Motivation
+
+She wants to present the Storm's Eye at the next inspection for her branch's standing. She has put her place in the branch on the success of this journey.
+
+### Strengths
+
+Knows the binding temples
+: She learned the machinery from her branch's copy of the plans.
+
+Quick
+: She sees a pattern in a calculation before the others at the table.
+
+A household behind her
+: Two guards, a boy attendant and porters follow her without question.
+
+### Weaknesses
+
+Trusts the register
+: She went on the Warden of the Ruins' record that the temple's guardian has failed, and nobody has checked it.
+
+Pride
+: She cannot easily accept that her branch's copy of the plans is incomplete.
+
+An empty chest
+: She has brought porters with an empty chest to carry the codices out, and no plan for finding them if the temple's guardian has not failed.
+
+## Social
+
+### Companions
+
+- The boy attendant and the household guards: The boy attendant, two guards of the household and the porters travel with her to the Red Steps.
+
+### Affiliations
+
+- [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]: She is a Warden of the Sealed Chambers among the serpent-keepers at Ne' Ts'umul.
+
 ## Plot Hooks
 
 1. **The Red Steps.** A party hired to guard a Warden's household on the road finds itself at the Red Steps with Ish'mel Ts'uma Ch'upul, a boy attendant, two guards and porters with an empty chest.
 2. **The Storm's Eye.** Ish'mel Ts'uma Ch'upul's branch wants the Storm's Eye presented at the next inspection of the seals, and she asks the party to help her bring it out.
 3. **The register.** The Warden of the Ruins' register records the temple's guardian as failed. Ish'mel Ts'uma Ch'upul asks the party to learn who last checked it.
+4. **What Ne' Ch'akalkul's reckoners found.** Ne' Ish Q'emul's count of the bright star may bear on the calculations of the age's ending that the Wardens keep sealed. Ish'mel asks the party to learn whether it does, and what the court reckoners are saying.
