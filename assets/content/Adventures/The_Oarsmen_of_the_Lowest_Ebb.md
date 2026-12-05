@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: [hzltllcmpgn]
   locations: [thraldholl]
-  cast: [svlthmylgnrthdrk, tereb, damut]
+  cast: [svlthmylgnrthdrk, skilfrnnthrl, tereb, damut]
   factions: [nghtwghtcncl]
   follows: []
   party: {size: standard, archetypes: [mariner, warrior, cleric, skirmisher]}
@@ -31,7 +31,7 @@ All of this is [[lore-theshadow|the Shadow]] working on the drowned, and on a gr
 
 **The debt.** On the longest night of [[lore-jol|Jel]] the Reeve comes by a ship of his own to collect. He holds a ledger of hazel tally-sticks that names the Council's other debtors, and one of them is a Vrathavan captain who has promised a crew. He leaves the jarl alive if the jarl is useful and kills him if tidiness serves.
 
-**The one who can still speak.** Skilfrinna, a Vrathavan shipmaster's daughter drowned in the autumn, has no stone, so the jarl cannot call her. She keeps more of herself than the others and wants her name spoken at her mother's hearth.
+**The one who can still speak.** [[being-skilfrnnthrl|Skilfrinna Thraldisdottir]], a Vrathavan shipmaster's daughter drowned in the autumn, has no stone, so the jarl cannot call her. She keeps more of herself than the others and wants her name spoken at her mother's hearth.
 
 > [!IMPORTANT]
 > The jarl never bargains for the drowned as an opponent bargains. He chooses between his sons and his bargain, and the scenario turns on whether the party gives him a way to choose.
@@ -74,9 +74,9 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Purpose.** Let the party speak to the dead, and learn what the cave is for.
 
-**Situation.** The great vault is lined with lamps. The ship on its whale-rib cradle stands in the middle, with its oars manned by the drowned, who sit stiff and wet with their eyes open. There are more than thirty. A woman at the third oar turns her head as the party passes. Her name is [Skilfrinna]{.name data-type="being/creature"}, and she is a Vrathavan shipmaster's daughter, drowned in the autumn. She has kept more of herself than the others, because her stone was never raised.
+**Situation.** The great vault is lined with lamps. The ship on its whale-rib cradle stands in the middle, with its oars manned by the drowned, who sit stiff and wet with their eyes open. There are more than thirty. A woman at the third oar turns her head as the party passes. Her name is [[being-skilfrnnthrl|Skilfrinna Thraldisdottir]], and she is a Vrathavan shipmaster's daughter, drowned in the autumn. She has kept more of herself than the others, because her stone was never raised.
 
-**NPCs and threats.** The hafnár do not move against the party while the jarl is at his table. Skilfrinna speaks in the voice of a person underwater. She tells the party that the jarl calls them by their stones and that the ones with no stones, the stoneless, are the ones he cannot call, so they are the ones who can still speak. She wants someone to speak her name at her mother's hearth. The jarl's living servants, six thralls from a failed stead, bring the lamp-oil and keep their eyes down.
+**NPCs and threats.** The hafnár do not move against the party while the jarl is at his table. [[being-skilfrnnthrl|Skilfrinna]] speaks in the voice of a person underwater. She tells the party that the jarl calls them by their stones and that the ones with no stones, the stoneless, are the ones he cannot call, so they are the ones who can still speak. She wants someone to speak her name at her mother's hearth. The jarl's living servants, six thralls from a failed stead, bring the lamp-oil and keep their eyes down.
 
 **Player choices.** Force: attack the oars and break the crew's bond to the ship, which costs the party hurt and wakes the jarl. Stealth: move among the dead without speaking to them, and reach the stair. Guile: call a drowned man by a name from the stones, and ask him to row for the party. Parley: promise Skilfrinna her grave-ale and ask her to open the way.
 
