@@ -95,7 +95,7 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **Player choices.** Show the letter to Torvik, find the clerk at the inn, take the letter to the prince himself, or keep the port out of it and carry the proof straight back to Volkavesh.
 
-**Clues and rewards.** Torvik writes a letter of his own under the port-warden's mark, saying that the seal was stolen and the excuse is false, and that the prince honors the Host's toll. Milogor, told directly, signs the same in his own hand and asks the party to say nothing of the mint's clerk to the merchant houses.
+**Clues and rewards.** Torvik writes a letter of his own under the port-warden's mark, saying that the sealed sheet was taken from the mint's count and the excuse is false, and that the prince honors the Host's toll. Milogor, told directly, signs the same in his own hand and asks the party to say nothing of the mint's clerk to the merchant houses.
 
 **Consequences.** The party carries back a letter that answers the forged one, and the clerk is taken or warned.
 
@@ -115,11 +115,11 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **Consequences.** The toll stays the Host's own and the port is spared a quarrel, or the Host and the port each believe the other has tested it.
 
-**If bypassed.** Volkar honors the letter, the clan heads hear that the prince has excused a toll, and at the next gathering at Banner Field the Tarvál Host asks for its pay to be raised.
+**If bypassed.** Volkar honors the first letter, the clan heads hear that the prince has excused a toll, and at the next gathering at Banner Field the Tarvál Host asks for its pay to be raised.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-Duvash holds the caravan until the ataman answers, and Volkar honors the letter rather than refuse the prince's seal. The two caravans behind it pass on their own letters. The Tarvál Host's clan heads conclude that the prince is taking their toll a caravan at a time, and Volkar weighs the steppe tribes' offer more carefully than before.
+Duvash holds the caravan until the ataman answers. Volkar honors the first letter rather than refuse the prince's seal, refuses the two caravans behind it, and the clan heads ask him in council why. They conclude that the prince is taking their toll a caravan at a time, and Volkar weighs the steppe tribes' offer more carefully than before.
 
 ## Aftermath {#aftermath}
 

@@ -59,7 +59,7 @@ Tveskan Krodogorich is a 30-year-old man who stands 5' 7" tall and is of medium 
 Tveskan Krodogorich buys for a house of the [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] in the fur sheds at Radavesh. The fur boats of [[place-vrystwald|Vristwald]] tie up at the landing, and he meets each one with his rod and his scales, grades the bales by the hair and pays the boatwomen in silver by the bale. A boat's mistress who sells to him sells at once and sails home without carrying silver through the port's tolls.
 
 :::secret {title="The grade"}
-He grades the boatwomen's best pelts one grade low, tells them the port pays no more and sells them on to his house at the higher grade, and the difference is his. When a boatwoman asks why the port paid more, he bribes the port's graders to confirm his grade, keeps whoever investigates at the landing and offers to value the pelts himself.
+He grades the boatwomen's best pelts one grade low, tells them the port pays no more and sells them on to his house at the higher grade, and the difference is his. When a boatwoman asks why the port paid more, he pays a grader on the port's quays to confirm his grade, keeps whoever investigates at the landing and offers to value the pelts himself.
 :::
 
 ## Background
@@ -92,7 +92,7 @@ He cannot refuse a profit, and his grading is only as good as the boatwomen's tr
 
 ### Affiliations
 
-- **[[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]]**: Factor, who buys the fur-boats' bales for his house.
+- **[[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]]**: Buyer, who buys the fur-boats' bales for his house.
 
 ## Plot Hooks
 

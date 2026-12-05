@@ -46,11 +46,11 @@ data:
 
 # Appearance {#appearance}
 
-Devrek Brelovich is a 24-year-old man who stands 5' 9" tall and is of light build. He has an oval face, a straight nose, arched brows, clear fair skin, wavy dark brown hair worn short and brown eyes. His coat is new and better than the quays pay for.
+Devrek Brelovich is a 24-year-old man who stands 5' 9" tall and is of light build. He has an oval face, a straight nose, arched brows, clear fair skin, wavy dark brown hair worn short and brown eyes. His coat is new.
 
 # Dossier {#dossier}
 
-**Age 24. Grader on the fur quays of Brelavesh. Wants the coat, the lodging and the good opinion of the men who pay him.**
+**Age 24. Grader on the fur quays of Brelavesh. Wants the coat, the lodging and the good opinion of the quays.**
 
 Devrek Brelovich grades the fur that comes ashore at the quays of [[place-brlvsh|Brelavesh]] for the port, working under a landing clerk and writing each bale's grade on a tally that the port-warden later sets against the houses' sales. Boatwomen who doubt a grade given at the sheds at [[place-rdvsh|Radavesh]] come to him, and the grade he gives them is the one that closes the argument.
 
@@ -82,7 +82,7 @@ He can tell a grade of pelt by touch in the dark, and the clerks above him find 
 
 ### Weaknesses
 
-He does not like to be alone with the port-warden, and he agrees with the last person who spoke to him.
+He is easily led, and he agrees with the last person who spoke to him.
 
 ## Social
 
@@ -101,4 +101,4 @@ He does not like to be alone with the port-warden, and he agrees with the last p
 ## Plot Hooks
 
 1. **A grade to confirm.** A boatwoman takes a bale to the quays to be graded and learns that the port's grade matches the sheds' grade exactly.
-2. **A tally that runs low.** The port-warden wants someone the quays do not know to watch him at work.
+2. **A grader to watch.** The port-warden wants someone the quays do not know to watch the fur grading at work.

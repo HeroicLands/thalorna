@@ -97,7 +97,7 @@ The market square of Dobravesh in the gray before the morning bell. A thin monk 
 
 **Consequences.** The village is fed, and the party knows what the barn holds.
 
-**If bypassed.** The watcher reports the side door, and Duvek asks to count the east aisle in the morning.
+**If bypassed.** The watcher reports the side door, and Duvek asks at the count to see the east aisle.
 
 ### Scene Four: The Count
 
@@ -117,7 +117,7 @@ The market square of Dobravesh in the gray before the morning bell. A thin monk 
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-Duvek counts the bins he is shown and does not believe the figure. The hungry village is fed from the side door, and the prince's boy reports it. In the next quarter Duvek asks again, the starbrat hears that the keeper wants the east aisle opened, and asks Lervash why.
+The hungry village is fed from the side door, and the prince's boy reports it. Duvek asks at the count to see the east aisle, Lervash refuses, and Duvek writes down the bins he is shown and does not believe the figure. In the next quarter Duvek asks again, the starbrat hears that the keeper wants the east aisle opened, and asks Lervash why.
 
 ## Aftermath {#aftermath}
 

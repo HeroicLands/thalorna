@@ -86,7 +86,7 @@ He cannot judge a Soqritur rider by the river law alone, and a public question s
 
 ### Patrons
 
-- **The dovaq**: She sent him to the village and takes his count.
+- **[[being-sqrtlnsqrtr|Soqritlun Soqritur]]**: The dovaq sent him to the village and takes his count.
 
 ### Affiliations
 

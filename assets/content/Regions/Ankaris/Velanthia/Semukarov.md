@@ -33,7 +33,7 @@ The village is held by the Soqritur under a second law of the tribe's own. It ke
 
 ## Who Leads It {#who-leads}
 
-Beyukan Semukarov, the headman, keeps the river law among the households and settles a quarrel over a net or a mooring by the old custom. The tribe's river-warden sits beside him and hears with him any case between a villager and a rider, and a rider who wrongs a villager is judged by the two together. The dovaq of the tribe, [Soqritlun Soqritur]{.name data-type="being/npc"}, comes down to the village each spring when the ice breaks and takes the first fish of the year from the water with a hook, and the village and the tribe eat together on the river flats.
+Beyukan Semukarov, the headman, keeps the river law among the households and settles a quarrel over a net or a mooring by the old custom. The tribe's river-warden sits beside him and hears with him any case between a villager and a rider, and a rider who wrongs a villager is judged by the two together. The dovaq of the tribe, [[being-sqrtlnsqrtr|Soqritlun Soqritur]], comes down to the village each spring when the ice breaks and takes the first fish of the year from the water with a hook, and the village and the tribe eat together on the river flats.
 
 ## The Failing or the Quarrel {#present}
 

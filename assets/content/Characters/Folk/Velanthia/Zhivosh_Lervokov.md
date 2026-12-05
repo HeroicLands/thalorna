@@ -48,21 +48,21 @@ Zhivosh Lervokov is a 34-year-old man who stands 5' 7" tall and is of light buil
 
 # Dossier {#dossier}
 
-**Age 34. Miller's man of the lowland river who drinks at the quay inns. Wants the port's new mills idle.**
+**Age 34. Miller's man of the lowland river who drinks at the quay inns. Wants the river's news before anyone else hears it.**
 
 Zhivosh Lervokov works for a miller of the lowland river and spends his silver at the quay inns of [[place-brlvsh|Brelavesh]], where he buys drinks for bargemen, harpers and strangers and asks what they have heard. He pays for his ale in lowland silver and has a story for every table.
 
 :::secret {title="The tale"}
-He started the tale that the prince means to take the oaks of [[place-hrsoks|Horse Oaks]] by force with riders, because the millers of [[being-zhtvddbrvdch|Zhitovod Dobrovodich]]'s river want the port's mills idle and a fight on the bluff stops the mill-wrights more surely than any refusal. He carried the same tale up the bluff the week before.
+He started the tale that the prince means to take the oaks of [[place-hrsoks|Horse Oaks]] by force with riders, because the millers of [[being-zhtvddbrvdch|Zhitovod Dobrovodich]]'s river want the port's mills idle and a fight on the bluff stops the mill-wrights more surely than any refusal. He carried the same tale up the bluff the week before. The miller pays his ale at the quay inns for it.
 :::
 
 ## Background
 
 **Formation.** He is a miller's son of the lowland river who learned the trade at the stones and the trade of talk at the inn.
 
-**The place.** He drinks at the quay inns of the port because the lowland millers pay him to.
+**The place.** He drinks at the quay inns of the port, where the river's news is heard first.
 
-**Now.** He holds a purse of the miller's silver and the goodwill of the quay inns.
+**Now.** He holds a purse of lowland silver and the goodwill of the quay inns.
 
 ## Psyche
 
@@ -90,7 +90,7 @@ He cannot keep a story straight when it is asked of him twice.
 
 ### Patrons
 
-- **A miller of the lowland river**: He pays Zhivosh's ale and sends him to the port.
+- **A miller of the lowland river**: His master at the stones.
 
 ### Affiliations
 

@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [smkrv, krdshv]
-  cast: [byknsmkrv, blknkldv, grnrrdr, rdrsvrthst, vrnshsqrtr, khlvnsqrtr, grvnlrvch]
+  cast: [byknsmkrv, blknkldv, grnrrdr, rdrsvrthst, vrnshsqrtr, khlvnsqrtr, grvnlrvch, sqrtlnsqrtr]
   factions: [sqrtrtrb, hstkhrd, vrkrtrb, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [courtier, warrior, scholar, skirmisher]}
@@ -29,7 +29,7 @@ The party enters as strangers Beyukan asks to stand beside him at the shore when
 
 **The killing.** The rider who killed the boy is a Soqritur, and the boy was a villager, so the case belongs to the river-warden and the headman together. The rider says the boy cut his horse-line from a mooring post and drew a knife when caught. The boy's household says the rider tied his horses to the household's net-stakes and broke them, and struck first. The river law asks a death-price paid to the household. The riders' law asks that a man who draws a knife be answered with one. Neither law is heard in the other's court, and the two judges have sat three days without a verdict.
 
-**The dovaq's terms.** [Soqritlun Soqritur]{.name data-type="being/npc"}, the tribe's dovaq, has opened talk with Belukan. She offers to let the village go under the Host's protection, so long as the tribe keeps its share of the fish and the feast of the first fish each spring. She cannot send a rider with the terms, because the [[affiliation-vrkrtrb|Vurakur]] watch the river road and would read a Soqritur rider riding west as weakness. She wants someone who is neither rider nor Velanthian to carry them.
+**The dovaq's terms.** [[being-sqrtlnsqrtr|Soqritlun Soqritur]], the tribe's dovaq, has opened talk with Belukan. She offers to let the village go under the Host's protection, so long as the tribe keeps its share of the fish and the feast of the first fish each spring. She cannot send a rider with the terms, because the [[affiliation-vrkrtrb|Vurakur]] watch the river road and would read a Soqritur rider riding west as weakness. She wants someone who is neither rider nor Velanthian to carry them.
 
 **The ataman's reason.** Belukan demands the toll and does not ride past the river to enforce it. His younger son lives in a steppe camp as the tribe's guest, and the ataman tells no clan head where the boy is. A party that carries the dovaq's terms to Krodashov finds an ataman who is more willing to bargain than his riders' orders suggest, and who gives no reason for it.
 

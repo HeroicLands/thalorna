@@ -18,6 +18,8 @@ data:
     - zhvshlrvkv
     - dbrgrchrvkv
     - krvshdlvch
+    - yrnbrlvdch
+    - mlgryrgrch
   factions: [prncdmbrlvsh, prncdmzhtvsh]
   follows: []
   party: {size: standard, archetypes: [courtier, woodsman, entertainer, commoner]}
@@ -122,7 +124,7 @@ A quay inn at Brelavesh in the evening, full of bargemen and the smell of wet wo
 
 **Consequences.** The port's wheels get their oak or wait for it, and the bluff keeps its grove whole or loses one tree.
 
-**If bypassed.** The sheaf is laid late, the headman sells nothing that season, and the girdled oak stands dead by midwinter.
+**If bypassed.** The sheaf is laid late, the headman sells nothing that season, and the girdled oak dies standing and comes down in the first gale of winter.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
