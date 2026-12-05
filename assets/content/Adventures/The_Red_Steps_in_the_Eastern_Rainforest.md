@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [kulqattzumul]
-  cast: [ishmeltsmchp, tsililnalik, tsokumneok, chimikhanal, chalkuliq]
+  cast: [ishmeltsmchp, tsililnalik, tsokumneok, chimikhanal, chalkuliq, chkalhnltsl]
   factions: [puqilchaqun, piqalkulqat, tzumaqkalanil]
   follows: []
   party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
@@ -92,6 +92,8 @@ Once the reveal lands, the party is no longer only trying to live through the ni
 The rain has not stopped for three days. Read or paraphrase:
 
 > The hillside lets go above you with a sound like a drum heard underwater, and when it is over the trail is gone, and both baggage animals with it, somewhere down the gorge in the brown water. Behind you there is only mud and broken trees. Ahead, through the rain, red steps climb out of the forest toward a temple on the shoulder of the mountain. Something lies across the lowest stair. Your guide goes a few steps closer and stops. It is a human hand. Then the water running down the stair turns it over, and there is nothing attached to it.
+
+The guide is [[being-chkalhnltsl|Ch'ukal Ha'nal Tsul]], a forest guide of the eastern valleys whom the party hired at [[place-netsumul|Ne' Ts'umul]] for the trail to the coast. He is the one who stops at the hand, and he will not set foot on the old paving of the stair: he waits at its foot, in the mud, and says why in a few dry words. Play him as a hireling who stays with the party and declines the stone.
 
 > [!TIP]
 > Let the hand sit. The opening's job is the first cold certainty that something on this mountain kills people, and the red stair is the only roof in reach.
