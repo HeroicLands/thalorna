@@ -26,7 +26,7 @@ The passage was cut before the Tellumi kept any record, and nobody names who cut
 
 ## What the Tellumi Believe
 
-The old houses hold that their ancestors came down through Vurdish from the peaks above, in the first age, to the springs of the belt, and that the houses' genealogies root in particular summits that the passage reaches. The houses that trace their descent to [[place-wstrndscnt|the Western Descent]] instead call this a lie told to flatter, and the quarrel is old and bitter. Both agree that a house whose peak is lost has lost its claim to it.
+The old houses hold that their ancestors came down through Vurdish from the peaks above, in the first age, to the springs of the belt, and that the houses' genealogies root in particular summits that the passage reaches: [[place-gilsumtnhr|Gilsumtenhur]], the snow peak of the House of Shirvan, first among them. The houses that trace their descent to [[place-wstrndscnt|the Western Descent]] instead call this a lie told to flatter, and the quarrel is old and bitter. Both agree that a house whose peak is lost has lost its claim to it.
 
 ## Danger
 
@@ -62,3 +62,6 @@ An exile house at Amradad has hired an expedition to find the passage to its anc
 
 [[lore-comingdown|The Coming Down]]
 : the foundation legend, and the roll of the seven peaks
+
+[[place-gilsumtnhr|Gilsumtenhur]]
+: the snow peak, which the House of Shirvan's branch is said to reach

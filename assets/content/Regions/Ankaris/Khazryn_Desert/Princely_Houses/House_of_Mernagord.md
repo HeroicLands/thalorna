@@ -53,13 +53,14 @@ data:
     tribestrzd: unaligned
     hseshirvan: unaligned
     hsezargandur: unaligned
+    tenhurmi: aligned
   packFolder: khazryndesert
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
 ## Overview {#overview}
 
-The **House of Mernagord** rules [[place-mehrnagord|Mernagord]], the largest of the three Tellumi oases still under their own princes, at the western end of [[place-swoasisbelt|Tellumel]] where the road over [[place-wstrndscnt|the Western Descent]] comes down. It is the house of the wind peak, [Vursettenhur]{.name data-type="place/feature"}, where the wall of the range comes apart into hills, and the roll of the peaks says of it that it holds its city still, pays no one, and carries the load of the western gate. About thirty thousand people live in the city and one hundred and ten thousand more in the gardens, salt-works and villages of the oasis country. The house governs them all, and the [Shekhulukhem]{.name data-type="affiliation"} keeps the law beside it.
+The **House of Mernagord** rules [[place-mehrnagord|Mernagord]], the largest of the three Tellumi oases still under their own princes, at the western end of [[place-swoasisbelt|Tellumel]] where the road over [[place-wstrndscnt|the Western Descent]] comes down. It is the house of the wind peak, [[place-vursettnhr|Vursettenhur]], where the wall of the range comes apart into hills, and the roll of the peaks says of it that it holds its city still, pays no one, and carries the load of the western gate. About thirty thousand people live in the city and one hundred and ten thousand more in the gardens, salt-works and villages of the oasis country. The house governs them all, and the [Shekhulukhem]{.name data-type="affiliation"} keeps the law beside it.
 
 ## The Prince
 
@@ -71,6 +72,8 @@ Atarzád merchants have sounded Hemvanai out about a limited normalization, a tr
 
 The house leads the houses of the west in the oldest argument at the [[affiliation-cnclprinces|Council of the Princes]]. The old houses hold that the first lineages came down through the labyrinth of [[place-vurdil|Vurdish]]; the House of Mernagord holds that they walked down the Western Descent with their herds and their tablets, and that the order of the roll is the order of the houses' standing. The house says so at the Council to the old houses' faces, and it has done so for as long as the Council has met.
 
+The house is also the one of the seven that knows the people who live under its peak. The [[affiliation-tenhurmi|Tenhurmi]], herders of the high valleys under the wind peak, come down to Mernagord's salt market at the end of every summer, and the house keeps the market's peace and calls them kin in the loose way a city calls the hill people behind it kin. They recite the roll of the peaks with the founders' names in it and say they are the lineages that stayed, and the house has never asked them what they mean by it.
+
 ## What It Wants, and Who Stands in the Way {#present}
 
 The house wants Mernagord kept free and its salt moving. That puts it at odds with the four houses in exile, who regard a compact with the Atarzád as treason and Hemvanai as insufficiently militant, and most of all with the [[affiliation-hsezargandur|House of Zargandur]], whose heir's plans for a reclamation would bring the war to the one Tellumi city that can least afford it. The oasis is full of people who say the compact is treason, and as many who say nothing. The [[affiliation-hseshirvan|House of Shirvan]] opposes the house on both counts, the compact and the coming down.
@@ -78,6 +81,7 @@ The house wants Mernagord kept free and its salt moving. That puts it at odds wi
 ## Hooks {#hooks}
 
 - **The envoy.** Hemvanai wants an envoy he can trust to carry an offer to Amradad and the reply back, and the exile houses want to be sure he never sends one. A party can carry both messages and be paid by both.
+- **Visitors at the salt market.** Exile agents and an Ozhmarod fire-warden have come to this year's salt market to question the Tenhurmi, and the house wants them watched and the market's peace kept without a Mernagord man drawing a blade.
 
 ## See Also {#see-also}
 
@@ -92,3 +96,9 @@ The house wants Mernagord kept free and its salt moving. That puts it at odds wi
 
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the seven houses together
+
+[[place-vursettnhr|Vursettenhur]]
+: the wind peak, the house's peak
+
+[[affiliation-tenhurmi|The Tenhurmi]]
+: the herders under the wind peak, who come to the salt market

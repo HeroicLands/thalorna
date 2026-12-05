@@ -57,7 +57,7 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Zargandur** is the war-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the black peak, [Kulsamtenhur]{.name data-type="place/feature"}, the one that stands alone with the cloud on it. Its city, [[place-zargandur|Zargandur]], kept the strongest cavalry in the belt and bred the long-legged desert horse, and its tablet holds two words: _we stood_. It was the first city the [[affiliation-tribestrzd|Atarzád]] took, in the second year of [[lore-turembrkng|The Breaking]], and the house lost more of its leaders in that war than any other. It keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
+The **House of Zargandur** is the war-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the black peak, [[place-kulsamtnhr|Kulsamtenhur]], the one that stands alone with the cloud on it. Its city, [[place-zargandur|Zargandur]], kept the strongest cavalry in the belt and bred the long-legged desert horse, and its tablet holds two words: _we stood_. It was the first city the [[affiliation-tribestrzd|Atarzád]] took, in the second year of [[lore-turembrkng|The Breaking]], and the house lost more of its leaders in that war than any other. It keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
 
 ## The Field and the Heir
 
@@ -92,3 +92,6 @@ Its enemy is plain. The Zhoqarod are the largest and most martial of the twelve 
 
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the seven houses together
+
+[[place-kulsamtnhr|Kulsamtenhur]]
+: the black peak, the house's peak

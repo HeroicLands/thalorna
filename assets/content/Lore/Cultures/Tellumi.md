@@ -49,7 +49,7 @@ data:
         - place-wstrndscnt
         - place-swoasisbelt
       summary: >-
-        The first Tellumi come down from the Grazian Mountains, one lineage after another, and settle the great springs at the foot of the foothills. The old houses hold that they came through Vurdish and the houses of the west that they came by the Western Descent, and the Council keeps both accounts. Each house roots its genealogy in a named peak along the range, and most of those peaks no living member of the house has seen.
+        The first Tellumi come down from the Grazian Mountains, one lineage after another, and settle the great springs at the foot of the foothills. Tellumi tradition gives the cause as the snow that came and did not go, so that the high country would not hold the lineages. The old houses hold that they came through Vurdish and the houses of the west that they came by the Western Descent, and the Council keeps both accounts. Each house roots its genealogy in one of the seven named peaks of the north face, and most of those peaks no living member of the house has seen. The Tenhurmi, herders of the high valleys above the Descent, say they are the lineages that stayed.
       standing: single-source
       where:
         locus: [place-vurdil, place-wstrndscnt]
@@ -68,8 +68,13 @@ data:
           says: >-
             We came down from the mountains. It is the one fact about us that no conqueror has been able to revise.
           agrees: full
+        - by: affiliation-tenhurmi
+          says: >-
+            The snow came and did not go, and the high pastures could not feed every line. The lines sent their younger down to the springs, and we are the ones who stayed.
+          agrees: partly
       unresolved:
-        - what drove the first lineages down from the high country
+        - which road each lineage took down, Vurdish or the Western Descent
+        - whether the Tenhurmi are the lineages that stayed, as they say
         - which lineage settled which spring
     - id: conquest
       when: ~619

@@ -59,7 +59,7 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Shirvan** is the senior of the seven princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the first city and of the snow peak, [Gilsumtenhur]{.name data-type="place/feature"}, the highest of the seven peaks the Tellumi root their houses in. It ruled the [[place-oasishirvn|Oasis of Shirvan]] until the last year of [[lore-turembrkng|The Breaking]], and it has kept its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] since. By custom so old nobody can date it, the prince of Shirvan speaks first at every session of the [[affiliation-cnclprinces|Council of the Princes]].
+The **House of Shirvan** is the senior of the seven princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the first city and of the snow peak, [[place-gilsumtnhr|Gilsumtenhur]], the highest of the seven peaks the Tellumi root their houses in. It ruled the [[place-oasishirvn|Oasis of Shirvan]] until the last year of [[lore-turembrkng|The Breaking]], and it has kept its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] since. By custom so old nobody can date it, the prince of Shirvan speaks first at every session of the [[affiliation-cnclprinces|Council of the Princes]].
 
 ## The Heir and the Case
 
@@ -77,6 +77,7 @@ The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe that ho
 
 - **A tablet out of the basin.** A water-master of the Shirvan quarter has a tablet from the channel diggings and no safe way to send it. The court pays well for anyone who carries it to Amradad past the water-tax assessor at the basin gate, and pays more to learn who else was offered it.
 - **The climbers.** The house is hiring again for Vurdish. It wants the snow peak's sign found on a lintel and copied exactly, and a rival house pays the same climbers to come back with nothing.
+- **The herders' roll.** The court has heard that the [[affiliation-tenhurmi|Tenhurmi]], the herders above the Western Descent who summer under the snow peak, recite the founders' names the roll of the belt leaves on the tablets. It wants their recitation of the snow peak's line brought to Amradad, and it wants to know before the other houses do.
 
 ## See Also {#see-also}
 
@@ -91,3 +92,6 @@ The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe that ho
 
 [[lore-comingdown|The Coming Down]]
 : the roll of the peaks and the first tablet
+
+[[place-gilsumtnhr|Gilsumtenhur]]
+: the snow peak, the house's peak
