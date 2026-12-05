@@ -13,10 +13,7 @@ data:
   lore: []
   culture: kaliharanclt
   homes: [reithovani]
-  affiliations:
-    tharivaan: {rank: 3}
-    luanoa: {rank: 1, office: Voice of the Works}
-    kalihara: {rank: 3}
+  affiliations: {tharivaan: {rank: 3}, kalihara: {rank: 3}}
   socialTies: {being-ithovalimarth: acquaintance, being-luathenvaeluk: acquaintance}
   gender: female
   species: humanflk
@@ -95,7 +92,6 @@ None.
 ### Affiliations
 
 - **[[affiliation-tharivaan|Thári-vaan]]**: Kuethani is a kaan-vaar.
-- **[[affiliation-luanoa|Luanoa]]**: she sits with the assembly as its Voice of the Works.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan.
 
 ## Plot Hooks
