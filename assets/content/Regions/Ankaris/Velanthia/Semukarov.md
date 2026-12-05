@@ -55,7 +55,7 @@ The village keeps the river law as it kept it before the tribe held it. The thir
 
 - The headman wants a witness when the river-warden counts the fish and grain, so that the tribe's share cannot be disputed by either side.
 - A rider of the Khorad Host has gone missing on the road to the village, and no one will say which law should look for him.
-- The dovaq has opened talks with an ataman about taking the village under his protection, and the village wants to know what it would cost.
+- The dovaq and an ataman of the nearest Host have exchanged riders, and the village wants to know the price.
 
 ## See Also {#see-also}
 

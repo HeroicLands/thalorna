@@ -79,7 +79,11 @@ The Soqritur are rivals of the [[affiliation-vrkrtrb|Vurakur]], their neighbors 
 
 The Velanthian Hosts of the frontier have told the communities to stop paying the tribes, and their atamans have sent riders to the village headman. He has answered them that the village pays the Soqritur and is protected for it. The Vurakur have answered for the communities that stopped paying with more riders, and the village fears that it is next, whoever it pays.
 
-A dovaq of the northern steppe is gathering tribes by victory and by marriage. The last union overran Velanthia's eastern fringe and took the frontier communities from the tribes that held them, and Soqritlun has not forgotten whose village it was then. She has sent the gathering man's riders home with nothing and has opened talk with an ataman of the nearest Host, who would take the village under his own protection and leave the tribe its fish.
+A dovaq of the northern steppe is gathering tribes by victory and by marriage. The last union overran Velanthia's eastern fringe and took the frontier communities from the tribes that held them, and Soqritlun has not forgotten whose village it was then. She has sent the gathering man's riders home with nothing, and she and an ataman of the nearest Host have exchanged riders. The village wants to know the price.
+
+:::secret {title="The dovaq's terms"}
+Soqritlun offers the ataman the village: his Host takes it under its protection, and the tribe keeps its share of the fish and the feast of the first fish each spring. The moot has not heard these terms. Announced to the tribe before they are settled, the concession reads as a sale of the village and costs her the moot's support.
+:::
 
 ## Where They Come From {#history}
 

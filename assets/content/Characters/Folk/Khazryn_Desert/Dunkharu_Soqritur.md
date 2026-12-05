@@ -69,12 +69,12 @@ The Village's Fear
 
 ### Companions
 
-[[being-barlunsqrtr|Barlun Soqritur]]
+[[being-vrnshsqrtr|Vorneshai Soqritur]]
 : The River-Warden who sits beside the headman.
 
 ### Patrons
 
-[[being-soqritlunsqrtr|Soqritlun Soqritur]]
+[[being-sqrtlnsqrtr|Soqritlun Soqritur]]
 : The dovaq.
 
 ### Enemies

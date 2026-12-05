@@ -68,7 +68,7 @@ A community that stops paying sends her daughters-in-law home, and a union would
 
 ### Companions
 
-- [[being-soqritlunsqrtr|Soqritlun Soqritur]]: the rival, whose river village the Vurakur hold is theirs to ask.
+None.
 
 ### Patrons
 
@@ -76,6 +76,7 @@ None.
 
 ### Enemies
 
+- [[being-sqrtlnsqrtr|Soqritlun Soqritur]]: the rival dovaq, whose river village the Vurakur hold is theirs to ask.
 - [[affiliation-sqrtrtrb|Soqritur]]: the neighbors who keep a river community under a law of their own and take its fish and grain.
 
 ### Affiliations
