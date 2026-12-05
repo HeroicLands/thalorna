@@ -44,7 +44,7 @@ Osipisa is a 65-year-old woman who stands 5'1" tall with a medium build. She has
 
 Osipisa, Watches the Lake, is the lake keeper at the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], a few days below the treeline. She opens the weirs each spring, settles the quarrels of the eight bands who meet there, and holds more of the stories of the [[lore-kawiskakclt|Spruce People]] than anyone alive. Her weirs are the best-kept in the north, and her memory of every band's ground and of every debt between bands keeps the peace at the lake.
 
-Last winter a family of [Barren-Ground People]{.name data-type="lore/culture"} came to the frozen lake starving. A lodge-shaker of another band said they were _mohkisk_, and some of the young men wanted to drive them back onto the barrens. Osipisa stood on the ice in front of them and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end. Then she fed the strangers from her own stores. They are still at the lake, and half the bands that meet there have not forgiven her.
+Last winter a family from beyond the treeline, the hunter [[being-aqtukuvla|Aqtukuvla]], his wife [[being-nalikivi|Nalikivi]] and their two children, came to the frozen lake starving. The bands call them [Barren-Ground People]{.name data-type="lore/culture"}, as they call anyone who comes out of the barrens. A lodge-shaker of another band said they were _mohkisk_, and some of the young men wanted to drive them back onto the barrens. Osipisa stood on the ice in front of them and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end. Then she fed the strangers from her own stores. They are still at the lake, and half the bands that meet there have not forgiven her.
 
 The lodge-shaker of the [[affiliation-apowak|Apowak]], the Loon band, [[being-yahkinisa|Yahkinisa]], has proposed that the strangers be given the hot fat in front of the whole lake at the summer gathering, so that everyone can see whether there is ice in them. Osipisa has refused. The fat is for one of the people whose heart is turning, she says, and giving it to the strangers says that they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have been asked nothing.
 
@@ -86,9 +86,14 @@ Unbending on the rule
 : She refuses a compromise that looks like a test, and that makes a quarrel of every proposal Yahkinisa brings.
 
 A stranger's guardian
-: The strangers have been asked nothing, and Osipisa cannot speak for them or find someone who can without leaving the lake.
+: The strangers have been asked nothing, and Osipisa cannot speak for them or find someone who can without leaving the lake. Aqtukuvla answers a plain question put to him in patient signs, and nobody at the lake has sat with him long enough to put one.
 
 ## Social
+
+### Companions
+
+- [[being-aqtukuvla|Aqtukuvla]]: the hunter of the family she fed, whose lodge stands at the edge of the Loon band's camp. He speaks none of the lake's tongue and answers plain questions in signs.
+- [[being-nalikivi|Nalikivi]]: his wife, who keeps the family's lodge and sees that the children eat first.
 
 ### Enemies
 

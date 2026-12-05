@@ -49,7 +49,7 @@ Nalikivi, Snow Giving Drink, is a woman of the [[affiliation-tikupilarit|Ice-Edg
 
 A woman of her people decides the shares. She cuts what her husband brings in and sends the portions where they are owed, and she has gone on doing so through a winter in which she owed nothing to anyone at the lake and was owed nothing. She still gives every animal brought into the lodge a drink of fresh water, at the door, as the faith of [[lore-akluqun|Going Beneath]] asks, and the women of the camp who have watched her do it have not said what they think of it.
 
-She does not speak the tongue of the lake. She has understood that the people sitting at the fires are afraid of her family, and that the lake keeper's stores fed her children when nobody else's would.
+The bands call her family Barren-Ground People, a name they give anyone from beyond the treeline, and she has heard it said often enough to know it is said with fear. She does not speak the tongue of the lake. She has understood that the people sitting at the fires are afraid of her family, and that the lake keeper's stores fed her children when nobody else's would.
 
 What she wants is for her children to be fed first and to be seen as children.
 

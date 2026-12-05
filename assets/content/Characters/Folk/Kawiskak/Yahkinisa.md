@@ -106,4 +106,4 @@ Impatience with Osipisa
 2. **A question for the lodge.** A party that needs to know something no one can see asks Yahkinisa to build the shaking lodge, and the lodge answers.
 3. **Take them away.** A party at Loon Lake in summer may be asked by some of the bands to take the strangers away before the fat is given, and Yahkinisa asks it not to.
 4. **The hearing as the test.** A party that persuades her that a hearing before the whole lake is the test she wants ends the quarrel as one question, and Osipisa asks the party for the same thing.
-5. **Each woman at the gathering.** At the summer gathering Yahkinisa and Osipisa each ask the party to stand with her, and one of them must be disappointed.
+5. **Each woman at the gathering.** At the summer gathering Yahkinisa and Osipisa each ask the party to stand with her. A party that stands with one disappoints the other, unless it has already brought them to agree that a hearing before the whole lake is the test both want.

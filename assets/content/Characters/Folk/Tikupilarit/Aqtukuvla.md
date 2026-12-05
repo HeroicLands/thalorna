@@ -46,7 +46,7 @@ Aqtukuvla is a 33-year-old man who stands 5'4" tall with a lean build. He has ta
 
 **Age 33. Hunter of the Ice-Edge People, wintering at the Loon Lake. Wants to feed his family and to be asked what he knows.**
 
-Aqtukuvla, Caribou Hunting, is a hunter of the [[affiliation-tikupilarit|Ice-Edge People]], the people the forest bands call the Barren-Ground People after the country they come from. He came south through the trees last winter with his wife, [[being-nalikivi|Nalikivi]], and their two children, pushed off the land his family had hunted, and reached the frozen [[place-apowosipa|Apowosipa]], the Loon Lake, starving. The lake keeper, [[being-osipisa|Osipisa]], fed them from her own stores. Their lodge of caribou hide stands at the edge of the camp of the [[affiliation-apowak|Apowak]], the Loon band of the [[lore-kawiskakclt|Spruce People]], and it is built differently from every lodge around it.
+Aqtukuvla, Caribou Hunting, is a hunter of the [[affiliation-tikupilarit|Ice-Edge People]]. The forest bands call him one of the Barren-Ground People, the name they give anyone who comes out of the barrens. The name belongs first to an older people of the open land, the copper traders of the treeline, whom his own kin are crowding off the coasts, and the lake does not tell the two peoples apart. He came south through the trees last winter with his wife, [[being-nalikivi|Nalikivi]], and their two children, pushed off the land his family had hunted, and reached the frozen [[place-apowosipa|Apowosipa]], the Loon Lake, starving. The lake keeper, [[being-osipisa|Osipisa]], fed them from her own stores. Their lodge of caribou hide stands at the edge of the camp of the [[affiliation-apowak|Apowak]], the Loon band of the [[lore-kawiskakclt|Spruce People]], and it is built differently from every lodge around it.
 
 He does not speak the tongue of the lake, and nobody at the lake speaks his well. He has watched every argument about his family without understanding a word of it, and he knows only that the people looking at him are afraid. When he is asked a plain question in signs, such as how the family has eaten since the winter, he answers it plainly and points to the person who fed them.
 
@@ -87,7 +87,7 @@ He cannot speak for himself at the lake, and he will not press a point. A man wh
 
 ### Patrons
 
-- [[being-osipisa|Osipisa]]: the lake keeper, who fed his family from her own stores and stood on the ice for them.
+- [[being-osipisa|Osipisa]]: the lake keeper, who fed his family from her own stores and stood on the ice for them. She wants the lake to hear him, and has not yet found anyone who can ask him anything.
 
 ### Enemies
 
