@@ -60,13 +60,29 @@ The palisade of Hildholt in the last hour of the night, three nights after the s
 
 **NPCs and threats.** Wulfrún, quiet and blunt, who answers what she is asked and no more. The families at the gate, who remember the promise.
 
-**Player choices.** Walk the edge of the copse with Wulfrún, follow whatever track the party finds toward the walk, report to the elders, or wait at the gate for the hunter everybody says is coming.
+**Player choices.** Walk the edge of the copse with Wulfrún, follow whatever track the party finds toward the walk, report to the elders, press Wulfrún to blow the horn, or wait at the gate for the hunter everybody says is coming.
 
-**Clues and rewards.** In the crusted snow at the edge of the alder runs a single line of boot prints, one man under a heavy pack, three nights old, going toward the walk. No line comes back. Wulfrún reads it in a moment and does not blow the horn. A party that asks her why she does not simply call the neighbors in learns the arithmetic of the stores: the refuge feeds its own people to the spring and no more.
+**Clues and rewards.** In the crusted snow at the edge of the alder runs a single line of boot prints, one man under a heavy pack, three nights old, going toward the walk. No line comes back. Wulfrún reads it in a moment and does not blow the horn. A party that asks her why she does not simply call the neighbors in learns the arithmetic of the stores: the refuge feeds its own people to the spring and no more. She blows for a reason she can see or hear, never for a stranger's fear. A party that argues that a man went out and did not come back, that whatever stopped him is on the walk, and that the families on the neighbor tracks live nearer the marsh than Hildholt's palisade, has given her one, and she takes the horn down.
 
-**Consequences.** The horn stays on its peg, and Wulfrún wants to know who the walker was. The party knows that someone has gone out onto the walk and not come back.
+**Consequences.** The horn stays on its peg and Wulfrún wants to know who the walker was, or it blows and the neighbors come in. Either way the party knows that someone has gone out onto the walk and not come back.
 
 **If bypassed.** Wulfrún keeps the horn silent and stands the next night's watch as well, and she does not sleep.
+
+### If the Horn Blows
+
+**Purpose.** Pay for the alarm at Hildholt's gate.
+
+**Situation.** By mid-morning the households of the neighbor tracks are at the gate with their children, their cattle and what food they could carry. The Other Chief opens the gate, as promised. The War Chief wants it shut now that the first horn has blown, and the elders argue it at the gate in front of the households.
+
+**NPCs and threats.** Wulfrún, who blew and now has to say what she heard. The Other Chief and the War Chief. The households who brought food ahead last winter, and the households who brought nothing.
+
+**Player choices.** Speak for a household that brought nothing, ask one household to vouch for another, help the War Chief close the gate, or go out to the walk with Skathrik while the village argues.
+
+**Clues and rewards.** A household that brought food ahead vouches for a neighbor that did not if the party asks it in front of the elders, and the Other Chief takes that as enough. The meal laid in for the last weeks of winter is opened, and then the seed-grain. Skathrik finds no carriers among Hildholt's people, because the refuge needs every hand at its gate, so the party is the only help he has.
+
+**Consequences.** Hildholt holds more people than its stores feed, and every day the walk goes unexplained eats into the spring.
+
+**If bypassed.** The Other Chief opens the gate, the War Chief shuts it at dusk, and the households who came late spend the night outside the palisade.
 
 ### Scene Two: The Hunter at the Gate
 
@@ -110,7 +126,7 @@ The palisade of Hildholt in the last hour of the night, three nights after the s
 
 **Player choices.** Clear the line, fight the Uk or slip past them, look for the walker, or start back at once with what is in the tree.
 
-**Clues and rewards.** The bales in the tree are the season's work and worth a season's pay at the forts' yards at [[place-brvvsh|Brevavesh]]. Beyond the end of the line, on a hummock of alder toward the walk's far end, lie the walker's pack, his bale of furs and his spear in snow trampled round with broad, splay-toed prints: the nest's hunters found him before anyone else did. The bale is a season's work for a family on the Velanthian side, and the pack holds a tally-cord knotted at the hour he crossed.
+**Clues and rewards.** The bales in the tree are the season's work and worth a season's pay at the forts' yards at [[place-brvvsh|Brevavesh]]. Beyond the end of the line, on a hummock of alder toward the walk's far end, lie the walker's pack, his bale of furs and his spear in snow trampled round with broad, splay-toed prints: the nest's hunters found him before anyone else did. The bale is a season's work for a family on the Velanthian side, and the pack holds a tally-cord knotted at the hour he crossed and a wooden tag cut with his household's mark, which any trader at the forts' yards can read: his wife's household in a bank village below [[place-sdrvdfrt|Sedrovod Fort]].
 
 **Consequences.** The party leaves the line with full bales, half the line or none, and with the walker's pack or without it. The nest knows a party is on the margin.
 
@@ -142,7 +158,8 @@ Wulfrún hears no second step and keeps the horn silent. Skathrik goes in alone,
 ## Aftermath {#aftermath}
 
 - **Out with the bales.** Skathrik pays the party in pelts and sells the rest at the forts' yards. He hunted alone for ten years, and next autumn he asks for the same hands.
-- **The walker's pack brought out.** His bale and pack go back to his people on the Velanthian side, and the knotted cord tells them the hour he crossed. If the party says who sold him that hour, Skathrik's trade in crossing times ends, or the party is asked to keep quiet about it.
+- **The walker's pack brought out.** His bale and pack go back to his wife's household below Sedrovod Fort, and the knotted cord tells them the hour he crossed. His wife wants the furs, which are the household's season, the name of whoever sold the hour, or a share in next winter's catch from whoever knows the walk; the GM chooses which. Confronted, Skathrik says what he sold: an hour when the logs had held for three seasons, and no promise about the ice beyond them. If the party names him, his trade in crossing times ends and the household asks him for the share. If the party keeps quiet, he asks it to carry the household's share out next winter with his own bales.
+- **The horn blown.** If the party comes back with the news that the walk is closed, the neighbors go home within days and Hildholt has spent a week of its spring on them. The households let in remember who vouched for them, and the War Chief remembers who opened the gate. If the news never comes, the refuge feeds them until the thaw and Hildholt goes into spring short. Either way, the village weighs Wulfrún's next warning by whether this one was right.
 - **The closed walk told.** If the party tells Hildholt's elders that the nest will not use Grimhreth this season, the horn hangs quiet until summer and the families stop bringing food to the gate. The nest lays the walk again when its season has passed, and the elders want to know when that is.
 - **The nest at the end of the walk.** The party has seen the walk's far end and Skathak's hunters on the ice. When the walk opens, the Skathwald villages want the nest found and burned, as they burned the nest at [[place-grimak|Grimak]], and the party knows the way in.
 

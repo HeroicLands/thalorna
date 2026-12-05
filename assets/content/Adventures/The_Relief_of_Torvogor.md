@@ -109,16 +109,23 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **NPCs and threats.** Karvogor, who knows the river, the landing and the raiding paths, and who is about to empty his fort the way he always has. Brevana, brisk and plain-spoken, who never lets a wound wait and means to follow the garrison down the road. The wardens go where the fire sends them, and the fire sends them to the landing.
 
-**Player choices.** Persuade Karvogor to stay and hold the gate himself while the garrison goes to the landing, go down to the landing with the garrison, stop Brevana's cart, or bring the village in.
+**Player choices.** Show Karvogor what the party has found, offer to go to the landing in the wardens' place, go down to the landing with the garrison, stop Brevana's cart, or bring the village in.
 
-**Clues and rewards.** Karvogor stays at the gate with Sokogor if the party gives him a reason he can see: Sokogor's logs, the empty canoes or the pens that lost their stock. He will not stay on a stranger's guess, and he sends the garrison to the landing either way, because the fire is lit. Brevana stays if someone tells her where the wounded will be.
+**Clues and rewards.** Karvogor's objection is the one he says aloud: canoes on the bank are a raid until someone proves otherwise, and a fire that sends nobody to the landing leaves the canoes free to come up the river road. He will not change his orders on a stranger's guess. What the party has found decides how far he changes them:
 
-**Consequences.** The garrison goes down to the landing. Karvogor and Sokogor go with it or stay at the gate. Brevana's cart goes down the road, stays, or goes with an escort.
+- **Nothing he can see.** He marches every man in the hall to the landing, as always.
+- **Sokogor's logs or Brelana's pens.** He stays at the gate with Sokogor and the few wardens he trusts most, and sends the rest to the landing.
+- **The truth about the canoes, early.** If the word reached the hill before full dark and says the canoes are empty, he sends one file to the landing to see the canoes off and keeps the rest of the garrison at the walls. With the logs as well, he puts that file on the bank where the hidden walk comes out.
+- **The count from the hall.** A party that counted the roll knows how few spears he has, and he knows that it knows. If that party offers to go to the landing in the wardens' place, he takes the offer and keeps every warden at the walls.
+
+Brevana stays if someone tells her where the wounded will be. A party at the landing finds a few Uk with the canoes; cutting the canoes adrift or burning them leaves the raiders no way home but the open bank.
+
+**Consequences.** Every warden, some, or none goes down to the landing, and Karvogor and Sokogor go with them or stay at the gate. An early warning brings the households up toward the walls before the raid reaches the fields. Brevana's cart goes down the road, stays, or goes with an escort.
 
 **If bypassed.** The garrison marches for the landing, and Brevana follows with her cart.
 
 > [!WARNING]
-> The garrison goes to the landing whatever the party does, so the village has only the party, and whoever of Karvogor and Sokogor stayed, between it and the raid. Let Brevana's cart on the empty road make the cost plain before the last warden leaves the gate.
+> With nothing to show Karvogor, the garrison goes to the landing, and the village has only the party between it and the raid. Let Brevana's cart on the empty road make the cost plain before the last warden leaves the gate.
 
 ### Scene Five: The Village beneath the Walls
 
@@ -126,11 +133,11 @@ The hill beside Torvogor Fort in the long light of a summer evening. The bell ha
 
 **Situation.** Full dark. The raiding party comes up off the bank into the village fields below the fort: a Hushk at its head and a few dozen Uk in a file behind it. The village's stock is penned and its households are at their doors, listening to the bell.
 
-**NPCs and threats.** The Hushk, who wades in without let-up and does not plan beyond the fight in front of it. The Uk, who do not stand once their Hushk is dead. A fight against the whole raiding party in the open is one a seasoned party does not win; at the gate, with Karvogor and Sokogor beside it, it wins at a cost.
+**NPCs and threats.** The Hushk, who wades in without let-up and does not plan beyond the fight in front of it. The Uk, who do not stand once their Hushk is dead. A fight against the whole raiding party in the open is one a seasoned party does not win; at the gate, with Karvogor, Sokogor and whatever wardens stayed beside it, it wins at a cost, and with the whole garrison at the walls the raid breaks on the gate.
 
 **Player choices.** Bring the village up inside the fort's walls, hold the gate with Karvogor and Sokogor if they stayed, put the children in Brelana's boat on the open water where a raiding party on foot cannot follow, go for the Hushk, or pull the logs out of the hidden walk behind the raiders.
 
-**Clues and rewards.** Kill the Hushk and the Uk scatter back toward the bank. A village brought inside the walls in time loses its stock and keeps its people. A walk with its logs pulled leaves the raiders to go back through the mud or along the open bank, where the garrison returning from the landing meets them.
+**Clues and rewards.** Kill the Hushk and the Uk scatter back toward the bank. A village brought inside the walls in time loses its stock and keeps its people. A walk with its logs pulled, or canoes cut adrift at the landing, leaves the raiders to go back through the mud or along the open bank, where the wardens returning from the landing meet them.
 
 **Consequences.** The raid takes what it can carry and goes back along the hidden walk to the canoes, or breaks and runs.
 
