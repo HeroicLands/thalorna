@@ -122,6 +122,9 @@ To the north, the frontier toward the far-northern [[lore-grukarfolk|Grukar]] ne
 [[lore-mandatehvn|Mandate of Heaven]]
 : the imperial doctrine
 
+[[lore-hstrytantsou|The History of Tantsou]]
+: the empire's history, from the Great Convergence to the young Emperor's first years
+
 [[lore-castelaws|Caste Laws]]
 : the legal structure of the eight castes
 

@@ -88,6 +88,9 @@ Five nations bound by the [[affiliation-redstncmpct|Red Stone Compact]] hold mos
 
 ## See Also {#see-also}
 
+[[lore-hstrykiich|The History of Kì'ìch'chik]]
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
+
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the agreement that binds the five nations
 

@@ -58,6 +58,9 @@ The heartland has one religion and one priesthood. The [[affiliation-itzanpnthn|
 
 ## See Also {#see-also}
 
+[[lore-hstrykiich|The History of Kì'ìch'chik]]
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
+
 [[place-kiichchik|Kì'ìch'chik Continent]]
 : the continent
 

@@ -112,6 +112,9 @@ Amradad taxes the caravans that pass through its cities and spends the revenue o
 [[lore-dunhariclt|Dunhari]]
 : the people, their customs and what they owe
 
+[[lore-hstrydunhara|The History of Dunhara]]
+: the land's history, from the founding of Amradad to the stalled councils of 720
+
 [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]]
 : the storm-readers who travel with the tribes
 
