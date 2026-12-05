@@ -16,7 +16,7 @@ data:
   affiliations:
     hseshirvan: {rank: 2, office: [Heir-in-Exile of Shirvan, Keeper of the Case]}
     cnclprinces: {rank: 2, office: First of the Seven}
-    khzrncnfdrtn: {rank: 6, office: Heir-in-Exile}
+    khzrncnfdrtn: {rank: 6, office: [Heir-in-Exile, First of the Seven]}
     ahurdaen: {rank: 1}
   socialTies:
     being-hemvanaymern: rival

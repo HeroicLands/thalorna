@@ -514,4 +514,4 @@ Argirira has been paid through the cut-outs of the Vilérian agent [[being-casia
 :::
 
 The Thread Home
-: An Oroqidur ranger finds Dujarlun with word from the tribe's dovaq, [Evurlun Oroqidur]{.name data-type="being/npc"}: a traveler the tribe carried to its water and sent home under oath has been offered a fortune at [[place-qisomrktcmp|Qiiso]] for the way back. The dovaq wants her shaman home, and Dujarlun must choose between that call and the hunt at its knife-edge, and asks a party to carry her answer.
+: An Oroqidur ranger finds Dujarlun with word from the tribe's dovaq, [[being-evurlunrqdr|Evurlun Oroqidur]]: a traveler the tribe carried to its water and sent home under oath has been offered a fortune at [[place-qisomrktcmp|Qiiso]] for the way back. The dovaq wants her shaman home, and Dujarlun must choose between that call and the hunt at its knife-edge, and asks a party to carry her answer.

@@ -42,7 +42,7 @@ data:
       Warden of the Channels: >-
         Held by one Of the Court. Keeps the record of which household clears which stretch of the buried channels, and when.
   seat: mehrnagord
-  population: {actual: null}
+  population: {actual: 1500}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]

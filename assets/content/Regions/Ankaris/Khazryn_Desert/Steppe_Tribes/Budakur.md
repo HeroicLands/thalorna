@@ -42,7 +42,8 @@ data:
       War Captain: Leader of the warband, held by whoever the riders follow.
       Guide: Holder of the tribe's stretch of road and its wells, sent with a caravan as far as the Tantsou patrols.
   seat: null
-  population: {actual: null}
+  range: [idwkrrgn]
+  population: {actual: 4000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -65,7 +66,7 @@ The Budakur are four clans, each with its own head, its own wells and its own ri
 
 The Empire's pay comes once a year, in silk, silver and grain, and the clan heads share it out by a count older than any of them. Each clan keeps one son at the Tantsou garrison as its surety. The boy is fed, taught the Empire's tongue and sent home when a brother or cousin comes up to take his place, and the sons who come home are the tribe's go-betweens with the pass.
 
-The dovaq is [Budaqjilaq Budakur]{.name data-type="being/npc"}, "vulture-lantern", a man of sixty who spent four years at the garrison as a boy and speaks the Empire's tongue better than any rider on the road.
+The dovaq is [[being-budaqjilaqbdkr|Budaqjilaq Budakur]], "vulture-lantern", a man of sixty who spent four years at the garrison as a boy and speaks the Empire's tongue better than any rider on the road.
 
 ## Feuds
 

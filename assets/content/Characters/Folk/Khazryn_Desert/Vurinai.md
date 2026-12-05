@@ -42,7 +42,7 @@ Vurinai the Ascendant is a perfumer of the ancient age of [[place-swoasisbelt|Te
 
 [[being-kharnhkhfr|Kharanah Khafur]], a perfumer of [[place-ashkarad|Ashkarad]], hears that fragments of his formula have surfaced in a crumbling monastery high in the [Kuran Mountains]{.name data-type="place/feature"}, and that the collector [[being-revunaykishn|Revunai Kishneshun]] is assembling an expedition to find them first.
 
-## The Story
+## Background
 
 **The perfumer.** The tablets say Vurinai was born in a family of the old perfumers' quarter of Ashkarad and worked for forty years at the house of a prince, blending the oils of the court and the incense of the temples. They say that he could name the garden a rose was grown in by its smell, and the hour it was cut.
 

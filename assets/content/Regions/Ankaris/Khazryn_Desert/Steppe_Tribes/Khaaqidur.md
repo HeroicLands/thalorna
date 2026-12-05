@@ -37,11 +37,12 @@ data:
     offices:
       Dovaq: Keeper of the sky-gold and chief of the tribe, who calls the moot into the smoke tent.
       Elder Kin: >-
-        An elder brother or sister of the dovaq, who leads the riders in a raid or a feud and has no voice at the moot beyond any householder's.
+        The eldest living of the dovaq's line passed over for the sky-gold. The dovaq's elder brothers and sisters lead the riders in a raid or a feud on their own word; the tribe rides under another's banner only on the word of the Elder Kin and the dovaq together. The Elder Kin has no voice at the moot beyond any householder's.
       Shaman: Keeper of the smoke tent, who burns the seed and speaks what the smoke gives.
       Cup-Holder: A rider who drinks at the moot from an enemy's skull.
   seat: null
-  population: {actual: null}
+  range: [idwkrrgn]
+  population: {actual: 3500}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -70,7 +71,7 @@ The dovaq calls the moot into the smoke tent at Dujar, a closed tent of felt in 
 
 A rider who kills an enemy of the tribe in a feud brings back the head. The skull is cleaned, rimmed in gold and made a cup, and the rider drinks from it at every moot for the rest of his life. A cup-holder speaks at the moot before a householder who holds none.
 
-The dovaq is [Khaaqidlun Khaaqidur]{.name data-type="being/npc"}, "gold", a woman of twenty-four, the youngest of five, who keeps the sky-gold over two elder brothers who lead the riders.
+The dovaq is [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]], "gold", a woman of twenty-four, the youngest of five, who keeps the sky-gold over two elder brothers who lead the riders. Her uncle [[being-atazbiiloqkhqdr|Atazbiiloq Khaaqidur]], an elder brother of the last dovaq, is Elder Kin. The brothers raid and keep a feud on their own word, but the tribe rides under another's banner only on the word of the Elder Kin and the dovaq together, and he counsels her bargain over theirs.
 
 ## Feuds
 

@@ -49,7 +49,8 @@ data:
         Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
       Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 2600}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -72,7 +73,7 @@ The Kenodur winter in the ravines at the northern edge of Diqraqor, where the ro
 
 ## The Dovaq
 
-The dovaq is [Kharulun Kenodur]{.name data-type="being/npc"}, a woman past sixty whose given name means patience, and she has earned it. She has never sent a rider after a ransom that was late, and she has never lowered a price. Her son is the young man the Kenodur have put forward for the marriage offer below. The moot follows her because every price she has set has been paid in the end.
+The dovaq is [[being-kharulunkndr|Kharulun Kenodur]], a woman past sixty whose given name means patience, and she has earned it. She has never sent a rider after a ransom that was late, and she has never lowered a price. Her son is the young man the Kenodur have put forward for the marriage offer below. The moot follows her because every price she has set has been paid in the end.
 
 ## The Price
 

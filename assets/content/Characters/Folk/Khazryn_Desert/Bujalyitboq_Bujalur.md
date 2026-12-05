@@ -446,7 +446,7 @@ His camp winters farthest from the forts and from the dovaq's tent, and word rea
 2. **The far end of the line.** A patrol riding the line of winter camps reaches his camp last, and wants a guide who knows the foothills between.
 
 :::secret {title="The riders at the end of summer"}
-At the end of summer the riders of the dovaq who is gathering the northern tribes came to Bujalyitboq's camp. He gave them salt and heard their offer of herds, and he said nothing of it to Bujalqiimod, who had told the same riders that the Bujalur swear to no one. Bujalyitboq has not sworn to the gathering man. He has not refused him either. A caravan master who saw the riders at his camp has told the March. When the dovaq learns it, the custom of the tribe asks the camp heads to put Bujalyitboq's camp out of the winter ground: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+At the end of summer the riders of the dovaq who is gathering the northern tribes came to Bujalyitboq's camp. He gave them salt and heard their offer of herds, and he said nothing of it to Bujalqiimod, who had told the same riders that the Bujalur swear to no one. Bujalyitboq has not sworn to the gathering man. He has not refused him either. A caravan master who saw the riders at his camp has told the March. When the dovaq learns it, the custom of the tribe asks the camp heads to put Bujalyitboq's camp out of the winter ground: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 
 His wife and his riders know what he knows, and a guest who has eaten his salt hears it at his fire.
 

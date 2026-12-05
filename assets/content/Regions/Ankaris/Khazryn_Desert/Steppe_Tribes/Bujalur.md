@@ -40,7 +40,8 @@ data:
         A rider who goes to the outer caravanserais each autumn to swear the tribe's camps in under the League's truce, and who answers there for any broken.
       Horse-Seller: The camp's seller at the caravanserai horse fairs.
   seat: null
-  population: {actual: null}
+  range: [wlqtrrgn]
+  population: {actual: 1200}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -81,7 +82,7 @@ The Bujalur hold that they have wintered in the foothills under one truce or ano
 
 ## Hooks {#hooks}
 
-- Bujalqiimod wants someone the March trusts to stand beside his truce-rider when the Lord Commander's officers come to count the camps, because the count is the first step of something: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+- Bujalqiimod wants someone the March trusts to stand beside his truce-rider when the Lord Commander's officers come to count the camps, because the count is the first step of something: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 - A Bujalur boy has sold a garrison officer a horse with a brand the March knows, and the officer wants to know where the boy got it.
 
 ## See Also {#see-also}
@@ -98,5 +99,5 @@ The Bujalur hold that they have wintered in the foothills under one truce or ano
 [[place-wlqtrrgn|Volketor]]
 : the western margin where the tribe summers
 
-[[scenario-trcecmpsmrch|The Truce Camps of the March]]
+[[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}
 : the March's count of the winter camps and the Gorenur's spring raid

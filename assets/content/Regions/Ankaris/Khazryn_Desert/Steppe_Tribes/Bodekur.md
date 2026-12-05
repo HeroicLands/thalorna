@@ -39,7 +39,8 @@ data:
       Clan Head: Head of a clan that swore the Word.
       Well-Cutter: The rider who cuts the tribe's mark over its wells and recuts it where it has been cut over.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 1800}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -66,7 +67,7 @@ The Word-Keeper holds it by heart and says it at every moot, and when a Bodekur 
 
 The moot chooses the dovaq from any line, and the dovaq leads the tribe in everything the Word does not settle: the wells, the raids, the price of a camel at Qiiso. The clan heads hold the wells, and each clan has a well-cutter who rides its water once a year and recuts its mark wherever another tribe has cut over it.
 
-The dovaq is [Bodeklun Bodekur]{.name data-type="being/npc"}, "owned water", a woman of fifty-five who can say the Word as well as its keeper.
+The dovaq is [[being-bodeklunbodekr|Bodeklun Bodekur]], "owned water", a woman of fifty-five who can say the Word as well as its keeper.
 
 ## Feuds
 

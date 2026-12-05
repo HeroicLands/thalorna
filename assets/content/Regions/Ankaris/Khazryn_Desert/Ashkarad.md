@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Ashkarad** is the second of the seven Tellumi cities, in the heart of [[place-swoasisbelt|Tellumel]], and the one the rest of the belt buys its tools, harness and glazed jars from. About thirty-eight thousand people live inside the walls, and the workshops outnumber the houses in the old quarter, where every street takes its name from the craft that fills it. Since [The Breaking]{.name data-type="lore/history"} the city has belonged to the [Teghumod]{.name data-type="affiliation"}, the merchant tribe of the [[affiliation-tribestrzd|Atarzád]], who hold its gates, the point where the caravan road from the steppe comes into the belt, and its caravans. The craft families still hold the workshops, and the councils that govern each craft still meet.
+**Ashkarad** is the second of the seven Tellumi cities, in the heart of [[place-swoasisbelt|Tellumel]], and the one the rest of the belt buys its tools, harness and glazed jars from. About thirty-eight thousand people live inside the walls, and the workshops outnumber the houses in the old quarter, where every street takes its name from the craft that fills it. Since [[lore-turembrkng|The Breaking]] the city has belonged to the [Teghumod]{.name data-type="affiliation"}, the merchant tribe of the [[affiliation-tribestrzd|Atarzád]], who hold its gates, the point where the caravan road from the steppe comes into the belt, and its caravans. The craft families still hold the workshops, and the councils that govern each craft still meet.
 
 ## Water
 
@@ -35,7 +35,7 @@ The Teghumod buy what the workshops make and carry it where the markets are. The
 
 The Teghumod are the most cosmopolitan of the twelve tribes, and Ashkarad shows it. Settler merchants have taken the broad streets near the gates, with their own temple of the Flame and their counting-houses, and the old craft quarter lies behind them, entered through low arches. Tellumi craftsmen pay the water-tax, but the Teghumod, who need the goods, leave the councils alone. The result is a city that is quieter than [[place-oasishirvn|Shirvan]] and richer than [[place-zargandur|Zargandur]], and where the resentment runs through contracts rather than streets.
 
-The exiled [House of Ashkarad]{.name data-type="affiliation/lineage"} lives on this arrangement. Its head, [Nimeshai of Ashkarad]{.name data-type="being/npc"}, grew rich in [[affiliation-kngdmmrdd|Amradad]] on [[place-vylarianse|Vilérian Sea]] trade, and some of the money returns to the city as loans to craft families that would otherwise be ruined by a Teghumod price. Everybody in the quarter knows whose money it is, and the craft families take the loans anyway.
+The exiled [[affiliation-hseashkarad|House of Ashkarad]] lives on this arrangement. Its head, [[being-nimeshayashk|Nimeshai of Ashkarad]], grew rich in [[affiliation-kngdmmrdd|Amradad]] on [[place-vylarianse|Vilérian Sea]] trade, and some of the money returns to the city as loans to craft families that would otherwise be ruined by a Teghumod price. Everybody in the quarter knows whose money it is, and the craft families take the loans anyway.
 
 ## History {#history}
 
@@ -71,3 +71,9 @@ Ashkarad is the second of the seven cities in order of founding, after [[place-o
 
 [[scenario-sprngbfrbnnr|The Spring Before the Banner]]
 : a scenario set here
+
+[[scenario-emptytowerdead|The Bearers of the Dark Moon]]{.show}
+: a scenario at the Tower of Silence on the bench north of the city
+
+[[scenario-glassprincetbl|Twelve at the Glass Table]]{.show}
+: a scenario at the palace of fused glass beyond the city

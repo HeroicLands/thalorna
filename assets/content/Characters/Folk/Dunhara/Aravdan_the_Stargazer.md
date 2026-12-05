@@ -16,6 +16,7 @@ data:
   affiliations:
     ahurdaen: {rank: 4, office: Shekhul}
     cnclprinces: {office: Convenor of the Council}
+    khzrncnfdrtn: {office: Convenor of the Council}
     kngdmmrdd: {rank: 3}
   socialTies: {being-mazinanshirz: dependent}
   gender: male

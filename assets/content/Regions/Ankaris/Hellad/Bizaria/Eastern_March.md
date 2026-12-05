@@ -82,5 +82,5 @@ The March produces silver, tolls and contracts. The mines in the ranges around A
 [[being-arshzrktkls|Árshazur Gavios]], [[being-lofrflmds|Lofáhr Vuzaghios]]
 : soldiers of the March
 
-[[scenario-trcecmpsmrch|The Truce Camps of the March]]
+[[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}
 : the count of the winter camps and the first raid of spring

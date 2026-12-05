@@ -42,7 +42,8 @@ data:
       Weaver: >-
         The woman who keeps a line's mark and weaves it into every felt and carpet of the line, so that a Gorenur tent is known by its door-felt.
   seat: null
-  population: {actual: null}
+  range: [wlqtrrgn]
+  population: {actual: 1600}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -87,7 +88,7 @@ The Gorenur count themselves from one father, whose five sons founded the five l
 
 ## Hooks {#hooks}
 
-- A Gorenur weaver will sell a door-felt with another line's mark on it to whoever pays enough, and the felt makes a tent look Gorenur to anyone who reads marks: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+- A Gorenur weaver will sell a door-felt with another line's mark on it to whoever pays enough, and the felt makes a tent look Gorenur to anyone who reads marks: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 - Gorenyemok offers a party a share of the spring raid's horses if it keeps a March patrol in its fort on the night of the first storm.
 
 ## See Also {#see-also}
@@ -104,5 +105,5 @@ The Gorenur count themselves from one father, whose five sons founded the five l
 [[place-hekardesert|Desert of Hek'ar]]
 : the barren tract at the edge of the tribe's range
 
-[[scenario-trcecmpsmrch|The Truce Camps of the March]]
+[[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}
 : the March's count of the winter camps and the Gorenur's spring raid
