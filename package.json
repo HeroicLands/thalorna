@@ -69,6 +69,8 @@
         "lint:earth-names": "node utils/earth-names.mjs",
         "lint:earth-words": "node utils/earth-words.mjs",
         "lint:outline": "node utils/outline-guard.mjs",
+        "lint:glossary-roman": "node utils/glossary-roman.mjs",
+        "lint:glossary-explained": "node utils/glossary-explained.mjs",
         "lint:coverage": "node utils/coverage-guard.mjs",
         "lint:kalihara": "run-p --aggregate-output -c lint:kalihara-names lint:kalihara-mechanism",
         "lint:kalihara-names": "node utils/kalihara-names.mjs",

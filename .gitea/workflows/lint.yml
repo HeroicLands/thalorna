@@ -476,6 +476,17 @@ jobs:
                   fi
                   node utils/veldikko-guard.mjs --index build/content-index/thalorna-metadata.jsonl
 
+            # Warning severity: findings are reported and the step passes.
+            - name: Glossary guards
+              if: ${{ !cancelled() && steps.publication_reset.outcome == 'success' }}
+              run: |
+                  if [ ! -f build/content-index/.publication-ready ]; then
+                      echo "Glossary guards: no fresh content index was published in this run." >&2
+                      exit 1
+                  fi
+                  node utils/glossary-roman.mjs --index build/content-index/thalorna-metadata.jsonl
+                  node utils/glossary-explained.mjs --index build/content-index/thalorna-metadata.jsonl
+
             # Keep JSON intermediates, compiled packs, the standard content index and its
             # hash for acceptance inspection.
             - name: Record compiled pack provenance

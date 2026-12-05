@@ -204,6 +204,24 @@ test("build retains standalone commands and shares one published index with Veld
     );
 });
 
+test("the glossary guards read the index the build publishes", () => {
+    const glossary = step("build", "Glossary guards");
+    assert.ok(glossary);
+    assert.equal(glossary.if, step("build", "Veldikko").if);
+    assert.ok(
+        workflow.jobs.build.steps.indexOf(step("build", "Compile the content packs")) <
+            workflow.jobs.build.steps.indexOf(glossary),
+    );
+    assert.match(glossary.run, /\.publication-ready/);
+    for (const guard of ["glossary-roman", "glossary-explained"])
+        assert.match(
+            glossary.run,
+            new RegExp(
+                `node utils/${guard}\\.mjs --index build/content-index/thalorna-metadata\\.jsonl(?:\\n|$)`,
+            ),
+        );
+});
+
 test("native geometry pins one font revision while language guards use installed encoders", () => {
     assert.match(workflow.env.FONTS_REVISION, /^[a-f0-9]{40}$/);
     const fetch = step("fonts", "Fetch the fonts").run;
