@@ -100,7 +100,7 @@ The band currently musters twelve warriors—every fighting man the Koserur can 
 [[being-kavezhanmhvrn|Jiboqyemok Koserur]]
 : Cavalry scout and tracker. Fastest rider in the band, with an almost supernatural sense for water and hidden camps. He has been conducting solo reconnaissance of the Kenodur camps for months, and he knows their patrol patterns better than they do.
 
-[Zhavyemok Koserur]{.name data-type="being/npc"}
+[Khuvanyemok Koserur]{.name data-type="being/npc"}
 : Heavy cavalry. Largest warrior in the band, prefers the lance to any other weapon. His wife and infant son were among those taken by the Kenodur—he is fighting for his family, and he will not accept any outcome that does not include their return.
 
 [[being-rostadartvrd|Koduyaqnar Koserur]]
@@ -118,7 +118,7 @@ The band currently musters twelve warriors—every fighting man the Koserur can 
 [[being-nersadbrkrn|Numaqyitboq Koserur]]
 : Cultural keeper and musician. Maintains the songs and traditions of the Koserur; holds the war-band's history in memory. His role is not merely ceremonial—when morale falters, Numaqyitboq reminds them who they are and what they are fighting for.
 
-[Molbeyuk Koserur]{.name data-type="being/npc"}
+[Tijodbeyuk Koserur]{.name data-type="being/npc"}
 : Newest member, barely initiated. Fierce and driven, determined to prove his worth. His mother was among the women taken by the Kenodur. He volunteered for the Tigh'Savaran the day after the raid.
 
 ## Territory
@@ -147,7 +147,7 @@ The band maintains warrior solidarity, but the crisis has exposed fault lines th
 - **Atazghakhiq's dissent** is principled and quiet, which makes it more dangerous than shouting. He believes the ransom should have been paid—that the captives' lives matter more than the tribe's pride—and that Orqazkenod's refusal to negotiate was driven by ego, not strategy. He has not said this openly, but the younger warriors are starting to listen to his grumbling.
 - **Vuraqtoliz's debts** to a Qibudur horse-trader are a security risk. If the Qibudur learn of the planned Kenodur strike through Vuraqtoliz's creditor, the entire operation could be betrayed. Orqazkenod knows about the debts but not about the specific creditor, and Vuraqtoliz is too proud to confess.
 - **Koduyaqnar's spiritual authority** is growing, and some warriors consult him before major decisions—not instead of Orqazkenod, but in addition to him. The shaman's apprentice denies any political ambition, but his influence over the tribe's morale and the dovaq's favor gives him a power base that could rival the war captain's.
-- **Zhavyemok's desperation** makes him the most dangerous warrior in the band—not because of his skill, but because he will not retreat if retreating means leaving his wife and son behind. In a rescue operation, a man who cannot withdraw is a liability.
+- **Khuvanyemok's desperation** makes him the most dangerous warrior in the band—not because of his skill, but because he will not retreat if retreating means leaving his wife and son behind. In a rescue operation, a man who cannot withdraw is a liability.
 
 The band functions well as a unit, but Orqazkenod's grip on authority depends on success. If the rescue fails—or worse, if warriors die and the captives are not recovered—the Tigh'Savaran will fracture, and the Koserur tribe will follow.
 

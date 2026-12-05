@@ -6995,6 +6995,10 @@ data:
     - {name: Atazghakhiq Koserur, tongue: gloss, built: [Atazghakhiq, koserur]}
     - {name: Savaghkenod, tongue: sowides, built: [savagh, kenod]}
     - {name: Savaghkenod Koserur, tongue: gloss, built: [Savaghkenod, koserur]}
+    - {name: Khuvanyemok, tongue: sowides, built: [khuvan, yemok]}
+    - {name: Khuvanyemok Koserur, tongue: gloss, built: [Khuvanyemok, koserur]}
+    - {name: Tijodbeyuk, tongue: sowides, built: [tijod, beyuk]}
+    - {name: Tijodbeyuk Koserur, tongue: gloss, built: [Tijodbeyuk, koserur]}
     - {name: Kodujibun, tongue: sowides, built: [kodu, jibun]}
     - {name: Kodujibun Qibudur, tongue: gloss, built: [Kodujibun, qibudur]}
     - {name: Yovaqbeyuk, tongue: sowides, built: [yovaq, beyuk]}
@@ -7158,9 +7162,9 @@ data:
     - {form: Rostadar Tavrud, instead: Koduyaqnar Koserur, why: "a Dunhari name"}
     - {form: Nersad Barkarin, instead: Numaqyitboq Koserur, why: "a Dunhari name"}
     - {form: Torvash Kaviran, instead: Atazghakhiq Koserur, why: "a Dunhari name"}
-    - {form: Armanad Gazvan, instead: Zhavyemok Koserur, why: "a Dunhari name"}
+    - {form: Armanad Gazvan, instead: Khuvanyemok Koserur, why: "a Dunhari name"}
     - {form: Darizhan Narshad, instead: Savaghkenod Koserur, why: "a Dunhari name"}
-    - {form: Jamaris Parvaran, instead: Molbeyuk Koserur, why: "a Dunhari name"}
+    - {form: Jamaris Parvaran, instead: Tijodbeyuk Koserur, why: "a Dunhari name"}
     - {form: Fazhina, instead: Jilaqlun, why: "a Dunhari given name"}
     - {form: Shabar, instead: Kodujibun, why: "a Dunhari given name"}
     - {form: Goravan, instead: Qibudur, why: "a Dunhari clan name"}
