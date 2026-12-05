@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [vlkvsh, brlvsh]
-  cast: [dvshtrvgrch, vlkrkdgrch, mlgryrgrch, trvkmvrnch]
+  cast: [dvshtrvgrch, vlkrkdgrch, mlgryrgrch, trvkmvrnch, drbshsvghr, lrvkdmvch]
   factions: [hsttrvl, prncdmbrlvsh]
   follows: []
   party: {size: standard, archetypes: [trader, courtier, infiltrator, warrior]}
@@ -59,7 +59,7 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **Situation.** The toll gate on the eastern caravan road, the horse-yards of Volkavesh beyond it, and the caravan halted outside.
 
-**NPCs and threats.** Duvash, stiff, exact and humorless at the gate, who argues a sum only once and will not argue this one. The caravan-master, courteous, patient and certain that the letter carries him through. His drovers, who want water for their animals.
+**NPCs and threats.** Duvash, stiff, exact and humorless at the gate, who argues a sum only once and will not argue this one. [[being-drbshsvghr|Dorbeshai Savaghur]], the caravan-master, courteous, patient and certain that the letter carries him through. His drovers, who want water for their animals.
 
 **Player choices.** Read the letter, offer to carry it to Brelavesh, speak to the caravan-master, or pay the caravan's toll to move the road.
 
@@ -91,7 +91,7 @@ The gate of Volkavesh in the dust of a hot morning. Wagons of salt stand nose to
 
 **Situation.** Torvik's office above the quays of [[place-brlvsh|Brelavesh]], days down the road, and the inn where the mint's clerk sells his blanks.
 
-**NPCs and threats.** Torvik, neat, patient and fair-spoken, who recognizes the seal and not the hand. The clerk, a frightened young man with debts. Milogor, smooth and never hurried, who hears of the matter only if someone takes it to him.
+**NPCs and threats.** Torvik, neat, patient and fair-spoken, who recognizes the seal and not the hand. [[being-lrvkdmvch|Lervek Domovich]], the clerk, a frightened young man with debts. Milogor, smooth and never hurried, who hears of the matter only if someone takes it to him.
 
 **Player choices.** Show the letter to Torvik, find the clerk at the inn, take the letter to the prince himself, or keep the port out of it and carry the proof straight back to Volkavesh.
 
