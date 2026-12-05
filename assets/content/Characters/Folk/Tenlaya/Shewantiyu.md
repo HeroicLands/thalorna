@@ -50,6 +50,10 @@ She is a thin, hard woman of fifty-five, living in a lodge her sisters' husbands
 
 What she wants is her youngest daughter brought home from the One Fire, by the band whose raid let her be taken.
 
+## Background
+
+She grew up at the Forks behind the deepest ditches on the river, among the lodge owners who have said at every autumn trading that the bands make the names and the villages pay. She became its eldest lodge owner, and when the war party burned her lodge with seventeen others she was the one who called the lodge owners together in the bundle lodge.
+
 ## Psyche
 
 ### Personality

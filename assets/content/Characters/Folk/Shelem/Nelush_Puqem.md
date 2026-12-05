@@ -48,6 +48,10 @@ She is the council rival of [[being-chakulneshlm|Ch'akul Ne' Shelem]], this year
 
 **Motivation:** to make her house the greatest on the river without the dugouts the others count by.
 
+## Background
+
+She was born into a river house with a small fleet and learned early that it could not outbid the greater families on the landings. Her house sent a factor to Tsa'mash, the plateau's great market, and she made him the best there. She took the headship of the house and her seat on the town's council on what he sends home.
+
 ## Plot Hooks
 
 1. **The factor in Tsa'mash.** Nelush Puq'em asks the party to carry a message to her factor in Tsa'mash and bring his answer home.

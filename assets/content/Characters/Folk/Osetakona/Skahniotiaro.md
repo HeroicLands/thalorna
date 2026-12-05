@@ -50,6 +50,10 @@ The last raid on Birches, two springs ago, came from his birth band, and two of 
 
 What he wants is a peace that never makes him choose between the people who bore him and the people who raised him.
 
+## Background
+
+He was born among the Grass People and taken in a mourning war at nine. An Elk clan mother of Birches whose son had drowned adopted him in the son's place, and he grew up in her longhouse speaking both tongues, hunting for it and clearing her daughters' fields. She named him her clan's speaker six years ago, and the great council has sent him to the Red Quarry since.
+
 ## Plot Hooks
 
 1. **The pipe on the grass.** The great council sends Skahniotiaro with a compact pipe to his birth band, and he asks the party to walk with him as witnesses neither side can call kin.

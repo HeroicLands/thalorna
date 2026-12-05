@@ -50,6 +50,10 @@ She is about fifty, heavy, slow-moving and very hard to surprise. A party that w
 
 What she wants is every quarrel on the coast settled in her house, and none of them fought on her beach.
 
+## Background
+
+She became the nearest thing the coast has to a ruler by marrying well and listening well. Her own marriage tied Kulaiwil to one town and her five daughters' marriages tied it to the rest, and she has hosted the chiefs at her midwinter feasts since.
+
 ## Psyche
 
 ### Personality

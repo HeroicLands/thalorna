@@ -50,6 +50,10 @@ The [[affiliation-kelwanuk|Cedar People]]'s war canoes come up from the bay beca
 
 What she wants is every valley child in the hills before a war canoe reaches the first village.
 
+## Background
+
+She was born in a valley village near Oak Place and learned the basket maker's coil from the women of her family, tight enough to hold water. She keeps the watch fires as Kowiqnaq, Acorn Seed, did, the basket maker who built the first of them, and she learned the ridges and the hiding places on foot, leading her village into the hills when the fires were lit.
+
 ## Plot Hooks
 
 1. **Raiders' scouts.** A party in the valleys in summer is taken at first for raiders' scouts, and Hiluqyush decides what to do with it.

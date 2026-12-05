@@ -50,6 +50,10 @@ He is seventy-eight. He has outlived two apprentices, and has not taken a third,
 
 What he wants is one young rememberer who can recite the Founding as he does, word for word, before he dies.
 
+## Background
+
+He is a Crane man of the Rapids People who learned the Founding as the apprentice of the rememberer of First Sugar, reciting it with him each spring under the oldest trees of the First Grove from the morning the sap ran. His blindness cost him no belt, because he reads the rows with his fingers. Two apprentices of his own died before him, and he has recited alone since.
+
 ## Plot Hooks
 
 1. **What the Grove agreed.** A party that needs to know what the Grove agreed, and when, and in whose words, asks Ohnakensakwenta, and gets the whole answer.

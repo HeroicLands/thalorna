@@ -48,6 +48,10 @@ He is a lean, soft-spoken man. He has never been through the south gate himself,
 
 **Motivation:** to keep the gate's rites whole and to give no ruling the gate cannot take back.
 
+## Background
+
+He is a priest of the gate who served the court of Shelem Ch'alish, reading each day from the last table to reach the fortress and questioning the returners at the south gate before he was raised to Ch'alish Tq'an under the Q'aptelmah of Q'aptel Tsa'kul. He has recited the funeral of every member of every party that has gone out under his rule, and he has never gone through the south gate himself.
+
 ## Plot Hooks
 
 1. **The gate's accounts.** A party waiting at the gate asks Ts'ultel Ne' for the returners' accounts, and he shares them only with the worthy and the desperate.

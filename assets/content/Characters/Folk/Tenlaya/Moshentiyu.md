@@ -50,6 +50,10 @@ She is forty-five, heavy-handed and warm, with a laugh that carries across the v
 
 What she wants is a winter in which no band comes to Bison Ford starving.
 
+## Background
+
+She is the daughter of a lodge of Bison Ford and raised her own earth lodge with her sisters, cutting and setting its four great posts, and she has quilled robes there through many winters. When the herds went west and three bands came starving, she opened her cache pits to them and planted the next spring from borrowed seed.
+
 ## Psyche
 
 ### Personality

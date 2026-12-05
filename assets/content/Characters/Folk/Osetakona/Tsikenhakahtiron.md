@@ -50,6 +50,10 @@ His clan mother, [[being-kenrisatsiotie|Kenrisatsiotie]], has not told him which
 
 What he wants is the copper trade kept open, and Hammerstone's right to sell its own copper with it.
 
+## Background
+
+He is the son of an Otter clan woman of Hammerstone and learned the smith's trade as his mother's brother's apprentice, choosing a hammerstone before he touched copper. He made throat plates for the speakers of the Kettle until the Copper People named him their own speaker on the great council.
+
 ## Plot Hooks
 
 1. **A throat plate.** A party that wants a throat plate of the Grove's best work comes to Tsikenhakahtiron, who makes it and asks where the party has been.

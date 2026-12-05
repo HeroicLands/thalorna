@@ -50,6 +50,10 @@ Tashusawi is seventy-two, white-haired and slow, and he has not decided. The tra
 
 What he wants is an answer about the girl that the whole camp at the falls can live with after the traders have gone.
 
+## Background
+
+He was born at Falling Water in the falls band and learned to take salmon from the platform where the first fish of the year is caught, which came to him from his father. He settled quarrels over platforms for the band's elders until he became the oldest man of the band, and he now keeps the peace of the trading.
+
 ## Psyche
 
 ### Personality

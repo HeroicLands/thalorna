@@ -50,6 +50,10 @@ The healers of the Grove call it witchcraft that the Pine People's speaker, [[be
 
 What she wants is every power answered where the people can see what is asked and what is given.
 
+## Background
+
+She was six when a fever nearly killed her, and the healers who cured her at the Kettle kept her, because in the Answering the price of being healed is to heal. She grew up among the Faces and the corn-husk rattles and learned from the older healers what to ask a sick person about their dreams. She became the eldest healer as those who taught her died.
+
 ## Plot Hooks
 
 1. **A dream told.** A member of the party dreams something it cannot shake. Kwentsatiatoren answers the dream before the household, as the Answering requires, and asks a question in return.

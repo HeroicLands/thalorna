@@ -50,6 +50,10 @@ He is seventy and will not be rushed. A party at Bison Ford before the trading m
 
 What he wants is an answer for the Forks after which the Corn Pipe still binds both sides of the quarrel.
 
+## Background
+
+He is a man of Bison Ford who learned the songs of the oldest bundle on the river from the bundle keeper before him, in the bundle lodge at the center of the village. He learned the rules of the Corn Pipe, made after the Winter of the Ditch, and took the keeping of both thirty winters ago.
+
 ## Psyche
 
 ### Personality

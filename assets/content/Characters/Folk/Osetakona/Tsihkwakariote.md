@@ -60,6 +60,10 @@ A party that comes to the Dawn Place on council business finds her the one who c
 
 What she wants is every belt of the Dawn People read aright at the next great council.
 
+## Background
+
+She learned the belts of the Dawn People from the rememberer of the Loon clan before her, reading the white and purple beads with her fingers until her hands knew every agreement of the Grove. She kept the belts in her longhouse on the terrace above the cove and moved with the village to the spruce hills.
+
 ## Plot Hooks
 
 1. **An old agreement.** A party on council business at the Dawn Place finds Tsihkwakariote the one who can say what any old agreement of the Grove says, and who was there when it was made.

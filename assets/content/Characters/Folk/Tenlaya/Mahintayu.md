@@ -48,6 +48,10 @@ Last autumn the drive at Thunder Cliff went too well: well over a thousand anima
 
 What she wants is the waste answered with a robe for every animal that rotted, so that the herds come back.
 
+## Background
+
+She learned the keeping of the bundle and the singing over it from the bundle keeper of the Cairn band before her. She opens the band's bundle at the top of Thunder Cliff on the morning of each drive, and she took the bison stone into her keeping with it.
+
 ## Psyche
 
 ### Personality

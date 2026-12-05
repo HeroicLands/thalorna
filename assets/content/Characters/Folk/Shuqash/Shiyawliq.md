@@ -50,6 +50,10 @@ A party that can paddle, or that owns a canoe outside the brotherhood's reach, i
 
 What she wants is to be a chief the canoe masters stop testing.
 
+## Background
+
+She is the daughter of the chief of Bead Place and became chief at nine, when a coughing sickness took her father. She grew up under Ayulchim's count, learning at the town's doorways what a strand and a cargo should weigh, and she has answered the canoe masters' tests every spring since.
+
 ## Psyche
 
 ### Personality

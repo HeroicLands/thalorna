@@ -56,6 +56,10 @@ The raiders also took the Dawn People's joining belt, the memory belt that recor
 
 What she wants is the four taken people brought home, or a true word that they are dead.
 
+## Background
+
+She grew up in the Loon clan's longhouse in the old village above the cove, where the sun came up out of the water, and the women of her line gave her the clan mother's title. She chose the spruce hills for the new village herself, a year before the fields gave out.
+
 ## Plot Hooks
 
 1. **The four names.** Tsiorhensiwen holds four names open for the people carried over the sea, neither lying down nor given. She asks the party for any word of where they are.

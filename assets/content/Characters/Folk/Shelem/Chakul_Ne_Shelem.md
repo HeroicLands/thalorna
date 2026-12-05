@@ -50,6 +50,10 @@ His rival on the council is [[being-nelushpuqem|Nelush Puq'em]]. He has heard th
 
 **Motivation:** to keep the rivers closed to the north, so that the price is set on the landings.
 
+## Background
+
+He was born into the river house that now owns the most dugouts on the rivers of Ts'alukul, and he learned the trade on its landing, meeting the canoes from upriver and opening the bundles himself. As the family's fleet grew so did its weight on the town's council, and the council has chosen him its speaker to the envoys of Ish'ilankul and K'ankul three times before this year.
+
 ## Plot Hooks
 
 1. **Feathers below price.** Ch'akul Ne' Shelem pays the party to learn whose feathers are being sold in Tsa'mash below every landing's price.

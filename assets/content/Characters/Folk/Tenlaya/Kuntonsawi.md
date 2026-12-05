@@ -50,6 +50,10 @@ He is twenty, wiry and very serious, and he finds being a contrary harder than a
 
 What he wants is to learn what the Thunders dreamed him for, and to be freed once he has done it.
 
+## Background
+
+He grew up in the Cairn band among the cairn lanes, restacking stones with the other boys each autumn. He dreamed of the Thunders in the spring and took up the contrary's reversals as the dream required. The band has watched him for omens since.
+
 ## Psyche
 
 ### Personality

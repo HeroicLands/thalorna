@@ -48,6 +48,10 @@ When the chief of Shuqwil died in a coughing sickness, leaving a daughter of nin
 
 What she wants is to see Shiyawliq hold the town on her own count.
 
+## Background
+
+She was born in Shuqwil and drilled beads from the age of seven, and she taught the drill to more than a hundred girls before she took the counter's doorway through which every strand of the island passes. She has held the town's beads in trust once, for a child chief, and has never had beads of her own.
+
 ## Plot Hooks
 
 1. **A short strand.** A party paid in beads on the mainland finds its strand short. Ayulchim cuts and restrings it, and asks where it came from.

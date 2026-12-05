@@ -50,6 +50,10 @@ He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Fork
 
 What he wants is his mother's brother's death at the Red Quarry paid for by the One Fire.
 
+## Background
+
+He was raised in the lodges of the Coyote band on the Long Grass, the sister's son of its war leader Kanwesawi. He made his first coup young on the raid trails east to the One Fire, and he took the band's war leadership after Kanwesawi was killed at the Red Quarry. His band keeps the robe Kanwesawi wore, with the hole in it.
+
 ## Psyche
 
 ### Personality

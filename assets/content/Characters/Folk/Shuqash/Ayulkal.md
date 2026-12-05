@@ -50,6 +50,10 @@ She is sixty-eight, small and bent, and she does not explain herself to stranger
 
 What she wants is to give her grandchildren the sky's dreams with her own hands, whatever the priests or the dead girl's mother say.
 
+## Background
+
+She grew up in a valley village above Oak Place and learned the roots and the dream cup from the grandmother who raised her, in the valley way, by a night fire and without a priest. She has ground the root and given the cup to her grandchildren since, and she knows the valley's plants better than anyone in it.
+
 ## Plot Hooks
 
 1. **A poison named.** A party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask than Ayulkal.

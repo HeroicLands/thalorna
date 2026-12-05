@@ -50,6 +50,10 @@ He is fifty-one, lean, a good hunter and a better arguer, and he is the first ma
 
 What he wants is the dream drink given to valley children at a price a valley family can pay.
 
+## Background
+
+He grew up on the canyon slopes among his family's oak groves, hunting before he argued, and he learned the valley's grievance over the Pointing from the elders of the valley villages. He took the headman's place at Oak Place because his family's groves are the best in the valleys and because he speaks well at the Acorn Gathering.
+
 ## Plot Hooks
 
 1. **Up the river.** A party coming up the river into the valleys meets Ayullesh first, and he trusts nobody who arrived in a coast canoe.

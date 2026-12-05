@@ -50,6 +50,10 @@ The town's most famous man is the canoe master [[being-sitiqnush|Sitiqnush]], wh
 
 What he wants is his great-grandfather's name out of every mouth on the coast.
 
+## Background
+
+He grew up in North Door behind the only wall on the coast, in a chief's house where his great-grandfather is not spoken of. He became chief and learned to count the Northern Strand to the bead before the other chiefs' heralds, and he has sent it north every spring since.
+
 ## Plot Hooks
 
 1. **North by land or sea.** A party that wants to go north to the Cedar beaches starts at North Door, and Hiluqkanan gives it hospitality and advice and nothing that costs him beads.

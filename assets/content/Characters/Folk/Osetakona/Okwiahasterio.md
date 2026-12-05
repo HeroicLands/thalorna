@@ -50,6 +50,10 @@ He is fifty, a hunter as much as a farmer, and he likes the bands better than he
 
 What he wants is the doctor's lodge left standing in his village, and the bands left welcome at his fires.
 
+## Background
+
+He grew up in Snow Place, where the maize is thin and the hunting bands driven south from the far woods winter in birchbark lodges along the river, and he hunted beside the bands' young men as a boy. The clan mothers of the Pine People named him their speaker. He has held the seat as a hunter first and a farmer second.
+
 ## Plot Hooks
 
 1. **The doctor's lodge.** A party with a question no healer of the Grove can answer is taken by Okwiahasterio to the spirit-doctor's lodge after dark.

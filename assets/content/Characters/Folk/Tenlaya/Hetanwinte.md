@@ -50,6 +50,10 @@ He is fifty, soft-spoken, with a trader's memory for every debt on the river. He
 
 What he wants is the Forks' cache pits open to every band under the Corn Pipe this autumn, the Coyote band among them.
 
+## Background
+
+He grew up in the earth-lodge village at the Forks, among the lodges that trade corn for meat and robes each autumn, and he learned the debt of every band on the river from the speakers before him. He has kin in three of the bands through his family's marriages. The village chose him its speaker to bargain with the bands.
+
 ## Psyche
 
 ### Personality

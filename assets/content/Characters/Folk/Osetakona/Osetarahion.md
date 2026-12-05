@@ -50,6 +50,10 @@ She is sixty-two, warm, patient and relentless. Her village's rememberer, [[bein
 
 What she wants is the great council's Kettle at First Sugar, beside the trees where the Grove began.
 
+## Background
+
+She was raised in a First Sugar longhouse and tapped the First Grove each thaw beside the clan mothers of the Falls People, so she knows them by name and by their sugar. The women of her line gave her the title of clan mother. She has spent her years in it bringing the Rapids People's case for the Kettle to the clan mothers who could grant it.
+
 ## Plot Hooks
 
 1. **Sugar for the Falls.** Osetarahion asks the party to carry sugar from the First Grove to a Falls clan mother with her offer, and to bring back any answer at all.

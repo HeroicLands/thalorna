@@ -50,6 +50,10 @@ The chief of Kulaiwil, [[being-shuqkanan|Shuqkanan]], would like the store's bea
 
 What he wants is no brother's widow left to her kin while the store holds a strand.
 
+## Background
+
+He took the oath of the Canoe Kin as a boy in the long reed house at Canoe Place and learned the bow plank behind the reed-mat screen, where nobody outside the brotherhood walks. He became a master sewer and, in time, the Keeper of the Store, paying from the common store the brothers the voyages leave drowned, crippled or too old.
+
 ## Psyche
 
 ### Personality
