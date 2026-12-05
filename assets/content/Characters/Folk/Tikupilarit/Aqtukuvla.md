@@ -14,7 +14,11 @@ data:
   culture: tikupilaritclt
   homes: [apowosipa]
   affiliations: {tikupilarit: {rank: 2}}
-  socialTies: {being-nalikivi: friend, being-ahpikapo: friend, being-osipisa: patron}
+  socialTies:
+    being-nalikivi: friend
+    being-ahpikapo: friend
+    being-osipisa: patron
+    being-pinaqkali: dependent
   gender: male
   species: humanflk
   born: "686.100"
@@ -84,6 +88,7 @@ He cannot speak for himself at the lake, and he will not press a point. A man wh
 
 - [[being-nalikivi|Nalikivi]]: his wife, who cuts and shares what he brings in and who has kept the family's lodge in order through a winter of suspicion.
 - [[being-ahpikapo|Ahpikapo]]: the trail-breaker of the Loon band, who hunts with him and has said nothing to the lake about it.
+- [[being-pinaqkali|Pinaqkali]]: his elder child, who carries his father's name and has picked up words of the lake's tongue from the camp children.
 
 ### Patrons
 
@@ -99,7 +104,7 @@ None by name. Some of the young men of the Loon band wanted to drive his family 
 
 ## Plot Hooks
 
-1. **The first question.** A party that can speak any tongue of the far north, or make patient signs, is the only company at the lake that can ask Aqtukuvla where his family came from and what drove it south.
+1. **The first question.** A party that can speak any tongue of the far north, or make patient signs, is the only company at the lake that can ask Aqtukuvla where his family came from and what drove it south. A party with neither can try the boy, Pinaqkali, who has a few words of the lake's tongue and can carry a plain question to his father.
 2. **A hearing.** If Osipisa gives the strangers a hearing, Aqtukuvla speaks for the family, and a party that carries his words to the gathering has made it possible.
 3. **Food for the lodge.** The children are thin even now. A party that brings food to the lodge at the edge of the camp is the first guest the family has had.
 

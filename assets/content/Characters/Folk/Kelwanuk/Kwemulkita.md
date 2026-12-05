@@ -14,6 +14,7 @@ data:
   culture: kelwanukclt
   homes: [malkisis]
   affiliations: {kelwanuk: {rank: 3}}
+  socialTies: {being-tsiskapala: acquaintance}
   gender: male
   species: humanflk
   born: "670.88"
@@ -103,6 +104,7 @@ Bound to two voices
 ### Companions
 
 - [[being-kalunukwas|Kalunukwas]]: His Keeper of the Count stands behind him at every feast and counts each freed slave aloud as a gift given. Three winters ago she told him before his whole house that the count could not pay a feast, and he did not give it.
+- [[being-tsiskapala|Tsiskapala]]: The slave boy of his house whom Gunistalwa sang back and named for the winter. The boy has asked why he has not been freed, and wants his mother freed with him.
 
 ### Patrons
 
@@ -120,7 +122,7 @@ Bound to two voices
 ## Plot Hooks
 
 1. **Witnesses for a gift.** Kwemulkita seats the party as witnesses at his feast, because a chief who frees a slave before the Eagle House wants the act remembered on every beach.
-2. **The boy with a winter name.** The slave boy whom Gunistalwa sang back from the Hungry Power asks the party why the chief has not freed him. The party can carry the question to Kwemulkita.
+2. **The boy with a winter name.** The slave boy Tsiskapala, whom Gunistalwa sang back from the Hungry Power asks the party why the chief has not freed him. The party can carry the question to Kwemulkita.
 3. **The first chief's box.** Children of the village dare the party to climb to the mortuary pole where the first Kwemulkita lies. The fifth wants to know who sent them, and why anyone would disturb that box now.
 4. **The third feast.** Kwemulkita attends the third feast at Bear Beach as a guest and means to free a slave there before the Eagle House. Yaldukita needs the feast to be his alone, and the party is seated between them.
 5. **The boy's question.** The slave boy asks the party why the chief has not freed him, and Gunistalwa wants the answer carried to the feast.

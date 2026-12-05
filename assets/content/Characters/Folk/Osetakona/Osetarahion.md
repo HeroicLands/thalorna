@@ -14,6 +14,7 @@ data:
   culture: osetakonaclt
   homes: [tsinikasiwa]
   affiliations: {osetakona: {rank: 3}}
+  socialTies: {being-ohsientakerens: dependent}
   gender: female
   species: humanflk
   born: "657.250"
@@ -91,6 +92,8 @@ The Dawn People
 
 [[being-ohnakensakwenta|Ohnakensakwenta]], the rememberer of First Sugar, whom she makes sure every clan mother knows is the best in the Grove, and the women of her line.
 
+- [[being-ohsientakerens|Ohsientakerens]]: a girl of one of her longhouses who knows the opening of the Founding by heart, and whom she means to put forward as the old rememberer's third apprentice.
+
 ### Patrons
 
 The clan mothers of the Rapids People, who stand behind her offer of First Sugar.
@@ -106,5 +109,5 @@ The clan mothers of the Rapids People, who stand behind her offer of First Sugar
 ## Plot Hooks
 
 1. **Sugar for the Falls.** Osetarahion asks the party to carry sugar from the First Grove to a Falls clan mother with her offer, and to bring back any answer at all.
-2. **The best rememberer.** Osetarahion wants every clan mother in the Grove to hear Ohnakensakwenta recite the Founding. She asks the party to bring a doubting clan mother to First Sugar in spring, and to tell the old man, if he asks, that his third apprentice should be a Rapids child.
+2. **The best rememberer.** Osetarahion wants every clan mother in the Grove to hear Ohnakensakwenta recite the Founding. She asks the party to bring a doubting clan mother to First Sugar in spring, and to tell the old man, if he asks, that his third apprentice should be a Rapids child. She means to bring Ohsientakerens with the clan mother, and the girl would rather go to the old man alone.
 3. **The Dawn People's offer.** The Dawn People want the Kettle by the sea. Osetarahion asks the party to put the offer to Tsiorhensiwen, who moved her own village away from the sea, and to learn what the Dawn People would trade for supporting First Sugar instead.

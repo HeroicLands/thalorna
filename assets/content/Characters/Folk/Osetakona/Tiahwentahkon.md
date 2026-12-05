@@ -14,6 +14,7 @@ data:
   culture: osetakonaclt
   homes: [tsiontaha]
   affiliations: {osetakona: {rank: 2, office: rotsikwen}}
+  socialTies: {being-kahsiotatiaro: dependent}
   gender: male
   species: humanflk
   born: "689.210"
@@ -89,6 +90,14 @@ A cause the village shares
 
 The young men of New Clearing, whom he posts on the ridges, and the two captives he brought back from the south.
 
+- [[being-kahsiotatiaro|Kahsiotatiaro]]: a scout of his on the ridges, a grandson of Hammerstone's clan mother married into a New Clearing longhouse, who would go south with him and fight against clubs headed with his own grandmother's copper.
+
+:::secret {title="The third captive"}
+
+- [[being-ehtsiratahkon|Ehtsiratahkon]]: the third captive of New Clearing, whom he did not find when he followed the raiders south. She hid from him in the household at Two Rivers that took her in.
+
+:::
+
 ### Patrons
 
 [[being-atoniatienha|Atoniatienha]], the young men's war leader of the Dawn Place, is a friend at a distance: both are held back by a clan mother's refusal, and each would raise the young men himself if the council failed.
@@ -105,5 +114,5 @@ The young men of New Clearing, whom he posts on the ridges, and the two captives
 
 1. **Word from the south.** Tiahwentahkon pays a party willing to go south and bring back word of the One Fire's northern towns, their walls and their war parties.
 2. **The scouts.** A party passing through the Southern Rivers meets Tiahwentahkon's scouts first, and is taken to him to say who it is.
-3. **The war without consent.** Tiahwentahkon means to raise the young men of New Clearing himself if the council refuses again. He asks the party to fight with him, and the clan mothers ask it to stop him. He also sends the party to the Dawn Place to ask whether Atoniatienha's young men will join him when Atoniatienha's year of waiting ends.
+3. **The war without consent.** Tiahwentahkon means to raise the young men of New Clearing himself if the council refuses again. He asks the party to fight with him, and the clan mothers ask it to stop him. His scout Kahsiotatiaro has to decide whether to go. He also sends the party to the Dawn Place to ask whether Atoniatienha's young men will join him when Atoniatienha's year of waiting ends.
 4. **The copper.** Tiahwentahkon tells the great council the copper must be stopped or the River People go to war alone. He asks the party to find out what Hammerstone's copper is worth to the One Fire.

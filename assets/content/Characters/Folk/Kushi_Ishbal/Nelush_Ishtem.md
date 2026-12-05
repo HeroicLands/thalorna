@@ -14,6 +14,7 @@ data:
   culture: southkiichchikclt
   homes: [ixkulchalix]
   affiliations: {tzenultqan: {rank: 7}}
+  socialTies: {being-shilantsuma: dependent}
   gender: male
   species: humanflk
   born: "648.355"
@@ -91,6 +92,7 @@ Memory as the archive
 ### Companions
 
 - [[being-tsulishkul|Tsul Ishkul]]: The garrison lord of Q'aptel'ul Ne'ok means to ask the lake temples for a herd and to show his count of cloaks. Nelush Ishtem decides whether the temples give it.
+- [[being-shilantsuma|Shilan Ts'uma]]: The novice water priestess who tastes the bitter reach at each turning of the moon's count and reports to him and to nobody else. He is fond of her, and she has never been told what her reports are for.
 
 ### Patrons
 
@@ -108,6 +110,6 @@ Memory as the archive
 ## Plot Hooks
 
 1. **The bitter shore.** The kin groups of the garrison towns ask whether the bitter ground of the lake is spreading, and hire the party to go and see what the priests have closed.
-2. **The Ts'enmah's question.** The Ts'enmah has asked what the water priestesses report each month and been refused. He hires the party to learn it. The priestess who tastes the water fears that the bitter reach is growing, and she is the one person at the lake who might tell the party, at the cost of her place.
+2. **The Ts'enmah's question.** The Ts'enmah has asked what the water priestesses report each month and been refused. He hires the party to learn it. The priestess who tastes the water fears that the bitter reach is growing, and she is the one person at the lake who might tell the party, at the cost of her place. She is Shilan Ts'uma, a novice of sixteen.
 3. **A herd for the garrison.** The garrison lord of Q'aptel'ul Ne'ok sends the party to Nelush Ishtem to ask the temples for a herd, with his count of cloaks.
 4. **The herd for the garrison.** Tsul Ishkul sends the party to Nelush Ishtem with a count of cloaks and a request for a herd, and the Ch'alish Tq'an asks what the party saw at the storehouses before he answers.

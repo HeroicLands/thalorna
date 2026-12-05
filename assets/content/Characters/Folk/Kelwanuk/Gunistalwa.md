@@ -14,6 +14,7 @@ data:
   culture: kelwanukclt
   homes: [malkisis]
   affiliations: {kelwanuk: {rank: 1, office: gunismis}}
+  socialTies: {being-tsiskapala: dependent}
   gender: male
   species: humanflk
   born: "659.27"
@@ -96,6 +97,7 @@ No summer name
 
 - [[being-kalunukwas|Kalunukwas]]: The Keeper of the Count counts each slave the Orca House frees as a gift given, and Gunistalwa gave one a dance place and a winter name. The Eagle House has walked out on both.
 - [[being-kwemulkita|Kwemulkita]]: In winter the chief of the Orca House takes his place where Gunistalwa tells him to sit, and Gunistalwa asks him why the boy has not been freed. Kwemulkita does not say.
+- [[being-tsiskapala|Tsiskapala]]: The slave boy of the Orca House he sang back from the Hungry Power and gave a dance place and his winter name. Gunistalwa cannot protect him outside the winter order.
 
 ### Enemies
 
@@ -110,5 +112,5 @@ No summer name
 1. **A winter at Orca Beach.** A party wintering at Malkisis lives under Gunistalwa's order. He teaches it which dances may be watched, and expects it to keep to what it is told.
 2. **Taken into the forest.** A member of the party wanders into the forest in the dark months, and the village says the Hungry Power has met a stranger. Gunistalwa must decide whether to sing back someone the coast has no name for.
 3. **The Eagle House's challenge.** Eagle House guests come to Malkisis to watch the winter dances and say aloud that a slave cannot dance with a seat. Gunistalwa asks the party, as strangers, to say what the powers of its own country do with the people nobody counts.
-4. **The boy's summer.** The slave boy asks the party to find out why the chief has not freed him, and Gunistalwa asks the party to put the question to Kwemulkita before the guests.
+4. **The boy's summer.** The slave boy, Tsiskapala, asks the party to find out why the chief has not freed him, and Gunistalwa asks the party to put the question to Kwemulkita before the guests.
 5. **What a price would be.** Gunistalwa asks the party to go up the inlet to Dimasnilkwa and learn what she would ask for the soul of a slave, a question he thinks nobody else on the coast will put.

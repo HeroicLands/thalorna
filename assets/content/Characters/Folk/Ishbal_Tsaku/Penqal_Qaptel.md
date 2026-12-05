@@ -14,6 +14,7 @@ data:
   culture: southkiichchikclt
   homes: [tzalamtzltl]
   affiliations: {ixbaltzaku: {rank: 5, office: Ts'ikmah}}
+  socialTies: {being-kinishtsalam: dependent}
   gender: male
   species: humanflk
   born: "661.260"
@@ -88,6 +89,10 @@ A fixed rival
 
 ## Social
 
+### Companions
+
+- [[being-kinishtsalam|K'inish Ts'alam]]: A young knotter of the upper gate, bound to the fortress for life, who knotted through the night the disputed train came over and cannot say whether the false count is his.
+
 ### Enemies
 
 - [[being-chakulish|Ch'akul Ish]]: The Ne'kalmah is said to keep a second set of cords the inspectors never see. P'enqal Q'aptel reads the pass against the towns' counts and would like to read the harbor's as well.
@@ -98,7 +103,7 @@ A fixed rival
 
 ## Plot Hooks
 
-1. **Lighter at the pass.** A merchant's loads were lighter at the pass than at the market below, and P'enqal Q'aptel hires the party to learn which count is false. If the fault is an honest slip by one of his own knotters, he has to choose between his clean record and the man who made it.
+1. **Lighter at the pass.** A merchant's loads were lighter at the pass than at the market below, and P'enqal Q'aptel hires the party to learn which count is false. If the fault is an honest slip by one of his own knotters, he has to choose between his clean record and the man who made it. The knotter who worked the upper gate that night is K'inish Ts'alam, who does not remember the merchant's loads.
 2. **Opened at the gate.** A party crossing the mountains has every load opened, named and knotted at P'enqal Q'aptel's gates, and he asks about anything he cannot name.
 3. **Both walls.** P'enqal Q'aptel walks both walls twice a day, and on one walk finds something that should not be on the upper wall. He asks the party to learn who left it.
 4. **The coast's count.** A merchant whose loads were lighter at the pass bought on the Ts'alam Ne' waterfront, and P'enqal Q'aptel asks the party to learn from Ch'akul Ish's harbor which count is false, without letting the Ne'kalmah guess why.

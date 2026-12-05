@@ -14,6 +14,7 @@ data:
   culture: osetakonaclt
   homes: [kahnekwaroten]
   affiliations: {osetakona: {rank: 3}}
+  socialTies: {being-kahsiotatiaro: dependent}
   gender: female
   species: humanflk
   born: "659.70"
@@ -94,6 +95,7 @@ Silent at home
 
 - [[being-tsikenhakahtiron|Tsikenhakahtiron]]: She named the smith to speak for her clan and can take the title back. She has not told him which answer to give at the council.
 - [[being-liyahi|Liyahi]]: The Mound Chief of Two Rivers buys Hammerstone's copper at his landing. The copper going south is hers to keep or stop through her speaker.
+- [[being-kahsiotatiaro|Kahsiotatiaro]]: her daughter's son, married into a longhouse at New Clearing, who stands scout on the village ridges and would have the copper stopped.
 
 ### Affiliations
 
@@ -105,4 +107,4 @@ Silent at home
 2. **Another buyer.** Kenrisatsiotie asks the party what the One Fire would pay for copper elsewhere, and whether anyone else in the north would buy it.
 3. **Kin downriver.** Kenrisatsiotie's grandchildren in River People longhouses send word that they are spoken against at the River People's fires. She asks the party to carry her answer to them, and to say nothing of it at Hammerstone.
 4. **A buyer at Two Rivers.** Liyahi buys Hammerstone's copper at his landing and a war would close it. Kenrisatsiotie asks the party what the One Fire pays for copper elsewhere, and what Liyahi would lose if the council stopped the trade.
-5. **What the grandchildren would have.** Before she tells her speaker anything, Kenrisatsiotie wants to know what her own grandchildren in the River People longhouses would have her do. She asks the party to go to them, ask whether they would rather the copper stop or the trade go on, and bring back their answer whichever side it favors. If they ask her to stop the copper, she has to weigh their word against Hammerstone's whole living.
+5. **What the grandchildren would have.** Before she tells her speaker anything, Kenrisatsiotie wants to know what her own grandchildren in the River People longhouses would have her do. She asks the party to go to them, ask whether they would rather the copper stop or the trade go on, and bring back their answer whichever side it favors. If they ask her to stop the copper, she has to weigh their word against Hammerstone's whole living. The first of them the party finds is likely to be Kahsiotatiaro, on the ridge above New Clearing, who answers stop the copper and asks that his name not be carried with it.

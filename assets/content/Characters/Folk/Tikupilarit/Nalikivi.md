@@ -14,7 +14,7 @@ data:
   culture: tikupilaritclt
   homes: [apowosipa]
   affiliations: {tikupilarit: {rank: 2}}
-  socialTies: {being-aqtukuvla: friend, being-osipisa: patron}
+  socialTies: {being-aqtukuvla: friend, being-osipisa: patron, being-pinaqkali: dependent}
   gender: female
   species: humanflk
   born: "689.040"
@@ -80,6 +80,7 @@ She trusts nobody at the lake who has not already fed her children, and she cann
 ### Companions
 
 - [[being-aqtukuvla|Aqtukuvla]]: her husband, who hunts for the family and goes out before dawn.
+- [[being-pinaqkali|Pinaqkali]]: her elder child, whom she keeps by the lodge and who slips away to the camp children whenever she is not looking.
 
 ### Patrons
 
@@ -96,5 +97,5 @@ None by name. The women of the Loon band who have not forgiven Osipisa watch her
 ## Plot Hooks
 
 1. **Bring food.** A party that brings food to the lodge at the edge of the camp is the first guest Nalikivi has taken in at the lake. She gives it a drink of water at the door.
-2. **The thin children.** The children are thin even now. Nalikivi asks the party, in signs, to see that they eat before the gathering.
+2. **The thin children.** The children are thin even now. Nalikivi asks the party, in signs, to see that they eat before the gathering. She will not have her son Pinaqkali used to speak for the family until he has eaten, and a party that wants his few words of the lake's tongue asks her first.
 3. **The way back.** If the party takes the family away from the lake, Nalikivi decides, with her husband, which way the family goes, and she will not go where her children cannot eat.

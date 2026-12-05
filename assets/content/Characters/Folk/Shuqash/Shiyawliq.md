@@ -14,6 +14,7 @@ data:
   culture: shuqashclt
   homes: [shuqwil]
   affiliations: {shuqash: {rank: 3}}
+  socialTies: {being-ayulnush: friend}
   gender: female
   species: humanflk
   born: "704.55"
@@ -78,6 +79,8 @@ She is fifteen, and a man who does not respect her youth is not afraid of her; s
 
 [[being-ayulchim|Ayulchim]], the town's counter, who held her beads for three winters.
 
+- [[being-ayulnush|Ayulnush]]: a young paddler of Shiyawlesh's crew who has said in the brotherhood's hearing that the crossing costs the town too much, and who knows the channel well enough to paddle another way across.
+
 ### Patrons
 
 [[being-shuqkanan|Shuqkanan]], the chief of Kulaiwil, to whom she has gone twice and whose favor she owes.
@@ -92,6 +95,6 @@ The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh
 
 ## Plot Hooks
 
-1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms.
+1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms. The party needs someone who knows the channel, and Ayulnush of the Canoe Kin is the one who might paddle it, at the cost of his oath.
 2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it: bring the headman of Oak Place, Ayullesh, to her fire. Shiyawliq asks the party to help her pay it.
 3. **The spring test.** Shiyawlesh tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms, and Ayulchim counts the cargo beside her.

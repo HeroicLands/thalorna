@@ -14,6 +14,7 @@ data:
   culture: shuqashclt
   homes: [kulaywil]
   affiliations: {canoekin: {rank: 4, office: Keeper of the Store}, shuqash: {rank: 1}}
+  socialTies: {being-ayulnush: acquaintance}
   gender: male
   species: humanflk
   born: "653.200"
@@ -78,6 +79,8 @@ He is stubborn about the oath and cannot bring himself to bargain with the chief
 
 The master sewers of the Canoe Kin who sit with him to judge a brother, and the canoe masters of the brotherhood, [[being-shiyawlesh|Shiyawlesh]] among the greediest.
 
+- [[being-ayulnush|Ayulnush]]: a young brother of Shiyawlesh's crew, sworn and with his seam sewn, who may be brought before the master sewers for paddling the young chief's other way across.
+
 ### Patrons
 
 The brotherhood, whose cargo shares fill the store.
@@ -96,4 +99,4 @@ The brotherhood, whose cargo shares fill the store.
 1. **A drowned brother.** A party that brings home the body of a drowned brother of the Canoe Kin, or news of one, is owed by the store and paid.
 2. **A crossing.** Kulainush hears requests for crossings and for canoes at the brotherhood's house. A party that needs a canoe asks him.
 3. **The chief's offer.** Shuqkanan offers the store a good rate of keeping a fourth time, and Kulainush asks the party what other peoples do with a common store.
-4. **A canoe outside the brotherhood.** Shiyawlesh asks the brotherhood to judge whoever paddles a canoe hired for the young chief outside it, and Kulainush must decide whether the oath reaches a stranger.
+4. **A canoe outside the brotherhood.** Shiyawlesh asks the brotherhood to judge whoever paddles a canoe hired for the young chief outside it, and Kulainush must decide whether the oath reaches a stranger. If the paddler is Ayulnush, a sworn brother, the oath reaches him, and Kulainush must decide whether crossing for the island's own chief is teaching the art to an outsider.

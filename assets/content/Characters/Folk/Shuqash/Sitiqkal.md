@@ -14,6 +14,7 @@ data:
   culture: shuqashclt
   homes: [hiyespito]
   affiliations: {shuqash: {rank: 0}}
+  socialTies: {being-tiyupchim: friend}
   gender: female
   species: humanflk
   born: "707.200"
@@ -89,6 +90,7 @@ Afraid of the canoes
 ### Companions
 
 - [[being-melumniksala|Melumniksala]]: the leader of the grease carriers, who walked her over the pass and has said she will not carry her back. Sitiqkal trusts her and nobody else on the Cedar side, and tells her what she tells no one else.
+- [[being-tiyupchim|Tiyupchim]]: her mother's sister's son, the boy who keeps the first watch fire at Oak Place, who gathered acorns with her every autumn and wants to come north to find her.
 
 ### Patrons
 
@@ -104,7 +106,7 @@ None by name. [[being-ulsemhakwa|Ulsemhakwa]], chief of the Wolf House, sent her
 
 ## Plot Hooks
 
-1. **A message home.** Sitiqkal asks a party she can understand, through Melumniksala or in signs, to send word to her mother's house in the Oak Valleys that she is alive. A party bound south can carry it; a party that cannot has to find who will.
+1. **A message home.** Sitiqkal asks a party she can understand, through Melumniksala or in signs, to send word to her mother's house in the Oak Valleys that she is alive. A party bound south can carry it; a party that cannot has to find who will. The first person in the valleys to hear it is her cousin Tiyupchim at Oak Place, who will ask to come north.
 2. **Not the canoe.** If the camp does not buy her, the traders mean to take her back down the trail. Sitiqkal refuses to go, and a party asked to keep the traders at the falls finds her refusal is the hardest thing to keep quiet.
 3. **The night before the traders leave.** If nobody has spoken for her by the last night, she slips away from the traders' fire and hides below the platforms, so that nobody can hand her over without a search of the whole camp. The falls band has to decide in the open whether to search for her, and a party that finds her first decides what it tells the camp.
 4. **Bought or adopted.** A household of the falls band offers to buy and adopt her. Sitiqkal will go to them if they promise that word goes south to her family, and the household has to decide whether a daughter they paid for may keep a mother elsewhere.

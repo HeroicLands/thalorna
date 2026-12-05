@@ -16,6 +16,7 @@ data:
   affiliations:
     takingsocs: {rank: 4, office: [Elder of the Patterned Cloaks, Marshal of the Hunt]}
     ixilankul: {rank: 5}
+  socialTies: {being-tsekshelem: dependent}
   gender: male
   species: humanflk
   born: "663.012"
@@ -93,6 +94,7 @@ Pride in the field
 ### Companions
 
 - [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]]: The Ts'enmah of Kul'taq'an wears the white cloak of the Patterned Cloaks and leads its hunts against Q'o Kul'qat. P'enqal Ne'ok is the Marshal who carries the terms of that hunt, and the two trust each other's judgment.
+- [[being-tsekshelem|Ts'ek Shelem]]: The best young taker of the season, a Red Cord with three knots, who wants the Patterned Cloak and is the young man the Master means to test. P'enqal Ne'ok wants him on the field.
 
 ### Enemies
 
@@ -104,7 +106,7 @@ Pride in the field
 
 ## Plot Hooks
 
-1. **The best young taker.** P'enqal Ne'ok asks the party to keep the season's best young taker out of the Blood-Workers' test, by any means the field allows.
+1. **The best young taker.** P'enqal Ne'ok asks the party to keep the season's best young taker, Ts'ek Shelem, out of the Blood-Workers' test, by any means the field allows. Nobody has asked the young man what he wants, and his house wants a priest.
 2. **A claim against a taker.** A claim is brought against a taker of the Patterned Cloaks after the war month, and P'enqal Ne'ok asks the party, as strangers, to say what it saw on the field.
 3. **Marshal of the Hunt.** P'enqal Ne'ok walks a treaty field as Marshal of the Hunt, and asks the party to carry the terms of the hunt to the other city.
 4. **Terms for the Ts'enmah.** Toshel Ishtem Ts'ultel prepares a hunt against Q'o Kul'qat, and P'enqal Ne'ok asks the party to carry the Marshal's terms to him and to bring back what the Ts'enmah makes of them.

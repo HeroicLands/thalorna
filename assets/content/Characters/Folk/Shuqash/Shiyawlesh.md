@@ -14,6 +14,7 @@ data:
   culture: shuqashclt
   homes: [shuqwil]
   affiliations: {canoekin: {rank: 3, office: alkulai}, shuqash: {rank: 1}}
+  socialTies: {being-ayulnush: dependent}
   gender: male
   species: humanflk
   born: "681.71"
@@ -80,6 +81,8 @@ He tests every chief he serves, and the tests are petty enough to cost him the g
 
 His brothers of the Canoe Kin, who crew the canoes he commands.
 
+- [[being-ayulnush|Ayulnush]]: the best young paddler on the island, a sworn brother in his crew whom he praises, and whose mother's house went hungry the winter the canoes sat ashore.
+
 ### Patrons
 
 The master sewers of the brotherhood, who back his claim to the island's cargoes, [[being-kulaynush|Kulainush]] first among them: Kulainush keeps the brotherhood's store and sits in judgment of a brother.
@@ -97,4 +100,4 @@ The master sewers of the brotherhood, who back his claim to the island's cargoes
 
 1. **Passage to Bead Island.** A party that wants to reach Bead Island hires Shiyawlesh or one of his brothers, and he decides who comes aboard.
 2. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went. Ayulchim counted the cargo as it landed and asks the same, and Shiyawlesh hires a party of his own.
-3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first. He asks the brotherhood to judge whoever paddles it, and Kulainush must decide whether the oath reaches a stranger.
+3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first. He asks the brotherhood to judge whoever paddles it, and Kulainush must decide whether the oath reaches a stranger. The one brother who knows the channel and might paddle it is Ayulnush, of his own crew.

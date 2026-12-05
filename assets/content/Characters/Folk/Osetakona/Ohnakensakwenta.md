@@ -14,6 +14,7 @@ data:
   culture: osetakonaclt
   homes: [tsinikasiwa]
   affiliations: {osetakona: {rank: 3, office: sakwentahen}}
+  socialTies: {being-ohsientakerens: acquaintance}
   gender: male
   species: humanflk
   born: "641.200"
@@ -89,6 +90,8 @@ Distance from council
 
 The other rememberers of the Grove, who come to First Sugar to check their recitations against his, and [[being-tsihkwakariote|Tsihkwakariote]], the rememberer of the Dawn Place, whose belts he reads as closely as his own.
 
+- [[being-ohsientakerens|Ohsientakerens]]: a girl of First Sugar who sits nearer him every spring under the oldest trees and has never asked him for anything. He has noticed where she sits, and that she belongs to Osetarahion's longhouses.
+
 ### Patrons
 
 [[being-osetarahion|Osetarahion]], clan mother of First Sugar, who tells every clan mother in the Grove that her village's rememberer is the best of them.
@@ -105,4 +108,4 @@ The other rememberers of the Grove, who come to First Sugar to check their recit
 
 1. **What the Grove agreed.** A party that needs to know what the Grove agreed, and when, and in whose words, asks Ohnakensakwenta, and gets the whole answer.
 2. **A true belt.** A belt is brought to First Sugar that its owner swears is old. Ohnakensakwenta can tell a true belt from a false one by the feel of the rows, and the party is asked to carry his judgment back.
-3. **A third apprentice.** Ohnakensakwenta asks the party to find, anywhere in the Grove, one young person with the patience to learn the Founding word for word. Osetarahion wants the child to be a Rapids child, and presses the party to look in her own longhouses first.
+3. **A third apprentice.** Ohnakensakwenta asks the party to find, anywhere in the Grove, one young person with the patience to learn the Founding word for word. Osetarahion wants the child to be a Rapids child, and presses the party to look in her own longhouses first. There, Ohsientakerens already knows the opening of the Founding by heart, and wants the place more than her clan mother does; the old man has to decide whether a child Osetarahion wanted can still be his own choice.

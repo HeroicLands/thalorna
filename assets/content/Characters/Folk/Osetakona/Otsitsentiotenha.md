@@ -99,6 +99,12 @@ The village's site
 
 The Sturgeon clan of New Clearing, and the women who rebuilt the village behind its double palisade. [[being-tsiorhensiwen|Tsiorhensiwen]], clan mother of the Dawn Place, is a friend at a distance: both clan mothers refused a mourning war after a raid.
 
+:::secret {title="The third captive"}
+
+- [[being-ehtsiratahkon|Ehtsiratahkon]]: her sister's daughter, the third captive of New Clearing, who lives as a daughter of a trading household at Two Rivers and will not come home. Otsitsentiotenha holds the girl's name, neither lying down nor given.
+
+:::
+
 ### Patrons
 
 The River People's council, where her consent is the one a mourning war needs.
@@ -120,6 +126,6 @@ The River People's council, where her consent is the one a mourning war needs.
 
 :::secret {title="The third captive"}
 
-The household is the one at the One Fire's northern landing that took in Otsitsentiotenha's sister's daughter, the third captive of New Clearing, who would not come home. A party that delivers the gift meets the girl, and knows why the clan mother refuses the war. Tsiorhensiwen of the Dawn Place is the one other clan mother who refused a mourning war, and she too keeps a secret that a war would expose. Otsitsentiotenha asks the party to carry her word on managing names, because the Dawn Place's clan mother is the only one who might understand a name that is held and not given.
+The household is the one at the One Fire's northern landing that took in Otsitsentiotenha's sister's daughter, the third captive of New Clearing, who would not come home. A party that delivers the gift meets the girl, [[being-ehtsiratahkon|Ehtsiratahkon]], and knows why the clan mother refuses the war. The girl asks the party to tell the Kettle nothing, and to ask her aunt whether the Sturgeon clan will keep her name for her. Tsiorhensiwen of the Dawn Place is the one other clan mother who refused a mourning war, and she too keeps a secret that a war would expose. Otsitsentiotenha asks the party to carry her word on managing names, because the Dawn Place's clan mother is the only one who might understand a name that is held and not given.
 
 :::

@@ -14,6 +14,7 @@ data:
   culture: shuqashclt
   homes: [tulishwil]
   affiliations: {shuqash: {rank: 1}}
+  socialTies: {being-tiyupchim: dependent}
   gender: female
   species: humanflk
   born: "689.130"
@@ -87,7 +88,7 @@ Open anger
 
 ### Companions
 
-The boys who keep the first fire ready. [[being-sitiqnush|Sitiqnush]], the canoe master of North Door, is a friend: he buys back valley captives as well as coast ones, and she wants to know when the Cedar canoes leave their beaches.
+The boys who keep the valley's fires ready, and [[being-tiyupchim|Tiyupchim]], the boy of Oak Place who keeps the first fire, who wants to go north after his cousin taken by the Bear House canoes. [[being-sitiqnush|Sitiqnush]], the canoe master of North Door, is a friend: he buys back valley captives as well as coast ones, and she wants to know when the Cedar canoes leave their beaches.
 
 ### Patrons
 
@@ -104,6 +105,6 @@ The boys who keep the first fire ready. [[being-sitiqnush|Sitiqnush]], the canoe
 ## Plot Hooks
 
 1. **Raiders' scouts.** A party in the valleys in summer is taken at first for raiders' scouts, and Hiluqyush brings it down from the ridge. Ayullesh decides what to do with it.
-2. **A river mouth to watch.** Hiluqyush asks the party to watch a river mouth on the bay and light a fire when Cedar canoes come in from the sea.
+2. **A river mouth to watch.** Hiluqyush asks the party to watch a river mouth on the bay and light a fire when Cedar canoes come in from the sea. She sends Tiyupchim with it, and asks the party to bring him back to the ridge whatever he asks of it.
 3. **When the canoes leave.** A party that knows when the Cedar canoes leave their beaches is worth more to Hiluqyush than beads, and she sends it to ask Sitiqnush at North Door what he saw at Bear Beach.
 4. **A valley captive.** Sitiqnush brings home a valley captive from a village whose fire was lit too late. Hiluqyush asks the party to carry her up the river past Ayullesh, who trusts no coast canoe.
