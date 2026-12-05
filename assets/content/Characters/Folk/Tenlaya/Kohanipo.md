@@ -76,7 +76,7 @@ He cannot be rushed, and a quarrel that needs a quick answer finds him slow.
 
 ### Companions
 
-The runners who come to his lodge from both sides of the quarrel.
+The runners who come to his lodge from both sides of the quarrel. [[being-moshentiyu|Moshentiyu]], a lodge owner of Bison Ford who sits in the council, is a friend: she fed three bands from her pits in midwinter, when the Corn Pipe bound nobody, and her winter is the village's own precedent for opening pits beyond the Pipe's letter.
 
 ### Patrons
 
@@ -84,7 +84,7 @@ The villages of the river, whose peace the Corn Pipe holds.
 
 ### Enemies
 
-None is named; he serves both sides of the quarrel.
+None is named; he serves both sides of the quarrel. [[being-hetanwinte|Hetanwinte]], the speaker of the Forks, is his client and waits on the Corn Pipe's answer.
 
 ### Affiliations
 
@@ -94,4 +94,4 @@ None is named; he serves both sides of the quarrel.
 
 1. **Go and see.** Kohanipo asks the party to go to the Forks, or to the Coyote band's camp, and come back and tell him what it saw.
 2. **Runners from both sides.** A runner on his way to Kohanipo's lodge is waylaid on the river. Kohanipo asks the party to learn by whom.
-3. **The Corn Pipe.** Kohanipo carries the Corn Pipe to the opening of the trading at a village where the pipe has not been smoked in years, and asks the party to walk with him.
+3. **The Corn Pipe.** Kohanipo carries the Corn Pipe to the opening of the trading at a village where the pipe has not been smoked in years, and asks the party to walk with him. Before he answers the Forks, he asks Moshentiyu what the three bands she fed have repaid. The party carries the question to those bands, and one of them may be the Coyote band; the notes do not say.

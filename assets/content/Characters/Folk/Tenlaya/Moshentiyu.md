@@ -76,7 +76,7 @@ Her seed was borrowed after the starving winter, and some who ate from her pits 
 
 ### Companions
 
-Her sisters, who set the posts of her lodge with her.
+Her sisters, who set the posts of her lodge with her. [[being-kohanipo|Kohanipo]], the bundle keeper, is a friend, since her winter feeding of three bands is the precedent he weighs in the quarrel at the Forks. [[being-shewantiyu|Shewantiyu]], the eldest lodge owner of the Forks, is a friend: Moshentiyu asks the party to carry corn to the Forks for the lodges still being roofed, and Shewantiyu's is one of them.
 
 ### Patrons
 
@@ -94,4 +94,5 @@ None is named.
 
 1. **Fed first.** A party that comes to Bison Ford hungry is fed at Moshentiyu's lodge before anyone asks what it wants.
 2. **Quilled robes.** A party that wants robes quilled for a gift that must impress a chief brings them to Moshentiyu, and waits a winter.
-3. **Unpaid debts.** Some of the bands Moshentiyu fed four winters ago have not repaid her, and her daughters want the debt collected. Moshentiyu asks the party to remind the bands gently, and not to collect it.
+3. **Unpaid debts.** Some of the bands Moshentiyu fed four winters ago have not repaid her, and her daughters want the debt collected. Moshentiyu asks the party to remind the bands gently, and not to collect it. Kohanipo asks the same question first, before he answers the Forks.
+4. **Corn for the Forks.** Moshentiyu asks the party to carry corn to the Forks for the lodges still being roofed, Shewantiyu's among them.

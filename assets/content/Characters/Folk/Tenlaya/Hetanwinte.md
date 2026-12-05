@@ -84,7 +84,7 @@ Kin in three of the hunting bands, and the runners he sends to Bison Ford.
 
 ### Enemies
 
-[[being-shewantiyu|Shewantiyu]] and the lodge owners who would shut the cache pits, whom he calls the heirs of the Burned Village.
+[[being-shewantiyu|Shewantiyu]] and the lodge owners who would shut the cache pits, whom he calls the heirs of the Burned Village. She answers that the Burned Village shut its pits against the hungry and the Coyote band is not hungry. Both have lost kin in the raid, her youngest daughter and his sister's son, so neither can call the other careless of the dead.
 
 ### Affiliations
 
@@ -92,6 +92,6 @@ Kin in three of the hunting bands, and the runners he sends to Bison Ford.
 
 ## Plot Hooks
 
-1. **Witnesses at the trading.** Hetanwinte asks the party to witness the autumn trading at the Forks, because strangers who belong to no band can say afterward what was done.
+1. **Witnesses at the trading.** Hetanwinte asks the party to witness the autumn trading at the Forks, because strangers who belong to no band can say afterward what was done. It is the same party Shewantiyu asks to sit in the bundle lodge for her.
 2. **A word to the Coyote camp.** A party that can carry a word to the Coyote band's camp on the winter grass, and bring one back, is doing what Hetanwinte cannot be seen to do.
 3. **The price of corn.** Hetanwinte sets the price of corn in meat and robes, and a band accuses him of setting it too high this year. He asks the party to sit with him while he answers.

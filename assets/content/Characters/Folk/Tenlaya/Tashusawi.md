@@ -76,7 +76,7 @@ At seventy-two he has not decided, and the traders are packing to leave.
 
 ### Companions
 
-The families of the falls band, and the camp that gathers at the platforms.
+The families of the falls band, and the camp that gathers at the platforms. [[being-melumniksala|Melumniksala]], the leader of the Wolf House's grease carriers, is a friend and a partner among the Cedar traders, and will not carry the captive girl back over the pass.
 
 ### Patrons
 
@@ -92,6 +92,6 @@ None is named; the Cedar traders are partners and the quarrel is in his own camp
 
 ## Plot Hooks
 
-1. **A bought child.** A party at the falls is asked what its own people do with a bought child, and its answer is weighed.
+1. **A bought child.** A party at the falls is asked what its own people do with a bought child, and its answer is weighed. The girl was taken in the oak valleys, where the Bear House raids in Gwemlasis hulls, and Melumniksala will not carry her back over the pass.
 2. **The traders packing.** The Cedar People's traders are packing to go back before the snow, and Tashusawi asks the party to keep them at the falls until the camp has decided about the girl.
 3. **The first fish.** Tashusawi owns the platform where the first fish is taken, and a band disputes another's platform. He asks the party to stand by while he settles it.

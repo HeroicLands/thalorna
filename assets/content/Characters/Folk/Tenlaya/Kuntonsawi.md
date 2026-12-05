@@ -94,4 +94,4 @@ None is named.
 
 1. **The right way round.** A party that answers Kuntonsawi's yes as a no is the first company in months that has not watched him for omens, and he attaches himself to it.
 2. **First into the fight.** A contrary is the first into any fight. Kuntonsawi follows the party into one it would rather have avoided.
-3. **What the Thunders dreamed.** Kuntonsawi asks the party, backward, to help him learn what the Thunders dreamed him for.
+3. **What the Thunders dreamed.** Kuntonsawi asks the party, backward, to help him learn what the Thunders dreamed him for. Mahintayu and Toshewiwan both read his saying that the drive would certainly succeed, each in their own way, and each asks the party to learn which way round he meant it.

@@ -54,8 +54,56 @@ What she wants is every valley child in the hills before a war canoe reaches the
 
 She was born in a valley village near Oak Place and learned the basket maker's coil from the women of her family, tight enough to hold water. She keeps the watch fires as Kowiqnaq, Acorn Seed, did, the basket maker who built the first of them, and she learned the ridges and the hiding places on foot, leading her village into the hills when the fires were lit.
 
+## Psyche
+
+### Personality
+
+Hiluqyush is thirty, watchful and blunt. She says to coast traders what she thinks of the coast. She keeps a clear head about which fire to light and which to leave.
+
+### Motivation
+
+She wants every valley child in the hills before a war canoe reaches the first village. Every decision about a fire is made against that count.
+
+### Strengths
+
+The ridges
+: She knows every hiding place between the bay and the canyon head.
+
+Leading
+: She has led her own village into the hills four times.
+
+Judgment
+: She decides which fires burn and keeps the boys, the wood and the paths ready.
+
+### Weaknesses
+
+Late fires
+: Once a village's fire was lit too late and six were taken, and she carries it.
+
+Open anger
+: She tells the coast how she sees its payments, and the coast has long ears.
+
+## Social
+
+### Companions
+
+The boys who keep the first fire ready. [[being-sitiqnush|Sitiqnush]], the canoe master of North Door, is a friend: he buys back valley captives as well as coast ones, and she wants to know when the Cedar canoes leave their beaches.
+
+### Patrons
+
+[[being-ayullesh|Ayullesh]], the headman of her town, who speaks for the valley villages whose watch fires she keeps.
+
+### Enemies
+
+[[being-hiluqkanan|Hiluqkanan]], the chief of North Door, is an enemy: she says the Cedar war canoes come up the rivers because the coast pays them, and the payment is his Northern Strand.
+
+### Affiliations
+
+- **[[affiliation-shuqash|Shell-Bead People]]**: Hiluqyush is a basket maker (_alsiliq_) of Oak Place and keeper of the watch fires.
+
 ## Plot Hooks
 
-1. **Raiders' scouts.** A party in the valleys in summer is taken at first for raiders' scouts, and Hiluqyush decides what to do with it.
+1. **Raiders' scouts.** A party in the valleys in summer is taken at first for raiders' scouts, and Hiluqyush brings it down from the ridge. Ayullesh decides what to do with it.
 2. **A river mouth to watch.** Hiluqyush asks the party to watch a river mouth on the bay and light a fire when Cedar canoes come in from the sea.
-3. **When the canoes leave.** A party that knows when the Cedar canoes leave their beaches is worth more to Hiluqyush than beads, and she asks it to go north and find out.
+3. **When the canoes leave.** A party that knows when the Cedar canoes leave their beaches is worth more to Hiluqyush than beads, and she sends it to ask Sitiqnush at North Door what he saw at Bear Beach.
+4. **A valley captive.** Sitiqnush brings home a valley captive from a village whose fire was lit too late. Hiluqyush asks the party to carry her up the river past Ayullesh, who trusts no coast canoe.

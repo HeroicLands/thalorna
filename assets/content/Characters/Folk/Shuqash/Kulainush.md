@@ -76,7 +76,7 @@ He is stubborn about the oath and cannot bring himself to bargain with the chief
 
 ### Companions
 
-The master sewers of the Canoe Kin who sit with him to judge a brother.
+The master sewers of the Canoe Kin who sit with him to judge a brother, and the canoe masters of the brotherhood, [[being-shiyawlesh|Shiyawlesh]] among the greediest.
 
 ### Patrons
 
@@ -84,7 +84,7 @@ The brotherhood, whose cargo shares fill the store.
 
 ### Enemies
 
-[[being-shuqkanan|Shuqkanan]], whose offers of a good rate of keeping he has refused three times.
+[[being-shuqkanan|Shuqkanan]], who wants the store's beads in her storehouse and whose offers of a good rate of keeping he has refused three times.
 
 ### Affiliations
 
@@ -96,3 +96,4 @@ The brotherhood, whose cargo shares fill the store.
 1. **A drowned brother.** A party that brings home the body of a drowned brother of the Canoe Kin, or news of one, is owed by the store and paid.
 2. **A crossing.** Kulainush hears requests for crossings and for canoes at the brotherhood's house. A party that needs a canoe asks him.
 3. **The chief's offer.** Shuqkanan offers the store a good rate of keeping a fourth time, and Kulainush asks the party what other peoples do with a common store.
+4. **A canoe outside the brotherhood.** Shiyawlesh asks the brotherhood to judge whoever paddles a canoe hired for the young chief outside it, and Kulainush must decide whether the oath reaches a stranger.

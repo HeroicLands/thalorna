@@ -76,7 +76,7 @@ Grief makes her rigid; she would shut the pits against the one band that can bri
 
 ### Companions
 
-Her sisters and their husbands, who are still roofing her lodge.
+Her sisters and their husbands, who are still roofing her lodge. [[being-moshentiyu|Moshentiyu]], a lodge owner of Bison Ford, is a friend who sends corn for the lodges still being roofed.
 
 ### Patrons
 
@@ -84,7 +84,7 @@ The lodge owners of the Forks.
 
 ### Enemies
 
-[[being-kanwewiwe|Kanwewiwe]] and the Coyote band, whose raid brought the burning.
+[[being-kanwewiwe|Kanwewiwe]] and the Coyote band, whose raid brought the burning, and [[being-hetanwinte|Hetanwinte]], the village speaker, who calls the lodge owners who would shut the pits the heirs of the Burned Village. She answers that the Burned Village shut its pits against the hungry and the Coyote band is not hungry. She lost her youngest daughter in the raid, and he a sister's son, so neither can call the other careless of the dead.
 
 ### Affiliations
 
@@ -92,6 +92,6 @@ The lodge owners of the Forks.
 
 ## Plot Hooks
 
-1. **East after the captives.** A party willing to go east into the One Fire's country after the people the Forks lost has Shewantiyu's blessing, her best robes and the whole village's.
-2. **The bundle lodge.** Shewantiyu asks the party to sit in the bundle lodge and say, as strangers, whether the Forks is doing what the Burned Village did.
+1. **East after the captives.** A party willing to go east into the One Fire's country after the people the Forks lost has Shewantiyu's blessing, her best robes and the whole village's. Her youngest daughter is among the thirty-one, and a party going east for her can begin at [[place-kiyopokta|Falcon Mound]].
+2. **The bundle lodge.** Shewantiyu asks the party to sit in the bundle lodge and say, as strangers, whether the Forks is doing what the Burned Village did. Hetanwinte asks the same party to witness the trading.
 3. **Roofing a lodge.** Shewantiyu's lodge is still being roofed, and winter is coming. A party that helps with the sod is heard in the village's council.
