@@ -10,7 +10,7 @@ data: {banner: creaturebnr}
 
 Dreadspawn are creatures that were made, not born, and most often their making is attributed to celestial beings—experiments, or creations undertaken for purposes the makers have never explained to anybody. They are not the creation of any single god. Every pantheon holds one or more gods of invention or creation, and nothing stops any god from the work but a lack of interest in it. The Asguardian [[lore-motefnirdty|Mótefnir]] is credited with the output best documented in the north, and nobody holds him to be the only hand at it.
 
-Two things connect every dreadspawn, whatever made it and whatever it is made of. It carries the spark of life and an intelligence of some kind, and it cannot reproduce—universally, without exception, a mule. A dreadspawn has no young. For reasons known only to their makers, some of them are nonetheless favored templates, recreated over and over again, so that a shape first made long ago can be met in many places and many ages.
+Two things connect every dreadspawn, whatever made it and whatever it is made of. It carries the spark of life and an intelligence of some kind, and it cannot reproduce: every dreadspawn, without exception, is as barren as a mule and has no young. For reasons known only to their makers, some of them are nonetheless favored templates, recreated over and over again, so that a shape first made long ago can be met in many places and many ages.
 
 The class is as wide as that leaves it. A dreadspawn can look and act like virtually anything, and most are unique or nearly so, crafted into unusual forms and then let loose for reasons nobody has established. A thing met once and never again, with no population behind it and no young in front of it, is the ordinary case.
 
@@ -18,7 +18,7 @@ What a dreadspawn is for is as varied as what it looks like. Some are guardians,
 
 ## The Three Made Things
 
-Three classes of creature are made rather than born, and what tells them apart is what the maker began with and whose hand did it.
+Three classes of creature are made and not born, and what tells them apart is what the maker began with and whose hand did it.
 
 - **Dreadspawn** are alive. Their life is attributed to a celestial being that made them so, from nothing that was alive before, and gave each the spark and the wits it carries. They cannot breed.
 - [[lore-golemcrtr|Constructs]] are not alive. A mage works a semblance of life into material that has none—clay, stone, iron, or flesh that is already dead—and what moves afterward has no will of its own and does as it is directed.

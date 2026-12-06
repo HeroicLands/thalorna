@@ -10,11 +10,11 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-dovetotem|Dove]]{float=top-left size=medium}
 
-Gentle and peaceful, instinctively seeking harmony and companionship, often displaying strong pair bonding and a calming presence in their surroundings.
+Gentle and peaceful, doves seek harmony and companionship by instinct, often form strong pair bonds, and bring calm to their surroundings.
 
 ## Human Personality
 
-Peace marks a Dove person, who looks for close, friendly bonds. Others find the company calming, and the person works for quiet and companionship in every relationship.
+A Dove person wants peace and close, friendly bonds, and works for quiet and companionship in every relationship. Others find that company calming.
 
 Physical
 : Soft, gentle features; calm and serene appearance.
