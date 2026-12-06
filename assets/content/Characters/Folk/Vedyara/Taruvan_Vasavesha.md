@@ -24,9 +24,8 @@ data:
     eye_color: black
     hair_color: dark_brown
     skin_color: tanned
-    complexion: [sun_kissed]
+    complexion: [sun_kissed, sunburnt]
     hair_style: knotted
-    extra_features: ["The sunburn of a young man sent to govern a province"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

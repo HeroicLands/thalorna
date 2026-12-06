@@ -20,12 +20,7 @@ data:
   height: 5' 5"
   weight: 124 lbs
   frame: light
-  appearance:
-    eye_color: amber
-    hair_color: black
-    skin_color: golden
-    complexion: [smooth]
-    extra_features: ["A silver chain at the throat with a twilight-seal"]
+  appearance: {eye_color: amber, hair_color: black, skin_color: golden, complexion: [smooth]}
   packFolder: ankarisvedyara
   items:
     - {key: wdress, model: armorgear-wdress, kind: clothing}

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, healer]
+  archetypes: [healer]
   occupation: Farm-keeper
   lore: []
   culture: kiichchikclt
@@ -32,7 +32,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a heavy ring of keys and a basket of herbs"]
   packFolder: kiichchikkankul
 ---
 

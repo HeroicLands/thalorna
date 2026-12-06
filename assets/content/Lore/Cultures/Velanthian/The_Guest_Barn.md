@@ -5,16 +5,7 @@ type: lore
 subType: custom
 description: "The welcome every Velanthian granary monastery keeps for travelers and the poor: a night in the guest barn, straw, bread and porridge, a place at the long table, and an hour's work in the yard in return; the guest is fed and the barn itself stays shut."
 tags: [custom, velanthia]
-data:
-  culture: velanthclt
-  packFolder: velanthia
-  subjects:
-    - affiliation-grnrymnstrs
-    - affiliation-lizelas
-    - place-zhtvsh
-    - place-frrygrnry
-    - place-brlvsh
-    - lore-velanthclt
+data: {culture: velanthclt, packFolder: velanthia}
 ---
 
 **The guest barn** is the welcome of the [[affiliation-grnrymnstrs|Granary Monasteries of Lizelas]], and the one a traveler in [[place-velanthrgn|Velanthia]] is surest to meet. Every house of the grain belt keeps one beside its granary: a long timber barn with straw on the floor, where any traveler and any of the poor may sleep a night, eat bread and porridge, and pay for it with an hour's work in the monastery's yard. A house that feeds anyone takes no side, and the guest barn is the plainest proof the [[lore-velanthclt|Velanthians]] have of it.

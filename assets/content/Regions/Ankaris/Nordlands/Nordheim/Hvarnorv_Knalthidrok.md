@@ -26,7 +26,6 @@ data:
     complexion: [weathered]
     hair_style: long
     face_shape: long
-    extra_features: [a heavy arm-ring worn high on the forearm]
   packFolder: nordheim
 ---
 

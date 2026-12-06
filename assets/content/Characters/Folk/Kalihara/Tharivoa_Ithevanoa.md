@@ -33,7 +33,7 @@ data:
     nose: narrow
     brow: thin
     mouth: small
-    extra_features: [charcoal under her fingernails, and a fold of bark-cloth always at her belt]
+    extra_features: [charcoal under her fingernails]
   packFolder: kalihara
 ---
 

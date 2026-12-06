@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [cleric, commoner]
+  archetypes: [cleric]
   occupation: Road Shrine Keeper
   lore: []
   culture: kiichchikclt
@@ -35,7 +35,6 @@ data:
     nose: broad
     brow: straight
     mouth: full
-    extra_features: ["a shrine keeper's walking staff knotted with cords"]
   packFolder: kiichchikixilankul
 ---
 

@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: straight
     mouth: wide
-    extra_features: [a carved obsidian knife at his belt that he never draws]
   packFolder: kiichchikixilankul
 ---
 

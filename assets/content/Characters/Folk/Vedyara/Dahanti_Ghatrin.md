@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [cleric, commoner]
+  archetypes: [cleric]
   occupation: Ghat-keeper and headwoman
   lore: []
   culture: vedyariclt

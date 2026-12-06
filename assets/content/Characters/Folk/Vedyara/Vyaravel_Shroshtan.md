@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: cropped
-    extra_features: ["A heavy silver chain of office and a trader's quiet stoop"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

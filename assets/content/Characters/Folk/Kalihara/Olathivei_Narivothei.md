@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, healer]
+  archetypes: [healer]
   occupation: Delegate of Narivothei
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: arched
     mouth: full
-    extra_features: [a spring-keeper's earthen cup on a cord at her waist]
   packFolder: kalihara
 ---
 

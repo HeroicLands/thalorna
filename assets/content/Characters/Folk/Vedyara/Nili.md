@@ -20,12 +20,7 @@ data:
   height: 4' 11"
   weight: 96 lbs
   frame: light
-  appearance:
-    eye_color: dark_brown
-    hair_color: black
-    skin_color: brown
-    complexion: [smooth]
-    extra_features: ["A bond-token on a cord at the neck", "The left wrist wrapped in cloth"]
+  appearance: {eye_color: dark_brown, hair_color: black, skin_color: brown, complexion: [smooth]}
   packFolder: ankarisvedyara
   items:
     - {key: wdress, model: armorgear-wdress, kind: clothing}

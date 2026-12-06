@@ -25,7 +25,7 @@ data:
           Works the country at Flurnheim and sings the verses of Odvar at its harvest feasts.
     offices:
       Leader of the Harvest Singing: >-
-        Held by a farmer, such as [[being-thrndvlfrrwhnd|Thrandvil Furrowhand]], who leads the singing at the harvest feasts.
+        Held by a farmer who leads the singing at the harvest feasts.
   seat: flurnheim
   population: {actual: null}
   territorial_population: {actual: 500}

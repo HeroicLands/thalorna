@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A keeper's ring of three keys and spectacles of horn"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -415,7 +414,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Nyasavik is a middle-sized man of 55, 5' 4", with brown skin, greying brown hair and hazel eyes. He wears a dark cotton coat and keeps the shrena's keys on a chain that never leaves his neck.
+Nyasavik is a middle-sized man of 55, 5' 4", with brown skin, greying brown hair and hazel eyes. He wears a dark cotton coat and keeps the shrena's keys on a chain that never leaves his neck. He wears spectacles of horn.
 
 # Dossier {#dossier}
 

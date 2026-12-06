@@ -26,7 +26,6 @@ data:
     skin_color: tanned
     complexion: [clear]
     hair_style: knotted
-    extra_features: ["A still face and the habit of listening with the head slightly tilted"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Praveshika is a heavily built woman of 47, 5' 6", with tanned skin, black hair and dark brown eyes. She wears gray silk and debriefs each Companion in a small room with one chair.
+Praveshika is a heavily built woman of 47, 5' 6", with tanned skin, black hair and dark brown eyes. She wears gray silk and debriefs each Companion in a small room with one chair. Her face is still, and she listens with her head slightly tilted.
 
 # Dossier {#dossier}
 

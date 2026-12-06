@@ -24,9 +24,8 @@ data:
     eye_color: gray
     hair_color: greying_black
     skin_color: brown
-    complexion: [clear]
+    complexion: [clear, weathered]
     hair_style: cropped
-    extra_features: ["A weather-beaten face and a goat-hair cloak"]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

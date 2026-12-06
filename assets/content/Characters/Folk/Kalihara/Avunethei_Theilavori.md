@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [scholar, commoner]
+  archetypes: [scholar]
   occupation: Keeper of the Agreements
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: narrow
     brow: thin
     mouth: thin
-    extra_features: [a habit of closing his eyes before he begins to recite]
   packFolder: kalihara
 ---
 

@@ -33,13 +33,12 @@ data:
     nose: aquiline
     brow: arched
     mouth: wide
-    extra_features: ["a wide, easy smile"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Ts'uma Ishkul Q'emul is a 61-year-old man who stands 5'4" tall with a medium build. He has brown, sun kissed skin, braided greying black hair, and dark brown eyes under arched brows in a square face. He is stout and slow-moving, with a sheaf of maize leaves tucked in his sash.
+Ts'uma Ishkul Q'emul is a 61-year-old man who stands 5'4" tall with a medium build. He has brown, sun kissed skin, braided greying black hair, and dark brown eyes under arched brows in a square face. He is stout and slow-moving, with a sheaf of maize leaves tucked in his sash. He has a wide, easy smile.
 
 # Dossier {#dossier}
 

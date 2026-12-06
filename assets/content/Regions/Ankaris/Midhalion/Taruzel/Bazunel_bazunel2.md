@@ -4,7 +4,7 @@ name: {full: Bazunel}
 type: place
 subType: settlement
 description: "The cultural heart of Taruzel on Tashilar's southern shore: a harbor of painted houses and open-air theaters, the Design Yards on its western arm, astronomers on its roofs, and a council that will not hand a fugitive back to the guilds he fled."
-tags: [city-state, metropolis]
+tags: [city-state]
 data:
   demonym: Bazunelian
   lore: [humanflk]

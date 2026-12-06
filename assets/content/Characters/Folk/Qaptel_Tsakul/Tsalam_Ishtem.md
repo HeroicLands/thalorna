@@ -32,7 +32,6 @@ data:
     nose: broad
     brow: straight
     mouth: wide
-    extra_features: ["a counting cord of her kin group's households"]
   packFolder: kiichchikqapteltzakul
 ---
 

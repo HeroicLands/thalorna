@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A heavy brass seal on a cord round the neck"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: arched
     mouth: full
-    extra_features: ["a stately bearing and a shaved crown"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Shelem Ish Ch'upul is a 59-year-old woman who stands 5'1" tall with a medium build. She has brown, smooth skin, tied back greying black hair, and dark brown eyes under arched brows in a square face. She wears a cloak of golden-dyed cotton and speaks in a clear, formal voice.
+Shelem Ish Ch'upul is a 59-year-old woman who stands 5'1" tall with a medium build. She has brown, smooth skin, tied back greying black hair, and dark brown eyes under arched brows in a square face. She wears a cloak of golden-dyed cotton and speaks in a clear, formal voice. She carries herself with a stately bearing.
 
 # Dossier {#dossier}
 

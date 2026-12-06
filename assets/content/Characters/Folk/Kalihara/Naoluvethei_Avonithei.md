@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: arched
     mouth: full
-    extra_features: [a carrying-yoke worn smooth across one shoulder]
   packFolder: kalihara
 ---
 

@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: ["a voice that carries across a plaza"]
   packFolder: kiichchikixilankul
 ---
 

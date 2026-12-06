@@ -25,7 +25,7 @@ data:
           A warrior of a company sworn into the Compact, under the Hall's Truce on Compact-Hall ground.
     offices:
       Councilor of the Hall: >-
-        Holds one of the Council's nine seats: three held by the longest-standing signed companies, three rotating and elected from junior signed companies, and three reserved for the grákappar, retired captains of particular standing. Held by [[being-krldsldhnrvdrk|Krildselda Hnarvidrok]] in one of the grákappar's seats.
+        Holds one of the Council's nine seats: three held by the longest-standing signed companies, three rotating and elected from junior signed companies, and three reserved for the grákappar, retired captains of particular standing.
   seat: hringstead
   population: {actual: null}
   territorial_population: {actual: 900}

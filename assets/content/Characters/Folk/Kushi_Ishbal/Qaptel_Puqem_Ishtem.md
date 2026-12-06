@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a dignified, unhurried walk"]
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Q'aptel Puq'em Ishtem is a 46-year-old man who stands 5'10" tall with a heavy build. He has dark brown, sun kissed skin, short black hair, and dark brown eyes under straight brows in a square face. He is stocky and dressed in his house colors.
+Q'aptel Puq'em Ishtem is a 46-year-old man who stands 5'10" tall with a heavy build. He has dark brown, sun kissed skin, short black hair, and dark brown eyes under straight brows in a square face. He is stocky and dressed in his house colors. He walks with a dignified, unhurried step.
 
 # Dossier {#dossier}
 

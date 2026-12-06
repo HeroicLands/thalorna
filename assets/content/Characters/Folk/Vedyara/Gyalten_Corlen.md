@@ -26,7 +26,6 @@ data:
     skin_color: tanned
     complexion: [clear]
     hair_style: knotted
-    extra_features: ["A trader's alert eye and a worn counting-cord"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [skirmisher, commoner]
+  archetypes: [skirmisher]
   occupation: Keeper of the Way-Station
   lore: []
   culture: kiichchikclt

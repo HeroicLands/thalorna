@@ -26,7 +26,6 @@ data:
     complexion: [weathered]
     hair_style: tied_back
     face_shape: square
-    extra_features: [an arm-ring too broad for his wrist]
   packFolder: norgaad
 ---
 

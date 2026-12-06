@@ -33,7 +33,7 @@ data:
     nose: snub
     brow: straight
     mouth: small
-    extra_features: [salt-whitened hands, and the plaited cord of a kaan-vaar at her neck]
+    extra_features: [salt-whitened hands]
   packFolder: kalihara
 ---
 

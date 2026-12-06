@@ -20,12 +20,7 @@ data:
   height: 5' 10"
   weight: 150 lbs
   frame: light
-  appearance:
-    eye_color: amber
-    hair_color: shaved
-    skin_color: tawny
-    complexion: [sun_kissed]
-    extra_features: [Ash-gray robe and a small ember-vessel on a chain]
+  appearance: {eye_color: amber, hair_style: shaved, skin_color: tawny, complexion: [sun_kissed]}
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

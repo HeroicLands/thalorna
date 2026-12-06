@@ -27,7 +27,6 @@ data:
     hair_color: greying_black
     skin_color: olive
     complexion: [smooth]
-    extra_features: [a heavy gold signet ring on the left hand]
   packFolder: helladhelionis
 ---
 

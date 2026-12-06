@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [mariner, commoner]
+  archetypes: [mariner]
   occupation: Delegate of Vaelukoa
   lore: []
   culture: kaliharanclt

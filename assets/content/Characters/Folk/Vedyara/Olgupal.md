@@ -8,7 +8,7 @@ tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, scholar]
+  archetypes: [scholar]
   occupation: Steward
   lore: []
   culture: vedyariclt

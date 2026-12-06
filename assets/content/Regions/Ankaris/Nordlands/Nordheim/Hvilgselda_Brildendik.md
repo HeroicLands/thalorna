@@ -26,7 +26,6 @@ data:
     complexion: [weathered]
     hair_style: braided
     face_shape: square
-    extra_features: [a ring of iron keys at her belt]
   packFolder: nordheim
 ---
 

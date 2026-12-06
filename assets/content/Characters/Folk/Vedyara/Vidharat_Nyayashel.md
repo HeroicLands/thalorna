@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [sun_kissed]
     hair_style: cropped
-    extra_features: ["A magistrate's red cord knotted at the left wrist"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

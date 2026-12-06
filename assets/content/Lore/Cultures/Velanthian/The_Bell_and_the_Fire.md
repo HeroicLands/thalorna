@@ -5,17 +5,7 @@ type: lore
 subType: custom
 description: "The watch that the villages beneath the Velanthian frontier forts keep for themselves: a bell on the hill, a signal fire laid beneath it, and a man sent from each household in turn, so that a raiding party crossing the margin is rung and burned from village to village."
 tags: [custom, frontier, velanthia]
-data:
-  culture: velanthclt
-  packFolder: velanthia
-  subjects:
-    - affiliation-prncdmbrvvsh
-    - place-brvvsh
-    - place-trvgrfrt
-    - place-sdrvdfrt
-    - place-zvekbregad
-    - place-grkrhlmrgn
-    - lore-velanthclt
+data: {culture: velanthclt, packFolder: velanthia}
 ---
 
 **The bell and the fire** are the watch that the villages of the [[place-velanthrgn|Velanthian]] frontier keep for themselves. The river-princes pay for the stone forts and the wardens who hold them, and the villages beneath the forts do not leave their safety to paid men. Each keeps a bell on the hill above it and a signal fire laid beneath the bell, and sends a man to the watch in turn. When a raiding party crosses the margin, the village that sees it rings and burns, and the next village sees the fire and rings and burns in its turn.

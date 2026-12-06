@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: thin
     mouth: wide
-    extra_features: ["a knotted counting-cord tied around her wrist"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-K'ushi Ts'ultel Ne' is a 46-year-old woman who stands 5'5" tall with a medium build. She has brown, smooth skin, long black hair, and dark brown eyes under thin brows in an oval face. She wears her hair tied back and speaks in short exact sentences.
+K'ushi Ts'ultel Ne' is a 46-year-old woman who stands 5'5" tall with a medium build. She has brown, smooth skin, long black hair, and dark brown eyes under thin brows in an oval face. She wears her hair tied back and speaks in short exact sentences. A knotted counting-cord is tied around her wrist.
 
 # Dossier {#dossier}
 

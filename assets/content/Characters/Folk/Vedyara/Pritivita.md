@@ -26,7 +26,8 @@ data:
     skin_color: tawny
     complexion: [wrinkled]
     hair_style: short
-    extra_features: ["A white mustache worn long and an old lance-wound he never mentions"]
+    facial_hair: moustache
+    extra_features: [an old lance scar]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Pritivita is a middle-sized man of 72, 5' 9", with tawny skin, white hair and gray eyes. He wears a plain horseman's coat with a gold ring at the breast and gets down from the saddle with care.
+Pritivita is a middle-sized man of 72, 5' 9", with tawny skin, white hair and gray eyes. He wears a plain horseman's coat with a gold ring at the breast and gets down from the saddle with care. He wears his white moustache long and carries an old lance wound he never mentions.
 
 # Dossier {#dossier}
 

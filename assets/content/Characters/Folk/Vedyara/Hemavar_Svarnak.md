@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, warrior]
+  archetypes: [warrior]
   occupation: Panning-family elder and village head
   lore: []
   culture: vedyariclt

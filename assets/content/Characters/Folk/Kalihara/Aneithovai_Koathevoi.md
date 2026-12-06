@@ -36,9 +36,6 @@ data:
     nose: straight
     brow: thin
     mouth: small
-    extra_features:
-      - a custodian's cord at her waist
-      - knotted at the count of the works she has tended
   packFolder: kalihara
 ---
 

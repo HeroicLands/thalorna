@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [clear]
     hair_style: knotted
-    extra_features: ["A hand-width gray shawl and a habit of walking last into a room"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -411,7 +410,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Naktavel is a middle-sized woman of 60, 5' 1", with dark brown skin, greying black hair and brown eyes. She is a woman who leaves little impression: middling height, middling dress and a face people forget within the hour.
+Naktavel is a middle-sized woman of 60, 5' 1", with dark brown skin, greying black hair and brown eyes. She is a woman who leaves little impression: middling height, middling dress and a face people forget within the hour. She wears a narrow gray shawl and walks last into a room.
 
 # Dossier {#dossier}
 

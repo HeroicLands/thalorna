@@ -9,7 +9,7 @@ data:
   culture: grukarclt
   packFolder: grukarholm
   events:
-    - id: nest-at-grimak
+    - id: nestatgrimak
       when: ~532
       until: ~536
       kind: catastrophe
@@ -34,7 +34,7 @@ data:
       accounts: []
       unresolved:
         - whether the tribe budding at the thicket's edge was drawn by the place or found unclaimed ground
-    - id: marsh-horde
+    - id: marshhorde
       when: 604
       until: 614
       kind: war

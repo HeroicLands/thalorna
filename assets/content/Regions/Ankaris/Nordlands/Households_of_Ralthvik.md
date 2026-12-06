@@ -29,7 +29,7 @@ data:
           Heads a fishing household that furnishes the widow's keel with hands, provisions and gear when it sails.
     offices:
       Keeper of the Widow's Keel: >-
-        Held by [[being-hvrnmndklwrght|Hvarnmund Keelwright]]. Keeps the boat in repair, hears each petitioner on the strand, chooses the crew and can refuse a quarrel he judges unjust. The village has never put his keeping of the keel to a vote.
+        Keeps the boat in repair, hears each petitioner on the strand, chooses the crew and can refuse a quarrel he judges unjust. The village has never put his keeping of the keel to a vote.
   seat: ralthvik
   population: {actual: null}
   territorial_population: {actual: 200}

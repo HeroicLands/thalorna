@@ -40,7 +40,6 @@ data:
     nose: straight
     brow: straight
     mouth: thin
-    extra_features: [the warden's seal on a cord at his wrist]
   packFolder: kalihara
 ---
 

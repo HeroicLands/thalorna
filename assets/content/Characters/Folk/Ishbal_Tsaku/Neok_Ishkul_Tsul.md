@@ -33,7 +33,6 @@ data:
     nose: hooked
     brow: heavy
     mouth: thin
-    extra_features: [a voice worn hoarse by speaking over open water]
   packFolder: kiichchikixbaltzaku
 ---
 

@@ -20,12 +20,7 @@ data:
   height: 5' 8"
   weight: 135 lbs
   frame: light
-  appearance:
-    eye_color: dark_brown
-    hair_color: white
-    skin_color: tawny
-    complexion: [pale]
-    extra_features: [A voice kept low in every room]
+  appearance: {eye_color: dark_brown, hair_color: white, skin_color: tawny, complexion: [wan]}
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

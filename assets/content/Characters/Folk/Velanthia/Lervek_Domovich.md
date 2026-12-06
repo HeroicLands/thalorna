@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [scribe, infiltrator]
+  archetypes: [scholar, infiltrator]
   occupation: Mint Clerk
   lore: []
   culture: velanthclt

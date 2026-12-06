@@ -35,13 +35,12 @@ data:
     nose: straight
     brow: heavy
     mouth: full
-    extra_features: ["a voice roughened to a whisper by years of chanting"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Ish'mel Ne' Toshel is a 62-year-old woman who stands 5'3" tall with a light build. She has dark brown, clear skin, long white hair, and dark brown eyes under heavy brows in an oval face. She keeps her hands folded in her sleeves and speaks so quietly that rooms fall silent to hear her.
+Ish'mel Ne' Toshel is a 62-year-old woman who stands 5'3" tall with a light build. She has dark brown, clear skin, long white hair, and dark brown eyes under heavy brows in an oval face. She keeps her hands folded in her sleeves and speaks so quietly that rooms fall silent to hear her. Years of chanting have worn her voice to a whisper.
 
 # Dossier {#dossier}
 

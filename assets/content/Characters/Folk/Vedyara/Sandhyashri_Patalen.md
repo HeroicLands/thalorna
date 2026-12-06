@@ -28,7 +28,6 @@ data:
     skin_color: brown
     complexion: [weathered]
     hair_style: long
-    extra_features: ["Gold bangles that chime when she moves her hand"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -399,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sandhyashri is a middle-sized woman of 52, 5' 2", with brown skin, gray hair and brown eyes. She wears fine silk and receives clients in a room lit by one lamp.
+Sandhyashri is a middle-sized woman of 52, 5' 2", with brown skin, gray hair and brown eyes. She wears fine silk and receives clients in a room lit by one lamp. Gold bangles chime when she moves her hand.
 
 # Dossier {#dossier}
 

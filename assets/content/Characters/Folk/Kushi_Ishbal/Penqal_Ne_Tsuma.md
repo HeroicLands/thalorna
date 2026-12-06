@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: arched
     mouth: full
-    extra_features: ["a keen, wary eye"]
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-P'enqal Ne' Ts'uma is a 41-year-old woman who stands 5'1" tall with a medium build. She has dark brown, clear skin, tied back black hair, and dark brown eyes under arched brows in a square face. She wears a cloak with a belt of knotted cords.
+P'enqal Ne' Ts'uma is a 41-year-old woman who stands 5'1" tall with a medium build. She has dark brown, clear skin, tied back black hair, and dark brown eyes under arched brows in a square face. She wears a cloak with a belt of knotted cords. She has a keen, wary eye.
 
 # Dossier {#dossier}
 

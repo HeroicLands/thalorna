@@ -40,9 +40,7 @@ data:
     nose: crooked
     brow: heavy
     mouth: wide
-    extra_features:
-      - coral scars across both forearms
-      - and a bundle of knotted tally-cords at his belt
+    extra_features: [coral scars across both forearms]
   packFolder: kalihara
 ---
 

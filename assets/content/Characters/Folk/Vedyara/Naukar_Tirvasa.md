@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [mariner, commoner]
+  archetypes: [mariner]
   occupation: Ferry-keeper and village head
   lore: []
   culture: vedyariclt

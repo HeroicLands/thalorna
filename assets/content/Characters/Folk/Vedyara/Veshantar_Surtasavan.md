@@ -26,7 +26,7 @@ data:
     skin_color: brown
     complexion: [wrinkled]
     hair_style: short
-    extra_features: ["The Surta temple's gray ash-mark, renewed each morning"]
+    extra_features: [the Surta temple's gray ash-mark]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

@@ -25,7 +25,7 @@ data:
           A household's agent who buys a thrall at Kruldheim on the factor's terms.
     offices:
       Factor: >-
-        Sells at the market, such as [[being-knrvldtllymn|Knurvald Tallyman]], and puts the terms to a first-time buyer in one sentence.
+        Sells at the market and puts the terms to a first-time buyer in one sentence.
   seat: kruldheim
   population: {actual: null}
   territorial_population: {actual: 600}

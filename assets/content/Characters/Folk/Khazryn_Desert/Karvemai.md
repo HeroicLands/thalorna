@@ -28,7 +28,7 @@ data:
     skin_color: pale
     complexion: [clear]
     hair_style: tied_back
-    extra_features: [skin with a faint green translucence, a fixed smile]
+    extra_features: [skin with a faint green translucence]
   packFolder: ankariskhazryndesert
 ---
 

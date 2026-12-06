@@ -25,7 +25,7 @@ data:
           Lives in the city and answers to one of its three powers.
     offices:
       Mistress of the Gilded Cage: >-
-        Held by [[being-krldsldslvrltch|Kraldselda Silverlatch]]. Runs the salon and the network of informants and clients that reaches the highest levels of the city, and decides who receives an invitation.
+        Runs the salon and the network of informants and clients that reaches the highest levels of the city, and decides who receives an invitation.
   seat: gnaldurholm
   population: {actual: 1800}
   territorial_population: {actual: 1800}

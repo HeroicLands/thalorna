@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [courtier, commoner]
+  archetypes: [courtier]
   occupation: "Ha'nalmah of Ne' Ts'umul"
   lore: []
   culture: kiichchikclt
@@ -32,7 +32,6 @@ data:
     nose: narrow
     brow: thin
     mouth: wide
-    extra_features: ["a staff of black wood carved with a serpent"]
   packFolder: kiichchikneokbaate
 ---
 

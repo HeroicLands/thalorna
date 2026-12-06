@@ -8,7 +8,7 @@ tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [woodsman]
   occupation: Hearth-head of the Valley
   lore: []
   culture: hvarnclt
@@ -24,9 +24,9 @@ data:
     eye_color: hazel
     hair_color: gray
     skin_color: tanned
-    complexion: [wrinkled]
+    complexion: [wrinkled, weathered]
     hair_style: short
-    extra_features: ["A farmer's weathered hands and a thick gray beard"]
+    facial_hair: full_beard
   packFolder: ankarisvedyara
   items:
     - {key: pkaxe, model: weapongear-pkaxe, kind: weapon}

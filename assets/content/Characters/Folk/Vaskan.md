@@ -13,7 +13,7 @@ data:
   affiliations: {byzarianlg: {rank: 5}}
   gender: male
   species: humanflk
-  born: 670.25
+  born: "670.25"
 ---
 
 # Appearance {#appearance}

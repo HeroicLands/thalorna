@@ -26,7 +26,7 @@ data:
     skin_color: medium
     complexion: [sun_kissed]
     hair_style: long
-    extra_features: ["A ranger's tanned skin and knife-scarred fingers"]
+    extra_features: [knife-scarred fingers]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

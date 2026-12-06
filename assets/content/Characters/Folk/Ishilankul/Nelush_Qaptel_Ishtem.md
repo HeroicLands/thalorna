@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: [a case of copied day-tables slung across her back in oiled cord]
   packFolder: kiichchikixilankul
 ---
 

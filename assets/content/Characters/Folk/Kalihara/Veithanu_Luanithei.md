@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, mariner]
+  archetypes: [mariner]
   occupation: Delegate of the Hamlets of Noloa
   lore: []
   culture: kaliharanclt

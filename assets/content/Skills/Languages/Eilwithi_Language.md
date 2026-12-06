@@ -757,13 +757,8 @@ data:
       gloss: child
       concept: child
       variants: [chìldròn]
-    - form: sòn
-      class: n
-      sense: son
-      field: Kindred and society
-      gloss: son
-      concept: son
-      variants: [sònz]
+    - {form: sòn, class: n, sense: son, field: Kindred and society, gloss: son, concept: son}
+    - {form: sònz, class: n, field: Kindred and society, gloss: sons}
     - form: daatòr
       class: n
       field: Kindred and society
@@ -1019,13 +1014,8 @@ data:
     - {form: sno, class: n, field: Land and living things, gloss: snow, concept: snow}
     - {form: ais, class: n, field: Land and living things, gloss: ice, concept: ice}
     - {form: skai, class: n, field: Land and living things, gloss: sky, concept: sky}
-    - form: sòn
-      class: n
-      sense: sun
-      field: Land and living things
-      gloss: sun
-      concept: sun
-      variants: [sònes]
+    - {form: sòn, class: n, sense: sun, field: Land and living things, gloss: sun, concept: sun}
+    - {form: sònes, class: n, field: Land and living things, gloss: of the sun}
     - {form: muun, class: n, field: Land and living things, gloss: moon, concept: moon}
     - {form: star, class: n, field: Land and living things, gloss: star, concept: star}
     - {form: klaud, class: n, field: Land and living things, gloss: cloud, concept: cloud}
@@ -7157,7 +7147,7 @@ data:
     - form: yea
       instead: yei
       why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
-    - form: false
+    - form: "false"
       instead: faals
       why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
     - form: truth

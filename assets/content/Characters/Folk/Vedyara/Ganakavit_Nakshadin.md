@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [smooth]
     hair_style: long
-    extra_features: ["A surveyor's chain and a faint chalk dust"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -401,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ganakavit is a middle-sized man of 52, 5' 10", with medium skin, gray hair and brown eyes. He wears the college's gray and walks the terraces with a slate and a measuring cord.
+Ganakavit is a middle-sized man of 52, 5' 10", with medium skin, gray hair and brown eyes. He wears the college's gray and walks the terraces with a slate and a measuring cord. He also carries a surveyor's chain, and faint chalk dust clings to him.
 
 # Dossier {#dossier}
 

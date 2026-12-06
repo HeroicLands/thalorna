@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: heavy
     mouth: thin
-    extra_features: [a war club he carries unstrung from his belt]
   packFolder: kiichchikosetakona
 ---
 

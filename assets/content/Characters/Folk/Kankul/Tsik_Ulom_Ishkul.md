@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [woodsman]
   occupation: Warden of a grave-field
   lore: []
   culture: kiichchikclt
@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a ring of iron keys at the belt"]
   packFolder: kiichchikkankul
 ---
 

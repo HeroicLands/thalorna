@@ -32,7 +32,6 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: ["an abacus of cord and bead on her desk"]
   packFolder: kiichchikkankul
 ---
 

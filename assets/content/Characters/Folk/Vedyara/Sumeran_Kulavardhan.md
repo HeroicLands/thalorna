@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [weathered]
     hair_style: long
-    extra_features: ["A heavy gold ring set with a house stone"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

@@ -25,9 +25,9 @@ data:
           Brings a case to the court and puts it to the counselor before the jarl.
     offices:
       Jarl: >-
-        Rules from the court at the head of the fjord. In the songs of the Age of Halls the jarl is [[being-hvurnvir|Hvurnvir]].
+        Rules from the court at the head of the fjord. In the songs of the Age of Halls the jarl is Hvurnvir.
       Counselor: >-
-        Sits in the seat beside the jarl's, which [[being-hnirvmylwise|Hnirmil the Wise]] held in the song, and is heard before any major decision on war or diplomacy.
+        Sits in the seat beside the jarl's, which Hnirmil the Wise held in the song, and is heard before any major decision on war or diplomacy.
   seat: snarvfjord
   population: {actual: 250}
   territorial_population: {actual: 250}

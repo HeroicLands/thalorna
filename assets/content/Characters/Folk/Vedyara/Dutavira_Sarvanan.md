@@ -29,7 +29,6 @@ data:
     skin_color: tanned
     complexion: [weathered]
     hair_style: short
-    extra_features: ["A riverman's rolled gait and a brass seal on a cord"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -400,7 +399,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dutavira is a heavily built man of 47, 5' 6", with tanned skin, dark brown hair and gray eyes. He wears an envoy's dust-colored coat and travels between Dirmapur and Naughat by the river more often than by road.
+Dutavira is a heavily built man of 47, 5' 6", with tanned skin, dark brown hair and gray eyes. He wears an envoy's dust-colored coat and travels between Dirmapur and Naughat by the river more often than by road. He walks with a riverman's rolling gait and wears a brass seal on a cord.
 
 # Dossier {#dossier}
 

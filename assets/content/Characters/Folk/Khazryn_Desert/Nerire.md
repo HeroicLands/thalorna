@@ -28,7 +28,6 @@ data:
     skin_color: tawny
     complexion: [wrinkled, weathered]
     hair_style: pinned_up
-    extra_features: [a robe of faded white]
   packFolder: ankariskhazryndesert
 ---
 

@@ -33,9 +33,6 @@ data:
     nose: broad
     brow: straight
     mouth: wide
-    extra_features:
-      - a cord of knotted tally-strings at her belt
-      - one knot for each load still owed to the market
   packFolder: kalihara
 ---
 

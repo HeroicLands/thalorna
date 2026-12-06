@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, cleric]
+  archetypes: [cleric]
   occupation: Goat-keeper and shrine-tender
   lore: []
   culture: vedyariclt

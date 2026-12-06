@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [artisan, commoner]
+  archetypes: [artisan]
   occupation: Cane-boiler and village head
   lore: []
   culture: vedyariclt

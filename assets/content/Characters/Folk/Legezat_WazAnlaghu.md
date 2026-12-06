@@ -1,6 +1,6 @@
 ---
 shortcode: lgztwzanlgh
-name: {full: "Legezat Waz'Anlaghu", given: Legezat, clan: "Waz'Anlaghu"}
+name: {full: "Legezat Waz'Anlaghu"}
 type: being
 subType: npc
 description: "The net-loft master of Megit-Gar, whose lofts mend the seines of the delta fleet and whose victualing stocks the ships that load at Gar-Anlaghet, and who is deciding whether to lend the city's coasting boats to the wheat factors."
@@ -27,7 +27,6 @@ data:
     hair_color: black
     skin_color: dark_brown
     complexion: [weathered]
-    hair_texture: coarse
     hair_style: braided
     face_shape: square
     nose: broad

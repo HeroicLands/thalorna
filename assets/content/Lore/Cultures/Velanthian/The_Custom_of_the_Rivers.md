@@ -5,17 +5,7 @@ type: lore
 subType: law
 description: "The one body of customary law that every Velanthian princely house recognizes: unwritten in the halls, copied in the monasteries, ruled on by each prince's judge, and argued from at every council; it reaches the princes' rivers and not the Hosts."
 tags: [velanthia]
-data:
-  culture: velanthclt
-  packFolder: velanthia
-  subjects:
-    - place-velanthrgn
-    - affiliation-prncdmzhtvsh
-    - affiliation-prncdmbrlvsh
-    - affiliation-prncdmbrvvsh
-    - affiliation-grnrymnstrs
-    - affiliation-mrchnthsrvr
-    - lore-velanthclt
+data: {culture: velanthclt, packFolder: velanthia}
 ---
 
 **The Custom of the Rivers** is the customary law of the [[lore-velanthclt|Velanthians]]. [[place-velanthrgn|Velanthia]] has no throne and no lawgiver, and every princely house recognizes the same custom as binding, so that a dispute between two rivers is argued from the same law on both banks. A prince does not make it and cannot unmake it. He keeps it, through the judge who sits in his hall, and a prince who is seen to bend it loses the one thing that lets his neighbors deal with him.
