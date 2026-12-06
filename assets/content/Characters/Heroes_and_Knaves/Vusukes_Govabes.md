@@ -469,29 +469,29 @@ Vusukes stands 6'0" tall with a medium build. He has tanned weathered skin, blac
 
 Vusukes was born in the mountain villages of the [[affiliation-byzarianlg|Bizarian League]], the fifth son of a merchant-turned-shepherd. While his older brothers pursued trade and politics, young Vusukes showed no interest in crowded markets or civic affairs. Instead, he spent his youth stalking the high passes and dense forests, learning the language of paw prints and scat, of wind direction and animal behavior. His father, initially disappointed, eventually recognized his son's singular gift and apprenticed him to **Master [Iskandor the Gray]{.name data-type="being/npc"}**, a trapper whose name was whispered with reverence in hunting lodges.
 
-Under Iskandor's guidance, Vusukes mastered every aspect of the hunter's craft. He learned to set snares that would catch even the wariest creature, to read the subtle signs that revealed which animals moved through a forest, to predict the migrations of game before they began. When Iskandor died—peacefully, in his sleep, in a hunter's lodge in the high country—Vusukes inherited not gold or land, but something far more valuable: thirty years of accumulated knowledge and a reputation beyond reproach.
+Under Iskandor's guidance, Vusukes mastered every aspect of the hunter's craft. He learned to set snares that would catch even the wariest creature, to read the subtle signs that revealed which animals moved through a forest, to predict the migrations of game before they began. When Iskandor died—peacefully, in his sleep, in a hunter's lodge in the high country—Vusukes inherited no gold or land, only thirty years of accumulated knowledge and a reputation beyond reproach.
 
-Since then, Vusukes has made his living as an independent trapper and hunter, supplying furs to merchants and solving problems for farmers plagued by predators. He maintains a modest lodge in the foothills, spending winters processing his catch and summers ranging far into remote territories. He has never married, never taken on an apprentice, and never shown interest in settling into civilization. His life is the forest, and the forest is his life.
+Since then, Vusukes has made his living as an independent trapper and hunter, supplying furs to merchants and solving problems for farmers plagued by predators. He maintains a modest lodge in the foothills, spending winters processing his catch and summers ranging far into remote territories. He has never married, never taken on an apprentice, and never shown interest in settling into civilization.
 
 ## Psyche
 
 ### Personality
 
-Vusukes is a man of few words and fewer pretenses. He speaks when silence would suffice, and his silences are purposeful, not awkward. There is no malice in his taciturn nature—merely an honest assessment that most conversation wastes breath that could be better spent observing. With those who respect the wild as he does, he can be surprisingly warm, sharing stories of hunts and near-misses with the gentle humor of one who has made peace with danger.
+Vusukes is a man of few words and fewer pretenses. He speaks only when silence will not serve, and his silences are purposeful, not awkward. There is no malice in his taciturn nature—merely an honest assessment that most conversation wastes breath that could be better spent observing. With those who respect the wild as he does, he can be surprisingly warm, sharing stories of hunts and near-misses with the gentle humor of one who has made peace with danger.
 
-His values are straightforward: respect the animals you kill, waste nothing from their bodies, and leave the forest better than you found it. He has no patience for poachers or commercial hunters who strip landscapes bare, and he will speak bluntly—one of the few topics that can draw sharp words from his usually measured tongue—about the moral failings of those who desecrate the wild.
+His values are straightforward: he respects the animals he kills, wastes nothing from their bodies, and leaves the forest better than he found it. He has no patience for poachers or commercial hunters who strip landscapes bare, and those who desecrate the wild are one of the few subjects on which he speaks sharply.
 
 ### Motivation
 
-Vusukes is motivated by a desire to preserve the balance of the wild places he has come to love. The encroachment of civilization weighs on him, but rather than resist or flee entirely, he works to see that those who use the forest—hunters, farmers, merchants—do so responsibly. He also harbors a quiet determination to mentor a worthy successor to carry on Iskandor's legacy, though he has yet to find someone with the patience and humility required.
+Vusukes is motivated by a desire to preserve the balance of the wild places he has come to love. The encroachment of civilization weighs on him, but rather than resist or flee entirely, he works to see that those who use the forest—hunters, farmers, merchants—do so responsibly. He owes Iskandor everything he knows, and he means to repay it by training a worthy successor to carry that knowledge on, but he has not found anyone with the patience and humility required.
 
 ### Strengths
 
 Master Tracker
-: Vusukes can follow a trail through brush and stone that others would deem impossible. His understanding of animal behavior is encyclopedic, allowing him to predict movement and location with uncanny accuracy.
+: Vusukes can follow a trail across brush and bare stone. He knows the habits of game well enough to tell where an animal will move and where it will lie up.
 
 Awareness
-: Years of reading subtle environmental clues have honed his senses to near-supernatural levels. He notices what others miss—the snap of a twig, the shift of wind, the displacement of undergrowth.
+: Years of reading the forest have sharpened his senses. He notices what others miss—the snap of a twig, the shift of wind, the displacement of undergrowth.
 
 Expert Craftsman
 : His knowledge of trapping, snare-craft, and leatherworking is extensive. He can fashion specialized tools and equipment for specific hunting challenges.
@@ -556,12 +556,12 @@ A Predator among Meidánikos's Herds
 : Farmer Meidánikos Fikazur, whose lands a bear once plagued until Vusukes relocated it, sends an urgent request again because predators menace his herds. The road there crosses ground the Logging Consortium is cutting, forest Vusukes holds sacred, and he must either hold his resentment or act on it.
 
 An Offer from Shabrikos
-: Shabrikos the Scarred approaches Vusukes with a proposal to join forces against a mutual enemy. Vusukes has worked against the Cartel for years, and his methods cannot easily work beside a partner he distrusts.
+: Shabrikos the Scarred approaches Vusukes with a proposal to join forces against a mutual enemy. Vusukes has worked against the Cartel for years. Joining Shabrikos means sharing camp with men whose hunts he has spoiled, and the villages he has warned against them learn that he walks with the Cartel; refusing leaves him to face the common enemy alone.
 
 :::secret {title="Further hooks"}
 A Commission to Find a Scholar
-: A well-dressed stranger offers Vusukes a sum that would secure his retirement to track a young scholar in dark robes, possibly injured, through the wild lands. The stranger serves the people the scholar is fleeing, and Vusukes must decide whether to collect a fortune or protect someone from them.
+: A well-dressed stranger offers Vusukes a sum that would secure his retirement to track a young scholar in dark robes, possibly injured, through the wild lands. The stranger serves the people the scholar is fleeing. Collecting the fortune hands the scholar to them; protecting the scholar makes the stranger's masters his enemies.
 
 The Lord Who Buys Forests
-: Shabrikos's mutual enemy is a mysterious lord buying up forests to convert them to farmland, and the conspiracy reaches the highest levels of Bizarian League politics. Vusukes must decide whether a temporary alliance with the Cartel can be borne.
+: Shabrikos's mutual enemy is a mysterious lord buying up forests to convert them to farmland, and the conspiracy reaches the highest levels of Bizarian League politics. Against an enemy of that reach Vusukes needs the Cartel's numbers, and the price is a truce with the poachers he has fought for years.
 :::

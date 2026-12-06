@@ -459,7 +459,7 @@ Veldor Pelthal was born in [[place-valdun|Valdun]], the walled border town of th
 
 ### Training and Ascendance
 
-At fourteen Veldor was taken into a company of players that plays the drove fairs, the inn yards and the great halls of the march, under its old master-player, [Sóurimand Darel]{.name data-type="being/npc"}, a stern and gifted man who had trained the best players the march has seen. Under Sóurimand, Veldor learned not just to speak words but to live in them, to become every hero, tyrant, lover and fool the company plays. By his mid-twenties he was the company's principal player, and the yards fill when his name is cried.
+At fourteen Veldor was taken into a company of players that plays the drove fairs, the inn yards and the great halls of the march, under its old master-player, [Sóurimand Darel]{.name data-type="being/npc"}, a stern and gifted man who had trained the best players the march has seen. Under Sóurimand, Veldor learned to live in the words he spoke, to become every hero, tyrant, lover and fool the company plays. By his mid-twenties he was the company's principal player, and the yards fill when his name is cried.
 
 ### Current Situation
 
@@ -471,18 +471,18 @@ The company's play-maker, [[being-prthncrdth|Parthun Kardeth]], has written a sa
 
 ### Personality
 
-Veldor possesses a chameleon's gift for adaptation, wearing different masks with ease both upon the stage and in society. In public, he is charming and effusive, a raconteur of skill who can entrance a room with stories of his theatrical triumphs. Yet those who know him intimately recognize the melancholy that dwells behind those brilliant eyes—a sorrow that no amount of applause can fully banish. He is prone to bouts of introspection that can last for weeks, during which he becomes withdrawn and difficult to reach, questioning his worth and his choices with the sort of self-doubt that often afflicts artists of depth.
+Veldor possesses a chameleon's gift for adaptation, wearing different masks with ease both upon the stage and in society. In public, he is charming and effusive, a raconteur of skill who can entrance a room with stories of his theatrical triumphs. Behind the charm he is melancholy, and applause lifts the sorrow only for an evening. He is prone to bouts of introspection that can last for weeks, during which he becomes withdrawn and difficult to reach and questions his worth and his choices.
 
-His relationships tend toward intensity, and he is capable of both lavish devotion and sudden, inexplicable coldness. Colleagues have learned to recognize the signs of his darker moods and to grant him the solitude he craves. Yet his mercurial temperament has not prevented him from building deep friendships with those who understand that genius often walks hand-in-hand with affliction. He remains fiercely loyal to those he considers true companions, and his wit, when employed in their service, can brighten even the darkest of days.
+His relationships tend toward intensity, and he is capable of both lavish devotion and sudden, inexplicable coldness. Colleagues have learned to recognize the signs of his darker moods and to grant him the solitude he craves. Even so, he keeps a few deep friendships with people who bear his moods. He is fiercely loyal to those he considers true companions, and he turns his wit to cheering them.
 
 ### Motivation
 
-Veldor seeks the one thing that has always eluded him: the sense of real, lasting meaning. He has won every accolade his art can offer, yet each victory rings hollow within days. He harbors a secret desire to create something of his own—a new work, a performance so deep and revolutionary that it might echo through the ages, something that would prove his life was not merely a parade of beautiful masks and clever words, but a contribution to the human spirit. Beneath this lies a desperate fear that he has wasted his considerable gifts on ephemeral entertainments, and that when death comes for him, he will be remembered only as a voice and a face, soon forgotten.
+Veldor seeks the one thing that has always eluded him: lasting meaning. He has won every accolade his art can offer, yet each victory rings hollow within days. He harbors a secret desire to create something of his own—a new work that would outlast him and prove that his life was more than a parade of beautiful masks and clever words. He is desperately afraid that he has wasted his considerable gifts on ephemeral entertainments, and that when death comes for him, he will be remembered only as a voice and a face, soon forgotten.
 
 ### Strengths
 
 Consummate Performer
-: Veldor's playing, singing and dancing have no equal on the march. His voice alone can silence a restless crowd, and his ability to convey emotion through subtle gesture is almost uncanny.
+: Veldor's playing, singing and dancing have no equal on the march. His voice alone can silence a restless crowd, and he can convey an emotion with the smallest gesture.
 
 Silver-Tongued Orator
 : With eloquence and charm as his weapons, Veldor can persuade, manipulate, or inspire with words alone. He has negotiated his way out of dangerous situations and into advantageous ones with equal ease.
@@ -494,12 +494,12 @@ Cultural Literacy
 : Veldor possesses encyclopedic knowledge of classical literature, history, and artistic traditions. He can discuss philosophy, myth, and history with erudition.
 
 Versatile Craftsperson
-: Beyond his performance skills, Veldor is accomplished in multiple practical arts—brewing, cookery, and the martial disciplines. His well-roundedness makes him surprisingly capable in diverse situations.
+: Beyond his performance skills, Veldor is accomplished in multiple practical arts—brewing, cookery, and the martial disciplines.
 
 ### Weaknesses
 
 Deep-Seated Insecurity
-: Despite—or perhaps because of—his tremendous talent, Veldor doubts his fundamental worth. Success does not reassure him; instead, it intensifies his fear of inevitable failure and exposure.
+: Veldor doubts his own worth for all his talent. Success does not reassure him; it sharpens his fear of failure and exposure.
 
 Melancholic Temperament
 : His moods are notoriously unstable. Periods of creative brilliance can give way suddenly to depression, rendering him unreliable and withdrawn.
@@ -508,10 +508,10 @@ Emotional Volatility
 : When wounded—whether in pride, affection, or honor—Veldor can become vindictive and cruel. He wields words as weapons with devastating precision.
 
 Physical Limitations
-: He is neither particularly strong nor especially agile. In any situation requiring raw physical power or martial prowess, he is at a significant disadvantage.
+: He is neither particularly strong nor especially agile, and his training at arms does not make up for it: in any fight that comes down to strength or speed, he is at a significant disadvantage.
 
 Addiction to Validation
-: Veldor has developed an unhealthy dependence on external approval. When denied applause or admiration, he becomes listless and unmotivated.
+: Veldor depends on the approval of others. When denied applause or admiration, he becomes listless and unmotivated.
 
 ## Social
 
@@ -559,5 +559,5 @@ The Rival's Proposal
 :::secret {title="The patron's request"}
 Nélamis's patronage covers her part in a network of rebel agents working against the present regime. She has begun to look among her players for a man who can use his access to the great houses to watch a conspirator, and Veldor is the man she has in mind.
 
-**Hook: the patron's request.** Nélamis summons Veldor and tells him the truth, and asks him to sit beside a knight of the march new to her circle during the interval of the satire's first night. Veldor must decide whether to risk his livelihood in politics or betray her trust.
+**Hook: the patron's request.** Nélamis summons Veldor and tells him the truth, and asks him to sit beside a knight of the march new to her circle during the interval of the satire's first night. Agreeing risks his livelihood in politics; refusing betrays her trust.
 :::

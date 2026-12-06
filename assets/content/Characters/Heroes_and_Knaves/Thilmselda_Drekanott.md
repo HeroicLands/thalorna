@@ -455,19 +455,19 @@ Thilmselda stands 5'10" tall with a medium build. She has light weathered skin, 
 
 # Dossier {#dossier}
 
-Thilmselda was born the third daughter of a minor landowner in the [[affiliation-kingdmtrgd|Kingdom of Targud]], in those borderlands where the [[affiliation-asguardian|Asguardian Pantheon]]'s influence mingles with older, earthier traditions. Her childhood was spent largely in the kitchens of her father's modest estate, where she learned not merely to cook but to understand the chemistry of flavor, the rhythm of seasons, and the satisfaction of feeding people well. When her father died under circumstances never fully explained—some say in a dispute over land rights—her mother struggled to maintain the household, and Thilmselda, then barely twenty, was apprenticed to the kitchens of a great inn on the trade road.
+Thilmselda was born the third daughter of a minor landowner in the [[affiliation-kingdmtrgd|Kingdom of Targud]], in those borderlands where the [[affiliation-asguardian|Asguardian Pantheon]]'s influence mingles with older, earthier traditions. Her childhood was spent largely in the kitchens of her father's modest estate, where she learned to cook, how flavors work together and what each season brings to the table, and the satisfaction of feeding people well. When her father died under circumstances never fully explained—some say in a dispute over land rights—her mother struggled to maintain the household, and Thilmselda, then barely twenty, was apprenticed to the kitchens of a great inn on the trade road.
 
-For thirty years, she served that inn faithfully, rising from scullery to head cook, until she had saved enough coin and earned enough reputation to purchase her own establishment. The [Drekanótt Inn]{.name data-type="place/structure"} stands at [[place-tvalgard|Tvalgard]], where the bundi of the kingdom stand their weeks on the wall, and it feeds and houses whichever shift is on duty. It bears her family name, has stood for two decades now as a place of warmth and outstanding hospitality in an often harsh world. She has weathered everything—poor harvests, bandit raids, the vagaries of trade wars—with an iron will and an unflinching commitment to maintaining the highest standards for her guests.
+For ten years, she served that inn faithfully, rising from scullery to head cook, until she had saved enough coin and earned enough reputation to purchase her own establishment. The [Drekanótt Inn]{.name data-type="place/structure"} stands at [[place-tvalgard|Tvalgard]], where the bundi of the kingdom stand their weeks on the wall, and it feeds and houses whichever shift is on duty. It bears her family name and has stood for two decades now as a place of warmth and good hospitality in a hard country. She has come through poor harvests, bandit raids and trade wars by force of will, without once lowering her standards for her guests.
 
 ## Psyche
 
 ### Personality
 
-Thilmselda is a woman of few wasted words and tremendous emotional depth. Her exterior is stern and demanding, particularly toward those who work for her; she holds herself and others to exacting standards born from a belief that excellence is not a luxury but a form of respect. Yet beneath this austere exterior lies warmth and a surprising philosophical depth. She has seen much in her years—love and loss, triumph and failure, the best and worst of human nature—and this perspective makes her surprisingly wise and compassionate with patrons who open their hearts to her. She speaks plainly, laughs seldom, and possesses a dark humor that surfaces when she believes herself unobserved.
+Thilmselda is a woman of few words and deep feeling. Her exterior is stern and demanding, particularly toward those who work for her; she holds herself and others to exacting standards born from a belief that excellence is not a luxury but a form of respect. Under the sternness she is warm and thoughtful. She has seen love and loss, triumph and failure, and the best and worst of people, and she is wise and kind with guests who confide in her. She speaks plainly, laughs seldom, and possesses a dark humor that surfaces when she believes herself unobserved.
 
 ### Motivation
 
-Thilmselda's primary drive is to create a space of true sanctuary in a world of uncertainty and hardship. The Drekanótt Inn is not merely a business but her legacy and her statement about what hospitality can mean. She seeks to prove that a woman of modest birth can build something enduring and respected, and through this success, to establish security for her own twilight years and to provide opportunity for those who work under her. She is also motivated by a complex loyalty to the community—she feels responsibility to her guests and her employees, even when that responsibility weighs heavily.
+Thilmselda's first aim is to keep the inn a true sanctuary in a hard and uncertain world. The Drekanótt Inn is her legacy as well as her living, and her answer to what hospitality should be. She seeks to prove that a woman of modest birth can build something enduring and respected, and through this success, to establish security for her own twilight years and to provide opportunity for those who work under her. She also feels bound to her guests and her workers, even when the obligation weighs heavily.
 
 ### Strengths
 
@@ -478,7 +478,7 @@ Herbal Knowledge
 : Years of managing both kitchen and remedies have made her skilled in herbal medicine; she has treated everything from minor wounds to stubborn illnesses.
 
 Shrewd Business Acumen
-: She understands accounting, inventory management, and the subtle arts of running a profitable establishment while maintaining ethical standards.
+: She keeps careful accounts and close track of her stores, and runs the inn at a profit without cheating anyone.
 
 Physical Strength and Endurance
 : Despite her age, she possesses considerable strength and stamina, able to work from dawn to well past dusk.
@@ -501,7 +501,7 @@ Trust Issues
 : Past betrayals have made her cautious about forming close personal bonds; she maintains emotional distance even from those closest to her.
 
 Stress-Related Ailments
-: The weight of responsibility manifests in physical tension, poor sleep, and occasional outbursts of uncharacteristic anger.
+: The weight of responsibility shows in physical tension, poor sleep, and occasional outbursts of uncharacteristic anger.
 
 ## Social
 
@@ -533,7 +533,7 @@ The Innkeepers of Targud
 : Thilmselda holds an active, respected position among them, advocating for fair trade practices and safe roads.
 
 The Brewers' Circle
-: She networks with master brewers and vintners across the region, helping to establish quality standards and fair pricing.
+: She deals with master brewers and vintners across the region and helps set standards of quality and fair prices.
 
 ## Plot Hooks
 

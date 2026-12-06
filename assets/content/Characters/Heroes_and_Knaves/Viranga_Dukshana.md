@@ -447,43 +447,43 @@ Viranga stands 6'0" tall with a medium build. He has deep brown skin, very dark 
 
 **The Burden of Inheritance**
 
-Viranga was born into the [House of Dukshana]{.name data-type="affiliation/lineage"} during a period of significant transformation in [[affiliation-suvrgrjnpd|Suvargeri]] and the other [[affiliation-janpdsvdyr|Janpodas of Vedyara]]. His father, the previous head of the holding, was a traditionalist of the old school—one who maintained the ancestral lands through methods that his father's father had employed, with little consideration for changing circumstances or innovative approaches. The boy showed early aptitude for the practical arts: he could calculate yields in his head, could diagnose crop diseases that stumped older farmers, and possessed an almost unnatural intuition for understanding the rhythms of seasons and soil. Rather than suppressing these tendencies as mere curiosities unsuitable for great houses, his mother—a woman of reforming temper from a distant kingdom—encouraged her son's intellectual pursuits, secretly commissioning tutors in agriculture, mathematics, and natural philosophy.
+Viranga was born into the [House of Dukshana]{.name data-type="affiliation/lineage"} at a time of change in [[affiliation-suvrgrjnpd|Suvargeri]] and the other [[affiliation-janpdsvdyr|Janpodas of Vedyara]]. His father, the previous head of the holding, was a traditionalist who worked the ancestral lands as his own grandfather had and saw no reason to change. The boy showed early aptitude for the practical arts: he could calculate yields in his head, could diagnose crop diseases that stumped older farmers, and had an instinct for seasons and soil. His father thought such interests unsuitable for a great house; his mother—a woman of reforming temper from a distant kingdom—encouraged them, secretly commissioning tutors in agriculture, mathematics, and natural philosophy.
 
 **The Transformation**
 
-When Viranga inherited the holding at the age of twenty-four, following his father's unexpected death from a wasting illness, he immediately set about implementing the ideas he had spent years formulating in secret. He introduced crop rotation systems based on principles of soil regeneration rather than continuous exploitation. He established fair prices for goods purchased from the farmers under his stewardship, a practice that seemed almost radical in an age where maximizing profit was considered the only sensible pursuit of the great houses. He invested in irrigation systems, grain storage facilities, and even a modest library where farmers and their children could access written knowledge about improved cultivation techniques. The initial resistance from traditional great houses gradually transformed into grudging respect as the Dukshana holding became increasingly prosperous and the lands under his control became among the most productive in the highlands.
+When Viranga inherited the holding at the age of twenty-four, following his father's unexpected death from a wasting illness, he immediately set about implementing the ideas he had spent years formulating in secret. He rotated his crops so that the soil could recover instead of being worked every year without rest. He set fair prices for what he bought from the farmers under his stewardship, which the other great houses, who buy as cheaply as they can, thought close to madness. He invested in irrigation systems, grain storage facilities, and even a modest library where farmers and their children could access written knowledge about improved cultivation techniques. The traditional great houses resisted at first; they respect him grudgingly now that the Dukshana holding prospers and his lands are among the most productive in the highlands.
 
 **The Current Balance**
 
-Now at thirty-three winters, Viranga finds himself in an unusual position: respected by the common folk and the reforming great houses for his new methods, yet viewed with suspicion by traditional powers who sense in his philosophy a challenge to their way of life. He maintains an impossible balance between idealistic conviction and pragmatic governance, constantly aware that his position grants him privilege but also imposes responsibility to those who depend upon his stewardship. He has begun to receive inquiries from other janpodas and from the kingdoms seeking to adopt his methods, placing him in the uncomfortable position of having to choose between expanding his influence and maintaining focus on his own holding. This choice will likely define the next chapter of his life.
+Now at thirty-two winters, Viranga finds himself in an unusual position: respected by the common folk and the reforming great houses for his new methods, yet viewed with suspicion by traditional powers who sense in his philosophy a challenge to their way of life. He holds to his convictions while governing practically, and does not forget that his position carries obligations to those who depend upon his stewardship. Other janpodas and the kingdoms have begun to ask him how to adopt his methods, and he must choose between spreading his influence and tending his own holding.
 
 ## Psyche
 
 ### Personality
 
-Viranga is characterized by quiet intelligence and measured deliberation. Where other great houses might immediately assert authority through declarations and displays of power, he tends to pose questions, gather information, and think through implications before committing to a course of action. This methodical approach sometimes reads as hesitation or weakness to those accustomed to more aggressive leadership styles, but his steadily mounting successes have begun to establish deliberation as a form of strength rather than timidity.
+Viranga is quietly intelligent and deliberate. Where other great houses might immediately assert authority through declarations and displays of power, he tends to pose questions, gather information, and think through implications before committing to a course of action. Lords used to louder ways take this for hesitation or weakness, but his successes are making the case for him.
 
 He possesses a warmth in his dealings with those he considers equals—which includes farmers, craftspeople, and common merchants alongside great houses—but this warmth is always tempered by formal distance. He does not view himself as above his station, but neither does he deny the reality of hierarchy and obligation. He takes his responsibilities with utmost seriousness, sometimes to the point of self-sacrifice, and expects those under his authority to do the same.
 
-One of his defining characteristics is his tendency toward idealism—a belief in the possibility of systems that benefit all parties involved rather than enriching only the powerful at others' expense. This idealism has led him to some notable successes but has also made him vulnerable to exploitation by those willing to feign alignment with his values to gain concessions. He struggles with the reality that not everyone shares his conviction that prosperity can be mutual.
+He is an idealist: he believes that a holding can be run to enrich everyone on it, not only the powerful at others' expense. This idealism has led him to some notable successes but has also made him vulnerable to exploitation by those willing to feign alignment with his values to gain concessions. He struggles with the reality that not everyone shares his conviction that prosperity can be mutual.
 
 ### Motivation
 
-Viranga is driven by a fundamental belief that leadership carries with it an inviolable obligation to the welfare of those it governs. He has rejected the assumption, so prevalent among his class, that the great houses exist for the purpose of extracting maximum benefit from their lands and peoples. Instead, he envisions a system in which the productivity of the land and the well-being of its workers rise together, creating abundance that benefits all parties involved. He seeks to prove—through practical demonstration—that enlightened self-interest and compassion for the common welfare are not contradictory goals but mutually reinforcing ones. The driving force behind his actions is the desire to leave his lands and his people more prosperous than he found them, and to demonstrate to the broader world that alternative systems are possible.
+Viranga believes that a lord owes a binding duty to the welfare of those he governs. He rejects the view, common among his class, that the great houses exist to take as much as they can from their lands and peoples. He wants the yield of the land and the welfare of its workers to rise together, and to prove by example that self-interest and compassion serve each other. Above all he wants to leave his lands and his people more prosperous than he found them, and to show the other houses that it can be done.
 
 ### Strengths
 
 Agricultural Mastery
-: Viranga possesses both theoretical knowledge and practical experience in optimizing crop production, soil management, and sustainable land stewardship. His innovations have measurably increased yields across his territories.
+: Viranga knows both the theory and the practice of growing crops and keeping soil in good heart, and his methods have raised yields across his lands.
 
 Clear-Eyed Pragmatism
-: Despite his idealistic leanings, he is capable of making difficult decisions when necessity demands, and he does not allow dreams of the perfect to prevent achievement of the good.
+: Despite his idealistic leanings, he is capable of making difficult decisions when necessity demands, and he settles for a sound result when a perfect one is out of reach.
 
 Natural Authority
-: Those under his stewardship—from lowest laborer to visiting Kulenas—consistently describe him as someone worth following, even when his decisions prove unpopular. This stems from his visible commitment to his stated principles.
+: Those under his stewardship, from the lowest laborer to visiting Kulenas, count him worth following, even when his decisions are unpopular, because they can see that he keeps to his principles.
 
 Mathematical Intellect
-: His mathematical mind allows him to see patterns and predict outcomes in economic and political matters, making him a shrewd administrator and negotiator.
+: His head for figures lets him foresee how a price or a quarrel will run, and makes him a shrewd administrator and negotiator.
 
 ### Weaknesses
 
@@ -510,12 +510,12 @@ The cultivators of the valleys
 : A wealthy trader from the coast who has recognized the potential profit in the improved agricultural products emerging from Dukshana lands and has become a reliable buyer of the finest harvest.
 
 Reforming sabhras and courts
-: Forward-thinking members of neighboring janpodas' sabhras, and a few rulers of the kingdoms beyond them, who see in Viranga a model for enlightened governance and consult him on matters of economic development.
+: Members of neighboring janpodas' sabhras, and a few rulers of the kingdoms beyond them, who want to follow his example and consult him on matters of trade and harvest.
 
 ### Enemies
 
 Kulena [Sharvadara of the Eastern Reaches]{.name data-type="being/npc"}
-: A powerful and conservative Kulena whose traditional extraction-based methods have become less profitable since surrounding farmers began following Dukshana's example. He views Viranga as a threat to his whole way of life.
+: A powerful and conservative Kulena whose old way of squeezing his lands has become less profitable since surrounding farmers began following Dukshana's example. He views Viranga as a threat to his whole way of life.
 
 The grain-buyers at the bridge
 : Traditional trading houses at [[place-kanakasetu|Kanakasetu]], whose monopolistic practices depended upon controlling access to goods. Dukshana's fair pricing and direct merchant relationships undercut their profit margins and have made him a target for various schemes to discredit or destabilize him.
@@ -534,16 +534,16 @@ The landholding houses
 ## Plot Hooks
 
 Grain Reserves in a Drought
-: A severe drought strikes the region, threatening catastrophic crop failure not only for the Dukshana holding but for all surrounding territories. While other Kulenas scramble to hoard supplies and raise prices, Viranga's accumulated grain reserves allow him to support both his own people and neighboring settlements. However, a rival Kulena interprets this generosity as weakness and political maneuvering, seeing an opportunity to consolidate power. The adventurers become embroiled in a complex situation where humanitarian action creates dangerous political vulnerabilities, and they must find ways to maintain Viranga's ability to help while protecting him from those who would exploit his compassion.
+: A severe drought strikes the region, threatening catastrophic crop failure not only for the Dukshana holding but for all surrounding territories. While other Kulenas scramble to hoard supplies and raise prices, Viranga's accumulated grain reserves allow him to support both his own people and neighboring settlements. However, a rival Kulena interprets this generosity as weakness and political maneuvering, seeing an opportunity to consolidate power. The party is asked to keep the grain moving to the neighboring settlements and to keep the rival from turning Viranga's generosity against him.
 
 A Cover for Theft in His Name
-: As word of Dukshana's successful methods spreads, other great houses request that Viranga send advisors or establish similar systems on their lands. He accepts several such requests, attempting to expand his philosophy's reach. However, adventurers discover that one such "implementation" is actually a cover for theft, espionage, or sabotage. They must determine whether this is merely the misdeeds of corrupt individuals or whether someone is systematically using Viranga's good reputation as a cover for larger conspiracies. The resolution requires them to protect Viranga's name while addressing criminal activity.
+: As word of Dukshana's successful methods spreads, other great houses request that Viranga send advisors or establish similar systems on their lands. He accepts several such requests, attempting to expand his philosophy's reach. However, adventurers discover that one such "implementation" is actually a cover for theft, espionage, or sabotage. Either corrupt individuals are using the work for their own ends, or someone is systematically using Viranga's good reputation to cover something larger, and the party must find out which while protecting his name.
 
 A Perfect Harvest That Sickens
 : A seemingly perfect harvest year arrives, with yields significantly exceeding predictions. However, as grain is distributed, consumers begin experiencing subtle illnesses. Investigation reveals that the grain carries a contamination—either accidental or deliberate—that causes slow sickness. Viranga is devastated and concerned for the welfare of those he has served, but others question whether he has become careless or whether this is an act of sabotage. The party must trace the contamination source while Viranga's reputation hangs in the balance.
 
 An Appeal From a Distant Territory
-: Viranga is approached by a group claiming to represent an oppressed people in a distant territory, requesting his help to establish similar agricultural and economic systems in their homeland. However, investigation reveals that the group may not be legitimate representatives and that accepting their request could embroil him in a regional conflict or civil war. Viranga's desire to spread his humanitarian vision must be balanced against the consequences of becoming involved in matters of violence and political upheaval.
+: Viranga is approached by a group claiming to represent an oppressed people in a distant territory, requesting his help to establish similar agricultural and economic systems in their homeland. However, investigation reveals that the group may not be legitimate representatives and that accepting their request could embroil him in a regional conflict or civil war, while refusing turns away people who may truly need him.
 
 A Run of Misfortunes on the Holding
 : A series of escalating incidents undermines the success of the Dukshana holding—irrigation systems fail, stored grain spoils, livestock sicken, and key advisors suffer accidents. Each incident is individually explicable as misfortune, but the pattern suggests deliberate sabotage. Viranga struggles to maintain his commitment to fair dealing and peaceful resolution while his entire life's work is systematically destroyed. The party must uncover who is perpetrating the destruction and why, all while helping Viranga decide whether justice requires abandoning his philosophical commitment to non-violence.
