@@ -5353,7 +5353,7 @@ sohl:
 
 Varokhi is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Varokhi, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-Varokhi is the tongue of the tribal peoples of the [[place-vrystwald|Vristwald]] forests and portions of western [[place-eilwith|Eilwìth]], spoken by the fierce and fiercely independent [[lore-varokhiclt|Varokhi]] clans. A language with no written form, preserved entirely through oral tradition, Varokhi stands as a testament to the power of spoken word and memory among peoples who reject the written traditions of settled kingdoms.
+Varokhi is the tongue of the tribal peoples of the [[place-vrystwald|Vristwald]] forests and portions of western [[place-eilwith|Eilwìth]], spoken by the fierce and fiercely independent [[lore-varokhiclt|Varokhi]] clans. Varokhi has no written form; it lives entirely in oral tradition, among peoples who reject the written traditions of settled kingdoms.
 
 ## Overview
 

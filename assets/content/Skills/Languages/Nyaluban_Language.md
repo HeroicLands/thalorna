@@ -6944,7 +6944,7 @@ Nyáluban is a tongue of the Nyáluban (isolate) family. Fluency measures the so
 
 Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. This linguistic orientation reflects a cultural emphasis on the spoken word, memory, and communal participation in the creation and preservation of knowledge.
 
-The language is remarkable for its sophisticated system of drum and tone communication, which permits long-distance transmission of complex messages across the savanna and through forested regions. This feature, combined with its tonal phonology and rich metaphorical vocabulary, gives Nyáluban a distinctive character among the world's languages.
+Nyáluban can be drummed as well as spoken: its drum and tone signals carry complex messages over long distances across the savanna and through forested regions. The drum speech, the tonal phonology and a rich metaphorical vocabulary together set Nyáluban apart among the world's languages.
 
 ## How Nyáluban sounds
 
@@ -7274,7 +7274,7 @@ In the last 500 years, intensifying contact with neighboring peoples (particular
 
 ### Modern Dialect Variation
 
-Contemporary Nyáluban shows some dialectal variation, though the oral tradition and cultural emphasis on standardized forms has maintained remarkable coherence across dispersed communities:
+Contemporary Nyáluban shows some dialectal variation, though the oral tradition and the weight its speakers give to standard forms keep it coherent across dispersed communities:
 
 Urban Dialects
 : In larger settlements with more intensive contact, some tone merging and simplification has occurred; loanword frequencies are higher

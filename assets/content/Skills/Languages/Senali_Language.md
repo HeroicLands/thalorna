@@ -8505,7 +8505,7 @@ Every Senali word on these pages is a romanization, written in the romanization 
 
 ## Historical Development
 
-Senali is the **eldest language on Thalorna**, older than even [[skill-kalihrlng|Kalihari Language]] or [[skill-kiichek|Kì'ì'chek Language]]. It has changed remarkably little in structure over millennia, though vocabulary has evolved with Senali experience and philosophy.
+Senali is the **eldest language on Thalorna**, older than even [[skill-kalihrlng|Kalihari Language]] or [[skill-kiichek|Kì'ì'chek Language]]. Its structure has changed little over millennia, though vocabulary has evolved with Senali experience and philosophy.
 
 Scholars identify layers in Senali historical development:
 
