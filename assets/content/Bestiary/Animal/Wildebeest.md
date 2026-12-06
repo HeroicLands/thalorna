@@ -274,11 +274,11 @@ The nomadic hunter-tribes of the savanna time their own movements to the herds' 
 
 ## Combat Strategy
 
-A wildebeest does not seek combat and will flee from any predator it detects. The survival strategy is entirely collective: run with the herd, stay in the center, and trust that the sheer number of animals around you makes the odds of being the individual selected by a predator statistically tolerable. Wildebeest that are isolated from the herd — by injury, confusion, or deliberate separation by a hunting predator — panic and attempt to rejoin the nearest group at any cost, running directly toward other wildebeest with a single-mindedness that ignores terrain, obstacles, and occasionally cliffs.
+A wildebeest does not seek combat and will flee from any predator it detects. The survival strategy is entirely collective: run with the herd, stay in the center, and trust to numbers: among so many animals, the chance that a predator picks any one of them is small. Wildebeest that are isolated from the herd — by injury, confusion, or deliberate separation by a hunting predator — panic and attempt to rejoin the nearest group at any cost, running directly toward other wildebeest with a single-mindedness that ignores terrain, obstacles, and occasionally cliffs.
 
 A cornered wildebeest, or one defending a calf, will stand and fight with its horns — lowering the heavy head and sweeping sideways, using the curved horns to hook and slash. The attack is more dangerous than it appears: the horns are heavy and the neck muscles are powerful, and a wildebeest's horn sweep can gut a hunting dog or break a hyena's jaw. Bulls in rut also spar with each other, dropping to their knees and pushing head-to-head in shoving contests that test strength but rarely cause serious injury.
 
-The most dangerous aspect of wildebeest is not the individual but the herd in motion. A stampeding herd of wildebeest is a wall of bodies weighing thousands of tons collectively, and anything in its path — human, horse, camp, or small structure — is simply crushed. Stampedes are triggered by predator attacks, sudden noise, and sometimes by nothing apparent, and the blind momentum of the running herd carries it over cliffs, into rivers, and through terrain where the front ranks die and the rear ranks trample over them. River crossings are stampedes compressed into bottlenecks, and the drowning toll is as much from the crush of bodies as from the water itself.
+The danger of the wildebeest is the herd in motion. A stampeding herd of wildebeest is a wall of bodies weighing thousands of tons collectively, and anything in its path — human, horse, camp, or small structure — is simply crushed. Stampedes are triggered by predator attacks, sudden noise, and sometimes by nothing apparent, and the blind momentum of the running herd carries it over cliffs, into rivers, and through terrain where the front ranks die and the rear ranks trample over them. River crossings are stampedes compressed into bottlenecks, and the drowning toll is as much from the crush of bodies as from the water itself.
 
 ## Attack Methods
 
@@ -288,25 +288,25 @@ A defensive attack used when cornered or defending young. The wildebeest lowers 
 
 ### Herd Stampede
 
-Not an intentional attack but the most lethal phenomenon associated with wildebeest. When the herd panics, the stampede that results is an unstoppable force: thousands of animals running flat-out in the same direction, each one following the animal ahead of it, with no individual capable of stopping or turning against the flow. Anything in the path of a wildebeest stampede — including other wildebeest — is trampled. The force is equivalent to a flash flood of flesh and bone, and escape requires getting to the side of the flow, never to the front.
+The herd does not intend it, but nothing about the wildebeest kills more. When the herd panics, the stampede that follows cannot be stopped: thousands of animals running flat-out in the same direction, each one following the animal ahead of it, with no individual capable of stopping or turning against the flow. Anything in the path of a wildebeest stampede — including other wildebeest — is trampled. It comes on like a flash flood of flesh and bone, and escape requires getting to the side of the flow, never to the front.
 
 ## Special Abilities
 
 ### Migration Instinct
 
-The wildebeest possesses an innate navigational ability that allows herds to follow the rains across hundreds of miles of featureless savanna with great accuracy. They detect distant rainfall through senses that may include smell (the scent of rain on dry earth carries for miles), hearing (distant thunder), or some form of atmospheric pressure sensitivity. This instinct is not learned — calves born in captivity and released onto the savanna will orient toward distant rain without instruction. For the nomadic peoples who follow the herds, the wildebeest's direction of travel is a more reliable weather forecast than any human method.
+Wildebeest herds follow the rains across hundreds of miles of featureless savanna, and they find them accurately. How they sense distant rain is not known: perhaps by smell, since the scent of rain on dry earth carries for miles, perhaps by distant thunder, perhaps by some feel for the coming weather. No calf is taught it; a calf raised by people and turned loose on the savanna turns toward distant rain by itself. The nomadic peoples who follow the herds read the way the herd is moving as a surer sign of rain than any weather-lore of their own.
 
 ### Synchronized Calving
 
-Wildebeest females give birth in a synchronized burst, with the majority of the year's calves born within a two-to-three-week window. This strategy overwhelms predators: even if lions, hyenas, and painted dogs hunt continuously during the calving season, they cannot consume more than a tiny fraction of the calves produced. The surviving calves are on their feet and running within minutes of birth — the fastest development of any large ungulate — and within days they are capable of keeping pace with the herd. This synchronized survival strategy is the wildebeest's answer to the predation pressure that accompanies them at every stage of their lives.
+Wildebeest females give birth in a synchronized burst, with the majority of the year's calves born within a two-to-three-week window. Calving all at once overwhelms predators: even if lions, hyenas, and painted dogs hunt continuously during the calving season, they cannot consume more than a tiny fraction of the calves produced. The surviving calves are on their feet and running within minutes of birth — the fastest development of any large ungulate — and within days they are capable of keeping pace with the herd.
 
 ### Herd Dilution
 
-The wildebeest's primary survival mechanism. In a herd of fifty thousand, the probability that any individual wildebeest is the one selected by a predator is vanishingly small. This statistical protection is the reason wildebeest form such enormous aggregations — the larger the herd, the safer each individual. The strategy works at the population level even though it fails for the individuals that are taken, and the wildebeest's entire biology is oriented toward herd membership: they are calmer in groups, more alert in groups, and physiologically stressed when isolated.
+Numbers are the wildebeest's chief defense. In a herd of fifty thousand, the chance that a predator picks any one wildebeest is tiny, and the larger the herd, the safer each animal in it. The herd survives even though the animals taken do not. Everything about a wildebeest draws it to the herd: it is calmer and more alert among others, and it suffers when it is alone.
 
 ### Grassland Shaper
 
-The wildebeest migration is not merely an animal event but a geological and ecological force. The herds' grazing maintains the savanna's grassland character by preventing woody vegetation from establishing. Their dung fertilizes millions of acres annually, and the nutrients deposited at river crossings (from the thousands of carcasses that accumulate each year) create localized zones of extraordinary fertility. The trails worn by the migration route persist between years, creating pathways that other animals and humans follow. The wildebeest does not merely inhabit the savanna — it creates and maintains it.
+The migration shapes the land it crosses. The herds' grazing keeps the savanna open grass, since no tree seedling survives it. Their dung fattens millions of acres each year, and the thousands of carcasses left at the river crossings make the ground there unusually rich. The trails worn by the migration last from year to year, and other animals and people follow them. The savanna is grassland because the wildebeest keep it so.
 
 ## Attributes
 

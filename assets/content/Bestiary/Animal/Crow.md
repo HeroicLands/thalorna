@@ -269,33 +269,33 @@ Individual crows rarely engage in direct combat with humans or large animals. Wh
 
 ### Pecking Attack
 
-A single peck from a crow's beak causes minor trauma but can target sensitive areas: eyes, face, ears, or hands. Multiple pecks accumulate damage and cause progressive pain and distraction. Crows often target the eyes, attempting to blind or at least discomfort the target.
+A single peck from a crow's beak does little harm, but it lands where it hurts: the eyes, face, ears, or hands. Peck after peck adds up, and the pain and distraction mount. Crows often target the eyes, attempting to blind or at least discomfort the target.
 
 ### Dive-bombing
 
-Using aerial superiority, a crow will dive at a target from above, attempting to strike the head, face, or back. The momentum of the dive adds force to the impact. Repeated dives can daze or confuse targets.
+A crow dives at a target from above, attempting to strike the head, face, or back. The momentum of the dive adds force to the impact. Repeated dives can daze or confuse targets.
 
 ### Coordinated Group Harassment
 
-When multiple crows coordinate, they create sustained harassment through simultaneous attacks from multiple angles. The target cannot defend against all attacks simultaneously, ensuring that some pecks land while others are blocked.
+Several crows working together come at a target from every side at once and keep it up. The target can fend off some of them but never all, so some pecks always land.
 
 ## Special Abilities
 
 ### Intelligence and Problem-solving
 
-Crows are problem-solvers capable of understanding cause and effect, spatial relationships, and even basic tool use. This intelligence allows them to exploit weaknesses in defenses, identify vulnerable targets, and adapt tactics in real-time. A crow or group of crows may engage in deception: creating distraction to allow steal attempts, or driving prey toward obstacles.
+Crows are problem-solvers capable of understanding cause and effect, spatial relationships, and even basic tool use. This intelligence allows them to exploit weaknesses in defenses, identify vulnerable targets, and change tactics in the middle of a fight. A crow or a group of crows may deceive: one makes a distraction while another steals, or the flock drives prey against an obstacle.
 
 ### Aerial Superiority and Maneuverability
 
-Crows are skilled fliers with superior maneuverability to most other birds. They can hover, turn sharply, and navigate complex terrain from the air. This aerial advantage makes them difficult to target and allows them to attack from positions that ground-based opponents cannot defend against effectively.
+Crows are skilled fliers with superior maneuverability to most other birds. They can hover, turn sharply, and thread through branches and between roofs. This aerial advantage makes them difficult to target and allows them to attack from positions that ground-based opponents cannot defend against effectively.
 
 ### Complex Communication and Coordination
 
-Crows communicate through a sophisticated system of vocalizations and body language. Flocks demonstrate collective behavior, including coordinated attacks, shared defense, and problem-solving. Information about dangerous humans, food sources, and threats is transmitted through populations—a crow that has learned a human is dangerous will communicate that information to other crows, and that information may spread far beyond the original encounter.
+Crows talk to one another with many different calls and with the set of the body and wings. Flocks demonstrate collective behavior, including coordinated attacks, shared defense, and problem-solving. Information about dangerous humans, food sources, and threats is transmitted through populations—a crow that has learned a human is dangerous will communicate that information to other crows, and that information may spread far beyond the original encounter.
 
 ### Persistence and Grudge-holding
 
-Crows have been documented holding grudges against individual humans for years, and corvids are known to recognize faces and communicate about dangerous individuals. A crow that has been harmed by a particular human may actively harass that human in future encounters, and may communicate that information to other crows, leading to group harassment from birds the human has never directly encountered.
+Crows hold grudges against particular people for years, recognize faces, and tell one another which people are dangerous. A crow that has been harmed by a particular human may actively harass that human in future encounters, and may communicate that information to other crows, leading to group harassment from birds the human has never directly encountered.
 
 ## Attributes
 

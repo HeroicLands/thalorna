@@ -436,43 +436,43 @@ Monkeys are sacred in the south, and the temples feed their troops and forbid an
 
 ## Combat Strategy
 
-A single macaque confronted by a human will generally retreat — not out of fear but out of pragmatic assessment. A troop of macaques confronted by a single human will not retreat. Macaque aggression follows the mathematics of numbers: a macaque that is outnumbered is submissive; a macaque with allies is bold; a macaque in a large troop on home territory is capable of real violence.
+A single macaque confronted by a human will generally retreat, because it is alone. A troop of macaques confronted by a single human will not retreat. Macaque aggression follows numbers: a macaque that is outnumbered is submissive; a macaque with allies is bold; a macaque in a large troop on home territory is capable of real violence.
 
 Aggressive encounters with humans follow a predictable escalation. The macaque begins with a threat display: staring, brow-lowering, ground-slapping, and the open-mouthed yawn that shows the canines. If the human does not back down, the macaque may charge — a short, explosive rush accompanied by screaming that is designed to panic rather than injure. If the human still does not retreat, the macaque (especially if supported by troop-mates) will attack with real intent: lunging, biting, and scratching with a frenetic speed that makes defense difficult.
 
-Macaque attacks on humans are rarely life-threatening but are always unpleasant. The bites are deep puncture wounds from the canines, the scratches are long and ragged from the nails, and both are prone to infection. A troop of macaques mobbing a single human — biting, scratching, pulling hair, screaming — is a psychologically overwhelming experience even if the physical injuries are individually minor. The cumulative effect of a dozen simultaneous attacks from creatures that can climb onto your back, shoulders, and head is panic, which is exactly the macaques' intent.
+Macaque attacks on humans are rarely life-threatening but are always unpleasant. The bites are deep puncture wounds from the canines, the scratches are long and ragged from the nails, and both are prone to infection. A troop of macaques mobbing a single human — biting, scratching, pulling hair, screaming — overwhelms the victim even when no single wound is serious. With a dozen animals at once climbing onto the victim's back, shoulders, and head, the victim panics, which is what the troop wants.
 
 ## Attack Methods
 
 ### Canine Bite
 
-The macaque lunges and bites with its prominent canines, targeting hands, forearms, faces, and any exposed skin. The canines are sharp enough to puncture through to the bone in thin-fleshed areas like the hand, and the bite is delivered with a snapping speed that makes it difficult to block. Male macaques in particular can inflict wounds that require medical attention.
+The macaque lunges and bites with its prominent canines, targeting hands, forearms, faces, and any exposed skin. The canines are sharp enough to puncture through to the bone in thin-fleshed areas like the hand, and the bite is delivered with a snapping speed that makes it difficult to block. Male macaques in particular can inflict wounds that need a healer.
 
 ### Mob Attack
 
-Multiple macaques attack simultaneously from different positions — ground level, walls, tree branches, rooftops — leaping onto the target, biting, scratching, and pulling. The combined weight of several macaques hanging from a human's body is substantial, and the disorientation of being attacked from multiple angles by shrieking primates with human-like hands is deeply unsettling. The goal is to overwhelm through numbers and psychological shock rather than through individual damage.
+Multiple macaques attack simultaneously from different positions — ground level, walls, tree branches, rooftops — leaping onto the target, biting, scratching, and pulling. The combined weight of several macaques hanging from a human's body is substantial, and being seized from every side by shrieking animals with hands like a person's is terrifying. The troop wins by numbers and fear; no single bite does the work.
 
 ### Theft-and-Flee
 
-Not technically a combat attack, but the macaque's most practiced skill. The monkey darts in, seizes an item — from a hand, a belt, a pocket, a table — and bolts, accelerating to full speed instantly and heading for the nearest vertical surface where it knows humans cannot follow. The theft is executed with a dexterity and timing that professional pickpockets would envy.
+Not technically a combat attack, but the macaque's most practiced skill. The monkey darts in, seizes an item — from a hand, a belt, a pocket, a table — and bolts, accelerating to full speed instantly and heading for the nearest vertical surface where it knows humans cannot follow. The theft has the dexterity and timing of a practiced pickpocket.
 
 ## Special Abilities
 
 ### Urban Intelligence
 
-Macaques are among the most intelligent animals in the south, capable of observational learning, tool use, problem-solving, and social manipulation. They learn the routines of human settlements, they remember productive theft locations across seasons, and they teach their offspring through demonstration. A troop of macaques that has lived near humans for several generations has accumulated a body of cultural knowledge about human behavior, human containers, human food storage, and human vulnerabilities that makes them extraordinarily effective exploiters of the human environment.
+Macaques are among the cleverest animals in the south. They learn by watching, use tools, solve problems, and play one another off. They learn the routines of a town, remember from season to season where theft pays, and teach their young by showing them. A troop that has lived near people for several generations knows how people behave, how their bags, jars and granaries close, where they keep their food, and where they are careless, and it robs them with great skill.
 
 ### Four-Limbed Climbing
 
-Macaques are supreme climbers, capable of ascending walls, trees, buildings, and any surface that offers holds for their grasping hands and feet. They move through urban environments three-dimensionally — running along walls, leaping between rooftops, ascending and descending vertical surfaces — at speeds that ground-bound humans cannot match. This climbing ability gives them access to escape routes, attack positions, and theft opportunities that are inaccessible to their human targets.
+Macaques are supreme climbers, capable of ascending walls, trees, buildings, and any surface that offers holds for their grasping hands and feet. In a town they run along walls, leap between rooftops, and go up and down sheer faces faster than anyone on the ground can follow. Climbing gives them escape routes, places to attack from, and things to steal that their victims cannot reach.
 
 ### Troop Memory
 
-A macaque troop maintains a collective memory of individual humans. A person who feeds the troop will be recognized, approached, and solicited — potentially forever. A person who has attacked a troop member will be recognized, avoided, and potentially targeted for group aggression. This facial recognition extends to people wearing different clothes, carrying different equipment, or approaching from different directions. The troop knows who you are, and it remembers what you did.
+A macaque troop remembers individual people. A person who feeds the troop will be recognized, approached, and begged from for years. A person who has attacked a troop member will be recognized, avoided, and potentially targeted for group aggression. The troop knows a face in different clothes, with different gear, or coming from a different direction, and it does not forget what that person did.
 
 ### Sacred Nuisance
 
-Like the peacock, macaques benefit from religious protection in southern settlements. Harming a temple monkey carries social and legal consequences, and communities that have lived with macaque troops for generations have developed elaborate accommodations — designated feeding areas, monkey-proofed storage, accepted loss ratios for market goods — that reflect the reality that the monkeys are simultaneously sacred, protected, and a constant, inescapable headache. For adventurers unfamiliar with southern customs, the discovery that the monkey that just stole their coin purse cannot be legally retaliated against is a formative cultural experience.
+Like the peacock, the macaque is protected by religion in southern settlements. Harming a temple monkey carries social and legal consequences. Towns that have lived with troops for generations have made their arrangements: places where the troops are fed, storage the monkeys cannot open, and a share of the market's goods that every stall-holder expects to lose. The monkeys are sacred, protected, and a constant nuisance. A traveler who does not know southern custom learns quickly that the monkey that just stole his coin purse is one he may not lawfully strike.
 
 ## Attributes
 

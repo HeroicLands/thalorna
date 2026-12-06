@@ -265,31 +265,31 @@ The temples keep peacocks and feed them, and nobody strikes a bird in a sacred p
 
 Peafowl are not combatants and will flee from any real threat. A cornered male will face the threat and spread the train in a defensive display — the sudden explosion of color and the array of eye patterns may startle predators and buy the bird time to escape. Males will also fight each other during the breeding season, using their leg spurs — short, sharp keratinous spikes on the back of the lower leg — to slash at rivals in brief, violent confrontations. These fights are rarely fatal but can draw blood and occasionally blind an eye.
 
-Against humans, peafowl are a hazard only in the sense that they will eat your food, defecate on your equipment, and wake you at dawn with screaming. The primary "combat" interaction between adventurers and peafowl is the social combat of trying to eat, sell, or remove a sacred bird in a southern settlement without being arrested or mobbed by an outraged community.
+To people, peafowl are a nuisance: they steal a traveler's food, foul his gear, and scream a camp awake at dawn. The real danger lies in the bird's sacred standing. A traveler who kills, eats, sells, or carries off a peacock in a southern settlement risks arrest, or an outraged crowd.
 
 ## Attack Methods
 
 ### Spur Slash
 
-A defensive attack used primarily in male-on-male combat. The bird jumps and kicks, driving the sharp leg spurs at the opponent's head and body. The spurs are hard and pointed enough to cut skin and draw blood, and a well-placed strike can blind an eye. Against humans, this attack is more startling than dangerous, but a rooster-sized bird launching itself at your face with sharp implements is not a pleasant experience regardless of the damage potential.
+A defensive attack used primarily in male-on-male combat. The bird jumps and kicks, driving the sharp leg spurs at the opponent's head and body. The spurs are hard and pointed enough to cut skin and draw blood, and a well-placed strike can blind an eye. Against people it startles more than it harms, though the bird, the size of a rooster, flies at the face spurs first.
 
 ## Special Abilities
 
 ### Iridescent Display
 
-The peacock's train display is the most visually spectacular natural phenomenon in the southern animal kingdom. The structural coloration — produced by light refraction rather than pigment — means the feathers shift color depending on the viewing angle, creating a shimmering, rippling effect that is difficult to look away from. Whether this display has any supernatural component (as some southern theologians claim) or is simply the most effective product of sexual selection in nature, it is beautiful enough to stop conversations, halt work, and cause hardened travelers to stand and stare.
+No animal of the south makes a display to match the peacock's train. Its color lies in the build of the feather, not in any dye, so the feathers shift color as the viewer moves, and the whole fan shimmers and ripples until it is hard to look away. Some southern theologians claim the display holds something of the divine. Whether or not it does, it is beautiful enough to stop conversations, halt work, and make hardened travelers stand and stare.
 
 ### Dawn Alarm
 
-The peacock's screaming call — given reliably at first light — functions as an alarm that is impossible to sleep through and audible at considerable distance. Southern settlements treat peafowl as a natural alarm system, and the birds' alarm calls at unusual hours (triggered by the approach of predators, strangers, or snakes) provide a warning that the community has learned to take seriously. A temple or village with resident peafowl has a perimeter alert system that no human sentry can match for reliability.
+The peacock screams at first light without fail, loud enough that no one sleeps through it and carrying a long way. Southern settlements keep peafowl as watchmen: a scream at an odd hour, at a predator, a stranger, or a snake, is a warning the village heeds. A temple or village with its own peafowl has a watch more reliable than any human sentry.
 
 ### Snake Detector
 
-Peafowl are aggressive hunters of snakes, including venomous species. They detect snakes through keen eyesight and respond with focused pecking attacks that target the snake's head. Their quick reflexes and hard beak allow them to kill cobras and vipers with relative impunity, and settlements that maintain peafowl populations report significantly lower rates of snakebite. This practical function — combined with their sacred status — makes peafowl useful residents despite their considerable nuisance value.
+Peafowl are aggressive hunters of snakes, including venomous species. They spot a snake by sight and strike at its head with quick, hard pecks, and they kill cobras and vipers at little risk to themselves. Settlements that keep peafowl suffer far fewer snakebites. That, as much as the birds' sacred standing, is why people put up with them.
 
 ### Sacred Immunity
 
-In most southern jurisdictions, peafowl are legally and religiously protected. Harming, killing, or removing a peacock from a temple complex is a punishable offense, and communities near wild peafowl populations enforce informal protections with equal vigor. This sacred status means that peafowl exist in a state of total confidence around humans, which makes them simultaneously endearing and infuriating. For adventurers, the practical consequence is that any violent interaction with a peacock — even an accidental one — risks serious social and legal consequences.
+In most southern jurisdictions, peafowl are legally and religiously protected. Harming, killing, or removing a peacock from a temple complex is a punishable offense, and villages near wild flocks protect them by custom just as firmly. Peafowl fear no one, and walk among people as they please. Any violence to a peacock, even by accident, risks a court and an angry crowd.
 
 ## Attributes
 
