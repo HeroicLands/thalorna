@@ -114,7 +114,7 @@ The Captain of the River-Pilots
 : the senior officer of the Vuthráka-based maritime guild; currently a woman named [Sarena Velthrik]{.name data-type="being/npc"}, the first woman to hold the captaincy in three generations; her election was contested and her tenure remains politically delicate.
 
 The Grand Master of the Royal Goldworkers
-: head of the most prestigious of the chartered trades; the current holder, [Auronak Beslin]{.name data-type="being/npc"}, is an old man whose retirement is anticipated within the decade and whose succession is being quietly maneuvered over by several rival families.
+: head of the most prestigious of the chartered trades; the current holder, [Auronak Beslin]{.name data-type="being/npc"}, is an old man, now dying, whose succession several rival families are quietly maneuvering over.
 
 ## Relations
 
