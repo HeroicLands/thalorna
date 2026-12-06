@@ -14,7 +14,7 @@ Nocturnal and opportunistic, catfish are bottom-dwellers that take advantage of 
 
 ## Human Personality
 
-The Catfish person works out of sight and takes the openings others pass by. Such people are most productive in places nobody is looking at.
+The Catfish person works out of sight and takes the openings others pass by. They get the most done where nobody is looking.
 
 Physical
 : Smooth skin with a slight sheen; sinuous movements.

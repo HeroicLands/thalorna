@@ -14,7 +14,7 @@ Gregarious and adaptable, ducks are social birds that thrive in diverse environm
 
 ## Human Personality
 
-Ducks do well among many kinds of people and form strong social ties. A Duck person adapts to new circumstances and likes belonging to a community.
+A Duck person does well among many kinds of people and forms strong social ties, adapts to new circumstances, and likes belonging to a community.
 
 Physical
 : Agile, adept at both land and water movement; webbed feet.

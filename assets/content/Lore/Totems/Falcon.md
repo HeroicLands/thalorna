@@ -10,11 +10,11 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-falcontotem|Falcon]]{float=top-left size=medium}
 
-Precise and relentless, falcons are master hunters that dive at incredible speeds to capture prey, showing unparalleled focus and determination.
+Precise and relentless, falcons hunt by diving on their prey at great speed, with fierce focus and determination.
 
 ## Human Personality
 
-A Falcon person dives into a task with complete focus and precision. Concentration is what lets such a person see objectives through.
+A Falcon person dives into a task with complete focus and precision, and that concentration carries them through to the objective.
 
 Physical
 : Streamlined, athletic build; intense, unwavering gaze.

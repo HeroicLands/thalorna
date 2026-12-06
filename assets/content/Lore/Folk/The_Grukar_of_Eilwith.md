@@ -8,8 +8,8 @@ tags: []
 data: {packFolder: eilwith}
 ---
 
-**The Grukar of Eilwìth** are the [[lore-grukarfolk|Grukar Folk]] established on [[place-eilwith|Eilwìth]], and have been for the better part of **seven
-hundred years**. They are not an invasion, a recent misfortune or anybody's crisis. They are a permanent
+**The Grukar of Eilwìth** are the [[lore-grukarfolk|Grukar Folk]] established on [[place-eilwith|Eilwìth]], and have been for the better part of seven
+hundred years. They are a permanent
 condition of the island, in the way rats are a permanent condition of a granary, and the comparison is
 the one Eilwìthans themselves use. They are also one of its great pestilences: nests in the
 forests and mountains of every range, each raiding every farm, steading and herd it can reach.
@@ -25,8 +25,8 @@ of vessels crossing between the northern lands and this coast, in numbers too sm
 have noticed or cared. The landing is told in [[lore-grukarcomes|the Grukar Come to Eilwìth]].
 
 That was long before the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], long before Eilwìth's present realms, and
-long before anybody kept the sort of record that would settle it. The island has argued about the
-question for centuries and has never resolved it.
+long before anybody kept the sort of record that would settle how they came. The island has argued
+over it for centuries and has never resolved it.
 
 ## Where They Are {#where-they-are}
 
@@ -41,15 +41,16 @@ from the trees. Many nests are in caves, and several are in places the [[lore-fl
 and left: the quarries and hunting halls the Deep Folk worked under [[lore-jointcrown|the Joint Crown]]
 and abandoned when they went back inside the mountain after the Great War.
 
-They hold no territory a realm would recognize and have no single head. There are tribes, each around
-its own Ahk, and they grow and split and send fragments outward in every direction—which is precisely
-why seven centuries of killing them has not reduced their number. **Every generation of Eilwìthans has
-believed the problem was worse than it used to be, and every generation has been wrong; it is exactly
-what it has always been.** They are endemic, and they cannot be eradicated.
+They hold no territory a realm would recognize and have no single head. Each nest is a tribe around
+its own Ahk: one spawner and everything it has laid. The tribes grow and split and send fragments
+outward in every direction, so seven centuries of killing them has not reduced their number. Every
+generation of Eilwìthans has believed the problem was worse than it used to be, and every generation
+has been wrong; it is exactly what it has always been. The Grukar are endemic to the island, and they
+cannot be eradicated.
 
-Each nest is a tribe: one spawner and everything it has laid. The nest is the unit that matters, and each
-one below is given by its ground, what it covets or guards, its enemy, and the trouble it is in now. The
-nests lie in four ranges, with a few beyond them in the northern fells.
+The nest is the unit that matters, and each one below is given by its ground, what it covets or guards,
+its enemy, and the trouble it is in now. The nests lie in four ranges, with a few beyond them in the
+northern fells.
 
 ### The Central Highlands
 
@@ -199,29 +200,29 @@ The names favor short, hard elements of the island's common speech, in its own s
 
 ## The War Without End
 
-**The Grukar are at war with everyone on Eilwìth.** No people, realm or tribe has a peace with any nest,
+The Grukar are at war with everyone on Eilwìth. No people, realm or tribe has a peace with any nest,
 because a nest cannot make one and nobody can make one with it.
 
 **The tribal peoples** carry the weight of it, and always have.
 
 The Grukar are in the empty country, and the empty country is where the island's tribes live. The forest
-communities of the interior and the eastern and southern woods have been fighting them **without pause
-for more than five hundred years**—not a war with campaigns and treaties but a condition of existence,
-fought in every generation, by everybody, forever.
+communities of the interior and the eastern and southern woods have been fighting them without pause
+for more than five hundred years. Their war has no campaigns and no treaties: it is a condition of
+existence, fought in every generation, by everybody.
 
-This is most of what the lowlands are looking at when they call these people barbarians. A society
+That war is most of what the lowlands see when they call these people barbarians. A society
 organized around an enemy that cannot be finished does not look like a society organized around
-farming and inheritance, and it never will.
+farming and inheritance.
 
 The **civilized realms** deal with them too, constantly and at the edges: the frontier steadings of [[place-wyndmarch|the Wiindmarch]], the upland farms of [[place-nordfells|the Nordfells]] and [[place-cntrlhghlnds|the Central Highlands]], the forest margins
-of every realm whose land runs into trees. It is endemic rather than dramatic—a few farms a year, a
+of every realm whose land runs into trees. There the loss is steady and small—a few farms a year, a
 patrol that does not come back, a season when the woods are worse than usual—and every realm handles
 it as routine expenditure.
 
 [[affiliation-kngdmldrth|Aldorath]] has mounted formal campaigns perhaps a dozen times in its history.
 Each was declared a success. There is no evidence any of them made a difference at all.
 
-**The two elder races** are in a war with them that has no end at all. The Khazari of
+**The two elder races** fight them without end. The Khazari of
 [[place-vorgald|Vorgald]] kill every Grukar they find. The [[lore-flksenali|Senali]] of
 [[place-hallowwood|Seirasto]] fight the nests along the forest's edge as long as there have been
 nests there, and say nothing about it to anyone.
@@ -232,9 +233,9 @@ The [[lore-flkkhazar|Khazari]] of [[place-vorgald|Vorgald]] hate the Grukar, and
 different order from anybody else's.
 
 Everyone on Eilwìth kills Grukar when they must, and treats it as one more hard necessity of living
-here. The Deep Folk do not treat it as a necessity. They kill Grukar **immediately, wherever found,
+here. The Deep Folk do not treat it as a necessity. They kill Grukar immediately, wherever found,
 without negotiation, without exception, and without the enormous patience they extend to every other
-living thing on this island**—and it is the only subject on which the Khazari have ever been observed
+living thing on this island—and it is the only subject on which the Khazari have ever been observed
 to act quickly.
 
 They compete for the same ground as well. Grukar go into caves, the Khazari live in the rock, and the
@@ -249,7 +250,7 @@ with every name lost—has been kept in the working archive of every hold since,
 intervals. It is not treated as history.
 
 The Khazari know the Grukar were compelled. It changes nothing, because the relic was never recovered
-and their conclusion was never about guilt: **Grukar are ammunition**, and the only defense is that there
+and their conclusion was never about guilt: Grukar are ammunition, and the only defense is that there
 be none near a hold to be picked up.
 
 So the hatred did not begin on Eilwìth and does not depend on anything the Eilwìth Grukar have done.

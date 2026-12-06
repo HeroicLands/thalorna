@@ -26,7 +26,7 @@ Positive
 : Quick reflexes, cautious, and community-oriented.
 
 Negative
-: Easily startled, anxious, and overly reliant on group dynamics.
+: Easily startled, anxious, and overly reliant on the group.
 
 Minor Trait ([[thalorna-note-trauma-cautious|Cautious]])
 : Thinks things through carefully before acting, sometimes hesitating longer than necessary while weighing every possible risk.
