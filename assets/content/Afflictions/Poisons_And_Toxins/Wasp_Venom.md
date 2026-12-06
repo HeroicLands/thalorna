@@ -18,7 +18,7 @@ sohl:
   system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}
 ---
 
-Wasp venom contains a complex mixture of toxins, including peptides, enzymes, and amines, such as phospholipases and hyaluronidases. These substances cause intense pain, swelling, and inflammation at the sting site by breaking down cellular membranes and promoting the release of inflammatory mediators. In some cases, particularly in individuals with venom allergies, wasp stings can cause severe systemic reactions, including anaphylaxis, characterized by extensive swelling, hives, difficulty breathing, and low blood pressure. The venom’s components can also degrade extracellular matrix components, facilitating the spread of other toxins through the tissues, exacerbating the body's inflammatory response, and leading to more severe localized and systemic effects.
+Wasp venom is a mixture of peptides, amines and enzymes such as phospholipases and hyaluronidases. At the sting site it breaks down the walls of the body's cells and sets off inflammation, so the sting brings intense pain and swelling. Its enzymes also loosen the tissue around the sting, which lets the rest of the venom spread further and worsens both the swelling at the site and any wider reaction. In a person allergic to the venom, a sting can bring on a severe reaction throughout the body, anaphylaxis: widespread swelling, hives, difficulty breathing and low blood pressure.
 
 ### Vector of Transmission
 

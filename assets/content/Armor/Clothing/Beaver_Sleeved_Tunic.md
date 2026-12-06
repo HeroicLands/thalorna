@@ -34,4 +34,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-A Beaver Sleeved Tunic, made from dense beaver fur, offers exceptional warmth and a touch of luxury. It’s perfect for cold climates, providing both comfort and elegance.
+The Beaver Sleeved Tunic is a tunic of dense beaver fur with full sleeves, covering the shoulders, the arms down to the wrists, the chest, the belly and the hips. It wraps more of the body than any other beaver garment, and it is the heaviest and costliest of them.

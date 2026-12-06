@@ -91,4 +91,4 @@ sohl:
         drawBase: 140
 ---
 
-A master archer's heavy composite of laminated horn, wood, and sinew, with a hundred-forty pound pull. Rare and costly, drawn only by the most elite cavalry archers, this bow punches through heavy plate at distance and is the weapon of legendary mounted warriors and champions of the saddle.
+A master archer's heavy composite of laminated horn, wood, and sinew, with a hundred-forty pound pull. Rare and costly, it is drawn only by the most elite cavalry archers, and at distance it punches through heavy plate.
