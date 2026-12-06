@@ -72,7 +72,7 @@ By the second morning the levy broke. The host took the road, and then found it 
 
 ## The Quarrel
 
-The raid was the first of a long run of them, and the border families on both sides took it as the beginning of a war that nobody declared, which Tarvénia's Western March calls [[lore-summerwar|the Summer War]]. Its calendar is the passes': the hosts come when the snow clears and go when it returns. The [[affiliation-wntrassize|Winter Assize]] that sits at [[place-durvalis|Durvalis]] in the winter, when the passes are shut, hears the quarrels of the families who took it up.
+The raid was the first of a long run of them, and the border families on both sides took it as the beginning of a war that nobody declared, which Tarvénia's Western March calls [[lore-summerwar|the Summer War]]. Its calendar is set by the passes: the hosts come when the snow clears and go when it returns. The [[affiliation-wntrassize|Winter Assize]] that sits at [[place-durvalis|Durvalis]] in the winter, when the passes are shut, hears the quarrels of the families who took it up.
 
 ## What It Left {#what-it-left}
 
