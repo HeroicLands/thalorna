@@ -30,29 +30,19 @@ data:
         title: Freeman
         description: >-
           Enrolled in the register of a member state, free to trade under the Confederation's tariffs between its members, and entitled to petition the Grand Council through the councilors of his own state.
-      - level: 4
-        title: Officer of the Council
-        description: >-
-          Sworn to the Grand Council's service as a clerk, reckoner, arbitrator or envoy, with no vote of his own.
-      - level: 5
-        title: Councilor
-        description: >-
-          One of the five representatives each member state sends to the Grand Council, named by the council of his own state and voting as it instructs.
-      - level: 6
-        title: Arch-Consul
-        description: >-
-          The councilor presiding over the Grand Council for the year, from each member state in turn in the order they signed the charter: Besikar, Yamuzel, Kudumel, Bazunel and Sazumun.
     offices:
       Arch-Consul: >-
-        Held by a Councilor of the member state whose year it is, named by its own council. Presides over the Grand Council, holds the Confederation's seal, receives envoys, signs the Council's acts and sets the order in which business is read, with no more vote than any other councilor.
+        Held by a Freeman who sits as a Councilor for the member state whose year it is, named by its own council; the chair passes each year among the member states in the order they signed the charter: Besikar, Yamuzel, Kudumel, Bazunel and Sazumun. Presides over the Grand Council, holds the Confederation's seal, receives envoys, signs the Council's acts and sets the order in which business is read, with no more vote than any other councilor.
+      Councilor: >-
+        Held by a Freeman of a member state, named by the council of his own state and voting as it instructs. One of the five representatives each member state sends to the Grand Council.
       Clerk of the Council: >-
-        Held by an Officer of the Council. Keeps the Grand Council's rolls and acts, reads each measure and every sponsored petition aloud, and keeps the acts between sessions.
+        Held by a Freeman sworn to the Grand Council's service as an Officer of the Council, with no vote of his own. Keeps the Grand Council's rolls and acts, reads each measure and every sponsored petition aloud, and keeps the acts between sessions.
       Reckoner of the Weight: >-
-        Held by an Officer of the Council, seconded from the Merazuni, the treasury of the Vezakuni. Reads each member's weight from the Merazuni's register at the opening of a session and declares the weight of every count.
+        Held by a Freeman sworn to the Grand Council's service as an Officer of the Council, seconded from the Merazuni, the treasury of the Vezakuni. Reads each member's weight from the Merazuni's register at the opening of a session and declares the weight of every count.
       Arbitrator of the Council: >-
-        Held by an Officer of the Council. Settles disputes between parties of different member states, where one member's laws and another's disagree.
+        Held by a Freeman sworn to the Grand Council's service as an Officer of the Council. Settles disputes between parties of different member states, where one member's laws and another's disagree.
       Envoy of the Council: >-
-        Held by an Officer of the Council or a Councilor, commissioned by an act of the Council under the Arch-Consul's seal. Carries the Confederation's treaties to the realms around the Vilérian Sea.
+        Held by a Freeman, an Officer of the Council or a Councilor, commissioned by an act of the Council under the Arch-Consul's seal. Carries the Confederation's treaties to the realms around the Vilérian Sea.
   seat: besikar2
   population: {actual: 12000000}
   territorial_population: {actual: 12000000}

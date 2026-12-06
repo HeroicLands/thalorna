@@ -13,7 +13,9 @@ data:
   lore: []
   culture: byzarianclt
   homes: [khryshteikhos2]
-  affiliations: {khryshteikhos: {rank: 7, office: First of the Council}, byzarianlg: {rank: 5}}
+  affiliations:
+    khryshteikhos: {rank: 3, office: [Councilor, First of the Council]}
+    byzarianlg: {rank: 4}
   gender: female
   species: humanflk
   born: "667.045"
@@ -78,7 +80,7 @@ Houses of the other city-states who think the grain road too profitable to stay 
 
 ### Affiliations
 
-- **[[affiliation-khryshteikhos|Krusteikhos]]**: Ralenia is a Merchant-Prince and holds the office of First of the Council.
+- **[[affiliation-khryshteikhos|Krusteikhos]]**: Ralenia is a freeman of the city-state who sits as a Councilor and holds the office of First of the Council.
 - **[[affiliation-byzarianlg|Bizarian League]]**: She heads a great house whose trade runs across the member city-states.
 
 ## Plot Hooks

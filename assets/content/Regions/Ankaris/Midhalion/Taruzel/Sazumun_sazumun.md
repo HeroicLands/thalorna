@@ -30,25 +30,21 @@ data:
       - level: 4
         title: Guildsman
         description: Sworn to one of the merchant guilds, trading under its monopolies and bound by its agreements.
-      - level: 5
-        title: Factor
-        description: >-
-          Trading under a guild's seal on its behalf, and answerable to it for every cargo that crosses the quays in its name.
-      - level: 6
-        title: Guild Master
-        description: Head of a merchant guild, speaking for it in its council.
-      - level: 7
-        title: Merchant Prince
-        description: Sitting in the House of Factors, where the guilds' councils meet and decide for the city.
     offices:
       Speaker of the House of Factors: >-
-        Held by a Merchant Prince, chosen by the House. Calls the guilds' councils to sit and reads their agreements into the House's register.
+        Held by a Guildsman who sits as a Merchant Prince, chosen by the House. Calls the guilds' councils to sit and reads their agreements into the House's register.
+      Merchant Prince: >-
+        Held by a Guildsman. Sits in the House of Factors, where the guilds' councils meet and decide for the city.
+      Guild Master: >-
+        Held by a Guildsman, chosen by his guild. Heads a merchant guild and speaks for it in its council.
+      Factor: >-
+        Held by a Guildsman. Trades under a guild's seal on its behalf, and answers to it for every cargo that crosses the quays in its name.
       Keeper of the Tariff: >-
-        Held by a Guild Master. Keeps the schedule of tariffs the House of Factors sets, and the record of who has paid them.
+        Held by a Guildsman who is a Guild Master. Keeps the schedule of tariffs the House of Factors sets, and the record of who has paid them.
       Registrar of Monopolies: >-
-        Held by a Guild Master. Keeps the roll of each guild's monopolies and of the agreements between the guilds, and names the guild a dispute belongs to.
+        Held by a Guildsman who is a Guild Master. Keeps the roll of each guild's monopolies and of the agreements between the guilds, and names the guild a dispute belongs to.
       Harbor Master: >-
-        Held by a Factor named by the House. Accepts or refuses every vessel by guild protocol, and turns away any captain outside it.
+        Held by a Guildsman who is a Factor, named by the House. Accepts or refuses every vessel by guild protocol, and turns away any captain outside it.
   seat: sazumun2
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}

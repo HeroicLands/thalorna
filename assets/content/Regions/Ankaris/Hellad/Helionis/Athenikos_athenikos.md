@@ -28,23 +28,12 @@ data:
       - level: 4
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia; the patron families come from among the citizens. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Chosen by lot to the council that prepares the assembly's business, for one year and never twice."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city-state, its markets, its walls, its treasury, its courts, and audited at the end of the year."
-      - level: 7
-        title: Strátimor
-        description: "Elected to command the city-state's forces, the one office the citizens elect rather than allot, and re-elect without limit."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name and hands it back, while the assembly remains sovereign throughout."
     offices:
-      Arsir: "Presiding magistrate for the year, who gives the year his name; every record in Athenikos is dated by whoever held the office."
-      Strátimor: "Elected commander of the forces of Athenikos by land and sea, the one officer the citizens elect."
-      Councilor: "Member of the council chosen by lot to prepare the assembly's business, serving a single year."
-      Auditor: "Examiner of a retiring magistrate's ledgers, who alone says when the accounts agree; until he does, the magistrate may not leave the town."
+      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout; every record in Athenikos is dated by whoever held the office."
+      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Athenikos by land and sea, the one officer the citizens elect rather than allot."
+      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+      Auditor: "Held by a Citizen. Examiner of a retiring magistrate's ledgers, who alone says when the accounts agree; until he does, the magistrate may not leave the town."
   seat: athenikos2
   population: {actual: 210000}
   territorial_population: {actual: 210000}

@@ -13,7 +13,9 @@ data:
   lore: []
   culture: byzarianclt
   homes: [karvashion2]
-  affiliations: {karvashion: {rank: 7, office: First of the Council}, byzarianlg: {rank: 3}}
+  affiliations:
+    karvashion: {rank: 3, office: [Councilor, First of the Council]}
+    byzarianlg: {rank: 3}
   gender: male
   species: humanflk
   born: "664.088"
@@ -78,7 +80,7 @@ Merchant-princes of the council who think the caravansary masters already weigh 
 
 ### Affiliations
 
-- **[[affiliation-karvashion|Karvashion]]**: Lazukash is a Councilor and holds the office of First of the Council.
+- **[[affiliation-karvashion|Karvashion]]**: Lazukash is a freeman of the city-state who sits as a Councilor and holds the office of First of the Council.
 - **[[affiliation-byzarianlg|Bizarian League]]**: He is enrolled as a freeman of the League through Karvashion's register.
 
 ## Plot Hooks

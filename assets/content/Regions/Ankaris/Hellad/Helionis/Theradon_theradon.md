@@ -28,23 +28,11 @@ data:
       - level: 4
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia; the assembly's weight lies with the wealthiest and most educated of them. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Chosen by lot to the council that prepares the assembly's business, for one year and never twice."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city-state, its markets, its walls, its treasury, its courts, and audited at the end of the year."
-      - level: 7
-        title: Strátimor
-        description: "Elected to command the city-state's forces, the one office the citizens elect rather than allot, and re-elect without limit."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name and hands it back, while the assembly remains sovereign throughout."
     offices:
-      Arsir: "Presiding magistrate for the year, who gives the year his name, drawn from the wealthiest and most educated citizens who run Theradon."
-      Strátimor: "Elected commander of the forces of Theradon by land and sea."
-      Councilor: "Member of the council chosen by lot to prepare business for an assembly of the wealthiest and most educated citizens, serving a single year."
-      Magistrate: "Officer of the city-state's markets, walls, treasury or courts, elected or allotted, who treats government as a branch of philosophy and is audited at the end of the year."
+      Arsir: "Held by a Citizen, for a year, drawn from the wealthiest and most educated citizens who run Theradon. Presiding magistrate, who gives the year his name and hands it back."
+      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Theradon by land and sea, the one officer the citizens elect rather than allot."
+      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares business for an assembly of the wealthiest and most educated citizens."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, who treats government as a branch of philosophy and is audited at the end of the year."
   seat: theradon2
   population: {actual: 190000}
   territorial_population: {actual: 190000}

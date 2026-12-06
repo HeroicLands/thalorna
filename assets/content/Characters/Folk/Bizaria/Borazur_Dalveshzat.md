@@ -14,8 +14,8 @@ data:
   culture: byzarianclt
   homes: [argyrteikhos2]
   affiliations:
-    argyrteikhos: {rank: 7, office: Military Governor}
-    byzarianlg: {rank: 6, office: League Councilor}
+    argyrteikhos: {rank: 3, office: [Councilor, Military Governor]}
+    byzarianlg: {rank: 3, office: League Councilor}
   gender: male
   species: humanflk
   born: "666.233"
@@ -80,8 +80,8 @@ Councilors of the other four city-states who resent a soldier at the League's ta
 
 ### Affiliations
 
-- **[[affiliation-argyrteikhos|Argirteikhos]]**: Borazur is a Councilor and holds the office of Military Governor.
-- **[[affiliation-byzarianlg|Bizarian League]]**: He is a League Councilor and holds the governor's seat on the council.
+- **[[affiliation-argyrteikhos|Argirteikhos]]**: Borazur is a freeman of the city-state who sits as a Councilor and holds the office of Military Governor.
+- **[[affiliation-byzarianlg|Bizarian League]]**: He is a freeman of the League and holds the governor's seat on the council as a League Councilor.
 
 ## Plot Hooks
 

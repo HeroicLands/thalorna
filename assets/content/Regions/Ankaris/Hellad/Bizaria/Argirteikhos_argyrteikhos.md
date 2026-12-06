@@ -29,30 +29,17 @@ data:
         title: Freeman of Argirteikhos
         description: >-
           Enrolled in the city-state's register, trading in its markets and pleading in its courts.
-      - level: 4
-        title: Guild Master
-        description: >-
-          Head of a chartered trade, speaking for it before the council.
-      - level: 5
-        title: House Factor
-        description: >-
-          Runs a great house's trade, the garrison contracts among it.
-      - level: 6
-        title: House Head
-        description: >-
-          Masters a merchant house and its name, and helps elect the council.
-      - level: 7
-        title: Councilor
-        description: >-
-          Sits on the council of merchant-princes, which governs beside the military governor.
     offices:
-      "First of the Council": "Presiding officer of the city-state's council, held by a Councilor; elected by the council for a fixed term and holding the city-state's seal."
-      "Military Governor": "Commander of the walls and of the city-state's own garrison, held by a Councilor, since he sits with the council; keeps the principal eastern pass and the seat on the League council reserved for him. The office descends from the imperial usos of the pass that the Citadel accepted when it surrendered."
-      Councilor: "Member of the council of merchant-princes, held by a Councilor."
-      Commandant: "Officer who runs a garrison town Argirteikhos holds and answers to the military governor; held separately in each such town."
-      "Toll Warden": "Keeper of a gatehouse toll in a town Argirteikhos holds, answering to the military governor; held separately in each such town."
-      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality in the markets."
-      "Master of the Mint": "Keeper of the coin struck from the silver of the peaks in the city-state's name, and of the standard it is struck to."
+      "First of the Council": "Held by a Freeman of Argirteikhos who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the city-state's council, holding the city-state's seal."
+      "Military Governor": "Held by a Freeman of Argirteikhos who sits as a Councilor, since he sits with the council. Commander of the walls and of the city-state's own garrison; keeps the principal eastern pass and the seat on the League council reserved for him. The office descends from the imperial usos of the pass that the Citadel accepted when it surrendered."
+      Councilor: "Held by a Freeman of Argirteikhos who heads a house, by the weight of the house behind him. Member of the council of merchant-princes, which governs beside the military governor."
+      House Head: "Held by a Freeman of Argirteikhos. Masters a merchant house and its name, and helps elect the council."
+      House Factor: "Held by a Freeman of Argirteikhos. Runs a great house's trade, the garrison contracts among it."
+      Guild Master: "Held by a Freeman of Argirteikhos, elected by the masters of his trade. Head of a chartered trade, speaking for it before the council."
+      Commandant: "Held by a Freeman of Argirteikhos, separately in each garrison town Argirteikhos holds. Runs the town and answers to the military governor."
+      "Toll Warden": "Held by a Freeman of Argirteikhos, separately in each town Argirteikhos holds. Keeps a gatehouse toll there, answering to the military governor."
+      "Warden of the Weights": "Held by a Freeman of Argirteikhos, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets."
+      "Master of the Mint": "Held by a Freeman of Argirteikhos. Keeps the coin struck from the silver of the peaks in the city-state's name, and the standard it is struck to."
   seat: argyrteikhos2
   population: {actual: 190000}
   territorial_population: {actual: 190000}

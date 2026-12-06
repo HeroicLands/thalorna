@@ -16,7 +16,7 @@ data:
   affiliations:
     qizikuni: {rank: 3, office: Head of the House}
     auricompct: {rank: 3}
-    besikar: {rank: 5}
+    besikar: {rank: 4, office: House Head}
   socialTies:
     being-yshdyjkdn: rival
     being-ashurazhitus: rival

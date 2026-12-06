@@ -14,7 +14,7 @@ data:
   culture: kalipsanclt
   homes: [calypsacity]
   affiliations:
-    calypsa: {rank: 8, office: Harbormaster}
+    calypsa: {rank: 5, office: [Councilor, Harbormaster]}
     captnscncl: {rank: 1, office: Harbormaster}
     hsethraskumak: {rank: 2, office: Head of Thraskumak}
   socialTies: {}

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [thyrenae2]
-  affiliations: {thyrenae: {rank: 8, office: [Arsir, Councilor]}}
+  affiliations: {thyrenae: {rank: 4, office: [Arsir, Councilor]}}
   socialTies: {being-thblsyssrs: rival, being-nmdrsafrs: friend, affiliation-ordoarcanis: rival}
   gender: male
   species: humanflk

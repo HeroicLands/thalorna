@@ -12,7 +12,7 @@ data:
   occupation: First of the Council
   culture: taruzelianclt
   homes: [bazunel2]
-  affiliations: {bazunel: {rank: 6, office: First of the Council}}
+  affiliations: {bazunel: {rank: 3, office: First of the Council}}
   gender: female
   species: humanflk
   born: "665.132"

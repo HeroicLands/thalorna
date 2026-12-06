@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [kalydria2]
-  affiliations: {kalydria: {rank: 8, office: Arsir}}
+  affiliations: {kalydria: {rank: 4, office: Arsir}}
   socialTies: {being-orsmkhlvrs: friend, affiliation-blackflame: rival}
   gender: male
   species: humanflk

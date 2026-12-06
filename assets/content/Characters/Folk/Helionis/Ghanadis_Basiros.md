@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [athenikos2]
-  affiliations: {athenikos: {rank: 8, office: Arsir}}
+  affiliations: {athenikos: {rank: 4, office: Arsir}}
   socialTies: {being-dumarsrfrs: rival, affiliation-korinthea: rival}
   gender: male
   species: humanflk
@@ -77,7 +77,7 @@ He counts [[being-dumarsrfrs|Dumares Rafiros]], the High Judge of the Temple at 
 
 ### Affiliations
 
-- **[[affiliation-athenikos|Athenikos]]**: Ghánadis holds the office of arsir for the year, the highest rung a citizen climbs by lot and election.
+- **[[affiliation-athenikos|Athenikos]]**: Ghánadis holds the office of arsir for the year, the highest office a citizen holds by lot and election.
 
 ## Plot Hooks
 

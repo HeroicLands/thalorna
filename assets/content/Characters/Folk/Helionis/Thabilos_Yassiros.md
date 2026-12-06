@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [pelagora2]
-  affiliations: {pelagora: {rank: 7, office: Strátimor}}
+  affiliations: {pelagora: {rank: 4, office: Strátimor}}
   socialTies: {being-kmthsagrnds: rival, affiliation-thyrenae: rival}
   gender: male
   species: humanflk

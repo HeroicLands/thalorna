@@ -13,7 +13,9 @@ data:
   lore: []
   culture: byzarianclt
   homes: [argyrteikhos2]
-  affiliations: {argyrteikhos: {rank: 7, office: First of the Council}, byzarianlg: {rank: 5}}
+  affiliations:
+    argyrteikhos: {rank: 3, office: [Councilor, First of the Council]}
+    byzarianlg: {rank: 4}
   gender: female
   species: humanflk
   born: "668.012"
@@ -78,7 +80,7 @@ None declared. The governor is her colleague at the council table and her rival 
 
 ### Affiliations
 
-- **[[affiliation-argyrteikhos|Argirteikhos]]**: Solade is a Councilor and holds the office of First of the Council.
+- **[[affiliation-argyrteikhos|Argirteikhos]]**: Solade is a freeman of the city-state who sits as a Councilor and holds the office of First of the Council.
 - **[[affiliation-byzarianlg|Bizarian League]]**: She heads a great house whose trade runs across the member city-states.
 
 ## Plot Hooks

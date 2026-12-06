@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [theradon2]
-  affiliations: {theradon: {rank: 8, office: Arsir}}
+  affiliations: {theradon: {rank: 4, office: Arsir}}
   socialTies: {being-kmthsagrnds: friend, affiliation-ordoarcanis: acquaintance}
   gender: male
   species: humanflk
