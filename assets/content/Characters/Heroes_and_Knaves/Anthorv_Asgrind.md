@@ -477,7 +477,7 @@ Anthorv stands 6'0" tall with a medium build. He has light weathered skin, grayi
 
 # Dossier {#dossier}
 
-**Humble Beginnings:** Anthorv was born fifty winters ago in the common quarters of [[place-tvalgard|Tvalgard]], the seat of [[place-targud|Targud]]'s kings, the son of a street performer and a tavern keeper. From childhood, he was immersed in performance—his mother taught him to read crowds, his father to move with confidence, and the streets themselves taught him timing and ruthlessness. While other children learned trades, Anthorv learned the subtle art of making people see what he wanted them to see, feel what he wanted them to feel, and spend what they otherwise intended to keep.
+**Humble Beginnings:** Anthorv was born forty-nine winters ago in the common quarters of [[place-tvalgard|Tvalgard]], the seat of [[place-targud|Targud]]'s kings, the son of a street performer and a tavern keeper. From childhood, he was immersed in performance—his mother taught him to read crowds, his father to move with confidence, and the streets themselves taught him timing and ruthlessness. While other children learned trades, Anthorv learned the subtle art of making people see what he wanted them to see, feel what he wanted them to feel, and spend what they otherwise intended to keep.
 
 **Rise to Prominence:** He first gained notice at twenty-three, when his elaborate performance sequence at the [Festival of Solrún]{.name data-type="lore/gathering"} so delighted King [Skruldmil III]{.name data-type="being/npc"} that he was invited to the royal court as a permanent jester. For more than a quarter-century, he has remained the primary court entertainer, surviving the reigns of three monarchs through an uncanny ability to understand what each ruler needed from him—to Skruldmil, he was a witty observer of folly; to his successor [Thraldvir]{.name data-type="being/npc"}, a trusted confidant hidden in plain sight; to the current King [Braldmil II]{.name data-type="being/npc"}, he is an occasionally dangerous reminder of inconvenient truths wrapped in humor.
 
@@ -533,7 +533,7 @@ Dependency on Audience
 : His performance skills are diminished in isolation; he is less effective when alone or with small, unresponsive groups who do not feed his energy.
 
 Aging Jester Syndrome
-: At fifty, he is acutely aware that fewer jokes succeed, that the court grows younger, that his particular brand of humor may be becoming dated. This awareness sometimes manifests as desperation disguised as excessive humor.
+: At forty-nine, he is acutely aware that fewer jokes succeed, that the court grows younger, that his particular brand of humor may be becoming dated. This awareness sometimes manifests as desperation disguised as excessive humor.
 
 ## Social
 

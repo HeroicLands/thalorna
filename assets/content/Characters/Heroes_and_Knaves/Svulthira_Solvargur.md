@@ -474,7 +474,7 @@ At her twentieth year, during a harsh winter, Snilthorv attempted to cross a fro
 
 ### Present Searching
 
-At thirty years old, Svulthira stands at a crossroads of her own making. Her skills are in higher demand than ever—fur traders offer increasing wages, nobles contract her to oversee their estates, and wealthy merchants seek her knowledge of herbalism and wilderness lore. Yet she has begun to experience deep doubt about the morality of her work. The line between necessary harvesting and casual slaughter has blurred in her mind, and she finds herself setting fewer traps and spending longer periods simply moving through wild places, observing rather than taking. Her reputation remains stellar, but her heart has begun to rebel against the killing that sustains her.
+At twenty-nine years old, Svulthira stands at a crossroads of her own making. Her skills are in higher demand than ever—fur traders offer increasing wages, nobles contract her to oversee their estates, and wealthy merchants seek her knowledge of herbalism and wilderness lore. Yet she has begun to experience deep doubt about the morality of her work. The line between necessary harvesting and casual slaughter has blurred in her mind, and she finds herself setting fewer traps and spending longer periods simply moving through wild places, observing rather than taking. Her reputation remains stellar, but her heart has begun to rebel against the killing that sustains her.
 
 ## Psyche
 
