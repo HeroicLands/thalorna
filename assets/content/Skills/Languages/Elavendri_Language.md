@@ -7640,7 +7640,7 @@ The roman inventory includes `j` and `J` for the registered Élavendri name Jeld
 
 Élavendri speakers understand their language as more than communication; it is an art form and a path to understanding the deeper patterns of magic and nature. The language employs numerous words for subtle states of being, gradations of light, types of growth, and magical phenomena that have no equivalents in neighboring tongues.
 
-The language is marked by a preference for alliteration, assonance, and poetic phrasing even in everyday speech. A simple greeting in Élavendri carries overtones of blessing and ritual. The language's connection to music is profound—many Élavendri linguistic features are better understood through melody than grammar.
+The language is marked by a preference for alliteration, assonance, and poetic phrasing even in everyday speech. A simple greeting in Élavendri carries overtones of blessing and ritual. The language lies close to music, and many of its features are better understood through melody than through grammar.
 
 The [[skill-elvndrlng#lexicon|Élavendri Lexicon]] gives the words with their sources, each traced to its [[skill-aelendlng|Áelendi]] or imperial original.
 

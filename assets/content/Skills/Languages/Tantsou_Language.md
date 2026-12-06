@@ -7311,11 +7311,11 @@ Tantsou employs a **logographic writing system** in which each character represe
 
 ## Historical Development
 
-Tantsou is a language isolate with no widely-accepted external relatives. Older forms of the language, preserved in bronze inscriptions and classical texts, show considerable similarity to the modern tongue, a testament to the language's structural conservatism and the continuous scholarly tradition that preserves its forms.
+Tantsou is a language isolate with no widely-accepted external relatives. Older forms of the language, preserved in bronze inscriptions and classical texts, show considerable similarity to the modern tongue: its structure is conservative, and a continuous scholarly tradition preserves its forms.
 
 **Classical Period (Age of Dynasties, ~2,300 years ago):** The standardization of the classical language occurred during the early dynasties of the empire. The language of this period is preserved in classical texts and bronze inscriptions, and remains largely comprehensible to educated modern speakers.
 
-**Literary Standardization (~1,200 years ago):** A major literary standardization fixed the characters and their meanings in the _[Dau Chou]{.name data-type="lore"}_ ("Great Record"). This standardization has proven remarkably stable; scholars can read texts 2,000 years old with only minor difficulty.
+**Literary Standardization (~1,200 years ago):** A major literary standardization fixed the characters and their meanings in the _[Dau Chou]{.name data-type="lore"}_ ("Great Record"). This standardization has held; scholars can read texts 2,000 years old with only minor difficulty.
 
 **Modern Tantsou:** The spoken language has undergone some phonological change—a drifting melody, minor vowel shifts—but the conservatism of the writing system and the prestige of classical education have kept the language extraordinarily stable.
 
