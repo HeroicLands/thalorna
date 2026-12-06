@@ -400,13 +400,13 @@ Dometh Ornethran is a 35-year-old man who stands 5'9" tall and is of medium buil
 
 Dometh Ornethran is a player of [[place-durgalis|Dúrgalis]], a castle town of [[place-tarvenirgn|Tarvénia]], a [[lore-tarvenanclt|Tarvenan]] of a family of tradesmen who plays tragedy at the feasts of the coast's merchant houses and comes home every autumn to play at the valley's fair.
 
-Dometh is a seasoned actor known for his dramatic performances in the feast-halls of [[place-valthari|Valthari]] and the harbor towns. He excels at tragic roles, captivating audiences with his deep voice and expressive mannerisms. He enjoys fame and the company of admirers.
+Dometh has played tragedy for years in the feast-halls of [[place-valthari|Valthari]] and the harbor towns, and a hall goes quiet for his deep voice and his hands. He likes being known for it, and he likes the admirers who wait for him after a night's playing.
 
 ## Psyche
 
 ### Personality
 
-Prone to fits of melancholy once the hall has emptied.
+Dometh loves an audience, and he is given to fits of melancholy once the hall has emptied.
 
 ### Motivation
 
@@ -414,7 +414,7 @@ Dometh wants to be remembered, and the valley's autumn fair is the one audience 
 
 ### Strengths
 
-Skilled actor, talented at captivating an audience, strong stage presence.
+He is a skilled actor who can hold a hall, and his voice fills a square.
 
 ## Social
 
@@ -428,7 +428,7 @@ Dometh's patrons are the merchant houses of Valthari, who pay for a night's trag
 
 ### Enemies
 
-Rival actors who resent his success.
+Rival players of the coast, who resent his nights in the merchant houses.
 
 ## Plot Hooks
 

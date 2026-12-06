@@ -399,7 +399,7 @@ Tharla Durgana is a 26-year-old woman who stands 5'8" tall and is slender. Her o
 
 Tharla Durgana is a domestic servant of [[place-herthema|Herthema]], a [[lore-tarvenanclt|Tarvenan]] of a village of the hills, unfree and bound to a lord's holding there, who serves in the house of a merchant family of the town.
 
-Tharla is unfree: she is bound to a lord's holding in the hills, owing the lord her labor, and she cannot leave it without the lord's leave. She serves as a housemaid in the household of a wealthy family of Herthema. Although her tasks are not as grueling as a field laborer's, being held at a household's disposal wears on her. Her sharp mind and quick reflexes have helped her avoid punishment, but she longs for freedom.
+Tharla owes the lord her labor and cannot leave his holding without his leave. She serves as a housemaid in the household of a wealthy family of Herthema. The work is lighter than a field hand's, but she is at the household's call at every hour, and it wears on her. Her quick wits and quick hands have kept her clear of punishment so far, and she wants to be free.
 
 ## Psyche
 

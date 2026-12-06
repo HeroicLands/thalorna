@@ -400,15 +400,15 @@ Thésira Delvanor is a 24-year-old woman who stands 5'10" tall and is of medium 
 
 # Dossier {#dossier}
 
-Born in [[place-herthema|Herthema]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Thésira Delvanor is a mercenary.
+Thésira Delvanor is a sellsword of [[place-herthema|Herthema]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Thésira is a skilled fighter and mercenary who has built a reputation on her prowess in combat. With a strong moral code, she takes on jobs that fit her beliefs, often defending the downtrodden and fighting against oppression. She is known for her bravery and her willingness to put herself in harm's way to protect others. She dreams of one day forming her own mercenary company.
+She has made her name as a fighter and keeps a strict code: she takes only the jobs she believes in, which usually means standing for people who cannot defend themselves against those who prey on them. She is known for her courage and for putting herself between harm and the people she protects. She wants a mercenary company of her own.
 
 ## Psyche
 
 ### Personality
 
-She can be too idealistic and struggles with ruthless clients.
+Thésira is idealistic to a fault, and she cannot work easily for a ruthless client.
 
 ### Motivation
 
@@ -416,21 +416,21 @@ Thésira wants a company of her own, so that she chooses the jobs and the client
 
 ### Strengths
 
-She is an excellent fighter, a strong leader, and quick to feel for others.
+She fights well, others follow her, and she feels quickly for people in trouble.
 
 ## Social
 
-Thésira is on the sellswords' roll of Herthema, which the Keeper of the Roll keeps for the [[affiliation-cnclhrthm|Council of Herthema]] and which lets a sellsword take hire in the town lawfully. She belongs to no company yet.
+Thésira is on the sellswords' roll of Herthema, which the Keeper of the Roll keeps for the [[affiliation-cnclhrthm|Council of Herthema]] and which lets a sellsword take hire in the town lawfully. She belongs to no company.
 
 ## Companions
 
 ### Patrons
 
-Thésira's patrons are the local communities that hire her for protection or help against threats.
+Thésira's patrons are the villages and townsfolk who hire her for protection, or for help against a threat.
 
 ### Enemies
 
-Few; she is respected by those she helps but has made enemies among those who prey on the weak.
+Few. Those she helps respect her, and she has made enemies among those who prey on the weak.
 
 ## Plot Hooks
 

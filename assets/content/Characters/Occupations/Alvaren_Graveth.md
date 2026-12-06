@@ -399,15 +399,15 @@ Alvaren Graveth is a 35-year-old man who stands 6'2" tall and is broad and heavi
 
 # Dossier {#dossier}
 
-Born in [[place-nebralis|Nebralis]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Alvaren Graveth is a salter.
+Alvaren Graveth is a salter of [[place-nebralis|Nebralis]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Alvaren is a seasoned salter who has spent decades perfecting his craft. He runs a large saltworks that supplies salt to several coastal towns. Known for his knowledge of the trade, he often tries different ways of evaporating the brine to produce salts of his own, including flavored varieties. He is respected in the community for his knowledge and often mentors younger salt workers.
+Alvaren has worked the salt pans since he was a boy, and he runs a large saltworks that supplies salt to several coastal towns. He tries his own ways of evaporating the brine to make salts of his own, flavored ones among them, and the younger salt workers come to him to learn the trade.
 
 ## Psyche
 
 ### Personality
 
-He can be set in his ways and struggles with new methods.
+He is set in his ways: he will experiment at his own pans and distrusts any new method another man brings him.
 
 ### Motivation
 
@@ -415,7 +415,7 @@ Alvaren wants his saltworks to keep supplying the coastal towns, and his knowled
 
 ### Strengths
 
-He is highly experienced, skilled in the making of salt, and a good mentor.
+He knows salt-making from the brine to the sack, and he teaches it well.
 
 ## Social
 
@@ -425,11 +425,11 @@ Alvaren belongs to no guild and works on his own.
 
 ### Patrons
 
-Alvaren's patrons are the merchants and local businesses that buy salt from him in bulk.
+Alvaren's patrons are the merchants of the coastal towns who buy his salt in bulk.
 
 ### Enemies
 
-Few; he is generally well respected, though he has competitors in the trade.
+Few. He has competitors in the trade, and the town respects him.
 
 ## Plot Hooks
 

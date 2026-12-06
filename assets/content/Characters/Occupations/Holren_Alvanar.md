@@ -405,15 +405,15 @@ Holren Álvanar is a 30-year-old man who stands 6'0" tall and is of medium build
 
 # Dossier {#dossier}
 
-Born in [[place-lezkora|Lezkora]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Holren Álvanar is a mason.
+Holren Álvanar is a mason of [[place-lezkora|Lezkora]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Holren has been working as a mason for over fifteen years, specializing in stone carving and masonry for buildings and sculptures. He takes great pride in his work, often infusing his pieces with details and artistic flair. Holren is well-respected in his community for his craftsmanship and dedication to preserving traditional techniques, while also adapting to modern methods.
+Holren has worked stone for over fifteen years, building walls and carving the figures and ornament that go on buildings, and he puts more detail into a cornice than the man paying for it asked. Lezkora respects him for keeping the old ways of cutting and laying stone, and he takes up a new method when it does the work better.
 
 ## Psyche
 
 ### Personality
 
-Can be overly perfectionistic, struggles with heavy lifting.
+Holren is a perfectionist who will recut a stone nobody else would fault, and he is no great lifter for a mason.
 
 ### Motivation
 
@@ -421,7 +421,7 @@ Holren wants to be known as the mason who mended the city's walls and cisterns, 
 
 ### Strengths
 
-Highly skilled stone carver, creative, good problem solver.
+He is a skilled carver, inventive with a design, and good at working out a hard job.
 
 ## Social
 
@@ -435,7 +435,7 @@ Holren's patron is the Warden of the Plateau Gate, who keeps Lezkora's gate, its
 
 ### Enemies
 
-Few; generally well-liked in the community.
+Few. Lezkora likes him.
 
 ## Plot Hooks
 
