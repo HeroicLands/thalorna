@@ -3,7 +3,7 @@ shortcode: hvrnvrstrmrt
 name: {full: Hvurnvir Stormrót}
 type: being
 subType: npc
-description: "An aging fisher of Nalthmark who fishes the cold water below the settlement and teaches the younger fishers what he knows of the sea."
+description: "An aging fisher of Thraldfjord who fishes the fjord and the coastal water beyond it and teaches the younger fishers what he knows of the sea."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -12,7 +12,7 @@ data:
   occupation: Fisher
   lore: []
   culture: nordheimnclt
-  homes: [nalthmark]
+  homes: [thraldfjord]
   affiliations: {kngdmnrdhm: {rank: 3}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
@@ -402,7 +402,7 @@ Hvurnvir Stormrót is a 53-year-old man who stands 5'10" tall and is broad and s
 
 # Dossier {#dossier}
 
-Hvurnvir Stormrót is a fisher of the [[place-nordheim|Nordheim]] coast, a [[lore-nordheimnclt|Nordheimn]] freeman who has spent his whole life on the water.
+Hvurnvir Stormrót is a fisher of [[place-thraldfjord|Thraldfjord]] on the [[place-nordheim|Nordheim]] coast, a [[lore-nordheimnclt|Nordheimn]] freeman who has spent his whole life on the water.
 
 He is known for his toughness and endurance, and for staying out longer than the others to bring in a catch. Age has slowed him, but he is at the docks every day, respected for what he knows of the coastal grounds, and he likes to tell stories of the sea and teach the younger fishers the trade.
 
