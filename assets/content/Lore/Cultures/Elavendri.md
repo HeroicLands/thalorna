@@ -67,7 +67,7 @@ The Élavendri relationship to them is complicated and mostly unspoken. They are
 
 ## Bards, and Why They Matter
 
-The kingdom's bards are known well beyond its borders, and at home poetry and storytelling are how a house's history is held, how prophecy is transmitted, and how a judgment is made memorable enough to bind.
+The kingdom's bards are famous beyond its borders, and at home poetry and storytelling are not entertainment: they are how a house's history is held, how prophecy is transmitted, and how a judgment is made memorable enough to bind.
 
 An Élavendri therefore listens to form as well as content. A thing said well is more likely to be believed and much more likely to be repeated, and a house that retains a great bard has bought something closer to a chancery than a musician. This has an edge to it—a satire composed by a bard of standing is a real weapon, and the law recognizes it as one.
 
@@ -193,7 +193,7 @@ Membership is by blood proved before the Colleges, by marriage, by fosterage and
 
 ## What the House Does Not Say
 
-The Colleges prove the old blood of every house of the first rank, and a claim to that blood is maintained gracefully whether or not it is true, because it is the currency of the rank. Élavendri dispute whether the Colleges' proofs are a courtesy or a fraud, and whether a kingdom whose crown rests on the old blood can afford to ask.
+Every house of the first rank has its old blood proved before the Colleges, and the claim is maintained gracefully whether or not it is true, because it is the currency of the rank. Some Élavendri dispute whether the Colleges' proofs are a courtesy or a fraud, and whether a kingdom whose crown rests on the old blood can afford to ask.
 
 The sin is the welcome. The crown's cordiality to the Order is warm and sincere, the [University of Péravel]{.name data-type="affiliation"} dominates the capital, and the Order has taken artifacts out of the sacred sites for as long as it has been permitted into the kingdom. The Áelendan count the permission, and not any single theft, as the offense. The crown profits from an institution that is robbing its own ancestor-people, and the guides it provides are excellent, courteous and do not lead the Order anywhere that matters. The Colleges teach it to every student in [[lore-harproomqs|the Questions of the Harp-Room]]: [The crown's guides are excellent. They show/the guest all he can bear to know.]{.verse} Everyone concerned understands the arrangement, and the Élavendri call it diplomacy.
 
