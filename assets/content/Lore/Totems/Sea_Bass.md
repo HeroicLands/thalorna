@@ -10,11 +10,11 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-seabasstotem|Sea Bass]]{float=top-left size=medium}
 
-Opportunistic and stealthy, sea bass lie in wait to ambush unsuspecting prey, capitalizing on their surroundings to strike with precision.
+Opportunistic and stealthy, sea bass lie in wait to ambush unsuspecting prey, using the cover around them to strike with precision.
 
 ## Human Personality
 
-A Sea Bass person is patient and waits for the perfect moment. Opportunities are spotted early and used with precision and discretion.
+A Sea Bass person is patient and waits for the perfect moment. Such a person spots an opening early and uses it with precision and discretion.
 
 Physical
 : Streamlined, smooth body; fluid and silent movements.

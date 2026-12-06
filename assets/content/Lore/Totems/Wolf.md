@@ -14,13 +14,13 @@ Cooperative and strategic, wolves are pack animals that rely on teamwork and car
 
 ## Human Personality
 
-A Wolf person values teamwork and planning and works well within a group. Strategy and cooperation are how the group's goals are reached.
+A Wolf person values teamwork and planning and works well within a group. Such a person reaches the group's goals through planning and cooperation.
 
 Physical
 : Lean, strong build; sharp, alert movements.
 
 Behavioral
-: Highly cooperative, skilled in social strategies and teamwork.
+: Highly cooperative, skilled at reading the group and working within it.
 
 Positive
 : Team player, strategic, and cooperative.

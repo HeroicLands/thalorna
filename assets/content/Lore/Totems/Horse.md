@@ -10,11 +10,11 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-horsetotem|Horse]]{float=top-left size=medium}
 
-Undisciplined and irresponsible, horses in the wild are free-spirited animals that roam in herds, often following their instincts over any imposed structure.
+Free-spirited and restless, wild horses roam in herds and follow their instincts over any imposed structure.
 
 ## Human Personality
 
-The Horse person has a free spirit, does well in a group and follows instinct over fixed rules. Exploring and living on their own terms are what the person loves.
+The Horse person has a free spirit, does well in a group and follows instinct over fixed rules. The person loves to explore and to live on their own terms.
 
 Physical
 : Strong, lean build; fluid and graceful in movements.

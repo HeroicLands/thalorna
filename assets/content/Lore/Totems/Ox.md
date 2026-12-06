@@ -14,7 +14,7 @@ Strong and dependable, oxen are resilient animals used in agriculture for their 
 
 ## Human Personality
 
-The Ox person is the backbone of any group. Heavy responsibilities are carried without complaint, and the strength is well known.
+The Ox person carries a group's heaviest responsibilities without complaint, and the others know they can lean on that strength.
 
 Physical
 : Extremely strong, robust frame; steady and solid stance.

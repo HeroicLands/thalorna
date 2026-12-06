@@ -10,7 +10,7 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-sturgeontotem|Sturgeon]]{float=top-left size=medium}
 
-Resilient and steadfast, sturgeons thrive in diverse environments, moving slowly but purposefully, and enduring through various challenges with their strength and persistence.
+Resilient and steadfast, sturgeons live in many kinds of water, move slowly but with purpose, and endure hardship through strength and persistence.
 
 ## Human Personality
 
