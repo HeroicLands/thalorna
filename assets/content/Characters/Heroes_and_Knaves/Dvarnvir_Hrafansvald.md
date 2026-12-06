@@ -498,7 +498,7 @@ Reserved as he is, Dvarnvir is warm toward those who earn his respect. He rememb
 
 ### Motivation
 
-Dvarnvir is driven by a simple but deep conviction: good shelter saves lives. He remembers friends who died in inadequate tents, who succumbed to cold or rain because their equipment failed. Every tent he makes is meant to protect someone he will never meet. He works less for wealth or fame than for the craft itself and the knowledge that somewhere, in the mountains or on the road, someone is warm because of his labor.
+Dvarnvir is driven by a simple but deep conviction: good shelter saves lives. He remembers friends who died in inadequate tents, who succumbed to cold or rain because their equipment failed. Every tent he makes is meant to protect someone he will never meet. He works for the craft itself and the knowledge that somewhere, in the mountains or on the road, someone is warm because of his labor; wealth and fame do not drive him.
 
 ### Strengths
 

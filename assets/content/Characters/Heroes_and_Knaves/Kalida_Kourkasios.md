@@ -477,11 +477,11 @@ Within five years, her work had become known throughout the League and beyond. S
 
 Kalida is animated and vivacious in social settings, with a charm that is not calculated. She is quick to laugh, passionate in her enthusiasms, and interested in people—particularly in understanding what drives them. She is also ambitious: she carefully cultivates wealthy collectors and influential patrons, always conscious of how each connection might serve her work. She is neither cold nor manipulative; she knows that talent alone does not bring commissions or pay for clay and fuel.
 
-In her studio, she is a different person—intensely focused, sometimes to the point of losing track of time and neglecting sleep and meals. She can become frustrated when work does not match her mental vision, and her perfectionism sometimes turns into harsh self-criticism. The moods pass quickly, and she can laugh at her failures and learn from them, as she learned from the kiln fire.
+In her studio, she is a different person—intensely focused, sometimes to the point of losing track of time and neglecting sleep and meals. She can become frustrated when work does not match her mental vision, and her perfectionism sometimes turns into harsh self-criticism. The moods pass quickly, and she can laugh at her failures and learn from them.
 
 ### Motivation
 
-Kalida wants pottery counted an art beside painting and sculpture, able to move people as they do, and not only a useful craft. She wants recognition less for vanity than for the freedom and money it brings to attempt ever more ambitious work. She also wants to prove that a woman from a merchant family can make a lasting name by her own talent and determination, without marriage or a man's patronage.
+Kalida wants pottery counted an art beside painting and sculpture, able to move people as they do, rather than a useful craft alone. She wants recognition for the freedom and money it brings to attempt ever more ambitious work, not out of vanity. She also wants to prove that a woman from a merchant family can make a lasting name by her own talent and determination, without marriage or a man's patronage.
 
 ### Strengths
 

@@ -480,7 +480,7 @@ Clear-Eyed Pragmatism
 : Despite his idealistic leanings, he is capable of making difficult decisions when necessity demands, and he settles for a sound result when a perfect one is out of reach.
 
 Natural Authority
-: Those under his stewardship, from the lowest laborer to visiting Kulenas, follow him even when his decisions are unpopular, because they can see that he keeps to his principles.
+: Those under his stewardship, from the lowest laborer to visiting Kulenas, count him worth following, even when his decisions are unpopular, because they can see that he keeps to his principles.
 
 Mathematical Intellect
 : His head for figures lets him foresee how a price or a quarrel will run, and makes him a shrewd administrator and negotiator.

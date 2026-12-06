@@ -459,7 +459,7 @@ At sixteen, Vishvakhila took over his father's workshop upon **Ratnanga's** deat
 
 ### The Path to Prosperity
 
-By his late twenties, Vishvakhila's enterprise had become enormously successful. His candles were sought by great houses throughout [[place-vedyarargn|Vedyara]] and beyond. He moved beyond simple candle-making, experimenting with scented oils, dyes, and specialty products. He trained others to make his designs and turned his own attention to selling and to the patrons who buy. He was shrewd, and he was willing to cheat rivals and suppliers for profit.
+By his late twenties, Vishvakhila's enterprise had become enormously successful. His candles were sought by great houses throughout [[place-vedyarargn|Vedyara]] and beyond. He moved beyond simple candle-making, experimenting with scented oils, dyes, and specialty products. He trained others to make his designs and turned his own attention to selling and to the patrons who buy. He was shrewd, and he was willing to use dishonest practices for profit.
 
 ### Current Status
 
