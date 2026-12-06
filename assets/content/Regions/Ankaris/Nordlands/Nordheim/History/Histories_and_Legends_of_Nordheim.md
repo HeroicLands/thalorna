@@ -30,10 +30,7 @@ whether anyone was sent, and how much of the cliff story belongs to later tellin
 ordered it.
 
 One version ends with five kings swearing at the [King of All Clans]{.name data-type="affiliation/governmental"}, the sitting of 518, that no hall should abandon its old
-while another had bread. Whether they made that oath in those words, or whether the tale gives a form
-to a duty older than the famine, remains disputed. The present obligation of kin and clan to feed and
-shelter their own does not depend on proving the oath. Nor does the story establish the origin of
-[[lore-kinhalcrdt|hall credit]].
+while another had bread. Whether they made that oath in those words, or whether the tale gives a form to a duty older than the famine, is disputed. Kin and clan owe their own food and shelter either way, and the story does not settle where [[lore-kinhalcrdt|hall credit]] began.
 
 ## The Nalthmark Land-Taking
 
@@ -41,7 +38,7 @@ Twelve years ago, in 708, Nordheim settlers carried their old hall-posts down th
 them at Hrindstead in a grove claimed by the [Eichthúl]{.name data-type="affiliation/lineage"}, a [[lore-varokhiclt|Varokhi]] clan. They walked bounds with fire and treated the
 rite as a claim witnessed by their gods. The Eichthúl burned the first stockade; the settlers raised
 another on the same posts. The grove's oaks remain a claim the two peoples cannot both satisfy. The
-Nordmen's rite is part of the dispute, not proof that the land was theirs to take. [[lore-nalthmrktkng|The Nalthmark Land-Taking]] gives Nordheim's account.
+Nordmen's rite is part of the dispute, not proof that the land was theirs to take. [[lore-nalthmrktkng|The Nalthmark Land-Taking]] gives both peoples' accounts.
 
 ## The Howe-Warden of Thraldfjord
 
@@ -56,16 +53,14 @@ the fight belong to the family's telling.
 Travelers tell of a child crying between the last farm and the forest. The tale places the child in
 the Three Winters and says its mother left it unnamed when food failed. Some call the voice a
 _frostnár_, a lingering spirit, and say a name spoken by its mother's kin could lay it. Settlers and
-[[lore-varokhiclt|Varokhi]] each fear the sound and sometimes blame the other. Neither the cry nor the old mother's
-choice should be turned into an established charge against a living family.
+[[lore-varokhiclt|Varokhi]] each fear the sound and sometimes blame the other.
 
 ## The Night-Rider of Raltholm
 
 The [[place-raltholm|Raltholm]] story begins with a hirvman's death, a thrall-woman accused of riding him in sleep, and
 a ting that would not condemn her on a dream. She later walked into the fjord. People still turn shoes
 outward and keep steel near the bed when they fear the _nottreid_. Others say that a person in the
-hall wanted the hirvman dead and used the woman as an easy target. The telling leaves the sender, if
-there was one, unnamed; it cannot undo the court's refusal to treat a dream as proof.
+hall wanted the hirvman dead and used the woman as an easy target. The telling leaves the sender, if there was one, unnamed, and the ting's refusal to treat a dream as proof stands.
 
 ## The Mothers under the Stones
 

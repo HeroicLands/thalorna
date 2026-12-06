@@ -39,8 +39,7 @@ data:
         - whether a settlement whose stave one side burned binds both clans, which King Gnaldrorv would not decide
 ---
 
-In Histories and Legends of Malagna, the two great clans of [[place-malagna|Malagna]] remember the same broken settlement differently. Their stories about
-things beneath the howes and beyond death are less certain, but they shape what people dare to touch.
+The two great clans of [[place-malagna|Malagna]] remember the same broken settlement differently. Their stories about things beneath the howes and beyond death are less certain, but they shape what people dare to touch.
 
 ## The Kingdom's Past
 
@@ -56,10 +55,7 @@ A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Bra
 jarls marked a split oath-stave. The Grimvar jarl's brother then burned his clan's half before the
 priest.
 
-The Hrafanvar still hold their half and say the settlement stands. The Grimvar say the burned half
-leaves no binding bargain. The dead are counted differently in each hall. This disagreement remains
-one of the claims beneath Malagna's present division; an outsider cannot settle it by announcing
-that one half of the stave speaks for both.
+The Hrafanvar still hold their half and say the settlement stands. The Grimvar say the burned half leaves no binding bargain. The dead are counted differently in each hall, and the disagreement is one of the claims beneath Malagna's present division.
 
 ## The Wyrm beneath the Crown
 
@@ -75,8 +71,7 @@ living politics.
 A [[place-hvalgvik|Hvalgvík]] tale follows a woman who went down after her dead husband and brought him home. At first he
 remembered her; soon he forgot names and grew hungry. The tale says a [[affiliation-gronverdir|Green Warden]] ended what she had
 brought back. It is told as a warning about trying to reclaim someone from [[lore-nahilddty|Nahild]],
-whose silence offers no bargain. No road beneath the hills or method of return is established by the
-song, and the woman's grief does not make the returned man an ordinary living husband.
+whose silence offers no bargain. The tale establishes no road beneath the hills and no method of return.
 
 ## See Also {#see-also}
 

@@ -118,9 +118,20 @@ Snirvthann asked a price. Norgaad held five seats on [[place-domsey|Domsei]] aga
 
 ## See Also {#see-also}
 
-- [[place-skalfvatan|Skalfvatan]]—the lake and its field
-- [[place-asgarthul|Asgarthul]]—the hall of the peace and the Great Moot
-- [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] · [[affiliation-kingdomlgn|Kingdom of Malagna]]—the two crowns
-- [[lore-nordfirstsit|The First Sitting on Domsei]]—the first time the two settled a quarrel with hirvs
-- [[lore-domseycount|The Domsei Count]]—the age of the Kin-Wars
-- [[lore-bloodfield|Blood-fields]]
+[[place-skalfvatan|Skalfvatan]]
+: the lake and its field
+
+[[place-asgarthul|Asgarthul]]
+: the hall of the peace and the Great Moot
+
+[[affiliation-kngdmnrdhm|Kingdom of Nordheim]] · [[affiliation-kingdomlgn|Kingdom of Malagna]]
+: the two crowns
+
+[[lore-nordfirstsit|The First Sitting on Domsei]]
+: the first time the two settled a quarrel with hirvs
+
+[[lore-domseycount|The Domsei Count]]
+: the age of the Kin-Wars
+
+[[lore-bloodfield|Blood-fields]]
+: what the unburned drowned left under the ice

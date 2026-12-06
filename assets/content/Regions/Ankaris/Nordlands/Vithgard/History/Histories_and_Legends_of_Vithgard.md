@@ -63,10 +63,7 @@ working the winds. Seven women, two plateau men who had sold wind-knots and two 
 of _ergi_ were burned on the skerry called [[place-askholm|Askholm]]. Velva [Aldurhildur]{.name data-type="being/npc"} was accused but not tried. A
 [[lore-swornhandrnk|Sworn Hand]] ruled that foretelling alone was no working against a named person.
 
-The ruling survives as a precedent, while the deaths remain a grievance. Some plateau clans avoid
-Dvarnvík. Descendants of the accused keep their own accounts of who spoke against whom. Repeating the
-Hand's judgment protects a seer's prophecy from being treated as proof of sorcery; it does not
-vindicate the burning of those who were tried.
+The ruling stands as precedent: a seer's prophecy is no proof of sorcery. The deaths remain a grievance. Some plateau clans avoid Dvarnvík, and descendants of the accused keep their own accounts of who spoke against whom.
 
 ## The Emptying of Isdal
 

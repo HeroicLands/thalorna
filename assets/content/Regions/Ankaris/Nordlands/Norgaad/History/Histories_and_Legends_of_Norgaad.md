@@ -48,7 +48,7 @@ data:
       unresolved: ["the fate of the party, and the cache said to lie in a high cleft"]
 ---
 
-[[affiliation-kingdmnrgd|Norgaad]]'s Lawspeaker can call the [Great Moot]{.name data-type="lore/gathering"} at [[place-asgarthul|Asgarthul]] when a kingdom seeks a meeting between the septennial assemblies on [[place-nordheim|Nordheim]]'s island. Its mines and high passes have also taken travelers whose names survive on memorial stones; explanations for what lives there belong to the tellers.
+[[affiliation-kingdmnrgd|Norgaad]]'s Lawspeaker can call the [Great Moot]{.name data-type="lore/gathering"} at [[place-asgarthul|Asgarthul]] between the septennial assemblies on [[place-nordheim|Nordheim]]'s island whenever two kingdoms are at war. Its mines and high passes have also taken travelers whose names survive on memorial stones; explanations for what lives there belong to the tellers.
 
 ## The Kingdom's Past
 
@@ -70,16 +70,14 @@ During the Stormveld year of 660, sixty years ago, told in [[lore-stormveldtkn|t
 human bones while much of the fleet was away. A rune-worker cut a working into its chest. The guard
 stood through winter, then killed its maker and walked into the fjord. The tale's surviving fact is a
 debt no ting has priced: the maker's kin claim payment from the rune-worker's line, while the accused
-line says the killer was no man. Nets still avoid the stretch of water where it disappeared. Whether
-the whole account of the guard is exact remains a matter for those who inherit that dispute.
+line says the killer was no man. Nets still avoid the stretch of water where it disappeared.
 
 ## The Thursar of the Saddle
 
 Miners near [[place-skulfheim|Skulfheim]] knock on their timber before entering a gallery. They say the _thursar_ knock
 back when a mountain is unsafe. A great stone on the saddle has acquired cloaks left for lost
 travelers, among them men of the king's brother's expedition. The claim that these stones are the
-walking remnants of [[lore-hrimthurspr|Hrimthur]], the Rime-Giant, belongs to mountain lore. The memorials and the miners' caution stand
-without proving it.
+walking remnants of [[lore-hrimthurspr|Hrimthur]], the Rime-Giant, belongs to mountain lore.
 
 ## Hvarnvík's Two Sea Tales
 

@@ -8,7 +8,7 @@ tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 
-A coast that misses its whales goes hungry before midwinter, and a harpooner at [[place-knarvik|Knarvík]] teaches a first-run hand the rest of the craft as ways not to be the reason. The _hvelm_ (whale) is meat, fat, light and building timber to the northern coasts, and the hunt for it is the most valuable work a [[place-vithgard|Vithgard]] household does in a year. A whaling winter that fails is remembered for generations: the last one in Vithgard ended in the burning on the skerry of [[place-askholm|Askholm]], when a ting at [[place-dvarnvik|Dvarnvík]] looked for someone to blame for the empty strand.
+A coast that misses its whales goes hungry before midwinter, and a harpooner at [[place-knarvik|Knarvík]] teaches a first-run hand every part of the craft as a way of not being the man who lost the coast its whale. The _hvelm_ (whale) is meat, fat, light and building timber to the northern coasts, and the hunt for it is the most valuable work a [[place-vithgard|Vithgard]] household does in a year. A whaling winter that fails is remembered for generations: the last one in Vithgard ended in the burning on the skerry of [[place-askholm|Askholm]], when a ting at [[place-dvarnvik|Dvarnvík]] looked for someone to blame for the empty strand.
 
 ## Who Hunts
 
