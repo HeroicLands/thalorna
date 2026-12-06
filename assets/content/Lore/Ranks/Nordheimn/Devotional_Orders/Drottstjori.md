@@ -12,7 +12,7 @@ Each devotional order has a leader, and in every one the leader's standing is th
 
 ## What This Standing Is
 
-A leader holds an order's fullest standing, the rung above which none of these orders records a further one. He leads its study, its healing, its guardianship or its fight, whichever the order was formed for.
+A dróttstjori leads the order's study, its healing, its guardianship or its fight, whichever the order was formed for.
 
 ## How the Law Treats a Person Here
 
@@ -32,4 +32,4 @@ None recorded.
 
 ## Where This Standing Is Held
 
-The devotional orders of the faiths of the [[affiliation-asguardian|Ten]] that confer this standing. Each order gives it the obligations of its own devotion; it is standing within that order, rather than authority over the other orders.
+The devotional orders of the faiths of the [[affiliation-asguardian|Ten]] that confer this standing. Each order gives it the obligations of its own devotion; it is standing within that order and gives no authority over the other orders.

@@ -16,7 +16,7 @@ A Sworn Hand takes contracts from the order or rides his own circuit by elder pe
 
 ## How the Law Treats a Person Here
 
-He carries an authority no ordinary knight or judge does: the white wand at his saddle is the visible mark of his standing to convene a ting in Eidgar's name, and his recitation of the law at that ting is binding on the parties before him.
+His recitation of the law binds the parties before a ting he convenes in Eidgar's name, and the white wand at his saddle is the visible mark of that standing.
 
 ## Privileges
 
@@ -28,7 +28,7 @@ He must not soften a ruling to spare a powerful man, accept a gift from an inter
 
 ## Offices Open at This Standing
 
-None above the rank itself short of advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]] as Elder Hand; a knight stripped of rank by an Elder Hand pending trial holds this standing until the Council rules.
+Elder Hand, on advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]]. A knight stripped of rank by an Elder Hand pending trial holds this standing until the Council rules.
 
 ## Where This Standing Is Held
 

@@ -12,7 +12,7 @@ data: {culture: nordheimnclt}
 
 ## What This Standing Is
 
-A skald is made by a skald: an apprentice's progression begins when a sitting master identifies a candidate, typically in late childhood, and continues ten to fifteen years through memorization, composition, and presentation. His life is his master's life until the master judges him fit to compose his own first saga, the _geldra_, delivered before assembled skalds at a [[lore-skaldating|Skaldating]].
+A skald is made by a skald: a geldrir (apprentice skald) is chosen by a sitting master, typically in late childhood, and trains ten to fifteen years in memorization, composition, and presentation, until the master judges him fit to compose his own first saga, the _geldra_, delivered before assembled skalds at a [[lore-skaldating|Skaldating]].
 
 ## How the Law Treats a Person Here
 
@@ -24,7 +24,7 @@ He may present a _geldra_ at a Skaldating, and if it is accepted he is sworn int
 
 ## Obligations
 
-He owes his master the years of memorization, composition, and presentation the craft demands, and his life is given over to that training until the master judges him ready.
+He owes his master the years of memorization, composition, and presentation the craft demands.
 
 ## Offices Open at This Standing
 

@@ -16,7 +16,7 @@ The Born of the Wound is admitted after a formal rite that involves both severe 
 
 ## How the Law Treats a Person Here
 
-He is bound by the order's absolute refusal of hire: he may not take mercenary contracts, may not fight for crown or jarl, and may not fight in personal quarrel, because the order holds that the cultivation of sacred strength cannot coexist with its commercial sale.
+He is bound by the order's absolute refusal of hire: he may not take mercenary contracts, may not fight for crown or jarl, and may not fight in personal quarrel.
 
 ## Privileges
 
@@ -28,7 +28,7 @@ He keeps the [Renewal of Founding]{.name data-type="lore/law"}, the [Cultivation
 
 ## Offices Open at This Standing
 
-None above the rank itself short of advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]] as Hand of the Host.
+Hand of the Host, on advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]].
 
 ## Where This Standing Is Held
 

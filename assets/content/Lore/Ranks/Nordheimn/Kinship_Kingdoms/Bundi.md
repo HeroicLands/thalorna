@@ -20,7 +20,7 @@ The ting's decision binds him and binds the jarl over him alike, and a jarl who 
 
 ## Privileges
 
-He bears arms, speaks at the ting in his own name, and his odel land is his by inheritance rather than by any lord's grant, so no jarl may take it from him at will.
+He bears arms, speaks at the ting in his own name, and holds his odel land by inheritance, beyond any jarl's reach.
 
 ## Obligations
 
@@ -32,4 +32,4 @@ A hersvald's muster, a landvordur's witness at a mark-walk, and a hirvman's oath
 
 ## Where This Standing Is Held
 
-The five kingdoms—[[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Targud]], and [[affiliation-kngdmvthgrd|Vithgard]]—hold this standing under one Nordmal law, and the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] holds it under the same name.
+The five kingdoms—[[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Vithgard]]—hold this standing under one Nordmal law, and the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] holds it under the same name.
