@@ -12,7 +12,7 @@ data:
   symbol: null
   governance:
     model: council
-    summary: Co-equal Weskár (Shaman), War Chief and Other Chief govern each village; a common command exists only for an imminent danger that several villages must face together.
+    summary: Weskár (Shaman), War Chief and Other Chief, equal in the vote, govern each village; a common command exists only for an imminent danger that several villages must face together.
     ranks:
       - level: 0
         title: Vristrith
@@ -42,7 +42,7 @@ data:
     offices:
       Weskár:
         description: >-
-          Shaman of a village, keeper of its one totem and every rite and spiritual need of its people; one of the three co-equal elders, the [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
+          Shaman of a village, keeper of its one totem and every rite and spiritual need of its people; one of the three elders, the [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
         heldBy: 4
       Rikár:
         description: >-
@@ -100,7 +100,7 @@ The Vristwald Tribes are the [[lore-varokhiclt|Varokh]] clans and villages of th
 
 ## Government {#how-it-is-ruled}
 
-Each village is governed by three co-equal [[lore-frodradrnk|Frodrád]] elders: the **Weskár** (Shaman), the War Chief and the Other Chief. The Weskár keeps the village's one _wesk_, its totem, and handles its rites and spiritual needs. His authority reaches even to banishing a War Chief who acts against the spirits, but whether the other elders and the village accept that judgment is a political question. The War Chief directs the war-band and internal security; his authority ends there. The Other Chief handles trade, custom, debts and the village's dealings with outsiders. Each has one vote, so a decision of the three cannot tie. None is a chieftain over the other two.
+Each village is governed by three [[lore-frodradrnk|Frodrád]] elders: the **Weskár** (Shaman), the War Chief and the Other Chief. The Weskár keeps the village's one _wesk_, its totem, and handles its rites and spiritual needs. His authority reaches even to banishing a War Chief who acts against the spirits, but whether the other elders and the village accept that judgment is a political question. The War Chief directs the war-band and internal security; his authority ends there. The Other Chief handles trade, custom, debts and the village's dealings with outsiders. Each has one vote, so a decision of the three cannot tie, and in the vote the three are equal. Which seat is the strongest differs from village to village. None is a chieftain over the other two.
 
 The seats pass in different ways. The Shaman trains and designates one apprentice to succeed him. The War Chief's band leaders earn their claim by what they have done, and succession among them is contested. The people acclaim an Other Chief from the [[lore-hrodthulrnk|Hrodthúl]] Respected who have proved themselves in the village's work. These assistants also serve the other two elders, but their standing gives them no seat until they take one of the three offices.
 
