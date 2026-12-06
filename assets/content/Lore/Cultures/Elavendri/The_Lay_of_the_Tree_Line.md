@@ -27,7 +27,7 @@ The lay holds that the Lodge invited the king by sending down a loaf of its own 
 
 The Circle does not settle whose the hart was. The Tradition Keepers say that the Lodge sends nothing down the mountain but its Wardens, and the harpers of the coast sing that the hart was sent; the lay is sung both ways and the Circle leaves it so. It closes on the one thing the Colleges' list of kings and the Lodge's honor-song do not agree on, and asks nothing about it.
 
-The verses are in iambic tetrameter, rhymed in couplets.
+The English rendering is in iambic tetrameter, rhymed in couplets.
 
 : The Lay of the Tree Line {#lay}
 
@@ -532,3 +532,4 @@ Dúlkathen nal treinen auran lourth arnon.
 - [[lore-firstcrown|The First Crowning of Élavendre]] · [[affiliation-kngdmlvndr|Kingdom of Élavendre]] · [[place-beravel|Péravel]]
 - [[place-eshalshldg|Ésalosa Lodge]] · [[lore-tenaspr|Tena, the Hearth of Ésalosa]] · [[affiliation-alndnwrdns|the Áelendan Wardens]]
 - [[affiliation-bardicolgs|The Bardic Colleges]] · [[lore-elavendriclt|Élavendri]] · [[lore-theasking|The Asking]]
+- [[lore-harproomqs|The Questions of the Harp-Room]]—the last question, on how the blank at the foot of the page is read

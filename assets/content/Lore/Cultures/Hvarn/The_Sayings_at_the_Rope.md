@@ -559,5 +559,8 @@ somn vharn oztevd hvaz kenz havd hvol az.
 [[lore-hvarnaccount|The Account of Tudzelv]]
 : the account behind the saying about the wide place
 
+[[lore-droveralone|The Drover Who Went Over Alone]]
+: the telling that ends on the saying about the Drover
+
 [[lore-hvarnrollnight|When the Roll Is Longer Than the Night]]
 : what the floor says about the length of the roll
