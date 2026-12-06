@@ -372,43 +372,43 @@ sohl:
 
 # Appearance {#appearance}
 
-Haldena is a tall woman—6'0"—with a medium build that has been hardened by twenty years of gate watch duty into something resembling old leather over iron. Her dark blonde hair is shot through with gray and worn in a single heavy braid coiled at the nape of her neck. Her green eyes are arresting—bright and sharp beneath sun-darkened brows—and they miss nothing that passes through her gate. Her olive skin is deeply tanned, lined at the eyes and mouth, and a missing lower tooth on the right side gives her smile a slightly rakish quality that she has never bothered to correct. She wears [[place-ronetho|Ornetho]] gate watch uniform: a leather surcoat over quilted padding, leather knee boots, a broadsword on her hip, and a heavy iron ring of gate keys that jangles with every step.
+Haldena is a tall woman—6'0"—with a medium build hardened by twenty years of gate watch duty. Her dark blonde hair is shot through with gray and worn in a single heavy braid coiled at the nape of her neck. Her green eyes are bright and sharp beneath sun-darkened brows, and they miss nothing that passes through her gate. Her olive skin is deeply tanned and lined at the eyes and mouth, and a missing lower tooth on the right side leaves a gap in her smile. She wears the [[place-ronetho|Ornetho]] gate watch uniform: a leather surcoat over quilted padding, leather knee boots, a broadsword on her hip, and a heavy iron ring of gate keys that jangles with every step.
 
 # Dossier {#dossier}
 
-Haldena was born in the city of [[place-ronetho|Ornetho]] to a family of gate keepers—her father managed the southern gates for thirty years, and his father before him. The position is not particularly prestigious but requires the kind of attention to detail and integrity that few people maintain. Haldena inherited both the job and the work ethic. She joined the gate watch formally at nineteen and has served there for twenty years.
+Haldena was born in the city of [[place-ronetho|Ornetho]] to a family of gate keepers—her father managed the southern gates for thirty years, and his father before him. The post carries little prestige and asks for an attention to detail and an honesty that few people keep up, and Haldena inherited the post and the habits together. She joined the gate watch formally at nineteen and has served there for twenty years.
 
-The work of the gate watch is different from street patrol. It requires the ability to make snap judgments about people crossing the gates—determining whether they represent threat, whether they are attempting to smuggle contraband, whether their papers are authentic. Haldena developed an uncanny ability to read people and detect deception. The other guards say she can smell lies, though the truth is less mystical: she notices the flicker of a face, inconsistencies in stories, the physical signs of nervousness or concealment.
+Gate watch is different work from street patrol. A gate guard decides in a moment whether a traveler is a threat, whether he is smuggling contraband and whether his papers are genuine, and Haldena is uncommonly good at reading people and catching a lie. The other guards say she can smell lies. What she does is plainer: she watches for the flicker of a face, a story that does not hold together, and the physical signs of a nervous or hiding man.
 
-At thirty-nine, she is the senior watch commander for the Ornetho gates and has trained most of the younger guards in current service. She is missing a tooth from a smuggler's elbow during a confrontation years ago—a physical reminder that gate work can become violent. She has not smiled broadly since the incident, a change born more from self-consciousness than pain.
+At thirty-nine she is the senior watch commander for the Ornetho gates and has trained most of the younger guards now serving. The missing tooth is the work of a smuggler's elbow in a struggle at the gate years ago, and she has not smiled broadly since, more from self-consciousness than from pain.
 
 ## Psyche
 
 ### Personality
 
-Haldena is direct and skeptical, approaching most people with the assumption that they are attempting some form of deception. This outlook makes her seem cold to those who do not know her, but it is actually a refinement born from years of learning that almost everyone lies about something. She is fair and will adjust her skepticism if evidence warrants it, but initial assumption of guilt is her default. She is not cruel, but she is not friendly.
+Haldena is direct and skeptical, and she meets most people assuming they are attempting some form of deception. It makes her seem cold to those who do not know her; it comes from years of learning that almost everyone lies about something. She is fair and will drop a suspicion when the evidence warrants it, but she starts from guilt. She is not cruel, and she is not friendly.
 
 ### Motivation
 
-What drives Haldena first is keeping threats out of the city. She takes this responsibility seriously, perhaps more seriously than most, because her family's tradition of integrity is her own. What drives her second is proving that a woman can be as good at guard work as any man. She has met with contempt for her sex throughout her service and has worked deliberately to exceed expectations.
+Haldena wants first to keep threats out of the city, and she takes the charge more seriously than most, because her family's tradition of honesty is her own. She wants second to prove that a woman can be as good at guard work as any man. She has met contempt for her sex throughout her service and has worked deliberately to outdo what anyone expected of her.
 
 ### Strengths
 
-Her ability to detect deception is rare. She is physically capable and experienced in restraining a prisoner. She understands the city's trade well enough to recognize what people are likely smuggling and why. Her judgment in a crisis is sound and often brilliant.
+She catches deception that most guards miss. She is strong and practiced at restraining a prisoner, and she knows the city's trade well enough to guess what a traveler is likely smuggling and why. Her judgment in a crisis is sound and quick.
 
 ## Social
 
-Haldena is respected and feared alike. She has few friends outside her work family and prefers it that way. Her gender has been less of an obstacle than she anticipated, partially because she established competence early and refused to accept limitations.
+Haldena is respected and feared alike. She has few friends outside the watch and prefers it that way. Her sex has hindered her less than she expected, partly because she proved herself early and refused the limits others set for her.
 
 ## Companions
 
 ### Patrons
 
-**Castellan [[being-hiltheroltr|Hilther Oltris]]**—The brother of the king, who holds the walls, the gates and their tolls. Hilther has held the walls for twelve years and has come to rely on Haldena's intelligence about who is entering the city and what they are bringing with them. He has supported her advancement in the gate watch and has made it clear that she can request assistance for major operations.
+**Castellan [[being-hiltheroltr|Hilther Oltris]]**—The brother of the king, who holds the walls, the gates and their tolls. Hilther has held the walls for twelve years and relies on Haldena to tell him who is entering the city and what they bring with them. He has backed her advancement in the gate watch and has told her that she can ask him for help with any large operation.
 
 ### Enemies
 
-**Smuggling Magnate [[being-garrutsagalt|Garrutsa Galtsuregi]]**—A merchant of questionable legitimacy who has been running contraband through Ornetho's gates for decades. Haldena has prevented his operations repeatedly, seized contraband, even temporarily arrested his agents. But Galtsuregi is wealthy enough to work through the courts, and his seized property has been returned through appeals. The man is her direct rival, and they have come to respect and deeply resent each other in the same degree.
+**Smuggling Magnate [[being-garrutsagalt|Garrutsa Galtsuregi]]**—A merchant who has run contraband through Ornetho's gates for decades. Haldena has stopped his operations again and again, seized his contraband and held his agents for a time, but Galtsuregi is rich enough to work through the courts, and his seized property has come back to him on appeal. He is her direct rival, and each of them respects and resents the other in equal measure.
 
 ## Plot Hooks
 

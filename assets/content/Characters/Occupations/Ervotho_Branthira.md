@@ -400,15 +400,15 @@ Ervotho Bránthira is a 40-year-old man who stands 6'4" tall and is broad and he
 
 # Dossier {#dossier}
 
-Born in [[place-nebralis|Nebralis]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Ervotho Bránthira is a laborer (semi-skilled).
+Ervotho Bránthira is a laborer of [[place-nebralis|Nebralis]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Ervotho has spent his life working in construction and manual labor. Known for his strength and stamina, he has taken on various roles, from bricklaying to heavy lifting. Ervotho takes pride in his work and often leads teams of laborers. While he has a tough exterior, he is known for his sense of humor and willingness to lend a hand to those in need.
+Ervotho has worked on the town's building sites all his life, laying brick and carrying stone, and he leads a gang of laborers that the builders hire by the job. He is proud of his work and of his strength. He has a hard manner and a quick laugh, and he will put his shoulder to a neighbor's load unasked.
 
 ## Psyche
 
 ### Personality
 
-Can be overly critical, struggles with finer details of work.
+Ervotho is hard on other men's work and clumsy at fine work of his own.
 
 ### Motivation
 
@@ -416,7 +416,7 @@ Ervotho wants steady work on the harbor's new walls and wants his gang to be pai
 
 ### Strengths
 
-Physically strong, experienced in various labor roles, good leadership skills.
+He is very strong, has done every kind of labor a building site offers, and keeps a gang working together.
 
 ## Social
 
@@ -426,11 +426,11 @@ Ervotho belongs to no guild or company. He hires his gang out by the job and liv
 
 ### Patrons
 
-Ervotho's primary patrons are local builders and contractors.
+Ervotho's patrons are the builders of Nebralis who hire his gang.
 
 ### Enemies
 
-Few; respected by his peers.
+Few. The laborers of the town respect him.
 
 ## Plot Hooks
 

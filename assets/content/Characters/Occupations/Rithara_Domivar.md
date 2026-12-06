@@ -412,7 +412,7 @@ Ríthara wants a ship of her own and the open sea beyond the coasts she knows, a
 
 ### Strengths
 
-Quick learner, enthusiastic, gifted at navigation.
+She learns fast, throws herself into every task, and has a gift for navigation.
 
 ## Social
 

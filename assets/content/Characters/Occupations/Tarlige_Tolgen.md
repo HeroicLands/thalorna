@@ -419,7 +419,7 @@ He wants his roofs to outlast him and his sons to have a fair share of what the 
 
 ### Strengths
 
-He is a skilled and experienced thatcher, meticulous and trusted, and he knows every household of the manor.
+His roofs last, the lords of the valley trust him with their own, and he knows every household of the manor.
 
 ### Weaknesses
 

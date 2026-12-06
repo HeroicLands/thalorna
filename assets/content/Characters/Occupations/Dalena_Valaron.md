@@ -418,7 +418,7 @@ Dálena wants the ship and every soul aboard it home whole on the day promised, 
 
 ### Strengths
 
-A fine leader of a crew, speaks well and plainly, skilled in the stowing and handling of cargo.
+She leads a crew well, speaks plainly, and knows the stowing and handling of cargo.
 
 ## Social
 

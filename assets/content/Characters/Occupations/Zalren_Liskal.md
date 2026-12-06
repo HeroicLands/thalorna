@@ -417,7 +417,7 @@ He wants work that lasts and a name that stands for it, and he wants his apprent
 
 ### Strengths
 
-He is a highly skilled cooper and wright with long experience, and his word on a piece of wood is taken by the quartermaster and the [[affiliation-wntrassize|Winter Assize]] alike.
+His barrels hold, his wheels take the pass road loaded, and his word on a piece of wood is taken by the quartermaster and the [[affiliation-wntrassize|Winter Assize]] alike.
 
 ### Weaknesses
 
