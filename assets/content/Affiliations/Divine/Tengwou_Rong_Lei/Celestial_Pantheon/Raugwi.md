@@ -3,14 +3,14 @@ shortcode: raogui
 name: {full: Raugwi}
 type: affiliation
 subType: faithtradition
-description: "Storms."
+description: "Raugwi, the Minister of Storms, whose Bureau of Thunder and Rain allocates rainfall by schedule and petition and carries out punitive weather on recorded orders."
 tags: [celestial-official, celestial-order, bureau-of-storms, minister-of-weather]
 data:
   banner: faithbnr
   templatePriority: null
   demonym: null
   epithet: The Minister of Storms
-  symbol: An ivory scroll bound by a forked vermillion thunderbolt
+  symbol: An ivory scroll bound by a forked vermilion thunderbolt
   governance:
     model: meritocracy
     summary: >-
@@ -69,11 +69,11 @@ sohl: {system: {commonSkills: []}}
 
 ## Raugwi—The Minister of Storms
 
-Raugwi teaches that weather is not random. This is the first principle of the Bureau of Thunder and Rain, and the source of both the bureau's power and its vulnerability. In this account, every storm, every flood, every drought, every season of plenty is the result of administrative decision—petition and counter-petition, allocation and denial, the relentless accounting of cosmic credit and deficit. [[lore-raoguidty|Raugwi]] does not make these decisions in the manner of a sentient judge weighing moral evidence. He administers a vast matrix of celestial schedules, agreed-upon allocations, and precedent-based procedures.
+Weather in the Celestial Order is not random. That is the first principle of the Bureau of Thunder and Rain, and the source of both the bureau's power and its vulnerability. In this account, every storm, every flood, every drought, every season of plenty is the result of administrative decision—petition and counter-petition, allocation and denial, the relentless accounting of cosmic credit and deficit. [[lore-raoguidty|Raugwi]] does not make these decisions in the manner of a sentient judge weighing moral evidence. He administers a vast matrix of celestial schedules, agreed-upon allocations, and precedent-based procedures.
 
 According to this teaching, the celestial calendar dictates when each region receives its annual rainfall, how many clear days are warranted in the growing season, when winter storms are scheduled to renew the soil. These allocations were established during [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting itself, codified into the celestial archives, and have been refined over tens of thousands of years of petition, adjustment, and reclassification. A region's rainfall is not a gift from Raugwi—it is a bureaucratic entitlement, allocated according to the region's spiritual classification, the moral ledger maintained by local ancestor spirits, and the historical precedent of previous allocations.
 
-What mortals experience as divine capriciousness is explained in this teaching as the visible friction of the system. When a city that should have received timely rain instead suffers drought, what has occurred is one of the following: the local ancestor spirits have lost administrative standing due to accumulated moral deficits; the city has filed an incomplete petition and thus forfeited its claim; a competing bureau has filed a counter-petition claiming priority ([[affiliation-genhen|Genhwen]]'s Bureau of Entropy may petition for water diversion to flood an area as authorized unraveling); or the celestial record-keeping has been temporarily disrupted. None of these outcomes are unfair. They are simply the administration's operation according to established rules.
+What mortals experience as divine capriciousness is explained in this teaching as the visible friction of the system. When a city that should have received timely rain instead suffers drought, what has occurred is one of the following: the local ancestor spirits have lost administrative standing due to accumulated moral deficits; the city has filed an incomplete petition and thus forfeited its claim; a competing bureau has filed a counter-petition claiming priority ([[affiliation-genhen|Genhwen]]'s Bureau of Entropy may petition for water diversion to flood an area as authorized unraveling); or the celestial record-keeping has been temporarily disrupted. In the bureau's teaching none of these outcomes is unfair: each is the administration operating by its rules.
 
 ### The Bureau of Thunder and Rain (Raushou Sei)
 

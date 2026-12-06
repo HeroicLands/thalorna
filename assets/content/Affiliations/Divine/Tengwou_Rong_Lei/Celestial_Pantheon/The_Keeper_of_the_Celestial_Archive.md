@@ -6,7 +6,7 @@ name:
   tant: [Wantou, Chou Sei]
 type: affiliation
 subType: faithtradition
-description: "Knowledge."
+description: "The Archive of All Records in the Celestial Order, which keeps the master record of the Great Sorting and every amendment since."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -81,15 +81,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-Wantou teaches that Chou Sei holds the record of [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, and every amendment since. It does not decide
-anything; it establishes what is true, which in an administration of precedent is a great deal more
-powerful than deciding.
+If a record in Chou Sei is lost, the thing it describes becomes unclassified and begins to slide back toward the [Hwenlei]{.name data-type="lore/cosmology"}. The archive keeps the master copy of every classification, distinction and rule set down in [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, and every amendment since, and the Tantsou count it the most sacred institution in the celestial hierarchy. It decides nothing. It establishes what is true, which in an administration of precedent carries more weight than deciding.
 
-Scholars petition the archive for citations, and clerks preparing a difficult filing hire them to
-do so. The bureau's authority rests on the assumption that its records are accurate—an assumption
-[[lore-watsaidty|Watsai]] is said to have falsified from the inside while employed here as a Chougen, and
-which the archive has been quietly re-verifying ever since without admitting the scale of the
-problem.
+Scholars and the [[lore-tanchei|Tanchei]] petition the archive for insight and for citations, and clerks preparing a difficult filing hire scholars to do it for them. The bureau's authority rests on the accuracy of its records. [[lore-watsaidty|Watsai]] is said to have falsified them from the inside while employed here as a Chougen, and the archive has been quietly re-verifying them ever since without admitting the scale of the problem.
 
 ### Lesser Spirits
 

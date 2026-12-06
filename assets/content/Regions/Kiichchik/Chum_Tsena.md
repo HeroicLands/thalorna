@@ -16,7 +16,7 @@ data: {packFolder: kiichchik}
 
 ### The Same Potential, Cut by Time
 
-The traditions of the world agree that one undifferentiated power runs through everything and that practice is the art of reaching into it. They disagree about where its divisions lie. [[affiliation-ordoarcanis|The Order]]'s [[affiliation-zemorhodhis|the Six Ways]] cuts it by _substance_, into fire, water, air, earth, metal and spirit. The [[lore-khelunulekha|Khelunu Lekhau]] of Au'Khelathu cuts it by _function_, into the eight powers of the cosmic order.
+The traditions of the world agree that one undifferentiated power runs through everything and that practice is the art of reaching into it. They disagree about where its divisions lie. [[affiliation-ordoarcanis|The Order]]'s [[affiliation-zemorhodhis|Six Ways]] cuts it by _substance_, into fire, water, air, earth, metal and spirit. The [[lore-khelunulekha|Khelunu Lekhau]] of Au'Khelathu cuts it by _function_, into the eight powers of the cosmic order.
 
 The Itsani cut it by _time_. In their teaching the calendar is [[lore-ixilanchalixdty|Ish'ilan Ch'alish]]'s own language, written at the creation in the movements of the sky, and every moment is a place in that language. A working has a _when_ before it has a _what_. The same words, spoken by the same priest with the same blood, do one thing on a day the counts have opened to the god they address and nothing at all on a day they have not. The priesthood calls a working a _ch'umel_, a voice, because it is spoken into the day rather than cast upon the world.
 
@@ -39,7 +39,7 @@ The Tq'an is the count that decides. Each of the visible planets belongs to a go
 
 The city knows the Reckoner's tables as a list of open and forbidden days for sowing, building, marrying and war. The priesthood knows them as something finer. Each day the Reckoner issues is opened to one god or to several, or to none, and the lay list is that reading simplified: a day open for sowing is, in the temple's own tables, a day opened to [[lore-kanixhakandty|K'anish Ha'kan]].
 
-On a day opened to its god, a working takes. On a day closed to it, the grammar has no sentence. The words can be said, the blood can be let and the incense burned, and nothing follows. A priest who works on a closed day has not failed in the way a clumsy priest fails. He has said something the language does not contain. The doctrine that follows is the framework's whole discipline: _nothing is improvised_. Every working is a set form, learned whole, spoken on its day, and a priest who changes a word to suit the moment has changed it into nothing. This is the framework's strength under strain, and its limit.
+On a day opened to its god, a working takes. On a day closed to it, the grammar has no sentence. The words can be said, the blood can be let and the incense burned, and nothing follows. A priest who works on a closed day has not failed in the way a clumsy priest fails. He has said something the language does not contain. The doctrine that follows is the framework's whole discipline: _nothing is improvised_. Every working is a set form, learned whole, spoken on its day, and a priest who changes a word to suit the moment has changed it into nothing.
 
 The five doors at the year's end are opened to no god. The **Master of the Liminal Days** governs a city that has, for five days, no voice at all: its priests keep the fires and speak no working into the days.
 

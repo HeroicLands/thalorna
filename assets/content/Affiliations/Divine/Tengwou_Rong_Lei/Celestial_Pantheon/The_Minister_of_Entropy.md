@@ -3,7 +3,7 @@ shortcode: genhen
 name: {full: The Minister of Entropy, en: [The Bureau of Unraveling], tant: [Genhwen, Hwen Sei]}
 type: affiliation
 subType: faithtradition
-description: "Entropy."
+description: "The Bureau of Unraveling in the Celestial Order, which conducts licensed endings and is the most closely watched office in the hierarchy."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -78,15 +78,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Genhwen's teaching, somebody must be responsible for things ending, and [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, appointed Genhwen. Hwen Sei
-conducts _authorized_ unraveling: the collapse of a structure that has outlived its classification,
-the failure of a lineage that should not continue, the flood that clears ground.
+Somebody must answer for things ending, and [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, appointed Genhwen. Hwen Sei, the Bureau of Unraveling, conducts _authorized_ dissolution: the flood that renews the soil, the fire that clears deadwood, the plague that culls, the collapse of a structure that has outlived its classification and the failure of a lineage that should not continue. The administration holds that stagnation is as dangerous as chaos, and it keeps this bureau under the Supreme Administrative Court's tightest restrictions; Genhwen is the most closely watched official in the hierarchy.
 
-The bureau is widely misunderstood by mortals as malevolent and is nothing of the kind—an
-unauthorized dissolution is as much its problem as anyone's, and the [[affiliation-youweng|Youweng]]
-represent precisely the unraveling it has failed to keep licensed. Its Yolei are a standing
-embarrassment: technically subordinate, functionally uncontrollable, and the single largest source
-of jurisdictional gaps in the administration.
+Mortals widely take the bureau for malevolent, and it is not. An unauthorized dissolution is as much its problem as anyone's, and the [[affiliation-youweng|Youweng]] are the unraveling it has failed to keep licensed. Its Yolei are a standing embarrassment: subordinate in law, uncontrollable in practice, and the largest single source of jurisdictional gaps in the administration. Genhwen treats forest fire and wildfire as controlled dissolution and fire as one of his tools, which keeps him in dispute with [[affiliation-rinhodaoweng|Rinho Dauweng]] over the forests and with [[affiliation-wojingja|Wojing Ja]] over the fires.
 
 ### Lesser Spirits
 

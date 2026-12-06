@@ -3,14 +3,14 @@ shortcode: wojingja
 name: {full: Wojing Ja}
 type: affiliation
 subType: faithtradition
-description: "Fire."
+description: "The Elemental Lord of Fire in the Celestial Order, who holds fire as the principle of transformation and quarrels with the Minister of Fire over every burning."
 tags: [celestial-order, elemental-lord, fire]
 data:
   banner: faithbnr
   templatePriority: null
   demonym: null
   epithet: The Lord of Fire
-  symbol: A vermillion flame rising from a gold ember-disc
+  symbol: A vermilion flame rising from a gold ember-disc
   governance:
     model: meritocracy
     summary: >-
@@ -67,9 +67,9 @@ sohl: {system: {commonSkills: []}}
 
 ## Wojing Ja—The Lord of Fire
 
-The Elemental Lord of Fire, appears in the celestial records as a figure of austere brilliance, neither kindly nor cruel but entirely devoted to the administration of combustion and transformation. Wojing Ja does not manifest in a single form. To those who encounter the Lord through dream-petition or temple vision, he appears as a pillar of ranked flame—each tier a different classification of fire, each burning according to its appointed category and schedule. His voice, when he speaks at all, is the sound of a furnace drawing breath.
+Wojing Ja, the Elemental Lord of Fire, appears in the celestial records as a figure of austere brilliance, neither kindly nor cruel but entirely devoted to the administration of combustion and transformation. Wojing Ja does not manifest in a single form. To those who encounter the Lord through dream-petition or temple vision, he appears as a pillar of ranked flame—each tier a different classification of fire, each burning according to its appointed category and schedule. His voice, when he speaks at all, is the sound of a furnace drawing breath.
 
-Unlike the Bureau Overseers, Wojing Ja answers not to a specific administrative department but directly to [[lore-weizhuodty|Weizhwo]], the Jade Sovereign. The Elemental Lords occupy a rank of their own within the celestial hierarchy: senior appointees who administer the elemental substrata upon which all bureaus depend. Fire, in the Tantsou cosmology, is not merely heat or light—it is the principle of _transformation itself_, the force that breaks down old classifications and allows them to be reclassified anew. For this reason, Wojing Ja holds jurisdiction not merely over flame, but over all processes of change and renewal that require burning away.
+Wojing Ja answers to [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, and to no administrative department. The Elemental Lords occupy a rank of their own within the celestial hierarchy: senior appointees who administer the elemental substrata upon which all bureaus depend. Fire, in the Tantsou cosmology, is the principle of _transformation itself_ as well as heat and light: the force that breaks down old classifications and allows them to be reclassified anew. Wojing Ja therefore holds jurisdiction over every process of change and renewal that requires burning away, as well as over flame.
 
 ### The Classification of Fire
 
@@ -91,7 +91,7 @@ Wojing Ja's primary administrative burden is managing the perpetual jurisdiction
 
 In practice, this is a border that shifts constantly. Disputes over whether a particular burning falls under "transformation for civilian purposes" or "administrative fire" are filed regularly with the Supreme Administrative Court, and the volume of such petitions has created a backlog that extends several celestial accounting periods.
 
-Additionally, Wojing Ja maintains a subordinate relationship to the [[affiliation-genhen|Bureau of Entropy]] (Hwen Sei) when wildfire is classified as "controlled dissolution." This requires constant coordination with that bureau's notoriously difficult overseer, [[affiliation-genhen|Genhwen]], who views fire as one of his primary tools for managing cosmic unraveling. Wojing Ja jealously guards his authority here, arguing that fires initiated by his command are fundamentally different from entropy's uncontrolled dissolution—but the distinction is philosophically unstable, and Genhwen frequently tests the boundary.
+Additionally, Wojing Ja maintains a subordinate relationship to the [[affiliation-genhen|Bureau of Entropy]] (Hwen Sei) when wildfire is classified as "controlled dissolution." This requires constant coordination with that bureau's difficult overseer, [[affiliation-genhen|Genhwen]], who views fire as one of his primary tools for managing cosmic unraveling. Wojing Ja jealously guards his authority here, arguing that fires initiated by his command are fundamentally different from entropy's uncontrolled dissolution—but the distinction is philosophically unstable, and Genhwen frequently tests the boundary.
 
 ### Mortal Engagement
 

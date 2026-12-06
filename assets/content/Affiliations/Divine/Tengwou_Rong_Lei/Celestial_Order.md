@@ -69,14 +69,20 @@ data:
   economy: [lore-tantsoucrncy]
   lore: []
   parents: []
-  relations: {tantsouempr: aligned}
+  relations:
+    tantsouempr: aligned
+    daotouwochai: aligned
+    rinhodaoweng: aligned
+    wengdaozhouwo: aligned
+    wojingja: aligned
+    zhoushouzho: aligned
   packFolder: pantheonstengwouronglei
 sohl: {system: {commonSkills: []}}
 ---
 
 _The Celestial Court of Ten Thousand Spirits_
 
-**Tengwou Rong Lei** is the formal name of the Celestial Order, the religious and cosmological framework of the [[affiliation-tantsouempr|Empire of Tantsou]] and, in divergent regional forms, of [[affiliation-jenchaiempr|Jenchai]]. It is not a faith in the Western sense. There is no creed, no salvation, no personal relationship with a loving god. In its cosmology, the Celestial Order is an _administration_—a vast, impersonal bureaucracy of spiritual officials who govern the cosmos through procedure, precedent, and the relentless accounting of obligation.
+**Tengwou Rong Lei** is the formal name of the Celestial Order, the religious and cosmological framework of the [[affiliation-tantsouempr|Empire of Tantsou]] and, in divergent regional forms, of [[affiliation-jenchaiempr|Jenchai]]. It has no creed, no salvation and no personal relationship with a loving god. In its cosmology the Celestial Order is an _administration_: a vast, impersonal bureaucracy of spiritual officials who govern the cosmos through procedure, precedent and the unceasing accounting of obligation.
 
 For details on how the Celestial Order functions within Tantsou society—including the [[lore-mandatehvn|Mandate of Heaven]], [[lore-ancstrwrshp|Ancestor Worship]], and the [[lore-infrnlrlms|Infernal Realms]]—see [[lore-celestlrdr|Celestial Order]].
 
@@ -94,13 +100,13 @@ Tanzho then performed the [Dau Zhaulei]{.name data-type="lore/cosmology"} (the G
 
 The Hwenlei was not destroyed by this process. It was merely pushed to the margins—contained but never eliminated. It persists at the edges of classification, in the spaces between categories, in paradoxes and contradictions. The [[lore-infrnlrlms|Infernal Realms]] are understood as regions where the Great Sorting was incomplete or has begun to unravel.
 
-This origin story has implications for the Tantsou worldview: the universe is not a gift from a loving creator, but an ongoing _administrative project_. Maintaining cosmic order is not worship—it is _work_. And if the administration fails, the Hwenlei will reclaim what was sorted.
+The Tantsou draw the consequence plainly: the universe is an ongoing _administrative project_, not the gift of a loving creator. Maintaining cosmic order is not worship—it is _work_. And if the administration fails, the Hwenlei will reclaim what was sorted.
 
 ---
 
 ## The Nature of Divinity
 
-In this cosmology, the gods of the Tengwou Rong Lei are not what Western cultures would recognize as gods. They are not eternal, not omniscient, not objects of devotion. They are **officials**—immensely powerful beings who hold posts within the celestial administration.
+In this cosmology the gods of the Tengwou Rong Lei are not eternal, not omniscient and not objects of devotion. They are **officials**—immensely powerful beings who hold posts within the celestial administration.
 
 A god's power derives not from inherent divinity but from the _authority of their office_. A Teng Gwi (Celestial Minister) commanding the Bureau of Storms controls storms not because storms are part of their being, but because the Bureau's seal grants them jurisdiction over storm-related cosmic energy. If they were removed from their post, another being could be appointed, and the storms would answer to the new officeholder.
 
@@ -181,17 +187,17 @@ occurs to anyone that the god declined.
 
 ---
 
-## **1. Dreams—Mei Sei—The Bureau of Night Counsel**
+## 1. Dreams: Mei Sei, the Bureau of Night Counsel
 
 - **Overseer**: **Meiwo**, the Minister of Dreams.
-- **Role**: Processes dream-petitions, delivers omens, and files night-counsel reports. Mei Sei is the Tengwou Rong Lei expression of [[lore-goddreams|the God of Dreams]]—the same entity known as **Bjart** (Asguardian), Zunelas (Aureldian), Nal'ik Ts'uqal (Itsani), and Nehle'at (Khelathi). In the Tantsou framework, this pan-cultural deity is understood as a being who holds the Dream portfolio across multiple celestial administrations—a bureaucratic anomaly that the Tanchei find deeply troubling.
+- **Role**: Processes dream-petitions, delivers omens, and files night-counsel reports. Mei Sei is the Tengwou Rong Lei expression of [[lore-goddreams|the God of Dreams]]—the same entity known as **Bjart** (Asguardian), Zunelas (Aureldian), Nal'ik Ts'uqal (Itsani), and Nehle'at (Khelathi). In the Tantsou framework, this pan-cultural deity is understood as a being who holds the Dream portfolio across multiple celestial administrations—a bureaucratic anomaly that troubles the Tanchei.
 - **Lesser Spirits**:
   - **Lengwo**—Clerks of Auspicious Dreams, who deliver favorable omens.
   - **Hayo**—Clerks of Warning Dreams, who deliver cautionary visions. (Not malevolent—nightmares are simply urgent memos.)
 
 ---
 
-## **2. Death—Singwou—The Ministry of Final Account**
+## 2. Death: Singwou, the Ministry of Final Account
 
 - **Overseer**: **Wansou Zhwo**, the Chief Auditor of Souls.
 - **Role**: Upon death, the soul is _arrested and processed_. Wansou Zhwo's ministry reviews the deceased's **moral ledger**—the lifetime account of spiritual credits and debits maintained by household monitors and local spirits. The soul is then sentenced: favorable balances lead to comfortable posting in the ancestor realm (from which one can advocate for living descendants); unfavorable balances lead to terms of spiritual labor in the lower realms, or dissolution. There is no mercy, no grace, no appeal to divine love. There is only the ledger.
@@ -201,7 +207,7 @@ occurs to anyone that the god declined.
 
 ---
 
-## **3. Storms—Raushou Sei—The Bureau of Thunder and Rain**
+## 3. Storms: Raushou Sei, the Bureau of Thunder and Rain
 
 - **Overseer**: **Raugwi**, the Minister of Storms.
 - **Role**: Administers weather according to seasonal schedules and approved petitions. Rainfall is not random—it is _allocated_. Regions that have filed correct petitions and maintained proper spiritual balance receive their allotted rain. Regions in spiritual deficit may find their rain diverted. The Bureau also handles punitive storms—lightning strikes that enforce celestial displeasure.
@@ -211,7 +217,7 @@ occurs to anyone that the god declined.
 
 ---
 
-## **4. Order—Tengwou Dau—The Supreme Administrative Court**
+## 4. Order: Tengwou Dau, the Supreme Administrative Court
 
 - **Overseer**: **Weizhwo Daunei**, the Jade Sovereign.
 - **Role**: The central coordinating bureau. Weizhwo does not create law or embody justice—she _administers_ the celestial system, resolving jurisdictional disputes between bureaus, processing inter-departmental appeals, and maintaining the master registry of all classified things. She is the most powerful being in the hierarchy after Tanzho himself, but her power is entirely procedural.
@@ -221,7 +227,7 @@ occurs to anyone that the god declined.
 
 ---
 
-## **5. Knowledge—Chou Sei—The Archive of All Records**
+## 5. Knowledge: Chou Sei, the Archive of All Records
 
 - **Overseer**: **Wantou**, the Keeper of the Celestial Archive.
 - **Role**: Maintains the master copy of all cosmic records—every classification, every distinction, every rule established during the Great Sorting. The Archive is considered the most sacred institution in the celestial hierarchy, because if a record is lost, the thing it describes becomes _unclassified_—and what is unclassified slides back toward the Hwenlei. Scholars and the [[lore-tanchei|Tanchei]] caste petition this bureau for insight.
@@ -231,17 +237,17 @@ occurs to anyone that the god declined.
 
 ---
 
-## **6. Prosperity—Falou Sei—The Bureau of Allocation**
+## 6. Prosperity: Falou Sei, the Bureau of Allocation
 
 - **Overseer**: **Fawo**, the Minister of Material Fortune.
-- **Role**: Manages the distribution of material prosperity according to the moral ledger. Wealth, in the Tantsou view, is not earned through effort alone—it is _allocated_ by the bureau based on accumulated spiritual credit. A merchant who prospers does so because their household's ledger is favorable; one who fails has been placed in spiritual deficit. This theology conveniently reinforces the caste system and makes poverty a moral judgment.
+- **Role**: Manages the distribution of material prosperity according to the moral ledger. Wealth, in the Tantsou view, is not earned through effort alone—it is _allocated_ by the bureau based on accumulated spiritual credit. A merchant who prospers does so because their household's ledger is favorable; one who fails has been placed in spiritual deficit. The doctrine upholds the caste system and makes poverty a moral judgment.
 - **Lesser Spirits**:
   - **Nouwo**—Field Allocation Spirits who distribute harvest quality to farming communities.
   - **Falei**—Coin Spirits who influence the flow of trade and commercial fortune.
 
 ---
 
-## **7. Fire—Ho Sei—The Bureau of Transformation**
+## 7. Fire: Ho Sei, the Bureau of Transformation
 
 - **Overseer**: **Zhinho**, the Minister of Fire.
 - **Role**: Governs fire in all its classifications: domestic fire (the hearth), industrial fire (the forge), purifying fire (ritual burning), and destructive fire (wildfire, volcanic). The Bureau of Fire is also responsible for the _transmission of spirit documents_—since burning is how physical documents are converted into their spiritual form and transmitted to the celestial filing system.
@@ -251,7 +257,7 @@ occurs to anyone that the god declined.
 
 ---
 
-## **8. Continuity—Tsai Sei—The Bureau of Creation**
+## 8. Continuity: Tsai Sei, the Bureau of Creation
 
 - **Overseer**: **Neitsai**, the Minister of Continuity.
 - **Role**: Governs the _perpetuation_ of classified things—birth, growth, reproduction, repair. Neitsai did not create the world (Tanzho classified it) and did not create humanity (humanity emerged from the classification of life-forms). What Neitsai does is ensure that the classifications _persist_—that like produces like, that categories remain stable across generations, that the sorted world does not drift back toward the Hwenlei. When a child is born in the correct caste, when a crop grows true to its kind, when a shattered bone heals straight—that is Neitsai's bureau at work.
@@ -261,17 +267,17 @@ occurs to anyone that the god declined.
 
 ---
 
-## **9. Entropy—Hwen Sei—The Bureau of Unraveling**
+## 9. Entropy: Hwen Sei, the Bureau of Unraveling
 
 - **Overseer**: **Genhwen**, the Minister of Entropy.
-- **Role**: A deeply uncomfortable bureau—the administration acknowledges that some degree of unraveling is _necessary_ for cosmic function. Stagnation is as dangerous as chaos. Genhwen's bureau manages controlled dissolution: floods that renew soil, fires that clear deadwood, plagues that cull overpopulation. The bureau is kept under extremely tight restrictions by the Supreme Administrative Court, and its overseer is the most closely watched official in the hierarchy. The line between "managed entropy" and "the Hwenlei breaking through" is thin.
+- **Role**: The administration keeps this bureau uneasily, because it acknowledges that some unraveling is _necessary_ for cosmic function. Stagnation is as dangerous as chaos. Genhwen's bureau manages controlled dissolution: floods that renew soil, fires that clear deadwood, plagues that cull overpopulation. The bureau is kept under extremely tight restrictions by the Supreme Administrative Court, and its overseer is the most closely watched official in the hierarchy. The line between "managed entropy" and "the Hwenlei breaking through" is thin.
 - **Lesser Spirits**:
   - **Hwenwo**—Controlled Dissolution Spirits, who execute authorized unraveling.
   - **Yolei**—Trickster Spirits who inhabit the boundary between classified order and the Hwenlei. They are technically under Genhwen's authority but are notoriously difficult to administer.
 
 ---
 
-## **10. Transit—Dou Sei—The Bureau of Passage**
+## 10. Transit: Dou Sei, the Bureau of Passage
 
 - **Overseer**: **Wodou**, the Minister of Roads.
 - **Role**: Governs all movement between classified spaces—physical travel, spiritual transit, the passage of petitions between bureaus, the movement of souls after death, and the flow of cosmic energy between planes. Every road, river, and trade route in the empire is technically under Wodou's jurisdiction, and travelers who make offerings at roadside shrines are filing transit petitions for safe passage.
@@ -281,10 +287,10 @@ occurs to anyone that the god declined.
 
 ---
 
-## **11. Dissolution—Nwo Sei—The Bureau of Returns**
+## 11. Dissolution: Nwo Sei, the Bureau of Returns
 
 - **Overseer**: **Nwowo**, the Minister of Dissolution.
-- **Role**: Where the Bureau of Entropy manages _controlled unraveling_, the Bureau of Returns manages the _recycling_ of dissolved things back into the classification system. When a tree rots, when a body decomposes, when a dynasty falls—the component parts must be returned to their elemental categories for reuse. Without this bureau, the raw materials of existence would pile up in uncategorized heaps. Nwowo's work is unglamorous but essential.
+- **Role**: Where the Bureau of Entropy manages _controlled unraveling_, the Bureau of Returns manages the _recycling_ of dissolved things back into the classification system. When a tree rots, when a body decomposes, when a dynasty falls—the component parts must be returned to their elemental categories for reuse. Without this bureau, the raw materials of existence would pile up in uncategorized heaps.
 - **Lesser Spirits**:
   - **Nwolei**—Dissolution Spirits who break down expired classifications.
   - **Zhawo**—Renewal Spirits who feed recycled materials back into the Bureau of Creation's processes.
@@ -301,6 +307,9 @@ Weizhwo Daunei
 
 Bureau Overseers (Teng Gwi)
 : Eleven ministers, each governing one domain of classified existence.
+
+Elemental Lords
+: Five senior appointees who answer to the Jade Sovereign directly rather than to a bureau, and administer the elements every bureau depends on: [[affiliation-wojingja|Wojing Ja]] for fire, [[affiliation-zhoushouzho|Zhoushou Zho]] for water, [[affiliation-wengdaozhouwo|Wengdau Zhouwo]] for earth, [[affiliation-rinhodaoweng|Rinho Dauweng]] for wood and [[affiliation-daotouwochai|Dautou Wochai]] for metal.
 
 Lesser Spirits
 : Functionaries, clerks, monitors, and enforcement agents who staff the bureaus.

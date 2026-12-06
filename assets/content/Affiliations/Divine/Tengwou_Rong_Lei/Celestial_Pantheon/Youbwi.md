@@ -3,14 +3,14 @@ shortcode: youwei
 name: {full: Youbwi}
 type: affiliation
 subType: faithtradition
-description: "Legitimacy."
+description: "Youbwi, the Keeper of the Jade Seal, whose seal authenticates every directive passed between the Celestial Order's bureaus."
 tags: [celestial-official, celestial-order, bureau-of-order, keeper-of-seals]
 data:
   banner: faithbnr
   templatePriority: null
   demonym: null
   epithet: The Keeper of the Jade Seal
-  symbol: A vermillion seal-impression framing a single gold character
+  symbol: A vermilion seal-impression framing a single gold character
   governance:
     model: meritocracy
     summary: >-
@@ -67,15 +67,15 @@ sohl: {system: {commonSkills: []}}
 
 ## Youbwi—The Keeper of the Jade Seal
 
-In the Youbwi tradition, [[lore-youweidty|Youbwi]] does not hold a bureau. She holds a key: the [Jade Seal of the Celestial Sovereign]{.name data-type="lore"}, the stamp by which all legitimate inter-bureau directives are authenticated. Her role is narrower than any bureau overseer's, but it is also more fundamental. Without Youbwi's seal, no order issued from [Tengwou Dau]{.name data-type="affiliation/governmental"}, the Supreme Administrative Court, reaches the bureaus as legitimate authority. Without her affixing, petitions processed by [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, cannot be transmitted to the executing bureaus. She stands at the bottleneck of the entire celestial hierarchy.
+[[lore-youweidty|Youbwi]] holds no bureau. She holds a key: the [Jade Seal of the Celestial Sovereign]{.name data-type="lore"}, the stamp by which all legitimate inter-bureau directives are authenticated. Her role is narrower than any bureau overseer's, but it is also more fundamental. Without Youbwi's seal, no order issued from [Tengwou Dau]{.name data-type="affiliation/governmental"}, the Supreme Administrative Court, reaches the bureaus as legitimate authority. Without her affixing, petitions processed by [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, cannot be transmitted to the executing bureaus. She stands at the bottleneck of the entire celestial hierarchy.
 
 The Jade Seal itself is not physical—it is a symbol that exists in both the spiritual and administrative dimensions simultaneously. When a directive is "sealed" by Youbwi's hand, the mark appears not only in the celestial filing system but as a luminous imprint in the spirit realm, visible to any being with the proper training. A spirit that receives a sealed directive cannot question its legitimacy. The seal proves that the document originated from an authorized office and has passed through the proper channels. To ignore a sealed directive is to commit insubordination against the entire administrative hierarchy.
 
-Youbwi is not a judge, not an arbiter, not even an administrator in the conventional sense. She is a _witness_—the final verifier that a document has been correctly prepared, that it emanates from the authority it claims, and that it is ready for transmission. She cannot modify a document, cannot refuse to seal it on grounds that it is unjust, cannot add caveats or conditions. She can only verify that it is in order, or refuse to seal it on grounds that it violates administrative procedure.
+Youbwi judges nothing and arbitrates nothing. She is a _witness_—the final verifier that a document has been correctly prepared, that it emanates from the authority it claims, and that it is ready for transmission. She cannot modify a document, cannot refuse to seal it on grounds that it is unjust, cannot add caveats or conditions. She can only verify that it is in order, or refuse to seal it on grounds that it violates administrative procedure.
 
 ### The Nature of the Jade Seal
 
-In this tradition, the Seal is not assigned to Youbwi arbitrarily. It was crafted during [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting itself, from the essence of classification. The Seal authenticates through _recognition_—when Youbwi's mark appears on a document, it announces to the celestial realm that this thing has been classified correctly, passed through the correct channels, and is now legitimate. There is no mystery in the seal, no hidden power. There is only clarity: this is authentic, this can be trusted, this must be obeyed.
+In this tradition the Seal was crafted during [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting itself, from the essence of classification. The Seal authenticates through _recognition_—when Youbwi's mark appears on a document, it announces to the celestial realm that this thing has been classified correctly, passed through the correct channels, and is now legitimate. There is no mystery in the seal, no hidden power. There is only clarity: this is authentic, this can be trusted, this must be obeyed.
 
 Because the Seal is so fundamental to celestial operations, Youbwi is impossible to promote, demote, or replace. Unlike the bureau overseers—some of whom have been mortals in previous cosmic cycles, and all of whom can theoretically be reassigned to different duties—Youbwi is bound to the Seal. She does not hold the office; she _is_ the office's instrument. If Youbwi were removed, another being would have to be appointed, but that being would not become Youbwi—they would simply become the next Keeper of the Jade Seal. The role has no personality, no ambition, no jealousy. There is only the Seal and the being authenticated by it.
 

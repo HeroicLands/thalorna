@@ -3,7 +3,7 @@ shortcode: meiwo
 name: {full: The Minister of Dreams, en: [The Bureau of Night Counsel], tant: [Meiwo, Mei Sei]}
 type: affiliation
 subType: faithtradition
-description: "Dreams."
+description: "The Bureau of Night Counsel in the Celestial Order, which answers dream-petitions and delivers omens, and whose god holds the Dream portfolio in other pantheons too."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -78,15 +78,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-Meiwo teaches that Mei Sei processes dream-petitions, delivers omens, and files night-counsel reports. A Tantsou who
-wishes to be answered in sleep files for it, and a dream that arrives unbidden is understood to be
-a memo from a clerk rather than a message from a god.
+A Tantsou who wants an answer in sleep files for it, and a dream that comes unbidden is a memo from a clerk, not a message from a god. Mei Sei, the Bureau of Night Counsel, processes dream-petitions, delivers omens and files night-counsel reports. Its Lengwo bring favorable omens and its Hayo bring warnings, and a nightmare is an urgent memo, not an attack.
 
-The bureau is the [[affiliation-tengwouronglei|Tengwou Rong Lei]]'s expression of [[lore-goddreams|the God of Dreams]]—the same
-entity the Asguardians call **[[lore-bjarturdty|Bjart]]**, the Aureldians [[lore-zunelasdty|Zunelas]], the Kì'ì'chek [[lore-naliktzuqaldty|Nal'ik Ts'uqal]] and the
-Khelathi [[lore-nehleatdty|Nehle'at]]. In the Tantsou framework this is not a coincidence but a bureaucratic anomaly: one
-being appears to hold the Dream portfolio across several celestial administrations at once, which
-no procedure accounts for and which the Tanchei find deeply troubling.
+The bureau is the [[affiliation-tengwouronglei|Tengwou Rong Lei]]'s expression of [[lore-goddreams|the God of Dreams]], the same being the Asguardians call [[lore-bjarturdty|Bjart]], the Aureldians [[lore-zunelasdty|Zunelas]], the Kì'ì'chek [[lore-naliktzuqaldty|Nal'ik Ts'uqal]] and the Khelathi [[lore-nehleatdty|Nehle'at]]. The Tantsou framework reads this as a bureaucratic anomaly, not a coincidence: one being appears to hold the Dream portfolio in several celestial administrations at once, which no procedure accounts for and which troubles the Tanchei.
 
 ### Lesser Spirits
 
