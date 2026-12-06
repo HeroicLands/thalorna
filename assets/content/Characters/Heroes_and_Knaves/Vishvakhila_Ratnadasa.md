@@ -455,32 +455,32 @@ Vishvakhila stands 5'10" tall with a medium build. He has deep brown skin, dark 
 
 Vishvakhila was born the son of a modest candle-maker named [Ratnanga]{.name data-type="being/npc"} in [[place-chendrapur2|The Moon City]]. His father was a competent craftsman but a poor businessman, whose products were of good quality yet whose enterprise remained perpetually on the edge of financial survival. Young Vishvakhila grew up watching his father struggle, watching the family's fortunes rise and fall with the seasons and the whims of patrons of the great houses. This instilled in him two contradictory impulses: a deep appreciation for craftsmanship and a hunger for financial security that bordered on obsession.
 
-At sixteen, Vishvakhila took over his father's workshop upon **Ratnanga's** death. Rather than continuing in the traditional manner, however, Vishvakhila revolutionized the enterprise. He began experimenting with scent combinations, creating signature fragrances that the heads of the Nine Houses craved. More importantly, he understood something his father never grasped: the power of marketing and reputation. He began commissioning poets to write verses praising his candles, cultivated relationships with influential women of the great houses, and created a sense of luxury around his products that far exceeded their material cost.
+At sixteen, Vishvakhila took over his father's workshop upon **Ratnanga's** death. Vishvakhila remade the business. He began experimenting with scent combinations, creating signature fragrances that the heads of the Nine Houses craved. He also understood what his father never had: that reputation sells. He began commissioning poets to write verses praising his candles, cultivated influential women of the great houses, and made his candles a luxury worth far more than the wax in them.
 
 ### The Path to Prosperity
 
-By his late twenties, Vishvakhila's enterprise had become enormously successful. His candles were sought by great houses throughout [[place-vedyarargn|Vedyara]] and beyond. He moved beyond simple candle-making, experimenting with scented oils, dyes, and specialty products. He also expanded his business model, training others to produce his designs while he focused on commerce, marketing, and relationship cultivation. His business acumen was matched only by his willingness to employ ethically questionable practices in pursuit of profit.
+By his late twenties, Vishvakhila's enterprise had become enormously successful. His candles were sought by great houses throughout [[place-vedyarargn|Vedyara]] and beyond. He moved beyond simple candle-making, experimenting with scented oils, dyes, and specialty products. He trained others to make his designs and turned his own attention to selling and to the patrons who buy. He was shrewd, and he was willing to cheat rivals and suppliers for profit.
 
 ### Current Status
 
-Now, at thirty-eight, Vishvakhila has become one of the wealthier merchants in Chendrapur. He holds significant influence within the chandlers' shrena and has begun investing in other commercial enterprises, lending money at favorable rates to other craftspeople and, in some cases, acquiring their businesses when they fall into debt. He maintains his chandlery as something of a showplace, but the real work of running his commercial empire occupies his attention. His reputation among the common craftspeople is mixed—some view him as a visionary who demonstrated how skill could be transformed into wealth, while others see him as a predatory merchant who has used superior capital to crush artisans. He himself has adopted the self-image of a visionary and entrepreneur, regarding his acquisition of other businesses and his cost-cutting measures as necessary adaptations to changing market conditions.
+Now, at thirty-seven, Vishvakhila has become one of the wealthier merchants in Chendrapur. He holds significant influence within the chandlers' shrena and has begun investing in other commercial enterprises, lending money at favorable rates to other craftspeople and, in some cases, acquiring their businesses when they fall into debt. He maintains his chandlery as something of a showplace, but the real work of running his commercial empire occupies his attention. His reputation among the common craftspeople is mixed—some view him as a visionary who demonstrated how skill could be transformed into wealth, while others see him as a predatory merchant who has used superior capital to crush artisans. He sees himself as a man of vision, and calls the businesses he takes over and the corners he cuts the price of keeping up with the market.
 
 ## Psyche
 
 ### Personality
 
-Vishvakhila is polished and controlled in public, capable of considerable charm when it serves his interests. He is a conversationalist, particularly skilled at discussing art, craftsmanship, and the finer points of scent and aesthetics. Yet his apparent refinement masks a fundamentally mercenary worldview. He views people largely through the lens of utility—as potential customers, competitors, or tools for advancement. His relationships, even those with family and longtime associates, are essentially transactional.
+Vishvakhila is polished and controlled in public, capable of considerable charm when it serves his interests. He is a conversationalist, particularly skilled at discussing art, craftsmanship, and the finer points of scent and aesthetics. Under the refinement he is mercenary: he sees people as customers, competitors or tools for advancement. Even his dealings with family and longtime associates are transactions.
 
-Vishvakhila rationalizes his more questionable business practices through a philosophy he has developed: that quality ultimately matters less than perception, and that the market rewards those who understand and manipulate consumer desire. He is not entirely without conscience—he does experience satisfaction from the beauty of well-crafted products, and he has been known to act generously toward craftspeople who curry his favor. But his conscience is easily overridden by the prospect of profit or the threat of loss. He is capable of cruelty, though he prefers to exercise it through economic means—driving competitors into bankruptcy rather than through direct confrontation.
+Vishvakhila justifies his more questionable practices with a conviction of his own: what buyers believe of a thing matters more than its quality, and the market rewards whoever can shape what buyers want. He has some conscience: well-made work still pleases him, and he is generous to craftspeople who court his favor. But his conscience is easily overridden by the prospect of profit or the threat of loss. He is capable of cruelty, though he prefers to exercise it through trade, driving competitors into bankruptcy rather than confronting them directly.
 
 ### Motivation
 
-Vishvakhila is motivated by a deep-seated fear of losing what he has achieved. Having grown up watching his father struggle, he is determined never to experience that vulnerability again. He pursues wealth and power not primarily for enjoyment but as insurance against want. Beneath this, he harbors secret doubts about whether his success reflects accomplishment or merely favorable circumstances and ruthless willingness to exploit others. He desires to be remembered as a visionary entrepreneur and wishes to found a lasting commercial dynasty, but he is haunted by the knowledge that his success has been built partly on the financial destruction of honest craftspeople who lacked his business acumen.
+Vishvakhila is motivated by a deep-seated fear of losing what he has achieved. Having grown up watching his father struggle, he is determined never to experience that vulnerability again. He pursues wealth and power not primarily for enjoyment but as insurance against want. He privately doubts whether his success reflects his own ability or only good fortune and a ruthless willingness to exploit others. He wants to be remembered as a man of vision and to found a lasting merchant dynasty, and he knows that part of his fortune rests on the ruin of honest craftspeople with less head for trade.
 
 ### Strengths
 
 Business Acumen
-: Vishvakhila possesses a deep understanding of commerce, economics, and human psychology. He can assess market conditions, identify opportunities, and execute strategies with precision.
+: Vishvakhila understands trade, money and what makes people buy. He reads a market quickly, sees openings and acts on them precisely.
 
 Masterful Marketing and Persuasion
 : He understands the art of creating desire and managing reputation. His ability to convince people that his products are worth premium prices is nearly unrivaled.
@@ -492,7 +492,7 @@ Learned Discourse
 : He can discuss philosophy, aesthetics, culture, and history with apparent erudition. His conversational skills allow him to build rapport with even difficult personalities.
 
 Strategic Thinking
-: Vishvakhila thinks several moves ahead, anticipating market changes and competitor responses. His strategic patience is outstanding.
+: Vishvakhila thinks several moves ahead, anticipating market changes and competitor responses, and he waits for the right moment rather than moving early.
 
 ### Weaknesses
 
@@ -527,7 +527,7 @@ Master [Ramanava Kartim]{.name data-type="being/npc"}
 : A skilled candle-maker whom Vishvakhila drove into bankruptcy through aggressive undercutting and market manipulation. Ramanava now works as a mere employee in another workshop and harbors fierce resentment, plotting subtle revenge.
 
 A cooperative of craftspeople
-: An emerging association of craftspeople attempting to create a cooperative market free from merchants like Vishvakhila. They view him as the exemplar of predatory capitalism and have made his downfall a symbolic goal.
+: An emerging association of craftspeople attempting to create a cooperative market free from merchants like Vishvakhila. They view him as the worst of the merchants who prey on craft and have made his downfall a symbolic goal.
 
 Shroshtin [Chendruka]{.name data-type="being/npc"}
 : A rival merchant whose economic interests frequently conflict with Vishvakhila's. Their competition has occasionally turned vicious, with each attempting to undercut the other's trade routes and relationships.
@@ -535,7 +535,7 @@ Shroshtin [Chendruka]{.name data-type="being/npc"}
 ### Affiliations
 
 The chandlers' shrena
-: Vishvakhila maintains full membership and holds a position of considerable influence within the shrena's leadership structure. He has leveraged shrena power to advance his economic interests.
+: Vishvakhila maintains full membership and holds a position of considerable influence within the shrena's leadership structure. He uses that influence to advance his own trade.
 
 ## Plot Hooks
 

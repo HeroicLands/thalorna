@@ -474,7 +474,7 @@ Dvarnvir stands 5'11" tall with a medium build. He has light fair skin, dark bro
 
 ### From War to Craft
 
-Dvarnvir did not begin his life as a craftsman. At eighteen, he enlisted in the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]'s levy, serving as a soldier for fifteen years in the border conflicts that defined his youth. He left behind a young wife and an infant son, [[being-vrldmylhrfnsvld|Vrildmil]], on the family farm—a decision he told himself was necessary to provide for them, though the truth was more complicated. He earned his fire tattoo after the [Burning of Inthstead]{.name data-type="lore/history"} at [[place-inthstead|Inthstead]], where he carried burning canvas from his company's tent before it could trap his companions inside. The experience—watching good men trapped by failure of equipment—planted a seed that would eventually transform him entirely.
+Dvarnvir did not begin his life as a craftsman. At eighteen, he enlisted in the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]'s levy, serving as a soldier for fifteen years in the border conflicts that defined his youth. He left behind a young wife and an infant son, [[being-vrldmylhrfnsvld|Vrildmil]], on the family farm—a decision he told himself was necessary to provide for them. He earned his fire tattoo after the [Burning of Inthstead]{.name data-type="lore/history"} at [[place-inthstead|Inthstead]], where he carried burning canvas from his company's tent before it could trap his companions inside. Watching good men trapped by failed equipment set him on the road to his craft.
 
 ### The Homecoming
 
@@ -482,43 +482,43 @@ When Dvarnvir finally returned from the wars at thirty-three, he found his wife 
 
 ### The Apprenticeship
 
-After leaving the military with an old injury to his shoulder, Dvarnvir apprenticed with Master [Hlarthmil Roofmaker]{.name data-type="being/npc"}, learning not just the mechanics of tent-construction but the deep philosophy of shelter as salvation. He spent six years mastering the art of working canvas and leather, understanding how fabric could be treated to withstand rain, how seams could be sealed to hold against howling wind, how a well-made shelter could be the difference between life and death. He proved to be a brilliant student, combining his intimate knowledge of soldiers' needs with Hlarthmil's technical expertise.
+After leaving the military with an old injury to his shoulder, Dvarnvir apprenticed with Master [Hlarthmil Roofmaker]{.name data-type="being/npc"}, learning the work of tent-construction and his master's conviction that good shelter saves lives. He spent six years mastering the art of working canvas and leather, understanding how fabric could be treated to withstand rain, how seams could be sealed to hold against howling wind, how a well-made shelter could be the difference between life and death. He learned quickly, and brought to Hlarthmil's methods a soldier's knowledge of what a tent must survive.
 
 ### Present Days
 
-Now at forty-four, Dvarnvir owns one of the finest tentmaking operations in Vithgard, though his business remains modest by merchant-lord standards. He refuses to compromise quality for profit, turning away lucrative commissions if he lacks the time or materials to work properly. His reputation among soldiers and serious travelers is sterling—those who've slept in a Dvarnvir tent speak of it with the reverence others reserve for prayers.
+Now at forty-three, Dvarnvir owns one of the finest tentmaking operations in Vithgard, though his business remains modest by merchant-lord standards. He refuses to compromise quality for profit, turning away lucrative commissions if he lacks the time or materials to work properly. Soldiers and serious travelers who have slept in one of his tents ask for his work by name.
 
 ## Psyche
 
 ### Personality
 
-Dvarnvir is a quiet man of few unnecessary words, but when he speaks, people listen. His humor tends toward the wry and self-deprecating, often directed at his own aging joints or the follies of younger craftspeople. He is humble about his skill, attributing much of his success to learning from others rather than individual genius. This humility is not false modesty—he simply does not view himself as particularly special, only as someone who has worked very hard at a craft he loves.
+Dvarnvir is a quiet man who says little. His humor tends toward the wry and self-deprecating, often directed at his own aging joints or the follies of younger craftspeople. He is humble about his skill, attributing much of his success to learning from others rather than individual genius. He means it: he sees himself as a man who has worked hard at a craft he loves, and nothing more.
 
-Despite his reserved nature, Dvarnvir possesses surprising warmth toward those who earn his respect. He remembers details about customers' lives, asks after their families, and has been known to revise prices downward for soldiers who've clearly fallen on hard times. His greatest frustration is not with competitors but with himself—he wars constantly with the knowledge that his output is limited by his commitment to quality, that some who need good tents cannot afford them because he refuses to cut corners.
+Reserved as he is, Dvarnvir is warm toward those who earn his respect. He remembers details about customers' lives, asks after their families, and lowers his prices for soldiers who have fallen on hard times. His greatest frustration is not with competitors but with himself—he wars constantly with the knowledge that his output is limited by his commitment to quality, that some who need good tents cannot afford them because he refuses to cut corners.
 
 ### Motivation
 
-Dvarnvir is driven by a simple but deep conviction: good shelter saves lives. He remembers friends who died in inadequate tents, who succumbed to cold or rain because their equipment failed. Every tent he makes is a small rebellion against death, a statement that he has the power to protect people he will never meet. He works not for wealth or fame but for the purity of the craft itself and the knowledge that somewhere, in the mountains or on the road, someone is warm because of his labor.
+Dvarnvir is driven by a simple but deep conviction: good shelter saves lives. He remembers friends who died in inadequate tents, who succumbed to cold or rain because their equipment failed. Every tent he makes is meant to protect someone he will never meet. He works less for wealth or fame than for the craft itself and the knowledge that somewhere, in the mountains or on the road, someone is warm because of his labor.
 
 ### Strengths
 
 Master Tentmaker
-: His skill with heavy fabrics and complex construction is extraordinary. He understands fabric properties, weatherproofing techniques, and structural principles that keep people alive in brutal conditions.
+: He is a master of heavy fabrics and complex construction, and knows how cloth, proofing and frame work together to keep people alive in brutal conditions.
 
 Problem-Solving
-: Years of military experience combined with craftsmanship have given him the ability to see solutions others miss, to improve designs in subtle ways that yield major benefits.
+: Soldiering and craft together let him see what a design lacks, and his small changes make large differences in the field.
 
 Practical Wisdom
 : He possesses knowledge about survival, shelter, and the provisioning of extended journeys—skills useful far beyond tentmaking.
 
 Reliable and Trustworthy
-: His word is gold; he completes work on time, to specification, and with care that borders on religious devotion.
+: He keeps his word; he completes work on time, to specification and with devout care.
 
 Strong Endurance
 : Despite his age, he can work long hours without tiring, and his body retains the functional strength of his military days.
 
 Respected Among Soldiers
-: His reputation in military circles opens doors and grants trust that others must earn laboriously.
+: Soldiers trust him on his name alone, and their recommendation opens doors for him.
 
 ### Weaknesses
 
@@ -581,7 +581,7 @@ Unspoken Rivalry with Competitors
 ## Plot Hooks
 
 The Expedition of the Doomed
-: A famous explorer, **Lady [[being-althseldagla|Althselda Glarvidrok]]**, approaches Dvarnvir with an extraordinary commission: she seeks the finest tents ever made for an expedition into the [[place-shtrdpks|Shattered Peaks]], a mountain range of danger where previous expeditions have vanished. The pay is astronomical, but rumors suggest she seeks something forbidden in those peaks—perhaps the tomb of an ancient sorcerer, or the city of **[[lore-valdum|Hulabat]]**. Dvarnvir must decide whether the money and the artistic challenge of creating shelter for extreme conditions justify the suspicion that he may be equipping a dangerous quest with sinister purposes.
+: A famous explorer, **Lady [[being-althseldagla|Althselda Glarvidrok]]**, approaches Dvarnvir with an extraordinary commission: she seeks the finest tents ever made for an expedition into the [[place-shtrdpks|Shattered Peaks]], a mountain range of danger where previous expeditions have vanished. The pay is astronomical, but rumors suggest she seeks something forbidden in those peaks—perhaps the tomb of an ancient sorcerer, or the city of **[[lore-valdum|Hulabat]]**. Taking the commission pays well and tests his craft to its limit, but he may be equipping a dangerous quest with sinister purposes; refusing turns away a fortune on the strength of a rumor.
 
 The Sabotaged Supply
 : Dvarnvir receives an urgent order from **Captain Hnurvthann Skalfidrok** for emergency tents to shelter troops caught in unexpected winter weather. He works frantically to deliver them on time, and the tents save lives. Days later, he learns that someone has planted evidence suggesting his materials were stolen from the Cloth Syndicate, and he is accused of receiving stolen goods. The real culprit may be **Krildthann**, trying to discredit him, or someone with deeper political aims. Dvarnvir must prove his innocence while uncovering who is orchestrating his ruin.
@@ -590,7 +590,7 @@ The Talking Tent
 : An old nomadic wanderer, [Zephyr the Unspeaking]{.name data-type="being/npc"}, arrives at Dvarnvir's workshop requesting a specific tent design—one that matches a sketch the wanderer produces from memory. Dvarnvir realizes it matches designs described in fragments of old military records from before he was born. When he creates the tent according to specification, it seems to hum faintly in the wind, and people who sleep within it report vivid dreams of ancient times. The wanderer hints that this particular design contains subtle magical properties, and that **Zephyr** has been searching for someone capable of recreating it for years.
 
 An Apprentice Paid to Copy His Methods
-: Dvarnvir's latest apprentice, a talented young woman named [Dagrun]{.name data-type="being/npc"}, befriends the rival **Krildthann** and begins secretly documenting Dvarnvir's techniques to share with the competitor. When Dvarnvir discovers this betrayal, he is devastated—not angry, but deeply hurt. Dagrun, guilt-stricken, confesses that she needed money to care for her sick mother and Krildthann promised to pay her. Dvarnvir faces a choice: cast her out and prove that the craft world punishes ambition, or find a way to help her that honors both their needs and his own integrity.
+: Dvarnvir's latest apprentice, a talented young woman named [Dagrun]{.name data-type="being/npc"}, befriends the rival **Krildthann** and begins secretly documenting Dvarnvir's techniques to share with the competitor. When Dvarnvir discovers this betrayal, he is devastated—not angry, but deeply hurt. Dagrun, guilt-stricken, confesses that she needed money to care for her sick mother and Krildthann promised to pay her. He can cast her out, which tells every young maker that the craft punishes ambition, or find a way to help her that keeps faith with his own integrity.
 
 The Expedition That Matters
-: A ragged group of refugees fleeing persecution approach Dvarnvir requesting enough tents to shelter two hundred people—they will take them on a dangerous journey to the [Free Lands]{.name data-type="place"}. They have little coin, and the Cloth Syndicate has threatened to prosecute anyone helping them escape. The King's tax collectors are actively seeking to intercept this refugee group. Dvarnvir must decide whether to risk his reputation and safety to help people he'll never meet find freedom, and whether his craftsmanship is meant only for those who can afford it, or whether it has a higher purpose.
+: A ragged group of refugees fleeing persecution approach Dvarnvir requesting enough tents to shelter two hundred people—they will take them on a dangerous journey to the [Free Lands]{.name data-type="place"}. They have little coin, and the Cloth Syndicate has threatened to prosecute anyone helping them escape. The King's tax collectors are actively seeking to intercept this refugee group. Helping them risks his reputation and his safety for people he will never see again; refusing means his craft serves only those who can pay for it.

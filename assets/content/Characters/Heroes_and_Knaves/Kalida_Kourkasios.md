@@ -467,26 +467,26 @@ Kalida stands 5'7" tall with a light build. She has light tanned skin, black hai
 
 # Dossier {#dossier}
 
-Born to the Kourkásios family, prosperous wine merchants of the [[affiliation-byzarianlg|Bizarian League]], Kalida was expected to marry advantageously and manage household affairs. Instead, at age sixteen, she became obsessed with the ancient pottery techniques of the Old Kingdom, studying under the aging master potter [Timolkar the Glazemaster]{.name data-type="being/npc"} against her family's wishes. Her early works were technically flawless but cold, perfect imitations of classical forms. The true breakthrough came when a kiln fire damaged a batch of her work, causing the glazes to run and blend in unexpected ways—what she initially saw as catastrophic failure became the seed of her revolutionary technique.
+Born to the Kourkásios family, prosperous wine merchants of the [[affiliation-byzarianlg|Bizarian League]], Kalida was expected to marry advantageously and manage household affairs. Instead, at age sixteen, she became obsessed with the ancient pottery techniques of the Old Kingdom, studying under the aging master potter [Timolkar the Glazemaster]{.name data-type="being/npc"} against her family's wishes. Her early works were technically flawless but cold, perfect imitations of classical forms. The true breakthrough came when a kiln fire damaged a batch of her work, causing the glazes to run and blend in unexpected ways, and what she first took for a disaster became the start of her own technique.
 
-Within five years, her work had become known throughout the League and beyond. She established her own atelier, deliberately choosing a studio in the artisan quarter rather than accepting wealthy patronage that would have confined her. At twenty-eight, she has amassed a small fortune from commissions, though she pours most of her earnings back into experimentation and materials. Her greatest achievement is the development of a novel glaze formula that achieves unprecedented depth of color and a liquid-like quality that appears to move across the vessel's surface.
+Within five years, her work had become known throughout the League and beyond. She established her own atelier, deliberately choosing a studio in the artisan quarter rather than accepting wealthy patronage that would have confined her. At twenty-eight, she has amassed a small fortune from commissions, though she pours most of her earnings back into experimentation and materials. Her greatest achievement is a glaze of unmatched depth of color that seems to move like liquid across the vessel's surface.
 
 ## Psyche
 
 ### Personality
 
-Kalida is animated and vivacious in social settings, with a charm that is not calculated. She is quick to laugh, passionate in her enthusiasms, and interested in people—particularly in understanding what drives them. However, beneath this warmth lies an ambitious core; she carefully cultivates relationships with wealthy collectors and influential patrons, always conscious of how each connection might serve her artistic vision. She is not cold or manipulative, but rather pragmatically aware that artistic genius alone does not guarantee success or resources.
+Kalida is animated and vivacious in social settings, with a charm that is not calculated. She is quick to laugh, passionate in her enthusiasms, and interested in people—particularly in understanding what drives them. She is also ambitious: she carefully cultivates wealthy collectors and influential patrons, always conscious of how each connection might serve her work. She is neither cold nor manipulative; she knows that talent alone does not bring commissions or pay for clay and fuel.
 
-In her studio, she is a different person—intensely focused, sometimes to the point of losing track of time and neglecting sleep and meals. She can become frustrated when work does not match her mental vision, and her perfectionism occasionally manifests as harsh self-criticism. Yet these moments pass quickly, and she possesses a rare ability to laugh at her own failures and treat them as learning opportunities.
+In her studio, she is a different person—intensely focused, sometimes to the point of losing track of time and neglecting sleep and meals. She can become frustrated when work does not match her mental vision, and her perfectionism sometimes turns into harsh self-criticism. The moods pass quickly, and she can laugh at her failures and learn from them, as she learned from the kiln fire.
 
 ### Motivation
 
-Kalida is driven by a vision of pushing the boundaries of what pottery can be—transforming it from mere functional craft into high art that rivals painting and sculpture in emotional resonance. She seeks recognition not for vanity but because validation of her artistic vision will grant her the freedom and resources to pursue ever more ambitious projects. She is also deeply motivated by the desire to prove that a woman from a merchant family can achieve lasting legacy through her own talent and determination, independent of marriage or male patronage.
+Kalida wants pottery counted an art beside painting and sculpture, able to move people as they do, and not only a useful craft. She wants recognition less for vanity than for the freedom and money it brings to attempt ever more ambitious work. She also wants to prove that a woman from a merchant family can make a lasting name by her own talent and determination, without marriage or a man's patronage.
 
 ### Strengths
 
 Creativity
-: With a Creativity score of 18, Kalida conceives of pottery forms and decorative techniques that others simply cannot imagine, allowing her to create revolutionary work.
+: With a Creativity score of 18, Kalida conceives of pottery forms and decorative techniques that other potters do not think of.
 
 Master Technician
 : Her Ceramics skill at 14 (with 5 multipliers) combined with Glassworking at 14 makes her technically excellent, capable of executing even her most ambitious visions.
@@ -506,7 +506,7 @@ Overly Ambitious
 : She frequently takes on commissions beyond her current technical capacity, setting herself impossible deadlines that leave her exhausted and occasionally forcing her to disappoint patrons.
 
 Time Management Crisis
-: Her Dexterity is high, but her actual ability to organize her schedule is poor. She regularly forgets appointments, misses deadlines, and neglects personal relationships in favor of studio work.
+: Her hands are quick, but she organizes her time poorly. She regularly forgets appointments, misses deadlines, and neglects personal relationships in favor of studio work.
 
 Financial Instability
 : Despite earning well, she spends impulsively on materials and experiments, sometimes leaving herself short of funds despite her reputation.
@@ -533,7 +533,7 @@ Master Timolkar
 ### Enemies
 
 Traditionalist potters of her trade guild
-: They view her revolutionary techniques as a threat to established standards and have worked to exclude her from certain prestigious exhibitions.
+: They view her new techniques as a threat to established standards and have worked to exclude her from certain prestigious exhibitions.
 
 Rival Artist [Andronash]{.name data-type="being/npc"}
 : A jealous sculptor who was once romantically involved with Kalida and now actively spreads rumors about her methods being "mere trickery" rather than true art.
@@ -555,11 +555,11 @@ Barred from the Exhibition
 : The traditionalist potters of her trade guild move to keep Kalida out of the guild's next exhibition, while Lord Arsir [[being-krorighosgha|Krorighos Gharazur]] wants a major piece finished in the same season. She can fight the exclusion inside the guild, or give the season to her patron and leave the hall to the traditionalists.
 
 Timolkar's Journal
-: Her retired teacher Timolkar gives Kalida his private collection of classical pottery and a journal that hints at techniques beyond even his own achievements. Kalida must decide whether to build on them and whether to credit the journal for what she builds.
+: Her retired teacher Timolkar gives Kalida his private collection of classical pottery and a journal that hints at techniques beyond even his own achievements. Building on them could carry her work further than anything she has made; crediting the journal for what she builds puts her teacher's private papers before the guild.
 
 :::secret {title="Further hooks"}
 A Patron Who Will Not Say
-: A patron offers a commission large enough to fund her ambitions for years, for a series of vessels with specific unusual properties, and will not say what they are for. The designs suggest uses both mystical and possibly harmful, and she must decide whether to accept and risk entanglement with forces she does not understand.
+: A patron offers a commission large enough to fund her ambitions for years, for a series of vessels with specific unusual properties, and will not say what they are for. The designs suggest uses both mystical and possibly harmful. Accepting funds her work and ties her to forces she does not understand; refusing gives up the money and leaves her not knowing what the vessels were meant to do.
 
 The Woman Timolkar Could Not Name
 : The journal reveals that many of Timolkar's greatest works and techniques were developed with a woman he could never acknowledge in public because of social restrictions.

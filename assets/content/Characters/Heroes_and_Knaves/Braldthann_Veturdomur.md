@@ -462,41 +462,41 @@ Braldthann stands 6'0" tall with a medium build. He has light ruddy skin, gray h
 
 ### Early Years and Training
 
-Braldthann was born into craft and hardship, the third son of a widowed tentmaker in the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]. His father, [Vetrarr]{.name data-type="being/npc"}, had learned the trade in the service of the old jarl's warband, and passed the knowledge to his children with the same rigor as a drill sergeant teaches battle formations. Where others saw mere fabric and stitching, Braldthann learned to see the shelter that stands between a warrior and death in the mountain passes. His apprenticeship was merciless—his hands scarred and callused long before his sixteenth year, his eyes trained to spot the tiniest flaw that might admit wind or water.
+Braldthann was born into craft and hardship, the third son of a widowed tentmaker in the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]. His father, [Vetrarr]{.name data-type="being/npc"}, had learned the trade in the service of the old jarl's warband, and passed the knowledge to his children with a war-captain's rigor. Braldthann learned to see in fabric and stitching the shelter that stands between a warrior and death in the mountain passes. His apprenticeship was merciless—his hands scarred and callused long before his sixteenth year, his eyes trained to spot the tiniest flaw that might admit wind or water.
 
 ### The Craftsman's Rise
 
-At the age of twenty-five, Braldthann earned his falcon tattoo and full standing among the tentmakers of [[place-nordheim|Nordheim]]. For the next twenty-eight years, he has been their most reliable master, working at [[place-thraldfjord|Thraldfjord]], where the trappers carry his tents into the forest behind the village, known throughout the realm for tents that endure storms that would tear lesser work to shreds. He perfected the art of the double-weave, a technique that locks water on the outside while sealing heat within—a method passed down through his family, jealously guarded from rivals. His workshop at Thraldfjord became the place where the trappers and the muster's agents came for tents, where merchants seeking supplies for trading expeditions knew to pay a premium for quality.
+At the age of twenty-five, Braldthann earned his falcon tattoo and full standing among the tentmakers of [[place-nordheim|Nordheim]]. In the twenty-eight years since, he has been their most reliable master, working at [[place-thraldfjord|Thraldfjord]], where the trappers carry his tents into the forest behind the village. His tents are known throughout the realm for enduring storms that tear lesser work to shreds. He perfected the art of the double-weave, a technique that locks water on the outside while sealing heat within—a method passed down through his family, jealously guarded from rivals. His workshop is where the trappers and the muster's agents come for tents, and merchants outfitting trading expeditions pay a premium there for quality.
 
 ### Present Circumstances
 
-Now, as the fifth decade of his life nears its close, Braldthann faces a changing world. Younger craftsmen, trained in the new apprenticeship system, produce adequate tents at half the price. His technique, once revolutionary, is now merely "the old way." Yet he has never wavered—every stitch he places is a meditation on perfection, and he would sooner burn his workshop than compromise the standards set by his father's father.
+Now in his early fifties, Braldthann sees his trade changing. Younger craftsmen, trained in the new apprenticeship system, produce adequate tents at half the price, and they call his technique "the old way." He has not wavered: he sets every stitch as carefully as the first, and he would sooner burn his workshop than compromise the standards set by his father's father.
 
 ## Psyche
 
 ### Personality
 
-Braldthann is a man of few words and deep convictions. He speaks with the authority of someone who has proven himself through decades of uncompromising labor. There is no bombast in him, no need for flattery or recognition—his tents speak louder than any boast. He views the younger generation with a mixture of paternalism and disdain, believing that shortcuts and expediency have no place in honest work. Yet beneath his gruff exterior lies a steadfast loyalty to those he considers worthy; customers who return year after year find him capable of surprising generosity, and he has been known to repair defective work at no charge if the fault was his own.
+Braldthann is a man of few words and deep convictions. He speaks with the authority of someone who has proven himself through decades of uncompromising labor. He does not boast and does not want flattery; he lets his tents make his case. He views the younger generation with a mixture of paternalism and disdain, believing that shortcuts and expediency have no place in honest work. For all his gruffness he is steadfastly loyal to those he considers worthy; customers who return year after year find him capable of surprising generosity, and he has been known to repair defective work at no charge if the fault was his own.
 
 He is deeply religious, invoking **[[lore-svartbrandurdty|Svartbrandur]]** before major projects, believing the fire-god guides his hands through the hottest work—the application of fireproofing compounds and the sealing of seams. His workshop always contains an altar of stones, and he makes offerings whenever a commission is completed successfully.
 
 ### Motivation
 
-Braldthann is driven by an almost obsessive need to preserve what his family built and to prove that quality and tradition have eternal value in a world increasingly seduced by convenience and haste. The younger craftsmen's success wounds him deeply because it represents a kind of moral failure in his world—a failure of discernment, of discipline, of respect for the craft. He would dearly love to find an apprentice worthy of his methods, someone who understands that a tent is not merely shelter but a promise kept between craftsman and customer.
+Braldthann is driven, almost to obsession, to preserve what his family built and to prove that quality and tradition matter more than cheapness and speed. The younger craftsmen's success wounds him deeply because it represents a kind of moral failure in his world—a failure of discernment, of discipline, of respect for the craft. He would dearly love to find an apprentice worthy of his methods, someone who understands that a tent is a promise kept between craftsman and customer as well as a shelter.
 
 ### Strengths
 
 Master Craftsman
-: Decades of experience make Braldthann unrivaled in creating weather-resistant, durable tents capable of withstanding the harshest conditions Nordheim can inflict. His double-weave technique is famous among the military hierarchy.
+: Decades of experience make Braldthann unrivaled in creating weather-resistant, durable tents capable of withstanding the harshest conditions Nordheim can inflict. His double-weave technique is famous among the officers of the king's muster.
 
 Uncompromising Standards
-: Every piece that leaves his workshop meets exacting specifications. His reputation for reliability is absolute—military officers and merchants place standing orders with complete confidence.
+: Every piece that leaves his workshop meets exacting specifications. Officers of the muster and merchants place standing orders with him.
 
 Fire Ritualist
-: His knowledge of fireproofing techniques and flame-resistant compounds is deep, and he combines practical chemistry with spiritual practice dedicated to [[affiliation-svartbrandur|Svartbrandur]].
+: His knowledge of fireproofing techniques and flame-resistant compounds is deep, and he joins the practical knowledge of the work to his devotion to [[affiliation-svartbrandur|Svartbrandur]].
 
 Leadership and Authority
-: Though he commands respect more through competence than charisma, those in the craft world recognize his authority. Younger makers, despite their dismissal of his methods, often secretly consult his work.
+: He commands respect more through competence than charisma, and the tentmakers recognize his authority. Younger makers who dismiss his methods study his work in private.
 
 ### Weaknesses
 
@@ -525,10 +525,10 @@ Merchant [[being-flarnthannbr|Flarnthann Braldaruk]]
 ### Enemies
 
 [Snurvmil Fastworker]{.name data-type="being/npc"}
-: A talented younger tentmaker who undercuts Braldthann's prices by thirty percent while maintaining adequate quality. To Braldthann, Snurvmil represents everything wrong with the new generation. The tension between them has created a rivalry among the tentmakers.
+: A talented younger tentmaker who undercuts Braldthann's prices by thirty percent while maintaining adequate quality. To Braldthann, Snurvmil stands for everything wrong with the new generation, and their quarrel has split the tentmakers.
 
 The Younger Tentmakers
-: A group of journeymen seeking to reform the tentmakers' rigid apprenticeship system. They view Braldthann as an obstacle to progress and modernization.
+: A group of journeymen seeking to reform the tentmakers' rigid apprenticeship system. They view Braldthann as the chief obstacle to reform.
 
 ### Affiliations
 

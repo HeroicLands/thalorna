@@ -487,41 +487,41 @@ Zekhemet stands 5'9" tall with a light build. She has dark brown skin, very dark
 
 # Dossier {#dossier}
 
-Zekhemet Gul'Zekhenu was born to a family of modest merchants with shipping interests in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] delta. As the only daughter among three sons, she was initially groomed for an advantageous marriage, but her brilliant mind and natural charisma made her far more valuable as a business asset. Her father allowed her to apprentice in the family trade, an unusual but pragmatic decision that proved inspired when Zekhemet demonstrated an almost supernatural gift for managing complex shipping networks.
+Zekhemet Gul'Zekhenu was born to a family of modest merchants with shipping interests in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] delta. As the only daughter among three sons, she was initially groomed for an advantageous marriage, but her brilliant mind and natural charisma made her far more valuable as a business asset. Her father allowed her to apprentice in the family trade, an unusual but pragmatic decision that proved inspired when Zekhemet showed an exceptional gift for managing complex shipping networks.
 
 She earned her pilot's marks at an unusually young age and quickly became known for her reliability, her ability to deliver cargo intact and on schedule despite the treacherous river and coastal routes she navigated. Seven years ago, a catastrophic accident—still partly unexplained—damaged her vessel and nearly killed her, resulting in the scar that marks her body. She recovered her confidence, though not without struggle, and has since earned a reputation as one of the most dependable pilots in the entire Empire, commanding premium rates from merchants who value certainty above price.
 
-She answers to no single master, instead maintaining relationships with dozens of merchants and trading houses who know they can depend on her. This independence has become both her greatest asset and her defining characteristic. Her devotion to [[lore-thubaidty|Thuba'i]], the god of prosperity and the igelu's abundance, reflects her philosophy: success comes from understanding flows, redirecting currents wisely, and maintaining balance in all things.
+She answers to no single master, instead maintaining relationships with dozens of merchants and trading houses who know they can depend on her. Her devotion to [[lore-thubaidty|Thuba'i]], the god of prosperity and the igelu's abundance, reflects her philosophy: success comes from understanding flows, redirecting currents wisely, and maintaining balance in all things.
 
 ## Psyche
 
 ### Personality
 
-Zekhemet is fundamentally practical and results-oriented, a woman who measures value in cargo delivered safely and promises kept. She speaks with measured authority, her eloquence lending weight to even simple statements, and she possesses the rare gift of making complex logistical explanations comprehensible to non-specialists. Her humor is warm and inclusive, and she has a gift for making those around her feel valued and understood—a quality that has earned her fierce loyalty from crews and merchants alike.
+Zekhemet is fundamentally practical and results-oriented, a woman who measures value in cargo delivered safely and promises kept. She speaks with measured authority, her eloquence lending weight to even simple statements, and she can make a complicated logistical arrangement clear to people who have never loaded a barge. Her humor is warm and inclusive, and she has a gift for making those around her feel valued and understood—a quality that has earned her fierce loyalty from crews and merchants alike.
 
-Beneath her competent exterior lie unexpected depths: a philosophical bent that occasionally surprises those who know her only as a shrewd businesswoman. She can speak with passion about the ethics of commerce, the relationship between risk and responsibility, and the way that managing physical cargo teaches one essential truths about managing people and communities. She is less guarded than many powerful women, apparently confident enough in her position that she does not feel the need to maintain distant formality.
+She also has a philosophical bent. She can speak with passion about the ethics of commerce, the relationship between risk and responsibility, and the way that managing physical cargo teaches one essential truths about managing people and communities. She is less guarded than many powerful women, apparently confident enough in her position that she does not feel the need to maintain distant formality.
 
 Her most defining trait is her absolute integrity. She keeps her word with an almost religious fervor, viewing a broken promise as a kind of moral death. This has made her reputation as inviolable as stone.
 
 ### Motivation
 
-Zekhemet seeks to build a trading empire that operates on principles of reliability and fairness, proving that commerce can be conducted without exploitation or dishonesty. She aspires to establish a family legacy that her descendants will inherit—not merely wealth, but a reputation for integrity that will outlast any individual. More immediately, she is driven to expand her independent operation, gradually moving from pilot-for-hire to merchant and shipper on her own, controlling the full circuit from producer to consumer.
+Zekhemet seeks to build a trading empire that operates on principles of reliability and fairness, proving that commerce can be conducted without exploitation or dishonesty. She aspires to leave her descendants a reputation for integrity along with her wealth, one that outlasts any of them. More immediately, she is driven to expand her independent operation, gradually moving from pilot-for-hire to merchant and shipper on her own, controlling the full circuit from producer to consumer.
 
-Beneath these practical ambitions lies a deeper need: to prove that a woman can command respect through competence alone, without relying on male patronage or traditional power structures. She seeks to create a model for female merchants and traders that will make it harder for future generations to be limited by assumptions about women's capability.
+She also needs to prove that a woman can command respect through competence alone, without relying on male patronage or traditional power structures. She seeks to create a model for female merchants and traders that will make it harder for future generations to be limited by assumptions about women's capability.
 
 ### Strengths
 
 Logistical Genius
-: Can manage impossibly complex supply chains, coordinating multiple vessels, cargo types, and schedules with uncanny precision. Problems that seem intractable to others become straightforward to her.
+: Can coordinate several vessels, cargoes and schedules at once and keep every one of them on time.
 
 Charismatic Leadership
 : Commands respect and loyalty from crews and merchants alike through interest in their welfare and unshakeable fairness.
 
 Risk Assessment
-: Possesses almost intuitive ability to evaluate danger—both physical (weather, pirates, accidents) and commercial (unreliable partners, unsustainable margins).
+: Judges danger quickly and well, both physical (weather, pirates, accidents) and commercial (unreliable partners, unsustainable margins).
 
 Communication Excellence
-: Can explain complex situations clearly to audiences of any sophistication level, and possesses rare skill in negotiation and conflict resolution.
+: Can explain a complicated situation plainly to a deckhand or a merchant-prince, and negotiates and settles quarrels well.
 
 Unbreakable Integrity
 : Her absolute commitment to keeping her word has become her greatest business asset, differentiating her in a field often marked by fraud and corner-cutting.
@@ -532,16 +532,16 @@ Technical Piloting Gaps
 : While she is a competent navigator and helmsman, she sometimes lacks the instinctive feel for a vessel's movement that natural pilots possess, particularly in emergency situations.
 
 Narrow Focus on Cargo
-: Her intense focus on cargo management and route planning can blind her to larger strategic opportunities or relationship-building that requires her personal attention.
+: Her intense focus on cargo and routes can make her miss larger opportunities and neglect partners who need her attention in person.
 
 Trust Issues Masked by Openness
 : Though she appears open, she actually maintains careful control over information and relationships, making it difficult for her to delegate authority or form truly equal partnerships.
 
 Pride in Reliability
-: Her reputation for perfect delivery creates unrealistic expectations and pressure that occasionally leads her to take dangerous risks rather than admit to potential delay.
+: Her reputation for perfect delivery is a constant pressure, and it occasionally leads her to take dangerous risks rather than admit that a cargo will be late.
 
 Physical Vulnerability
-: The scar on her leg occasionally causes pain that affects her mood and judgment, and the injury has left her with slight mobility limitations that complicate certain situations.
+: The scar on her leg occasionally causes pain that affects her mood and judgment, and the injury has left her slightly less mobile than she was.
 
 ## Social
 
@@ -584,13 +584,13 @@ Cargo to a Place She Cannot See
 : A desperate merchant approaches Zekhemet with an extraordinary offer: transport cargo of unnamed origin to a location she cannot visit, cannot see, and cannot document, for a price that seems far too generous. The merchant is in distress, and hints at political persecution or family emergency. Zekhemet's principle of helping those in need wars with her principle of understanding all elements of an agreement. If she accepts, she may find herself complicit in smuggling or worse; if she refuses, she abandons someone in crisis.
 
 Evidence of Sabotage
-: Someone approaches Zekhemet with evidence suggesting that the accident that scarred her seven years ago was not accidental but sabotaged—likely by a rival or someone with commercial interests in her failure. The evidence is fragmentary and incomplete, and pursuing it might disrupt her carefully maintained working relationships. Zekhemet must decide whether to reopen a wound she has worked hard to move past, and whether seeking truth is worth the cost in distraction and potential damage to her reputation.
+: Someone approaches Zekhemet with evidence suggesting that the accident that scarred her seven years ago was not accidental but sabotaged—likely by a rival or someone with commercial interests in her failure. The evidence is fragmentary and incomplete, and following it means questioning the people she works with. Pursuing it reopens a wound she has worked hard to move past, costs her time and may damage her reputation with the partners she questions; leaving it means that whoever arranged the accident may still be trading beside her.
 
 A Year on a Dead Relative's Estate
-: A distant relative dies and leaves Zekhemet a substantial estate—but with one condition: she must come to reside on the property for one year and claim the inheritance. This would require her to step away from her trading operation at a critical moment of expansion. Moreover, investigation reveals the relative had enemies and debts, and some question whether the inheritance is blessing or curse. Does Zekhemet abandon her ambitions for security and family legacy, or reject the offer?
+: A distant relative dies and leaves Zekhemet a substantial estate—but with one condition: she must come to reside on the property for one year and claim the inheritance. This would require her to step away from her trading operation at a critical moment of expansion. The party can learn that the relative had enemies and debts, and that both come with the estate. Accepting trades her ambitions for security and a family legacy, and her clients find other pilots while she is gone; refusing gives up the estate.
 
 A Client's Harmful Cargo
-: Zekhemet discovers that one of her regular merchant clients is planning to ship cargo that will inadvertently destroy a crucial ecosystem or cause significant harm to the communities she serves. The merchant is technically not breaking any laws, and breaking her commitment to him would violate the principle of integrity she holds most dear. Yet honoring the commitment means enabling harm. Zekhemet must navigate the painful truth that sometimes integrity and ethics are not aligned, and she must choose between them.
+: Zekhemet discovers that one of her regular merchant clients is planning to ship cargo that, without his intending it, will foul the river and harm the communities she serves. The merchant is technically not breaking any laws, and breaking her commitment to him would violate the principle of integrity she holds most dear. Yet honoring the commitment means enabling harm. If she carries the cargo, she keeps her word and shares in the harm; if she refuses, she breaks her commitment to a regular client, and her other clients learn that her word has conditions.
 
 A Criminal Band's Offer of Partnership
-: A well-organized criminal band recognizes Zekhemet's value and approaches her with a proposal: allow them to occasionally use her vessels for high-profit cargoes, and they will guarantee her protection and priority access to the most lucrative trade routes. The offer is presented as partnership rather than coercion, and the syndicate seems respectful of her independence. Zekhemet must determine whether this represents an unacceptable compromise of her principles or a pragmatic relationship with commercial realities, knowing that her refusal will make her a target.
+: A well-organized criminal band recognizes Zekhemet's value and approaches her with a proposal: allow them to occasionally use her vessels for high-profit cargoes, and they will guarantee her protection and priority access to the most lucrative trade routes. The offer is presented as partnership rather than coercion, and the syndicate seems respectful of her independence. Accepting puts their cargo under her reputation and her principles in their keeping; refusing makes her a target.

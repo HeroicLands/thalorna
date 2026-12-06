@@ -498,7 +498,7 @@ The apprenticeship lasted eight years—the standard duration. Kalestratos passe
 
 The blow fell during his final year as a _galethos_. Political intrigue, misalliances, and internal betrayals led to the collapse of House Zarkedis. The details were sordid and predictable—a commercial venture backed by borrowed money, partners who proved faithless, debts called in by creditors who had been positioned to profit from the family's failure. His father, [[being-kldrmszrkds|Kaldremas Zarkedis]], once a trusted bureaucrat in Soraks's provincial administration, was disgraced and driven into obscurity. The family's remaining land was seized, their house in Soraks sold to cover debts, and the Zarkedis name—already faded—became something closer to a cautionary tale.
 
-Kalestratos received the news at Velisara, in the middle of his examination preparations. He passed his examinations anyway, which shows something of his temperament: the anger did not paralyze him. It refined him. The fall of his house became the furnace in which his adult personality was forged. If the Zarkedis had been destroyed by political maneuvering—by the weak arts of alliance and betrayal that his father had practiced so poorly—then the lesson was clear: those arts were unreliable. Power was the only reliable currency, and arcane power, properly wielded, could not be taken by creditors or undermined by faithless partners.
+Kalestratos received the news at Velisara, in the middle of his examination preparations. He passed his examinations anyway, with the anger driving him on. If the Zarkedis had been destroyed by political maneuvering—by the weak arts of alliance and betrayal that his father had practiced so poorly—then the lesson was clear: those arts were unreliable. Power was the only reliable currency, and arcane power, properly wielded, could not be taken by creditors or undermined by faithless partners.
 
 This conviction—that strength earned through mastery was the only true foundation—had always been present in Kalestratos's thinking. The family's destruction turned it from an inclination into an absolute.
 
@@ -544,11 +544,11 @@ He is physically capable—tall, fit, and trained in the Order's combat conditio
 
 ### Weaknesses
 
-Kalestratos's most significant weakness is his contempt for institutional politics, which he regards as the domain of the weak and the dishonest. This contempt is emotionally satisfying but strategically crippling. Advancement within the Order requires exactly the kind of alliance-building, favor-trading, and careful positioning that he despises, and his refusal to engage with these realities means he is building his career on raw merit in a system that rewards political skill at least as much. _Marendos_ Melvaris has tried to teach him this; Kalestratos has not listened.
+Kalestratos's most significant weakness is his contempt for institutional politics, which he regards as the domain of the weak and the dishonest. Advancement within the Order requires exactly the kind of alliance-building, favor-trading, and careful positioning that he despises, and his refusal to engage with these realities means he is building his career on raw merit in a system that rewards political skill at least as much. _Marendos_ Melvaris has tried to teach him this; Kalestratos has not listened.
 
-His anger, while controlled, is not resolved. The fall of House Zarkedis left him with a deep well of fury that he has channeled into his arcane practice but not set down, and those who know him well can see it.
+His anger, while controlled, is not resolved. The fall of House Zarkedis left him with a deep well of fury that he has channeled into his arcane practice but not set down.
 
-His empathy is limited. He is not cruel, but he often fails to register the emotional dimensions of situations that others find obvious. He approaches interpersonal problems as engineering challenges—identify the variable, apply force, observe result—and this mechanical approach to human relationships limits both his friendships and his understanding of his own emotions.
+He pays little attention to what other people feel. He is not cruel, but he often misses what is plain to others. He handles a quarrel the way he handles a working—find the point of resistance, apply force, see what gives—and the habit limits both his friendships and his understanding of his own feelings.
 
 His friendship with Mirene Kalethos is a growing liability. The Black Flame's philosophy is antithetical to the Order's founding principles, and the conservative _marendoi_ of the chapter have begun to ask how often a priestess of that faith visits a _therman_ of theirs.
 
