@@ -192,7 +192,7 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 ## What the Tending Hides
 
-Kaliharans dispute when the old way has demonstrably failed, and whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted eighty centuries because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
+Kaliharans dispute when the old way has demonstrably failed, and whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted ten thousand years because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
 
 The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account and not from its custodian. The habit of not explaining, which keeps the interior closed to the world, has reached the people it was meant to protect.
 
