@@ -24,6 +24,9 @@ data:
     - name: "Shekhulukhem"
       definition: "The body of the priesthood, which keeps the faith, the calendar, the law and the records"
     - {name: "sirveshpedin", definition: "A cursed field: a thin blood-field"}
+    - {name: "tselvun"}
+    - name: "varmesh hagmen"
+      definition: 'The Maze-Keeper, "the keeper of the branchings": a bull-headed dreadspawn hunter of the cut passages under the Grazian Mountains'
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {brown: 3, amber: 3, green: 2, dark_brown: 2}

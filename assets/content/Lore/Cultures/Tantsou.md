@@ -57,6 +57,38 @@ data:
       common: true
     - {name: "Nouwen", definition: "The sixth caste: peasant farmers and laborers", common: true}
     - {name: "Shwonong", definition: "The seventh caste: merchants and usurers", common: true}
+    - name: "Chaizho"
+      definition: '"Mountain dragon": reptilian pack-hunters, taller than a man and nearly proof against ordinary steel, loosed from the deep earth by the great earthquake in the empire''s northwest'
+    - name: "chengsou"
+      definition: 'The Flood-Drake, "the rising serpent": a dreadspawn river drake that comes down a great river with a high spring flood and breaks its dikes'
+    - name: "Chougen"
+      definition: "Archival Scribes, the spirits who copy and preserve records in the Archive of All Records"
+    - name: "Choulei"
+      definition: "Indexing Spirits, who maintain the classification system of the Archive of All Records"
+    - name: "Dauho Wo"
+      definition: "Wildfire Spirits, the enforcement arm of the Bureau of Transformation for fire sent as punishment"
+    - name: "Dou Chou"
+      definition: '"The Record of the Road": the simplified running hand of Teng Chou, used for administration, commerce and every ledger; the Shwonong Dou Chou, "merchant transit document", is the classification the commercial administration issues a foreign merchant, with a tablet to carry, giving him merchant standing for the length of his business'
+    - {name: "haimou"}
+    - name: "Halei"
+      definition: "Transit Spirits of the Ministry of Final Account, who escort souls from death to processing"
+    - name: "Hayo"
+      definition: "Clerks of Warning Dreams, spirits of the Bureau of Night Counsel who deliver cautionary visions"
+    - {name: "jari"}
+    - {name: "kantong"}
+    - {name: "shouwou"}
+    - name: "Teng Gwi"
+      definition: '"Celestial Minister": the overseer of one of the Spirit Bureaus, whose power is the authority of the office and not of the person'
+    - {name: "tinmou"}
+    - {name: "tseising"}
+    - {name: "twenmou"}
+    - name: "Wai Singzhwo"
+      definition: "The Ten Magistrates of the Dead in the Ministry of Final Account, each presiding over a different category of moral failing"
+    - name: "Wei Zhai Rwi"
+      definition: "The Jade Fan Dance, the court's game of intrigue, in which a rumor, a shaming or a misfiled petition does as much harm as an army"
+    - {name: "wongri"}
+    - name: "Zhozhwo"
+      definition: "River Administrators, spirits of the Bureau of Thunder and Rain who manage waterways and coastal weather and carry out water-borne punishments locally"
   appearanceProfile:
     frame: {light: 4, medium: 5, heavy: 1}
     eye_color: {dark_brown: 7, brown: 2, black: 1}

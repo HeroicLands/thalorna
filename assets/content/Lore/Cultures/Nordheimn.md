@@ -79,6 +79,30 @@ data:
     - name: "thrall"
       definition: "A person owned outright, without voice or rights of their own"
       common: true
+    - name: "Aldarlok"
+      definition: "The end of the present age in the north's telling: the gods' last muster, the fire that takes both worlds and the remade world kindled from the coals; the skalds call it the Fall of the Ash"
+    - name: "Eidefnir"
+      definition: "The candidate rank of the Asguardian orders: the Frost-Touched of the Giant's Children, the Storm-Aspirant of the Storm-Speakers and the Hand-Squire of the Order of the Sworn Hand"
+    - {name: "hafthresk"}
+    - name: "Hirvskáld"
+      definition: "A court skald in formal service to a jarl or king, the most prestigious working standing the Skalds' Circle offers"
+    - name: "niding"
+      definition: "One outlawed by the ting for a crime no wergild can settle: anyone may kill him without penalty, a hall that feeds him answers for it, and he is given no funeral rite"
+    - {name: "ormthresk"}
+    - name: "Skaldating"
+      definition: "The Skalds' Circle's yearly gathering, where apprentices present their first sagas, the repertoire is checked by recitation and disputed verses are settled"
+    - name: "Somarmál"
+      definition: "The beginning of summer, the blet of return, when ships go back on the water, warriors come home from winter quarters, cattle go up to the high pastures and the season of tings opens"
+    - {name: "strandarv"}
+    - name: "Tingverdir"
+      definition: "The sworn men who keep the ting-peace within Knalthstead's walls"
+    - name: "Valdrengir"
+      definition: "The honored dead gathered into the gods' halls, training for the last battle of Aldarlok"
+    - name: "varmathurs"
+      definition: 'The Cairn-Giant, "the wall-giant": a dreadspawn giant that carries stone across a Nordland valley and lays it in a wall across the valley''s throat'
+    - name: "Veturnetur"
+      definition: "The Winter Nights at the turn toward winter in late autumn, when a household slaughters what it cannot feed through winter, seats its honored old by the door and honors its dead"
+    - {name: "vredgnum"}
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 4, massive: 1}
     eye_color: {blue: 5, grey: 4, green: 3, hazel: 2, brown: 2}
