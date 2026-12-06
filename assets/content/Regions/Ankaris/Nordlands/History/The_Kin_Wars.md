@@ -41,7 +41,7 @@ data:
         locus: [place-skalfvatan]
         reach:
           - place: place-gnarthborg
-            how: the crown passes to Gnirthorv's younger son's line, which names itself from Hlurthann I rather than from the drowned king
+            how: the crown passes to Gnirthorv's younger son, Hlurthann I, whose line names itself from him rather than from the drowned king
             knowledge: named
       who:
         - {ref: affiliation-kingdomlgn, role: victim}
@@ -101,7 +101,7 @@ The second time was 466. King [Gnirthorv]{.name data-type="being/npc"} of Malagn
 
 Thrildorv held the shore. The Malagnan center, the king's own hirv and the heaviest-armed men in the host, was in the middle of the lake when the ice went. About eleven hundred men and the king went through in the time it takes to tell it, and the men on the Nordheim side watched them go. Nordheim lit pyres for its own dead with full honors. It offered, the Nordheim skalds say, to light them for Malagna's, and was refused; the Malagnan skalds say the offer was never made. The drowned stayed under the ice, unburned and without grave-ale, and the lake has been a _vrellvoll_ since: a recurrence, the marching beat under the ice and ranks of light passing under it toward the Nordheim shore.
 
-Malagna's shore keeps a ring of headland stones above the lake, eleven hundred of them, each cut with a name, and one blank. The blank stone is Gnirthorv's, whose arm-ring was never brought up. His younger son took the crown, and the line that holds Malagna today names itself from that son's son, [Hlurthann I]{.name data-type="being/npc"}, and not from the king who drowned, which is why a rival can say the [Hlurthidrok]{.name data-type="affiliation/lineage"} descend from a younger son and not from a king at all.
+Malagna's shore keeps a ring of headland stones above the lake, eleven hundred of them, each cut with a name, and one blank. The blank stone is Gnirthorv's, whose arm-ring was never brought up. His younger son, [Hlurthann I]{.name data-type="being/npc"}, took the crown, and the line that holds Malagna today names itself from him and not from the king who drowned, which is why a rival can say the [Hlurthidrok]{.name data-type="affiliation/lineage"} descend from a younger son and not the heir.
 
 ## The Peace of Asgarthul
 
@@ -118,9 +118,20 @@ Snirvthann asked a price. Norgaad held five seats on [[place-domsey|Domsei]] aga
 
 ## See Also {#see-also}
 
-- [[place-skalfvatan|Skalfvatan]]—the lake and its field
-- [[place-asgarthul|Asgarthul]]—the hall of the peace and the Great Moot
-- [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] · [[affiliation-kingdomlgn|Kingdom of Malagna]]—the two crowns
-- [[lore-nordfirstsit|The First Sitting on Domsei]]—the first time the two settled a quarrel with hirvs
-- [[lore-domseycount|The Domsei Count]]—the age of the Kin-Wars
-- [[lore-bloodfield|Blood-fields]]
+[[place-skalfvatan|Skalfvatan]]
+: the lake and its field
+
+[[place-asgarthul|Asgarthul]]
+: the hall of the peace and the Great Moot
+
+[[affiliation-kngdmnrdhm|Kingdom of Nordheim]] · [[affiliation-kingdomlgn|Kingdom of Malagna]]
+: the two crowns
+
+[[lore-nordfirstsit|The First Sitting on Domsei]]
+: the first time the two settled a quarrel with hirvs
+
+[[lore-domseycount|The Domsei Count]]
+: the age of the Kin-Wars
+
+[[lore-bloodfield|Blood-fields]]
+: what the unburned drowned left under the ice

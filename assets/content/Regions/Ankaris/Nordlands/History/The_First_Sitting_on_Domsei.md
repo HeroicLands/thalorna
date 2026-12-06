@@ -74,7 +74,7 @@ data:
         - how many of the three hundred were hirvmen of each crown, since the dead were counted by nobody
 ---
 
-"Leave your sword in the boat," the Lawspeaker tells a newcomer before the keel touches [[place-domsey|Domsei]], and he says it as if the rule were as old as the island. It is older than the assembly. The rule is what the five kings swore on the strand on the evening of The First Sitting on Domsei, the day they first met, with nine jarls and three hundred hirvmen lying between them and the water, and everything the north has done together since has been done inside it.
+"Leave your sword in the boat," the Lawspeaker tells a newcomer before the keel touches [[place-domsey|Domsei]], and he says it as if the rule were as old as the island. It is older than the assembly. The rule is what the five kings swore on the strand on the evening of the first sitting, the day they first met, with nine jarls and three hundred hirvmen lying between them and the water, and everything the north has done together since has been done inside it.
 
 ## Five Crowns in One Generation
 

@@ -14,7 +14,7 @@ This name marks a particular kind of [[lore-undead|undead]], not every dead pres
 
 ## The Watch Beneath the Hidden Roof
 
-One northern warning tale follows an unnamed traveler past a hidden hov of Nahild. Its terror lies in a guardian that thinks, speaks, and commands the driven dead. The teller leaves its fate unanswered and carries the warning back to a living hearth.
+One northern warning tale follows an unnamed traveler past a hidden hov of Nahild. Its terror lies in a guardian that thinks, speaks, and commands the driven dead. The traveler carries the warning back to a living hearth, and the tale ends with the guardian still at its post.
 
 : The Watch Beneath the Hidden Roof {#hidden-roof}
 
