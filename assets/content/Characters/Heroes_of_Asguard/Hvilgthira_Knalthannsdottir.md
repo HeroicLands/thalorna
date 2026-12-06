@@ -371,21 +371,21 @@ Hvilgthira stands 5'7" with an athletic, well-muscled frame, weighing about 160 
 
 Hvilgthira Knalthannsdottir was the daughter of a mighty warrior, raised in the traditions of battle and the wisdom of the runes. From a young age, she was taught to balance the blade with the mind, learning the art of combat alongside the deeper mysteries of [[affiliation-odvar|Odvar]]'s teachings. Known for her fierce spirit and sharp intellect, Hvilgthira became a shieldmaiden feared by her enemies and respected by her allies. She carries a shield inscribed with powerful runes, which she believes to be a gift from Odvar himself, guiding her through the chaos of battle.
 
-The saga of Hvilgthira Knalthannsdottir tells of her confrontation with the dread warlock [Svulthorv]{.name data-type="being/npc"}, who had enslaved a village with dark magic. The warlock's power was said to be unassailable, his knowledge of the dark arts unmatched. Hvilgthira, however, knew that brute strength alone would not defeat such an opponent. She spent seven days and nights in meditation, seeking Odvar's guidance, until she received a vision of the runes that could shatter Svulthorv's spell. Armed with this knowledge, Hvilgthira faced the warlock, using her shield to deflect his sorcery and her runes to break his hold over the village. In the end, it was her wisdom and faith in Odvar's guidance that won the day, freeing the villagers and banishing Svulthorv to the shadowy depths.
+The saga of Hvilgthira Knalthannsdottir tells of her confrontation with the dread warlock [Svulthorv]{.name data-type="being/npc"}, who had enslaved a village with dark magic. The warlock's power was said to be unassailable, his knowledge of the dark arts unmatched. Hvilgthira, however, knew that brute strength alone would not defeat such an opponent. She spent seven days and nights in meditation, seeking Odvar's guidance, until she received a vision of the runes that could shatter Svulthorv's spell. Armed with this knowledge, Hvilgthira faced the warlock, using her shield to deflect his sorcery and her runes to break his hold over the village. She freed the villagers and banished Svulthorv to the shadowy depths.
 
 ## Psyche
 
 ### Personality
 
-Hvilgthira is disciplined and composed, a woman who speaks with the quiet authority of someone who has faced death and walked away unchanged. She is intensely private about her inner life, deflecting personal questions with practiced ease. In battle she becomes a different creature entirely—focused, relentless, and utterly without mercy. Off the battlefield, she shows unexpected tenderness toward children and animals, and she has a habit of humming old sagas while cleaning her weapons.
+Hvilgthira is disciplined and composed, and she speaks with the calm of someone who has faced death and walked away unchanged. She is intensely private about her inner life, deflecting personal questions with practiced ease. In battle she becomes a different creature entirely—focused, relentless, and utterly without mercy. Off the battlefield, she shows unexpected tenderness toward children and animals, and she has a habit of humming old sagas while cleaning her weapons.
 
 ### Motivation
 
-Hvilgthira seeks to prove that wisdom and martial prowess are not opposing paths but complementary ones. She carries the weight of the legacy of her father, [[being-knlthngry|Knalthann the Gray]], and strives to surpass it—not through greater feats of arms, but through the deeper understanding of the runes that her father never achieved. She hunts the remnants of Svulthorv's dark influence, suspecting the warlock was merely a servant of a greater evil.
+Hvilgthira seeks to prove that wisdom and martial prowess belong together. She means to surpass her father, [[being-knlthngry|Knalthann the Gray]], in the one field he never mastered: the runes. She hunts the remnants of Svulthorv's dark influence, suspecting the warlock was merely a servant of a greater evil.
 
 ### Strengths
 
-Hvilgthira is a formidable warrior whose runic shield provides both physical and magical protection. Her combination of martial skill and mystical knowledge makes her uniquely effective against sorcerous enemies. She is an expert tracker and can survive in the wilderness for weeks on end. Her reputation as the woman who broke Svulthorv's spell earns her respect and hospitality in villages throughout the north.
+Hvilgthira is a formidable warrior whose runic shield provides both physical and magical protection. Her martial skill and her knowledge of the runes together make her a dangerous opponent for any sorcerer. She is an expert tracker and can survive in the wilderness for weeks on end. Her reputation as the woman who broke Svulthorv's spell earns her respect and hospitality in villages throughout the north.
 
 ## Social
 
@@ -412,4 +412,4 @@ The Shield's Secret
 : The runes on Hvilgthira's shield have begun to glow with an unfamiliar light, and new symbols are appearing that she cannot read. An ancient text suggests the shield may be one of several artifacts that, when united, could open a gate to Odvar's hall.
 
 Blood Feud
-: Hersvald Gnurthmil has kidnapped a young girl who showed talent for the runes, intending to "correct" her. Hvilgthira must rescue the girl while navigating the political complications of defying a powerful hersvald.
+: Hersvald Gnurthmil has kidnapped a young girl who showed talent for the runes, intending to "correct" her. Hvilgthira must rescue the girl from lands the hersvald has forbidden her to enter, without handing a powerful lord the grounds for a feud.

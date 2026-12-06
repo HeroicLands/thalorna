@@ -371,7 +371,7 @@ Hvulgselda stands 5'8" with a strong, athletic frame, weighing about 155 pounds.
 
 Hvulgselda was the daughter of a renowned shipbuilder, raised among the fjords and taught the ways of the sea from a young age. Her father often spoke of [[lore-thrunvalddty|Thrunvald]], the protector of sailors, and instilled in her a deep respect for the god of thunder. As she grew, Hvulgselda became a formidable sailor and warrior, known for her skill with both oar and axe. She took it upon herself to protect her people from the dangers of the sea, believing that Thrunvald had chosen her to defend them against the giants and monsters that lurked beneath the waves.
 
-Hvulgselda's most famous saga tells of her journey to reclaim the lost [Ship of Thunder]{.name data-type="vehicle"}, a legendary vessel said to be blessed by Thrunvald himself. The ship had been stolen by a band of marauding sea giants, who sought to use its power to conquer the coastal villages. Undeterred, Hvulgselda set sail in a small longboat, determined to reclaim the ship for Thrunvald. She tracked the giants to their lair on a storm-lashed island, where she single-handedly fought her way through their ranks, her axe striking with the force of a thunderbolt. Finally, she reached the Ship of Thunder and called upon Thrunvald's power to drive the giants into the sea. With the ship reclaimed, Hvulgselda sailed it back to her people, where it became a symbol of Thrunvald's protection and her own unyielding courage.
+Hvulgselda's most famous saga tells of her journey to reclaim the lost [Ship of Thunder]{.name data-type="vehicle"}, a vessel said to be blessed by Thrunvald himself. The ship had been stolen by a band of marauding sea giants, who sought to use its power to conquer the coastal villages. Undeterred, Hvulgselda set sail in a small longboat, determined to reclaim the ship for Thrunvald. She tracked the giants to their lair on a storm-lashed island, where she single-handedly fought her way through their ranks, her axe striking with the force of a thunderbolt. Finally, she reached the Ship of Thunder and called upon Thrunvald's power to drive the giants into the sea. With the ship reclaimed, Hvulgselda sailed it back to her people, who took it as the sign of Thrunvald's protection and of her courage.
 
 ## Psyche
 
@@ -381,11 +381,11 @@ Hvulgselda is fiercely independent and quick-tempered, with a sharp tongue that 
 
 ### Motivation
 
-Hvulgselda seeks to make the northern seas safe for her people, hunting the monsters and pirates that prey on fishing vessels and traders. She dreams of sailing beyond the known waters to discover what lies at the edge of the world, believing that Thrunvald's protection will carry her further than any sailor has gone before. She also seeks to prove herself the equal of any male warrior, a struggle that never fully ends in the male-dominated seafaring culture.
+Hvulgselda seeks to make the northern seas safe for her people, hunting the monsters and pirates that prey on fishing vessels and traders. She dreams of sailing beyond the known waters to discover what lies at the edge of the world, believing that Thrunvald's protection will carry her further than any sailor has gone before. She also seeks to prove herself the equal of any male warrior, a struggle that never fully ends among seafarers who are nearly all men.
 
 ### Strengths
 
-Hvulgselda is a skilled sailor and navigator who can read the weather, currents, and stars with uncanny accuracy. Her combat style with the axe is adapted for shipboard fighting—quick, close, and devastatingly effective in confined spaces. The Ship of Thunder she reclaimed responds to her commands in ways that seem almost supernatural, moving faster and handling better than any ordinary vessel.
+Hvulgselda is a skilled sailor and navigator who can read the weather, currents, and stars with uncanny accuracy. Her combat style with the axe is adapted for shipboard fighting—quick, close, and deadly in confined spaces. The Ship of Thunder she reclaimed responds to her commands in ways that seem almost supernatural, moving faster and handling better than any ordinary vessel.
 
 ## Social
 

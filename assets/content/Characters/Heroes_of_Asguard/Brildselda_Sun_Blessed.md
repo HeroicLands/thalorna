@@ -371,7 +371,7 @@ Brildselda stands 5'6" with a medium, graceful frame, weighing about 140 pounds.
 
 # Dossier {#dossier}
 
-Brildselda was born during a solar eclipse, a sign of both great power and great responsibility. Her mother, a priestess of [[affiliation-frodvin|Frodvin]], believed that Brildselda was chosen by the god [[lore-frodvindty|]] to be a healer and bringer of light. As a child, Brildselda was taught the ways of healing, learning to use herbs, chants, and rituals to cure the sick and soothe the wounded. Her touch was said to bring warmth and life, and as she grew, she became known as the Sun-Blessed, a name that reflected her radiant presence. Brildselda dedicated her life to serving Frodvin by healing both people and the land.
+Brildselda was born during a solar eclipse, a sign of both great power and great responsibility. Her mother, a priestess of [[affiliation-frodvin|Frodvin]], believed that Brildselda was chosen by the god [[lore-frodvindty|]] to be a healer and bringer of light. As a child, Brildselda was taught the ways of healing, learning to use herbs, chants, and rituals to cure the sick and soothe the wounded. Her touch was said to bring warmth and life, and as she grew, she became known as the Sun-Blessed. Brildselda dedicated her life to serving Frodvin by healing both people and the land.
 
 The saga of Brildselda Sun-Blessed tells of her quest to heal a land blighted by war. After a long and bloody conflict, the once fertile fields had turned to ash and the rivers ran dry. Brildselda embarked on a perilous journey to the sacred mountain of Frodfjall, where the waters of life were said to flow from the earth itself. Upon reaching the summit, she discovered the sacred waters guarded by a powerful spirit of the mountain. The spirit tested her resolve, and Brildselda, with humility and wisdom, offered her own life in exchange for the renewal of the land. Moved by her selflessness, the spirit allowed Brildselda to take the waters without harm. She returned to restore the land, and the fields bloomed once more.
 
@@ -379,15 +379,15 @@ The saga of Brildselda Sun-Blessed tells of her quest to heal a land blighted by
 
 ### Personality
 
-Brildselda radiates a quiet warmth that puts even the most troubled souls at ease. She is compassionate without being naive, and her years of tending to the wounded and dying have given her a realistic understanding of suffering. She is deeply empathetic but has learned to maintain emotional boundaries to avoid being consumed by others' pain. She has a gentle humor that surfaces at unexpected moments and a stubborn streak that reveals itself when someone tries to prevent her from reaching those who need healing.
+Brildselda radiates a quiet warmth that puts even the most troubled souls at ease. She is compassionate without being naive, and her years of tending to the wounded and dying have given her a realistic understanding of suffering. She feels the pain of others keenly, and she has learned to hold it at a distance so that it does not swallow her. She has a gentle humor that surfaces at unexpected moments and a stubborn streak that reveals itself when someone tries to prevent her from reaching those who need healing.
 
 ### Motivation
 
-Brildselda seeks to heal not just individuals but the deep wounds that war and hatred have inflicted on the northern lands. She believes that Frodvin's power of renewal can mend even the most devastated landscapes and shattered communities. She is particularly driven to find ways to heal those affected by dark magic and [[lore-undead|Undead]] (Helspawn) corruption, having seen too many people left beyond the reach of ordinary healing.
+Brildselda seeks to heal the northern lands as well as their people, and to undo what war and hatred have done to both. She believes that Frodvin's power of renewal can mend even the most devastated landscapes and shattered communities. She is particularly driven to find ways to heal those affected by dark magic and [[lore-undead|Undead]] (Helspawn) corruption, having seen too many people left beyond the reach of ordinary healing.
 
 ### Strengths
 
-Brildselda's healing abilities are extraordinary, combining deep knowledge of herblore and medicine with a divine blessing that accelerates natural healing. She can purify tainted water and soil, and her presence seems to encourage growth in plants and calm in animals. Her reputation as a healer grants her safe passage even through hostile territories, as most warriors fear harming a healer of her renown. She carries sacred water from Frodfjall that retains some of its restorative power.
+Brildselda heals with a deep knowledge of herblore and medicine and with a divine blessing that speeds natural healing. She can purify tainted water and soil, and her presence seems to encourage growth in plants and calm in animals. Her reputation as a healer grants her safe passage even through hostile territories, as most warriors fear harming a healer of her renown. She carries sacred water from Frodfjall that retains some of its restorative power.
 
 ## Social
 

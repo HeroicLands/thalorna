@@ -369,7 +369,7 @@ Skalforv stands 6'3" with a broad, powerfully built frame, weighing about 230 po
 
 # Dossier {#dossier}
 
-Skalforv was born during a ferocious thunderstorm, taken as a sign that Thrunvald had blessed him from birth. As a child, he displayed an unnatural affinity for storms, often climbing the tallest hills to watch lightning dance across the sky. By the time he was a man, Skalforv had become a warrior of unmatched strength and ferocity, his hammer blows echoing like thunder across the battlefield. He was known for his fearlessness in the face of danger and his unwavering dedication to Thrunvald, whom he believed guided his every action.
+Skalforv was born during a ferocious thunderstorm, taken as a sign that Thrunvald had blessed him from birth. As a child, he displayed an unnatural affinity for storms, often climbing the tallest hills to watch lightning dance across the sky. By the time he was a man, Skalforv had become a warrior of unmatched strength and ferocity, his hammer blows echoing like thunder across the battlefield. He was known for his fearlessness in the face of danger and his dedication to Thrunvald, whom he believed guided his every action.
 
 The most famous saga of Skalforv Thunderstrike tells of his battle against the Sea Serpent [[lore-heimsormur|Heimsormur]], a creature so large it could encircle the earth. When the serpent threatened to flood the coastal villages with its thrashing, Skalforv took to the sea in a small boat, armed only with his hammer and the blessings of Thrunvald. For three days and nights, he battled the serpent amid a raging storm, each strike of his hammer sending lightning crashing down. On the fourth day, Skalforv finally landed a blow so powerful that it split the serpent's head in two, sending it sinking back into the depths. Exhausted but victorious, Skalforv returned to the shore, where the people hailed him as Thrunvald's chosen champion.
 
@@ -381,11 +381,11 @@ Skalforv is bold and straightforward, a man who charges into problems head-on. H
 
 ### Motivation
 
-Skalforv seeks to be worthy of Thrunvald's blessing by protecting the common folk from the monsters and tyrants that prey upon them. He does not fight for glory or riches but from a deeply felt duty to stand between darkness and those who cannot defend themselves. He is haunted by the memory of a village he arrived too late to save, and this failure drives him to travel constantly, always seeking the next place where he is needed.
+Skalforv seeks to be worthy of Thrunvald's blessing by protecting the common folk from the monsters and tyrants that prey upon them. He fights from a duty to stand between darkness and those who cannot defend themselves, and he cares little for glory or riches. He is haunted by the memory of a village he arrived too late to save, and this failure drives him to travel constantly, always seeking the next place where he is needed.
 
 ### Strengths
 
-Skalforv's strength is prodigious, and his skill with a warhammer is unmatched. Storms seem to intensify in his presence during battle, and his strikes carry an electrical charge that staggers opponents. He is an experienced sailor who can navigate treacherous waters with confidence. His reputation as a champion of the common folk means he is welcomed in every village and settlement in the north.
+Skalforv's strength is prodigious, and he is a master of the warhammer. Storms seem to intensify in his presence during battle, and his strikes carry a charge like lightning that staggers opponents. He is an experienced sailor who can navigate treacherous waters with confidence. His reputation as a champion of the common folk means he is welcomed in every village and settlement in the north.
 
 ## Social
 
@@ -399,7 +399,7 @@ Skalforv's strength is prodigious, and his skill with a warhammer is unmatched. 
 
 ### Enemies
 
-[The Serpent Cult]{.name data-type="affiliation/faithtradition"}—Worshippers of the great sea serpent who view Skalforv as a blasphemer for his legendary battle. They seek revenge through poison, sabotage, and ambush rather than open combat.
+[The Serpent Cult]{.name data-type="affiliation/faithtradition"}—Worshippers of the great sea serpent who view Skalforv as a blasphemer for the serpent battle his saga gives him. They seek revenge through poison, sabotage, and ambush rather than open combat.
 
 **Jarl [[being-skraldvirsna|Skraldvir Snarvumak]]**—A prideful lord who once challenged Skalforv to a holmgang and was humiliated. He now works to undermine Skalforv's reputation and deny him shelter in his lands.
 
@@ -412,7 +412,7 @@ The Serpent's Return
 : An army of trolls has laid siege to the sacred mountain. The priests are trapped, and the storm blessing is fading. Skalforv must break the siege before Thrunvald's power wanes.
 
 The Storm Child
-: A child born during an unprecedented storm displays powers similar to Skalforv's own. Both the Storm Temple and darker forces seek to claim the child, and Skalforv must decide what is truly best for them.
+: A child born during an unprecedented storm displays powers similar to Skalforv's own. Both the Storm Temple and darker forces seek to claim the child, and Skalforv must decide whether to entrust the child to the Storm Temple or to keep it from every claimant himself.
 
 ## Epic Recital
 

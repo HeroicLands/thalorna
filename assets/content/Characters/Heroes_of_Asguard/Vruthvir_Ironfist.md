@@ -369,15 +369,15 @@ Vruthvir stands 6'1" with a massive, heavily muscled frame, weighing around 240 
 
 # Dossier {#dossier}
 
-Vruthvir was a blacksmith's son, born with a strength that set him apart from other children. He was fascinated by the forge and the molten metal that flowed within it, seeing in it the raw power of [[lore-svartbrandurdty|Svartbrandur]]. As he grew, Vruthvir became a master blacksmith, forging weapons and armor that were said to be unbreakable. However, his true passion was for battle, where he could unleash the fire within him. He became known as Ironfist for his devastating blows, which could shatter shields and crush bones with ease.
+Vruthvir was a blacksmith's son, born with a strength that set him apart from other children. He was fascinated by the forge and the molten metal that flowed within it, seeing in it the raw power of [[lore-svartbrandurdty|Svartbrandur]]. As he grew, Vruthvir became a master blacksmith, forging weapons and armor that were said to be unbreakable. Yet battle drew him more than the forge, for there he could unleash the fire within him. He became known as Ironfist for his devastating blows, which could shatter shields and crush bones with ease.
 
-The saga of Vruthvir Ironfist is one of endurance and relentless fury. When an army of stone giants threatened his homeland, Vruthvir knew that only the fire of Svartbrandur could defeat them. He forged a mighty warhammer, imbued with the flames of his forge, and led his people into battle. The stone giants, immune to ordinary weapons, crumbled before Vruthvir's fiery strikes. However, the battle took its toll on Vruthvir, who was severely wounded and left for dead. Refusing to succumb, he crawled back to his forge, where he immersed himself in the flames, offering his life to Svartbrandur in exchange for the power to finish the battle. Svartbrandur answered, reigniting Vruthvir's spirit and giving him the strength to return to the battlefield, where he defeated the remaining giants with his warhammer blazing with the power of Svartbrandur himself.
+The saga of Vruthvir Ironfist tells how an army of stone giants threatened his homeland, and how Vruthvir knew that only the fire of Svartbrandur could defeat them. He forged a mighty warhammer, imbued with the flames of his forge, and led his people into battle. The stone giants, immune to ordinary weapons, crumbled before Vruthvir's fiery strikes. But Vruthvir was severely wounded in the battle and left for dead. Refusing to succumb, he crawled back to his forge, where he immersed himself in the flames, offering his life to Svartbrandur in exchange for the power to finish the battle. Svartbrandur answered, reigniting Vruthvir's spirit and giving him the strength to return to the battlefield, where he defeated the remaining giants with his warhammer blazing with the power of Svartbrandur himself.
 
 ## Psyche
 
 ### Personality
 
-Vruthvir is stoic and practical, a man who measures the world by what can be built and what must be destroyed. He speaks plainly and has no patience for flattery or deception. At the forge he is meticulous and patient; in battle he is terrifyingly efficient. He expresses affection through craftsmanship—a well-made blade gifted to a friend says more than any words he could muster. He carries deep scars, both physical and emotional, from his near-death experience, and sometimes stares into flames for hours, lost in memory.
+Vruthvir is stoic and practical, a man who measures the world by what can be built and what must be destroyed. He speaks plainly and has no patience for flattery or deception. At the forge he is meticulous and patient; in battle he wastes no blow. He expresses affection through craftsmanship—a well-made blade gifted to a friend says more than any words he could muster. The day he nearly died has never left him, and he sometimes stares into flames for hours, lost in memory.
 
 ### Motivation
 
@@ -385,7 +385,7 @@ Vruthvir seeks to create a weapon worthy of Svartbrandur himself—a masterwork 
 
 ### Strengths
 
-Vruthvir's smithing skill is famous; weapons and armor from his forge are prized across the northern lands. His physical strength, even diminished by old wounds, surpasses most warriors in their prime. The warhammer he forged for the giant battle retains some of its enchantment, glowing faintly when enemies approach. His knowledge of metallurgy and fire-craft makes him invaluable in siege warfare and engineering.
+Vruthvir's smithing skill is famous; weapons and armor from his forge are prized across the northern lands. His physical strength, even diminished by old wounds, surpasses most warriors in their prime. The warhammer he forged for the giant battle retains some of its enchantment, glowing faintly when enemies approach. His knowledge of metallurgy and fire-craft brings jarls to him for siegecraft and engineering.
 
 ## Social
 
