@@ -171,7 +171,7 @@ Military service raises a family over two or three generations, and commercial s
 
 Two ranks stand above the rest. The Gar-Au is the divine sovereign, and the _Iru'palu_ stands immediately below him, reserved to the royal family and a handful of exalted houses. Below them every free person is a _Zabu_, a noble born or married into a titled house, or a _Zelar_, a commoner of no house. The titles of the court and the land are offices that a Zabu holds. A Halzi'a governs a selat, commanding its levies, collecting its taxes and dispensing its justice. A _Legha'lutu_ or a _Zabet'lutu_—master and mistress of the estate—holds a manor, its lands and its attached village. A _Zabet_ is a woman of rank at court, and a _Zemelu_ is a companion of the Gar-Au, which indicates favor and access, not territory.
 
-In address the title precedes the personal name in every case: Halzi'a [[being-lersaissaaqt|Lersais]], _Zabet'lutu_ [Thaminra]{.name data-type="being/npc"}, _Zemelu_ [Kuztar]{.name data-type="being/npc"}. The western practice of placing a title after the family name strikes the Khelathi as charmingly backward, and they say so.
+In address the title precedes the personal name in every case: Halzi'a [[being-lersaissaaqt|Lersais]], _Zabet'lutu_ [Thaminra]{.name data-type="being/npc"}, _Zemelu_ [Kuztar]{.name data-type="being/npc"}. The western practice of placing a title after the family name strikes the Khelathi as charmingly backward.
 
 ## What a Woman May Do
 
@@ -217,7 +217,7 @@ Making obligations is everybody's business and so is releasing them. A mother bi
 
 What the temples hold alone is the stranger's word—recording what two people with no tie between them owe each other, and standing behind it when one of them will not perform. That is the whole of the priesthood's civil office, and the reason a temple is an archive before it is anything else. Every door in the valley says so at noon, in the denials [[lore-zamletuqaa|the Hymn of the Sun-Lord]] sings with the god overhead: ["I have left open no entry I could close."/"I have taken no stranger's word without a witness."]{.verse}
 
-So a criminal body that records what strangers owe it, and enforces those records, has done worse than break a law: it is doing the one thing the temples exist to do, and the priesthood answers it as heresy rather than as theft. The line runs in an unexpected place: a criminal family is nobody's doctrinal business, because its obligations are held by kinship like anyone else's. A body that takes in strangers and writes down what they owe has set up as a rival temple, whatever it calls itself. Growth is what condemns it, and the priests are the more serious enemy because the offense is theirs rather than the magistrate's.
+So a criminal body that records what strangers owe it, and enforces those records, has done worse than break a law: it is doing the one thing the temples exist to do, and the priesthood answers it as heresy rather than as theft. The line falls at the stranger: a criminal family is nobody's doctrinal business, because its obligations are held by kinship like anyone else's. A body that takes in strangers and writes down what they owe has set up as a rival temple, whatever it calls itself. Growth is what condemns it, and the priests are the more serious enemy because the offense is theirs rather than the magistrate's.
 
 An obligation unmet follows a person whether a temple wrote it or not. What the writing changes is certainty and audience: a written obligation follows absolutely, everyone knows that it does, and it is read aloud when the person dies. A man who keeps his dealings off the books escapes the proof, the reading, and the shame his children would otherwise carry. He does not escape the obligation, and he knows it.
 
@@ -227,7 +227,7 @@ In Khelathi teaching, the deceased stands before the assembled gods and both of 
 
 That both are opened is the whole of the doctrine. A written obligation can be closed late, bought out, assumed by an heir; the unwritten one can only be met, and a man cannot know in advance how it stands, which is why he spends his last years asking rather than paying.
 
-The moral force comes from one provision: wealth buys no verdict, and every Khelathi knows it. That single rule is the most effective check on a Halzi'a the empire possesses, and it is ignored often enough to be worth stating plainly. A lord squeezes his tenants for forty years and endows a temple in his last decade; the temple takes the endowment; both parties understand exactly what is being attempted and how little it is expected to work.
+The moral force comes from one provision: wealth buys no verdict, and every Khelathi knows it. That single rule is the most effective check on a Halzi'a the empire possesses, and the rich still try to get around it. A lord squeezes his tenants for forty years and endows a temple in his last decade; the temple takes the endowment; both parties understand exactly what is being attempted and how little it is expected to work.
 
 None of this makes the Khelathi solemn. Their calendar is dense with festivals, beer and wine and music sit at the center of both religious and secular life, and [[lore-thubaidty|Thuba'i]] is among the best-loved gods in the empire precisely because his priests teach that pleasure is a form of gratitude and not a distraction from it.
 
@@ -243,9 +243,7 @@ _And the accounts go into the ground with the body_, which is why the tablets ma
 
 ## Give, and Be Owed
 
-Here is the shape of a well-lived Khelathi life, and it is not what a foreigner expects.
-
-[[lore-readingweigh|The Reading at the Weighing]] says it twice over every account it reads: [Close what you owe; leave open what is owed to you.]{.verse} The debit side must be shut, because that is the gate. The credit side should be long, because in a place where the dead cannot earn, what others owe you is income.
+[[lore-readingweigh|The Reading at the Weighing]] gives the shape of a well-lived Khelathi life twice over every account it reads: [Close what you owe; leave open what is owed to you.]{.verse} The debit side must be shut, because that is the gate. The credit side should be long, because in a place where the dead cannot earn, what others owe you is income.
 
 So _he died square_—nobody owing him anything—is faint praise and a little pitiable. The phrase a man wants said over him is that _he went down owed_.
 
@@ -271,7 +269,7 @@ Anyone may refuse. A neighbor, a rival, a woman who was slighted twenty years ag
 
 One kind of promise death completes rather than breaks. A man who undertook never to tell, never to retaliate, never to claim, has kept it to the end, and the entry closes with him unbreached. The Khelathi find that consoling: a poor man with one long-kept silence has discharged the hardest undertaking there is.
 
-Refusing is also not free, which is why it is so common. Being owed is an asset a person carries into the _Zulaten_, and a release writes it off. So a household will offer payment for one and nobody thinks that shabby, and the people who give a release for nothing are remembered for it by name.
+A release is not free either, which is why refusing is so common. Being owed is an asset a person carries into the _Zulaten_, and a release writes it off. So a household will offer payment for one and nobody thinks that shabby, and the people who give a release for nothing are remembered for it by name.
 
 Two decisions are made aloud at a Closing and the household hears both. The dying man says _what he calls in and what he leaves open_: what he calls in passes to his heirs, and what he leaves open goes with him. A generous man calls in little and leaves his children much; a grasping one calls in everything, arrives wealthy, and leaves a house with nothing to start on. Then the heir is asked _whether he will assume_ what the estate could not cover. Both are lawful, both happen, and both are watched by everyone who will live with the answer.
 
@@ -361,7 +359,7 @@ All that wealth in the ground has bred the profession that follows it. Tomb robb
 
 ## Form Is the Point
 
-Khelathi art is highly developed and profoundly conservative: the painter draws the face in profile with the shoulders square to the viewer, rank sets the size of a figure, not distance, and the palette has not changed in living memory or in any memory before it. Foreigners read this as a failure of invention. The Khelathi read it as the point.
+Khelathi art is highly developed and bound by fixed rules: the painter draws the face in profile with the shoulders square to the viewer, rank sets the size of a figure, not distance, and the palette has not changed in living memory or in any memory before it. Foreigners read this as a failure of invention. The Khelathi read it as the point.
 
 Art here is a magical act that creates eternal reality, and correct form is the mechanism by which it works. A properly executed tomb painting does not depict the afterlife—it _is_ the afterlife, made real through right practice. An innovation is therefore an error, and an error in a tomb lasts forever. The builders of the pyramids and obelisks regard themselves as craftsmen of the creator god and not servants of the Gar-Au, and their precision is devotional before it is structural.
 
