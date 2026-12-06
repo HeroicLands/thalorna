@@ -43,8 +43,8 @@ sohl: {system: {commonSkills: []}}
 
 While a forge-hov keeps its [[lore-fireweeks|Fire-Weeks]], the Flameguard watch its gate, and a threat to the hov is answered with the same flame the rite uses.
 
-Eldverdir is a militant order sworn to protect the forge-hovs and followers of the [[affiliation-svartbrandur|Faith of Svartbrandur]], fighting with fire-based techniques that carry the god's own ordeal into battle.
+Eldverdir, the Flameguard, is a militant order sworn to protect the forge-hovs and followers of the [[affiliation-svartbrandur|Faith of Svartbrandur]], fighting with fire-based techniques that carry the god's own ordeal into battle. A Drottmadur stands watch over a forge-hov through its Fire-Weeks; a Dróttstjori leads the order's defense of the forge-hovs and the faith's followers.
 
 ## The Order Now {#present}
 
-The Flameguard keep the gate of a forge-hov through the [[lore-fireweeks|Fire-Weeks]], the ordeal that defines the faith. They answer a threat to the hov or to the followers of [[affiliation-svartbrandur|Svartbrandur]] with the same flame the rite uses, and in doing so carry the ordeal into battle, as their order is sworn to do.
+The order's watch follows the faith's calendar. Its members guard a forge-hov through the Fire-Weeks, the ordeal that defines the faith, which the hov's Hofgudi or Hofgudja leads at a season's turning.

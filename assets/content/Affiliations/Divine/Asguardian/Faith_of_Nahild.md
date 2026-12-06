@@ -15,7 +15,7 @@ data:
   governance:
     model: theocracy
     summary: >-
-      What this cult confers is taught in secret rather than offered at a public rite: a hidden hov's gudi admits an offerer, teaches an initiate the observances known only to Nahild's own, and takes the sacrifices nobody outside the faith may witness. No rank of the land reaches here, and nothing above a hidden hov's gudi answers for it, because the pattern the other seven faiths of the Ten share depends on a public blet this cult cannot keep.
+      What this cult confers is taught in secret rather than offered at a public rite: a hidden hov's gudi admits an offerer, teaches an initiate the observances known only to Nahild's own, and takes the sacrifices nobody outside the faith may witness. No rank of the land reaches here, and nothing above a hidden hov's gudi answers for it, because the pattern the eight other faiths of the Ten share depends on a public blet this cult cannot keep.
     ranks:
       - level: 0
         title: Navargur
@@ -66,7 +66,7 @@ Her followers are devoted to spreading death and chaos. Her priests perform ritu
 
 She commands an army of the undead, reanimated by her dark magic. [[lore-nagengir|Nágengir]] ("the favored and terrible") are her elite warriors and sorcerers, guardians of her temples and leaders of her undead armies. [[lore-haugverdir|Hrúmverdir]] are the corpses of the weak and the dishonored, mindless servants and soldiers in her legions.
 
-A worshipper carries an obsidian shard for darkness and the void, a bone fragment as a reminder of mortality and of power over the dead, or a black candle used to honor her dominion over the dead. Two relics belong to the faith. The Eye of the Void is unique, a cursed artifact said to amplify the powers of death and chaos and venerated in every temple of Nahild. [Nightblade]{.name data-type="weapongear"} is a ceremonial dagger used in ritual sacrifices, believed able to sever the soul from the body.
+Her faithful keep an obsidian shard for darkness and the void, a bone fragment as a reminder of mortality and of power over the dead, or a black candle used to honor her dominion over the dead. The faith holds two relics. The Eye of the Void is unique, a cursed artifact said to amplify the powers of death and chaos and venerated in every temple of Nahild. [Nightblade]{.name data-type="weapongear"} is a ceremonial dagger used in ritual sacrifices, believed able to sever the soul from the body.
 
 ## The Clergy
 
@@ -92,7 +92,7 @@ The cult's low ceremonies are held in the presence of the clergy. At the [Night 
 
 The high ceremonies are secret. The [Rite of Eternal Darkness]{.name data-type="lore/custom"} is performed by the clergy to call down power from the Eye of the Void and deepen their connection to Nahild. In the [Binding of Souls]{.name data-type="lore/custom"} high-ranking clergy create Helspawn, the [[lore-undead|undead]], by sacrificing folk victims to serve Nahild in the afterlife.
 
-Two festivals mark the year. [Night of the Dead]{.name data-type="lore/gathering"} falls on the longest night and celebrates Nahild's dominion over the dead, with processions that include elaborate sacrifices assisted by the nágengir. The [Veil of Shadows]{.name data-type="lore/gathering"} is an annual gathering at which the faithful witness the temporary merging of the mortal world with Nahild's domain, causing widespread fear and chaos.
+Two festivals mark the year. [Night of the Dead]{.name data-type="lore/gathering"} falls on the longest night and celebrates Nahild's dominion over the dead, with processions that include elaborate sacrifices assisted by the nágengir. The [Veil of Shadows]{.name data-type="lore/gathering"} is an annual gathering at which the faithful believe they witness the mortal world merging for a time with Nahild's domain; the night spreads fear and chaos.
 
 ## Ordeals for Favor
 

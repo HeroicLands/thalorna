@@ -43,8 +43,8 @@ sohl: {system: {commonSkills: []}}
 
 A blet asks the gods for a good year; it does not tell a warband whether to sail this week. For that, send for a Raven.
 
-Hrafanrún, the Order of the Raven, gathers priests of [[affiliation-odvar|Odvar]] who give their working lives to rune-lore and divination, casting the staves for warbands, jarls and households who need counsel a blet alone does not supply. A member studies under a rune-hall's own gudar and acts as advisor and seer wherever Odvar's faithful call for one.
+Hrafanrún, the Order of the Raven, gathers priests of the [[affiliation-odvar|Faith of Odvar]] who give their working lives to rune-lore and divination. A Drottmadur studies under a rune-hall's own gudar and holds no further claim on the hall's counsel; a Dróttstjori leads the order's rune-study and is the god's senior seer and advisor wherever the faithful call for one.
 
 ## The Order Now {#present}
 
-The Order of the Raven answers the questions a blet leaves open. A blet asks the gods for a good year, and it does not say whether a warband should sail this week, so warbands, jarls and households send for a Raven to cast the staves. A member studies rune-lore and divination under a rune-hall's own gudar; a Dróttstjori leads the study and is the senior seer and advisor wherever the faithful of [[affiliation-odvar|Odvar]] call for one.
+Warbands, jarls and households send for a Raven when they need counsel a blet alone does not supply, and the order casts the staves for them.

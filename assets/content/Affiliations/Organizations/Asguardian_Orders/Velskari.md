@@ -43,8 +43,8 @@ sohl: {system: {commonSkills: []}}
 
 A temple that must hide cannot post an armored guard at its gate. It posts a knight of the Shifting Shadow, and you will not see him.
 
-Vélskari is a militant order sworn to protect the hidden temples and [[affiliation-velgrimur|his followers]], working by stealth and strategy to protect a secrecy that open force would break. A member guards a hov's secrecy as closely as its stores, since a failure of the one exposes the other.
+Vélskari, the Knights of the Shifting Shadow, is a militant order sworn to protect the hidden temples and followers of the [[affiliation-velgrimur|Faith of Velgrimur]], working by stealth and strategy to protect a secrecy that open force would break. A Drottmadur guards a hov's secrecy by stealth; a Dróttstjori leads the order's defense of the hidden temples and the god's followers.
 
 ## The Order Now {#present}
 
-The Knights of the Shifting Shadow guard the hidden temples of [[affiliation-velgrimur|Velgrimur]] and his followers. They work by stealth and strategy, because a temple that must hide cannot post an armored guard at its gate. A member guards a hov's secrecy as closely as its stores, since a failure of the one exposes the other.
+A member guards a hov's secrecy as closely as its stores, since a failure of the one exposes the other.

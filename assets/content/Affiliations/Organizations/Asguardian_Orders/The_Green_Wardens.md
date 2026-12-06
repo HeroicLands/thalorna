@@ -51,7 +51,7 @@ Type
 : fighting religious order
 
 Patron
-: [[affiliation-frodvin|Frodvin]], Asguardian god of peace, fertility, harvest and the sun
+: [[affiliation-frodvin|Frodvin]], Asguardian god of fertility, agriculture, peace and healing
 
 Region
 : [[place-nrdlndsrgn|the Nordlands]], with stations in rural valleys across the five kingdoms
@@ -106,13 +106,13 @@ A Sworn Guardian wears the order's green cloak, undyed wool dyed with the _gronu
 
 ## The Order Now {#present}
 
-The Wardens' standing difficulty is that two of their vows can point opposite ways. The Defended Hearth binds a Guardian to keep his household from harm, and the Refused Quarrel forbids him any part in the household's feuds and inheritance disputes. Speaker Thulmrinna Gronmál presides over the order as its administrative coordinator, not its commander.
+The Wardens' standing difficulty is that two of their vows can point opposite ways, and a case in [[place-vithgard|Vithgard]] has brought it to a head. A Sworn Guardian stationed in a Vithgard valley has taken up arms for one party in his host household's inheritance dispute, setting the Defended Hearth against the Refused Quarrel, and the Chapter is to be summoned to rule on it. Speaker Thulmrinna Gronmál presides over the Chapter as its administrative coordinator, not its commander.
 
-The Nordland crowns grant the stations land-use rights and informal exemption from levy, and the relationship is cordial and sometimes strained when a crown wants a levy that includes valley folk under Guardian protection. A signed company of the [[affiliation-malldbndlg|Málalidabandalag]] and a Guardian can stand on opposite sides of one farmstead, the company hired to take it and the Guardian sworn to defend it.
+The pressure on the stations also comes from outside. A Vristwald village under a Guardian's protection has petitioned to come under a different Nordlands crown's authority. A signed company of the Málalidabandalag has been hired to take a farmstead a Guardian defends, and its captain knows and respects the Guardian. In another valley a senior Guardian of twenty years' station watches his household starve after three blighted harvests, and the priesthood says the land is cursed.
 
 ## Vows in Conflict
 
-- **The Compromised Vow.** A Sworn Guardian stationed in a [[place-vithgard|Vithgard]] valley has been drawn into the inheritance dispute of his host household and, in the heat of it, has taken up arms for one party against another. The Defended Hearth and the Refused Quarrel are in direct conflict, and the Chapter will be summoned. Either ruling, that the household's defense overrode the prohibition or that the prohibition overrode the defense, will reshape the order's doctrine.
+- **The Compromised Vow.** A Sworn Guardian stationed in a Vithgard valley has been drawn into the inheritance dispute of his host household and, in the heat of it, has taken up arms for one party against another. The Defended Hearth and the Refused Quarrel are in direct conflict, and the Chapter will be summoned. Either ruling, that the household's defense overrode the prohibition or that the prohibition overrode the defense, will reshape the order's doctrine.
 - **The Hired Company.** A signed company of the Málalidabandalag has been hired to take a farmstead under a Guardian's protection. The company's captain knows the Guardian personally and respects him. The convention of warfare requires the engagement to proceed, and the personal respect makes it intolerable. Both men are looking for any plausible alternative to the field.
 - **The Failed Harvest.** The valley a senior Guardian has protected for twenty years has lost its harvest to blight three years running. The household is starving, the priesthood says the land is cursed, and the Guardian must decide whether to leave his post, which breaks his vow, or to stay beside a household that may not survive the winter.
 - **The Foreign Petition.** A Vristwald village under a Guardian's protection has petitioned to be adopted under a different Nordlands crown's authority, a politically explosive request. His station puts him at the center of the petition's diplomatic handling, whether he wants the role or not.

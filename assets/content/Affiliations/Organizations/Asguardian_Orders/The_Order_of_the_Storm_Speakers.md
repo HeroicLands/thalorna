@@ -55,7 +55,7 @@ sohl: {system: {commonSkills: []}}
 
 A candidate for the order is stood on the exposed summit of [[place-thrumufjall|Thrumufjall]] as the thunderheads pile up over the sea, and asked whether he can feel the storm coming when everyone else on the rock can only hear the weather. The examiners watch for the trained signs that a candidate has registered the storm, and one who shows none is dismissed, whatever else he can do.
 
-The Order of the Storm-Speakers, _Stormmelendir_, is the warrior-shaman order of [[lore-thrunvalddty|Thrunvald]], the god whose hammer is said to hold back the chaos beyond the walls of the world. Its members fight as the storm fights: they swing a heavy two-handed hammer with an order-bred warrior's skill, and they read the weather and, within the limits [[affiliation-thrunvald|Thrunvald's faith]] allows, call it. A Speaker can call wind, read an approaching storm with great precision and, in certain circumstances, draw down a localized lightning strike. No other tradition in the [[place-nrdlndsrgn|Nordlands]] cultivates the combination, which is what the order is for.
+The Order of the Storm-Speakers, _Stormmelendir_, is the warrior-shaman order of [[lore-thrunvalddty|Thrunvald]], the god whose hammer is said to hold back the chaos beyond the walls of the world. Its members fight as the storm fights: they swing a heavy two-handed hammer with an order-bred warrior's skill, and they read the weather and, within the limits the [[affiliation-thrunvald|Faith of Thrunvald]] allows, call it. A Speaker can call wind, read an approaching storm with great precision and, in certain circumstances, draw down a localized lightning strike. No other tradition in the [[place-nrdlndsrgn|Nordlands]] cultivates the combination, which is what the order is for.
 
 Type
 : fighting religious order
@@ -121,7 +121,7 @@ The combat doctrine is built on heavy weapons: the two-handed hammer, the short 
 - **[[affiliation-eidhond|The Order of the Sworn Hand]]** is a peer, and the two cooperate when a matter needs both legal and tactical authority.
 - **[[affiliation-gronverdir|The Green Wardens]]** cooperate with the Speakers formally in winter, since weather and harvest are interrelated concerns.
 - **[[affiliation-thursborn|The Giant's Children]]** are the order's closest neighbors in belief, because both orders take an interest in primal forces. They cooperate in the field more often than the Speakers do with the more domestic orders.
-- **The [[affiliation-ordoarcanis|Thordimalon]]** has tried formal cooperation with no other Asguardian fighting order. It proposed joint research into weather-craft, the order politely declined, and the order regards Arcane Order interest in its weather-craft with grave suspicion.
+- **The [[affiliation-ordoarcanis|Thordimalon]]** has sought formal cooperation with this order alone among the Asguardian fighting orders. It proposed joint research into weather-craft, the order politely declined, and the order regards Arcane Order interest in its weather-craft with grave suspicion.
 
 ## How to Know a Speaker
 
@@ -129,9 +129,9 @@ A Sworn Speaker wears the order's harness, heavy mail under a dark gray surcoat,
 
 ## The Order Now {#present}
 
-The order's weak point is the reading itself. A Speaker may call the weather only when his reading shows that doing so serves the engagement's just purpose, and a reading that proves wrong costs ships and lives. The coastal settlements renew their arrangements with the order every year, so its standing rests on readings that hold.
+The order's weak point is the reading itself. A Speaker may call the weather only when his reading shows that doing so serves the engagement's just purpose, a reading that proves wrong costs ships and lives, and the coastal settlements renew their arrangements with the order every year. A senior Speaker whose reading for a major fleet movement proved disastrously wrong swears the weather changed in a way no Speaker could have predicted, and the Storm-Captains must judge whether the fault was his.
 
-Voice Thrildmil Hamarsmál presides through a generation in which the order's coastal services are in high demand. A Storm-Captain who identifies a chaos incursion usually commits a unit of Speakers without waiting for the Voice of the Hammer to authorize it, and the order regards Arcane Order interest in its weather-craft with grave suspicion.
+Voice Thrildmil Hamarsmál presides through a generation in which the order's coastal services are in high demand. The Thordimalon has proposed, through diplomatic channels and with large financial inducements, a formal exchange of weather-craft research, and his answer is awaited. A jarl has complained formally that a young Sworn Speaker called a squall to embarrass the jarl's son, and the Storm-Captain of that chapter must investigate. On the western coast a Storm-Captain is gathering a unit of Speakers against what she believes is an imminent chaos incursion in the deep waters, and the Voice has not been told.
 
 ## Trouble on the Coast
 
