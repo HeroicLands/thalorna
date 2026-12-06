@@ -13,7 +13,7 @@ data:
   lore: []
   culture: byzarianclt
   homes: [veridon]
-  affiliations: {irnwlvscmpny: {rank: 5}}
+  affiliations: {irnwlvscmpny: {rank: 4, office: Officer}}
   gender: male
   species: humanflk
   born: "669.108"

@@ -36,21 +36,15 @@ data:
         title: Trader
         description: >-
           Of the class whose standing approaches a hereditary specialty, who carries goods and word between the savannah and the forest.
-      - level: 5
-        title: Head of a Trading House
-        description: >-
-          Holds a house's routes, its pacts with rainforest tribes and its debts, and sits with the elders.
-      - level: 6
-        title: Paramount
-        description: >-
-          Head of the clan, holding by descent and the elders' consent together, who speaks for the Sengala at the Great Lubemo.
     offices:
       Paramount of the Sengala: >-
-        Heads the clan, speaks for it at the Great Lubemo, and answers for the clan's bargains with the rainforest tribes.
+        Heads the clan, speaks for it at the Great Lubemo, and answers for the clan's bargains with the rainforest tribes. Held by a Trader or a Regiment Member.
       Drum-Master of Sengala: >-
-        Keeps the central relay station of the northern drum-network. The post has no public holder, and only the other drum-masters know who occupies it.
+        Keeps the central relay station of the northern drum-network. The post has no public holder, and only the other drum-masters know who occupies it. Held by a Kinsman of the Leopard or above.
       Griot of the Sengala: >-
-        Keeps the leopard genealogies, the clan's bargains and the memory-song of the Night Grass.
+        Keeps the leopard genealogies, the clan's bargains and the memory-song of the Night Grass. Held by a Kinsman of the Leopard or above.
+      Head of a Trading House: >-
+        Holds a house's routes, its pacts with rainforest tribes and its debts, and sits with the elders. Held by a Trader.
   seat: nkabewivlg
   population: {actual: 350000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

@@ -46,32 +46,28 @@ data:
         description: >-
           A noble lord: head of a lord-house, with land, dependents and a voice at court.
       - level: 7
-        title: Kulmah
-        description: >-
-          A subordinate lord: installed by a Ts'enmah over a lesser seat, in a rite that the Ts'enmah's stones record.
-      - level: 8
         title: Ts'enmah
         description: >-
           Sun Lord: holy king of the city by descent, who bleeds for it at the calendar's turns and embodies it in war.
     offices:
       Ts'enmah: >-
-        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city.
+        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city. Held by a Ts'enmah.
       Ts'enilbal: >-
-        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it.
+        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it. Held by a Ts'omilbal or a K'anulmah of the royal line.
       Ish'kanmah: >-
-        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it.
+        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it. Held by a K'anulmah of the royal line.
       Kulmah: >-
-        Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called.
+        Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called. Held by a K'anulmah.
       Ha'nalmah: >-
-        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes.
+        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes. Held by a K'anulmah.
       Shok'almah: >-
-        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends.
+        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends. Held by a Ts'omilbal or a K'anulmah.
       Kulumbal: >-
-        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count.
+        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count. Held by a P'ilambal.
       Ts'omeshmah: >-
-        Speaker of the council: chosen each year by a river town's council of merchant-family heads and priests when the trade agreements are renewed, who speaks for the town to the north and holds the seat for that year only.
+        Speaker of the council: chosen each year by a river town's council of merchant-family heads and priests when the trade agreements are renewed, who speaks for the town to the north and holds the seat for that year only. Held by a P'ik'ulbal or a K'anulmah.
       P'ik'ulmah: >-
-        Master merchant: head of a merchant family, who sits on his town's council, keeps the family's canoes and its trade in feathers, hides and cacao, and gives the gifts by which the town's allegiance is renewed.
+        Master merchant: head of a merchant family, who sits on his town's council, keeps the family's canoes and its trade in feathers, hides and cacao, and gives the gifts by which the town's allegiance is renewed. Held by a P'ik'ulbal or a K'anulmah.
   seat: xelem2
   population: {actual: null}
   territorial_population: {actual: 93000}
@@ -132,7 +128,7 @@ The priesthood in Shelem is notably less hierarchical and less centralized than 
 
 ## Trade
 
-Most crucially, Shelem is the source of stability and prestige goods through which northern Ts'enmah establish and maintain their authority. A Ts'enmah who commands a steady supply of jaguar hides and quetzal feathers can dress his warriors for the rites, honor his priests, and demonstrate his power to rival city-states. Thus, maintaining good trading relationships with Shelem's merchant families and river settlements is essential to political survival in Ish'ilankul and K'ankul. The merchant families of Shelem have leveraged this dependence skillfully, maintaining their autonomy and prosperity through careful diplomacy and the judicious cultivation of competing interests among the northern powers.
+Shelem supplies the prestige goods through which northern Ts'enmah establish and maintain their authority. A Ts'enmah who commands a steady supply of jaguar hides and quetzal feathers can dress his warriors for the rites, honor his priests, and demonstrate his power to rival city-states. Thus, maintaining good trading relationships with Shelem's merchant families and river settlements is essential to political survival in Ish'ilankul and K'ankul. The merchant families of Shelem have leveraged this dependence skillfully, maintaining their autonomy and prosperity through careful diplomacy and the judicious cultivation of competing interests among the northern powers.
 
 ## Current Situation {#present}
 
@@ -145,18 +141,19 @@ The peoples of the river country have lived here since before the rise of the It
 ## See Also {#see-also}
 
 [[affiliation-ixilankul|Ish'ilankul]]
-: The paramount northern realm that depends on Shelem's luxury goods
+: the paramount northern realm that depends on Shelem's luxury goods
 
 [[affiliation-kankul|K'ankul]]
-: The trading power connected to Shelem through maritime and overland routes
+: the trading power connected to Shelem through maritime and overland routes
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]
-: The isthmus region that forms the buffer between Shelem and the central heartland
+: the isthmus region that forms the buffer between Shelem and the central heartland
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
-: The faith framework that Shelem inhabits distinctly, with notable local variations and synthesis with indigenous practices
+: the faith framework that Shelem inhabits distinctly, with notable local variations and synthesis with indigenous practices
 
 [[place-xelemrgn|Shelem Region]]
-: The land Shelem holds
+: the land Shelem holds
 
 [[affiliation-riverhouses|The River Houses]]
+: the merchant families of the river towns

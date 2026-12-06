@@ -13,7 +13,9 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [qapteltzakl2]
-  affiliations: {qapteltzakl: {rank: 3, office: "Q'aptelmah"}, itsanihierarchy: {rank: 8}}
+  affiliations:
+    qapteltzakl: {rank: 3, office: "Q'aptelmah"}
+    itsanihierarchy: {rank: 4, office: Presiding Ch'alish Tq'an}
   gender: male
   species: humanflk
   born: "656.010"

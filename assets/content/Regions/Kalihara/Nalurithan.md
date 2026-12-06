@@ -4,7 +4,7 @@ name: {full: Nalurithan}
 type: place
 subType: settlement
 description: "The second port of Kalihara, a day's sail along the eastern coast from Ilovanu—the harbor of the island's own coasting trade, and the rival of Ilovanu's merchant houses."
-tags: [port, trading, draft]
+tags: [port, trading]
 data:
   demonym: null
   lore: []
@@ -53,7 +53,7 @@ The coasters are the town's own business, and the failing reaches the coasting t
 ## See Also {#see-also}
 
 [[place-ilovanu|Ilovanu]]
-: the principal port, a day's sail up the coast
+: the principal port, a day's sail south along the coast
 
 [[affiliation-kalihara|Kalihara]]
 : the polity and its wardens

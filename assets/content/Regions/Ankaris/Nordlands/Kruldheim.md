@@ -10,6 +10,9 @@ data:
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 600}
+  type: village
+  market: regional
+  government: fctrsfkrldhm
   packFolder: nordlands
   notes: "The Nordlands settlement where the Nordmen buy thralls."
 ---

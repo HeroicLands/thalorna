@@ -36,7 +36,7 @@ Thruldvir is a weathered, scarred man of middle years with short greying brown h
 
 # Dossier {#dossier}
 
-Thruldvir Skalfendik is Speaker of the Compact, elected by the Council of the Hall of the [[affiliation-malldbndlg|Malalidabandalag]] at [[place-hringstead|Hringstead]] to hold its day-to-day administration for a term of five years.
+Thruldvir Skalfendik is Speaker of the Compact, elected by the [[affiliation-cnclfthhll|Council of the Hall]] of the [[affiliation-malldbndlg|Malalidabandalag]] at [[place-hringstead|Hringstead]] to hold its day-to-day administration for a term of five years.
 
 ## Background
 

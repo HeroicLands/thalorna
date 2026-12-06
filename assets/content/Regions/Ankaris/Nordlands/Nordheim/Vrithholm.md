@@ -10,6 +10,8 @@ data:
   lore: []
   parents: [nordheim]
   population: {actual: 150}
+  type: village
+  market: international
   government: kngdmnrdhm
   packFolder: nordheim
   notes: "A Nordheim islet trading post where agents of a foreign merchant consortium buy timber and press for industrial-scale felling."

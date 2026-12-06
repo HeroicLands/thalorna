@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [ixkulchalix]
-  affiliations: {tzenultqan: {rank: 7}}
+  affiliations: {tzenultqan: {rank: 4}}
   socialTies: {being-shilantsuma: dependent}
   gender: male
   species: humanflk

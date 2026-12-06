@@ -147,7 +147,7 @@ Meat, fat, robes and hides go from the bands to the villages and on to the other
 
 ## History {#history}
 
-Nobody on the plains is born to an office, and the bands have always risen by having a name. Last winter a war party of the One Fire burned a third of the lodges of the Forks in answer to the Coyote band's raids on its western towns ([[lore-forksburnng|The Burning of the Forks]]). Three years ago, when a southern war party was seen at the edge of the desert, the Turquoise People sent their pipe to the Grass People as to every nation.
+The bands and the villages tell two beginnings, the herds coming up through the Breathing Hole and the seed corn carried up the rivers, and keep both. Generations ago, in the Winter of the Ditch, the societies of four hungry bands burned a village that had shut its cache pits against them, and the peace Loshitayu made afterward is the autumn trading under the Corn Pipe. Kanwesawi, a war leader of the bands, was killed on the ground of the Red Quarry by a noble of the One Fire. Three years ago the bands of the Cairn Plain smoked the Turquoise People's pipe and sent two hundred warriors south, who arrived after the southern war party had gone. Last autumn the Coyote band raided two of the One Fire's western towns, and in the deep snow a war party of the One Fire answered by burning a third of the lodges of the Forks ([[lore-forksburnng|The Burning of the Forks]]).
 
 ## See Also {#see-also}
 

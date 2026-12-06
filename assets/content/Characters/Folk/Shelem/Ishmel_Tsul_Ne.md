@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tsalukul]
-  affiliations: {chumishlan: {rank: 3, office: Keeper of the Way-Station}}
+  affiliations: {chumishlan: {rank: 2, office: Keeper of the Way-Station}}
   gender: male
   species: humanflk
   born: "676.200"

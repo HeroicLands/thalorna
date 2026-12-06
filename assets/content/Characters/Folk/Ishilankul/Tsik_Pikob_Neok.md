@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {shaqalob: {rank: 4, office: Examiner of Foreigners}}
+  affiliations: {shaqalob: {rank: 3, office: Examiner of Foreigners}}
   gender: male
   species: humanflk
   born: "673.090"

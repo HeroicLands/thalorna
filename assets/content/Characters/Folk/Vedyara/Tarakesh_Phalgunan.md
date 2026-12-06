@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]
-  affiliations: {ganokashalda: {rank: 5, office: Keeper of the Tables}, vrnkpnthn: {rank: 1}}
+  affiliations: {ganokashalda: {rank: 3, office: Keeper of the Tables}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "653.137"

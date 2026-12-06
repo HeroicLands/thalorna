@@ -14,8 +14,8 @@ data:
   culture: nyalubaclt
   homes: [nyangulovlg]
   affiliations:
-    kolembozi: {rank: 6, office: Paramount of the Kolembozi}
-    nylbtrblntn: {rank: 7}
+    kolembozi: {rank: 4, office: Paramount of the Kolembozi}
+    nylbtrblntn: {rank: 5, office: Paramount}
     greatlubemo: {rank: 3}
   gender: female
   species: humanflk

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {kayikchalix: {rank: 5, office: "Master of the Scars"}}
+  affiliations: {kayikchalix: {rank: 3, office: Master of the Scars}}
   gender: male
   species: humanflk
   born: "659.240"

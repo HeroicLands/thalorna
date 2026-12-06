@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [tsamash]
   affiliations:
-    chumishlan: {rank: 3, office: Road Shrine Keeper}
-    xilanixlan: {rank: 5, office: Road Shrine Keeper}
+    chumishlan: {office: Road Shrine Keeper}
+    xilanixlan: {rank: 3, office: Road Shrine Keeper}
   gender: male
   species: humanflk
   born: "664.300"

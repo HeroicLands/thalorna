@@ -4,7 +4,7 @@ name: {full: Navatei Koathevoi, en: [Guild Master Navatei]}
 type: being
 subType: npc
 description: "The master of the Scribes' Guild of Vashurán, who grows rich on high fees from wealthy clients, discourages scribes from working for the poor, and means to end Ilumanei Naoliru's work outside his control."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -39,7 +39,7 @@ data:
 
 # Appearance {#appearance}
 
-Navatei Koathevoi is a 56-year-old man who stands 5'9" tall with a heavy build. He has tawny skin, smooth complexion, black hair, and dark brown eyes.
+Navatei Koathevoi is a 56-year-old man who stands 5'9" tall with a heavy build. He has smooth tawny skin, straight black hair worn in a single braid and dark brown eyes under arched brows in an angular face. He dresses in the best cloth of the quay and wears the guild's seal on a cord at his wrist, where a client can see it.
 
 # Dossier {#dossier}
 
@@ -98,7 +98,7 @@ He cannot leave a rival alone, and his schemes against Ilumanei have put the gui
 1. _Vashurán · Approaches — The Charge Before the Guild._ Navatei calls [[being-ilmnnlr|Ilumanei Naoliru]] before the guild of [[place-vashuran|Vashurán]] to answer a charge that his documents are unreliable, brought by a foreign merchant. Navatei wants a party to find witnesses to Ilumanei's errors before the hearing sits, and pays well for any that can be found.
 2. _Vashurán · Approaches — The Foreign Clients._ Ilumanei's school in [[place-vashuran|Vashurán]] takes in the children of settled foreign families as well as porters' children, and Navatei wants to learn which foreign houses are paying for it.
 
-:::secret {title="The Altered Copies"}
+:::secret {title="The Register's Copy"}
 
 1. _Ilovanu · Approaches — The Register's Copy._ The clerk at the hall of [[affiliation-wardensapproaches|the Wardens]] in Ilovanu who reaches the register's copies for Navatei has been seen by the Keeper of the High Registry, and Navatei wants the clerk out of the island before [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden, asks him anything.
 

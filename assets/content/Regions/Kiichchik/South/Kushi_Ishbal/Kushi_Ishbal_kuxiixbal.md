@@ -47,25 +47,25 @@ data:
           Sun Lord: ordained a priest before he is raised, who holds every field and herd of the realm in the sun's name and lends them to the kin groups.
     offices:
       Ts'enmah: >-
-        Sun Lord: named by the last Sun Lord from among his sons, confirmed by the Presiding Ch'alish Tq'an and ordained a priest before he is raised. He holds every field and herd of the realm in the sun's name.
+        Sun Lord: named by the last Sun Lord from among his sons, confirmed by the Presiding Ch'alish Tq'an and ordained a priest before he is raised. He holds every field and herd of the realm in the sun's name. Held by a Ts'enmah.
       Ts'ikmah: >-
-        Lord of the upper half: every town is two halves, upper and lower, each with its own lord, kin groups and fields. The lord of the upper half takes precedence, leads in the rites and speaks first.
+        Lord of the upper half: every town is two halves, upper and lower, each with its own lord, kin groups and fields. The lord of the upper half takes precedence, leads in the rites and speaks first. Held by a Puq'em or a Ts'en Nalash.
       Ch'almah: >-
-        Lord of the lower half: rules the lower half of a town as the Ts'ikmah rules the upper, and leads its kin groups in the labor turn and in war.
+        Lord of the lower half: rules the lower half of a town as the Ts'ikmah rules the upper, and leads its kin groups in the labor turn and in war. Held by a Puq'em or a Ts'en Nalash.
       Nalashmah: >-
-        Head of a kin group: allots its fields each year by the size of each household, calls its members to the labor turn and answers for them.
+        Head of a kin group: allots its fields each year by the size of each household, calls its members to the labor turn and answers for them. Held by a Nalashbal.
       Ts'obmah: >-
-        Head of twenty households: chosen from among them, who counts them each year for the cord-keepers and leads them in the labor turn.
+        Head of twenty households: chosen from among them, who counts them each year for the cord-keepers and leads them in the labor turn. Held by a Nalashbal.
       Pel'ushmah: >-
-        Lord of four hundred households: a Puq'em who holds the office by inheritance, has twenty Ts'obmah under him, and answers to the Sun Lord for his valley's count and its labor.
+        Lord of four hundred households: a Puq'em who holds the office by inheritance, has twenty Ts'obmah under him, and answers to the Sun Lord for his valley's count and its labor. Held by a Puq'em.
       K'ayalbal: >-
-        Inspector: sent by the Sun Lord to walk a province without warning, count its storehouses against the cords, hear complaints against its lords, and put out of office a Pel'ushmah whose count is false.
+        Inspector: sent by the Sun Lord to walk a province without warning, count its storehouses against the cords, hear complaints against its lords, and put out of office a Pel'ushmah whose count is false. Held by a Puq'em or a Ts'en Nalash.
       K'otselbal: >-
-        Cord-keeper: knots a valley's households, harvests, herds and stores into the k'otsel, and reads them aloud to the inspector.
+        Cord-keeper: knots a valley's households, harvests, herds and stores into the k'otsel, and reads them aloud to the inspector. Held by a Nalashbal.
       Ts'opilbal: >-
-        Keeper of the storehouses: keeps the rows of storehouses above each town, the temple's, the Sun Lord's and the kin groups', and opens them in a bad year or to feed an army on the march.
+        Keeper of the storehouses: keeps the rows of storehouses above each town, the temple's, the Sun Lord's and the kin groups', and opens them in a bad year or to feed an army on the march. Held by a Nalashbal or a Puq'em.
       Sh'ukelmah: >-
-        Garrison lord: one of the Sun's kin, named by the Ts'enmah to hold a garrison city such as Q'aptel'ul Ne'ok, with its walls, its levy and the stores for the expeditions that leave from it.
+        Garrison lord: one of the Sun's kin, named by the Ts'enmah to hold a garrison city such as Q'aptel'ul Ne'ok, with its walls, its levy and the stores for the expeditions that leave from it. Held by a Ts'en Nalash.
   seat: kuxiixbal2
   population: {actual: null}
   territorial_population: {actual: 50000}
@@ -118,7 +118,7 @@ The plateau's people leave the deep swamp east of the rim to the [[affiliation-n
 
 ## Cities and Towns
 
-The realm's seat is the city of [[place-kuxiixbal2|K'ushi Ish'bal]], about 30,000 people on the open plateau. Two other places matter to everyone in the realm:
+The realm's seat is the city of [[place-kuxiixbal2|K'ushi Ish'bal]], about 2,300 people on the open plateau. Two other places matter to everyone in the realm:
 
 [[place-ixkulchalix|Ishkul Ch'alish]]
 : the temple-city of the sacred lake, whose priests own the lake, its boats and the greatest herds of the plateau
@@ -134,11 +134,11 @@ The passes and highland routes between the plateau's towns are disputed among th
 
 ## Current Situation {#present}
 
-The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. The temples take the largest share of the herds and harvests, and what remains goes to the storehouses that outfit the expeditions bound south. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The garrison towns are settled by whole kin groups sent from the valleys of the north, who keep their own dress and shrines and answer to a lord of the Sun's kin. The lords of the passes dispute them from time to time, and the priesthood rules between them. The sacred lake belongs to the priesthood alone, with its boats and its closed southern shore. The Speaking Road thins at the plateau and falls silent beyond it, so the outpost towns learn the north's news days late. The Ts'enmah sends nobody to the Senali of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]] in the swamp east of the rim.
+The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The lords of the passes dispute them from time to time, and the priesthood rules between them. The outpost towns learn the north's news days late, and the Ts'enmah sends nobody to the Senali of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]] in the swamp east of the rim.
 
 ## History {#history}
 
-The realm is the southern frontier of Kì'ìch'chik civilization, a cold plateau between the valleys of Ish'bal Tsa'ku and the poisoned threshold of Q'aptel Tsa'kul. The priesthood claims large portions of its herds and grain as tribute or tithe, and the sacred lake belongs to the priesthood alone. Messages from Ish'ilankul that reach K'ankul in two days take five or six to reach its outposts.
+The garrison towns of the plateau were settled by whole kin groups sent up from the valleys of the north, and their descendants still keep their own dress and their own shrines there. The priesthood has long held the sacred lake for itself, and has closed its southern shore to pilgrims. Every expedition bound south has been outfitted at Q'aptel'ul Ne'ok, where the last cord of the Speaking Road is read.
 
 ## See Also {#see-also}
 
@@ -158,3 +158,4 @@ The realm is the southern frontier of Kì'ìch'chik civilization, a cold plateau
 : the faith whose priesthood rules the plateau
 
 [[affiliation-wallsworn|The Wall-Sworn]]
+: the garrison brotherhood that guides the expeditions south

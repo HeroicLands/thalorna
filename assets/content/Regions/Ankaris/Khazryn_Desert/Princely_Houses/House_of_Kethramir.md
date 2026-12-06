@@ -57,7 +57,7 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Kethramír** is the priest-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the sun peak, [Talhishtenhur]{.name data-type="place/feature"}, where the light comes first in the morning on the whole range. The roll of the peaks says its lineage brought down the order of the gods, the count of the days and the change of the seasons, and settled the three wells of [[place-kethramir|Kethramír]] that have never failed. It stands closest of the seven to the [Shekhulukhem]{.name data-type="affiliation"}, the Tellumi priesthood, and it took the worst of the killing of the clergy in [[lore-turembrkng|The Breaking]] and the least of the land. The [Tozhirod]{.name data-type="affiliation/polity"}, the scholar-tribe of the [[affiliation-tribestrzd|Atarzád]], have held its city since the eighth year of that war, and the house keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
+The **House of Kethramír** is the priest-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the sun peak, [[place-talhishtnhr|Talhishtenhur]], where the light comes first in the morning on the whole range. The roll of the peaks says its lineage brought down the order of the gods, the count of the days and the change of the seasons, and settled the three wells of [[place-kethramir|Kethramír]] that have never failed. It stands closest of the seven to the [Shekhulukhem]{.name data-type="affiliation"}, the Tellumi priesthood, and it took the worst of the killing of the clergy in [[lore-turembrkng|The Breaking]] and the least of the land. The [Tozhirod]{.name data-type="affiliation/polity"}, the scholar-tribe of the [[affiliation-tribestrzd|Atarzád]], have held its city since the eighth year of that war, and the house keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
 
 ## The Head and the Book
 
@@ -88,3 +88,6 @@ The Tozhirod are an unusual enemy. They keep the scriptural archive and the law-
 
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the seven houses together
+
+[[place-talhishtnhr|Talhishtenhur]]
+: the sun peak, the house's peak

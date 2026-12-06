@@ -24,28 +24,29 @@ data:
           Sent from the band's fire for cowardice or theft from a brother rider, and named so at the moot.
       - level: 1
         title: Horse-Holder
-        description: A boy of the tribe who holds the riders' spare horses and carries water, not yet sworn.
+        description: >-
+          A boy of the tribe who holds the riders' spare horses and carries water, not yet sworn.
       - level: 2
         title: Rider
-        description: Sworn to the band for a season, riding with it and drawing a rider's share of what it takes.
+        description: >-
+          Sworn to the band for a season, riding with it and drawing a rider's share of what it takes.
       - level: 3
         title: Sworn Blade
         description: >-
           Sworn to the band for life, with a voice at its fire and a larger share, and named in the songs of its raids.
-      - level: 4
-        title: Second
-        description: The war captain's chosen second, who holds the band when the captain is away.
-      - level: 5
-        title: War Captain
-        description: >-
-          Named by the dovaq to lead the band, holding its plans, its share-out and the dovaq's leave.
     offices:
-      War Captain: Leader of the band, named by the dovaq and answerable to the moot.
-      Second: The captain's chosen second, holding the band in his absence.
-      Master Archer: The band's best bow, who trains the young riders to shoot at the gallop.
-      Scout: Rider sent ahead alone to find water, camps and the enemy's patrols.
-      Horse-Master: Keeper of the war-steeds, and commonly a shaman's apprentice.
-      Keeper of the Songs: Holder of the band's history in memory, who names the dead and the brave at its fire.
+      War Captain: >-
+        Leader of the band, named by the dovaq and answerable to the moot. Held by a Sworn Blade.
+      Second: >-
+        The captain's chosen second, holding the band in his absence. Held by a Sworn Blade.
+      Master Archer: >-
+        The band's best bow, who trains the young riders to shoot at the gallop. Held by a Sworn Blade.
+      Scout: >-
+        Rider sent ahead alone to find water, camps and the enemy's patrols. Held by a Rider or a Sworn Blade.
+      Horse-Master: >-
+        Keeper of the war-steeds, and commonly a shaman's apprentice. Held by a Sworn Blade.
+      Keeper of the Songs: >-
+        Holder of the band's history in memory, who names the dead and the brave at its fire. Held by a Sworn Blade.
   seat: null
   population: {actual: 12}
   economy: []

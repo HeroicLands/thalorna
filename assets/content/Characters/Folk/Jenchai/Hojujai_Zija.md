@@ -13,7 +13,7 @@ data:
   lore: []
   culture: jenchaiclt
   homes: [yanwu]
-  affiliations: {hojujaidmn: {rank: 5, office: Dauzhwo}, jenchaiempr: {rank: 7}}
+  affiliations: {hojujaidmn: {rank: 4, office: Dauzhwo}, jenchaiempr: {rank: 7}}
   gender: male
   species: humanflk
   born: "705.250"

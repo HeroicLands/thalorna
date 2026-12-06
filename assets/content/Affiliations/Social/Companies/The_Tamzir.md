@@ -27,7 +27,8 @@ data:
           Attached to the company for its baggage, its cooking, its animals; not sworn and not shared with.
       - level: 2
         title: Hand
-        description: Taken on for a season or a voyage, paid a wage, and holding no share of the undertaking.
+        description: >-
+          Taken on for a season or a voyage, paid a wage, and holding no share of the undertaking.
       - level: 3
         title: Sworn Member
         description: >-
@@ -36,21 +37,21 @@ data:
         title: Veteran
         description: >-
           Of proven service across several undertakings, drawing a larger share and consulted before the company commits.
-      - level: 5
-        title: Officer
-        description: Holding a charge in the company—its stores, its scouts, its accounts, its discipline.
-      - level: 6
-        title: Lieutenant
-        description: Second in the company, commanding in the captain's absence and detached with a part of it.
-      - level: 7
-        title: Captain
-        description: Commanding the company, holding its articles and negotiating its contracts.
     offices:
-      Captain: Commander of the ship, choosing its cargoes and negotiating its contracts.
-      First Mate: Second in command aboard, keeping the crew at its work in the captain's absence.
-      Pilot: Keeper of the ship's course through the straits, channels and shoals.
-      Shipwright: Keeper of the hull and its repairs.
-      Physician: Keeper of the crew's sick and wounded.
+      Captain: >-
+        Commander of the ship, choosing its cargoes and negotiating its contracts. Held by a Veteran.
+      First Mate: >-
+        Second in command aboard, keeping the crew at its work in the captain's absence. Held by a Veteran.
+      Pilot: >-
+        Keeper of the ship's course through the straits, channels and shoals. Held by a Sworn Member or a Veteran.
+      Shipwright: >-
+        Keeper of the hull and its repairs. Held by a Sworn Member or a Veteran.
+      Physician: >-
+        Keeper of the crew's sick and wounded. Held by a Sworn Member or a Veteran.
+      "Officer": >-
+        Holding a charge in the company—its stores, its scouts, its accounts, its discipline. Held by a Sworn Member or a Veteran.
+      Lieutenant: >-
+        Second in the company, commanding in the captain's absence and detached with a part of it. Held by a Veteran.
   seat: null
   range: [vylarianse]
   population: {actual: null}

@@ -73,7 +73,7 @@ data:
   economy: []
   lore: [kelwanukclt]
   parents: []
-  relations: {redstncmpct: aligned}
+  relations: {redstncmpct: aligned, shuqash: rival, canoekin: rival}
   packFolder: kelwanuk
 sohl: {system: {commonSkills: [kelwanuklng]}}
 
@@ -154,7 +154,7 @@ The first seat of the coast is contested. The [[affiliation-eaglehouse|Eagle Hou
 
 ## History {#history}
 
-The Eagle House has held the first seat of the coast for four generations of chiefs by giving feasts no other house could answer, and before it the Thunderbird House sat first for longer than anyone can count. Every name on the coast has its place in the order of seats, and the first seat passes when another house gives a feast greater than the first house can answer within a year. The Bear House of Bear Beach has made two such feasts in four years that have not been answered, and gives a third this winter.
+The houses descend from the beings who came down to the empty beaches after the Great Water, and the Thunderbird House sat first on the coast for longer than anyone can count. The Eagle House climbed past it four generations of chiefs ago. In the rivalry between the first Lukwahakwa of the Eagle House and Kwemulkita of the Orca House, the Eagle House killed twelve slaves at a feast and the Orca House answered with twenty, until the first Kalunukwas, the Orca House's Keeper of the Count, refused to count the dead and ended the killing feasts. The coast has emptied two chiefs' floors in living memory. The Bear House of Bear Beach has given two feasts in four years that the Eagle House has not answered.
 
 ## See Also {#see-also}
 

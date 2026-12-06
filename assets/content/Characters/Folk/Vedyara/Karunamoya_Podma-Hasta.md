@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [rajepur]
-  affiliations: {rajeprjnpd: {rank: 7, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
+  affiliations: {rajeprjnpd: {rank: 5, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "660.245"

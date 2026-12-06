@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {shaqalob: {rank: 5, office: Speaker of the Sentence}}
+  affiliations: {shaqalob: {rank: 3, office: Speaker of the Sentence}}
   gender: male
   species: humanflk
   born: "662.058"

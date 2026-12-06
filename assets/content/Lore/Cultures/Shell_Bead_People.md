@@ -85,7 +85,7 @@ The astronomer-priests teach that the sky once held more stars than it does, and
 
 For most of their past the coast towns were fishing camps of a few families each, and their reed rafts reached the islands only in calm weather. The towns date their wealth from [Shiyawkal]{.name data-type="being/npc"}, Sea Arriving, who sewed the first plank canoe on the beach at [[place-kulaywil|Kulaiwil]]. He split planks from driftwood logs, drilled their edges, sewed them together with plant-fiber cord and sealed the seams with tar from the seeps along the shore, and his canoe crossed to the islands in a morning. He taught the art to his sons and to no one else, and the Canoe Kin are his descendants. With his canoes the islands' beads reached the mainland in quantity, the towns began to price their goods in them, and the families who held the most beads became the chiefs of the towns.
 
-The northern raiders came later. The Cedar People's war canoes first came down the coast for slaves in the lifetime of the present elders' great-grandparents, and what the coast towns did about them is the story the Shell-Bead People argue over most, told at the end of this note.
+The northern raiders came later. The Cedar People's war canoes first came down the coast for slaves in the lifetime of the present elders' great-grandparents, and what the coast towns did about them is the story the Shell-Bead People argue over most, told below.
 
 ## The Count Is Everything
 

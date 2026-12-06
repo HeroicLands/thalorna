@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [bharanya]
-  affiliations: {lwrmhndjnpd: {rank: 6, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
+  affiliations: {lwrmhndjnpd: {rank: 5, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "663.295"

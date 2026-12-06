@@ -4,7 +4,7 @@ name: {full: Hrodar ira Skaldrith wur Waldburg}
 type: being
 subType: npc
 description: "A Varokh mercenary of Waldburg who has hired his sword out beyond the forest for twenty-five years and now leads the village's war-band for hire."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

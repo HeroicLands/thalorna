@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    itzanpnthn: {rank: 7, office: "Voice of Succession"}
-    tzenultqan: {rank: 7, office: "Voice of Succession"}
+    itzanpnthn: {rank: 4, office: Voice of Succession}
+    tzenultqan: {rank: 4, office: Voice of Succession}
   gender: female
   species: humanflk
   born: "657.055"

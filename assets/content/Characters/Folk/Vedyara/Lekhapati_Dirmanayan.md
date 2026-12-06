@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [dirmapur]
-  affiliations: {mddlsrvdjnpd: {rank: 6, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
+  affiliations: {mddlsrvdjnpd: {rank: 5, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "661.52"

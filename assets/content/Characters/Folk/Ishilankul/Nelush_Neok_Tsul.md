@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tsamash]
-  affiliations: {kayikchalix: {rank: 5, office: "Master of the Woods"}}
+  affiliations: {kayikchalix: {rank: 3, office: Master of the Woods}}
   gender: male
   species: humanflk
   born: "672.150"

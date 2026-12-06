@@ -12,6 +12,7 @@ data:
   parents: [hesunshewanrgn]
   population: {actual: 1500}
   type: village
+  fortification: palisade
   market: local
   government: tenlaya
   packFolder: tenlaya

@@ -8,7 +8,7 @@ tags: [gm]
 data:
   parents: []
   locations: [rilthheim]
-  cast: [thlmsldhrfndtr, gnldrvthrskdrk, rlthrvrnskld, knlthnskrldmkh, vrithorvtheu]
+  cast: [thlmsldhrfndtr, gnldrvthrskdrk, thrlvyrlngbnch, knlthnskrldmkh, vrithorvtheu]
   factions: [skaldscrcl]
   follows: []
   party: {size: standard, archetypes: [scholar, entertainer, infiltrator, warrior]}
@@ -31,12 +31,12 @@ The party arrives as witnesses, hirelings or travelers who stop at the long benc
 
 **The killing.** Hrafnvir did not know the verse had been dropped from the standard. He recited the full saga at Vrithorv's hall because it was the saga as he learned it. [[being-gnldrvthrskdrk|Gnaldorv Thraskidrok]], the jarl's huscarl, followed him down the road and killed him. The jarl did not order a death. He said that he wished the verse could be unsaid, and Gnaldorv has served him long enough to hear what that meant.
 
-**The archive.** The Hall at Rilthheim keeps an older full text of the saga. [[being-rlthrvrnskld|Rilthorv Runaskald]] holds archive rights and may read it before the assembly. He has not been asked.
+**The archive.** The Hall at Rilthheim keeps an older full text of the saga. [[being-thrlvyrlngbnch|Thrulvira Longbench]], the Hall's keeper of the archive, may read it before the assembly. She has not been asked.
 
 **The pressure.** Vrithorv wants no verse recited and no killer named. He comes to Rilthheim in person for the Skaldating, with Gnaldorv, and with a commission for Knilthann that would fill the Hall's feast-nights. A recital that fails the standard is the quietest way to end it.
 
 > [!IMPORTANT]
-> Nobody here is a villain in his own telling. Knilthann kept a house's honor, Rilthorv kept a rule and the jarl said a wish aloud. The scenario turns on whether the Hall hears what it has been holding.
+> Nobody here is a villain in his own telling. Knilthann kept a house's honor, Thrulvira kept a rule and the jarl said a wish aloud. The scenario turns on whether the Hall hears what it has been holding.
 
 ## Hooks {#hooks}
 
@@ -78,11 +78,11 @@ The party comes up the road three days below Rilthheim as the first snow dusts t
 
 **Situation.** The Hall at Rilthheim in the days before the Skaldating, when the skalds arrive and the archive is shut.
 
-**NPCs and threats.** [[being-rlthrvrnskld|Rilthorv Runaskald]] speaks with the Hall's authority and refuses to open the archive to anyone it has not taken in. [[being-knlthnskrldmkh|Knilthann Skraldumak]] arrives with his retinue and tells anyone who asks that the saga's standard form is the form he holds.
+**NPCs and threats.** [[being-thrlvyrlngbnch|Thrulvira Longbench]] speaks with the Hall's authority and refuses to open the archive to anyone it has not taken in. [[being-knlthnskrldmkh|Knilthann Skraldumak]] arrives with his retinue and tells anyone who asks that the saga's standard form is the form he holds.
 
-**Player choices.** Plead to Rilthorv, test Knilthann's recital, sit at the long bench and listen or find the Hall's own members who will speak for the apprentice.
+**Player choices.** Plead to Thrulvira, test Knilthann's recital, sit at the long bench and listen or find the Hall's own members who will speak for the apprentice.
 
-**Clues and rewards.** The verse is missing from the standard. Knilthann says the standard is the form he holds, and he turns the talk to the jarl's generosity when the verse is named. Rilthorv says the archive can be read only for a dispute raised before the assembly.
+**Clues and rewards.** The verse is missing from the standard. Knilthann says the standard is the form he holds, and he turns the talk to the jarl's generosity when the verse is named. Thrulvira says the archive can be read only for a dispute raised before the assembly.
 
 **Consequences.** A party that raises the dispute puts the archive in play and Thulmselda's geldra with it. A party that does not leaves her to recite against the standard.
 
@@ -108,17 +108,17 @@ The party comes up the road three days below Rilthheim as the first snow dusts t
 
 **Purpose.** Obtain the older text.
 
-**Situation.** The archive is a low timber vault under the Hall with a shelf for each saga and a lamp that is never lit by anyone who is not a member. Rilthorv holds the key.
+**Situation.** The archive is a low timber vault under the Hall with a shelf for each saga and a lamp that is never lit by anyone who is not a member. Thrulvira holds the key.
 
-**NPCs and threats.** Rilthorv, who wants the rule kept. Gnaldorv, who has come to burn the shelf if the party reads it.
+**NPCs and threats.** Thrulvira, who wants the rule kept. Gnaldorv, who has come to burn the shelf if the party reads it.
 
-**Player choices.** Persuade Rilthorv to open it for a raised dispute, break in, read the older text aloud in the Hall's hearing or let Knilthann read it himself.
+**Player choices.** Persuade Thrulvira to open it for a raised dispute, break in, read the older text aloud in the Hall's hearing or let Knilthann read it himself.
 
 **Clues and rewards.** The shelf holds the older full text with the verse in its place. A party that gets Knilthann to read it hears a man face the verse he cut for his patron years ago.
 
 **Consequences.** Knilthann reads the verse and says nothing for a long time. He will recite it before the assembly if he is asked and will answer to the jarl for it.
 
-**If bypassed.** Gnaldorv burns the shelf that night, and the older text survives only in Rilthorv's memory. He has known it for thirty years and kept the rule, and he recites it before the assembly only if someone raises the dispute and asks him to.
+**If bypassed.** Gnaldorv burns the shelf that night, and the older text survives only in Thrulvira's memory. She has known it for thirty years and kept the rule, and she recites it before the assembly only if someone raises the dispute and asks her to.
 
 ### Scene Five: The Geldra
 
@@ -142,15 +142,18 @@ The apprentice recites against the standard, and the assembly finds her recital 
 
 ## Aftermath {#aftermath}
 
-- **If the verse was recited and Gnaldorv named.** The jarl answers to the ting for his huscarl and the Hall's repertoire is restored. The shelf enters the name of whoever gave the Hall the older text: Knilthann if he read it aloud, Rilthorv if he recited it from memory after the fire, or the member of the party who read it. Knilthann is reconciled with the Hall only if he read it himself; if he did not, he keeps his place at the jarl's table and the Hall's members stop asking him to recite.
+- **If the verse was recited and Gnaldorv named.** The jarl answers to the ting for his huscarl and the Hall's repertoire is restored. The shelf enters the name of whoever gave the Hall the older text: Knilthann if he read it aloud, Thrulvira if she recited it from memory after the fire, or the member of the party who read it. Knilthann is reconciled with the Hall only if he read it himself; if he did not, he keeps his place at the jarl's table and the Hall's members stop asking him to recite.
 - **If the verse was recited without proof of the killing.** The Hall holds its saga and the apprentice holds her ring. Gnaldorv rides home, and the jarl's province hears the verse from every skald who passes.
-- **If the archive was burned and Rilthorv was not asked.** The older text is lost, Rilthorv keeps the verse in his head and the Circle holds a dispute that cannot be settled.
+- **If the archive was burned and Thrulvira was not asked.** The older text is lost, Thrulvira keeps the verse in her head and the Circle holds a dispute that cannot be settled.
 - **If the party failed.** Thulmselda leaves Rilthheim with no ring and her master's saga, and sings it at hearths that do not ask who taught her.
 
 ## See Also {#see-also}
 
 [[place-rilthheim|Rilthheim]]
 : the settlement of the Skalds' Hall
+
+[[being-thrlvyrlngbnch|Thrulvira Longbench]]
+: the Hall's keeper of the archive
 
 [[lore-skaldating|Skaldating]]
 : the yearly assembly

@@ -4,7 +4,7 @@ name: {full: Mahitua Theiluori, en: [Lord Mahitua]}
 type: being
 subType: npc
 description: "The head of the Kubasari and Eldest Factor of the House of Factors at Ilovanu, who reckons every foreign hull that reaches the coast without a pilot good news for the quay."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -19,6 +19,8 @@ data:
     being-luathenvaeluk: rival
     being-ithovalimarth: rival
     being-kulaneiavolut: rival
+    being-irivaelluakov: acquaintance
+    being-veitharikuet: rival
   gender: male
   species: humanflk
   born: "660.215"
@@ -43,7 +45,7 @@ data:
 
 # Appearance {#appearance}
 
-Mahitua Theiluori is a 59-year-old man who stands 5'10" tall with a medium build. He has brown skin, clear complexion, black hair, and brown eyes.
+Mahitua Theiluori is a 59-year-old man who stands 5'10" tall with a medium build. He has clear brown skin, straight black hair to his shoulders and brown eyes in an angular face with a thin mouth. He listens with his head a little on one side, and he carries the Kubasari's tally-board under his arm wherever he goes in the House.
 
 # Dossier {#dossier}
 

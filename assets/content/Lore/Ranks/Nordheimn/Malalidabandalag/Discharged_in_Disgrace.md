@@ -8,7 +8,7 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-A captain is Discharged in Disgrace when the [Council of the Hall]{.name data-type="affiliation/governmental"} votes him out of [[affiliation-malldbndlg|Málalidabandalag]]; the bronze thumb-ring is the first thing he gives up and his company's contracts are the next.
+A captain is Discharged in Disgrace when the [[affiliation-cnclfthhll|Council of the Hall]] votes him out of [[affiliation-malldbndlg|Málalidabandalag]]; the bronze thumb-ring is the first thing he gives up and his company's contracts are the next.
 
 ## What This Standing Is
 

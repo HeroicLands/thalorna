@@ -24,6 +24,13 @@ const EXCEPTIONS = new Map([
     ["waist", "its own word, not wai with an ending"],
     ["seed", "its own word, not see with an ending"],
     ["wares", "ware with an ending, not war"],
+    ["said", "side spelled by its sound, not sai with an ending"],
+    ["waid", "wide spelled by its sound, not wai with an ending"],
+    ["faind", "find spelled by its sound, not fain with an ending"],
+    ["maind", "mind spelled by its sound, not main with an ending"],
+    ["nower", "nowhere spelled by its sound, not now with an ending"],
+    ["stones", "ston with the possessive -es, not the English plural"],
+    ["horses", "hors with the possessive -es, not the English plural"],
 ]);
 
 // Endings the note's grammar adds to a stem.

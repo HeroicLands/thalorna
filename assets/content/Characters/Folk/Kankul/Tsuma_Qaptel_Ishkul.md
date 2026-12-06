@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {naliktzuqal: {rank: 5, office: "Reader of Symbols"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Reader of Symbols}}
   gender: female
   species: humanflk
   born: "670.210"

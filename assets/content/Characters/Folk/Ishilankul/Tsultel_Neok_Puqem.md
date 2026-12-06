@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {tzenultqan: {rank: 6, office: ["Ts'enbal", Master of Ascent]}}
+  affiliations: {tzenultqan: {rank: 3, office: [Ch'alish, Ts'enbal, Master of Ascent]}}
   gender: male
   species: humanflk
   born: "665.179"

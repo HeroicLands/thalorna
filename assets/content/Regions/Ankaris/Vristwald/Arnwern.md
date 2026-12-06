@@ -10,6 +10,7 @@ data:
   lore: [eaglettm]
   parents: [falkhaven]
   population: {actual: 0}
+  type: village
   government: vrystwldvlgcncl
   packFolder: vrystwald
   notes: "A burned Varokh village on a lake behind Falkhaven's shore, the first the Sons of Eldheim destroyed."

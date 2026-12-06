@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tsamash]
-  affiliations: {kanixhakan: {rank: 5, office: "Ts'ultsik"}}
+  affiliations: {kanixhakan: {rank: 3, office: Ts'ultsik}}
   gender: male
   species: humanflk
   born: "670.040"

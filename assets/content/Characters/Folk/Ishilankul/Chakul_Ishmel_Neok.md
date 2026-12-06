@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ishtalhun]
-  affiliations: {kanixhakan: {rank: 5, office: "Keeper of the Temple Gardens"}}
+  affiliations: {kanixhakan: {rank: 3, office: Keeper of the Temple Gardens}}
   gender: male
   species: humanflk
   born: "656.330"

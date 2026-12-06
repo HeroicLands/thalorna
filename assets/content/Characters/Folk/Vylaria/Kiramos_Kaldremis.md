@@ -12,7 +12,9 @@ data:
   occupation: Head of the Sekran
   culture: vylarianclt
   homes: [orzara]
-  affiliations: {sekran: {rank: 3, office: Head of the Sekran}, ordoarcanis: {rank: 5}}
+  affiliations:
+    sekran: {rank: 3, office: Head of the Sekran}
+    ordoarcanis: {rank: 4, office: Holmarendos}
   gender: male
   species: humanflk
   born: "665.142"

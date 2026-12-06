@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [zhikandevlg]
-  affiliations: {zhikandetrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {zhikandetrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: female
   species: humanflk
   born: "680.70"

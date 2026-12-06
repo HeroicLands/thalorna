@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {kayikchalix: {rank: 6, office: "Ch'alish Ch'ayik"}}
+  affiliations: {kayikchalix: {rank: 3, office: Ch'alish Ch'ayik}}
   gender: male
   species: humanflk
   born: "655.090"

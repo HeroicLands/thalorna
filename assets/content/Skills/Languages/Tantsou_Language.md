@@ -5931,7 +5931,6 @@ data:
     - {name: Bookkeeper, tongue: translation}
     - {name: Bwidou, tongue: tanvuri, built: [bwi, dou]}
     - {name: Bwidou Bridge, tongue: translation}
-    - {name: Cadet Branch, tongue: translation}
     - {name: Calendar and Astrology, tongue: translation}
     - {name: Candidate, tongue: translation}
     - {name: Caste Laws, tongue: translation}
@@ -6018,6 +6017,7 @@ data:
     - {name: Hatsou, tongue: tanvuri, built: [ha, tsou]}
     - {name: Hayo, tongue: tanvuri, built: [ha, yo]}
     - {name: Ha Zhau, tongue: tanvuri, built: [ha, zhau]}
+    - {name: Head of a Cadet Branch, tongue: translation}
     - {name: Head of the House, tongue: translation}
     - {name: "Heaven's Thunder", tongue: translation}
     - {name: Heir, tongue: translation}

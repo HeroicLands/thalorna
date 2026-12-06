@@ -33,17 +33,16 @@ data:
         description: >-
           Holds one to three villages of the domain and owes the Dauzhwo men in war.
       - level: 4
-        title: Heir
-        description: >-
-          The Dauzhwo's named successor, who climbs the mountain for him when he cannot.
-      - level: 5
         title: Dauzhwo
         description: >-
           Holds Tsuijai by the Emperor's patent, with his own army, justice and taxes.
     offices:
       Dauzhwo: >-
         Great Lord of Tsuijai, who holds the mountain by the Emperor's patent with his own army, justice and taxes, and rules it from Tsuiwu. Held by a Dauzhwo.
-      Keeper of the Armory: Held by the Jaju, who keep the armory of the domain and the forge-village of Tsaigen.
+      Keeper of the Armory: >-
+        The charge of the Jaju, who keep the armory of the domain and the forge-village of Tsaigen. Held by a Retainer.
+      Heir: >-
+        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
   seat: tsuiwu
   population: {actual: 40000}
   territorial_population: {actual: 40000}

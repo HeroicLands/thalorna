@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ishtalhun]
-  affiliations: {tsumulob: {rank: 6, office: Master of Ishtal'hun}}
+  affiliations: {tsumulob: {rank: 2, office: Master of Ishtal'hun}}
   gender: male
   species: humanflk
   born: "663.200"

@@ -51,7 +51,7 @@ sohl: {system: {commonSkills: [kalihrlng]}}
 
 ## Overview {#overview}
 
-The Kuethori (_kuethori_, swift current) holds [[place-klhrkthrgap|the Kuethori Gap]], the gorge by which the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. The lineage holds it from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall, and it holds the work that lies across the riverbed at the head of the gap, [[place-stillwatersill|the Still-Water Sill]]. The village of [[place-kuethori|Kuethori]] on the southern lakeshore is its seat and carries its name. Below the gorge the river reaches the sea at a mouth with no port, and the lineage does not go down it.
+The Kuethori (_kuethori_, swift current) holds [[place-klhrkthrgap|the Kuethori Gap]], the gorge by which the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. The lineage holds it from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall, and it holds the work that lies across the riverbed at the head of the gap, [[place-stillwatersill|the Still-Water Sill]]. The village of [[place-kuethori|Kuethori]] on the southern lakeshore is its seat and carries its name. At the foot of the gorge the river reaches the sea at [[place-vashuran|Vashurán]], the port at its mouth, and the ledge road ends on the slope above the town. The lineage's holding ends at the foot of the Ring: the harbor and the quay are the port's, kept by its Harbor-Warden, and a Kuethori walks the ledge beside every load of spice that goes down it and comes back up.
 
 ## Character
 

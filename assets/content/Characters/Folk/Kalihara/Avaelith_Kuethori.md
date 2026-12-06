@@ -22,6 +22,7 @@ data:
     being-luoritheiluak: rival
     being-ithavaokoath: acquaintance
     being-veitharikuet: dependent
+    being-ilavorireikov: dependent
   gender: female
   species: humanflk
   born: "659.48"

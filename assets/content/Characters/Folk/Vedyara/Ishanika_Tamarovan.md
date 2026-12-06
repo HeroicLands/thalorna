@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]
-  affiliations: {twilighths: {rank: 5, office: Mistress of the Long Evening}, vrnkpnthn: {rank: 1}}
+  affiliations: {twilighths: {rank: 4, office: Mistress of the Long Evening}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "642.136"

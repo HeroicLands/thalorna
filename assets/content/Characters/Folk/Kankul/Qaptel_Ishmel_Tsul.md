@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kankul2]
   affiliations:
-    ishilanshulum: {rank: 5, office: Warden of the Sighting Stones}
-    ixilanchalix: {rank: 5, office: Master of the Monoliths}
+    ishilanshulum: {rank: 4, office: [Table-Maker, Warden of the Sighting Stones]}
+    ixilanchalix: {rank: 3, office: Master of the Monoliths}
   gender: male
   species: humanflk
   born: "679.005"

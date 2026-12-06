@@ -13,7 +13,7 @@ data:
   lore: []
   culture: elavendriclt
   homes: [eshalshldg]
-  affiliations: {aelndntrbs: {rank: 6, office: Chieftain}}
+  affiliations: {aelndntrbs: {rank: 5, office: Chieftain}}
   socialTies: {being-rnthrprdln: friend, being-serdaleliser: friend}
   gender: female
   species: humanflk

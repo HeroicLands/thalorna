@@ -68,7 +68,7 @@ The Council acts where the seven agree, and it acts on three things:
 
 ## What It Leaves Alone {#present}
 
-Two questions come to every session and leave it unanswered. The first is the coming down. The old houses hold that the first lineages came down through the labyrinth of [[place-vurdil|Vurdish]], and the houses of the west, the [[affiliation-hsemernagord|House of Mernagord]] first among them, hold that they walked down [[place-wstrndscnt|the Western Descent]]. The Council keeps both accounts in the same hall and has never ruled between them, because a ruling for either would cost a house its standing.
+Two questions come to every session and leave it unanswered. The first is the coming down. The old houses hold that the first lineages came down through the labyrinth of [[place-vurdil|Vurdish]], and the houses of the west, the [[affiliation-hsemernagord|House of Mernagord]] first among them, hold that they walked down [[place-wstrndscnt|the Western Descent]]. The Council keeps both accounts in the same hall and has never ruled between them, because a ruling for either would cost a house its standing. Nobody has put to it what the [[affiliation-tenhurmi|Tenhurmi]], the herders under the wind peak above the Descent, say of the same seven peaks: that they are the lineages that stayed.
 
 The second is the sword. [[being-gureshayzarg|Gureshai of Zargandur]], the heir of the [[affiliation-hsezargandur|House of Zargandur]], trains in the Kingdom's forces for a reclamation, and the Council neither endorses his preparations nor forbids them. It does not debate them openly. Privately its consensus is that no reclamation will come in this generation.
 

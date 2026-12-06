@@ -13,7 +13,7 @@ data:
   lore: []
   culture: aelwythanclt
   homes: [ravenmoor]
-  affiliations: {kingdmdnvr: {rank: 4, office: Justiciar}, ardavon: {rank: 4}}
+  affiliations: {kingdmdnvr: {rank: 4, office: Justiciar}, ardavon: {rank: 3, office: Sentan}}
   socialTies: {being-edrintalvvl: friend, being-merraddovvrn: acquaintance}
   gender: male
   species: humanflk

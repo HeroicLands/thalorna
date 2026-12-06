@@ -49,10 +49,8 @@ data:
       - level: 8
         title: Sovereign
         description: >-
-          The king, crowned in the chapel at Kingshollow once the barons have accepted him, from whom the realm's justice and its offices run.
+          The king, crowned in the chapel at Kingshollow once the barons have accepted him, from whom the realm's justice and its offices run. Crowned at Kingshollow once the barons have buried his predecessor and accepted him. Keeps the high justice and the royal forest, makes war and peace, appoints and dismisses the officers below, and calls the council of barons; a muster, a levy or a campaign needs the council's consent.
     offices:
-      King: >-
-        Held by the Sovereign. Crowned at Kingshollow once the barons have buried his predecessor and accepted him. Keeps the high justice and the royal forest, makes war and peace, appoints and dismisses the officers below, and calls the council of barons; a muster, a levy or a campaign needs the council's consent.
       Elder of the Council: >-
         Held by a Baron, chosen by the council of barons. Speaks for the barons to the king, calls the council when it must sit without the crown, keeps the barons' record of the crowning, and presides over the council while the throne is empty.
       Steward: >-

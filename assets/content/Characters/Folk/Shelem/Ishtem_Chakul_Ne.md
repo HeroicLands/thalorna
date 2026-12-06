@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [xelem2]
-  affiliations: {xelem: {rank: 7, office: Kulmah}}
+  affiliations: {xelem: {rank: 6, office: Kulmah}}
   gender: male
   species: humanflk
   born: "667.040"

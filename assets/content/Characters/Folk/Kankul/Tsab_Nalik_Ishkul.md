@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {xaqikhanal: {rank: 5, office: ["Ch'alishbal Ts'ab", Speaker of the First Water]}}
+  affiliations: {xaqikhanal: {rank: 3, office: [Ch'alishbal Ts'ab, Speaker of the First Water]}}
   gender: female
   species: humanflk
   born: "678.118"

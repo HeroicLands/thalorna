@@ -29,22 +29,16 @@ data:
         description: >-
           Leader of a file of guardsmen and the officer's link to the rank and file.
       - level: 3
-        title: Officer of the Guard
+        title: "Officer of the Guard"
         description: >-
           A junior officer of the guard, standing night watches at the Guard Camp and the palace.
-      - level: 4
-        title: Watch-Captain
-        description: >-
-          An officer commanding one of the watches, whose loyalty can decide a succession.
-      - level: 5
-        title: Thaurusos
-        description: >-
-          Commander of the whole guard, second man in the empire in practice.
     offices:
       Thaurusos: >-
-        Commander of the whole imperial guard, answering to the Orzas alone.
+        Commander of the whole imperial guard, answering to the Orzas alone. Held by an Officer of the Guard.
       Captain of the Palace Detail: >-
-        Commander of the permanent palace detail, who shares the securing of the imperial strongroom.
+        Commander of the permanent palace detail, who shares the securing of the imperial strongroom. Held by an Officer of the Guard.
+      Watch-Captain: >-
+        An officer commanding one of the watches, whose loyalty can decide a succession. Held by an Officer of the Guard.
   seat: thaurzurgalis
   population: {actual: null}
   economy: [affiliation-tarmex]

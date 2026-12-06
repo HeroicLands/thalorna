@@ -40,29 +40,25 @@ data:
         title: Ruzhogar
         description: >-
           Senior elder of a lineage, holding its apprentices and its practice, and sitting in the Council of Elders at the Stone of Ranaz at the season-turns.
-      - level: 5
-        title: Vessel
-        description: >-
-          One in whom Bazhrámish is held to speak directly—recognized only by the assembled senior elders, binding on all five lineages until withdrawn for cause. A vessel's authority crosses tribal lines, overrides a chieftain on religious matters, and can summon warriors to a cause the chieftains have not endorsed.
     offices:
       Vessel of Bazhrámish: >-
-        Recognized at the Stone of Ranaz by the assent of the gathered senior shamans, and the most politically consequential thing the cults do.
+        Recognized at the Stone of Ranaz by the assent of the gathered senior shamans, and the most politically consequential thing the cults do. Held by a Pevrogar or a Ruzhogar.
       Ruzhogar: >-
-        Senior elder of one lineage and a member of the Council of Elders, which deliberates on what affects all five.
+        Senior elder of one lineage and a member of the Council of Elders, which deliberates on what affects all five. Held by a Ruzhogar.
       Zevrogar: >-
-        Wind-Reader—divinatory specialist who reads the wind for omens and the subtler signs of the god's mood. The largest lineage.
+        Wind-Reader—divinatory specialist who reads the wind for omens and the subtler signs of the god's mood. The largest lineage. Held by a Pevrogar or a Ruzhogar.
       Belgogar: >-
-        Rain-Caller—conducts the great rain-rituals at the season-turns and the emergency rites in drought. The most ritually elaborate lineage.
+        Rain-Caller—conducts the great rain-rituals at the season-turns and the emergency rites in drought. The most ritually elaborate lineage. Held by a Pevrogar or a Ruzhogar.
       Qeshvi: >-
-        Lightning-Marked—touched directly by the god, usually by vision or prophetic seizure and rarely by literal lightning, in which case the survivor's standing is higher still. The smallest lineage and the most prestigious.
+        Lightning-Marked—touched directly by the god, usually by vision or prophetic seizure and rarely by literal lightning, in which case the survivor's standing is higher still. The smallest lineage and the most prestigious. Held by a Pevrogar or a Ruzhogar.
       Ghuzmogar: >-
-        Storm-Walker—walks into storms to read them from within, and reads the great seasonal weather-systems. Demanding and dangerous.
+        Storm-Walker—walks into storms to read them from within, and reads the great seasonal weather-systems. Demanding and dangerous. Held by a Pevrogar or a Ruzhogar.
       Sehvogar: >-
-        Voice-Bearer—orator and reciter, carrying the standing repertoire of myth, hymn and ritual formula, and training apprentices in it.
+        Voice-Bearer—orator and reciter, carrying the standing repertoire of myth, hymn and ritual formula, and training apprentices in it. Held by a Pevrogar or a Ruzhogar.
       Camp Practitioner: >-
-        The resident wind-reader or rain-caller seated in every Dunhari encampment of consequence, who conducts its births, deaths, marriages and war-rituals.
+        The resident wind-reader or rain-caller seated in every Dunhari encampment of consequence, who conducts its births, deaths, marriages and war-rituals. Held by a Pevrogar.
       Keeper of the Marked Stones: >-
-        Holds, between gatherings, the marked stones by which the Warrior's Circle chooses its Voice of the Quarter—a small function of real constitutional weight.
+        Holds, between gatherings, the marked stones by which the Warrior's Circle chooses its Voice of the Quarter—a small function of real constitutional weight. Held by a Ruzhogar.
   seat: null
   range: [dunhardsrtrgn]
   population: {actual: null}

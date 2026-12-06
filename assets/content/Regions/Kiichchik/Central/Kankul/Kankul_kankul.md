@@ -46,32 +46,28 @@ data:
         description: >-
           A noble lord: head of a lord-house, with land, dependents and a voice at court.
       - level: 7
-        title: Kulmah
-        description: >-
-          A subordinate lord: installed by a Ts'enmah over a lesser seat, in a rite that the Ts'enmah's stones record.
-      - level: 8
         title: Ts'enmah
         description: >-
           Sun Lord: holy king of the city by descent, who bleeds for it at the calendar's turns and embodies it in war.
     offices:
       Ts'enmah: >-
-        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city.
+        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city. Held by a Ts'enmah.
       Ts'enilbal: >-
-        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it.
+        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it. Held by a Ts'omilbal or a K'anulmah of the royal line.
       Ish'kanmah: >-
-        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it.
+        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it. Held by a K'anulmah of the royal line.
       Kulmah: >-
-        Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called.
+        Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called. Held by a K'anulmah.
       Ha'nalmah: >-
-        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes.
+        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes. Held by a K'anulmah.
       Shok'almah: >-
-        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends.
+        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends. Held by a Ts'omilbal or a K'anulmah.
       Kulumbal: >-
-        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count.
+        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count. Held by a P'ilambal.
       Ts'obanal: >-
-        Court reckoner: a P'ilambal who keeps the city's stone tables of the sun, the moon and the dawn star, and whose new calculations the Ts'enmah announces as the city's own.
+        Court reckoner: a P'ilambal who keeps the city's stone tables of the sun, the moon and the dawn star, and whose new calculations the Ts'enmah announces as the city's own. Held by a P'ilambal.
       Ilkanmah: >-
-        Lord of the shore: holds a port for the Ts'enmah, takes his share of the salt, fish and feathers that are landed there, and keeps the sea roads open.
+        Lord of the shore: holds a port for the Ts'enmah, takes his share of the salt, fish and feathers that are landed there, and keeps the sea roads open. Held by a K'anulmah.
   seat: kankul2
   population: {actual: null}
   territorial_population: {actual: 240000}
@@ -136,7 +132,7 @@ K'ankul keeps an understanding with the [[lore-flksenali|Senali Folk]] of [[plac
 
 ## Current Situation {#present}
 
-K'ankul's cities compete in reckoning, and the contest is live. [[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], a former court reckoner, is Ts'enmah of K'ankul and still checks his own reckoner's figures. [[being-neishqemul|Ne' Ish Q'emul]] is Ts'obanal of Ne' Ch'akalkul, and his count of the dawn star's cycle is the most exact on the continent, so a calculation announced at one court as the Ts'enmah's own is weighed against his at every other. The priesthood treats the realm's Sun Lords as partners in the faith, not tributaries, and a city that gains prestige from a new table gains leverage at Ish'ilankul with it. The Ch'umbal stations carry the astronomers' observations to Kul'taq'an in a day or two, so the priesthood reads K'ankul's results as quickly as K'ankul does. The people of the realm stay out of the jungle of [[place-lirnasto|Lirnasto]] under the understanding with the [[lore-flksenali|Senali Folk]], and each Ha'nalmah on the forest's edge answers for the hunters, rubber-tappers and gatherers he turns back.
+K'ankul's cities compete in reckoning, and the contest is live. [[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], Ts'enmah of K'ankul, rose as a court reckoner and still checks his own reckoner's figures. [[being-neishqemul|Ne' Ish Q'emul]] is Ts'obanal of Ne' Ch'akalkul, and her count of the dawn star's cycle is the most exact on the continent, so a calculation announced at one court as the Ts'enmah's own is weighed against hers at every other. The priesthood treats the realm's Sun Lords as partners in the faith, not tributaries, and a city that gains prestige from a new table gains leverage at Ish'ilankul with it. The Ch'umbal stations carry the astronomers' observations to Kul'taq'an in two days, so the priesthood reads K'ankul's results as quickly as K'ankul does. The people of the realm stay out of the jungle of [[place-lirnasto|Lirnasto]] under the understanding with the [[lore-flksenali|Senali Folk]], and each Ha'nalmah on the forest's edge answers for the hunters, rubber-tappers and gatherers he turns back.
 
 ## History {#history}
 
@@ -148,19 +144,19 @@ The understanding with the Senali Folk of Lirnasto is the one act of that people
 : the Senali community the understanding keeps
 
 [[affiliation-ixilankul|Ish'ilankul]]
-: The highland plateau realm, supreme in religious authority and military might
+: the highland plateau realm, supreme in religious authority and military might
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]
-: The isthmus gateway to the south, connected by K'ankul maritime routes
+: the isthmus gateway to the south, connected by K'ankul maritime routes
 
 [[affiliation-xelem|Shelem]]
-: The eastern frontier accessible via K'ankul's coastal trading networks
+: the eastern frontier accessible via K'ankul's coastal trading networks
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
-: The sacred framework that K'ankul scholars continue to refine and systematize
+: the sacred framework that K'ankul scholars continue to refine and systematize
 
 [[place-kankulrgn|K'ankul Region]]
-: The land K'ankul holds
+: the land K'ankul holds
 
 [[place-lirnasto|Lirnasto]]
-: The Senali conclave the realm's people stay away from
+: the Senali conclave the realm's people stay away from

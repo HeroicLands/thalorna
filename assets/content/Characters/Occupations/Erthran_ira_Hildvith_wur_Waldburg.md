@@ -4,7 +4,7 @@ name: {full: Erthran ira Hildvith wur Waldburg}
 type: being
 subType: npc
 description: "A solitary trapper of Waldburg who sells furs to local traders and is hired by farmers to deal with problem animals."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -395,11 +395,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Erthran ira Hildvith wur Waldburg is a 44-year-old man who stands 6'0" tall and is of moderate build. He has a diamond face with defined cheekbones, a narrow forehead, and a strong jaw that leads to a firm chin. His large hazel eyes sit beneath furrowed brows and give him an expressive gaze. He has a prominent nose and firm lips. He has light skin weathered by a trapper's seasons outdoors. His dark blonde hair is long and gathered with a leather thong.
+Erthran ira Hildvith wur Waldburg is a 43-year-old man who stands 6'0" tall and is of moderate build. He has a diamond face with defined cheekbones, a narrow forehead, and a strong jaw that leads to a firm chin. His large hazel eyes sit beneath furrowed brows and give him an expressive gaze. He has a prominent nose and firm lips. He has light skin weathered by a trapper's seasons outdoors. His dark blonde hair is long and gathered with a leather thong.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Erthran is a trapper.
+Erthran is a trapper of [[place-waldburg|Waldburg]], a [[lore-varokhiclt|Varokh]] of a free household whose furs go down the river through the crossing's market.
 
 Erthran has spent his entire life in the forest, trapping animals for their fur and meat. He learned the trade from his father, who taught him to respect the land and take only what is needed. He is a skilled tracker and has an intimate knowledge of the local wildlife. He is often hired to remove problem animals or gather furs for traders, though he avoids over-trapping out of respect for the land.
 
@@ -429,7 +429,7 @@ Erthran's patrons are the local traders who buy his furs, and the farmers who hi
 
 ### Enemies
 
-Poachers exploit the land and overhunt.
+Trappers from other villages who set their lines on ground they do not hold and take more than the forest can spare.
 
 ## Plot Hooks
 

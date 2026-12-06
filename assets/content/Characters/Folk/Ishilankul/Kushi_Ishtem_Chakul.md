@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {chumishlan: {rank: 4, office: Reader of the Cords}}
+  affiliations: {chumishlan: {rank: 2, office: Reader of the Cords}}
   gender: female
   species: humanflk
   born: "681.044"

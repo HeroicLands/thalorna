@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {pikob: {rank: 6, office: Teacher of Dissolution}}
+  affiliations: {pikob: {rank: 3, office: Teacher of Dissolution}}
   gender: female
   species: humanflk
   born: "650.255"

@@ -4,7 +4,7 @@ name: {full: Sundwira ira Hildvith wur Frithhaven}
 type: being
 subType: npc
 description: "The ostler who keeps the stable at Frithhaven's landing, where Velanthian traders and Varokh boat crews leave their horses."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -394,11 +394,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Sundwira ira Hildvith wur Frithhaven is a 26-year-old woman who stands 5'9" tall and is of moderate build. She has a long face with wide-set cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. Her wide-set gray eyes sit beneath thick brows, lending her an open gaze. A strong nose and curved lips complete her features. She has light skin with a ruddy complexion. Her brown hair is plaited in a single thick braid.
+Sundwira ira Hildvith wur Frithhaven is a 25-year-old woman who stands 5'9" tall and is of moderate build. She has a long face with wide-set cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. Her wide-set gray eyes sit beneath thick brows, lending her an open gaze. A strong nose and curved lips complete her features. She has light skin with a ruddy complexion. Her brown hair is plaited in a single thick braid.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Sundwira came into the world of the ostler through a combination of circumstance and aptitude.
+Sundwira keeps the horses at [[place-frithhaven|Frithhaven]], a [[lore-varokhiclt|Varokh]] of a free household who has handled horses since she could reach a bridle.
 
 Sundwira has worked as an ostler for many years, focusing on the health and well-being of horses. She is known for her ability to identify problems early, ensuring that horses remain in peak condition. Sundwira often assists travelers in saddling their horses and provides advice on care and feeding. Her reputation for excellence has earned her the trust of both locals and visiting merchants.
 
@@ -406,15 +406,15 @@ Sundwira has worked as an ostler for many years, focusing on the health and well
 
 ### Personality
 
-Can be stubborn, struggles with authority figures.
+She is stubborn, and she argues with any elder who tells her how to treat a horse.
 
 ### Motivation
 
-Sundwira is driven by the desire to master her craft and secure a stable future. The uncertainties of life in ostler work keep her vigilant and adaptable.
+Sundwira wants every horse that comes through Frithhaven to leave it sounder than it came, and her own say over the stalls.
 
 ### Strengths
 
-Knowledgeable about horse health, attentive, good at problem-solving.
+She knows horses' ailments, catches a lameness before the rider does and finds a way round most troubles.
 
 ## Social
 
@@ -428,7 +428,7 @@ Traders of both sides of the frontier pay Sundwira for stabling, feed and advice
 
 ### Enemies
 
-Few; respected by the community.
+She has none; travelers who ignore her advice and ruin their horses blame her anyway.
 
 ## Plot Hooks
 

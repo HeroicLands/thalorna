@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {kayikchalix: {rank: 5, office: "Warden of the Eternal Flame"}}
+  affiliations: {kayikchalix: {rank: 3, office: Warden of the Eternal Flame}}
   gender: male
   species: humanflk
   born: "649.020"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [kptfr]
-  affiliations: {vylrnmltry: {rank: 13}}
+  affiliations: {vylrnmltry: {rank: 7}}
   socialTies: {being-thelvarnkpt: friend}
   gender: male
   species: humanflk

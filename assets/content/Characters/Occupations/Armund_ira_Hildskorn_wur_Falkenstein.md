@@ -4,7 +4,7 @@ name: {full: Armund ira Hildskorn wur Falkenstein}
 type: being
 subType: npc
 description: "A jester who makes the households of Falkenstein laugh at themselves and holds no court appointment."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -394,11 +394,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Armund ira Hildskorn wur Falkenstein is a 26-year-old man who stands 5'7" tall and is lean and wiry. He has a diamond face with sharp cheekbones, a prominent forehead, and a heavy jaw that leads to a broad chin. His bright green eyes sit beneath prominent brows, lending him a lively gaze. A strong nose and thin lips complete his features. He has fair skin with a lightly freckled complexion. His red hair is matted from years of outdoor work.
+Armund ira Hildskorn wur Falkenstein is a 25-year-old man who stands 5'7" tall and is lean and wiry. He has a diamond face with sharp cheekbones, a prominent forehead, and a heavy jaw that leads to a broad chin. His bright green eyes sit beneath prominent brows, lending him a lively gaze. A strong nose and thin lips complete his features. He has fair skin with a lightly freckled complexion. His red hair is matted from years of outdoor work.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Armund came into the world of the jester through a combination of circumstance and aptitude.
+Armund is the jester of [[place-falkensten|Falkenstein]], a [[lore-varokhiclt|Varokh]] of a free household who has made a living of laughter in a fort that spends most of the year under arms.
 
 Armund grew up among the halls and landing places of [[place-falkensten|Falkenstein]], using humor and wit to entertain those around him. His wordplay, acrobatics and mimicry have made him welcome at more than one hearth. He travels between village feasts and market gatherings, though his cheer often masks deeper insecurities.
 
@@ -406,15 +406,15 @@ Armund grew up among the halls and landing places of [[place-falkensten|Falkenst
 
 ### Personality
 
-Can be overly self-critical, struggles with maintaining serious relationships.
+He is self-critical, and he turns every serious conversation into a joke before it can reach him.
 
 ### Motivation
 
-Armund is driven by the desire to master his craft and secure a stable future. The uncertainties of life in jester work keep him vigilant and adaptable.
+Armund wants a hearth that keeps him through the winter for himself and not for his tales, and he has never stayed anywhere long enough to find one.
 
 ### Strengths
 
-Quick-witted, skilled performer, adept at reading the crowd.
+He is quick-witted, an acrobat and a mimic, and he reads a hall's mood before he opens his mouth.
 
 ## Social
 
@@ -428,7 +428,7 @@ Households and visiting traders feed or pay Armund when his performances please 
 
 ### Enemies
 
-Rival jesters who envy his popularity.
+Rival jesters from the forest villages envy the welcome Falkenstein gives him.
 
 ## Plot Hooks
 

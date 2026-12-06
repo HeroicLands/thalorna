@@ -17,7 +17,10 @@ data:
     luanoa: {rank: 1, office: Voice of the Works}
     tharivaan: {rank: 3}
     kalihara: {rank: 3}
-  socialTies: {being-korevanivaeluk: friend, being-tavaeliththav: acquaintance}
+  socialTies:
+    being-korevanivaeluk: friend
+    being-tavaeliththav: acquaintance
+    being-irivaelluakov: friend
   gender: female
   species: humanflk
   born: "668.200"

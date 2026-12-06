@@ -424,6 +424,7 @@ His garrison is smaller than his road, and the masters of his town know more of 
 
 - [[affiliation-thyrenae|Thirenae]], [[affiliation-theradon|Theradon]], [[affiliation-athenikos|Athenikos]], [[affiliation-kalydria|Kalidria]] and [[affiliation-korinthea|Korinthea]]: the city-states that hold the twelve towns and appoint their wardens.
 - [[being-crvnmstrstprd|Caravan-Master of the Steppe Road]]: the council member who keeps the market and the wells of a caravan town while the warden keeps its gate.
+- [[being-hrsfrhdmndmn|Horse-Fair Headman of Daminea]]: the drovers' headman who sits on the horse-fair council of Daminea while the warden keeps its gate.
 
 ## Plot Hooks
 

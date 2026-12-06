@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ishtalhun]
-  affiliations: {tsumulob: {rank: 3, office: Bearer of the Tables}}
+  affiliations: {tsumulob: {rank: 2, office: Bearer of the Tables}}
   gender: female
   species: humanflk
   born: "686.200"

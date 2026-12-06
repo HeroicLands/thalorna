@@ -39,27 +39,21 @@ data:
         title: Achorya
         description: >-
           Master of a craft-line, who teaches it, vouches for its members and answers to the Sabhra for every taking they perform.
-      - level: 5
-        title: Stovira
-        description: >-
-          An elder seated on the Sabhra, who judges disputes between craft-lines, rules on improper takings and orders restoration.
-      - level: 6
-        title: Shroshtin
-        description: >-
-          The chief of the shrena under one polity's charter—carrying, deliberately, the same title a great banker carries, and holding it for life or until the Sabhra unmakes them.
     offices:
       Shroshtin: >-
-        Chief of the shrena under a single polity's charter, who negotiates its renewal and whose authority stops at that polity's border.
-      Stovira: An elder of the Sabhra, the shrena's court and its only law.
+        Chief of the shrena under a single polity's charter, who negotiates its renewal and whose authority stops at that polity's border. Held by an Achorya.
+      Stovira: >-
+        An elder of the Sabhra, the shrena's court and its only law. Held by an Achorya.
       Nyasapala: >-
-        Keeper of the deposit—treasurer of the shrena's funds and of the surety pool from which underwritten losses are paid.
+        Keeper of the deposit—treasurer of the shrena's funds and of the surety pool from which underwritten losses are paid. Held by an Adanika or an Achorya.
       Arghakara: >-
-        The price-maker, who values everything that comes into shrena hands and whose appraisal settles the shares.
+        The price-maker, who values everything that comes into shrena hands and whose appraisal settles the shares. Held by an Adanika or an Achorya.
       Mudrakara: >-
-        The seal-maker, whose craft-line forges seals, charters and letters of credit, and which is the most closely watched line in the shrena.
-      Margapala: The road-keeper, who licenses takings on a stretch of road and collects the shrena's share.
+        The seal-maker, whose craft-line forges seals, charters and letters of credit, and which is the most closely watched line in the shrena. Held by an Achorya.
+      Margapala: >-
+        The road-keeper, who licenses takings on a stretch of road and collects the shrena's share. Held by an Adanika or an Achorya.
       Dutsa: >-
-        The envoy who carries the shrena's business to courts, to the temples and to the Twilight House.
+        The envoy who carries the shrena's business to courts, to the temples and to the Twilight House. Held by an Adanika or an Achorya.
   seat: null
   range: [vedyarargn]
   population: {actual: null}

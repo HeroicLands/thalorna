@@ -14,7 +14,7 @@ data:
   culture: vedyariclt
   homes: [bharavaban]
   affiliations:
-    bhrvdvbhon: {rank: 7, office: Devapavi}
+    bhrvdvbhon: {rank: 5, office: Devapavi}
     vrnkpnthn: {rank: 3}
     triyangasampradeya: {rank: 3, office: Achorya}
   gender: male

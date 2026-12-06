@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [corvinus]
-  affiliations: {vylrnmltry: {rank: 8}, provinclys: {rank: 4}}
+  affiliations: {vylrnmltry: {rank: 4}, provinclys: {rank: 4}}
   socialTies: {being-brakshrlns: dependent, being-orthemiskorv: rival}
   gender: male
   species: humanflk

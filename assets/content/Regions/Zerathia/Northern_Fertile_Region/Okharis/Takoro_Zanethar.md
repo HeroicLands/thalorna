@@ -12,7 +12,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [zarhanis]
-  affiliations: {okharis: {rank: 5, office: King}, nkaruthar: {office: Keeper of the Three Flames}}
+  affiliations: {okharis: {rank: 5}, nkaruthar: {office: Keeper of the Three Flames}}
   gender: male
   species: humanflk
   born: 679.267

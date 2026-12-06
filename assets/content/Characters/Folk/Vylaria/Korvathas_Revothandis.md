@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [mercavia]
-  affiliations: {provincvld: {rank: 8, office: Therkos}, vylarinmpr: {rank: 6}}
+  affiliations: {provincvld: {rank: 5, office: Therkos}, vylarinmpr: {rank: 6}}
   gender: male
   species: humanflk
   born: "671.032"

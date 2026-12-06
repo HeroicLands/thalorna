@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [bharavaban]
-  affiliations: {bhrvdvbhon: {rank: 6, office: Shetrapalda}, vrnkpnthn: {rank: 1}}
+  affiliations: {bhrvdvbhon: {rank: 5, office: Shetrapalda}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "661.39"

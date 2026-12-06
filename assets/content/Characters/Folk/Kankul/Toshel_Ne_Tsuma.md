@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {ixilanchalix: {rank: 5, office: "Master of Inks"}}
+  affiliations: {ixilanchalix: {rank: 3, office: Master of Inks}}
   gender: male
   species: humanflk
   born: "676.077"

@@ -37,23 +37,20 @@ data:
         description: >-
           Has ridden several seasons with the band and is heard by the Jackal's lieutenants before a riding-party is sent out.
       - level: 5
-        title: Rider-Leader
-        description: >-
-          Leads a riding-party or holds a stage of the Marches Road, answering to a lieutenant.
-      - level: 6
-        title: Lieutenant
-        description: >-
-          One of Argirira's trusted Spadai or exiled women, commanding part of the band in her name for as long as she allows it.
-      - level: 7
         title: The Jackal
         description: >-
           The warlord, whose will is the band's only law; when she falls, the band has nothing to pass on.
     offices:
-      Warlord: Head of the band, holder of its feuds and its contracts, answering to no House and no clan.
-      Lieutenant: Commander of part of the band and of a riding-party in the warlord's name.
-      Rider-Leader: Leader of a riding-party on the open marches or on a stage of the road.
-      Well-Warden: Holder of one of the walled wells of Khuqet-Zalu and of the passage dues charged there.
-      Quartermaster: Keeper of the band's stores and of the division of loot between the Houseless and the hired riders.
+      Warlord: >-
+        Head of the band, holder of its feuds and its contracts, answering to no House and no clan. Held by the Jackal.
+      Lieutenant: >-
+        Commander of part of the band and of a riding-party in the warlord's name. Held by an Old Houseless.
+      Rider-Leader: >-
+        Leader of a riding-party on the open marches or on a stage of the road. Held by a Houseless or an Old Houseless.
+      Well-Warden: >-
+        Holder of one of the walled wells of Khuqet-Zalu and of the passage dues charged there. Held by a Houseless or an Old Houseless.
+      Quartermaster: >-
+        Keeper of the band's stores and of the division of loot between the Houseless and the hired riders. Held by a Houseless or an Old Houseless.
   range: [sthmrchsrgn]
   seat: null
   population: {actual: null}

@@ -15,7 +15,7 @@ data:
   homes: [ishtalhun]
   affiliations:
     courtkeepers: {rank: 4, office: [First Keeper, Keeper of the Court]}
-    tzenultqan: {rank: 6}
+    tzenultqan: {rank: 3, office: Ch'alish}
   gender: male
   species: humanflk
   born: "655.015"

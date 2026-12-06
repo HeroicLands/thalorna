@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [tsamash]
   affiliations:
-    chumishlan: {rank: 4, office: Keeper of the Traveler Rolls}
-    xilanixlan: {rank: 6, office: Keeper of the Traveler Rolls}
+    chumishlan: {office: Keeper of the Traveler Rolls}
+    xilanixlan: {rank: 3, office: [Ch'alish, Keeper of the Traveler Rolls]}
   gender: female
   species: humanflk
   born: "667.123"

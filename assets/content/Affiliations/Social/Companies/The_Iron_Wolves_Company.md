@@ -27,7 +27,8 @@ data:
           Attached to the company for its baggage, its cooking, its animals; not sworn and not shared with.
       - level: 2
         title: Hand
-        description: Taken on for a season or a voyage, paid a wage, and holding no share of the undertaking.
+        description: >-
+          Taken on for a season or a voyage, paid a wage, and holding no share of the undertaking.
       - level: 3
         title: Sworn Member
         description: >-
@@ -36,30 +37,29 @@ data:
         title: Veteran
         description: >-
           Of proven service across several undertakings, drawing a larger share and consulted before the company commits.
-      - level: 5
-        title: Officer
-        description: Holding a charge in the company—its stores, its scouts, its accounts, its discipline.
-      - level: 6
-        title: Lieutenant
-        description: Second in the company, commanding in the captain's absence and detached with a part of it.
-      - level: 7
-        title: Captain
-        description: Commanding the company, holding its articles and negotiating its contracts.
-      - level: 8
-        title: Master of the Company
-        description: >-
-          Where a company outlives its captains: the standing head who holds the name, the charter and the contracts between them.
     offices:
-      Master of the Company: Standing head of a company that outlives its captains, holding the name and the contracts.
-      Captain: Commander of the company, holder of its articles and negotiator of its contracts.
-      Lieutenant: Second in command, holding the company in the captain's absence.
-      Quartermaster: Keeper of the company's stores, its baggage and the division of what it takes.
-      Purser: Keeper of the accounts—wages, shares, debts and the contract's terms.
-      Navigator: Holder of the routes, whether by chart at sea or by memory overland.
-      Bosun: Master of the working of the ship or the ordering of the march.
-      Master-at-Arms: Keeper of the company's discipline and of its weapons.
-      Surgeon: Keeper of the company's wounded, and commonly the only lettered member besides the purser.
-      Standard-Bearer: Carrier of the company's banner, by which it is known and hired.
+      Master of the Company: >-
+        Standing head of a company that outlives its captains, holding the name and the contracts. Held by a Veteran.
+      Captain: >-
+        Commander of the company, holder of its articles and negotiator of its contracts. Held by a Veteran.
+      Lieutenant: >-
+        Second in command, holding the company in the captain's absence. Held by a Veteran.
+      Quartermaster: >-
+        Keeper of the company's stores, its baggage and the division of what it takes. Held by a Sworn Member or a Veteran.
+      Purser: >-
+        Keeper of the accounts—wages, shares, debts and the contract's terms. Held by a Sworn Member or a Veteran.
+      Navigator: >-
+        Holder of the routes, whether by chart at sea or by memory overland. Held by a Sworn Member or a Veteran.
+      Bosun: >-
+        Master of the working of the ship or the ordering of the march. Held by a Sworn Member or a Veteran.
+      Master-at-Arms: >-
+        Keeper of the company's discipline and of its weapons. Held by a Sworn Member or a Veteran.
+      Surgeon: >-
+        Keeper of the company's wounded, and commonly the only lettered member besides the purser. Held by a Sworn Member or a Veteran.
+      Standard-Bearer: >-
+        Carrier of the company's banner, by which it is known and hired. Held by a Sworn Member or a Veteran.
+      "Officer": >-
+        Holding a charge in the company—its stores, its scouts, its accounts, its discipline. Held by a Sworn Member or a Veteran.
   seat: null
   population: {actual: null}
   economy: []

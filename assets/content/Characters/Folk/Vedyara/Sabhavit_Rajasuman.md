@@ -13,7 +13,9 @@ data:
   lore: []
   culture: vedyariclt
   homes: [dirmapur]
-  affiliations: {janpdsvdyr: {rank: 6, office: Circuit-Speaker}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    janpdsvdyr: {rank: 3, office: [Sabhasadaka, Circuit-Speaker]}
+    vrnkpnthn: {rank: 1}
   gender: male
   species: humanflk
   born: "669.133"

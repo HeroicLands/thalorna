@@ -69,6 +69,8 @@
         "lint:earth-names": "node utils/earth-names.mjs",
         "lint:earth-words": "node utils/earth-words.mjs",
         "lint:outline": "node utils/outline-guard.mjs",
+        "lint:glossary-roman": "node utils/glossary-roman.mjs",
+        "lint:glossary-explained": "node utils/glossary-explained.mjs",
         "lint:coverage": "node utils/coverage-guard.mjs",
         "lint:kalihara": "run-p --aggregate-output -c lint:kalihara-names lint:kalihara-mechanism",
         "lint:kalihara-names": "node utils/kalihara-names.mjs",
@@ -92,7 +94,7 @@
     "devDependencies": {
         "@changesets/cli": "^3.0.3",
         "@heroiclands/fonts": "^2.1.1",
-        "@heroiclands/package-build": "^25.13.2",
+        "@heroiclands/package-build": "^25.13.3",
         "countries-list": "^3.4.1",
         "cypress": "^16.2.1",
         "esbuild": "^0.28.2",

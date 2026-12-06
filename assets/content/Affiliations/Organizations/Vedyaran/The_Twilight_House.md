@@ -36,24 +36,27 @@ data:
         title: Elder of the House
         description: >-
           Retired from clients and of the small body that sets the curriculum, the tiers and the terms.
-      - level: 5
-        title: Mistress of the Long Evening
-        description: >-
-          The Sandva-matva: an elder courtesan withdrawn from clients who governs the House, its instruction and everything it sells.
     offices:
-      Mistress of the Long Evening: The Sandva-matva, who governs the House, its curriculum and the sale of what it hears.
+      Mistress of the Long Evening: >-
+        The Sandva-matva, who governs the House, its curriculum and the sale of what it hears. Held by an Elder of the House.
       Elder of the House: >-
-        Retired from clients, setting the curriculum, the intelligence tiers and the terms of sale.
-      Mistress of a Satellite House: Holder of one of the houses in the other major Vedyaran cities.
+        Retired from clients, setting the curriculum, the intelligence tiers and the terms of sale. Held by an Elder of the House.
+      Mistress of a Satellite House: >-
+        Holder of one of the houses in the other major Vedyaran cities. Held by a Senior Companion or an Elder of the House.
       Handler: >-
-        Debriefer of a Companion after each engagement, and the first judge of what a night's talk is worth.
+        Debriefer of a Companion after each engagement, and the first judge of what a night's talk is worth. Held by a Senior Companion or an Elder of the House.
       Mistress of Instruction: >-
-        Keeper of the curriculum—the poetry, the instruments, the reckoning, the reading of a room.
-      Keeper of the Ledger: Custodian of the product and its three tiers, and of who has bought which of them.
+        Keeper of the curriculum—the poetry, the instruments, the reckoning, the reading of a room. Held by an Elder of the House.
+      Keeper of the Ledger: >-
+        Custodian of the product and its three tiers, and of who has bought which of them. Held by an Elder of the House.
       Factor to the Shrena: >-
-        The House's channel to the Adanshreni, through whom recruitment and shared operations pass.
-      Doorkeeper: Warden of the threshold, who knows every client's face and admits no servant behind him.
-      House Physician: Keeper of the Companions' health, and of a great deal that is never written down.
+        The House's channel to the Adanshreni, through whom recruitment and shared operations pass. Held by a Senior Companion or an Elder of the House.
+      Doorkeeper: >-
+        Warden of the threshold, who knows every client's face and admits no servant behind him. Held by an Apprentice or above.
+      House Physician: >-
+        Keeper of the Companions' health, and of a great deal that is never written down. Held by an Apprentice or above.
+      Factor: >-
+        Places the House's knowledge with its buyers in the towns and is paid by commission. Held by a Senior Companion or an Elder of the House.
   seat: sandyagrha
   population: {actual: null}
   economy: []

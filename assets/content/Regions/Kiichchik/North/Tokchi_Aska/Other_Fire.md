@@ -12,6 +12,7 @@ data:
   parents: [poktaskorgn]
   population: {actual: 7000}
   type: town
+  fortification: palisade
   market: regional
   government: tokchiaska
   packFolder: tokchiaska

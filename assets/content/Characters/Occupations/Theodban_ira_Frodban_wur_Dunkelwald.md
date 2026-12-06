@@ -4,7 +4,7 @@ name: {full: Theodbán ira Frodbán wur Dunkelwald}
 type: being
 subType: npc
 description: "A miner of Dunkelwald who works a small vein near the village with kin and hired hands and sells its metal to the village's smiths and traders."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -396,11 +396,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Theodbán ira Frodbán wur Dunkelwald is a 32-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with prominent cheekbones, a high forehead, and a heavy jaw that leads to a broad chin. His wide-set gray eyes sit beneath prominent brows, lending him an open gaze. A straight nose and curved lips complete his features. He has fair skin with a rough complexion. His blonde hair is braided at the temples.
+Theodbán ira Frodbán wur Dunkelwald is a 31-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with prominent cheekbones, a high forehead, and a heavy jaw that leads to a broad chin. His wide-set gray eyes sit beneath prominent brows, lending him an open gaze. A straight nose and curved lips complete his features. He has fair skin with a rough complexion. His blonde hair is braided at the temples.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Theodbán came into the world of the miner through a combination of circumstance and aptitude.
+Theodbán digs at [[place-dunkelwald|Dunkelwald]], a [[lore-varokhiclt|Varokh]] of a free household who followed his father underground at fourteen.
 
 Theodbán has worked in the mines since he was a teenager, following in his father's footsteps. He specializes in extracting precious metals and stones, using his strength and experience to handle the treacherous tunnels. Theodbán is known for his reliability and strong work ethic, often taking on the most challenging tasks. He values camaraderie among his fellow miners and believes in looking out for one another.
 
@@ -408,15 +408,15 @@ Theodbán has worked in the mines since he was a teenager, following in his fath
 
 ### Personality
 
-Can be overly cautious, struggles with technical mining kit.
+He is cautious, and he distrusts any tool he did not learn on.
 
 ### Motivation
 
-Theodbán is driven by the desire to master his craft and secure a stable future. The uncertainties of life in miner work keep him vigilant and adaptable.
+Theodbán wants to bring every digger in his tunnel out again at the end of the day, and he does the hardest work himself to make sure of it.
 
 ### Strengths
 
-Physically strong, experienced in mining techniques, good team player.
+He is very strong, knows the tunnels and works well beside others.
 
 ## Social
 
@@ -430,7 +430,7 @@ Dunkelwald’s smiths and traders buy the usable metal he brings out of the fore
 
 ### Enemies
 
-Few; generally well-respected among peers.
+He has none among the diggers, who trust him.
 
 ## Plot Hooks
 

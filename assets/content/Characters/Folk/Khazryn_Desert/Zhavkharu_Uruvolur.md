@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {rwlstrb: {rank: 4, office: [Elder, Keeper of the Feud]}}
+  affiliations: {rwlstrb: {rank: 4, office: Keeper of the Feud}}
   gender: male
   species: humanflk
   born: "651.092"

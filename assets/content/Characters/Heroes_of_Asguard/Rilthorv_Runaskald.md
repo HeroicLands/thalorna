@@ -393,7 +393,7 @@ Rilthorv's voice carries supernatural resonance when he sings the old sagas, cap
 
 ### Patrons
 
-[The Skalds' Hall of Rilthheim]{.name data-type="affiliation"}—This prestigious gathering of northern bards and loremasters in [[place-rilthheim|Rilthheim]] considers Rilthorv one of their finest, granting him the right to speak with their authority and access their archives of ancient sagas.
+The [[affiliation-skldshllfrlt|Skalds' Hall of Rilthheim]]—In the songs, this prestigious gathering of northern bards and loremasters in [[place-rilthheim|Rilthheim]] counts Rilthorv one of its finest, granting him the right to speak with its authority and to read in its archives of ancient sagas. In the present, the Hall's keeper of the archive is [[being-thrlvyrlngbnch|Thrulvira Longbench]].
 
 [Flurninda Flirnvirsdottir]{.name data-type="being/npc"}—A wealthy merchant's widow who funds Rilthorv's travels in exchange for first hearing of any new sagas he discovers. She harbors a quiet affection for the skald that he pretends not to notice.
 
@@ -404,6 +404,8 @@ Rilthorv's voice carries supernatural resonance when he sings the old sagas, cap
 [The Whispering Court]{.name data-type="affiliation"}—A cabal of sorcerers who believe Rilthorv unknowingly carries fragments of a powerful incantation within the sagas he sings. They seek to capture him and extract the knowledge by force.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, a party that wants something from the Skalds' Hall archive deals with its keeper, [[being-thrlvyrlngbnch|Thrulvira Longbench]].
 
 The Lost Saga
 : Rilthorv has heard rumors of a saga so old it predates the founding of the northern kingdoms. The only surviving copy is said to be hidden in a barrow guarded by a [[lore-haugverdir|hrúmverdir]] king who demands a worthy story in exchange for the text.

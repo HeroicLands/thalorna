@@ -39,22 +39,19 @@ data:
         title: Elder
         description: >-
           Senior of a lineage, whose memory of trails, waters and standing pacts settles what the young dispute.
-      - level: 6
-        title: Chieftain
-        description: >-
-          Head of the tribe by descent and consent together, losing it when either fails.
     offices:
-      Chieftain: Head of the tribe, holding by descent and consent together and losing it when either fails.
-      Elder: Senior of a lineage, whose recollection of custom settles what the young dispute.
+      Chieftain: >-
+        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by an Elder.
       Delegate: >-
-        Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement.
+        Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement. Held by an Elder.
       Master of the Hunt: >-
-        Holder of the tribe's grounds—their game, their seasons and their standing pacts—and the one who apportions a take.
+        Holder of the tribe's grounds—their game, their seasons and their standing pacts—and the one who apportions a take. Held by a Hunter or an Elder.
       Trail-Reader: >-
-        Charged with the reading of sign, and with teaching it; the office the tribe is known for beyond its own country.
+        Charged with the reading of sign, and with teaching it; the office the tribe is known for beyond its own country. Held by a Hunter.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Envoy: Sent to treat with the other tribes and with settled powers, and protected by custom while carrying the word.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Hunter or an Elder.
+      Envoy: >-
+        Sent to treat with the other tribes and with settled powers, and protected by custom while carrying the word. Held by a Hunter or an Elder.
   seat: fenjaravlg
   population: {actual: 250}
   territorial_population: {actual: 250}

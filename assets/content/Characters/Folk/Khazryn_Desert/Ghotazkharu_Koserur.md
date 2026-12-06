@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {ksrrtrb: {rank: 5, office: Dovaq}}
+  affiliations: {ksrrtrb: {rank: 4, office: Dovaq}}
   socialTies:
     being-khilodlunbii: acquaintance
     affiliation-tghsvrnksrr: dependent

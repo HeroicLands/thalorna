@@ -9,7 +9,6 @@ import test from "node:test";
 import { collectContentIndex } from "@heroiclands/package-build/engine/content-index";
 import { entryContext } from "@heroiclands/package-build/engine/foundry-entries";
 import { loadPackConfig } from "@heroiclands/package-build/engine/pack-config";
-import { respellText } from "./aelwythi-respell.mjs";
 import { frontmatterOf, notePath } from "./note-index.mjs";
 
 /** The Aelwythi language note's indexed record, as the content index publishes it. */
@@ -37,39 +36,34 @@ const indexedLanguage = () => {
 const note = indexedLanguage();
 const words = note.data.words;
 const { writing, samples } = note.data;
-// Historical native test phrases receive only the approved closing-y substitutions.
-const guideSpelled = (text) => respellText(text).replace(/([aeo])y(?![aeiou])/g, "$1i");
 const forConcept = (id) => words.filter((word) => [word.concept ?? []].flat().includes(id));
 const forms = (id) => forConcept(id).map(({ form }) => form);
 const hash = (text) => createHash("sha256").update(text).digest("hex");
 
 test("ordinary Aelwythi questions and courtesies state the addressee's number", () => {
     for (const [concept, form] of [
-        ["question-polar", "Knoest dhau him."],
-        ["question-why", "Wherefore weepest dhau."],
-        ["question-how", "How farest dhau."],
-        ["question-how-many", "How meni ben there."],
-        ["question-to-whom", "To whom speakest dhau."],
-        ["question-for-what-purpose", "To what end labourest dhau."],
-        ["question-clarification", "What miinest dhau."],
-        ["expression-please", "I prai dhii"],
-        ["expression-thank-you", "I thank dhii"],
-        ["expression-how-do-you-say", "How seist dhau this in Eilwìthi."],
-        ["expression-what-is-this-called", "What kallest dhau this."],
-        ["expression-excuse-me", "Bi dhai leave"],
+        ["question-polar", "Knoest dhau hìm."],
+        ["question-why", "Hwerfór wiipest dhau."],
+        ["question-how", "Hau ferest dhau."],
+        ["question-how-many", "Hau meni ben dher."],
+        ["question-to-whom", "Tuu huum spiikest dhau."],
+        ["question-for-what-purpose", "Tuu hwòt end léibòrest dhau."],
+        ["question-clarification", "Hwòt miinest dhau."],
+        ["expression-please", "Ai prai dhii"],
+        ["expression-thank-you", "Ai thàngk dhii"],
+        ["expression-how-do-you-say", "Hau seist dhau dhìs ìn Eilwìthi."],
+        ["expression-what-is-this-called", "Hwòt kaalest dhau dhìs."],
+        ["expression-excuse-me", "Bai dhai liiv"],
     ])
-        assert(
-            forms(concept).includes(guideSpelled(form)),
-            `${concept} needs the standard expression ${form}`,
-        );
+        assert(forms(concept).includes(form), `${concept} needs the standard expression ${form}`);
     for (const word of [...forConcept("you-reference"), ...forConcept("your")])
         assert(!/respectful|honorific|with respect/i.test([word.gloss].flat().join(" ")));
     assert(
-        words.some(({ form, gloss }) => form === "ye" && /plural/.test([gloss].flat().join(" "))),
+        words.some(({ form, gloss }) => form === "yii" && /plural/.test([gloss].flat().join(" "))),
     );
     assert(
         words.some(
-            ({ form, gloss }) => form === "naught" && /nothing/.test([gloss].flat().join(" ")),
+            ({ form, gloss }) => form === "naat" && /nothing/.test([gloss].flat().join(" ")),
         ),
     );
 });
@@ -89,19 +83,19 @@ test("declared finite forms support the prescribed present paradigms without mod
             assert(declared.has(form), `${form} needs a declared usable form`);
     }
     for (const form of [
-        "speakest",
-        "speaketh",
-        "speaken",
+        "spiikest",
+        "spiiketh",
+        "spiiken",
         "ben",
-        "haven",
+        "hàven",
         "duuen",
         "goen",
-        "komen",
+        "kòmen",
         "knoen",
         "meist",
     ])
         assert(all.has(form), `${form} is part of the prescribed standard`);
-    for (const form of ["are", "has", "does", "willen", "shallen", "canen", "mayen"])
+    for (const form of ["ar", "hàz", "dòz", "wìlen", "shàlen", "kànen", "meien"])
         assert(!all.has(form), `${form} conflicts with the prescribed present standard`);
 });
 
@@ -117,22 +111,22 @@ test("the illustrative sample words retain their reviewed form", () => {
     const reviewed = [
         [
             true,
-            "Whither goest dhau stranger and what karriest dhau in dhai pàk. The fog lieth heavi on the water and the gate is shut ere dark. Tarri with us this night and we will ask dhii naught more.",
+            "Hwìdhòr goest dhau streinjòr ànd hwòt kà́riest dhau ìn dhai pàk. Dhò fog laieth hevi on dhò waatòr ànd dhò geit ìz shòt er dark. Tàri wìdh òs dhìs nait ànd wii wìl àsk dhii naat mor.",
             "Whither goest thou, stranger, and what carriest thou in thy pack? The fog lieth heavy on the water, and the gate is shut ere dark. Tarry with us this night, and we will ask thee naught more.",
         ],
         [
             true,
-            "A word onse given is a stone leid in the waal. pluk it out and the whole house falleth.",
+            "Ò wùrd wòns gìvòn ìz ò ston leid ìn dhò waal. plòk ìt aut ànd dhò hol haus faaleth.",
             "A word once given is a stone laid in the wall: pluck it out, and the whole house falleth.",
         ],
-        [false, "The wool is shorn the barlei bound", "The wool is shorn, the barley bound,"],
-        [false, "The last of summeres gold is ground", "The last of summer's gold is ground;"],
-        [false, "Fill high the kup and drink it deep", "Fill high the cup, and drink it deep,"],
-        [false, "And name the dead nau fast asleep.", "And name the dead, now fast asleep."],
-        [false, "Go softli dhau that walkest late", "Go softly, thou that walkest late,"],
-        [false, "And leave dhain ofrìng at the gate", "And leave thine offering at the gate;"],
-        [false, "Who wàcheth bi the krossing wide", "Who watcheth by the crossing wide"],
-        [false, "Will let the kùrtyòs pass beside.", "Will let the courteous pass beside."],
+        [false, "Dhò wùl ìz shorn dhò barli baund", "The wool is shorn, the barley bound,"],
+        [false, "Dhò làst òv sò́mòres gold ìz graund", "The last of summer's gold is ground;"],
+        [false, "Fìl hai dhò kòp ànd drìngk ìt diip", "Fill high the cup, and drink it deep,"],
+        [false, "Ànd neim dhò ded nau fàst òslíip.", "And name the dead, now fast asleep."],
+        [false, "Go softli dhau dhàt waakest leit", "Go softly, thou that walkest late,"],
+        [false, "Ànd liiv dhain ofrìng àt dhò geit", "And leave thine offering at the gate;"],
+        [false, "Huu wàcheth bai dhò krosìng waid", "Who watcheth by the crossing wide"],
+        [false, "Wìl let dhò kùrtyòs pàs bìsáid.", "Will let the courteous pass beside."],
     ];
     const actual = samples.prose
         .map((line) => [true, line])
@@ -159,51 +153,47 @@ test("the illustrative sample words retain their reviewed form", () => {
 test("auxiliary, modal and fixed impersonal examples keep their meaning and finite agreement", () => {
     const declared = writing.examples;
     for (const phrase of [
-        "_We haven come_",
-        "_we haven awaited_",
-        "_thei will come_",
-        "_thei mei enter_",
-        "_Come hither_",
-        "_Enter not_",
-        "_we believen not_",
-        "_thei comen not_",
-        "_Haven ye siin him._",
-        "_Methinks we haven tarried too long._",
-        "We haven biin waiting for dhii since morn.",
-        "We ben merchants of the north and haven come hither to sell our wares.",
-        "Ye cannot enter till morn.",
-        "We cannot abide here longer.",
+        "Wii hàven kòm",
+        "wii hàven òweitìd",
+        "dhei wìl kòm",
+        "dhei mei entòr",
+        "Kòm hìdhòr",
+        "Entòr not",
+        "wii bìliiven not",
+        "dhei kòmen not",
+        "Hàven yii siin hìm.",
+        "Mithì́ngks wii hàven tàrid tuu long.",
+        "Wii hàven biin weitìng for dhii sìns morn.",
+        "Wii ben mùrchònts òv dhò north ànd hàven kòm hìdhòr tuu sel aur werz.",
+        "Yii kànot entòr tìl morn.",
+        "Wii kànot òbáid hiir longgòr.",
     ])
-        assert(
-            declared.includes(respellText(phrase.replaceAll("_", ""))),
-            `missing meaningful example: ${phrase}`,
-        );
+        assert(declared.includes(phrase), `missing meaningful example: ${phrase}`);
     const utterances = [
         ...declared,
         ...writing.worked.map(({ text }) => text),
         ...writing.conversation,
     ].join(" ");
-    for (const phrase of [/haven comen/i, /(?:we|ye|they) (?:are|have|do|go|come|know)\b/i])
+    for (const phrase of [/hàven kòmen/i, /(?:wii|yii|dhei) (?:ar|hàv|duu|go|kòm|kno)\b/i])
         assert(!phrase.test(utterances), `a finite-only agreement regression: ${phrase}`);
     const all = new Set(words.flatMap((word) => [word.form, ...(word.variants ?? [])]));
     for (const [headword, singular] of [
-        ["will", "wilt"],
-        ["shall", "shalt"],
-        ["can", "canst"],
+        ["wìl", "wìlt"],
+        ["shàl", "shàlt"],
+        ["kàn", "kànst"],
         ["mei", "meist"],
-        ["might", "mightst"],
-        ["would", "wouldst"],
-        ["should", "shouldst"],
-        ["ought", "oughtest"],
+        ["mait", "maitst"],
+        ["wùd", "wùdst"],
+        ["shùd", "shùdst"],
+        ["aat", "aatest"],
     ]) {
-        const word = words.find(({ form }) => form === guideSpelled(headword));
         assert(
-            word?.variants.includes(guideSpelled(singular)),
+            words.some(({ form, variants }) => form === headword && variants?.includes(singular)),
             `${headword} needs its singular form`,
         );
-        assert(!all.has(guideSpelled(`${headword}en`)), `${headword} cannot take a plural ending`);
+        assert(!all.has(`${headword}en`), `${headword} cannot take a plural ending`);
     }
-    for (const form of ["Methinks", "Meseems", "Mii likes", "Mii lists"])
+    for (const form of ["Mithì́ngks", "Misíimz", "Mii laiks", "Mii lìsts"])
         assert(words.some((word) => word.form === form && /fixed impersonal/.test(word.gloss)));
     assert(forConcept("cannot").every((word) => /unable/.test(word.gloss)));
     assert(forConcept("may-permission").every((word) => /permission/.test(word.gloss)));

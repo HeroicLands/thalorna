@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [nartum]
-  affiliations: {hlykngdmnrtm: {rank: 6, office: King}}
+  affiliations: {hlykngdmnrtm: {rank: 5, office: King}}
   socialTies:
     being-ilvnssrkls: rival
     being-vrthlszrkms: nemesis

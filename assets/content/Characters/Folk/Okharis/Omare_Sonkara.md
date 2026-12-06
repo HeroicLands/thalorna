@@ -15,7 +15,7 @@ data:
   homes: [vuthraka]
   affiliations:
     okharis: {rank: 4, office: High Priest}
-    nkaruthar: {rank: 6, office: Korthari Nkaring}
+    nkaruthar: {rank: 3, office: Korthari Nkaring}
   gender: male
   species: humanflk
   born: "672.200"

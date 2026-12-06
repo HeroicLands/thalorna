@@ -46,34 +46,30 @@ data:
         description: >-
           A noble lord: of a lord-house with its own palace, estates and serfs, schooled in the temples and judged in the noble court, from which the city's judges, stewards and quarter lords come.
       - level: 7
-        title: Kulmah
-        description: >-
-          A subordinate lord: ruler of a subject town, who keeps his seat and his own house for as long as the town's tribute arrives in full.
-      - level: 8
         title: Ts'enmah
         description: >-
           Sun Lord: ruler of a city for life, chosen from its royal line, who bleeds for it at the calendar's turns and leads it in war.
-      - level: 9
-        title: Q'emulmah
-        description: >-
-          Overlord: the Ts'enmah whose city holds the respect of the Ch'alish Tq'an and the great temples, and to whom the other Sun Lords of the plateau send tribute for as long as it holds.
     offices:
       Ts'enmah: >-
-        Sun Lord: chosen by the four P'eshalmah from the brothers, sons and nephews of the last, confirmed by the Presiding Ch'alish Tq'an, and ruler for life. He leads the tribute-armies and the captive-hunts and treats with other cities.
+        Sun Lord: chosen by the four P'eshalmah from the brothers, sons and nephews of the last, confirmed by the Presiding Ch'alish Tq'an, and ruler for life. He leads the tribute-armies and the captive-hunts and treats with other cities. Held by a Ts'enmah.
       Ch'ikalmah: >-
-        Lord Within: the second ruler of the city, a K'anulmah of the royal line, who hears appeals from every court, keeps the granaries and the treasury, holds the city while the Ts'enmah is in the field, and calls the P'eshalmah together when the Ts'enmah dies.
+        Lord Within: the second ruler of the city, a K'anulmah of the royal line, who hears appeals from every court, keeps the granaries and the treasury, holds the city while the Ts'enmah is in the field, and calls the P'eshalmah together when the Ts'enmah dies. Held by a K'anulmah of the royal line.
       P'eshalmah: >-
-        Quarter lord: one of the four lords of the city's quarters, who commands his quarter's levy in war, answers for its wards, and sits with the other three as the council that chooses the Ts'enmah.
+        Quarter lord: one of the four lords of the city's quarters, who commands his quarter's levy in war, answers for its wards, and sits with the other three as the council that chooses the Ts'enmah. Held by a K'anulmah.
       Ts'ulbal: >-
-        Ward head: chosen by a ward's elders from one of its households, who keeps the ward's roll, allots its fields, leads its levy and speaks for it to the quarter lord.
+        Ward head: chosen by a ward's elders from one of its households, who keeps the ward's roll, allots its fields, leads its levy and speaks for it to the quarter lord. Held by a Ts'omalil.
       Ts'omilmah: >-
-        Master of youths: a Ts'omilbal who keeps a ward's house of youths, where its boys sleep from their fifteenth year, work the ward's labor and train for the levy and the captive-hunts.
+        Master of youths: a Ts'omilbal who keeps a ward's house of youths, where its boys sleep from their fifteenth year, work the ward's labor and train for the levy and the captive-hunts. Held by a Ts'omilbal.
       Ch'imelbal: >-
-        Tribute steward: posted by the Ts'enmah to live in a subject town, who keeps the count of what it owes in cloth, maize, cacao and feathers, sends it on at the fixed days, and sends word when it falls short.
+        Tribute steward: posted by the Ts'enmah to live in a subject town, who keeps the count of what it owes in cloth, maize, cacao and feathers, sends it on at the fixed days, and sends word when it falls short. Held by a Ts'omilbal or a K'anulmah.
       Ts'ekulbal: >-
-        Judge: a K'anulmah who sits in the lord's hall from dawn to dusk under the Ch'ikalmah, in the noble court or the commoners' court. A judge who takes a gift from a party is put out of office.
+        Judge: a K'anulmah who sits in the lord's hall from dawn to dusk under the Ch'ikalmah, in the noble court or the commoners' court. A judge who takes a gift from a party is put out of office. Held by a K'anulmah.
       Ch'eshmah: >-
-        Lord of traders: an elder of the merchant guild, who sends its caravans to Shelem and the south, judges its members in the guild's own court, and brings the Ts'enmah what its traders saw abroad.
+        Lord of traders: an elder of the merchant guild, who sends its caravans to Shelem and the south, judges its members in the guild's own court, and brings the Ts'enmah what its traders saw abroad. Held by a P'ik'ulbal.
+      Kulmah: >-
+        A subordinate lord: ruler of a subject town, who keeps his seat and his own house for as long as the town's tribute arrives in full. Held by a K'anulmah.
+      Q'emulmah: >-
+        Overlord: the Ts'enmah whose city holds the respect of the Ch'alish Tq'an and the great temples, and to whom the other Sun Lords of the plateau send tribute for as long as it holds. Held by a Ts'enmah.
   seat: ixilankul2
   population: {actual: null}
   territorial_population: {actual: 380000}
@@ -108,7 +104,7 @@ data:
   economy: []
   lore: [kiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned}
+  relations: {itzanpnthn: aligned, riverhouses: rival}
   packFolder: ixilankul
 sohl: {system: {commonSkills: []}}
 
@@ -136,7 +132,7 @@ Ish'ilankul is also the hub of the [[affiliation-chumishlan|Ch'um Ish'lan]], the
 
 ## Current Situation {#present}
 
-The line between priesthood and crown is the standing quarrel of the plateau. [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]] is Ts'enmah of [[place-kultaqan|Kul'taq'an]], and the Presiding Ch'alish Tq'an must confirm each successor the four P'eshalmah choose, so a Ts'enmah whose tribute falls short or whose captive-hunt fails is exposed. The Ch'alish Tq'an keeps the Speaking Road in its own hands, so every city's news reaches its Ts'enmah through the priests. Each city-state holds the respect of the temples only while it outdoes its neighbors in buildings, astronomy and the scale of its rites, and the rivalry stays inside the form of the captive-hunts. The merchant guild judges its own members, and its eldest elder, [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], holds the office of Ch'eshmah at Tsa'mash with more cacao groves than any other person alive. The plateau's tributaries in [[affiliation-kankul|K'ankul]], [[affiliation-neokbaate|Ne'ok Ba'ate]] and [[affiliation-xelem|Shelem]] send their young nobles to its temples and pay homage, and the plateau counts on the obsidian, cacao and cloth that its caravans carry back.
+The plateau waits for the Living Flame at the winter solstice of 722, when the Presiding Ch'alish Tq'an of every city choose the next Q'emul Tq'an at [[place-kultaqan|Kul'taq'an]]. The plateau's high priests have been chosen at every conclave, and its Sun Lords mean to keep it so; [[affiliation-kankul|K'ankul]], [[affiliation-neokbaate|Ne'ok Ba'ate]] and [[affiliation-xelem|Shelem]] answer with the day-tables, the road south and the feathers that the plateau cannot do without. [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]], Ts'enmah of Kul'taq'an, needs new plumes for his warriors before the round turns, and their price is climbing. At Tsa'mash the merchant guild's Ch'eshmah, [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], who holds more cacao groves than any other person alive, sends the caravans south and brings the Ts'enmah what his traders saw.
 
 ## History {#history}
 
@@ -145,21 +141,22 @@ The hierarchy that gives Ish'ilankul its standing sits at the Sacred Foundation,
 ## See Also {#see-also}
 
 [[affiliation-kankul|K'ankul]]
-: The limestone lowlands to the east, tributary to Ish'ilankul's religious authority
+: the limestone lowlands to the east, tributary to Ish'ilankul's religious authority
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]
-: The isthmus gateway, where highland and coastal trade routes intersect
+: the isthmus gateway, where highland and coastal trade routes intersect
 
 [[affiliation-xelem|Shelem]]
-: The eastern frontier, source of exotic goods and sacred materials
+: the eastern frontier, source of exotic goods and sacred materials
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
-: The divine framework that grants Ish'ilankul its religious authority
+: the divine framework that grants Ish'ilankul its religious authority
 
 [[place-tzomalchalix|Ts'omal Ch'alish]]
-: The Sacred Foundation, holiest pilgrimage site in Kì'ìch'chik
+: the Sacred Foundation, holiest pilgrimage site in Kì'ìch'chik
 
 [[place-ixilankulrgn|Ish'ilankul Region]]
-: The land Ish'ilankul holds
+: the land Ish'ilankul holds
 
 [[affiliation-takingsocs|The Taking Societies]]
+: the warrior societies of Ishtal'hun that keep the law of the captive-hunt

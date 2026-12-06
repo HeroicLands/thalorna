@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [wambuchivlg]
-  affiliations: {wambuchitrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {wambuchitrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: female
   species: humanflk
   born: "678.300"

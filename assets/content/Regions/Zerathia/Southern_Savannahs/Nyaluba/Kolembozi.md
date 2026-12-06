@@ -36,23 +36,15 @@ data:
         title: Reach-Elder
         description: >-
           Senior of the households along one reach of the channels, who settles landings, fish-weirs and crossings.
-      - level: 5
-        title: Senior Spirit-Speaker
-        description: >-
-          Foremost of the zherami nyende, sought across the savannahs for judgment, healing and the negotiation of difficult spirits.
-      - level: 6
-        title: Paramount
-        description: >-
-          Head of the clan, holding by descent and the elders' consent together, who speaks for the Kolembozi at the Great Lubemo.
     offices:
       Paramount of the Kolembozi: >-
-        Heads the clan, speaks for it at the Great Lubemo, and answers for the river's flow and the ferrying of every clan's herds.
+        Heads the clan, speaks for it at the Great Lubemo, and answers for the river's flow and the ferrying of every clan's herds. Held by a Reach-Elder.
       Senior Spirit-Speaker: >-
-        Foremost of the zherami nyende. Judges what the river-spirits have taken or are owed, and is asked before the clan makes war.
+        Foremost of the zherami nyende. Judges what the river-spirits have taken or are owed, and is asked before the clan makes war. Held by a Regiment Member or a Reach-Elder.
       Griot of the Kolembozi: >-
-        Keeps the river-reaches, the crocodile lineages and the settlings made between a family and the crocodile that took its kin.
+        Keeps the river-reaches, the crocodile lineages and the settlings made between a family and the crocodile that took its kin. Held by a Kinsman of the River or above.
       Master of the Canoes: >-
-        Holds the reed-canoes of the clan's landings and says which may carry a herd or a muster.
+        Holds the reed-canoes of the clan's landings and says which may carry a herd or a muster. Held by a Regiment Member or a Reach-Elder.
   seat: nyangulovlg
   population: {actual: 350000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [delmavad]
-  affiliations: {dunhartrbs: {rank: 5, office: Elder}}
+  affiliations: {dunhartrbs: {rank: 5}}
   socialTies: {being-delnshfrdn: nemesis}
   gender: male
   species: humanflk

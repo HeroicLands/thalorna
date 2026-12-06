@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {ixilanchalix: {rank: 5, office: "Warden of the Moon-Houses"}}
+  affiliations: {ixilanchalix: {rank: 3, office: Warden of the Moon-Houses}}
   gender: male
   species: humanflk
   born: "671.310"

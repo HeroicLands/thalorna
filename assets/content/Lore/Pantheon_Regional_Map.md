@@ -111,12 +111,15 @@ The [[affiliation-khelathpnthn|Khelathi Pantheon]] is the ancient faith of the g
 
 ## [[affiliation-itzanpnthn|Itsani]]
 
-The [[affiliation-itzanpnthn|Itsani Pantheon]] is the unified faith of [[place-kiichchik|Kì'ìch'chik Continent]]—a single priesthood serving ten gods, centered on celestial cycles, blood sacrifice, and priestly kings.
+The [[affiliation-itzanpnthn|Itsani Pantheon]] is the one faith of the Kì'ìch'chik city-states of [[place-centralkiichchik|Central Kì'ìch'chik]] and [[place-southkiichchik|Southern Kì'ìch'chik]]; the northern nations of the [[place-kiichchik|Kì'ìch'chik Continent]] keep their own faiths. It is a single priesthood serving ten gods, centered on celestial cycles, blood sacrifice, and priestly kings.
 
-**Primary region:**
+**Primary regions:**
 
-[[place-kiichchik|Kì'ìch'chik Continent]]
-: the unified Kì'ì'chek faith
+[[place-centralkiichchik|Central Kì'ìch'chik]]
+: the heartland, where the priesthood holds its greatest influence
+
+[[place-southkiichchik|Southern Kì'ìch'chik]]
+: the city-states of the upper south
 
 ## [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 

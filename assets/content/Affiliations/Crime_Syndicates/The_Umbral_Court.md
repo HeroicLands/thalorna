@@ -33,32 +33,30 @@ data:
         description: >-
           Presented before the Veiled Crown and holding a place at Court, entitled to speak in its sessions and to be defended by it.
       - level: 4
-        title: Officer of the Household
-        description: >-
-          Holder of one of the great offices—Chamberlain, Revels, Privy Purse, Rolls, Marshal, Hunt, Herald—each with a portfolio and a household of its own.
-      - level: 5
         title: Peer of the Shadow
         description: >-
           Granted a title the Synod does not recognize and the old registers would have, and seated in the council that advises the Crown and would choose the next one.
-      - level: 6
+      - level: 5
         title: The Veiled Crown
         description: >-
           The masked sovereign, addressed only in the third person, whose face perhaps six people have seen and whose claim is the Court's greatest asset and its greatest vulnerability.
     offices:
-      The Veiled Crown: The masked sovereign, in whose name every judgment is rendered.
+      The Veiled Crown: >-
+        The masked sovereign, in whose name every judgment is rendered. Held by the Veiled Crown alone.
       Lord Chamberlain: >-
-        Master of the household and, in practice, the executive of the whole organization—the Crown reigns and the Chamberlain governs.
+        Master of the household and, in practice, the executive of the whole organization—the Crown reigns and the Chamberlain governs. Held by a Courtier or a Peer of the Shadow.
       Master of the Revels: >-
-        Keeper of the gaming houses, the salons and the private tables, which are the Court's purse and its principal method of acquiring people.
+        Keeper of the gaming houses, the salons and the private tables, which are the Court's purse and its principal method of acquiring people. Held by a Courtier or a Peer of the Shadow.
       Keeper of the Privy Purse: >-
-        Treasurer, who moves the Court's money through chartered moneylenders and the paper-script system without any of it appearing to be the Court's.
+        Treasurer, who moves the Court's money through chartered moneylenders and the paper-script system without any of it appearing to be the Court's. Held by a Courtier or a Peer of the Shadow.
       Master of the Rolls: >-
-        Keeper of the debt-book and the register of favors granted and owed. The most feared office, because the rolls are the Court's real power and the Master knows every name in them.
-      Lord Marshal: Enforcement, and the discipline of the Court's own.
+        Keeper of the debt-book and the register of favors granted and owed. The most feared office, because the rolls are the Court's real power and the Master knows every name in them. Held by a Courtier or a Peer of the Shadow.
+      Lord Marshal: >-
+        Enforcement, and the discipline of the Court's own. Held by a Courtier or a Peer of the Shadow.
       Master of the Hunt: >-
-        Counter-surveillance—the office charged with knowing when the Synod is looking, and with seeing that it finds nothing.
+        Counter-surveillance—the office charged with knowing when the Synod is looking, and with seeing that it finds nothing. Held by a Courtier or a Peer of the Shadow.
       Herald: >-
-        Keeper of the old registers and grantor of titles, whose office maintains the genealogies on which the whole claim rests.
+        Keeper of the old registers and grantor of titles, whose office maintains the genealogies on which the whole claim rests. Held by a Courtier or a Peer of the Shadow.
   seat: ravenmoor
   population: {actual: null}
   economy: []

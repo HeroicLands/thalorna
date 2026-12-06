@@ -16,7 +16,7 @@ data:
   affiliations:
     dunavarsynod: {rank: 4, office: Prime Marendos}
     kingdmdnvr: {rank: 5, office: Prime Marendos}
-    ordoarcanis: {rank: 5}
+    ordoarcanis: {rank: 4, office: Holmarendos}
   socialTies:
     being-ithrelildvl: friend
     being-torvinasmvrn: acquaintance

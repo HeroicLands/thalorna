@@ -4,7 +4,7 @@ name: {full: Othwin ira Domhár wur Falkholt}
 type: being
 subType: npc
 description: "A gruff trapper of the marsh behind Falkholt's pines who is sent for when a dangerous predator has to be removed."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -396,11 +396,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Othwin ira Domhár wur Falkholt is a 52-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with sharp cheekbones, a wide forehead, and a strong jaw that leads to a square chin. His almond-shaped hazel eyes sit beneath furrowed brows and give him a measured gaze. He has a broad nose and full lips. He has light skin weathered by the marsh. His gray hair is thick and unkempt. Deep lines mark his weathered brow.
+Othwin ira Domhár wur Falkholt is a 51-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with sharp cheekbones, a wide forehead, and a strong jaw that leads to a square chin. His almond-shaped hazel eyes sit beneath furrowed brows and give him a measured gaze. He has a broad nose and full lips. He has light skin weathered by the marsh. His gray hair is thick and unkempt. Deep lines mark his weathered brow.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Othwin is a trapper.
+Othwin is a trapper of [[place-falkholt|Falkholt]], a [[lore-varokhiclt|Varokh]] of a free household who has worked the woods behind the village since his grandfather taught him the lines.
 
 Othwin has lived in the woods his entire life, learning to trap animals for food and furs from his grandfather. He is a grizzled veteran of the trade, well versed in the habits of forest creatures. His experience lets him find animals that others cannot, and he is often sent for to track dangerous predators. His gruff nature can be intimidating, but he is loyal to those who earn his trust.
 
@@ -412,7 +412,7 @@ He is gruff and unapproachable, and reluctant to trust others.
 
 ### Motivation
 
-Othwin wants to be left to his woods and his traps, and to owe nothing to the officials who would regulate them.
+Othwin wants to be left to his woods and his traps, and to owe nothing to anyone who would tell him when to set them.
 
 ### Strengths
 
@@ -430,7 +430,7 @@ Othwin's patrons are the farmers and woodsmen who need dangerous predators remov
 
 ### Enemies
 
-Local officials disapprove of his disregard for hunting regulations.
+Falkholt's Other Chief, who sets the seasons for the village's trap-lines, and whose seasons Othwin ignores.
 
 ## Plot Hooks
 

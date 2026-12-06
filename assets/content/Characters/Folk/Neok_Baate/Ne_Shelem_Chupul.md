@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [neokbaate2]
-  affiliations: {naliktzuqal: {rank: 5, office: "Master of the Dream-Chambers"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Master of the Dream-Chambers}}
   gender: female
   species: humanflk
   born: "672.320"

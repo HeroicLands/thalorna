@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [kruldheim]
-  affiliations: {}
+  affiliations: {fctrsfkrldhm: {office: Factor}}
   gender: male
   species: humanflk
   packFolder: nordlands

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kuxiixbal2]
-  affiliations: {tzuqilixbal: {rank: 5, office: [Keeper of the Codices, Speaker of the Trials]}}
+  affiliations: {tzuqilixbal: {rank: 3, office: [Keeper of the Codices, Speaker of the Trials]}}
   gender: female
   species: humanflk
   born: "669.145"

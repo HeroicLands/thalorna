@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [magaravlg]
-  affiliations: {magaratrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {magaratrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "685.90"

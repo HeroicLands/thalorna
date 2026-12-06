@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {ixilankul: {rank: 4, office: "Ts'ulbal"}}
+  affiliations: {ixilankul: {rank: 3, office: "Ts'ulbal"}}
   gender: female
   species: humanflk
   born: "676.230"

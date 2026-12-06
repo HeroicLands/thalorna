@@ -13,7 +13,9 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [hringstead]
-  affiliations: {malldbndlg: {rank: 3, office: Council of the Hall}}
+  affiliations:
+    malldbndlg: {rank: 3, office: Council of the Hall}
+    cnclfthhll: {office: Councilor of the Hall}
   gender: female
   species: humanflk
   height: 5' 9"
@@ -36,7 +38,7 @@ Krildselda is a lean, grey-haired woman with tanned, scarred skin and a long bra
 
 # Dossier {#dossier}
 
-Krildselda Hnarvidrok is one of the grákappar of the [[affiliation-malldbndlg|Malalidabandalag]], a retired captain of particular standing who holds one of the three seats the Council of the Hall reserves for the grákappar, at [[place-hringstead|Hringstead]].
+Krildselda Hnarvidrok is one of the grákappar of the [[affiliation-malldbndlg|Malalidabandalag]], a retired captain of particular standing who holds one of the three seats the [[affiliation-cnclfthhll|Council of the Hall]] reserves for the grákappar, at [[place-hringstead|Hringstead]].
 
 ## Background
 

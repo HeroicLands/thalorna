@@ -43,21 +43,21 @@ data:
           Nominal supreme priest of every god, standing above the three ranks of every temple at once, and the foundation of all temple authority. In practice religious authority is delegated entirely, but the theological fiction matters: every Thaz'Lekhau serves at the Gar-Au's pleasure, and a Gar-Au who wished to replace one would have doctrinal justification. Few have tried; fewer have succeeded. The traffic runs the other way at least as often—when a dynasty weakens it is frequently the priesthood that orchestrates the succession, and the Thaz'Lekhau of Uqa'a has deposed or elevated more Gar-Auu than any army.
     offices:
       Gar-Au: >-
-        The throne, holding the nominal high priesthood of every god simultaneously.
+        The throne, holding the nominal high priesthood of every god simultaneously. Held by the Gar-Au.
       Thaz'Lekhau: >-
-        The apex of a single cult; its authority does not extend beyond that cult.
+        The apex of a single cult; its authority does not extend beyond that cult. Held by a Thaz'Lekhau.
       Lem'Nelgir: >-
-        The ordained priest of a temple, and its working administrator.
+        The ordained priest of a temple, and its working administrator. Held by a Lem'Nelgir.
       Wazu: >-
-        An initiate in temple education, not yet ordained.
+        An initiate in temple education, not yet ordained. Held by a Wazu.
       Sedjet Halzi: >-
-        The Council of the High Priests: the Thaz'Lekhau of the eight greatest temples, meeting four times a year in the capital and whenever crisis demands. It is the only standing body in which the high priests of different cults sit together, and it governs the Gar-Hálzi—setting the canonical metal ratios, reaffirming the attestation standards for the weight-pieces that circulate as currency, and ruling on commercial-religious questions.
+        The Council of the High Priests: the Thaz'Lekhau of the eight greatest temples, meeting four times a year in the capital and whenever crisis demands. It is the only standing body in which the high priests of different cults sit together, and it governs the Gar-Hálzi—setting the canonical metal ratios, reaffirming the attestation standards for the weight-pieces that circulate as currency, and ruling on commercial-religious questions. Held by a Thaz'Lekhau.
       Ilmy'Za Halzi: >-
-        "Overseer of the Account"—the Gar-Hálzi's chief officer, appointed by the Council from among the high priests and serving for life or until religious retirement. Represents the temple-treasury network to the Gar-Au's court.
+        "Overseer of the Account"—the Gar-Hálzi's chief officer, appointed by the Council from among the high priests and serving for life or until religious retirement. Represents the temple-treasury network to the Gar-Au's court. Held by a Thaz'Lekhau.
       Temple-Inquisitor: >-
-        Hunts the forbidden cults the temples have outlawed and driven underground, working alongside the Meglai. Most of what they find is harmless desperation.
+        Hunts the forbidden cults the temples have outlawed and driven underground, working alongside the Meglai. Most of what they find is harmless desperation. Held by a Lem'Nelgir.
       Steward of the Temple Estates: >-
-        Runs a temple's landholdings from an estate-town—gathering the grain, beer, livestock and labor of a ring of tenant-villages and rendering them to the temple's granaries and workshops. Multiplied across a selat, this is what makes the great temples economic powers rivaling the Halzi'a.
+        Runs a temple's landholdings from an estate-town—gathering the grain, beer, livestock and labor of a ring of tenant-villages and rendering them to the temple's granaries and workshops. Multiplied across a selat, this is what makes the great temples economic powers rivaling the Halzi'a. Held by a Lem'Nelgir.
   seat: yathtelgu
   population: {actual: null}
   economy: [affiliation-garhalzi]

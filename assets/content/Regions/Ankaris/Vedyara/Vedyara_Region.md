@@ -178,5 +178,8 @@ ORDER BY name.full COLLATE NOCASE
 [[lore-unnumbrdage|The Unnumbered Age]], [[lore-foundingage|the Founding Age]], [[lore-agekingdoms|the Age of Kingdoms]], [[lore-agecopyists|the Age of Copyists]], [[lore-hundredcrwn|the Hundred Crowns]], [[lore-hardgenrtn|the Hard Generation]], [[lore-compactpeace|the Compact Peace]] and [[lore-agepatrons|the Age of Patrons]]
 : the eras of Vedyari history
 
+[[lore-hstryvedyara|The History of Vedyara]]
+: the eight eras told as one history, from the janpoda form to 720
+
 [[lore-bloodfield|Blood-fields]]
 : the _shorukshetras_ of Olurtaran, Gajastal and Lantustal, and what they are

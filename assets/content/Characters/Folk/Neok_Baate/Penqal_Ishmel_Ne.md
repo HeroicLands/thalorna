@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [neokbaate2]
-  affiliations: {naliktzuqal: {rank: 5, office: "Master of Draughts"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Master of Draughts}}
   gender: male
   species: humanflk
   born: "667.288"

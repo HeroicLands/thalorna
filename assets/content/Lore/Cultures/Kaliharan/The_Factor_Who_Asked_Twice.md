@@ -4,7 +4,7 @@ name: {full: The Factor Who Asked Twice}
 type: lore
 subType: literature
 description: "The quay tale Ilovanu tells a newcomer on the first evening, of the factor from Helionis who came to learn where the island's colored stones are dug, asked every Kaliharan on the coast an exact question and got an exact answer, asked one of them twice and had his cargo held, and at last sat down on the quay for a season and watched."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore

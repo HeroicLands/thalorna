@@ -4,7 +4,7 @@ name: {full: Wulfrád ira Hildvith wur Skathburg}
 type: being
 subType: npc
 description: "The sapper who keeps Skathburg's double timber ring in repair and trains the war-band's recruits against Grukar raids."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
@@ -397,11 +397,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Wulfrád ira Hildvith wur Skathburg is a 36-year-old man who stands 6'1" tall and is broad and solidly built. He has a diamond face with prominent cheekbones, a narrow forehead, and a strong jaw that leads to a broad chin. His hooded blue eyes sit beneath furrowed brows, lending him a guarded gaze. A prominent nose and expressive lips complete his features. He has light skin reddened by work in the open air. His white hair is braided at the temples.
+Wulfrád ira Hildvith wur Skathburg is a 35-year-old man who stands 6'1" tall and is broad and solidly built. He has a diamond face with prominent cheekbones, a narrow forehead, and a strong jaw that leads to a broad chin. His hooded blue eyes sit beneath furrowed brows, lending him a guarded gaze. A prominent nose and expressive lips complete his features. He has light skin reddened by work in the open air. His white hair is braided at the temples.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Wulfrád came into the world of the man-at-arms (sapper) through a combination of circumstance and aptitude.
+Wulfrád builds and breaks palisades for the war-band of [[place-skathburg|Skathburg]], a [[lore-varokhiclt|Varokh]] of a free household who learned his trade digging the village's ditches against the Grukar.
 
 Wulfrád has dedicated his life to the art of siege warfare as a sapper. With years of experience, he is skilled in constructing defensive structures and demolishing enemy fortifications. Known for his practical knowledge and leadership, he often trains new recruits in the art of engineering. Wulfrád believes in the importance of teamwork and often emphasizes safety in his training.
 
@@ -409,15 +409,15 @@ Wulfrád has dedicated his life to the art of siege warfare as a sapper. With ye
 
 ### Personality
 
-Can be set in his ways, struggles with adapting to new methods.
+He is set in his ways and slow to trust a method he has not tried himself.
 
 ### Motivation
 
-Wulfrád is driven by the desire to master his craft and secure a stable future. The uncertainties of life in man-at-arms (sapper) work keep him vigilant and adaptable.
+Wulfrád wants Skathburg's ditches and palisade to hold against anything the Grukar bring, and young men trained to keep them after him.
 
 ### Strengths
 
-Highly experienced, strong leadership skills, skilled in engineering.
+He is experienced, leads a work-gang well and knows how earth and timber hold.
 
 ## Social
 
@@ -431,7 +431,7 @@ The War Chief and the households that need a defense repaired call on him and su
 
 ### Enemies
 
-Few; respected in the community.
+He has none in the village, which relies on his walls.
 
 ## Plot Hooks
 

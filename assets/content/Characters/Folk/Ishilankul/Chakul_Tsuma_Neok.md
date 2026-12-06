@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {chumishlan: {rank: 5, office: Master of the Dispatch}, tzenultqan: {rank: 7}}
+  affiliations: {chumishlan: {rank: 2, office: Master of the Dispatch}, tzenultqan: {rank: 4}}
   gender: male
   species: humanflk
   born: "660.012"

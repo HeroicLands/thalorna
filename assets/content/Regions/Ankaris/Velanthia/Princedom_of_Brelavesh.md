@@ -45,6 +45,12 @@ data:
         Hears the disputes of boatmen and merchants by the shared customary law.
       Keeper of the Mint: >-
         Strikes the silver the river trade runs on and answers to the prince for its weight.
+      Clerk of the Mint: >-
+        Stamps the mint's receipts and keeps its seal-press under the Keeper of the Mint. Held by a Boatman or a Burgher.
+      Fur Grader: >-
+        Sets the port's grade on each bale of furs that comes ashore on the quays and signs the tally. Held by a Boatman or a Burgher.
+      Master Mill-Wright: >-
+        Heads the port's mill-wrights, who build the wheels and sluice gates of the prince's mills, and buys the oak for them in the prince's pay. Held by a Burgher.
   seat: brlvsh
   population: {actual: null}
   territorial_population: {actual: 550000}

@@ -12,7 +12,7 @@ data:
   occupation: "High Hand"
   culture: vylarianclt
   homes: [orzara]
-  affiliations: {"imprlscrblgld": {"rank": 5, "office": "High Hand"}, "tevran": {"rank": 4}}
+  affiliations: {"imprlscrblgld": {rank: 4, office: High Hand}, "tevran": {"rank": 4}}
   gender: female
   species: humanflk
   born: "660.114"

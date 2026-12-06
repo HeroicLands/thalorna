@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [neokbaate2]
-  affiliations: {naliktzuqal: {rank: 6, office: "Keeper of the Codex Ts'uqal"}}
+  affiliations: {naliktzuqal: {rank: 3, office: [Ch'alish, Keeper of the Codex Ts'uqal]}}
   gender: male
   species: humanflk
   born: "664.060"

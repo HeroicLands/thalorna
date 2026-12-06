@@ -12,6 +12,7 @@ data:
   parents: [shuqhalaqrgn]
   population: {actual: 1200}
   type: town
+  fortification: palisade
   market: local
   government: shuqash
   packFolder: shuqash

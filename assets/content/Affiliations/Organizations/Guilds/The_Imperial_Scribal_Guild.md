@@ -39,13 +39,9 @@ data:
         title: Guildmaster
         description: >-
           Promoted by senior vote, permitted to seal imperial edicts and to hold positions on the Council of the Guild.
-      - level: 5
-        title: High Hand
-        description: >-
-          Holdekazu—the Guild's chair, one position, held for life or until resignation.
     offices:
       High Hand: >-
-        Chair of the Guild and its Council of Guildmasters, holding the position for life or until resignation.
+        Chair of the Guild and its Council of Guildmasters, holding the position for life or until resignation. Held by a Guildmaster.
   seat: platandstr
   population: {actual: null}
   economy: [affiliation-tevran]
@@ -71,13 +67,14 @@ The Guild's power is structural, not coercive. It raises no troops, hears no cas
 
 Membership is by examination, taken at the end of a seven-year course at one of the Guild's chapterhouses. The course covers classical Vilérian and three modern provincial dialects, formal hand and the imperial cursives, the legal and administrative formulas that make a document valid, the rules of certification and witnessing, the use of seals and counterseals, and the art of copying without error. At the higher levels it adds forgery detection, the restoration of damaged documents and the cryptographic protocols that protect sensitive imperial correspondence. The course is rigorous, and a substantial number of candidates fail it.
 
-A scribe climbs five ranks:
+A scribe climbs four ranks:
 
 - **Probationer** (_thilyunakos_)—a student in training; not authorized to seal independently.
 - **Scribe** (_thilos_)—qualified; permitted to seal routine documents under the supervision of a master.
 - **Master Scribe** (_thilgartos_)—examined; permitted to seal all civilian documents independently and to supervise junior scribes.
 - **Guildmaster**—promoted by senior vote; permitted to seal imperial edicts and to sit on the [Council of Guildmasters]{.name data-type="affiliation/governmental"}.
-- **High Hand** (_holdekazu_)—the Guild's chair; one position, held for life or until resignation.
+
+Above them stands the **High Hand** (_holdekazu_), the Guild's chair: one position, held by a Guildmaster for life or until resignation; one who resigns it remains a Guildmaster.
 
 A scribe whose license is revoked for proven misconduct loses the right to seal, which ends the career.
 

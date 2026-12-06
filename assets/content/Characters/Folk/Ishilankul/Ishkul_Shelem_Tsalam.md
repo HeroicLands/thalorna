@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 6, office: "Master of Initiates"}}
+  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Master of Initiates]}}
   gender: male
   species: humanflk
   born: "663.240"

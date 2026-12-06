@@ -14,8 +14,8 @@ data:
   culture: kiichchikclt
   homes: [kankul2]
   affiliations:
-    ishilanshulum: {rank: 6, office: Keeper of Errors}
-    ixilanchalix: {rank: 6, office: Keeper of the First Codex}
+    ishilanshulum: {rank: 4, office: [Examiner of Predictions, Keeper of Errors]}
+    ixilanchalix: {rank: 3, office: [Ch'alish, Keeper of the First Codex]}
   gender: female
   species: humanflk
   born: "661.030"

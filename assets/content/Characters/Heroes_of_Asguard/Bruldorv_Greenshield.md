@@ -395,7 +395,7 @@ Bruldorv's connection to the earth gives him an intuitive understanding of agric
 
 [The Grove-Keepers of Frodvin]{.name data-type="affiliation"}—A network of priests and druids who tend sacred groves throughout the northern lands. They recognize Bruldorv's special connection to Frodvin and provide him with knowledge, supplies, and ritual support.
 
-**Jarl [[being-hlaskynda|Hlaskinda]] of [[place-hvulgdal|Hvulgdal]]**—A wise ruler who values Bruldorv's counsel on agricultural matters and has given him authority over the management of her lands' harvests.
+**The jarl of [[place-hvulgdal|Hvulgdal]]**—In the songs, a wise ruler who values Bruldorv's counsel on agricultural matters and gives him authority over the management of the dale's harvests.
 
 ### Enemies
 

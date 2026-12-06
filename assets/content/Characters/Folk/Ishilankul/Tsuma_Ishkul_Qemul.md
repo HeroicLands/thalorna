@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {kanixhakan: {rank: 6, office: "Ch'alish Ha'kan"}}
+  affiliations: {kanixhakan: {rank: 3, office: Ch'alish Ha'kan}}
   gender: male
   species: humanflk
   born: "658.101"

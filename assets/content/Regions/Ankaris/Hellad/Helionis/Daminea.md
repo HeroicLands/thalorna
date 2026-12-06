@@ -50,3 +50,6 @@ The steppe clans that come to the fair are the same ones whose raiding bands com
 
 [[being-wllwrdnhntrlnd|Wall-Warden of the Hinterland Towns]]
 : the officer who commands the garrison and keeps the gate
+
+[[being-hrsfrhdmndmn|Horse-Fair Headman of Daminea]]
+: the drovers' headman on the horse-fair council

@@ -13,7 +13,9 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [tzalamne]
-  affiliations: {stormfleet: {rank: 5, office: Captain of the Storm Fleet}, puqilchaqun: {rank: 6}}
+  affiliations:
+    stormfleet: {rank: 3, office: Captain of the Storm Fleet}
+    puqilchaqun: {rank: 3, office: Ch'alish}
   gender: male
   species: humanflk
   born: "670.058"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [olvestria]
-  affiliations: {ordrsldwrd: {rank: 3, office: First Marendos}, ardavon: {rank: 4}}
+  affiliations: {ordrsldwrd: {rank: 3, office: First Marendos}, ardavon: {rank: 3, office: Sentan}}
   gender: male
   species: humanflk
   born: "657.30"

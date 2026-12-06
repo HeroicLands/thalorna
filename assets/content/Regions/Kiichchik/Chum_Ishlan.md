@@ -28,31 +28,19 @@ data:
         title: Ch'umbal
         description: >-
           "Voice Bearer": a runner ordained into the service of Ts'en'ul Tq'an, who runs one stage of the fast net with a cord he cannot read and a spoken message he has learned by heart.
-      - level: 3
-        title: Keeper of the Way-Station
-        description: >-
-          Holds a way-station of the fast net, with at least two runners ready at every hour, and answers for every cord that enters and leaves it.
-      - level: 4
-        title: Reader of the Cords
-        description: >-
-          A priestly scribe of a dispatch hall, who unties the cords of the fast net, reads them, copies them and knots them again for the next stage.
-      - level: 5
-        title: Master of the Dispatch
-        description: >-
-          Holds the central dispatch at Kul'taq'an, decides which cords run first, and answers for the fast net to the Q'emul Tq'an.
     offices:
       Master of the Dispatch: >-
-        Holds the central dispatch at Kul'taq'an and the order of priority on every road, and presents to the Q'emul Tq'an what the cords carry.
+        Holds the central dispatch at Kul'taq'an and the order of priority on every road, and presents to the Q'emul Tq'an what the cords carry. Held by a Ch'umbal.
       Master of Runners: >-
-        A road priest of Shilan Ish'lan who chooses runners at the fairs, trains them and posts them to the way-stations, and holds the schedule by which a cord crosses the continent.
+        A road priest of Shilan Ish'lan who chooses runners at the fairs, trains them and posts them to the way-stations, and holds the schedule by which a cord crosses the continent. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
       Keeper of the Way-Station: >-
-        Holds one way-station of the fast net and its runners, and keeps the tally of cords in and out.
+        Holds one way-station of the fast net and its runners, and keeps the tally of cords in and out. Held by a Ch'umbal.
       Reader of the Cords: >-
-        Reads and recopies the fast net's cords in a dispatch hall, and is the only person on the Road who may untie one.
+        Reads and recopies the fast net's cords in a dispatch hall, and is the only person on the Road who may untie one. Held by a Ch'umbal who has learned to read the cords.
       Road Shrine Keeper: >-
-        The road priest of a single shrine, who takes the slow post from anyone who pays, knots or learns it, and hands it to the next traveler bound for the next shrine.
+        The road priest of a single shrine, who takes the slow post from anyone who pays, knots or learns it, and hands it to the next traveler bound for the next shrine. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
       Keeper of the Traveler Rolls: >-
-        Gathers the shrine registers and what the slow post carries into the road branch's rolls, and sells portions of them.
+        Gathers the shrine registers and what the slow post carries into the road branch's rolls, and sells portions of them. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
   seat: kultaqan
   population: {actual: null}
   economy: []

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: southkiichchikclt
   homes: [tzalamne]
-  affiliations: {stormfleet: {rank: 4, office: Binder of the Coast}}
+  affiliations: {stormfleet: {rank: 3, office: [Captain of the Canoe, Binder of the Coast]}}
   gender: male
   species: humanflk
   born: "658.200"

@@ -45,11 +45,8 @@ data:
       - level: 7
         title: Sovereign
         description: >-
-          The crown of Galvaren, from which every other standing in the kingdom derives.
+          The crown of Galvaren, from which every other standing in the kingdom derives. Rules Galvaren, presides at the Long Table and answers to the High King of Tarvénia for the ban. The crown passes to the late king's eldest son, and failing sons to his eldest daughter.
     offices:
-      King: >-
-        Held by the Sovereign. Rules Galvaren, presides at the Long Table and answers to the High King of Tarvénia for the ban. The crown passes to the late king's eldest son, and failing sons to his eldest daughter.
-      Queen: Held by the Sovereign, when the crown has passed to a daughter.
       Lord of the Table: >-
         Held by a Lord. One of the landed lords seated at the Long Table by right of a valley lordship.
       Master of the Table: >-

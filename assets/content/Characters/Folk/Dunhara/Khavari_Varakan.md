@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [threeseas]
-  affiliations: {dunhartrbs: {rank: 6, office: Chieftain}}
+  affiliations: {dunhartrbs: {rank: 5, office: Chieftain}}
   socialTies: {being-shadznkmrz: nemesis}
   gender: female
   species: humanflk

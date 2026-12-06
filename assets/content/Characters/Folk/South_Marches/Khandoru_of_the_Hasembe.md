@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [hasembecamp]
-  affiliations: {hasembetribe: {rank: 5, office: Headman}}
+  affiliations: {hasembetribe: {rank: 4, office: Headman}}
   gender: male
   species: humanflk
   born: "682.220"

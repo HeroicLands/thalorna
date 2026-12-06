@@ -15,7 +15,7 @@ data:
   governance:
     model: monarchy
     summary: >-
-      Ne'ok Ba'ate is a patchwork of city-states, mountain kingdoms and coastal leagues, each ruled by its own Ts'enmah by descent, with Kulmah over its lesser seats and Ha'nalmah over its towns. Some send regular tribute to Ish'ilankul and the rest keep a looser tie, and every Ts'enmah keeps an envoy at the courts that matter to him. Royal ladies married between the cities bind them, and the cities call on one another for defense without submitting to any one of them. A war-leader is named for each campaign and set aside when it ends.
+      Ne'ok Ba'ate is a patchwork of city-states, mountain kingdoms and coastal leagues. Each city is ruled by its own Ts'enmah by descent, with Kulmah over its lesser seats and Ha'nalmah over its towns, except the Island of Swallows, which an Ish'kanmah rules in her own right because its royal line passes through its daughters. She sends tribute in shell, salt and the services of her canoes to the Ts'enmah of the city of Ne'ok Ba'ate, the seat, and keeps an envoy at his court, but the island's war canoes, the realm's only war fleet, answer to her alone, and the other cities hire them in war. Some cities send regular tribute to Ish'ilankul and the rest keep a looser tie, and every ruler keeps an envoy at the courts that matter to the city. Royal ladies married between the cities bind them, and the cities call on one another for defense without submitting to any one of them. A war-leader is named for each campaign and set aside when it ends.
     ranks:
       - level: 0
         title: Nalshubal
@@ -46,30 +46,26 @@ data:
         description: >-
           A noble lord: head of a lord-house, with land, dependents and a voice at court.
       - level: 7
-        title: Kulmah
-        description: >-
-          A subordinate lord: installed by a Ts'enmah over a lesser seat, in a rite that the Ts'enmah's stones record.
-      - level: 8
         title: Ts'enmah
         description: >-
           Sun Lord: holy king of the city by descent, who bleeds for it at the calendar's turns and embodies it in war.
     offices:
       Ts'enmah: >-
-        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city.
+        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city. Held by a Ts'enmah.
       Ts'enilbal: >-
-        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it.
+        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it. Held by a Ts'omilbal or a K'anulmah of the royal line.
       Ish'kanmah: >-
-        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it.
+        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it. Held by a K'anulmah of the royal line.
       Kulmah: >-
-        Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called.
+        Subordinate lord: holds a lesser seat for the Ts'enmah, or a lesser island for the Ish'kanmah of the Island of Swallows, takes its tribute and sends its warriors when he is called. Held by a K'anulmah.
       Ha'nalmah: >-
-        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes.
+        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes. Held by a K'anulmah.
       Shok'almah: >-
-        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends.
+        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends. Held by a Ts'omilbal or a K'anulmah.
       Kulumbal: >-
-        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count.
+        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count. Held by a P'ilambal.
       Ch'umts'om: >-
-        Envoy: a K'anulmah kept at the court of Ish'ilankul or of a neighboring city, who speaks for his Ts'enmah there and is answered as if he were the Ts'enmah.
+        Envoy: a K'anulmah kept at the court of Ish'ilankul or of a neighboring city, who speaks for the Ts'enmah or Ish'kanmah who sent him and is answered as if he were that ruler. Held by a K'anulmah.
   seat: neokbaate2
   population: {actual: null}
   territorial_population: {actual: 190000}
@@ -128,29 +124,29 @@ This fragmentation is both weakness and strength. Ne'ok Ba'ate cannot field the 
 
 ## Trade
 
-Yet Ne'ok Ba'ate's merchants remain acutely aware of their vulnerability. The great cities of Ish'ilankul have on occasion been tempted to seize control of Ne'ok Ba'ate's trade by military force, and only diplomatic skill and strategic marriage alliances have allowed Ne'ok Ba'ate's Ts'enmah to maintain autonomy. The delicate balance between Ne'ok Ba'ate's useful independence and Ish'ilankul's hegemonic ambitions defines much of the political tension of the region.
+Ne'ok Ba'ate lives on the one road over the volcanic spine. Everything carried overland between the heartland and the south crosses at the seat, where the goods of the north and the south change hands; [[place-tzililnetzik|the Island of Swallows]] carries much of K'ankul's sea trade off the eastern coast; the carvers of [[place-qokulqat|Q'o Kul'qat]] sell the jade out of the mountains behind it; and the highland villages grow cacao. The realm's merchants know what the road is worth to others. The great cities of Ish'ilankul have on occasion been tempted to seize it by force, and only diplomatic skill and marriage alliances have kept the isthmus's rulers their own masters. The balance between the isthmus's useful independence and Ish'ilankul's ambitions is the region's standing tension.
 
 ## Current Situation {#present}
 
-Ne'ok Ba'ate pays its tribute and resents it. [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] is Ts'enmah of the realm, a tall, quick-tempered man with a merchant's head for numbers, and the tribute sent to Ish'ilankul is the figure he resents most. [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] is Ish'kanmah of the Island of Swallows and goes out with its war canoes, and the royal ladies married between the cities are the thread that holds the realm's cities together. The cities that send regular tribute, [[place-netsumul|Ne' Ts'umul]] and [[place-qokulqat|Q'o Kul'qat]] among them, sit beside coastal and highland kingdoms that keep their own bargains with their own gods. Ish'ilankul's cities are tempted to take the isthmus trade by force, and the Ts'enmah answer with envoys, marriages and mutual defense. A messenger network outside the priesthood is an old ambition here, and the Itsani answer each attempt with a reminder of who holds the Speaking Road.
+Each city of the isthmus pays its own tribute and makes its own bargain with the north. [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] is Ts'enmah of the city of [[place-neokbaate2|Ne'ok Ba'ate]], which holds the one road over the volcanic spine; he is a tall, quick-tempered man with a merchant's head for numbers, and the tribute his city sends to Ish'ilankul is the figure he resents most. He speaks for his own city only. [[place-netsumul|Ne' Ts'umul]] and [[place-qokulqat|Q'o Kul'qat]] send regular tribute under their own Sun Lords, and the coastal and highland kingdoms beside them keep looser ties and their own bargains with their own gods. [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] rules the Island of Swallows in her own right as its Ish'kanmah. She sends Ishkul tribute in shell, salt and the services of her canoes, but the war canoes go where she sends them and answer to her alone, so an escort by sea, or a sealed gourd carried on by canoe, is hers to grant. The royal ladies married between the cities are the thread that holds them together: Ishkul's sister is married to the Ts'enmah of Q'o Kul'qat. The round of fifty-two years is near its turning, and each city means to make its own terms count when the high priests choose the next Q'emul Tq'an.
 
 ## History {#history}
 
-The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. The great cities of Ish'ilankul have on occasion been tempted to seize its trade by force, and the merchants of the isthmus have held them off by diplomatic skill and strategic marriage.
+The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. At the Living Flame of 371 BF at Ne' Ts'umul the sun did not come to the mirrors at dawn and the fire took only in the afternoon, and the city's fire temple carries the stair text of that Late Fire ([[lore-lvngflmrnds|The Rounds of the Living Flame]]). The Ts'enmah of the isthmus have now and then tried to raise messenger networks of their own outside the priesthood, and the Itsani have put down every one.
 
 ## See Also {#see-also}
 
 [[affiliation-ixilankul|Ish'ilankul]]
-: The paramount northern realm, toward which Ne'ok Ba'ate maintains ambivalent tributary relations
+: the paramount northern realm, toward which Ne'ok Ba'ate maintains ambivalent tributary relations
 
 [[affiliation-kankul|K'ankul]]
-: The eastern lowlands connected to Ne'ok Ba'ate via both land and maritime routes
+: the eastern lowlands connected to Ne'ok Ba'ate via both land and maritime routes
 
 [[affiliation-xelem|Shelem]]
-: The eastern frontier accessed through Ne'ok Ba'ate's southern routes
+: the eastern frontier accessed through Ne'ok Ba'ate's southern routes
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
-: The religious framework that shapes Ne'ok Ba'ate's identity while remaining a point of local variation
+: the religious framework that shapes Ne'ok Ba'ate's identity while remaining a point of local variation
 
 [[place-neokbaatergn|Ne'ok Ba'ate Region]]
-: The land Ne'ok Ba'ate holds
+: the land Ne'ok Ba'ate holds

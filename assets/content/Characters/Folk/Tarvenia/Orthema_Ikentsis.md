@@ -15,7 +15,7 @@ data:
   homes: [valthari]
   affiliations:
     consejarath: {rank: 2, office: First of the Council}
-    frctyvlthr: {rank: 7, office: First of the Council}
+    frctyvlthr: {rank: 3, office: [Councilor, First of the Council]}
   gender: female
   species: humanflk
   born: "672.80"

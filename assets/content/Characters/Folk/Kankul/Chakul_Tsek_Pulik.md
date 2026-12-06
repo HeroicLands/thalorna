@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ishtalhun]
-  affiliations: {pikultzumaq: {rank: 5, office: Reckoner of Failed Passages}}
+  affiliations: {pikultzumaq: {rank: 4, office: [Owl-Spoken, Reckoner of Failed Passages]}}
   gender: female
   species: humanflk
   born: "667.222"

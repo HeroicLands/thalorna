@@ -12,6 +12,7 @@ data:
   parents: [kahnionrgn]
   population: {actual: 1000}
   type: town
+  fortification: palisade
   market: local
   government: osetakona
   packFolder: osetakona

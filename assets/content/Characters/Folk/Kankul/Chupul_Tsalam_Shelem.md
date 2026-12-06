@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {kayikchalix: {rank: 5, office: "Keeper of the Ash"}}
+  affiliations: {kayikchalix: {rank: 3, office: Keeper of the Ash}}
   gender: female
   species: humanflk
   born: "662.099"

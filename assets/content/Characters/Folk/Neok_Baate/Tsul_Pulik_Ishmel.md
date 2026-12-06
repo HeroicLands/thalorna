@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 5, office: Warden of the Ruins}}
+  affiliations: {piqalkulqat: {rank: 3, office: Warden of the Ruins}}
   gender: male
   species: humanflk
   born: "650.022"

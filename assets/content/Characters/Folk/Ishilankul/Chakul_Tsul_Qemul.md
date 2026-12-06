@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {tzenultqan: {rank: 8, office: "Presiding Ch'alish Tq'an"}}
+  affiliations: {tzenultqan: {rank: 4, office: Presiding Ch'alish Tq'an}}
   gender: male
   species: humanflk
   born: "651.012"

@@ -81,19 +81,6 @@ who **drove [[lore-pelwarmigr|the Pelwar Migration]]**—the great displacement 
 continent and eventually onto [[place-eilwith|Eilwìth]]—and themselves descend from the Pelwar. Both are correct.
 The Varkhad drove out the Pelwar who would not stay, and the Varokh are the children of the Varkhad and the Pelwar who did.
 
-## History {#history}
-
-The Varokh keep no written history, and they count time by winters from the last thing every hearth remembers; [[lore-wintertally|the Tally of Winters]] sets out that count and the seven ages it divides into. The forest's past in brief:
-
-- **[[lore-takingwood|The Taking of the Wood]] (~1250 BF).** The mixed Varkhad–Pelwar host came in from the east and the Pelwar who would not stay were driven west along the bay ([[lore-takingwood|The Taking of the Wood]]).
-- **[The Mound Centuries]{.name data-type="lore/calendar"}.** Twelve centuries of villages, totems and mounds, the custom of splitting at five hundred, and the first meeting with the [[lore-grukarfolk|Grukar]] in the country that has been called Skathwald since.
-- **[[lore-legionsroad|The Legions' Road]] (~120–340 AF).** The Empire cut a road north out of [[place-moktur|Moktur]], bought the War Chiefs nearest it, lost a legion at the [[place-moldunriver|Moldún]] ford in 291 and gave the road up ([[lore-legionsroad|The Legions' Road]], [[lore-skathhrethlss|the Loss of the Legion at Skathhreth]]).
-- **[The Southern Raiding]{.name data-type="lore/calendar"} (~340–660 AF).** [[lore-threewinters|The Three Winters]] sent the war-bands south for grain, one of them carried off a legion's eagle, and in the famine-emptied east the Skathwald villages burned a Grukar nest ([[lore-hungerraids|The Hunger Raids]], [[lore-grimakburning|the Burning at Grimak]], [[lore-princesfort|the Prince's Fort]]).
-- **[[lore-thrallrivers|The Thrall Rivers]] (660–708 AF).** Stormveld's demand for thralls from the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] made the rivers the forest's road to the world and [[place-waldburg|Waldburg]] its market, and the western villages broke a Nordmal company of six hundred ([[lore-thrallrivers|The Thrall Rivers]], [[lore-stormhandfld|the Stormhand's Field]]).
-- **[The Posts at Hrindstead]{.name data-type="lore/calendar"} (708 AF to now).** Nordheim settlers hold an [Eichthúl]{.name data-type="affiliation/lineage"} grove, and [[affiliation-sonsmuspell|the Sons of Eldheim]] burn villages on the western bay ([[lore-nalthmrktkng|The Nalthmark Land-Taking]], [[lore-westernshore|the Sons on the Western Shore]]).
-
-The forest's two [[lore-bloodfield|blood-fields]] are [[place-skathhreth|Skathhreth]] and [[place-grimak|Grimak]].
-
 ## Population
 
 Vristwald holds about **500,000** people, spread thinly across some eighty-five thousand square miles—about
@@ -359,6 +346,19 @@ The Common Council
 
 The forest holds its villages one by one, each under its own three seats, and nothing larger governs them. The fur trade goes down the rivers to Waldburg's market, and the Garskald's elders watch a Vilérian logging camp fell sacred trees along the Moldún while the War Chief of their village cannot afford a confrontation with the Empire. Along the western bay the Sons of Eldheim burn villages, and Nordheim settlers hold a grove at the Posts at Hrindstead. In Skathwald the villages keep watches against small Grukar incursions that come again without a campaign behind them, and on the Velanthian frontier the princes treat the mixed villages as useful auxiliaries and nothing more. When a danger is too great for one village the elders meet in a Common Council, and it ends with their response.
 
+## History {#history}
+
+The Varokh keep no written history, and they count time by winters from the last thing every hearth remembers; [[lore-wintertally|the Tally of Winters]] sets out that count and the seven ages it divides into, and [[lore-hstryvrystwld|The History of Vristwald]] tells the ages as one account. The forest's past in brief:
+
+- **[[lore-takingwood|The Taking of the Wood]] (~1250 BF).** The mixed Varkhad–Pelwar host came in from the east and the Pelwar who would not stay were driven west along the bay ([[lore-takingwood|The Taking of the Wood]]).
+- **[The Mound Centuries]{.name data-type="lore/calendar"}.** Twelve centuries of villages, totems and mounds, the custom of splitting at five hundred, and the first meeting with the [[lore-grukarfolk|Grukar]] in the country that has been called Skathwald since.
+- **[[lore-legionsroad|The Legions' Road]] (~120–340 AF).** The Empire cut a road north out of [[place-moktur|Moktur]], bought the War Chiefs nearest it, lost a legion at the [[place-moldunriver|Moldún]] ford in 291 and gave the road up ([[lore-legionsroad|The Legions' Road]], [[lore-skathhrethlss|the Loss of the Legion at Skathhreth]]).
+- **[The Southern Raiding]{.name data-type="lore/calendar"} (~340–660 AF).** [[lore-threewinters|The Three Winters]] sent the war-bands south for grain, one of them carried off a legion's eagle, and in the famine-emptied east the Skathwald villages burned a Grukar nest ([[lore-hungerraids|The Hunger Raids]], [[lore-grimakburning|the Burning at Grimak]], [[lore-princesfort|the Prince's Fort]]).
+- **[[lore-thrallrivers|The Thrall Rivers]] (660–708 AF).** Stormveld's demand for thralls from the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] made the rivers the forest's road to the world and [[place-waldburg|Waldburg]] its market, and the western villages broke a Nordmal company of six hundred ([[lore-thrallrivers|The Thrall Rivers]], [[lore-stormhandfld|the Stormhand's Field]]).
+- **[The Posts at Hrindstead]{.name data-type="lore/calendar"} (708 AF to now).** Nordheim settlers hold an [Eichthúl]{.name data-type="affiliation/lineage"} grove, and [[affiliation-sonsmuspell|the Sons of Eldheim]] burn villages on the western bay ([[lore-nalthmrktkng|The Nalthmark Land-Taking]], [[lore-westernshore|the Sons on the Western Shore]]).
+
+The forest's two [[lore-bloodfield|blood-fields]] are [[place-skathhreth|Skathhreth]] and [[place-grimak|Grimak]].
+
 ## See Also {#see-also}
 
 [[place-nrdlndsrgn|Nordlands Region]]
@@ -390,6 +390,9 @@ The forest holds its villages one by one, each under its own three seats, and no
 
 [[lore-wintertally|The Tally of Winters]]
 : how the forest counts time, and its ages
+
+[[lore-hstryvrystwld|The History of Vristwald]]
+: the forest's ages told as one account
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [lishepikum]
-  affiliations: {naliktzuqal: {rank: 5, office: "Warden of the Dark Moon"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Warden of the Dark Moon}}
   gender: male
   species: humanflk
   born: "660.125"

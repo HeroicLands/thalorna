@@ -33,16 +33,14 @@ data:
         description: >-
           Holds one to three villages of the domain and owes the Dauzhwo men in war.
       - level: 4
-        title: Heir
-        description: >-
-          The Dauzhwo's named successor, who climbs the mountain for him when he cannot.
-      - level: 5
         title: Dauzhwo
         description: >-
           Holds Wejai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
       Dauzhwo: >-
         Great Lord of Wejai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Zuwu. Held by a Dauzhwo.
+      Heir: >-
+        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
   seat: zuwu
   population: {actual: 38000}
   territorial_population: {actual: 38000}

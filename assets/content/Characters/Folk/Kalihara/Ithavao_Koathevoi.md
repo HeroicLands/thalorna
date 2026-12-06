@@ -16,6 +16,7 @@ data:
   affiliations: {kalihara: {rank: 2, office: Master of the Terraces}}
   socialTies:
     being-avaelithkueth: acquaintance
+    being-koatheikoathe: rival
     being-luoritheiluak: acquaintance
     being-theimanukuom: acquaintance
   gender: male

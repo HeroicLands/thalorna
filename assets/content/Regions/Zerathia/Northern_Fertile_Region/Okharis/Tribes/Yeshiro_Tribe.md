@@ -25,28 +25,27 @@ data:
           Held in service or debt to a household, and answerable through its head rather than in their own name.
       - level: 2
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 3
         title: Householder
         description: >-
           Head of a tent or hall, holding its herds and its people and speaking for them at the moot.
       - level: 4
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 5
-        title: Chieftain
         description: >-
-          Leading a clan or tribe by descent and by consent together, and losing it when either fails.
+          Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Chieftain: Head of the tribe, holding by descent and consent together and losing it when either fails.
-      Elder: Senior of a lineage, whose recollection of custom settles what the young dispute.
+      Chieftain: >-
+        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Householder or an Elder.
       Master of the Pits: >-
-        Keeps the tanning pits, allots the stripping of acacia bark along the forest margin, and settles with the herding tribes what share of their hides comes back to them as leather.
+        Keeps the tanning pits, allots the stripping of acacia bark along the forest margin, and settles with the herding tribes what share of their hides comes back to them as leather. Held by a Householder.
       Delegate: >-
-        The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided.
+        The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided. Held by an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Envoy: Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+      Envoy: >-
+        Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word. Held by a Householder or an Elder.
   seat: yeshirovlg
   population: {actual: 130000}
   territorial_population: {actual: 130000}

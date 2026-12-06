@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]
-  affiliations: {vyalendra2: {rank: 7, office: Speaker of the Loom-Council}, vrnkpnthn: {rank: 1}}
+  affiliations: {vyalendra2: {rank: 6, office: Speaker of the Loom-Council}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "663.228"

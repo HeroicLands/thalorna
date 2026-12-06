@@ -13,7 +13,7 @@ data:
   lore: []
   culture: provenzianclt
   homes: [belsaren]
-  affiliations: {slntlncmpny: {rank: 7, office: Captain}, kngdmprvnz: {rank: 3}}
+  affiliations: {slntlncmpny: {rank: 4, office: Captain}, kngdmprvnz: {rank: 3}}
   socialTies:
     being-elyseskyrn: friend
     being-torniskbry: friend

@@ -14,8 +14,8 @@ data:
   culture: vylarianclt
   homes: [dolvar]
   affiliations:
-    vylrnmltry: {rank: 16}
-    provncmktr: {rank: 6, office: Vandraks}
+    vylrnmltry: {rank: 7, office: Vandraks}
+    provncmktr: {rank: 5, office: Vandraks}
     vylarinmpr: {rank: 6}
   socialTies: {being-thlmrsnlmn: acquaintance, being-knrvsldvrnrk: acquaintance}
   gender: male

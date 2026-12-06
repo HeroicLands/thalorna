@@ -12,6 +12,7 @@ data:
   population: {actual: 15000}
   market: regional
   type: city
+  fortification: palisade
   government: tokchiaska
   packFolder: tokchiaska
   notes: "The Sun Mound, chief town of the One Fire and seat of the Great Sun, on the floodplain of the great river."

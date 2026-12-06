@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nyalubaclt
   homes: [hetolubemo]
-  affiliations: {ngonzi: {rank: 5, office: Guardian of Heto Lubemo}}
+  affiliations: {ngonzi: {rank: 4, office: Guardian of Heto Lubemo}}
   socialTies: {}
   gender: null
   species: humanflk

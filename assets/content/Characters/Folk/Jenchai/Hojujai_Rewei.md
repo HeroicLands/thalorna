@@ -13,7 +13,7 @@ data:
   lore: []
   culture: jenchaiclt
   homes: [yanwu]
-  affiliations: {hojujaidmn: {rank: 5, office: Regent}}
+  affiliations: {hojujaidmn: {rank: 1, office: Regent}}
   gender: female
   species: humanflk
   born: "681.060"

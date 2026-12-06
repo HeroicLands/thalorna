@@ -12,6 +12,7 @@ data:
   parents: [tionhsekargn]
   population: {actual: 600}
   type: village
+  fortification: palisade
   market: local
   government: osetakona
   packFolder: osetakona

@@ -10,6 +10,9 @@ data:
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 500}
+  type: village
+  market: local
+  government: frmrsflrnhm
   packFolder: nordlands
   notes: "A northern realm once beset by a blight no healer could cure, lifted by Rilthorv Runaskald's rune and Odvar's verses."
 ---

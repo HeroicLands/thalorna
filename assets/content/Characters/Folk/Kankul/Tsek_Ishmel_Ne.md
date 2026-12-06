@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {pikob: {rank: 7, office: "Ch'alish Pik'ob"}}
+  affiliations: {pikob: {rank: 3, office: Ch'alish Pik'ob}}
   gender: female
   species: humanflk
   born: "655.200"

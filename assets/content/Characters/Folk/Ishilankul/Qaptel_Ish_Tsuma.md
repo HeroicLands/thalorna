@@ -13,7 +13,8 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {tzenultqan: {rank: 6, office: [Keeper of the Binding, Master of the Channels]}}
+  affiliations:
+    tzenultqan: {rank: 3, office: [Ch'alish, Keeper of the Binding, Master of the Channels]}
   gender: male
   species: humanflk
   born: "662.264"

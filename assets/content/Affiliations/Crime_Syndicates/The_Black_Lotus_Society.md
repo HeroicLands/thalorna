@@ -32,32 +32,21 @@ data:
         title: Cell Member
         description: >-
           Works within a cell around a merchant house and knows only the immediate handler.
-      - level: 4
-        title: Bookkeeper
-        description: >-
-          Keeps a cell's books: which ledgers are in deficit, which ancestors are starved of offerings, which petitions are moving through which office.
-      - level: 5
-        title: Handler
-        description: >-
-          Usually of the Nwitsou, runs a cell and is the only contact its members have.
-      - level: 6
-        title: Coordinator
-        description: >-
-          A bureaucratically placed Zhazho who chose the Society over their own family, linking the cells to the ministries.
-      - level: 7
-        title: Councilor
-        description: >-
-          One of the seven said to sit on the secret council, whose identity no outsider has confirmed.
     offices:
-      Councilor: One of the seven said to govern the Society in secret.
-      Coordinator: A placed Zhazho who links the cells to the ministries and the omen readers.
-      Handler: Runner of a cell and the only face its members know.
-      Bookkeeper: Keeper of a cell's accounts of ledger deficits, petitions and favors owed.
-      Master of Routes: Controller of the smuggling routes outside the formal caravan system.
+      Councilor: >-
+        One of the seven said to govern the Society in secret. Held by a Cell Member.
+      Coordinator: >-
+        A placed Zhazho who links the cells to the ministries and the omen readers. Held by a Cell Member.
+      Handler: >-
+        Runner of a cell and the only face its members know. Held by a Cell Member.
+      Bookkeeper: >-
+        Keeper of a cell's accounts of ledger deficits, petitions and favors owed. Held by a Cell Member.
+      Master of Routes: >-
+        Controller of the smuggling routes outside the formal caravan system. Held by a Cell Member.
       Shopkeeper: >-
-        Keeper of a funeral or offering-goods shop, which is a front and a point of contact with every household that keeps the ancestors.
+        Keeper of a funeral or offering-goods shop, which is a front and a point of contact with every household that keeps the ancestors. Held by a Cell Member.
       Assassin: >-
-        Arranger of deaths that read as the natural consequence of the victim's own disgrace.
+        Arranger of deaths that read as the natural consequence of the victim's own disgrace. Held by a Cell Member.
   range: [tantsouregin]
   seat: null
   population: {actual: null}

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [polthamis]
-  affiliations: {ardavon: {rank: 5}, tmplplthms: {rank: 3, office: Prelate}}
+  affiliations: {ardavon: {rank: 3, office: Volsarnor}, tmplplthms: {rank: 3, office: Prelate}}
   socialTies: {being-frstrndrvs: patron, being-zedimazenoth: friend}
   gender: male
   species: humanflk

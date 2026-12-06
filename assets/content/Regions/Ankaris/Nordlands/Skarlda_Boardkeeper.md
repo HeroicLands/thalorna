@@ -61,7 +61,7 @@ She is bound to her board. A killing in the street outside the Hall's ground is 
 
 ### Patrons
 
-- The Council of the Hall: the nine-seat council of the Compact, which gives her board the Hall's blessing and sends its own captains to drink there.
+- The [[affiliation-cnclfthhll|Council of the Hall]]: the nine-seat council of the Compact, which gives her board the Hall's blessing and sends its own captains to drink there.
 
 ### Enemies
 

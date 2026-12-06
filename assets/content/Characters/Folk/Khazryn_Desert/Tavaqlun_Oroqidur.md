@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {rqdrtrb: {rank: 4, office: [Shaman, Elder]}}
+  affiliations: {rqdrtrb: {rank: 4, office: Shaman}}
   gender: female
   species: humanflk
   born: "643.275"

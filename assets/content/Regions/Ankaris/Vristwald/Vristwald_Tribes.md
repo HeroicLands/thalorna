@@ -69,6 +69,7 @@ data:
   economy: [affiliation-danvar, lore-bartercnmy, lore-kinhalcrdt, lore-vylrncrncy]
   lore: [varokhiclt]
   parents: []
+  range: [vrystwald]
   relations: {asguardian: unaligned, kngdmnrdhm: rival, vylarinmpr: nemesis}
   packFolder: vrystwald
 sohl: {system: {commonSkills: [varokhlng]}}
@@ -78,13 +79,17 @@ sohl: {system: {commonSkills: [varokhlng]}}
 
 The Vristwald Tribes are the [[lore-varokhiclt|Varokh]] clans and villages of the dense forests between the [[lore-nordheimnclt|Nordmen]] kingdoms to the north and the [[affiliation-vylarinmpr|Vilérian Empire]] to the south. They share a language and a fierce commitment to their ancestral forests, but distrust other tribes and fight among themselves. This name gathers a people, not a government over them.
 
-## Government
+## Government {#how-it-is-ruled}
 
 Each village is governed by three co-equal [[lore-frodradrnk|Frodrád]] elders: the **Weskár** (Shaman), the War Chief and the Other Chief. The Weskár keeps the village's one _wesk_, its totem, and handles its rites and spiritual needs. His authority reaches even to banishing a War Chief who acts against the spirits, but whether the other elders and the village accept that judgment is a political question. The War Chief directs the war-band and internal security; his authority ends there. The Other Chief handles trade, custom, debts and the village's dealings with outsiders. Each has one vote, so a decision of the three cannot tie. None is a chieftain over the other two.
 
 The seats pass in different ways. The Shaman trains and designates one apprentice to succeed him. The War Chief's band leaders earn their claim by what they have done, and succession among them is contested. The people acclaim an Other Chief from the [[lore-hrodthulrnk|Hrodthúl]] Respected who have proved themselves in the village's work. These assistants also serve the other two elders, but their standing gives them no seat until they take one of the three offices.
 
 Nothing solidly organized sits above a village. Varokh generally distrust other tribes. Only when danger is imminent and several villages need one another may their elders agree on a joint response, acclaim a common War Chief and call a muster. That command and the council that agreed it end as soon as the response ends. Trade and the market peace at [[place-waldburg|Waldburg]] depend on custom and each party's interest; they grant no tribe authority over another and do not keep a council sitting between dangers.
+
+## The Present {#present}
+
+The villages govern themselves, each by its three elders, and no village answers to another. A joint response happens only when danger presses several villages at once: their elders agree, acclaim a common War Chief and call a muster, and the muster ends with the danger. Between those times the market at [[place-waldburg|Waldburg]] runs on custom and mutual interest, goods move by barter and clan credit, and coin changes hands only in Vilérian money.
 
 ## Character
 
@@ -96,9 +101,16 @@ The [[place-vrystwald|Vristwald]]'s frontier with [[affiliation-provncmktr|Moktu
 
 The Vristwald Tribes use the [[lore-vylrncrncy|Vilérian Currency]] (Solden / Ardin / Bit) as their _de facto_ currency for transactions conducted in money—no native coin exists, and no chapters of [[affiliation-danvar|the Danvar]] operate in Vristwald. The Vilérian script system is **not** honored here: traveler's notes and other paper instruments must be exchanged for physical coin before crossing into the region. Practical commerce above coin-carryable amounts operates through [[lore-bartercnmy|barter]] (furs, sealskins, smoked meat, ale, iron tools) and through [[lore-kinhalcrdt|clan credit]] customs that have no relationship with the Vilérian banking system.
 
-## The Present {#present}
+## History {#history}
 
-The villages govern themselves, each by its three elders, and no village answers to another. A joint response happens only when danger presses several villages at once: their elders agree, acclaim a common War Chief and call a muster, and the muster ends with the danger. Between those times the market at [[place-waldburg|Waldburg]] runs on custom and mutual interest, goods move by barter and clan credit, and coin changes hands only in Vilérian money.
+The tribes keep no written history; their reciters count winters from the last thing every hearth remembers ([[lore-wintertally|The Tally of Winters]]).
+
+- **The Taking of the Wood, about 1250 BF.** The mixed Varkhad–Pelwar host came into the forest from the east, married the Pelwar who stayed and drove the rest west along the bay ([[lore-takingwood|The Taking of the Wood]]).
+- **The Mound Centuries.** Villages, totems and kindred mounds spread through the forest. The elders of [[place-vrystengrund|Vristengrund]] walked out rather than accept a chief over them, and the tellings credit them with the custom of splitting a village at five hundred.
+- **The Legions' Road, about 120–340 AF.** The Empire cut a road north out of [[place-moktur|Moktur]] and bought the War Chiefs nearest it. In 291 the first common muster anyone can name took a legion at the ford of [[place-skathhreth|Skathhreth]], and the next spring the elders broke the talisman of the common command at [[place-waldburg|Waldburg]] so that no War Chief could keep it ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]).
+- **The Southern Raiding, about 340–660 AF.** War-bands went south over the Vandstein passes for grain and cattle ([[lore-hungerraids|The Hunger Raids]]), and the Skathwald villages burned a Grukar nest at [[place-grimak|Grimak]] ([[lore-grimakburning|The Burning at Grimak]]).
+- **The Thrall Rivers, 660–708 AF.** The Nordmen of Stormveld bought captives by the boatload, the rivers became the forest's road to the world, and the western villages broke a Nordmal company of six hundred beyond [[place-falkensten|Falkenstein]] ([[lore-thrallrivers|The Thrall Rivers]], [[lore-stormhandfld|The Stormhand's Field]]).
+- **The Posts at Hrindstead, 708 AF onward.** Nordheim settlers hold a grove in the west, and [[affiliation-sonsmuspell|the Sons of Eldheim]] burn villages on the western bay ([[lore-westernshore|The Sons on the Western Shore]]).
 
 ## See Also {#see-also}
 

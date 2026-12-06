@@ -12,6 +12,7 @@ data:
   parents: [tsitarargn]
   population: {actual: 900}
   type: village
+  fortification: palisade
   market: local
   government: osetakona
   packFolder: osetakona

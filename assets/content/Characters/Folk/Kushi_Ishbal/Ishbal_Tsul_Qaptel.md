@@ -14,7 +14,7 @@ data:
   culture: kiichchikclt
   homes: [qptlulneok]
   affiliations:
-    tsumulob: {rank: 5, office: [Captain of the Southern Garrison, Captain of the Band]}
+    tsumulob: {rank: 2, office: [Captain of the Southern Garrison, Captain of the Band]}
   gender: male
   species: humanflk
   born: "672.200"

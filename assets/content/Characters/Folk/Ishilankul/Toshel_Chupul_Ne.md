@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itsanihierarchy: {rank: 7, office: Keeper of the Conclave}}
+  affiliations: {itsanihierarchy: {rank: 4, office: Keeper of the Conclave}}
   gender: male
   species: humanflk
   born: "662.199"

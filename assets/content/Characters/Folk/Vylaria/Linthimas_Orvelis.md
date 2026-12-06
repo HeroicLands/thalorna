@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [aravantia]
-  affiliations: {provnchyln: {rank: 8, office: Therkos}, vylarinmpr: {rank: 6}}
+  affiliations: {provnchyln: {rank: 5, office: Therkos}, vylarinmpr: {rank: 6}}
   socialTies: {affiliation-ganothandis: acquaintance, being-ylzmsmlvrts: acquaintance}
   gender: male
   species: humanflk

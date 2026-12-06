@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]
-  affiliations: {twilighths: {rank: 3, office: Mistress of Instruction}, vrnkpnthn: {rank: 1}}
+  affiliations: {twilighths: {rank: 4, office: Mistress of Instruction}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "665.192"

@@ -35,16 +35,17 @@ data:
         title: Elder
         description: >-
           Senior of a clan, whose memory of grazing, water and old bargains with the border selatu settles what the young dispute.
-      - level: 5
-        title: Headman
-        description: >-
-          Leading the tribe by descent and by consent together, and losing the place when either fails.
     offices:
-      Headman: Head of the tribe, holding by descent and consent together and losing it when either fails.
-      Elder of the Grazing: Assigner of the forage belts, who says which clan grazes where in each season.
-      Hirer of Riders: Agent who contracts the tribe's young horsemen to caravans and free companies and takes the tribe's share of their pay.
-      Keeper of the Feud: Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned.
-      Envoy to the Selatu: Sent to treat with the Halzi'a of the grazing selatu over strayed herds, shared wells and the dry-season frontier.
+      Headman: >-
+        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Tent-Father or an Elder.
+      Elder of the Grazing: >-
+        Assigner of the forage belts, who says which clan grazes where in each season. Held by an Elder.
+      Hirer of Riders: >-
+        Agent who contracts the tribe's young horsemen to caravans and free companies and takes the tribe's share of their pay. Held by a Tent-Father.
+      Keeper of the Feud: >-
+        Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Tent-Father or an Elder.
+      Envoy to the Selatu: >-
+        Sent to treat with the Halzi'a of the grazing selatu over strayed herds, shared wells and the dry-season frontier. Held by a Tent-Father or an Elder.
   seat: hasembecamp
   settlements:
     - settlement: Tarembe Camp

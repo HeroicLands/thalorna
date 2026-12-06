@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 5, office: Keeper of the Craft Rolls}}
+  affiliations: {piqalkulqat: {rank: 3, office: Keeper of the Craft Rolls}}
   gender: female
   species: humanflk
   born: "676.266"

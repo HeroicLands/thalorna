@@ -13,9 +13,7 @@ data:
   lore: []
   culture: provenzianclt
   homes: [jalnazdal]
-  affiliations:
-    kngdmprvnz: {rank: 8, office: King}
-    hseledravren: {rank: 2, office: Head of House Lédravren}
+  affiliations: {kngdmprvnz: {rank: 8}, hseledravren: {rank: 2, office: Head of House Lédravren}}
   socialTies:
     being-neltavaolnr: friend
     being-itrolaldrvn: rival

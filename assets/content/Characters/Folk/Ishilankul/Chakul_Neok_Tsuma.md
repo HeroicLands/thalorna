@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [ixilankul2]
-  affiliations: {naliktzuqal: {rank: 5, office: "Master of the Word-Offering"}}
+  affiliations: {naliktzuqal: {rank: 3, office: Master of the Word-Offering}}
   gender: female
   species: humanflk
   born: "674.040"

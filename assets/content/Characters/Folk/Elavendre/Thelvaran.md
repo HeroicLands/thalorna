@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [kptfr]
-  affiliations: {vylrnmltry: {rank: 9}}
+  affiliations: {vylrnmltry: {rank: 4, office: Hundar Kerval}}
   socialTies: {being-solkimoslsr: patron}
   gender: male
   species: humanflk

@@ -15,7 +15,7 @@ data:
   homes: [zarhanis]
   affiliations:
     okharis: {rank: 4, office: Oracle}
-    nkaruthar: {rank: 5, office: Ambelari Zheking}
+    nkaruthar: {rank: 3, office: Ambelari Zheking}
   gender: female
   species: humanflk
   born: "668.150"

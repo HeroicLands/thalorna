@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [heightsorz]
-  affiliations: {vylrnmltry: {rank: 16}, vylarinmpr: {rank: 5, office: Vandraks}}
+  affiliations: {vylrnmltry: {rank: 7, office: Vandraks}, vylarinmpr: {rank: 5, office: Vandraks}}
   socialTies:
     being-zrmlshlrkls: patron
     being-amrzvlds: acquaintance

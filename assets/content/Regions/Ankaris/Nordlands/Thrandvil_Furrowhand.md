@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [flurnheim]
-  affiliations: {}
+  affiliations: {frmrsflrnhm: {rank: 1, office: Leader of the Harvest Singing}}
   gender: male
   species: humanflk
   packFolder: nordlands

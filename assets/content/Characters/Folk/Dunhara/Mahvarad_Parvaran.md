@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [parzavad]
-  affiliations: {dunhartrbs: {rank: 6, office: Chieftain}}
+  affiliations: {dunhartrbs: {rank: 5, office: Chieftain}}
   socialTies: {being-shadznkmrz: nemesis}
   gender: male
   species: humanflk

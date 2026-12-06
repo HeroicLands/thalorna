@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tzokilkul]
-  affiliations: {pikultzumaq: {rank: 5, office: Speaker for the Owl}}
+  affiliations: {pikultzumaq: {rank: 4, office: [Owl-Spoken, Speaker for the Owl]}}
   gender: female
   species: humanflk
   born: "671.190"

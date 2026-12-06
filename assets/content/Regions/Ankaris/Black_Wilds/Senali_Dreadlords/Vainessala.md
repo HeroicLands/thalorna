@@ -71,7 +71,7 @@ Vainessala commands a Host, with the captains and the lesser undead beneath it. 
 
 #### The Dreadlord
 
-Taking the fragment from a bracelet ends her command. The white artifact nullifies the black on contact, which destroys the undead.
+Taking the shard from a bracelet ends her command. The white artifact nullifies the black on contact, which destroys the undead.
 
 ## Social
 
@@ -93,4 +93,4 @@ Taking the fragment from a bracelet ends her command. The white artifact nullifi
 
 1. **A meeting in the spirit world.** A living Senalo who transitions into the Spirit World within two or three leagues of [[place-tantsouwall|the Palewall]] may meet Vainessala there. The echo of the Wall keeps the undead Senali local to it.
 2. **What a lost party knew.** A party that fails in the north feeds the Host, and everything its members knew passes up to the Sovereign and from the Sovereign to every undead, Vainessala among them. Any password, cipher or plan the party carried is compromised.
-3. **The fragment.** The fragment set in a bracelet can be taken, and taking it ends Vainessala's command. A living person who keeps a fragment slowly dies in mind and body, and wakes as a sentient undead.
+3. **The shard.** The shard set in a bracelet can be taken, and taking it ends Vainessala's command. A living person who keeps a shard slowly dies in mind and body, and wakes as a sentient undead.

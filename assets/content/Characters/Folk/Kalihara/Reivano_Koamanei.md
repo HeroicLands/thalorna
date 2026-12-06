@@ -21,6 +21,8 @@ data:
     being-thaelaniithr: rival
     being-luoritheiluak: friend
     being-arovaelthein: acquaintance
+    being-luarivaomaeth: acquaintance
+    being-tharivoaithev: dependent
   gender: male
   species: humanflk
   born: "648.212"

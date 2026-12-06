@@ -54,7 +54,7 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Ashkarad** is the craft-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the white peak, [Viluntenhur]{.name data-type="place/feature"}, and of [[place-ashkarad|Ashkarad]], the city the rest of the belt buys its tools, harness and glazed jars from. Before [[lore-turembrkng|The Breaking]] it kept the most cosmopolitan court of the seven. The [Teghumod]{.name data-type="affiliation/polity"}, the merchant tribe of the [[affiliation-tribestrzd|Atarzád]], have held its city since the fifth year of that war, and the house keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]], where it is the richest of the four exile houses.
+The **House of Ashkarad** is the craft-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the white peak, [[place-viluntnhr|Viluntenhur]], and of [[place-ashkarad|Ashkarad]], the city the rest of the belt buys its tools, harness and glazed jars from. Before [[lore-turembrkng|The Breaking]] it kept the most cosmopolitan court of the seven. The [Teghumod]{.name data-type="affiliation/polity"}, the merchant tribe of the [[affiliation-tribestrzd|Atarzád]], have held its city since the fifth year of that war, and the house keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]], where it is the richest of the four exile houses.
 
 ## The Head and the Money
 
@@ -86,3 +86,6 @@ The Teghumod are the obstacle, and they are watching. They have noticed the patt
 
 [[lore-comingdown|The Coming Down]]
 : the roll of the peaks and the first tool
+
+[[place-viluntnhr|Viluntenhur]]
+: the white peak, the house's peak

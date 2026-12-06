@@ -4,7 +4,7 @@ name: {full: The Account of What Was Given}
 type: lore
 subType: literature
 description: "The first account a Kaliharan child hears, recited by every household of the interior at Dry-Turn before the child is given an account of her own: the people the Ithari found, what they gave without a word, the works and the hand laid on them, the night something went through the givers and the morning the island woke to their absence."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore

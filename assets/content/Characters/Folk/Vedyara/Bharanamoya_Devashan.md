@@ -14,8 +14,8 @@ data:
   culture: vedyariclt
   homes: [bharanya]
   affiliations:
-    lwrmhndjnpd: {rank: 7, office: Sabhapavi}
-    janpdsvdyr: {rank: 7, office: The Council of Three}
+    lwrmhndjnpd: {rank: 5, office: Sabhapavi}
+    janpdsvdyr: {rank: 5, office: [Sabhapavi, The Council of Three]}
     vrnkpnthn: {rank: 1}
   gender: male
   species: humanflk

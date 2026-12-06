@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [danurkot]
-  affiliations: {dnrktjnpd: {rank: 7, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
+  affiliations: {dnrktjnpd: {rank: 5, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "657.134"

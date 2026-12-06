@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {jbzrtrb: {rank: 5, office: Dovaq}}
+  affiliations: {jbzrtrb: {rank: 4, office: Dovaq}}
   socialTies:
     being-rznshmrvrn: friend
     being-tijodorquns: friend

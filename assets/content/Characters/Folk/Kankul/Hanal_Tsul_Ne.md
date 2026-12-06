@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {xaqikhanal: {rank: 6, office: ["Ch'alish Ha'nal", Master of the Moon Water]}}
+  affiliations: {xaqikhanal: {rank: 3, office: [Ch'alish Ha'nal, Master of the Moon Water]}}
   gender: female
   species: humanflk
   born: "661.041"

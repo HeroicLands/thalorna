@@ -14,8 +14,8 @@ data:
   culture: nyalubaclt
   homes: [nkabewivlg]
   affiliations:
-    sengala: {rank: 6, office: Paramount of the Sengala}
-    nylbtrblntn: {rank: 7}
+    sengala: {rank: 4, office: Paramount of the Sengala}
+    nylbtrblntn: {rank: 5, office: Paramount}
     greatlubemo: {rank: 3}
   gender: female
   species: humanflk

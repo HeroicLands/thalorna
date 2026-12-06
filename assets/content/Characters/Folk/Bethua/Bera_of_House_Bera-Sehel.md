@@ -16,7 +16,7 @@ data:
   affiliations:
     bthntrdhss: {rank: 3}
     councilmatriarchs: {rank: 1}
-    mtrrchybth: {rank: 6, office: Matriarch}
+    mtrrchybth: {rank: 3, office: Matriarch}
   socialTies: {}
   gender: female
   species: humanflk

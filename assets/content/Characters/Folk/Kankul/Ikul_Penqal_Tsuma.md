@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [tzokilkul]
-  affiliations: {pikultzumaq: {rank: 5, office: Namer of the Lost}}
+  affiliations: {pikultzumaq: {rank: 4, office: [Owl-Spoken, Namer of the Lost]}}
   gender: male
   species: humanflk
   born: "658.077"

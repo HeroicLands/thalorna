@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [ghavulavad]
-  affiliations: {dunhartrbs: {rank: 8, office: Speaker of the Council}}
+  affiliations: {dunhartrbs: {rank: 5, office: Speaker of the Council}}
   socialTies: {being-shadznkmrz: acquaintance}
   gender: female
   species: humanflk

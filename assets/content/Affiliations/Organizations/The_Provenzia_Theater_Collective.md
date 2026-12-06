@@ -20,31 +20,35 @@ data:
     ranks:
       - level: 0
         title: Expelled
-        description: Put out by vote of the members, with the fellowship's hospitality and its company closed.
+        description: >-
+          Put out by vote of the members, with the fellowship's hospitality and its company closed.
       - level: 1
         title: Guest
-        description: Present by a member's invitation, welcome for the evening and party to nothing.
+        description: >-
+          Present by a member's invitation, welcome for the evening and party to nothing.
       - level: 2
         title: Member
-        description: Admitted by acclamation, entitled to speak at the fellowship's gatherings and to its company.
+        description: >-
+          Admitted by acclamation, entitled to speak at the fellowship's gatherings and to its company.
       - level: 3
         title: Full Member
-        description: Of standing enough to propose, to vote and to be voted for.
+        description: >-
+          Of standing enough to propose, to vote and to be voted for.
       - level: 4
         title: Elder Member
-        description: Long enough of the fellowship that its customs are remembered through them.
-      - level: 5
-        title: Officer
-        description: Elected for the year to a standing office of the Convocation of Companies—the stage, the patrons or the repertoire.
-      - level: 6
-        title: First Speaker
-        description: Presiding over the Convocation of Companies for the year and speaking for the fellowship to its patrons and its enemies.
+        description: >-
+          Long enough of the fellowship that its customs are remembered through them.
     offices:
       First Speaker: >-
-        Elected by the companies each year. Presides over the Convocation of Companies, puts a play to it for endorsement and speaks for the fellowship when a production it has endorsed is attacked.
-      Master of the Stage: Elected each year. Settles which company mounts which play in which season, so that endorsed work is not staged against itself.
-      Mistress of the Patrons: Elected each year. Admits patrons on a member's sponsorship and keeps the fellowship's dealings with them.
-      Keeper of the Repertoire: Elected each year. Records the Convocation's deliberations and keeps the list of endorsed plays.
+        Elected by the companies each year. Presides over the Convocation of Companies, puts a play to it for endorsement and speaks for the fellowship when a production it has endorsed is attacked. Held by a Full Member or an Elder Member.
+      Master of the Stage: >-
+        Elected each year. Settles which company mounts which play in which season, so that endorsed work is not staged against itself. Held by a Full Member or an Elder Member.
+      Mistress of the Patrons: >-
+        Elected each year. Admits patrons on a member's sponsorship and keeps the fellowship's dealings with them. Held by a Full Member or an Elder Member.
+      Keeper of the Repertoire: >-
+        Elected each year. Records the Convocation's deliberations and keeps the list of endorsed plays. Held by a Full Member or an Elder Member.
+      "Officer": >-
+        Elected for the year to a standing office of the Convocation of Companies—the stage, the patrons or the repertoire. Held by a Full Member or an Elder Member.
   seat: jalnazdal
   population: {actual: null}
   economy: [affiliation-tevran]

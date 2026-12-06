@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kankul2]
-  affiliations: {ishilanshulum: {rank: 6, office: Examiner of Predictions}}
+  affiliations: {ishilanshulum: {rank: 4, office: Examiner of Predictions}}
   gender: female
   species: humanflk
   born: "670.250"

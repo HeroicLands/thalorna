@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [shebarakhend]
-  affiliations: {kngdmmrdd: {rank: 8, office: Shebarader}, ahurdaen: {rank: 1}}
+  affiliations: {kngdmmrdd: {rank: 5, office: Shebarader}, ahurdaen: {rank: 1}}
   gender: male
   species: humanflk
   born: "661.150"

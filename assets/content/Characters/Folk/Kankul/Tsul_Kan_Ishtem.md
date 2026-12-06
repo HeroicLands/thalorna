@@ -13,7 +13,8 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [nechakalkul]
-  affiliations: {pikob: {rank: 4, office: Warden of the Abandoned Temple}}
+  affiliations:
+    pikob: {rank: 3, office: [Keeper of the Sacred Groves, Warden of the Abandoned Temple]}
   gender: male
   species: humanflk
   born: "668.040"

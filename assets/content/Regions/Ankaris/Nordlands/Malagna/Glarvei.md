@@ -10,6 +10,8 @@ data:
   lore: []
   parents: [malagna]
   population: {actual: 300}
+  type: village
+  market: local
   government: kingdomlgn
   packFolder: malagna
   notes: "An island holding of Malagna, seat of the Hersvald of Glarvei, whose halls are thatched by a Hvalgvík thatcher."

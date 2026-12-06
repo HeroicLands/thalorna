@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [durvolka]
-  affiliations: {kngdmglvrn: {rank: 7, office: King}, kingdmtrvn: {rank: 5, office: Elector}}
+  affiliations: {kngdmglvrn: {rank: 7}, kingdmtrvn: {rank: 5, office: Elector}}
   socialTies: {being-korvaththal: acquaintance}
   gender: male
   species: humanflk

@@ -13,7 +13,7 @@ data:
   lore: [zhazho]
   culture: tantsouclt
   homes: [doulwen]
-  affiliations: {doulwenprv: {rank: 5, office: Prince}, tantsouempr: {rank: 7}}
+  affiliations: {doulwenprv: {rank: 2, office: Prince}, tantsouempr: {rank: 7}}
   socialTies:
     being-tengrauemp: patron
     being-rinzhowngsn: rival

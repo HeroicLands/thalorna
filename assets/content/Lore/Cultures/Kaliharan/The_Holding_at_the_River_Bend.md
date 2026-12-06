@@ -4,7 +4,7 @@ name: {full: The Holding at the River Bend}
 type: lore
 subType: literature
 description: "An agreement between the Elder of a terrace lineage, whom nothing answers, and the bondservant the lineage's stone answers, as the holder of record recites it: what he says when he is sent for, what she owes him for saying it, the bank given to his daughter, and the dispute forty years on, after the stone has gone white, over the one word the Elder chose."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore

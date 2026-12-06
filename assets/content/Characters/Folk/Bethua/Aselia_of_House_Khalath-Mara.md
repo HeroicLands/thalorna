@@ -14,7 +14,7 @@ data:
   culture: bethuanclt
   homes: [ashira]
   affiliations:
-    mtrrchybth: {rank: 6, office: Matriarch}
+    mtrrchybth: {rank: 3, office: Matriarch}
     councilmatriarchs: {rank: 1}
     councilhouses: {rank: 1}
   gender: female

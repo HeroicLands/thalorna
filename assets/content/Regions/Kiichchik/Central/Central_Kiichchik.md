@@ -20,7 +20,7 @@ Central Kì'ìch'chik is the heartland of Kì'ìch'chik civilization, home to so
 
 ## Character
 
-No one sovereign rules the four. Each is a group of competing city-states under its own Ts'enmah, the Sun Lord, and the priesthood binds them together: one hierarchy, one calendar, one relay of runners, the [[affiliation-chumishlan|Ch'um Ish'lan]], that carries messages along the _ish'lan ch'upul_ (white roads) and across the whole region in days. Ish'ilankul sits at the center of that network, and a message from its dispatch reaches K'ankul in two days, Ne'ok Ba'ate in two to three, and Shelem in three to four.
+No one sovereign rules the four. Each is a group of competing city-states. In Ish'ilankul and K'ankul every city has its own Ts'enmah, the Sun Lord. In Ne'ok Ba'ate every city does but one: the Island of Swallows is ruled in her own right by an Ish'kanmah, a royal lady whose line passes through its daughters, and its war canoes, the realm's only war fleet, answer to her alone. In Shelem only a few river cities have a Sun Lord, and most of its river towns are governed by councils of merchant families and priests that choose a speaker each year. The priesthood binds all four realms together: one hierarchy, one calendar, one relay of runners, the [[affiliation-chumishlan|Ch'um Ish'lan]], that carries messages along the _ish'lan ch'upul_ (white roads) and across the whole region in days. Ish'ilankul sits at the center of that network, and a message from its dispatch reaches K'ankul in two days, Ne'ok Ba'ate in two to three, and Shelem in three to four.
 
 The land changes with the realm. Ish'ilankul is volcanic highland with terraced valleys; K'ankul is limestone lowland of sacred pools, jungle and coral coast; Ne'ok Ba'ate is a narrow volcanic isthmus with two very different coasts; Shelem is river-bound jungle, cloud forest and flat-topped mountains that rise above the canopy. What moves between them is trade: cacao, jade, cotton, tropical hardwoods and exotic feathers, obsidian for the temples' blades and mirrors, and iron and steel from the southern forges, carried on the white roads and by coastal canoe.
 
@@ -57,6 +57,9 @@ The heartland has one religion and one priesthood. The [[affiliation-itzanpnthn|
 - **The coal on the road.** The Presiding Ch'alish Tq'an of [[place-nechakalkul|Ne' Ch'akalkul]] will carry his city's coal up the white road to the conclave in a covered jar, and the cities that would rather he arrived late know which road he takes. He hires a party to walk beside his litter from the lowlands to the plateau.
 
 ## See Also {#see-also}
+
+[[lore-hstrykiich|The History of Kì'ìch'chik]]
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
 
 [[place-kiichchik|Kì'ìch'chik Continent]]
 : the continent

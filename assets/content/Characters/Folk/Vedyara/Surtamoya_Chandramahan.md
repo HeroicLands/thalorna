@@ -13,7 +13,9 @@ data:
   lore: []
   culture: vedyariclt
   homes: [surtatempl]
-  affiliations: {janpdsvdyr: {rank: 7, office: The Council of Three}, vrnkpnthn: {rank: 1}}
+  affiliations:
+    janpdsvdyr: {rank: 5, office: [Sabhapavi, The Council of Three]}
+    vrnkpnthn: {rank: 1}
   gender: female
   species: humanflk
   born: "657.124"

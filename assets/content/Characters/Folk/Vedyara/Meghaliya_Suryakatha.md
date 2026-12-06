@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [suryagarha]
-  affiliations: {shikhalaya: {rank: 6, office: Rojni}, vrnkpnthn: {rank: 1}}
+  affiliations: {shikhalaya: {rank: 4, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "671.259"

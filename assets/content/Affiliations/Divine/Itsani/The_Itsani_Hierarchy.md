@@ -25,54 +25,38 @@ data:
         title: Water-Marked
         lore: childfaithrnk
         description: >-
-          Consecrated at birth with water on the lips and counted among the faithful, but not yet of an age to give blood or keep the fasts.
+          Consecrated at birth with water on the lips and counted among the faithful. From the age the calendar sets, pierces tongue or earlobe on the days it appoints and keeps its prohibitions without holding office in the temple, and may bind himself beyond what it requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
       - level: 2
-        title: Blood-Giver
-        description: >-
-          The lay faithful, who pierce tongue or earlobe on the days the calendar appoints and keep its prohibitions without holding office in the temple.
-      - level: 3
-        title: Debt-Bearer
-        description: >-
-          Bound by a debt pledged beyond what the calendar requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
-      - level: 4
         title: Tq'an'ik
         description: >-
           "Edge-Walker"—an initiate serving in the temples while learning the calendar, the sacred texts and the autosacrificial disciplines the priesthood demands of every member.
-      - level: 5
+      - level: 3
         title: Ch'alishbal
         description: >-
           "Sacred Servant"—an ordained priest, trained from childhood in mathematics, astronomy, writing and the reading of celestial signs, who keeps the daily rites and the codices.
-      - level: 6
-        title: Ch'alish
-        description: >-
-          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor.
-      - level: 7
+      - level: 4
         title: Ch'alish Tq'an
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
-      - level: 8
-        title: Presiding Ch'alish Tq'an
-        description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession.
-      - level: 9
-        title: Q'emul Tq'an
-        description: >-
-          "Supreme Boundary"—the Presiding Ch'alish Tq'an chosen by all the others after each Living Flame to stand above them for the fifty-two years of the round, seated at Ts'omal Ch'alish in Kul'taq'an.
     offices:
       Q'emul Tq'an: >-
-        Supreme Boundary: consecrates every Presiding Ch'alish Tq'an and the head of each body of the hierarchy, rules on every dispute between one city's priesthood and another's, and names the First Severer.
+        Supreme Boundary: consecrates every Presiding Ch'alish Tq'an and the head of each body of the hierarchy, rules on every dispute between one city's priesthood and another's, and names the First Severer. Held by a Ch'alish Tq'an.
       Keeper of the Conclave: >-
-        Summons the Presiding Ch'alish Tq'an of every city to Kul'taq'an for the Living Flame, and keeps the order in which they speak and choose.
+        Summons the Presiding Ch'alish Tq'an of every city to Kul'taq'an for the Living Flame, and keeps the order in which they speak and choose. Held by a Ch'alish Tq'an.
       Steward of the Sacred Foundation: >-
-        Administers the estates of Ts'omal Ch'alish, on which the Q'emul Tq'an's household and the pilgrims' hostels subsist.
+        Administers the estates of Ts'omal Ch'alish, on which the Q'emul Tq'an's household and the pilgrims' hostels subsist. Held by a Ch'alishbal.
       First of the Star House: >-
-        Signs the day-tables computed at K'ankul for every city the cords reach, and answers for them to the Q'emul Tq'an.
+        Signs the day-tables computed at K'ankul for every city the cords reach, and answers for them to the Q'emul Tq'an. Held by a Ch'alishbal or a Ch'alish Tq'an.
       First of the Blood-Workers: >-
-        Commands the warrior-priests who carry the workings into the field, and presents their ledger at each solstice.
+        Commands the warrior-priests who carry the workings into the field, and presents their ledger at each solstice. Held by a Ch'alishbal or a Ch'alish Tq'an.
       First Severer: >-
-        Holds the law of the closed day, and brings to the Q'emul Tq'an every case that touches more than one city.
+        Holds the law of the closed day, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Ch'alishbal or a Ch'alish Tq'an.
       Warden of the Sealed Chambers: >-
-        Keeps, in each city's binding temples, the serpent-skin calculation of the age's ending and the account of the south written beside it.
+        Keeps, in each city's binding temples, the serpent-skin calculation of the age's ending and the account of the south written beside it. Held by a Ch'alishbal.
+      Ch'alish: >-
+        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an: >-
+        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
   seat: tzomalchalix
   population: {actual: null}
   economy: []
@@ -97,9 +81,9 @@ The [[affiliation-itzanpnthn|Itsani Pantheon]] has one priesthood, and the **Its
 
 ## The One Ladder
 
-A priest's rank is the same in every city. A Ch'alishbal of [[affiliation-kankul|K'ankul]] is a Ch'alishbal in [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]], and the stair he climbed is the same stair: **Tq'an'ik**, the initiate; **Ch'alishbal**, the ordained priest; **Ch'alish**, head of a branch within a temple complex; **Ch'alish Tq'an**, high priest of a temple complex; and **Presiding Ch'alish Tq'an**, the high priest of a city's solar pyramid, who fixes that city's calendar. Beneath the priests stand the faithful, from the Water-Marked child to the Debt-Bearer, and beneath them the **Blood-Denied**, whom the Severers have cut away.
+A priest's rank is the same in every city. A Ch'alishbal of [[affiliation-kankul|K'ankul]] is a Ch'alishbal in [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]], and the stair he climbed is the same stair: **Tq'an'ik**, the initiate; **Ch'alishbal**, the ordained priest; and **Ch'alish Tq'an**, high priest of a temple complex. Two posts stand beside the stair without being steps on it: a Ch'alishbal may serve as **Ch'alish**, head of a branch within a temple complex, and a Ch'alish Tq'an as **Presiding Ch'alish Tq'an**, the high priest of a city's solar pyramid, who fixes that city's calendar. Neither loses his rank when the post passes to another. Beneath the priests stand the faithful, the Water-Marked, from the consecrated child to the adult bound by a vow of blood, and beneath them the **Blood-Denied**, whom the Severers have cut away.
 
-At the top stands one more rung. The **Q'emul Tq'an**, the Supreme Boundary, is chosen from among the Presiding Ch'alish Tq'an by all of them together. His title joins _q'emul_, supreme, with _tq'an_, the edge and boundary that every priestly title is built on. Outside the priesthood he is usually called simply the Ch'alish Tq'an, the supreme high priest, and the cities name him so.
+At the top stands one more post. The **Q'emul Tq'an**, the Supreme Boundary, is chosen from among the Presiding Ch'alish Tq'an by all of them together. His title joins _q'emul_, supreme, with _tq'an_, the edge and boundary that every priestly title is built on. Outside the priesthood he is usually called simply the Ch'alish Tq'an, the supreme high priest, and the cities name him so.
 
 ## The Q'emul Tq'an
 

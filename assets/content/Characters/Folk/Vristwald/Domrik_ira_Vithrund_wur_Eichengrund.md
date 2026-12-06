@@ -4,7 +4,7 @@ name: {full: Domrik ira Vithrúnd wur Eichengrund}
 type: being
 subType: npc
 description: The older brother of Athalwa ira Vithrúnd wur Eichengrund, who showed early aptitude for a War Chief's role and died while hunting at thirty-eight.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -38,8 +38,29 @@ data:
 
 # Appearance {#appearance}
 
-Domrik ira Vithrúnd wur Eichengrund was a 38-year-old man who stood 6'3" tall with a medium build. He had fair skin, weathered complexion, dark brown hair, and gray eyes.
+Domrik was a man of 6'3" and 187 pounds, of medium build, with weathered fair skin and short straight dark brown hair. Gray eyes sat under heavy brows in a broad face with a crooked nose, broken in his first season with the war-band, and a full mouth. He was 38 when he died.
 
 # Dossier {#dossier}
 
-Domrik ira Vithrúnd wur Eichengrund was the older brother of [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]]. He showed early aptitude for a War Chief's role and died mysteriously while hunting at the age of thirty-eight, which left the succession to leadership complicated.
+**Died 708, aged 38. Elder son of the War Chief of [[place-eichengrnd|Eichengrund]], and the man the village expected to follow his father.**
+
+Domrik was the elder son of [Vorthgar ira Vithrúnd]{.name data-type="being/npc"}, War Chief of Eichengrund, and the older brother of [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]]. He showed an early aptitude for the War Chief's seat: the war-band followed him before he had a band of his own, and the elders spoke of him as his father's successor long before the seat fell empty.
+
+He died while hunting in 708, and the village has never agreed how. With him gone, the elders suggested a cousin for the seat and Athalwa took it by the war-band's acclamation, and the quarrel over her seat began with his death.
+
+## Social
+
+### Kin
+
+- [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]], his younger sister, who holds the War Chief's seat.
+- [Vorthgar ira Vithrúnd]{.name data-type="being/npc"}, his father, War Chief of Eichengrund before him.
+
+## Plot Hooks
+
+1. **The last hunt.** A man who rode on the hunt where Domrik died lies dying of a fever and asks to speak to Athalwa alone.
+
+:::secret {title="Further hooks"}
+
+- **The brother's spear.** Domrik's own boar-spear hangs in the War Chief's hall, and a visitor who knows spears notices that it was never blooded on the day he died.
+
+:::
