@@ -11339,7 +11339,7 @@ A guild is _tevran_, a body chartered for one craft, and the guilds of a city to
 
 ### Coin, trade and the counting-table
 
-The empire's money has three names, each a step down. The gold coin is _Solden_, hallowed like a god and struck only at the capital with the sovereign's face on it; the silver coin, _ankra_, is the coin of account in which prices are reckoned; and the _kezilon_, the wedge, is one eighth of a silver coin, cut from it with a chisel when change is wanted. A gold coin's hallowed ending is the reason an ordinary Vilérian who handles one says its name with a little ceremony.
+The empire's money has three names, each a step down. The gold coin is Solden, hallowed like a god and struck only at the capital with the sovereign's face on it; the silver coin, _ankra_, is the coin of account in which prices are reckoned; and the _kezilon_, the wedge, is one eighth of a silver coin, cut from it with a chisel when change is wanted. A gold coin's hallowed ending is the reason an ordinary Vilérian who handles one says its name with a little ceremony.
 
 The moneylender, _fezumos_, lends at interest, _fezumalon_, and issues paper notes against the treasury's reserves. The merchant, _delamos_, is respectable and rich and is never quite a gentleman, since a man of standing lives from land.
 
