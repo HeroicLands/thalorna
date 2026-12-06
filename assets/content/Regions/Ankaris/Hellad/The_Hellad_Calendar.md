@@ -90,8 +90,8 @@ So 1 [Lizelandi]{.name data-type="lore/calendar"} 571 in the Vilérian Calendar 
 | The Daughter-Cities          | HD      | about 800 BF to about 400 BF  | the cities send colonists over the sea and up onto the eastern plateau                       |
 | The Federation and the Fire  | HF      | about 400 BF to 312 BF        | the Epistémion federates the schools, and the Republic's war breaks them                     |
 | The Province and the Compact | HP      | 312 BF to about 209 AF        | Helionis keeps its councils under the Republic, and the five eastern cities bind themselves  |
-| The Imperial Peace           | HI      | 209 to 512                    | Bizaria annexed, the Celestial Road at its busiest, and Helionis the empire's cultural heart |
-| The Drift                    | HR      | 512 to 620                    | the legions leave, the cities defend themselves, and the Compact is sworn again              |
+| The Imperial Peace           | HI      | 209 to 511                    | Bizaria annexed, the Celestial Road at its busiest, and Helionis the empire's cultural heart |
+| The Drift                    | HR      | 512 to 619                    | the legions leave, the cities defend themselves, and the Compact is sworn again              |
 | The Free Cities              | HC      | 620 to the present, 720       | a province on paper, a neutral League, and forts the empire no longer pays                   |
 
 ### The Landings, about 1300 BF to about 800 BF
@@ -104,7 +104,7 @@ Cities short of land send out colonists: [[affiliation-pelagora|Pelagora]] plant
 
 ### The Federation and the Fire, about 400 BF to 312 BF
 
-A century of the Epistémion (the Academy of Knowledge) is followed by the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war on [[place-helionis|Helionis]] ([[lore-helionscnq|The Conquest of Helionis]]). A Korinthean mage-warlord's working turns on his own levy ([[lore-heladturnedwrk|The Turned Working]]), Pelagora makes a separate peace ([[lore-heladpelagtrty|The Pelagoran Treaty]]), and Thirenae falls ([[lore-heladthyrsiege|The Siege of Thirenae]]). It ends when the commissioners of [[affiliation-seldan|Seldan]], the Senate, walk into the colleges.
+Some sixty-five years of the Epistémion (the Academy of Knowledge) are followed by the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war on [[place-helionis|Helionis]] ([[lore-helionscnq|The Conquest of Helionis]]). A Korinthean mage-warlord's working turns on his own levy ([[lore-heladturnedwrk|The Turned Working]]), Pelagora makes a separate peace ([[lore-heladpelagtrty|The Pelagoran Treaty]]), and Thirenae falls ([[lore-heladthyrsiege|The Siege of Thirenae]]). It ends when the commissioners of [[affiliation-seldan|Seldan]], the Senate, walk into the colleges.
 
 ### The Province and the Compact, 312 BF to about 209 AF
 
