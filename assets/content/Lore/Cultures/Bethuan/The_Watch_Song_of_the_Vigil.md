@@ -17,6 +17,7 @@ data:
     - affiliation-pelagora
     - affiliation-vylarinmpr
     - lore-bethuanclt
+    - lore-thunderheadvigil
   lang: beth
 
 # terran_analog: "Mediterranean sailors' vigils and the night watches of a ship at anchor; Greek and Phoenician storm and sea hymns; the call-and-answer of oar-chants and the watch-calls of a galley; the story of a storm that wrecked an invading fleet on a lee shore, as the Persian fleet off Artemision and Cape Sepias, told by the side it saved."
@@ -683,6 +684,9 @@ Lithorin er naukir aneth‼
 :::
 
 ## See Also
+
+[[lore-thunderheadvigil|The Thunderhead Vigil]]
+: the night the song keeps
 
 [[lore-brazemasdty|Brazemas]]
 : the Thunderer, the sailor's god

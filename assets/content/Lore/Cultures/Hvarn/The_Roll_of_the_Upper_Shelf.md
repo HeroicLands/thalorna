@@ -883,6 +883,9 @@ zvazd hourd brouzd‼
 [[lore-droveralone|The Drover Who Went Over Alone]]
 : the Drover who walked the whole shelf alone, by the roll
 
+[[lore-tworoofs|The Telling of the Two Roofs]]
+: the Butter Stone, where one storm caught two fires
+
 [[place-pssshrines|The Pass-Shrines]]
 : the summit wall at the end of the Long Lip, and the ushtakas' own count
 

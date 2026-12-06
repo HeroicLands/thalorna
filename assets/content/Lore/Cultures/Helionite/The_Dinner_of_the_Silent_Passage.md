@@ -236,7 +236,7 @@ We talked until the lamp was out again, about other things, and then about this 
 : the city of Thálimos, the ship-master
 
 [[lore-heladsilverveil|The Founding of the Silver Veil]]
-: the academy whose companion Sfradia is
+: how Kalidria came to found the academy whose companion Sfradia is
 
 [[lore-helioniteclt|Helionite]]
 : the dead who belong to their city
