@@ -27,7 +27,7 @@ The land is "the Great Land," an ancient royal selat and the old burial-ground o
 
 ## Economy
 
-Grain goes to the granaries, labor to the canals and a share of everything to the temples and the crown, as in every Khelathi selat. What the selat adds is its age and its dead: the old burial-ground of the first dynasties lies in its desert edge, and its patron is [[lore-hezmuiridty|Hezmu'iri]], the Keeper of Transitions.
+Grain goes to the granaries, labor to the canals and a share of everything to the temples and the crown, as in every Khelathi selat. Beyond that, the selat has its age and its dead: the old burial-ground of the first dynasties lies in its desert edge, and its patron is [[lore-hezmuiridty|Hezmu'iri]], the Keeper of Transitions.
 
 ## Notable Features
 
@@ -54,7 +54,7 @@ Chegu (~7,600)
 : a river-landing town of Zu-Ger Selat where the barges of the burial-ground unload stone and timber
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the villages that keep the tombs and carry the throne's offerings to them, and the estate-towns that farm what the flood leaves, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

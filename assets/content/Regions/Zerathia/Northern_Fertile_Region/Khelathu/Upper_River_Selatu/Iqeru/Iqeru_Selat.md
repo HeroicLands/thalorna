@@ -23,7 +23,7 @@ Iqeru Selat is the land of [[affiliation-selatiqeru|the Selat of Iqeru]], one of
 
 ## Character
 
-Canals carry the river's water out across the wheat, and the temples of the solar god stand among the fields. [[lore-uqaadty|Uqa'a]] is held to be the sun and more than the sun, the principle of illumination that makes truth visible and drives back chaos, and his priesthood is among the most powerful in the empire. The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country: villages and estate-towns of a few hundred to a few thousand people on the cultivable ground and the temple estates. The grain goes to the granaries, the temples and the crown take their portion of everything, and the scribes among the farmers are the one reliable ladder out of the fields. Beyond the canals lies high desert and chaparral.
+Canals carry the river's water out across the wheat, and the temples of the solar god stand among the fields. [[lore-uqaadty|Uqa'a]] is held to be the sun and more than the sun, the principle of illumination that makes truth visible and drives back chaos, and his priesthood is among the most powerful in the empire. The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country: the grain goes to the granaries, and the temples and the crown take their portion of everything. Beyond the canals lies high desert and chaparral.
 
 The wheatland holds a battlefield. In 1531 ST (580 BF) the war between the thrones of [[place-lenennezut|Lenen-Nezut]] and [[place-galezkara|Galezkara]] ended in these fields, and farmers still turn up bronze in them ([[lore-twothrones|the War of the Two Thrones]]).
 
@@ -43,7 +43,7 @@ The wheatland of Iqeru is wide and irrigated, and the villages and estate-towns 
 : a canal-head town in Iqeru Selat where the main irrigation canal leaves the river
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the wheat villages along the canals and the estate-towns of the sun-temples, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

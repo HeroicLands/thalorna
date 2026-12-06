@@ -23,7 +23,7 @@ Lut-Chelsur Selat is the land of [[affiliation-selatltchlsr|the Selat of Lut-Che
 
 ## Character
 
-The selat is marsh, and the hunters are its particular trade. On the firmer ground the villages and temple estates grow grain on the usual terms, with a share of the harvest owed to the granaries and labor owed to the canals, and the scribes are the one reliable ladder out of the fields. The chief temple of [[affiliation-chelsur|Chelsur]] and its estates hold the marsh's richest ground.
+The selat is marsh, and the hunters are its particular trade. On the firmer ground the villages and temple estates grow grain and owe the granaries their share and the canals their labor. The chief temple of [[affiliation-chelsur|Chelsur]] and its estates hold the marsh's richest ground.
 
 ## Current Situation {#present}
 
@@ -41,7 +41,7 @@ The marsh villages of Lut-Chelsur live beside the animals of their god, and a lo
 : a mound-town of the crocodile-keepers in Lut-Chelsur Selat, a half-day from Lut-Chelsur
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the estate-towns near the seat and the outer marsh villages on the firmer ground, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

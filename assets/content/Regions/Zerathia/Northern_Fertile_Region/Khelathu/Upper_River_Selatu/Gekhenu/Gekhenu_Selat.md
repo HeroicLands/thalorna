@@ -25,7 +25,7 @@ Gekhenu Selat is the land of [[affiliation-selatgekhenu|the Selat of Gekhenu]], 
 
 The calendar of the valley is built on the river's three seasons, and in [[place-gekhenu|Gekhenu]] the people who keep the count are priests of [[lore-rethsaardty|Reth'Sa'ar]], the scribe of the gods, whose domain includes the moon's cycles and the reckoning of time. Their library-temples hold the records, and their astronomers watch the sky from the roofs. The farmers below plant and render by the count the astronomers keep.
 
-The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country: villages and estate-towns of a few hundred to a few thousand people, clustered on the cultivable ground and the temple estates. The farmers owe a share of the harvest and labor on the canals, and the scribes among them are the one reliable ladder out of the fields. Past the water the land is high desert and chaparral.
+The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country. The farmers owe a share of the harvest and labor on the canals, and the scribes among them are the one reliable ladder out of the fields. Past the water the land is high desert and chaparral.
 
 ## Current Situation {#present}
 
@@ -43,7 +43,7 @@ Gekhenu (~6,500)
 : an estate-town of the library-temples in Gekhenu Selat, two days from Gekhenu
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the farming villages that plant by the temple's count and the estate-towns of the library-temples, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 
