@@ -21,4 +21,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-A Beaver Vest, made from dense beaver fur, offers exceptional warmth and a touch of luxury. Ideal for cold climates, it combines function and status, providing both comfort and elegance.
+The Beaver Vest is a sleeveless vest of dense beaver fur that covers only the chest and the belly. It keeps the body's core warm in cold climates while leaving the shoulders and arms free, and because beaver fur is costly, it is worn for show as much as for warmth.

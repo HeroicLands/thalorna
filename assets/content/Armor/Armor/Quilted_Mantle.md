@@ -21,4 +21,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-Featuring layers of fabric sewn together, the Quilted Mantle offers exceptional insulation and comfort. It's suitable for colder weather, providing both warmth and a bit of extra protection.
+The Quilted Mantle is made of layers of fabric sewn together and covers the shoulders, the upper arms and the chest. It keeps the wearer warm in colder weather without restricting movement, and its padding gives some protection against blows.
