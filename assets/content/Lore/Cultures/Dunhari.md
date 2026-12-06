@@ -122,7 +122,7 @@ Two bodies stand beside the council and answer to no sheikh. The Circle gathers 
 
 ## The Poets
 
-The poets who carry Dunhari oral tradition are the keepers of law and identity across [[place-worldthlrn|Thalorna]]'s open desert, holding genealogies, histories, legal precedent, and the terms of treaties with other tribes and with distant empires, all preserved in verse and transmitted across generations.
+The poets who carry Dunhari oral tradition are the keepers of law and identity in the open desert, holding genealogies, histories, legal precedent, and the terms of treaties with other tribes and with distant empires, all preserved in verse and transmitted across generations.
 
 A poet recites for days without repetition. The ability to compose and recite is a mark of nobility, and a sheikh who cannot do it adequately is at a permanent disadvantage against one who can. Written records exist here and there and are afterthoughts—a tribe's real archive walks, breathes, and can be asked questions.
 

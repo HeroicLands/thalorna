@@ -46,7 +46,7 @@ The Khazari recognize Lubát and ask little of the god. The Deep Folk share even
 
 ## The Old Compact
 
-Before the sundering of the [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]], both elder races worshipped this deity together—or at least in parallel, under the terms of the Old Compact. Whatever shattered the Compact shattered this shared worship as well. Outside Tantsou and the one joint kingdom on Eilwìth, the Senali and the Khazari have not spoken to each other in thousands of years, and their traditions have diverged completely. Whether Aulveira and Lubát would even recognize each other's rites is an open question—one that neither race has any interest in answering.
+Before the sundering of the [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]], both elder races worshipped this deity together—or at least in parallel, under the terms of the Old Compact. [[lore-fallkhazturn|The Fall of Khazartúrn]] in 2427 BF shattered the Compact, and this shared worship with it. On [[place-eilwith|Eilwìth]] a sub-group of each race later joined in a single kingdom, which ended when its Senali king was killed at [[place-threesisters|the Three Sisters]]. In [[affiliation-tantsouempr|Tantsou]] the Senali and the Khazari still live as close neighbors. Elsewhere the two races have not spoken to each other in thousands of years, and their traditions have diverged completely. For the worshippers of each, whether Aulveira and Lubát would even recognize each other's rites is an open question, and one that neither race has any interest in answering.
 
 ## Human Adoption
 

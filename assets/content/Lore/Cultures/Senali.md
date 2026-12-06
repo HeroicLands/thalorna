@@ -66,7 +66,7 @@ The Senali keep their songs in mouths, and the few that have reached human hands
 - [[lore-gatheringend|The Gathering on the End]] is the account of the open convocation called in the Age of Stars on how the world ends, which has never agreed and so has never closed, and it is sung whole only when someone rises to add a speech to it.
 - [[lore-theasking|The Asking]] is the Senali lay of the herdsman Dhargan, who sat four days at the wood's edge and asked, and of how his people came to keep the wood and to set the watch the Wardens walk.
 - [[lore-onewhostays|The Praise of the One Who Stays]] is the praise-song of the king who held the one crown of Eilwìth, one deed to a stanza and the king never named, and it shows how the Senali raise a lord: for things done, by every voice.
-- [[lore-seventowers|The Seven Towers]] is the elegy for the city of light cut into a cliff, which the bards read without the Senali's word on it.
+- [[lore-seventowers|The Seven Towers]] is the elegy for the city of light cut into a cliff, and it breaks off at the word that would name the renegade's people.
 - [[lore-longroad|The Long Road]] is the funny story the Senali who hold office in Tantsou tell the newest of them on the evening she is first entered on an imperial roll.
 
 ## Where They Live
