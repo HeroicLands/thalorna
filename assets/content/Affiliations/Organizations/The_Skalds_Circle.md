@@ -78,14 +78,14 @@ The Circle is a fellowship, not a guild in the southern sense. It sets no prices
 
 A skald is made by a skald. A sitting master picks out a candidate, typically in late childhood, and the apprenticeship runs ten to fifteen years of memorizing, composing and presenting. The master teaches verse, kennings, genealogy, the laws of his kingdom, the histories of all the great houses and the protocols of hall-craft, and the apprentice's life is the master's life until the master judges him fit to compose a first saga.
 
-That first saga is the _geldra_, a long formal poem delivered before the assembled skalds at the Circle's yearly gathering, the [[lore-skaldating|Skaldating]]. If the assembly accepts it, the master swears the apprentice into the Circle and he is a skald in his own right. If it is rejected, he may try again the following year, and twice more after that. After three rejections the apprenticeship ends without recrimination and without rank.
+That first saga is the _geldra_, a long formal poem delivered before the assembled skalds at the Circle's yearly gathering, the Skaldating. If the assembly accepts it, the master swears the apprentice into the Circle and he is a skald in his own right. If it is rejected, he may try again the following year, and twice more after that. After three rejections the apprenticeship ends without recrimination and without rank.
 
-The [[lore-skaldating|Skaldating]] meets once a year, hosted in rotation by the five Nordland kingdoms and occasionally by Eilwìth or Vristwald. New apprentices present their geldra there; the standing repertoire is reviewed and verified by collective recitation; and the assembled body resolves disputes over the accuracy of a contested verse.
+The Skaldating meets once a year, hosted in rotation by the five Nordland kingdoms and occasionally by Eilwìth or Vristwald. New apprentices present their geldra there; the standing repertoire is reviewed and verified by collective recitation; and the assembled body resolves disputes over the accuracy of a contested verse.
 
 The Circle holds four ranks:
 
 Ring-Broken
-: a skald convicted of breaking the truth of the recital, whose arm-ring is broken at the next [[lore-skaldating|Skaldating]]. No one recovers from the punishment.
+: a skald convicted of breaking the truth of the recital, whose arm-ring is broken at the next Skaldating. No one recovers from the punishment.
 
 Apprentice
 : a master's pupil for ten to fifteen years, entitled to nothing of the Circle's own until his geldra is accepted.
@@ -104,11 +104,11 @@ The Circle holds three principles.
 
 The first is _the accuracy of memory_. The craft depends on the literal fidelity of what is preserved, and a verse remembered loosely is a verse lost. The second is _the hospitality of the hall_. Any sworn skald is entitled to food, shelter and safe passage at any hall in the Nordlands, and in exchange he must perform when asked. The third is _the truth of the recital_. A skald summoned to bear witness must recite what he knows accurately, even when the recitation harms his employer.
 
-The third principle has cost skalds their positions and occasionally their lives. The Circle protects them as it can: a skald killed for honest recital becomes the subject of a saga at the next [[lore-skaldating|Skaldating]], and the saga names the killer in terms that follow his name for generations.
+The third principle has cost skalds their positions and occasionally their lives. The Circle protects them as it can: a skald killed for honest recital becomes the subject of a saga at the next Skaldating, and the saga names the killer in terms that follow his name for generations.
 
 ## Who Wears the Ring
 
-A sworn skald wears a silver arm-ring, the _skaldhringur_, forged at the swearing and worn for life. It bears the marks of his master and his master's master, traced back as far as the Circle's records permit. A skald convicted of breaking the truth of the recital has the ring broken in his presence at the next [[lore-skaldating|Skaldating]], a punishment with no recovery that has been imposed perhaps seven times in living memory. Court skalds pin a brooch in the shape of a raven, [[lore-odvardty|Odvar]]'s bird, to the cloak.
+A sworn skald wears a silver arm-ring, the _skaldhringur_, forged at the swearing and worn for life. It bears the marks of his master and his master's master, traced back as far as the Circle's records permit. A skald convicted of breaking the truth of the recital has the ring broken in his presence at the next Skaldating, a punishment with no recovery that has been imposed perhaps seven times in living memory. Court skalds pin a brooch in the shape of a raven, [[lore-odvardty|Odvar]]'s bird, to the cloak.
 
 The Hirvskaldar at the five courts are known by the sagas they compose more than by their names. The senior sogumenn number perhaps a dozen at any time, scattered across the kingdoms, and their compositions are the standing repertoire taught to every apprentice.
 
@@ -121,13 +121,18 @@ The Hirvskaldar at the five courts are known by the sagas they compose more than
 
 ## The Circle Now {#present}
 
-The Circle's third principle, the truth of the recital, is the one that costs. A skald summoned to bear witness must recite what he knows accurately even when it harms his employer, and kings and jarls are the Circle's clients and occasionally the targets of an honest recital. The Circle protects such a skald as it can, and a skald killed for honest recital becomes the subject of a saga whose naming of the killer follows his name for generations.
+The Circle's third principle, the truth of the recital, is the one that costs, and three matters test it now. A skald has been killed at the hall of a powerful jarl after his recitation embarrassed his host. The Circle is composing his memorial saga, which by tradition names the jarl in terms that follow his line for generations; the jarl is preparing to demand that it be softened, and the Circle's answer sets what the institution is willing to enforce.
 
-The accuracy of the standing record is the other pressure. The Skaldating reviews and verifies the standing repertoire by collective recitation and resolves disputes over a contested verse.
+Two skalds recite incompatible versions of a recent battle, each with first-hand authority and an employer who gains from his version. The next Skaldating must decide between them, and its decision settles which version enters the standing repertoire and which jarl's reputation survives the generation.
 
-## Disputes a Skald May Carry
+A claimant to a contested throne has produced genealogies tracing his line to a royal ancestor seven generations back, and the standing record disagrees. The discrepancy is large enough to matter and small enough to pass for a memorial error. The Logskaldar have been summoned, and their finding decides the succession.
 
-- **The Disputed Saga.** Two skalds recite incompatible versions of a recent battle, both with first-hand authority and both with employers who gain from the version recited. The next [[lore-skaldating|Skaldating]] must resolve the dispute. Its resolution decides which version enters the standing repertoire, and which jarl's reputation survives the generation.
-- **The Killed Skald.** A skald has been killed at the hall of a powerful jarl after his recitation embarrassed his host. The Circle convenes to compose his memorial saga, and by tradition the saga names the jarl in terms that follow his line for generations. The jarl is preparing to demand that the saga be softened, and the Circle's answer will define what the institution is willing to enforce.
-- **The Lost Lineage.** A claimant to a contested throne produces genealogies tracing his line to a royal ancestor seven generations back. The skalds' standing record disagrees. The discrepancy is large enough to matter and small enough to pass for a memorial error. The Logskaldar are summoned, and their finding decides the succession.
-- **The Hidden Apprentice.** A girl has trained in secret under a master who has never acknowledged her publicly. Female skalds are permitted in principle and rare in practice, and the master has broken standing protocol. Her geldra, when she presents it, is first-rate. The Circle must choose between recognizing her, which condones the master's breach, and refusing her, which loses a talent the craft cannot easily replace.
+:::secret {title="The Hidden Apprentice"}
+A master has trained a girl in secret and never acknowledged her, against standing protocol. Female skalds are permitted in principle and rare in practice. Her geldra, when she presents it at the Skaldating, is first-rate, and the Circle must choose between recognizing her, which condones the master's breach, and refusing her, which loses a talent the craft cannot easily replace.
+:::
+
+## Disputes a Skald May Carry {#hooks}
+
+- **The Killed Skald.** The jarl looks for anyone who can persuade the composing skalds to soften the memorial saga, and the Circle looks for witnesses to the killing.
+- **The Disputed Saga.** Each skald's employer wants witnesses to the battle who will support his skald's version before the Skaldating sits.
+- **The Lost Lineage.** The claimant's rivals want proof that his genealogy is invented before the Logskaldar give their finding, and the claimant wants proof that the standing record erred.

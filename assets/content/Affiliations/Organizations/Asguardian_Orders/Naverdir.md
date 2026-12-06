@@ -41,10 +41,10 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-What outsiders fear most about a hidden hov of [[affiliation-nahild|Nahild]] is the person who guards it.
+What outsiders fear most about a hidden hov of the [[affiliation-nahild|Faith of Nahild]] is the person who guards it.
 
-Náverdir, the Keepers of the Abyss, guard the hidden hovs and the rituals kept inside them, and serve as the cult's own inquisitors against anyone who threatens its secrecy. A member protects a sacred site first and its congregation second, and treats the two duties as inseparable.
+Náverdir, the Keepers of the Abyss, guard the hidden hovs and the rituals kept inside them, and serve as the cult's own inquisitors against anyone who threatens its secrecy. A Drottmadur guards a hov and its rituals without yet standing as an inquisitor; a Dróttstjori leads the guard and acts as the cult's inquisitor.
 
 ## The Order Now {#present}
 
-The Keepers of the Abyss stand guard over the hidden hovs of [[affiliation-nahild|Nahild]] and the rituals kept inside them. A Drottmadur guards a hov and its rituals and protects the cult's secrecy without yet standing as its inquisitor; a Dróttstjori leads the guard and acts as the cult's own inquisitor against anyone who threatens that secrecy. A member protects a sacred site first and its congregation second, and treats the two duties as inseparable.
+A Keeper protects a sacred site first and its congregation second, and treats the two duties as inseparable.

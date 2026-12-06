@@ -8,7 +8,7 @@ tags: [asguardian]
 data: {packFolder: lorespiritsasguardian, culture: nordheimnclt}
 ---
 
-The first thing a household tells a guest who arrives in the [[lore-jol|Jel]] nights, before the bench and before the cup, is to keep the lamp lit in the doorway, and the reason is the **Jel-Ride**. On the longest nights of the season, while the hall fires are kept up against the dark, the dead who were never given their grave-ale ride abroad in the wind over the halls of the [[place-nrdlndsrgn|Nordlands]]. A night of hard wind is a riding night, and a household that hears the wind rise at Jel does not need telling what it is.
+The first thing a household tells a guest who arrives in the [[lore-jol|Jel]] nights, before the bench and before the cup, is to keep the lamp lit in the doorway, and the reason is the Jel-Ride. On the longest nights of the season, while the hall fires are kept up against the dark, the hovs teach that the dead who were never given their grave-ale ride abroad in the wind over the halls of the [[place-nrdlndsrgn|Nordlands]]. A night of hard wind is a riding night, and a household that hears the wind rise at Jel does not need telling what it is.
 
 ## Who Rides
 
@@ -22,7 +22,7 @@ The Ride is abroad on the longest and worst nights of Jel, the twelve nights of 
 
 ## What the Ride Seeks
 
-What the Ride seeks is a hall that has left no lamp in its doorway and no sheaf on its roof-peak, and anyone caught out of doors. Someone the Ride takes is found frozen at dawn, or comes back years later with no memory of the time between.
+What the Ride seeks is a hall that has left no lamp in its doorway and no sheaf on its roof-peak, and anyone caught out of doors. Someone the Ride takes, the halls say, is found frozen at dawn, or comes back years later with no memory of the time between.
 
 So the custom is plain: a lamp in the door, a sheaf on the roof, the names of the household's dead spoken aloud at the Jel table, and nobody travels alone in the riding nights. The classic mistake, the one every child is warned of, is answering a voice that calls your name from outside.
 

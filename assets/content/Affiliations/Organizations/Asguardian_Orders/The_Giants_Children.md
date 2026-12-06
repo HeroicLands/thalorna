@@ -128,9 +128,9 @@ A Born of the Wound bears the order's permanent mark, a tattooed scar-pattern ac
 
 ## The Order Now {#present}
 
-The order's standing quarrel is the Refusal of Hire, the vow that defines it. The Children take no contract from crown, jarl or merchant and no quarrel of their own, and so they cannot be bought, and no crown can levy them. The five crowns depend on its rare interventions and prefer to stay out of its way.
+The order's live quarrel is over the vow that defines it. A faction inside the order argues publicly that the Refusal of Hire should relax to allow defensive contracts in cases of clear moral necessity, and its leader is a respected Father of one of the smaller halls. Voice Hrundthann Steinhond calls the argument a corruption of the doctrine and is preparing a full conclave to suppress it.
 
-Inside the halls the order is committed to a doctrine it shares in full with no outsider. Voice Hrundthann Steinhond is regarded as the most theologically rigorous Voice in a generation, and the order's refusal of women in present practice remains a matter of internal debate that has never changed the policy.
+Three other matters stand open. The Voice has called a gathering, the first in twelve years, without disclosing the cause, and the crowns are alarmed. A man bearing the founding mark, of whom the order has no record, has been seen in a port town, and a senior brother has gone to learn what he is. A young Vristwald warrior has applied for candidacy over the formal objection of the Vristwald authorities, and the Father of the relevant chapter must rule on the application.
 
 ## Hooks {#hooks}
 

@@ -41,10 +41,10 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-"The ting has ruled, and the loser will not pay," a gudi of [[affiliation-eidgar|Eidgar]] says. "That is when you send for a sword."
+"The ting has ruled, and the loser will not pay," a gudi of the [[affiliation-eidgar|Faith of Eidgar]] says. "That is when you send for a sword."
 
-Eidkappar, the Sword of Eidgar, is a fighting order of the faith: elite warriors who carry a blade in the god's name and stand for his followers when a ting's ruling needs an arm to enforce it. A member trains to the standard of honorable combat the faith preaches, and the standard binds him as tightly as it binds any priest. The Dróttstjori leads the order's warriors and carries Eidgar's name into the field, and a Drottmadur stands ready to enforce a ruling when called.
+Eidkappar, the Sword of Eidgar, is a fighting order of the faith: elite warriors who carry a blade in the god's name and stand for his followers when a ting's ruling needs an arm to enforce it. The Dróttstjori leads the order's warriors and carries Eidgar's name into the field; a Drottmadur trains to the faith's standard of honorable combat and stands ready to enforce a ruling when called.
 
 ## The Order Now {#present}
 
-The order is called when a ting has ruled and the loser will not pay. A gudi of [[affiliation-eidgar|Eidgar]] sends for a sword, and the Sword of Eidgar enforces the ruling and does not make it. The standard of honorable combat the faith preaches binds every member as tightly as it binds any priest, with no deceit and no unnecessary cruelty. A Dróttstjori leads the warriors in the field, and a Drottmadur stands ready to enforce a ruling when called.
+The order enforces a ting's ruling and never makes one. The standard of honorable combat the faith preaches binds every member as tightly as it binds any priest: no deceit and no unnecessary cruelty.
