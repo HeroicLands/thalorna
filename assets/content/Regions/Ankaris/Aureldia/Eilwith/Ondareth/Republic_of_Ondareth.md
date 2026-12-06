@@ -268,8 +268,7 @@ second-hand, decades old, and filtered through people with an interest in flatte
 is nobody in Thornburi able to say _that is not how it is done_, and there has not been for
 generations; the Vilérians who could say it treat the titles as a courtesy and answer with courtesy.
 
-Viléria knows Ondareth, because Ondareth sends diplomats to Viléria. Viléria has on occasion sent
-missions to Ondareth to keep its options open, and has no regular relations with it.
+Viléria knows Ondareth, because Ondareth sends diplomats to Viléria.
 
 ## The Republic in Practice
 

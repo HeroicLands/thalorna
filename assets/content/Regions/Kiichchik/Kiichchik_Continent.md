@@ -94,7 +94,7 @@ The Ch'umbal operate from way-stations spaced at intervals of roughly half a day
 
 The Ch'um Ish'lan achieves remarkable speed across the vast distances of Kì'ìch'chik. Typical transit times along the major white roads, measured from the dispatch of a message to its arrival and decoding:
 
-- **Within Ish'ilankul** (plateau internal): same day—the density of way-stations is unmatched, and a message can cross the entire plateau region between dawn and dusk
+- **Within Ish'ilankul** (plateau internal): same day—the way-stations stand closest together here, and a message can cross the entire plateau region between dawn and dusk
 - **Ish'ilankul to [[affiliation-kankul|K'ankul]]** (highland to eastern lowlands): 2 days via the great eastern white road
 - **Ish'ilankul to [[affiliation-neokbaate|Ne'ok Ba'ate]]** (highland to isthmus): 2–3 days via the southern highland road
 - **Ish'ilankul to [[affiliation-xelem|Shelem]]** (highland to eastern frontier): 3–4 days, routing through K'ankul's coastal network and then by river relay
