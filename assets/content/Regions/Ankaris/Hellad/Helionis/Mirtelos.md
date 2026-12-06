@@ -47,3 +47,6 @@ Mirtelos lies in the land of Kostaros, so its past is the past of the city-state
 
 [[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
 : the campaign frame for the year of the Games and the truce
+
+[[being-straitmaw|Thalimpothir]]
+: the made thing in the narrows whose hours the city's pilots keep

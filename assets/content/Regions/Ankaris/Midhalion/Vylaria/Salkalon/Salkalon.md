@@ -94,3 +94,6 @@ Geography sets Salkalon's pattern: two great cities and a working coast of fishi
 
 [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here
+
+[[being-deepcoil|Kaurulfis]]
+: the made thing that follows the fishing boats on the grounds

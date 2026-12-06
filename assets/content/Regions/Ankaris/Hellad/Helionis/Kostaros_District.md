@@ -31,3 +31,6 @@ The Kostaros District is the stretch of Helionite coast that the city-state of [
 
 [[place-myrtillos|Mirtelos]]
 : the city within the district
+
+[[being-straitmaw|Thalimpothir]]
+: the made thing that lies in a narrows off the district's shore

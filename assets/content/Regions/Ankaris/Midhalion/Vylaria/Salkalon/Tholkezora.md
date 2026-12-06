@@ -69,6 +69,9 @@ The [Lance]{.name data-type="place/structure"}, on the cove, is the town's only 
 [[affiliation-brazemas|Faith of Brazemas]]
 : the faith whose temple keeps the names of the town's lost crews
 
+[[being-deepcoil|Kaurulfis]]
+: the made thing of the grounds that the town's captains are paid to hunt
+
 [[affiliation-vylarinmpr|Vilérian Empire]]
 : imperial overview
 
