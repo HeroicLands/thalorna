@@ -12,7 +12,7 @@ data: {packFolder: regkhcult, culture: khelathiclt}
 
 "Everything the temples do with grain happens in Shelu, and everything the empire does with roads," a granary clerk tells the boy sent to learn the tally, as the carts queue in the weighing-yard. "The barley comes to us, and the roads open for everyone else. A campaign, an embassy and a long caravan all leave in these months, because for the rest of the year the roads are mud or water, and for these four they are the easiest they will ever be. Count the sacks as they come off the cart. After the weighing it is the temple's grain, and the temple does not lose count."
 
-What the empire does beyond its own borders it does in Shelu. The season closes the twelve months, and five days that belong to no month follow it before [[lore-azletssn|Azlet]] and the flood begin the year again.
+The season closes the twelve months, and five days that belong to no month follow it before [[lore-azletssn|Azlet]] and the flood begin the year again.
 
 ## See Also {#see-also}
 

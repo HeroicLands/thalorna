@@ -8,17 +8,17 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: impulse}}
 ---
 
-Apathy is characterized by a pervasive lack of interest, enthusiasm, or concern for things that others typically find engaging or important. Individuals who exhibit apathetic tendencies may appear emotionally detached, indifferent to social interactions, and unmotivated to participate in activities. This condition can lead to significant social withdrawal, poor performance in personal and professional spheres, and strained relationships.
+Apathy is characterized by a pervasive lack of interest, enthusiasm, or concern for things that others typically find engaging or important. Individuals who exhibit apathetic tendencies may appear emotionally detached, indifferent to company, and unmotivated to participate in activities. This condition can lead to significant social withdrawal, poor work at home and at their trade, and strained relationships.
 
 ### Impulse
 
-The individual shows a noticeable lack of interest in activities they once enjoyed. They may go through the motions in social situations without genuine engagement, often feeling indifferent or bored. While they still participate in daily life, their enthusiasm and emotional investment are minimal.
+The individual shows a noticeable lack of interest in activities they once enjoyed. In company they may go through the motions, saying and doing what is expected while feeling indifferent or bored. While they still participate in daily life, their enthusiasm and emotional investment are minimal.
 
 **Example:** Elena used to be an avid reader and enjoyed spending time with friends, but lately, she finds herself uninterested in picking up a book or meeting others. She attends social events out of obligation but remains quiet and disengaged, feeling that nothing really matters.
 
 ### Disorder
 
-As apathy deepens, the individual becomes increasingly detached from their surroundings and relationships. They may neglect responsibilities, fail to react emotionally to significant events, and withdraw almost entirely from social and personal interactions. This level of apathy can lead to severe isolation, underachievement, and a breakdown in communication with others.
+As apathy deepens, the individual becomes increasingly detached from their surroundings and relationships. They may neglect responsibilities, fail to react emotionally to significant events, and withdraw almost entirely from friends and family. This level of apathy can lead to severe isolation, neglected work, and silence between them and everyone around them.
 
 ### Physical Symptoms
 

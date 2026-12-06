@@ -8,7 +8,7 @@ tags: [reference, currency, taruzel, economy]
 data: {culture: taruzelianclt}
 ---
 
-A Vilérian changer who is handed a Taruzelian Solden puts it on the scale before he names a price, because it is about 7 percent light. Inside [[place-taruzelrgn|Taruzel]] nobody weighs it; it passes at face value from one end of the coast to the other. That difference is the whole character of the Taruzelian currency: the empire's denominations, struck and banked by a confederation that left the empire.
+A Vilérian changer who is handed a Taruzelian Solden puts it on the scale before he names a price, because it is about 7 percent light. Inside [[place-taruzelrgn|Taruzel]] nobody weighs it; it passes at face value from one end of the coast to the other. The Taruzelian currency is the empire's denominations, struck and banked by a confederation that left the empire.
 
 **Scope:** the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] and the trading network of Taruzelian-affiliated merchants throughout the [[place-vylarianse|Vilérian Sea]] and the southern coasts.
 
@@ -35,8 +35,6 @@ For game purposes, Taruzelian coin converts to Vilérian and Khelathi currencies
 | 1 Taruzelian Solden | 0.93 Vilérian Solden (~149 Ardin, due to gold discount) | ~¾ gold gezan (~7½ silver gezan)   |
 | 1 Taruzelian Ardin  | 1 Vilérian Ardin                                        | ½ silver qelu (5 copper qelu)      |
 | 1 Taruzelian Bit    | 1 Vilérian Bit                                          | 1/16 silver qelu (5/8 copper qelu) |
-
-In casual commerce within Taruzelian territory the underweight Solden passes at full nominal value; the discount only emerges in cross-border transactions where Vilérian or Khelathi moneylenders assay the gold content.
 
 ## Geographic Acceptance
 
