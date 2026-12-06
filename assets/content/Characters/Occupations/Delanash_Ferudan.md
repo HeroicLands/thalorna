@@ -416,7 +416,7 @@ The Recommendation
 : The garrison's senior officers talk of Delanash as Bashvard's heir, and the talk reaches the tribes. Some tribes refuse to accept a woman and a tribal outsider commanding the fort, and Zarvash Kaveran puts forward a pure-blood Dunhari rider of great skill. The compromise on offer strips her of authority, and refusing it invites the tribes to move against the fort openly.
 
 The Freckle Prejudice
-: Zarvash's rumors that she is an outsider unfit for command reach the garrison's stables and the Gharzadez market. Answering them in the open would bear out his charge that she wields power unfairly, and leaving them alone lets them settle in the garrison's own stables.
+: Zarvash's rumors that she is an outsider unfit for command reach the garrison's stables and the Gharzadez market. Answering them in the open would bear out his charge that she wields power unfairly, and leaving them alone lets them take root among her own soldiers.
 
 The Family at the Gate
 : A household arrives at the barred fort calling itself a trading family, though its women carry the marks of a tribe in flight from a feud. Zarvash Kaveran demands they be turned out, and Delanash asks a party to learn who follows them before she decides whether to refuse him.

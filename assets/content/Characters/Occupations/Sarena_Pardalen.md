@@ -452,7 +452,7 @@ Sárena's primary patron is the temple of Lizelas at Sóurimel, which provides h
 
 ### Enemies
 
-Sárena has no true enemies, but the village apothecary, [Tírvale]{.name data-type="being/npc"}, resents her free healing as a theft of his trade. So far he only grumbles in the tavern, but he has friends among the Péravel factors who buy the village's herbs, and he could take his grievance to the royal court. Her knowledge of the private affairs of dozens of households also makes her dangerous to anyone with something to hide; she has never considered it, and someone else may have.
+Sárena has no true enemies, but the village apothecary, [Tírvale]{.name data-type="being/npc"}, resents her free healing as a theft of his trade. So far he only grumbles in the tavern, but he has friends among the Péravel factors who buy the village's herbs, and he could take his grievance to the royal court. Her knowledge of the private affairs of dozens of households also makes her dangerous to anyone with something to hide, a danger she has never considered.
 
 ### Affiliations
 

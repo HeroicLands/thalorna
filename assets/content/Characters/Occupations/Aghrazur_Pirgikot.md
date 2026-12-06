@@ -415,7 +415,7 @@ Soldiers and merchants both respect Ághrazur, and he belongs fully to neither. 
 ## Plot Hooks
 
 Sealed Crates at Double Rates
-: Master Merchant Storon Kantakouzenios hires Ághrazur at twice his usual rate to escort a caravan of sealed crates that nobody may open. Bandits then strike with exact knowledge of the route and the day. Somebody sold that route, and Ághrazur wants to know who before the next stage, while the contract still forbids him to look inside the crates.
+: Master Merchant Storon Kantakouzenios hires Ághrazur at twice his usual rate to escort a caravan of sealed crates that nobody may open. Bandits then strike with exact knowledge of the route and the day. Ághrazur suspects the route was sold and wants to learn how the bandits knew it before the next stage, while the contract still forbids him to look inside the crates.
 
 The Lieutenant Who Was Reported Dead
 : An injured man staggers into a caravan camp and proves to be [[being-mazhreliongh|Mazhrelion Ghotidek]], Ághrazur's lieutenant, reported killed five years ago. He says the official report is false and asks Ághrazur to help him carry his evidence against Nikómarzan Varakazur to a public hearing, at the risk of both their lives.
@@ -425,7 +425,7 @@ A Place in the House
 
 :::secret {title="Further hooks"}
 What Kantakouzenios Moves
-: The sealed crates Kantakouzenios has Ághrazur guard hold restricted military supplies bound for a political faction, and the bandits are soldiers sent to seize them. The patron Ághrazur respects most is arming the kind of men who ruined his company.
+: The sealed crates Kantakouzenios has Ághrazur guard hold restricted military supplies bound for a political faction, and the bandits are soldiers sent to seize them. The patron Ághrazur respects most is arming a political faction, and political pressure is what ruined his company.
 
 The Report Mazhrelion Carries
 : The Black Serpent soldiers listed as killed in action were executed on command to cover the political corruption behind the disaster. Mazhrelion holds evidence of it, and his life is in danger for it.
