@@ -457,7 +457,7 @@ At the age of twenty-two, Hlaskorv made a critical error in judgment: he chose a
 
 **The Master of the Craft**
 
-For the next thirty years, Hlaskorv has been regarded as the finest practitioner of his craft in all of Nordheim—not because he cuts the most timber or takes on the largest contracts, but because his reputation is built entirely on the quality, sustainability, and ethics of his work. He has trained several apprentices in his methods, though fewer accept his philosophy each generation. He maintains relationships with local carpenters who depend upon his wood for their finest work, and with [The Woodcutters' Guild of Nordheim]{.name data-type="affiliation/guild"}, where his presence keeps certain standards of craft and care in place. He has also developed unexpected relationships with those who care for the forests' preservation, acting as a bridge between exploitation and conservation.
+For the twenty-six years since, Hlaskorv has been regarded as the finest practitioner of his craft in all of Nordheim—not because he cuts the most timber or takes on the largest contracts, but because his reputation is built entirely on the quality, sustainability, and ethics of his work. He has trained several apprentices in his methods, though fewer accept his philosophy each generation. He maintains relationships with local carpenters who depend upon his wood for their finest work, and with [The Woodcutters' Guild of Nordheim]{.name data-type="affiliation/guild"}, where his presence keeps certain standards of craft and care in place. He has also developed unexpected relationships with those who care for the forests' preservation, acting as a bridge between exploitation and conservation.
 
 **The Twilight of Traditional Ways**
 

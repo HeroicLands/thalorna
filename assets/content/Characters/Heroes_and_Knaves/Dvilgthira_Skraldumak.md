@@ -457,7 +457,7 @@ Dvilgthira stands 5'8" tall with a light build. She has pale fair skin, black ha
 
 ### The Taking
 
-Dvilgthira does not remember her freedom, though she was born to it. She was seven years old when the slave-traders came through the rural villages of the [[affiliation-kingdomlgn|Kingdom of Malagna]]. Her mother had gone to market, and her father was working in the fields. Slave-catchers came to their cottage, and Dvilgthira was taken along with four other children from her village. That was twenty years ago. The woman that the traders claimed was her mother, who should have come to purchase her back, never appeared. Either her mother never learned where Dvilgthira had been taken, or could not afford the ransom. Dvilgthira has long since stopped wondering which.
+Dvilgthira does not remember her freedom, though she was born to it. She was seven years old when the slave-traders came through the rural villages of the [[affiliation-kingdomlgn|Kingdom of Malagna]]. Her mother had gone to market, and her father was working in the fields. Slave-catchers came to their cottage, and Dvilgthira was taken along with four other children from her village. That was nineteen years ago. The woman that the traders claimed was her mother, who should have come to purchase her back, never appeared. Either her mother never learned where Dvilgthira had been taken, or could not afford the ransom. Dvilgthira has long since stopped wondering which.
 
 ### The Household
 
@@ -496,7 +496,7 @@ Resourcefulness and Problem-Solving
 : Working with limited resources, she has learned to improvise and make do with what is available. She can solve complex household management challenges with rare creativity.
 
 Survival Instinct
-: Twenty years of a dangerous and uncertain existence have honed her ability to assess threats and respond appropriately. She knows how to survive.
+: Nineteen years of a dangerous and uncertain existence have honed her ability to assess threats and respond appropriately. She knows how to survive.
 
 Linguistic Ability
 : She speaks multiple languages, a skill acquired from listening to the household's many visiting merchants and nobles. This could be valuable in contexts beyond her current station.
