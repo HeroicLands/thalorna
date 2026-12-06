@@ -92,8 +92,6 @@ sohl: {system: {commonSkills: []}}
 
 Say a discharged veteran, drinking in a Watch-house tavern in [[place-orzara|Orzara]], explains the army to a nephew who leaves for the recruiting station in the morning. "There are two armies in every legion, lad, and they share a mess hall. One bought its rank and one earned it. You will serve in the one that earned it, and your first lesson is whom to listen to: the officer who outranks you, or the centurion who knows."
 
-That is the Vilérian military in a sentence.
-
 ## At a Glance
 
 The legions are the [[affiliation-vylarinmpr|Vilérian Empire]]’s standing army. They operate in [[affiliation-vylarinmpr|Viléria]] proper, the territory under direct imperial governance, and not in [[place-helionis|Helionis]], whose cities keep their own forces. They do _not_ freely operate in the [[place-aureldirgn|Aureldia Region]] or the [[place-byzariargn|Bizaria Region]], which have their own armies, nor in [[place-taruzelrgn|Taruzel]] since the secession, nor anywhere else outside imperial territory except by invitation or hire.
@@ -104,7 +102,7 @@ The reigning **Orzas** (the Vilérian emperor) is the supreme commander. The cur
 
 The Vilérian military is a legion-based army built on the founding principle that the empire is defined by its borders and the borders are defined by the legions that hold them. Every Vilérian schoolchild learns the four-word formula that opens the imperial military manual: _Zel orkaima thalentor uthrime_, "Beneath the eagle stand the borders." The legions made the empire and, until very recently, kept the territories its founders conquered.
 
-What sets the army apart, and what shapes nearly every story it appears in, is its **dual-track structure**. Two parallel rank hierarchies meet at a single, carefully controlled point. The **noble track** holds every formal officer rank from Kadel to Kamdor. A family buys each commission, with the price adjusted by its political standing, and military competence is welcome but not required. The **commoner track** holds every NCO and enlisted rank from Yunar to Hundar Maldor, and demonstrated capability alone fills it: no coin changes hands at any promotion. The two tracks share quarters, campaigns and casualty lists, and none of their qualifying criteria.
+The army's defining feature is its **dual-track structure**. Two parallel rank hierarchies meet at a single, carefully controlled point. The **noble track** holds every formal officer rank from Kadel to Kamdor. A family buys each commission, with the price adjusted by its political standing, and military competence is welcome but not required. The **commoner track** holds every NCO and enlisted rank from Yunar to Hundar Maldor, and demonstrated capability alone fills it: no coin changes hands at any promotion. The two tracks share quarters, campaigns and casualty lists, and none of their qualifying criteria.
 
 The arrangement is the institution's open secret. The army's real operational capability rests in the meritocratic track, while the noble track supplies political legitimacy, court patronage and the families' continued investment in the imperial military. Any officer who has served long enough understands that the purchased-commission system buys aristocratic consent for a parallel meritocratic structure that the aristocracy could dismantle and does not, because dismantling it would mean losing every war the empire fought next. The Vilérians have lost wars under the system, most recently and disastrously the war that ended in the [[affiliation-vezakuni|Taruzelian secession]] twelve years ago, but they have won most of them.
 
@@ -197,7 +195,7 @@ The same dynamic runs one rank lower. A **Kadel** is technically senior to every
 
 ## The Bridge Rank: Vallar
 
-The Vallar holds the most consequential rank in the Vilérian army's social architecture.
+The Vallar is where the two tracks meet.
 
 The **Vallar** ("Camp Prefect") is the third-in-command of a legion, ranking below the Vandraks and the Lusar Maldor. By long tradition he is a _promoted Hundar Maldor_, a career commoner who, after distinguished service as a legion's senior centurion, has been formally raised to officer status. The raising requires the Vandraks's recommendation and the relevant Kamdor's confirmation, and it is granted perhaps twice in a decade across the whole imperial army.
 
@@ -207,7 +205,7 @@ Since the reform that followed the Taruzelian war, candidates for Vallar elevati
 
 ## The Commoner Track: Pure Meritocracy
 
-Demonstrated capability earns every NCO and enlisted rank. **No payment changes hands for any commoner promotion, ever.** This contrast with the noble track is the institution's most consequential structural feature: the army's real backbone is a parallel meritocratic system that runs unaffected by court politics, family standing or the commission market.
+Demonstrated capability earns every NCO and enlisted rank. **No payment changes hands for any commoner promotion, ever.** This track is the army's backbone, and it runs untouched by court politics, family standing or the commission market.
 
 | Rank              | Promotion Path                                                                                       | Authority                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -284,7 +282,7 @@ A noble holding a commission can rise to the next rank by one of two routes.
 
 The **purchase route** is the default. A commission becomes available, the candidate's family advances the sum (almost always in scrip), the confirming officers process the paperwork and the commission is granted. The system does not formally require military competence and checks it only as far as the confirming officer cares to.
 
-The **competence route** discounts the commission price by 60–85%. It applies when an officer below the next rank has performed a distinguishing service: a notable battlefield contribution, a successful logistic intervention, the recovery of a unit's standard from disaster or a diplomatic success on a frontier posting. The recommendation comes from the senior officer of the campaign and the Vallar, whose endorsement is widely considered the most credible signal of merit. The candidate still pays something, since even a heavily discounted commission is meaningful money, and his family's political standing still matters. A totally unconnected officer cannot be promoted by merit alone. The competence route is _the army's primary internal mechanism for recognizing actual military capability_, and every senior officer who is not personally a courtier either came up through it or knows people who did.
+The **competence route** discounts the commission price by 60–85%. It applies when an officer below the next rank has performed a distinguishing service: a notable battlefield contribution, a successful logistic intervention, the recovery of a unit's standard from disaster or a diplomatic success on a frontier posting. The recommendation comes from the senior officer of the campaign and the Vallar, whose endorsement counts for more than any other as proof of merit. The candidate still pays something, since even a heavily discounted commission is meaningful money, and his family's political standing still matters. A totally unconnected officer cannot be promoted by merit alone. The competence route is _the army's main way of recognizing real military skill_, and every senior officer who is not personally a courtier either came up through it or knows people who did.
 
 ### Secondary Market Practices
 
@@ -356,13 +354,13 @@ A sailor is a **Vormar**. A marine, deployed from a ship's complement for boardi
 
 ## The Post-Taruzelian Reform Crisis
 
-The Taruzelian secession war was an institutional shock. The imperial forces lost engagements they should have won and a province they should have held, and in several cases they lost them because incompetent purchased commissions made decisions that experienced centurions would never have made. The Dukran's after-action report, leaked to the senatorial classes within months of its filing, produced the most serious challenge to the commission system in two centuries.
+The Taruzelian secession war was an institutional shock. The imperial forces lost engagements they should have won and a province they should have held, and in several cases they lost them because incompetent purchased commissions made decisions that experienced centurions would never have made. The Dukran's report on the war, leaked to the senatorial classes within months of its filing, produced the most serious challenge to the commission system in two centuries.
 
 The Reformist Faction argued for compulsory military examinations as a precondition for any commission above Lusel. Sodar Orzas [Kelvaris Solterates]{.name data-type="being/npc"} led it in public, a man widely understood to have served his own commission years competently enough to have qualified by examination. In private a coalition of _ankren_ houses led it, whose sons had served distinguished merit-route careers in the Taruzelian campaign.
 
-The Conservative Faction, which included most of the _ethlen_ estate, most of the great commission-holding families and every officeholder whose career depended on the system as it stood, blocked the reform. Dukran [Zomeris Kaldremis]{.name data-type="being/npc"}, the senior _ethlen_ of his generation, led it and architected the eventual compromise.
+The Conservative Faction, which included most of the _ethlen_ estate, most of the great commission-holding families and every officeholder whose career depended on the system as it stood, blocked the reform. Dukran [Zomeris Kaldremis]{.name data-type="being/npc"}, the senior _ethlen_ of his generation, led it and shaped the compromise.
 
-The compromise: candidates for **Vallar** elevation from the commoner track must now pass an examination set jointly by the Dukran and a panel of serving Kamdor officers. Noble commissions remain purchasable on the previous basis, and no examination is required for any noble rank. The [Lethunu]{.name data-type="affiliation"} regards the compromise as a partial victory. The Conservative Faction regards it as the price of preserving the rest of the system. The army's career NCOs regard it as a calculated insult, since the only path the reform tightened is the one their own track has historically used to cross into officer ranks.
+The compromise: candidates for **Vallar** elevation from the commoner track must now pass an examination set jointly by the Dukran and a panel of serving Kamdor officers. Noble commissions remain purchasable on the previous basis, and no examination is required for any noble rank. The [Lethunu]{.name data-type="affiliation"} regards the compromise as a partial victory. The Conservative Faction regards it as the price of preserving the rest of the system. The army's career NCOs regard it as a calculated insult.
 
 The reform debate continues. The Orzas's current position is officially that the matter is "under continuing review," and that position holds until the next major war exposes the system again or a generational shift at court changes the factional balance.
 
