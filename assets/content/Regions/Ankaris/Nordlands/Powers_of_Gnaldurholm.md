@@ -25,7 +25,7 @@ data:
           Lives in the city and answers to one of its three powers.
     offices:
       Mistress of the Gilded Cage: >-
-        Runs the salon and the network of informants and clients that reaches the highest levels of the city, and decides who receives an invitation.
+        Held by [[being-krldsldslvrltch|Kraldselda Silverlatch]]. Runs the salon and the network of informants and clients that reaches the highest levels of the city, and decides who receives an invitation.
   seat: gnaldurholm
   population: {actual: 1800}
   territorial_population: {actual: 1800}
@@ -43,9 +43,12 @@ The Powers of [[place-gnaldurholm|Gnaldurholm]] are the three bodies that pull a
 
 ## How It Governs {#how-it-governs}
 
-The Gilded Cage is the salon where the city's most influential figures come for pleasure and guidance. The Underworld Guild is the organized crime network. The Morality Council is a group of religious conservatives who want the salon shut and its mistress exiled. A newcomer learns which of the three a person answers to before trusting a word.
+The Gilded Cage is the salon where the city's most influential figures come for pleasure and guidance, and its mistress, [[being-krldsldslvrltch|Kraldselda Silverlatch]], decides who is invited. The Underworld Guild is the organized crime network. The Morality Council is a group of religious conservatives who want the salon shut and its mistress exiled. A newcomer learns which of the three a person answers to before trusting a word.
 
 ## See Also {#see-also}
 
 [[place-gnaldurholm|Gnaldurholm]]
 : the city the powers hold
+
+[[being-krldsldslvrltch|Kraldselda Silverlatch]]
+: mistress of the Gilded Cage

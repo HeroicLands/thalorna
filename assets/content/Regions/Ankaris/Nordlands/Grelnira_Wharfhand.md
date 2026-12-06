@@ -55,7 +55,7 @@ She holds too many other people's secrets to leave the crossing. A fare she does
 
 ### Patrons
 
-- [[being-knrvthyrgldnhr|Knirvthira Goldenhair]]: mistress of the Gilded Cage, who pays well for the safe carriage of her guests and has never asked what Grelnira hears of them.
+- [[being-krldsldslvrltch|Kraldselda Silverlatch]]: mistress of the Gilded Cage, who pays well for the safe carriage of her guests and has never asked what Grelnira hears of them.
 
 ### Enemies
 

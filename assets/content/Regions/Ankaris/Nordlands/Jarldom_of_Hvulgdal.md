@@ -3,7 +3,7 @@ shortcode: jrldmfhvlgdl
 name: {full: Jarldom of Hvulgdal}
 type: affiliation
 subType: polity
-description: "The farming dale of Hvulgdal under Jarl Hlaskinda, whose harvests a steward manages on her authority."
+description: "The farming dale of Hvulgdal under Jarl Hlaskinda, whose harvests her steward Flirnorv Seedkeeper manages on her authority."
 tags: []
 data:
   templatePriority: null
@@ -27,7 +27,7 @@ data:
       Jarl: >-
         Held by [[being-hlaskynda|Hlaskinda]], the jarl of Hvulgdal, a ruler known for her wisdom.
       Steward of Harvests: >-
-        Manages, on the jarl's authority, when the fields are sown, what is stored against the winter and what goes to market, and hears a quarrel over seed-corn or a share of the threshing before it reaches the jarl.
+        Held by [[being-flrnrvsdkpr|Flirnorv Seedkeeper]]. Manages, on the jarl's authority, when the fields are sown, what is stored against the winter and what goes to market, and hears a quarrel over seed-corn or a share of the threshing before it reaches the jarl.
   seat: hvulgdal
   population: {actual: 400}
   territorial_population: {actual: 400}
@@ -45,7 +45,7 @@ The Jarldom of Hvulgdal is the dale of [[place-hvulgdal|Hvulgdal]] under **Jarl 
 
 ## How It Governs {#how-it-governs}
 
-The jarl rules the dale and gives a steward of harvests authority over the management of her lands' harvests. The dale accepts the steward's word on a quarrel over seed-corn or a share of the threshing, and a trader who wants more of the surplus bargains with the steward rather than the jarl.
+The jarl rules the dale and gives her steward of harvests, [[being-flrnrvsdkpr|Flirnorv Seedkeeper]], authority over the management of her lands' harvests. The dale accepts the steward's word on a quarrel over seed-corn or a share of the threshing, and a trader who wants more of the surplus bargains with the steward rather than the jarl.
 
 ## See Also {#see-also}
 
@@ -54,3 +54,6 @@ The jarl rules the dale and gives a steward of harvests authority over the manag
 
 [[being-hlaskynda|Hlaskinda]]
 : the jarl
+
+[[being-flrnrvsdkpr|Flirnorv Seedkeeper]]
+: the steward of harvests
