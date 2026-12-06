@@ -375,25 +375,25 @@ Gnirthann Veturdomur stands 6'0" even, with a medium build that has gone slightl
 
 # Dossier {#dossier}
 
-Gnirthann joined the Knalthstead harbor watch at seventeen, shortly after his family's trade was destroyed by a coastal raid. The experience of loss was acute, but the harbor watch offered steady employment and purpose. He learned the trade quickly, establishing himself as reliable and observant. For twenty-two years, he has kept the port's watch: overseeing cargo, verifying manifests, watching for contraband, coordinating with merchant captains on vessel movements.
+Gnirthann joined the Knalthstead harbor watch at seventeen, soon after a coastal raid destroyed his family's trade. The watch gave him steady pay and a purpose, and he learned the work quickly and proved reliable and observant. For twenty-two years he has kept the port's watch: overseeing cargo, checking manifests, watching for contraband and settling vessel movements with the merchant captains.
 
-Gnirthann has achieved something rare among harbor guards: real friendships with the merchant captains and crew leaders who work Knalthstead regularly. His reputation is for fairness and practical-mindedness. He is not corrupt, but he is not naive about how commerce works. He understands that legitimate business and shadow trade operate in parallel, and he manages the border between them with surprising nuance. Captains trust him to uphold actual laws while ignoring the minor infractions that are simply the cost of trade by sea.
+Unusually for a harbor guard, he counts some of the captains and crew leaders who work Knalthstead regularly among his friends. He is known as fair and practical. He is not corrupt, and he is not naive about sea trade either: lawful business and shadow trade run side by side in the harbor, and he manages the border between them with care. Captains trust him to enforce the laws that matter and to overlook the minor infractions that are the ordinary cost of trade by sea.
 
-Now at thirty-nine, he is the senior watch commander for the evening and night shifts. He has trained generations of younger guards and has become something of an institution on the Knalthstead quays. His way of working is slowly being overtaken as stricter rules come down from the king's hall.
+At thirty-nine he is the senior watch commander for the evening and night shifts, and most of the younger guards on the Knalthstead quays learned the work from him. His way of working is giving ground as stricter rules come down from the king's hall.
 
 ## Psyche
 
 ### Personality
 
-Gnirthann is unhurried and patient, moving through his work with the steady deliberation of a man who has learned that rushing rarely improves anything. He is sociable with merchants and guards both, though his friendliness never blurs the line between friend and guard. He is not particularly demonstrative about emotions, but his few close relationships are deep. He has a dry, understated sense of humor that appeals more to adults than to younger people.
+Gnirthann is unhurried and patient; he has learned that rushing rarely improves anything. He is sociable with merchants and guards alike, though his friendliness never blurs the line between friend and guard. He shows little of what he feels, but his few close friendships are deep. His humor is dry and understated, and older people enjoy it more than younger ones.
 
 ### Motivation
 
-What drives Gnirthann first is keeping the Knalthstead harbor working—seeing that lawful commerce moves smoothly while real threats are kept out. Second is providing for his family (he married a merchant's daughter fifteen years ago and has two children). Third, and unspoken, is proving that a port can be run well through understanding rather than rigid enforcement.
+Gnirthann wants the Knalthstead harbor working, with lawful commerce moving and real threats kept out. He wants to provide for his family: he married a merchant's daughter fifteen years ago and has two children. Unspoken, he wants to prove that a port is better run by understanding the people in it than by rigid enforcement, which is exactly what the king's hall's new rules put to the test.
 
 ### Strengths
 
-His knowledge of maritime trade and the movement of ships and cargo is comprehensive. He is a fine judge of character and reads people's intentions with unusual accuracy. He is physically strong and capable of violence if necessary, though he will avoid it if possible. His ability to negotiate between conflicting interests is refined through decades of practice.
+He knows sea trade and the movement of ships and cargo thoroughly. He is a good judge of character and reads intentions accurately. He is strong and can fight when he must, though he avoids it when he can. Twenty-two years on the quays have made him a practiced negotiator between conflicting interests.
 
 ## Social
 
@@ -403,11 +403,11 @@ Gnirthann sits between two worlds in Knalthstead society—too much a man of the
 
 ### Patrons
 
-**Harbor-reeve [[being-hvlgthnhnrvndk|Hvalgthann Hnirvendik]]**—The harbor-reeve who tolls the Knalthstead wharves and runs the harbor. Hvalgthann is aging and has come to rely on Gnirthann absolutely for the actual working of the port's watch. He has explicitly protected Gnirthann from the new directives coming down from the king's hall, allowing him to continue managing the watch according to his own methods rather than the stricter enforcement the hall wants.
+**Harbor-reeve [[being-hvlgthnhnrvndk|Hvalgthann Hnirvendik]]**—The harbor-reeve who tolls the Knalthstead wharves and runs the harbor. Hvalgthann is aging and relies on Gnirthann entirely for the working of the port's watch. He has shielded Gnirthann from the new directives coming down from the king's hall and lets him run the watch by his own methods instead of the stricter enforcement the hall wants.
 
 ### Enemies
 
-**Merchant Captain [[being-hvalgmylsval|Hvalgmil Svaltharuk]]**—A pirate captain operating in Knalthstead waters under a thin veneer of legitimate merchant trade. Svaltharuk's vessel carries contraband that Gnirthann has documented numerous times but has been unable to intercept legally. Svaltharuk is intelligent and careful, and he recognizes Gnirthann as the primary obstacle to his operation. He has implied threats toward Gnirthann's family.
+**Merchant Captain [[being-hvalgmylsval|Hvalgmil Svaltharuk]]**—A pirate captain working Knalthstead waters under a thin cover of lawful merchant trade. Svaltharuk's vessel carries contraband that Gnirthann has documented many times but has never been able to seize lawfully. Svaltharuk is intelligent and careful, knows Gnirthann is the main obstacle to his trade, and has hinted at threats against Gnirthann's family.
 
 ## Plot Hooks
 
@@ -418,7 +418,7 @@ A Threat Carried Out
 : [[being-hvalgmylsval|Hvalgmil Svaltharuk]] makes good on his implied threats, and Gnirthann's daughter [Erina]{.name data-type="being/npc"} is beaten by men Gnirthann has reason to think are Svaltharuk's, as a message. He now has cause to arrest Svaltharuk, but the captain is a skilled fighter with a loyal crew and Gnirthann's reflexes are slowing. He can risk his life for the arrest or accept that his family's safety may mean ignoring Svaltharuk's crimes.
 
 A Cargo He Cannot Touch
-: Svaltharuk's vessel lies in the Knalthstead harbor again carrying contraband that Gnirthann has documented many times and never been able to intercept legally. Svaltharuk knows Gnirthann is the main obstacle to his trade. Gnirthann must find a lawful way to seize the cargo, or bend the law to do it.
+: Svaltharuk's vessel lies in the Knalthstead harbor again with contraband aboard. Gnirthann must find a lawful way to seize the cargo, or bend the law to do it.
 
 :::secret {title="Further hooks"}
 Proof Against Two Captains

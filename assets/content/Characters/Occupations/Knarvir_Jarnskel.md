@@ -401,9 +401,9 @@ Knarvir Jarnskel is a compact man, built closer to the squat proportions of the 
 
 # Dossier {#dossier}
 
-Knarvir Jarnskel was born to a family of skilled metalworkers and merchants in [[place-thraldfjord|Thraldfjord]], the kind of guilded-class family that occupied the space between common folk and nobility: respected, relatively comfortable, but never quite accepted into the higher tiers of Nordheimn society. His early life seemed ordinary, with training in his father's smithcraft, the family trade, and a practical merchant's life ahead of him.
+Knarvir Jarnskel was born to a family of skilled metalworkers and merchants in [[place-thraldfjord|Thraldfjord]], a guilded family of the kind that stands between common folk and nobility in Nordheim: respected and comfortable, but never quite accepted by the great houses. He trained in his father's smithcraft, the family trade, and a merchant's life lay ahead of him.
 
-He became a merchant of the trading networks that stretch from [[place-nordheim|Nordheim]] across the northern seas to distant southern ports. He traveled extensively, which explains his long absences and his command of foreign tongues, far beyond that of typical Nordmen. He brews beer and cooks, and he has made friends among foreign merchants and scholars. He keeps a workshop for metalcraft.
+He became a merchant of the trading networks that stretch from [[place-nordheim|Nordheim]] across the northern seas to distant southern ports. He travels widely, which accounts for his long absences and for a command of foreign tongues few Nordmen have. He brews beer and cooks, and he has made friends among foreign merchants and scholars. He keeps a workshop for metalcraft.
 
 At home he keeps the small rite that asks the fjord's current for a fair season, a practice the gudi of the hov of the [[affiliation-thrunvald|Faith of Thrunvald]] tolerates without naming it faith. He is also affiliated loosely with [[affiliation-panepistmm|The Academy]], which gives him access to libraries and the standing of a scholar, and he has published a few respectable but unremarkable papers on metalcraft traditions and historical trading routes.
 
@@ -421,10 +421,10 @@ He suffers recurring nightmares in which the priests come for him and he is expo
 
 ## Psyche
 
-Knarvir is extraordinarily intelligent and deeply learned in lore, and he channels these gifts largely into keeping his own counsel. His will is strong. He is skilled at human discourse, his Common is fluent, and he can charm when he needs to. His ability to brew and cook reflects competencies most Nordmen would never develop, suggesting a flexibility and willingness to learn that sits at odds with his culture.
+Knarvir is highly intelligent and deeply learned in lore, and he puts most of it into keeping his own counsel. His will is strong. He talks easily, his Common is fluent, and he can charm when he needs to. He brews and cooks, which few Nordmen trouble to learn, and his readiness to learn such things sits oddly with his culture.
 
 :::secret {title="His fear"}
-Knarvir lives in constant fear of discovery, and the fear has hollowed him out. His will is spent on maintaining cover rather than on any positive goal, and his charm is an instrument of concealment rather than connection. His awareness lets him perceive the landscape differently, the flows of spirit-power, the thin places where worlds intersect, the places where old knowledge lingers, and spirits recognize him as one of their own. That same awareness makes him unbearably sensitive to threat: every conversation carries the risk of exposure, every encounter with officials is a potential trap, and he reads hostility into neutral glances. He has built such elaborate cover stories that he sometimes confuses what he did with what his persona is supposed to have done. He is deeply lonely, and the metaphor he uses in rare honest moments is drowning in air.
+Knarvir lives in constant fear of discovery, and the fear has hollowed him out. His will goes into keeping his cover, not into any goal of his own, and his charm is for concealment, not for friendship. His awareness lets him perceive the landscape differently, the flows of spirit-power, the thin places where worlds intersect, the places where old knowledge lingers, and spirits recognize him as one of their own. The same awareness makes him quick to see threat everywhere: every conversation risks exposure, every meeting with an official may be a trap, and he reads hostility into neutral glances. He has built such elaborate cover stories that he sometimes confuses what he did with what his persona is supposed to have done. He is deeply lonely, and the metaphor he uses in rare honest moments is drowning in air.
 :::
 
 ## Social
@@ -434,7 +434,7 @@ Officially, Knarvir is a respected merchant and sometime scholar of Nordheimn an
 He lives in Thraldfjord, a fishing village of some two hundred people, where he is known to every household as the man who keeps the rite of the current and goes away on trade.
 
 :::secret {title="The hidden society"}
-Beneath this, he is part of an entirely different society: a network of hidden practitioners, most of them women but a handful of men like himself, who maintain the old arts in secret. They meet rarely and with extreme caution, and pass texts and knowledge through carefully obscured channels. It is a loose confederation bound by mutual interest and mutual vulnerability; if one falls, all may fall.
+Beneath this, he belongs to a network of hidden practitioners, most of them women but a handful of men like himself, who keep the old arts in secret. They meet rarely and cautiously, and pass texts and knowledge through roundabout channels. Nothing binds them but shared interest and shared danger: if one is taken, the rest may be traced.
 :::
 
 ## Companions
@@ -445,18 +445,18 @@ Beneath this, he is part of an entirely different society: a network of hidden p
 
 :::secret {title="Hidden teachers"}
 
-- [Thurídur of the Deep Roads]{.name data-type="being/npc"}: His original teacher and the most powerful velva in the northern underground, now in her eighties and preparing to pass her knowledge on. She took him in when he manifested his gifts, taught him to survive and hide, and gave him the framework that allowed him to live at all. She is also his greatest source of paranoia: he worries that her age and visibility are a threat to the entire community and that someone will eventually break her and trace the network back to him. His love for her is absolute; his fear that she will bring him down is equally so.
+- [Thurídur of the Deep Roads]{.name data-type="being/npc"}: His original teacher and the most powerful velva in the northern underground, now in her eighties and preparing to pass her knowledge on. She took him in when he manifested his gifts, taught him to survive and hide, and gave him the framework that allowed him to live at all. She is also the center of his fear: her age and her renown endanger the whole community, and he dreads that someone will break her and trace the network back to him. He loves her completely, and fears her ruin as much.
 - Svalthmil is actually a supplier of rare materials and books from beyond Nordheim. He asks no questions, and Knarvir pays well in coin that is clean and untraced.
   :::
 
 ### Enemies and Threats
 
 - [Skaold Righteous]{.name data-type="being/npc"}: A clerk within Odvar's Order of the All-Seeing Eye, who has developed a personal crusade against "corruptions" in traditional practice. He is not yet investigating Knarvir specifically, but his inquiries are widening, and he has the authority and institutional backing to cause serious damage.
-- [The Unidentified Watcher]{.name data-type="being/npc"}: A person or persons, Knarvir is uncertain which, who have been asking questions in Thraldfjord about Knarvir's past, his associates and his patterns of travel. The inquiries are subtle and indirect, which somehow makes them worse; whoever is interested in him is patient and practiced, not a casual busybody. He has no idea who they are or what they want.
+- [The Unidentified Watcher]{.name data-type="being/npc"}: A person or persons, Knarvir is uncertain which, who have been asking questions in Thraldfjord about Knarvir's past, his associates and his patterns of travel. The inquiries are subtle and indirect, the work of someone patient and practiced. He has no idea who is asking or why.
 
 :::secret {title="Hidden threats"}
 
-- **His own fragmented self:** The part of him that is exhausted by hiding and increasingly questions whether this life is worth preserving. The breakdown he feels coming is near.
+- **His own fragmented self:** The part of him that is exhausted by hiding and doubts more each year that this life is worth preserving. He feels a breakdown coming.
   :::
 
 ## Plot Hooks

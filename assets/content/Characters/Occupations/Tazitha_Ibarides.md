@@ -398,9 +398,7 @@ Tázitha Ibarides is a 29-year-old woman who stands 6'1" tall and is slender. Sh
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Tázitha Ibarides is a charcoaler.
-
-Tázitha is one of the few women charcoalers in her area, having learned the trade from her uncle. She enjoys the solitude of the forest and takes great care in her work. Her charcoal is known for burning very clean, and she supplies local forges as well as herbalists who use it in remedies.
+Tázitha Ibarides is a charcoaler who burns in the forested hills near Pelagora, in the [[place-helionis|Helionis]] region, a [[lore-helioniteclt|Helionite]] freewoman who learned the trade from her uncle and is one of the few women in it. She enjoys the solitude of the forest and takes great care in her work. Her charcoal is known for burning very clean, and she supplies local forges as well as herbalists who use it in remedies.
 
 ## Psyche
 
@@ -436,7 +434,7 @@ Charcoal for the Shipyard Forges
 : The forges of [[place-pelagora2|Pelagora]] want her charcoal before the assembly votes the season's voyages. Tázitha can fill the order only by staying in the forest for weeks and burning more than she is comfortable guarding.
 
 A Rival Burn in Her Stand
-: Rival charcoalers who think the trade belongs to men set a burn in the part of the hills she works. She wants to be judged by her charcoal, and the dispute is brought to town, where she avoids going.
+: Rival charcoalers who think the trade belongs to men set a burn in the part of the hills she works. The dispute goes before the town, where she avoids going, and her rivals' case rests on her sex rather than her charcoal.
 
 The Herbalist's Remedy
-: A herbalist who uses her charcoal in remedies reports that a patient has fallen ill, and the blame is laid on the charcoal. Tázitha is reclusive, and she must leave the forest to defend a burn she knows to be clean.
+: A herbalist who uses her charcoal in remedies reports that a patient has fallen ill, and the blame is laid on the charcoal. To defend a burn she knows is clean, Tázitha has to leave the forest and argue her case in town.
