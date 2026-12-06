@@ -71,7 +71,7 @@ The admiration has a price he knows. The physicians of the inland towns hold his
 
 [[being-helnmystks|Bazia Lokios]], a priest of [[affiliation-sacredforge|the Sacred Forge]] in [[place-orashion2|Órashion]], is admired for repairing what terms cannot. She was the daughter of a leather worker and a midwife. As a small child she kept a group of separated children together through a city fire, and a priest who saw it took her into the temple as a novice. A cart injury in her teens nearly crippled her, and she shows the scar to people ashamed of their own wounds. She is known for restoring intimacy after betrayal, reconciling estranged families and bringing people to peace with grief, and she has trained younger priestesses in rites she devised for wounds the old rites missed.
 
-Her admiration is not a lesser form of the man's. Alikos earns his standing by stating the truth of a body, and Bazia by mending the bond a broken term leaves behind. A culture that cannot enforce goodwill needs someone who can restore it. Her cost is visible in her too: she absorbs the pain of others, and a conservative cleric opposes her changes to the ritual as departures from proper practice.
+Alikos earns his standing by stating the truth of a body, and Bazia earns hers by mending the bond a broken term leaves behind, the goodwill no court can enforce. Her cost is visible in her too: she absorbs the pain of others, and a conservative cleric opposes her changes to the ritual as departures from proper practice.
 
 ## What the League Keeps
 
@@ -184,7 +184,7 @@ The lines a Bizarian quotes at the balance, at the table and at the tomb come fr
 
 ## What the Ledger Does Not Show
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Bizarians' is the person who cannot contract. A system that settles everything by terms has no category for a harm that no one agreed to. The unfree, the resident and the man struck from the roll have no recourse that a counterpart must honor, and the League's monasteries and hospices are charity, not entitlement. Thoughtful Bizarians dispute whether a culture that treats an exact bargain as its moral center can call itself just to the people the bargain leaves out.
+The unfree cannot contract, and neither they nor the resident nor the man struck from the roll has any recourse that a counterpart must honor. The League's monasteries and hospices take them in as charity, not as entitlement, and a system that settles everything by terms has no category for a harm that no one agreed to. Some Bizarians question whether a League that treats an exact bargain as its moral center can call itself just to the people the bargain leaves out.
 
 The sin is the village of [[place-trianthion|Trianthion]]. Within living memory the village is said to have refused a local lord's authority, and the lord is said to have hired [[affiliation-irnwlvscmpny|the Iron Wolves Company]] to take it. The village did not survive, and the company collected its rate. The company executes a contract as written and regards the moral character of the work as the employer's problem, which is the Bizarian ethic with the edges cut off. The League that seals every other transaction has no account of this one that it says aloud. The company keeps its base outside [[place-veridon|Veridon]], a village whose people answer a question about the company with exactly what it drinks and what it pays. The League's neutrality is a reputation for keeping terms, and the Iron Wolves are the work it prefers not to admit buying.
 
