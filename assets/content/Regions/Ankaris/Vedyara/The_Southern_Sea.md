@@ -38,7 +38,7 @@ What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Kh
 
 ## Current Situation {#present}
 
-The coast takes the heaviest fall of rain in [[place-worldthlrn|Thalorna]], and the rains come ashore in a few days: a port has its last clear week and then four months of wet, and every master knows the date the way a farmer knows the sowing. The wet season is a working season ashore and a dead one afloat, hulls come up the rivers or lie behind the bars, crews are paid off and the yards do their building. The sea is sailed on the same calendar as [[place-surtasamdra|the eastern sea]]. The deep-water trade of Vedyara is worked from the harbors at the mouth of [[place-chandrmahi|the Chandramahi]]. The long voyage west and north-west to the delta cities of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] is a month's sailing in a fair season, the most valuable passage any Vedyari ship makes, with spice, gems, worked ivory and fine cotton going out and grain, linen, papyrus and gold coming back. What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Khelathi hands at Khelathi rates, and a Vedyari factor at the delta learns the Empire's year, weights and valuation of a cargo or is beaten on every contract.
+The Vedyari houses hold the most valuable passage on the coast and none of its terms. Every cargo bound for the [[place-vylarianse|Vilérian Sea]] passes through Khelathi hands at Khelathi rates, the houses have found no way round, and a Vedyari factor at the delta learns the Empire's year, weights and valuation of a cargo or is beaten on every contract.
 
 ## See Also {#see-also}
 

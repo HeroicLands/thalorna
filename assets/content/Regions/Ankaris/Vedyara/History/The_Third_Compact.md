@@ -78,7 +78,7 @@ The formal name is the **Third Janpoda Compact**, and it comes from the Melka. T
 
 ## The Generation Before It
 
-The Compact was three generations in the writing. Its authors were Shroshtins working across polities that were then at war with one another, and they could not unify the subcontinent and did not try. In the third, [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came round the western end of the wall and overran the northwestern march, and in the east an adventurer came through the conch-door ([[lore-conchdoor|The Conch-Door Incursion]]) and took janpodas one by one until the [[affiliation-janpdsvdyr|Mahva-Sangra]] raised an army to put him out. The third of them counted from [[lore-fieldelephnt|the Field of Elephants]], about 270, a battle no kingdom won.
+The Compact was three generations in the writing. Its authors were Shroshtins working across polities that were then at war with one another, and they could not unify the subcontinent and did not try. The third generation counted its years from [[lore-fieldelephnt|the Field of Elephants]], about 270, a battle no kingdom won. In that generation [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came round the western end of the wall and overran the northwestern march, and in the east an adventurer came through the conch-door ([[lore-conchdoor|the Conch-Door Incursion]]) and took janpodas one by one until the [[affiliation-janpdsvdyr|Mahva-Sangra]] raised an army to put him out.
 
 The Melka that next sat, in 320 AF on the twelve-yearly cycle that put a Melka in 716, heard the merchants' law, and the polities signed it. The Compact holds in common the roads, the caravanserai and the watch posts, along with the arbitration procedure, the weights and measures and the currency standards. The merchants' terms were simple: the rules of trade made the same on both sides of every border, and each polity free to sign or to watch its neighbors grow richer than it. Each signed.
 
@@ -86,7 +86,7 @@ The Melka that next sat, in 320 AF on the twelve-yearly cycle that put a Melka i
 
 The signatures constituted the [[affiliation-assmblycmpct|Assembly of the Compact]], which sits twice a year—in the spring at [[place-chendrapur2|Chendrapur]], in the autumn at [[place-vyalendra3|Vyalendra]]—to renew and amend the law, and the same instrument made the Merchant Collective answerable to it. Five polities hold seats: [[affiliation-chendrapur|Chendrapur]], [[affiliation-vyalendra2|Vyalendra]], [[affiliation-shikhalaya|Shikhalaya]], [[affiliation-rajeprjnpd|Rajepur Janpoda]] and [[affiliation-dnrktjnpd|Danurkot Janpoda]]. They have signed every renewal since, and they share [[lore-vdyrnbnkng|Vedyaran Banking]], the system that grew out of it. [[affiliation-suvrgrjnpd|Suvargeri]] stands outside by its own constitution, because a seat would open its gold to the Collective's factors.
 
-Chendrapur's settlement between its crown and its [Nine Houses]{.name data-type="affiliation"} has held since the same generation, and the city has kept the gem trade its own for as long. The Collective has been the connective tissue of Vedyaran life for the four centuries since, and nothing moves without it.
+Chendrapur's settlement between its crown and its [Nine Houses]{.name data-type="affiliation"} has held since the same generation, and the city has kept the gem trade its own for as long. For the four centuries since, the Collective has run the weights, road-taxes and credit that every cargo in Vedyara passes through.
 
 ## See Also {#see-also}
 
