@@ -44,7 +44,7 @@ The [[lore-grukarfolk|Grukar]] have not always been on [[place-worldthlrn|Thalor
 
 Where they came from is not known. The Khazari account, which is the only contemporary one, does not speculate; it describes what arrived, in the manner of a people setting down evidence, and leaves the question open. No human record of the period exists.
 
-The Khazari studied the new species and wrote their assessment: a vicious but manageable vermin of the deep country, dangerous at a frontier, incapable of concentration, and permanently limited because Ahks do not cooperate and so can never combine into an army. The assessment was correct, and it is still correct. It lay in the archive when Grukar answering a single will destroyed the city ([[lore-fallkhazturn|the Fall of Khazartúrn]]), and every hold copies it out entire and reads it at intervals.
+The Khazari studied the new species and wrote their assessment: a vicious but manageable vermin of the deep country, dangerous at a frontier, incapable of concentration, and permanently limited because Ahks do not cooperate and so can never combine into an army. The assessment was correct, and it is still correct. It lay in the archive when Grukar answering a single will destroyed the city ([[lore-fallkhazturn|the Fall of Khazartúrn]]), and the Khazari copy it out entire and read it at intervals.
 
 What is beyond dispute is the speed of their spread. Within three thousand years the Grukar held a substantial share of [[place-ankrscntnnt|Ankaris]], budding outward along the frontier of viable land, and their tribes still arrive in [[place-grkrhlmrgn|Grukarholm]] and settle country nobody else wanted.
 

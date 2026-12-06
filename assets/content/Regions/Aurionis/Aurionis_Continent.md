@@ -19,7 +19,7 @@ Aurionis is a distant southern continent, separated from [[place-ankrscntnnt|Ank
 
 ## Geography
 
-The approaches to Aurionis are notoriously difficult. The prevailing currents and winds of the southern ocean push vessels away from the coast rather than toward it, and Aurionis is harder to reach than to find. From the eastern margin of [[place-tantsouregin|Tantsou]] the open ocean to the Aurionian shore is a crossing of weeks, and the two lands have had almost no contact for as long as either has kept records. South of Aurionis, across the southern ocean, lies the frozen continent of [[place-isrncntnnt|Iseron]].
+The approaches to Aurionis are notoriously difficult. The prevailing currents and winds of the southern ocean push vessels away from the coast rather than toward it, and Aurionis is harder to reach than to find. The open ocean between the eastern margin of [[place-tantsouregin|Tantsou]] and the Aurionian shore is a crossing of weeks, and the two lands have had almost no contact for as long as either has kept records. South of Aurionis, across the southern ocean, lies the frozen continent of [[place-isrncntnnt|Iseron]].
 
 ## Regions
 
