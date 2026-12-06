@@ -3,6 +3,7 @@ shortcode: chaqurdty
 name: {full: Chaq'ur}
 type: lore
 subType: deity
+description: "The Khelathi god of storms, wind and violent nature, a god within the order, distinct from the chaos of Azu'athis."
 tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
@@ -15,6 +16,17 @@ A river pilot who sees the sky go brass in late summer does not curse. He throws
 
 He belongs to no one landscape. The [[lore-khelathiclt|Khelathi]] understand him as the breath and fury of the sky itself, at home over the cultivated valley, the mountains, the sea and the far grazing country: the late-summer thunderstorms over the river, the gales that churn the [[lore-vylarianclt|Vilérian]] coast and the squalls that come down off the eastern hills and flatten standing grain in an hour.
 
-To worship him is to acknowledge that not all divine power flows through gentle channels, and that his tempests remind people nature runs on its own logic and not on human convenience. His worship is solemn and formal, with constant awareness of invoking a dangerous power, and his temples stand on high ground where lightning is likeliest to fall.
+His worshippers hold that not all divine power flows through gentle channels: a tempest runs on its own logic, not on human convenience. His worship is solemn and formal, with constant awareness of invoking a dangerous power, and his temples stand on high ground where lightning is likeliest to fall.
 
 The priesthoods of Chaq'ur and [[lore-qearetdty|Qe'aret]] are on tense terms, and the quarrel is doctrinal. Lightning attributed to the storm-god strikes the just and the unjust alike, which Qe'aret's priests hold to be an insult to the scale.
+
+## See Also {#see-also}
+
+[[affiliation-chaqur|Faith of Chaq'ur]]
+: the cult and its offices
+
+[[lore-azuathisdty|Azu'athis]]
+: the primordial chaos he is not
+
+[[lore-qearetdty|Qe'aret]]
+: the goddess whose priests quarrel with his

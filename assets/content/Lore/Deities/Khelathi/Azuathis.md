@@ -18,6 +18,17 @@ His place in the cosmology is a single unending act. Each night, as Uqa'a travel
 
 For that reason he has no priesthood and could have none. What worship exists is propitiation, and the formal knowledge of him sits in the higher ranks of Uqa'a's and [[lore-rethsaardty|Reth'Sa'ar]]'s temples, where the priests use it to counsel the throne and to prepare the realm for catastrophe.
 
-The frontier reads him more gently, and the temples hold that reading differently framed rather than wrong. The herders of the western grazing country and the hill-dwellers of the east take him for an aspect of storm, earthquake and drought, and work protections accordingly.
+The frontier reads him more gently, and the temples count that reading as the same truth differently framed, not as an error. The herders of the western grazing country and the hill-dwellers of the east take him for an aspect of storm, earthquake and drought, and work protections accordingly.
 
-The sect that would wake the [[being-falseuqaa|False Uqa'a]] regards him as Azu'athis's instrument, and waking him is worship. That makes the sect a heresy the temples can name and hunt.
+The sect that would wake the [[being-falseuqaa|False Uqa'a]] holds him to be Azu'athis's instrument and counts waking him as worship, which makes it a heresy the temples can name and hunt.
+
+## See Also {#see-also}
+
+[[affiliation-azuathis|Faith of Azu'athis]]
+: the propitiation and the wards
+
+[[lore-uqaadty|Uqa'a]]
+: the sun he meets each night
+
+[[lore-zelgut|Zelgút]]
+: the domain of the unmaking that he is

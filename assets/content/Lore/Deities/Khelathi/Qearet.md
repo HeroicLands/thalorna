@@ -3,6 +3,7 @@ shortcode: qearetdty
 name: {full: Qe'aret}
 type: lore
 subType: deity
+description: "The Khelathi goddess of truth and immutable law, whose Weighing of the dead's two accounts is the foundation of Khelathi ethics."
 tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
@@ -40,3 +41,17 @@ She judges; [[lore-wethurdty|Weth'ur]] does not. By the time a soul reaches his 
 ![[icon-algit|Algit, the Devourer of the Dead]]{float=top-left size=medium}
 
 The written account speaks for itself, so the deceased may speak only of what was never written: a kindness, a hidden wrong. **Algit** takes a soul the scale condemns. Her emblem is a ring of teeth closed round a cut cord, the account's tie, knotted at one end and frayed where it is cut: the account left open is taken. The same ring is the mouth of the _zelalgit_.
+
+## See Also {#see-also}
+
+[[affiliation-qearet|Faith of Qe'aret]]
+: the cult and its offices
+
+[[lore-readingweigh|The Reading at the Weighing]]
+: the litany of the two accounts
+
+[[lore-qarquzu|Qar'kuzu]]
+: the domain of the truth that judges
+
+[[lore-wethurdty|Weth'ur]]
+: the guide of the souls she has weighed

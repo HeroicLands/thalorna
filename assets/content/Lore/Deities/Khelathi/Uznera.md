@@ -3,6 +3,7 @@ shortcode: uzneradty
 name: {full: Uzn'era}
 type: lore
 subType: deity
+description: "The great mother goddess of the Khelathi: fertility, renewal and healing, and the theological ground of women's legal standing."
 tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
@@ -20,3 +21,11 @@ Her teaching is the theological foundation of [[lore-khelathiclt|Khelathi]] wome
 Against the more ascetic faiths she is a deliberate counterweight. Where they demand renunciation, her priestesses hold that the body is sacred, that its legitimate needs are the goddess's gift and that to deny them is to deny her. That is no license. It is the claim that life's generative and healing forces are as divine as its abstract principles of order and truth.
 
 [The Flood Festival]{.name data-type="lore/gathering"} is one festival celebrated as the flood travels. On the upper river the rites are rites of welcome as the water rises; in the delta, months later, they are thanksgiving as it spreads across the fields.
+
+## See Also {#see-also}
+
+[[affiliation-uznera|Faith of Uzn'era]]
+: the cult and its priestesses
+
+[[lore-pelgundty|Pelgun]]
+: the upper-river fertility god whose domain overlaps hers
