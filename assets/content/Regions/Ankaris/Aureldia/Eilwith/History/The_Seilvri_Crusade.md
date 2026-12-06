@@ -67,7 +67,7 @@ data:
         - whether a Seilvri child was carried out of the Hushwood alive
 ---
 
-[[affiliation-kingdmdnvr|Dúnavarre]]'s own records call the **[[affiliation-saelvri|Seilvri]]** its nemesis. The war on them is the [[affiliation-justbladeordr|Order of the Just Blade]]'s longest campaign and its present one, and the [[affiliation-dunavarsynod|Synod]] describes it briefly, as a necessary campaign against raiders. The Synod's account does not say why a people who raided could not be answered with a garrison.
+The [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]'s own records call the [[affiliation-saelvri|Seilvri]] its nemesis. The war on them is the [[affiliation-justbladeordr|Order of the Just Blade]]'s longest campaign and its present one, and the [[affiliation-dunavarsynod|Dúnavarre Synod]] describes it briefly, as a necessary campaign against raiders. The Synod's account does not say why a people who raided could not be answered with a garrison.
 
 ## Nine Years
 

@@ -66,11 +66,11 @@ data:
       unresolved: [how many of the lords who voted for Garvaneth had been paid in advance]
 ---
 
-The election of a High King of [[affiliation-kingdmtrvn|Tarvénia]] is half ceremony and half brawl, and the first one, during Tarvénia Falls Away, set the pattern. The lords of the mountains met at [[place-lezkora|Lezkora]], and the ones who voted for [Garvaneth]{.name data-type="being/npc"} of [[place-asturath|Asturath]] voted for the man who would drive out the garrisons.
+The election of a High King of [[affiliation-kingdmtrvn|Tarvénia]] is half ceremony and half brawl, and the first one, held as the lowlands fell away from the Empire, set the pattern. The lords of the mountains met at [[place-lezkora|Lezkora]], and the ones who voted for [Garvaneth]{.name data-type="being/npc"} of [[place-asturath|Asturath]] voted for the man who would drive out the garrisons.
 
-## The Coin Fixed
+## The Unpaid Garrisons
 
-The lowlands had been paying the [[affiliation-vylarinmpr|Empire]] since about 140 AF, in taxes and in the upkeep of the garrisons that sat on them ([[lore-lowlandstaken|The Lowlands Taken]]). When the Three Winters ran together in the north ([[lore-threewinters|The Three Winters]]), the Empire drew its legions toward the hunger raids and cut the pay of the soldiers it left behind. The garrisons in the Tarvénian lowlands were under-strength and underpaid, and the lowlands stopped paying them.
+The lowlands had been paying the [[affiliation-vylarinmpr|Empire]] since about 140 AF, in taxes and in the upkeep of the garrisons that sat on them ([[lore-lowlandstaken|The Lowlands Taken]]). When [[lore-threewinters|the Three Winters]] ran together in the north, the Empire drew its legions toward the hunger raids and cut the pay of the soldiers it left behind. The garrisons in the Tarvénian lowlands were under-strength and underpaid, and the lowlands stopped paying them.
 
 ## The Election
 

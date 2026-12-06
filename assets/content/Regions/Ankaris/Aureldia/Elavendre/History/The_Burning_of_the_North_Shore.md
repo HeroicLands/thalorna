@@ -70,11 +70,11 @@ data:
           note: the crown answers the burning with a wall and a chain of lamps
 ---
 
-The Nordmen came to the north shore before the Southern Fleets did. The earliest landings are older than the stone at [[place-durmelen|Durmelen]] and the stories of them are told by the families whose boats were raided first, and what those families built from them is the beacon chain. The Fleets are what the shore means when it says _the burning_: eleven summers in which the Nordmen did not land and go but came in numbers and stayed to burn.
+The Burning of the North Shore is what the shore means when it says _the burning_: the summers from 519 to 530 AF in which the Nordmen fleets of the [[lore-southrnfleets|Southern Fleets]] came in numbers and stayed to burn. Nordmen had landed on the north shore before them. The earliest landings are older than the stone at [[place-durmelen|Durmelen]], the families whose boats were raided first tell of them, and the beacon chain is what those families built from them.
 
 ## The Summers
 
-The Nordmen fleets of the [[lore-southrnfleets|Southern Fleets]] came in off the open sea at the start of each summer, in seagoing ships that needed no sheltered water. They struck anywhere on [[place-lisere|Lísere]]'s shore and were gone before a levy could be raised. A village that had burned in one summer was rebuilt, and burned in the next.
+The fleets came in off the open sea at the start of each summer, in seagoing ships that needed no sheltered water. They struck anywhere on [[place-lisere|Lísere]]'s shore and were gone before a levy could be raised. A village that had burned in one summer was rebuilt, and burned in the next.
 
 [[place-sarmelis|Sarmelis]] burned more than once. Each rebuilding put the stone wall, the mole and the boom on a firmer foundation than the last, and the town's habit of building for the next fire dates from them.
 

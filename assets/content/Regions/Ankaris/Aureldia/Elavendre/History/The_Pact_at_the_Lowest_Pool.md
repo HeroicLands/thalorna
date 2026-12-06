@@ -86,7 +86,7 @@ Each spring thereafter he came to the wood's edge and sat, and Hauletta went out
 ## What It Left {#what-it-left}
 
 - **The Long Stair's rules,** taught to every child in order, and the offering made at the lowest pool.
-- **The [[affiliation-alndnwrdns|Wardens]].** The watch on the fog-hollow is the first thing the order keeps, and its charge grew from the hollow to the passes and the groves ([[affiliation-alndnwrdns|The Áelendan Wardens]]).
+- **The [[affiliation-alndnwrdns|Áelendan Wardens]].** The watch on the fog-hollow is the first thing the order keeps, and its charge grew from the hollow to the passes and the groves.
 - **The Tradition Keepers.** Nela is counted the first, and the lore is held by one chosen child and sung, and never written.
 - **The rule that a pact is asked for.** The [[lore-aelendnppl|Áelendan]] hold that the land is not taken and not earned, and that a people may sit at its edge and ask.
 - **Dhargan's cairn and its birch.** The tree is old and silver, the Senali visit it as they visit no other human place, and no one knows where under the stone he lies.

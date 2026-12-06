@@ -58,11 +58,11 @@ data:
         - whether the dead who joined the field after later raids are part of the recurrence
 ---
 
-On still nights in the campaign season the pass above [[place-bldfldmalnebris|Malnebris]] is loud, and the border families on both sides of it know what they are hearing. It is the first great raid, and the sound has not stopped.
+On still nights in the campaign season the pass above [[place-bldfldmalnebris|Malnebris]] is loud with the first great raid, and the sound has not stopped.
 
 ## The Host
 
-When the legions were drawn north and the garrisons of the western province thinned, the High Kings of [[affiliation-kingdmtrvn|Tarvénia]] found a use for the lords who had elected them. [Mórezan]{.name data-type="being/npc"}, the second High King, led a host down the pass from the mountains above the province's north-eastern march, to see what could be taken in a season and whether anyone would stop it. It was the first great raid, and nothing like it had come that way before.
+When the legions were drawn north and the garrisons of the western province thinned, the High Kings of [[affiliation-kingdmtrvn|Tarvénia]] found a use for the lords who had elected them. [Mórezan]{.name data-type="being/npc"}, the second High King, led a host down the pass from the mountains above the province's north-eastern march, to see what could be taken in a season and whether anyone would stop it. Nothing like it had come that way before.
 
 ## The Road
 
@@ -72,7 +72,7 @@ By the second morning the levy broke. The host took the road, and then found it 
 
 ## The Quarrel
 
-The raid was the first of a long run of them, and the border families on both sides took it as the beginning of a war that nobody declared. It has a calendar, because the passes close; the hosts come when the snow clears and go when it returns. It has no end, because neither crown can afford to be the one that stops. The [[affiliation-wntrassize|Winter Assize]] that sits at [[place-durvalis|Durvalis]] hears the quarrels of the families who took it up.
+The raid was the first of a long run of them, and the border families on both sides took it as the beginning of a war that nobody declared, which Tarvénia's Western March calls [[lore-summerwar|the Summer War]]. Its calendar is set by the passes: the hosts come when the snow clears and go when it returns. The [[affiliation-wntrassize|Winter Assize]] that sits at [[place-durvalis|Durvalis]] in the winter, when the passes are shut, hears the quarrels of the families who took it up.
 
 ## What It Left {#what-it-left}
 

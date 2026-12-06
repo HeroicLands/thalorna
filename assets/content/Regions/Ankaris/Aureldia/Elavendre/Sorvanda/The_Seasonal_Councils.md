@@ -12,7 +12,7 @@ The Áelendan have no central government, and the nearest thing to one is the we
 
 ## The Sitting
 
-The sitting begins with the rite in the ceremonial hall, which holds the whole gathered community, and every delegate washes at the second pool before he enters ([[place-eshalshldg|Ésalosa Lodge]]). The **Speaker of the Council** keeps the order of speaking and the peace of the hall. Each tribe sends its **Delegate**, an Elder who argues for it and cannot bind it. The **Lawkeeper** is heard on the customs the tribes hold in common, and the **Keeper of the Feud** on blood owed and blood paid between kindreds ([[affiliation-aelndntrbs|Áelendan Tribes]]).
+The sitting begins with the rite in the ceremonial hall, which holds the whole gathered community, and every delegate washes at the second pool before he enters. The **Speaker of the Council** keeps the order of speaking and the peace of the hall. Each tribe sends its **Delegate**, an Elder who argues for it and cannot bind it. The **Lawkeeper** is heard on the customs the tribes hold in common, and the **Keeper of the Feud** on blood owed and blood paid between kindreds ([[affiliation-aelndntrbs|Áelendan Tribes]]).
 
 A council decides nothing for a tribe that has not agreed to it. What it reaches is carried home by the delegates and put before each Council of Elders, and a tribe that declines has broken no law, though its Delegate will be heard more briefly at the next. The **Host-Caller** is named only when a threat concerns every tribe, and then the council has called a muster.
 

@@ -67,11 +67,11 @@ data:
         - whether the storm was the Flame's working or a storm
 ---
 
-The Battle of the Blood Hills was [[affiliation-blackflame|the Black Flame]]'s most infamous battle, fought in the hills east of [[place-ceravelvale|Keravel]], and the ground is still called **[[place-bloodhills|the Blood Hills]]**. The battle was the first great war between the two faiths of [[lore-ustarondty|Ústaron]], the Forge-Lord, and it was fought a generation after [[lore-ustaranschism|the Schism]] had split them.
+The Battle of the Blood Hills was [[affiliation-blackflame|the Black Flame]]'s most infamous battle, fought in the hills east of [[place-ceravelvale|Keravel]], and the ground is still called [[place-bloodhills|the Blood Hills]]. The battle was the first great war between the two faiths of [[lore-ustarondty|Ústaron]], the Forge-Lord, and it was fought a generation after [[lore-ustaranschism|the Schism]] had split them.
 
 ## Two Faiths in One Province
 
-The [[affiliation-vylarinmpr|Empire]]'s _therkoi_ (governors) in the western province permitted both faiths. [[affiliation-sacredforge|The Sacred Forge]] kept the temples and the endowments and the Flame kept what the Forge had not wanted, and in the frontier country east of [[place-aureliane|Aurelane]] the second grew faster than the first. By about 248 AF its war-bands had put themselves under one Ashlord, [Hazarak Bloodhand]{.name data-type="being/npc"}, a warlord known for his cruelty and his mastery of war, who carried the **[[scenario-maulgashng|Maul of Gashang]]{.show}**, a spiked mace the Flame's priest-artificers had made.
+The [[affiliation-vylarinmpr|Empire]]'s _therkoi_ (governors) in the western province permitted both faiths. [[affiliation-sacredforge|The Sacred Forge]] kept the temples and the endowments and the Flame kept what the Forge had not wanted, and in the frontier country east of [[place-aureliane|Aurelane]] the second grew faster than the first. By about 248 AF its war-bands had put themselves under one Ashlord, [Hazarak Bloodhand]{.name data-type="being/npc"}, a warlord known for his cruelty and his mastery of war, who carried the [[scenario-maulgashng|Maul of Gashang]]{.show}, a spiked mace the Flame's priest-artificers had made.
 
 Hazarak's bands burned the Forge's temples along the Tarvénian frontier, and the Forge called out its knights. The _therkos_, who held that the law protected both faiths, did not move a legion.
 
@@ -79,13 +79,13 @@ Hazarak's bands burned the Forge's temples along the Tarvénian frontier, and th
 
 The two hosts met in the hills east of Keravel. The [Cohorts of Gashang]{.name data-type="affiliation"} took the high ground and pushed the Forge's line back through the morning. Hazarak fought at the head of his cohorts, and the knights who faced him faltered before the maul.
 
-**Sir [Ilendor]{.name data-type="being/npc"}**, a commander of the Forge, led a flank round the ridge and struck Hazarak down. The Flame's line began to give. Both sides were already ruined, and a storm broke over the hills before either could finish. The hosts left the field, and the maul stayed where it had fallen.
+Sir [Ilendor]{.name data-type="being/npc"}, a commander of the Forge, led a flank round the ridge and struck Hazarak down. The Flame's line began to give. Both sides were already ruined, and a storm broke over the hills before either could finish. The hosts left the field, and the maul stayed where it had fallen.
 
 ## After
 
 The storm cleared to a hillside strewn with the dead, and the Flame's zealots and the Forge's knights each tried to get back to the maul. Neither side held the field long enough to take it. The Flame's loyalists found it in time and moved it to a cave shrine nearby, where they set traps to keep it for a worthy successor.
 
-The Forge made the battle its own. It had beaten the Flame at the cost of its knights, and in the province the victory is its own. The Empire's _therkoi_, who had watched the whole of it from Aurelane, drew the conclusion that the quarrel was one the province's faiths would settle among themselves. The Forge drew another, and it carried the grievance against an Empire that would not choose between the faiths for the next three and a half centuries ([[lore-charterwar|the War of the Charter]]).
+The Forge claimed the battle. It had beaten the Flame at the cost of its knights, and in the province the victory is counted as the Forge's. The Empire's _therkoi_, who had watched the whole of it from Aurelane, drew the conclusion that the quarrel was one the province's faiths would settle among themselves. The Forge drew another, and it carried the grievance against an Empire that would not choose between the faiths for the next three and a half centuries ([[lore-charterwar|the War of the Charter]]).
 
 ## What It Left {#what-it-left}
 
