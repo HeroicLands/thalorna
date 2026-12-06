@@ -398,11 +398,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Sáferus Gholaris is a 52-year-old man who stands 5'9" tall and is of moderate build. He has a square face with sharp cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His round dark brown eyes sit beneath prominent brows, lending him a candid gaze. An aquiline nose and expressive lips complete his features. He has medium-toned skin. His graying brown hair is short and swept back.
+Sáferus Gholaris is a 51-year-old man who stands 5'9" tall and is of moderate build. He has a square face with sharp cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His round dark brown eyes sit beneath prominent brows, lending him a candid gaze. An aquiline nose and expressive lips complete his features. He has medium-toned skin. His graying brown hair is short and swept back.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a noble family of [[lore-helioniteclt|Helionite]] heritage, Sáferus Gholaris came into the world of the clothier through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a noble family of [[lore-helioniteclt|Helionite]] heritage, Sáferus Gholaris dresses the nobility he was born into, at prices only they can pay.
 
 Sáferus is a master clothier whose shop has served the town’s nobility for decades. He is known for crafting luxurious garments and keeps up with the latest fashions of the other city-states. Sáferus's skills have earned him a reputation, but his demanding personality and high prices have also made him few friends among his peers.
 
@@ -414,7 +414,7 @@ Arrogant and demanding, often dismisses potential customers who can't afford his
 
 ### Motivation
 
-Sáferus is driven by the desire to master his craft and secure a stable future. The uncertainties of life in clothier work keep him vigilant and adaptable.
+Sáferus wants his shop to stay the one the nobility of Pelagora go to first, and he guards it by serving only those who can pay his prices. Every customer he turns away is a competitor's gain or a grudge carried to the assembly.
 
 ### Strengths
 
@@ -424,13 +424,11 @@ Expertise in luxury fabrics, knowledge of fashion trends.
 
 Sáferus is affiliated with the tailors' guild and upper-class social circles.
 
-As a Helionite clothier, Sáferus occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Sáferus's primary patrons are wealthy nobles who seek the finest garments. This relationship provides both opportunity and obligation.
+Sáferus's primary patrons are wealthy nobles who seek the finest garments. He cuts for them before anyone else, and when the cloth runs short or the assembly asks for a cheaper order, their custom is what he protects.
 
 ### Enemies
 

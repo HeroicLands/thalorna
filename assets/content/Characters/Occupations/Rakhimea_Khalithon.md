@@ -397,13 +397,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Rakhimea Khalithon is a 25-year-old woman who stands 6'1" tall and is of moderate build. She has a square face with angular cheekbones, a high forehead, and a sharp jaw that leads to a firm chin. Her blue eyes sit beneath straight brows and measure the doors and distances of a room as she enters it. A straight nose and curved lips complete her features. She has medium-toned skin with a sun-tanned complexion. Her chestnut hair is braided and coiled at the nape.
+Rakhimea Khalithon is a 24-year-old woman who stands 6'1" tall and is of moderate build. She has a square face with angular cheekbones, a high forehead, and a sharp jaw that leads to a firm chin. Her blue eyes sit beneath straight brows and measure the doors and distances of a room as she enters it. A straight nose and curved lips complete her features. She has medium-toned skin with a sun-tanned complexion. Her chestnut hair is braided and coiled at the nape.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Rakhimea Khalithon came into the world of the huscarl through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Rakhimea Khalithon learned arms beside her brothers and became a huscarl.
 
-Rakhimea has always been driven to prove herself in a male-dominated field. She trained as a huscarl alongside her brothers and quickly became known for her fierce combat skills and tactical mind. Serving Lady [[being-lomarisumari|Lomaris Umarides]], Rakhimea aims to show that women can be just as strong as men on the battlefield. Her confidence and determination inspire those around her.
+She quickly became known for her fierce combat skills and tactical mind. Serving Lady [[being-lomarisumari|Lomaris Umarides]], Rakhimea means to show on the battlefield that a woman fights as well as any man, and her confidence steadies the fighters beside her.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Can be hot-headed, struggles with traditional gender roles.
 
 ### Motivation
 
-Rakhimea is driven by the desire to master her craft and secure a stable future. The uncertainties of life in huscarl work keep her vigilant and adaptable.
+Rakhimea wants Lady Lomaris's escort to be hers to lead, and she wants the traditionalists who doubt her proved wrong. Her temper is the risk to both, since an answer given in anger hands the doubters their case.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Skilled in combat and tactics, resilient, inspirational leader.
 
 Rakhimea is affiliated with Lady Lomaris's retinue.
 
-As a Helionite huscarl, Rakhimea occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Rakhimea's primary patrons are Lady Lomaris and her household. This relationship provides both opportunity and obligation.
+Rakhimea's primary patrons are Lady Lomaris and her household. Lady Lomaris trusts her with her own safety and with her errands to the fleet, and that trust is what the doubters on the muster ground question.
 
 ### Enemies
 

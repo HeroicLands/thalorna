@@ -402,9 +402,9 @@ Glarvorv Steinblet is a 30-year-old man who stands 5'7" tall and is of moderate 
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Glarvorv Steinblet came into the world of the perfumer through a combination of circumstance and aptitude.
+Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Glarvorv Steinblet turns resins into bold scents that couriers carry along the inland road.
 
-Glarvorv is a well known perfumer who specializes in crafting bold and exotic scents. He is known for using unconventional ingredients, often sourcing rare plants and flowers from distant lands. Glarvorv has developed a reputation for his artistic approach to perfumery and has garnered a loyal clientele. He enjoys the challenge of creating scents that evoke powerful emotions and memories.
+Glarvorv works with unconventional ingredients, often rare plants and flowers from distant lands, and his scents keep a loyal clientele coming back to his workshop. The work he likes best is a scent that calls up a memory or a feeling.
 
 ## Psyche
 
@@ -414,7 +414,7 @@ Can be too experimental, sometimes alienates traditional customers.
 
 ### Motivation
 
-Glarvorv is driven by the desire to master his craft and secure a stable future. The uncertainties of life in perfumer work keep him vigilant and adaptable.
+Glarvorv wants to make scents no one has made before. The nobles and adventurers who pay for novelty keep him working, and his experiments cost him the traditional customers who want the scents they know.
 
 ### Strengths
 
@@ -424,13 +424,11 @@ Innovative, highly knowledgeable about exotic ingredients, great at storytelling
 
 Glarvorv is affiliated with the local [Artisans' Guild]{.name data-type="affiliation/guild"}.
 
-As a Nordheimn perfumer, Glarvorv occupies a recognized social niche within Nordheim society.
-
 ## Companions
 
 ### Patrons
 
-Glarvorv's primary patrons are nobles and adventurers seeking unique fragrances. This relationship provides both opportunity and obligation.
+Glarvorv's primary patrons are nobles and adventurers seeking unique fragrances. They pay for his strangest work, and the couriers who carry his goods bring him the rare plants it needs.
 
 ### Enemies
 

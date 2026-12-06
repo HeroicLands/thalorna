@@ -397,13 +397,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Zádimeros Makithon is a 45-year-old man who stands 5'6" tall and is of moderate build. He has a long face with broad cheekbones, a narrow forehead, and an angular jaw that leads to a prominent chin. His almond-shaped green eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and narrow lips complete his features. He has fair skin. His graying brown hair is tied in a low tail.
+Zádimeros Makithon is a 44-year-old man who stands 5'6" tall and is of moderate build. He has a long face with broad cheekbones, a narrow forehead, and an angular jaw that leads to a prominent chin. His almond-shaped green eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and narrow lips complete his features. He has fair skin. His graying brown hair is tied in a low tail.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a guilded family of [[lore-helioniteclt|Helionite]] heritage, Zádimeros Makithon came into the world of the cartographer/artist through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a guilded family of [[lore-helioniteclt|Helionite]] heritage, Zádimeros Makithon trained as an artist and turned to mapmaking for the money in it.
 
-Zádimeros is a skilled cartographer known for his detailed maps of the surrounding region. Originally trained as an artist, he turned to mapmaking when he realized the lucrative opportunities it offered. His work is sought after by merchants, explorers, and nobles alike, though he has also been accused of selling sensitive maps to rival factions.
+Zádimeros is a skilled cartographer known for his detailed maps of the surrounding region. Merchants, explorers and nobles commission his work, and he has been accused of selling sensitive maps to rival factions.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Greed has led him to sell maps to less-than-reputable clients.
 
 ### Motivation
 
-Zádimeros is driven by the desire to master his craft and secure a stable future. The uncertainties of life in cartographer/artist work keep him vigilant and adaptable.
+Zádimeros wants the money a good map can earn and the standing his guild gives him, and the first keeps putting the second at risk.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Highly skilled in drawing and mapmaking, excellent attention to detail.
 
 Zádimeros is affiliated with the cartographers' guild.
 
-As a Helionite cartographer/artist, Zádimeros occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Zádimeros's primary patrons are nobles and wealthy merchants who commission his maps. This relationship provides both opportunity and obligation.
+Zádimeros's primary patrons are nobles and wealthy merchants who commission his maps. They expect a survey they paid for to stay theirs, and a copy found in a stranger's hands puts both their trust and his guild standing in doubt.
 
 ### Enemies
 

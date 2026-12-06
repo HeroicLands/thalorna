@@ -392,11 +392,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Dorghár ira Theodwald wur Thornhaven is a 26-year-old man who stands 6'1" tall and is broad and solidly built. He has a broad face with defined cheekbones, a lined forehead, and a square jaw that leads to a broad chin. His bright brown eyes sit beneath furrowed brows, lending him a lively gaze. A straight nose and firm lips complete his features. He has light skin with a sun-tanned complexion. His dark brown hair is pulled back in a warrior's knot.
+Dorghár ira Theodwald wur Thornhaven is a 25-year-old man who stands 6'1" tall and is broad and solidly built. He has a broad face with defined cheekbones, a lined forehead, and a square jaw that leads to a broad chin. His bright brown eyes sit beneath furrowed brows, lending him a lively gaze. A straight nose and firm lips complete his features. He has light skin with a sun-tanned complexion. His dark brown hair is pulled back in a warrior's knot.
 
 # Dossier {#dossier}
 
-**Age 26. Huscarl of [[place-thornhaven|Thornhaven]]. Wants to know who gives the orders before he stands a watch.**
+**Age 25. Huscarl of [[place-thornhaven|Thornhaven]]. Wants to know who gives the orders before he stands a watch.**
 
 Dorghár is known for his intimidating presence and fearlessness in battle. He guards Thornhaven with its war-band and has built a reputation as a reliable protector. He trains younger fighters beside the people who have fought with him for years. While he thrives in battle, he struggles to express his emotions outside it.
 
@@ -418,7 +418,7 @@ He struggles to express his emotions and is sometimes overly aggressive.
 
 ### Motivation
 
-Dorghár is driven by the desire to master his craft and secure a stable future. The uncertainties of life in huscarl work keep him vigilant and adaptable.
+Dorghár wants to know who gives the orders before he stands a watch, and he wants the young fighters he trains ready for the next muster. A bargain that leaves a fort with two commanders troubles the first, and his own aggression troubles the second.
 
 ### Strengths
 

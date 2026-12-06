@@ -398,13 +398,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Tabisa Marinades is a 34-year-old woman who stands 5'9" tall and is of moderate build. She has an angular face with soft cheekbones, a high forehead, and a sharp jaw that leads to a prominent chin. Her narrow hazel eyes sit beneath heavy brows, lending her a keen gaze. A straight nose and wide lips complete her features. She has olive skin weathered by scouting. Her black hair is gathered in a practical bun.
+Tabisa Marinades is a 33-year-old woman who stands 5'9" tall and is of moderate build. She has an angular face with soft cheekbones, a high forehead, and a sharp jaw that leads to a prominent chin. Her narrow hazel eyes sit beneath heavy brows, lending her a keen gaze. A straight nose and wide lips complete her features. She has olive skin weathered by scouting. Her black hair is gathered in a practical bun.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Tabisa Marinades came into the world of the huscarl through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Tabisa Marinades is a huscarl, and the comrades she has fought beside for years are her first concern.
 
-Tabisa is a skilled huscarl who has fought alongside her comrades for years. Serving Lady [[being-nimaristabin|Nimaris]], she is known for her bravery and determination in battle. Tabisa often leads scouting missions to ensure the safety of her lord's territory. While she is respected among her peers, she often faces challenges as a female warrior in a male-dominated field.
+Serving Lady [[being-nimaristabin|Nimaris]], she is known for her bravery in battle, and she often leads scouting missions to keep her lord's territory safe. Her peers respect her, and she still meets men who say a woman should not lead scouts.
 
 ## Psyche
 
@@ -414,7 +414,7 @@ Can be overly protective of her comrades, struggles with societal expectations.
 
 ### Motivation
 
-Tabisa is driven by the desire to master her craft and secure a stable future. The uncertainties of life in huscarl work keep her vigilant and adaptable.
+Tabisa wants every comrade she leads out brought back, even when an order puts one of them at risk, and she wants her scouting record to settle the doubts about a woman leading scouts. The first can set her against the lord she serves.
 
 ### Strengths
 
@@ -424,13 +424,11 @@ Strong warrior, tactical thinker, skilled in hand-to-hand combat.
 
 Tabisa is affiliated with Lady Nimaris's retinue.
 
-As a Helionite huscarl, Tabisa occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Tabisa's primary patrons are Lady Nimaris and her household. This relationship provides both opportunity and obligation.
+Tabisa's primary patrons are Lady Nimaris and her household. The lady gives the orders and the postings, and Tabisa owes her obedience even when an order sends a comrade too far.
 
 ### Enemies
 

@@ -401,11 +401,11 @@ Knulthvir Stormrót is a 33-year-old man who stands 5'6" tall and is of moderate
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Knulthvir Stormrót came into the world of the litigant through a combination of circumstance and aptitude.
+Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Knulthvir Stormrót argues cases for his living, like the rest of a family prominent in the law.
 
 Knulthvir is Landvordur of a district of Nordheim, the king's reeve who collects his dues and holds his courts in the hall at Thraldfjord.
 
-Knulthvir hails from a prominent family of lawyers and has made a name for himself in the [Litigants' Guild]{.name data-type="affiliation/guild"}. Known for his sharp intellect and eloquence, he specializes in contract disputes and property law. Knulthvir has a reputation for being a strong opponent in the courtroom and is sought after by clients seeking to protect their interests. He believes strongly in justice and fairness.
+Knulthvir has made a name for himself in the [Litigants' Guild]{.name data-type="affiliation/guild"}. Known for his sharp intellect and eloquence, he specializes in contract disputes and property law. He is a hard opponent in the courtroom, and clients with property to protect seek him out. He believes strongly in justice and fairness.
 
 ## Psyche
 
@@ -415,7 +415,7 @@ Can be overly ambitious, sometimes prioritizes career over personal relationship
 
 ### Motivation
 
-Knulthvir's driving force is the search that defines his life—a quest that shapes every decision he makes and every risk he takes.
+Knulthvir wants rulings that stand and a name that rises with them. His ambition puts his cases before his personal relationships, and a case a rival reopens threatens both.
 
 ### Strengths
 
@@ -423,15 +423,13 @@ Excellent negotiator, knowledgeable in legal matters, persuasive speaker.
 
 ## Social
 
-Knulthvir is affiliated with Litigants' Guild.
-
-As a Nordheimn litigant, Knulthvir occupies a recognized social niche within Nordheim society.
+Knulthvir is affiliated with the Litigants' Guild.
 
 ## Companions
 
 ### Patrons
 
-Knulthvir's primary patrons are wealthy clients and local nobles. This relationship provides both opportunity and obligation.
+Knulthvir's primary patrons are wealthy clients and local nobles. They bring him the contract and property cases that make his name, and they expect him to win them before the Lawspeaker.
 
 ### Enemies
 

@@ -405,9 +405,9 @@ Nulthinda Eldskari is a 27-year-old woman who stands 6'0" tall and is of moderat
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Nulthinda Eldskari came into the world of the laborer (farm) through a combination of circumstance and aptitude.
+Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Nulthinda Eldskari works the inland fields each summer with a crew of laborers.
 
-Nulthinda grew up in a family of laborers, working the fields from a young age. She is strong and capable, often taking on physically demanding tasks such as lifting and carrying heavy loads. Nulthinda is known for her reliability and work ethic, making her a valued member of any crew. Despite the hard labor, she finds satisfaction in her work and enjoys the camaraderie with her fellow workers.
+Nulthinda grew up in a family of laborers, working the fields from a young age. She is strong and capable, often taking on physically demanding tasks such as lifting and carrying heavy loads. Her crew relies on her, and the same farmer hires her summer after summer. Despite the hard labor, she finds satisfaction in her work and enjoys the camaraderie with her fellow workers.
 
 ## Psyche
 
@@ -417,7 +417,7 @@ Can be stubborn, occasionally struggles with more delicate tasks.
 
 ### Motivation
 
-Nulthinda is driven by the desire to master her craft and secure a stable future. The uncertainties of life in laborer (farm) work keep her vigilant and adaptable.
+Nulthinda wants her crew paid and kept together from one summer to the next. The farmer who hires them, the Laborers' Union and the hersvald's horn all pull at that crew, and the crew looks to her to choose.
 
 ### Strengths
 
@@ -427,13 +427,11 @@ Strong and resilient, excellent teamwork skills, dependable.
 
 Nulthinda is affiliated with the local [Laborers' Union]{.name data-type="affiliation"}.
 
-As a Nordheimn laborer (farm), Nulthinda occupies a recognized social niche within Nordheim society.
-
 ## Companions
 
 ### Patrons
 
-Nulthinda's primary patrons are local farmers and builders who hire her for various projects. This relationship provides both opportunity and obligation.
+Nulthinda's primary patrons are local farmers and builders who hire her crew for fieldwork and heavy carrying. When the farmer who hires her every summer is late with the pay or claims the crew's loyalty, she is the one who answers him.
 
 ### Enemies
 

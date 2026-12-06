@@ -398,11 +398,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Ánevira Tabires is a 32-year-old woman who stands 5'7" tall and is slender. She has an angular face with soft cheekbones, a broad forehead, and a sharp jaw that leads to a prominent chin. Her deep-set amber eyes sit beneath prominent brows, lending her a watchful gaze. A straight nose and narrow lips complete her features. She has fair skin. Her black hair is flowing past her shoulders.
+Ánevira Tabires is a 31-year-old woman who stands 5'7" tall and is slender. She has an angular face with soft cheekbones, a broad forehead, and a sharp jaw that leads to a prominent chin. Her deep-set amber eyes sit beneath prominent brows, lending her a watchful gaze. A straight nose and narrow lips complete her features. She has fair skin. Her black hair is flowing past her shoulders.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Ánevira Tabires came into the world of the tentmaker through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Ánevira Tabires is a tentmaker because her father was one, and she stitches her tents to be looked at as well as slept in.
 
 Ánevira learned the craft of tentmaking from her father, who ran a small shop in [[place-thyrenae2|Thirenae]]. After his passing, she took over the business and continued supplying tents to local farmers, merchants, and travelers. Ánevira is known for her stitching and the decorative designs she incorporates into her work. Although her products are beautiful, some customers question their durability.
 
@@ -414,7 +414,7 @@ Focuses on aesthetics, which sometimes compromises durability.
 
 ### Motivation
 
-Ánevira is driven by the desire to master her craft and secure a stable future. The uncertainties of life in tentmaker work keep her vigilant and adaptable.
+Ánevira wants to keep her father's shop, and she wants it known for the decorative work that sets her tents apart. Each customer who doubts her seams threatens both, and she is slow to give up beauty for strength.
 
 ### Strengths
 
@@ -424,13 +424,11 @@ Skilled in decorative stitching and embroidery, creative.
 
 Ánevira is affiliated with none; she works independently in her father's old shop.
 
-As a Helionite tentmaker, Ánevira occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Ánevira's primary patrons are local travelers who appreciate her craftsmanship. This relationship provides both opportunity and obligation.
+Ánevira's primary patrons are local travelers who appreciate her craftsmanship. The carters who haul iron down from Khasidon buy from her as well, and a carter's custom depends on a tent that lasts a season of weather.
 
 ### Enemies
 

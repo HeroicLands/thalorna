@@ -398,13 +398,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Rísakos Ibarithos is a 46-year-old man who stands 5'8" tall and is of moderate build. He has a long face with prominent cheekbones, a high forehead, and a square jaw that leads to a square chin. His bright brown eyes sit beneath heavy brows, lending him a lively gaze. A straight nose and firm lips complete his features. He has olive skin with a clear complexion. His black hair is tied in a low tail.
+Rísakos Ibarithos is a 45-year-old man who stands 5'8" tall and is of moderate build. He has a long face with prominent cheekbones, a high forehead, and a square jaw that leads to a square chin. His bright brown eyes sit beneath heavy brows, lending him a lively gaze. A straight nose and firm lips complete his features. He has olive skin with a clear complexion. His black hair is tied in a low tail.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Rísakos Ibarithos came into the world of the apothecary through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Rísakos Ibarithos learned his trade as assistant to an apothecary who dealt in questionable practices as well as medicine.
 
-Rísakos began as an assistant to an apothecary who dealt with both legitimate medicine and more questionable practices. He learned a wide variety of skills, from crafting remedies to mixing poisons. He now runs a small apothecary shop on the outskirts of town, where he serves both the desperate and the morally dubious.
+He learned everything from crafting remedies to mixing poisons, and he now runs a small apothecary shop on the outskirts of town, where he serves both the desperate and the morally dubious.
 
 ## Psyche
 
@@ -414,7 +414,7 @@ Morally flexible and willing to bend the rules for the right price.
 
 ### Motivation
 
-Rísakos is driven by the desire to master his craft and secure a stable future. The uncertainties of life in apothecary work keep him vigilant and adaptable.
+Rísakos wants his shop kept open and well paid, and he bends the rules for the right price to keep it so. The watch's suspicion is the cost.
 
 ### Strengths
 
@@ -424,13 +424,11 @@ Extensive knowledge of toxins and antidotes.
 
 Rísakos is affiliated with underground apothecaries.
 
-As a Helionite apothecary, Rísakos occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Rísakos's primary patrons are criminals, mercenaries, and desperate people. This relationship provides both opportunity and obligation.
+Rísakos's primary patrons are criminals, mercenaries, and desperate people. They pay more than his remedies are worth, and what they do with his mixtures can bring the watch to his door.
 
 ### Enemies
 

@@ -401,9 +401,9 @@ Flurnvir Glarvumak is a 30-year-old man who stands 5'6" tall and is of moderate 
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a guilded family of [[lore-nordheimnclt|Nordheimn]] heritage, Flurnvir Glarvumak came into the world of the jeweler through a combination of circumstance and aptitude.
+Born in the [[place-nordheim|Nordheim]] region to a guilded family of [[lore-nordheimnclt|Nordheimn]] heritage, Flurnvir Glarvumak sets amber and northern silver into pieces small enough for a courier to carry.
 
-Flurnvir comes from a family of skilled artisans and has dedicated his life to mastering the art of gem cutting and jewelry making. He is known for his attention to detail and ability to bring out the beauty of each stone he works with. Flurnvir runs his own shop, where he creates exquisite pieces that attract both commoners and nobles alike. His passion for his craft is evident in every piece he produces.
+Flurnvir comes from a family of skilled artisans and has spent his life at gem cutting and jewelry making. He works to the finest detail and cuts each stone to show it at its best. He runs his own shop, and commoners and nobles both buy from it.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Can be overly meticulous, struggles with time management during busy periods.
 
 ### Motivation
 
-Flurnvir is driven by the desire to master his craft and secure a stable future. The uncertainties of life in jeweler work keep him vigilant and adaptable.
+Flurnvir wants every piece that leaves his bench finished to his own standard, and he wants the couriers' trade that carries his work up and down the road. A full bench and a waiting courier set the two against each other.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Highly skilled in gem cutting, creative, good business sense.
 
 Flurnvir is affiliated with the local [Jewelers' Guild]{.name data-type="affiliation/guild"}.
 
-As a Nordheimn jeweler, Flurnvir occupies a recognized social niche within Nordheim society.
-
 ## Companions
 
 ### Patrons
 
-Flurnvir's primary patrons are local nobles and affluent merchants. This relationship provides both opportunity and obligation.
+Flurnvir's primary patrons are local nobles and affluent merchants. Their orders fill his bench, and the couriers who carry his small pieces to either end of the road wait behind them.
 
 ### Enemies
 
