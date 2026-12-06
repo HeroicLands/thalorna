@@ -84,7 +84,7 @@ The Yéshiro Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 
 They strip acacia bark from the forest margin and tan the hides of the herding tribes with it, returning finished leather for trade.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Yéshiro belongs to Okharis as well as to the tribe.
+The chieftain holds by descent and consent, with the lineage elders, and the Master of the Pits keeps the tanning pits, allots the bark-stripping along the forest margin and settles with the herding tribes how much of their hides comes back to them as leather. The chieftain and elders attend the moots in the temple-cities, and a Yéshiro is a member of Okharis as well as of the tribe.
 
 ## History {#history}
 

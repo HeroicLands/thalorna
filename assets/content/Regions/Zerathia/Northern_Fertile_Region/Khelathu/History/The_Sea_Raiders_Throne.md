@@ -47,7 +47,7 @@ The Keepers of the King-Lists say of the sea-raiders what they say of every conq
 
 The raiders came from the north, over the [[place-vylarianse|Vilérian Sea]], in numbers that the delta's watchers counted in ships and not in men. The Khelathi record keeps no name for their country, and the sea-raiders' own name for themselves, if they had one, was not entered. What the record keeps is the place they landed: the silt-islands of [[place-chathuselat|Chathu Selat]], where the river's mouths spread into reed and natron flat.
 
-The nearest port was [[place-zelamqelu|Zel-Amqelu]], a trading town on one of those islands. They burned it the day they landed. The port was never rebuilt, and its channel shifted soon after (Zel-Amqelu). The Khelathi river fleet of the day was a toll-boat fleet, built to meet traders at the mouths, and it did not meet the raiders.
+The nearest port was [[place-zelamqelu|Zel-Amqelu]], a trading town on one of those islands. They burned it the day they landed. The port was never rebuilt, and its channel shifted soon after. The Khelathi river fleet of the day was a toll-boat fleet, built to meet traders at the mouths, and it did not meet the raiders.
 
 ## The March on Galezkara
 

@@ -45,7 +45,7 @@ Nine generations ago, perhaps two hundred and fifty years past and perhaps more,
 
 ## The Peace and the Wars Outside
 
-The clans have not fought each other since the Pact until the present war. They fought outsiders: pre-Pact raiders from the central plains, Bethuan slaving parties along the northern margin, and the great drought-war of three generations ago, when famine pushed neighboring tribes into the Sengala country and the regiments had to be called out. They have not lost a war in living memory ([[affiliation-nylbtrblntn|the Nyáluba Tribal Nation]]).
+The clans did not fight each other between the Pact and the present war. They fought outsiders: pre-Pact raiders from the central plains, Bethuan slaving parties along the northern margin, and the great drought-war of three generations ago, when famine pushed neighboring tribes into the Sengala country and the regiments had to be called out. They have not lost a war in living memory ([[affiliation-nylbtrblntn|the Nyáluba Tribal Nation]]).
 
 ## The Great Lubemo
 

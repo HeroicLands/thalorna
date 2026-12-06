@@ -65,7 +65,7 @@ data:
       unresolved: [whether Barnakis left a will that the Guard Camp suppressed]
 ---
 
-A junior officer of [[affiliation-sorvan|the Sorvan]], shown the long gallery of Orzoi' busts at [[place-thaurzurgalis|Thaurzurgalis]] (the Guard Camp) on his first day, is told that one niche is empty and two are crowded. "The empty one is the Sorvan's man," his sergeant says, "and the crowded ones are what [[affiliation-seldan|Seldan]] (the Senate) and the legions say. Ask nobody which is which. The gallery was hung by the winner."
+A junior officer of [[affiliation-sorvan|the Sorvan]], shown the long gallery of busts of the Orzoi at [[place-thaurzurgalis|Thaurzurgalis]] (the Guard Camp) on his first day, is told that one niche is empty and two are crowded. "The empty one is the Sorvan's man," his sergeant says, "and the crowded ones are what [[affiliation-seldan|Seldan]] (the Senate) and the legions say. Ask nobody which is which. The gallery was hung by the winner."
 
 ## Three Claims
 

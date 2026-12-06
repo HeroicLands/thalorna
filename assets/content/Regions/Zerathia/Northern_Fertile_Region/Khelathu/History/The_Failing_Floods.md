@@ -74,7 +74,7 @@ The valley paid in the two currencies it counts. The first was lives: the poor o
 
 ## What It Left {#what-it-left}
 
-- **The gravest crime a Khelathi can name.** Falsifying the Measure is among the gravest crimes a Khelathi can name, and the law treats it so.
+- **A crime of the first rank.** The law treats the falsifying of the Measure as one of the gravest offenses a Khelathi can commit.
 - **The famine pits.** They lie under the warrens of Gar-Qethar, built over by the poor who came after.
 - **The dole as statecraft.** A Gar-Au who holds the granaries holds the city's peace, and the houses since keep the dole running in a lean year.
 - **The rising.** The granaries were taken from the guard by force ([[lore-sealedgran|the Battle of the Sealed Granaries]]), and the judgment followed ([[lore-judgfalseuq|the Judgment of the False Uqa'a]]).
