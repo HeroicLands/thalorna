@@ -8,11 +8,11 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-No hov of the faith stands unless a priest of Hofgudi / Hofgudja standing has consecrated it, and no gudi keeps the blet unless a hofgudi has ordained him. That is the whole reach of the standing, and nothing in the faith sits over it.
+No hov of these faiths stands unless a hofgudi or hofgudja has consecrated it, and no gudi keeps the blet unless a hofgudi has ordained him. That is the whole reach of the standing.
 
 ## What This Standing Is
 
-A hofgudi or hofgudja consecrates a hov, ordains the gudar who serve under it, and performs the great blet at [[lore-jol|Jel]], [[lore-sumarmal|Somarmál]], [[lore-midsumar|Midsomar]], or [[lore-veturnetur|Veturnetur]]. Nothing religious sits above this standing: no rank of the land reaches inside a faith, and no faith answers to a pontiff.
+A hofgudi or hofgudja consecrates a hov, ordains the gudar who serve under it, and performs the great blet at [[lore-jol|Jel]], [[lore-sumarmal|Somarmál]], [[lore-midsumar|Midsomar]], or [[lore-veturnetur|Veturnetur]]. Nothing in the faith sits above this standing: no rank of the land reaches inside a faith, and no faith answers to a pontiff.
 
 ## How the Law Treats a Person Here
 
@@ -28,7 +28,7 @@ He answers for the hovs and gudar he has consecrated and ordained, and keeps the
 
 ## Offices Open at This Standing
 
-None above it within the faith; the Landsgudi who hallows the ting island at [[place-domsey|Domsei]] is an office of the King of All Clans assembly rather than a further rank of any one faith.
+None above it within the faith; the Landsgudi who hallows the ting island at [[place-domsey|Domsei]] is an office of the King of All Clans assembly, not a further rank of any one faith.
 
 ## Where This Standing Is Held
 

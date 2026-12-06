@@ -8,11 +8,11 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-The [[affiliation-nahild|cult of Nahild]] admits by teaching. A hidden hov's gudi shows an offerer it has come to trust the secret observances only the cult's own initiates know, and the teaching is the admission.
+The [[affiliation-nahild|cult of Nahild]] admits by teaching. A hidden hov's gudi shows an offerer he has come to trust the secret observances only the cult's own initiates know, and the teaching is the admission.
 
 ## What This Standing Is
 
-An initiate keeps the secret observances of Nahild's worship, known to the cult's own initiates and to nobody outside it. The hidden hov's gudi confers the teaching on an offerer it has come to trust, and that act is the cult's own admission.
+An initiate keeps the secret observances of Nahild's worship, known to the cult's own initiates and to nobody outside it.
 
 ## How the Law Treats a Person Here
 
@@ -24,7 +24,7 @@ He keeps the cult's secret observances, and is trusted with a hidden hov's locat
 
 ## Obligations
 
-He guards the secrecy of the observances he has been taught and the hov that taught them, on the same terms that made his teacher a betrayer's opposite.
+He guards the secrecy of the observances he has been taught and of the hov that taught them; naming that hov, an initiate or a gudi to outsiders makes a man [[lore-betrayerrnk|the Betrayer]].
 
 ## Offices Open at This Standing
 

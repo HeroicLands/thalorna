@@ -20,7 +20,7 @@ Harm done to a niding is answered for by nobody. Killing him carries no wergild,
 
 ## Privileges
 
-None. A niding holds no right the ting protects, and no rank below him can be reduced further—he stands outside the ladder rather than at its foot.
+None. A niding holds no right the ting protects.
 
 ## Obligations
 

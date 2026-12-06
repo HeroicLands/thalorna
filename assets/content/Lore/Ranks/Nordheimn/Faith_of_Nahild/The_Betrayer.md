@@ -16,7 +16,7 @@ The Betrayer is a man who betrays the cult's secrecy—naming a hidden hov, an i
 
 ## How the Law Treats a Person Here
 
-What the cult does to the man who gives it away is not ordinary exclusion: he loses the protection its secrecy extends to its own, and the hidden hov he betrayed owes him nothing further, neither shelter nor silence, where before it owed him both.
+The man who gives the cult away loses the protection its secrecy extends to its own, and the hidden hov he betrayed owes him nothing further, neither shelter nor silence, where before it owed him both.
 
 ## Privileges
 

@@ -16,7 +16,7 @@ In a worship every other faith of the [[affiliation-asguardian|Ten]] holds heret
 
 ## How the Law Treats a Person Here
 
-He carries the whole of the hov's exposure: naming him to the wrong ears is the act that turns a man into a betrayer, and the secrecy every initiate and offerer keeps protects him and the rite he keeps.
+He carries the whole of the hov's exposure: naming him to the wrong ears is the act that makes a man [[lore-betrayerrnk|the Betrayer]].
 
 ## Privileges
 

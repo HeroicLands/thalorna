@@ -28,7 +28,7 @@ He keeps the Defended Hearth, the Refused Quarrel, and the [Honored Earth]{.name
 
 ## Offices Open at This Standing
 
-None above the rank itself short of advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]] as Elder Guardian.
+Elder Guardian, on advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]].
 
 ## Where This Standing Is Held
 

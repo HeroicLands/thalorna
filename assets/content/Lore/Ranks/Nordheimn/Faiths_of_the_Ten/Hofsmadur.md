@@ -8,7 +8,7 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-Not every young member of the [[lore-nordheimnclt|Nordheimn]] people spends years at a hov. A hofsmadur (hov acolyte) is given to a hov young, takes up its labor and learns its observances, and stands years short of the priesthood a gudi holds.
+A hofsmadur (hov acolyte) is a young member of the [[lore-nordheimnclt|Nordheimn]] people given to a hov: he takes up its labor, learns its observances, and stands years short of the priesthood a gudi holds.
 
 ## What This Standing Is
 
@@ -16,7 +16,7 @@ The hov admits a candidate on its own terms and may dismiss him on the same term
 
 ## How the Law Treats a Person Here
 
-He is bound to the hov's own rule rather than to the ting or to a clan: the hov that admitted him may set him aside without the ting's involvement, in a way the assembly's own casting-out of a niding cannot be undone by a private decision.
+He is bound to the hov's own rule, not to the ting or to a clan: the hov that admitted him may set him aside by its own decision, with no part for the ting, which alone casts a man out as a [[lore-nidingrnk|niding]].
 
 ## Privileges
 
