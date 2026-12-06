@@ -113,7 +113,7 @@ The island did little. [[affiliation-kngdmldrth|Aldorath]] mustered no host agai
 - **The reach at Vrathavan.** A stretch of fjord the fishers will not net.
 - **A debt no ting has priced.** The north took a nation in one season and has never been asked to reckon it, because the only people who could ask are its thralls.
 
-A party can come to Stormveld as Nordheim kin taking service in a hall, or from the southern kingdoms the jarls raid, or from the high valleys where the free Vardain keep a list of names. The pilot's grandson will bring their hull in past the headland either way.
+A party can come to Stormveld as Nordheim kin taking service in a hall, or from the southern kingdoms the jarls raid, or from the high valleys where the free Vardain keep a list of names. The pilot brings their hull in past the headland either way.
 
 ## See Also {#see-also}
 

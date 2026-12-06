@@ -541,3 +541,17 @@ inn gronma na kinrun ok kinli./
 herni hollva stann./
 miv dverna buen skifna ok bjarti.
 :::
+
+## See Also {#see-also}
+
+[[lore-odvardty|Odvar]]
+: the god who paid an eye at the well
+
+[[affiliation-odvar|Faith of Odvar]]
+: the faith that keeps the Rite of Minnir's Well
+
+[[lore-aldarlok|Aldarlok]]
+: the death the runes spelled for him
+
+[[lore-tvelgaett|Tvelgaett]]
+: Aldvar, the son his death could not take

@@ -41,7 +41,7 @@ data:
       unresolved: [whether Lékhisira Kálides wrote the first rule herself or only signed it]
 ---
 
-A graduate of the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] asked why [[affiliation-kalydria|Kalidria]] teaches its daughters to listen answers by quoting the first rule of her school, set out at The Founding of the Silver Veil, and she quotes it in the founder's words: the city could not keep its freedom by arms, and would keep it by conversation.
+**The Founding of the Silver Veil** gave [[affiliation-kalydria|Kalidria]] the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]], half a century after the city lost its war, and gave the Academy's graduates the founder's first rule, which each of them carries out into the world.
 
 ## The Founding
 
@@ -51,7 +51,7 @@ By about 260 BF the war was fifty years over. Kalidria had come under the [Vilé
 
 ## The First Rule
 
-The Academy's first rule is the sentence its graduates carry. The city could not keep its freedom by arms and would keep it by conversation. The rule says nothing of the Republic's soldiers or of the Senate, and the omission is the point: the Academy never names an opponent, and a graduate never admits to being an instrument.
+The Academy's first rule is one sentence: the city could not keep its freedom by arms and would keep it by conversation. The rule says nothing of the Republic's soldiers or of the Senate, and the omission is the point: the Academy never names an opponent, and a graduate never admits to being an instrument.
 
 ## What the Academy Left
 
