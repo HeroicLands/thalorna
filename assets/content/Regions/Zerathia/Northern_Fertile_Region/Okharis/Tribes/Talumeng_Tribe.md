@@ -93,7 +93,7 @@ The Tálumeng Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat i
 
 Their wealth is cattle, grazed across the open grassland in the rains and brought close to the village when the heat is hardest.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Tálumeng belongs to Okharis as well as to the tribe.
+The Tálumeng are the largest of the village tribes. Their chieftain holds by descent and consent and governs with the lineage elders, and when the herds come in from the rains the Herd-Reckoner counts each household's cattle, shares out the next season's grazing and sets aside the beasts owed in tribute. The chieftain and elders carry the tribe's voice to the moots in the temple-cities, and every Tálumeng belongs to Okharis as well as to the tribe.
 
 ## History {#history}
 
