@@ -416,7 +416,7 @@ Alvarik wants the land to go to his son as it came to him, every stone and every
 
 ### Strengths
 
-Skilled in grain farming, strong and tireless, experienced with stock.
+He grows clean grain, keeps sound stock, and works from first light to dark without tiring.
 
 ## Social
 

@@ -80,3 +80,6 @@ The fur trade to [[place-qisomrktcmp|Qiiso]] is the forest's one tie with the ro
 
 [[place-snowlesshlw|The Snowless Hollow]]
 : the hollow where the snow does not lie
+
+[[being-bujaltoliz|Bujaltoliz]]
+: a sealer and ice-fisher of the coast bands

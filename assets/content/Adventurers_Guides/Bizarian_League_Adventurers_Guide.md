@@ -103,7 +103,7 @@ The [[affiliation-ashanpnthn|Ashaian Pantheon]] has a substantial following amon
 
 ## Coin
 
-Each city-state strikes its own coin, and the League keeps its accounts in [[lore-vylrncrncy|Vilérian money]]: the silver Ardin, the cut-silver Bit, and the gold Solden most people never hold. Large sums travel as the paper-script of [[affiliation-danvar|the Danvar]], and the League, a province of the empire in law, takes full part in that banking system.
+Each city-state strikes its own coin, and the League keeps its accounts in [[lore-vylrncrncy|Vilérian money]]: the silver Ardin, the cut-silver Bit, and the gold Solden most people never hold. Large sums travel as the paper-scrip of [[affiliation-danvar|the Danvar]], and the League, a province of the empire in law, takes full part in that banking system.
 
 ## Songs, Sayings and Lives
 
@@ -174,9 +174,9 @@ Three adventures begin here, one at the end of winter on the frontier, one on th
 - [[affiliation-khryshteikhos|Krusteikhos]], [[affiliation-nesthiros|Nesthiros]], [[affiliation-karvashion|Karvashion]], [[affiliation-argyrteikhos|Argirteikhos]] and [[affiliation-orashion|Órashion]] for the five city-states
 - [[place-eastrnmrch|The Eastern March]], [[place-southrnmrch|the Southern March]] and [[place-northrnmrch|the Northern March]] for the frontiers
 - [[skill-byzarnlng|The Bizarian tongue]] for its words for agreement and its rules for names
-- [[lore-vylrncrncy|Vilérian money]] for the coins and the paper-script
+- [[lore-vylrncrncy|Vilérian money]] for the coins and the paper-scrip
 - [[place-helionis|Helionis]] for the cousins to the west, and [[affiliation-kngdmmrdd|the Kingdom of Amradad]] for the neighbor along the whole southern border
 
 ## Glossary
 
-Ardin, Solden, Bit and paper-script are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+Ardin, Solden, Bit and paper-scrip are loanwords from [[lore-vylarianclt#glossary|Viléria]].

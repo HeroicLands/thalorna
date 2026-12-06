@@ -402,13 +402,13 @@ Galver Ornethran is a 45-year-old man who stands 6'0" tall and is broad and heav
 
 Galver Ornethran is a mason of [[place-nebralis|Nebralis]], a port town of [[place-tarvenirgn|Tarvénia]], a [[lore-tarvenanclt|Tarvenan]] freeman who has built the town's houses, warehouses and quays for more than thirty years.
 
-Galver is a veteran mason. He has worked on everything from fishermen's cottages to the warehouses of the harbor houses and the temple of [[affiliation-lizelas|Lizelas]], and the merchant houses now want him for the longer quay they are building. Known for his strength and expertise, Galver often takes on leadership roles in construction projects and is respected for his ability to train younger workers. He believes in the importance of craftsmanship and integrity in his work.
+Galver has worked on everything from fishermen's cottages to the warehouses of the harbor houses and the temple of [[affiliation-lizelas|Lizelas]], and the merchant houses now want him for the longer quay they are building. Builders put him in charge of their sites because he is strong and knows stone, and he trains younger masons well. He holds that a wall should be as sound inside as it looks from the street.
 
 ## Psyche
 
 ### Personality
 
-Can be resistant to change, sometimes too strict with apprentices.
+Galver distrusts new ways of building and is sometimes too strict with his apprentices.
 
 ### Motivation
 
@@ -416,7 +416,7 @@ Galver wants the quays of Nebralis built to last and the apprentices he trains t
 
 ### Strengths
 
-Highly experienced, strong leadership skills, excellent craftsmanship.
+He has thirty years at the work, he runs a site well, and his walls stand.
 
 ## Social
 
@@ -430,7 +430,7 @@ Galver's patrons are the merchant houses building on the harbor, who pay well an
 
 ### Enemies
 
-Few; respected in the community.
+Few. Nebralis respects him.
 
 ## Plot Hooks
 

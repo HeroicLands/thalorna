@@ -55,7 +55,7 @@ Symbol
 : A flame rising from a broken circle
 
 Pronunciation
-: _RAH-see-kah-rah_
+: _rah-see-KAH-rah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -68,7 +68,7 @@ In Varnukan theology, Rasikara is the god of fire and of the change fire compels
 
 The image is a lean, burning figure standing within a ring of broken chains or fractured stone, sometimes many-armed and sometimes a single column of flame. The broken circle of his symbol stands for a world that seizes up into rigidity and for the god's willingness to break it open. His flame is bright and not cruel, and the theology insists he does not burn what has not earned burning.
 
-Three objects carry the cult. The fire-brand is a torch of consecrated wood, used in rites of purgation. The **Fragment of the Ring** is a broken metal circle worn at the neck, signifying the worshipper's willingness to be broken and remade. The ash-mark is a smear of consecrated ash applied to the brow in rites of purging.
+His devotees carry fire, metal and ash. The fire-brand is a torch of consecrated wood, used in rites of purgation. The **Fragment of the Ring** is a broken metal circle worn at the neck, signifying the worshipper's willingness to be broken and remade. The ash-mark is a smear of consecrated ash applied to the brow in rites of purging.
 
 The **Agmi-Pralayas**, his spirits of purging fire, come in wildfire, in volcanic eruption and in fever-epidemic, and in the renewal-fires the devout kindle on purpose. The faithful regard them with awe and with dread.
 

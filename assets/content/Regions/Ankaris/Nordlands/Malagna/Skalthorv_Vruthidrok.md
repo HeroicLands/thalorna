@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [malstead]
-  affiliations: {kingdomlgn: {rank: 6, office: Jarl}, hrafanvar: {rank: 1}}
+  affiliations: {kingdomlgn: {rank: 4, office: Jarl}, hrafanvar: {rank: 1}}
   gender: male
   species: humanflk
   height: 6' 1"
@@ -26,7 +26,6 @@ data:
     complexion: [ruddy]
     hair_style: knotted
     face_shape: square
-    extra_features: [a silver ring through the left ear]
   packFolder: malagna
 ---
 

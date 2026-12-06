@@ -70,13 +70,13 @@ Tradition
 : **Svapnasari-sameja**—_The Assembly of the Dream-Followers_
 
 Deities Venerated
-: [[affiliation-svapnadevas|Svapnadevas]] (the [[affiliation-svapnadevas|Dreaming Host]]) as primary; through them, the elder [[lore-goddreams|the God of Dreams]] is revered but not named; [[affiliation-kalavrata|Kalavrata]] honored as a companion presence, since the dead and the dream share the threshold
+: [[affiliation-svapnadevas|The Dreaming Host]] (Svapnadevas) as primary; through them [[lore-goddreams|The God of Dreams]] is revered but not named; [[affiliation-kalavrata|Kalavrata]] honored as a companion presence, since the dead and the dream share the threshold
 
 Emphasis
 : Mystical, contemplative, minority sect; oneiromancy, visionary counsel, healing of disturbed minds
 
 Pronunciation
-: _SWAP-nah-SAH-ree sa-MAH-jah_
+: _svahp-nah-SAH-ree sah-MEH-jah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -115,7 +115,7 @@ The [Night of Silver]{.name data-type="lore/gathering"} falls at the full moon n
 
 ### Orders
 
-The [Order of the Crescent]{.name data-type="affiliation/order"} is an itinerant order of Darshakas who travel the Vedyaran cities, offering dream-readings and prophetic counsel to those who cannot afford the monastery's fees. The [Council of the Dream]{.name data-type="affiliation/governmental"} is a senior council of oneiromancers who adjudicate disputed readings, maintain the great dream-registers of the tradition, and advise on matters that pass from dream into consequential civic decision. It is the council that condemned [[affiliation-chayavreta|the Chaya-vreta]], the dream-line that turned the Host's reach on people who never asked for it. It condemned the dream-line that works on the waking about 470 AF and holds that condemnation open ([[lore-chayacondm|the Condemnation of the Chaya-vreta]]).
+The [Order of the Crescent]{.name data-type="affiliation/order"} is an itinerant order of Dorshakas who travel the Vedyaran cities, offering dream-readings and prophetic counsel to those who cannot afford the monastery's fees. The [Council of the Dream]{.name data-type="affiliation/governmental"} is a senior council of oneiromancers who adjudicate disputed readings, maintain the great dream-registers of the tradition, and advise on matters that pass from dream into consequential civic decision. About 470 AF the council condemned [[affiliation-chayavreta|The Chaya-vreta]], the dream-line that turns the Host's reach on waking people who never asked for it, and it holds that condemnation open ([[lore-chayacondm|The Condemnation of the Chaya-vreta]]).
 
 ### Geographic Presence
 

@@ -25,7 +25,7 @@ data:
           A household's agent who buys a thrall at Kruldheim on the factor's terms.
     offices:
       Factor: >-
-        Sells at the market, such as [[being-knrvldtllymn|Knurvald Tallyman]], and puts the terms to a first-time buyer in one sentence.
+        Sells at the market and puts the terms to a first-time buyer in one sentence.
   seat: kruldheim
   population: {actual: null}
   territorial_population: {actual: 600}
@@ -44,6 +44,14 @@ The factors of [[place-kruldheim|Kruldheim]] are the sellers who hold the settle
 ## How It Governs {#how-it-governs}
 
 A factor puts the terms of a sale to a first-time buyer in one sentence: the buyer is buying the labor itself, not a share of what it earns. The sale holds wherever the buyer takes the thrall.
+
+## Current Situation {#present}
+
+The factors sell at Kruldheim on behalf of the households that bring thralls, and [[being-knrvldtllymn|Knurvald Tallyman]] keeps his tally of the households that buy. A buyer hears the terms in one sentence and leaves with the thrall, whose standing goes with them into the buyer's hall.
+
+## History {#history}
+
+The factors' trade rests on the standing of the [[lore-thrallrnk|thrall]], which the five kingdoms hold under one Nordmal law and the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] holds under the same name, so a sale made at Kruldheim holds in every hall from the [[place-nalthmark|Nalthmark]] to the northern coast. The one-sentence terms come from the market's own experience. [[being-knrvldtllymn|Knurvald Tallyman]] learned as a clerk on the Nalthmark road that a dispute over a sale is a dispute over its wording, wrote the terms down, and carried them to Kruldheim when he moved there to sell for others; the sentence he speaks to a first-time buyer is the result of years of buyers who thought a thrall's labor came with a share of its profit.
 
 ## See Also {#see-also}
 

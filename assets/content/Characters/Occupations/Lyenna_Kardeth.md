@@ -400,7 +400,7 @@ Lyenna Kardeth is a 27-year-old woman who stands 5'11" tall and carries herself 
 
 Lyenna Kardeth is the head of the [[affiliation-hsekardeth|House of Kardeth]], a noble house of [[place-portaelion|Port Aelion]] of moderate standing, old enough to command respect and not prominent enough to draw unwanted scrutiny. As head of one of the town's older families she sits by custom on the [[affiliation-twncnclprtaln|Town Council of Port Aelion]].
 
-She was raised in the way of [[lore-elavendriclt|Élavendri]] noblewomen: tutored in letters, heraldry, law and the arts of discourse, and expected to manage a household and represent her house with grace. She excelled at all of it. Where other young noblewomen found the maneuvering of court tedious, Lyenna found it invigorating, not because she enjoyed people but because she enjoyed winning.
+She was raised in the way of [[lore-elavendriclt|Élavendri]] noblewomen: tutored in letters, heraldry, law and the arts of discourse, and expected to manage a household and represent her house with grace. She excelled at all of it, and in the maneuvering of court that bored other young noblewomen she found what she liked best, which was winning.
 
 She married at nineteen. Lord [[being-kenrelkardet|Kenrel Kardeth]], fifteen years her senior, held the family's estates and its seat on the council, and was a decent man, well liked, moderate and content to manage his lands. Lyenna found him dull. Three years ago he was killed on the road between his estates and [[place-elanmere|Elanmere]] in what was reported as a bandit raid. The attack was unusually well coordinated for bandits: the escort was ambushed at a narrow place, Kenrel was singled out and his servants were left alive to carry the news. The crown's garrison at Elanmere investigated under Captain [[being-dharnvldrn|Daran Véldarin]], concluded that the raiders came from beyond the border and closed the case. As his widow, Lyenna took control of the house's affairs and its seat, and she has used both to considerable effect.
 
@@ -419,18 +419,18 @@ She counts Heltan her enemy, and he does not yet know it.
 
 **Hook: the council vote.** A proposal before the council asks the crown to send an investigator from outside the Elanmere garrison's chain of command. If it passes, Daran loses his hold on the investigations. Lyenna must defeat it without appearing to oppose it.
 
-**Hook: Daran's recklessness.** One of Daran's followers has gone too far, the Grove Council is demanding action, and Daran's usual methods cannot bury it. Managing the fallout herself links her to the garrison's handling of the case in a way anyone could notice later.
+**Hook: Daran's recklessness.** One of Daran's followers has gone too far, the Grove Council is demanding action, and Daran's usual methods cannot bury it. Managing the fallout herself would tie her name to the garrison's handling of the case.
 :::
 
 ## Psyche
 
 ### Personality
 
-Lyenna presents a composed, capable noblewoman: dignified, articulate and socially exact. She observes every courtesy and fulfills every obligation of her station. None of it is false, exactly, but the warmth is performed, and those who spend time around her begin to sense it. Servants and lesser nobility find her exacting and dismissive. She does not raise her voice, and does not need to. She insists on being addressed as Lady Kardeth, on principle: rank exists to be observed. Among her equals she is more engaged, though every exchange seems weighed and filed for later use.
+Lyenna presents a composed, capable noblewoman: dignified, articulate and socially exact. She observes every courtesy and fulfills every obligation of her station. None of it is false, exactly, but the warmth is performed, and it wears thin over a long acquaintance. Servants and lesser nobility find her exacting and dismissive. She does not raise her voice, and does not need to. She insists on being addressed as Lady Kardeth, on principle: rank exists to be observed. Among her equals she is more engaged, though every exchange seems weighed and filed for later use.
 
 ### Motivation
 
-Lyenna wants power, not the ceremonial kind that comes with a title but the kind that decides outcomes, because she believes she is better at it than anyone around her. She is building House Kardeth into a voice that counts on the council and beyond it.
+Lyenna wants the council's decisions to be hers, because she believes she decides better than anyone around her. She is building House Kardeth into a voice that counts on the council and beyond it.
 
 ### Strengths
 
@@ -438,7 +438,7 @@ She reads people quickly, knows when to charm and when to intimidate, and has an
 
 ### Weaknesses
 
-Her contempt for those she considers lesser blinds her to threats from below: the servant who overhears, the clerk who notices a discrepancy, the minor lord whose humiliation festers. She has associates and clients but no one who would stand by her from affection. Her composure depends on control, and a situation that stripped it away would expose a fragility she has never had to face.
+Her contempt for those she considers lesser blinds her to threats from below: the servant who overhears, the clerk who notices a discrepancy, the minor lord whose humiliation festers. She has associates and clients but no one who would stand by her from affection. Her composure depends on control, and she has never had to act in a room she did not arrange.
 
 ## Social
 

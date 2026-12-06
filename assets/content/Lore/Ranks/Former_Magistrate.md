@@ -22,6 +22,9 @@ the head of the body, and it is reached by exactly one route: election or allotm
 to the chief magistracy, a term served, and the office handed back intact. A term
 cut short by removal confers nothing.
 
+The [[affiliation-vylarinmpr|Vilérian Empire]] and the
+[[affiliation-repblcndrth|Republic of Ondareth]] call the standing Tavalen.
+
 It is held for life and it is not a step to anything. Election to the chief
 magistracy a second time, where a body permits it, adds no standing, because the
 standing is already held.
@@ -57,3 +60,11 @@ served, without limit of time, to whatever audit or court the body sets over its
 magistrates. To hold the body's practice accurately and to say so when a thing is
 being done wrongly, which is the use the body makes of the class and the reason it
 keeps it.
+
+## See Also {#see-also}
+
+[[affiliation-vylarinmpr|Vilérian Empire]]
+: whose ladder holds this standing as Tavalen
+
+[[affiliation-repblcndrth|Republic of Ondareth]]
+: whose ladder holds this standing as Tavalen

@@ -407,7 +407,7 @@ Thornila ira Rikhild wur Thornhaven is a 31-year-old woman who stands 6'0" tall 
 
 **Age 31. Priestess of [[affiliation-ardavon|Árdavon]] at [[place-thornhaven|Thornhaven]]. Wants the strong to defend those who cannot defend themselves.**
 
-Thornila is devoted to the teachings of Árdavon and often organizes help for the vulnerable at Thornhaven’s landing. Her certainty in her own judgment can make that help feel like a debt rather than a gift. She urges those who can fight to defend the weak, yet she struggles to listen when the people she helps tell her what they need.
+Thornila is devoted to the teachings of Árdavon and organizes help for the vulnerable at Thornhaven’s landing. She is certain of her own judgment, and she urges those who can fight to defend the weak.
 
 ## Background
 
@@ -445,7 +445,7 @@ Thornila serves the few followers of Árdavon at Thornhaven, where Velanthian vi
 
 ### Enemies
 
-Few; she is generally respected, but some view her as aloof.
+Few; she is generally respected, but some households she has helped resent how she spoke to them.
 
 ## Plot Hooks
 

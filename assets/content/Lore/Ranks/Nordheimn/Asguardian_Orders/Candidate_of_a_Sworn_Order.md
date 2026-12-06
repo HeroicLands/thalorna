@@ -32,4 +32,4 @@ None.
 
 ## Where This Standing Is Held
 
-Asguardian fighting orders that admit a candidate before the sworn standing. [[affiliation-gronverdir|The Green Wardens]] admit no member below its sworn rank. Each admitting order sets its own trials; candidacy gives no authority to act as a sworn member.
+Asguardian fighting orders that admit a candidate before the sworn standing. [[affiliation-gronverdir|The Green Wardens]] admit no member below their sworn rank. Each admitting order sets its own trials; candidacy gives no authority to act as a sworn member.

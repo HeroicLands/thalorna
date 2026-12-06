@@ -33,8 +33,7 @@ data:
     nose: aquiline
     brow: arched
     mouth: thin
-    extra_features:
-      - a scribe's ink-callus on the right middle finger and a habit of counting under his breath
+    extra_features: [an ink callus on the right middle finger]
   packFolder: kiichchikneokbaate
 ---
 

@@ -14,7 +14,7 @@ Proud and vigilant, stags are territorial animals that display their strength an
 
 ## Human Personality
 
-The Stag person is proud and steady, knows their own strengths and stays on guard. Capabilities are shown with confidence, and territory is defended.
+The Stag person is proud and steady, knows their own strengths and stays on guard. Such a person shows their capabilities with confidence and defends what is theirs.
 
 Physical
 : Strong, proud stance; alert and watchful eyes.

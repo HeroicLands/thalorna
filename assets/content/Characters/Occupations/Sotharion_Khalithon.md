@@ -405,9 +405,9 @@ Sotharion Khalithon is a 44-year-old man who stands 6'2" tall and is broad and s
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a noble family of [[lore-helioniteclt|Helionite]] heritage, Sotharion Khalithon is a lord who holds his lands as a tenant-in-chief.
+Sotharion Khalithon is a lord of Mirtelos, in the [[place-helionis|Helionis]] region, a [[lore-helioniteclt|Helionite]] noble who holds wide lands as a tenant-in-chief and leads his vassals in war.
 
-Lord Sotharion is a powerful lord who oversees vast lands and is known for his military prowess. He has earned the loyalty of his vassals through his just rulership and his skill in war. He is dedicated to protecting his domain from threats and is often seen leading his men into battle. His strong sense of duty and honor has made him a respected figure among both his peers and the common folk.
+His vassals follow him because he judges them fairly and has led them well in the field, where he still rides at their head. The defense of his domain comes first with him, and his peers and the common folk alike respect his sense of duty and honor.
 
 ## Psyche
 
@@ -435,7 +435,7 @@ Sotharion's patrons are the vassals and local nobility who seek his guidance.
 
 ### Enemies
 
-Few; he is generally respected but has made rivals in power struggles.
+Few; he is generally respected, but he has made rivals in the nobility's power struggles, and one of them sits with him on the council.
 
 ## Plot Hooks
 
@@ -443,7 +443,7 @@ Grain Ships Held at the Quay
 : The land behind [[place-myrtillos|Mirtelos]] is too thin to feed the city, so its bread arrives on the grain ships. When the ships are held off the quay, Sotharion is the lord whose vassals and tenants are expected to keep the city from going hungry.
 
 A Vassal's Wavering Oath
-: A vassal who has followed Sotharion into battle begins courting another lord. Sotharion is rigid in his decisions and struggles with shifting loyalties, and he must choose between a firm answer and a bargain.
+: A vassal who has followed Sotharion into battle begins courting another lord. Sotharion's instinct is a firm answer, which may drive the vassal off for good; a bargain may keep him, and shows every other vassal that wavering pays.
 
 A Seat Contested on the Council
 : A rival made in an earlier power struggle moves on the nobility council to curb Sotharion's command of his men. His reputation for duty and honor is his best answer, and it is also what the rival will attack.

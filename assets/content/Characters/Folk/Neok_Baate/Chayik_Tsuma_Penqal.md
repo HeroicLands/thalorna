@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: ["a serpent-skin cord looped twice around the neck"]
   packFolder: kiichchikneokbaate
 ---
 

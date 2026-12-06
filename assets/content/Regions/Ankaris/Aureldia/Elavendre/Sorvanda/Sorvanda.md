@@ -49,8 +49,8 @@ The [[affiliation-ordoarcanis|Thordimalon]] wants all of them, and this year mor
 
 ## The Wealth That Cannot Be Taken
 
-Sórvanda's mountains are **rich in minerals**, and unusually so: not merely iron and copper but silver,
-gold, and gemstones in genuine abundance. On any ordinary reading Élavendre ought to be the wealthiest
+Sórvanda's mountains are **rich in minerals**: iron and copper, and with them silver,
+gold and gemstones in abundance. On any ordinary reading Élavendre ought to be the wealthiest
 kingdom in western Ankaris.
 
 It is not, because the ore lies under Áelendan ground and the Áelendan do not permit mining on it. The
@@ -66,7 +66,7 @@ Dangerous
 : an unlicensed working that the Wardens find does not continue, and its people do not always come back down.
 
 Ruinously expensive
-: which is why Élavendren gold and gemwork are worth what they are. The scarcity is not geological. It is political, and everyone in the trade knows it.
+: and the cost is why Élavendren gold and gemwork are worth what they are. The scarcity is political, not geological.
 
 Prospectors, speculators and agents of the [[affiliation-ordoarcanis|Thordimalon]] come anyway, in
 numbers, every year—and the Arcane Order's people are the least welcome of the three. The Áelendan hold the

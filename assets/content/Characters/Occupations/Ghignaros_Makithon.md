@@ -398,11 +398,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Ghígnaros Makithon is a 50-year-old man who stands 5'10" tall and is of moderate build. He has an oval face with high cheekbones, a smooth forehead, and a sharp jaw that leads to a firm chin. His blue eyes sit beneath prominent brows and pass over a crowd while he waits for it to quiet before he cries a notice. A straight nose and expressive lips complete his features. He has fair skin with a bronzed complexion. His white hair is combed neatly to one side.
+Ghígnaros Makithon is a 49-year-old man who stands 5'10" tall and is of moderate build. He has an oval face with high cheekbones, a smooth forehead, and a sharp jaw that leads to a firm chin. His blue eyes sit beneath prominent brows and pass over a crowd while he waits for it to quiet before he cries a notice. A straight nose and expressive lips complete his features. He has fair skin with a bronzed complexion. His white hair is combed neatly to one side.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a minor noble family of [[lore-helioniteclt|Helionite]] heritage, Ghígnaros Makithon came into the world of the herald through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a minor noble family of [[lore-helioniteclt|Helionite]] heritage, Ghígnaros Makithon cries the notices of the council and the nobility of [[place-thyrenae2|Thirenae]].
 
 Ghígnaros is a seasoned herald with over thirty years of service. As a member of minor nobility, he carries the weight of his family's long-standing tradition of serving the council. He is known for his authoritative presence and ability to capture the attention of even the most unruly crowds. While he adheres to the traditional styles of heraldry, he understands the need for subtle adaptation when dealing with different audiences. His experience makes him a trusted figure among the nobility, though he is not without his detractors.
 
@@ -414,7 +414,7 @@ Can be dismissive of younger heralds, struggles with adapting to informal events
 
 ### Motivation
 
-Ghígnaros is driven by the desire to master his craft and secure a stable future. The uncertainties of life in herald work keep him vigilant and adaptable.
+Ghígnaros cries each notice of the council in the form his family has always used, and he cries every one himself, so that none of the young heralds who want his post can say he gave one up. His family's place at the council rests on that service, and a street feast or a request to hold a notice tests it.
 
 ### Strengths
 
@@ -424,13 +424,11 @@ Authoritative, experienced, respected for his deep understanding of heraldic tra
 
 Ghígnaros is affiliated with the heralds' guild.
 
-As a Helionite herald, Ghígnaros occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Ghígnaros's primary patrons are high-ranking nobles who respect his long service and authority. This relationship provides both opportunity and obligation.
+Ghígnaros's primary patrons are high-ranking nobles who respect his long service and authority. The notices he cries are theirs and the council's, and when the colleges or the students object to one, he answers for its wording and its timing.
 
 ### Enemies
 

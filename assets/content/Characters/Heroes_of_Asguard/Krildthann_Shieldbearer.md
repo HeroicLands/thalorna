@@ -17,8 +17,8 @@ data:
   gender: male
   species: humanflk
   born: unknown
-  height: 5' 10"
-  weight: 214 lbs
+  height: 6'
+  weight: 210 lbs
   frame: heavy
   appearance:
     eye_color: hazel
@@ -368,23 +368,23 @@ Krildthann stands 6'0" with a broad, solidly built frame, weighing about 210 pou
 
 # Dossier {#dossier}
 
-Krildthann was a warrior dedicated to the protection of his clan and the upholding of justice. From a young age, he trained in the ways of combat, but his true calling was as a defender rather than an aggressor. Krildthann believed that a warrior's duty was not only to fight but to protect the weak and uphold the law. He carried a massive shield, said to be blessed by [[lore-eidgardty|Eidgar]] himself, which he used to defend those who could not defend themselves. Krildthann became known as Shieldbearer for his unyielding defense of justice and his role in maintaining peace in his homeland.
+Krildthann was a warrior dedicated to the protection of his clan and the upholding of justice. From a young age, he trained in the ways of combat, and his calling was to defend. Krildthann believed that a warrior's first duty was to protect the weak and uphold the law. He carried a massive shield, said to be blessed by [[lore-eidgardty|Eidgar]] himself, which he used to defend those who could not defend themselves. Krildthann became known as Shieldbearer for his unyielding defense of justice and his role in maintaining peace in his homeland.
 
-The saga of Krildthann Shieldbearer tells of a time when a band of mercenaries threatened to overthrow a rightful clan leader. The mercenaries, known for their ruthlessness, laid siege to the settlement, intending to force the clan leader to surrender. Krildthann, standing alone at the gates, challenged the leader of the mercenaries to a duel, knowing that the fate of his people rested on his shoulders. With his shield in hand, Krildthann withstood the relentless attacks, deflecting blow after blow with the strength and precision granted by Eidgar. As the duel raged on, Krildthann saw an opening and struck the leader down, ending the siege and saving his people.
+The saga of Krildthann Shieldbearer tells of a time when a band of mercenaries threatened to overthrow a rightful clan leader. The mercenaries, known for their ruthlessness, laid siege to the settlement, intending to force the clan leader to surrender. Krildthann, standing alone at the gates, challenged the leader of the mercenaries to a duel. With his shield in hand, Krildthann withstood the relentless attacks, deflecting blow after blow with the strength and precision granted by Eidgar. As the duel raged on, Krildthann saw an opening and struck the leader down, ending the siege and saving his people.
 
 ## Psyche
 
 ### Personality
 
-Krildthann is patient and steadfast, a man who would rather absorb a hundred blows than deliver one unjust strike. He is quietly courageous, the kind of person who steps forward when everyone else steps back, not from recklessness but from a deep conviction that someone must stand between the innocent and harm. He is uncomfortable with praise and deflects compliments with self-deprecating humor. He has a gentle nature that surprises those who know him only by reputation, and he is particularly protective of the elderly and infirm.
+Krildthann is patient and steadfast, a man who would rather absorb a hundred blows than deliver one unjust strike. He is quietly courageous: he steps forward when everyone else steps back, convinced that someone must stand between the innocent and harm. He is uncomfortable with praise and deflects compliments with self-deprecating humor. He has a gentle nature that surprises those who know him only by reputation, and he is particularly protective of the elderly and infirm.
 
 ### Motivation
 
-Krildthann believes that true strength lies not in the ability to destroy but in the ability to protect. He seeks to embody this principle in every aspect of his life, standing as a living shield for those who cannot defend themselves. He carries the memory of his father, who died protecting their village, and strives to honor that sacrifice by ensuring no one under his protection comes to harm.
+Krildthann believes that strength is for protecting, and he lives as a shield for those who cannot defend themselves. He carries the memory of his father, who died protecting their village, and he honors that sacrifice by letting no one under his protection come to harm while he stands.
 
 ### Strengths
 
-Krildthann's defensive combat style is nearly impenetrable; his ability to read an opponent's attacks and position his shield accordingly borders on precognition. His blessed shield is said to be unbreakable, and it is a rallying point for allies in battle. His endurance is extraordinary—he can fight defensively for hours without tiring, wearing down opponents who rely on aggression. His reputation as the man who held the gates alone makes him a symbol of hope in besieged communities.
+Krildthann's defense is very hard to break: he reads an opponent's attacks early and has his shield in place before the blow lands. His blessed shield is said to be unbreakable, and it is a rallying point for allies in battle. He can fight defensively for hours without tiring, wearing down opponents who rely on aggression. Besieged communities take heart when the man who held the gates alone arrives.
 
 ## Social
 

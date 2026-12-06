@@ -55,7 +55,7 @@ sohl: {system: {commonSkills: []}}
 
 At a stone shrine on a rise above the river road, a Lem'Nelgir of Gewa'atis stops a young merchant who is tightening the last strap on his mule. "Before you go," the priest says, "tell me which ford is running high and which well has gone brackish. You do not know? Then you are asking the god for sight and have brought him none of your own. Leave your offering, and then come inside and let me tell you what the last three caravans told me."
 
-That exchange expresses the teaching about [[lore-gewaatisdty|Gewa'atis]], the **Guiding Falcon**, who is god of travelers, explorers and everyone who goes into the unknown seeking discovery. He is pictured as a great falcon with wings spread wide, soaring above the lands of [[place-worldthlrn|Thalorna]] with sight keen enough to see distant horizons and the obstacles hidden from anyone on the ground. In the faith's teaching, he watches over merchants who guide caravans across great distances, warriors marching into foreign territory, pilgrims bound for distant temples and adventurers drawn into uncharted land by curiosity or need. He does not shield a traveler from hardship. He gives a guide who ensures safe passage when passage can be had, and the wisdom to get through disaster when it cannot.
+The priest is teaching the faith of [[lore-gewaatisdty|Gewa'atis]], the **Guiding Falcon**, who is god of travelers, explorers and everyone who goes into the unknown seeking discovery. He is pictured as a great falcon with wings spread wide, soaring above the lands of [[place-worldthlrn|Thalorna]] with sight keen enough to see distant horizons and the obstacles hidden from anyone on the ground. In the faith's teaching, he watches over merchants who guide caravans across great distances, warriors marching into foreign territory, pilgrims bound for distant temples and adventurers drawn into uncharted land by curiosity or need. He does not shield a traveler from hardship. He gives a guide to bring the traveler through when passage can be had, and the wisdom to get through disaster when it cannot.
 
 ## What the Symbol Says
 
@@ -79,7 +79,7 @@ The offerings are practical gifts that show the traveler is ready and respects t
 
 The [Festival of Pathways]{.name data-type="lore/gathering"} falls once a year in spring, when the winter rains have settled the dust and mud and travel is easiest. The temples hold great feasts for successful journeys, travelers who survived perilous ones come to give thanks and leave offerings commemorating their return, and the day goes to swapped stories, compared maps and talk of new routes. Ritual races or falcon-handling displays often mark it, the birds flying patterns the priests claim reveal divine will for the coming year's travel.
 
-In the great trading cities a temple of Gewa'atis doubles as a way-station and an information desk. Merchants gather there to share what they know of road conditions, water sources and dangers along each route, and the priesthood keeps it carefully, writing maps and route descriptions that countless travelers refine over the years. The priests serve as sources of navigational expertise as much as spiritual guides.
+In the great trading cities a temple of Gewa'atis doubles as a way-station and a house of road news. Merchants gather there to share what they know of road conditions, water sources and dangers along each route, and the priesthood keeps it carefully, writing maps and route descriptions that countless travelers refine over the years. The priests are navigators and route-counselors as much as spiritual guides.
 
 ## Organization {#organization}
 
@@ -87,7 +87,7 @@ Gewa'atis's priesthood stays closer to ordinary people's practical concerns than
 
 The Thaz'Lekhau (High Priest) of Gewa'atis typically keeps a network of Lem'Nelgir (ordained priests) in the great temples and in smaller shrine-stations along the major routes. The priests travel widely themselves, which keeps their knowledge of conditions and dangers current. They advise military commanders planning campaigns and merchant guilds planning caravans, and the most senior may counsel the Gar-Au on conquest, trade expansion or diplomatic expeditions.
 
-A Lem'Nelgir of Gewa'atis trains in sacred knowledge and practical craft together: geography, reading stars and sun for navigation, the psychology of leading people through a long journey, and first aid for the injuries and illnesses of the road. Many are accomplished falconers, and the temple flocks of hunting birds serve both as offerings to the god and as working tools for locating water and game on the way.
+A Lem'Nelgir of Gewa'atis trains in sacred knowledge and practical craft together: geography, reading stars and sun for navigation, how to keep a company's spirits and discipline through a long journey, and first aid for the injuries and illnesses of the road. Many are accomplished falconers, and the temple flocks of hunting birds serve both as offerings to the god and as working tools for locating water and game on the way.
 
 The Wazu (acolytes) often spend years traveling with merchant caravans or military expeditions, serving the priesthood and the journeying people at once, so that they learn theology while learning the roads. Those with a gift for navigation and leadership rise to Lem'Nelgir and take permanent posts at important shrine-stations or temples.
 
@@ -99,7 +99,7 @@ Travelers hold that he works with [[lore-uqaadty|Uqa'a]] on navigation: the sun 
 
 His theological relation with [[lore-chaqurdty|Chaq'ur]] is more complicated and sometimes tense. Both are seen as forces of change, but Chaq'ur brings the storms that endanger travelers and Gewa'atis protects against them. Priests of both teach that Gewa'atis matters most exactly when Chaq'ur's storms bring danger, because that is when a traveler's faith in him is tested and guidance is most precious. In theological terms the two are aspects of the journey itself: one the hoped-for safe passage, the other the perils that must be survived.
 
-With the Faith of Reth'Sa'ar the bond is one of exploration and record. The two faiths teach that Gewa'atis gives the ability to navigate and discover new lands, and [[lore-rethsaardty|Reth'Sa'ar]] ensures that what exploration learns is preserved and written down. Many merchants and explorers make offerings to both, since surviving a journey is worth little if what it taught is lost to those who follow.
+With the Faith of Reth'Sa'ar the bond is one of exploration and record. The two faiths teach that Gewa'atis gives the ability to navigate and discover new lands, and [[lore-rethsaardty|Reth'Sa'ar]] sees that what exploration learns is written down and kept. Many merchants and explorers make offerings to both, since surviving a journey is worth little if what it taught is lost to those who follow.
 
 ## Politics {#present}
 

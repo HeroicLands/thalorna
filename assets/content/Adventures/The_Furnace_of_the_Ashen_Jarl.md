@@ -233,7 +233,7 @@ Each hammer stroke comes from inside the furnace. Jarl Brildorv is there, in the
 - **Cleverness with the place.** Load the treasury onto the ore-sledges and take them down the haulage tunnel.
 - **Giving something up.** Leave the silver as the king's tally owed, and take only what the jarl owed the dead.
 
-**Clues and rewards.** Silver ingots from the Vruthborg workings, stamped with the jarl's mark; the jarl's own gold arm-rings, which the ting will want to see; and on the treasury walls a rack of weapons from Knurvmil's forge, axes, spearheads and swords of exceptional work. Only those cut with Knurvmil's mark and the year-rune of the jarl's good winters were made before the guest came. The later ones are warm to the touch, and the dead of the watch carried their like.
+**Clues and rewards.** Silver ingots from the Vruthborg workings, stamped with the jarl's mark; the jarl's own gold arm-rings, which the ting will want to see; and on the treasury walls a rack of weapons from Knurvmil's forge, axes, spearheads and swords, the best work of the forge. Only those cut with Knurvmil's mark and the year-rune of the jarl's good winters were made before the guest came. The later ones are warm to the touch, and the dead of the watch carried their like.
 
 **Consequences.** The arm-rings and the freed man's word settle the odel at the next ting. The later weapons stay warm, and a party that keeps one carries a little of the furnace with it.
 

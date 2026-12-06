@@ -8,7 +8,7 @@ tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, cleric]
+  archetypes: [cleric]
   occupation: Vreta-Holder
   lore: []
   culture: vedyariclt
@@ -26,7 +26,6 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: short
-    extra_features: ["A pilgrim's staff and the patched robe of a man under an ordeal"]
   packFolder: ankarisvedyara
   items:
     - {key: pkaxe, model: weapongear-pkaxe, kind: weapon}

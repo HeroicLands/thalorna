@@ -29,29 +29,16 @@ data:
         title: Freeman of Karvashion
         description: >-
           Enrolled in the city-state's register, trading in its bazaars and pleading in its courts.
-      - level: 4
-        title: Guild Master
-        description: >-
-          Head of a chartered trade, speaking for it before the council.
-      - level: 5
-        title: House Factor
-        description: >-
-          Runs the trade of a merchant house or of one of the great caravanserais: its yards, its stores and its correspondents on the eastern roads.
-      - level: 6
-        title: House Head
-        description: >-
-          Masters a merchant house or one of the great caravanserais, and helps elect the council.
-      - level: 7
-        title: Councilor
-        description: >-
-          Sits on the council as a caravansary master or a merchant-prince; the caravansary masters' influence there rivals the merchant-princes' own.
     offices:
-      "First of the Council": "Presiding officer of the council, held by a Councilor; elected by the council for a fixed term and holding the seal while he presides."
-      Councilor: "Member of the council of caravansary masters and merchant-princes, held by a Councilor."
-      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality; the bazaars, where eastern goods first come into League hands, are his working ground."
-      Treasurer: "Keeper of the city-state's tolls and customs on the caravan roads."
-      "Master of the Mint": "Keeper of the coin Karvashion strikes in its own name and of the standard it is struck to."
-      "Captain of the Watch": "Commander of the city-state's guard in the town and its bazaars."
+      "First of the Council": "Held by a Freeman of Karvashion who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the seal while he presides."
+      Councilor: "Held by a Freeman of Karvashion who heads a merchant house or one of the great caravanserais. Member of the council of caravansary masters and merchant-princes; the caravansary masters' influence there rivals the merchant-princes' own."
+      House Head: "Held by a Freeman of Karvashion. Masters a merchant house or one of the great caravanserais, and helps elect the council."
+      House Factor: "Held by a Freeman of Karvashion. Runs the trade of a merchant house or of one of the great caravanserais: its yards, its stores and its correspondents on the eastern roads."
+      Guild Master: "Held by a Freeman of Karvashion, elected by the masters of his trade. Head of a chartered trade, speaking for it before the council."
+      "Warden of the Weights": "Held by a Freeman of Karvashion, elected. Keeps the city-state's standard and inspects measures, coin and quality; the bazaars, where eastern goods first come into League hands, are his working ground."
+      Treasurer: "Held by a Freeman of Karvashion. Keeps the city-state's tolls and customs on the caravan roads."
+      "Master of the Mint": "Held by a Freeman of Karvashion. Keeps the coin Karvashion strikes in its own name and the standard it is struck to."
+      "Captain of the Watch": "Held by a Freeman of Karvashion. Commands the city-state's guard in the town and its bazaars."
   seat: karvashion2
   population: {actual: 170000}
   territorial_population: {actual: 170000}
@@ -118,7 +105,7 @@ Its closest tie is to the [[place-southrnmrch|Southern March]], whose village co
 
 ## Commerce and Currency
 
-Karvashion uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. Karvashion, a member of a province of the empire in law, takes full part in the trade and banking infrastructure of the Vilérian system. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Karvashion uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. Karvashion, a member of a province of the empire in law, takes full part in the trade and banking infrastructure of the Vilérian system. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Current Situation {#present}
 

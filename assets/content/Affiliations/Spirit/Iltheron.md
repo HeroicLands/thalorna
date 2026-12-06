@@ -79,7 +79,7 @@ The readers have no order of their own. A temple that licenses them keeps a copy
 
 ## The Present {#present}
 
-The Star Circle is content, and its trade is steady. Every Vilérian birth still sends for a reader before a priest, every betrothal contract still cites the sheet, and the great houses' betrothals this season cite theirs as every betrothal does. The temples' licenses are the tradition's only discipline, and a reader caught selling a sheet for a birth he never asked about loses his. Its one quarrel is old and bloodless: the Order's masters teach that the wheel borrowed its six elements from the Zemor Hodhis, the readers answer that the wheel is the older, and because the Order classes the reading as tolerated, the dispute never comes before a hearing of the Sekran.
+The Star Circle's trade is steady, and the temples' licenses are its only discipline. Its one quarrel, with the Order over which tradition had the six elements first, is old and bloodless: because the Order classes the reading as tolerated, the dispute never comes before a hearing of [[affiliation-sekran|the Sekran]].
 
 ## See Also {#see-also}
 

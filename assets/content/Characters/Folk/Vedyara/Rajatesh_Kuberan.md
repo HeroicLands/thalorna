@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [weathered]
     hair_style: cropped
-    extra_features: ["A small abacus of copper beads on a cord at the belt"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Rajatesh is a heavily built man of 56, 5' 5", with golden skin, greying brown hair and gray eyes. He wears a treasurer's plain brown coat and keeps the tribute account in a locked box at his feet.
+Rajatesh is a heavily built man of 56, 5' 5", with golden skin, greying brown hair and gray eyes. He wears a treasurer's plain brown coat and keeps the tribute account in a locked box at his feet. A small abacus of copper beads hangs on a cord at his belt.
 
 # Dossier {#dossier}
 

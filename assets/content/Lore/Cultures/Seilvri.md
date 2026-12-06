@@ -94,7 +94,7 @@ A Seilvri in lowland clothes passes for any Eilwìthan of the western estates. T
 
 ## The Seilvri Tongue
 
-The Seilvri speak [[skill-peshtarilng|Peshtari]] in the softest of its ways, drifted so far from the speech of the Peshtar clans that a clansman of the north follows it only when a Seilvri slows down. Its names run to two or three syllables and favor _v_, _l_, _r_, _n_, _w_ and _s_, as [[affiliation-saelvri|the Seilvri]] note sets out. Those who trade at the forest edge speak [[skill-aelwthlng|Eilwìthi]], and every Seilvri now knows some of the words of the Order's patrols.
+The Seilvri speak [[skill-peshtarilng|Peshtari]] in the softest of its ways, far enough from the speech of the Peshtar clans that the two understand each other only slowly. Its names run to two or three syllables and favor _v_, _l_, _r_, _n_, _w_ and _s_, as [[affiliation-saelvri|the Seilvri]] note sets out. Those who trade at the forest edge speak [[skill-aelwthlng|Eilwìthi]], and every Seilvri now knows some of the words of the Order's patrols.
 
 ## Neighbors
 

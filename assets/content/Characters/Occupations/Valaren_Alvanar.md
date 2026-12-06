@@ -400,15 +400,15 @@ Valaren Álvanar is a 36-year-old man who stands 5'9" tall and is of medium buil
 
 # Dossier {#dossier}
 
-Born in [[place-torvaleth|Torvaleth]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Valaren Álvanar is a bureaucrat.
+Valaren Álvanar is a clerk of [[place-torvaleth|Torvaleth]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Valaren began his career as a clerk and gradually climbed his way up in the clerks' rooms of the Court of Pleas. He is known for his ability to find loopholes in regulations and for his ambition. While not particularly well-liked, his resourcefulness has earned him a place in some of the capital’s higher circles.
+Valaren began as a copying clerk and has worked his way up the clerks' rooms of the Court of Pleas. He can find the gap in any regulation, and he is ambitious. Few people like him, and his resourcefulness has bought him a place in some of the capital’s higher circles.
 
 ## Psyche
 
 ### Personality
 
-Opportunistic and willing to bend rules for personal gain.
+Valaren is an opportunist who will bend a rule for his own gain.
 
 ### Motivation
 
@@ -416,7 +416,7 @@ Valaren wants a place on the Roll of Houses for his name, and he knows the clerk
 
 ### Strengths
 
-Clever and resourceful, good at navigating red tape.
+He is clever and resourceful, and he knows his way through every office of the court.
 
 ## Social
 
@@ -430,7 +430,7 @@ Valaren's patron is a great lord of the king's council at Torvaleth, who finds h
 
 ### Enemies
 
-Fellow bureaucrats who distrust his methods.
+Other clerks of the court, who distrust his methods.
 
 ## Plot Hooks
 

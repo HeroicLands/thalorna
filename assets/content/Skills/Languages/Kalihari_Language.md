@@ -6844,7 +6844,7 @@ Memorization does what writing does elsewhere. Vaarthari keeps a lineage, a pact
 
 In their private account, the Kaliharans trace their civilization to teachers they call Ithari, who came before them and departed long ago. They do not share that name or account at the ports. They do not claim the tongue from them. By their own account those people left no word of any kind behind them and were never heard to speak—what was received was understanding, not language—so Kalihari is held to be the islanders' own, enlarged over eighty centuries by everything they were given to name. No scholar outside the island can test any part of that account, and none has been permitted to try. What the foreign evidence supports is the isolation itself and nothing further.
 
-The language has **changed remarkably little in core structure** over recorded history—a testament to Kaliharan cultural conservatism and reverence for ancestral knowledge. However, **vocabulary has evolved** with geography and trade:
+The language has **changed remarkably little in core structure** over recorded history, held in place by Kaliharan conservatism and reverence for ancestral knowledge. However, **vocabulary has evolved** with geography and trade:
 
 - **Ancient layer** (the stratum Kaliharans date to the teaching): Core spirituality, cosmology, natural phenomena
 - **Classical layer** (the island's own development): Administrative, architectural, philosophical terms

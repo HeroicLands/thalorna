@@ -27,7 +27,6 @@ data:
     skin_color: dark_brown
     complexion: [weathered, leathery]
     hair_style: tied_back
-    extra_features: [a cord of tokens round her neck]
   packFolder: ankariskhazryndesert
 ---
 

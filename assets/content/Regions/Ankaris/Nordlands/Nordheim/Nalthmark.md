@@ -25,7 +25,7 @@ Two hundred and fifty people hold the frontier farms and the single palisaded ya
 
 ## Holding the Line
 
-Nalthmark answers to the [[lore-hersvaldrnk|hersvald]] of the wider district, who visits seldom enough that the settlement settles most of its own disputes by custom before troubling him. A farmer like [[being-krldrvdrtgr|Kruldorv Drottgar]] reckons a bad season less against the market at [[place-raltholm|Raltholm]] than against whether the mark holds its line for one more year. [[being-hvrnvrstrmrt|Hvurnvir Stormrót]] fishes the cold water below the settlement when the weather allows, which is not every year, and the margin between a catch and a hungry winter is thinner here than anywhere closer to [[place-knalthstead|Knalthstead]].
+Nalthmark answers to the [[lore-hersvaldrnk|hersvald]] of the wider district, who visits seldom enough that the settlement settles most of its own disputes by custom before troubling him. A farmer like [[being-krldrvdrtgr|Kruldorv Drottgar]] reckons a bad season less against the market at [[place-raltholm|Raltholm]] than against whether the mark holds its line for one more year. The margin between a harvest and a hungry winter is thinner here than anywhere closer to [[place-knalthstead|Knalthstead]].
 
 Nalthmark's quarrel with its own hersvald is the frontier's oldest. A district that measures its worth by what it holds against the wild has to be paid for holding it, and a hersvald counting silver against three other demands does not always agree how much that is worth.
 

@@ -8,11 +8,7 @@ tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 
-Lion Spirit is the totemic being venerated by the [[affiliation-ruwozi|Ruwozi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]. For the cult, its
-offices and its observances, see [[affiliation-nyalblion|Lion Totem]]; for the kinds of guide
-and the three postures, see [[lore-nyalbsprts|Nyáluba Spirits]].
-
-The lion-guide is the eldest of the five clan totems in standing if not in age, because it
+The lion-guide, whom the [[affiliation-ruwozi|Ruwozi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] venerate, is the eldest of the five clan totems in standing if not in age, because it
 was present when the Long Pact was sworn and is held to have witnessed it. Spirit-Speakers
 describe it as met rather than summoned: it arrives, it is already looking at you, and the
 encounter is conducted face to face. It does not appear from behind, and a manifestation that
@@ -29,3 +25,11 @@ under threat.
 The Ruwozi and [[affiliation-lobwezi|Lobwezi]] griots tell differently what the lion-guide witnessed at the [Pact-baobab]{.name data-type="place/feature"}, and each clan's telling makes its own ancestor the one the Lion favored.
 
 In the Ruwozi telling the Lion looked first at the Ruwozi ancestor, who stood in the open and did not flinch, and the Pact was sworn under that look. In the Lobwezi telling the Lion turned to the Lobwezi ancestor, who spoke the oath before the others had finished gathering at the baobab, and it witnessed the Pact because his was the first voice raised.
+
+## See Also {#see-also}
+
+[[affiliation-nyalblion|Lion Totem]]
+: the cult, its offices and its observances
+
+[[lore-nyalbsprts|Nyáluba Spirits]]
+: the kinds of guide and the three postures

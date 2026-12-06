@@ -49,23 +49,23 @@ sohl: {system: {commonSkills: [elvndrlng]}}
 
 ## Overview {#overview}
 
-The **Town Council of Port Aelion** governs [[place-portaelion|Port Aelion]], a town of about 9,000 on the western coast of [[place-elavendre|Élavendre]] and the kingdom's chief harbor, where the cliffs of [[place-lirve|Lirve]] give way to gentler slopes and natural harbors. It blends traditional human governance with the counsel of older families rumored to possess fae ancestry, and its decisions are made by principles written in no law code.
+The **Town Council of Port Aelion** governs [[place-portaelion|Port Aelion]], a town of about 9,000 on the western coast of [[place-elavendre|Élavendre]] and the kingdom's chief harbor, where the cliffs of [[place-lirve|Lirve]] give way to gentler slopes and natural harbors. The town's freemen sit on it with the heads of older families rumored to have fae ancestry, and it decides by principles written in no law code.
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-Two kinds of Councilor sit together. The freemen of the town choose some for its trades, and the heads of Port Aelion's older families sit by custom. The balance between them is kept by compromise and mutual respect rather than by a written rule, and visitors sense that the council decides by principles no law code holds.
+Two kinds of Councilor sit together. The freemen of the town choose some for its trades, and the heads of Port Aelion's older families sit by custom. No written rule fixes the balance between them; the two sides keep it by compromise.
 
 The council chooses a **Speaker of the Council** from its Councilors to preside over its sittings and to speak for the town to the crown's officers, and the Speaker is [[being-lamaineolnar|Lámaine Ólnarnde]], head of one of the older families; and it names a **Keeper of the Wharves** to keep the town's wharves and give their berths. Outlawry is the heaviest thing it does: one it puts out of Port Aelion loses the protection of its law and is unwelcome inside its walls.
 
 ## Current Situation {#present}
 
-Port Aelion is more cosmopolitan than any inland Élavendren town, and the council governs its merchants from distant realms by principles they cannot look up. This winter it is hearing the harbor's quarrel over the astrologer [[being-tarelblthl|Tárella Pelthal]], whom the merchant captain [[being-tralkarherse|Tralkar Hérselnde]] blames for the ship and crew he lost in the mist, and whom an inquiry has already cleared. The Keeper of the Wharves, [[being-naldorkardet|Naldor Kardeth]], follows her readings and has prospered by them, and half the captains count him her accomplice.
+Port Aelion has more foreign merchants than any inland Élavendren town, and none of them can look up the principles the council governs them by. This winter the council is hearing the harbor's quarrel over the astrologer [[being-tarelblthl|Tárella Pelthal]], whom the merchant captain [[being-tralkarherse|Tralkar Hérselnde]] blames for the ship and crew he lost in the mist, and whom an inquiry has already cleared. The Keeper of the Wharves, [[being-naldorkardet|Naldor Kardeth]], follows her readings and has prospered by them, and half the captains count him her accomplice.
 
 The timber that crosses the Keeper's wharves comes down from [[place-liranel|Liranel]], where the Crown's forest court licenses every stem and the licenses are disputed and, often enough, quietly exceeded. What reaches Port Aelion has been measured at Liranel's tally-house, and the council's wharves load it without measuring it again.
 
 ## Law {#law}
 
-The crown's law runs in Port Aelion, and a case for the crown goes to the royal courts. The council settles the town's own business, and it settles it as the town has always settled it rather than by any written rule.
+The crown's law runs in Port Aelion, and a case for the crown goes to the royal courts. The council settles the town's own business by the town's custom.
 
 ## Commerce and Currency {#commerce}
 
@@ -73,7 +73,7 @@ Port Aelion is Élavendre's gateway for sea trade, and its wharves carry commerc
 
 ## Faith {#faith}
 
-The town's patron hero is [Aelion]{.name data-type="being/npc"}, a half-legendary Élavendren hero said to have kept the peace between human and fae communities centuries ago. Her shrine stands at the highest point of the town, and captains make offerings there before setting sail.
+The town's patron hero is [Aelion]{.name data-type="being/npc"}, an Élavendren hero said to have kept the peace between human and fae communities centuries ago. Her shrine stands at the highest point of the town, and captains make offerings there before setting sail.
 
 ## History {#history}
 

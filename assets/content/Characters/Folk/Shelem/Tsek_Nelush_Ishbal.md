@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a tally cord of knotted blue thread at the wrist"]
   packFolder: kiichchikxelem
 ---
 

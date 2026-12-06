@@ -13,7 +13,9 @@ data:
   lore: []
   culture: byzarianclt
   homes: [nesthiros2]
-  affiliations: {nesthiros: {rank: 8, office: First of the Council}, byzarianlg: {rank: 5}}
+  affiliations:
+    nesthiros: {rank: 3, office: [Councilor, First of the Council]}
+    byzarianlg: {rank: 4}
   gender: male
   species: humanflk
   born: "662.300"
@@ -78,7 +80,7 @@ The merchant houses of Krisamar, and any admiral who would rather spend the coun
 
 ### Affiliations
 
-- **[[affiliation-nesthiros|Nesthiros]]**: Sudin is a Councilor and holds the office of First of the Council.
+- **[[affiliation-nesthiros|Nesthiros]]**: Sudin is a freeman of the city-state who sits as a Councilor and holds the office of First of the Council.
 - **[[affiliation-byzarianlg|Bizarian League]]**: He heads a great house whose trade runs across the member city-states.
 
 ## Plot Hooks

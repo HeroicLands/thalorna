@@ -401,9 +401,9 @@ Skilfvir Asgrind is a 29-year-old man who stands 6'1" tall and is of moderate bu
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Skilfvir Asgrind is a huntsman.
+Skilfvir Asgrind is head huntsman to Lord [[being-gnildurmyl|Gnildurmil]] of [[place-ashenwoodmnr|Ashenwood Manor]], in [[place-nordheim|Nordheim]], a [[lore-nordheimnclt|Nordheimn]] freeman whose place in the household rests on the game he brings to the lord's table.
 
-Skilfvir is the head huntsman for Lord [[being-gnildurmyl|Gnildurmil]] of [[place-ashenwoodmnr|Ashenwood Manor]]. He manages the lord's hunting grounds and sees that the game is not hunted out. He is a fine tracker with a deep knowledge of the local wildlife. His loyalty to the lord is unquestioned, and he is often called upon to lead hunting parties during the lord's feasts.
+He manages the lord's hunting grounds and sees that they are not hunted out, and he leads the hunting parties when the lord holds a feast. He is a fine tracker and knows the local wildlife thoroughly, and he is loyal to the lord without question. This season poachers are thinning the game, and the lord's feasts do not wait for it to recover.
 
 ## Psyche
 

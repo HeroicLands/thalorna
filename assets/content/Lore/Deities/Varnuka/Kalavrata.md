@@ -10,7 +10,7 @@ data: {packFolder: deitiesvarnuka, culture: vedyariclt}
 
 _The Gatekeeper of Death—a shrouded figure, faceless, with a black conch at its lips._
 
-In Vedyari theology, Kalavrata is the warden of the threshold between the life that has ended and the life to come, and he keeps it with a rigor the rest of the pantheon does not share. He demands no devotion, grants no personal favor, and answers no petition for long life or safe passage. He guides the soul onward impartially, asked or not.
+Kalavrata is the warden of the threshold between the life that has ended and the life to come, and in Vedyari theology he keeps it with a rigor the rest of the pantheon does not share. He demands no devotion, grants no personal favor, and answers no petition for long life or safe passage. He guides the soul onward impartially, asked or not.
 
 Three Ordeals are undertaken in his name. [The Vigil of Final Breath]{.name data-type="lore/custom"} is kept at a stranger's bedside. [The Walk Between Fires]{.name data-type="lore/custom"} crosses the cremation grounds of three villages. [The Silent Year]{.name data-type="lore/custom"} speaks nothing but the rites of passage. None of them earns the undertaker anything from him; the theology holds that a person keeps them for the threshold.
 

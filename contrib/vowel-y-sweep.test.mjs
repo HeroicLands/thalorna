@@ -204,7 +204,7 @@ test("the migration comparison rejects code changed inside an Eilwithi passage",
         ":::",
         "",
     ].join("\n");
-    const swept = before.replace("[my envy `envy`]", "[mi envi `envy`]");
+    const swept = before.replace("[my envy `envy`]", "[mai envi `envy`]");
     assert.doesNotThrow(() => assertEncodingMigrationPreserved(record(swept), record(before)));
     for (const changed of [
         swept.replace("`envy`", "`envi`"),

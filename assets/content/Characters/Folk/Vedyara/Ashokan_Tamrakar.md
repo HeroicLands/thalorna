@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: knotted
-    extra_features: ["A gray scholar's robe with ash-stains at the cuffs"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -401,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ashokan is a middle-sized man of 64, 5' 4", with dark brown skin, gray hair and black eyes. He wears a scholar's gray and carries a small book of the royal genealogy sewn into the lining of his coat.
+Ashokan is a middle-sized man of 64, 5' 4", with dark brown skin, gray hair and black eyes. He wears a scholar's gray and carries a small book of the royal genealogy sewn into the lining of his coat. Ash stains his cuffs.
 
 # Dossier {#dossier}
 

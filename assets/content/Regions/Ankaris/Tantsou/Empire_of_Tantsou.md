@@ -144,7 +144,23 @@ data:
   economy: []
   lore: [humanflk]
   parents: []
-  relations: {tengwouronglei: aligned, kingdmdnvr: unaligned, hwenhatoucnf: nemesis}
+  relations:
+    tengwouronglei: aligned
+    kingdmdnvr: unaligned
+    hwenhatoucnf: nemesis
+    raogui: aligned
+    wansouzhuo: aligned
+    tanzho: aligned
+    wantou: aligned
+    neitsai: aligned
+    nuowo: aligned
+    meiwo: aligned
+    genhen: aligned
+    zhenho: aligned
+    fawo: aligned
+    wodou: aligned
+    weizhuo: aligned
+    youwei: aligned
   packFolder: tantsou
   culture: tantsouclt
 sohl: {system: {commonSkills: [tantsoulng]}}

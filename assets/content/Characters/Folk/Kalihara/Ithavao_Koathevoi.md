@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [courtier, commoner]
+  archetypes: [courtier]
   occupation: Master of the Terraces
   lore: []
   culture: kaliharanclt
@@ -38,9 +38,7 @@ data:
     nose: broad
     brow: bushy
     mouth: full
-    extra_features:
-      - mud to the knee in every season
-      - and a knotted counting-cord wound about one wrist
+    extra_features: [mud to the knee in every season]
   packFolder: kalihara
 ---
 

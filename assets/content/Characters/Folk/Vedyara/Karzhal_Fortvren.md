@@ -26,7 +26,7 @@ data:
     skin_color: golden
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A pack-carrier's shoulders and a trader's easy manner"]
+    extra_features: [a pack-carrier's shoulders]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}
@@ -419,7 +419,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Karzhal is a middle-sized man of 47, 5' 8", with golden skin, dark brown hair and amber eyes. He wears a carrier's heavy wool and is the one Hvarn who speaks to lowland officers.
+Karzhal is a middle-sized man of 47, 5' 8", with golden skin, dark brown hair and amber eyes. He wears a carrier's heavy wool and is the one Hvarn who speaks to lowland officers. He has a trader's easy manner.
 
 # Dossier {#dossier}
 

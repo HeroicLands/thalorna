@@ -36,7 +36,6 @@ data:
     nose: straight
     brow: arched
     mouth: thin
-    extra_features: [a serpent-skin cord binding his hair]
   packFolder: kiichchikixilankul
 ---
 

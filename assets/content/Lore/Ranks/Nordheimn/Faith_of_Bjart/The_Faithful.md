@@ -16,7 +16,7 @@ The faithful are those who come to the [Blessing of Light]{.name data-type="lore
 
 ## How the Law Treats a Person Here
 
-He is counted among the faith's people once he has received the Blessing of Light or joined the Night of Dreams, and is reckoned so until the [Aulirakko]{.name data-type="affiliation/governmental"}, the faith's council, withholds its accord from him and leaves him [[lore-unaccordedrnk|Unaccorded]] instead.
+He is counted among the faith's people once he has received the Blessing of Light or joined the Night of Dreams, and is reckoned so until the [Aulirakko]{.name data-type="affiliation/governmental"}, the faith's council, withholds its accord from him and leaves him [[lore-unaccordedrnk|Hluskmadur]] (unaccorded) instead.
 
 ## Privileges
 

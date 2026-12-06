@@ -8,4 +8,16 @@ tags: []
 data: {packFolder: deitiesashalan, culture: dunhariclt}
 ---
 
-Bazhrámish, the Thunder Rider, is the deity of storms, battle and protection in the [[affiliation-ashanpnthn|Ashaian Pantheon]], held to guard those who stand in the open. The symbol is a spear wrapped in a spiral of clouds. Worship is kept in the [[affiliation-bazhramis|Faith of Bazhrámish]]. Every sacred site of the Ashaian faith is a fire-temple, so this deity is worshipped at an altar beside the one kept to [[lore-atarosdty|Ataros]], and served by the same priesthood of Roqeshekh, Delkoshekh and Shekhul.
+Bazhrámish, the Thunder Rider, is the god of storms, battle and protection in the [[affiliation-ashanpnthn|Ashaian pantheon]]. He is shown as a bearded warrior crowned with thunderbolts, carrying a spear that splits the sky and a shield marked with lightning; his symbol is a spear wrapped in a spiral of clouds. His storm both saves and destroys—the spring rain that ends a drought, the lightning that burns out a camp—and his priests teach that he is perfectly just, striking where cosmic law directs.
+
+In the theology he is the shield and sword of [[lore-ahurdaendty|Ahurdaen]], the force that holds order when words and law are not enough, and every righteous war is his fight against [[lore-angarosdty|Angaros]]. A legend tells that he and [[lore-atarosdty|Ataros]] once rode across the cosmos in a chariot of flame and lightning, clearing away the old world to make room for creation.
+
+Caravan guards, desert cavalry and merchants on dangerous roads call on him more than on any other god, and the nomads of Dunhara and the Khazrin rank him second only to Ataros. His worship is kept by the [[affiliation-bazhramis|Faith of Bazhrámish]] and, among the Dunhara tribes, by [[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]].
+
+## See Also
+
+[[affiliation-bazhramis|Faith of Bazhrámish]]
+: his warrior-priesthood and festivals
+
+[[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]]
+: the cult network of the Dunhara tribes

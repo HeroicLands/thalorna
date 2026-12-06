@@ -413,7 +413,7 @@ Quiet and obstinate, Harwald trusts repeated work over clever shortcuts. He is c
 
 ## Social
 
-Farmers and garrison carters hire him directly. [[being-kenwaldhghd|Kenwald Highden]] needs sound transport for the Wiindmarch; Harwald's judgments reach the Warden through the officers buying teams. A rejected animal means an angry supplier as well as a safer cart.
+Farmers and garrison carters hire him directly, and [[being-elfrdlwknr|Kenrith Lewknor]] brings him her difficult draft animals. [[being-kenwaldhghd|Kenwald Highden]] needs sound transport for the Wiindmarch; Harwald's judgments reach the Warden through the officers buying teams. A rejected animal means an angry supplier as well as a safer cart.
 
 ## Plot Hooks
 

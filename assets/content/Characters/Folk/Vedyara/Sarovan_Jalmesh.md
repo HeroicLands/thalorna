@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, scholar]
+  archetypes: [scholar]
   occupation: Sluice-keeper and village head
   lore: []
   culture: vedyariclt

@@ -61,13 +61,13 @@ Two faiths depart from the pattern. The [[affiliation-karnavos|faith of Karnavos
 
 ### The Faith of Árdavon
 
-The [[affiliation-ardavon|Faith of Árdavon]] is the religion of the nobility in much of western Ankaris, because its doctrines underpin the feudal order: oaths of fealty, codes of knightly conduct, the laws of war and the sanctity of contracts all fall under the god's purview. To break a sworn oath is to offend Árdavon directly. His temples serve as courts of law and his priests as judges and mediators. Its priesthood is the most politically influential of any Aureldian faith, second only to [[affiliation-sacredforge|the Sacred Forge]] in institutional wealth and territorial control, and its high priest, the Volsarnor, sits in [[place-provenzrgn|Provénzia]].
+The [[affiliation-ardavon|Faith of Árdavon]] is the religion of the nobility in much of western Ankaris, because its doctrine governs the feudal order: oaths of fealty, codes of knightly conduct, the laws of war and the sanctity of contracts all fall under the god's purview. To break a sworn oath is to offend Árdavon directly. His temples serve as courts of law and his priests as judges and mediators. Its priesthood is the most politically influential of any Aureldian faith, second only to [[affiliation-sacredforge|the Sacred Forge]] in institutional wealth and territorial control, and its high priest, the Volsarnor, sits in [[place-provenzrgn|Provénzia]].
 
 The year turns on the [Feast of Thresholds]{.name data-type="lore/gathering"}, four days of oath-taking and covenant renewal in which lords and vassals reaffirm fealty, merchants renew contracts and spouses renew their vows. Priests witness and record each oath, and the record gives it what the faith regards as divine force.
 
 ### The Ústaran Schism
 
-Ústaron embodies both aspects of flame, the forge that shapes and the inferno that consumes. Roughly five hundred years ago a faction of his clergy declared that his true nature is destruction, and his worship split into two faiths, each calling the other heretical. [[lore-ustaranschism|The Ústaran Schism]] tells how the break came and why it did not heal.
+Aureldian teaching gives Ústaron both aspects of flame, the forge that shapes and the inferno that consumes. Roughly five hundred years ago a faction of his clergy declared that his true nature is destruction, and his worship split into two faiths, each calling the other heretical. [[lore-ustaranschism|The Ústaran Schism]] tells how the break came and why it did not heal.
 
 - [[affiliation-sacredforge|The Sacred Forge]] honors the creative aspect: craftsmanship, transformation, illumination and protection. Its temples are built around forges whose fires burn continuously, and letting one die is a catastrophe. It is the mainstream Ústaran faith in most of western Ankaris and is politically favored in Provénzia. Its Hamsarnor is checked by a council of senior Hammer-Priests.
 
@@ -87,7 +87,7 @@ Two of the faiths field knightly orders that carry their doctrine where the civi
 
 ## The Peoples Who Share It
 
-Six peoples share the Aureldian culture. Each is a culture in its own right, and what it holds beyond the faiths, orders and gods above is its own.
+Six peoples share the Aureldian culture. Each is a culture of its own, and what it holds beyond the faiths, orders and gods above is its own.
 
 [[lore-vylarianclt|Vilérian]]
 : the people of the Empire of Viléria.

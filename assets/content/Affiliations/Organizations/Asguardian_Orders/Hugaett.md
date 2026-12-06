@@ -41,10 +41,10 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-A devotee of [[affiliation-odvar|Odvar]] who wants to learn for the sake of learning goes to the Order of the All-Seeing Eye.
+A devotee of the [[affiliation-odvar|Faith of Odvar]] who wants to learn for the sake of learning goes to the Order of the All-Seeing Eye.
 
-Hugaett keeps Odvar's pursuit of knowledge, wisdom and learning for its own sake. Its members, called Hugfadir and Hugmodir, are reckoned the most learned of the god's faithful, and the order keeps the vast libraries and archives housed at its temples, open to any devotee willing to study there. A Dróttstjori keeps a temple's libraries and archives, and a Drottmadur studies under the order.
+Hugaett, the Order of the All-Seeing Eye, keeps Odvar's pursuit of knowledge, wisdom and learning for its own sake. Its members, called Hugfadir and Hugmodir, are reckoned the most learned of the god's faithful. A Dróttstjori keeps a temple's libraries and archives; a Drottmadur studies under the order and holds no claim yet on their keeping.
 
 ## The Order Now {#present}
 
-The order's work is the keeping of what [[affiliation-odvar|Odvar]]'s faithful learn. Its members, the Hugfadir and Hugmodir, study at its temples, whose libraries and archives are open to any devotee willing to study there. A Dróttstjori keeps a temple's libraries and archives; a Drottmadur studies under the order and holds no claim yet on their keeping.
+The order keeps the vast libraries and archives housed at its temples, and they are open to any devotee willing to study there.

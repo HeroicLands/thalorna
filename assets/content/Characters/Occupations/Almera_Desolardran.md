@@ -397,13 +397,13 @@ sohl:
 
 Álmera Desolardran is a caravan guard of [[place-valthari|Valthari]], a [[lore-tarvenanclt|Tarvenan]] of the city's laboring streets who rides with the caravans that carry Lyenrik's goods down the road from [[place-bruthena|Bruthena]] to the port.
 
-Álmera has guarded that road for several years, known for her agility and keen senses. She rides ahead of the caravan to find trouble before it finds the wagons: smugglers in the marsh, a washed-out causeway, a toll-collector who wants more than the King of Lyenrik's toll. Her quick reflexes and sharp wit make her a useful asset on the road. Álmera is determined to prove herself in a traditionally male-dominated field and often takes the initiative in training younger guards.
+Álmera has guarded that road for several years. She rides ahead of the caravan to find trouble before it finds the wagons: smugglers in the marsh, a washed-out causeway, a toll-collector who wants more than the King of Lyenrik's toll. She is agile, sharp-eyed and quick with an answer, and the caravan masters value her for it. Most of the guards on the road are men, Álmera means to prove herself better than they are, and she often takes the training of the younger guards on herself.
 
 ## Psyche
 
 ### Personality
 
-Can be reckless, sometimes underestimates physical threats.
+Álmera is bold and sometimes reckless, and she underestimates a physical threat until it is on her.
 
 ### Motivation
 
@@ -411,7 +411,7 @@ Can be reckless, sometimes underestimates physical threats.
 
 ### Strengths
 
-Agile and quick, skilled in stealth, strong at reconnaissance.
+She is agile and quick, moves quietly, and scouts a road well.
 
 ## Social
 
@@ -421,7 +421,7 @@ Agile and quick, skilled in stealth, strong at reconnaissance.
 
 ### Patrons
 
-Álmera's primary patrons are caravan leaders seeking a reliable scout and guard.
+Her patrons are the caravan masters who want a reliable scout and guard.
 
 ### Enemies
 

@@ -28,7 +28,7 @@ data:
     complexion: [weathered]
     hair_texture: straight
     hair_style: short
-    face_shape: narrow
+    face_shape: long
     nose: broad
     brow: heavy
     mouth: thin

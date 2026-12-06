@@ -33,7 +33,6 @@ data:
     nose: snub
     brow: thin
     mouth: small
-    extra_features: [a clear carrying voice that reaches the top of the round without being raised]
   packFolder: kalihara
 ---
 

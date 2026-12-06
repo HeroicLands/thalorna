@@ -43,8 +43,8 @@ sohl: {system: {commonSkills: []}}
 
 Where a dispute turns on charm rather than force, a temple of the [[affiliation-solrun|Faith of Solrún]] sends a Gilded Voice.
 
-Gullmál, the Gilded Voices, are priests prized for their persuasiveness, serving the faith as diplomats, negotiators and ambassadors. A member speaks for a feast-hall's temple in dealings no blunter envoy could carry. In minor dealings the temple is spoken for by a Drottmadur, who is not yet a full diplomat; negotiation and the carrying of embassies belong to the Dróttstjori.
+Gullmál, the Gilded Voices, are priests prized for their persuasiveness, serving the faith as diplomats, negotiators and ambassadors in dealings no blunter envoy could carry. A Drottmadur speaks for a feast-hall's temple in minor dealings and is not yet a full diplomat; negotiation and the carrying of embassies belong to the Dróttstjori.
 
 ## The Order Now {#present}
 
-A temple of [[affiliation-solrun|Solrún]] sends a Gilded Voice where a dispute turns on charm rather than force. The temples of her faith are centers of commerce, where bargains are struck, and the order serves the faith as its diplomats, negotiators and ambassadors. A Drottmadur speaks for the temple in minor dealings and is not yet a full diplomat; negotiation and the carrying of embassies belong to the Dróttstjori.
+The temples of Solrún are centers of commerce where bargains are struck, so the order's work comes to it through the temples' own dealings.

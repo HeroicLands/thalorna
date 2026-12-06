@@ -13,7 +13,7 @@ data: {culture: aureldianclt, packFolder: deitiesaureldian}
 
 ## The Bountiful One
 
-The faith teaches that Ólvenia blesses people with prosperity and with physical love, and it treats the two as one gift. Good fortune in trade, the fruiting of what is tended and the pleasure of the body are all her abundance in its teaching, and honoring them with sensual celebration is held to be a rightful honor to the goddess and no licence.
+The faith teaches that Ólvenia blesses people with prosperity and with physical love, and it treats the two as one gift. Good fortune in trade, the fruiting of what is tended and the pleasure of the body are all her abundance in its teaching, and honoring them with sensual celebration is held to be a rightful honor to the goddess and no license.
 
 The faith places her beside [[lore-lizelasdty|Lizelas]] in the cycle of plenty: Lizelas oversees the physical fertility of fields and bodies, and Ólvenia blesses the abundance that results and the commerce that grows from it, so farmers thank the one for the crop and merchants thank the other for the profit on it. It teaches that [[lore-ardavondty|Árdavon]] gives her merchants the order they need to trade safely, and that prosperous cities are stable cities, which pleases both gods. [[lore-marendasdty|Marendas]] is taught as enriching her in turn, since knowledge leads to sound business and prosperity pays for learning. The faith holds that [[lore-brazemasdty|Brazemas]]'s rains are a condition of her gifts, and the two are complementary, not allied.
 

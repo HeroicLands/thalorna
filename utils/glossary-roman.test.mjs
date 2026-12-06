@@ -17,6 +17,7 @@ import path from "node:path";
 import test from "node:test";
 import { check, forms, main } from "./glossary-roman.mjs";
 import { culture, indexed, language, note, tree } from "./glossary-fixture.mjs";
+import { CONTENT_DIR } from "./note-index.mjs";
 
 const glossary = [
     { name: "jarl", definition: "A lord of a hold", common: true },
@@ -37,8 +38,8 @@ test("an italic common word is a warning with its place", () => {
     assert.deepEqual(
         findings.map((f) => [f.file, f.line, f.column, f.severity]),
         [
-            ["assets/content/a.md", 9, 5, "warning"],
-            ["assets/content/a.md", 11, 13, "warning"],
+            [`${CONTENT_DIR}/a.md`, 9, 5, "warning"],
+            [`${CONTENT_DIR}/a.md`, 11, 13, "warning"],
         ],
     );
 });

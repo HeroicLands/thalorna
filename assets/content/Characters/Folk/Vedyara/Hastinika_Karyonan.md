@@ -8,7 +8,7 @@ tags: [administration]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [courtier, commoner]
+  archetypes: [courtier]
   occupation: Rojni
   lore: []
   culture: vedyariclt
@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [sun_kissed]
     hair_style: pinned_up
-    extra_features: ["A thick braid wrapped round the head and a ring of herd-brass"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hastinika is a slight woman of 57, 5' 2", with brown skin, greying black hair and dark brown eyes. She keeps the winter camp from a tent of oiled hide and wears the treasury's keys on a leather thong.
+Hastinika is a slight woman of 57, 5' 2", with brown skin, greying black hair and dark brown eyes. She keeps the winter camp from a tent of oiled hide and wears the treasury's keys on a leather thong. She wears a ring of herd-brass, and her hair in a thick braid wrapped round her head.
 
 # Dossier {#dossier}
 

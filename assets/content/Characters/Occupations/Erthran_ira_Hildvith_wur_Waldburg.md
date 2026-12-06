@@ -401,7 +401,7 @@ Erthran ira Hildvith wur Waldburg is a 43-year-old man who stands 6'0" tall and 
 
 Erthran is a trapper of [[place-waldburg|Waldburg]], a [[lore-varokhiclt|Varokh]] of a free household whose furs go down the river through the crossing's market.
 
-Erthran has spent his entire life in the forest, trapping animals for their fur and meat. He learned the trade from his father, who taught him to respect the land and take only what is needed. He is a skilled tracker and has an intimate knowledge of the local wildlife. He is often hired to remove problem animals or gather furs for traders, though he avoids over-trapping out of respect for the land.
+Erthran has spent his life in the forest, trapping animals for their fur and meat. His father taught him the trade, and taught him to take only what the forest can spare. He tracks well and knows the local animals. Farmers hire him to remove problem animals and traders to gather furs, and he will not over-trap for either.
 
 ## Psyche
 

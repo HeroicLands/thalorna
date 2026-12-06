@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, courtier]
+  archetypes: [courtier]
   occupation: "Nalashmah"
   lore: []
   culture: southkiichchikclt
@@ -33,13 +33,12 @@ data:
     nose: aquiline
     brow: heavy
     mouth: full
-    extra_features: ["a deep voice"]
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Tsul Ch'upul Ne' is a 52-year-old woman who stands 5'3" tall with a medium build. She has brown, clear skin, tied back greying black hair, and dark brown eyes under heavy brows in a long face. She is sturdy and wears a wool cloak with her kin group's pattern.
+Tsul Ch'upul Ne' is a 52-year-old woman who stands 5'3" tall with a medium build. She has brown, clear skin, tied back greying black hair, and dark brown eyes under heavy brows in a long face. She is sturdy and wears a wool cloak with her kin group's pattern. She has a deep voice.
 
 # Dossier {#dossier}
 

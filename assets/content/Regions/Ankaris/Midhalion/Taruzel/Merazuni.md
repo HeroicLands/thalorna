@@ -3,7 +3,7 @@ shortcode: merazuni
 name: {full: Merazuni}
 type: affiliation
 subType: governmental
-description: "The treasury and mint of the Confederation of Taruzelian States, kept by the Kubasum of the Vezakuni at Besikar: it strikes the coin, holds the bullion, issues the master script and clears every evening for the moneylender houses of the coast."
+description: "The treasury and mint of the Confederation of Taruzelian States, kept by the Kubasum of the Vezakuni at Besikar: it strikes the coin, holds the bullion, issues the master scrip and clears every evening for the moneylender houses of the coast."
 tags: []
 data:
   culture: taruzelianclt
@@ -14,7 +14,7 @@ data:
   governance:
     model: bureaucracy
     summary: >-
-      The Kubasum of the Vezakuni keeps the treasury as an office of the Vezakuni, named by the Dirabum and confirmed by the Grand Council, and serves until removed. Four keepers under her hold the strike, the script, the clearing and the strongroom, and the clerks of the ledger work under them.
+      The Kubasum of the Vezakuni keeps the treasury as an office of the Vezakuni, named by the Dirabum and confirmed by the Grand Council, and serves until removed. Four keepers under her hold the strike, the scrip, the clearing and the strongroom, and the clerks of the ledger work under them.
     ranks:
       - level: 0
         title: Dismissed
@@ -37,10 +37,10 @@ data:
         Held by a Keeper. The Counter, the Vezakuni's treasurer and head of the Merazuni: keeps the Confederation's reserves and the Vezakuni's common fund, and answers to the Dirabum and to the Grand Council.
       Master of the Strike: >-
         Held by a Keeper. Keeps the mint, the dies and the furnaces, and strikes the Solden, the Ardin and the Bit.
-      Keeper of the Script: >-
-        Held by a Keeper. Keeps the star-struck paper and the plates, issues master script against the reserves, and registers every moneylender's seal that may stand on it.
+      Keeper of the Scrip: >-
+        Held by a Keeper. Keeps the star-struck paper and the plates, issues master scrip against the reserves, and registers every moneylender's seal that may stand on it.
       Master of the Clearing: >-
-        Held by a Keeper. Sits at the clearing table each evening and settles the day's script between the moneylender houses of the Treasurers' Guild.
+        Held by a Keeper. Sits at the clearing table each evening and settles the day's scrip between the moneylender houses of the Treasurers' Guild.
       Keeper of the Strongroom: >-
         Held by a Keeper. Holds one of the two keys of the strongroom; the captain of the marine detachment that guards it holds the other.
   seat: besikar2
@@ -53,7 +53,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-Every evening at the hour the harbor lamps are lit, a line of runners forms in the courtyard of the [Vezakar]{.name data-type="place/site"} at [[place-besikar2|Besikar]], one from each moneylender house in the city, each with a satchel of the day's script chained to his wrist. They are let in one by one to a long table under a skylight, where the clerks of the Merazuni take the script, enter each note in the great book and settle what each house owes every other. By the time the last runner leaves, every note of paper that changed hands in Besikar that day has been entered, and the houses can open in the morning knowing where they stand.
+Every evening at the hour the harbor lamps are lit, a line of runners forms in the courtyard of the [Vezakar]{.name data-type="place/site"} at [[place-besikar2|Besikar]], one from each moneylender house in the city, each with a satchel of the day's scrip chained to his wrist. They are let in one by one to a long table under a skylight, where the clerks of the Merazuni take the scrip, enter each note in the great book and settle what each house owes every other. By the time the last runner leaves, every note of paper that changed hands in Besikar that day has been entered, and the houses can open in the morning knowing where they stand.
 
 The Merazuni (from _meraz-_, to enter in a book) is the company of the ledger, the treasury and mint of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]. It is an office of the [[affiliation-vezakuni|Vezakuni]], kept by its treasurer, the Kubasum, inside the Vezakar.
 
@@ -77,9 +77,9 @@ It **strikes the coin** of the [[lore-trzlncrncy|Taruzelian currency]]: the Sold
 
 It **holds the bullion.** The moneylender houses of the [Treasurers' Guild]{.name data-type="affiliation/guild"} deposit gold and silver with the treasury, and so does the Confederation, and the strongroom under the Vezakar holds it. The strongroom has two keys. The Kubasum's Keeper of the Strongroom holds one, and the captain of a permanent detachment of Confederation marines holds the other, and the door does not open unless both of them are standing at it.
 
-It **issues the script.** Against the bullion it holds, the treasury issues master script, printed on paper struck with the Confederation's eight-pointed star and sealed with the seal of the moneylender who draws it. The moneylenders issue their own retail script against their accounts, and a note from any of them is good at every house of the Guild in the Confederation.
+It **issues the scrip.** Against the bullion it holds, the treasury issues master scrip, printed on paper struck with the Confederation's eight-pointed star and sealed with the seal of the moneylender who draws it. The moneylenders issue their own retail scrip against their accounts, and a note from any of them is good at every house of the Guild in the Confederation.
 
-It **clears.** Every evening, in Besikar and at the Vezakuni chapterhouses of the other cities, the treasury's clerks settle the day's script between the houses, so that a merchant who is paid in a Kudumel moneylender's paper can spend it in Sazumun the next morning.
+It **clears.** Every evening, in Besikar and at the Vezakuni chapterhouses of the other cities, the treasury's clerks settle the day's scrip between the houses, so that a merchant who is paid in a Kudumel moneylender's paper can spend it in Sazumun the next morning.
 
 ## The Kubasum
 
@@ -87,7 +87,7 @@ Yushuduya Jakuduni has kept the Merazuni since the Confederation made it. She is
 
 ## The Treasury and the Houses
 
-The Merazuni keeps the coast's money, and the houses would like to keep the Merazuni. The [[affiliation-auricompct|Auric Compact]] lends to the Confederation and holds its debt, and it competes with the treasury every day: a Compact letter of credit and a note of Merazuni script do the same work, and every merchant who pays in one is not paying in the other. The [[affiliation-qizikuni|Qizikuni]] of Besikar, the Compact's heaviest house, are pressing the Grand Council for an audit of the strongroom and have a candidate for the Kubasum's chair. The [[affiliation-hitusuni|Hitusuni]] of Sazumun want a moneylender's charter, so that their warehouses' money can come out as clean script.
+The Merazuni keeps the coast's money, and the houses would like to keep the Merazuni. The [[affiliation-auricompct|Auric Compact]] lends to the Confederation and holds its debt, and it competes with the treasury every day: a Compact letter of credit and a note of Merazuni scrip do the same work, and every merchant who pays in one is not paying in the other. The [[affiliation-qizikuni|Qizikuni]] of Besikar, the Compact's heaviest house, are pressing the Grand Council for an audit of the strongroom and have a candidate for the Kubasum's chair. The [[affiliation-hitusuni|Hitusuni]] of Sazumun want a moneylender's charter, so that their warehouses' money can come out as clean scrip.
 
 The treasury also keeps the scales of the Grand Council. Each city's weight in the Council's votes is the bullion and deposits its houses hold with the Merazuni, read from the treasury's register at the opening of each session by a clerk the Kubasum seconds to the Council. Whoever keeps the register keeps the count.
 
@@ -96,14 +96,14 @@ The treasury also keeps the scales of the Grand Council. Each city's weight in t
 The Merazuni and the Vilérian treasury, [[affiliation-tarmex|the Tarmeks Orzan]], do not honor each other's paper. A merchant who trades across the border keeps accounts with both, or converts through physical coin at a heavy spread, or goes through one of the Helionite moneylender houses that keep accounts with both treasuries and grow rich on the difference.
 
 :::secret {title="The strongroom"}
-**For the GM:** The strongroom holds less than the treasury's books say. Among the reserves Yushuduya has entered as held is the war indemnity that Viléria owes the Confederation and refuses to pay, written in the ledger as though it were gold in the vault. It was the only way to make the first script good when there was almost nothing behind it, and it has stayed on the books since. The script is sound so long as nobody counts the strongroom against the ledger.
+**For the GM:** The strongroom holds less than the treasury's books say. Among the reserves Yushuduya has entered as held is the war indemnity that Viléria owes the Confederation and refuses to pay, written in the ledger as though it were gold in the vault. It was the only way to make the first scrip good when there was almost nothing behind it, and it has stayed on the books since. The scrip is sound so long as nobody counts the strongroom against the ledger.
 
-An audit would find the gap in a day. The Qizikuni want the audit because they believe the strongroom is short and want the chair when it is proven; Yushuduya knows the audit would ruin her and might ruin the script with her. A clerk of the ledger who has seen both the vault and the book is the most valuable person in Besikar this season, and does not yet know it.
+An audit would find the gap in a day. The Qizikuni want the audit because they believe the strongroom is short and want the chair when it is proven; Yushuduya knows the audit would ruin her and might ruin the scrip with her. A clerk of the ledger who has seen both the vault and the book is the most valuable person in Besikar this season, and does not yet know it.
 :::
 
 ## What It Is Fighting About {#present}
 
-The treasury is defending its chair. [[being-trmnqzkn|Tirmana Qizikuni]] presses the [[affiliation-grandcouncil|Grand Council]] to order an audit of the strongroom at the summer session, and her candidate for the Kubasum's table is a Qizikuni clerk of the treasury's own ledger. [[being-ashurazhitus|Ashuraz Hitusuni]] courts the clerks of the script with dinners for a moneylender's charter. Viléria still refuses the war indemnity the Confederation claims, and the claim stands in the Council's petitions. [[being-yshdyjkdn|Yushuduya Jakuduni]] signs nothing she has not read twice and answers every request for the audit with the treasury's clearing books, which balance.
+The treasury is defending its chair. [[being-trmnqzkn|Tirmana Qizikuni]] presses the [[affiliation-grandcouncil|Grand Council]] to order an audit of the strongroom at the summer session, and her candidate for the Kubasum's table is a Qizikuni clerk of the treasury's own ledger. [[being-ashurazhitus|Ashuraz Hitusuni]] courts the clerks of the scrip with dinners for a moneylender's charter. Viléria still refuses the war indemnity the Confederation claims, and the claim stands in the Council's petitions. [[being-yshdyjkdn|Yushuduya Jakuduni]] signs nothing she has not read twice and answers every request for the audit with the treasury's clearing books, which balance.
 
 The houses have small worries of their own about the treasury this season. A clerk of the ledger has not come back from a holiday on [[place-khamisar|Khamisar]], notes struck with a false star are passing on the quays of Sazumun, and the marine captain who holds the strongroom's second key is to be replaced by a man the Admiral's Council of Yamuzel has put forward.
 
@@ -123,7 +123,7 @@ The head factor of the Khelathi factorage on the Guild Quarter has twice offered
 : the guild umbrella whose office the treasury is
 
 [[lore-trzlncrncy|Taruzelian Currency]]
-: the coin and script the treasury issues
+: the coin and scrip the treasury issues
 
 [[affiliation-grandcouncil|Grand Council]]
 : the federal council whose votes the treasury's register weighs

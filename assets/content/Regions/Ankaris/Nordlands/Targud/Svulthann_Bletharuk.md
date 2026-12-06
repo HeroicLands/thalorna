@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [tvalgard]
-  affiliations: {kingdmtrgd: {rank: 5, office: Hersvald}}
+  affiliations: {kingdmtrgd: {rank: 4, office: Hersvald}}
   gender: male
   species: humanflk
   height: 5' 10"

@@ -61,7 +61,7 @@ The trade is ordinary, and the house is indistinguishable from any other. Say a 
 
 ## The Present Quarrel {#present}
 
-Nothing but loyalty keeps the founder's prophecy inside the house: the company fines no one who leaves, and a companion who repeats the reading abroad forfeits only its trust. Every departure puts at risk the astrologer's good name, the one possession the company defends without compromise.
+Nothing but loyalty keeps the founder's prophecy inside the house: the company fines no one who leaves, and a companion who repeats the reading abroad forfeits only its trust. Every departure puts the astrologer's good name at risk.
 
 ## See Also {#see-also}
 

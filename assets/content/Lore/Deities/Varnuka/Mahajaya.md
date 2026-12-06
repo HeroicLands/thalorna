@@ -10,9 +10,9 @@ data: {packFolder: deitiesvarnuka, culture: vedyariclt}
 
 _The Eternal Preserver—a serene matriarch crowned with wheat, holding a balanced scale._
 
-In Vedyari theology, Mahajaya is preservation, harmony and abundance. A sown field ripens under her, a market keeps its word, and the year turns in its ordered round.
+Mahajaya is preservation, harmony and abundance. A sown field ripens under her, a market keeps its word, and the year turns in its ordered round.
 
-In this theology, [[lore-vyalendradty|Vyalendra]] gives the world its shape and [[lore-rasikaradty|Rasikara]] breaks what has gone rigid. Mahajaya holds the shape intact between the two. The [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads all three as one cosmic work seen from three sides, and builds a temple of three chambers in which she stands level with her brothers.
+In Vedyari theology, [[lore-vyalendradty|Vyalendra]] gives the world its shape and [[lore-rasikaradty|Rasikara]] breaks what has gone rigid. Mahajaya holds the shape intact between the two. The [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads all three as one cosmic work seen from three sides, and builds a temple of three chambers in which she stands level with her brothers.
 
 Her scale weighs measure and not judgment. It stands for the honest weighing that keeps an exchange fair and a portion whole.
 

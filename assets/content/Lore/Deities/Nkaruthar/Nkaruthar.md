@@ -9,3 +9,11 @@ data: {packFolder: deitiesnkaruthar, culture: okharinclt}
 ---
 
 Nkaru'thar is the Eternal Flame, the single god of [[affiliation-nkaruthar|Nkaru'thar]], the Okharik faith. In its theology, creation, destruction and renewal are held together in three interlocking flames, one white, one gold and one red, each aspect embodied by one of the kingdom's three great city-states.
+
+## See Also {#see-also}
+
+[[affiliation-nkaruthar|Nkaru'thar]]
+: the faith and its three flames
+
+[[lore-okharinclt|Okharik]]
+: the people who keep it

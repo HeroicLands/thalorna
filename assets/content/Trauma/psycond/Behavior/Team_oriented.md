@@ -8,19 +8,19 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Team-orientation is the natural bent toward cooperation and collective endeavor. A team-oriented person does not hoard glory or compete for status at the expense of the group. They see the strength in combined effort and take genuine pleasure in the success of those around them. In a world where a village survives harvest only through shared labor, such people are the sinew that binds community together.
+Team-orientation is the natural bent toward cooperation and collective endeavor. A team-oriented person does not hoard glory or compete for status at the expense of the group. They see the strength in combined effort and take pleasure in the success of those around them. In a world where a village brings in its harvest only through shared labor, such people hold the community together.
 
 ### Quirk
 
-At its best, team-orientation is a gift to any collective enterprise. A team-oriented guild member shares his techniques freely with younger craftsmen, knowing that the quality of the guild's work—not his individual reputation—is what sustains them all. A team-oriented soldier watches not only for his own safety but for that of his shield-mates. A team-oriented steward delegates duties well, trusts her subordinates, and celebrates their successes as her own. Such people are the backbone of stable institutions.
+At its best, team-orientation is a gift to any collective enterprise. A team-oriented guild member shares his techniques freely with younger craftsmen, knowing that the quality of the guild's work—not his individual reputation—is what sustains them all. A team-oriented soldier watches not only for his own safety but for that of his shield-mates. A team-oriented steward delegates duties well, trusts her subordinates, and celebrates their successes as her own. Guilds, companies, and households lean on such people.
 
-**Example:** A member of a medieval guild who works closely with fellow craftspeople, sharing tools and knowledge, celebrating the prosperity of the whole guild over individual accolades, ensuring that both the quality of their collective work and the welfare of every member reflects well on all of them.
+**Example:** A guild member who works closely with fellow craftspeople, sharing tools and knowledge and valuing the prosperity of the whole guild above his own name, so that the quality of their work and the welfare of every member reflect well on all of them.
 
 ### Impulse
 
-When team-orientation becomes excessive, the person loses the ability to maintain healthy boundaries. They begin to subsume their own identity into the group, unable to voice disagreement or assert their own needs for fear of disrupting group harmony. They take on far more than their share of work to keep the team functioning, eventually becoming resentful. They struggle to make any decision without consulting the group, paralyzed by the belief that individual choice is inherently selfish. In extreme cases, they may enable poor behavior in group members rather than face conflict, protecting those who exploit them in the name of team unity.
+When team-orientation becomes excessive, the person loses the ability to limit what the group asks of them. They begin to lose themselves in the group, unable to voice disagreement or assert their own needs for fear of disrupting group harmony. They take on far more than their share of work to keep the team functioning, eventually becoming resentful. They struggle to make any decision without consulting the group, paralyzed by the belief that individual choice is inherently selfish. In extreme cases, they may enable poor behavior in group members rather than face conflict, protecting those who exploit them in the name of team unity.
 
-**Example:** A shipwright so committed to his company that he covers for a fellow worker's laziness, does not report theft by a crew member, and takes on double labor to maintain the appearance of smooth functioning—ultimately compromising the quality of their work and drawing suspicion upon his own integrity.
+**Example:** A shipwright so committed to his company that he covers for a fellow worker's laziness, does not report theft by a crew member, and takes on double labor to keep up the appearance that all is well—ultimately compromising the quality of their work and drawing suspicion upon his own integrity.
 
 ### Disorder
 

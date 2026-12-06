@@ -14,7 +14,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [helionis]
-  affiliations: {thetamzir: {rank: 3}, ctysttshlns: {rank: 4}}
+  affiliations: {thetamzir: {rank: 3}, ctysttshlns: {rank: 1}}
   gender: male
   species: humanflk
   born: 659.118

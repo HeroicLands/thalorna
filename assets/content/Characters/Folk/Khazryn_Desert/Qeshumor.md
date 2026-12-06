@@ -28,7 +28,6 @@ data:
     skin_color: olive
     complexion: [weathered]
     hair_style: short
-    extra_features: [an unlit lamp at his belt]
   packFolder: ankariskhazryndesert
 ---
 

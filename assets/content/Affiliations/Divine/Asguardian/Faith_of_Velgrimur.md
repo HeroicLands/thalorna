@@ -61,17 +61,17 @@ sohl: {system: {commonSkills: []}}
 
 A harbor-reeve in one of [[place-malagna|Malagna]]'s ports will tell you he has never seen a hov of Velgrimur, and in the same breath admit that he has walked past the same unmarked door every morning for years. "I collect tolls and I hear wharf quarrels," he says. "What goes on behind a shuttered chandler's is somebody else's reckoning. I will say this much for them: they have never given me cause to open that door."
 
-[[lore-velgrimurdty|Velgrimur]] is the god of cunning, deception and thieves, the archetypal trickster, an unpredictable force of chaos and disruption. He is revered and feared in equal measure, a shape-shifting energy that defies the status quo and undermines conventional power. His followers are a mixed company of assassins, thieves and the downtrodden, those who live in society's shadows and know its underworld.
+[[lore-velgrimurdty|Velgrimur]] is the god of cunning, deception and thieves, the trickster of the Ten and a god of chaos and disruption. He is revered and feared in equal measure, a shape-shifter who defies the settled order and undermines whoever holds power. His followers are a mixed company of assassins, thieves and the downtrodden, those who live in society's shadows and know its underworld.
 
 ## The God of the Hidden Door
 
-In the faith’s accounts, Velgrimur is known for a sharp intellect and a silver tongue and is a master of disguise and manipulation. He delights in elaborate schemes that bring down the powerful and stir up disorder, and his aim is not to lift up the marginalized but to sow chaos and take established order apart. Images show a charismatic, enigmatic figure whose expression always carries a hint of a knowing smile, with sharp, alert eyes that gleam with mischief and intelligence. In his hands he may hold a dagger or a coin, which stand for assassination and thievery, or a mask, which stands for his mastery of deception and disguise.
+In the faith’s accounts, Velgrimur is known for a sharp intellect and a silver tongue and is a master of disguise and manipulation. He delights in elaborate schemes that bring down the powerful and stir up disorder, and his aim is not to lift up the marginalized but to sow chaos and take established order apart. Images show him with a knowing half-smile and sharp, alert eyes. In his hands he may hold a dagger or a coin, which stand for assassination and thievery, or a mask, which stands for his mastery of deception and disguise.
 
-His temples are rare and are usually hidden from plain sight, disguised as ordinary establishments or tucked into the darkest corners of cities. Rites in his name often involve acts of trickery and subversion and offerings of stolen goods or other symbols of defiance. A worshipper carries serpent skin for cunning and transformation, shifting sand for change and the instability of illusions, a broken chain link for breaking free from constraints through cleverness, or shadowed glass used in rites of deception and hidden truths. Two relics belong to the faith. [The Mask of Deception]{.name data-type="miscgear"} is unique, a sacred artifact that lets its wearer take on any identity. The [Dagger of Shadows]{.name data-type="weapongear"} is a ceremonial blade used in clandestine rites, believed to pierce through lies and illusions.
+His temples are rare and are usually hidden from plain sight, disguised as ordinary establishments or tucked into the darkest corners of cities. Rites in his name often involve acts of trickery and subversion and offerings of stolen goods or other symbols of defiance. His faithful carry serpent skin for cunning and transformation, shifting sand for change and the instability of illusions, a broken chain link for breaking free from constraints through cleverness, or shadowed glass used in rites of deception and hidden truths. Two relics belong to the faith. [The Mask of Deception]{.name data-type="miscgear"} is unique, a sacred artifact said to let its wearer take on any identity. The [Dagger of Shadows]{.name data-type="weapongear"} is a ceremonial blade used in clandestine rites, believed to pierce through lies and illusions.
 
 ## The Clergy
 
-Every rung belongs to a hidden hov in Malagna's ports:
+Each rung of Velgrimur's ladder is held at a hidden hov in Malagna's ports:
 
 Refused the Blet
 : denied the offering at a hidden hov in Malagna's ports, and cut from the clergy and from the secrecy that protects it.
@@ -88,7 +88,7 @@ Gudi / Gudja
 Hofgudi / Hofgudja
 : consecrates the hidden hovs of Malagna's ports, ordains their gudar, and performs the great blet at a season's turning.
 
-The faith teaches disguise and infiltration, espionage and subterfuge, manipulation and persuasion, alchemy and herbalism in the service of poisons, intrigue and stealth. Two kinds of servant belong to the god: the **Shadow Serpents**, ethereal snakes that carry his messages and appear in times of deception or mischief, and the **Whispering Winds**, spirits that carry secrets and lies and help his followers with their schemes.
+The faith teaches disguise and infiltration, espionage and subterfuge, manipulation and persuasion, alchemy and herbalism in the service of poisons, intrigue and stealth. Velgrimur's servants are the **Shadow Serpents**, ethereal snakes that carry his messages and appear in times of deception or mischief, and the **Whispering Winds**, spirits that carry secrets and lies and help his followers with their schemes.
 
 ## Ceremonies and Festivals
 

@@ -56,7 +56,7 @@ data:
       Agent at Court: >-
         The house's standing representative where the intrigue is conducted. Held by a Kin by Blood or a Kin by Marriage.
       Head of a Cadet Branch: >-
-        Head of a junior line, holding lands or offices of its own and standing behind the senior line in every claim; see [[cadetlinernk|Cadet Line]]. Held by a Kin by Blood.
+        Head of a junior line, holding lands or offices of its own and standing behind the senior line in every claim. Held by a Kin by Blood.
   seat: null
   range: [zhowen]
   population: {actual: null}

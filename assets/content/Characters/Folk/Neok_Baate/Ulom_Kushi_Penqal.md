@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: ["a captive's cord of knotted red thread at the belt"]
   packFolder: kiichchikneokbaate
 ---
 

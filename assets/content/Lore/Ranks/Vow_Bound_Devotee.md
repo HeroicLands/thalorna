@@ -7,13 +7,13 @@ description: "Bound for life by a vow completed in the ordeal a god sets, in a d
 tags: []
 ---
 
-A woman comes to the door of a household of the [[affiliation-mahajaya|Mahajaya]] faith and says she has finished [The Fair Measure]{.name data-type="lore/custom"}, a year of public weighing with no complaint of short weight from anyone. "You take her word," the keeper of the village shrine tells the householder's son, who has never met a Vow-Bound Devotee, or Vretin, and is wondering where the proof is kept. "There is no register. There is no priest who watched. If she says she is under vow, she is, and you receive her as you would a guest the god sent."
+A woman comes to the door of a household of the faith of [[affiliation-mahajaya|the Eternal Preserver]] and says she has finished [The Fair Measure]{.name data-type="lore/custom"}, a year of public weighing with no complaint of short weight from anyone. "You take her word," the keeper of the village shrine tells the householder's son, who has never met a Vow-Bound Devotee, or Vretin, and is wondering where the proof is kept. "There is no register. There is no priest who watched. If she says she is under vow, she is, and you receive her as you would a guest the god sent."
 
-Bound for life by a vow completed in the ordeal a god sets, in a devotion that confers no office: that is the standing of a Vow-Bound Devotee.
+A Vow-Bound Devotee is bound for life by a vow completed in the ordeal a god sets, in a devotion that confers no office.
 
 ## What This Standing Is
 
-Some devotions have no priesthood, no temple establishment and no ladder of office. What such a devotion confers is a vow. The devotee undertakes an ordeal the god is held to have set, completes it, and is under vow from then on. The ordeal is the whole of the standing. There is no renewal, no advancement, and nothing above it to reach.
+Some devotions have no priesthood, no temple establishment and no ladder of office. What such a devotion confers is a vow. The devotee undertakes one of the god's Ordeals for Favor, an ordeal the god is held to have set, completes it, and is under vow from then on. The ordeal is the whole of the standing. There is no renewal, no advancement, and nothing above it to reach.
 
 Because the devotion has no officers, nobody administers the vow and nobody witnesses it on the god's behalf. Households and shrines go on the devotee's own account of having completed the ordeal, so the standing is held in the way a reputation is held.
 

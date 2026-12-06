@@ -5,7 +5,7 @@
 
 import assert from "node:assert/strict";
 import test from "node:test";
-import { findObservers, scan } from "./observer-shape.mjs";
+import { findDeterminedObservers, findObservers, scan } from "./observer-shape.mjs";
 
 const found = (text) => findObservers("a.md", text);
 
@@ -74,6 +74,40 @@ test("a hazard, a capacity or a list of people passes", () => {
     );
     assert.deepEqual(found("The cave is dark, and you can see the wall through it."), []);
     assert.deepEqual(found("It outruns a horse, and a kick can kill a lion."), []);
+});
+
+test("a determiner other than a/an is a warning, never an error", () => {
+    const shapes = [
+        "The trees fruit better under her care, and the village will say so before they say anything else about her.",
+        "She is the best reckoner in the highlands, and the college in Chendrapur would say so.",
+        "The road bends for a plain it passes at a distance, and every carter can say why.",
+        "The seal is cut deep; and each clerk would notice at once.",
+        "The coin is clipped—and any changer will spot it.",
+    ];
+    for (const shape of shapes) {
+        assert.deepEqual(found(shape), []);
+        const warnings = findDeterminedObservers("a.md", shape);
+        assert.equal(warnings.length, 1, shape);
+        assert.match(warnings[0], /^a\.md:1:\d+: warning: /);
+    }
+});
+
+test("an attributed speaker, a capacity or a hazard after a determiner passes", () => {
+    const passing = [
+        "A caravan scout on the southern routes will tell you the Wagalu are the band whose grudge is personal.",
+        "A Gar-Hálzi Lem-Halzi would tell you why it works:",
+        "A companion will tell you about the weather, the trade and the founder's patience with fools.",
+        "The junior scribe who meets you at the gate of the Rajavali Library will tell you the shape of it.",
+        "A fisherman here will tell you the bargain is a fair one.",
+        "It posts a knight of the Shifting Shadow, and you will not see him.",
+        "The flood is late, and the river can bury a field in a night.",
+        "The guild keeps the scales, and the master can tell when a weight is light.",
+        'He says, "The gate is shut, and the warden will say why."',
+    ];
+    for (const shape of passing) {
+        assert.deepEqual(findDeterminedObservers("a.md", shape), [], shape);
+        assert.deepEqual(found(shape), [], shape);
+    }
 });
 
 test("a speaker's words inside quotation marks pass", () => {

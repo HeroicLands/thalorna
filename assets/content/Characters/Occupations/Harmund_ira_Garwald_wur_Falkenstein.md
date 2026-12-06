@@ -402,7 +402,7 @@ Harmund ira Garwald wur Falkenstein is a 54-year-old man who stands 6'0" tall an
 
 Born in [[place-falkensten|Falkenstein]] to a [[lore-varokhiclt|Varokh]] smithing family, Harmund is a weaponcrafter and armorer.
 
-Harmund is a master blacksmith and weaponcrafter who has been forging weapons for over thirty years. His blades are known for their durability and sharpness, and he is held to be one of the finest weaponcrafters on the Nordmal frontier. He is strict with his apprentices, demanding precision and quality in every piece. He takes pride in his work, but age has begun to slow him, and he struggles to turn out as much as he did in his younger years.
+Harmund is a master blacksmith who has forged weapons for over thirty years. His blades keep their edge and stand hard use, and he is held to be one of the finest weaponcrafters on the Nordmal frontier. He is strict with his apprentices and demands precision in every piece. Age has slowed him, and he cannot turn out as much as he did when he was younger.
 
 ## Psyche
 
@@ -420,7 +420,7 @@ He is skilled in metalworking, knowledgeable about the design of weapons, and ex
 
 ## Social
 
-Harmund works his own forge in Falkenstein and teaches apprentices at his hearth. Other smiths can bargain with him or compete with him; none belongs to a city guild.
+Harmund works his own forge in Falkenstein and teaches apprentices at his hearth. He takes ore from [[being-edrgrsndryth|Edrigar ira Sundreth wur Falkenstein]], who digs the hill. Other smiths can bargain with him or compete with him; none belongs to a city guild.
 
 ## Companions
 

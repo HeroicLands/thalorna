@@ -403,12 +403,12 @@ Melrik Salvin is an alchemist of [[place-liranel|Liranel]], the timber town of t
 
 He was seventeen when the archivists of [[affiliation-bardicolgs|the Bardic Colleges]] came to Liranel to catalog old manuscripts. Among them was [Thólmara Darel]{.name data-type="being/npc"}, a sharp-tongued scholar who marked him at once as worth teaching. Over five years she taught him script, mathematics and the deeper folklore, the true stories and not the versions [[affiliation-groveconcl|the Grove Council]] permits for public telling. She also taught him that knowledge has no morality, only consequences. When she went back to [[place-beravel|Péravel]] to the Colleges' archives, Melrik stayed in Liranel and began seeking out the plants that grow only in fae-touched groves and the minerals found near Áelendan holy places. His mother died of a wasting sickness the next winter, which neither herb-lore nor the grove-elders' singers could cure, and her death left him convinced that the old restrictions were excuses for accepting helplessness.
 
-His alchemy owes nothing to the theory of the [[affiliation-ordoarcanis|Thordimalon]]; it comes out of the forest's lore and rejects its reverence. He studies the grovekeepers' herbalism without their care for balance, and he approaches the fae-touched places as a scavenger, not a supplicant. His violet eyes are explained in Liranel either as the price the fae took for his trespasses or as a dose he gave himself on purpose. He brews tinctures that steady a trembling hand and elixirs that clear a clouded mind, and both work. He is exact, even brilliant, and the town respects him cautiously.
+His alchemy owes nothing to the theory of the [[affiliation-ordoarcanis|Thordimalon]]; it comes out of the forest's lore and rejects its reverence. He studies the grovekeepers' herbalism without their care for balance, and he approaches the fae-touched places as a scavenger, not a supplicant. His violet eyes are explained in Liranel either as the price the fae took for his trespasses or as a dose he gave himself on purpose. He brews tinctures that steady a trembling hand and elixirs that clear a clouded mind, and both work. He is exact, and the town respects him cautiously.
 
 Liranel is busy this winter with the wrong kind of hiring, and Melrik is in the middle of it. An Order fellow taking on guards for a moonlit night at [[place-wrghthllw|the Wrought Hollow]] has asked him for something to keep his men awake and unafraid, and the families waiting for the guides who went past the margin come to his door for something to make them sleep.
 
 :::secret {title="Melrik's second trade"}
-Melrik also sells darker wares, whispered about rather than named: substances that loosen the tongue, sharpen desire or open the mind to visions that leave the user changed. He is entirely practical about whom he sells to. Under the name [Gúlmalon Lísernde]{.name data-type="being/npc"} he sells them beyond the town. Inside the kingdom the alias keeps an unlicensed alchemist working with fae-touched materials out of sight of [[affiliation-sekran|the Arcane Inquisition]], which would take a close interest if his real name were attached. Beyond the borders, in [[place-eilwith|Eilwìth]] and [[affiliation-kingdmdnvr|Dúnavarre]], where the Order's grip is tighter still, Gúlmalon is a traveling herbalist of no fixed address, useful to nobles who want discreet remedies, scholars who want rare samples and merchants who want supply.
+Melrik also sells darker wares that nobody in Liranel names aloud: substances that loosen the tongue, sharpen desire or open the mind to visions that leave the user changed. He is entirely practical about whom he sells to. Under the name [Gúlmalon Lísernde]{.name data-type="being/npc"} he sells them beyond the town. Inside the kingdom the alias keeps an unlicensed alchemist working with fae-touched materials out of sight of [[affiliation-sekran|the Arcane Inquisition]], which would take a close interest if his real name were attached. Beyond the borders, in [[place-eilwith|Eilwìth]] and [[affiliation-kingdmdnvr|Dúnavarre]], where the Order's grip is tighter still, Gúlmalon is a traveling herbalist of no fixed address, useful to nobles who want discreet remedies, scholars who want rare samples and merchants who want supply.
 
 He will not poison a child or devastate a sacred grove, not from morality but because such acts invite retaliation from powers greater than his own. Everything else is negotiable.
 
@@ -419,7 +419,7 @@ He will not poison a child or devastate a sacred grove, not from morality but be
 
 ### Personality
 
-Melrik has a brilliant analytical mind that holds herb-lore and mathematical precision in the same thought, and he sees the world as a system of pressures and incentives. He feels little for anyone. Others are variables in his calculations, useful or not. He is not a villain from a ballad but a quieter thing: a man who has decided that the old rules were written by people more cautious than himself, and who is probably right about some of it.
+Melrik measures a remedy as Thólmara taught him to work a sum, and he reckons people the same way, by what they want, what they fear and what they will pay. He feels little for anyone; others are useful to him or they are not. He has decided that the old rules were written by people more cautious than himself, and he is probably right about some of it.
 
 ### Motivation
 
@@ -427,15 +427,15 @@ He wants knowledge, the rarer the better, and the craft to use it. He wants to s
 
 ### Strengths
 
-His work is precise and does exactly what he says it will. He keeps his word to a patron because reputation is capital, he sees through flattery, and he is usually three steps ahead of anyone trying to use him.
+His work is precise and does exactly what he says it will. He keeps his word to a patron because reputation is capital, he sees through flattery, and he expects every patron to try to use him.
 
 ### Weaknesses
 
-His certainty that he is cleverer than the grove-elders, the bards and the Wardens is his greatest vulnerability, and his indifference to people leaves him with no one who would stand by him.
+He is certain he is cleverer than the grove-elders, the bards and the Wardens, and so he underrates them; his indifference to people leaves him with no one who would stand by him.
 
 ## Social
 
-In Liranel Melrik is a respected and slightly suspect craftsman, tolerated for what he knows. The Grove Council watches him, and its elders have debated whether his trespasses in holy groves warrant action; he has not crossed into open defiance of them, and that matters in the kingdom's careful balance. The Bardic Circle knows of him through Thólmara and finds him a useful informant on what the town really thinks. He offers alchemy that works by direct effect, rooted in the old traditions and unbound by their reverence, which makes him indispensable to some and an irritant to the grovekeepers, the bards and the Order alike.
+In Liranel Melrik is a respected and slightly suspect craftsman, tolerated for what he knows. The Grove Council watches him, and its elders have debated whether his trespasses in holy groves warrant action; he has never defied them openly, and the debate has gone no further. The Bardic Circle knows of him through Thólmara and uses him as an informant on what the town says among itself. The households that buy his draughts depend on him, and the grovekeepers, the bards and the Order all find him an irritant.
 
 ### Companions
 

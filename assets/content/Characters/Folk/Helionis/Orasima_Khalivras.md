@@ -25,12 +25,7 @@ data:
   height: 5' 6"
   weight: 130 lbs
   frame: light
-  appearance:
-    eye_color: green
-    hair_color: greying_black
-    skin_color: olive
-    complexion: [clear]
-    extra_features: [a fine silver veil worn back from the face]
+  appearance: {eye_color: green, hair_color: greying_black, skin_color: olive, complexion: [clear]}
   packFolder: helladhelionis
 ---
 

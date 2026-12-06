@@ -481,15 +481,15 @@ Tvurnthann stands 5'4" tall with a medium build. He has light pale skin, silver 
 
 **Years of Exile and Hiding:** As Tvurnthann grew into manhood, the weight of his ergi status became increasingly unbearable. In Vithgard, male spirit-workers—practitioners of the sacred arts that were historically dominated by women—existed in a state of permanent cultural ambiguity and shame. Though his people needed his gifts as a seer and spirit-walker, they despised him for the gender transgression that seid represented. At thirty, desperate to escape this impossible contradiction, Tvurnthann traveled south to seek recognition in the [[affiliation-byzarianlg|Bizarian League]]. There he studied within the [[affiliation-panepistmm|Epistémion]]'s chapterhouse, attempting to reframe his spirit-work into the formal language of the [[affiliation-zemorhodhis|Zemor Hodhis]] and the [[affiliation-neumenos|Neumenos]] fellowship (the Fellowship of Spirit). He became respected as a scholar of spirit-binding and ancient ritual traditions, publishing several influential treatises that claimed to systematize the shamanic knowledge of the north into academic [[lore-vylarianclt|Vilérian]] frameworks. Yet he never truly belonged in the Epistémion (the Academy) either—his approach was too rooted in Nordmen traditions, too mystical and intuitive, too shaped by the lived experience of communion with spirits rather than theoretical classification.
 
-**Current Path:** Now in his twilight years, Tvurnthann has returned to Vithgard, seeking some form of peace with his origins. He maintains a private dwelling on the northern outskirts of Thrunborg, where he trains selected younger spirit-workers—those with shamanic gifts but no family connections to the traditional velvur orders—in the synthesis of Nordmen sacred knowledge and the academic frameworks he learned in the south. Yet he lives in a state of contradiction: he is too Nordmen for the Epistémion, too academic for the traditional velvur, and too ergi for mainstream Vithgard society. His paranoia about discovery has become deeply personal and historically rooted. He fears that the Epistémion's ambitions to regulate all magical practice will eventually reach into Vithgard and criminalize the sacred traditions his people have preserved for millennia. He also fears that traditional Nordmen society will reject him entirely if his gender transgression becomes too widely known. More fundamentally, he fears that he has betrayed his own traditions by trying to translate them into a foreign language, and that his attempt to reconcile two irreconcilable ways of understanding magic has produced only a hollow synthesis that serves neither.
+**Current Path:** Now in his fifties, Tvurnthann has returned to Vithgard, seeking some form of peace with his origins. He maintains a private dwelling on the northern outskirts of Thrunborg, where he trains selected younger spirit-workers—those with shamanic gifts but no family connections to the traditional velvur orders—in the synthesis of Nordmen sacred knowledge and the academic frameworks he learned in the south. Yet he lives in a state of contradiction: he is too Nordmen for the Epistémion, too academic for the traditional velvur, and too ergi for mainstream Vithgard society. He fears discovery from three sides. He fears that the Epistémion's ambitions to regulate all magical practice will eventually reach into Vithgard and criminalize the sacred traditions his people have preserved for millennia. He also fears that traditional Nordmen society will reject him entirely if his gender transgression becomes too widely known. More fundamentally, he fears that he has betrayed his own traditions by trying to translate them into a foreign language, and that his attempt to reconcile two irreconcilable ways of understanding magic has produced only a hollow synthesis that serves neither.
 
 ## Psyche
 
 ### Personality
 
-Tvurnthann is a study in contradictions—simultaneously eager to share sacred knowledge with worthy students and fiercely protective of traditions he fears are being erased by forces beyond his control. His paranoia, while occasionally tiresome to those around him, stems from cultural and personal sources: the historical threat of the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) reaching into independent magical traditions, the erasure of Nordmen shamanic practice under the weight of foreign academic frameworks, and his own shame about his ergi status in a culture that despises gender transgression. He speaks slowly and deliberately, often pausing mid-sentence as though wrestling with what he can safely reveal, and his conversations frequently veer into cryptic warnings about "those who would reduce sacred mystery to academic formula" and "the creeping poison of foreign institutions that devour local knowledge."
+Tvurnthann is eager to share sacred knowledge with worthy students and fiercely protective of traditions he fears are being erased by forces beyond his control. His paranoia, while occasionally tiresome to those around him, stems from cultural and personal sources: the historical threat of the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) reaching into independent magical traditions, the erasure of Nordmen shamanic practice under the weight of foreign academic frameworks, and his own shame about his ergi status in a culture that despises gender transgression. He speaks slowly and deliberately, often pausing mid-sentence as though wrestling with what he can safely reveal, and his conversations frequently veer into cryptic warnings about "those who would reduce sacred mystery to academic formula" and "the creeping poison of foreign institutions that devour local knowledge."
 
-Despite his suspicious nature, Tvurnthann possesses surprising warmth toward those he trusts—particularly younger spirit-workers who show the same ergi traits he bears, giving them what acceptance he can within his own conflicted framework. With his closest students, he becomes almost grandfatherly, his gray eyes warm as he teaches the sacred knowledge of spirit-communion and spins stories of his shamanic journeys. But his emotional core is scarred by irreconcilable contradictions: he loved Velva Aldurhildur as the closest thing he had to a mother figure, yet her teachings also locked him into the very gender transgression that has haunted him. He sought respect in the Epistémion, yet felt himself betraying his traditions with every lecture. He is torn between a visceral need to protect sacred Nordmen knowledge from external corruption and an intellectual understanding that all cultures must evolve and adapt. This conflict has never been resolved, only buried under layers of defensive paranoia.
+Despite his suspicious nature, Tvurnthann possesses surprising warmth toward those he trusts—particularly younger spirit-workers who show the same ergi traits he bears, giving them what acceptance he can within his own conflicted framework. With his closest students, he becomes almost grandfatherly, his gray eyes warm as he teaches the sacred knowledge of spirit-communion and spins stories of his shamanic journeys. But the contradictions in his life have never healed: he loved Velva Aldurhildur as the closest thing he had to a mother figure, yet her teachings also locked him into the very gender transgression that has haunted him. He sought respect in the Epistémion, yet felt himself betraying his traditions with every lecture. He is torn between a visceral need to protect sacred Nordmen knowledge from external corruption and an intellectual understanding that all cultures must evolve and adapt. He has never settled the conflict; he has buried it under his suspicion.
 
 ### Motivation
 
@@ -498,24 +498,24 @@ Tvurnthann is driven by three interlocking and contradictory motivations: first,
 ### Strengths
 
 Master Thaumaturgist
-: With a base skill of 17 and extensive practice, Tvurnthann can execute complex magical rituals of extraordinary power, manipulate spiritual forces, and engage in theoretical magic at the highest levels.
+: With long practice, Tvurnthann can perform complex magical rituals of great power, manipulate spiritual forces, and work theoretical magic at the highest level.
 
 Living Library
-: His reasoning (18) and decades of study have made him a walking compendium of arcane knowledge, folklore, and ancient traditions—he can advise on matters magical that others consider impossible.
+: His sharp reasoning and decades of study have made him a walking compendium of arcane knowledge, folklore, and ancient traditions; he can advise on magical matters that others think beyond knowing.
 
 Mystical Insight
-: His perception (14) and aura (17) allow him to perceive magical auras, detect enchantments, and sense spiritual disturbances that remain invisible to ordinary mages.
+: His keen perception and strong aura let him see magical auras, detect enchantments, and sense spiritual disturbances that ordinary mages miss.
 
 Eloquent Scholar
-: His eloquence (13) combined with theatrical command of language makes him a compelling teacher and speaker, able to explain complex magical concepts with unusual clarity.
+: His theatrical command of language makes him a compelling teacher and speaker, and he explains complex magical concepts with unusual clarity.
 
 Disciplined Mind
-: Years of meditation and magical practice have granted him will (15) and the ability to maintain focus through pain, fear, or magical interference.
+: Years of meditation and magical practice have given him a strong will and the ability to keep his focus through pain, fear, or magical interference.
 
 ### Weaknesses
 
 Physical Fragility
-: His low strength (8) and modest endurance (10) make him vulnerable in direct physical conflict; he relies entirely on magic for protection.
+: His low strength and modest endurance make him vulnerable in direct physical conflict; he relies entirely on magic for protection.
 
 Pathological Paranoia
 : His suspicion of others frequently prevents him from forming alliances or accepting help, leading him to isolation and missed opportunities.
@@ -524,7 +524,7 @@ Isolation-Induced Brittleness
 : His distrust prevents him from maintaining healthy relationships, making him emotionally vulnerable to betrayal and prone to catastrophic overreactions when his suspicions prove correct.
 
 Limited Mobility
-: His poor swimming (9) and low climbing (10) restrict his ability to pursue fugitives or escape danger in natural environments.
+: He swims poorly, which restricts his ability to pursue fugitives or escape danger across water.
 
 Magical Dependency
 : He carries no weapons and no armor beyond enchanted robes; if his magic is suppressed, he becomes nearly defenseless.
@@ -551,10 +551,10 @@ Thordimalon Expansion
 : Tvurnthann's greatest institutional fear is the Order's slow expansion northward. He has learned through fragmentary reports that the Order's agents are asking questions about Vithgard's shamanic traditions, attempting to catalog and regulate independent magical practitioners. If the Order ever establishes a formal presence in Thrunborg, his entire way of life becomes legally impossible.
 
 Nordmen Cultural Rejection
-: More personally dangerous than external institutions is the possibility of total social ostracism within his own people. His ergi status is already a stigma; if he becomes known as someone actively promoting gender-transgressive practice, he risks becoming not merely tolerated but openly despised—or worse, driven into exile from his homeland.
+: More personally dangerous than external institutions is the possibility of total social ostracism within his own people. His ergi status is already a stigma; if he becomes known as someone actively promoting gender-transgressive practice, he risks open contempt in place of the tolerance he has now—or worse, exile from his homeland.
 
 His Own Irreconcilable Contradictions
-: Most dangerous of all is Tvurnthann's internal conflict between protecting Nordmen traditions and opening them to change, between hiding his ergi nature and embracing it, between the sacred knowledge he learned from Velva Aldurhildur and the academic frameworks he learned in the south. This internal war is far more destructive than any external enemy, and it manifests as paranoia, indecision, and the slow erosion of his ability to act decisively toward any goal.
+: Most dangerous of all is Tvurnthann's internal conflict between protecting Nordmen traditions and opening them to change, between hiding his ergi nature and embracing it, between the sacred knowledge he learned from Velva Aldurhildur and the academic frameworks he learned in the south. It does him more harm than any outside enemy: it shows as paranoia, as indecision, and as a growing inability to act decisively toward any goal.
 
 ### Affiliations
 

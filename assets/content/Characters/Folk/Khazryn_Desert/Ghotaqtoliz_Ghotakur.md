@@ -14,6 +14,7 @@ data:
   culture: sowidesclt
   homes: [hskrrgn]
   affiliations: {ghtkrtrb: {rank: 4, office: Dovaq}}
+  socialTies: {being-bujaltoliz: acquaintance}
   gender: male
   species: humanflk
   born: "669.073"
@@ -72,6 +73,7 @@ Every man he takes north is a man the winter valleys lack, and the valleys are h
 
 - [[being-voghaltolizghtkr|Voghaltoliz Ghotakur]]: A wall-sworn man of the tribe, who carries the dovaq's word between the wall and the valleys.
 - [[being-jiboqlunght|Jiboqlun Ghotakur]]: A valley-mother, who holds her valley in his name while he is north.
+- [[being-bujaltoliz|Bujaltoliz]]: A sealer of the northern coast, whom he took into his tent through a hungry spring and who counts it a debt.
 
 ### Affiliations
 

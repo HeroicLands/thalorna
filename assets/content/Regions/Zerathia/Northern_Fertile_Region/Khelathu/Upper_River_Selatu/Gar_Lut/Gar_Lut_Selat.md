@@ -23,7 +23,7 @@ Gar-Lut Selat is the land of [[affiliation-selatgarlut|the Selat of Gar-Lut]], o
 
 ## Character
 
-The shrines belong to [[lore-uzneradty|Uzn'era]], the mother goddess of fertility, renewal and healing, and their gardens keep the plants that the healers use. Away from the shrines the selat is ordinary [[lore-khelathiclt|Khelathi]] country: villages and estate-towns of a few hundred to a few thousand people on the cultivable ground and the temple estates, worked by farmers who owe a share of the harvest and labor on the canals. Grain goes to the granaries, a share of everything goes to the temples and the crown, and the scribes among the villagers are the one reliable ladder out of the fields. Past the reach of the water the land is high desert and chaparral.
+The shrines belong to [[lore-uzneradty|Uzn'era]], the mother goddess of fertility, renewal and healing, and their gardens keep the plants that the healers use. Away from the shrines the selat is ordinary [[lore-khelathiclt|Khelathi]] country, worked by farmers who owe a share of the harvest and labor on the canals. Grain goes to the granaries, and a share of everything goes to the temples and the crown. Past the reach of the water the land is high desert and chaparral.
 
 ## Current Situation {#present}
 
@@ -41,7 +41,7 @@ Gar-Lut's villages tend herb-gardens that depend on the canals, and the Canal-Wa
 : a spring-side town in Gar-Lut Selat, built on a mound above a mineral spring that the healers prize
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the villages that tend herb-gardens on the canals and the grain villages and estate-towns beyond the shrines, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

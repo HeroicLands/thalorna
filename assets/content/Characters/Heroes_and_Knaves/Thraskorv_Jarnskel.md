@@ -462,25 +462,25 @@ Thraskorv was born to unfreedom. His parents were thralls on the estate of **Jar
 
 ### The Stirring of Rebellion
 
-At seventeen, something broke inside Thraskorv. An overseer named [Gnaldurmil the Cruel]{.name data-type="being/npc"} ordered him to work through a fever that nearly killed him, then beat him for slowing his pace. When Thraskorv recovered, he waited for his moment. One evening, he caught Gnaldurmil unaware and beat him so severely that the overseer never fully regained his faculties. The beating was attributed to bandits, but everyone knew the truth. Thraskorv received thirty lashes for the "suspicion" of involvement, and the scar on his cheek is a permanent reminder of his defiance—and the price of resistance.
+At seventeen, Thraskorv struck back. An overseer named [Gnaldurmil the Cruel]{.name data-type="being/npc"} ordered him to work through a fever that nearly killed him, then beat him for slowing his pace. When Thraskorv recovered, he waited for his moment. One evening, he caught Gnaldurmil unaware and beat him so severely that the overseer never fully regained his faculties. The beating was attributed to bandits, but everyone knew the truth. Thraskorv received thirty lashes for the "suspicion" of involvement, and the scar on his cheek dates from that flogging.
 
 Since that day, Thraskorv has been marked as a troublemaker, assigned the worst tasks, watched constantly. Yet his determination has only hardened. He studies the skills the jarl's farmhands use, learns metalworking from stolen time near the smithy, and practices with weapons whenever possible. He has spoken to other thralls about the possibility of escape, has learned the names of free peoples in distant lands, and has begun to believe that unfreedom is not inevitable.
 
 ### Present Bondage
 
-The jarl's estate lies on the farmland around [[place-knalthstead|Knalthstead]], the seat of the kingdom, and Thraskorv carries the grain to its quays. Now thirty-one years old, Thraskorv represents a unique threat to his masters—strong enough to be valuable, intelligent enough to be dangerous, and rebellious enough to be constantly suspect. Jarl Hrandorv would have sold him years ago, but Thraskorv's productivity remains too high to easily replace. Instead, he is watched, controlled, and kept perpetually on the edge of severe punishment. Yet something in his spirit remains unbroken.
+The jarl's estate lies on the farmland around [[place-knalthstead|Knalthstead]], the seat of the kingdom, and Thraskorv carries the grain to its quays. Now thirty years old, Thraskorv is a particular problem for his masters—strong enough to be valuable, intelligent enough to be dangerous, and rebellious enough to be constantly suspect. Jarl Hrandorv would have sold him years ago, but Thraskorv's productivity remains too high to easily replace. Instead, he is watched, controlled, and kept perpetually on the edge of severe punishment.
 
 ## Psyche
 
 ### Personality
 
-Thraskorv is a man of contained fury and dangerous eloquence. He speaks little, having learned that words often precede punishment, but when he does speak, his observations cut through pretense with the clarity of a well-honed blade. He possesses a grim humor, finding dark comedy in the absurdity and cruelty of his situation. Those who know him well recognize that his silence masks an extraordinary mind—one that observes, catalogs, and strategizes constantly. He is not cruel by nature, and his anger is not misdirected at his fellow thralls; rather, it burns with singular focus toward his masters and the system that enslaves him.
+Thraskorv is a man of contained fury and dangerous eloquence. He speaks little, having learned that words often precede punishment, but when he does speak, his observations cut through pretense with the clarity of a well-honed blade. He possesses a grim humor, finding dark comedy in the absurdity and cruelty of his situation. His silence hides a quick mind that watches, remembers, and plans. He is not cruel by nature, and he never turns his anger on his fellow thralls; it is aimed at his masters and the system that enslaves him.
 
-He is spiritually devoted to **[[lore-eidgardty|Eidgar]]**, the god of order and law, though his faith has evolved into something complex and defiant. He believes that true order demands justice, and that the false order imposed by his enslavers is a perversion of divine law. He prays in secret, asking Eidgar to grant him strength and clarity, and to make him an instrument of the reordering that must come.
+He is spiritually devoted to **[[lore-eidgardty|Eidgar]]**, the god of order and law, though his faith is a defiant one. He believes that true order demands justice, and that the false order imposed by his enslavers is a perversion of divine law. He prays in secret, asking Eidgar to grant him strength and clarity, and to make him an instrument of the reordering that must come.
 
 ### Motivation
 
-Thraskorv is consumed by two intertwined motivations: the visceral desire for freedom and the burning need to create change that extends beyond his own liberation. He does not simply wish to escape—he wishes to break the system that creates thralls. This ambition, dangerous and likely to get him killed, is the fire that sustains him through impossible labor and constant watching. He would sacrifice his own freedom if it meant striking a meaningful blow against the institution of bondage itself.
+Thraskorv wants two things: his own freedom, and an end to thralldom. Escape is not enough for him; he wishes to break the system that creates thralls. This ambition, dangerous and likely to get him killed, is the fire that sustains him through impossible labor and constant watching. He would sacrifice his own freedom if it meant striking a meaningful blow against the institution of bondage itself.
 
 ### Strengths
 
@@ -488,7 +488,7 @@ Extraordinary Physical Strength
 : Thraskorv's frame was built for labor, but his strength far exceeds that of ordinary thralls. He can accomplish in a day what typically requires two workers.
 
 Resilience and Endurance
-: Years of maltreatment have forged Thraskorv into something nearly indestructible. He can work through pain, hunger, and exhaustion that would break others.
+: Years of maltreatment have made Thraskorv very hard to break. He can work through pain, hunger, and exhaustion that would break others.
 
 Strategic Intelligence
 : Thraskorv's mind is constantly analyzing, learning, and strategizing. He understands complex agricultural systems, the politics of the noble estates, and the routes by which thralls might escape.
@@ -529,7 +529,7 @@ The System Itself
 
 ### Affiliations
 
-Thraskorv is forbidden from formal associations, but he maintains unofficial connections: an informal network of thralls who share information about escape routes, a loose spiritual affinity with followers of Eidgar who believe in divine justice, and a dangerous proximity to whispers of resistance movements in distant lands.
+Thraskorv is forbidden from formal associations, but he maintains unofficial connections: an informal network of thralls who share information about escape routes, a loose spiritual affinity with followers of Eidgar who believe in divine justice, and rumors, dangerous to repeat, of resistance movements in distant lands.
 
 ## Plot Hooks
 

@@ -3,7 +3,7 @@ shortcode: vylrncrncy
 name: {full: Vilérian Currency, en: [Vilérian Coinage, Bit], vyl: [Solden, Ardin, Ogdel]}
 type: lore
 subType: economy
-description: "Standard currency of western and central Ankaris—the three-coin Vilérian system (Solden, Ardin, Ogdel/Bit) and the paper script layered above it; accepted as foreign currency in the Northern Fertile Region of Zerathia."
+description: "Standard currency of western and central Ankaris—the three-coin Vilérian system (Solden, Ardin, Ogdel/Bit) and the paper scrip layered above it; accepted as foreign currency in the Northern Fertile Region of Zerathia."
 tags: [reference, currency, vylaria, cross-realm, economy]
 data: {culture: vylarianclt}
 ---
@@ -28,7 +28,7 @@ The Tarmeks has fixed the ratio (Solden : Ardin : Ogdel :: 1 : 160 : 1,280) for 
 
 The Solden is a small, thick gold coin, about the size of a thumbnail and roughly 20 mm across, holding about 15 grams of fine gold. That is the gold worth of 160 Ardin at the ratio of one weight of gold to twelve of silver, less the same small charge for striking that the Ardin carries. The obverse bears the profile of the reigning Orzas (the Vilérian emperor), renewed at each imperial accession, and older coin remains legal tender. The reverse bears the imperial _orkaima_, the eagle of the legions, over the inscription _Zel orkaima thalentor uthrime_ ("Beneath the eagle stand the borders"). The edge is milled to prevent clipping.
 
-The Solden is rare in circulation. Perhaps 200,000 coins exist empire-wide at any one time, most of them in noble household vaults, the imperial treasury's strongroom at Orzara and [[affiliation-danvar|the Danvar]]'s chapter reserves. Most commoners go their whole lives without holding one. Even most _thurden_ (Bronze) nobles handle few of them physically, because their wealth is denominated _in_ Soldeni but held in deeded estates, moneylender deposits or paper script. A merchant who pulls out a Solden to settle a bill at a market stall draws immediate attention, and the gesture is the financial equivalent of unsheathing a sword.
+The Solden is rare in circulation. Perhaps 200,000 coins exist empire-wide at any one time, most of them in noble household vaults, the imperial treasury's strongroom at Orzara and [[affiliation-danvar|the Danvar]]'s chapter reserves. Most commoners go their whole lives without holding one. Even most _thurden_ (Bronze) nobles handle few of them physically, because their wealth is denominated _in_ Soldeni but held in deeded estates, moneylender deposits or paper scrip. A merchant who pulls out a Solden to settle a bill at a market stall draws immediate attention, and the gesture is the financial equivalent of unsheathing a sword.
 
 ### The Ardin
 
@@ -202,9 +202,9 @@ Bespoke or sacramental concoctions (those without a market price; produced only 
 
 The commission system of [[affiliation-vylrnmltry|the military]] gives a sense of the scale. A Kadel commission for an _ethlen_ (Gilded) family (100–500 Solden) costs about as much as a fine warhorse with saddle plus a year's stipend for a senior scribe, a real expense that the family absorbs easily. A Lusel commission for a _thurden_ family (10,000–25,000 Solden) costs roughly a tenth of a senior _thurden_ house's total assets, or twenty to fifty years of a senior magistrate's salary, and the family treats it as a significant decision. A Vandraks commission for an _ankren_ (Silver) family at 300,000–800,000 Solden costs roughly a fifth to a half of an _ankren_ house's total assets, a generational expenditure. The prices have teeth.
 
-## Paper Script (Brief)
+## Paper Scrip (Brief)
 
-Physical Solden coin is rare and physical Ardin coin is impractical to carry in bulk, so large-value commerce moves on **paper script** and not on coin. Three forms of script circulate:
+Physical Solden coin is rare and physical Ardin coin is impractical to carry in bulk, so large-value commerce moves on **paper scrip** and not on coin. Three forms of scrip circulate:
 
 Retail notes
 : issued by an individual moneylender against his own reserves and honored locally, at the issuing house and at houses with reciprocal arrangements.
@@ -215,17 +215,17 @@ Traveler's notes
 Master notes
 : issued directly by the Tarmeks Orzan in imperial territory, or by a Danvar chapter in non-imperial territory, for the largest commercial settlements.
 
-Script is the medium in which most large transactions are actually settled, including all but the most prestigious commission purchases. The [[affiliation-tarmex|Tarmeks Orzan]] note holds the full mechanics, the issuance and redemption fees and the political economy of the system.
+Scrip is the medium in which most large transactions are actually settled, including all but the most prestigious commission purchases. The [[affiliation-tarmex|Tarmeks Orzan]] note holds the full mechanics, the issuance and redemption fees and the political economy of the system.
 
 ## Where Used
 
-| Status                                                                           | Regions                                                                                                                                                                                                                                                                                                                                                                   |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Native standard currency** (with full script infrastructure)                   | [[affiliation-vylarinmpr\|Viléria]]; [[place-helionis\|Helionis]]; [[place-byzariargn\|Bizaria]] (annexed in law)                                                                                                                                                                                                                                                         |
-| **Standard currency** (post-imperial commonwealth, full script)                  | [[place-aureldirgn\|Aureldian kingdoms]] (Tarvénia, Provénzia, Élavendre, Eilwìth, Kalipsa)                                                                                                                                                                                                                                                                               |
-| **De facto currency, no script** (Vilérian coin only; banking does not function) | [[place-nrdlndsrgn\|Nordlands]] (Nordheim, Norgaad, Vithgard, Targud, Malagna); [[place-vrystwald\|Vristwald]]                                                                                                                                                                                                                                                            |
-| **Foreign currency, exchanged through native systems**                           | Taruzel (parallel system; see [[lore-trzlncrncy\|Taruzelian Currency]]); Northern Fertile Region (Khelathi-standard; see [[lore-aukhlthcrncy\|Au'Khelathu Currency]]); [[place-vedyarargn\|Vedyara]] (Merchant Collective; see [[lore-vdyrnbnkng\|Vedyaran Banking]]); [[place-tantsouregin\|Tantsou]] (bureaucratic-ledger; see [[lore-tantsoucrncy\|Tantsou Currency]]) |
-| **Effectively absent or barter-dominated**                                       | [[place-khzryndsrtrgn\|Khazrin]], [[place-dunharargn\|Dunhara]], Southern Savannahs, [[affiliation-nylbtrblntn\|Nyáluba]], distant continents (Kì'ìch'chik, Iseron, Aurionis, Kalihara). See [[lore-bartercnmy\|Barter Economy]] and [[lore-kinhalcrdt\|Kin and Hall Credit]].                                                                                            |
+| Status                                                                          | Regions                                                                                                                                                                                                                                                                                                                                                                   |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Native standard currency** (with full scrip infrastructure)                   | [[affiliation-vylarinmpr\|Viléria]]; [[place-helionis\|Helionis]]; [[place-byzariargn\|Bizaria]] (annexed in law)                                                                                                                                                                                                                                                         |
+| **Standard currency** (post-imperial commonwealth, full scrip)                  | [[place-aureldirgn\|Aureldian kingdoms]] (Tarvénia, Provénzia, Élavendre, Eilwìth, Kalipsa)                                                                                                                                                                                                                                                                               |
+| **De facto currency, no scrip** (Vilérian coin only; banking does not function) | [[place-nrdlndsrgn\|Nordlands]] (Nordheim, Norgaad, Vithgard, Targud, Malagna); [[place-vrystwald\|Vristwald]]                                                                                                                                                                                                                                                            |
+| **Foreign currency, exchanged through native systems**                          | Taruzel (parallel system; see [[lore-trzlncrncy\|Taruzelian Currency]]); Northern Fertile Region (Khelathi-standard; see [[lore-aukhlthcrncy\|Au'Khelathu Currency]]); [[place-vedyarargn\|Vedyara]] (Merchant Collective; see [[lore-vdyrnbnkng\|Vedyaran Banking]]); [[place-tantsouregin\|Tantsou]] (bureaucratic-ledger; see [[lore-tantsoucrncy\|Tantsou Currency]]) |
+| **Effectively absent or barter-dominated**                                      | [[place-khzryndsrtrgn\|Khazrin]], [[place-dunharargn\|Dunhara]], Southern Savannahs, [[affiliation-nylbtrblntn\|Nyáluba]], distant continents (Kì'ìch'chik, Iseron, Aurionis, Kalihara). See [[lore-bartercnmy\|Barter Economy]] and [[lore-kinhalcrdt\|Kin and Hall Credit]].                                                                                            |
 
 Each polity's own note describes its specific monetary situation in its "Commerce and Currency" section, including local arrangements, exchange rates and credit-system interactions.
 
@@ -247,14 +247,14 @@ Vilérian moneylenders at frontier and trading-port locations run currency-excha
 
 ### Carrying Coin
 
-Large sums of coin are heavy. One thousand Ardin (about 6.25 Solden) weighs about 1.5 kilograms (3 1/3 pounds). Ten thousand Ardin (about 62.5 Solden) weighs 15 kilograms (33 pounds), a heavy load for one person, and a hundred thousand is a cartload. Gold carries the same value in a sixteenth of the weight, but Soldeni are rare. For practical purposes larger sums travel as paper script, and moving coin at scale takes an armed convoy, which only the imperial treasury, the Tarmeks's bullion movements between strongrooms and the rare commercial-house transfer with no paper available can afford.
+Large sums of coin are heavy. One thousand Ardin (about 6.25 Solden) weighs about 1.5 kilograms (3 1/3 pounds). Ten thousand Ardin (about 62.5 Solden) weighs 15 kilograms (33 pounds), a heavy load for one person, and a hundred thousand is a cartload. Gold carries the same value in a sixteenth of the weight, but Soldeni are rare. For practical purposes larger sums travel as paper scrip, and moving coin at scale takes an armed convoy, which only the imperial treasury, the Tarmeks's bullion movements between strongrooms and the rare commercial-house transfer with no paper available can afford.
 
 A merchant on the road typically carries a modest mix. He keeps a handful of Soldeni, concealed, for emergency liquidity, perhaps 20–50 Ardin in a belt purse for daily expenses, and a sealed traveler's note for the bulk of his working capital, sewn into a pocket or carried by a trusted servant. The Bits pile up from the day's change.
 
 ## See Also {#see-also}
 
 [[affiliation-tarmex|The Tarmeks Orzan]]
-: the institution that mints, regulates and ultimately backs the currency; the full description of the paper script system
+: the institution that mints, regulates and ultimately backs the currency; the full description of the paper scrip system
 
 [[affiliation-danvar|The Danvar]]
 : the moneylenders' guild that runs the retail banking layer

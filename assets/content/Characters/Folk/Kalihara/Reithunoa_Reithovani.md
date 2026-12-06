@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [scholar, commoner]
+  archetypes: [scholar]
   occupation: Keeper of the Agreements
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,7 @@ data:
     nose: narrow
     brow: thin
     mouth: small
-    extra_features: [ink-stained fingertips from the cord-and-knot record she keeps]
+    extra_features: [ink-stained fingertips]
   packFolder: kalihara
 ---
 

@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [weathered]
     hair_style: knotted
-    extra_features: ["Dye-stained forearms and a pattern-book at the belt"]
+    extra_features: [dye-stained forearms]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -415,7 +415,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Pattavik is a heavily built man of 61, 5' 5", with dark brown skin, greying black hair and dark brown eyes. He wears a master's blue shawl and a ring of pattern-keys on a chain.
+Pattavik is a heavily built man of 61, 5' 5", with dark brown skin, greying black hair and dark brown eyes. He wears a master's blue shawl and a ring of pattern-keys on a chain. He carries a pattern-book at his belt.
 
 # Dossier {#dossier}
 

@@ -25,14 +25,14 @@ data:
     eye_color: grey
     hair_color: greying_brown
     skin_color: pale
-    complexion: [ink-stained]
+    complexion: []
     hair_texture: straight
     hair_style: short
     face_shape: long
     nose: narrow
     brow: thin
     mouth: thin
-    extra_features: []
+    extra_features: [ink-stained fingers]
   packFolder: ankarisnordlands
 ---
 

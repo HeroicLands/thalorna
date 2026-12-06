@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [knalthstead]
-  affiliations: {kngdmnrdhm: {rank: 5, office: Queen}}
+  affiliations: {kngdmnrdhm: {rank: 4}}
   gender: female
   species: humanflk
   height: 5' 7"
@@ -26,7 +26,6 @@ data:
     complexion: [weathered]
     hair_style: braided
     face_shape: square
-    extra_features: [a ring of iron keys at her belt]
   packFolder: nordheim
 ---
 
@@ -72,7 +71,7 @@ A steward she dismissed for skimming spreads word that the queen starves the kin
 
 ### Affiliations
 
-- [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]: Hvilgselda holds the household as Queen, and her marriage lifts her to the standing of a jarl's wife.
+- [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]: Hvilgselda holds the household as Queen, and her marriage makes her a [[lore-hringberirnk|hringberi]].
 
 ## Plot Hooks
 

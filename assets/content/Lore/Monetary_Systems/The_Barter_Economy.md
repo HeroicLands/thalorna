@@ -87,7 +87,7 @@ Where these limitations bite hard enough, cultures develop formal currency. Wher
 : the credit-system extension of barter customs in clan- and tribal-based polities
 
 [[lore-vylrncrncy|Vilérian Currency]]
-: the formal currency that operates in the Nordlands without script infrastructure
+: the formal currency that operates in the Nordlands without scrip infrastructure
 
 [[lore-aukhlthcrncy|Au'Khelathu Currency]]
 : the formal currency system that operates in the Northern Fertile Region

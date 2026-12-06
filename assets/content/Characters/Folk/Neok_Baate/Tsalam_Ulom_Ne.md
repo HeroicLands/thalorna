@@ -33,7 +33,6 @@ data:
     nose: narrow
     brow: thin
     mouth: wide
-    extra_features: ["ears that ring from years of drumming"]
   packFolder: kiichchikneokbaate
 ---
 

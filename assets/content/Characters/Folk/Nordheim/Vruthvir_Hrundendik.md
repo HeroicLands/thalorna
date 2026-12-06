@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [skraldborg]
-  affiliations: {kngdmnrdhm: {rank: 5, office: Hersvald}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Hersvald}}
   gender: male
   species: humanflk
   born: "656.194"

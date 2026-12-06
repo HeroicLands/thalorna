@@ -408,7 +408,7 @@ Wítharik ira Druthgar wur Waldburg is a 37-year-old man who stands 6'0" tall an
 
 Born at [[place-waldburg|Waldburg]] to a [[lore-varokhiclt|Varokh]] boatbuilding family, Wítharik builds the river-boats that carry furs and captives down to the Nordmen buyers.
 
-Wítharik hails from a long line of shipwrights and inherited his family's business. He builds river-boats prized for carrying people and cargo through the shallow forest channels. Wítharik is a hard worker but struggles with the administrative side of the business. His temper can flare when things don't go according to plan, especially with clients who constantly change their requirements.
+Wítharik comes from a long line of boatbuilders and has taken over his family's yard. His river-boats are prized for carrying people and cargo through the shallow forest channels. He works hard and is better at a hull than at a reckoning, and his temper flares when a build goes wrong, above all with clients who keep changing what they want.
 
 ## Psyche
 

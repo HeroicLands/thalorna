@@ -25,7 +25,7 @@ data:
           A warrior of a company sworn into the Compact, under the Hall's Truce on Compact-Hall ground.
     offices:
       Councilor of the Hall: >-
-        Holds one of the Council's nine seats: three held by the longest-standing signed companies, three rotating and elected from junior signed companies, and three reserved for the grákappar, retired captains of particular standing. Held by [[being-krldsldhnrvdrk|Krildselda Hnarvidrok]] in one of the grákappar's seats.
+        Holds one of the Council's nine seats: three held by the longest-standing signed companies, three rotating and elected from junior signed companies, and three reserved for the grákappar, retired captains of particular standing.
   seat: hringstead
   population: {actual: null}
   territorial_population: {actual: 900}
@@ -44,6 +44,14 @@ The Council of the Hall is the body that governs [[place-hringstead|Hringstead]]
 ## How It Governs {#how-it-governs}
 
 The Council has nine seats and meets four times a year at the Compact's gathering-feasts. Three seats are held by the longest-standing signed companies, three rotate among junior signed companies by election, and three are reserved for the grákappar. A captain swears his company into the Compact before it, it discharges a captain in disgrace by vote, and it elects the Speaker of the Compact from among its own for a five-year term. A company that means to take a contract against another signed company must first declare it at the Hall, and the Council convenes at once when a killing breaks [The Hall's Truce]{.name data-type="lore/custom"}.
+
+## Current Situation {#present}
+
+A man has been killed during a gathering-feast, and the Council has convened at once. The killer's company is one of the largest signed companies, and its employer is a king who needs it in the field within the month. [The Hall's Truce]{.name data-type="lore/custom"} allows no excuse for the killing.
+
+## History {#history}
+
+[[place-hringstead|Hringstead]] is neutral ground from before any kingdom of the north, because the [[affiliation-skaldscrcl|Skalds' Circle]] swore its first oath there. About 550 AF the [[affiliation-vylarinmpr|Vilérian Empire]] began hiring Nordmen crews by the season to hold the western forts and harbors it could no longer garrison, and about 560 the captains of the free companies met at Hringstead and signed the [[affiliation-malldbndlg|Málalidabandalag]], as [[lore-compactsignd|the Signing of the Compact]] records. The Compact set a council of nine to witness each captain's oath and to answer for each company's conduct under it, and the [Compact-Hall]{.name data-type="place/structure"} was raised on the Circle's swearing-ground, where the Council sits. The largest company it ever signed, the [Stormhand Brotherhood]{.name data-type="affiliation/venture"}, was broken in [[place-vrystwald|Vristwald]] about 692, and the Hall tells its story to every new captain.
 
 ## See Also {#see-also}
 

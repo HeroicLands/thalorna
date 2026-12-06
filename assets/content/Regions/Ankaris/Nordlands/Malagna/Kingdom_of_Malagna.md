@@ -39,40 +39,35 @@ data:
         description: >-
           Given a named seat by a hall—at the lord's table, the high seat, or the door nearest the fell—and heard before a common bundi when the hall is deciding.
       - level: 5
-        title: Hersvald
-        lore: hersvaldrnk
-        description: >-
-          Leads a district's men to war and speaks for them in peace by their continued consent rather than a king's grant, and can be set aside by the same district that raised him.
-      - level: 6
-        title: Jarl
-        lore: jarlrnk
-        description: >-
-          Holds a province by the king's grant, commands its hersvaldar, and answers to the king for its peace—a grant the crown can move elsewhere, unlike a bundi's inherited odel land.
-      - level: 7
         title: King
         lore: konungrnk
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
-      King: >-
-        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
-      Queen: >-
-        The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
-      Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
-      Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
-      Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
-      Hirvstjori: The king's marshal, commander of his household men and master of the muster.
+      Jarl: >-
+        Holding a named province of the king, commanding its levies and answering for its dues; see [[lore-jarlrnk|Jarl]]. Held by a Hringberi.
+      Hersvald: >-
+        Answers for a named district, leading its men to the muster and speaking for them at the ting; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+      Lawspeaker: >-
+        Keeper of the law in memory, who recites it at the assembly and declares what it is. Held by a Bundi or a Hringberi.
+      Hirvstjori: >-
+        The king's marshal, commander of his household men and master of the muster. Held by a Hringberi.
       Buvordur: >-
-        Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.
-      Hringvordur: Keeper of the rings the king gives, his tribute and the silver of his hall.
-      Merkberi: Bearer of the king's standard in battle, a post of the highest honor and shortest life.
+        Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur. Held by a Hringberi.
+      Hringvordur: >-
+        Keeper of the rings the king gives, his tribute and the silver of his hall. Held by a Hringberi.
+      Merkberi: >-
+        Bearer of the king's standard in battle, a post of the highest honor and shortest life. Held by a Hringberi.
       Skald: >-
-        Court poet, whose verse is the realm's memory and whose praise or scorn makes reputations; the standing behind the post belongs to the Skalds' Circle.
+        Court poet, whose verse is the realm's memory and whose praise or scorn makes reputations; the standing behind the post belongs to the Skalds' Circle. Held by a Hringberi.
       Hirvman: >-
-        Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi.
-      Landvordur: The king's reeve in a district, collecting his dues and holding his courts, at Málstead's marked stone among them.
-      Skipstjori: Master of a ship from the Gnarthborg yards, commanding her crew at sea and answering for her in the levy.
-      Harbor-reeve: Keeper of a haven, collecting its tolls and brokering disputes with foreign factors on its wharves.
+        Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi. Held by a Hringberi.
+      Landvordur: >-
+        The king's reeve in a district, collecting his dues and holding his courts, at Málstead's marked stone among them. Held by a Hringberi.
+      Skipstjori: >-
+        Master of a ship from the Gnarthborg yards, commanding her crew at sea and answering for her in the levy. Held by a Bundi or a Hringberi.
+      Harbor-reeve: >-
+        Keeper of a haven, collecting its tolls and brokering disputes with foreign factors on its wharves. Held by a Bundi or a Hringberi.
   seat: gnarthborg
   population: {actual: 340000}
   territorial_population: {actual: 340000}

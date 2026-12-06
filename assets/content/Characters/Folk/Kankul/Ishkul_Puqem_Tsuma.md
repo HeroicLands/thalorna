@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [woodsman]
   occupation: Gravekeeper
   lore: []
   culture: kiichchikclt
@@ -33,7 +33,7 @@ data:
     nose: broad
     brow: heavy
     mouth: wide
-    extra_features: [a ring of keys at his belt and an old limp in the left leg]
+    extra_features: [an old limp in the left leg]
   packFolder: kiichchikkankul
 ---
 

@@ -411,7 +411,7 @@ Protective and deliberate, Kenmund trusts a close formation more than a glorious
 
 ## Social
 
-Carters and wool buyers hire him directly. The tenants know his road work and expect him to keep their arguments out of the cargo. Lowland officers want his experience for the march and mistake refusal for indifference to its danger.
+Carters and wool buyers hire him directly, and he carries road news to [[being-mildrdhrdn|Mildrun Harden]]'s inn at Brinhallow. The tenants know his road work and expect him to keep their arguments out of the cargo. Lowland officers want his experience for the march and mistake refusal for indifference to its danger.
 
 ## Plot Hooks
 

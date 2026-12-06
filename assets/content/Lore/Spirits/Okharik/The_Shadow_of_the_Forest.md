@@ -31,4 +31,4 @@ animal. They have been refused.
 Beyond initiation he governs ordinary hunting throughout the [[place-okharisrgn|Okharik country]]—what may be taken,
 in what season, with what given back. [[affiliation-shokumatrb|Shókuma shamans]], whose tribe is most associated with the
 Hunt, hold that he is the most exacting of the zohira about waste and the most indifferent of them
-about cruelty, which they say tells you what he is.
+about cruelty.

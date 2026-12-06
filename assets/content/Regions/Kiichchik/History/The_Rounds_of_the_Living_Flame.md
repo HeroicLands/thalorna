@@ -71,7 +71,7 @@ data:
         - by: affiliation-itzanpnthn
           says: >-
             The fire was drawn and the sun's sanction stands for another round.
-          agrees: fully
+          agrees: full
       unresolved: [which Presiding Ch'alish Tq'an was chosen Q'emul Tq'an at the flame]
 ---
 

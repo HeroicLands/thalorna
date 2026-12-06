@@ -41,9 +41,6 @@ data:
     nose: broad
     brow: bushy
     mouth: wide
-    extra_features:
-      - a walking staff notched along its length
-      - one notch for each white work he has walked to see
   packFolder: kalihara
 ---
 

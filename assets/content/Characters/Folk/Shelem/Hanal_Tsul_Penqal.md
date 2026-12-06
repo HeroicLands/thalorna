@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, mariner]
+  archetypes: [mariner]
   occupation: Keeper of the Landing
   lore: []
   culture: kiichchikclt
@@ -32,7 +32,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: ["a tally board of knotted cords at the belt"]
   packFolder: kiichchikxelem
 ---
 

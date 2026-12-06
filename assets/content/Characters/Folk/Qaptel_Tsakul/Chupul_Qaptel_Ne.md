@@ -35,7 +35,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: [a mask of sky-blue paint across his eyes at rites]
   packFolder: kiichchikqapteltzakul
 ---
 

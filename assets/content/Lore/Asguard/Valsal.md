@@ -13,7 +13,7 @@ data:
   packFolder: settinglore
 ---
 
-In the Asguardian tradition, Valsal is [[lore-odvardty|Odvar]]'s country in [[place-asguard|Asguard]], and the destination of half the honored dead. The region is Valsal and the hall standing at the middle of it is [[place-valsalhall|Ódvarsholl]], so a man is sent to Valsal and he is seated in Ódvarsholl.
+As the skalds tell it, Valsal is [[lore-odvardty|Odvar]]'s country in [[place-asguard|Asguard]], and the destination of half the honored dead. The region is Valsal and the hall standing at the middle of it is [[place-valsalhall|Ódvarsholl]], so a man is sent to Valsal and he is seated in Ódvarsholl.
 
 The region is described as ground fit for the work done on it: level, hard, open, wide enough to draw up a host and walk it about, with the hall at the center and the quarters of the dead ranged around. The [[lore-valdrengir|Valdrengir]] hold it. They are the warriors the choosers of the slain brought out of battle, and their day there is the day of a warband in winter quarters: they arm, they fight, they take wounds and lose limbs, and at evening they are whole again and go in to the tables.
 

@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [clear]
     hair_style: cropped
-    extra_features: ["A trader's ring and a forest-gray coat"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

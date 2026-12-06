@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [gnarthborg]
-  affiliations: {kingdomlgn: {rank: 5, office: Lawspeaker}}
+  affiliations: {kingdomlgn: {rank: 4, office: Lawspeaker}}
   gender: female
   species: humanflk
   height: 5' 5"

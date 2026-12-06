@@ -28,18 +28,18 @@ data:
     complexion: [wrinkled]
     hair_texture: straight
     hair_style: braided
+    extra_features: [a stooped back]
     facial_hair: none
     face_shape: oval
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a slow, gentle manner and a stooped back"]
   packFolder: kiichchikneokbaate
 ---
 
 # Appearance {#appearance}
 
-Tsul Ishtem Nelush is a 57-year-old man who stands 5'3" tall with a heavy build. He has brown, wrinkled skin, braided greying black hair, and dark brown eyes under straight brows in an oval face. He wears a loose cloak and carries a clay lamp that he lights only for a sleeper who cries out.
+Tsul Ishtem Nelush is a 57-year-old man who stands 5'3" tall with a heavy build. He has brown, wrinkled skin, braided greying black hair, and dark brown eyes under straight brows in an oval face. He wears a loose cloak and carries a clay lamp that he lights only for a sleeper who cries out. He has a slow, gentle manner and a stooped back.
 
 # Dossier {#dossier}
 

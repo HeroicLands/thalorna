@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: thin
-    extra_features: [a clay coal-pot on a cord across his chest]
   packFolder: kiichchiktokchiaska
 ---
 

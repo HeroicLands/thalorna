@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, healer]
+  archetypes: [healer]
   occupation: Delegate of the Hamlets of Siravao
   lore: []
   culture: kaliharanclt

@@ -10,10 +10,10 @@ data:
   packFolder: helladbyzaria
   culture: byzarianclt
   homes: [southrnmrch]
-  affiliations: {byzarianlg: {rank: 5}}
+  affiliations: {byzarianlg: {rank: 4}}
   gender: male
   species: humanflk
-  born: 670.25
+  born: "670.25"
 ---
 
 # Appearance {#appearance}

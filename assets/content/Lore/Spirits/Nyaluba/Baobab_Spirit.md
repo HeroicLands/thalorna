@@ -8,11 +8,7 @@ tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 
-Baobab Spirit is the totemic being venerated by the [[affiliation-lobwezi|Lobwezi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]. For the cult, its
-offices and its observances, see [[affiliation-nyalbbaob|Baobab Totem]]; for the kinds of guide
-and the three postures, see [[lore-nyalbsprts|Nyáluba Spirits]].
-
-The baobab-guide is the one of the five that has a body anyone can walk up to. It does not
+The baobab-guide, the totem the [[affiliation-lobwezi|Lobwezi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] venerate, is the one of the five clan totems that has a body anyone can walk up to. It does not
 move, does not hunt, and does not manifest: the tree is the guide, and there is no separate
 apparition to meet. This makes its veneration the simplest of the five and its theology the
 strangest, since it raises a question the tradition otherwise avoids—whether a guide with a
@@ -28,3 +24,11 @@ ended: the Lobwezi do not replant, and the village disperses. Twice in remembere
 happened, and both dispersals are named in the memory-songs.
 
 The Lobwezi griots disagree with each other on whether the baobab-guide is one being present in every tree or many beings of one kind. If it is one being, felling any baobab wounds all of them. If it is many, felling one tree kills one guide and the rest do not feel it.
+
+## See Also {#see-also}
+
+[[affiliation-nyalbbaob|Baobab Totem]]
+: the cult, its offices and its observances
+
+[[lore-nyalbsprts|Nyáluba Spirits]]
+: the kinds of guide and the three postures

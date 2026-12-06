@@ -3,7 +3,7 @@ shortcode: neitsai
 name: {full: The Minister of Continuity, en: [The Bureau of Creation], tant: [Neitsai, Tsai Sei]}
 type: affiliation
 subType: faithtradition
-description: "Continuity."
+description: "The Bureau of Creation in the Celestial Order, which keeps every classified thing true to its kind: a lineage, a crop, a craft, a healed bone."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -78,14 +78,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Neitsai's teaching, Tsai Sei resists change, which is its function and not its failing. It ensures that things continue
-to be what they were classified as: that a lineage breeds true, that a craft is transmitted intact,
-that a boundary drawn in [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, is still where it was drawn.
+When a child is born into the correct caste, a crop grows true to its kind or a broken bone heals straight, the Tantsou say Tsai Sei is at work. Neitsai's bureau governs the persistence of classified things: birth, growth, reproduction and repair, so that a lineage breeds true, a craft passes on intact and a boundary drawn in [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, stays where it was drawn. It did not create the world, which [[lore-tanzhodty|Tanzho]] classified, nor humanity, which emerged from the classification of living things. Its work is to keep what was sorted from drifting back toward the [Hwenlei]{.name data-type="lore/cosmology"}, and resisting change is its function, not its failing.
 
-It is the natural rival of [[affiliation-zhenho|Zhinho]], the Bureau of Transformation, and the rivalry is
-the sharpest in the administration—one bureau exists to change things and the other to prevent
-it, and both are correct. Petitions for a difficult birth, an unbroken inheritance or the survival
-of a craft go here.
+That function makes it the natural rival of [[affiliation-zhenho|Zhinho]]'s Bureau of Transformation, and their rivalry is the sharpest in the administration: one bureau exists to change things and the other to prevent change, and both are correct. It also claims the continuity of worked wood against [[affiliation-rinhodaoweng|Rinho Dauweng]] and the water in living things against [[affiliation-zhoushouzho|Zhoushou Zho]]. Families petition Tsai Sei for a difficult birth, an unbroken inheritance or the survival of a craft.
 
 ### Lesser Spirits
 

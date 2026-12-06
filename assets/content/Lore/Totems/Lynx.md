@@ -20,7 +20,7 @@ Physical
 : Sharp features; keen, watchful eyes, agile.
 
 Behavioral
-: Highly elusive, prefers night-time activity, secretive.
+: Highly elusive, prefers to be about at night, secretive.
 
 Positive
 : Highly aware, observant, and strategic.

@@ -376,29 +376,29 @@ Delanash is an imposing woman—6'3" with a massive, powerfully built frame that
 
 # Dossier {#dossier}
 
-Delanash comes from Dunhari desert tribes, though her freckled complexion is unusual enough to have marked her as an outsider even in her birth tribe. Her mother was a settlement-keeper whose family had mixed heritage; her father was a Dunhari warrior. The combination produced Delanash: a tall woman with distinctive freckled skin that the pure-blood tribes regarded as a sign of weakness or taint. She was neither fully Dunhari in their eyes nor fully able to pass in settled lands.
+Delanash was born among the Dunhari desert tribes, the daughter of a Dunhari warrior and a settlement-keeper whose family was of mixed descent. Her freckles marked her as an outsider even in her birth tribe, where the pure-blood families read them as a sign of weakness or taint. The tribes never counted her wholly Dunhari, and the settled lands never took her for one of their own.
 
-At nineteen, she presented herself to the garrison of the barred fort at [[place-gharzadez|Gharzadez]] as a volunteer. The garrison commander saw a six-foot-two woman of great strength and no tribal allegiances, and he understood immediately that she was perfect for a military institution that did not care about bloodline. For twenty-one years, Delanash has served in the fortress, working her way from basic garrison service to senior officer rank. She has mentored generations of desert warriors and has become indispensable to fortress operations.
+At nineteen, she presented herself to the garrison of the barred fort at [[place-gharzadez|Gharzadez]] as a volunteer. The commander saw a very tall, very strong young woman who owed no tribe anything, and a garrison that promotes without asking about bloodline took her. In twenty-one years she has risen from the ranks to senior officer, and most of the desert-born soldiers on the walls learned their drill from her.
 
-Delanash's unusual coloring has become her identifying feature. Young soldiers call her "The Freckled Guard" with respect rather than derision. She has become a symbol of the garrison's ideal of advancement by merit—advancement through competence rather than heritage. This makes her politically significant in ways she did not seek.
+Her coloring identifies her at a glance. The young soldiers call her "The Freckled Guard" and mean it as praise. To them she is the proof of the garrison's rule that a soldier rises by merit alone, and that has made her a political figure she never meant to be: the tribal elders who resent the rule resent her first.
 
 ## Psyche
 
 ### Personality
 
-Delanash is matter-of-fact and practical, with little patience for ornamentation in language or action. She is kind to those who work competently and will stand by them. She is harsh with those who approach their work with casual laziness, and her criticism is blunt enough to wound. She has a dry sense of humor and occasionally says things of surprising philosophical depth without apparent awareness that she has done so.
+Delanash is matter-of-fact and practical, with little patience for ornamentation in language or action. She is kind to soldiers who do their work well and stands by them. She is harsh with shirkers, and her criticism is blunt enough to wound. Her humor is the barracks kind, short and dry, and she uses it to end an argument.
 
 ### Motivation
 
-Delanash's primary motivation is the garrison itself—that it works and that its soldiers survive their tours of duty. She has made peace with her status as tribal outsider by committing entirely to institutional loyalty. Her secondary motivation is proving that desert-born warriors can be disciplined soldiers rather than tribal mercenaries. She wants the fortress to become a model that expands across [[place-dunharargn|Dunhara]].
+Delanash wants the garrison to work and its soldiers to come home from their tours alive. The fort gave a tribal outsider a place, and she has given it her whole loyalty in return. She also wants to show that desert-born warriors make disciplined soldiers, not mercenaries who ride for whichever chief pays, and she wants forts like Gharzadez across [[place-dunharargn|Dunhara]].
 
 ### Strengths
 
-Her skill in combat is great, honed through decades of actual desert warfare and fortress defense. She is an inspired tactical commander who understands desert conditions with instinctive precision. Her physical strength is extraordinary and increases her authority with soldiers. She is politically intelligent despite appearing straightforward.
+She has fought in the open desert and on the fort's walls for twenty-one years, and she is a strong tactical commander who knows how heat, water and sand decide a fight. Her strength is great enough that soldiers obey her before she raises her voice. She is shrewder in politics than her plain manner suggests.
 
 ## Social
 
-Delanash occupies a unique social position: respected by the garrison, treated with suspicion by pure-blood Dunhari tribes, invisible to settled commercial classes. Her unusual coloring makes her instantly identifiable and contributes to her semi-mythical status as a garrison legend.
+The garrison respects Delanash, the pure-blood Dunhari tribes distrust her, and the settled merchants scarcely know she exists. Her freckles make her known on sight along the road, and the garrison's stories have made her larger than life.
 
 ## Companions
 
@@ -408,15 +408,15 @@ Delanash occupies a unique social position: respected by the garrison, treated w
 
 ### Enemies
 
-**Tribal Elder [[being-zarvashkaver|Zarvash Kaveran]]**—A pure-blood Dunhari tribal leader who views the fortress's advancement by merit as a threat to traditional tribal hierarchy. He has begun spreading rumors that Delanash is an outsider unfit for command and is being used by foreign interests to weaken Dunhari warrior culture. His political campaign against her has gained traction with conservative tribal factions.
+**Tribal Elder [[being-zarvashkaver|Zarvash Kaveran]]**—A pure-blood Dunhari tribal leader who views the fortress's advancement by merit as a threat to traditional tribal hierarchy. He has begun spreading rumors that Delanash is an outsider unfit for command and is being used by foreign interests to weaken Dunhari warrior culture. The conservative tribal families have begun to listen to him.
 
 ## Plot Hooks
 
 The Recommendation
-: The garrison's senior officers talk of Delanash as Bashvard's heir, and the talk reaches the tribes. Some tribes refuse to accept a woman and a tribal outsider commanding the fort, and Zarvash Kaveran puts forward a pure-blood Dunhari rider of great skill. Delanash can accept a compromise that strips her of authority, or refuse and watch the tribes move against the fort openly.
+: The garrison's senior officers talk of Delanash as Bashvard's heir, and the talk reaches the tribes. Some tribes refuse to accept a woman and a tribal outsider commanding the fort, and Zarvash Kaveran puts forward a pure-blood Dunhari rider of great skill. The compromise on offer strips her of authority, and refusing it invites the tribes to move against the fort openly.
 
 The Freckle Prejudice
-: Zarvash's rumors that she is an outsider unfit for command reach the garrison's stables and the Gharzadez market. Delanash can answer them in the open, which bears out his accusation that she wields power unfairly, or tolerate them and go on with the work.
+: Zarvash's rumors that she is an outsider unfit for command reach the garrison's stables and the Gharzadez market. Answering them in the open would bear out his charge that she wields power unfairly, and leaving them alone lets them take root among her own soldiers.
 
 The Family at the Gate
 : A household arrives at the barred fort calling itself a trading family, though its women carry the marks of a tribe in flight from a feud. Zarvash Kaveran demands they be turned out, and Delanash asks a party to learn who follows them before she decides whether to refuse him.

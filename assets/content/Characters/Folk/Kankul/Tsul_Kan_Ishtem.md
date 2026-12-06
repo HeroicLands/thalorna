@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [cleric, commoner]
+  archetypes: [cleric]
   occupation: Warden of the Abandoned Temple
   lore: []
   culture: kiichchikclt
@@ -34,7 +34,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: ["a leather glove that he never takes off"]
   packFolder: kiichchikkankul
 ---
 

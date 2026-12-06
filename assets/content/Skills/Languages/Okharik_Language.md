@@ -5182,7 +5182,7 @@ Okharik is an isolate language with uncertain external relationships. Some schol
 
 ### Classical Period (Age of Kingdoms)
 
-The standardization of Classical Okharik occurred approximately 1,500 years before present, during the period when the Kingdom of Okharis emerged as a major regional power. Sacred liturgical texts were fixed at this time and have been preserved with remarkable fidelity through oral tradition and written inscription. This classical register remains the prestige form and is taught to priests and scribes.
+The standardization of Classical Okharik occurred approximately 1,500 years before present, during the period when the Kingdom of Okharis emerged as a major regional power. Sacred liturgical texts were fixed at this time, and oral tradition and written inscription have kept them with little change. This classical register remains the prestige form and is taught to priests and scribes.
 
 ### Contact-Induced Change
 

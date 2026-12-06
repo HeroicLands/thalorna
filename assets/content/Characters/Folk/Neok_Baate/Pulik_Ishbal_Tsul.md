@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["milky eyes that see the sun as a blur"]
   packFolder: kiichchikneokbaate
 ---
 

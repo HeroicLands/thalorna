@@ -8,27 +8,27 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Introverted refers to an individual's tendency to focus inward and find comfort in solitude or small, intimate social settings. Introverted people often feel more energized by quiet, personal reflection or close interactions, rather than large social gatherings. While introversion is a perfectly healthy personality trait, providing time for deep thinking and personal recharge, excessive introversion can sometimes lead to social withdrawal, isolation, or difficulty forming relationships.
+Introverted refers to an individual's tendency to focus inward and find comfort in solitude or small, intimate social settings. Introverted people draw more energy from quiet reflection or the company of a few close friends than from large social gatherings. Introversion is no fault in itself, and it gives time for thought and rest, but excessive introversion can sometimes lead to social withdrawal, isolation, or difficulty forming relationships.
 
 ### Quirk
 
-The individual enjoys spending time alone or in small groups, using this time for reflection, creativity, or relaxation. While they may not seek out large social events, they still engage with others meaningfully and maintain healthy relationships. Their introverted nature allows them to focus on personal growth and introspective thinking without isolating themselves from the world. **Example:** Lady Eleanor prefers quiet afternoons in her garden, where she can read and reflect in peace. She attends social events sparingly, choosing intimate gatherings over grand parties. Her friends appreciate her thoughtful nature and enjoy her company in smaller, more personal settings.
+The individual enjoys spending time alone or in small groups, using this time for reflection, creativity, or relaxation. They may not seek out large social events, but they keep their friendships and take their part in company. Solitude gives them time to think without cutting them off from the world. **Example:** Lady Eleanor prefers quiet afternoons in her garden, where she can read and reflect in peace. She attends social events sparingly, choosing intimate gatherings over grand parties. Her friends appreciate her thoughtful nature and enjoy her company in smaller, more personal settings.
 
 ### Impulse
 
-The individual increasingly withdraws from social settings, preferring solitude more often than before. They may decline invitations to social events or avoid interactions that require prolonged engagement with large groups. Although they still maintain relationships, their growing desire for alone time can sometimes cause frustration for those who wish to spend more time with them. **Example:** Lady Eleanor starts turning down invitations to even smaller gatherings, preferring to stay in her chambers with her books. Though she still meets with a few close friends, she increasingly avoids social events, leaving some of her acquaintances feeling neglected or concerned about her growing distance.
+The individual increasingly withdraws from social settings, preferring solitude more often than before. They may decline invitations to social events or avoid long hours in large company. Although they still maintain relationships, their growing desire for alone time can sometimes cause frustration for those who wish to spend more time with them. **Example:** Lady Eleanor starts turning down invitations to even smaller gatherings, preferring to stay in her chambers with her books. Though she still meets with a few close friends, she increasingly avoids social events, leaving some of her acquaintances feeling neglected or concerned about her growing distance.
 
 ### Disorder
 
-As introversion intensifies, the individual may become excessively withdrawn, avoiding most social interactions and isolating themselves from others. They may find it difficult to engage in conversations or feel overwhelmed by even small social gatherings. This extreme introversion can lead to loneliness, social anxiety, or emotional distress, as they struggle to maintain relationships or participate in everyday social activities.
+As introversion intensifies, the individual may become excessively withdrawn, avoiding most company and isolating themselves from others. They may find it difficult to engage in conversations or feel overwhelmed by even small social gatherings. This extreme introversion can lead to loneliness, social anxiety, or emotional distress, as they struggle to maintain relationships or participate in everyday social activities.
 
 ### Physical Symptoms
 
-The individual may feel drained or fatigued after social interactions, even in small groups, and may experience physical discomfort, such as tension or restlessness, when forced into social situations. They may prefer to remain in quiet, solitary environments for extended periods.
+The individual may feel drained or fatigued after time in company, even in small groups, and may experience physical discomfort, such as tension or restlessness, when forced into social situations. They may prefer to remain in quiet, solitary environments for extended periods.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about avoiding social interactions or fears of social engagement. The individual may worry about being overwhelmed or judged in social settings, leading to further withdrawal from social life.
+Persistent thoughts about avoiding company, or fear of it. The individual may worry about being overwhelmed or judged in social settings, leading to further withdrawal from social life.
 
 ### Emotional Distress
 

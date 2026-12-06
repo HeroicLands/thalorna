@@ -397,15 +397,15 @@ sohl:
 
 # Dossier {#dossier}
 
-Born in [[place-thorgila|Thórgila]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Élsaro Durgana is a mercenary.
+Élsaro Durgana is a sellsword of [[place-thorgila|Thórgila]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Élsaro is a skilled sellsword, known for his stealth and precision. He takes contracts from those willing to pay for his services and has a reputation for being quick and discreet. He values his independence and often works alone but is also willing to collaborate when the job requires it.
+He takes contracts from whoever will pay, and he is known for working quietly, precisely and fast. He keeps his independence and prefers to work alone, though he will join others when a job needs more than one man.
 
 ## Psyche
 
 ### Personality
 
-Can be overly secretive, struggles with trusting others.
+Élsaro is secretive to a fault and trusts almost nobody.
 
 ### Motivation
 
@@ -413,21 +413,21 @@ Can be overly secretive, struggles with trusting others.
 
 ### Strengths
 
-Highly skilled in stealth, adaptable, sharp-minded.
+He moves without being seen, changes his plan as fast as a job changes, and thinks quickly.
 
 ## Social
 
-Élsaro is affiliated with none; he operates independently.
+Élsaro belongs to no company and works for himself.
 
 ## Companions
 
 ### Patrons
 
-Élsaro's primary patrons are nobles and wealthy clients seeking discreet solutions to problems.
+Élsaro's patrons are nobles and wealthy clients who want a problem dealt with quietly.
 
 ### Enemies
 
-Many; rivals, and the enemies of his clients.
+Many: rival sellswords, and the enemies of the men who hire him.
 
 ## Plot Hooks
 

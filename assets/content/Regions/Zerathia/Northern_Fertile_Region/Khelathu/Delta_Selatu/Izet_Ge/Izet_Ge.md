@@ -23,7 +23,7 @@ Izet-Ge is the land of [[affiliation-selatizetge|the Selat of Izet-Ge]], one of 
 
 ## Character
 
-Away from the palms, the villages and temple estates grow grain on the usual terms, with a share of the harvest owed to the granaries and labor owed to the canals, and the scribes are the one reliable ladder out of the fields. The chief temple of [[affiliation-thubai|Thuba'i]] and its estates hold much of the palm country.
+Away from the palms, the villages and temple estates grow grain and barley, with a share owed to the granaries and labor to the canals. The chief temple of [[affiliation-thubai|Thuba'i]] and its estates hold much of the palm country.
 
 ## Current Situation {#present}
 
@@ -35,7 +35,7 @@ The date-palm plantations of Izet-Ge are the delta's most dependable crop in a d
 : the selat capital and the seat of the Halzi'a.
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the palm-grove villages that dry and press the dates, and the barley farms between the groves, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

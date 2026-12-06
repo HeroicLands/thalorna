@@ -29,29 +29,24 @@ data:
         description: >-
           Enrolled in the city's register, with its markets and courts open to him; the veterans of the Shoals are freemen still waiting for the land and guild places they were promised.
       - level: 4
-        title: Captain
-        description: Commanding a ship of the city, and counting her in his family's standing.
-      - level: 5
         title: Admiral
         description: >-
           Having commanded a squadron of the city's warships, and head of one of the admirals' families on the strength of it.
-      - level: 6
-        title: Councilor
-        description: Sitting on the Admiral's Council by the weight of his house, which is usually a naval one.
-      - level: 7
-        title: First of the Council
-        description: Presiding over the Admiral's Council for his term, and holding the city's seal while he does.
     offices:
       First of the Council: >-
-        Held by a Councilor, elected by the Admiral's Council for a fixed term. Presides over the council and holds the city's seal.
+        Held by a Freeman or an Admiral who sits as a Councilor, elected by the Admiral's Council for a fixed term. Presides over the council and holds the city's seal.
+      Councilor: >-
+        Held by a Freeman or an Admiral, by the weight of his house, which is usually a naval one. Sits on the Admiral's Council.
+      Captain: >-
+        Held by a Freeman or an Admiral. Commands a ship of the city, and counts her in his family's standing.
       Warden of the Strait Fortress: >-
         Held by an Admiral. Commands the fortress over the narrows, under whose walls every hull passing through the archipelago must go.
       Master of the Naval Yards: >-
-        Held by an Admiral or a Captain. Keeps the yards that build and maintain the Confederation's warships.
+        Held by an Admiral, or by a Freeman who commands a ship. Keeps the yards that build and maintain the Confederation's warships.
       Commander of the Marines: >-
         Held by an Admiral. Commands the marine infantry, the nearest thing Taruzel has to a professional standing army.
       Harbormaster: >-
-        Held by a Captain named by the council. Keeps the port, its pilots and the order of ships at the Fleet Review.
+        Held by a Freeman who commands a ship, named by the council. Keeps the port, its pilots and the order of ships at the Fleet Review.
   seat: yamuzel2
   population: {actual: 2200000}
   territorial_population: {actual: 2200000}
@@ -143,7 +138,7 @@ The Commander of the Marines has placed a League galley outside the Fleet Review
 
 ## Commerce and Currency {#commerce}
 
-The yards and the fleet are paid in the [[lore-trzlncrncy|Taruzelian currency]], administered through the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. It keeps the Vilérian denominations (Solden, Ardin and Bit), backed by Taruzelian reserves rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], with a Solden slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders handle the banking. Vilérian script is not honored in Yamuzel, and Taruzelian script is not honored in Vilérian territory.
+The yards and the fleet are paid in the [[lore-trzlncrncy|Taruzelian currency]], administered through the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. It keeps the Vilérian denominations (Solden, Ardin and Bit), backed by Taruzelian reserves rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], with a Solden slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders handle the banking. Vilérian scrip is not honored in Yamuzel, and Taruzelian scrip is not honored in Vilérian territory.
 
 ## History {#history}
 

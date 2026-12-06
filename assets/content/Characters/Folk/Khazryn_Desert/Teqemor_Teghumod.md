@@ -30,7 +30,7 @@ data:
     skin_color: olive
     complexion: [weathered]
     hair_style: short
-    extra_features: [a full graying beard, a ring of keys and a counting-board at his belt]
+    facial_hair: full_beard
   packFolder: ankariskhazryndesert
 ---
 

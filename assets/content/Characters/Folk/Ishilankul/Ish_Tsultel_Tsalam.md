@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a pouch of tally-knots at his belt"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Ish Ts'ultel Ts'alam is a 38-year-old man who stands 5'10" tall with a heavy build. He has dark brown, smooth skin, short black hair, and dark brown eyes under straight brows in a long face. He wears the colors of the Ts'enmah and keeps a measured pace.
+Ish Ts'ultel Ts'alam is a 38-year-old man who stands 5'10" tall with a heavy build. He has dark brown, smooth skin, short black hair, and dark brown eyes under straight brows in a long face. He wears the colors of the Ts'enmah and keeps a measured pace. He keeps a pouch of tally-knots at his belt.
 
 # Dossier {#dossier}
 

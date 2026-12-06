@@ -14,7 +14,7 @@ test("approved respelling is deterministic and preserves case and ch/qu", () => 
         ["scent", "sent"],
         ["science", "siense"],
         ["pack", "pàk"],
-        ["pluck", "pluk"],
+        ["pluck", "plòk"],
         ["cold", "kold"],
         ["exact", "ìgzà́kt"],
         ["exist", "egzist"],
@@ -50,7 +50,7 @@ test("tagged edits preserve English prose, attributes and link addresses", () =>
             ["pack", "pàk"],
             ["scent", "sent"],
             ["Pack", "Pàk"],
-            ["pluck", "pluk"],
+            ["pluck", "plòk"],
         ],
     );
     let changed = source;
@@ -104,7 +104,7 @@ test("encoding-only spans and fences select Aelwythi without changing other lang
             ["sceptic", "skeptìk"],
             ["Pack", "Pàk"],
             ["Pack", "Pàk"],
-            ["pluck", "pluk"],
+            ["pluck", "plòk"],
             ["pack", "pàk"],
             ["exact", "ìgzà́kt"],
         ],
@@ -141,16 +141,17 @@ test("migration reports include files whose only language selector is an Aelwyth
 
 test("possessives, elisions and compounds follow the owner's unambiguous spellings", () => {
     for (const [source, target] of [
-        ["king's", "kinges"],
-        ["KING'S", "KINGES"],
+        ["king's", "kìnges"],
+        ["KING'S", "KÌNGES"],
         ["lovers'", "loverses"],
-        ["stone's", "stonees"],
-        ["knife's", "knifees"],
-        ["o'er", "oer"],
+        ["stone's", "stones"],
+        ["knife's", "knaifes"],
+        ["o'er", "or"],
         ["'tis", "tis"],
-        ["kandle-light", "kandlelight"],
-        ["sweet-smelling", "sweet smelling"],
-        ["full-fed", "full fed"],
+        ["kandle-light", "kà́ndòllait"],
+        ["sweet-smelling", "swiit smelìng"],
+        ["full-fed", "fùl fed"],
+        ["Sweet-Smelling", "Swiit Smelìng"],
     ])
         assert.equal(respellWord(source), target, source);
     const source =
@@ -159,10 +160,48 @@ test("possessives, elisions and compounds follow the owner's unambiguous spellin
     assert.deepEqual(
         edits.map(({ form, replacement }) => [form, replacement]),
         [
-            ["king's", "kinges"],
+            ["king's", "kìnges"],
             ["lovers'", "loverses"],
-            ["o'er", "oer"],
-            ["kandle-light", "kandlelight"],
+            ["o'er", "or"],
+            ["kandle-light", "kà́ndòllait"],
         ],
     );
+});
+
+test("a retired phrase written with spaces takes the language note's current phrase", () => {
+    for (const [source, target] of [
+        ["sweet smelling", "swiit smelìng"],
+        ["Sweet  Smelling", "Swiit  Smelìng"],
+        ["SWEET SMELLING", "SWIIT SMELÌNG"],
+        ["the sweet smelling herb", "the swiit smelìng herb"],
+        ["sweet, smelling", "swiit, smelling"],
+        ["sweet\nsmelling", "swiit\nsmelling"],
+    ])
+        assert.equal(respellText(source), target, source);
+    const source = [
+        "English sweet smelling [sweet smelling]{lang=en}",
+        "[sweet smelling]{lang=aelw} [sweet `smelling`]{lang=aelw}",
+        "[sweet [smelling]{lang=en}]{lang=aelw}",
+        "::: {enc=aelwsemaronenc}",
+        "Sweet smelling [herb](/sweet-smelling/)",
+        ":::",
+        "",
+    ].join("\n");
+    const edits = scopedEdits(source).filter((entry) => entry.form !== entry.replacement);
+    assert.deepEqual(
+        edits.map(({ form, replacement }) => [form, replacement]),
+        [
+            ["sweet smelling", "swiit smelìng"],
+            ["sweet", "swiit"],
+            ["sweet", "swiit"],
+            ["Sweet smelling", "Swiit smelìng"],
+        ],
+    );
+    let changed = source;
+    for (const edit of [...edits].reverse())
+        changed = changed.slice(0, edit.from) + edit.replacement + changed.slice(edit.to);
+    assert(changed.startsWith("English sweet smelling [sweet smelling]{lang=en}"));
+    assert(changed.includes("[swiit `smelling`]{lang=aelw}"));
+    assert(changed.includes("[swiit [smelling]{lang=en}]{lang=aelw}"));
+    assert(changed.includes("(/sweet-smelling/)"));
 });

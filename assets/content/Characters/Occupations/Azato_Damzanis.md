@@ -405,13 +405,13 @@ sohl:
 
 # Appearance {#appearance}
 
-At forty-nine, Azato Damzanis cuts a sparse, scholarly figure—a little over five feet four, with the lean, almost frail frame of a man whose life revolves around careful work at a workbench rather than physical toil. His medium-toned skin is weathered beyond his years, scored with fine lines that speak of decades spent poring over crystalline structures and volatile mixtures by candlelight. Most striking are his pale blue eyes, sharp and luminous with an intense, unsettling intellect; they hold the quality of a predator watching prey through glass, brilliant but wholly dispassionate. His brown hair, once thick, has thinned to a crown of close-cropped curls swept back from a high, narrow forehead. A hawkish nose and thin, precise lips complete the picture of a man whose expressions rarely venture beyond measured restraint.
+At forty-nine, Azato Damzanis is a sparse, scholarly figure, a little over five feet four, with the lean, almost frail frame of a man who works at a bench rather than in the fields. His medium-toned skin is weathered beyond his years and finely lined. His pale blue eyes are the most striking thing about him: sharp, bright and wholly dispassionate, they watch a person as a predator watches prey through glass. His brown hair has thinned to a crown of close-cropped curls swept back from a high, narrow forehead. He has a hawkish nose and thin, precise lips, and his expression seldom moves beyond measured restraint.
 
 # Dossier {#dossier}
 
 Azato Damzanis is the alchemist of the [[affiliation-ordoarcanis|Thordimalon]] at [[place-tyrellan|Tirellan]], a _marendos_ (master) of the Zulen (fellowship) [[affiliation-fisera|Fisera]], the fellowship of earth and substance, and the city's best-known scholar. He is the son of the [Damzanis]{.name data-type="affiliation/lineage"}, a merchant house that holds a seat on the town council below the three _kurthoi_ (senators) who govern it, and his family's standing gave him the [[affiliation-panepistmm|Epistémion]] but no share of real power.
 
-His reputation rests on mineral transmutation that borders on the uncanny, and on a knowledge of herbs and of embalming that points to the question he cares about most: how living substance becomes inert matter, and whether it can be held at the boundary. He works in a laboratory on a rented estate outside the city. His talk is eloquent and commanding, and those who know him well understand it as performance: he feels almost nothing for other people.
+His reputation rests on mineral transmutation that borders on the uncanny, and on a knowledge of herbs and of embalming that points to the question he cares about most: how living substance becomes inert matter, and whether it can be held at the boundary. He works in a laboratory on a rented estate outside the city. His talk is eloquent and commanding, and it is a performance: he feels almost nothing for other people.
 
 For work that skirts what [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) would sanction, he keeps a second name, Kuthstan Crei. Under it he buys and sells through contacts who have never heard of Azato Damzanis.
 

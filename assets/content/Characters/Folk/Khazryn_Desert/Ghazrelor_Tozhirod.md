@@ -28,7 +28,7 @@ data:
     skin_color: olive
     complexion: [weathered]
     hair_style: tied_back
-    extra_features: [an ink-stained thumb, a traveler's coat over court dress]
+    extra_features: [an ink-stained thumb]
   packFolder: ankariskhazryndesert
 ---
 

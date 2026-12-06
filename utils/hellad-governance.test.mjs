@@ -61,7 +61,6 @@ const ALLOWED = {
         "cncltwlvbzrs",
         "ctysttshlns",
         "hrbrbrdthsln",
-        "korinthea",
         "mgstrcythls",
         "mrchntcnsrtchr",
         "vllgcnclvrdn",

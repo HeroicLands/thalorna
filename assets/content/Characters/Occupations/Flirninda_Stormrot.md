@@ -395,9 +395,9 @@ Flirninda Stormrót is a 22-year-old woman who stands 5'11" tall and is of moder
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Flirninda Stormrót is a ratter.
+Flirninda Stormrót is a ratter of [[place-knalthstead|Knalthstead]], the seat of the kingdom in [[place-nordheim|Nordheim]], a [[lore-nordheimnclt|Nordheimn]] freewoman who learned rat-catching from her father in the streets she still works.
 
-Flirninda grew up in the city and learned rat-catching from her father. She is known for her agility and cunning, and uses traps and her own quick reflexes together to catch rodents. She takes pride in her work and is dedicated to keeping the streets free of infestations. She has a strong bond with her trained cat, [Whiskers]{.name data-type="being/creature"}, who works alongside her.
+She is quick and cunning, and catches with traps and her own hands together. She takes pride in clean streets and in doing the work as her father did it. Her trained cat, [Whiskers]{.name data-type="being/creature"}, works alongside her, and she trusts the cat more readily than most people.
 
 ## Psyche
 

@@ -32,4 +32,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-A Beaver Tunic, made from dense beaver fur, offers exceptional warmth and a touch of luxury. Perfect for cold climates, it combines function and status, providing both comfort and elegance.
+The Beaver Tunic is a tunic of dense beaver fur with sleeves to the elbow, covering the shoulders, the upper arms, the chest, the belly and the hips. It keeps the body warm in cold weather while leaving the forearms free, and its cost marks the wearer's wealth.

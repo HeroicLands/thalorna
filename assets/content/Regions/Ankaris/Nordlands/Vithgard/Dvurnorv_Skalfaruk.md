@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [thrunborg]
-  affiliations: {kngdmvthgrd: {rank: 5, office: Hirvstjori}}
+  affiliations: {kngdmvthgrd: {rank: 4, office: Hirvstjori}}
   gender: male
   species: humanflk
   height: 6' 0"

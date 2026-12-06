@@ -327,7 +327,7 @@ The Kingdom of Élavendre is one of the oldest continuously governed realms in t
 
 The monarch of Élavendre rules with the counsel of two ancient institutions: [[affiliation-bardicolgs|The Bardic Colleges]] (the Bardic Circle) and the [[affiliation-groveconcl|Grove Council]]. The Bardic Circle serves as the kingdom's memory and conscience—bards are historians, lawmakers, diplomats, and (when necessary) the voice of public opinion expressed in song and satire that can make or break a ruler's reputation. The Grove Council is a body of grove-elders and wise-women who advise on matters touching the natural and supernatural worlds, which in Élavendre is nearly everything.
 
-This system produces governance that is slow, deliberate, and deeply attuned to tradition. Decisions of consequence are debated at length, with attention to precedent, prophecy, and the counsel of [[lore-faecourts|the fae courts]]. Outsiders find it maddening; the Élavendri find it wise.
+This system produces governance that is slow, deliberate, and deeply attuned to tradition. Decisions of consequence are debated at length, with attention to precedent, prophecy, and the counsel of [[lore-faecourts|the fae courts]]. The Élavendri count the slowness a virtue.
 
 ## The Crown
 
@@ -349,13 +349,13 @@ The Áelendan Wardens hold no office of the crown. They answer to the tribes, th
 
 ## Character
 
-Élavendre's culture is saturated with the magical and the mythic. Encounters with fae beings are not legend in Élavendre; they are a routine hazard (and occasional blessing) of daily life.
+In Élavendre encounters with fae beings are not legend: they are a routine hazard (and an occasional blessing) of daily life.
 
 ## The Thordimalon in Élavendre {#present}
 
-The [[affiliation-ordoarcanis|Thordimalon]] maintains a substantial and deeply entrenched presence in Élavendre—far more than many outsiders realize. The [[affiliation-univperavel|University of Péravel]], the largest [[affiliation-panepistmm|Epistémion]] campus outside of Viléria itself, dominates the intellectual life of the capital. Multiple Zulen (fellowship) chapterhouses stand on the university grounds, and the Order's scholars, administrators, and agents have woven themselves into the fabric of urban Élavendri society over centuries. In [[place-beravel|Péravel]] and the kingdom's other major towns, the Order wields influence that equals or exceeds that of the Bardic Circle and Grove Council—its schools educate the children of the nobility, its scholars advise the courts, and its patron networks reach into every significant merchant house and noble family.
+The [[affiliation-ordoarcanis|Thordimalon]] maintains a substantial and deeply entrenched presence in Élavendre. The [[affiliation-univperavel|University of Péravel]], the largest [[affiliation-panepistmm|Epistémion]] campus outside of Viléria itself, dominates the intellectual life of the capital. Multiple Zulen (fellowship) chapterhouses stand on the university grounds, and the Order's scholars, administrators, and agents have been part of urban Élavendri society for centuries. In [[place-beravel|Péravel]] and the kingdom's other major towns, the Order wields influence that equals or exceeds that of the Bardic Circle and Grove Council—its schools educate the children of the nobility, its scholars advise the courts, and its patron networks reach into every significant merchant house and noble family.
 
-This was not achieved by conquest. The Vilérian legions that failed to subdue the deep forests nevertheless established the tributary relationship that opened a diplomatic channel, and the Order exploited it with characteristic patience. Where soldiers could not go, scholars could. The Epistémion (the Academy) offered education, administrative expertise, and the prestige of association with the most sophisticated intellectual institution in western Ankaris. Noble houses that traded with the Empire, that sought imperial favor, that wanted their children educated to the highest standard—these became the Order's natural allies. Over generations, the chapter houses grew from modest scholarly outposts into the institutional pillars they are today.
+This was not achieved by conquest. The Vilérian legions that failed to subdue the deep forests nevertheless established the tributary relationship that opened a diplomatic channel, and the Order exploited it with characteristic patience. Where soldiers could not go, scholars could. The Epistémion (the Academy) offered education, administrative expertise, and the prestige of the most learned institution in western Ankaris. Noble houses that traded with the Empire, that sought imperial favor, that wanted their children educated to the highest standard—these became the Order's natural allies. Over generations, the chapter houses grew from modest scholarly outposts into the institutional pillars they are today.
 
 ### The Struggle for the Soul of Élavendre
 
@@ -363,7 +363,7 @@ The result is a kingdom at war with itself—not by sword, but by influence, pre
 
 In the cities, the Order and the traditional institutions—the Bardic Circle and the Grove Council—maintain a veneer of civilized coexistence. They attend the same court functions, sit on the same royal advisory councils, and address each other with elaborate courtesy. Beneath this surface, they can barely contain their mutual contempt. The Order views the Bardic Circle as sentimental antiquarians clinging to folk superstition, and the Grove Council as dangerously naive custodians of powers they do not properly understand. The Bardic Circle and Grove Council, for their part, regard the Order as arrogant colonizers who reduce the living magic of Élavendre to dead theory in service of a foreign empire's ambitions. Both sides believe they are fighting for the soul of the kingdom, and both sides are probably right.
 
-The monarchy navigates this rivalry with varying degrees of skill. A wise monarch plays the factions against each other, using the Order's administrative resources and diplomatic connections while relying on the Bardic Circle's popular legitimacy and the Grove Council's genuine expertise in fae matters. A weak monarch becomes a puppet of whichever faction gains the upper hand. The current balance is precarious and unstable—any significant shift in royal favor could tip the kingdom toward one side or the other.
+The monarchy navigates this rivalry with varying degrees of skill. A wise monarch plays the factions against each other, using the Order's administrative resources and diplomatic connections while relying on the Bardic Circle's popular legitimacy and the Grove Council's knowledge of the fae. A weak monarch becomes a puppet of whichever faction gains the upper hand. The current balance is precarious: a significant shift in royal favor could tip the kingdom toward one side or the other.
 
 ### Beyond the City Walls
 
@@ -377,7 +377,7 @@ What the Order most wants beyond the walls is the [[lore-aralwen|Araelwen]], the
 
 It also licenses the Order to survey, receives its scholars at court and gives its expeditions guides. The guides lead nowhere that matters, and the Order answers by **hiring mercenaries and guards** to protect the scholars it sends past them. The crown neither forbids the hiring nor asks where the guards go. [[being-aurenthekir|Queen Áurenthe]] keeps the balance as her house has always kept it, warm to the Order inside the walls and guided beyond them. [[being-ielaraskir|Prince Yélaras]], schooled by the Order, says in company that the old blood and the Order's books are not enemies, and the Áelendan hear in that the thing they count as the real offense: the kingdom's permission for the Order, more than any single theft from an Araelwen.
 
-The rural population is caught between these forces. Most commoners respect the old traditions and distrust the Order's intentions, but the chapter houses also provide genuine services—education, healing, legal scholarship—that the traditional institutions cannot always match. A village that turns away the Order's traveling scholars may find itself without access to the medical and administrative resources those scholars quietly provided.
+The rural population is caught between these forces. Most commoners respect the old traditions and distrust the Order's intentions, but the chapter houses also provide what the traditional institutions cannot always match: education, healing and legal scholarship. A village that turns away the Order's traveling scholars may find itself without access to the medical and administrative resources those scholars quietly provided.
 
 ## The Áelendan
 
@@ -403,7 +403,7 @@ The noble houses hold their seats of the crown: the royal [[affiliation-hsekiret
 
 ## Commerce and Currency
 
-The Kingdom of Élavendre uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. The kingdom is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+The Kingdom of Élavendre uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. The kingdom is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## History {#history}
 

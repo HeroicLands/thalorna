@@ -31,8 +31,7 @@ but the ancestral presence the packs of that ridge belong to. He is the Kindred 
 the tribe takes what the ridge offers and gives back what has been indicated.
 
 What he requires is a share, given where the kill was made and not carried home first, and an
-honest count. Shamen are firm that he is not deceived about the count and has never once been
-deceived about it. A hunter who under-reports is not punished by Korsand; the tribe's next hunt on
+honest count. Shamen are firm that he has never once been deceived about the count. A hunter who under-reports is not punished by Korsand; the tribe's next hunt on
 that ridge simply finds nothing, and the tribe knows why, and deals with the hunter itself.
 
 He is venerated rather than appeased because he is generous within his terms, and because the

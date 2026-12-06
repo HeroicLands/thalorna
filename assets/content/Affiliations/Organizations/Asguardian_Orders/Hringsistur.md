@@ -41,10 +41,10 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The woman at the door of a feast-hall of [[affiliation-solrun|Solrún]] stands armed, and she also keeps the hall's ledgers.
+The woman at the door of a feast-hall of the [[affiliation-solrun|Faith of Solrún]] stands armed, and she also keeps the hall's ledgers.
 
-The Hringsistur, the Ring-Sisters, are Solrún's own women, sworn to make wealth and give it away and to guard the halls and the gold that pass through her rites. A member stands at a hall's door as readily as she keeps its ledgers, and the generosity by which her faith measures standing stands behind both duties. A Drottmadur keeps the ledgers and stands armed at the door, and the guard over Solrún's halls and the gold passing through her rites is led by a Dróttstjori.
+The Hringsistur, the Ring-Sisters, are Solrún's own women, sworn to make wealth and give it away and to guard the halls and the gold that pass through her rites. A Drottmadur keeps a hall's ledgers and stands armed at its door; a Dróttstjori leads the guard over the halls and the gold passing through the rites.
 
 ## The Order Now {#present}
 
-The Ring-Sisters serve the feast-halls of [[affiliation-solrun|Solrún]]. A sister stands armed at a hall's door and keeps its ledgers, and the generosity by which the faith measures standing stands behind both duties. A Drottmadur keeps the ledgers and stands the door; a Dróttstjori leads the guard over the halls and over the gold that passes through the rites.
+The Ring-Sisters serve the feast-halls, and the generosity by which the faith measures standing stands behind both their duties: the gold they guard is gold the hall will give away.

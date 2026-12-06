@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [warrior, commoner]
+  archetypes: [warrior]
   occupation: "Gate Warden"
   lore: []
   culture: khazrynclt
@@ -28,7 +28,6 @@ data:
     skin_color: tanned
     complexion: [weathered]
     hair_style: braided
-    extra_features: [a bronze-bound staff]
   packFolder: ankariskhazryndesert
 ---
 

@@ -28,23 +28,12 @@ data:
       - level: 4
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Sits on the philosophical council that prepares the assembly's business, drawn from the senior scholars of the great academies and the heads of the oldest patrician families."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city-state, its markets, its walls, its treasury, its courts, and audited at the end of the year."
-      - level: 7
-        title: Strátimor
-        description: "Elected to command the city-state's forces, the one office the citizens elect rather than allot, and re-elect without limit."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name and hands it back, while the assembly remains sovereign throughout."
     offices:
-      Arsir: "Presiding magistrate for the year, who gives the year his name."
-      Councilor: "Member of the philosophical council that governs Thirenae, a senior scholar of the academies or the head of an old patrician family."
-      Ghimarir: "Patron of a gymnasium who pays for its benches and its lecturers' fees from his own purse; the office is an honor that costs the holder money and is remembered at the council table."
-      Strátimor: "Elected commander of the forces of Thirenae by land and sea."
+      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout."
+      Councilor: "Held by a Citizen who is a senior scholar of the great academies or the head of one of the oldest patrician families. Member of the philosophical council that governs Thirenae and prepares the assembly's business."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+      Ghimarir: "Held by a Citizen. Patron of a gymnasium who pays for its benches and its lecturers' fees from his own purse; the office is an honor that costs the holder money and is remembered at the council table."
+      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Thirenae by land and sea, the one officer the citizens elect rather than allot."
   seat: thyrenae2
   population: {actual: 230000}
   territorial_population: {actual: 230000}
@@ -155,7 +144,7 @@ Thirenae is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]] and w
 
 ## Commerce and Currency
 
-Thirenae uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Thirenae uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Current Situation {#present}
 

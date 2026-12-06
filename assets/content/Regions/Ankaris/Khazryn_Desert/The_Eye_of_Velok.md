@@ -10,7 +10,6 @@ data:
   templatePriority: null
   packFolder: khazryndesert
   unique: true
-  parents: [place-ruinsarkor]
 sohl: {system: {weightBase: 12, valueBase: 0, qualityBase: 0, durabilityBase: 15}}
 ---
 

@@ -399,13 +399,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Métrantha Thamidon is a 24-year-old woman who stands 6'1" tall and is of moderate build. She has an angular face with defined cheekbones, a high forehead, and a strong jaw that leads to a firm chin. Her narrow hazel eyes sit beneath heavy brows, lending her a keen gaze. A strong nose and wide lips complete her features. She has warm-toned skin with an olive-toned complexion. Her dark brown hair is braided and coiled at the nape.
+Métrantha Thamidon is a 23-year-old woman who stands 6'1" tall and is of moderate build. She has an angular face with defined cheekbones, a high forehead, and a strong jaw that leads to a firm chin. Her narrow hazel eyes sit beneath heavy brows, lending her a keen gaze. A strong nose and wide lips complete her features. She has warm-toned skin with an olive-toned complexion. Her dark brown hair is braided and coiled at the nape.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Métrantha Thamidon came into the world of the miner through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Métrantha Thamidon grew up on her family's stories of the mines and followed them into the work.
 
-Métrantha has always been passionate about mining, inspired by the stories of her family who worked in the industry. She is known for her agility and precision in extracting valuable stones from the rock. Métrantha has proven herself in a male-dominated field, often leading teams of miners and advocating for better working conditions. Her determination and skills have earned her respect among her colleagues.
+She is known for her agility and precision in taking valuable stones from the rock. Métrantha leads teams of miners in a trade where the foremen are nearly all men, and she argues for better working conditions on their behalf. Her miners follow her for her skill at the face.
 
 ## Psyche
 
@@ -415,7 +415,7 @@ Can be underestimated due to her gender, sometimes takes on too much responsibil
 
 ### Motivation
 
-Métrantha is driven by the desire to master her craft and secure a stable future. The uncertainties of life in miner work keep her vigilant and adaptable.
+Métrantha argues her miners' pay and conditions with every company that hires the team, and she keeps the lead at the face against the men who say a woman cannot hold it. She takes the hardest cuts and the hardest arguments on herself, more than one foreman can carry.
 
 ### Strengths
 
@@ -425,13 +425,11 @@ Skilled at extraction techniques, agile, strong leadership qualities.
 
 Métrantha is affiliated with the local miners' guild.
 
-As a Helionite miner, Métrantha occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Métrantha's primary patrons are local mining companies and jewelers seeking quality stones. This relationship provides both opportunity and obligation.
+Métrantha's primary patrons are local mining companies and jewelers seeking quality stones. The companies decide who leads her team, and the jewelers' orders set how hard it has to work.
 
 ### Enemies
 

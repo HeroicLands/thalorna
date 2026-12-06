@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, warrior]
+  archetypes: [warrior]
   occupation: Delegate of Avoluthei
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: heavy
     mouth: wide
-    extra_features: [a pass-keeper's whistle on a cord at his neck]
   packFolder: kalihara
 ---
 

@@ -62,7 +62,7 @@ sohl: {system: {commonSkills: []}}
 
 _[[skill-dunharlng|Dunhari]]: "The Sworn Blades of the Koserur"_
 
-Across the central steppe of the [[place-khzryndsrtrgn|Khazrin Desert]], where grass grows sparse and water is sacred, the [[affiliation-ksrrtrb|Koserur]] tribe fights to hold what little it has. The Tigh'Savaran—the tribe's elite warband—are the instrument of that fight: a dozen mounted warriors who patrol territory, defend wells, raid rivals, and conduct the endless low-intensity warfare that defines steppe life. They are superb horse archers and lancers, and they regard sedentary peoples as soft and contemptible. But beneath the bravado, the Tigh'Savaran are stretched thin. The Koserur are not a powerful tribe. They are a middling tribe of perhaps three hundred families clinging to three wells and two hundred square miles of mixed steppe—enough to survive, never enough to feel safe.
+Across the central steppe of the [[place-khzryndsrtrgn|Khazrin Desert]], where grass grows sparse and water is sacred, the [[affiliation-ksrrtrb|Koserur]] tribe fights to hold what little it has. The Tigh'Savaran—the tribe's elite warband—are the instrument of that fight: a dozen mounted warriors who patrol territory, defend wells, raid rivals, and fight the endless small war of raid and counter-raid that is steppe life. They are superb horse archers and lancers, and they regard sedentary peoples as soft and contemptible. But beneath the bravado, the Tigh'Savaran are stretched thin. The Koserur are not a powerful tribe. They are a middling tribe of perhaps three hundred families clinging to three wells and two hundred square miles of mixed steppe—enough to survive, never enough to feel safe.
 
 The Tigh'Savaran exists because without it, the Koserur would not exist at all.
 
@@ -74,7 +74,7 @@ But the balance that sustained them is collapsing.
 
 Two years ago, a severe drought dried up the Koserur's seasonal water sources, leaving only their three permanent wells. The Qibudur, whose own wells held, took advantage: they raided the Koserur's eastern herds while the tribe was concentrated around its remaining water, driving off nearly a third of their horses and killing two warriors. The Koserur could not retaliate—they lacked the numbers and the mounts—and the humiliation sent tremors through the tribe. Three families defected to the Jobizur, taking their herds and their fighting men with them.
 
-Then, six months ago, the Kenodur made the crisis existential. A Kenodur raiding party struck the Koserur's southern grazing grounds and kidnapped eight people—four women and four children, including the daughter of [[being-orqazkenodksrr|Orqazkenod Koserur]]'s blood-brother [[being-shirvandkhrznd|Koyozdovaq Koserur]]. The Kenodur demanded a ruinous ransom: fifty horses, access to the Koserur's central well at [Juchonkelod]{.name data-type="place/site"}, and permanent grazing rights on the southern steppe. The Koserur dovaq—an aging man named [[being-ghotazkharu|Ghotazkharu Koserur]]—refused the terms but could not muster the strength for a rescue. The captives remain with the Kenodur.
+Then, six months ago, the Kenodur put the tribe's survival at stake. A Kenodur raiding party struck the Koserur's southern grazing grounds and kidnapped eight people—four women and four children, including the daughter of [[being-orqazkenodksrr|Orqazkenod Koserur]]'s blood-brother [[being-shirvandkhrznd|Koyozdovaq Koserur]]. The Kenodur demanded a ruinous ransom: fifty horses, access to the Koserur's central well at [Juchonkelod]{.name data-type="place/site"}, and permanent grazing rights on the southern steppe. The Koserur dovaq—an aging man named [[being-ghotazkharu|Ghotazkharu Koserur]]—refused the terms but could not muster the strength for a rescue. The captives remain with the Kenodur.
 
 Orqazkenod has been given one season to solve the problem. If he cannot recover the captives and punish the Kenodur, the remaining families will lose confidence in the Koserur dovaq, and the tribe will fragment—absorbed piecemeal by its stronger neighbors. Everything the Koserur have built over generations will be gone in a year.
 
@@ -82,12 +82,12 @@ The Tigh'Savaran is the tribe's last weapon, and Orqazkenod knows it.
 
 ## Organization
 
-[[being-orqazkenodksrr|Orqazkenod Koserur]] is the war captain, a man of thirty-six with a scar through one eyebrow and twenty years of steppe combat behind him. He commands through a combination of personal charisma, demonstrated skill in combat, and an almost supernatural ability to predict rival tribal movements. He answers to the dovaq through tribal hierarchy, but the dovaq has given him effectively unlimited authority for this season's campaign. The dovaq's mandate is simple: bring back the captives, punish the Kenodur, and hold the tribe together. How Orqazkenod accomplishes this is his problem.
+[[being-orqazkenodksrr|Orqazkenod Koserur]] is the war captain, a man of thirty-six with a scar through one eyebrow and twenty years of steppe combat behind him. He commands through a combination of personal charisma, demonstrated skill in combat, and an uncanny gift for predicting where rival tribes will move. He answers to the dovaq through tribal hierarchy, but the dovaq has given him effectively unlimited authority for this season's campaign. The dovaq's mandate is simple: bring back the captives, punish the Kenodur, and hold the tribe together. How Orqazkenod accomplishes this is his problem.
 
 The band currently musters twelve warriors—every fighting man the Koserur can spare without leaving the wells undefended. Its offices are held by Orqazkenod (War Captain), [[being-shirvandkhrznd|Koyozdovaq Koserur]] (Second), Vuraqtoliz Koserur (Master Archer), Jiboqyemok Koserur, Iqodbiiloq Koserur and Soqritjibun Koserur (Scouts), Koduyaqnar Koserur (Horse-Master) and Numaqyitboq Koserur (Keeper of the Songs); the other four ride as Sworn Blades and Riders:
 
 [[being-orqazkenodksrr|Orqazkenod Koserur]]
-: War Captain. Hard-eyed and economical with words, he radiates competence and danger in equal measure. The weight of the tribe's survival sits visibly on his shoulders.
+: War Captain. Hard-eyed, economical with words and plainly dangerous. The weight of the tribe's survival sits visibly on his shoulders.
 
 [[being-shirvandkhrznd|Koyozdovaq Koserur]]
 : Second-in-command. Orqazkenod's closest confidant and blood-brother. Equally skilled with bow and lance, but the kidnapping of his daughter [Jilaqlun]{.name data-type="being/npc"} has made him reckless and volatile. He wants blood, not strategy.
@@ -117,14 +117,14 @@ The band currently musters twelve warriors—every fighting man the Koserur can 
 : Veteran scout and ranger. Scarred from a bad arrow wound, walks with a limp but still rides better than most. The band's best tracker after Jiboqyemok—and more cautious.
 
 [[being-nersadbrkrn|Numaqyitboq Koserur]]
-: Cultural keeper and musician. Maintains the songs and traditions of the Koserur; holds the war-band's history in memory. His role is not merely ceremonial—when morale falters, Numaqyitboq reminds them who they are and what they are fighting for.
+: Cultural keeper and musician. Maintains the songs and traditions of the Koserur; holds the war-band's history in memory. When morale falters, Numaqyitboq sings the band its history, to remind them who they are and what they are fighting for.
 
 [Tijodbeyuk Koserur]{.name data-type="being/npc"}
 : Newest member, barely initiated. Fierce and driven, determined to prove his worth. His mother was among the women taken by the Kenodur. He volunteered for the Tigh'Savaran the day after the raid.
 
 ## Territory
 
-The Koserur territory encompasses roughly two hundred square miles of mixed steppe—grassland, scattered salt marshes, and three strategic wells that are the true source of the tribe's survival. Four semi-permanent camps are positioned around the wells: [Dolqonkelod]{.name data-type="place/site"} (the northern well), Juchonkelod (the central gathering point and the tribe's heart), [Idvaqkelod]{.name data-type="place/site"} (the eastern well, closest to Qibudur territory), and [Gorenevod]{.name data-type="place/site"} (a seasonal camp moved by water availability—currently abandoned since the drought).
+The Koserur territory encompasses roughly two hundred square miles of mixed steppe—grassland, scattered salt marshes, and three wells that are the true source of the tribe's survival. Four semi-permanent camps are positioned around the wells: [Dolqonkelod]{.name data-type="place/site"} (the northern well), Juchonkelod (the central gathering point and the tribe's heart), [Idvaqkelod]{.name data-type="place/site"} (the eastern well, closest to Qibudur territory), and [Gorenevod]{.name data-type="place/site"} (a seasonal camp moved by water availability—currently abandoned since the drought).
 
 The territory borders the lands of three rival tribes, making constant vigilance necessary. The Jobizur probe from the north—not aggressively, but their scouts test the borders regularly. The Qibudur hold the east, emboldened by their successful raid. The Kenodur control the south, and it is in the Kenodur camps—perhaps thirty miles beyond the Koserur border—that the captives are held.
 
@@ -132,13 +132,13 @@ The band maintains a network of hidden water sources and escape routes—the ste
 
 ## Methods
 
-The [[lore-sowidesclt|Sovidur]] are pure cavalry warriors, operating at speeds and with mobility that sedentary armies cannot match. Standard tactics involve rapid mounted reconnaissance, coordinated archer barrages while riding, lance charges against enemies caught flat-footed, and feigned retreats to draw enemies into prepared ambushes. Orqazkenod's particular genius is in predicting enemy movements—he has turned the landscape itself into a weapon, positioning his warriors to use natural features and water sources as tactical advantages.
+The [[lore-sowidesclt|Sovidur]] are pure cavalry warriors, operating at speeds and with mobility that sedentary armies cannot match. Standard tactics involve rapid mounted reconnaissance, coordinated archer barrages while riding, lance charges against enemies caught flat-footed, and feigned retreats to draw enemies into prepared ambushes. Orqazkenod's particular gift is predicting where an enemy will ride, and he places his warriors where the ground and the water favor them.
 
-For the current crisis, Orqazkenod is planning something the Tigh'Savaran has never attempted: a coordinated strike deep into Kenodur territory to recover the captives. This is not a raid—it is a rescue operation, which means the warband cannot simply hit and run. They must find the captives, extract them, and retreat across thirty miles of hostile steppe before the Kenodur can muster a response force that outnumbers them three to one.
+For the current crisis, Orqazkenod is planning something the Tigh'Savaran has never attempted: a coordinated strike deep into Kenodur territory to recover the captives. A rescue is not a raid: the warband cannot simply hit and run. They must find the captives, extract them, and retreat across thirty miles of hostile steppe before the Kenodur can muster a response force that outnumbers them three to one.
 
 Jiboqyemok's reconnaissance has identified two possible locations where the captives are being held. Orqazkenod is weighing his options: a single decisive strike with the full warband, or a diversionary attack on one location while a smaller team infiltrates the other. Either plan requires precise timing, and neither plan accounts for what happens if the captives have been moved.
 
-Combat training is continuous and brutal. Wrestling, archery while riding, spear techniques, and the complex maneuvers required for coordinated cavalry are drilled obsessively. The stakes are too high for anything less than perfection.
+Combat training is continuous and brutal. Wrestling, archery while riding, spear techniques, and the complex maneuvers required for coordinated cavalry are drilled obsessively.
 
 ## Internal Dynamics
 
@@ -154,12 +154,12 @@ The band functions well as a unit, but Orqazkenod's grip on authority depends on
 
 ## The Present {#present}
 
-The Tigh'Savaran has one season, by the dovaq's leave, to bring home the eight Koserur held by the [[affiliation-kndrtrb|Kenodur]]. Its twelve riders are drilling for a strike thirty miles into Kenodur country, its scout has found two camps where the captives may be held, and its captain has not yet chosen between them. The band's quarrels sharpen with every week the captives stay away.
+The Tigh'Savaran has one season, by the dovaq's leave, to bring home the eight Koserur held by the [[affiliation-kndrtrb|Kenodur]]. Its twelve riders are drilling for a strike thirty miles into Kenodur country, its scout has found two camps where the captives may be held, and its captain has still to choose between them. The band's quarrels sharpen with every week the captives stay away.
 
 ## Plot Hooks
 
 - **The Rescue.** Orqazkenod is preparing the most dangerous operation in Koserur history: a strike deep into Kenodur territory to recover kidnapped women and children. He needs additional fighters—ideally, outsiders whose faces the Kenodur will not recognize. Payment is in horses, water rights, and the gratitude of a tribe that never forgets a debt.
-- **The Qibudur Betrayal.** Vuraqtoliz's gambling debts have come due. His Qibudur creditor—a horse-trader named [[being-kodujibunqbdr|Kodujibun Qibudur]]—is demanding payment in information: the Koserur's well locations, patrol routes, and the timing of Orqazkenod's planned strike. Vuraqtoliz has not yet agreed, but he has not refused either. If the party learns of this before Orqazkenod does, they face a choice: expose the betrayal and destroy the warband's cohesion before the rescue, or handle it quietly and risk the information leaking anyway.
+- **The Qibudur Betrayal.** Vuraqtoliz's gambling debts have come due. His Qibudur creditor—a horse-trader named [[being-kodujibunqbdr|Kodujibun Qibudur]]—is demanding payment in information: the Koserur's well locations, patrol routes, and the timing of Orqazkenod's planned strike. Vuraqtoliz has neither agreed nor refused. If the party learns of this before Orqazkenod does, they face a choice: expose the betrayal and destroy the warband's cohesion before the rescue, or handle it quietly and risk the information leaking anyway.
 - **The Dovaq's Doubt.** The aging dovaq Ghotazkharu is losing faith in Orqazkenod's plan. He has been in quiet communication with the Jobizur, exploring the possibility of vassalage—surrendering the Koserur's independence in exchange for Jobizur military protection. If the Tigh'Savaran learns that their dovaq is negotiating the tribe's extinction while they prepare to die for it, the result could be mutiny, desertion, or a challenge to the dovaq's authority that tears the tribe apart.
 - **The Blood Price.** Koyozdovaq's daughter Jilaqlun has been offered in marriage to a Kenodur chieftain's son—a political alliance that would end the hostility but permanently absorb the captives into the Kenodur. The Kenodur have sent a messenger to the Koserur with this "generous offer." Koyozdovaq considers it an act of war. Atazghakhiq considers it the best deal they are likely to get. The warband is divided, and Orqazkenod must decide before the offer expires.
 
@@ -167,7 +167,7 @@ The Tigh'Savaran has one season, by the dovaq's leave, to bring home the eight K
 Jilaqlun has her own position, and nobody in the warband has asked her for it. She refuses to be the first captive to leave, by ransom, rescue or marriage, because once the war captain's blood-brother has his daughter back the Kenodur can keep the other seven and the Koserur will stop paying for them. She knows that the captives are split between two camps and has the names of those held in the second, which Jiboqyemok's scouting cannot give. She gives those names only to a visitor she trusts to carry them to the warband and not to her father alone. The Kenodur dovaq's son has not asked for the marriage, and he says privately that a bride taken as a price is a feud kept in his own tent. A rescue that takes Jilaqlun first, an exchange that leaves the other seven, and a marriage forced on either of them each play differently.
 :::
 
-- **The Oasis Road.** A merchant caravan from [[place-taruzelrgn|Taruzel]] is crossing Koserur territory, heading east. The caravan master carries goods worth a fortune by steppe standards—weapons, textiles, spices—and the caravan guard is light. Orqazkenod has always maintained the Koserur's reputation as reliable protectors of trade (the caravan tolls are a vital income source), but the warband needs weapons and supplies desperately. Some warriors are arguing that one robbery would fund the entire rescue operation. The question is whether the short-term gain is worth the permanent loss of caravan revenue—and the Koserur's honor.
+- **The Oasis Road.** A merchant caravan from [[place-taruzelrgn|Taruzel]] is crossing Koserur territory, heading east. The caravan master carries goods worth a fortune by steppe standards—weapons, textiles, spices—and the caravan guard is light. Orqazkenod has always maintained the Koserur's reputation as reliable protectors of trade (the caravan tolls are a large part of what the tribe lives on), but the warband needs weapons and supplies desperately. Some warriors are arguing that one robbery would fund the entire rescue operation. The question is whether one rich caravan is worth the tolls of every caravan after it—and the Koserur's honor.
 
 ## Using the Tigh'Savaran
 
@@ -177,7 +177,7 @@ The warband works well as:
 - A potential alliance against a common enemy, particularly the Kenodur or an external threat to steppe independence
 - A source of detailed information about steppe politics, tribal rivalries, and the hidden geography of the Khazrin
 - A combat encounter that demonstrates the lethality of organized mounted warriors
-- A moral complexity: they are not bandits—they are warriors fighting for their tribe's survival using culturally legitimate methods
+- A moral complexity: they are not bandits—they are warriors fighting for their tribe's survival by methods their people count honorable
 - A window into nomadic steppe society, honor codes, and the desperate mathematics of a small tribe surrounded by larger ones
 - A rescue mission hook—the captive recovery operation is a ready-made adventure
 - A gateway to the broader politics of the Khazrin steppe, where every tribe bargains for itself

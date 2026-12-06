@@ -28,7 +28,7 @@ data:
     skin_color: pale
     complexion: [clear]
     hair_style: braided
-    extra_features: [skin with the gloss of a held breath, a key of green glass on a cord]
+    extra_features: [skin with the gloss of a held breath]
   packFolder: ankariskhazryndesert
 ---
 

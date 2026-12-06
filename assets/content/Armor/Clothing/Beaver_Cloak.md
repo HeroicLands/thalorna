@@ -44,4 +44,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-An excellent choice for cold weather, the Beaver Cloak is made from dense, luxurious beaver fur. It provides exceptional warmth and a touch of opulence, ideal for those in need of both function and high status.
+The Beaver Cloak is a long cloak of dense beaver fur. It wraps the shoulders and hangs down the back to the calves, keeping the wind off the whole back of the body in cold weather while the front stays open. Beaver fur is costly, and a full cloak of it is worn as a mark of high standing.

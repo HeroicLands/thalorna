@@ -10,7 +10,7 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-sharktotem|Shark]]{float=top-left size=medium}
 
-Relentless and instinctive, sharks are apex predators that patrol the oceans with unyielding focus, driven by their powerful senses to hunt and survive.
+Relentless and instinctive, sharks are apex predators that range the open sea and hunt by their keen senses.
 
 ## Human Personality
 

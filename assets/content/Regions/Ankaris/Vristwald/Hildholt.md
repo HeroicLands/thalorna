@@ -25,7 +25,7 @@ data:
 
 **Hildholt** (250 people) occupies the battle copse in [[place-skathwald|Skathwald]]. A ring of short trees hides a refuge beside a narrow stream, and one horn from its palisade brings the neighboring villages to its gate. Whether the refuge holds them is a test of whose word binds the village.
 
-The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-crowttm|crow]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path. Past the copse the forest runs out into alder and reed at the marsh edge, where the paths toward the cause-walk at [[place-grimhreth|Grimhreth]] begin, and the palisade's night watch listens toward them.
+The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-crowttm|crow]] as the village’s single totem. The neighboring villages that answer the horn come along narrow forest tracks used by messengers and small parties; no village commands the next one along the path. Past the copse the forest runs out into alder and reed at the marsh edge, where the paths toward the cause-walk at [[place-grimhreth|Grimhreth]] begin, and the palisade's night watch listens toward them.
 
 ## The Present {#present}
 

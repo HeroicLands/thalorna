@@ -13,7 +13,7 @@ data: {culture: aureldianclt, packFolder: deitiesaureldian}
 
 ## The Two Faces
 
-In the faith's teaching every threshold has two faces: the passage that opens and the passage that closes, the mercy a law allows and the penalty it exacts. The serene side of the mask is held to belong to compassion and the stern side to judgment, and the god is depicted wearing both at once. He is taught as a god of principle, not of kindness or of terror, and the faith asks the same of its members: duty before desire, and the strong defending the weak because it is right, not because it is easy.
+In the faith's teaching every threshold has two faces: the passage that opens and the passage that closes, the mercy a law allows and the penalty it exacts. The serene side of the mask is held to belong to compassion and the stern side to judgment, and the god is depicted wearing both at once. He is taught as a god of principle, not of kindness or of terror, and the faith asks the same of its members: duty before desire, and the strong defending the weak because it is right.
 
 The faith teaches that cosmic law is his keeping, and that the mortal order mirrors it. Fealty, the codes of knightly conduct, the laws of war and every contract witnessed in a temple fall under him in its doctrine, and to break a sworn oath is held to offend him directly and to bring divine punishment on the oath-breaker and their bloodline. In the teaching of the faith, [[lore-selmorosdty|Sélmoros]] judges the soul after death where Árdavon judges conduct among the living and assigns its consequences in the mortal realm.
 
@@ -29,4 +29,4 @@ The [[affiliation-ardavon|priesthood]] is a hierarchy of acolytes of the Thresho
 
 ## Present
 
-The nobility of much of the west follows the faith, because its doctrine underpins the feudal order itself. The Faith of Árdavon is at war with [[affiliation-blackflame|the Black Flame]], whose creed of domination is the opposite of its own, and is allied with the Sacred Forge, the [[affiliation-marendas|Faith of Marendas]] and the [[affiliation-olvenia|Faith of Ólvenia]] in keeping law, learning and trade in order.
+The nobility of much of the west follows the faith, because its doctrine governs the feudal order itself. The Faith of Árdavon is at war with [[affiliation-blackflame|the Black Flame]], whose creed of domination is the opposite of its own, and is allied with the Sacred Forge, the [[affiliation-marendas|Faith of Marendas]] and the [[affiliation-olvenia|Faith of Ólvenia]] in keeping law, learning and trade in order.

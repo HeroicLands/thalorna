@@ -14,7 +14,7 @@ Curious and determined, goats are naturally inquisitive animals that will climb,
 
 ## Human Personality
 
-Goat people explore and test whatever is around them. Determination carries them over barriers and satisfies their curiosity.
+Goat people explore and test whatever is around them, and determination carries them over the barriers their curiosity runs into.
 
 Physical
 : Lean, muscular legs; agile and sure-footed.

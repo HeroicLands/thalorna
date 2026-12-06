@@ -33,13 +33,12 @@ data:
     nose: aquiline
     brow: heavy
     mouth: full
-    extra_features: ["a sharp, amused gaze"]
   packFolder: kiichchikneokbaate
 ---
 
 # Appearance {#appearance}
 
-Ne'ok Q'aptel Ish'bal is a 41-year-old man who stands 5'3" tall with a heavy build. He has brown, smooth skin, braided black hair, and dark brown eyes under heavy brows in a broad face. He is tall, quick and dressed in the realm's orange cloak.
+Ne'ok Q'aptel Ish'bal is a 41-year-old man who stands 5'3" tall with a heavy build. He has brown, smooth skin, braided black hair, and dark brown eyes under heavy brows in a broad face. He is tall, quick and dressed in the realm's orange cloak. His gaze is sharp and amused.
 
 # Dossier {#dossier}
 

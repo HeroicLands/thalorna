@@ -415,7 +415,7 @@ Taven wants the boat run right, which to him means every man doing his work the 
 
 ### Strengths
 
-He is a strong leader of a crew, highly experienced and excellent at handling men in bad weather.
+A crew of his does what it is told at once, he has never lost a man to a rotten line, and he keeps men steady in foul weather.
 
 ### Weaknesses
 

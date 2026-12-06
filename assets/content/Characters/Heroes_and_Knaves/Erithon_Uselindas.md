@@ -454,7 +454,7 @@ Erithon stands 6'1" tall with a medium build. He has light fair skin, brown hair
 
 # Dossier {#dossier}
 
-Erithon was born in the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]], in the transitional lands where forest gives way to settled agriculture and the devotion to [[affiliation-lizelas|Lizelas]] runs deep in the soil itself. His childhood was spent in a small yeoman's holding, where his father taught him to hunt to put food on the table and his mother instilled in him the spiritual disciplines of the Faith of Lizelas. At fifteen, he underwent the trials of the local militia, and his extraordinary natural gift for archery was immediately apparent. By his twenty-second year, he had risen to become the militia's foremost marksman and the personal archer-guard to **Lord [[being-dorandosmelv|Doros]]**, the aging noble who oversaw these lands.
+Erithon was born in the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]], in the transitional lands where forest gives way to settled agriculture and the devotion to [[affiliation-lizelas|Lizelas]] runs deep in the soil itself. His childhood was spent in a small yeoman's holding, where his father taught him to hunt to put food on the table and his mother instilled in him the spiritual disciplines of the Faith of Lizelas. At fifteen, he underwent the trials of the local militia, and his gift for archery showed at once. By his twenty-second year, he had risen to become the militia's foremost marksman and the personal archer-guard to **Lord [[being-dorandosmelv|Doros]]**, the aging noble who oversaw these lands.
 
 For a decade, Erithon has served in this capacity—maintaining peace, hunting threats, and honing his craft to near-perfection. The serpent tattoo on his back was earned five years ago when he undertook a sacred pilgrimage to the heart of the [Verdant Sanctum]{.name data-type="place/site"}, seeking wisdom and blessing from Lizelas for a failed hunt that cost a family their livelihood. The serpent, he was taught, represents regeneration and the cyclical nature of life—a reminder that even failure contains the seeds of renewal.
 
@@ -462,11 +462,11 @@ For a decade, Erithon has served in this capacity—maintaining peace, hunting t
 
 ### Personality
 
-Erithon is a man of discipline and quiet intensity. He speaks little, preferring action to words, and when he does speak, his observations tend to be direct and unadorned. He possesses a meditative quality, the result of hours spent in focus and waiting—crucial skills for an archer. Yet beneath his calm exterior lies a passionate nature; he cares deeply about justice and the protection of the innocent, and he experiences anguish when his skills fail to prevent tragedy. He struggles with perfectionism and harbors a subtle arrogance regarding his abilities, though this ego is tempered by his spiritual faith and humility about the role luck plays in any successful shot.
+Erithon is a man of discipline and quiet intensity. He speaks little, preferring action to words, and when he does speak, his observations tend to be direct and unadorned. He possesses a meditative quality, the result of hours spent in focus and waiting—crucial skills for an archer. His calm covers strong feeling: he cares deeply about justice and the protection of the innocent, and he experiences anguish when his skills fail to prevent tragedy. He is a perfectionist and a little arrogant about his skill, though his faith, and his knowledge of how much any shot owes to luck, keep him humble.
 
 ### Motivation
 
-Erithon's primary motivation is to perfect his craft and to use that mastery in service to his community and faith. He believes that his extraordinary skill is a gift from [[lore-lizelasdty|Lizelas]] and carries with it a responsibility to protect those who cannot protect themselves. He seeks to prove himself worthy of the gift through constant improvement and through the ethical application of his abilities. Beyond this, he harbors a quiet ambition to go beyond the limits of his current position—to perhaps establish a school for archers, or to undertake a greater pilgrimage that would deepen his spiritual understanding.
+Erithon's primary motivation is to perfect his craft and to use that mastery in service to his community and faith. He believes that his extraordinary skill is a gift from [[lore-lizelasdty|Lizelas]] and carries with it a responsibility to protect those who cannot protect themselves. He seeks to prove himself worthy of the gift through constant improvement and through the ethical application of his abilities. Beyond this, he hopes to go beyond the limits of his current position—to perhaps establish a school for archers, or to undertake a greater pilgrimage that would deepen his spiritual understanding.
 
 ### Strengths
 
@@ -474,7 +474,7 @@ Master Archer
 : Erithon's skill with the bow is outstanding; his accuracy, distance, and rate of fire exceed those of nearly any bowman in the kingdom, and his understanding of wind, distance, and trajectory is intuitive.
 
 Perception
-: His vision extends far beyond normal human capability, allowing him to perceive details at great distances and to notice subtle signs others would miss.
+: His eyesight is exceptional: he sees detail at great distances and notices subtle signs that others miss.
 
 Emotional Calm Under Pressure
 : Years of high-stakes hunting and militia duty have honed his ability to remain focused and controlled even in dangerous circumstances.
@@ -483,7 +483,7 @@ Survival Skills
 : His knowledge of woodcraft, hunting, tracking, and wilderness navigation is comprehensive and practical.
 
 Spiritual Discipline
-: His training in the Faith of Lizelas provides him with both mental fortitude and a philosophical framework for understanding his purpose.
+: His training in the Faith of Lizelas gives him both mental fortitude and a way of understanding his purpose.
 
 ### Weaknesses
 
@@ -491,7 +491,7 @@ Limited Close-Combat Ability
 : Without his bow, Erithon's martial prowess drops dramatically; he lacks the training and instinctive familiarity with melee weapons that would make him strong in close quarters.
 
 Over-Reliance on Equipment
-: He is psychologically dependent on his bow; separated from it or forced to improvise, he experiences distress.
+: He relies on his bow too much; parted from it, or forced to make do with another weapon, he grows anxious and unsure.
 
 Emotional Distance
 : While his calm is an asset, it can manifest as emotional coldness; he struggles to form deep personal connections.
@@ -507,7 +507,7 @@ Limited Social Grace
 ### Patrons
 
 Lord Doros
-: The aging nobleman who employs Erithon values him not merely as a skilled guard but as a trusted counselor; their relationship has deepened over the decade of service into something approaching friendship.
+: The aging nobleman who employs Erithon values him as a trusted counselor as well as a skilled guard; their relationship has deepened over the decade of service into something approaching friendship.
 
 High Priestess [[being-kaldremavent|Kaldrema]] of the Verdant Sanctum
 : The spiritual leader who marked Erithon with the serpent tattoo maintains contact with him, offering guidance and occasionally requesting that he undertake special missions.

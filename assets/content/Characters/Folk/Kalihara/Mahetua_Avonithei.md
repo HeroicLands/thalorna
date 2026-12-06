@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [trader, commoner]
+  archetypes: [trader]
   occupation: Market-Warden
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: thin
-    extra_features: [a belt hung with brass measures that clink as he walks]
   packFolder: kalihara
 ---
 

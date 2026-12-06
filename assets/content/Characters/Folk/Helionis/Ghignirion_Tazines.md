@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [kostaros2]
-  affiliations: {kostaros2: {rank: 8, office: Arsir}}
+  affiliations: {kostaros2: {rank: 4, office: Arsir}}
   socialTies: {being-grnptrnkstrs: acquaintance, affiliation-ctysttshlns: rival}
   gender: male
   species: humanflk

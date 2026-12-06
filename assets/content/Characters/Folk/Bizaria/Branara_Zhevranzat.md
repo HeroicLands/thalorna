@@ -13,7 +13,9 @@ data:
   lore: []
   culture: byzarianclt
   homes: [orashion2]
-  affiliations: {orashion: {rank: 8, office: First of the Council}, byzarianlg: {rank: 3}}
+  affiliations:
+    orashion: {rank: 4, office: [Guild Master, Councilor, First of the Council]}
+    byzarianlg: {rank: 3}
   gender: female
   species: humanflk
   born: "670.150"
@@ -78,7 +80,7 @@ Buyers in the other city-states who want arms faster than the guilds allow, and 
 
 ### Affiliations
 
-- **[[affiliation-orashion|Órashion]]**: Branara is a Councilor and holds the office of First of the Council.
+- **[[affiliation-orashion|Órashion]]**: Branara is a guildsman and a guild master of the forges who sits as a Councilor and holds the office of First of the Council.
 - **[[affiliation-byzarianlg|Bizarian League]]**: She is enrolled as a freeman of the League through Órashion's register.
 
 ## Plot Hooks

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [stormveil]
-  affiliations: {jrldmstrmvld: {rank: 7, office: [High Jarl, Jarl]}}
+  affiliations: {jrldmstrmvld: {rank: 5, office: High Jarl}}
   socialTies:
     being-draskmilglrv: rival
     being-vrithorvmrvd: acquaintance

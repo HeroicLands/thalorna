@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [clear]
     hair_style: cropped
-    extra_features: ["A purse of anchorage tokens on a chain"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

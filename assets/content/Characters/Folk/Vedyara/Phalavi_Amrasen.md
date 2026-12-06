@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, healer]
+  archetypes: [healer]
   occupation: Orchard-keeper and headwoman
   lore: []
   culture: vedyariclt
@@ -53,7 +53,7 @@ The Tree-Roll
 : She knows each tree by its keeper and its crop, so a complaint about a row is answered with a fact.
 
 The Gentle Hand
-: The trees fruit better under her care, and the village will say so before they say anything else about her.
+: The trees fruit better under her care, and it is the first thing the village says of her.
 
 ### Weaknesses
 

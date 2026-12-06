@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: ["a ring of green stone on each hand"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Puq'em K'ushi Shelem is a 51-year-old woman who stands 5'5" tall with a light build. She has dark brown, clear skin, long greying black hair, and dark brown eyes under thin brows in an angular face. She is composed, richly dressed and watchful.
+Puq'em K'ushi Shelem is a 51-year-old woman who stands 5'5" tall with a light build. She has dark brown, clear skin, long greying black hair, and dark brown eyes under thin brows in an angular face. She is composed, richly dressed and watchful. She wears a ring of green stone on each hand.
 
 # Dossier {#dossier}
 

@@ -33,7 +33,7 @@ data:
     nose: narrow
     brow: thin
     mouth: thin
-    extra_features: [fine pale scars across the backs of both hands from the cutters' grit]
+    extra_features: [fine scars across the backs of both hands]
   packFolder: kalihara
 ---
 

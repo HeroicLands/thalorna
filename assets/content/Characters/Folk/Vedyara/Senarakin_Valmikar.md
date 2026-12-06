@@ -8,7 +8,7 @@ tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [warrior, commoner]
+  archetypes: [warrior]
   occupation: Senoni
   lore: []
   culture: vedyariclt
@@ -26,7 +26,7 @@ data:
     skin_color: tawny
     complexion: [sun_kissed]
     hair_style: cropped
-    extra_features: ["A copyists' guard's broad shoulders"]
+    extra_features: [broad shoulders]
   packFolder: ankarisvedyara
   items:
     - {key: swfthndbw, model: weapongear-swfthndbw, kind: weapon}

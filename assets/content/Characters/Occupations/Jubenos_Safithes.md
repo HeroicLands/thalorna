@@ -395,13 +395,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Júbenos Safithes is a 32-year-old man who stands 5'7" tall and is of moderate build. He has a diamond face with wide-set cheekbones, a wide forehead, and an angular jaw that leads to a square chin. His hooded hazel eyes sit beneath straight brows, lending him a guarded gaze. A strong nose and curved lips complete his features. He has medium-toned skin with a bronzed complexion. His dark brown hair is cropped short.
+Júbenos Safithes is a 31-year-old man who stands 5'7" tall and is of moderate build. He has a diamond face with wide-set cheekbones, a wide forehead, and an angular jaw that leads to a square chin. His hooded hazel eyes sit beneath straight brows, lending him a guarded gaze. A strong nose and curved lips complete his features. He has medium-toned skin with a bronzed complexion. His dark brown hair is cropped short.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a guilded family of [[lore-helioniteclt|Helionite]] heritage, Júbenos Safithes came into the world of the courtesan through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a guilded family of [[lore-helioniteclt|Helionite]] heritage, Júbenos Safithes went on the stage first and found that his looks and his tongue paid better at a patron's side.
 
-Júbenos began his career as an actor, but his good looks and silver tongue eventually led him to a more lucrative path as a courtesan. He is known for his charm and wit, often accompanying wealthy clients to social events where his conversation skills shine. Júbenos enjoys the finer things in life but keeps his true feelings guarded, never allowing himself to become too attached.
+He is known for his charm and wit, and wealthy clients take him to social events for his conversation. Júbenos enjoys the finer things in life but keeps his true feelings guarded, never allowing himself to become too attached.
 
 ## Psyche
 
@@ -411,7 +411,7 @@ Keeps emotional distance, can be overly self-indulgent.
 
 ### Motivation
 
-Júbenos is driven by the desire to master his craft and secure a stable future. The uncertainties of life in courtesan work keep him vigilant and adaptable.
+Júbenos takes the comforts his patrons pay for and gives none of them his heart. He keeps every attachment light, and a patron who wants more than his company, or a rumor that he has given it, threatens the freedom the work buys him.
 
 ### Strengths
 
@@ -419,15 +419,13 @@ Charismatic, skilled in conversation, understands high society etiquette.
 
 ## Social
 
-Júbenos was formerly associated with a theater troupe.
-
-As a Helionite courtesan, Júbenos occupies a recognized social niche within Helionis society.
+Júbenos acted with a theater troupe before he became a courtesan, and the troupe still turns to him.
 
 ## Companions
 
 ### Patrons
 
-Júbenos's primary patrons are nobles and wealthy socialites who seek his company. This relationship provides both opportunity and obligation.
+Júbenos's primary patrons are nobles and wealthy socialites who seek his company. They bring him into rooms, the colleges' tables among them, where taking a side in an argument could cost him the patron.
 
 ### Enemies
 

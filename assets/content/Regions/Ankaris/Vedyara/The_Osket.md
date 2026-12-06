@@ -36,26 +36,23 @@ data:
           Walking the roads under another's word, carrying loads and learning the ground a season at a time.
       - level: 5
         title: Road-holder
-        description: Holding a crossing in his own right and entitled to take a caravan over it.
+        description: >-
+          Holding a crossing by descent in his own right, entitled to take a caravan over it, and answerable for every party that goes over it.
       - level: 6
         title: Guide-mother
         description: >-
-          Senior woman of a lineage, holding its knowledge of the road and saying whether the road is open.
-      - level: 7
-        title: Speaker of the Cols
-        description: Speaking for the lineages when they meet, binding none of them and heard by all.
+          Senior woman of a lineage, in whom its knowledge of the road is held and by whom a crossing is permitted or refused.
     offices:
       Speaker of the Cols: >-
-        Convener of the meeting at the cols, holder of its peace, and empowered to settle nothing.
-      Guide-mother: >-
-        Senior woman of a lineage, in whom its knowledge of a road is held and by whom a crossing is permitted or refused.
-      Road-holder: Holder of a crossing by descent, answerable for every party that goes over it.
+        Convener of the meeting at the cols, holder of its peace, and empowered to settle nothing. Held by a Road-holder or a Guide-mother.
       Cord-keeper: >-
-        Keeper of the lineage's knotted route-record, which is read by nobody outside the blood.
-      Snow-watcher: Reader of the summit at first light, whose word moves a caravan or halts it.
-      Hearth-warden: Holder of the winter stores and of the obligation to shelter whoever reaches the door.
+        Keeper of the lineage's knotted route-record, which is read by nobody outside the blood. Held by a Road-holder or a Guide-mother.
+      Snow-watcher: >-
+        Reader of the summit at first light, whose word moves a caravan or halts it. Held by a Carrier or above.
+      Hearth-warden: >-
+        Holder of the winter stores and of the obligation to shelter whoever reaches the door. Held by a Herdholder or above.
       Fee-reckoner: >-
-        Setter of a season's price against a caravan's worth, and keeper of what is owed between lineages.
+        Setter of a season's price against a caravan's worth, and keeper of what is owed between lineages. Held by a Road-holder or a Guide-mother.
   seat: oskhelt
   population: {actual: 21000}
   territorial_population: {actual: 21000}

@@ -36,4 +36,4 @@ Ostren Maldeth is a 43-year-old man who stands 5'10" tall and is of light build.
 
 # Dossier {#dossier}
 
-Ostren Maldeth is an inquirer of the [[affiliation-sekran|Arcane Inquisition]] at [[place-beravel|Péravel]]. He offers purses for papers in cipher, follows what he buys and takes what he is not given. He serves as a stock inquirer wherever the Inquisition needs one.
+Ostren Maldeth is an inquirer of the [[affiliation-sekran|Arcane Inquisition]] at [[place-beravel|Péravel]]. He offers purses for papers in cipher, follows what he buys and takes what he is not given. He is a stock inquirer, ready wherever the Inquisition needs one.

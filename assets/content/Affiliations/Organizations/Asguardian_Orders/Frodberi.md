@@ -47,4 +47,4 @@ Fródberi, the Heralds of Peace, mediate disputes in Frodvin's name, keeping har
 
 ## The Order Now {#present}
 
-The Heralds of Peace are sent for before a quarrel reaches the ting. Both sides accept a Herald because the peace of [[affiliation-frodvin|Frodvin]]'s faith serves neither party over the other. A dispute the Heralds settle in a household or between neighbors never goes to the ting, and one they cannot settle is left to the ting. A Drottmadur carries word between the households; a Dróttstjori settles the quarrel.
+The Heralds are sent for before a quarrel reaches the ting. A dispute they settle in a household or between neighbors never goes there, and one they cannot settle is left to the ting.

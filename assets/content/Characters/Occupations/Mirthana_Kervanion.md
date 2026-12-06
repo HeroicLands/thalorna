@@ -397,13 +397,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Mirthana Kervanion is a 22-year-old woman who stands 5'8" tall and is slender. She has an oval face with wide-set cheekbones, a wide forehead, and a strong jaw that leads to a square chin. Her hooded green eyes sit beneath heavy brows, lending her a guarded gaze. A prominent nose and expressive lips complete her features. She has medium-toned skin. Her black hair is pinned in an elegant twist.
+Mirthana Kervanion is a 21-year-old woman who stands 5'8" tall and is slender. She has an oval face with wide-set cheekbones, a wide forehead, and a strong jaw that leads to a square chin. Her hooded green eyes sit beneath heavy brows, lending her a guarded gaze. A prominent nose and expressive lips complete her features. She has medium-toned skin. Her black hair is pinned in an elegant twist.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Mirthana Kervanion came into the world of the man-at-arms (sapper) through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Mirthana Kervanion was drawn to engineering as a girl in the town and trained as a sapper.
 
-Mirthana grew up in the town and was drawn to the art of engineering. She has trained as a sapper and quickly gained a reputation for her skills in tunnel construction and demolition. Known for her quick thinking and resourcefulness, Mirthana often devises creative solutions to challenges. She aspires to become a master sapper and help design fortifications.
+She quickly gained a reputation for tunnel construction and demolition. Known for her quick thinking and resourcefulness, Mirthana often finds an unexpected way through a problem in the rock. She aspires to become a master sapper and help design fortifications.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Sometimes overconfident, struggles with heavy lifting.
 
 ### Motivation
 
-Mirthana is driven by the desire to master her craft and secure a stable future. The uncertainties of life in man-at-arms (sapper) work keep her vigilant and adaptable.
+Mirthana takes every cut and demolition that builds her name toward master sapper and the fortification design she wants. She plans and fires her own charges with full confidence, and the guild's trial asks her to put one in someone else's hands.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Creative problem solver, skilled in demolition, agile.
 
 Mirthana is affiliated with the local engineers' guild.
 
-As a Helionite man-at-arms (sapper), Mirthana occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Mirthana's primary patrons are local military leaders and builders. This relationship provides both opportunity and obligation.
+Mirthana's primary patrons are local military leaders and builders, who hire her for the cuts and demolitions that build her name. The design work she wants comes through the Engineers' Guild.
 
 ### Enemies
 

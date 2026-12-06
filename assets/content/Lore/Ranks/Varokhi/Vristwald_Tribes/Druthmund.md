@@ -12,7 +12,7 @@ A Druthmund is of a kindred's blood, entitled to its protection, its feud and it
 
 ## What This Standing Is
 
-A Druthmund is of a kindred's blood, entitled to its protection, its feud, and its share, and holds a true name earned by a deed of significance at [eth-kethrun]{.name data-type="lore/custom"}, the rite that marks a member of the [[lore-varokhiclt|Varokhi]] people's passage to adulthood. This is the same standing for a man and a woman alike: the man's voice at the moot and the woman's hand on the household, its stores, its stock, and its [[lore-othmundrnk|Othmund]]s are two halves of one full membership.
+A Druthmund holds a true name earned by a deed of significance at [eth-kethrun]{.name data-type="lore/custom"}, the rite that marks a member of the [[lore-varokhiclt|Varokhi]] people's passage to adulthood. This is the same standing for a man and a woman alike: the man's voice at the moot and the woman's hand on the household, its stores, its stock, and its [[lore-othmundrnk|Othmund]]s are two halves of one full membership. The [[lore-hrodthulrnk|Hrodthúl]] are drawn from this rung, for a renown some deed has already won them.
 
 ## How the Law Treats a Person Here
 
@@ -20,7 +20,7 @@ His oath spoken before a war-band is the whole of his security, in a people with
 
 ## Privileges
 
-He speaks at the moot in his own name, shares his kindred's protection and its feud, and, if a woman, holds the household, its stores, its stock, and its reckoning of debts in her own right.
+Every Druthmund shares the kindred's protection and its feud. A man speaks at the moot in his own name; a woman holds the household, its stores, its stock, and its reckoning of debts in her own right.
 
 ## Obligations
 

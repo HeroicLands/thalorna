@@ -30,19 +30,13 @@ data:
         title: Master
         description: >-
           A master of one of the town's guilds, with a voice in choosing the guild's member of the board.
-      - level: 4
-        title: Member of the Board
-        description: >-
-          Sits on the Guild Board for one of the town's guilds, chosen by its masters.
-      - level: 5
-        title: First of the Board
-        description: >-
-          Presides over the board for his term and holds the town's seal while he does.
     offices:
       First of the Board: >-
-        Held by a Member of the Board, elected by the board for a term of three years. Presides over the board and holds the town's seal.
+        Held by a Master who sits as a Member of the Board, elected by the board for a term of three years. Presides over the board and holds the town's seal.
+      Member of the Board: >-
+        Held by a Master, chosen by the masters of one of the town's guilds. Sits on the Guild Board for that guild.
       Keeper of the Beacon: >-
-        Held by the Member of the Board who sits for the harbor. Keeps the beacon on the headland lit every night of the sailing season and pays for its fuel from the harbor dues.
+        Held by the Master who sits on the board for the harbor. Keeps the beacon on the headland lit every night of the sailing season and pays for its fuel from the harbor dues.
       Harbormaster: >-
         Held by a Master named by the board. Keeps the harbor, the mole and the quarry quay, and collects the dues on every hull that ties up.
       Magistrate of the Board: >-

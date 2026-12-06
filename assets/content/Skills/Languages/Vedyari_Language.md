@@ -8485,7 +8485,7 @@ Vedyari is a tongue of the Vedyari (isolate) family. Fluency measures the sophis
 
 Vedyari is the primary tongue of the [[place-vedyarargn|Vedyara Region]]. It is a language of considerable antiquity, and it has parted across the centuries into a classical and a vernacular form. Classical Vedyari serves the sacred texts, the legal documents and the formal ceremonies, and differs markedly from the spoken dialects of common discourse. It is a weighty and complex tongue, and the civilization that speaks it prizes precision, ritual and philosophical inquiry.
 
-Vedyari speakers are found throughout Vedyara and in trading communities across the eastern world. The language has proven remarkably durable, maintaining grammatical coherence even as phonological shifts have created regional variation.
+Vedyari speakers are found throughout Vedyara and in trading communities across the eastern world. Its grammar holds together across the regions even where sound shifts have made the local speech differ.
 
 ## How Vedyari sounds
 

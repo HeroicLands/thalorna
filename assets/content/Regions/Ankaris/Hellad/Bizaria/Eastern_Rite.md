@@ -16,6 +16,10 @@ data:
     summary: >-
       Each monastery is ruled by its own abbot, who names the brothers to the house's offices and books. No body above the houses is stated. The temples of the several faiths keep their own priests beside the monks, and at Nikhtion a council of senior priests and hereditary tomb-keepers governs the city of the dead.
     ranks:
+      - level: 0
+        title: Banar
+        description: >-
+          A Bizarian cast out of the keeping of the Twelve, the Pantheon's Banar, refused the blessing of the road, the temple's witness and the rites of the tomb.
       - level: 1
         title: Layman
         description: >-

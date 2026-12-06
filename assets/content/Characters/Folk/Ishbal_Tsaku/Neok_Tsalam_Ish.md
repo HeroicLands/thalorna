@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [artisan, commoner]
+  archetypes: [artisan]
   occupation: "Ts'obmah"
   lore: []
   culture: southkiichchikclt

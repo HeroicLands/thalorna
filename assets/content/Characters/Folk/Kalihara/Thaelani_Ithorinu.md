@@ -39,7 +39,6 @@ data:
     nose: narrow
     brow: straight
     mouth: thin
-    extra_features: [a carved wooden comb of her lineage worn in her hair]
   packFolder: kalihara
 ---
 

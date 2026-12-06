@@ -36,7 +36,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview
 
-The Spirits of Eskarath is the faith the Eskárathi of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] keep under their worship of the [[affiliation-arldnpnthn|Aureldian Pantheon]]. They honor the Aureldian gods in name. In practice that worship lies over a much older tradition of the highlands, and the highland people venerate mountain spirits, forest guardians and ancestral figures alongside the gods or instead of them. Its culture is the [[lore-tarvenanclt|Tarvenan]], in the strand of it the mountain clans of the free territory keep by their own customs.
+The Spirits of Eskarath is the faith the Eskárathi of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] keep under their worship of the [[affiliation-arldnpnthn|Aureldian Pantheon]]. They honor the Aureldian gods in name. In practice that worship lies over a much older tradition of the highlands, and the highland people venerate mountain spirits, forest guardians and ancestral figures alongside the gods or instead of them. It belongs to the [[lore-tarvenanclt|Tarvenan]] culture, in the strand that the mountain clans of the free territory keep by their own customs.
 
 ## Belief {#belief}
 

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [woodsman, commoner]
+  archetypes: [woodsman]
   occupation: Keeper of the first watch fire
   lore: []
   culture: shuqashclt
@@ -21,7 +21,7 @@ data:
   died: null
   height: 5' 1"
   weight: 96 lbs
-  frame: lean
+  frame: light
   appearance:
     eye_color: dark_brown
     hair_color: black

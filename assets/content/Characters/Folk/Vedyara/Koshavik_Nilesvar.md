@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A counting-cord of blue silk at the wrist"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Koshavik is a slight man of 54, 5' 9", with medium skin, greying black hair and gray eyes. He wears a treasurer's dark blue coat and keeps the Council's accounts in a loom-cabinet of pearwood.
+Koshavik is a slight man of 54, 5' 9", with medium skin, greying black hair and gray eyes. He wears a treasurer's dark blue coat and keeps the Council's accounts in a loom-cabinet of pearwood. A counting-cord of blue silk is tied at his wrist.
 
 # Dossier {#dossier}
 

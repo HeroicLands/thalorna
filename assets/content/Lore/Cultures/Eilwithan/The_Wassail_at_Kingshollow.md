@@ -138,7 +138,7 @@ That could ride all his land ere the sun went to rest.
 
 ::: {.verse form=carol lang=aelw enc=aelwsemaronenc work=gift}
 Dher wòz nevòr ò kraun bòt wòz gìvòn bai hàndz,/
-Ànd dhain bai dhò bàrònz dhàt holden dher làndz./
+Ànd dhain bai dhò bàrònz dhàt holdòn dher làndz./
 Dhei set ìt on Drethar, ò lord laik dhò rest,/
 Dhàt kùd raid aal hìz lànd er dhò sòn went tuu rest.
 :::

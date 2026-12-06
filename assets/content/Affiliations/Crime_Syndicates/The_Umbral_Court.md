@@ -48,7 +48,7 @@ data:
       Master of the Revels: >-
         Keeper of the gaming houses, the salons and the private tables, which are the Court's purse and its principal method of acquiring people. Held by a Courtier or a Peer of the Shadow.
       Keeper of the Privy Purse: >-
-        Treasurer, who moves the Court's money through chartered moneylenders and the paper-script system without any of it appearing to be the Court's. Held by a Courtier or a Peer of the Shadow.
+        Treasurer, who moves the Court's money through chartered moneylenders and the paper-scrip system without any of it appearing to be the Court's. Held by a Courtier or a Peer of the Shadow.
       Master of the Rolls: >-
         Keeper of the debt-book and the register of favors granted and owed. The most feared office, because the rolls are the Court's real power and the Master knows every name in them. Held by a Courtier or a Peer of the Shadow.
       Lord Marshal: >-
@@ -120,7 +120,7 @@ The Court's income is leverage before it is money.
   pressing before spending it once on something that matters.
 - **The purse.** Debts, rents, protection and smuggled cargo move through chartered
   [[affiliation-danvar|Danvar moneylenders]] and the
-  [[lore-vylrncrncy|paper-script]] system, none of it appearing to be the Court's. A kingdom with
+  [[lore-vylrncrncy|paper-scrip]] system, none of it appearing to be the Court's. A kingdom with
   sophisticated banking and a secretive government is an ideal place to be quietly rich.
 - **Contraband and passage.** Anything the Synod restricts—proscribed texts and components above
   all—and any person who needs to leave the island without the harbor knowing.
@@ -162,7 +162,7 @@ position that it does not exist is the least embarrassing one available.
 
 ## Relations
 
-- **The Synod.** Existential and asymmetric. The Synod could destroy the Court if it could find it,
+- **The Synod.** A matter of survival, and unequal. The Synod could destroy the Court if it could find it,
   and each has spent generations ensuring the other cannot prove what it knows.
 - **The [[affiliation-justbladeordr|Order of the Just Blade]].** The Court's greatest hope and its
   greatest danger. The Order is Árdavonian, sworn to order and justice, answerable to the Synod, and

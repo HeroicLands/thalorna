@@ -17,9 +17,9 @@ data:
   gender: male
   species: humanflk
   born: unknown
-  height: 6' 2"
-  weight: 231 lbs
-  frame: massive
+  height: 5' 10"
+  weight: 165 lbs
+  frame: light
   appearance:
     eye_color: hazel
     hair_color: auburn
@@ -369,7 +369,7 @@ Rilthorv stands 5'10" with a lean, wiry frame, weighing about 165 pounds. His fa
 
 # Dossier {#dossier}
 
-Rilthorv Runaskald was a wandering skald, known throughout the lands for his enchanting voice and his mastery of the ancient runes. Unlike many warriors of his time, Rilthorv chose the path of the bard, believing that words and knowledge held a power greater than any sword. He traveled from village to village, sharing stories of [[lore-odvardty|Odvar]] and the gods, teaching the secrets of the runes, and recording the sagas of great heroes. Rilthorv was revered not only for his musical talents but for his deep understanding of the mystical arts, which he used to heal, protect, and inspire.
+Rilthorv Runaskald was a wandering skald, known throughout the lands for his enchanting voice and his mastery of the ancient runes. Unlike many warriors of his time, Rilthorv chose the path of the bard, believing that words and knowledge held a power greater than any sword. He traveled from village to village, sharing stories of [[lore-odvardty|Odvar]] and the gods, teaching the secrets of the runes, and recording the sagas of great heroes. Rilthorv was revered for his music and for his deep understanding of the mystical arts, which he used to heal, protect, and inspire.
 
 The most famous saga of Rilthorv Runaskald is the tale of how he saved a kingdom with nothing but his voice and a single rune. When the realm of [[place-flurnheim|Flurnheim]] was beset by a terrible blight, which no healer could cure, the people turned to Rilthorv for help. Guided by Odvar, Rilthorv spent three days and nights in a trance, seeking the root of the curse. On the third night, he emerged with a single rune inscribed on a piece of bark. Rilthorv traveled to the heart of Flurnheim, where he sang the ancient verses of Odvar and pressed the rune into the earth. As he did, the blight lifted, the land healed, and the crops began to grow once more. The people of Flurnheim hailed Rilthorv as a savior, and his song became a part of their harvest rituals for generations to come.
 
@@ -377,11 +377,11 @@ The most famous saga of Rilthorv Runaskald is the tale of how he saved a kingdom
 
 ### Personality
 
-Rilthorv is gregarious and warm, with an infectious enthusiasm for stories both old and new. He has a gift for making strangers feel like old friends within minutes of meeting them. Behind his cheerful exterior, however, Rilthorv carries a deep melancholy—he has seen too many heroes fall and too many villages burn, and each loss adds another verse to the sorrowful songs he sings alone at night. He drinks more than he should and has a weakness for gambling, though his uncanny luck at dice suggests Odvar may be watching the throws.
+Rilthorv is gregarious and warm, with an eager love of stories both old and new. He has a gift for making strangers feel like old friends within minutes of meeting them. Behind his cheerful exterior, however, Rilthorv carries a deep melancholy—he has seen too many heroes fall and too many villages burn, and each loss adds another verse to the sorrowful songs he sings alone at night. He drinks more than he should and has a weakness for gambling, though his uncanny luck at dice suggests Odvar may be watching the throws.
 
 ### Motivation
 
-Rilthorv believes that the sagas are more than entertainment—they are the living memory of his people, and if they are forgotten, the people themselves will fade. He travels ceaselessly to collect and preserve stories, driven by the fear that the old ways are dying. He also seeks the legendary [Song of Creation]{.name data-type="lore/literature"}, said to be the first words Odvar ever spoke, which Rilthorv believes could heal any wound and mend any broken thing.
+Rilthorv believes that the sagas are the living memory of his people, and that a people who forget them fade. He travels ceaselessly to collect and preserve stories, driven by the fear that the old ways are dying. He also seeks the legendary [Song of Creation]{.name data-type="lore/literature"}, said to be the first words Odvar ever spoke, which Rilthorv believes could heal any wound and mend any broken thing.
 
 ### Strengths
 
@@ -414,4 +414,4 @@ The Silencer's March
 : Thulmorv the Silencer is burning his way through the northern settlements, destroying libraries and killing anyone who keeps the old stories. Rilthorv must rally the scattered skalds and loremasters to stand against him before the old knowledge is lost forever.
 
 The Cursed Song
-: A song Rilthorv learned from a dying woman has begun to have strange effects when he sings it—listeners fall into trances and speak in tongues. The song may be a fragment of the legendary Song of Creation, but using it seems to attract something dark and hungry.
+: A song Rilthorv learned from a dying woman has begun to have strange effects when he sings it—listeners fall into trances and speak in tongues. The song may be a fragment of the Song of Creation, but using it seems to attract something dark and hungry.

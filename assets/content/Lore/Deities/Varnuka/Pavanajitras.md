@@ -18,4 +18,4 @@ Their devotion is the simplest in the pantheon and the most widely kept, since a
 
 A household sending one of its own on the road ties a traveler's cord about his waist the evening before. Knotted into it is a pledge to leave an offering at each shrine the route will pass. On his return the cord is untied before the household hearth and each shrine is named. A harbor-bell sounds in the shrines at a harbor-mouth whenever a ship of the faithful sets out.
 
-They are honored everywhere the road runs and at no fixed hour, at the crossroads shrine, the caravanserai altar, and the small chapel at a harbor-mouth or a mountain pass. Few Vedyarans set out on a long journey without leaving them a coin, and fewer arrive without leaving a second at the other end.
+They are honored everywhere the road runs and at no fixed hour, at the crossroads shrine, the caravanserai altar, and the small chapel at a harbor-mouth or a mountain pass. Few Vedyarans set out on a long journey without leaving them a coin, and most leave a second where they arrive.

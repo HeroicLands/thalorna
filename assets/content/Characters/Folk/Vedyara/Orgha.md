@@ -20,12 +20,7 @@ data:
   height: 5' 8"
   weight: 140 lbs
   frame: light
-  appearance:
-    eye_color: brown
-    hair_color: black
-    skin_color: brown
-    complexion: [clear]
-    extra_features: ["A dead face that still wears the look of a man pricing something"]
+  appearance: {eye_color: brown, hair_color: black, skin_color: brown, complexion: [clear]}
   packFolder: ankarisvedyara
   items:
     - {key: dgr, model: weapongear-dgr, kind: weapon}

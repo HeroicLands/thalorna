@@ -26,7 +26,7 @@ data:
     skin_color: tanned
     complexion: [sun_kissed]
     hair_style: long
-    extra_features: ["A gray ash-mark and a twist of gold wire in the hair"]
+    extra_features: [a gray ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

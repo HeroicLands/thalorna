@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: straight
     mouth: thin
-    extra_features: ["a speaker's staff carved with an eagle"]
   packFolder: kiichchikkelwanuk
 ---
 

@@ -47,3 +47,11 @@ To answer the house's head with the branch's strength when called, to render wha
 the original grant reserved, and to press no claim ahead of the senior line. A
 cadet head who does press one is understood to be attempting a separate house, and
 the house treats it as that rather than as a dispute.
+
+## See Also {#see-also}
+
+[[affiliation-yanchaizhao|Yanchai Zhau]]
+: a house whose offices include the Head of a Cadet Branch
+
+[[lore-marriagekinrnk|Kin by Marriage]]
+: the standing of a spouse who holds the house's name without its blood

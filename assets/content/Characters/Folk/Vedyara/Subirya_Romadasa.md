@@ -29,7 +29,6 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: long
-    extra_features: ["A silver merchant's soft hands and a heavy ring"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

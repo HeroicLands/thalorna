@@ -23,7 +23,7 @@ Chathu Selat is the land of [[affiliation-selatchathu|the Selat of Chathu]], one
 
 ## Character
 
-The selat is flat, bright and salt, a margin where the sea comes in and the pans fill with brine. The natron flats supply the embalmers of the whole empire. Inland the villages and temple estates grow grain on the usual terms, with a share of the harvest owed to the granaries and labor owed to the canals, and the scribes are the one reliable ladder out of the fields. The chief temple of [[affiliation-wethur|Weth'ur]] and its estates hold much of the shore.
+The selat is flat, bright and salt, a margin where the sea comes in and the pans fill with brine. The natron flats supply the embalmers of the whole empire. Inland the villages and temple estates grow grain, owing a share of the harvest to the granaries and labor to the canals. The chief temple of [[affiliation-wethur|Weth'ur]] and its estates hold much of the shore.
 
 The selat's silt-islands are where the sea-raiders landed in 1960 ST (151 BF) ([[lore-searaiders|the Sea-Raiders' Throne]]). The port they burned, [[place-zelamqelu|Zel-Amqelu]], is a reed-grown mound in the flats.
 
@@ -46,7 +46,7 @@ The salt-pans and natron flats of Chathu work harder in a dry year: the brine th
 : a fish-curing town on the sea-margin of Chathu Selat, where the catch of the lesser coast villages is brought to be salted
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the salt-raking and fishing villages of the sea-margin and the grain villages and temple estates inland, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

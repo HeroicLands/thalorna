@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a pipe of red stone in a fringed bag"]
   packFolder: kiichchiktokchiaska
 ---
 

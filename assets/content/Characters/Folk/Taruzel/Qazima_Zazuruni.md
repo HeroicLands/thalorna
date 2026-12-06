@@ -12,7 +12,7 @@ data:
   occupation: "First of the Board"
   culture: taruzelianclt
   homes: [pashinar]
-  affiliations: {gldbrdpshnr: {rank: 4, office: "First of the Board"}}
+  affiliations: {gldbrdpshnr: {rank: 3, office: [Member of the Board, First of the Board]}}
   gender: female
   species: humanflk
   born: "674.166"

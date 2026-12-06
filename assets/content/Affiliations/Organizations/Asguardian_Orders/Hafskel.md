@@ -43,8 +43,8 @@ sohl: {system: {commonSkills: []}}
 
 Aboard a ship that carries the faithful of the [[affiliation-thrunvald|Faith of Thrunvald]], nobody outranks the captain, and no one else in the crew outranks a Seaforged.
 
-Hafskel, the Seaforged, trains fighters of the faith at sea rather than ashore, drilling them into masters of naval combat and of a ship's defense under way. A member serves aboard the vessels that carry the faithful, where the order's own standing counts for more than any crew rank but the captain's.
+Hafskel, the Seaforged, trains fighters of the faith at sea rather than ashore, drilling them into masters of naval combat and of a ship's defense under way. A Drottmadur trains aboard ship and ranks under the order's own before the crew's; a Dróttstjori leads the order's work aboard.
 
 ## The Order Now {#present}
 
-Aboard a ship carrying the faithful of [[affiliation-thrunvald|Thrunvald]], only the captain outranks a member, and no one else in the crew does. The order drills fighters in naval combat and in a ship's defense under way, and it serves aboard the vessels that sail under the god's blessing, the same ships the Hammer of Thrunvald, [[affiliation-hamardrengir|Hamardrengir]], defends ashore.
+The Seaforged serve aboard the vessels that carry the faithful under the god's blessing, the same ships [[affiliation-hamardrengir|Hamardrengir]], the Hammer of Thrunvald, defends ashore.

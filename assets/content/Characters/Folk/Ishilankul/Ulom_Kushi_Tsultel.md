@@ -32,7 +32,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a wax seal of the order on a cord at the neck"]
   packFolder: kiichchikixilankul
 ---
 

@@ -404,7 +404,7 @@ Edrigar ira Sundreth wur Falkenstein is a 43-year-old man who stands 6'1" tall a
 
 Edrigar digs the ore of the hill at [[place-falkensten|Falkenstein]], a [[lore-varokhiclt|Varokh]] of a free household who learned the stony ground from his father and has worked it all his life.
 
-Edrigar is a veteran miner with decades of experience in the field. He has worked in various mines and has a deep understanding of geology and extraction methods. Known for his wisdom and mentoring abilities, Edrigar often trains younger miners and shares his knowledge of the trade. He values the importance of safety and has fought for better conditions in the mines.
+Edrigar has dug for decades and knows how the hill's stone lies, where a seam is likely to run and how to get the ore out of it. He trains the younger diggers in the trade, and he has fought all his working life for safety underground, which they find slow.
 
 ## Psyche
 

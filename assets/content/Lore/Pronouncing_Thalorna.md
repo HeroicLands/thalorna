@@ -83,13 +83,17 @@ data:
       - {mark: grave, letters: [à, ì, ò, ù], kind: quality, limit: any}
 ---
 
+This guide shows how to say the names and words of Thalorna's tongues using ordinary letters. Its rules are few, and once they are learned any word in the setting can be read aloud at sight.
+
+Those letters follow a system of their own, **Rómandon**: the way Thalorna's tongues are written in the roman alphabet, with this guide as its rules. The name is built like _romaji_, from roman and the Vilari ending _-andon_, which means "a written thing." It is said _ROH-mahn-dohn_, [/ˈromɑndon/]{.ipa}. Rómandon is not English spelling: each of its letters keeps one sound, and an English word in these pages is only a hint at a Rómandon sound.
+
 [[place-worldthlrn|The World of Thalorna]] is home to a great many peoples, and nearly every one of them has its own tongue. Their words reach the table as the names of people and places, as oaths and titles, and as lines of song. This guide gives every one of those words the same simple reading, so that a name never met before can still be said with confidence.
 
 Saying a name the way its own speakers say it is one of the quiet pleasures of play. It costs nothing at the table, and it brings the world a little closer: the river city sounds unlike the mountain hold, and a stranger's name carries a hint of the land that gave it. This guide is an invitation to try it.
 
 ## Plain letters, one sound each
 
-None of Thalorna's peoples write in Roman letters. The spellings in these pages are a transcription made for readers, and they are built to be easy. Each letter has one sound, wherever it stands. Every letter is sounded, so there are no silent letters, and there are no odd English spellings to trip over. A word is said the way it is written.
+None of Thalorna's peoples write in Roman letters. The spellings in these pages are a transcription made for readers, Rómandon, and they are built to be easy. Each letter has one sound, wherever it stands. Every letter is sounded, so there are no silent letters, and Rómandon follows none of the odd English spellings that trip readers up. A word is said the way it is written.
 
 ## Why there are marks at all
 
@@ -103,15 +107,15 @@ A reader who ignores every mark still says each word recognizably, and the game 
 
 ## The official sound, and IPA
 
-Every sound in this guide is given two ways: as an everyday comparison from English, and in the International Phonetic Alphabet (IPA), which records the official pronunciation exactly. IPA is not needed for play, since the comparisons are close enough. For the curious, the [International Phonetic Association's chart](https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html#eng) plays each symbol aloud, and [Wikipedia's IPA key](https://en.wikipedia.org/wiki/Help:IPA) explains the symbols with English examples.
+Every sound in this guide is given two ways: as an everyday comparison from English, and in the International Phonetic Alphabet (IPA), which records the official pronunciation exactly. The sound belongs to the Rómandon letter. The English word is only a hint at it, and the letter keeps that one sound in every word, however English spells the sound elsewhere. IPA is not needed for play, since the comparisons are close enough. For the curious, the [International Phonetic Association's chart](https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html#eng) plays each symbol aloud, and [Wikipedia's IPA key](https://en.wikipedia.org/wiki/Help:IPA) explains the symbols with English examples.
 
 ## One guide for every tongue
 
-Every language of Thalorna is read by these same rules. A language uses some of these sounds and leaves others aside, which is part of what gives each tongue its own flavor, but no language reads a letter differently. Once the rules below are familiar, every word in the setting is open to you.
+Every language of Thalorna is written in Rómandon and read by these same rules. A language uses some of these sounds and leaves others aside, which is part of what gives each tongue its own flavor, but no language reads a letter differently. Once the rules below are familiar, every word in the setting is open to you.
 
 ## Vowels
 
-Each vowel letter has one sound, stressed or not, at the start of a word or at its end. A final _e_ is sounded too: _eda_ is _ED-ah_, [/ˈɛdɑ/]{.ipa}.
+Each Rómandon vowel letter has one sound, stressed or not, at the start of a word or at its end, where an English vowel letter changes its sound from word to word. A final _e_ is sounded too, never silent as in English spelling: _eda_ is _ED-ah_, [/ˈɛdɑ/]{.ipa}.
 
 ```sql
 SELECT array_to_string(list_transform(letters, x -> '_' || x || '_'), ', ') AS "Letter",
@@ -165,7 +169,7 @@ So _kàt_ is _cat_, [/kæt/]{.ipa}, _kìdni_ is _KID-nee_, [/ˈkɪdni/]{.ipa}, _
 
 ## Consonants
 
-Most consonants sound just as they do in English. Every one is sounded, _s_ is always the _s_ of _sun_, and _g_ is always the hard _g_ of _go_. A few letters written together make a single sound, and they are in the table with the rest:
+Most Rómandon consonants have the sound they usually have in English, and the English word beside each one is a hint at that sound. Every one is sounded, _s_ is always the _s_ of _sun_, and _g_ is always the hard _g_ of _go_. A few letters written together make a single sound, and they are in the table with the rest:
 
 ```sql
 SELECT array_to_string(list_transform(letters, x -> '_' || x || '_'), ', ') AS "Letter",
@@ -175,7 +179,7 @@ FROM letters WHERE language = 'thalorna-note-doc-prnncthlrn' AND kind = 'consona
 
 ### Letters not used
 
-Two letters of the English alphabet stand alone in no word. The letter _c_ appears only inside _ch_, so a hard _c_ is written _k_. The letter _x_ is never used.
+Two letters of the roman alphabet stand alone in no Rómandon word. The letter _c_ appears only inside _ch_, so a hard _c_ is written _k_. The letter _x_ is never used.
 
 ### _h_ beside a consonant
 
@@ -211,7 +215,7 @@ A word may carry several kinds of mark, but at most one acute and at most one to
 
 Most words need no mark for stress, because it follows one easy rule. A word of one syllable is stressed on that syllable. A word of two syllables is stressed on the first. A longer word is stressed on the second-to-last syllable. So _Kelara_ is _keh-LAH-rah_, [/kɛˈlɑrɑ/]{.ipa}.
 
-An **acute** marks a stressed syllable that the rule would not choose. It changes the stress, not the vowel's sound. _Kélara_ is _KEH-lah-rah_, [/ˈkɛlɑrɑ/]{.ipa}, and _Kelará_ is _keh-lah-RAH_, [/kɛlɑˈrɑ/]{.ipa}. A word carries at most one acute. On a vowel group it sits on the first letter: _Kairela_ is _ky-REH-lah_, [/kaɪˈrɛlɑ/]{.ipa}, and _Káirela_ is _KY-reh-lah_, [/ˈkaɪrɛlɑ/]{.ipa}.
+An **acute** marks a stressed syllable that the rule would not choose. It changes the stress, not the vowel's sound. _Kélara_ is _KEH-lah-rah_, [/ˈkɛlɑrɑ/]{.ipa}, and _Kelará_ is _keh-lah-RAH_, [/kɛlɑˈrɑ/]{.ipa}. The name _Rómandon_ carries one too: the rule alone gives _roh-MAHN-dohn_, and the acute moves the stress to the first syllable, _ROH-mahn-dohn_, [/ˈromɑndon/]{.ipa}. A word carries at most one acute. On a vowel group it sits on the first letter: _Kairela_ is _ky-REH-lah_, [/kaɪˈrɛlɑ/]{.ipa}, and _Káirela_ is _KY-reh-lah_, [/ˈkaɪrɛlɑ/]{.ipa}.
 
 A **tone** mark also shows the stressed syllable, so the full rule is short: the syllable with an acute is stressed; failing that, the syllable with a tone; failing that, the rule above.
 

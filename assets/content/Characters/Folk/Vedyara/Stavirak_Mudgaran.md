@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: long
-    extra_features: ["A long white beard and a ring of the shrena's seal"]
+    facial_hair: long_beard
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -415,7 +415,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Stavirak is a middle-sized man of 70, 5' 7", with dark brown skin, gray hair and dark brown eyes. He wears the plain gray of an elder and sits at the head of the Sabhra's table at every sitting.
+Stavirak is a middle-sized man of 70, 5' 7", with dark brown skin, gray hair and dark brown eyes. He wears the plain gray of an elder and sits at the head of the Sabhra's table at every sitting. He wears a ring of the shrena's seal.
 
 # Dossier {#dossier}
 

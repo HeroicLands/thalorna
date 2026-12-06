@@ -8,11 +8,7 @@ tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 
-Crocodile Spirit is the totemic being venerated by the [[affiliation-kolembozi|Kolembozi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]. For the cult, its
-offices and its observances, see [[affiliation-nyalbcroc|Crocodile Totem]]; for the kinds of guide
-and the three postures, see [[lore-nyalbsprts|Nyáluba Spirits]].
-
-The crocodile-guide is the oldest of the five in Kolembozi reckoning and the least
+In the reckoning of the [[affiliation-kolembozi|Kolembozi]], the clan of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] that venerates it, the crocodile-guide is the oldest of the five clan totems and the least
 interested in people. It is described as patient beyond any human sense of the word, present in
 water whether or not it is seen, and entirely without malice—which is precisely why it is
 dangerous. It takes what enters its reach because that is its nature, and the tradition does not
@@ -28,3 +24,11 @@ at the next, and it does not accept a substitution offered in good faith. Spirit
 is not that the crocodile is unforgiving, but that it does not recognize the category.
 
 Each great crocodile of the eastern reaches holds an inherited name tied to its stretch of river. When one dies, the name passes to whichever crocodile next holds that water, and the river people learn the new bearer by watching.
+
+## See Also {#see-also}
+
+[[affiliation-nyalbcroc|Crocodile Totem]]
+: the cult, its offices and its observances
+
+[[lore-nyalbsprts|Nyáluba Spirits]]
+: the kinds of guide and the three postures

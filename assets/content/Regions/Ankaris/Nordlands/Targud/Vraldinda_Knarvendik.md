@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [tvalgard]
-  affiliations: {kingdmtrgd: {rank: 5, office: Lawspeaker}}
+  affiliations: {kingdmtrgd: {rank: 4, office: Lawspeaker}}
   gender: female
   species: humanflk
   height: 5' 5"

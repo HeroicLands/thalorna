@@ -24,8 +24,8 @@ data:
     eye_color: dark_brown
     hair_color: black
     skin_color: tawny
-    complexion: [pale]
-    extra_features: [The brand of a Patuta on the left cheek, hidden under a hood]
+    complexion: [wan]
+    extra_features: [the brand of a Patuta on the left cheek]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

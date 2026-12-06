@@ -12,9 +12,9 @@ Thoughtfulness is the habit of considering consequences before acting, of holdin
 
 ### Quirk
 
-At its finest, thoughtfulness manifests as genuine care for others' well-being and careful deliberation in one's choices. A thoughtful person is a good friend—they remember what others have told them, offer help before being asked, and speak with consideration. They make few mistakes because they think through courses of action. They are trusted with secrets and difficult decisions. They are often called upon to mediate disputes because they see all sides fairly. They conduct their affairs with dignity and rarely cause regret.
+At its finest, thoughtfulness shows as concern for others' well-being and careful deliberation in one's choices. A thoughtful person is a good friend—they remember what others have told them, offer help before being asked, and speak with consideration. They make few mistakes because they think through courses of action. They are trusted with secrets and difficult decisions. They are often called upon to mediate disputes because they see all sides fairly. They conduct their affairs with dignity and rarely cause regret.
 
-**Example:** A knight who, before embarking on a journey, writes letters to his family and friends, offering words of comfort and wisdom, and ensuring that his affairs are in order. He speaks carefully to his household, showing care for the well-being of those he leaves behind. He has prepared for contingencies and made provisions for those dependent upon him.
+**Example:** A knight who, before embarking on a journey, writes letters to his family and friends, offering words of comfort and wisdom, and puts his affairs in order. He speaks carefully to his household, showing care for the well-being of those he leaves behind. He has prepared for contingencies and made provisions for those dependent upon him.
 
 ### Impulse
 

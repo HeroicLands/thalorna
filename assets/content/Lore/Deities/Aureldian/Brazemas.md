@@ -13,7 +13,7 @@ Brazemas, the Thunderer, is the god of storms, thunder and lightning in the [[af
 
 ## The Storm
 
-The faith teaches that Brazemas commands the sky. In its teaching the same god sends the rain that fills fields, vineyards and olive groves and the tempest that flattens them, and its followers do not separate the two: a drought is read as his withholding and a hailstorm as his anger. He is taught as a conscious and responsive god who can be reasoned with by those who speak to him in language he understands, not as an inanimate force. The faith treats lightning as his direct manifestation and reads the pattern of where and when it strikes as his communication.
+The faith teaches that Brazemas commands the sky. In its teaching the same god sends the rain that fills fields, vineyards and olive groves and the tempest that flattens them, and its followers do not separate the two: a drought is read as his withholding and a hailstorm as his anger. He is taught as a conscious and responsive god, no blind force, who can be reasoned with by those who speak to him in language he understands. The faith treats lightning as his direct manifestation and reads the pattern of where and when it strikes as his communication.
 
 In the faith's teaching he governs the seas, with [[lore-pozerasdty|Pozeras]], and all travel that depends on wind and weather; the storms that wreck ships and the storms that drive them swiftly home are held to be the same god's work. The same teaching holds that his rains are a condition of the prosperity that [[lore-olveniadty|Ólvenia]] grants, so that her gifts cannot come without his cooperation.
 

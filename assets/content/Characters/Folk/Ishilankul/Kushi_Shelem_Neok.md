@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: thin
     mouth: wide
-    extra_features: ["an unreadable face and a lifetime habit of silence"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-K'ushi Shelem Ne'ok is a 55-year-old woman who stands 5'3" tall with a light build. She has brown, clear skin, long greying black hair, and dark brown eyes under thin brows in a long face. She is thin and upright and always dresses in the same grey cloak.
+K'ushi Shelem Ne'ok is a 55-year-old woman who stands 5'3" tall with a light build. She has brown, clear skin, long greying black hair, and dark brown eyes under thin brows in a long face. She is thin and upright and always dresses in the same grey cloak. Her face is unreadable, and she has kept a habit of silence all her life.
 
 # Dossier {#dossier}
 

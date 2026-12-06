@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [thrunborg]
-  affiliations: {kngdmvthgrd: {rank: 7, office: King}}
+  affiliations: {kngdmvthgrd: {rank: 5}}
   gender: male
   species: humanflk
   height: 6' 0"
@@ -26,7 +26,6 @@ data:
     complexion: [weathered, scarred]
     hair_style: braided
     face_shape: long
-    extra_features: [a heavy arm-ring of whale ivory and iron]
   packFolder: vithgard
 ---
 

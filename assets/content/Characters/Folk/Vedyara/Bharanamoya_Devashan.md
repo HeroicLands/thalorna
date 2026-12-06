@@ -29,7 +29,7 @@ data:
     skin_color: brown
     complexion: [wrinkled]
     hair_style: long
-    extra_features: ["A gray ash-mark and river-mud at the hem of the robe"]
+    extra_features: [a gray ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

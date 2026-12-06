@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: arched
     mouth: wide
-    extra_features: ["quick, ink-free hands"]
   packFolder: kiichchikixbaltzaku
 ---
 
 # Appearance {#appearance}
 
-K'ushi Ts'ultel Ne'ok is a 40-year-old woman who stands 5'4" tall with a light build. She has brown, sun kissed skin, tied back black hair, and dark brown eyes under arched brows in an oval face. She wears a belt hung with knotted cords of every color.
+K'ushi Ts'ultel Ne'ok is a 40-year-old woman who stands 5'4" tall with a light build. She has brown, sun kissed skin, tied back black hair, and dark brown eyes under arched brows in an oval face. She wears a belt hung with knotted cords of every color. Her hands are quick and free of ink.
 
 # Dossier {#dossier}
 

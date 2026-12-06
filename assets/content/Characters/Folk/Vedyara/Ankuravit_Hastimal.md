@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A water-surveyor's chain wound round the left forearm"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -401,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ankuravit is a slight woman of 50, 5' 2", with dark brown skin, greying black hair and dark brown eyes. She wears a surveyor's mud-colored coat and walks the village boundaries with a chain and a slate.
+Ankuravit is a slight woman of 50, 5' 2", with dark brown skin, greying black hair and dark brown eyes. She wears a surveyor's mud-colored coat and walks the village boundaries with a chain and a slate. She winds the chain round her left forearm.
 
 # Dossier {#dossier}
 

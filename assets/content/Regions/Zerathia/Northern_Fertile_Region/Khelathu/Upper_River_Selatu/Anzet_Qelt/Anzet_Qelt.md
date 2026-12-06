@@ -25,7 +25,7 @@ Anzet-Qelt is the land of [[affiliation-selatanztqlt|the Selat of Anzet-Qelt]], 
 
 The selat takes its character from [[lore-hezmuiridty|Hezmu'iri]], the jackal-headed god of embalming and transformation, and from the desert edge where the dead are laid. Its tombs stand on the margin of the cultivated ground, and its trades follow them: embalmers who prepare the dead, and tomb-guards who watch the graves afterward. Tomb robbery is old and organized, so the wealthy build against it in layers, concealing the tomb, then barring, trapping and cursing it, and at last, for those who can pay, setting a guard on it.
 
-Behind the tombs lies ordinary [[lore-khelathiclt|Khelathi]] country. Villages and estate-towns of a few hundred to a few thousand people cluster on the cultivable ground and on the temple estates. The farmers owe a share of the harvest and labor on the canals, the grain goes to the granaries, and the temples and the crown take their portion of everything. The scribes among them are the one reliable ladder out of the fields. Past the reach of the water the land is high desert and chaparral.
+Behind the tombs lies ordinary [[lore-khelathiclt|Khelathi]] country. The farmers owe a share of the harvest and labor on the canals, the grain goes to the granaries, and the temples and the crown take their portion of everything. Past the reach of the water the land is high desert and chaparral.
 
 ## Current Situation {#present}
 
@@ -43,7 +43,7 @@ In the villages and estate-towns of Anzet-Qelt, the embalmers' workshops and the
 : a tomb-guards' town at the edge of the necropolis in Anzet-Qelt Selat
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the farming villages behind the tombs and the estate-towns of the temple lands, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 
