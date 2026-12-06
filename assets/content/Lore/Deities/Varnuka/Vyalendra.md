@@ -12,7 +12,7 @@ _The Shaper of Worlds—a four-armed figure of serene focus, holding a compass, 
 
 In Vedyari theology, Vyalendra is the architect of existence. He gave shape to earth, sky and every living thing, and he shapes every new work of human making.
 
-Vedyari theology holds that every founded city, every raised temple, every bridge and irrigation channel repeats the original act of cosmic shaping in miniature. To build well is to serve him. To build poorly is to mar the pattern the world was made from.
+The faithful hold that every founded city, every raised temple, every bridge and irrigation channel repeats the original act of cosmic shaping in miniature. To build well is to serve him. To build poorly is to mar the pattern the world was made from.
 
 [[affiliation-vyalendravada|Vyalendravada]] carries the doctrine furthest and holds him the one deity from whom all the others emanate. The [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads him as one face of a triad with [[lore-mahajayadty|Mahajaya]] and [[lore-rasikaradty|Rasikara]]. Both agree that no city stands without his shaping and no builder works without invoking him.
 

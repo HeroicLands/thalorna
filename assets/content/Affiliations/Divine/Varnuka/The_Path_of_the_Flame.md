@@ -78,7 +78,7 @@ Emphasis
 : Ascetic, reformist, mendicant; personal and communal purification through the fire proper to each task
 
 Pronunciation
-: _AHG-nee PAN-thah_
+: _AHG-mee PAHN-trah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -87,7 +87,7 @@ Pantheon
 
 The Agmi-pantra is an ascetic, reformist sect centered on [[lore-rasikaradty|Rasikara]]'s purging fire. Its priests hold that a city, a household or a soul in decline wants the discipline of the flame. They hold that the orthodox tradition, which keeps Rasikara in balance with the other forms, is too comfortable to confront the lesser sins of Vedyaran civic life. Their hosts call them uncomfortable guests and indispensable ones.
 
-The sect has raised several celebrated reforms and has broken with the orthodox hierarchy at least three times. Its priests have been praised as saints, banned from city limits, and put up in statuary by the councils that banned them. The Agmi-pantra takes the uneven reception as proof that it is needed. The sect counts three partings ([[lore-agmipartng|The Three Partings of the Agmi-pantra]]).
+The sect has raised several celebrated reforms and counts three partings from the orthodox hierarchy ([[lore-agmipartng|The Three Partings of the Agmi-pantra]]). Its priests have been praised as saints, banned from city limits, and put up in statuary by the councils that banned them, and the Agmi-pantra takes the uneven reception as proof that it is needed.
 
 ### Sending for a Flame-Priest
 
@@ -101,7 +101,7 @@ The sect's gravest act is the [Scouring of the Temple]{.name data-type="lore/cus
 
 ### The Gentle Sister
 
-The Agmi-pantra venerates [[lore-vahratidty|Vahrati]] as the gentle sister of the fire. What yields of itself need not be burned, and many of the sect's kindest rites are Vyahratan.
+The Agmi-pantra venerates [[lore-vahratidty|Vahrati]] as the gentle sister of the fire. What yields of itself need not be burned, and many of the sect's kindest rites are Vahratan.
 
 ### Clergy
 

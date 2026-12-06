@@ -88,7 +88,7 @@ Emphasis
 : Orthodox, balanced veneration of the cosmic triad; civic religion; the foundational tradition of most of Vedyara
 
 Pronunciation
-: _Tri-MOOR-tee sum-pra-DAH-yah_
+: _tree-YAHN-gah sahm-prah-DEH-yah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -99,9 +99,9 @@ It is the largest and most orthodox of the Varnukan schools. For most Vedyarans 
 
 ### The Doctrine of Three Forms
 
-The doctrine is the _triyanga_ itself, the three bodies of one divine work. [[lore-vyalendradty|Vyalendra]]'s shaping, [[lore-mahajayadty|Mahajaya]]'s preserving and [[lore-rasikaradty|Rasikara]]'s transforming are three aspects of one divine work. No aspect is lesser, and none is complete without the other two. Devotion to any one of the three carries the others in observance.
+The doctrine is the _triyanga_ itself, the three bodies of one divine work: [[lore-vyalendradty|Vyalendra]]'s shaping, [[lore-mahajayadty|Mahajaya]]'s preserving and [[lore-rasikaradty|Rasikara]]'s transforming. No aspect is lesser, and none is complete without the other two. Devotion to any one of the three carries the others in observance.
 
-The lesser gods are honored as occasion calls. Nobody neglects [[lore-kalavratadty|Kalavrata]] at a death or [[lore-meghonatadty|Meghonata]] at the onset of the monsoon, and the backbone of practice is the triad.
+The lesser gods are honored as occasion calls. Nobody neglects [[lore-kalavratadty|Kalavrata]] at a death or [[lore-meghonatadty|Meghonata]] at the onset of the monsoon, but the backbone of practice is the triad.
 
 Its temples are large three-chambered complexes, each chamber given over to one of the three forms. In the greatest of them the proportions carry the doctrine: the central chamber holds the form most beloved of the city's founding, and the other two stand in balanced wings.
 
