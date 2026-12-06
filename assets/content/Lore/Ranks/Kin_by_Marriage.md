@@ -7,7 +7,7 @@ description: "Married into a house, holding its name and its standing without it
 tags: []
 ---
 
-Kin by Marriage means being married into a house, holding its name and its standing without its blood.
+A Kin by Marriage is married into a house, holding its name and its standing without its blood.
 
 ## What This Standing Is
 
@@ -38,5 +38,13 @@ a place at its table. Where the house trades, this standing trades on its credit
 
 The loyalty the name implies, enforced by the watching. A person here answers to
 the house's head for dealings with the kin they came from, and a dealing the house
-reads as favoring the other side is the one failure this standing is assumed
-capable of.
+reads as favoring the other side is the one failure the house expects of this
+standing.
+
+## See Also {#see-also}
+
+[[affiliation-yanchaizhao|Yanchai Zhau]]
+: a house whose ladder holds this standing
+
+[[lore-cadetlinernk|Cadet Line]]
+: the post a kinsman by blood holds at the head of a junior line

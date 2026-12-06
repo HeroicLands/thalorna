@@ -12,11 +12,11 @@ An Erthjagár is one of the company, carrying a charge and a share of the kill, 
 
 ## What This Standing Is
 
-An Erthjagár is one of the company, carrying a charge on the hunt and a share of the kill it brings home. All the Erthjagárs are equal in standing; what differs from one to the next is the charge he carries—tracking, spear, healing, hounds, or the ground he is sent ahead to scout—rather than any rank above another Erthjagár.
+All the Erthjagárs are equal in standing. What differs from one to the next is the charge he carries—tracking, spear, healing, hounds, or the ground he is sent ahead to scout—and no Erthjagár ranks above another.
 
 ## How the Law Treats a Person Here
 
-He is trusted with the spear at the kill and consulted before the company commits to a season's hunt, in a way a [[lore-vandarrnk|Vandár]] is not: the company's discipline binds him, and the forest does not open again to an Erthjagár broken from it for breaking that discipline.
+He is trusted with the spear at the kill and consulted before the company commits to a season's hunt, in a way a [[lore-vandarrnk|Vandár]] is not: the company's discipline binds him, and an Erthjagár broken from the company for breaking that discipline does not hunt the forest with it again.
 
 ## Privileges
 
