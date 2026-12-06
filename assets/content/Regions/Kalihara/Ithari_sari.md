@@ -28,7 +28,7 @@ There is no inside. A person stands on the floor as on a threshing floor, and it
 
 The procedure of Ithari-sari is the longest in the archive. A silkan of Veshvaan walks the floor at dawn every day of the year, in a figure that crosses it from rim to rim many times and lays a hand on it at set places, and the walk takes the whole of the morning. No kaan-sili tends it alone, and no custodian below the rank of kaan-thari walks it at all.
 
-Every [Tenth-Year Walk]{.name data-type="lore/custom"} ends here. When the senior custodians of a sanctuary have walked to every work of their region, they cross the lake in the boats of the lineage [Marivoel]{.name data-type="affiliation/lineage"}, climb to the shoulder, and tend Ithari-sari together before they disperse. The custodians call that tending the last tending of the Walk. It is a different thing from the [Rite of Last Tending]{.name data-type="lore/custom"}, which is spoken only over a dead work, and a kaan-sili who confuses the two is corrected at once.
+Every [Tenth-Year Walk]{.name data-type="lore/custom"} ends here. When the senior custodians of a sanctuary have walked to every work of their region, they cross the lake in the boats of the lineage [Marivoel]{.name data-type="affiliation/lineage"}, climb to the shoulder, and tend Ithari-sari together before they disperse. The custodians call that tending the last tending of the Walk. It is a different thing from the [Rite of Last Tending]{.name data-type="lore/custom"}, which is spoken only over a dead work. Confusing the two is an error the custodians correct at once.
 
 ## Who Is There {#who-is-there}
 

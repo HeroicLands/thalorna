@@ -47,7 +47,7 @@ The council posts the gate watch and pays it. The songs set its bounty on [[bein
 
 ## Current Situation {#present}
 
-Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The council reads the bounty on Skulfmil Fire-Tongue into its rolls at every new year, and a bard who passes the gates is looked at twice.
+Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The council reads the bounty on Skulfmil Fire-Tongue into its rolls at every new year, and the gate watch looks twice at every bard.
 
 ## History {#history}
 
