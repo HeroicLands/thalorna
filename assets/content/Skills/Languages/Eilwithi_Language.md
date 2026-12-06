@@ -7157,7 +7157,7 @@ data:
     - form: yea
       instead: yei
       why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
-    - form: false
+    - form: "false"
       instead: faals
       why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
     - form: truth

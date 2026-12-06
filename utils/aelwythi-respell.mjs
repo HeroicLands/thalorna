@@ -39,10 +39,37 @@ export function orthographyCandidate(word) {
 /** Mechanical candidates plus the reviewed whole-word readings. A reviewed
  * word takes the vowel marks the guide reads it by; ch and qu remain unchanged,
  * and a vowel y is i (`vowel-y.mjs`), but in the forms its fixture holds.
+ * A word the language note retires is written as the note now spells it.
  * Reviewed collision spellings live in the note.
  */
 export function respellWord(word) {
-    return respellVowelYWords(respellLetters(word));
+    return currentSpelling(respellVowelYWords(respellLetters(word)));
+}
+
+let current;
+/** The single-word `retired` rows of the language note, as folded old form to new form. */
+function currentForms() {
+    current ??= new Map(
+        (readDocument(notePath("skill-aelwthlng")).data.data.retired ?? [])
+            .filter(
+                ({ form, instead }) =>
+                    typeof form === "string" &&
+                    typeof instead === "string" &&
+                    !/\s/u.test(form) &&
+                    form === form.toLowerCase(),
+            )
+            .map(({ form, instead }) => [fold(form), instead]),
+    );
+    return current;
+}
+
+/** A word's spelling in the language note's current form, in the case it was written. */
+function currentSpelling(word) {
+    const instead = currentForms().get(fold(word));
+    if (!instead) return word;
+    return word === word.toUpperCase() && word !== word.toLowerCase() ?
+            instead.toUpperCase()
+        :   likeCase(word, instead);
 }
 
 /** English words whose vowels the guide reads differently from their letters. */

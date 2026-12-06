@@ -14,7 +14,7 @@ test("approved respelling is deterministic and preserves case and ch/qu", () => 
         ["scent", "sent"],
         ["science", "siense"],
         ["pack", "pàk"],
-        ["pluck", "pluk"],
+        ["pluck", "plòk"],
         ["cold", "kold"],
         ["exact", "ìgzà́kt"],
         ["exist", "egzist"],
@@ -50,7 +50,7 @@ test("tagged edits preserve English prose, attributes and link addresses", () =>
             ["pack", "pàk"],
             ["scent", "sent"],
             ["Pack", "Pàk"],
-            ["pluck", "pluk"],
+            ["pluck", "plòk"],
         ],
     );
     let changed = source;
@@ -104,7 +104,7 @@ test("encoding-only spans and fences select Aelwythi without changing other lang
             ["sceptic", "skeptìk"],
             ["Pack", "Pàk"],
             ["Pack", "Pàk"],
-            ["pluck", "pluk"],
+            ["pluck", "plòk"],
             ["pack", "pàk"],
             ["exact", "ìgzà́kt"],
         ],
@@ -141,14 +141,14 @@ test("migration reports include files whose only language selector is an Aelwyth
 
 test("possessives, elisions and compounds follow the owner's unambiguous spellings", () => {
     for (const [source, target] of [
-        ["king's", "kinges"],
-        ["KING'S", "KINGES"],
+        ["king's", "kìnges"],
+        ["KING'S", "KÌNGES"],
         ["lovers'", "loverses"],
-        ["stone's", "stonees"],
-        ["knife's", "knifees"],
-        ["o'er", "oer"],
+        ["stone's", "stones"],
+        ["knife's", "knaifes"],
+        ["o'er", "or"],
         ["'tis", "tis"],
-        ["kandle-light", "kandlelight"],
+        ["kandle-light", "kà́ndòllait"],
         ["sweet-smelling", "sweet smelling"],
         ["full-fed", "full fed"],
     ])
@@ -159,10 +159,10 @@ test("possessives, elisions and compounds follow the owner's unambiguous spellin
     assert.deepEqual(
         edits.map(({ form, replacement }) => [form, replacement]),
         [
-            ["king's", "kinges"],
+            ["king's", "kìnges"],
             ["lovers'", "loverses"],
-            ["o'er", "oer"],
-            ["kandle-light", "kandlelight"],
+            ["o'er", "or"],
+            ["kandle-light", "kà́ndòllait"],
         ],
     );
 });

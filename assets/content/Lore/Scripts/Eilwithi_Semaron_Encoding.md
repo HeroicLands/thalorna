@@ -183,8 +183,8 @@ SHORT and then STRESS, in that order. No other grave is accepted.
 
 ## Word spelling
 
-Possessives are written with -es and no apostrophe, as kinges. Other elisions
-omit the apostrophe, as oer. Compounds are either joined, as kandlelight, or
+Possessives are written with -es and no apostrophe, as kìnges. Other elisions
+omit the apostrophe, as or. Compounds are either joined, as kà́ndòllait, or
 separate words, as sweet smelling. There are no apostrophe or hyphen mappings.
 
 ## Punctuation and literal characters
