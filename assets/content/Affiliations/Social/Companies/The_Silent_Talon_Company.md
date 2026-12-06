@@ -106,7 +106,7 @@ Specialized Protection
 
 - [[being-chlbrhydyn|Chelebe Riddin]] --- _Scout_
 
-[[being-chlbrhydyn|Chelebe]] comes from the [Jerinálian Mountains]{.name data-type="place/feature"}, where he learned tracking, survival and archery as a child. He follows a trail over rock and through water, lives off whatever country he is set down in, and stands so still at the edge of a camp that strangers walk past him. He does our scouting, and he is a patient and deadly bowman.
+[[being-chlbrhydyn|Chelebe]] comes from the high valleys of [[place-drenavrspn|the Drenavar Spine]], where he learned tracking, survival and archery as a child. He follows a trail over rock and through water, lives off whatever country he is set down in, and stands so still at the edge of a camp that strangers walk past him. He does our scouting, and he is a patient and deadly bowman.
 
 - [[being-torniskbry|Tornis Kubri]] --- _Intelligence Operative_
 
