@@ -12,13 +12,13 @@ The Áelendan have no central government, and the nearest thing to one is the we
 
 ## The Sitting
 
-The sitting begins with the rite in the ceremonial hall, which holds the whole gathered community, and every delegate washes at the second pool before he enters ([[place-eshalshldg|Ésalosa Lodge]]). The **Speaker of the Council** keeps the order of speaking and the peace of the hall. Each tribe sends its **Delegate**, an Elder who argues for it and cannot bind it. The **Lawkeeper** is heard on the customs the tribes hold in common, and the **Keeper of the Feud** on blood owed and blood paid between kindreds ([[affiliation-aelndntrbs|Áelendan Tribes]]).
+The sitting begins with the rite in the ceremonial hall, which holds the whole gathered community, and every delegate washes at the second pool before he enters. The **Speaker of the Council** keeps the order of speaking and the peace of the hall. Each tribe sends its **Delegate**, an Elder who argues for it and cannot bind it. The **Lawkeeper** is heard on the customs the tribes hold in common, and the **Keeper of the Feud** on blood owed and blood paid between kindreds ([[affiliation-aelndntrbs|Áelendan Tribes]]).
 
 A council decides nothing for a tribe that has not agreed to it. What it reaches is carried home by the delegates and put before each Council of Elders, and a tribe that declines has broken no law, though its Delegate will be heard more briefly at the next. The **Host-Caller** is named only when a threat concerns every tribe, and then the council has called a muster.
 
 ## The Day After
 
-On the day after each sitting the shamen of the three tribes whose ground meets the wood sit as [[affiliation-mtslvrfrsts|the Moot of the Silver Forests]], in the stone-walled hall beside the ceremonial one. The Wardens bring their reports to both: what the passes saw, what a watch lacked, who was turned back.
+On the day after each sitting the shamans of the three tribes whose ground meets the wood sit as [[affiliation-mtslvrfrsts|the Moot of the Silver Forests]], in the stone-walled hall beside the ceremonial one. The Wardens bring their reports to both: what the passes saw, what a watch lacked, who was turned back.
 
 The **Truce-Warden** holds the seasonal market, which opens when the Moot rises. The tribes trade carved goods, wool and hides, and the peace of the market is the peace of the Lodge, and the Truce-Warden enforces it. A quarrel that began in a valley is not settled in the market and is not fought there either.
 
@@ -47,7 +47,7 @@ A party does not attend a council. It meets the council's result: a Warden who w
 : the tribes whose delegates sit
 
 [[affiliation-mtslvrfrsts|The Moot of the Silver Forests]]
-: the shamen's sitting on the day after
+: the shamans' sitting on the day after
 
 [[affiliation-alndnwrdns|Áelendan Wardens]]
 : the order that changes its watches at the turns
